@@ -1,0 +1,171 @@
+id: hd-g02.u2.l5
+unit: hd-g02.u2
+number: 5
+slug: what-is-a-report
+title: What is a report?
+question: What is a report?
+outcome:
+  id: hd-g02.u2.o1
+  can: say a report is something heard and told
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: report
+  term: report
+  plain: words someone heard and passed on
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You hear news and tell a friend. What did you pass on?
+    options:
+    - id: a
+      text: A message.
+      correct: true
+      feedback: Yes. You passed words on.
+    - id: b
+      text: A story you made up.
+      feedback: You told news that you had heard.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'A report is words that were passed on.
+
+
+      Someone heard or saw something.
+
+
+      Then they told another person.
+
+
+      Muslims have reports about Prophet Muhammad.
+
+
+      Anas was one who told such reports.
+
+
+      He said Prophet Muhammad repeated words three times.
+
+
+      People remembered this and passed it on.
+
+
+      A careful teller keeps the meaning.
+
+
+      That is why listening matters.
+
+
+      Sami hears news from his aunt.
+
+
+      He tells his mum the same news.
+
+
+      That is one way words travel.
+
+
+      Listening helped him know it.'
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Watch a report travel.
+    moves:
+    - label: Saw
+      text: Anas saw and heard.
+    - label: Told
+      text: He told others.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Someone hears
+    - id: i2
+      text: They remember
+    - id: i3
+      text: They tell another
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Hear, remember, tell.
+    hint: Think how news gets to you.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is a report?
+    options:
+    - id: a
+      text: Words someone heard and passed on.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A wish for next week.
+      feedback: A wish was not heard or seen.
+    - id: c
+      text: A game you pretend to play.
+      feedback: Pretend is not something that happened.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: Mum heard a rule and tells you. What is it?
+      options:
+      - id: a
+        text: A passed-on message.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A rule you made up.
+        feedback: Mum heard it and passed it on.
+      - id: c
+        text: A secret nobody may hear.
+        feedback: She is sharing it with you.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I heard it, and I tell it."
+  - type: figure
+    asset: is-g02-window-light
+  - type: figure
+    asset: hd-g02-closed-book
+recall:
+- id: hd-g02.u2.l5.r1
+  q: What is a report?
+  a: Words passed on.
+- id: hd-g02.u2.l5.r2
+  q: Who told of the three times?
+  a: Anas.
+paper:
+  title: Message path
+  text: Draw a path from one circle to another.
+adult_note: Say "I heard" and "I saw" with your child.

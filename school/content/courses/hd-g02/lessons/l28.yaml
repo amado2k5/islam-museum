@@ -1,0 +1,182 @@
+id: hd-g02.u7.l28
+unit: hd-g02.u7
+number: 28
+slug: share-little
+title: Share a little
+question: What can we share when we have little?
+outcome:
+  id: hd-g02.u7.o4
+  can: choose a little share
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6017
+- h:muslim-2625
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You have one apple. What can you do?
+    options:
+    - id: a
+      text: Cut it with a grown-up and share.
+      correct: true
+      feedback: Yes. Share a little.
+    - id: b
+      text: Wait until you have a full bag.
+      feedback: Half an apple can be shared now.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-share
+  - type: story
+    text: 'Not every home has much.
+
+
+      Some days there is nothing extra, and that is fine.
+
+
+      One report says not to look down on small gifts.
+
+
+      Another says to add water to broth and share.
+
+
+      Omar has one apple.
+
+
+      Dad cuts it in half.
+
+
+      Omar walks next door with Dad.
+
+
+      He gives one half.
+
+
+      The neighbour beams.
+
+
+      A warm smile can be shared too.
+
+
+      So can a kind word.
+
+
+      Little shares can bring people close.
+
+
+      Your own family needs food too.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar shares.
+    moves:
+    - label: Cut
+      text: Dad cuts the apple.
+    - label: Carry
+      text: Omar goes with Dad.
+    - label: Share
+      text: He gives half.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6017
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-2625
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the shares.
+    categories:
+    - id: thing
+      label: Something you can hold
+    - id: heart
+      label: Something you do
+    items:
+    - id: i1
+      text: Half an apple
+      category: thing
+      feedback: Yes.
+    - id: i2
+      text: A warm smile
+      category: heart
+      feedback: Yes.
+    - id: i3
+      text: A bowl of soup
+      category: thing
+      feedback: Yes.
+    hint: Could you put it in your hands?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You have two crayons. A friend has none. What helps?
+    options:
+    - id: a
+      text: Lend one crayon.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Let your friend watch you draw.
+      feedback: Your friend would like to draw too.
+    - id: c
+      text: Say you might share next week.
+      feedback: You can share one now.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: A new neighbour arrives with few things. What can you offer?
+      options:
+      - id: a
+        text: A small share, with your family.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Nothing until you can give a lot.
+        feedback: A little can help now.
+      - id: c
+        text: Only a feast will do.
+        feedback: A small share is welcome.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name something small you can share.
+  - type: safety
+    title: Stay safe
+    text: A grown-up does the cutting.
+  - type: figure
+    asset: hd-g02-apple
+  - type: figure
+    asset: is-g02-paper
+recall:
+- id: hd-g02.u7.l28.r1
+  q: Do we need a lot to share?
+  a: No.
+- id: hd-g02.u7.l28.r2
+  q: What can a half apple be?
+  a: A share.
+paper:
+  title: Half apple
+  text: Draw two halves of an apple.
+adult_note: Cut fruit together and give away a half.

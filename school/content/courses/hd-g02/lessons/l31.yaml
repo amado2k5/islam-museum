@@ -1,0 +1,172 @@
+id: hd-g02.u8.l31
+unit: hd-g02.u8
+number: 31
+slug: scene-neighbour
+title: Which scene cares?
+question: Which scene shows care for a neighbour?
+outcome:
+  id: hd-g02.u8.o3
+  can: match the neighbour teaching
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A plate of food waits by a neighbour's door. What shows?
+    options:
+    - id: a
+      text: Care for a neighbour.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Someone forgot to tidy up.
+      feedback: A plate of food can be a gift.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-plate-door
+  - type: story
+    text: 'A report says not to harm a neighbour.
+
+
+      A scene can help us remember that.
+
+
+      A quiet street at night can show rest.
+
+
+      Nobody is banging or shouting there.
+
+
+      A plate by a door can show care.
+
+
+      Sharing food is one way to care.
+
+
+      Omar sees a picture of a plate.
+
+
+      He says, "Someone cared."
+
+
+      Lina sees a picture of a quiet street.
+
+
+      "The neighbours can rest," she says.
+
+
+      Scenes can teach without many words.
+
+
+      Every home shows care in its own way.
+
+
+      A small act can count.'
+  - type: example
+    title: Watch how
+    setup: Watch how to read a scene.
+    moves:
+    - label: See
+      text: A plate at a door.
+    - label: Say
+      text: It shows sharing.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the scenes.
+    categories:
+    - id: 'yes'
+      label: Care
+    - id: 'no'
+      label: Could disturb
+    items:
+    - id: i1
+      text: A plate at a door
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: A quiet night street
+      category: 'yes'
+      feedback: Yes. Rest.
+    - id: i3
+      text: A ball kicked at their window
+      category: 'no'
+      feedback: The glass could break.
+    hint: Imagine living next to it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which scene fits "do not disturb"?
+    options:
+    - id: a
+      text: A quiet night street.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A ball bouncing on their wall.
+      feedback: The thumps may bother them.
+    - id: c
+      text: A noisy game by their window.
+      feedback: Noise by a window can disturb.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: A bowl of soup sits by a door. What teaching?
+      options:
+      - id: a
+        text: Share with a neighbour.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Greet three times.
+        feedback: The bowl shows food, not words.
+      - id: c
+        text: The rider greets first.
+        feedback: The scene has no rider.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say why the plate shows care.
+  - type: figure
+    asset: is-g02-night
+  - type: figure
+    asset: is-g02-shoes
+recall:
+- id: hd-g02.u8.l31.r1
+  q: What can a plate at a door show?
+  a: Care.
+- id: hd-g02.u8.l31.r2
+  q: Should we disturb neighbours?
+  a: No.
+paper:
+  title: Plate scene
+  text: Draw a plate by a door.
+adult_note: Do a small kind act for a neighbour together.

@@ -1,0 +1,168 @@
+id: hd-g02.u8.l29
+unit: hd-g02.u8
+number: 29
+slug: scene-listening
+title: Which scene listens?
+question: Which scene shows careful listening?
+outcome:
+  id: hd-g02.u8.o1
+  can: match the teaching to two scenes
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A quiet window seat, or a busy game. Which fits listening?
+    options:
+    - id: a
+      text: The quiet window seat.
+      correct: true
+      feedback: Yes. Quiet helps listening.
+    - id: b
+      text: The busy game.
+      feedback: A busy game can pull your ears away.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+  - type: story
+    text: 'We look at scenes without people.
+
+
+      A scene is one picture of a moment.
+
+
+      Prophet Muhammad repeated words three times to help.
+
+
+      Three cups can remind us of three times.
+
+
+      A quiet toy box can show toys put away.
+
+
+      We match the teaching to a scene.
+
+
+      Lina picks the quiet window.
+
+
+      Omar picks the three cups.
+
+
+      Both scenes fit listening.
+
+
+      One teaching can fit many scenes.
+
+
+      Your choice may differ from a friend''s.
+
+
+      Say why, and your grown-up can listen.'
+  - type: example
+    title: Watch how
+    setup: Watch how to match.
+    moves:
+    - label: Teaching
+      text: Say it again to help others.
+    - label: Scene
+      text: Three cups for three times.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the scenes.
+    categories:
+    - id: 'yes'
+      label: Fits listening
+    - id: 'no'
+      label: Fits something else
+    items:
+    - id: i1
+      text: Three cups in a row
+      category: 'yes'
+      feedback: Yes. Three times.
+      picture: hd-g02-three-cups
+    - id: i2
+      text: A pot of soup
+      category: 'no'
+      feedback: This fits sharing.
+      picture: hd-g02-soup-pot
+    - id: i3
+      text: A quiet room by a window
+      category: 'yes'
+      feedback: Yes. Quiet.
+      picture: is-g02-window-light
+    hint: What could happen in each place?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which scene fits "say it again slowly"?
+    options:
+    - id: a
+      text: Two speech bubbles with the same words.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A plate by a door.
+      feedback: This fits sharing better.
+    - id: c
+      text: A bike beside two shoes.
+      feedback: This fits who greets first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: A toy is switched off beside a book. Which teaching?
+      options:
+      - id: a
+        text: Listening carefully.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sharing soup.
+        feedback: The scene has no food.
+      - id: c
+        text: Greeting first.
+        feedback: The scene shows quiet, not hello.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to two listening scenes.
+recall:
+- id: hd-g02.u8.l29.r1
+  q: What helps listening?
+  a: Quiet and waiting.
+- id: hd-g02.u8.l29.r2
+  q: Can one teaching fit many scenes?
+  a: Yes.
+paper:
+  title: Two scenes
+  text: Draw two quiet scenes without people.
+adult_note: Ask your child why the scene fits.

@@ -1,0 +1,169 @@
+id: hd-g02.u2.l8
+unit: hd-g02.u2
+number: 8
+slug: ask-again
+title: Ask again
+question: What if you are not sure?
+outcome:
+  id: hd-g02.u2.o4
+  can: choose asking again
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You are not sure what was said. What helps?
+    options:
+    - id: a
+      text: Ask to hear it again.
+      correct: true
+      feedback: Yes. Asking is good.
+    - id: b
+      text: Pick the one you like best.
+      feedback: That may not be what was said.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'Lina is not sure about a rule.
+
+
+      Did her friend say red or blue?
+
+
+      She does not guess.
+
+
+      She asks, "Can you say it again?"
+
+
+      Her friend says it once more.
+
+
+      Now Lina is sure.
+
+
+      Saying a thing again is kind.
+
+
+      Prophet Muhammad repeated words so people understood.
+
+
+      Lina can ask for that help too.
+
+
+      It is not rude to ask.
+
+
+      Not knowing is perfectly fine.
+
+
+      Asking helps keep words true.
+
+
+      You can ask a grown-up too.
+
+
+      Lina feels glad she asked.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina asks.
+    moves:
+    - label: Not sure
+      text: Red or blue?
+    - label: Ask
+      text: Say it again, please.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Lina is not sure
+    - id: i2
+      text: She asks again
+    - id: i3
+      text: Now she knows
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First unsure, then ask, then know.
+    hint: Tell it again in your head.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A story is half heard. What helps?
+    options:
+    - id: a
+      text: Ask to hear it again.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Make up the other half.
+      feedback: A made-up half may be wrong.
+    - id: c
+      text: Nod as if you heard.
+      feedback: Then the missing part stays missing.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: You did not hear the grown-up. What now?
+      options:
+      - id: a
+        text: Ask politely.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Do what you did last time.
+        feedback: This time may be different.
+      - id: c
+        text: Wait and hope it comes clear.
+        feedback: Asking is the quickest help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Please say it again."
+  - type: figure
+    asset: is-g02-box
+  - type: figure
+    asset: is-g02-window-light
+recall:
+- id: hd-g02.u2.l8.r1
+  q: What can you say?
+  a: Can you say it again, please?
+- id: hd-g02.u2.l8.r2
+  q: Why ask?
+  a: To keep words true.
+paper:
+  title: Ask card
+  text: Draw a card with a big question mark shape.
+adult_note: Praise your child for asking again.

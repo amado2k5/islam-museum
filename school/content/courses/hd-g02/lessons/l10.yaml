@@ -1,0 +1,169 @@
+id: hd-g02.u3.l10
+unit: hd-g02.u3
+number: 10
+slug: greet-children
+title: A kind hello
+question: What did Anas do when he passed children?
+outcome:
+  id: hd-g02.u3.o2
+  can: retell that Anas greeted children
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6247
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You pass smaller children you know. What is kind?
+    options:
+    - id: a
+      text: Say a warm hello.
+      correct: true
+      feedback: Yes. Warm and kind.
+    - id: b
+      text: Wait for them to speak first.
+      feedback: You can be the one who starts.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-toy-box
+  - type: story
+    text: 'One day Anas passed some children.
+
+
+      He greeted them.
+
+
+      He said Prophet Muhammad used to do that.
+
+
+      So a greeting is for children too.
+
+
+      A grown-up can greet a child first.
+
+
+      A child can greet a child too.
+
+
+      Lina meets her little cousin.
+
+
+      She bends down and says hello.
+
+
+      Her cousin giggles.
+
+
+      A kind hello can help people feel welcome.
+
+
+      Some children answer and some hide.
+
+
+      That is all right.
+
+
+      Lina smiles and gives her cousin time.
+
+
+      A wave is nice too.'
+  - type: example
+    title: Watch how
+    setup: Watch how Anas greets.
+    moves:
+    - label: See
+      text: Children are there.
+    - label: Greet
+      text: Anas greets them.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6247
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Anas passes children
+    - id: i2
+      text: He greets them
+    - id: i3
+      text: He says Prophet Muhammad did too
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First pass, greet, then explain.
+    hint: Picture Anas on his way.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A small child is playing near you. What is kind?
+    options:
+    - id: a
+      text: Say hello softly.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Join in without saying anything.
+      feedback: A hello first is kinder.
+    - id: c
+      text: Greet only the child's big sister.
+      feedback: Small children like a hello too.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Your cousin comes to visit. What can you do?
+      options:
+      - id: a
+        text: Greet them warmly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Carry on with your game.
+        feedback: Stop for a moment to say hello.
+      - id: c
+        text: Greet only the grown-ups.
+        feedback: Your cousin would like a hello too.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Greet a family member first.
+  - type: figure
+    asset: is-g02-shoes
+  - type: figure
+    asset: hd-g02-chat-bubbles
+recall:
+- id: hd-g02.u3.l10.r1
+  q: What did Anas do?
+  a: He greeted children.
+- id: hd-g02.u3.l10.r2
+  q: Who did this too?
+  a: Prophet Muhammad.
+paper:
+  title: Kind hello
+  text: Draw a toy box and two smiling stars.
+adult_note: Greet your child first today.

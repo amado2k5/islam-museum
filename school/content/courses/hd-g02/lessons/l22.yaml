@@ -1,0 +1,175 @@
+id: hd-g02.u6.l22
+unit: hd-g02.u6
+number: 22
+slug: good-words
+title: Good words
+question: What words are good words?
+outcome:
+  id: hd-g02.u6.o2
+  can: sort kind and unkind words
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend shows you a drawing. What is a good word?
+    options:
+    - id: a
+      text: I like your colours.
+      correct: true
+      feedback: Yes. A kind word.
+    - id: b
+      text: Mine is much better.
+      feedback: That can make your friend sad.
+    unsure: That is fine. Look at the pictures again.
+    hint: How would you feel, hearing each one?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+  - type: story
+    text: 'A report says to speak good or stay silent.
+
+
+      Good words can help people.
+
+
+      Thank you is a good word.
+
+
+      Please is a good word.
+
+
+      Well done is a good word.
+
+
+      Omar gets soup from his mum.
+
+
+      He says, "Thank you, Mum."
+
+
+      His mum smiles.
+
+
+      Some words can warm a heart.
+
+
+      Other words can sting.
+
+
+      Everyone says a wrong word sometimes.
+
+
+      Then we can say sorry.
+
+
+      We can try a kinder word next time.
+
+
+      Saying sorry can feel hard, too.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar chooses.
+    moves:
+    - label: Think
+      text: Is it kind?
+    - label: Say
+      text: Thank you, Mum.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: good
+      label: Good words
+    - id: 'no'
+      label: Words that sting
+    items:
+    - id: i1
+      text: Thank you
+      category: good
+      feedback: Yes.
+    - id: i2
+      text: Go away, you are slow
+      category: 'no'
+      feedback: That can make someone sad.
+    - id: i3
+      text: Please
+      category: good
+      feedback: Yes.
+    hint: Imagine hearing each one yourself.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is a good word?
+    options:
+    - id: a
+      text: Well done.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: I told you so.
+      feedback: That can make someone feel small.
+    - id: c
+      text: Give me that now.
+      feedback: Try asking with please.
+    unsure: That is fine. Look at the pictures again.
+    hint: How would each one feel to hear?
+    retry:
+      prompt: A friend spills paint. What is good to say?
+      options:
+      - id: a
+        text: It is all right. Let me help.
+        correct: true
+        feedback: Yes. Kind.
+      - id: b
+        text: Look what you did!
+        feedback: Your friend may feel upset. Offer help.
+      - id: c
+        text: I will not sit with you now.
+        feedback: A spill happens to anyone.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one good word to a grown-up.
+  - type: figure
+    asset: is-g02-towel
+  - type: figure
+    asset: is-g02-food-basket
+recall:
+- id: hd-g02.u6.l22.r1
+  q: Name a good word.
+  a: Thank you, please or well done.
+- id: hd-g02.u6.l22.r2
+  q: What can we do if unsure?
+  a: Stay quiet.
+paper:
+  title: Word jar
+  text: Draw a jar with three hearts.
+adult_note: Make a kind-word jar together.

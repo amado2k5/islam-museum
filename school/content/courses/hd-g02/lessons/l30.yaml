@@ -1,0 +1,170 @@
+id: hd-g02.u8.l30
+unit: hd-g02.u8
+number: 30
+slug: scene-greeting
+title: Which scene greets?
+question: Which scene shows a good greeting?
+outcome:
+  id: hd-g02.u8.o2
+  can: match the greeting teaching
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-12
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which scene looks like a warm hello?
+    options:
+    - id: a
+      text: An open door with a light.
+      picture: hd-g02-open-door
+      correct: true
+      feedback: Yes. A welcome.
+    - id: b
+      text: A shut door with a dark window.
+      picture: is-g02-door
+      feedback: This one does not look welcoming.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-open-door
+  - type: story
+    text: 'A greeting can be shown in a scene.
+
+
+      An open door can show welcome.
+
+
+      Two waving flags can show hello.
+
+
+      Speech bubbles can show kind words.
+
+
+      A report speaks of greeting known and unknown people.
+
+
+      With new people, a grown-up stays beside us.
+
+
+      A scene without people can still tell it.
+
+
+      Sami chooses the open door.
+
+
+      Lina chooses two bubbles.
+
+
+      Both can show a greeting.
+
+
+      You may see it in another way.
+
+
+      Tell your grown-up why it fits.'
+  - type: example
+    title: Watch how
+    setup: Watch how to match.
+    moves:
+    - label: Teaching
+      text: Greet with kind words.
+    - label: Scene
+      text: Two bubbles that answer.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-12
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the scenes.
+    categories:
+    - id: 'yes'
+      label: Shows a greeting
+    - id: 'no'
+      label: Shows something else
+    items:
+    - id: i1
+      text: Two speech bubbles
+      category: 'yes'
+      feedback: Yes.
+      picture: hd-g02-chat-bubbles
+    - id: i2
+      text: An open door
+      category: 'yes'
+      feedback: Yes. A welcome.
+      picture: hd-g02-open-door
+    - id: i3
+      text: A quiet night street
+      category: 'no'
+      feedback: This one fits rest.
+      picture: is-g02-night
+    hint: Where could you say hello?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which scene fits "greet back"?
+    options:
+    - id: a
+      text: One bubble and a second that answers.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: One bubble with nothing after it.
+      feedback: Greeting back needs an answer.
+    - id: c
+      text: Two cups on a table.
+      feedback: This does not show an answer.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: A scene shows a bike beside walking shoes. Which teaching?
+      options:
+      - id: a
+        text: The rider greets the walker.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Share soup with neighbours.
+        feedback: The scene has no food.
+      - id: c
+        text: Ask three times at a door.
+        feedback: The scene has no door.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say why the scene greets.
+recall:
+- id: hd-g02.u8.l30.r1
+  q: What scene shows welcome?
+  a: An open door.
+- id: hd-g02.u8.l30.r2
+  q: Who greets first, rider or walker?
+  a: The rider.
+paper:
+  title: Greeting scene
+  text: Draw an open door with a sun.
+adult_note: Praise your child for a reason, not just a pick.

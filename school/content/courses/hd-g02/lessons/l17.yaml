@@ -1,0 +1,173 @@
+id: hd-g02.u5.l17
+unit: hd-g02.u5
+number: 17
+slug: knock-and-greet
+title: At the door
+question: How did Prophet Muhammad ask to come in?
+outcome:
+  id: hd-g02.u5.o1
+  can: retell that he greeted three times at a door
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+- h:bukhari-6245
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You want to go into a shut room. What is good?
+    options:
+    - id: a
+      text: Knock and greet.
+      correct: true
+      feedback: Yes. Ask first.
+    - id: b
+      text: Peek in first, then ask.
+      feedback: Ask before you look inside.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-door
+  - type: story
+    text: 'Anas told that Prophet Muhammad often greeted three times.
+
+
+      Another report is about asking to come in.
+
+
+      He taught asking up to three times.
+
+
+      A greeting at a door can ask, "May I?"
+
+
+      Lina visits Grandma with her dad.
+
+
+      Lina knocks softly on the door.
+
+
+      She says, "Hello, Grandma."
+
+
+      Then she waits quietly.
+
+
+      Grandma may need time to get up.
+
+
+      He does not push the door.
+
+
+      Grandma says, "Come in."
+
+
+      Omar smiles and steps inside with Dad.
+
+
+      Waiting can feel long, and that is fine.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina waits.
+    moves:
+    - label: Knock
+      text: Lina knocks softly.
+    - label: Greet
+      text: She says hello.
+    - label: Wait
+      text: She waits for yes.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6245
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Knock on the door
+    - id: i2
+      text: Say a greeting
+    - id: i3
+      text: Wait for yes
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Knock, greet, wait.
+    hint: Act it out with your hand.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: How many times may you ask to come in?
+    options:
+    - id: a
+      text: Up to three times.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only one time.
+      feedback: The report allows more than one.
+    - id: c
+      text: As many times as you like.
+      feedback: The report gives a limit.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: You come to a friend's door with Dad. What first?
+      options:
+      - id: a
+        text: Knock and say hello.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Try the handle.
+        feedback: Ask before opening.
+      - id: c
+        text: Call your friend to come out.
+        feedback: Knock and greet at the door first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Knock on a door and say hello.
+  - type: figure
+    asset: is-g02-door
+  - type: figure
+    asset: hd-g02-chat-bubbles
+recall:
+- id: hd-g02.u5.l17.r1
+  q: How many times may you ask?
+  a: Up to three times.
+- id: hd-g02.u5.l17.r2
+  q: What do you do after greeting?
+  a: Wait.
+paper:
+  title: Door picture
+  text: Draw a door with a small sun.
+adult_note: Practise knocking before entering a room.

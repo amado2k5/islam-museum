@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: hd-g02.bridge.report
+  title: A report
+  minutes: 2
+  idea: A report is words that were heard and passed on.
+  question:
+    id: report
+    prompt: What is a report?
+    options:
+    - id: a
+      text: Words passed on
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A story you pretend
+      feedback: A report is words that were passed on.
+    unsure: Think of the picture.
+    hint: Think back to the lessons.
+  example: Anas told a report.
+  used_in: Unit 2
+- id: hd-g02.bridge.messenger
+  title: Prophet Muhammad
+  minutes: 2
+  idea: Muslims follow Prophet Muhammad and learn from him.
+  question:
+    id: messenger
+    prompt: Whom do Muslims learn from in these stories?
+    options:
+    - id: a
+      text: Prophet Muhammad
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only from Lina and Sami
+      feedback: They are children in our stories.
+    unsure: Think of the picture.
+    hint: Think back to the reports.
+  example: People listened to him.
+  used_in: All units
+- id: hd-g02.bridge.greet
+  title: A greeting
+  minutes: 2
+  idea: A greeting is kind words when you meet.
+  question:
+    id: greet
+    prompt: What can you say when you meet?
+    options:
+    - id: a
+      text: A kind hello
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Can I have your toy?
+      feedback: That asks for something. Greet first.
+    unsure: Think of the picture.
+    hint: Think back to Sami.
+  example: Sami says hello.
+  used_in: Units 3 and 4
+- id: hd-g02.bridge.near
+  title: A neighbour
+  minutes: 2
+  idea: A neighbour lives near you.
+  question:
+    id: near
+    prompt: Who is a neighbour?
+    options:
+    - id: a
+      text: Someone who lives near
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only someone in your family
+      feedback: A neighbour can be from another family.
+    unsure: Think of the picture.
+    hint: Think back to the story.
+  example: The house next door.
+  used_in: Units 6 and 7

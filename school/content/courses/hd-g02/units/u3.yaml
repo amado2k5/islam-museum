@@ -1,0 +1,254 @@
+id: hd-g02.u3
+number: 3
+slug: unit-3
+title: Saying hello
+question: What are Muslims taught about greetings?
+intro: Prophet Muhammad spoke of greeting people you know and do not know.
+lessons:
+- hd-g02.u3.l9
+- hd-g02.u3.l10
+- hd-g02.u3.l11
+- hd-g02.u3.l12
+likely_error: Thinking greetings are only for friends.
+repair: Greet with care, beside a grown-up.
+summary_points:
+- Greet people you know and do not know.
+- Anas greeted children.
+- Answer a greeting kindly.
+- Keep safe with a grown-up.
+key_visual: hd-g02-chat-bubbles
+handout:
+  title: Greeting day
+  task: Greet one person with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: hd-g02.u3.inv
+  title: Practise hello
+  minutes: 10
+  brief: Practise greetings with a grown-up.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina and her mum meet a neighbour.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Stay close to Mum
+      - id: i2
+        text: Say hello
+      - id: i3
+        text: Listen to the reply
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Stay close, greet, listen.
+      hint: Think how Sami did it.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami answers a greeting.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What is kind?
+      options:
+      - id: a
+        text: Answer warmly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only nod and look away
+        feedback: Shy is fine. Some kind words help.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Omar.
+  product: A greeting practised.
+  self_check:
+  - I stayed close.
+  - I said hello.
+  - I answered kindly.
+  paper: Draw two speech bubbles.
+checks:
+  a:
+    id: hd-g02.u3.ca
+    title: Check A
+    items:
+    - id: hd-g02.u3.ca.1
+      goal: hd-g02.u3.o1
+      kind: recall
+      rationale: Checks say we greet those we know and do not.
+      type: choice
+      prompt: Whom can we greet?
+      options:
+      - id: a
+        text: Those we know and do not
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only people we know
+        feedback: The report also speaks of others.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u3.ca.2
+      goal: hd-g02.u3.o2
+      kind: meaning
+      rationale: Checks retell that Anas greeted children.
+      type: choice
+      prompt: Which people did Anas greet here?
+      options:
+      - id: a
+        text: Children
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only grown-ups
+        feedback: This report is about children.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u3.ca.3
+      goal: hd-g02.u3.o3
+      kind: source
+      rationale: Checks choose a greeting as kind or kinder.
+      show: q:4:86
+      type: choice
+      prompt: This verse says answer a greeting how?
+      options:
+      - id: a
+        text: With a better or equal one
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only with a nod
+        feedback: The verse speaks of answering well.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u3.ca.4
+      goal: hd-g02.u3.o4
+      kind: apply
+      rationale: Checks choose greeting beside a trusted adult.
+      type: choice
+      prompt: A stranger calls you. What do you do?
+      options:
+      - id: a
+        text: Go to your grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Go closer to listen
+        feedback: Stay away and find your grown-up.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Grandpa says peace be with you. What?
+      options:
+      - id: a
+        text: Answer with peace
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say, "I know."
+        feedback: Give him a greeting back.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+  b:
+    id: hd-g02.u3.cb
+    title: Check B
+    items:
+    - id: hd-g02.u3.cb.1
+      goal: hd-g02.u3.o1
+      kind: recall
+      rationale: Checks say we greet those we know and do not.
+      type: choice
+      prompt: What can you do with a greeting?
+      options:
+      - id: a
+        text: Answer it
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it to yourself
+        feedback: A greeting can be answered.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u3.cb.2
+      goal: hd-g02.u3.o2
+      kind: meaning
+      rationale: Checks retell that Anas greeted children.
+      type: choice
+      prompt: Who should be near new people?
+      options:
+      - id: a
+        text: A grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only another child
+        feedback: A grown-up keeps you safe.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u3.cb.3
+      goal: hd-g02.u3.o3
+      kind: source
+      rationale: Checks choose a greeting as kind or kinder.
+      show: h:bukhari-12
+      type: choice
+      prompt: This report tells of greeting whom?
+      options:
+      - id: a
+        text: Known and unknown people
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only family and friends
+        feedback: It also speaks of people you do not know.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u3.cb.4
+      goal: hd-g02.u3.o4
+      kind: apply
+      rationale: Checks choose greeting beside a trusted adult.
+      type: choice
+      prompt: A neighbour says good evening. What?
+      options:
+      - id: a
+        text: Good evening to you
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: What is for dinner?
+        feedback: Answer the greeting first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new child joins your game. What?
+      options:
+      - id: a
+        text: Say hello
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Finish the game first
+        feedback: A quick hello helps them now.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

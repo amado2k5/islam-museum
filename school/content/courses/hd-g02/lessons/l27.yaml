@@ -1,0 +1,171 @@
+id: hd-g02.u7.l27
+unit: hd-g02.u7
+number: 27
+slug: soup-water
+title: More soup to share
+question: Why add water to the soup?
+outcome:
+  id: hd-g02.u7.o3
+  can: retell the soup report
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:muslim-2625
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Mum cooks soup. You think of your neighbour. What helps?
+    options:
+    - id: a
+      text: Make a bit more to share.
+      correct: true
+      feedback: Yes. A share.
+    - id: b
+      text: Share only if some is left.
+      feedback: Planning a little more helps them.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-soup
+  - type: story
+    text: 'A report tells about cooking broth.
+
+
+      Broth is a thin soup.
+
+
+      Add water when you make it.
+
+
+      Give some to your neighbours with kindness.
+
+
+      Water makes more to go around.
+
+
+      Mum stirs a pot of soup.
+
+
+      She adds a cup of water.
+
+
+      Now there is a bowl for next door.
+
+
+      The soup is very hot.
+
+
+      Mum carries the bowl carefully.
+
+
+      Sami walks with her and knocks.
+
+
+      The neighbour says thank you.
+
+
+      Not every home can cook extra each day.'
+  - type: example
+    title: Watch how
+    setup: Watch how the soup grows.
+    moves:
+    - label: Pot
+      text: Mum cooks soup.
+    - label: Water
+      text: She adds water.
+    - label: Share
+      text: Mum takes a bowl next door.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-2625
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Cook the soup
+    - id: i2
+      text: Add water
+    - id: i3
+      text: Take some next door
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Cook, add water, share.
+    hint: Think how Mum did it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A family makes juice. How can they share it?
+    options:
+    - id: a
+      text: Make enough for a neighbour too.
+      correct: true
+      feedback: Yes. Think of others.
+    - id: b
+      text: Offer only the empty jug.
+      feedback: The neighbour would like some juice.
+    - id: c
+      text: Save all of it for tomorrow.
+      feedback: Some could go to a neighbour today.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Dinner is ready. Your neighbour is alone. What helps?
+      options:
+      - id: a
+        text: Ask a grown-up to share a bowl.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Carry the hot soup yourself.
+        feedback: It is hot. A grown-up carries it.
+      - id: c
+        text: Wait for them to ask for food.
+        feedback: You can think of them first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one dish you would share.
+  - type: safety
+    title: Stay safe
+    text: Hot food burns. Let a grown-up carry it.
+  - type: figure
+    asset: hd-g02-soup-pot
+  - type: figure
+    asset: is-g02-water-jug
+recall:
+- id: hd-g02.u7.l27.r1
+  q: What did the report say to add?
+  a: Water, to make more.
+- id: hd-g02.u7.l27.r2
+  q: Who do we share with?
+  a: Neighbours.
+paper:
+  title: Soup pot
+  text: Draw a pot and two bowls.
+adult_note: Cook something simple and set aside a portion.

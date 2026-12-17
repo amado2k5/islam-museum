@@ -1,0 +1,169 @@
+id: hd-g02.u3.l12
+unit: hd-g02.u3
+number: 12
+slug: safe-greeting
+title: Greet with care
+question: Is it safe to greet anyone?
+outcome:
+  id: hd-g02.u3.o4
+  can: choose greeting beside a trusted adult
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-12
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A stranger calls you to their car. What do you do?
+    options:
+    - id: a
+      text: Go to your trusted grown-up.
+      correct: true
+      feedback: Yes. That is safe.
+    - id: b
+      text: Walk closer to hear them.
+      feedback: Stay away. Go to your grown-up.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'A report speaks of greeting people you do not know.
+
+
+      Kind words are good.
+
+
+      Safety matters too.
+
+
+      A child greets with a grown-up near.
+
+
+      Sami is at the shop with Mum.
+
+
+      A man he does not know says hello.
+
+
+      Sami stays beside his mum.
+
+
+      She greets, and then Sami does too.
+
+
+      Sami never goes anywhere with a stranger.
+
+
+      His home address stays private.
+
+
+      If he feels worried, he tells Mum.
+
+
+      Feeling worried is all right.
+
+
+      Kindness and safety go together.'
+  - type: example
+    title: Watch how
+    setup: Watch how to stay safe.
+    moves:
+    - label: Look
+      text: Find your grown-up.
+    - label: Ask
+      text: Ask if you can say hello.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-12
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Someone new appears
+    - id: i2
+      text: Go to your grown-up
+    - id: i3
+      text: Greet together
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First notice, then go close, then greet.
+    hint: What keeps you safe at each step?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A person you do not know asks you to follow. What?
+    options:
+    - id: a
+      text: Say no and tell a grown-up.
+      correct: true
+      feedback: Yes. Tell at once.
+    - id: b
+      text: Go just a little way.
+      feedback: Do not go at all. Tell someone.
+    - id: c
+      text: Say no and tell nobody.
+      feedback: Saying no is good. Also tell someone.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Someone says, "Keep our hello secret." What now?
+      options:
+      - id: a
+        text: Tell your grown-up.
+        correct: true
+        feedback: Yes. That secret is not safe.
+      - id: b
+        text: Keep it if they seem nice.
+        feedback: Tell your grown-up, even so.
+      - id: c
+        text: Ask them why, on your own.
+        feedback: Go to your grown-up instead.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name a grown-up you trust.
+  - type: safety
+    title: Stay safe
+    text: Never go with a stranger. Tell a trusted grown-up.
+  - type: figure
+    asset: hd-g02-path
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: hd-g02.u3.l12.r1
+  q: With whom do you greet new people?
+  a: A trusted grown-up.
+- id: hd-g02.u3.l12.r2
+  q: Should you follow a stranger?
+  a: No.
+paper:
+  title: My safe person
+  text: Draw a house and a safe door.
+adult_note: Name one or two trusted adults together.

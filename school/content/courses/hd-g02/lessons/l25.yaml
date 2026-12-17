@@ -1,0 +1,171 @@
+id: hd-g02.u7.l25
+unit: hd-g02.u7
+number: 25
+slug: nearest-door
+title: The nearest door
+question: Which neighbour do you give to first?
+outcome:
+  id: hd-g02.u7.o1
+  can: point to the nearest door
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6020
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Two doors are near your home. Which is closest?
+    options:
+    - id: a
+      text: The door right next to you.
+      correct: true
+      feedback: Yes. Closest.
+    - id: b
+      text: The door across the road.
+      feedback: That one is a bit farther.
+    unsure: That is fine. Look at the pictures again.
+    hint: Imagine walking to each one.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'Aisha asked Prophet Muhammad a question.
+
+
+      She had two neighbours.
+
+
+      Which one should get her gift?
+
+
+      He said the one with the nearer door.
+
+
+      Omar has a plate of cake.
+
+
+      Two neighbours live close by.
+
+
+      One door is next to his.
+
+
+      One door is across the road.
+
+
+      He chooses the door next to his.
+
+
+      His dad walks with him there.
+
+
+      The other neighbour matters too.
+
+
+      If there is more cake, they can share again.
+
+
+      If there is none, that is all right.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar chooses.
+    moves:
+    - label: Look
+      text: Two doors.
+    - label: Find
+      text: Which is nearer?
+    - label: Give
+      text: The near one first.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6020
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who comes first for a gift?
+    options:
+    - id: a
+      text: The neighbour with the nearest door.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The neighbour you play with most.
+      feedback: The report looks at the door.
+    - id: c
+      text: The neighbour with the biggest house.
+      feedback: House size does not count here.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You have one gift today. Which door?
+    options:
+    - id: a
+      text: The one next door.
+      correct: true
+      feedback: Yes. Nearer first.
+    - id: b
+      text: The one at the end of the road.
+      feedback: Another door is closer.
+    - id: c
+      text: The one with the nicest garden.
+      feedback: Choose by how near it is.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Two neighbours live near. One is just beside you. Whom first?
+      options:
+      - id: a
+        text: The one beside you.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The one three houses away.
+        feedback: The other door is nearer.
+      - id: c
+        text: The one who gave you a gift.
+        feedback: This report looks at the nearer door.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to the nearest door to your home.
+  - type: safety
+    title: Stay safe
+    text: Visit a neighbour only with a grown-up you trust.
+  - type: figure
+    asset: hd-g02-path
+  - type: figure
+    asset: is-g02-box
+recall:
+- id: hd-g02.u7.l25.r1
+  q: Whom do you give to first?
+  a: The nearer door.
+- id: hd-g02.u7.l25.r2
+  q: Who asked this?
+  a: Aisha.
+paper:
+  title: Two doors
+  text: Draw two doors. Circle the closer one.
+adult_note: Walk with your child and count steps to two doors.

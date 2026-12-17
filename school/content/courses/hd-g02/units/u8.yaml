@@ -1,0 +1,259 @@
+id: hd-g02.u8
+number: 8
+slug: unit-8
+title: Two scenes
+question: Which scene fits the teaching?
+intro: One teaching can fit two scenes.
+lessons:
+- hd-g02.u8.l29
+- hd-g02.u8.l30
+- hd-g02.u8.l31
+- hd-g02.u8.l32
+likely_error: Thinking a teaching fits only one place.
+repair: One teaching fits many scenes.
+summary_points:
+- Scenes can show teachings.
+- Listening fits a quiet window.
+- Care fits a plate by a door.
+- One teaching fits many scenes.
+key_visual: hd-g02-plate-door
+handout:
+  title: Two scenes
+  task: Draw two scenes of one teaching.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: hd-g02.u8.inv
+  title: Scene hunt
+  minutes: 10
+  brief: Find two scenes at home.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar picks care for neighbours.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: Which scene fits?
+      options:
+      - id: a
+        text: A plate by a door
+        picture: hd-g02-plate-door
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Three cups
+        picture: hd-g02-three-cups
+        feedback: Three cups fit listening.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what the teaching asks.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He picks another scene.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which fits too?
+      options:
+      - id: a
+        text: A soup pot
+        picture: hd-g02-soup-pot
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A quiet window
+        picture: is-g02-window-light
+        feedback: The window fits listening.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what the teaching asks.
+  product: Two drawn scenes.
+  self_check:
+  - I picked a teaching.
+  - I found two scenes.
+  - I said why.
+  paper: Draw two scenes.
+checks:
+  a:
+    id: hd-g02.u8.ca
+    title: Check A
+    items:
+    - id: hd-g02.u8.ca.1
+      goal: hd-g02.u8.o1
+      kind: recall
+      rationale: Checks match the teaching to two scenes.
+      type: choice
+      prompt: Which scene shows listening?
+      options:
+      - id: a
+        text: Three cups
+        picture: hd-g02-three-cups
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A pot of soup
+        picture: hd-g02-soup-pot
+        feedback: The soup pot fits sharing.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u8.ca.2
+      goal: hd-g02.u8.o2
+      kind: meaning
+      rationale: Checks match the greeting teaching.
+      type: choice
+      prompt: Which scene shows a greeting?
+      options:
+      - id: a
+        text: An open door
+        picture: hd-g02-open-door
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A shut door
+        picture: is-g02-door
+        feedback: A shut door does not show welcome.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u8.ca.3
+      goal: hd-g02.u8.o3
+      kind: source
+      rationale: Checks match the neighbour teaching.
+      show: h:bukhari-6020
+      type: choice
+      prompt: This report says give first to whom?
+      options:
+      - id: a
+        text: The nearest door
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The one you like best
+        feedback: The report looks at the door.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u8.ca.4
+      goal: hd-g02.u8.o4
+      kind: apply
+      rationale: Checks match one teaching to two scenes.
+      type: choice
+      prompt: Two scenes show sharing. Which?
+      options:
+      - id: a
+        text: A plate and a soup pot
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A plate and three cups
+        feedback: Three cups fit listening.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A quiet night street can show what?
+      options:
+      - id: a
+        text: Do not disturb
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Time for a noisy game
+        feedback: A quiet street is for rest.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+  b:
+    id: hd-g02.u8.cb
+    title: Check B
+    items:
+    - id: hd-g02.u8.cb.1
+      goal: hd-g02.u8.o1
+      kind: recall
+      rationale: Checks match the teaching to two scenes.
+      type: choice
+      prompt: What is a scene?
+      options:
+      - id: a
+        text: A picture of a moment
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Words someone passed on
+        feedback: That is a report.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u8.cb.2
+      goal: hd-g02.u8.o2
+      kind: meaning
+      rationale: Checks match the greeting teaching.
+      type: choice
+      prompt: Can one teaching fit two scenes?
+      options:
+      - id: a
+        text: Yes, it can
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: No, only one
+        feedback: Many places can show one teaching.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u8.cb.3
+      goal: hd-g02.u8.o3
+      kind: source
+      rationale: Checks match the neighbour teaching.
+      show: h:bukhari-95
+      type: choice
+      prompt: How many times does this report say?
+      options:
+      - id: a
+        text: Three times
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Two times
+        feedback: The report gives one more than two.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u8.cb.4
+      goal: hd-g02.u8.o4
+      kind: apply
+      rationale: Checks match one teaching to two scenes.
+      type: choice
+      prompt: Which scene fits "greet back"?
+      options:
+      - id: a
+        text: Two speech bubbles
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: One speech bubble alone
+        feedback: Greeting back needs an answer.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A cushion waits for a guest. What shows?
+      options:
+      - id: a
+        text: A welcome
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Time to tidy up
+        feedback: A cushion offers a guest a seat.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,168 @@
+id: hd-g02.u5.l18
+unit: hd-g02.u5
+number: 18
+slug: go-back
+title: Three tries
+question: What if no one answers?
+outcome:
+  id: hd-g02.u5.o2
+  can: choose going back after three tries
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6245
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Nobody answers your knocks. What is kind?
+    options:
+    - id: a
+      text: Go back politely.
+      correct: true
+      feedback: Yes. Respect their space.
+    - id: b
+      text: Open the door a little.
+      feedback: Stay out until someone says yes.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'A report tells about asking to come in.
+
+
+      Ask up to three times.
+
+
+      If no answer comes, go back.
+
+
+      Maybe the people are busy or resting.
+
+
+      We do not know, and that is all right.
+
+
+      Sami visits his friend with his dad.
+
+
+      Sami knocks and waits.
+
+
+      He knocks again and waits.
+
+
+      He knocks a third time.
+
+
+      Still no answer comes.
+
+
+      Sami feels a little sad.
+
+
+      Dad says feeling sad is all right.
+
+
+      They walk home together and try another day.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami goes back.
+    moves:
+    - label: Ask
+      text: Three kind knocks.
+    - label: No answer
+      text: Nobody opens.
+    - label: Go
+      text: He goes home with Dad.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6245
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Knock three times
+    - id: i2
+      text: Nobody answers
+    - id: i3
+      text: Go back home
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Ask, no answer, go back.
+    hint: Think of Sami's visit.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: After three tries with no answer, what?
+    options:
+    - id: a
+      text: Go back.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Knock one more time, louder.
+      feedback: Three tries are enough.
+    - id: c
+      text: Look in through the window.
+      feedback: That is their private space.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: A neighbour does not come to the door. What helps?
+      options:
+      - id: a
+        text: Go home and try later.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait on the step until they come.
+        feedback: Go home. They may be busy.
+      - id: c
+        text: Call through the window.
+        feedback: Leave them in peace for now.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Knock three times, then stop.
+  - type: figure
+    asset: hd-g02-path
+  - type: figure
+    asset: is-g02-window-light
+recall:
+- id: hd-g02.u5.l18.r1
+  q: How many tries?
+  a: Three.
+- id: hd-g02.u5.l18.r2
+  q: What then?
+  a: Go back kindly.
+paper:
+  title: Three knocks
+  text: Draw three small marks by a door.
+adult_note: Explain that privacy is kind.

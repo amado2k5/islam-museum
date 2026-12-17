@@ -1,0 +1,177 @@
+id: hd-g02.u7.l26
+unit: hd-g02.u7
+number: 26
+slug: small-gift
+title: A tiny gift
+question: Is a tiny gift still a gift?
+outcome:
+  id: hd-g02.u7.o2
+  can: retell not looking down on a small gift
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6017
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend gives you one date. What do you say?
+    options:
+    - id: a
+      text: Thank you, so kind.
+      correct: true
+      feedback: Yes. Thank them.
+    - id: b
+      text: Do you have more?
+      feedback: Thank them for this one first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-dates
+  - type: story
+    text: 'A report talks about gifts between neighbours.
+
+
+      Prophet Muhammad spoke to Muslim women about them.
+
+
+      Do not look down on a small gift.
+
+
+      Even a very tiny gift can be given.
+
+
+      Lina shows one way to take a gift.
+
+
+      Her neighbour gives one small flower.
+
+
+      Her mum is beside her.
+
+
+      Lina says, "Thank you."
+
+
+      She puts the flower in a cup of water.
+
+
+      Her neighbour is glad.
+
+
+      Lina may wish it were bigger.
+
+
+      A wish like that is all right.
+
+
+      She can still be thankful and kind.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina takes it.
+    moves:
+    - label: Get
+      text: One small flower.
+    - label: Thank
+      text: She says thank you.
+    - label: Care
+      text: She puts it in water.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6017
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the replies.
+    categories:
+    - id: good
+      label: Glad reply
+    - id: 'no'
+      label: Looks down on it
+    items:
+    - id: i1
+      text: Thank you for the date
+      category: good
+      feedback: Yes.
+    - id: i2
+      text: Only one? How small
+      category: 'no'
+      feedback: That may make the giver sad.
+    - id: i3
+      text: I will put it in water
+      category: good
+      feedback: Yes. You care for it.
+    hint: How would the giver feel?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A neighbour gives a little bread. What is kind?
+    options:
+    - id: a
+      text: Say thank you warmly.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Say you have better bread at home.
+      feedback: That may make them sad.
+    - id: c
+      text: Take it and say nothing.
+      feedback: A thank you shows you noticed.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Your gift is small. Can you still give it?
+      options:
+      - id: a
+        text: Yes, gladly.
+        correct: true
+        feedback: Yes. It counts.
+      - id: b
+        text: No, wait until it is big.
+        feedback: A small gift can be given now.
+      - id: c
+        text: Only if nobody sees it.
+        feedback: There is no need to hide it.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Thank you, that is kind."
+  - type: safety
+    title: Stay safe
+    text: Ask your grown-up before eating any gift of food.
+  - type: figure
+    asset: is-g02-bread
+  - type: figure
+    asset: is-g02-present
+recall:
+- id: hd-g02.u7.l26.r1
+  q: Can a small gift count?
+  a: Yes.
+- id: hd-g02.u7.l26.r2
+  q: What do you say for a gift?
+  a: Thank you.
+paper:
+  title: Small gift
+  text: Draw one small flower.
+adult_note: Model saying thank you for small things.

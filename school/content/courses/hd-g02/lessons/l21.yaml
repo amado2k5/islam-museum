@@ -1,0 +1,177 @@
+id: hd-g02.u6.l21
+unit: hd-g02.u6
+number: 21
+slug: do-not-hurt
+title: Do not hurt
+question: What does the report say about neighbours?
+outcome:
+  id: hd-g02.u6.o1
+  can: choose not hurting neighbours
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: neighbour
+  term: neighbour
+  plain: someone who lives near you
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A neighbour is resting. What is kind?
+    options:
+    - id: a
+      text: Play softly.
+      correct: true
+      feedback: Yes. Let them rest.
+    - id: b
+      text: Play loudly, but only for a while.
+      feedback: Even a short noise can wake them.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-closed-book
+  - type: story
+    text: 'A neighbour is someone living near you.
+
+
+      A report speaks about neighbours.
+
+
+      A believer should not harm a neighbour.
+
+
+      It speaks of believing in Allah.
+
+
+      It also speaks of the Last Day.
+
+
+      Lina shows one way to take care.
+
+
+      She is playing ball near a window.
+
+
+      It is her neighbour''s window.
+
+
+      Lina moves away to a safer spot.
+
+
+      Her dad walks with her.
+
+
+      The neighbour waters flowers in peace.
+
+
+      Accidents can still happen.
+
+
+      Then Lina tells a grown-up and says sorry.'
+  - type: gloss
+    term: neighbour
+  - type: example
+    title: Watch how
+    setup: Watch how Lina is careful.
+    moves:
+    - label: See
+      text: A window is near.
+    - label: Move
+      text: She plays further away.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: kind
+      label: Cares for a neighbour
+    - id: hurt
+      label: Could harm a neighbour
+    items:
+    - id: i1
+      text: Playing softly
+      category: kind
+      feedback: Yes. Kind.
+    - id: i2
+      text: Kicking balls at their window
+      category: hurt
+      feedback: The glass could break.
+    - id: i3
+      text: Carrying a bag for them
+      category: kind
+      feedback: Yes. Kind.
+    hint: How would the neighbour feel?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What should a believer not do to a neighbour?
+    options:
+    - id: a
+      text: Harm them.
+      correct: true
+      feedback: Yes. Do not harm.
+    - id: b
+      text: Visit them with a grown-up.
+      feedback: A kind visit does no harm.
+    - id: c
+      text: Share food with them.
+      feedback: Sharing is a kind act.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: Your ball lands in their garden. What is kind?
+      options:
+      - id: a
+        text: Ask them, with a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Slip in and grab it quickly.
+        feedback: It is their garden. Ask first.
+      - id: c
+        text: Leave it and say nothing.
+        feedback: Ask a grown-up to help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I will take care near my neighbour."
+  - type: figure
+    asset: is-g02-drum
+  - type: figure
+    asset: is-g02-bag
+recall:
+- id: hd-g02.u6.l21.r1
+  q: What is a neighbour?
+  a: Someone who lives near.
+- id: hd-g02.u6.l21.r2
+  q: What should we not do?
+  a: Harm them.
+paper:
+  title: Neighbour house
+  text: Draw two houses side by side.
+adult_note: Name a kind habit about noise at home.

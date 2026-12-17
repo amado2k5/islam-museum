@@ -1,0 +1,175 @@
+id: hd-g02.u6.l24
+unit: hd-g02.u6
+number: 24
+slug: guest-welcome
+title: A welcome guest
+question: How can we be kind to a guest?
+outcome:
+  id: hd-g02.u6.o4
+  can: choose water, a seat and a welcome
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: generous
+  term: generous
+  plain: giving gladly
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A guest comes to your home. What is kind?
+    options:
+    - id: a
+      text: Offer a glass of water.
+      picture: is-g02-cup-water
+      correct: true
+      feedback: Yes. A warm welcome.
+    - id: b
+      text: Carry on and let them wait.
+      picture: is-g02-clock-face
+      feedback: A guest likes to feel noticed.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-guest
+  - type: story
+    text: 'The same report speaks of guests.
+
+
+      A believer is generous to a guest.
+
+
+      Generous means giving gladly.
+
+
+      Lina shows one way to welcome.
+
+
+      Her dad opens the door to Auntie.
+
+
+      Lina says a kind hello.
+
+
+      She helps Dad set out cups.
+
+
+      She puts a cushion on a chair.
+
+
+      Auntie sits down and smiles.
+
+
+      Not every home has many things.
+
+
+      A seat and a smile still help.
+
+
+      If Lina feels shy, she can just wave.
+
+
+      A welcome can be small and warm.'
+  - type: gloss
+    term: generous
+  - type: example
+    title: Watch how
+    setup: Watch how Lina welcomes.
+    moves:
+    - label: Water
+      text: She helps with a cup.
+    - label: Seat
+      text: She places a cushion.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the welcomes.
+    categories:
+    - id: 'yes'
+      label: Welcomes
+    - id: 'no'
+      label: Does not welcome
+    items:
+    - id: i1
+      text: A cup of water
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: A soft seat
+      category: 'yes'
+      feedback: Yes.
+    - id: i3
+      text: Eating a snack without offering
+      category: 'no'
+      feedback: The guest may feel left out.
+    hint: Imagine you are the guest.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A guest is hot and tired. What helps?
+    options:
+    - id: a
+      text: Bring water with a grown-up.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Show them all your toys first.
+      feedback: Toys can wait. They need a rest.
+    - id: c
+      text: Ask them to play a running game.
+      feedback: They are tired. Offer a rest.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: You have little to give. What can you still offer?
+      options:
+      - id: a
+        text: A smile and a seat.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Nothing until you have a treat.
+        feedback: A welcome does not need treats.
+      - id: c
+        text: Hide, because you have no cake.
+        feedback: Cake is not needed for a welcome.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Practise "Welcome, please sit."
+recall:
+- id: hd-g02.u6.l24.r1
+  q: What is generous?
+  a: Giving gladly.
+- id: hd-g02.u6.l24.r2
+  q: Name a way to welcome.
+  a: Water or a seat.
+paper:
+  title: Welcome picture
+  text: Draw a cup and a cushion.
+adult_note: Let your child offer water to a guest.

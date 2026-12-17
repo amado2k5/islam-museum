@@ -1,0 +1,172 @@
+id: hd-g02.u1.l2
+unit: hd-g02.u1
+number: 2
+slug: how-to-listen
+title: A good listener
+question: What does a listener do?
+outcome:
+  id: hd-g02.u1.o2
+  can: choose looking, waiting and being quiet
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Grandpa is talking. What helps you hear?
+    options:
+    - id: a
+      text: Look and wait.
+      correct: true
+      feedback: Yes. It helps you hear.
+    - id: b
+      text: Keep on playing and listen a bit.
+      feedback: Play can pull your mind away.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-listen
+  - type: story
+    text: 'Omar''s grandmother tells a story.
+
+
+      Omar turns off his noisy toy.
+
+
+      He looks at his grandmother.
+
+
+      He waits until the story ends.
+
+
+      Then he asks a question.
+
+
+      Listening is more than sitting still.
+
+
+      It means hearing and keeping the words.
+
+
+      Prophet Muhammad repeated words so people understood.
+
+
+      A good listener helps the speaker.
+
+
+      Some children listen better with busy hands.
+
+
+      Looking away can be all right too.
+
+
+      Omar is still learning, and that is fine.
+
+
+      A grown-up can learn this too.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar listens.
+    moves:
+    - label: Look
+      text: Omar looks at grandmother.
+    - label: Wait
+      text: He does not talk over him.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: 'yes'
+      label: Helps listening
+    - id: 'no'
+      label: Makes listening hard
+    items:
+    - id: i1
+      text: Looking at the speaker
+      category: 'yes'
+      feedback: Yes. It helps.
+    - id: i2
+      text: Talking over them
+      category: 'no'
+      feedback: Two voices at once are hard to hear.
+    - id: i3
+      text: Waiting your turn
+      category: 'yes'
+      feedback: Yes. It helps.
+    hint: Try each one in your mind.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A story starts. Your toy is noisy. What helps?
+    options:
+    - id: a
+      text: Switch it off for now.
+      correct: true
+      feedback: Yes. Then you can hear.
+    - id: b
+      text: Play with it behind your back.
+      feedback: The noise still reaches your ears.
+    - id: c
+      text: Ask them to talk over it.
+      feedback: A quiet toy helps more.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Your teacher is speaking. What helps?
+      options:
+      - id: a
+        text: Look, wait and hear it all.
+        correct: true
+        feedback: Yes. That is listening.
+      - id: b
+        text: Tell your friend your own story now.
+        feedback: Your story can wait for later.
+      - id: c
+        text: Start answering before the end.
+        feedback: The end may hold the key part.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Listen for one minute. Say what you heard.
+  - type: figure
+    asset: is-g02-window-light
+  - type: figure
+    asset: is-g02-drum
+recall:
+- id: hd-g02.u1.l2.r1
+  q: Name one thing a listener does.
+  a: Looks, waits or is quiet.
+- id: hd-g02.u1.l2.r2
+  q: What did Omar turn off?
+  a: His noisy toy.
+paper:
+  title: Listening ears
+  text: Draw two ears of a cat or a rabbit.
+adult_note: Praise the hearing, not only sitting still.

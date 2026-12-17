@@ -1,0 +1,256 @@
+id: hd-g02.u6
+number: 6
+slug: unit-6
+title: Good words
+question: What should we say to neighbours?
+intro: A believer does not hurt neighbours. Good words are kind.
+lessons:
+- hd-g02.u6.l21
+- hd-g02.u6.l22
+- hd-g02.u6.l23
+- hd-g02.u6.l24
+likely_error: Thinking being kind is only for family.
+repair: Neighbours and guests too.
+summary_points:
+- Do not hurt neighbours.
+- Say good words or stay quiet.
+- Welcome guests.
+- Tell a grown-up if hurt.
+key_visual: is-g02-window-light
+handout:
+  title: Kind jar
+  task: Make a kind-word jar with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: hd-g02.u6.inv
+  title: Kind words
+  minutes: 10
+  brief: Sort and practise good words.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar hears a friend spill paint.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: What is good to say?
+      options:
+      - id: a
+        text: Let me help
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Look what you did!
+        feedback: That may upset them. Offer help.
+      unsure: That is fine. Look at the pictures again.
+      hint: How would your friend feel?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina feels cross.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Feel cross
+      - id: i2
+        text: Count to five
+      - id: i3
+        text: Speak gently
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Feel, count, speak.
+      hint: Think of Sami.
+  product: A kind-word jar.
+  self_check:
+  - I chose a good word.
+  - I kept quiet when cross.
+  - I welcomed a guest.
+  paper: Draw a jar.
+checks:
+  a:
+    id: hd-g02.u6.ca
+    title: Check A
+    items:
+    - id: hd-g02.u6.ca.1
+      goal: hd-g02.u6.o1
+      kind: recall
+      rationale: Checks choose not hurting neighbours.
+      type: choice
+      prompt: What should a believer not do to a neighbour?
+      options:
+      - id: a
+        text: Harm them
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Visit them
+        feedback: A kind visit does no harm.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u6.ca.2
+      goal: hd-g02.u6.o2
+      kind: meaning
+      rationale: Checks sort kind and unkind words.
+      type: choice
+      prompt: Which is a good word?
+      options:
+      - id: a
+        text: Thank you
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Give me that
+        feedback: Try asking with please.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u6.ca.3
+      goal: hd-g02.u6.o3
+      kind: source
+      rationale: Checks choose quiet instead of unkind words.
+      show: h:bukhari-6018
+      type: choice
+      prompt: This report says to say good or what?
+      options:
+      - id: a
+        text: Stay quiet
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say whatever you like
+        feedback: The report asks us to choose words.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u6.ca.4
+      goal: hd-g02.u6.o4
+      kind: apply
+      rationale: Checks choose water, a seat and a welcome.
+      type: choice
+      prompt: A guest is thirsty. What helps?
+      options:
+      - id: a
+        text: Offer water
+        picture: is-g02-cup-water
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Show them your toys
+        picture: is-g02-toy-box
+        feedback: Toys can wait. Water helps now.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: You feel cross. What helps?
+      options:
+      - id: a
+        text: Breathe first
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Whisper a mean word
+        feedback: A whisper can still sting.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+  b:
+    id: hd-g02.u6.cb
+    title: Check B
+    items:
+    - id: hd-g02.u6.cb.1
+      goal: hd-g02.u6.o1
+      kind: recall
+      rationale: Checks choose not hurting neighbours.
+      type: choice
+      prompt: What does generous mean?
+      options:
+      - id: a
+        text: Giving gladly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keeping the best back
+        feedback: Generous means glad to give.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u6.cb.2
+      goal: hd-g02.u6.o2
+      kind: meaning
+      rationale: Checks sort kind and unkind words.
+      type: choice
+      prompt: What is a neighbour?
+      options:
+      - id: a
+        text: Someone who lives near
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only someone in your family
+        feedback: A neighbour is someone who lives near.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u6.cb.3
+      goal: hd-g02.u6.o3
+      kind: source
+      rationale: Checks choose quiet instead of unkind words.
+      show: h:bukhari-6018
+      type: choice
+      prompt: Which visitor does this report also speak of?
+      options:
+      - id: a
+        text: A guest
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Teachers
+        feedback: Think of someone who visits.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u6.cb.4
+      goal: hd-g02.u6.o4
+      kind: apply
+      rationale: Checks choose water, a seat and a welcome.
+      type: choice
+      prompt: Your ball lands next door. What?
+      options:
+      - id: a
+        text: Ask with a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Slip in and grab it
+        feedback: It is their garden. Ask first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend hurts you. What helps?
+      options:
+      - id: a
+        text: Tell a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it to yourself
+        feedback: Hurt should not stay hidden.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

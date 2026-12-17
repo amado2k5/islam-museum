@@ -1,0 +1,254 @@
+id: hd-g02.u2
+number: 2
+slug: unit-2
+title: Passing words on
+question: How do we pass words on?
+intro: A report is words passed on. A careful teller keeps them the same.
+lessons:
+- hd-g02.u2.l5
+- hd-g02.u2.l6
+- hd-g02.u2.l7
+- hd-g02.u2.l8
+likely_error: Thinking adding a detail helps.
+repair: A careful teller adds nothing.
+summary_points:
+- A report is words passed on.
+- Anas told us about three times.
+- Keep words the same.
+- Ask again if unsure.
+key_visual: hd-g02-closed-book
+handout:
+  title: Message card
+  task: Pass a picture-card message and check it.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: hd-g02.u2.inv
+  title: Check the message
+  minutes: 10
+  brief: Pass a card message and check it.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami says a message about two apples.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Hear it
+      - id: i2
+        text: Remember it
+      - id: i3
+        text: Tell it
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Hear, remember, tell.
+      hint: Think how news reaches you.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina checks it is still two apples.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which keeps it the same?
+      options:
+      - id: a
+        text: Two apples
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A few apples
+        feedback: That drops the number.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the first words.
+  product: A checked message.
+  self_check:
+  - I listened.
+  - I kept it the same.
+  - I checked.
+  paper: Draw two apples.
+checks:
+  a:
+    id: hd-g02.u2.ca
+    title: Check A
+    items:
+    - id: hd-g02.u2.ca.1
+      goal: hd-g02.u2.o1
+      kind: recall
+      rationale: Checks say a report is something heard and told.
+      type: choice
+      prompt: What is a report?
+      options:
+      - id: a
+        text: Words passed on
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A story you pretend
+        feedback: A report is words that were passed on.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u2.ca.2
+      goal: hd-g02.u2.o2
+      kind: meaning
+      rationale: 'Checks point to the narrator card: Anas.'
+      type: choice
+      prompt: Who told us about three times?
+      options:
+      - id: a
+        text: Anas
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sami
+        feedback: Sami is in our stories. Anas told it.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u2.ca.3
+      goal: hd-g02.u2.o3
+      kind: source
+      rationale: Checks choose the unchanged message.
+      show: h:bukhari-95
+      type: choice
+      prompt: This report is about what?
+      options:
+      - id: a
+        text: Saying things again
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Choosing things quickly
+        feedback: This one is about repeating words.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u2.ca.4
+      goal: hd-g02.u2.o4
+      kind: apply
+      rationale: Checks choose asking again.
+      type: choice
+      prompt: You did not hear well. What helps?
+      options:
+      - id: a
+        text: Ask again
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Guess and tell it
+        feedback: A guess may change the message.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Mum says "Two eggs." What do you tell?
+      options:
+      - id: a
+        text: Two eggs
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Some eggs
+        feedback: That drops the number.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+  b:
+    id: hd-g02.u2.cb
+    title: Check B
+    items:
+    - id: hd-g02.u2.cb.1
+      goal: hd-g02.u2.o1
+      kind: recall
+      rationale: Checks say a report is something heard and told.
+      type: choice
+      prompt: What does a careful teller add?
+      options:
+      - id: a
+        text: Nothing
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A little extra
+        feedback: Extra words change the message.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u2.cb.2
+      goal: hd-g02.u2.o2
+      kind: meaning
+      rationale: 'Checks point to the narrator card: Anas.'
+      type: choice
+      prompt: What is a source?
+      options:
+      - id: a
+        text: Where words came from
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The person who hears
+        feedback: A source is where words started from.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u2.cb.3
+      goal: hd-g02.u2.o3
+      kind: source
+      rationale: Checks choose the unchanged message.
+      show: h:bukhari-95
+      type: choice
+      prompt: This report names who told it. Who?
+      options:
+      - id: a
+        text: Anas
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Abdullah
+        feedback: Abdullah is in another lesson's report.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the lessons.
+    - id: hd-g02.u2.cb.4
+      goal: hd-g02.u2.o4
+      kind: apply
+      rationale: Checks choose asking again.
+      type: choice
+      prompt: Dad says come at sunset. You tell Sami?
+      options:
+      - id: a
+        text: Come at sunset
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Come after dinner
+        feedback: That is a different time.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+    - id: hd-g02.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend adds a big detail. What helps?
+      options:
+      - id: a
+        text: Keep the first words
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Add one more detail
+        feedback: Go back to the first words.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture yourself there.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

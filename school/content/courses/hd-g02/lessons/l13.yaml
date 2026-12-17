@@ -1,0 +1,173 @@
+id: hd-g02.u4.l13
+unit: hd-g02.u4
+number: 13
+slug: rider-and-walker
+title: Rider and walker
+question: Who greets first, the rider or the walker?
+outcome:
+  id: hd-g02.u4.o1
+  can: put rider and walker in the taught order
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6232
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A boy rides past a friend who walks. Who can speak first?
+    options:
+    - id: a
+      text: The rider.
+      correct: true
+      feedback: Yes. The rider greets first.
+    - id: b
+      text: The walker.
+      feedback: The walker can answer. The rider starts.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-bicycle
+  - type: story
+    text: 'A report tells who greets first.
+
+
+      The rider greets the walker.
+
+
+      So the one riding says hello first.
+
+
+      The walker answers the greeting.
+
+
+      In the report, riding could mean an animal.
+
+
+      Omar shows one way with his bike.
+
+
+      He rides slowly near his mum.
+
+
+      His friend walks on the path.
+
+
+      Omar stops safely beside him.
+
+
+      Omar says hello first.
+
+
+      His friend answers with a smile.
+
+
+      If Omar forgets, his friend can still greet.
+
+
+      A kind hello is never wrong.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar greets.
+    moves:
+    - label: Rider
+      text: Omar rides.
+    - label: Walker
+      text: His friend walks.
+    - label: First
+      text: Omar says hello first.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6232
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the pictures.
+    categories:
+    - id: ride
+      label: For riding
+    - id: walk
+      label: For walking
+    items:
+    - id: i1
+      text: A bicycle
+      category: ride
+      feedback: Yes. A bike is ridden.
+      picture: hd-g02-bicycle
+    - id: i2
+      text: Walking shoes
+      category: walk
+      feedback: Yes. Shoes are for walking.
+      picture: is-g02-shoes
+    - id: i3
+      text: A scooter
+      category: ride
+      feedback: Yes. You ride a scooter.
+      picture: hd-g02-scooter
+    hint: How do your feet move with each?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A rider passes a walker. Who greets first?
+    options:
+    - id: a
+      text: The rider.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The walker.
+      feedback: In the report, the rider starts.
+    - id: c
+      text: Whoever is older.
+      feedback: This report speaks of riding and walking.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: Lina rides her scooter past Sami. Who says hello first?
+      options:
+      - id: a
+        text: Lina, who is riding.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sami, who is walking.
+        feedback: Sami can answer. The rider starts.
+      - id: c
+        text: The one who knows more words.
+        feedback: Look at who is riding.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "The rider says hello first."
+recall:
+- id: hd-g02.u4.l13.r1
+  q: Who greets first, rider or walker?
+  a: The rider.
+- id: hd-g02.u4.l13.r2
+  q: What can you ride today?
+  a: A bike.
+paper:
+  title: Bike and shoes
+  text: Draw a bike beside two shoes.
+adult_note: Act it out with a toy car and a cup.

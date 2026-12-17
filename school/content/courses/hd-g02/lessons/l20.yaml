@@ -1,0 +1,174 @@
+id: hd-g02.u5.l20
+unit: hd-g02.u5
+number: 20
+slug: a-grown-up-opens
+title: Who opens the door?
+question: Who decides who comes in?
+outcome:
+  id: hd-g02.u5.o4
+  can: choose that a grown-up opens the door
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6245
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Someone knocks at your home. Who opens?
+    options:
+    - id: a
+      text: A grown-up.
+      correct: true
+      feedback: Yes. Stay safe.
+    - id: b
+      text: You, if you know the voice.
+      feedback: Still call your grown-up first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'A report teaches people to ask before coming in.
+
+
+      At home, we also have a safety rule.
+
+
+      A grown-up decides who comes in.
+
+
+      Omar hears a knock at home.
+
+
+      He does not open the door.
+
+
+      He calls, "Mum, someone is here."
+
+
+      Mum looks to see who it is.
+
+
+      Then Mum opens the door.
+
+
+      It is their neighbour with a smile.
+
+
+      Mum greets her, and Omar greets too.
+
+
+      If Mum says no, the door stays shut.
+
+
+      Omar is not in trouble for asking.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar helps safely.
+    moves:
+    - label: Hear
+      text: A knock.
+    - label: Tell
+      text: He calls Mum.
+    - label: Wait
+      text: Mum opens.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6245
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the choices.
+    categories:
+    - id: safe
+      label: Safe
+    - id: 'no'
+      label: Not safe
+    items:
+    - id: i1
+      text: Call your grown-up
+      category: safe
+      feedback: Yes. Safe.
+    - id: i2
+      text: Open the door alone
+      category: 'no'
+      feedback: A grown-up should do this.
+    - id: i3
+      text: Wait beside your grown-up
+      category: safe
+      feedback: Yes. Safe.
+    hint: Who is helping you in each one?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A knock comes and you are near. What is safe?
+    options:
+    - id: a
+      text: Call a grown-up.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ask who it is, then open.
+      feedback: Let your grown-up open it.
+    - id: c
+      text: Stay quiet and tell nobody.
+      feedback: Tell your grown-up someone knocked.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: A stranger says, "Let me in." What do you do?
+      options:
+      - id: a
+        text: Get your grown-up at once.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Open it if they sound kind.
+        feedback: A kind voice is not enough.
+      - id: c
+        text: Say, "I am here alone."
+        feedback: Do not say that. Find your grown-up.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Call "Someone is at the door!"
+  - type: safety
+    title: Stay safe
+    text: Never open the door to a stranger. Get your grown-up.
+  - type: figure
+    asset: is-g02-door
+  - type: figure
+    asset: is-g02-window-light
+recall:
+- id: hd-g02.u5.l20.r1
+  q: Who opens the door?
+  a: A grown-up.
+- id: hd-g02.u5.l20.r2
+  q: What do you do if a stranger asks?
+  a: Get your grown-up.
+paper:
+  title: Safe door
+  text: Draw a door with a grown-up shoe beside it.
+adult_note: Rehearse calling you when someone knocks.

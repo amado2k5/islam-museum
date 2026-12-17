@@ -1,0 +1,171 @@
+id: hd-g02.u4.l14
+unit: hd-g02.u4
+number: 14
+slug: walker-and-sitter
+title: Walker and sitter
+question: Who greets first, the walker or the sitter?
+outcome:
+  id: hd-g02.u4.o2
+  can: choose the walker
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6232
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A walker passes a bench where Grandma sits. Who speaks first?
+    options:
+    - id: a
+      text: The walker.
+      correct: true
+      feedback: Yes. The walker greets.
+    - id: b
+      text: The one sitting.
+      feedback: The sitter answers. The walker starts.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-bench
+  - type: story
+    text: 'The report also says this.
+
+
+      The walker greets the one sitting.
+
+
+      So the walker speaks first.
+
+
+      Grandma sits on a bench.
+
+
+      Sami walks past with his dad.
+
+
+      He stops beside the bench.
+
+
+      He says, "Hello, Grandma."
+
+
+      Grandma smiles and answers.
+
+
+      The one who sits can rest.
+
+
+      The walker starts the greeting.
+
+
+      Lina tries it at home too.
+
+
+      Her uncle sits on a chair.
+
+
+      She walks in and greets him first.
+
+
+      If she forgets, that is all right.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami greets.
+    moves:
+    - label: Sit
+      text: Grandma rests on a bench.
+    - label: Walk
+      text: Sami walks past.
+    - label: First
+      text: Sami says hello.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6232
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Sami walks
+    - id: i2
+      text: He sees the bench
+    - id: i3
+      text: He says hello
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Walk, see, greet.
+    hint: Picture Sami on his way.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A walker sees a sitting friend. Who greets first?
+    options:
+    - id: a
+      text: The walker.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The one sitting.
+      feedback: The sitter answers the walker.
+    - id: c
+      text: Neither, until one stands up.
+      feedback: The walker can greet right away.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: You walk past Grandpa in his chair. What is good?
+      options:
+      - id: a
+        text: You say hello first.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait for Grandpa to start.
+        feedback: You are walking, so you start.
+      - id: c
+        text: Walk past so he can rest.
+        feedback: A soft hello is kind.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: 'Act it: walk, then say hello.'
+  - type: figure
+    asset: is-g02-shoes
+  - type: figure
+    asset: is-g02-grandfather-chair
+recall:
+- id: hd-g02.u4.l14.r1
+  q: Who greets first, walker or sitter?
+  a: The walker.
+- id: hd-g02.u4.l14.r2
+  q: Where did Grandma sit?
+  a: On a bench.
+paper:
+  title: Bench picture
+  text: Draw a bench and a flower.
+adult_note: Practise at home with a chair.

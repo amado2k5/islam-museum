@@ -1,0 +1,175 @@
+id: hd-g02.u2.l7
+unit: hd-g02.u2
+number: 7
+slug: keep-words
+title: Keep the words
+question: Can we change the words?
+outcome:
+  id: hd-g02.u2.o3
+  can: choose the unchanged message
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A message says "two apples." What do you tell?
+    options:
+    - id: a
+      text: Two apples.
+      correct: true
+      feedback: Yes. Keep it the same.
+    - id: b
+      text: Some apples.
+      feedback: That drops the number.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-share-plate
+  - type: story
+    text: 'Omar hears, "Buy two apples."
+
+
+      He goes to tell his sister.
+
+
+      He could say, "Buy many apples."
+
+
+      That would change the message.
+
+
+      He could say, "Buy two apples."
+
+
+      That keeps it the same.
+
+
+      A careful teller adds nothing.
+
+
+      A careful teller drops nothing.
+
+
+      Anas told what Prophet Muhammad used to do.
+
+
+      We try to keep such words with care.
+
+
+      Listening well makes this easier.
+
+
+      If Omar forgets, he can ask again.
+
+
+      Forgetting happens to everyone.
+
+
+      Asking again can help him.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar tells it.
+    moves:
+    - label: Hear
+      text: Two apples.
+    - label: Tell
+      text: Two apples, the same.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the tellings.
+    categories:
+    - id: same
+      label: Kept the same
+    - id: changed
+      label: Changed
+    items:
+    - id: i1
+      text: Mum says one. You say one.
+      category: same
+      feedback: Yes. The same.
+    - id: i2
+      text: Mum says one. You say five.
+      category: changed
+      feedback: The number changed.
+    - id: i3
+      text: Mum says blue. You say blue.
+      category: same
+      feedback: Yes. The same.
+    hint: Check the words side by side.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Dad says, "Come at sunset." What do you tell Sami?
+    options:
+    - id: a
+      text: Come at sunset.
+      correct: true
+      feedback: Yes. Kept the same.
+    - id: b
+      text: Come soon.
+      feedback: That drops the time Dad said.
+    - id: c
+      text: Come after dinner.
+      feedback: That is a different time.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Grandma says, "Feed the cat." What do you tell?
+      options:
+      - id: a
+        text: Feed the cat.
+        correct: true
+        feedback: Yes. The same.
+      - id: b
+        text: Feed the cat two times.
+        feedback: That adds something new.
+      - id: c
+        text: Give the cat water.
+        feedback: That changes what to give.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Repeat a short message exactly.
+  - type: figure
+    asset: is-g02-cat
+  - type: figure
+    asset: is-g02-sunset
+recall:
+- id: hd-g02.u2.l7.r1
+  q: What does a careful teller add?
+  a: Nothing.
+- id: hd-g02.u2.l7.r2
+  q: What did Omar keep?
+  a: The words.
+paper:
+  title: Two apples
+  text: Draw two apples.
+adult_note: Play a short message game.

@@ -1,0 +1,181 @@
+id: hd-g02.u8.l32
+unit: hd-g02.u8
+number: 32
+slug: two-scenes
+title: Two scenes, one teaching
+question: Can you match a teaching to two scenes?
+outcome:
+  id: hd-g02.u8.o4
+  can: match one teaching to two scenes
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6020
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: One teaching can fit how many scenes?
+    options:
+    - id: a
+      text: More than one.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Just one, and no other.
+      feedback: A teaching can show up in many places.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-plate-door
+  - type: story
+    text: 'Today we put it all together.
+
+
+      A teaching is something to live by.
+
+
+      A scene is a moment you can picture.
+
+
+      One teaching says to give to the nearer door.
+
+
+      A plate at that door fits it.
+
+
+      A soup pot at that door fits it too.
+
+
+      Listening can fit a quiet room.
+
+
+      It can also fit three cups.
+
+
+      Sami picks sharing with a neighbour.
+
+
+      He points at two scenes.
+
+
+      He says why each one fits.
+
+
+      If he gets stuck, he asks his grandma.
+
+
+      Asking for help is fine.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami does it.
+    moves:
+    - label: Pick
+      text: Sharing with a neighbour.
+    - label: One
+      text: A plate at a door.
+    - label: Two
+      text: A soup pot by a door.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6020
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match the scenes.
+    categories:
+    - id: gift
+      label: Sharing with a neighbour
+    - id: listen
+      label: Listening
+    items:
+    - id: i1
+      text: A plate by a door
+      category: gift
+      feedback: Yes.
+      picture: hd-g02-plate-door
+    - id: i2
+      text: Three cups
+      category: listen
+      feedback: Yes.
+      picture: hd-g02-three-cups
+    - id: i3
+      text: A soup pot
+      category: gift
+      feedback: Yes.
+      picture: hd-g02-soup-pot
+    hint: What could someone do with each?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which two scenes show sharing?
+    options:
+    - id: a
+      text: A plate at a door and a soup pot.
+      picture: hd-g02-plate-door
+      correct: true
+      feedback: Yes. Two scenes.
+    - id: b
+      text: A plate at a door and three cups.
+      picture: hd-g02-three-cups
+      feedback: Three cups fit listening here.
+    - id: c
+      text: A soup pot and a quiet window.
+      picture: is-g02-window-light
+      feedback: The window fits listening.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to how the example went.
+    retry:
+      prompt: Which two show good listening?
+      options:
+      - id: a
+        text: A quiet window and three cups.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A quiet window and a soup pot.
+        feedback: The soup pot fits sharing.
+      - id: c
+        text: Three cups and a bike.
+        feedback: The bike fits who greets first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell your grown-up one teaching and two scenes.
+recall:
+- id: hd-g02.u8.l32.r1
+  q: Can one teaching fit two scenes?
+  a: Yes.
+- id: hd-g02.u8.l32.r2
+  q: Name a teaching you liked.
+  a: Listening, greeting or sharing.
+paper:
+  title: My two scenes
+  text: Draw two scenes of one teaching.
+adult_note: Let your child choose the teaching and explain.

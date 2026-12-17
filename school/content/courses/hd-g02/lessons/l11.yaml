@@ -1,0 +1,178 @@
+id: hd-g02.u3.l11
+unit: hd-g02.u3
+number: 11
+slug: answer-greeting
+title: Answer kindly
+question: How do you answer a greeting?
+outcome:
+  id: hd-g02.u3.o3
+  can: choose a greeting as kind or kinder
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:4:86
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Grandpa says hello to you. What is good?
+    options:
+    - id: a
+      text: Answer kindly.
+      correct: true
+      feedback: Yes. Answer.
+    - id: b
+      text: Just smile and keep playing.
+      feedback: A smile is nice. Add some words.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'A verse tells believers about greetings.
+
+
+      When someone greets you, answer well.
+
+
+      You may answer with even kinder words.
+
+
+      Or give back the same words.
+
+
+      Both are good.
+
+
+      Omar hears, "Hello, Omar."
+
+
+      He says, "Hello, good morning to you."
+
+
+      That is a little kinder.
+
+
+      His friend smiles.
+
+
+      Kind words travel back and forth.
+
+
+      If Omar feels shy, a soft voice works.
+
+
+      With a stranger, his grown-up stays beside him.
+
+
+      He can try again tomorrow.
+
+
+      Practice helps him.
+
+
+      His mum is glad.'
+  - type: source
+    ref: q:4:86
+    teach_heading: What it says
+    teach: This verse says answer a greeting with a better or equal one.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar answers.
+    moves:
+    - label: Hear
+      text: Hello, Omar.
+    - label: Answer
+      text: Hello, good morning to you.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the replies.
+    categories:
+    - id: 'yes'
+      label: Answers it
+    - id: 'no'
+      label: Does not answer
+    items:
+    - id: i1
+      text: Hello to you too
+      category: 'yes'
+      feedback: Yes. The same words back.
+    - id: i2
+      text: Good morning to you
+      category: 'yes'
+      feedback: Yes. A kind answer.
+    - id: i3
+      text: Can I have that toy?
+      category: 'no'
+      feedback: This asks for something. No greeting back.
+    hint: Say each one aloud. Does it greet back?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A neighbour says "Good evening." What do you say?
+    options:
+    - id: a
+      text: Good evening to you.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: What is for dinner?
+      feedback: Answer the greeting before asking things.
+    - id: c
+      text: Say nothing, because you are busy.
+      feedback: A short answer takes a moment.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Grandpa says "Peace be with you." What helps?
+      options:
+      - id: a
+        text: Answer with peace too.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say only, "I know."
+        feedback: Give him a greeting back.
+      - id: c
+        text: Wave and walk away fast.
+        feedback: Stop and answer him kindly.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Answer a greeting with kinder words.
+  - type: figure
+    asset: is-g02-sunrise
+  - type: figure
+    asset: is-g02-sunset
+recall:
+- id: hd-g02.u3.l11.r1
+  q: How can you answer a greeting?
+  a: The same or kinder.
+- id: hd-g02.u3.l11.r2
+  q: What did Omar say?
+  a: A kind hello back.
+paper:
+  title: Two bubbles
+  text: Draw two speech bubbles with stars.
+adult_note: Practise greeting and answering in turn.

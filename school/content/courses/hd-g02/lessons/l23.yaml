@@ -1,0 +1,168 @@
+id: hd-g02.u6.l23
+unit: hd-g02.u6
+number: 23
+slug: stay-quiet
+title: Quiet is kind too
+question: When is it good to stay quiet?
+outcome:
+  id: hd-g02.u6.o3
+  can: choose quiet instead of unkind words
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You feel cross. A mean word wants out. What helps?
+    options:
+    - id: a
+      text: Stay quiet and breathe.
+      correct: true
+      feedback: Yes. Wait a moment.
+    - id: b
+      text: Whisper the mean word instead.
+      feedback: A whisper can still sting.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+  - type: story
+    text: 'A report says to speak good or stay silent.
+
+
+      Sometimes we feel cross.
+
+
+      Feeling cross is all right.
+
+
+      A mean word may come to mind.
+
+
+      We can hold it back.
+
+
+      Sami shows one way to wait.
+
+
+      His brother took his crayon.
+
+
+      Sami counts slowly to five.
+
+
+      His cross feeling gets a bit smaller.
+
+
+      Then he asks for the crayon kindly.
+
+
+      Quiet does not mean keeping hurt secret.
+
+
+      If something hurts you, tell a grown-up.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami waits.
+    moves:
+    - label: Feel
+      text: He feels cross.
+    - label: Count
+      text: He counts to five.
+    - label: Speak
+      text: He speaks gently.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Feel cross
+    - id: i2
+      text: Count to five
+    - id: i3
+      text: Speak gently
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Feel, count, speak.
+    hint: Think how Sami did it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your brother takes your crayon. What helps?
+    options:
+    - id: a
+      text: Breathe, then ask kindly.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Take one of his crayons.
+      feedback: That may start a bigger quarrel.
+    - id: c
+      text: Say you will never share again.
+      feedback: Breathe first. Then ask.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: A friend hurts you again. What can you do?
+      options:
+      - id: a
+        text: Tell a trusted grown-up.
+        correct: true
+        feedback: Yes. That helps.
+      - id: b
+        text: Stay quiet and tell nobody.
+        feedback: Hurt should not stay hidden.
+      - id: c
+        text: Hurt them back the same way.
+        feedback: That brings more hurt. Get help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Breathe slowly three times.
+  - type: safety
+    title: Stay safe
+    text: If someone hurts you, tell a trusted grown-up. Do not keep it quiet.
+  - type: figure
+    asset: is-g02-five-stones
+  - type: figure
+    asset: is-g02-home
+recall:
+- id: hd-g02.u6.l23.r1
+  q: What can you do when cross?
+  a: Breathe and count.
+- id: hd-g02.u6.l23.r2
+  q: Who do you tell if hurt?
+  a: A grown-up.
+paper:
+  title: Calm breath
+  text: Draw a circle for a slow breath.
+adult_note: Practise one slow breath together.
