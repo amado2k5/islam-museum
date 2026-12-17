@@ -1,0 +1,148 @@
+id: hd-g01.u6.l1
+unit: hd-g01.u6
+number: 21
+slug: a-kind-gift
+title: A word that counts
+question: Is a kind word charity?
+outcome:
+  id: hd-g01.u6.o1
+  can: point to a kind word
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: charity
+    term: charity
+    plain: good you give to please Allah
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina made a card for Gran.
+      - type: figure
+        asset: is-g01-gift
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What else can Lina give Gran?
+        options:
+          - id: a-kind-word
+            text: A kind word
+            correct: true
+            feedback: Yes. A kind word is good.
+            picture: is-g01-speech-bubble
+          - id: a-loud-bang
+            text: A loud bang
+            feedback: A bang may startle Gran.
+            picture: is-g01-drum
+          - id: a-grumpy-face
+            text: A grumpy face
+            feedback: A kind word helps more.
+            picture: is-g01-rain-cloud
+        unsure: What would Gran like to hear?
+        hint: Something that makes her glad.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Gran is carrying washing. Lina says: thank you, Gran. Gran looks glad. The words cost no money. Charity means good given to please Allah. A good word counts as charity."
+      - type: gloss
+        term: charity
+      - type: source
+        ref: h:bukhari-2989
+        teach: A report says Prophet Muhammad taught this. A good word is charity.
+      - type: example
+        title: Hear how Lina gives
+        setup: She has no money.
+        moves:
+          - label: Look
+            text: She sees Gran working.
+          - label: Say
+            text: "She says: thank you, Gran."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a kind word?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. A warm gift.
+            picture: is-g01-heart-card
+          - id: a-rude-name
+            text: A rude name
+            feedback: A rude name can hurt.
+            picture: is-g01-closed-door
+          - id: a-grumpy-shout
+            text: A grumpy shout
+            feedback: A shout can upset her.
+            picture: is-g01-shoes
+        unsure: What did Lina say?
+        hint: What makes someone glad?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Does a kind word need money?
+        options:
+          - id: no-money-needed
+            text: No money needed
+            correct: true
+            feedback: Yes. It is free.
+            picture: is-g01-speech-bubble
+          - id: a-full-jar
+            text: A full jar
+            feedback: Words are free.
+            picture: is-g01-coin-jar
+          - id: a-present-first
+            text: A present first
+            feedback: The words are free.
+            picture: is-g01-gift
+        unsure: Did she buy anything?
+        hint: Think of Lina.
+        retry:
+          prompt: A friend feels shy. What can you give?
+          options:
+            - id: a-kind-word
+              text: A kind word
+              correct: true
+              feedback: Yes. That helps.
+              picture: is-g01-speech-bubble
+            - id: walk-past
+              text: Walk past
+              feedback: A word helps more.
+              picture: is-g01-shoes
+            - id: a-frown
+              text: A frown
+              feedback: A word helps more.
+              picture: is-g01-rain-cloud
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Give one kind word today.
+        criteria:
+          - I gave a kind word.
+          - I said or showed why it is kind.
+recall:
+  - id: hd-g01.u6.l1.r1
+    q: Is a good word charity?
+    a: Yes.
+  - id: hd-g01.u6.l1.r2
+    q: Does it cost money?
+    a: No.
+paper:
+  title: On paper
+  text: Say a kind word to a toy.
+band: 1-2
+adult_note: The report word is sadaqah, meaning charity. It begins with daily thanks for our bodies. Not every present is charity.
