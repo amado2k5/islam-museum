@@ -195,3 +195,5 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
 
+
+- Grade 2, 16 December 2026: grade map (`docs/syllabus/g02-overview.md`) and syllabi for `is-g02`, `hd-g02`, `ih-g02`, `qr-g02`, `ar-g02` written (documents only, AI, no teacher or scholar review). Baseline at `1bb20b3e0ef`: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Next: `is-g02` records.
