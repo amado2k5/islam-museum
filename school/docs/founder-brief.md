@@ -226,3 +226,7 @@ and the lessons on other faiths. Going live is your deploy.
 ## Hadith 11, 16 December 2026
 
 The second Grade 11 course (32 lessons on commentaries, reports that seem to disagree and applying study with care, ending in a comparison with caveats) is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher or scholar has reviewed it. It gives no ruling and never says which report prevails. A scholar should look first at the restatements of al-Nawawi and Ibn Hajar. Going live is your deploy.
+
+## Islamic History 11, 16 December 2026
+
+The third Grade 11 course, Islamic History 11 (32 lessons on colonial rule, reform and schooling and independence, to 1962, built around two documents and two later accounts), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher, historian or scholar has reviewed it. A historian should look first at the two documents and their later accounts, the dates of independence and the museum records it rests on. Going live is your deploy.

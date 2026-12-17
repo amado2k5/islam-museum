@@ -1,0 +1,135 @@
+id: ih-g11.u8.l30
+unit: ih-g11.u8
+number: 30
+slug: lay-them-side-by-side
+title: Side by side
+question: How do you lay them side by side?
+outcome:
+  id: ih-g11.u8.o2
+  can: set the claims, evidence and silences of two sources side by side
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "something a text says is so" }
+  - { id: evidence, term: evidence, plain: "what a text shows or gives to support a claim" }
+  - { id: silence, term: silence, plain: "something a text does not speak about" }
+sources: ["w:proclamation-1858", "w:naoroji-poverty-1901"]
+
+steps:
+  - id: open
+    title: A list of two columns
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil draws two columns headed "Promise" and "Later writer". She copies only the sentences that disagree. Her friend asks, "What about the gaps?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might the gaps matter?
+        options:
+          - { id: show, text: "They show what one or both texts do not tell you.", correct: true, feedback: "Yes. A comparison is more honest when it marks what is missing, and in which text." }
+          - { id: same, text: "A gap means the two texts agree.", feedback: "Saying nothing is not agreeing." }
+          - { id: false, text: "A gap means the text is false.", feedback: "A text can be truthful and still leave things out." }
+        unsure: "If a text is quiet about something, what have you learned from it?"
+        hint: "Ask what silence proves."
+
+  - id: read
+    title: Read the two texts
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: silence
+      - type: text
+        text: |
+          On 1 November 1858 (in 1275 AH, converted), a Proclamation in the name of the British Queen said none should be "molested or disquieted, by reason of their religious faith or observances, but that all alike shall enjoy the equal and impartial protection of the law". It also said that, so far as may be, subjects of whatever race or creed be "freely and impartially admitted to offices in our service", for work they were qualified to do by education, ability and integrity.
+      - type: text
+        text: |
+          In a letter of 1896 (about 1313 AH, converted), printed in his 1901 book, Dadabhai Naoroji argued that Indians paid for spending they had no vote on and were held back from higher posts. He concluded that "every solemn pledge given for equality of British citizenship" was "flagrantly broken". He is one writer arguing a case, and he names the Proclamation on examinations for Indian services.
+      - type: text
+        text: |
+          Take the rows one matter at a time: faith, law, offices, citizenship. For each row ask three questions. What does the Proclamation say? What does Naoroji say, as given here? What does neither of them show? Keep conditions such as so far as may be, because dropping them changes the claim. A gap in a row is a finding, and you should write it down.
+      - type: more
+        title: The Proclamation
+        source: "w:proclamation-1858"
+        text: |
+          The course read an online copy of the Proclamation. No printed original was seen.
+      - type: more
+        title: Naoroji's book
+        source: "w:naoroji-poverty-1901"
+        text: |
+          The course read pages 361 to 363 of a scan of the book. The rest of the book was not read.
+      - type: example
+        title: A worked row
+        setup: "One row of the table, on religious faith."
+        moves:
+          - { label: Document claims, text: "No one is to be molested or disquieted because of faith or observances." }
+          - { label: Account claims, text: "The words from Naoroji given here do not speak of faith." }
+          - { label: Silence, text: "This row cannot be tested with this account." }
+
+  - id: try
+    title: Claim, evidence or silence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Sort these sentences about the two texts given above.
+        categories:
+          - { id: claim, label: "A claim in a text" }
+          - { id: silence, label: "A silence in the words given" }
+        items:
+          - { id: s1, text: "Subjects should be admitted to offices whatever their race or creed, so far as may be.", category: claim, feedback: "The Proclamation says this." }
+          - { id: s2, text: "A pledge of equality was being flagrantly broken.", category: claim, feedback: "Naoroji claims this." }
+          - { id: s3, text: "How many people of each creed held offices.", category: silence, feedback: "Neither text gives a number." }
+          - { id: s4, text: "Whether Naoroji means that every clause of the Proclamation was broken.", category: silence, feedback: "He names it on examinations. His closing words do not go clause by clause." }
+        hint: "Can you find the sentence that says it? If not, it belongs with the gaps."
+      - type: choice
+        id: evid
+        evidence: guided
+        prompt: What evidence do the quoted words from Naoroji, taken alone, offer that the pledge was broken?
+        options:
+          - { id: none, text: "None by themselves; they state his judgement and would need support.", correct: true, feedback: "Yes. A strong sentence is a claim, not a count. His letter gives reasons and is testimony, but the quoted words alone do not test them." }
+          - { id: count, text: "A count of officials from each creed.", feedback: "No count appears in the words given." }
+          - { id: proof, text: "The word flagrantly proves it.", feedback: "A forceful word shows how sure he sounds, not that it is proved." }
+        unsure: "Look for numbers or examples in the quoted words."
+        hint: "Does a strong word give a reader anything to check?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up charter of 1905 says: "Every child may attend the town school." A made-up writer in 1920 says: "The charter was a sham." The writer gives no examples.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: Which row is filled correctly?
+        options:
+          - { id: right, text: "Claim: the writer calls it a sham. Evidence given: none. Silence: who actually attended.", correct: true, feedback: "Yes. It separates the claim, what supports it and what is missing." }
+          - { id: proof, text: "Claim: the school was closed. Evidence given: the word sham.", feedback: "Nobody said the school was closed, and a word is not evidence." }
+          - { id: agree, text: "Claim: the charter and writer agree. Evidence given: the dates.", feedback: "The writer disagrees with the charter." }
+        unsure: "What does the writer say, and what does the writer show?"
+        hint: "Look for an example or a number under the claim."
+        retry:
+          prompt: "A made-up rule promises a free clinic; a made-up diary says the writer paid a fee on one visit in 1930. Which row is right?"
+          options:
+            - { id: one, text: "Claim: a fee was paid once. Evidence: the diary's own visit. Silence: whether others paid.", correct: true, feedback: "Yes. It keeps the claim to one visit." }
+            - { id: all, text: "Claim: everyone always paid. Evidence: the diary.", feedback: "One visit cannot show that." }
+            - { id: no, text: "Claim: no rule existed. Evidence: the fee.", feedback: "The rule exists; the diary speaks about one payment." }
+
+recall:
+  - { id: ih-g11.u8.l30.r1, q: "What did the 1858 Proclamation say about faith and law?", a: "None should be molested or disquieted because of faith or observances, and all alike should enjoy the equal and impartial protection of the law." }
+  - { id: ih-g11.u8.l30.r2, q: "What do the three columns claim, evidence and silence show?", a: "What a text says, what supports it and what it does not speak about." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: claim, evidence, silence. Fill one row for the Proclamation and one for Naoroji. Write "none in the words given" where that is true.

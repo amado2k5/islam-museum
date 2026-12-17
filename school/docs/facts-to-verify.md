@@ -473,3 +473,10 @@ No person has checked any of these.
 - **Latin letters:** long vowels and emphatic letters as typed by an AI.
 - **Sources:** Thatcher (1911) and Hava (1899) are old; Wright and Lane were not opened; Hans Wehr was not opened.
 
+## Islamic History 11 (`ih-g11`), 16 December 2026
+
+- **Documents:** the Algiers, 1858 and later-account quotations were read in online copies, not the printed pages;
+  the English of the French quotations is the school's own translation.
+- **Dates:** Hijri years are mostly the course's own conversions, marked converted; several museum records rest on
+  Wikipedia and Wikidata, and the books they cite were not opened.
+- **Course framing:** the definitions of document, account and colonial rule; all fictional cases.

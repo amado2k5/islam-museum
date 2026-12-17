@@ -1,0 +1,130 @@
+id: ih-g11.u2.l8
+unit: ih-g11.u2
+number: 8
+slug: what-the-contrast-cannot-prove
+title: The limits of a contrast
+question: "What can this contrast not prove?"
+outcome:
+  id: ih-g11.u2.o4
+  can: write a conclusion that states its limits of place, time and writer
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: limit, term: limit, plain: "the point beyond which your evidence does not take you" }
+  - { id: qualified, term: qualified claim, plain: "a claim that says how far it goes and on whose word it rests" }
+sources: ["w:tocqueville-rapport-1847", "q:17:36"]
+
+steps:
+  - id: open
+    title: From a country to a city
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil writes: "The report of 1847 proves that every promise about the city of Algiers was broken." Tocqueville's report was about Algeria.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the first difficulty with the sentence?
+        options:
+          - { id: place, text: "The report speaks of a wider land than the city the promise concerned.", correct: true, feedback: "Yes. A statement about Algeria as a whole does not say which things happened in the city." }
+          - { id: old, text: "The report is so old that nothing in it can be used for history.", feedback: "Old texts are a normal part of history. They need careful use, not throwing away." }
+          - { id: french, text: "A French writer cannot say anything useful about a French promise.", feedback: "His position matters, but it does not make his words useless." }
+        unsure: "Which place does each text speak about?"
+        hint: "Compare the scope of the two texts."
+
+  - id: read
+    title: Three limits
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          A *limit* shows where your evidence stops. Check three.
+
+          Place: the convention concerns the city of Algiers. The report covers Algeria. France took another city, Constantine, in 1837 (about 1253 AH, converted), so claims about Algeria may rest partly on events far from Algiers.
+
+          Time: the report comes seventeen years after the promise. It does not by itself say when each change happened.
+
+          Writer: Tocqueville is one writer, a supporter of French rule, presenting a commission's report to the Chamber of Deputies. What he says matters, and it is still one report.
+
+          So the contrast does not show that each clause of 1830 was broken in Algiers. It also does not show that each clause was kept. A *qualified claim* says what the evidence supports and where it stops.
+      - type: gloss
+        term: limit
+      - type: gloss
+        term: qualified
+      - type: example
+        title: A worked example
+        setup: "Improve the sentence: the promise was broken."
+        moves:
+          - { label: Say who, text: "Tocqueville reported in 1847 that the French took over the revenues of pious foundations." }
+          - { label: Link with care, text: "This bears on the 1830 words about property and religion." }
+          - { label: State the limit, text: "His report covers Algeria, so it does not by itself show what happened to each clause in Algiers." }
+      - type: more
+        title: One writer's words
+        source: "w:tocqueville-rapport-1847"
+        text: |
+          Further evidence might include records from the city itself about particular foundations or schools. This course has not read any, and does not say what they would show.
+
+  - id: verse
+    title: What do you know?
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. Hearing, sight and the heart will each be asked about.
+        applies: |
+          The verse is not about historical method. We take one habit from it: do not claim more than you know.
+
+  - id: try
+    title: Supported or not
+    minutes: 4
+    blocks:
+      - type: sort
+        id: supported
+        evidence: guided
+        prompt: Can the two texts support each sentence?
+        categories:
+          - { id: yes, label: "Supported as written" }
+          - { id: no, label: "Goes too far" }
+        items:
+          - { id: i1, text: "A French supporter of French rule reported serious harm to Muslim society in Algeria.", category: yes, feedback: "His judgement says this, and his name and position can be given." }
+          - { id: i2, text: "Every clause of 1830 was broken within the city of Algiers.", category: no, feedback: "The report covers Algeria and does not go clause by clause." }
+          - { id: i3, text: "In 1830 a written clause said inhabitants' property would not be harmed.", category: yes, feedback: "These are the words of the convention." }
+          - { id: i4, text: "Everyone in Algeria agreed with what Tocqueville wrote.", category: no, feedback: "Nothing read here says what others thought of his report." }
+        hint: "Point to the text that says it, and check the place and the size of the claim."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional pledge of year 1 protects the gardens of the town of Brin. In year 20 an official who supports the government writes that gardens across the whole province have declined.
+      - type: choice
+        id: brin
+        evidence: independent
+        prompt: Which conclusion is properly qualified?
+        options:
+          - { id: good, text: "A supporting official reports province-wide decline; whether Brin's gardens declined, and when, is not shown.", correct: true, feedback: "Yes. It reports the claim with its owner and states the limits of place and time." }
+          - { id: brin, text: "Since the whole province declined, Brin's gardens must have declined too, breaking the pledge.", feedback: "A statement about a whole area need not be true of every town in it." }
+          - { id: none, text: "Since the official supports the government, the report shows nothing and can be set aside.", feedback: "A writer's position is a reason for care, not for throwing the report away." }
+        unsure: "Check place, time and writer, one after another."
+        hint: "Which answer keeps the report and also says where it stops?"
+        retry:
+          prompt: "Another one. A fictional rule protects one school. Years later a writer says schools in the region were poorly kept. What is properly qualified?"
+          options:
+            - { id: q, text: "One writer reports poor upkeep in the region; the state of that school is not shown.", correct: true, feedback: "Yes. The claim is kept, and so is the limit." }
+            - { id: broken, text: "That one school was poorly kept, so the rule protecting it was broken.", feedback: "The writer speaks of the region, not of that school." }
+            - { id: fine, text: "That one school was well kept, since the writer does not name it.", feedback: "Not naming it shows nothing either way." }
+
+recall:
+  - { id: ih-g11.u2.l8.r1, q: "Name three limits to check in this contrast.", a: "Place (city or all Algeria), time (seventeen years apart) and writer (one supporter of French rule)." }
+  - { id: ih-g11.u2.l8.r2, q: "What is a qualified claim?", a: "A claim that says how far it goes and on whose word it rests." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one sentence comparing the promise and the report. Then add three short lines beginning "Place:", "Time:" and "Writer:" that say where your sentence stops. Revise the sentence if any line shows that it goes too far.

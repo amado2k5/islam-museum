@@ -1,0 +1,125 @@
+id: ih-g11.u8.l31
+unit: ih-g11.u8
+number: 31
+slug: a-claim-with-edges
+title: A claim with edges
+question: How do you state a limited conclusion?
+outcome:
+  id: ih-g11.u8.o3
+  can: write a conclusion that goes only as far as the sources, naming place, time and writer
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: conclusion, term: conclusion, plain: "what you decide after weighing the evidence" }
+  - { id: qualify, term: qualify, plain: "to add words that show how far a claim goes" }
+  - { id: limit, term: limit, plain: "the point where the evidence stops" }
+sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847"]
+
+steps:
+  - id: open
+    title: A big sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up speaker says, "The 1830 promise was completely broken, everywhere, from the first day." A listener asks, "Which source shows that?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with a sentence this big?
+        options:
+          - { id: more, text: "It may claim more than any one source shows.", correct: true, feedback: "Yes. Words such as completely, everywhere and first day each need their own support." }
+          - { id: strong, text: "Nothing: a strong sentence is a better sentence.", feedback: "Strength of tone is not strength of evidence." }
+          - { id: short, text: "It is wrong only because it is short.", feedback: "Length does not settle what a source shows." }
+        unsure: "Circle the words in the sentence that stretch it."
+        hint: "Which words would each need their own evidence?"
+
+  - id: read
+    title: Read, then shrink the sentence
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: conclusion
+      - type: gloss
+        term: qualify
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          The convention of 5 July 1830 (in 1246 AH, converted), for the city of Algiers, says in the school's translation:
+
+          > "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
+      - type: text
+        text: |
+          In 1847 (about 1263 AH, converted), Tocqueville, a supporter of French rule, reported that the French had taken over the revenues of charitable and teaching foundations, partly diverting them, and let schools fall. His report covers Algeria. The city of Constantine came under French rule in 1837, so the report speaks of places beyond Algiers. It does not show that each clause of 1830 was broken in Algiers.
+      - type: text
+        text: |
+          Words that stretch a claim include all, always, never, everywhere and proves. Words that show its reach include reports, suggests, in this place, by this year and does not show. A limited conclusion is not a weak one: it says exactly what the reader can check. It also leaves room for new evidence, such as a second writer or a record from the city itself, to change the picture.
+      - type: more
+        title: The sources
+        source: "w:capitulation-algiers-1830"
+        text: |
+          The French text was read online as printed in 1830 in a review. The English is the school's translation.
+      - type: more
+        title: The account
+        source: "w:tocqueville-rapport-1847"
+        text: |
+          Only the first part of the report was read, online. The report is one writer's account, presented for a commission to the Chamber of Deputies.
+      - type: example
+        title: A worked revision
+        setup: "Start with: the promise was broken."
+        moves:
+          - { label: Which words, text: "The protection of inhabitants' property. Whether it covered foundation revenues needs more evidence." }
+          - { label: Whose account, text: "Tocqueville reports that revenues were taken over." }
+          - { label: Where and when, text: "Algeria, as of 1847, not only Algiers." }
+          - { label: Result, text: "His report suggests the foundations were not left alone, which may bear on the property words, but cannot show that every clause was broken in the city." }
+
+  - id: try
+    title: Which conclusion fits
+    minutes: 4
+    blocks:
+      - type: choice
+        id: pick
+        evidence: guided
+        prompt: Which conclusion goes only as far as the two sources?
+        options:
+          - { id: fit, text: "Tocqueville's 1847 report suggests charitable foundations in Algeria lost revenues, which may bear on the 1830 words about property; it does not settle what happened to every clause in Algiers.", correct: true, feedback: "Yes. It names the writer, the matter, the place and the gap." }
+          - { id: all, text: "Every clause of the 1830 convention was broken in the city of Algiers, as Tocqueville proves.", feedback: "The report covers Algeria and, as we have it, speaks of foundations and schools. It does not show that." }
+          - { id: none, text: "Nothing can be said, because Tocqueville supported French rule.", feedback: "A writer's position matters, but it does not erase what he reports." }
+        unsure: "Check each option against place, clause and writer."
+        hint: "Which option says where the evidence stops?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up agreement of 1900 promises that a harbour will charge no fees to fishers. A made-up inspector in 1915 writes that fishers were charged fees at the north pier.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: Which conclusion is limited well?
+        options:
+          - { id: pier, text: "The inspector reports fees charged to fishers at the north pier by 1915, which conflicts with the promise there; it says nothing about other piers or earlier years.", correct: true, feedback: "Yes. It keeps the place and date, and names what is unknown." }
+          - { id: whole, text: "The harbour charged every fisher fees from 1900.", feedback: "The note is about one pier and a later year." }
+          - { id: ok, text: "The promise was kept, because most piers are not mentioned.", feedback: "Silence about other piers is not evidence that the promise was kept." }
+        unsure: "Which pier, which year, which writer?"
+        hint: "Compare the reach of each sentence with the reach of the note."
+        retry:
+          prompt: "A made-up rule of 1890 says all members may vote; a made-up letter of 1895 says one member was turned away. Which conclusion fits?"
+          options:
+            - { id: fit, text: "One letter reports that one member was turned away in 1895; this does not show what happened to the others.", correct: true, feedback: "Yes. It holds to one case and one date." }
+            - { id: big, text: "The rule was never followed at any time.", feedback: "One letter cannot show that." }
+            - { id: fine, text: "The rule was followed for everyone.", feedback: "The letter reports a case against that." }
+
+recall:
+  - { id: ih-g11.u8.l31.r1, q: "Name three things a limited conclusion should name.", a: "The place, the time and the writer or source, and what it does not show." }
+  - { id: ih-g11.u8.l31.r2, q: "Why does Tocqueville's report not show every clause was broken in Algiers?", a: "It covers Algeria more widely and speaks of particular matters, not every clause in the city." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a big sentence about the two sources. Cross out every word the sources cannot carry. Add who, where and when, and finish with "but it does not show".
