@@ -1,0 +1,165 @@
+id: ih-g10.u7.l25
+unit: ih-g10.u7
+number: 25
+slug: sinan-from-levy-to-court-architect
+title: The builder and the levy
+question: Who was Sinan, and how did he come to build?
+outcome:
+  id: ih-g10.u7.o1
+  can: say what the record states about how Sinan came to build, and describe the levy called devshirme
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: devshirme, term: devshirme, plain: "a generally compulsory Ottoman levy that took boys, mainly of Christian subjects, converted them to Islam and put them in the sultan's service" }
+  - { id: janissaries, term: Janissaries, plain: "foot soldiers in the Ottoman sultan's own army" }
+sources: ["q:49:6", "w:museum-records", "w:tdv-devsirme"]
+
+steps:
+  - id: open
+    title: One name, many buildings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A guide card in an invented exhibition says: "Sinan was born an architect, and he built every one of his buildings himself." Nura, who is writing a better card, wants to know which parts of that sentence anyone can support.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, which part of the guide card do you think needs checking most?
+        options:
+          - id: both
+            text: Both claims, how he began and what he did himself.
+            correct: true
+            feedback: "A sensible start. Each claim is about something different, so each needs its own evidence."
+          - id: born
+            text: Only the first claim, about being born an architect.
+            feedback: "That claim does need checking. Think also about how one person could be present at many building works at once."
+          - id: none
+            text: Neither claim, because he is a very famous builder.
+            feedback: "Fame tells you that people remember a name. It does not tell you what that person did at each site."
+        unsure: "Ask of each half of the sentence: who could have known this, and how?"
+        hint: "Split the sentence at the word and. Are there two claims?"
+
+  - id: read
+    title: What the record says
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's record of Sinan rests here on the Encyclopaedia of Islam. It says he was of Christian background and was taken in the devshirme levy in the reign of Sultan Selim I. He first went on campaign at Belgrade in 1521, and served at Vienna in 1529 and Baghdad in 1535. The author supposes that he learned building by repairing and raising military works such as bridges, and by building mosques in Istanbul between campaigns. He was chief court architect from 1538 until his death in 1588.
+      - type: safety
+        title: A hard subject
+        text: |
+          Next: boys taken from their families. You may skip it. If it troubles you, talk to an adult you already know and trust.
+      - type: gloss
+        term: devshirme
+      - type: gloss
+        term: janissaries
+      - type: text
+        text: |
+          The *devshirme* is documented history. It was a generally compulsory Ottoman levy that took boys, mainly of Christian subjects, aged about 8 to 20 and mostly 14 to 18, into the *Janissaries* and palace service. When a levy was held, it usually took one boy from every forty households. Officials sent from the centre gathered the boys with their baptism registers, were converted to Islam and served the sultan. The levy appears under Mehmed I (1413 to 1421) and was put into law under Murad II.
+
+          Historians discuss how it worked and how to judge it.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: A habit for this course
+        teach: |
+          This verse tells believers that if a wrongdoer brings them news, they should check it, or they may harm people without knowing and be sorry afterwards.
+        applies: |
+          No historian here is being called a wrongdoer. This course borrows one habit, checking before you repeat a claim.
+      - type: more
+        title: About the record of Sinan
+        source: "w:museum-records"
+        text: |
+          The museum's records of Sinan and of the devshirme are drafts. The second rests on one book, al-Salabi's, and says itself that the subject needs a further source from Ottoman studies. That writer, al-Salabi, rejects the accounts of the levy. This course does not treat that as equal to the evidence of documents.
+      - type: more
+        title: Where the facts about the levy come from
+        source: "w:tdv-devsirme"
+        text: |
+          They are from the article Devşirme by Abdülkadir Özcan in the TDV Islam Ansiklopedisi, read in Turkish by the AI that wrote this course. No historian has checked this lesson.
+      - type: example
+        title: A worked example
+        setup: "Claim on a card: \"Sinan learned building at a famous school of architecture.\""
+        moves:
+          - { label: Find the record, text: "The record mentions campaigns, military works and mosques. It mentions no school of architecture." }
+          - { label: Mark the guesswork, text: "Even the military training is something the author supposes, not something he says he saw recorded." }
+          - { label: Rewrite, text: "The author of the article supposes that Sinan learned by building, on campaign and in Istanbul." }
+
+  - id: try
+    title: Recorded, supposed or discussed
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: How does the reading treat each statement?
+        categories:
+          - { id: stated, label: Stated as record }
+          - { id: supposed, label: An author supposes it }
+          - { id: discussed, label: Historians discuss it }
+        items:
+          - { id: belgrade, text: "Sinan went on campaign at Belgrade in 1521.", category: stated, feedback: "The article states this as part of his life, with a date." }
+          - { id: chief, text: "He was chief court architect from 1538 until 1588.", category: stated, feedback: "The record states the office and both years." }
+          - { id: learned, text: "He learned his craft by repairing and raising bridges and citadels.", category: supposed, feedback: "The author puts this forward as what he supposes." }
+          - { id: levy, text: "How the levy of boys should be judged.", category: discussed, feedback: "That the levy took place is documented. How to judge it is what historians discuss." }
+        after: "Three kinds of sentence, and three different wordings for your own writing."
+        hint: "Look back for the words supposes and discuss. Which statement does each belong to?"
+
+  - id: repair
+    title: Say what was done
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Sinan chose to join the sultan's school" hides that he was taken in a levy. "Nothing is really known about the levy" throws away the documents. A fair card says plainly what was done, names the source, and keeps judgements with the people who hold them.
+  - id: somewhere
+    title: A new card
+    minutes: 4
+    blocks:
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: An invented record says a weaver joined a royal workshop, and two writers disagree about whether she was forced to. Which card sentence is fair?
+        options:
+          - id: fair
+            text: She joined the royal workshop; writers disagree about whether she was forced.
+            correct: true
+            feedback: "Yes. It keeps what both accounts share and names the point they disagree on."
+          - id: forced
+            text: She was forced into the royal workshop, though one writer denies it was so.
+            feedback: "The first words already decide the question, and the denial is added as if it were minor."
+          - id: silent
+            text: She joined the royal workshop because she wished to learn from its masters.
+            feedback: "Nothing in the record says why she joined. This gives a reason that nobody reported."
+        reason:
+          prompt: Why is your sentence fair?
+          options:
+            - id: split
+              text: It separates what is shared from what is disputed.
+              correct: true
+              feedback: "That is the move this lesson practised."
+            - id: short
+              text: It is short, so it cannot mislead a reader.
+              feedback: "A short sentence can still take a side."
+        retry:
+          prompt: An invented record says a mason left his village to work for a ruler, and accounts differ on whether he chose to go. Which sentence is fair?
+          options:
+            - { id: fair, text: "He went to work for the ruler; accounts differ on whether he chose to.", correct: true, feedback: "Yes. The shared fact is stated and the dispute is kept open." }
+            - { id: chose, text: "He chose to work for the ruler, whatever some accounts may say about it.", feedback: "This decides the dispute and waves the other account away." }
+            - { id: skip, text: "Nothing at all can be said about him until the accounts finally agree.", feedback: "The accounts share that he went to work for the ruler. That can be said." }
+        unsure: "First find what both accounts agree on. Then add the disagreement."
+        hint: "Which sentence would both writers be able to sign?"
+
+recall:
+  - id: ih-g10.u7.l25.r1
+    q: "According to the museum's record, when did Sinan serve as chief court architect?"
+    a: "From 1538 until his death in 1588."
+  - id: ih-g10.u7.l25.r2
+    q: "What was the devshirme?"
+    a: "A generally compulsory Ottoman levy, mainly of Christian boys, who were converted to Islam and served the sultan."
+
+paper:
+  title: Three kinds of sentence
+  text: |
+    Draw three columns: stated as record, supposed by an author, discussed by historians. Put these in the right columns: the campaign at Belgrade, the way Sinan learned to build, how to judge the devshirme levy. Then write a two-sentence card about Sinan. Check: does it say plainly that he was taken in the levy, and keep any judgement with a named holder?

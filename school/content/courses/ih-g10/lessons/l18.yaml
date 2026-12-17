@@ -1,0 +1,131 @@
+id: ih-g10.u5.l18
+unit: ih-g10.u5
+number: 18
+slug: fatehpur-sikri-made-and-left
+title: A capital made and left
+question: Why was a city made and left?
+outcome:
+  id: ih-g10.u5.o18
+  can: tell the story of Fatehpur Sikri from its record, keeping reported reasons as reports
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: capital, term: capital, plain: "the city from which a ruler's court and government work" }
+  - { id: abandon, term: abandon, plain: "to leave a place and stop using it as before" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A palace city with an early end
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional travel notebook says: "A ruler built a whole new city. A few years later the court moved away." A pupil called Noor wants to know why anyone would spend so much and then leave.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which reason for leaving a new city would you want evidence for first?
+        options:
+          - { id: any, text: "Any reason, since a reason is a claim until a source supports it.", correct: true, feedback: "Yes. Likely reasons are still guesses until someone who could know reports them." }
+          - { id: war, text: "A war, since rulers only move their court when an enemy comes near.", feedback: "Courts can move for many reasons. Start from no favourite answer." }
+          - { id: whim, text: "A change of taste, since rulers who build can also grow tired of it.", feedback: "That is possible, but it is a guess about a person's mind unless a source says so." }
+        unsure: "What would you need to see before you believe any reason?"
+        hint: "Ask how you would know, not which reason sounds best."
+
+  - id: read
+    title: The record's story
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: capital
+      - type: gloss
+        term: abandon
+      - type: text
+        text: |
+          Fatehpur Sikri is a city an hour's journey from Agra. The museum's record follows John Brookes. Brookes tells that the emperor Akbar visited Shaykh Salim Chishti at Sikri to ask for prayers for an heir. His son Salim, later the emperor Jahangir, was born in 1569. To celebrate the birth, Akbar decided to move his capital to Sikri.
+
+          In 1571 thousands of craftsmen began work on palaces and gardens. The great mosque has a large red sandstone arch inlaid with marble, and a marble tomb of Shaykh Salim stands in its courtyard. Near the mosque is Akbar's palace with water channels and a great tank.
+      - type: text
+        text: |
+          Akbar lived there no more than fourteen years. Brookes gives reasons that have been offered: the site may have been unhealthy, or the water supply may not have been enough. It is also said that the dam of the lake gave way while the emperor and his friends were on the bank. In 1585 Akbar moved his court to the Punjab. These are only the reasons Brookes offers; the museum records used here report no others.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The city was left because the dam broke.\""
+        moves:
+          - { label: What the record says, text: "It is said that the dam of the lake gave way." }
+          - { label: What the claim adds, text: "That this was the one cause of the move." }
+          - { label: A better sentence, text: "Reasons offered include health and water; it is also said the dam gave way." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's record of Fatehpur Sikri rests on John Brookes, Gardens of Paradise (1987), with coordinates from Wikidata. The school did not open the book. The Encyclopaedia of Islam account of Agra, in the museum's record of that city, also says Akbar began Fatehpur Sikri before the fort at Agra was finished.
+
+  - id: try
+    title: Order the story
+    minutes: 4
+    blocks:
+      - type: order
+        id: story
+        evidence: guided
+        prompt: Put these events in order, using the years in the reading.
+        items:
+          - { id: birth, text: "Akbar's son Salim is born." }
+          - { id: start, text: "Craftsmen begin the palace and garden buildings." }
+          - { id: move, text: "Akbar moves his court to the Punjab." }
+          - { id: visit, text: "Akbar visits Shaykh Salim to ask for prayers for an heir." }
+        orders:
+          - [visit, birth, start, move]
+        why: "The visit asked for an heir, so it came before the birth in 1569. Work began in 1571, and the court moved in 1585."
+        hint: "One event has no year. Think about what it asked for."
+      - type: choice
+        id: why-left
+        evidence: guided
+        prompt: Why was the city left, as far as this record can tell us?
+        options:
+          - { id: open, text: "Several reasons are offered, and the record does not settle which.", correct: true, feedback: "Yes. It lists health, water and a reported dam failure as things that have been said." }
+          - { id: water, text: "The water supply failed, and that is shown to be the one cause.", feedback: "Water is one reason offered, not one that has been proved." }
+          - { id: nothing, text: "No reason of any kind has ever been suggested by anyone.", feedback: "The record does give suggested reasons. They are just not settled." }
+        unsure: "Look at the words around each reason in the reading."
+        hint: "Words such as \"may\" and \"it is said\" matter."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 7
+    blocks:
+      - type: story
+        text: |
+          A fictional town hall was closed soon after it opened. One letter says the roof "may have leaked". A neighbour's diary says "people say a fire broke out". No official note survives.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: What is the best report of why the hall closed?
+        options:
+          - { id: hedged, text: "A leaking roof and a fire are both suggested; neither is confirmed.", correct: true, feedback: "Yes. Each reason stays with its hedge, and nothing is chosen without evidence." }
+          - { id: fire, text: "A fire closed the hall, since a neighbour was living close enough.", feedback: "The diary only repeats what people say. Being near does not turn talk into proof." }
+          - { id: roof, text: "A leaking roof closed the hall, since a letter is better than talk.", feedback: "The letter itself says \"may have\". It does not claim to know." }
+        reason:
+          prompt: What would most help you decide?
+          options:
+            - { id: record, text: "A dated record by someone in charge of the hall.", correct: true, feedback: "Such a record could say what was done and why." }
+            - { id: more, text: "More people who repeat the fire story.", feedback: "Many repeats of one rumour do not add evidence." }
+            - { id: guess, text: "A sensible guess about old roofs.", feedback: "A general guess says nothing about this hall." }
+        retry:
+          prompt: "Another one. A fictional mill stopped. An old account says \"it is said the river shifted\". What do you write?"
+          options:
+            - { id: said, text: "It is said that the river shifted; this is not confirmed.", correct: true, feedback: "Yes. You keep the reported form." }
+            - { id: fact, text: "The river shifted and so the mill stopped for good.", feedback: "That turns a report into a fact." }
+            - { id: deny, text: "The river did not shift, because it is only a saying.", feedback: "Being only reported does not show it is false." }
+        unsure: "Which words show how sure each writer is?"
+        hint: "Keep the hedge that the writer used."
+
+recall:
+  - { id: ih-g10.u5.l18.r1, q: "According to Brookes, why did Akbar move his capital to Sikri?", a: "To celebrate the birth of his son Salim, after visiting Shaykh Salim Chishti to ask for prayers for an heir." }
+  - { id: ih-g10.u5.l18.r2, q: "How should you report the reasons for leaving?", a: "As reasons offered: an unhealthy site or poor water, and a report that the dam gave way. The court moved in 1585." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark 1569, 1571 and 1585. Label each. Under the line, write the offered reasons for leaving, each with "may" or "it is said". Check: 1569 birth, 1571 work begins, 1585 court moves; no reason is written as certain.

@@ -1,0 +1,157 @@
+id: ih-g10.u2.l7
+unit: ih-g10.u2
+number: 7
+slug: babur-akbar-shah-jahan
+title: Three names, three times
+question: Who were the Mughals?
+outcome:
+  id: ih-g10.u2.o3
+  can: place Babur, Akbar and Shah Jahan in order with their dates
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+- id: reign
+  term: reign
+  plain: the years during which a ruler rules
+- id: descent
+  term: descent
+  plain: the line of parents and ancestors from whom a person comes
+- id: century
+  term: century
+  plain: a period of a hundred years; the sixteenth century is 1501 to 1600
+sources:
+- w:museum-records
+- w:tdv-sah-cihan
+steps:
+- id: open
+  title: Which came first?
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A card shows three names in a mixed order: Akbar, Shah Jahan, Babur. No dates are given.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would you need to put them in order?
+    options:
+    - id: dates
+      text: The years of each one's rule or life, with a source.
+      correct: true
+      feedback: Yes. Order rests on dates, and dates need a source.
+    - id: fame
+      text: Which name you have heard most often before now.
+      feedback: Fame says nothing about when a person lived.
+    - id: size
+      text: How large a building each name is linked to.
+      feedback: A large building can be early or late. Size does not give a date.
+    unsure: What does an order in time need?
+    hint: Ask what a timeline is made from.
+- id: read
+  title: Babur, Akbar, Shah Jahan
+  minutes: 9
+  blocks:
+  - type: text
+    text: The museum uses the name Mughal for a dynasty that began with Babur and ruled most of the Indian subcontinent. Babur was descended from Timur. He defeated the army of Ibrahim Lodi, the sultan of Delhi, at Panipat in April 1526, and took Delhi and Agra. He died in 1530. Mughal rule in Delhi was broken from about 1540 to 1555, when the Sur family ruled there, until Humayun returned.
+  - type: gloss
+    term: descent
+  - type: gloss
+    term: reign
+  - type: gloss
+    term: century
+  - type: text
+    text: His grandson Akbar, born in 1542, reigned from 1556 to 1605. The Encyclopaedia of Islam judges that before Akbar there was no Mughal empire, only an attempt to create one. That is the article's judgement, and you can report it as such.
+  - type: text
+    text: Shah Jahan reigned from 1628 to 1658. He commissioned the Taj Mahal at Agra. The dynasty went on for a long time after him.
+  - type: figure
+    asset: ih-g10-u2-three-rows
+  - type: example
+    title: Work out a gap
+    setup: From Babur's victory to the start of Akbar's reign.
+    moves:
+    - label: Take the years
+      text: 1526 and 1556.
+    - label: Subtract
+      text: 1556 minus 1526 is 30 years.
+    - label: Say it
+      text: Akbar's reign began thirty years after Panipat.
+  - type: text
+    text: Keep the three names apart. Babur is the starting point in India. Akbar is the grandson who widened and organised the state. Shah Jahan comes later again, and is linked with the Taj Mahal. Between Akbar and Shah Jahan there were other years and another ruler, so do not join them as if one followed the other directly.
+  - type: text
+    text: A reign is not a lifetime. Akbar was born in 1542 but began to reign in 1556. When you write a date, say which of these it is.
+  - type: more
+    title: Different accounts, different years
+    text: Books sometimes give slightly different years for reigns. The dates here are the ones in the museum's records and the works they name. No historian has checked them for this course.
+    source: w:museum-records
+  - type: more
+    title: Shah Jahan's years
+    text: The years 1628 to 1658 follow the TDV Islam Ansiklopedisi article on Shah Jahan.
+    source: w:tdv-sah-cihan
+- id: try
+  title: Line them up
+  minutes: 5
+  blocks:
+  - type: order
+    id: three
+    evidence: guided
+    prompt: Put these in order, earliest first.
+    items:
+    - id: b
+      text: Babur's victory at Panipat (1526).
+    - id: d
+      text: Babur's death (1530).
+    - id: a
+      text: Akbar's reign begins (1556).
+    - id: s
+      text: Shah Jahan's reign begins (1628).
+    orders:
+    - - b
+      - d
+      - a
+      - s
+    why: 1526, 1530, 1556, 1628.
+    hint: The four years are all different. Compare them.
+- id: new
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Using the lesson's years, which statement about Akbar and Shah Jahan is true?
+    options:
+    - id: after
+      text: Shah Jahan's reign began after Akbar's had ended.
+      correct: true
+      feedback: Yes. Akbar's ended in 1605 and Shah Jahan's began in 1628.
+    - id: same
+      text: Both reigns began within the same year of the calendar.
+      feedback: Akbar's began in 1556 and Shah Jahan's in 1628.
+    - id: before
+      text: Shah Jahan's reign ended before Akbar's had started.
+      feedback: Shah Jahan reigned from 1628 to 1658, later than Akbar.
+    unsure: Put the four years on a line.
+    hint: Compare the end of one reign with the start of the other.
+    retry:
+      prompt: A made-up ruler reigned from 1400 to 1410 and another from 1415 to 1430. Which is true?
+      options:
+      - id: gap
+        text: There were five years between the two reigns.
+        correct: true
+        feedback: Yes. 1415 minus 1410 is 5.
+      - id: join
+        text: The second reign began the moment the first ended.
+        feedback: The first ended in 1410 and the second began in 1415.
+      - id: over
+        text: The two reigns overlapped for about ten years.
+        feedback: No year belongs to both reigns here.
+recall:
+- id: ih-g10.u2.l7.r1
+  q: Who was Babur, and what happened in 1526?
+  a: A descendant of Timur who defeated Ibrahim Lodi at Panipat and took Delhi and Agra, starting Mughal rule in India.
+- id: ih-g10.u2.l7.r2
+  q: Give Akbar's and Shah Jahan's reigns.
+  a: Akbar 1556 to 1605. Shah Jahan 1628 to 1658.
+paper:
+  title: Without a screen
+  text: On a strip of paper mark 1500 to 1700. Shade Akbar's reign and Shah Jahan's reign in two different patterns and mark 1526. Write the number of years between Akbar's last year and Shah Jahan's first.

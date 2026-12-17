@@ -1,0 +1,156 @@
+id: ih-g10.u1.l4
+unit: ih-g10.u1
+number: 4
+slug: begun-completed-or-reported
+title: When was it built?
+question: How sure should a date be?
+outcome:
+  id: ih-g10.u1.o4
+  can: tell a begun date, a completed date and a reported date apart
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+- id: begun
+  term: begun date
+  plain: the time when work started
+- id: completed
+  term: completed date
+  plain: the time when a work, or one named part of it, was finished
+- id: reported
+  term: reported date
+  plain: a date that a source gives, told together with who gives it
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: One building, how many dates?
+  minutes: 3
+  blocks:
+  - type: story
+    text: Two posters about the Taj Mahal hang side by side. One says it was finished in 1643. The other says 1654. A friend says one poster must be lying.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What may explain the two years?
+    options:
+    - id: parts
+      text: The sources may mean different stages of the work.
+      correct: true
+      feedback: This is possible, and worth checking. A large work has many parts that finish at different times.
+    - id: lie
+      text: One writer must have invented a year on purpose.
+      feedback: Different years do not show that anyone meant to mislead. Look first at what each year is said to mark.
+    - id: twice
+      text: The whole building was taken down and built again.
+      feedback: Nothing here says so. It is a large claim that would need its own evidence.
+    unsure: Think of a house. Can the roof be finished before the garden?
+    hint: Ask what exactly was finished in each year.
+- id: read
+  title: Dates and their holders
+  minutes: 9
+  blocks:
+  - type: text
+    text: 'Ask two questions of every date. What does it mark: the start, or the end of which part? And who gives it: an inscription, a history of the time or a later writer?'
+  - type: gloss
+    term: begun
+  - type: gloss
+    term: completed
+  - type: gloss
+    term: reported
+  - type: figure
+    asset: ih-g10-u1-taj-dates
+  - type: example
+    title: The Taj Mahal at Agra
+    setup: The museum's record reports these, from the Encyclopaedia of Islam and John Brookes.
+    moves:
+    - label: Begun
+      text: January 1632.
+    - label: Main tomb completed
+      text: 1638 to 1639, the year given by three inscriptions on the building.
+    - label: Whole complex
+      text: The histories report it finished in 1643.
+    - label: Still being decorated
+      text: An inscription on the main gateway shows work going on until at least 1647.
+    - label: A later writer
+      text: Brookes writes that it was completed in 1654. The museum's own short summary, resting on several works, gives 1632 to 1653.
+  - type: text
+    text: 'So a careful sentence names the stage and the holder: "Inscriptions date the main tomb to 1638 to 1639." A careless sentence says only "it was built in 1639" and hides what is still unfinished.'
+  - type: text
+    text: Words such as *about*, *at least* and *reported* are not weak. They tell the reader how far the evidence goes.
+  - type: text
+    text: 'Buildings often have many stages: clearing the land, raising the walls, roofing, carving and painting. A patron may mark a celebration before the last craftworker has left. So "completed" can mean different things to different writers, and you should ask each time which thing is meant.'
+  - type: text
+    text: When two sources disagree, check first whether they speak of the same thing. If they do, report both years and say that they differ. If they do not, give each year its own sentence.
+  - type: more
+    title: Not every gap is solved
+    text: The record does not explain why Brookes gives 1654. Do not invent a reason. You can say that he gives that year.
+    source: w:museum-records
+- id: try
+  title: Put the stages in order
+  minutes: 4
+  blocks:
+  - type: order
+    id: stages
+    evidence: guided
+    prompt: Put these stages of the Taj Mahal work in time order, using the years above.
+    items:
+    - id: s
+      text: Construction begins (January 1632).
+    - id: m
+      text: Inscriptions mark the main tomb as completed (1638 to 1639).
+    - id: w
+      text: The histories report the whole complex finished (1643).
+    - id: g
+      text: Decoration is still going on at the gateway (at least 1647).
+    orders:
+    - - s
+      - m
+      - w
+      - g
+    why: 1632, then 1638 to 1639, then 1643, then at least 1647. A "finished" report in 1643 did not stop decoration, so finished meant something narrower than every last carving.
+    hint: Each card has a year. Compare the years.
+- id: new
+  title: Try somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A made-up inscription on a library door reads "Year 410". A chronicle says work on the library ended in year 415. What is the best summary?
+    options:
+    - id: both
+      text: The door is dated 410 and a chronicle reports the end in 415.
+      correct: true
+      feedback: Yes. Each year stays with what it is attached to. The door may have been made before the rest was done.
+    - id: wrong
+      text: The door's year is a mistake, since the chronicle is longer.
+      feedback: Length does not decide. The two dates may mark different things.
+    - id: mid
+      text: The library was finished in 412, halfway between the two.
+      feedback: Averaging makes up a date that no source gives.
+    unsure: What exactly carries the year 410? What exactly ended in 415?
+    hint: Keep each number tied to its source and its object.
+    retry:
+      prompt: A made-up plaque says a wall was "repaired in year 90". A guide says the wall was "built in 90". Which statement is safe?
+      options:
+      - id: repair
+        text: The plaque reports a repair in year 90.
+        correct: true
+        feedback: Yes. A repair date is not a building date.
+      - id: built
+        text: The wall was first built in year 90.
+        feedback: A repair means the wall was already there.
+      - id: never
+        text: The wall was never built before year 90.
+        feedback: 'A repair in year 90 shows the opposite: something stood there to repair.'
+recall:
+- id: ih-g10.u1.l4.r1
+  q: Why can one building have several true dates?
+  a: Dates can mark the start, the finishing of one part, the finishing of the whole or later decoration.
+- id: ih-g10.u1.l4.r2
+  q: What should you say with a date you have read?
+  a: What it marks and who gives it, for example that inscriptions date the main tomb of the Taj Mahal to 1638 to 1639.
+paper:
+  title: Without a screen
+  text: Draw a line and mark 1632, 1638, 1643, 1647 and 1654. Above each, write what it marks and who gives it, using the lesson's example. Then write one sentence about the Taj Mahal that names a stage and a source.

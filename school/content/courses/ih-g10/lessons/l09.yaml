@@ -1,0 +1,133 @@
+id: ih-g10.u3.l9
+unit: ih-g10.u3
+number: 9
+slug: what-topkapi-was-for
+title: A house that was also a government
+question: What was Topkapı for?
+outcome:
+  id: ih-g10.u3.o9
+  can: list the uses of Topkapı Palace that the record names, and say which evidence dates its building
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: patron, term: patron, plain: "the person who orders a building and pays for it or provides for it" }
+  - { id: divan, term: divan, plain: "here, the top council of the Ottoman state, which governed and judged" }
+sources: ["w:museum-records", "w:tdv-devsirme"]
+
+steps:
+  - id: open
+    title: What is a palace?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina, an invented student, is making notes on Ottoman buildings. Her first line reads: "Topkapı Palace: the big house where the sultan slept." She has a feeling that this is not the whole story.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you expect a sultan's main palace to have held?
+        options:
+          - { id: many, text: "Living quarters, and also places where the state's work was done.", correct: true, feedback: "Keep this in mind and check it against the record below." }
+          - { id: home, text: "Living quarters only, with government work done somewhere else.", feedback: "A fair first guess. Read on and see whether the record names other uses." }
+          - { id: defend, text: "Soldiers and weapons only, because it was mainly a fortress.", feedback: "The palace did have a high wall. Read on and see what was inside it." }
+        unsure: "Guess one thing that a ruler might need close by, apart from a bed."
+        hint: "Think about what a ruler does during a day, not only where he rests."
+
+  - id: read
+    title: Read the record
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: patron
+      - type: text
+        text: |
+          Topkapı Palace stands on a hill in Istanbul where the ancient city of Byzantium had its high citadel. Its *patron* was Sultan Mehmed II, called the Conqueror. The museum's record, which rests on a history of Ottoman architecture by Freely, says he built it as his seat after he took the city.
+
+          The historian Kritovoulos says Mehmed ordered it in 1459, and describes it as complete in his entry for 1465. The palace stayed the main home of the sultans until 1855.
+      - type: gloss
+        term: divan
+      - type: text
+        text: |
+          It was far more than a home. It held the *Divan*, the highest council of the empire, which both governed and judged. It held the Palace School, which the record, following Freely, calls the largest and most select school for training the sultan's officials. Service there was not all voluntary: some palace servants were boys taken in the levy called devshirme. It was generally compulsory: mainly Christian boys, converted to Islam to serve him. These stood around four main courtyards. The sultan, princes and household had living quarters there. In the empire's great days between three and four thousand people lived there.
+
+          According to the same record, Mehmed first thought of the palace as a centre of government. The harem, the private household quarter, was not part of his first design. A high wall with towers closed off the grounds on the land side, and gardens ran down to the shore.
+      - type: more
+        title: How the record knows
+        text: "This lesson rests on the museum's record of Topkapı Palace, which cites Freely, A History of Ottoman Architecture (2011). The school did not open the book. The date of 1459 and the description of 1465 are what the record reports from Kritovoulos."
+        source: "w:museum-records"
+      - type: safety
+        title: A hard subject
+        text: "Boys were taken from their families. You may skip this, or talk about it with an adult you already know and trust."
+      - type: more
+        title: About the levy
+        text: "That some palace servants were taken in the devshirme levy follows the TDV Islam Ansiklopedisi article on it. Unit 7 says more."
+        source: "w:tdv-devsirme"
+      - type: example
+        title: A worked example
+        setup: "Take the claim: Topkapı was a place of government."
+        moves:
+          - { label: The use, text: "Government." }
+          - { label: What in the record shows it, text: "The Divan, the highest council, met there." }
+          - { label: What it does not show, text: "How often the council met, or what it decided on any day." }
+
+  - id: try
+    title: Sort the uses
+    minutes: 5
+    blocks:
+      - type: sort
+        id: uses
+        evidence: guided
+        prompt: Put each thing named by the record under the use it mainly shows.
+        categories:
+          - { id: gov, label: "Governing" }
+          - { id: train, label: "Training officials" }
+          - { id: live, label: "Living" }
+        items:
+          - { id: divan, text: "The meetings of the Divan.", category: gov, feedback: "The Divan was the highest council, so this is government." }
+          - { id: judge, text: "The highest council giving judgements.", category: gov, feedback: "The record calls the Divan an executive and judicial council." }
+          - { id: school, text: "The Palace School.", category: train, feedback: "It was the training school of the imperial civil service." }
+          - { id: select, text: "Choosing and teaching future officials with great care.", category: train, feedback: "The record calls the school the largest and most select of its kind." }
+          - { id: quarter, text: "The quarter where the sultan and princes resided.", category: live, feedback: "This is a place to live." }
+          - { id: household, text: "The harem, where the private household lived.", category: live, feedback: "A household quarter is for living, even though the record says it was not in the first design." }
+        hint: "Ask what people did there: decide, learn or live."
+      - type: choice
+        id: date
+        evidence: guided
+        prompt: Which sentence about the date keeps closest to the record?
+        options:
+          - { id: two, text: "Kritovoulos says it was ordered in 1459 and describes it as complete under 1465.", correct: true, feedback: "Yes. It gives two different moments and names who reports them." }
+          - { id: one, text: "It was built in one year, 1459, the year the sultan gave his order for it.", feedback: "An order starts work. It does not show the work was finished that year." }
+          - { id: conq, text: "It was finished in the same year the city was taken, before any order was given.", feedback: "The record puts the order in 1459, after the city was taken, and the completed palace later." }
+        unsure: "Which date is an order, and which is a finished building?"
+        hint: "Look for a sentence that keeps the start and the finish apart."
+
+  - id: transfer
+    title: Try a new palace
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented record says a ruler's palace held a court of judges, a school for clerks and rooms for the family. A student writes: \"It was the ruler's home.\" What is the best correction?"
+        options:
+          - { id: add, text: "It was a home, and it also held judging and the training of clerks.", correct: true, feedback: "Yes. You keep what is true and add the other uses the record names." }
+          - { id: swap, text: "It was mainly a court and a school, and the family rooms were a small part.", feedback: "The invented record names the uses but does not say which was the larger part." }
+          - { id: size, text: "It was the largest home in the land, since it needed so many kinds of room.", feedback: "The record says nothing about other homes, so nothing shows it was the largest." }
+        unsure: "List the uses the invented record gives. Has the student left any out, or said anything false?"
+        hint: "Count the uses in the record, then count them in the sentence."
+        retry:
+          prompt: "Another one. A guide note says a great house had a kitchen, a treasury and bedrooms. A student writes: \"It was a treasury.\" What is the best correction?"
+          options:
+            - { id: all, text: "It held a treasury, and it was also a place where people ate and slept.", correct: true, feedback: "Yes. It names every use shown." }
+            - { id: none, text: "It could not hold a treasury, since people slept in the same house.", feedback: "Nothing stops one house having both. The note names both." }
+            - { id: rich, text: "Its owner was the richest person in the city, as the treasury shows.", feedback: "A treasury room does not show how one owner compares with others." }
+
+recall:
+  - { id: ih-g10.u3.l9.r1, q: "Name three uses of Topkapı Palace that the record gives.", a: "It was the sultan's main residence, it held the Divan (the highest council), and it held the Palace School that trained officials." }
+  - { id: ih-g10.u3.l9.r2, q: "Who reports the dates 1459 and 1465, and what do they mark?", a: "The historian Kritovoulos, as the museum's record reports him: the sultan's order in 1459, and the palace described as complete in his entry for 1465." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes on a sheet and call them four courtyards. Do not place anything in a particular courtyard, since this lesson does not say which use was where. Under the boxes, make a list with three headings: governing, training officials, living. Put the Divan, the Palace School, the princes' residence and the harem under the right headings. Then write one sentence that corrects "the big house where the sultan slept".

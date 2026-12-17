@@ -1,0 +1,169 @@
+id: ih-g10.u1.l2
+unit: ih-g10.u1
+number: 2
+slug: inscription-chronicle-visitor-opinion
+title: Four witnesses to a building
+question: What counts as evidence about a building?
+outcome:
+  id: ih-g10.u1.o2
+  can: tell an inscription, a chronicle, a travel account and a later opinion apart, and say what each can support
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+- id: inscription
+  term: inscription
+  plain: words cut, painted or set into a building or object
+- id: chronicle
+  term: chronicle
+  plain: a history that records events, usually in the order they happened
+- id: opinion
+  term: later judgement
+  plain: what a writer of a later time concludes after weighing what is known
+sources:
+- q:17:36
+- w:museum-records
+steps:
+- id: open
+  title: Who would you believe?
+  minutes: 3
+  blocks:
+  - type: story
+    text: You want to know when a made-up bridge was finished. You have a date carved on the bridge, and a guidebook printed three hundred years later that gives another year.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the sensible first move?
+    options:
+    - id: ask
+      text: Ask what each one is, when it was made and how it could know.
+      correct: true
+      feedback: Yes. A date on the bridge and a date in a book are different kinds of evidence. Neither is right just because of what it is made of.
+    - id: stone
+      text: Take the carved date, because words cut in stone cannot be mistaken.
+      feedback: A carved text is early evidence in many cases, but it can mark a repair, or a later hand can add it. It still needs reading with care.
+    - id: book
+      text: Take the printed date, because later writers have seen more.
+      feedback: A later writer may know more, or may repeat an error. Printing does not settle it.
+    unsure: Imagine a plaque put up after a repair. What would its date tell you?
+    hint: Think about how each witness came to know the year.
+- id: read
+  title: Kinds of evidence
+  minutes: 9
+  blocks:
+  - type: source
+    ref: q:17:36
+    teach_heading: What this verse says
+    teach: This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+    applies: 'This course takes from it a habit: check before you claim. The verse speaks about far more than history, and it does not teach a method for dating buildings.'
+  - type: text
+    text: Four kinds of witness come up again and again. An *inscription* is on the building itself. A *chronicle* records events. A *travel account* tells what a visitor saw or heard. A *later judgement* weighs earlier evidence. Each can help, and each can be wrong.
+  - type: gloss
+    term: inscription
+  - type: gloss
+    term: chronicle
+  - type: gloss
+    term: opinion
+  - type: example
+    title: Humayun's tomb at Delhi
+    setup: The museum's record of this Mughal emperor's tomb reports these, mostly through the historian R. Nath.
+    moves:
+    - label: On the building
+      text: Gravestones inside carry dates. Neither of Humayun's own two stones is dated.
+    - label: Chronicle
+      text: Bada'uni says the building was completed in 1569 to 1570.
+    - label: Later judgement
+      text: Nath dates the work to about 1558 to 1570.
+    - label: Another judgement
+      text: John Brookes writes that it was begun around 1560 and completed in 1573.
+  - type: text
+    text: The two later writers do not agree. You do not have to choose. You can say who says what. Saying "the sources give different years" is a result, not a failure.
+  - type: text
+    text: For each witness, ask three things. When was it made? How could its maker know? What does it actually claim? Then keep your sentence as small as the claim. A gravestone date can show when a person was buried or remembered, but by itself it does not tell you when the whole building was finished.
+  - type: more
+    title: The sources behind the example
+    text: The museum's record names Nath's history of Mughal architecture, John Brookes's book on gardens and the Encyclopaedia of Islam, among others. The school has not opened those works.
+    source: w:museum-records
+- id: try
+  title: Sort the witnesses
+  minutes: 5
+  blocks:
+  - type: sort
+    id: witnesses
+    evidence: guided
+    prompt: A made-up market hall. Sort each piece of evidence.
+    categories:
+    - id: ins
+      label: Inscription
+    - id: chr
+      label: Chronicle
+    - id: trav
+      label: Travel account
+    - id: later
+      label: Later judgement
+    items:
+    - id: i
+      text: A line over the door, carved into the stone, naming the patron.
+      category: ins
+      feedback: It is on the building itself.
+    - id: c
+      text: A court history that lists, year by year, what the ruler ordered.
+      category: chr
+      feedback: It records events in order.
+    - id: t
+      text: 'A visitor''s diary: "I walked through the hall and counted the shops."'
+      category: trav
+      feedback: It tells what a visitor saw.
+    - id: l
+      text: A modern historian who compares all the dates and concludes one is likelier.
+      category: later
+      feedback: It weighs earlier evidence after the fact.
+    - id: i2
+      text: A painted panel inside the hall with the year of its painting.
+      category: ins
+      feedback: The words are part of the building.
+    hint: Ask where the words are, and whether the writer saw, recorded or weighed.
+- id: new
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A made-up visitor wrote: "The guard told me the tower is a thousand years old." What can this support?'
+    options:
+    - id: told
+      text: That a guard told this to the visitor.
+      correct: true
+      feedback: Yes. It is good evidence for what was being said at the time of the visit. The age itself still needs other evidence.
+    - id: age
+      text: That the tower is a thousand years old.
+      feedback: The visitor did not see it being built and reports only what another person said.
+    - id: none
+      text: Nothing at all, since it is only hearsay.
+      feedback: It still shows what was said to a visitor. Weak for one question can be useful for another.
+    unsure: 'Separate the two claims: what was said, and how old the tower is.'
+    hint: Ask which part the writer actually witnessed.
+    retry:
+      prompt: 'A made-up chronicle written fifty years after a gate was built says: "Its patron was Lord Qasim." What is the fair statement?'
+      options:
+      - id: says
+        text: A chronicle written later names Qasim as patron.
+        correct: true
+        feedback: Yes. It gives the claim, its holder and the distance in time.
+      - id: sure
+        text: It is certain that Qasim was its patron.
+        feedback: One later record supports the claim, but it does not make it certain.
+      - id: 'false'
+        text: It is certain that Qasim was not its patron.
+        feedback: Being written later does not make a record false. It only asks for care.
+recall:
+- id: ih-g10.u1.l2.r1
+  q: Name four kinds of evidence about a building.
+  a: Inscription, chronicle, travel account and later judgement. Each is made differently and supports different claims.
+- id: ih-g10.u1.l2.r2
+  q: Two later writers give different years for a tomb. What can you honestly write?
+  a: Say who gives which year. Do not pick one unless you can show why it is stronger.
+paper:
+  title: Without a screen
+  text: 'Write four cards: inscription, chronicle, travel account, later judgement. On the back of each, write one made-up example about a bridge and one thing it cannot tell you. Shuffle the cards, read only the examples and name each kind.'

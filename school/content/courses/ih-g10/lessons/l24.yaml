@@ -1,0 +1,133 @@
+id: ih-g10.u6.l24
+unit: ih-g10.u6
+number: 24
+slug: topkapi-divan-and-palace-school
+title: Rooms for government
+question: How was government work housed?
+outcome:
+  id: ih-g10.u6.o24
+  can: describe the divan and the palace school at Topkapi and say what the record leaves out
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: divan, term: Divan, plain: "the top Ottoman council, which dealt with government and judging" }
+  - { id: school, term: Palace School, plain: "a school inside the palace that trained people for the state's service" }
+  - { id: court, term: courtyard, plain: "an open space with buildings around it" }
+sources: ["w:museum-records", "w:tdv-devsirme"]
+
+steps:
+  - id: open
+    title: Where did the work happen?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional model of a royal palace has a label: "The ruler's home." A pupil called Zayd asks where the letters were answered, where cases were heard and where new officials learned their work.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might a large royal palace have held besides the ruler's living rooms?
+        options:
+          - { id: work, text: "Rooms for government work and for training its staff.", correct: true, feedback: "Yes. It is a fair prediction. The record for this palace will test it." }
+          - { id: only, text: "Nothing else, since a palace is by meaning only a house.", feedback: "Some palaces held far more than a household." }
+          - { id: shops, text: "Mainly shops, since rulers earned their living by trade.", feedback: "Nothing here suggests the palace was mainly a market." }
+        unsure: "Where would a state keep the people who run it?"
+        hint: "A government has to meet somewhere."
+
+  - id: read
+    title: Topkapı
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: divan
+      - type: gloss
+        term: school
+      - type: gloss
+        term: court
+      - type: text
+        text: |
+          Topkapı Palace stands on a hill in Istanbul. Mehmed II, the Conqueror, built it after 1459, and it stayed the main imperial home until 1855. The museum's record follows Freely. It says the palace was far more than the sultan's home.
+
+          It housed the Divan, the empire's highest council for government and judging. It also housed the Palace School, which the record, following Freely, calls the largest and most select training school of the imperial civil service. Service there was not all voluntary: some palace servants were boys taken in the levy called devshirme. It was generally compulsory: boys, mainly from Christian families, were taken, converted to Islam and served the sultan. Its institutions were arranged around four main courtyards.
+      - type: text
+        text: |
+          Living quarters ran along the west side of the inner courts, with the family's private quarters, the Harem, to the south, and the sultan's and princes' rooms to the north. Freely says the Harem was not part of the first design, because Mehmed saw the palace first as a centre of administration.
+
+          The record does not say how the council or the school were paid for. This unit's question stays open here.
+      - type: safety
+        title: A hard subject
+        text: "Boys were taken from their families. You may skip this, or talk about it with an adult you already know and trust."
+      - type: more
+        title: About the levy
+        text: "That some palace servants were taken in the devshirme levy follows the TDV Islam Ansiklopedisi article on it. Unit 7 says more."
+        source: "w:tdv-devsirme"
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The Palace School was a waqf paid for by market rents.\""
+        moves:
+          - { label: Check, text: "The record names the school and calls it a training school for the civil service." }
+          - { label: Missing, text: "It says nothing about a waqf or rents for it." }
+          - { label: Better, text: "The palace held the school; this record does not say how it was funded." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's record of Topkapı Palace rests on Freely, A History of Ottoman Architecture (2011), and Goodwin, A History of Ottoman Architecture (1971). The school did not open either book. No historian has checked this lesson.
+
+  - id: try
+    title: Home or work?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Sort each part of the palace by what it was for.
+        categories:
+          - { id: state, label: "Running or serving the state" }
+          - { id: home, label: "Living" }
+        items:
+          - { id: s1, text: "The Divan.", category: state, feedback: "It was the highest council." }
+          - { id: s2, text: "The Palace School.", category: state, feedback: "It trained people for the civil service." }
+          - { id: s3, text: "The Harem.", category: home, feedback: "These were the family's private quarters." }
+          - { id: s4, text: "The sultan's and princes' rooms.", category: home, feedback: "These were living quarters." }
+        hint: "Ask whether people went there to do public work or to live."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A record of a fictional palace says: "A council met in the second court. A school for clerks stood in the third. The founder's aim was to govern from here." It says nothing about who paid the clerks.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: Which summary is sound?
+        options:
+          - { id: sound, text: "It held a council and a clerks' school; pay is not stated.", correct: true, feedback: "Yes. It reports the two uses and marks the gap." }
+          - { id: paid, text: "It held a council and a clerks' school paid from markets.", feedback: "No market or payment appears in the record." }
+          - { id: house, text: "It was a family house, with a few offices added much later.", feedback: "The record gives governing as the founder's aim." }
+        reason:
+          prompt: Why mention what is not stated?
+          options:
+            - { id: honest, text: "So a reader does not take the silence as known.", correct: true, feedback: "A marked gap stops guesses from slipping in." }
+            - { id: longer, text: "So the summary looks longer and fuller.", feedback: "Length is not the aim." }
+            - { id: blame, text: "So the record's writer can be blamed.", feedback: "Every record leaves things out. This is not about blame." }
+        retry:
+          prompt: "Another one. A record says a hall held a court of judges. It does not say when the court began. What do you write?"
+          options:
+            - { id: ok, text: "Judges sat there; the start date is not given.", correct: true, feedback: "Yes. Both parts follow the record." }
+            - { id: built, text: "Judges sat there from the day it was built.", feedback: "The record does not say when." }
+            - { id: none, text: "Nothing is known, since a date is missing.", feedback: "The use is still known." }
+        unsure: "Which two things does the record state, and which one does it leave out?"
+        hint: "Report uses; flag the silence."
+
+recall:
+  - { id: ih-g10.u6.l24.r1, q: "What were the Divan and the Palace School?", a: "The Divan was the highest council for government and judging. The Palace School trained people for the imperial civil service." }
+  - { id: ih-g10.u6.l24.r2, q: "What does this record not tell us about them?", a: "How they were paid for." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes for four courtyards (not to scale, and do not place anything in a particular box). Under them, list the Divan and the Palace School as work, and the Harem as home. Add the line "Funding: not stated". Check: you have not guessed which court held what.
