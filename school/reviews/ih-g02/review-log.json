@@ -1,0 +1,1323 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g02",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction. Low findings were not acted on except where noted as fixed.",
+ "how_it_was_settled": "The signing AI (Claude Sonnet 5.5) and one helper read both reviews, changed the course records and rechecked them.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 302,
+  "committed": false
+ },
+ "request": "Course ih-g02. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\nBackground. Islam Museum School is the free school of islam.museum. This is Islamic History for Grade 2 (children of about 7 to 8), 'From Makkah to Madinah': 8 units, 32 lessons of about 6 minutes (Home, Story, Try, My work), checks, refreshers, a final exhibition, a podcast script and a guide for adults. It tells life in Makkah, the early community and the migration as places and a journey: no dates, no battles. It rests on Qur'an 2:127, 9:40, 14:37, 59:9, Sahih al-Bukhari 3, 3905, 3932 and the museum's records, says nothing it cannot source, and invents no speech or feeling. A sketch map is not to scale. Drafted by an AI; no teacher or scholar has reviewed it and no child has tried it. Pictures are AI-made (any people are made up, present day only; no person in any scene of the past) or exact drawings; none may show a prophet, angel, Companion, the unseen, or stand in for Allah or a prophet. The right option is marked [Correct answer].\nList every issue: (1) verses, reports or records that are wrong or said to say more than they do; (2) wrong or unverifiable facts, order of events, places; (3) positions misrepresented; (4) wrong answer keys, two defensible answers, unhelpful feedback, hints giving answers away; (5) inconsistencies. Then review as a teacher of children of 7 to 8, lesson by lesson: (a) words or ideas they cannot follow read aloud; (b) too long or needing skills they lack (dates, maps beyond a drawn picture map with three or four places); (c) anything frightening, shaming, unsafe or a ruling about the child; (d) every picture and map: does it help, could it mislead; (e) does it begin from Grade 1 History (before and after, Makkah, Madinah, three place cards) and stop before Grade 3 (Madinah cooperation, event strip); (f) what a child would enjoy and where they would give up. For each finding give ID, severity (critical, high, medium, low), location (page heading and record id), words at fault, evidence, proposed fix. A finding about age, fear, shame or a picture is never low by default. Do not approve the course. State 'N of N pages' and, if not all, which remain. Put your full findings in one Markdown file as well.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g02/chatgpt-review-2026-12-17.md",
+   "passes": "One chat; it said 302 of 302 pages.",
+   "said_it_did_not": "test the live site, audio or children; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 62,
+    "medium": 62,
+    "low": 0
+   },
+   "decisions": {
+    "fixed": 120,
+    "rejected": 4,
+    "deferred-low": 0
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g02/gemini-review-2026-12-17.md",
+   "passes": "The PDF in three parts in one chat; it said 302 of 302 pages.",
+   "said_it_did_not": "approve the course or confirm religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 7,
+    "medium": 8,
+    "low": 1
+   },
+   "decisions": {
+    "fixed": 12,
+    "rejected": 3,
+    "deferred-low": 1
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G02-S01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S01 in the review file",
+   "summary": "“Makkah had no farms”; “A friend says Makkah had big farms”; “Makkah was a dry valley with no farms”; “the valley had no crops, so no orchards”",
+   "decision": "fixed",
+   "change": "L2, L4, U1 checks, summary and podcast now say the verse speaks of a valley without crops; \"Makkah had no farms\" and the farm-town dot questions are gone."
+  },
+  {
+   "id": "IH-G02-S02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S02 in the review file",
+   "summary": "“raised the walls”; “This verse shows Ibrahim and Ismail raising the walls”; keyed “Raising the walls”; “Who built the walls?”",
+   "decision": "fixed",
+   "change": "L3, U1 check B, summary and exhibition now say the foundations or base of the House were raised; a new low-base drawing replaces the tall wall as main picture."
+  },
+  {
+   "id": "IH-G02-S03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S03 in the review file",
+   "summary": "“He hoped they would be thankful”; “Who left family in a valley?”; “It is a House for worshipping Allah”",
+   "decision": "fixed",
+   "change": "L2 says he asked for fruit so they could give thanks and had settled family there; L3 names the Ka'bah and says it is not where Allah lives (museum Makkah record)."
+  },
+  {
+   "id": "IH-G02-S04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S04 in the review file",
+   "summary": "“His wife Khadijah said he was good to his family. She said he helped people in need.” Cites only Q 9:40",
+   "decision": "fixed",
+   "change": "L5 no longer uses Qur'an 9:40; it cites the Khadijah report (Bukhari 3) and the museum Makkah record and explains that a messenger brings a message."
+  },
+  {
+   "id": "IH-G02-S05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S05 in the review file",
+   "summary": "“what had happened”; “he came home shaken”; “He carried the load of the weak”; “Allah would never let him down”",
+   "decision": "fixed",
+   "change": "L8 now tells that the first message came in the cave of Hira, that he came home worried, and that Hira is not the journey cave; L9 attributes the words to Khadijah."
+  },
+  {
+   "id": "IH-G02-S06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S06 in the review file",
+   "summary": "“Some Muslim traders went as far as Syria”; “Some traders travelled far”",
+   "decision": "fixed",
+   "change": "L6 no longer names Syria or Muslim traders; it says some traders travelled far to buy and sell and cites a new museum Makkah source entry."
+  },
+  {
+   "id": "IH-G02-S07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S07 in the review file",
+   "summary": "“His daughter Asma brought them food. His son Abdullah brought them news.”",
+   "decision": "fixed",
+   "change": "L21 now says Asma helped tie up the food bag, Abdullah brought news and a helper brought milk, matching Bukhari 3905 as read in the open dataset."
+  },
+  {
+   "id": "IH-G02-S08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S08 in the review file",
+   "summary": "“The two friends travelled together”; “Two friends left Makkah”",
+   "decision": "fixed",
+   "change": "L21 says a guide and a helper travelled with them later; L29, L32, summaries and podcast speak of two men in the cave, not an exclusive headcount for the whole way."
+  },
+  {
+   "id": "IH-G02-S09",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S09 in the review file",
+   "summary": "“The first believers … learned from Prophet Muhammad”; “Khadijah is remembered as the first to believe”; “The group grew bigger over time” / “Little by little”",
+   "decision": "fixed",
+   "change": "L11 drops Qur'an 9:40 and cites the museum Khadijah record for her being remembered as first believer; L12 says only that there were few at first and more later."
+  },
+  {
+   "id": "IH-G02-S10",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S10 in the review file",
+   "summary": "“Some people in Makkah were unkind”; “This report speaks of hard days and what?” / “A journey to safety”; “This report tells of which journey?”",
+   "decision": "fixed",
+   "change": "L13 says some believers were treated badly because of their faith and needed a safe place; U4 source items say the report is about the later journey and give the detail asked."
+  },
+  {
+   "id": "IH-G02-S11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S11 in the review file",
+   "summary": "“Prophet Muhammad told them they could find safety in Abyssinia”; “Uthman and his wife Ruqayya were with them”; “They went to the shore and sailed in ships”",
+   "decision": "fixed",
+   "change": "L14 says early accounts tell of a group crossing the sea to Abyssinia, a land, and that accounts differ; Uthman and Ruqayya are no longer named."
+  },
+  {
+   "id": "IH-G02-S12",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S12 in the review file",
+   "summary": "“No one was wronged in his land”; “The king … was called the Negus”; “Why did they feel safe?”",
+   "decision": "fixed",
+   "change": "L15 says early accounts call the Negus a just king who gave a safe place; the absolute claim and the question about how everyone felt are removed."
+  },
+  {
+   "id": "IH-G02-S13",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S13 in the review file",
+   "summary": "“Then some news reached them … the people of Makkah had become Muslims”; “Many of the travellers set off for home”; “Some of them went back to Abyssinia”",
+   "decision": "fixed",
+   "change": "L16 says early accounts tell of false news, that some set out for Makkah, some went back, others stayed for years, and not everyone came back at once."
+  },
+  {
+   "id": "IH-G02-S14",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S14 in the review file",
+   "summary": "“They promised to protect him in their town. They made this promise at a place called Aqaba.”",
+   "decision": "fixed",
+   "change": "L17 removes the place name Aqaba and the \"in their town\" wording: they met near Makkah and at a later meeting promised to protect him; Aqaba distractors are gone."
+  },
+  {
+   "id": "IH-G02-S15",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S15 in the review file",
+   "summary": "“People in Madinah welcomed the believers who came. They are known as the helpers”; “They put others before themselves”; “Who shared homes and food?”",
+   "decision": "fixed",
+   "change": "L18 calls the Muslim hosts the Helpers (Ansar) and says the verse praises their welcome; L19 takes the particular act (offering palms) from Bukhari 2325."
+  },
+  {
+   "id": "IH-G02-S16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S16 in the review file",
+   "summary": "“They went in small groups”; “Who left first?”",
+   "decision": "fixed",
+   "change": "L20 is retitled \"Leaving at different times\": some travelled in small groups; the question is now whether everyone left at once."
+  },
+  {
+   "id": "IH-G02-S17",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S17 in the review file",
+   "summary": "“They stayed there for three days”; “How long did they wait?” keyed “Three days”",
+   "decision": "fixed",
+   "change": "Every lesson, check, summary and script now says three nights and L22 cites Bukhari 3905 for the number and the cave."
+  },
+  {
+   "id": "IH-G02-S18",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S18 in the review file",
+   "summary": "“He said, ‘Do not be sad. Allah is with us.’”",
+   "decision": "fixed",
+   "change": "L23 labels the words as easy words without quotation marks, adds that it means Allah knows and helps, allows sadness, and cites 9:40 with Bukhari 3905."
+  },
+  {
+   "id": "IH-G02-S19",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S19 in the review file",
+   "summary": "“The first stop”; “Where did they rest first?” keyed “At Quba”; “A rest helps tired travellers”",
+   "decision": "fixed",
+   "change": "L24 is retitled \"Quba, near Madinah\", asks where they stayed near Madinah, says they stopped along the way too, and uses a Quba map instead of the cave."
+  },
+  {
+   "id": "IH-G02-S20",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S20 in the review file",
+   "summary": "“One man had Prophet Muhammad stay in his house. His name was Abu Ayyub”; “People … were glad”; “They welcomed … with joy.”",
+   "decision": "fixed",
+   "change": "L26 says people came to greet him and Abu Ayyub had him stay (museum journey record); no question asks what everyone felt."
+  },
+  {
+   "id": "IH-G02-S21",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S21 in the review file",
+   "summary": "“A mosque on offered land”; “The owners of the land offered it”; “How was the land got? It was offered”; “Offering a gift of land”",
+   "decision": "fixed",
+   "change": "L27 is rewritten: he asked the owners about the price; no gift claim is assessed; it cites Bukhari 3932 and 3906 and the museum mosque record, which notes the difference."
+  },
+  {
+   "id": "IH-G02-S22",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S22 in the review file",
+   "summary": "“Muslims count their years from it”; “A leader called Umar made that choice”; “a starting point”; calendar headed Ramadan",
+   "decision": "fixed",
+   "change": "L28 no longer names Umar or a starting day: later Muslims counted years from the Hijrah; the Ramadan grid is replaced by a plain page with a star."
+  },
+  {
+   "id": "IH-G02-S23",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S23 in the review file",
+   "summary": "“Khadijah comforted him with kind words”; references 3905 and graph",
+   "decision": "fixed",
+   "change": "L30 now cites the Bukhari 3 report for Khadijah's comfort, with 3905 only for hardship and the later journey."
+  },
+  {
+   "id": "IH-G02-S24",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-S24 in the review file",
+   "summary": "“Islam Museum knowledge graph”; no specific record ID for these lessons",
+   "decision": "fixed",
+   "change": "Seven record-specific museum sources added to sources/register.yaml and cited by the lessons that rest on them, replacing the single generic graph citation where a record exists."
+  },
+  {
+   "id": "IH-G02-S25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S25 in the review file",
+   "summary": "“Muslims do not draw him at all”; “Even a small one is not drawn”; “We do not draw pictures of him”; “gives no rulings”",
+   "decision": "fixed",
+   "change": "L5 and the adults guide now say \"in our school we do not draw prophets\"; the drawing questions about what Muslims allow are removed and drawings are never marked for faith."
+  },
+  {
+   "id": "IH-G02-S26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S26 in the review file",
+   "summary": "“Sources used in the course” followed by dozens of irrelevant courses/works",
+   "decision": "rejected",
+   "reason": "The Sources page lists the whole school by design of the shared page templates (school/src); a course-scoped register needs the engine, which this work may not change."
+  },
+  {
+   "id": "IH-G02-S27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S27 in the review file",
+   "summary": "“They both feel pleased”; “His friends are glad”; “Lina is glad she shared”",
+   "decision": "fixed",
+   "change": "Each modern lesson story now opens with \"Now a made-up story of today.\" (refresher cards aside) and predicted feelings such as being glad or pleased were removed."
+  },
+  {
+   "id": "IH-G02-S28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-S28 in the review file",
+   "summary": "Sequence of early believers → preview journey → hardship → hosts already welcoming → departure → arrival",
+   "decision": "fixed",
+   "change": "Signposts added: L2 \"long before\", L10 \"later, we will hear that journey soon\", L20 \"later\", L14 and L17 keep early events before the departure."
+  },
+  {
+   "id": "IH-G02-A01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A01 in the review file",
+   "summary": "“6 min · 4 steps”; “Stop after one lesson, about 6 minutes”",
+   "decision": "fixed",
+   "change": "Verse panes removed from L4, L5, L11, L22 and L32, and the adults guide says six minutes is untested, the lesson may be split and old English is for the adult."
+  },
+  {
+   "id": "IH-G02-A02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A02 in the review file",
+   "summary": "“Read a source”; “posterity,” “uncultivable,” “Thy,” “yearn,” “nethermost,” “hosts ye cannot see,” “fugitives,” “avarice”; “From a long report on the first revelation”",
+   "decision": "fixed",
+   "change": "Source questions now use new plain-word report summaries (hadith.yaml entries ending ihg02) that contain the detail asked; verse questions give the easy meaning first."
+  },
+  {
+   "id": "IH-G02-A03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A03 in the review file",
+   "summary": "“Where did the story say it begins?” “Think where it began”; “Think of walls”; “North is up on our map”; “Who was at home with him?”; “Think of his close friend”; “What does the verse praise?”",
+   "decision": "fixed",
+   "change": "Hints were rewritten to point to a way of thinking rather than repeating the question or naming the answer or the highlighted place."
+  },
+  {
+   "id": "IH-G02-A04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A04 in the review file",
+   "summary": "“Yes.”; “That is fine. Look at the pictures again.”",
+   "decision": "fixed",
+   "change": "Check and lesson feedback now gives a short reason for right and wrong choices; the unsure line says to hear or think about the story again; implausible distractors replaced."
+  },
+  {
+   "id": "IH-G02-A05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A05 in the review file",
+   "summary": "“A field has no plants. What can grow there easily?” keyed “Very little”; “Yes. It is dry.”",
+   "decision": "fixed",
+   "change": "L2 opening question now says a dry valley with very little water and asks what grows easily there; the bare-field premise is removed."
+  },
+  {
+   "id": "IH-G02-A06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A06 in the review file",
+   "summary": "Sort “One small bush” and “Rocks and sand” only into dry valley; “Many fruit trees” into green farm; “Which town has date palms?”",
+   "decision": "fixed",
+   "change": "L4 asks which drawing looks most like the story valley or a farm, with drawings on each card; the refresher asks about palms in our story only."
+  },
+  {
+   "id": "IH-G02-A07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A07 in the review file",
+   "summary": "“A garden has no water … Ask Allah and share water”; “Each build alone and not help”; “Build alone”",
+   "decision": "fixed",
+   "change": "The garden item now gives the child a jug; the wall item is about two children who agreed to build together, with no judgement of working alone."
+  },
+  {
+   "id": "IH-G02-A08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A08 in the review file",
+   "summary": "“A bed … stays at home”; “For a trip”; “A water jug”",
+   "decision": "fixed",
+   "change": "L6 sorts what fits in a small bag against what is too big, naming the scale; the bed item is replaced by a big chair."
+  },
+  {
+   "id": "IH-G02-A09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A09 in the review file",
+   "summary": "“A traveller needs a boat. Where might they go?”; “Where did some believers go?”; “To Madinah” is rejected",
+   "decision": "fixed",
+   "change": "L7 retry now says \"On our maps, a group sails from Makkah\" and L14 asks about the first group, so only one answer fits."
+  },
+  {
+   "id": "IH-G02-A10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A10 in the review file",
+   "summary": "L8 rejects “Telling them to stop worrying” yet L23 makes “Do not worry. I am here” correct",
+   "decision": "fixed",
+   "change": "The \"stop worrying\" distractor is gone from L8 and L23 now models \"I am here with you\", so the two lessons no longer contradict each other."
+  },
+  {
+   "id": "IH-G02-A11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A11 in the review file",
+   "summary": "“A friend stays with you on a long walk. What is that?” keyed “Loyalty”; “Who was the close friend?”",
+   "decision": "fixed",
+   "change": "L10 drops the word loyalty, describes a friend who stays to help, and asks who later travelled with him rather than who was the only friend."
+  },
+  {
+   "id": "IH-G02-A12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A12 in the review file",
+   "summary": "“A club starts with two children. What can happen?” keyed “It grows slowly”; rejects “It has fifty children at once”; “A new club starts. How?” keyed “With a few”",
+   "decision": "fixed",
+   "change": "The club questions now state the scenario (one more child each day or week) and the history question asks whether the story group began small."
+  },
+  {
+   "id": "IH-G02-A13",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A13 in the review file",
+   "summary": "“choose kindness in return”; “Stay calm and tell a grown-up”; “Stand by your friend and tell a grown-up”; “patient believers”",
+   "decision": "fixed",
+   "change": "L13 is about moving away and telling a trusted adult, then another if needed; \"stay calm\" and \"choose kindness in return\" are removed and feeling upset is fine."
+  },
+  {
+   "id": "IH-G02-A14",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A14 in the review file",
+   "summary": "Family seeking safety: “Send only the children” rejected with “A family stays together”; “Someone needs a safe place … Welcome them”",
+   "decision": "fixed",
+   "change": "The \"send only the children\" option is gone; grown-ups work out safety and the L14 safety note says travelling differently is never a child's fault."
+  },
+  {
+   "id": "IH-G02-A15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A15 in the review file",
+   "summary": "“fair means treating people in an equal way”; “Giving most to your friend” wrongly rejected by implication; “What makes a place safe?” keyed “A fair king”",
+   "decision": "fixed",
+   "change": "Fair now means giving each one a proper chance and sometimes more help; the turn example states the children agree to take turns; the question asks what the king gave."
+  },
+  {
+   "id": "IH-G02-A16",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A16 in the review file",
+   "summary": "“They put others before themselves … even when they needed things too”; “Keeping all the seats … Not welcoming”; “Keep it empty” rejected; “Share with a grown-up”; modern boy shares snack",
+   "decision": "fixed",
+   "change": "L18 and L19 keep the food a child needs, share only spare things, and ask a grown-up first (allergies in feedback); refusing to share is not marked wrong."
+  },
+  {
+   "id": "IH-G02-A17",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A17 in the review file",
+   "summary": "“Welcome, please come in”; “Staying hidden … Not a welcome”; “A closed door does not welcome a guest”; “Come and welcome them”; “Stop and greet them properly”",
+   "decision": "fixed",
+   "change": "L26 says only the grown-up decides who comes in and a wave beside them is enough; the hidden-child and closed-door judgements are removed."
+  },
+  {
+   "id": "IH-G02-A18",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A18 in the review file",
+   "summary": "“Two friends travel together … Safer with a friend”; “Ask your grown-up first”; “Never leave home without telling a trusted grown-up”",
+   "decision": "fixed",
+   "change": "L21 says both travellers were grown-ups and children travel only with a trusted grown-up who says yes."
+  },
+  {
+   "id": "IH-G02-A19",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A19 in the review file",
+   "summary": "“Make a den and wait quietly”; “Never go into a real cave without a grown-up”; “I waited in the cave. I said the words”; “Draw a lamp in a cave”",
+   "decision": "fixed",
+   "change": "The blanket den and \"I waited in the cave\" check are removed; L22 uses a flat paper card only, says never go into a real cave, and no lamp is drawn in a cave."
+  },
+  {
+   "id": "IH-G02-A20",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A20 in the review file",
+   "summary": "“A friend is scared before a swim … Stay near and speak kindly”; quiet breathing",
+   "decision": "fixed",
+   "change": "The swimming scene is replaced by worry about speaking in class, with a teacher the friend can tell."
+  },
+  {
+   "id": "IH-G02-A21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A21 in the review file",
+   "summary": "“A walker is very tired. What helps?” “Rest and drink”; hint “Which place is farthest from Madinah?”",
+   "decision": "fixed",
+   "change": "L24 tells a tired walker to tell a grown-up and rest; the hint no longer asks which place is farthest on an unscaled map."
+  },
+  {
+   "id": "IH-G02-A22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A22 in the review file",
+   "summary": "“Which comes first on the way in?”; “Your day: what comes first?” keyed wake up; “A morning story: wake, eat, brush”",
+   "decision": "fixed",
+   "change": "The morning question now says \"In Lina's story\" and the lessons keep place cards, not an event strip of history."
+  },
+  {
+   "id": "IH-G02-A23",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A23 in the review file",
+   "summary": "“A family gives a room for a club … A kind gift”; “Offering a gift of land”; “How did they get the land? The owners offered it.”",
+   "decision": "fixed",
+   "change": "The club-room gift question and \"offering a gift of land\" are removed; L27 is about asking before using or buying."
+  },
+  {
+   "id": "IH-G02-A24",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A24 in the review file",
+   "summary": "“A family starts a new book of days. What marks page one?” “An important day”; “A happy day on a calendar”",
+   "decision": "fixed",
+   "change": "The diary-page and happy-day items are removed; the calendar item is only the name Hijrah and that years are counted from it."
+  },
+  {
+   "id": "IH-G02-A25",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A25 in the review file",
+   "summary": "“A card shows unkind people and patient believers. Which town?”; “A card shows a welcome and a mosque. Which town?”; “A welcome happened there too, but no mosque here”",
+   "decision": "fixed",
+   "change": "Town-wide moral labels removed: items ask where Khadijah comforted him and where the mosque was built; no claim that other places had no mosque."
+  },
+  {
+   "id": "IH-G02-A26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A26 in the review file",
+   "summary": "“A friend asks for your journey. What do you use?” keyed “A map and a stone”; “What helps?” keyed “A map”",
+   "decision": "fixed",
+   "change": "L32 is retitled \"Tell their journey\"; pointing, saying, cards or drawing are all accepted and the map-and-stone method is no longer the keyed answer."
+  },
+  {
+   "id": "IH-G02-A27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A27 in the review file",
+   "summary": "“What you will make”, checklist “I made sand”; “I said a place”; “I shared”; “I said the words”; “I made a boat”",
+   "decision": "fixed",
+   "change": "All eight investigations state simple materials and matching checklists with no cave play, sand or beans; U6 uses all four cards and U7 drops the calendar add-on."
+  },
+  {
+   "id": "IH-G02-A28",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A28 in the review file",
+   "summary": "“No other course needed”; immediate map with five labels + sea; “Four quick refreshers”",
+   "decision": "fixed",
+   "change": "L1 now opens with a two-town map and first and last; the first, next, last card is first in the refreshers and palms are taught on the card before asked."
+  },
+  {
+   "id": "IH-G02-A29",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-A29 in the review file",
+   "summary": "“Sharing a home”; “the helpers put others before themselves”; “Order strip”; event matching and event at each place",
+   "decision": "rejected",
+   "reason": "Sharing, arrival and mosque lessons are Grade 2 syllabus content in the founder's brief (early community, migration); they were simplified but not moved to Grade 3."
+  },
+  {
+   "id": "IH-G02-A30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A30 in the review file",
+   "summary": "“Five questions about the whole unit”; “Try the second set when you are ready”; “About 39 minutes”; no timer",
+   "decision": "rejected",
+   "reason": "Each form already tests all four lesson goals once plus transfer, which the checker enforces; the unit minutes total comes from the shared page template, not course data."
+  },
+  {
+   "id": "IH-G02-A31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A31 in the review file",
+   "summary": "“Choose your three things”; “A source”, “A place or an object”, “A new case”, “How they connect”; “Check your own labels”; “Needs another look”",
+   "decision": "fixed",
+   "change": "The exhibition is now 15 minutes, four place cards and one thing said; the safety-conduct rubric row is replaced; template headings are left to the engine."
+  },
+  {
+   "id": "IH-G02-A32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A32 in the review file",
+   "summary": "“tap Listen”; “cannot play a recitation”; “no recording exists”",
+   "decision": "fixed",
+   "change": "The adults guide says Listen is a computer voice, not a recitation, and to check how it says names; live controls could not be tested here."
+  },
+  {
+   "id": "IH-G02-A33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A33 in the review file",
+   "summary": "“Madinah is a town north of Makkah” then “Which town has date palms?”; “Who lived in Makkah and moved to Madinah?”",
+   "decision": "fixed",
+   "change": "Refresher cards were reordered and rewritten so each card states the fact before asking it, with first, next, last taught first."
+  },
+  {
+   "id": "IH-G02-A34",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A34 in the review file",
+   "summary": "“Say the name with respect. Makkah”; “Want a kind reply”; “I liked the journey”; “Draw your own map”; “3 min”",
+   "decision": "fixed",
+   "change": "The podcast is rewritten: two stated voices, \"say the place name\", pause prompts, three nights, and \"I can tell the journey now\" instead of liking it."
+  },
+  {
+   "id": "IH-G02-A35",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A35 in the review file",
+   "summary": "“You need: Paper and a pencil. A grown-up.” alongside sand, wall, bag, beans, blanket, paper boat",
+   "decision": "fixed",
+   "change": "Handouts now ask for an adult or helper and say pointing and speaking are fine; activities no longer need a grandparent, sibling or special objects."
+  },
+  {
+   "id": "IH-G02-A36",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A36 in the review file",
+   "summary": "“0. Unit 1 check, form B”; “1. Unit 1 summary”; “Map is not to scale. The caveWho waited here?”",
+   "decision": "rejected",
+   "reason": "Contents numbering, label spacing and the \"Start the first case\" button come from the shared review-PDF and page templates in school/tools and school/src."
+  },
+  {
+   "id": "IH-G02-A37",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A37 in the review file",
+   "summary": "“Without a screen: Calm face / Draw a calm lamp”; “Helping hands / Draw two bags side by side”",
+   "decision": "fixed",
+   "change": "\"Without a screen\" titles now match their tasks: a help card in L13, two speech bubbles in L11 and a food bag in L21."
+  },
+  {
+   "id": "IH-G02-A38",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A38 in the review file",
+   "summary": "Model “open door” versus actual closed door picture; “A closed door does not welcome a guest”",
+   "decision": "fixed",
+   "change": "The closed-door picture is no longer used anywhere in the course; L26 shows a glass of water and a home, and says the grown-up opens the door."
+  },
+  {
+   "id": "IH-G02-A39",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A39 in the review file",
+   "summary": "“Which comes first?” / “Which comes last?” with highlighted maps; “A card shows a cave. Where does it go?”",
+   "decision": "fixed",
+   "change": "U8 first and last questions now have no highlighted pictures, and check B tests what comes after the cave (Quba) as well as the ends."
+  },
+  {
+   "id": "IH-G02-A40",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-A40 in the review file",
+   "summary": "“Describe this picture: This is a …”; “Makkah is marked on the sketch”",
+   "decision": "fixed",
+   "change": "Map descriptions now state the relations (Makkah lower, Madinah higher, the line through cave and Quba, the sea way to Abyssinia) in full sentences."
+  },
+  {
+   "id": "IH-G02-L01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L01 in the review file",
+   "summary": "“Arabia,” “sketch,” “not to scale,” six labels, two branching lines; reading/pointing before story. Grade 1 before/after/three cards not recalled. Same Makkah question repeated four ways.",
+   "decision": "fixed",
+   "change": "L1 uses a two-town map with only Makkah and Madinah, says Makkah first and Madinah last, and its questions now choose between those two towns or the sea, in plainer words."
+  },
+  {
+   "id": "IH-G02-L02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L02 in the review file",
+   "summary": "“He had settled some of his family,” “sacred House,” “hearts turn,” “posterity,” bare field prompt and all-vs-no farms inference (S01–S03, A05). Rocky valley art helps but implies universal bareness.",
+   "decision": "fixed",
+   "change": "L2 explains valley, starts \"Long before the journey to Madinah\", calls the drawing made-up, and drops the hearts and sacred-House wording from the story."
+  },
+  {
+   "id": "IH-G02-L03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L03 in the review file",
+   "summary": "“House,” “accept their work,” “raising the walls” vs foundations; picture depicts fairly finished wall with loose stones.",
+   "decision": "fixed",
+   "change": "L3 teaches the base of the House with a low-base drawing and block play, names the Ka'bah, and keeps the thank-you-to-Dad moment separate as a modern story."
+  },
+  {
+   "id": "IH-G02-L04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L04 in the review file",
+   "summary": "“water is scarce,” “untilled,” “no fields,” a bush in story but barren illustration; sorting isn't categorical (A06).",
+   "decision": "fixed",
+   "change": "L4 says \"without crops\", sorts drawings by which looks most like each place, and the captions say the valley is made-up."
+  },
+  {
+   "id": "IH-G02-L05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L05 in the review file",
+   "summary": "“Messenger,” “Muslims do not draw him at all”; full cave verse out of sequence; draw a star “for respect” could be read as a proxy for the Prophet.",
+   "decision": "fixed",
+   "change": "L5 drops 9:40, the star-for-respect task and the drawing quiz; it explains messenger and uses the route dot and speech bubbles only."
+  },
+  {
+   "id": "IH-G02-L06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L06 in the review file",
+   "summary": "“Traders”, “Syria” and modern packing bags/dates/bed; one new term is manageable but source and era muddled.",
+   "decision": "fixed",
+   "change": "L6 keeps one term, sorts small-bag items, captions modern objects as of today and drops Syria and the bed."
+  },
+  {
+   "id": "IH-G02-L07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L07 in the review file",
+   "summary": "“North,” “routes,” Abyssinia and “Africa,” map trace; north inferred simply from page up.",
+   "decision": "fixed",
+   "change": "L7 uses a separate sea map and journey map with a north arrow, says north is the top of our drawing and explains what a sketch is."
+  },
+  {
+   "id": "IH-G02-L08",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L08 in the review file",
+   "summary": "“came home shaken,” “what had happened,” “family ties,” lamp in lieu of episode; unexplained fear and Hira context missing.",
+   "decision": "fixed",
+   "change": "L8 now gives the Hira context gently, orders message, home and comfort, and uses a quiet-room picture captioned as of today instead of a lamp."
+  },
+  {
+   "id": "IH-G02-L09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L09 in the review file",
+   "summary": "“carried the load of the weak,” “welcomed guests with food,” “retell Khadijah's kind words”; nearly repeats L8.",
+   "decision": "fixed",
+   "change": "L9 is shortened to one good thing Khadijah named, with new outcome wording so it no longer repeats L8; guest and family deeds only."
+  },
+  {
+   "id": "IH-G02-L10",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L10 in the review file",
+   "summary": "“loyalty,” “companion,” early-unit preview of later journey, unsourced Asma delivery. Green-field path not Arabian route.",
+   "decision": "fixed",
+   "change": "L10 tells one fact about friendship, leaves family help to L21, and replaces the green path and shoes with a place map and a bag."
+  },
+  {
+   "id": "IH-G02-L11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L11 in the review file",
+   "summary": "“Believers,” “learn and help,” full 9:40 migration verse in early history; closed book and two bags task don't show learning interaction.",
+   "decision": "fixed",
+   "change": "L11 asks who the first believers were, defines believer, drops 9:40 and the closed book, and the modern learning story is marked made-up."
+  },
+  {
+   "id": "IH-G02-L12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L12 in the review file",
+   "summary": "“remembered as the first to believe,” “Then more”; seed picture single pile, activity orders one/some/many with words only; club might grow rapidly.",
+   "decision": "fixed",
+   "change": "L12 shows three dot groups described as an example, not numbers of people, and the ordering uses one, a few and many blocks."
+  },
+  {
+   "id": "IH-G02-L13",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L13 in the review file",
+   "summary": "“choose kindness in return”; “stay calm”; friendly house unrelated to mistreatment; “Calm face” but draw lamp.",
+   "decision": "fixed",
+   "change": "L13 is about seeking safety and telling adults; the lamp drawing and calm demand are gone and no role-play of harm is asked."
+  },
+  {
+   "id": "IH-G02-L14",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L14 in the review file",
+   "summary": "Abyssinia, king, Uthman, Ruqayya, ship travel; objective point to Abyssinia but Story has boat, no map in that step; “send only the children.”",
+   "decision": "fixed",
+   "change": "L14 shows the sea map in the story step, calls Abyssinia a land, names no extra people and keeps the toy boat labelled as toy-like."
+  },
+  {
+   "id": "IH-G02-L15",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L15 in the review file",
+   "summary": "“No one was wronged”; “Negus,” fairness as equality; room/cushion unrelated to royal protection.",
+   "decision": "fixed",
+   "change": "L15 says the king gave a safe place, explains fair simply, and uses two cups and a clock instead of the room and cushion."
+  },
+  {
+   "id": "IH-G02-L16",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L16 in the review file",
+   "summary": "“Some news reached them … was not true … many … set off for home … some went back” (uncertain record), repeated movement, “home” ambiguous; green lane generic.",
+   "decision": "fixed",
+   "change": "L16 names who went where (some to Makkah, some back to Abyssinia, some stayed) and uses the sea map and speech bubbles."
+  },
+  {
+   "id": "IH-G02-L17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L17 in the review file",
+   "summary": "“North,” “Aqaba,” pledge and protect, map only not actual palm photo in story despite “gardens” task.",
+   "decision": "fixed",
+   "change": "L17 drops Aqaba from the child text, keeps north on the drawing and uses only the sketch map, with no palm picture shown as a view of the town."
+  },
+  {
+   "id": "IH-G02-L18",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L18 in the review file",
+   "summary": "“envy,” “put others before themselves,” full 59:9 “poverty/avarice”; cup not necessarily an actual welcome, food sharing and invitation.",
+   "decision": "fixed",
+   "change": "L18 replaces the cup and snack demand with a spare crayon after asking the teacher, keeps a child's own food and uses one plain welcome."
+  },
+  {
+   "id": "IH-G02-L19",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L19 in the review file",
+   "summary": "“A spare bed … offer it to a guest”; “They did this even when they had little”; own child-sized bed image; sorting bed/cushion/loaf “a place” or food.",
+   "decision": "fixed",
+   "change": "L19 replaces the spare bed with a spare chair offered after asking Mum, and takes the history from the palm report."
+  },
+  {
+   "id": "IH-G02-L20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L20 in the review file",
+   "summary": "“Who left first?” actual answer “in small groups”; fiction moving toys into next room can trivialise leaving home for safety. Modern backpack may be mistaken for past.",
+   "decision": "fixed",
+   "change": "L20 says it is only a game, not a real trip, and no longer implies groups had one size or that leaving was like a move of toys."
+  },
+  {
+   "id": "IH-G02-L21",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L21 in the review file",
+   "summary": "“Safer with a friend”; Asma/Abdullah/guide, green winding path, “draw two dots walking a line.”",
+   "decision": "fixed",
+   "change": "L21 corrects the helpers, states both travellers were grown-ups, and uses the place map and food bag instead of two walking dots."
+  },
+  {
+   "id": "IH-G02-L22",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L22 in the review file",
+   "summary": "“Thawr,” “three days,” “make a den,” physical cave risk. Illustration is friendly generic cave, not actual Thawr.",
+   "decision": "fixed",
+   "change": "L22 says three nights, separates Thawr from Hira, captions the cave as made-up and removes the den and quiet-waiting play."
+  },
+  {
+   "id": "IH-G02-L23",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L23 in the review file",
+   "summary": "“Do not be sad,” “Allah is with us,” “say” quote, worry about swimming, “draw a lamp in a cave”; theological/affective concern.",
+   "decision": "fixed",
+   "change": "L23 labels the meaning in easy words, says worry is fine, uses a classroom example and removes the lamp-in-a-cave drawing."
+  },
+  {
+   "id": "IH-G02-L24",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L24 in the review file",
+   "summary": "“first stop,” “where did they rest first,” incorrect geographic inference, Quba lesson illustrates cave, not Quba.",
+   "decision": "fixed",
+   "change": "L24 is now about staying at Quba, with a Quba map as the main picture and no claim that it was the first rest."
+  },
+  {
+   "id": "IH-G02-L25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L25 in the review file",
+   "summary": "“First they reached Quba” after cave; cave picture recycled yet again, morning order and historical strip.",
+   "decision": "fixed",
+   "change": "L25 uses three cards (cave, Quba, Madinah) with a Quba map and asks only about the morning in Lina's story."
+  },
+  {
+   "id": "IH-G02-L26",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L26 in the review file",
+   "summary": "Abu Ayyub, hospitality, “staying hidden” judged, closed door; adult rule partly included.",
+   "decision": "fixed",
+   "change": "L26 has the grown-up open the door, accepts a wave as a welcome and keeps Abu Ayyub only as the host who had him stay."
+  },
+  {
+   "id": "IH-G02-L27",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L27 in the review file",
+   "summary": "“owners,” “offered,” “built on offered land,” contemporary dome/minaret over historical context; gift/borrowing.",
+   "decision": "fixed",
+   "change": "L27 says a mosque was built after asking about the land; the modern dome picture is replaced by a drawing of bricks captioned as not a mosque."
+  },
+  {
+   "id": "IH-G02-L28",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L28 in the review file",
+   "summary": "“count years” and calendar diagram Ramadan/24 boxes; start day metaphor wrong; introduces Umar/Hajj/Aqaba as extra recall.",
+   "decision": "fixed",
+   "change": "L28 assesses only the name Hijrah and counting years; Umar, the calendar grid and the star-as-start quiz items are removed."
+  },
+  {
+   "id": "IH-G02-L29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L29 in the review file",
+   "summary": "Four named places, “move your finger,” “draw four boxes and label them”; sketch highlights Makkah and sea branch irrelevant.",
+   "decision": "fixed",
+   "change": "L29 uses a journey map with no sea branch and says drawing is optional; pointing to four cards is accepted."
+  },
+  {
+   "id": "IH-G02-L30",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L30 in the review file",
+   "summary": "“Unkind people and patient believers … Makkah”; lamp as Makkah token; map rather than event explanation, wrong attribution.",
+   "decision": "fixed",
+   "change": "L30 matches sourced events (Khadijah comfort, mosque later in Madinah) with no moral labels on townspeople and no lamp token."
+  },
+  {
+   "id": "IH-G02-L31",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-L31 in the review file",
+   "summary": "“helpers put others before themselves,” “mosque on offered land,” “welcome and a mosque” as sole Madinah clue; date palms image vs open door vignette.",
+   "decision": "fixed",
+   "change": "L31 keeps arrival, greeting, Abu Ayyub and one mosque line; the gift land, sharing demands and open-door card are removed."
+  },
+  {
+   "id": "IH-G02-L32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-L32 in the review file",
+   "summary": "“Now it is your turn to tell the journey,” “Move a small stone,” “two friends,” full 9:40 again; asks map/stone as unique method.",
+   "decision": "fixed",
+   "change": "L32 invites telling in the child's own way with four place cards, no verse panel, no stone method and two or three things only."
+  },
+  {
+   "id": "IH-G02-V01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V01 in the review file",
+   "summary": "Rocky hills and dry sand clearly show valley; label “An imagined dry valley, not Makkah itself.” L4 says one bush though image barren. Pair with cultivated-field illustration, avoid timeless no-farm c",
+   "decision": "fixed",
+   "change": "The dry valley figure now carries the caption \"A made-up dry valley, not Makkah itself.\""
+  },
+  {
+   "id": "IH-G02-V02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V02 in the review file",
+   "summary": "Substantial upright masonry, not foundations in Q 2:127; replace with a visibly low base, separate modern wall analogy, no depiction of sacred building.",
+   "decision": "fixed",
+   "change": "A new low-base drawing (ih-g02-foundation.svg) replaces the stone wall in L3 and the unit questions about foundations."
+  },
+  {
+   "id": "IH-G02-V03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V03 in the review file",
+   "summary": "Clear modern toy box with toy car/blocks. “Only toys” as dry-garden distractor is implausible. Use for packing practice only, with more meaningful choices.",
+   "decision": "fixed",
+   "change": "The toy box is no longer an answer picture for the dry-garden or traveller questions; a toy car or none is used."
+  },
+  {
+   "id": "IH-G02-V04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V04 in the review file",
+   "summary": "Jug **and empty bowl**; “Water and food” option has no food clearly shown. Show water bottle plus recognisable dates/bread when testing both; label as modern.",
+   "decision": "fixed",
+   "change": "The \"water and food\" options that showed only a jug were reworded to water alone, and the unit item now says water."
+  },
+  {
+   "id": "IH-G02-V05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V05 in the review file",
+   "summary": "Friendly one-hump camel, no prohibited content; easy sea-crossing distractor. Generic travel example, not documentation of specific route; distinguish land and boat portions.",
+   "decision": "fixed",
+   "change": "The camel figure is captioned \"A picture of a camel.\" and is only used for traders and as a clear sea-crossing contrast."
+  },
+  {
+   "id": "IH-G02-V06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V06 in the review file",
+   "summary": "Bowl of date fruit, may resemble nuts/seeds; say “date fruit,” not calendar dates. Modern example unless specific historical provision cited.",
+   "decision": "fixed",
+   "change": "The packing item beside the dates picture now reads \"Some date fruit\", with feedback saying date fruit, so it is not read as calendar dates."
+  },
+  {
+   "id": "IH-G02-V07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V07 in the review file",
+   "summary": "Child-sized modern bed makes packing easy but risks implying obligation to share one's private bed. Replace L19 with adult-prepared spare chair/cushion.",
+   "decision": "fixed",
+   "change": "The child bed is no longer used for sharing or packing: L19 uses a spare chair and L6 a big chair."
+  },
+  {
+   "id": "IH-G02-V08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V08 in the review file",
+   "summary": "Modern electric table lamp. No source says this lamp was in Khadijah's home; L30 lamp symbol can mislead. Label modern illustration of comfort only, never a stand-in for a person. Do not draw one in T",
+   "decision": "fixed",
+   "change": "The modern electric lamp is no longer used in the course; L8 and L30 use a quiet room or speech bubbles."
+  },
+  {
+   "id": "IH-G02-V09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V09 in the review file",
+   "summary": "One bowl of many seeds; cannot communicate progression one/few/many. Provide three distinct piles of large counters; label example, not historical counts.",
+   "decision": "fixed",
+   "change": "The single bowl of seeds is replaced by a drawing of three dot groups described as an example, not numbers of people."
+  },
+  {
+   "id": "IH-G02-V10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V10 in the review file",
+   "summary": "Quiet window and cushion; generic room not historical Khadijah home or royal setting. Label modern listening place, replace for L15 with a neutral safe land/shelter.",
+   "decision": "fixed",
+   "change": "The window picture is captioned \"A quiet room of today.\" and is no longer used for the royal setting in L15."
+  },
+  {
+   "id": "IH-G02-V11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V11 in the review file",
+   "summary": "Lush green grass and flowers around sandy path do not show historic Arabian route, direction, or return. Label an imagined path, not actual journey; use separate place cards.",
+   "decision": "fixed",
+   "change": "The green path is replaced by the sketch maps as story pictures; where it remains it is captioned as made-up, not the real way."
+  },
+  {
+   "id": "IH-G02-V12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V12 in the review file",
+   "summary": "Closed modern book, no words. Can imply early believers learned from bound books rather than oral teaching. Caption modern learning example, not artifact.",
+   "decision": "fixed",
+   "change": "The closed book picture is no longer used in the course; L11 uses speech bubbles and books captioned as of today."
+  },
+  {
+   "id": "IH-G02-V13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V13 in the review file",
+   "summary": "Toy-like single sailboat, useful for blue-cloth model but not historical reconstruction. Label generic boat, add sea route, keep refuge distinct from adventure.",
+   "decision": "fixed",
+   "change": "The boat figure is captioned as a toy-like boat, not a ship from long ago, and sits beside the new sea map."
+  },
+  {
+   "id": "IH-G02-V14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V14 in the review file",
+   "summary": "Friendly modern generic house, not connection to mistreatment unless explained. “One possible safe place today”; not all homes safe, offer teacher/trusted adult options.",
+   "decision": "fixed",
+   "change": "The house figure is captioned \"A home of today.\" and L13 now speaks of telling a trusted grown-up."
+  },
+  {
+   "id": "IH-G02-V15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V15 in the review file",
+   "summary": "Three date palms with dates, clear. Do not teach palms uniquely identify Madinah. Place as generic example beside named town, not actual historic view.",
+   "decision": "fixed",
+   "change": "The palm figure is captioned \"Palms like these grow in many places.\""
+  },
+  {
+   "id": "IH-G02-V16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V16 in the review file",
+   "summary": "Glass of water on table, good modern hospitality example, not early vessel. Explicit adult-arranged welcome for known guest; no door-opening responsibility.",
+   "decision": "fixed",
+   "change": "The water figure is captioned as a glass of today and is used with a grown-up-led welcome only."
+  },
+  {
+   "id": "IH-G02-V17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V17 in the review file",
+   "summary": "Modern school backpack clearly not historical supply bag. Label modern model; avoid framing leaving for safety as a school trip.",
+   "decision": "fixed",
+   "change": "The backpack figure is captioned \"A bag of today.\" and L20 says the game is not a real trip."
+  },
+  {
+   "id": "IH-G02-V18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V18 in the review file",
+   "summary": "Whole loaf on board, clear; picture alone doesn't show “Eat yours quickly.” Child needs food without moral pressure; use spare food and adult permission.",
+   "decision": "fixed",
+   "change": "The \"eat yours quickly\" bread option is removed; bread appears only as a spare loaf to be shared after asking."
+  },
+  {
+   "id": "IH-G02-V19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IH-G02-V19 in the review file",
+   "summary": "Round flatbread in two halves, not same loaf as other option. Can show sharing, can't show adult permission; use same type of food in both, explain safety/allergies and don't imply equal halves requir",
+   "decision": "fixed",
+   "change": "The share-plate picture is no longer used; the food question now asks a grown-up first, with no picture that implies permission."
+  },
+  {
+   "id": "IH-G02-V20",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V20 in the review file",
+   "summary": "Generic cave, gentle daylight, no people. L24/Quba and L25/Quba–Madinah use the cave as main illustration despite new objective; invites wrong location. Distinguish Hira from Thawr, caption imagined c",
+   "decision": "fixed",
+   "change": "L24 and L25 now use a Quba map, the cave is captioned as made-up, Hira and Thawr are distinguished and no den is acted out."
+  },
+  {
+   "id": "IH-G02-V21",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V21 in the review file",
+   "summary": "Generic modern dome/minaret, not first Madinah mosque's architecture. The museum record describes a much simpler early structure. Caption “A mosque today, not the historic mosque”; or use empty site c",
+   "decision": "fixed",
+   "change": "The modern domed mosque picture is no longer used; a drawing of mud bricks captioned \"not a mosque\" takes its place."
+  },
+  {
+   "id": "IH-G02-V22",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V22 in the review file",
+   "summary": "Clearly closed door versus positive open-door symbolism, explicitly rejected as unwelcoming in investigation. Closed door is a safety feature. Use cup/mat/chair, adult opens door, child can choose whe",
+   "decision": "fixed",
+   "change": "The closed door picture is no longer used anywhere in the course."
+  },
+  {
+   "id": "IH-G02-V23",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V23 in the review file",
+   "summary": "Broad relative positions (Madinah above, Quba near, cave below Makkah, Abyssinia across blue sea) broadly sensible. But no arrows/legend/north arrow; gold route loops east despite museum route describ",
+   "decision": "fixed",
+   "change": "Maps redrawn: north arrow, cave of Thawr named, route on the sea side going north, four places only, a separate two-town map and a separate sea map for Abyssinia."
+  },
+  {
+   "id": "IH-G02-V24",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IH-G02-V24 in the review file",
+   "summary": "Label “Ramadan,” 4 × 6 = 24 cells with first gold; gives false month length and implies Hijrah epoch was Ramadan/day. Remove from assessed Grade 2 or use generic calendar icon; adult note that epoch i",
+   "decision": "fixed",
+   "change": "The Ramadan grid is replaced by ih-g02-calendar.svg, a plain page with a star and no month, numbers or day cells."
+  },
+  {
+   "id": "IH-G02-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-001 in the review file",
+   "summary": "Misplaced and over-heavy source citation (Qur'an 9:40)",
+   "decision": "fixed",
+   "change": "Qur'an 9:40 is removed from L5 and L11; L5 rests on Bukhari 3 and the museum record and L11 on the museum Khadijah record (same change as S04 and S09)."
+  },
+  {
+   "id": "IH-G02-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-002 in the review file",
+   "summary": "Visual-to-content mismatch: Ramadan calendar drawing in Hijrah lesson",
+   "decision": "fixed",
+   "change": "The Ramadan calendar drawing is replaced by a plain calendar page with a gold star, with no month name or day cells (same as V24)."
+  },
+  {
+   "id": "IH-G02-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-003 in the review file",
+   "summary": "Visual-to-content mismatch: Cave picture used for Quba and Madinah lessons",
+   "decision": "fixed",
+   "change": "L24 and L25 use the new Quba map as their main picture instead of repeating the cave (same as V20)."
+  },
+  {
+   "id": "IH-G02-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-004 in the review file",
+   "summary": "Visual-to-content contradiction: Closed door used for \"Warm greetings\"",
+   "decision": "fixed",
+   "change": "The closed door is removed from L26 and the unit 7 investigation; water and home pictures, with a grown-up opening the door, are used."
+  },
+  {
+   "id": "IH-G02-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-005 in the review file",
+   "summary": "Source overclaiming: Sahih al-Bukhari 3905 cited for Abyssinia migration",
+   "decision": "fixed",
+   "change": "L13 and the U4 source items state that Bukhari 3905 is about the later journey to Madinah; the Abyssinia facts now cite the museum migration record."
+  },
+  {
+   "id": "IH-G02-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-006 in the review file",
+   "summary": "Unverified historical claims attributed only to museum knowledge graph",
+   "decision": "fixed",
+   "change": "Uthman, Ruqayya and Umar are no longer named; the remaining claims cite specific museum records listed as not checked by a historian. A human check is still needed."
+  },
+  {
+   "id": "IH-G02-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-007 in the review file",
+   "summary": "Answer given away in question prompt / hint",
+   "decision": "fixed",
+   "change": "Lesson 1 hints and the unit 2 and 3 source prompts were rewritten so the prompt and hint no longer print the keyed answer."
+  },
+  {
+   "id": "IH-G02-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-008 in the review file",
+   "summary": "Out-of-sequence distractors in early checks and lessons",
+   "decision": "fixed",
+   "change": "Early distractors no longer use Abyssinia, Khadijah, Abu Bakr or the Negus before they are taught in L1 and the unit 1 and 3 checks."
+  },
+  {
+   "id": "IH-G02-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-009 in the review file",
+   "summary": "Inconsistent wording between lesson and Check A for Qur'an 9:40",
+   "decision": "fixed",
+   "change": "Lesson and check now both say \"do not be sad\"; the Pickthall word grieve appears only in the frozen verse."
+  },
+  {
+   "id": "IH-G02-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-010 in the review file",
+   "summary": "Stray AI picture disclaimers with no picture present",
+   "decision": "rejected",
+   "reason": "The AI-picture notice is printed by the shared page and review-PDF templates (school/src and school/tools), which this work may not change; reported to the founder session."
+  },
+  {
+   "id": "IH-G02-011",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding IH-G02-011 in the review file",
+   "summary": "Mismatched \"Without a screen\" activity titles and instructions",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G02-Ta",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-Ta in the review file",
+   "summary": "Pickthall verses read aloud are beyond a child of 7 to 8",
+   "decision": "rejected",
+   "reason": "The school shows each verse whole from the frozen record and never edits it; a plain-words line written for the grade sits beside it and the adult reads it."
+  },
+  {
+   "id": "IH-G02-Tb",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-Tb in the review file",
+   "summary": "A read-a-source question does not contain its answer",
+   "decision": "fixed",
+   "change": "The source questions and their report summaries were rewritten so the source text shown holds the detail the question asks about, without giving it in the question."
+  },
+  {
+   "id": "IH-G02-Tc",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-Tc in the review file",
+   "summary": "Soften the cave verse where it comes before its own unit",
+   "decision": "fixed",
+   "change": "The cave verse was taken out of the early lessons and kept for the cave unit, as set out under the matching numbered findings."
+  },
+  {
+   "id": "IH-G02-Td",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding IH-G02-Td in the review file",
+   "summary": "Three pictures do not match their lessons",
+   "decision": "fixed",
+   "change": "The calendar, cave and door pictures named were replaced in those lessons, as set out under findings 002, 003 and 004."
+  },
+  {
+   "id": "IH-G02-Tf",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding IH-G02-Tf in the review file",
+   "summary": "Pairs of lessons repeat each other and drawing prompts repeat",
+   "decision": "rejected",
+   "reason": "Paired lessons practise one idea twice on purpose for this age; drawing prompts were varied where they were changed, and no child has tried either form."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred unless marked fixed. This is the sign-off of the AI that revised the course, under the founder’s instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

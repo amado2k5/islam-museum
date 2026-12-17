@@ -1,0 +1,162 @@
+id: ih-g02.u5.l17
+unit: ih-g02.u5
+number: 17
+slug: where-madinah
+title: Where is Madinah?
+question: Where is Madinah?
+outcome:
+  id: ih-g02.u5.o1
+  can: point to Madinah on the picture map
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:museum-aqaba-ihg02
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: On our map, which dot is higher up?
+    options:
+    - id: a
+      text: Madinah.
+      picture: ih-g02-map-madinah
+      correct: true
+      feedback: Yes. It is higher up.
+    - id: b
+      text: Makkah.
+      picture: ih-g02-map-makkah
+      feedback: Makkah is lower on our map.
+    unsure: That is fine. Hear the story again.
+    hint: Look at the top of the drawing.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-madinah
+  - type: story
+    text: 'Madinah is a town north of Makkah.
+
+
+      It has many date palms.
+
+
+      Some people from Madinah heard about Islam.
+
+
+      They met Prophet Muhammad near Makkah.
+
+
+      At a later meeting, they promised to protect him.
+
+
+      Then later, believers began to move to Madinah.
+
+
+      Now a made-up story of today.
+
+
+      Omar looks for Madinah on his sketch map.
+
+
+      He starts at the Makkah dot.
+
+
+      He moves his finger up to Madinah.
+
+
+      He draws a small palm tree beside it.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar finds it today.
+    moves:
+    - label: Look
+      text: He finds the Makkah dot.
+    - label: Move up
+      text: He moves up to Madinah.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-aqaba-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which way is Madinah from Makkah?
+    options:
+    - id: a
+      text: North.
+      correct: true
+      feedback: Yes. It is north.
+    - id: b
+      text: Across the sea.
+      feedback: The sea way goes to Abyssinia.
+    unsure: That is fine. Hear the story again.
+    hint: Think about going up on our map.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What grows in Madinah in our story?
+    options:
+    - id: a
+      text: Date palms.
+      correct: true
+      feedback: Yes. Madinah has many palms.
+    - id: b
+      text: Only sand.
+      feedback: Madinah has many date palms.
+    unsure: That is fine. Hear the story again.
+    hint: Think of tall trees with dates.
+    retry:
+      prompt: A made-up picture has date palms. Which town could it show?
+      options:
+      - id: a
+        text: Madinah.
+        correct: true
+        feedback: Yes. Our story speaks of its palms.
+      - id: b
+        text: Only the open sea.
+        feedback: Palms grow on land.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to Madinah on the map.
+recall:
+- id: ih-g02.u5.l17.r1
+  q: Which way is Madinah from Makkah?
+  a: North.
+- id: ih-g02.u5.l17.r2
+  q: What did the Madinah people promise?
+  a: To protect him.
+paper:
+  title: Palm picture
+  text: Draw a date palm.
+adult_note: Find north on a sketch and point to it.

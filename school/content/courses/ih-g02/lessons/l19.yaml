@@ -1,0 +1,176 @@
+id: ih-g02.u5.l19
+unit: ih-g02.u5
+number: 19
+slug: sharing-home
+title: Sharing what we have
+question: What did the Helpers offer to share?
+outcome:
+  id: ih-g02.u5.o3
+  can: say the Helpers offered to share their palm trees
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-2325-ihg02
+- q:59:9
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A guest needs a seat. What can a family offer?
+    options:
+    - id: a
+      text: A spare chair.
+      correct: true
+      feedback: Yes. A place to sit.
+    - id: b
+      text: Nothing at all.
+      feedback: A guest can be offered a seat.
+    unsure: That is fine. Hear the story again.
+    hint: Think what a tired guest needs.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-grandfather-chair
+    caption: A chair of today.
+  - type: story
+    text: 'The Helpers in Madinah welcomed the newcomers.
+
+
+      A report says the Helpers offered to share their palms.
+
+
+      It was agreed that all would share the fruit.
+
+
+      You do not have to give away what you need.
+
+
+      Now a made-up story of today.
+
+
+      Lina''s cousin comes to visit.
+
+
+      Her cousin feels tired.
+
+
+      Lina asks Mum about a spare chair.
+
+
+      Mum says yes.
+
+
+      Lina carries a cushion to the chair.
+
+
+      Her cousin sits down to rest.'
+  - type: source
+    ref: q:59:9
+    teach_heading: In easy words
+    teach: This verse praises those who shared even when they had little.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina shares today.
+    moves:
+    - label: Ask
+      text: She asks Mum first.
+    - label: Offer
+      text: They offer the spare chair.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-2325-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the shares.
+    categories:
+    - id: place
+      label: A place
+    - id: food
+      label: Food
+    items:
+    - id: i1
+      text: A spare chair
+      category: place
+      feedback: Yes. It is for sitting.
+      picture: is-g02-grandfather-chair
+    - id: i2
+      text: A spare loaf
+      category: food
+      feedback: Yes. It is food.
+      picture: is-g02-bread
+    - id: i3
+      text: A spare rug
+      category: place
+      feedback: Yes. It is for resting.
+      picture: is-g02-rug
+    hint: Think if it is for eating or resting.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did the Helpers offer to share?
+    options:
+    - id: a
+      text: Their date palms.
+      correct: true
+      feedback: Yes. A report tells this.
+    - id: b
+      text: Their ships.
+      feedback: The report speaks of date palms.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the tall trees of Madinah.
+    retry:
+      prompt: A made-up friend has no snack. What is kind?
+      options:
+      - id: a
+        text: Ask a grown-up what to do.
+        correct: true
+        feedback: Yes. They may know of allergies.
+      - id: b
+        text: Make your friend take yours.
+        feedback: Ask a grown-up first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Ask a grown-up before you share food.
+  - type: safety
+    title: Stay safe
+    text: Ask a grown-up before sharing food. You may keep food you need.
+recall:
+- id: ih-g02.u5.l19.r1
+  q: What did the Helpers offer to share?
+  a: Their palms.
+- id: ih-g02.u5.l19.r2
+  q: Who do you ask before sharing food?
+  a: A grown-up.
+paper:
+  title: Chair picture
+  text: Draw a chair and a cushion.
+adult_note: Say which things your home can offer a guest.

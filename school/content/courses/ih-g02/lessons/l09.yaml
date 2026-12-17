@@ -1,0 +1,174 @@
+id: ih-g02.u3.l9
+unit: ih-g02.u3
+number: 9
+slug: comfort-words
+title: A kind welcome home
+question: What did Khadijah say he did?
+outcome:
+  id: ih-g02.u3.o1
+  can: say one good thing Khadijah named
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Someone is worried. What helps first?
+    options:
+    - id: a
+      text: Listen to them.
+      correct: true
+      feedback: Yes. Listening comes first.
+    - id: b
+      text: Ask many quick questions.
+      feedback: Calm listening helps more.
+    unsure: That is fine. Hear the story again.
+    hint: Think what a worried person needs.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet room of today.
+  - type: story
+    text: 'A report tells what Khadijah said to comfort him.
+
+
+      She said he helped people who needed help.
+
+
+      She said he welcomed guests.
+
+
+      She said he cared for his family.
+
+
+      Her words reminded him of this good.
+
+
+      These words were for him on that day.
+
+
+      Now a made-up story of today.
+
+
+      Sami sees that Gran looks sad.
+
+
+      He sits down and listens to her.
+
+
+      Then he says one kind word.
+
+
+      Gran can also talk to another grown-up.'
+  - type: example
+    title: Watch how
+    setup: Watch how to comfort today.
+    moves:
+    - label: Listen
+      text: Hear the person first.
+    - label: Speak
+      text: Say calm and true words.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: good
+      label: Comforting
+    - id: 'no'
+      label: Not comforting
+    items:
+    - id: i1
+      text: Listening
+      category: good
+      feedback: Yes. Listening helps.
+    - id: i2
+      text: Talking over them
+      category: 'no'
+      feedback: They need to be heard.
+    - id: i3
+      text: Saying kind words
+      category: good
+      feedback: Yes. Kind words help.
+    hint: Think how each one would feel to you.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which good thing did Khadijah name?
+    options:
+    - id: a
+      text: He welcomed guests.
+      correct: true
+      feedback: Yes. She named that.
+    - id: b
+      text: He won races.
+      feedback: She spoke of helping people.
+    unsure: That is fine. Hear the story again.
+    hint: Think how he treated visitors.
+    retry:
+      prompt: A made-up friend is sad. What can you do?
+      options:
+      - id: a
+        text: Listen and say something kind.
+        correct: true
+        feedback: Yes. That is kind.
+      - id: b
+        text: Talk about your own day.
+        feedback: Listen to them first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I will listen first."
+  - type: figure
+    asset: is-g02-cup-water
+    caption: A glass of water of today.
+  - type: safety
+    title: Stay safe
+    text: If a friend is in danger, tell a grown-up at once.
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet room of today.
+recall:
+- id: ih-g02.u3.l9.r1
+  q: What did Khadijah do?
+  a: She comforted him.
+- id: ih-g02.u3.l9.r2
+  q: Name one good thing she said.
+  a: He helped people.
+paper:
+  title: Guest picture
+  text: Draw a cup of water for a guest.
+adult_note: Practise listening before answering.
