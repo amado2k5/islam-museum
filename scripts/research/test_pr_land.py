@@ -68,6 +68,17 @@ class Push(unittest.TestCase):
         self.assertIn("canary.d/2026-12-16-my-change.md", r.stderr)
         self.assertNotIn("agent/change", self.pushed())
 
+    def test_a_note_left_out_of_the_commit_stops_the_push(self):
+        self.write("change.txt", "a change\n")
+        self.git("add", "change.txt")
+        self.git("commit", "-q", "-m", "a change whose note was written and not staged")
+        self.write("canary.d/2026-12-16-forgotten.md", "### Added\n- A good entry that is in no commit.\n")
+        r = self.run_pr_land()
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("release notes that are in no commit", r.stderr)
+        self.assertIn("canary.d/2026-12-16-forgotten.md", r.stderr)
+        self.assertNotIn("agent/change", self.pushed())
+
     def test_a_note_named_like_one_on_main_stops_the_merge_and_is_not_overwritten(self):
         name = "canary.d/2026-12-16-same-name.md"
         self.write(name, "### Added\n- My entry.\n")

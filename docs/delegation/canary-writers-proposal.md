@@ -70,7 +70,9 @@ new` once per packet, would start one more Node process per packet in a train of
 copying any packet's files, `land_train.py` runs the same check as `npm run validate`
 (`scripts/canary.ts check`). A packet whose note cannot be read is rejected with the reason and its note is
 removed, so an unreadable note never reaches a commit. If the check itself cannot run, nothing is applied.
-`pr_land.py` runs the same check before every push and stops on a problem.
+`pr_land.py` runs the same check before every push and stops on a problem. It also stops when a note under
+`canary.d/` is in no commit: the old lander changed a tracked file that every lander staged by habit, the new one
+adds files, and a train must not be pushed without them.
 
 **A packet with an unknown kind is rejected.** The old lander wrote any word as a subhead. A note with a subhead
 that is not one of the nine kinds stops the validator for everyone, so `land_train.py` now refuses such a packet
@@ -87,7 +89,7 @@ through `npx tsx scripts/canary.ts new`, by way of one shared helper, `scripts/l
 | --- | --- |
 | `scripts/research/canary_note.py` (new) | The Python writer: the kinds, the text rule of `renderNote`, the name of a packet's note, writing without overwriting, and the folder check through `scripts/canary.ts check`. |
 | `scripts/research/land_train.py` | `add_canary()` is removed. Each packet's `canary` field becomes a note; the notes are checked before any file is copied; a packet with an unknown kind or an unreadable note is rejected; the note paths are in the list of paths to stage; the script no longer opens `CANARY.md`. |
-| `scripts/research/pr_land.py` | Checks the notes before every push and stops on a problem; a conflict on a note file is reported as what it is (rename your own note). The handling of a conflict in `CANARY.md` stays (section 5). |
+| `scripts/research/pr_land.py` | Checks the notes before every push and stops on a note that cannot be read or that was left out of the commit (a note is a new file, so it is easy to forget to stage); a conflict on a note file is reported as what it is (rename your own note). The handling of a conflict in `CANARY.md` stays (section 5). |
 | `scripts/local-mt/release_note.sh` (new) | Writes the note of one shipment with `scripts/canary.ts new` and prints its path. |
 | `scripts/local-mt/ship.sh`, `scripts/local-mt/ship_gt.sh` | The lines that rewrote the count in `CANARY.md` are removed; a shipment with new prose files writes its note; `CANARY.md` is no longer staged. |
 | `scripts/check-packet.ts` | The list of kinds is imported from `scripts/lib/canary.ts`; its own copy is removed. |
@@ -96,7 +98,7 @@ through `npx tsx scripts/canary.ts new`, by way of one shared helper, `scripts/l
 | `scripts/check-packet.test.ts` | One test: every kind of `CANARY_KINDS` passes, an unknown kind fails. |
 | `docs/agents/pipeline.md` | Where it says the lander puts the notes into `CANARY.md`: change 1, stage 4, step 3 of the train, and the rejection path (a rejected packet's note is removed). |
 | `docs/agents/orchestration/lander-brief.md`, `packet-pipeline.md`, `lane-rules.md` | The same sentences in the lander's brief and in the copies the lanes read. |
-| `docs/engineering/15-release-notes-and-versioning.md`, `docs/engineering/92-prose-enrichment-operating-model.md`, `canary.d/README.md` | The sentences that say the lander and the scripts still append to `CANARY.md`. |
+| `docs/engineering/15-release-notes-and-versioning.md`, `docs/engineering/92-prose-enrichment-operating-model.md`, `docs/engineering/95-orchestrator-handbook.md`, `canary.d/README.md` | The sentences that say the lander and the scripts still append to `CANARY.md`; in the handbook, one sentence on staging the new note files. |
 | `docs/delegation/canary-fragments-proposal.md` | Section 8, point 3: a dated line that it is done, with this file's name. |
 | `docs/delegation/canary-writers-proposal.md` (new) | This file. |
 | `canary.d/<date>-canary-writers-moved.md` (new) | This change's own release note. |
@@ -128,21 +130,53 @@ through `npx tsx scripts/canary.ts new`, by way of one shared helper, `scripts/l
 - The translation scripts write one entry per shipment rather than keeping a running count in one old entry.
   They last ran on 19 November 2026; if the founder prefers one running entry, that is a change to the two
   scripts' text only.
+- `pr_land.py` stops a push when a note under `canary.d/` is in no commit. A lander that stages by habit would
+  otherwise land a train without its release notes and never know; the stop says which file to add.
 - No record in `docs/decisions/` was filed: these are engineering choices inside an approved scope and are
   recorded here.
 
 ## 7. Open points for the founder (proposed, not done)
 
-1. **Remove `CANARY.md merge=union` from `.gitattributes`.** See section 8 for whether it is safe now.
-2. **`AGENTS.md`, two sentences that this change makes out of date** (this task was told not to edit the file):
+1. **`AGENTS.md`, two sentences that this change makes out of date** (this task was told not to edit the file).
+   Both can be changed as soon as this change is on `main`, because no program in the repository is left to
+   exempt:
    - In "Canary release notes": "Appending straight to `CANARY.md`, the older way, is accepted only from the
      scripts that have not been moved over yet." Proposed: "Nothing but the fold writes to `CANARY.md`."
    - In "Canary workflow": "the lander puts every packet's note into `CANARY.md` in the same pull request as the
      content". Proposed: "the lander writes every packet's note as a file of its own under `canary.d/` in the
      same pull request as the content".
-3. **Then tighten the check.** `scripts/canary.ts pr-check` still accepts a pull request whose only release note
-   is a direct change to `CANARY.md`. Once point 2 is decided it can accept that only from the fold.
+2. **Remove `CANARY.md merge=union` from `.gitattributes`: not yet.** With one writer the union merge has nothing
+   left to do, and it hides a stray direct edit by merging it without a word. But direct edits are still
+   arriving: after the first fold (pull request 11723, 16 December 2026, 19:44) three commits that edit
+   `CANARY.md` by hand reached `main` within the hour (`1987fe6fb8c` and `8e5996a2c0b`, the DeepSeek lane's
+   work-249 and work-250, which have the shape of the old lander's output: one line in `CANARY.md`, the claim
+   and the ledger line; and `176d45c28e2`, a school session). Without the union merge each of those branches
+   would have stopped on a conflict. Proposed: remove it once a full day passes in which only fold commits change
+   `CANARY.md` (`git log --no-merges --since=<day> origin/main -- CANARY.md` shows nothing but
+   `chore(canary): fold ...`). A lander that cuts its train from `main` after this change writes notes without
+   being told, so that day should come by itself for the lanes that use `land_train.py`.
+3. **In the same change as point 2:** remove the keep-both rule for `CANARY.md` from `pr_land.py` (section 5,
+   point 1), and let `scripts/canary.ts pr-check` accept a direct change of `CANARY.md` only from the fold. It
+   still accepts one from any pull request today.
+4. **Copies of the lander's brief outside the repository** (`PIPELINE.md` and the lander brief in each harvest
+   root) still tell a lander to add its entries to `CANARY.md`. The orchestrator refreshes them from
+   `docs/agents/orchestration/`.
 
 ## 8. Checks run, and what was not run
 
-Filled in when the work is finished (see the end of this file in the merged version).
+Run on 16 December 2026 in a worktree of this branch merged with `origin/main` at `c08f80d42a0`:
+
+- `npm run validate`: exit 0, 0 errors (96,121 entities, 456,017 prose files; 8,341 warnings, none in a file
+  this change touches).
+- `npx tsx scripts/canary.ts check`: no problems.
+- `npx vitest run scripts/canary-writers.test.ts scripts/canary.test.ts scripts/check-packet.test.ts`: 37 tests
+  passed (7, 18 and 12).
+- `python3 -m unittest discover -s scripts/research -p <file>`: `test_canary_note.py` 15 passed,
+  `test_land_train.py` 5 passed (PyYAML present), `test_pr_land.py` 4 passed.
+- `sh -n` on the three shell files.
+
+Not run: the whole `npm test`; `npm run build` (no file under `site/` changes); `ship.sh` and `ship_gt.sh` from
+end to end, because they push and open pull requests (their note step is tested through `release_note.sh`);
+`land_train.py` on a real lane's packet folder (it was run on scratch packets in a scratch checkout). Whether the
+runners of the Validate workflow have PyYAML was not checked; without it the five train tests are reported as
+skipped there. No workflow was started and nothing was deployed.

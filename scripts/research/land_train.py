@@ -182,7 +182,7 @@ def main(argv):
         fh.write("\n".join(sorted(staged)) + "\n")
     print(f"applied {len(argv) - len(rejected)} packets, {len(staged)} paths (list in .cache/land-train-paths)")
     if notes:
-        print(f"release notes: {len(set(notes.values()))} file(s) under canary.d/, one per packet{'' if trouble else ', read back with no problem'} (the fold moves them into CANARY.md; never edit that file here)")
+        print(f"release notes: {len(set(notes.values()))} file(s) under canary.d/, one per packet{'' if trouble else ', read back with no problem'}. Stage them with the train (they are in .cache/land-train-paths). CANARY.md is not changed any more and is not staged: only the fold writes it.")
     if trouble:
         print(trouble)
     if DEBT["langs"]:

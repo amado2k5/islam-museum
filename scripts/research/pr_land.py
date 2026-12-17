@@ -15,9 +15,9 @@ resolve the files every agent touches the same way, never by hand:
                                           (docs/engineering/15-release-notes-and-versioning.md)
   canary.d/<a note>                    -> stop: a note of that name is already on main; rename your own, never edit theirs
 any other conflicting file -> stop and print it (it is another agent's work: three-way merge it yourself, never overwrite);
-then check the release notes under canary.d/ with the check `npm run validate` runs (a note that cannot be read stops
-the validator and the site build for everyone, so it is never pushed), push, open the PR if none exists, and
-squash-merge it. Never force-pushes, never deploys.
+then check the release notes under canary.d/: none left out of the commit, and every one readable by the check
+`npm run validate` runs (a note that cannot be read stops the validator and the site build for everyone, so it is
+never pushed); push, open the PR if none exists, and squash-merge it. Never force-pushes, never deploys.
 """
 import os
 import re
@@ -97,6 +97,10 @@ def main():
         fn = subprocess.run(["node", "--import", "tsx", "scripts/check-filenames.ts", "--paths"], input=changed, capture_output=True, text=True)
         if fn.returncode:
             sys.exit("illegal file names in this branch, rename them (docs/agents/workflow.md):\n" + fn.stdout)
+        # A release note is a new file, so it is easy to leave out of the commit: never push the change without it.
+        loose = [l[3:] for l in run("git", "status", "--porcelain", "--", canary_note.NOTES_DIR).stdout.splitlines() if l[:2] == "??"]
+        if loose:
+            sys.exit("release notes that are in no commit, so nothing was pushed: " + ", ".join(loose) + ". Add them to your commit (git add, then commit), or remove the note of a packet you threw out: a change is pushed with its release note (canary.d/README.md).")
         why = notes_not_in_order()
         if why:
             sys.exit(why)

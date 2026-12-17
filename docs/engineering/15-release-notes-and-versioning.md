@@ -43,7 +43,7 @@ one-line version.
   pipeline (`scripts/research/land_train.py`) writes one note per packet,
   `canary.d/<date>-<packet id>-<8 hex digits>.md`, and reads its notes back before
   it copies a packet's files; `scripts/research/pr_land.py` checks the folder
-  before every push; the translation ship scripts (`scripts/local-mt/ship.sh`,
+  before every push and stops on a note that cannot be read or is in no commit; the translation ship scripts (`scripts/local-mt/ship.sh`,
   `ship_gt.sh`) write one note per shipment. The Python writer the landers share,
   `scripts/research/canary_note.py`, is held to the format by
   `scripts/canary-writers.test.ts` (the same bytes as `renderNote`, no problem
