@@ -270,3 +270,9 @@ be asked for, never a real person (D44, `docs/authoring.md` section 11).
 generated picture at all (in some countries it may not, so the school's CC BY-SA licence covers only whatever rights
 exist); and that no picture resembles another person's work. This is not legal advice.
 
+
+## Islamic Studies 2 (`is-g02`), 17 December 2026
+
+- Pictures: 69 WebP pictures made with ChatGPT's image tool from the school's prompts (recorded word for word in `assets/register.d/is-g02.yaml`), on the terms of D43, converted by `tools/picture.mjs` settings; made-up children and adults appear only in present-day story scenes. 18 SVG drawings written by the AI as code. No third-party picture.
+- Text: written by AI. Qur'an text from the snapshot; Pickthall 1930 English with the corrections file (20:14 and 64:13 added after reading the page images of the 1930 printing).
+- Reports: cited by collection and number from the open dataset `fawazahmed0/hadith-api`; no translation is reproduced; no scholar has checked them.

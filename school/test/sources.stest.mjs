@@ -31,7 +31,7 @@ test("the English meaning is shown as the printed book has it, and the snapshot 
   const site = loadSite({ root });
   assert.deepEqual(site.problems, []);
   const corrections = readYaml(root, CORRECTIONS).corrections;
-  assert.equal(corrections.length, 46, "each correction was read on the page image of the 1930 printing");
+  assert.equal(corrections.length, 48, "each correction was read on the page image of the 1930 printing");
   for (const c of corrections) {
     const v = site.quran.verses[c.ref];
     assert.ok(v.en.includes(c.print), `${c.ref} shows the printed words`);
@@ -49,7 +49,7 @@ test("the English meaning is shown as the printed book has it, and the snapshot 
 test("a correction that does not fit its verse stops the build", () => {
   for (const [name, change, pattern] of [
     ["words that are not in the verse", (c) => { c.corrections[0].file = "words that are not there"; }, /not found exactly once/],
-    ["a verse that is not in the snapshot", (c) => { c.corrections[0].ref = "114:1"; }, /is not a verse of the snapshot/],
+    ["a verse that is not in the snapshot", (c) => { c.corrections[0].ref = "111:1"; }, /is not a verse of the snapshot/],
     ["no page of the printed book", (c) => { delete c.corrections[0].page; }, /names no page of the printed book/],
     ["a correction that changes nothing", (c) => { c.corrections[0].print = c.corrections[0].file; }, /different words of the printed book/],
   ]) {
@@ -121,7 +121,7 @@ test("a check question that reads a source shows that source", async () => {
   for (const [change, pattern] of [
     [(it) => { delete it.show; }, /a "source" question must show its source/],
     [(it) => { it.show = "w:pickthall-1930"; }, /shows a verse \(q:\) or a report \(h:\), not a work/],
-    [(it) => { it.show = "q:114:1"; }, /is not in the snapshot/],
+    [(it) => { it.show = "q:111:1"; }, /is not in the snapshot/],
   ]) {
     const r = makeRoot();
     editYaml(r, UNIT, (u) => { change(u.checks.b.items.find((it) => it.kind === "source")); });
