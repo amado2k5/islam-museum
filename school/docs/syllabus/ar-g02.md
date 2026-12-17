@@ -11,7 +11,7 @@ to. Each lesson is 5 to 8 minutes in four steps (Home, Story, Try, My work), wit
 **The plan's cell:** joining letters; short vowels; family words. The learner labels a simple picture.
 **Retrieval from Grade 1:** sounds, isolated letters, greetings. **Left to Grade 3:** long vowels, pronouns, classroom phrases, a two-line introduction.
 
-**Care.** No recitation or letter sound is played, and no Arabic teacher has checked the language. Family words are shown with labelled boxes or belongings, never pictures of people. Letter names follow those of the Grade 1 Arabic map.
+**Care.** No recitation or letter sound is played, and no Arabic teacher has checked the language. Family words are shown with labelled boxes or belongings, never pictures of people. Letter names are those of the Grade 1 Arabic map (the second ta is "ta (emphatic)", the second ha is "ha (soft)").
 
 ## Anchors
 

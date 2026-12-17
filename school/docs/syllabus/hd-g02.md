@@ -9,7 +9,7 @@ to. Each lesson is 5 to 8 minutes in four steps (Home, Story, Try, My work), wit
 **Course title:** "Hadith 2: Listen, greet and share". **Short title:** Listen, greet and share.
 
 **The plan's cell:** listening carefully; greetings; caring for neighbours. The learner matches a teaching to two scenes.
-**Retrieval from Grade 1:** what a reported teaching is, kindness, good words. **Left to Grade 3:** the narrator and the words apart, intention, helping, and marking who reported.
+**Retrieval from Grade 1:** what a reported teaching is, kindness, good words (Grade 1 met B12, B6018, the soup report and passing news on; Grade 2 gives each a fuller topic of its own). **Left to Grade 3:** the narrator and the words apart, intention, helping, and marking who reported.
 
 **Care.** No report is quoted in translation; each is told in the school's own words. No greeting task sends a child to a stranger: greeting is with or near a trusted adult. No report about punishment is used.
 
@@ -43,7 +43,7 @@ Reports, Sahih al-Bukhari or Sahih Muslim only: B12, B95, B5049, B6018, B6017, B
 | 7 | Can we change the words? | Choose the unchanged message | B95 |
 | 8 | What if you are not sure? | Choose asking again | B95 |
 
-**Investigation (with a grown-up, 10 minutes):** a small whisper game with picture cards. **Check:** A and B, picture or short-phrase choices.
+**Investigation (with a grown-up, 10 minutes):** pass a picture-card message to a grown-up and check it together. **Check:** A and B, picture or short-phrase choices.
 **Likely error:** thinking adding a detail helps.
 **Repair:** a careful teller adds nothing.
 

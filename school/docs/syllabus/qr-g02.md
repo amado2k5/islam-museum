@@ -11,7 +11,7 @@ to. Each lesson is 5 to 8 minutes in four steps (Home, Story, Try, My work), wit
 **The plan's cell:** letter families; al-Falaq and al-Nas; review al-Fatihah. The learner follows a line and tells its message.
 **Retrieval from Grade 1:** listening etiquette, al-Fatihah, al-Ikhlas. **Left to Grade 3:** short vowels and length in depth, al-Kawthar, al-Ma'un.
 
-**Care.** The school plays no recitation and cannot check how a child sounds: an adult or teacher recites. The harms in al-Falaq are said only as plainly as the passage does, and no dark or frightening picture is drawn. Letter names follow those on the Grade 1 maps.
+**Care.** The school plays no recitation and cannot check how a child sounds: an adult or teacher recites. The harms in al-Falaq are said only as plainly as the passage does, and no dark or frightening picture is drawn. Letter names are those of the Grade 1 Arabic map (the second ta is "ta (emphatic)", the second ha is "ha (soft)").
 
 ## Anchors
 
