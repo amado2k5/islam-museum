@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: حصار إغر سنة 1596م بين قوات محمد الثالث وحامية إغر; معركة سمرقند سنة 1598م بين الدولة الشيبانية والجيش الصفوي; معركة تسيتساموري سنة 1615م بين الدولة الصفوية ومملكة كاخيتي; فتح سورابايا الماتارامي سنة 1614م بين سلطنة ماتارام ودوقية سورابايا. Record regions for geographic spread: anatolia-balkans, persia-central-asia, southeast-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
