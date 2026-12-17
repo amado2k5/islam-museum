@@ -1,0 +1,263 @@
+id: is-g02.u4
+number: 4
+slug: unit-4
+title: Washing to pray
+question: How do many Muslims get ready to pray?
+intro: Before prayer, many Muslims wash. It is called wudu.
+lessons:
+- is-g02.u4.l13
+- is-g02.u4.l14
+- is-g02.u4.l15
+- is-g02.u4.l16
+likely_error: Thinking there is one order every family must copy exactly.
+repair: Many Muslims follow this order. Ask a grown-up.
+summary_points:
+- Wudu gets a person ready to pray.
+- Many wash hands first and feet last.
+- Water and a towel help.
+- Small details can differ.
+key_visual: is-g02-water-jug
+handout:
+  title: Step cards
+  task: Lay four water cards on a table in order.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u4.inv
+  title: Order the cards
+  minutes: 10
+  brief: Make step cards and order them.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina and her mother draw water drops.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the cards in order.
+      items:
+      - id: i1
+        text: Hands
+      - id: i2
+        text: Face
+      - id: i3
+        text: Arms
+      - id: i4
+        text: Feet
+      orders:
+      - - i1
+        - i2
+        - i3
+        - i4
+      why: Hands, face, arms, feet.
+      hint: Hands first.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: They set out a jug and towel.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What do you need to wash?
+      options:
+      - id: a
+        text: Clean water.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A drum.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Wet.
+  product: Four step cards in order.
+  self_check:
+  - I drew drops.
+  - I put hands first.
+  - I put feet last.
+  paper: Draw four cards and number them.
+checks:
+  a:
+    id: is-g02.u4.ca
+    title: Check A
+    items:
+    - id: is-g02.u4.ca.1
+      goal: is-g02.u4.o1
+      kind: recall
+      rationale: Checks say that washing gets a person ready to pray.
+      type: choice
+      prompt: What is the washing before prayer called?
+      options:
+      - id: a
+        text: Wudu.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A nap.
+        feedback: No.
+      - id: c
+        text: Lunch.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Water.
+    - id: is-g02.u4.ca.2
+      goal: is-g02.u4.o2
+      kind: meaning
+      rationale: Checks put four washing steps in order.
+      type: choice
+      prompt: Which comes last in our strip?
+      options:
+      - id: a
+        text: Feet.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Hands.
+        feedback: Hands come first.
+      - id: c
+        text: Face.
+        feedback: Face is early.
+      unsure: That is fine. Look at the pictures again.
+      hint: The end of the strip.
+    - id: is-g02.u4.ca.3
+      goal: is-g02.u4.o3
+      kind: source
+      rationale: Checks choose water, a cup and a towel.
+      show: h:bukhari-159
+      type: choice
+      prompt: In the report, what did Uthman use to wash?
+      options:
+      - id: a
+        text: Water.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sand toys.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the tumbler.
+    - id: is-g02.u4.ca.4
+      goal: is-g02.u4.o4
+      kind: apply
+      rationale: Checks say that small details of washing can differ.
+      type: choice
+      prompt: A friend washes another way. What helps?
+      options:
+      - id: a
+        text: Be kind and ask your family.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say they are wrong.
+        feedback: Not kind.
+      unsure: That is fine. Look at the pictures again.
+      hint: Kind first.
+    - id: is-g02.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: The tap runs a long time. What helps?
+      options:
+      - id: a
+        text: Close it with a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Splash it.
+        feedback: Saves no water.
+      unsure: That is fine. Look at the pictures again.
+      hint: Water is a gift.
+  b:
+    id: is-g02.u4.cb
+    title: Check B
+    items:
+    - id: is-g02.u4.cb.1
+      goal: is-g02.u4.o1
+      kind: recall
+      rationale: Checks say that washing gets a person ready to pray.
+      type: choice
+      prompt: Why do Muslims do wudu?
+      options:
+      - id: a
+        text: To get ready to pray.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To go to sleep.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Before prayer.
+    - id: is-g02.u4.cb.2
+      goal: is-g02.u4.o2
+      kind: meaning
+      rationale: Checks put four washing steps in order.
+      type: choice
+      prompt: Which comes first in our strip?
+      options:
+      - id: a
+        text: Hands.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Feet.
+        feedback: Feet are last.
+      unsure: That is fine. Look at the pictures again.
+      hint: The start.
+    - id: is-g02.u4.cb.3
+      goal: is-g02.u4.o3
+      kind: source
+      rationale: Checks choose water, a cup and a towel.
+      show: h:bukhari-159
+      type: choice
+      prompt: What does this report show a man doing?
+      options:
+      - id: a
+        text: Washing for prayer.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Riding a boat.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the tumbler.
+    - id: is-g02.u4.cb.4
+      goal: is-g02.u4.o4
+      kind: apply
+      rationale: Checks say that small details of washing can differ.
+      type: choice
+      prompt: What helps you dry after washing?
+      options:
+      - id: a
+        text: A towel.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A toy car.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Soft cloth.
+    - id: is-g02.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A step is wet. What helps?
+      options:
+      - id: a
+        text: Walk slowly and tell a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Run and slide.
+        feedback: That is not safe.
+      unsure: That is fine. Look at the pictures again.
+      hint: Be safe.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

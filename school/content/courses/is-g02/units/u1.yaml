@@ -1,0 +1,269 @@
+id: is-g02.u1
+number: 1
+slug: unit-1
+title: Believing in Allah
+question: What do Muslims believe about Allah?
+intro: Muslims believe in Allah. They do not see Him or draw Him. Kind actions can follow.
+lessons:
+- is-g02.u1.l1
+- is-g02.u1.l2
+- is-g02.u1.l3
+- is-g02.u1.l4
+likely_error: Thinking Muslims must picture Allah.
+repair: Muslims do not draw or picture Allah.
+summary_points:
+- Muslims believe in Allah.
+- Allah is One.
+- Muslims believe without seeing Him.
+- Kind actions can follow believing.
+key_visual: is-g02-sunrise
+handout:
+  title: Three glad things
+  task: Walk with a grown-up. Point at three good things. Say thank you.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u1.inv
+  title: The glad walk
+  minutes: 10
+  brief: Walk and find three things to be glad about.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami walks with his grandfather.
+    - type: sort
+      id: act1
+      evidence: guided
+      prompt: Sort the things.
+      categories:
+      - id: nat
+        label: From nature
+      - id: made
+        label: Made by people
+      items:
+      - id: i1
+        text: A tree
+        category: nat
+        feedback: Yes. A tree grows.
+      - id: i2
+        text: A toy car
+        category: made
+        feedback: Yes. People make cars.
+      - id: i3
+        text: A flower
+        category: nat
+        feedback: Yes. Flowers grow.
+      hint: Did people build it?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: They say thank you for each one.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What can Sami say?
+      options:
+      - id: a
+        text: Thank you, Allah.
+        correct: true
+        feedback: Yes. A glad word.
+      - id: b
+        text: Nothing is good.
+        feedback: There is much to be glad about.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of thanks.
+  product: A drawing of three glad things.
+  self_check:
+  - I found three things.
+  - I said thank you.
+  - I did not draw Allah.
+  paper: Draw three glad things on paper.
+checks:
+  a:
+    id: is-g02.u1.ca
+    title: Check A
+    items:
+    - id: is-g02.u1.ca.1
+      goal: is-g02.u1.o1
+      kind: recall
+      rationale: Checks say that Muslims believe in Allah.
+      type: choice
+      prompt: Who do Muslims believe in?
+      options:
+      - id: a
+        text: Allah.
+        correct: true
+        feedback: Yes. Allah.
+      - id: b
+        text: A lamp.
+        feedback: A lamp is a thing.
+      - id: c
+        text: A toy.
+        feedback: A toy is a thing.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the sunrise.
+    - id: is-g02.u1.ca.2
+      goal: is-g02.u1.o2
+      kind: meaning
+      rationale: Checks say that Muslims believe in Allah without seeing Him.
+      type: choice
+      prompt: Do Muslims see Allah in this life?
+      options:
+      - id: a
+        text: No, but they believe.
+        correct: true
+        feedback: Yes. Without seeing.
+      - id: b
+        text: Yes, on a poster.
+        feedback: Muslims do not draw Him.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the wind.
+    - id: is-g02.u1.ca.3
+      goal: is-g02.u1.o3
+      kind: source
+      rationale: Checks match believing to a kind action.
+      show: q:64:13
+      type: choice
+      prompt: This verse says who is the only God?
+      options:
+      - id: a
+        text: Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The sun.
+        feedback: The verse says Allah.
+      - id: c
+        text: A cloud.
+        feedback: The verse says Allah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the verse.
+    - id: is-g02.u1.ca.4
+      goal: is-g02.u1.o4
+      kind: apply
+      rationale: Checks point to places where Muslims remember Allah.
+      type: choice
+      prompt: You see a garden. What could a Muslim do?
+      options:
+      - id: a
+        text: Say a quiet thank you to Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Draw Allah there.
+        feedback: No pictures of Allah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Sami.
+    - id: is-g02.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend asks for a picture of Allah. What do you say?
+      options:
+      - id: a
+        text: Muslims do not draw Him.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Here is a red one.
+        feedback: No pictures of Allah.
+      unsure: That is fine. Look at the pictures again.
+      hint: No pictures.
+  b:
+    id: is-g02.u1.cb
+    title: Check B
+    items:
+    - id: is-g02.u1.cb.1
+      goal: is-g02.u1.o1
+      kind: recall
+      rationale: Checks say that Muslims believe in Allah.
+      type: choice
+      prompt: How many is Allah?
+      options:
+      - id: a
+        text: One.
+        correct: true
+        feedback: Yes. Allah is One.
+      - id: b
+        text: Many.
+        feedback: Allah is One.
+      - id: c
+        text: Ten.
+        feedback: Allah is One.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the grandmother.
+    - id: is-g02.u1.cb.2
+      goal: is-g02.u1.o2
+      kind: meaning
+      rationale: Checks say that Muslims believe in Allah without seeing Him.
+      type: choice
+      prompt: What can you not see but know about?
+      options:
+      - id: a
+        text: The wind.
+        correct: true
+        feedback: Yes. Leaves show it.
+      - id: b
+        text: The table.
+        feedback: You can see it.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at leaves.
+    - id: is-g02.u1.cb.3
+      goal: is-g02.u1.o3
+      kind: source
+      rationale: Checks match believing to a kind action.
+      show: q:64:13
+      type: choice
+      prompt: This verse says believers should do what?
+      options:
+      - id: a
+        text: Trust Allah.
+        correct: true
+        feedback: Yes. Trust.
+      - id: b
+        text: Hide away.
+        feedback: The verse says trust.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the end.
+    - id: is-g02.u1.cb.4
+      goal: is-g02.u1.o4
+      kind: apply
+      rationale: Checks point to places where Muslims remember Allah.
+      type: choice
+      prompt: A boy helps a small child. What could show?
+      options:
+      - id: a
+        text: Kindness that follows belief.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: That he wants to break things.
+        feedback: Helping is kind.
+      unsure: That is fine. Look at the pictures again.
+      hint: Actions show care.
+    - id: is-g02.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: At breakfast, what can a Muslim do?
+      options:
+      - id: a
+        text: Say a quiet thank you to Allah.
+        correct: true
+        feedback: Yes. Any time.
+      - id: b
+        text: Wait until night.
+        feedback: Any time is fine.
+      unsure: That is fine. Look at the pictures again.
+      hint: Any time.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

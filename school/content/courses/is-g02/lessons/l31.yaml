@@ -1,0 +1,165 @@
+id: is-g02.u8.l31
+unit: is-g02.u8
+number: 31
+slug: what-to-share
+title: Things to share
+question: What can you share with others?
+outcome:
+  id: is-g02.u8.o3
+  can: choose something kind to share
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-1902
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which can you share today?
+    options:
+    - id: a
+      text: A kind word.
+      correct: true
+      feedback: Yes. A kind word is free.
+    - id: b
+      text: Nothing at all.
+      feedback: There is always something kind.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of words.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Sharing is not only food.
+
+
+      Time can be a gift.
+
+
+      Help can be a gift.
+
+
+      Omar reads to his small brother.
+
+
+      He lends him a toy.
+
+
+      Both of them smile.
+
+
+      Omar''s brother is too small to read.
+
+
+      Omar points at each picture.
+
+
+      He makes funny animal sounds.
+
+
+      The baby claps his hands.
+
+
+      Then Omar lends his red car.
+
+
+      No money is spent.
+
+
+      Both brothers are glad.'
+  - type: example
+    title: Watch how
+    setup: Watch what Omar shares.
+    moves:
+    - label: Time
+      text: He reads a book.
+    - label: Toy
+      text: He lends a toy.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-1902
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the gifts.
+    categories:
+    - id: thing
+      label: A thing
+    - id: kind
+      label: A kind act
+    items:
+    - id: i1
+      text: A toy
+      category: thing
+      feedback: Yes. You can hold it.
+    - id: i2
+      text: Helping tidy
+      category: kind
+      feedback: Yes. It is an act.
+    - id: i3
+      text: A date
+      category: thing
+      feedback: Yes. You can hold it.
+    hint: Can you hold it?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend is sad. What can you share?
+    options:
+    - id: a
+      text: Your time and a kind word.
+      correct: true
+      feedback: Yes. That is a gift.
+    - id: b
+      text: A mean joke.
+      feedback: That hurts.
+    - id: c
+      text: Nothing, ever.
+      feedback: A word is easy to give.
+    unsure: That is fine. Look at the pictures again.
+    hint: Kind words are gifts.
+    retry:
+      prompt: You have no money. Can you still give?
+      options:
+      - id: a
+        text: Yes, with help and kindness.
+        correct: true
+        feedback: Yes. Time and help count.
+      - id: b
+        text: No, never.
+        feedback: Kind acts are gifts too.
+      - id: c
+        text: Only if you buy a toy.
+        feedback: Giving needs no money.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Give one kind word today.
+recall:
+- id: is-g02.u8.l31.r1
+  q: Name a gift that costs nothing.
+  a: Time, help or a kind word.
+- id: is-g02.u8.l31.r2
+  q: What did Omar give?
+  a: Time and a toy.
+paper:
+  title: Gift tags
+  text: 'Draw two tags: a thing and a kind act.'

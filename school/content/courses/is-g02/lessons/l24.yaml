@@ -1,0 +1,174 @@
+id: is-g02.u6.l24
+unit: is-g02.u6
+number: 24
+slug: quiet-helpers
+title: Helping others pray
+question: How can we help others pray quietly?
+outcome:
+  id: is-g02.u6.o4
+  can: choose a quiet kind action
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:20:14
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Someone is praying. What helps?
+    options:
+    - id: a
+      text: Whisper or wait.
+      correct: true
+      feedback: Yes. Stay quiet.
+    - id: b
+      text: Bang a drum.
+      feedback: That disturbs.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of quiet.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Grandma is praying.
+
+
+      Lina wants to show her drawing.
+
+
+      She waits at the door.
+
+
+      She does not shout.
+
+
+      When grandma finishes, Lina shows it.
+
+
+      Grandma hugs her.
+
+
+      Lina holds her drawing tight.
+
+
+      It is a picture of a garden.
+
+
+      She wants to show it now.
+
+
+      Instead she counts slowly to twenty.
+
+
+      Grandma finishes and turns.
+
+
+      Lina shows the garden.
+
+
+      "How pretty," says Grandma.
+
+
+      Lina feels warm and happy inside.
+
+
+      Waiting was a kind thing to do.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina waits.
+    moves:
+    - label: Wait
+      text: She stays at the door.
+    - label: Share
+      text: After prayer she shows it.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:20:14
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the sounds.
+    categories:
+    - id: quiet
+      label: Quiet
+    - id: loud
+      label: Loud
+    items:
+    - id: i1
+      text: A whisper
+      category: quiet
+      feedback: Yes. It is soft.
+    - id: i2
+      text: A drum
+      category: loud
+      feedback: Yes. That is loud.
+    - id: i3
+      text: Waiting at the door
+      category: quiet
+      feedback: Yes. That is quiet.
+    hint: Would it wake a baby?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You want to ask a question. Grandpa is praying. What do you do?
+    options:
+    - id: a
+      text: Wait until he finishes.
+      correct: true
+      feedback: Yes. That is kind.
+    - id: b
+      text: Pull his sleeve hard.
+      feedback: That disturbs him.
+    - id: c
+      text: Shout your question.
+      feedback: Shouting disturbs.
+    unsure: That is fine. Look at the pictures again.
+    hint: Be patient.
+    retry:
+      prompt: Your baby sister cries near prayer. What helps?
+      options:
+      - id: a
+        text: Tell a grown-up softly.
+        correct: true
+        feedback: Yes. Get help softly.
+      - id: b
+        text: Shake a rattle loudly.
+        feedback: That is loud.
+      - id: c
+        text: Cover her face.
+        feedback: Never cover a face. Get help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Practise waiting quietly for one minute.
+  - type: safety
+    title: Stay safe
+    text: If a baby needs help, call a grown-up at once.
+recall:
+- id: is-g02.u6.l24.r1
+  q: What can you do while someone prays?
+  a: Wait quietly.
+- id: is-g02.u6.l24.r2
+  q: What did Lina do?
+  a: She waited at the door.
+paper:
+  title: Waiting picture
+  text: Draw a closed door and a small drawing.

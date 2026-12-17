@@ -1,0 +1,159 @@
+id: is-g02.u7.l25
+unit: is-g02.u7
+number: 25
+slug: month-of-ramadan
+title: A special month
+question: What is Ramadan?
+outcome:
+  id: is-g02.u7.o1
+  can: say that Ramadan is a month Muslims honour
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:2:185
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the lantern. What might it mark?
+    options:
+    - id: a
+      text: A special time.
+      correct: true
+      feedback: Yes. A special month.
+    - id: b
+      text: Only a lamp.
+      feedback: It can mark a special time.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of a month.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A year has months.
+
+
+      One month is called Ramadan.
+
+
+      Muslims honour it.
+
+
+      The Qur''an was sent down in it.
+
+
+      Families greet each other.
+
+
+      It is a time to be kind.
+
+
+      The new month begins.
+
+
+      Sami''s family says, "Ramadan has come."
+
+
+      They hang a small lantern.
+
+
+      Some neighbours greet them.
+
+
+      Sami helps his mother cook.
+
+
+      He smells warm soup.
+
+
+      The house feels happy.'
+  - type: source
+    ref: q:2:185
+    teach_heading: What it says
+    teach: This verse says the Qur'an was sent down in Ramadan.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami names the month.
+    moves:
+    - label: Name
+      text: Sami says Ramadan.
+    - label: Think
+      text: It is special to Muslims.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What is Ramadan?
+    options:
+    - id: a
+      text: A month.
+      correct: true
+      feedback: Yes. A special month.
+    - id: b
+      text: A day.
+      feedback: It is longer than a day.
+    - id: c
+      text: A food.
+      feedback: No. It is a month.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of a calendar.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks why Ramadan is special. What do you say?
+    options:
+    - id: a
+      text: The Qur'an was sent down then.
+      correct: true
+      feedback: Yes. The verse says so.
+    - id: b
+      text: It is when school ends.
+      feedback: That is not why.
+    - id: c
+      text: It has the most toys.
+      feedback: No. It is about the Qur'an.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the verse.
+    retry:
+      prompt: A card says "Ramadan". What is it?
+      options:
+      - id: a
+        text: A month Muslims honour.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A kind of fruit.
+        feedback: No. It is a month.
+      - id: c
+        text: A small toy.
+        feedback: No. It is a month.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Ramadan is a special month."
+recall:
+- id: is-g02.u7.l25.r1
+  q: What is Ramadan?
+  a: A month Muslims honour.
+- id: is-g02.u7.l25.r2
+  q: What was sent down in it?
+  a: The Qur'an.
+paper:
+  title: Lantern drawing
+  text: Draw a lantern and a thin moon.

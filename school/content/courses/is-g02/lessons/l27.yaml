@@ -1,0 +1,159 @@
+id: is-g02.u7.l27
+unit: is-g02.u7
+number: 27
+slug: quran-came-down
+title: The Qur'an and Ramadan
+question: What came down in Ramadan?
+outcome:
+  id: is-g02.u7.o3
+  can: say the Qur'an came down in Ramadan
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:2:185
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the closed book. How do we treat it?
+    options:
+    - id: a
+      text: Carefully.
+      correct: true
+      feedback: Yes. With care.
+    - id: b
+      text: Toss it around.
+      feedback: We treat it with care.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of special things.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'The Qur''an is the holy book of Muslims.
+
+
+      It was sent down in Ramadan.
+
+
+      It guides people.
+
+
+      Many Muslims read it then.
+
+
+      Families may listen together.
+
+
+      Omar listens quietly.
+
+
+      The book sits on a wooden stand.
+
+
+      Its cover is plain and green.
+
+
+      Grandma washes before she reads.
+
+
+      She reads with a soft voice.
+
+
+      Omar sits close and listens.
+
+
+      He does not touch the pages.
+
+
+      It is a quiet, special time.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar listens.
+    moves:
+    - label: Sit
+      text: He sits quietly.
+    - label: Listen
+      text: He hears the reciting.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:2:185
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did the verse say came down?
+    options:
+    - id: a
+      text: The Qur'an.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A boat.
+      feedback: No. The Qur'an.
+    - id: c
+      text: A lamp.
+      feedback: No. The Qur'an.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the holy book.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Grandma reads the Qur'an. What can you do?
+    options:
+    - id: a
+      text: Listen quietly.
+      correct: true
+      feedback: Yes. Listening is good.
+    - id: b
+      text: Bang a pot.
+      feedback: That disturbs her.
+    - id: c
+      text: Grab the book.
+      feedback: Never grab it.
+    unsure: That is fine. Look at the pictures again.
+    hint: Be calm.
+    retry:
+      prompt: You want to see the Qur'an. What is good?
+      options:
+      - id: a
+        text: Ask a grown-up first.
+        correct: true
+        feedback: Yes. Ask first.
+      - id: b
+        text: Draw on it.
+        feedback: Never draw on it.
+      - id: c
+        text: Drop it on the floor.
+        feedback: Keep it clean and safe.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "The Qur'an guides people."
+recall:
+- id: is-g02.u7.l27.r1
+  q: Which book came down in Ramadan?
+  a: The Qur'an.
+- id: is-g02.u7.l27.r2
+  q: What can you do when it is read?
+  a: Listen quietly.
+paper:
+  title: Quiet listening
+  text: Draw a closed book on a stand.

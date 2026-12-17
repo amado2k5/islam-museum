@@ -1,0 +1,158 @@
+id: is-g02.u1.l2
+unit: is-g02.u1
+number: 2
+slug: cannot-see
+title: Believing without seeing
+question: Can we see Allah?
+outcome:
+  id: is-g02.u1.o2
+  can: say that Muslims believe in Allah without seeing Him
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:64:13
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the closed box. Can you know something is inside?
+    options:
+    - id: a
+      text: Yes, sometimes you can know.
+      correct: true
+      feedback: Yes. We can believe without seeing.
+    - id: b
+      text: No, never without seeing.
+      feedback: Think of the wind. You cannot see it.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about wind.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Lina sits by the window.
+
+
+      Leaves are moving.
+
+
+      She cannot see the wind.
+
+
+      Muslims believe in Allah without seeing Him.
+
+
+      Muslims do not draw Him.
+
+
+      They say kind words and trust Him.
+
+
+      Lina can feel the wind on her cheek.
+
+
+      She can hear the leaves.
+
+
+      She still cannot see the wind.
+
+
+      Lina asks, "Is that like Allah?"
+
+
+      Her father says, "Allah is not like anything."
+
+
+      We believe in Him. We do not picture Him.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina thinks.
+    moves:
+    - label: She sees
+      text: The leaves move.
+    - label: She does not see
+      text: She does not see the wind.
+    - label: She says
+      text: Muslims believe without seeing Allah.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:64:13
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What do Muslims do about pictures of Allah?
+    options:
+    - id: a
+      text: They do not draw Him.
+      correct: true
+      feedback: Yes. Muslims do not draw Allah.
+    - id: b
+      text: They draw Him with crayons.
+      feedback: No. Muslims do not draw Allah.
+    - id: c
+      text: They paint Him on walls.
+      feedback: No. Muslims do not paint Him.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of what Lina heard.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A child wants to draw Allah. What is a kind reply?
+    options:
+    - id: a
+      text: We do not draw Him. Let us draw a tree.
+      correct: true
+      feedback: Yes. That is kind and clear.
+    - id: b
+      text: Draw Him with a big hat.
+      feedback: Muslims do not draw Allah.
+    - id: c
+      text: Shout at the child.
+      feedback: Shouting is not kind.
+    unsure: That is fine. Look at the pictures again.
+    hint: Be kind and clear.
+    retry:
+      prompt: A child asks, "Where is His picture?" What do you say?
+      options:
+      - id: a
+        text: Muslims do not make one.
+        correct: true
+        feedback: Yes. Muslims believe without pictures.
+      - id: b
+        text: It is on a poster.
+        feedback: No. There is no picture.
+      - id: c
+        text: I will make one now.
+        feedback: No. Muslims do not draw Allah.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell your grown-up, "We believe without seeing."
+recall:
+- id: is-g02.u1.l2.r1
+  q: Do Muslims see Allah in this life?
+  a: No. They believe without seeing.
+- id: is-g02.u1.l2.r2
+  q: Do Muslims draw Allah?
+  a: No.
+paper:
+  title: Draw what you can see
+  text: Draw a tree or a garden you like. Do not draw Allah.

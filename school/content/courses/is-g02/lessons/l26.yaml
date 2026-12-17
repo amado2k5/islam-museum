@@ -1,0 +1,170 @@
+id: is-g02.u7.l26
+unit: is-g02.u7
+number: 26
+slug: thin-moon
+title: The thin new moon
+question: How do Muslims know the month starts?
+outcome:
+  id: is-g02.u7.o2
+  can: match the thin moon to the start of the month
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: crescent
+  term: crescent
+  plain: a thin curved moon
+sources:
+- h:bukhari-1909
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which moon is thin?
+    options:
+    - id: a
+      text: The thin curved moon.
+      correct: true
+      feedback: Yes. A crescent.
+    - id: b
+      text: The round full moon.
+      feedback: That is round.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at the shape.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'The moon changes its shape.
+
+
+      At the start it is thin.
+
+
+      We call it a crescent.
+
+
+      Muslims watch for it.
+
+
+      Then Ramadan begins.
+
+
+      Sami looks with his father.
+
+
+      Sami and his father step outside.
+
+
+      The sky is dark blue.
+
+
+      Low down there is a thin curve.
+
+
+      "Look," says his father.
+
+
+      Sami points and smiles.
+
+
+      Each night the moon grows bigger.
+
+
+      Then it becomes round.
+
+
+      They say a happy greeting.
+
+
+      Ramadan has begun for them.'
+  - type: gloss
+    term: crescent
+  - type: example
+    title: Watch how
+    setup: Watch the moon grow.
+    moves:
+    - label: Start
+      text: A thin curve.
+    - label: Later
+      text: It grows round.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-1909
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the moons in order.
+    items:
+    - id: i1
+      text: A thin curve
+    - id: i2
+      text: Half a circle
+    - id: i3
+      text: A full circle
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: The moon grows from thin to round.
+    hint: Start with the thinnest.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which moon means a new month may start?
+    options:
+    - id: a
+      text: The thin crescent.
+      correct: true
+      feedback: Yes. The new moon.
+    - id: b
+      text: The full round moon.
+      feedback: That is the middle.
+    - id: c
+      text: No moon at all, ever.
+      feedback: We look for the thin moon.
+    unsure: That is fine. Look at the pictures again.
+    hint: Thin curve.
+    retry:
+      prompt: A card shows a thin curve. What is it?
+      options:
+      - id: a
+        text: A crescent moon.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A full moon.
+        feedback: A full moon is round.
+      - id: c
+        text: A bright sun.
+        feedback: The sun is not thin.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "A crescent is a thin moon."
+recall:
+- id: is-g02.u7.l26.r1
+  q: What is a crescent?
+  a: A thin curved moon.
+- id: is-g02.u7.l26.r2
+  q: What do Muslims watch for?
+  a: The thin new moon.
+paper:
+  title: Moon shapes
+  text: Draw a thin, half and full moon.

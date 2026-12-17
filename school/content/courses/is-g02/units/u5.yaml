@@ -1,0 +1,260 @@
+id: is-g02.u5
+number: 5
+slug: unit-5
+title: Five times a day
+question: When do Muslims pray?
+intro: Muslims pray five times a day. The sun helps us see the times.
+lessons:
+- is-g02.u5.l17
+- is-g02.u5.l18
+- is-g02.u5.l19
+- is-g02.u5.l20
+likely_error: Thinking all prayers happen at the same time.
+repair: Each has its own time of day.
+summary_points:
+- There are five daily prayers.
+- Fajr comes at dawn.
+- Dhuhr and Asr come in the day.
+- Maghrib and Isha come at sunset and night.
+key_visual: is-g02-day-wheel
+handout:
+  title: Sun wheel
+  task: Draw five suns in a circle with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u5.inv
+  title: A paper sun wheel
+  minutes: 10
+  brief: Make a wheel of five times.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami cuts a paper circle.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the day in order.
+      items:
+      - id: i1
+        text: Dawn
+      - id: i2
+        text: Midday
+      - id: i3
+        text: Sunset
+      - id: i4
+        text: Night
+      orders:
+      - - i1
+        - i2
+        - i3
+        - i4
+      why: Dawn, midday, sunset, night.
+      hint: Follow the sun.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He puts a card on each time.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which card is for dawn?
+      options:
+      - id: a
+        text: Fajr.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Isha.
+        feedback: Isha is at night.
+      unsure: That is fine. Look at the pictures again.
+      hint: Early light.
+  product: A day wheel with five cards.
+  self_check:
+  - I drew the sun places.
+  - I named Fajr first.
+  - I named Isha last.
+  paper: Make the wheel on paper.
+checks:
+  a:
+    id: is-g02.u5.ca
+    title: Check A
+    items:
+    - id: is-g02.u5.ca.1
+      goal: is-g02.u5.o1
+      kind: recall
+      rationale: Checks count five stops across a day.
+      type: choice
+      prompt: How many daily prayers are there?
+      options:
+      - id: a
+        text: Five.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Two.
+        feedback: Count again.
+      - id: c
+        text: One.
+        feedback: Count again.
+      unsure: That is fine. Look at the pictures again.
+      hint: One hand.
+    - id: is-g02.u5.ca.2
+      goal: is-g02.u5.o2
+      kind: meaning
+      rationale: Checks place the dawn card on the day wheel.
+      type: choice
+      prompt: When is Fajr?
+      options:
+      - id: a
+        text: At dawn.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At night.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Early.
+    - id: is-g02.u5.ca.3
+      goal: is-g02.u5.o3
+      kind: source
+      rationale: Checks place the midday and afternoon cards.
+      show: q:30:17-18
+      type: choice
+      prompt: When does this verse speak of praise?
+      options:
+      - id: a
+        text: Night, morning, afternoon, noon.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only on holidays.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the times.
+    - id: is-g02.u5.ca.4
+      goal: is-g02.u5.o4
+      kind: apply
+      rationale: Checks place the sunset and night cards.
+      type: choice
+      prompt: The sun is low and going down. Which prayer?
+      options:
+      - id: a
+        text: Maghrib.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Fajr.
+        feedback: Fajr is at dawn.
+      unsure: That is fine. Look at the pictures again.
+      hint: Evening.
+    - id: is-g02.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend says all prayers are at once. What helps?
+      options:
+      - id: a
+        text: Show the five times.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Agree with them.
+        feedback: Each has its time.
+      unsure: That is fine. Look at the pictures again.
+      hint: Count five.
+  b:
+    id: is-g02.u5.cb
+    title: Check B
+    items:
+    - id: is-g02.u5.cb.1
+      goal: is-g02.u5.o1
+      kind: recall
+      rationale: Checks count five stops across a day.
+      type: choice
+      prompt: Which is the last daily prayer?
+      options:
+      - id: a
+        text: Isha.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Fajr.
+        feedback: Fajr is first.
+      unsure: That is fine. Look at the pictures again.
+      hint: At night.
+    - id: is-g02.u5.cb.2
+      goal: is-g02.u5.o2
+      kind: meaning
+      rationale: Checks place the dawn card on the day wheel.
+      type: choice
+      prompt: Which comes after midday?
+      options:
+      - id: a
+        text: Asr.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Fajr.
+        feedback: Fajr comes first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Lower sun.
+    - id: is-g02.u5.cb.3
+      goal: is-g02.u5.o3
+      kind: source
+      rationale: Checks place the midday and afternoon cards.
+      show: q:17:78
+      type: choice
+      prompt: What does this verse speak of at dawn?
+      options:
+      - id: a
+        text: Reciting and prayer.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Eating fruit.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to dawn.
+    - id: is-g02.u5.cb.4
+      goal: is-g02.u5.o4
+      kind: apply
+      rationale: Checks place the sunset and night cards.
+      type: choice
+      prompt: The sun is high at lunch. Which prayer?
+      options:
+      - id: a
+        text: Dhuhr.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Isha.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Noon.
+    - id: is-g02.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: 'A card with three suns: what is missing?'
+      options:
+      - id: a
+        text: Two more times.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Nothing.
+        feedback: There are five.
+      unsure: That is fine. Look at the pictures again.
+      hint: Count to five.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

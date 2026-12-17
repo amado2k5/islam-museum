@@ -1,0 +1,161 @@
+id: is-g02.u3.l12
+unit: is-g02.u3
+number: 12
+slug: clean-hands-kind
+title: Clean hands are kind
+question: Why are clean hands kind?
+outcome:
+  id: is-g02.u3.o4
+  can: choose the time to wash before food
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:muslim-223
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Food is ready. What comes first?
+    options:
+    - id: a
+      text: Wash your hands.
+      correct: true
+      feedback: Yes. Wash before food.
+    - id: b
+      text: Grab the bread.
+      feedback: Wash your hands first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of germs.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Tiny germs can sit on hands.
+
+
+      We cannot see them.
+
+
+      Washing helps to send them away.
+
+
+      Clean hands keep food clean.
+
+
+      So family and friends stay well.
+
+
+      That is a kind thing to do.
+
+
+      Sami plays outside all morning.
+
+
+      His hands get dusty.
+
+
+      Lunch is soup and bread.
+
+
+      He goes to the tap first.
+
+
+      He rubs soap between his fingers.
+
+
+      He counts to ten while washing.
+
+
+      Then he sits down to eat.'
+  - type: example
+    title: Watch how
+    setup: Watch how to wash.
+    moves:
+    - label: Wet
+      text: Put your hands in water.
+    - label: Soap
+      text: Rub with soap.
+    - label: Rinse
+      text: Wash the soap away.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-223
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the washing steps in order.
+    items:
+    - id: i1
+      text: Wet your hands
+    - id: i2
+      text: Rub with soap
+    - id: i3
+      text: Rinse and dry
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Water, then soap, then rinse and dry.
+    hint: Which comes first?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You played with the cat. Now snack time. What is kind?
+    options:
+    - id: a
+      text: Wash your hands first.
+      correct: true
+      feedback: Yes. That keeps food clean.
+    - id: b
+      text: Eat at once.
+      feedback: Wash first.
+    - id: c
+      text: Wipe hands on your shirt.
+      feedback: Water and soap work better.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of food.
+    retry:
+      prompt: You sneezed into your hand. What helps?
+      options:
+      - id: a
+        text: Wash your hands.
+        correct: true
+        feedback: Yes. It protects others.
+      - id: b
+        text: Touch the bread.
+        feedback: Germs go on the bread.
+      - id: c
+        text: Shake hands at once.
+        feedback: Wash first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the three washing steps.
+recall:
+- id: is-g02.u3.l12.r1
+  q: When do you wash?
+  a: Before food.
+- id: is-g02.u3.l12.r2
+  q: Why?
+  a: To keep food and friends clean.
+paper:
+  title: Washing strip
+  text: Draw three washing steps in boxes.

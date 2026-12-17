@@ -1,0 +1,257 @@
+id: is-g02.u6
+number: 6
+slug: unit-6
+title: What prayer is
+question: What is prayer for?
+intro: Prayer is remembering Allah. A quiet clean place helps.
+lessons:
+- is-g02.u6.l21
+- is-g02.u6.l22
+- is-g02.u6.l23
+- is-g02.u6.l24
+likely_error: Thinking prayer is only words.
+repair: It is remembering Allah.
+summary_points:
+- Muslims remember Allah in prayer.
+- The river story compares five washes to five prayers.
+- A clean quiet place helps.
+- We help by being quiet.
+key_visual: is-g02-prayer-mat
+handout:
+  title: Quiet corner
+  task: Make a corner tidy and quiet with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u6.inv
+  title: The quiet corner
+  minutes: 10
+  brief: Get one corner ready.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar wants a calm corner.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Sweep
+      - id: i2
+        text: Move toys
+      - id: i3
+        text: Lay a mat
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Sweep, move, then mat.
+      hint: Clean first.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Then he whispers.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What helps others pray?
+      options:
+      - id: a
+        text: Being quiet.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Banging a drum.
+        feedback: Too loud.
+      unsure: That is fine. Look at the pictures again.
+      hint: Quiet.
+  product: A tidy quiet corner.
+  self_check:
+  - It is clean.
+  - It is quiet.
+  - I waited kindly.
+  paper: Draw your quiet corner.
+checks:
+  a:
+    id: is-g02.u6.ca
+    title: Check A
+    items:
+    - id: is-g02.u6.ca.1
+      goal: is-g02.u6.o1
+      kind: recall
+      rationale: Checks choose that Muslims remember Allah in prayer.
+      type: choice
+      prompt: What do Muslims remember in prayer?
+      options:
+      - id: a
+        text: Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Toys.
+        feedback: No.
+      - id: c
+        text: Lunch.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: The verse.
+    - id: is-g02.u6.ca.2
+      goal: is-g02.u6.o2
+      kind: meaning
+      rationale: Checks retell the river story and match it to five prayers.
+      type: choice
+      prompt: Five washes in a river are like what?
+      options:
+      - id: a
+        text: Five daily prayers.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Five toys.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Count five.
+    - id: is-g02.u6.ca.3
+      goal: is-g02.u6.o3
+      kind: source
+      rationale: Checks choose a clean quiet place to pray.
+      show: h:bukhari-528
+      type: choice
+      prompt: What does the report say the person does five times?
+      options:
+      - id: a
+        text: Washes in a river.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sleeps in a boat.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Water at the door.
+    - id: is-g02.u6.ca.4
+      goal: is-g02.u6.o4
+      kind: apply
+      rationale: Checks choose a quiet kind action.
+      type: choice
+      prompt: What makes a spot ready?
+      options:
+      - id: a
+        text: Clean and quiet.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Muddy and loud.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Two words.
+    - id: is-g02.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Someone is praying. What helps?
+      options:
+      - id: a
+        text: Whisper or wait.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Shout.
+        feedback: Too loud.
+      unsure: That is fine. Look at the pictures again.
+      hint: Quiet.
+  b:
+    id: is-g02.u6.cb
+    title: Check B
+    items:
+    - id: is-g02.u6.cb.1
+      goal: is-g02.u6.o1
+      kind: recall
+      rationale: Checks choose that Muslims remember Allah in prayer.
+      type: choice
+      prompt: What is prayer for?
+      options:
+      - id: a
+        text: Remembering Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Winning games.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Remember.
+    - id: is-g02.u6.cb.2
+      goal: is-g02.u6.o2
+      kind: meaning
+      rationale: Checks retell the river story and match it to five prayers.
+      type: choice
+      prompt: Where is the river in the story?
+      options:
+      - id: a
+        text: By the door.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: In a box.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Picture it.
+    - id: is-g02.u6.cb.3
+      goal: is-g02.u6.o3
+      kind: source
+      rationale: Checks choose a clean quiet place to pray.
+      show: q:20:14
+      type: choice
+      prompt: This verse tells Musa to do what?
+      options:
+      - id: a
+        text: Worship and remember Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Build a boat.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Remember Me.
+    - id: is-g02.u6.cb.4
+      goal: is-g02.u6.o4
+      kind: apply
+      rationale: Checks choose a quiet kind action.
+      type: choice
+      prompt: Crumbs are on the floor. What first?
+      options:
+      - id: a
+        text: Clean them.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Cover them.
+        feedback: Clean first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Clean.
+    - id: is-g02.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Grandma prays. You have a picture to show. What?
+      options:
+      - id: a
+        text: Wait, then show it.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tug her sleeve.
+        feedback: Wait.
+      unsure: That is fine. Look at the pictures again.
+      hint: Be patient.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

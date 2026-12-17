@@ -1,0 +1,164 @@
+id: is-g02.u1.l1
+unit: is-g02.u1
+number: 1
+slug: we-believe
+title: We believe in Allah
+question: Who do Muslims believe in?
+outcome:
+  id: is-g02.u1.o1
+  can: say that Muslims believe in Allah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: believe
+  term: believe
+  plain: to hold that something is true
+sources:
+- q:64:13
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the sunrise. Who do Muslims thank and believe in?
+    options:
+    - id: a
+      text: Allah
+      correct: true
+      feedback: Yes. Muslims believe in Allah.
+    - id: b
+      text: A lamp
+      feedback: A lamp is a thing. Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the name Muslims say.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Sami looks out of the window.
+
+
+      The sun comes up.
+
+
+      His grandmother says, "Muslims believe in Allah."
+
+
+      Sami listens.
+
+
+      She says, "Allah is One."
+
+
+      Sami says it back.
+
+
+      Sami sees the trees wake up.
+
+
+      Birds begin to sing.
+
+
+      He thinks about the good morning.
+
+
+      Grandmother smiles at him.
+
+
+      Muslims believe in Allah every day.
+
+
+      Sami can say it again.
+
+
+      It is a happy thing to say.'
+  - type: source
+    ref: q:64:13
+    teach_heading: What it says
+    teach: This verse says Allah is the only God. Believers trust Him.
+  - type: gloss
+    term: believe
+  - type: example
+    title: Watch how
+    setup: Watch how Sami says it.
+    moves:
+    - label: First
+      text: Sami looks at the morning sky.
+    - label: Next
+      text: He says, "Muslims believe in Allah."
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which words did the grandmother say?
+    options:
+    - id: a
+      text: Muslims believe in Allah.
+      correct: true
+      feedback: Yes. Those are her words.
+    - id: b
+      text: Muslims believe in a lamp.
+      feedback: Listen to the story again.
+    - id: c
+      text: Muslims believe in nothing.
+      feedback: No. She said they believe in Allah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about the morning.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks, "Who do Muslims believe in?" What can you say?
+    options:
+    - id: a
+      text: Muslims believe in Allah.
+      correct: true
+      feedback: Yes. Short and true.
+    - id: b
+      text: Muslims believe in the sun.
+      feedback: The sun is a thing. It is not Allah.
+    - id: c
+      text: I will not say a word.
+      feedback: You can answer kindly.
+    unsure: That is fine. Look at the pictures again.
+    hint: Use the words from the story.
+    retry:
+      prompt: Your friend points at the sun. "Do Muslims pray to it?"
+      options:
+      - id: a
+        text: No. Muslims believe in Allah.
+        correct: true
+        feedback: Yes. The sun is not Allah.
+      - id: b
+        text: Yes, they pray to the sun.
+        feedback: No. Muslims worship Allah only.
+      - id: c
+        text: They pray to the lamp.
+        feedback: No. Muslims worship Allah only.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Muslims believe in Allah" to your grown-up.
+recall:
+- id: is-g02.u1.l1.r1
+  q: Who do Muslims believe in?
+  a: Muslims believe in Allah.
+- id: is-g02.u1.l1.r2
+  q: Is Allah one or many?
+  a: Allah is One.
+paper:
+  title: Draw the morning
+  text: Draw the sun coming up. Say, "Muslims believe in Allah."

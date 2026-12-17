@@ -1,0 +1,260 @@
+id: is-g02.u8
+number: 8
+slug: unit-8
+title: Evening and giving
+question: How is Ramadan a kind time?
+intro: At sunset families eat. Ramadan can be a time of giving.
+lessons:
+- is-g02.u8.l29
+- is-g02.u8.l30
+- is-g02.u8.l31
+- is-g02.u8.l32
+likely_error: Thinking giving needs money.
+repair: Time and help are gifts too.
+summary_points:
+- The meal comes after sunset.
+- Prophet Muhammad gave generously in Ramadan.
+- A small gift counts.
+- Time and help are gifts.
+key_visual: is-g02-food-basket
+handout:
+  title: Kind basket
+  task: Fill a basket with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u8.inv
+  title: A kind basket
+  minutes: 10
+  brief: Fill a basket and share it.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina and her mother find a basket.
+    - type: sort
+      id: act1
+      evidence: guided
+      prompt: Sort the gifts.
+      categories:
+      - id: thing
+        label: A thing
+      - id: act
+        label: A kind act
+      items:
+      - id: i1
+        text: Dates
+        category: thing
+        feedback: Yes.
+      - id: i2
+        text: Helping tidy
+        category: act
+        feedback: Yes.
+      - id: i3
+        text: Bread
+        category: thing
+        feedback: Yes.
+      hint: Can you hold it?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: They walk to a neighbour together.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What is safe at a door?
+      options:
+      - id: a
+        text: Go with a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Go alone.
+        feedback: Always together.
+      unsure: That is fine. Look at the pictures again.
+      hint: Safety.
+  product: A kind basket.
+  self_check:
+  - I chose a gift.
+  - I went with a grown-up.
+  - I said a kind word.
+  paper: Draw your basket.
+checks:
+  a:
+    id: is-g02.u8.ca
+    title: Check A
+    items:
+    - id: is-g02.u8.ca.1
+      goal: is-g02.u8.o1
+      kind: recall
+      rationale: Checks choose the evening meal.
+      type: choice
+      prompt: When is the evening meal in Ramadan?
+      options:
+      - id: a
+        text: After sunset.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At midday.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Evening.
+    - id: is-g02.u8.ca.2
+      goal: is-g02.u8.o2
+      kind: meaning
+      rationale: Checks retell that Prophet Muhammad gave generously in Ramadan.
+      type: choice
+      prompt: Which is a gift of kindness?
+      options:
+      - id: a
+        text: Helping to tidy.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Hiding food.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Help.
+    - id: is-g02.u8.ca.3
+      goal: is-g02.u8.o3
+      kind: source
+      rationale: Checks choose something kind to share.
+      show: h:bukhari-1902
+      type: choice
+      prompt: What does this report say Prophet Muhammad did in Ramadan?
+      options:
+      - id: a
+        text: Gave more.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Slept more.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Generous.
+    - id: is-g02.u8.ca.4
+      goal: is-g02.u8.o4
+      kind: apply
+      rationale: Checks put a day wheel together.
+      type: choice
+      prompt: You have no money. Can you give?
+      options:
+      - id: a
+        text: Yes, with time or help.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: No.
+        feedback: You can.
+      unsure: That is fine. Look at the pictures again.
+      hint: Help.
+    - id: is-g02.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend is sad. What can you share?
+      options:
+      - id: a
+        text: A kind word.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A mean joke.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Words.
+  b:
+    id: is-g02.u8.cb
+    title: Check B
+    items:
+    - id: is-g02.u8.cb.1
+      goal: is-g02.u8.o1
+      kind: recall
+      rationale: Checks choose the evening meal.
+      type: choice
+      prompt: What do many families eat at sunset?
+      options:
+      - id: a
+        text: Dates and water.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mud.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Sweet fruit.
+    - id: is-g02.u8.cb.2
+      goal: is-g02.u8.o2
+      kind: meaning
+      rationale: Checks retell that Prophet Muhammad gave generously in Ramadan.
+      type: choice
+      prompt: A day wheel starts where?
+      options:
+      - id: a
+        text: At dawn.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At night.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Morning.
+    - id: is-g02.u8.cb.3
+      goal: is-g02.u8.o3
+      kind: source
+      rationale: Checks choose something kind to share.
+      show: h:bukhari-1957
+      type: choice
+      prompt: What should people hurry to do at sunset?
+      options:
+      - id: a
+        text: Break their fast.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Hide the plate.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Food.
+    - id: is-g02.u8.cb.4
+      goal: is-g02.u8.o4
+      kind: apply
+      rationale: Checks put a day wheel together.
+      type: choice
+      prompt: Which shares something?
+      options:
+      - id: a
+        text: Passing a plate.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Grabbing all.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Pass.
+    - id: is-g02.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Where do you go with a gift?
+      options:
+      - id: a
+        text: To a door with a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Alone to a stranger.
+        feedback: Never alone.
+      unsure: That is fine. Look at the pictures again.
+      hint: With a grown-up.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

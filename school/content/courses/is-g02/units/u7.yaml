@@ -1,0 +1,257 @@
+id: is-g02.u7
+number: 7
+slug: unit-7
+title: Ramadan comes
+question: What is Ramadan?
+intro: Ramadan is a special month. The thin new moon helps mark it.
+lessons:
+- is-g02.u7.l25
+- is-g02.u7.l26
+- is-g02.u7.l27
+- is-g02.u7.l28
+likely_error: Thinking everyone must fast.
+repair: Some people do not fast. Ask a grown-up.
+summary_points:
+- Ramadan is a month.
+- A thin crescent marks its start.
+- The Qur'an came down in Ramadan.
+- Some people fast. Some do not.
+key_visual: is-g02-moon-crescent
+handout:
+  title: Moon drawing
+  task: Draw a thin, half and full moon.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u7.inv
+  title: The moon shapes
+  minutes: 10
+  brief: Draw three moon shapes and order them.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina watches the moon with her mother.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Order the moons.
+      items:
+      - id: i1
+        text: Thin curve
+      - id: i2
+        text: Half
+      - id: i3
+        text: Full
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Thin, half, full.
+      hint: Start thin.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: She draws a lantern too.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which moon is a new start?
+      options:
+      - id: a
+        text: The thin curve.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The full circle.
+        feedback: Round is later.
+      unsure: That is fine. Look at the pictures again.
+      hint: Thin.
+  product: A moon strip.
+  self_check:
+  - I drew three moons.
+  - I put thin first.
+  - I said crescent.
+  paper: Draw the moons in a row.
+checks:
+  a:
+    id: is-g02.u7.ca
+    title: Check A
+    items:
+    - id: is-g02.u7.ca.1
+      goal: is-g02.u7.o1
+      kind: recall
+      rationale: Checks say that Ramadan is a month Muslims honour.
+      type: choice
+      prompt: What is Ramadan?
+      options:
+      - id: a
+        text: A month Muslims honour.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A toy.
+        feedback: No.
+      - id: c
+        text: A fruit.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Months.
+    - id: is-g02.u7.ca.2
+      goal: is-g02.u7.o2
+      kind: meaning
+      rationale: Checks match the thin moon to the start of the month.
+      type: choice
+      prompt: Which moon is a crescent?
+      options:
+      - id: a
+        text: The thin curve.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The full circle.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Thin.
+    - id: is-g02.u7.ca.3
+      goal: is-g02.u7.o3
+      kind: source
+      rationale: Checks say the Qur'an came down in Ramadan.
+      show: q:2:185
+      type: choice
+      prompt: What does this verse say came down?
+      options:
+      - id: a
+        text: The Qur'an.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A boat.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Holy book.
+    - id: is-g02.u7.ca.4
+      goal: is-g02.u7.o4
+      kind: apply
+      rationale: Checks say many adults do not eat in daylight.
+      type: choice
+      prompt: Grandma reads the Qur'an. What helps?
+      options:
+      - id: a
+        text: Listen quietly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Bang pots.
+        feedback: Too loud.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen.
+    - id: is-g02.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend does not fast. What is kind?
+      options:
+      - id: a
+        text: Be kind, do not judge.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say they are bad.
+        feedback: Never.
+      unsure: That is fine. Look at the pictures again.
+      hint: Kindness.
+  b:
+    id: is-g02.u7.cb
+    title: Check B
+    items:
+    - id: is-g02.u7.cb.1
+      goal: is-g02.u7.o1
+      kind: recall
+      rationale: Checks say that Ramadan is a month Muslims honour.
+      type: choice
+      prompt: When might the month start?
+      options:
+      - id: a
+        text: When the thin moon shows.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: When it rains.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: The moon.
+    - id: is-g02.u7.cb.2
+      goal: is-g02.u7.o2
+      kind: meaning
+      rationale: Checks match the thin moon to the start of the month.
+      type: choice
+      prompt: What does fasting mean?
+      options:
+      - id: a
+        text: No food or drink in daylight.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: No toys all day.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Food.
+    - id: is-g02.u7.cb.3
+      goal: is-g02.u7.o3
+      kind: source
+      rationale: Checks say the Qur'an came down in Ramadan.
+      show: h:bukhari-1909
+      type: choice
+      prompt: What does the report ask people to watch for?
+      options:
+      - id: a
+        text: The new moon.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A kite.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Sky.
+    - id: is-g02.u7.cb.4
+      goal: is-g02.u7.o4
+      kind: apply
+      rationale: Checks say many adults do not eat in daylight.
+      type: choice
+      prompt: What do you do with the Qur'an?
+      options:
+      - id: a
+        text: Treat it with care.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Toss it.
+        feedback: Never.
+      unsure: That is fine. Look at the pictures again.
+      hint: Care.
+    - id: is-g02.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Should a child decide alone to fast?
+      options:
+      - id: a
+        text: Ask a grown-up first.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Decide alone in secret.
+        feedback: Always ask.
+      unsure: That is fine. Look at the pictures again.
+      hint: Ask.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

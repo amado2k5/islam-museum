@@ -1,0 +1,170 @@
+id: is-g02.u6.l23
+unit: is-g02.u6
+number: 23
+slug: quiet-clean-spot
+title: A clean quiet spot
+question: How can a place be ready to pray?
+outcome:
+  id: is-g02.u6.o3
+  can: choose a clean quiet place to pray
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:74:4
+- q:20:14
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which corner is ready for prayer?
+    options:
+    - id: a
+      text: A clean quiet corner.
+      correct: true
+      feedback: Yes. Clean and quiet.
+    - id: b
+      text: A muddy corner.
+      feedback: That is not clean.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of clean.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A praying place should be clean.
+
+
+      Omar helps sweep the floor.
+
+
+      He moves the toys away.
+
+
+      A mat goes on the floor.
+
+
+      The room is quiet.
+
+
+      Now it is ready.
+
+
+      The corner is near a window.
+
+
+      Omar sweeps crumbs into a pan.
+
+
+      He puts the pan away.
+
+
+      Then he lays the mat down.
+
+
+      His mother thanks him.
+
+
+      She says, "That was kind."
+
+
+      Omar feels proud and calm.
+
+
+      The quiet corner feels nice and calm.
+
+
+      Omar wants to keep it so.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar gets ready.
+    moves:
+    - label: Sweep
+      text: He sweeps the corner.
+    - label: Move
+      text: He moves the toys.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:74:4
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:20:14
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Sweep the floor
+    - id: i2
+      text: Move the toys
+    - id: i3
+      text: Lay the mat
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First clean, then clear, then the mat.
+    hint: Clean first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A loud toy is playing near the mat. What helps?
+    options:
+    - id: a
+      text: Turn it off gently.
+      correct: true
+      feedback: Yes. Quiet helps.
+    - id: b
+      text: Make it louder.
+      feedback: Louder disturbs.
+    - id: c
+      text: Jump on the mat.
+      feedback: Keep the mat clean.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think quiet.
+    retry:
+      prompt: There are crumbs on the floor. What first?
+      options:
+      - id: a
+        text: Clean them up.
+        correct: true
+        feedback: Yes. Clean first.
+      - id: b
+        text: Put the mat on top.
+        feedback: The crumbs stay under.
+      - id: c
+        text: Leave them.
+        feedback: Clean is better.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Make one corner tidy with a grown-up.
+recall:
+- id: is-g02.u6.l23.r1
+  q: What makes a place ready?
+  a: It is clean and quiet.
+- id: is-g02.u6.l23.r2
+  q: What did Omar use?
+  a: A broom.
+paper:
+  title: My quiet corner
+  text: Draw a clean corner with a mat.

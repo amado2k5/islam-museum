@@ -1,0 +1,162 @@
+id: is-g02.u6.l22
+unit: is-g02.u6
+number: 22
+slug: river-picture
+title: The river picture
+question: What is the river picture about?
+outcome:
+  id: is-g02.u6.o2
+  can: retell the river story and match it to five prayers
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-528
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You wash in clean water. How do you feel?
+    options:
+    - id: a
+      text: Clean and fresh.
+      correct: true
+      feedback: Yes. Fresh.
+    - id: b
+      text: Muddy.
+      feedback: Water cleans us.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of a bath.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Prophet Muhammad told a picture story.
+
+
+      A river runs by a door.
+
+
+      Someone washes there five times a day.
+
+
+      Would any dirt stay? No.
+
+
+      The five prayers are like that.
+
+
+      Allah washes away wrong things.
+
+
+      Think of muddy feet by a river.
+
+
+      Splash, the mud goes away.
+
+
+      Do it again and again.
+
+
+      Soon nothing muddy is left.
+
+
+      The five prayers are like that.
+
+
+      It is a picture to help us.
+
+
+      Allah forgives, and that is good news.'
+  - type: example
+    title: Watch how
+    setup: Watch how the picture works.
+    moves:
+    - label: River
+      text: Water washes dirt away.
+    - label: Prayer
+      text: Prayer helps wrong things go.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-528
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: How many times did the person wash?
+    options:
+    - id: a
+      text: Five times a day.
+      correct: true
+      feedback: Yes. Five.
+    - id: b
+      text: Once a year.
+      feedback: No. Five each day.
+    - id: c
+      text: Never.
+      feedback: The story says five times.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the five prayers.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What are the five washes like?
+    options:
+    - id: a
+      text: The five daily prayers.
+      correct: true
+      feedback: Yes. The report compares them.
+    - id: b
+      text: Five meals.
+      feedback: No. It is about prayer.
+    - id: c
+      text: Five toys.
+      feedback: No. It is about prayer.
+    unsure: That is fine. Look at the pictures again.
+    hint: Count to five.
+    retry:
+      prompt: A child says, "Prayer is like a river." What do they mean?
+      options:
+      - id: a
+        text: It helps wrong things go.
+        correct: true
+        feedback: Yes. Like clean water.
+      - id: b
+        text: Prayer is wet.
+        feedback: It is a picture, not real water.
+      - id: c
+        text: We swim in prayer.
+        feedback: No. It is a picture.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell the river story in your words.
+  - type: safety
+    title: Stay safe
+    text: Never play in rivers without a grown-up.
+recall:
+- id: is-g02.u6.l22.r1
+  q: What is by the door in the story?
+  a: A river.
+- id: is-g02.u6.l22.r2
+  q: What is like the river?
+  a: The five prayers.
+paper:
+  title: River and door
+  text: Draw a door beside a river.

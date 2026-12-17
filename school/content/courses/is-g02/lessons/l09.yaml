@@ -1,0 +1,164 @@
+id: is-g02.u3.l9
+unit: is-g02.u3
+number: 9
+slug: clean-half
+title: Clean and believing
+question: What did Prophet Muhammad say about cleanliness?
+outcome:
+  id: is-g02.u3.o1
+  can: retell that cleanliness is a great part of faith
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: faith
+  term: faith
+  plain: believing in Allah
+sources:
+- h:muslim-223
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the clean room. What is good about it?
+    options:
+    - id: a
+      text: It is clean and fresh.
+      correct: true
+      feedback: Yes. Clean things feel fresh.
+    - id: b
+      text: It is full of litter.
+      feedback: Litter makes a place dirty.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at the shelf.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Prophet Muhammad cared about clean things.
+
+
+      A report says cleanliness is half of faith.
+
+
+      Faith means believing in Allah.
+
+
+      So Muslims keep clean.
+
+
+      Sami washes his hands before lunch.
+
+
+      His plate is clean too.
+
+
+      A clean table looks nice.
+
+
+      Clean cups are nice to drink from.
+
+
+      Muslims care about clean hands.
+
+
+      They care about clean clothes too.
+
+
+      They care about a clean place.
+
+
+      Sami wipes the table with a cloth.
+
+
+      Now the whole family can eat.'
+  - type: gloss
+    term: faith
+  - type: example
+    title: Watch how
+    setup: Watch how Sami gets clean.
+    moves:
+    - label: Wash
+      text: He washes his hands.
+    - label: Dry
+      text: He dries them on a towel.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-223
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did the report say?
+    options:
+    - id: a
+      text: Cleanliness is half of faith.
+      correct: true
+      feedback: Yes. That is the report.
+    - id: b
+      text: Dirt is half of faith.
+      feedback: No. It said cleanliness.
+    - id: c
+      text: Toys are half of faith.
+      feedback: No. It said cleanliness.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about soap.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You ate sticky dates. What is good next?
+    options:
+    - id: a
+      text: Wash your hands.
+      correct: true
+      feedback: Yes. Clean hands are good.
+    - id: b
+      text: Wipe them on the curtain.
+      feedback: That makes the curtain sticky.
+    - id: c
+      text: Leave them sticky.
+      feedback: Washing is better.
+    unsure: That is fine. Look at the pictures again.
+    hint: Sticky hands need water.
+    retry:
+      prompt: Your boots are muddy. What is good?
+      options:
+      - id: a
+        text: Take them off at the door.
+        correct: true
+        feedback: Yes. The floor stays clean.
+      - id: b
+        text: Walk on the rug.
+        feedback: That makes it muddy.
+      - id: c
+        text: Put them on the bed.
+        feedback: That makes the bed dirty.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell a grown-up one clean habit.
+recall:
+- id: is-g02.u3.l9.r1
+  q: What is half of faith?
+  a: Cleanliness.
+- id: is-g02.u3.l9.r2
+  q: What did Sami wash?
+  a: His hands.
+paper:
+  title: Clean and dirty
+  text: Draw one clean thing and one muddy thing.

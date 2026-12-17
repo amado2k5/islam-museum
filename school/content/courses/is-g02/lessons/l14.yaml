@@ -1,0 +1,162 @@
+id: is-g02.u4.l14
+unit: is-g02.u4
+number: 14
+slug: steps-of-wudu
+title: The washing steps
+question: What comes first and next?
+outcome:
+  id: is-g02.u4.o2
+  can: put four washing steps in order
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-159
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the step cards. Which comes early?
+    options:
+    - id: a
+      text: Washing the hands.
+      correct: true
+      feedback: Yes. Hands come early.
+    - id: b
+      text: Washing the feet.
+      feedback: Feet come at the end.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at card one.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Many Muslims wash in this order.
+
+
+      Hands, then mouth and nose.
+
+
+      Then the face and arms.
+
+
+      Then the head, then the feet.
+
+
+      Some families do small things differently.
+
+
+      A grown-up can show you their way.
+
+
+      Lina draws drops on four cards.
+
+
+      Each card shows one part.
+
+
+      Her mother reads the words.
+
+
+      Lina puts hands first.
+
+
+      She puts feet last.
+
+
+      Then she checks the order again.
+
+
+      She says, "I can do it."'
+  - type: example
+    title: Watch how
+    setup: Watch the card order.
+    moves:
+    - label: Card one
+      text: Water on the hands.
+    - label: Card two
+      text: Water on the face.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-159
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the cards in order.
+    items:
+    - id: i1
+      text: Hands
+    - id: i2
+      text: Face
+    - id: i3
+      text: Arms
+    - id: i4
+      text: Feet
+    orders:
+    - - i1
+      - i2
+      - i3
+      - i4
+    why: Many Muslims go hands, face, arms, then feet.
+    hint: Hands come early. Feet come last.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which card comes after hands and face?
+    options:
+    - id: a
+      text: Arms.
+      correct: true
+      feedback: Yes. Arms come next.
+    - id: b
+      text: Feet.
+      feedback: Feet come last.
+    - id: c
+      text: Hands again.
+      feedback: Hands came first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at the card strip.
+    retry:
+      prompt: Which card is last in our strip?
+      options:
+      - id: a
+        text: Feet.
+        correct: true
+        feedback: Yes. Feet are last.
+      - id: b
+        text: Face.
+        feedback: The face comes earlier.
+      - id: c
+        text: Hands.
+        feedback: Hands come first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to the cards and say each word.
+recall:
+- id: is-g02.u4.l14.r1
+  q: Which comes first, hands or feet?
+  a: Hands.
+- id: is-g02.u4.l14.r2
+  q: Which comes last?
+  a: Feet.
+paper:
+  title: My step strip
+  text: Draw four water drops in a row. Number them.

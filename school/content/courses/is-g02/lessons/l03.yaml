@@ -1,0 +1,176 @@
+id: is-g02.u1.l3
+unit: is-g02.u1
+number: 3
+slug: believing-looks-like
+title: Believing shows in deeds
+question: What does believing look like?
+outcome:
+  id: is-g02.u1.o3
+  can: match believing to a kind action
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:64:13
+- q:2:83
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A cup is empty. A grandpa is thirsty. What helps?
+    options:
+    - id: a
+      text: Fill the cup for him.
+      correct: true
+      feedback: Yes. Kindness is a good action.
+    - id: b
+      text: Hide the cup.
+      feedback: That does not help.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about thirst.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Muslims believe in Allah.
+
+
+      Then they try to be kind.
+
+
+      Omar pours water for his grandfather.
+
+
+      Grandfather says, "Thank you."
+
+
+      Kind actions can show what we believe.
+
+
+      Omar smiles.
+
+
+      Omar is small. He can still help.
+
+
+      He holds the cup with two hands.
+
+
+      He walks slowly and takes care.
+
+
+      He does not spill.
+
+
+      Kindness can be very small.
+
+
+      A small good thing still counts.
+
+
+      Omar feels glad inside.
+
+
+      Grandfather pats his head.
+
+
+      He says, "Kind boy."'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar helps.
+    moves:
+    - label: See
+      text: Grandfather has no water.
+    - label: Do
+      text: Omar fills a cup.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:64:13
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:2:83
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: kind
+      label: Kind
+    - id: unkind
+      label: Not kind
+    items:
+    - id: i1
+      text: Share a snack
+      category: kind
+      feedback: Yes. Sharing is kind.
+    - id: i2
+      text: Break a toy
+      category: unkind
+      feedback: Breaking hurts feelings.
+    - id: i3
+      text: Help tidy up
+      category: kind
+      feedback: Yes. Tidying helps.
+    hint: Would it make someone glad?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend drops books. What can you do?
+    options:
+    - id: a
+      text: Help pick them up.
+      correct: true
+      feedback: Yes. That is a kind action.
+    - id: b
+      text: Step on them.
+      feedback: That would damage the books.
+    - id: c
+      text: Laugh at your friend.
+      feedback: That would hurt.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think how you would feel.
+    retry:
+      prompt: A neighbor spills beans. What helps?
+      options:
+      - id: a
+        text: Help gather the beans.
+        correct: true
+        feedback: Yes. Helping is kind.
+      - id: b
+        text: Kick the beans.
+        feedback: That makes a bigger mess.
+      - id: c
+        text: Walk away laughing.
+        feedback: That is not kind.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one kind thing you can do today.
+recall:
+- id: is-g02.u1.l3.r1
+  q: What can show that you believe?
+  a: Kind actions.
+- id: is-g02.u1.l3.r2
+  q: What did Omar do?
+  a: He filled a cup of water.
+paper:
+  title: My kind thing
+  text: Draw one kind thing you can do at home.

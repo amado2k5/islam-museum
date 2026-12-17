@@ -1,0 +1,260 @@
+id: is-g02.u2
+number: 2
+slug: unit-2
+title: Trusting Allah
+question: What does it mean to trust Allah?
+intro: Trusting and trying go together. You plant, water, and trust.
+lessons:
+- is-g02.u2.l5
+- is-g02.u2.l6
+- is-g02.u2.l7
+- is-g02.u2.l8
+likely_error: Thinking trusting means doing nothing.
+repair: Trusting goes with trying.
+summary_points:
+- Muslims put their trust in Allah.
+- Believers try and trust.
+- They can ask a grown-up too.
+- Calm waiting is good.
+key_visual: is-g02-pot-sprout
+handout:
+  title: Bean diary
+  task: Plant a bean with a grown-up. Draw it for three days.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u2.inv
+  title: The bean pot
+  minutes: 10
+  brief: Plant a seed and watch it.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina takes a pot and soil.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put planting in order.
+      items:
+      - id: i1
+        text: Fill the pot
+      - id: i2
+        text: Add the seed
+      - id: i3
+        text: Add water
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Soil first, then seed, then water.
+      hint: What holds the seed?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina waits and trusts Allah.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What should Lina do each day?
+      options:
+      - id: a
+        text: Water it and wait.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Pull it up.
+        feedback: That stops it growing.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of waiting.
+  product: A bean diary.
+  self_check:
+  - I planted a seed.
+  - I gave it water.
+  - I waited calmly.
+  paper: Draw the pot each day.
+checks:
+  a:
+    id: is-g02.u2.ca
+    title: Check A
+    items:
+    - id: is-g02.u2.ca.1
+      goal: is-g02.u2.o1
+      kind: recall
+      rationale: Checks pick the picture of trusting.
+      type: choice
+      prompt: What is trust?
+      options:
+      - id: a
+        text: Relying on someone.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Running away.
+        feedback: Not running away.
+      - id: c
+        text: Breaking things.
+        feedback: Not that.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the seed.
+    - id: is-g02.u2.ca.2
+      goal: is-g02.u2.o2
+      kind: meaning
+      rationale: Checks choose trying and trusting together.
+      type: choice
+      prompt: A boy tries and trusts. What does he do?
+      options:
+      - id: a
+        text: He studies and trusts Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: He sleeps only.
+        feedback: Trying comes too.
+      unsure: That is fine. Look at the pictures again.
+      hint: Two things together.
+    - id: is-g02.u2.ca.3
+      goal: is-g02.u2.o3
+      kind: source
+      rationale: Checks say that believers put their trust in Allah.
+      show: q:65:3
+      type: choice
+      prompt: This verse says Allah is enough for whom?
+      options:
+      - id: a
+        text: One who trusts Him.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: One who naps all day.
+        feedback: The verse says trust.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the word trust.
+    - id: is-g02.u2.ca.4
+      goal: is-g02.u2.o4
+      kind: apply
+      rationale: Checks choose calm things to do while waiting.
+      type: choice
+      prompt: You wait for your turn. What is good?
+      options:
+      - id: a
+        text: Wait calmly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Push ahead.
+        feedback: Not fair.
+      unsure: That is fine. Look at the pictures again.
+      hint: Stay calm.
+    - id: is-g02.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Your block tower falls. What now?
+      options:
+      - id: a
+        text: Build again and trust.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Stop forever.
+        feedback: Try again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Trust and try.
+  b:
+    id: is-g02.u2.cb
+    title: Check B
+    items:
+    - id: is-g02.u2.cb.1
+      goal: is-g02.u2.o1
+      kind: recall
+      rationale: Checks pick the picture of trusting.
+      type: choice
+      prompt: Whom do believers trust?
+      options:
+      - id: a
+        text: Allah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A lamp.
+        feedback: No.
+      - id: c
+        text: A shoe.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: The verse names Him.
+    - id: is-g02.u2.cb.2
+      goal: is-g02.u2.o2
+      kind: meaning
+      rationale: Checks choose trying and trusting together.
+      type: choice
+      prompt: Which shows trusting and trying?
+      options:
+      - id: a
+        text: Looking for a glove calmly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Giving up at once.
+        feedback: Try first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Two parts.
+    - id: is-g02.u2.cb.3
+      goal: is-g02.u2.o3
+      kind: source
+      rationale: Checks say that believers put their trust in Allah.
+      show: q:64:13
+      type: choice
+      prompt: What should believers do in Allah, says the verse?
+      options:
+      - id: a
+        text: Put their trust.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Put their toys.
+        feedback: Not toys.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the end.
+    - id: is-g02.u2.cb.4
+      goal: is-g02.u2.o4
+      kind: apply
+      rationale: Checks choose calm things to do while waiting.
+      type: choice
+      prompt: A heavy bag is too big. What helps?
+      options:
+      - id: a
+        text: Ask a grown-up and trust.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Kick the bag.
+        feedback: That hurts.
+      unsure: That is fine. Look at the pictures again.
+      hint: Ask for help.
+    - id: is-g02.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A seed has not grown yet. What do you do?
+      options:
+      - id: a
+        text: Keep watering and wait.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Throw the pot.
+        feedback: Wait calmly.
+      unsure: That is fine. Look at the pictures again.
+      hint: Seeds take time.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

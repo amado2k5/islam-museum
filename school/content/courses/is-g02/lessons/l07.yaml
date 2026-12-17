@@ -1,0 +1,162 @@
+id: is-g02.u2.l7
+unit: is-g02.u2
+number: 7
+slug: who-do-believers-trust
+title: Whom believers trust
+question: Whom do believers trust?
+outcome:
+  id: is-g02.u2.o3
+  can: say that believers put their trust in Allah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:64:13
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A kite is stuck. Whom can a believer ask for help?
+    options:
+    - id: a
+      text: Allah, and a grown-up too.
+      correct: true
+      feedback: Yes. Ask Allah and ask a grown-up.
+    - id: b
+      text: Nobody at all.
+      feedback: You can ask for help.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of who helps.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Sami''s kite is stuck in a tree.
+
+
+      He asks his uncle for help.
+
+
+      He also trusts Allah.
+
+
+      The verse says, believers trust Allah.
+
+
+      Uncle gets a long stick.
+
+
+      The kite comes down.
+
+
+      Sami does not climb the tree.
+
+
+      Climbing alone is not safe.
+
+
+      He waits with his feet on the ground.
+
+
+      Uncle holds the stick very high.
+
+
+      The kite slides down.
+
+
+      Sami says, "Thank you, Uncle."
+
+
+      He also thanks Allah.'
+  - type: source
+    ref: q:64:13
+    teach_heading: What it says
+    teach: This verse says believers should put their trust in Allah.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami trusts.
+    moves:
+    - label: Ask
+      text: He asks a grown-up.
+    - label: Trust
+      text: He trusts Allah.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who helped Sami with the kite?
+    options:
+    - id: a
+      text: His uncle helped him.
+      correct: true
+      feedback: Yes. A grown-up helped.
+    - id: b
+      text: The lamp helped.
+      feedback: A lamp cannot get a kite.
+    - id: c
+      text: The bed helped.
+      feedback: A bed cannot get a kite.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You are lost in a shop. What helps?
+    options:
+    - id: a
+      text: Trust Allah and ask a safe grown-up.
+      correct: true
+      feedback: Yes. Ask a shop helper or your adult.
+    - id: b
+      text: Hide alone somewhere.
+      feedback: Never hide. Ask for help.
+    - id: c
+      text: Leave the shop alone.
+      feedback: Stay where you are and ask.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about safety.
+    retry:
+      prompt: A heavy bag is too big. What can you do?
+      options:
+      - id: a
+        text: Trust Allah and ask for help.
+        correct: true
+        feedback: Yes. Help is good.
+      - id: b
+        text: Kick the bag.
+        feedback: That hurts your foot.
+      - id: c
+        text: Pretend it is not there.
+        feedback: Ask someone to help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name a grown-up you trust.
+  - type: safety
+    title: Stay safe
+    text: If you feel unsafe or lost, tell a trusted grown-up straight away.
+recall:
+- id: is-g02.u2.l7.r1
+  q: Whom do believers trust?
+  a: Allah.
+- id: is-g02.u2.l7.r2
+  q: Should you also ask a grown-up?
+  a: Yes.
+paper:
+  title: My helpers
+  text: Draw two things you ask a grown-up to help with.

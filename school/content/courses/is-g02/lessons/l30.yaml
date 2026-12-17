@@ -1,0 +1,162 @@
+id: is-g02.u8.l30
+unit: is-g02.u8
+number: 30
+slug: generous-ramadan
+title: A giving month
+question: How can Ramadan be a giving time?
+outcome:
+  id: is-g02.u8.o2
+  can: retell that Prophet Muhammad gave generously in Ramadan
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-1902
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A basket of food is ready. What can we do?
+    options:
+    - id: a
+      text: Share some with others.
+      correct: true
+      feedback: Yes. Sharing is giving.
+    - id: b
+      text: Keep it all hidden.
+      feedback: Sharing is kind.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of giving.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Prophet Muhammad was very generous.
+
+
+      He gave even more in Ramadan.
+
+
+      Muslims try to give too.
+
+
+      Lina and her mother fill a basket.
+
+
+      They leave it at a door.
+
+
+      The neighbour smiles.
+
+
+      The basket has rice and fruit.
+
+
+      Lina adds a jar of honey.
+
+
+      They walk down the street together.
+
+
+      Her mother knocks gently.
+
+
+      The neighbour opens the door.
+
+
+      "This is for you," says Lina.
+
+
+      It is a small, kind gift.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina gives.
+    moves:
+    - label: Fill
+      text: She fills a basket.
+    - label: Give
+      text: She gives it with her mother.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-1902
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did Prophet Muhammad do more in Ramadan?
+    options:
+    - id: a
+      text: Give generously.
+      correct: true
+      feedback: Yes. He gave more.
+    - id: b
+      text: Sleep all day.
+      feedback: The report says he gave.
+    - id: c
+      text: Stay away from all.
+      feedback: The report says he gave.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the basket.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A neighbour is hungry. What can you do with a grown-up?
+    options:
+    - id: a
+      text: Share some food.
+      correct: true
+      feedback: Yes. That is giving.
+    - id: b
+      text: Say nothing and hide.
+      feedback: Sharing helps.
+    - id: c
+      text: Go alone to a stranger.
+      feedback: Always go with your grown-up.
+    unsure: That is fine. Look at the pictures again.
+    hint: Go with a grown-up.
+    retry:
+      prompt: You have a small thing. What can you do?
+      options:
+      - id: a
+        text: Give it kindly.
+        correct: true
+        feedback: Yes. Small gifts count.
+      - id: b
+        text: Break it.
+        feedback: Do not break it.
+      - id: c
+        text: Keep it secret always.
+        feedback: Sharing is good.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name one thing to share.
+  - type: safety
+    title: Stay safe
+    text: Visit a door only with a grown-up.
+recall:
+- id: is-g02.u8.l30.r1
+  q: Who gave generously?
+  a: Prophet Muhammad.
+- id: is-g02.u8.l30.r2
+  q: What did Lina fill?
+  a: A basket.
+paper:
+  title: A basket
+  text: Draw a basket with three foods.

@@ -1,0 +1,95 @@
+id: is-g02.exhibition
+title: My day wheel
+minutes: 20
+intro: Make a paper day wheel. Show five prayer times, one clean habit and one kind Ramadan act. Say each part aloud to a grown-up.
+steps:
+- title: Make the wheel
+  text: Draw a big circle. Draw five sun places.
+- title: Name the times
+  text: Write or draw each prayer time. A grown-up can help.
+- title: Add one clean habit
+  text: Draw soap or a tidy shelf.
+- title: Add one kind act
+  text: Draw a basket or a shared plate.
+- title: Say it
+  text: Point at each part and say it aloud.
+cards:
+  sources:
+  - id: s-times
+    label: Praise through the day
+    ref: q:30:17-18
+    prompt: Which times does it name?
+  - id: s-clothes
+    label: Clean clothes
+    ref: q:74:4
+    prompt: What should be clean?
+  - id: s-river
+    label: The river story
+    ref: h:bukhari-528
+    prompt: How many washes?
+  - id: s-giving
+    label: Giving in Ramadan
+    ref: h:bukhari-1902
+    prompt: Who gave a lot?
+  places:
+  - id: p-home
+    label: A home
+    prompt: Where does your wheel hang?
+    caution: Every home is different.
+  - id: p-garden
+    label: A garden
+    prompt: Where can you see the sun?
+    caution: Never look straight at the sun.
+  - id: p-mosque
+    label: A mosque
+    prompt: What is a mosque for?
+    caution: Go with a grown-up.
+  cases:
+  - id: c-wash
+    label: Before food
+    prompt: Hands are muddy. What now?
+  - id: c-pray
+    label: Quiet time
+    prompt: Grandma is praying. What helps?
+  - id: c-share
+    label: A full basket
+    prompt: Who could share it?
+  - id: c-moon
+    label: A thin moon
+    prompt: What month might start?
+example:
+  theme: Clean, pray and share
+  source: Praise through the day
+  place: A home
+  case: Before food
+  link: Sami washes his hands, then shares food.
+models:
+- level: clear
+  label: I drew five suns. I washed my hands.
+  comment: This names the five times and a clean habit.
+- level: strong
+  label: Fajr is at dawn. I share dates at sunset.
+  comment: This adds names and a kind act.
+rubric:
+- criterion: Times
+  look: Five sun places.
+  clear: Most places are there.
+  strong: All five are named.
+- criterion: Clean
+  look: A clean habit.
+  clear: One habit drawn.
+  strong: The child says why.
+- criterion: Kind
+  look: A kind act.
+  clear: One act drawn.
+  strong: The child says who it helps.
+- criterion: Telling
+  look: Saying aloud.
+  clear: Says some parts.
+  strong: Says each part in order.
+paper: Draw a circle on paper. Add five suns, one clean habit and one kind act.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
