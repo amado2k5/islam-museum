@@ -9,7 +9,7 @@ outcome:
   can: spot the ma- shape and two doer shapes as clues and name a case where a clue does not hold
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
 terms:
   - { id: pattern, term: pattern, plain: "the shape of vowels and extra letters that a root is fitted into" }
   - { id: doer, term: doer word, plain: "a word for someone who does the action" }

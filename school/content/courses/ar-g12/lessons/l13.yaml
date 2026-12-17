@@ -9,7 +9,7 @@ outcome:
   can: explain how a short Arabic phrase such as ʿindii is carried into natural English
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
 terms:
   - { id: rendering, term: rendering, plain: "a way of carrying a meaning into another language" }
   - { id: gloss, term: word-for-word gloss, plain: "English set under each Arabic word, to show how the sentence is built" }

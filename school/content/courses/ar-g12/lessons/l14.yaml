@@ -9,7 +9,7 @@ outcome:
   can: render qad, sa- and ma ... baʿdu so that the time and certainty in English match the Arabic sentence
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
 terms:
   - { id: tense, term: tense, plain: "the way a verb shows when something happens" }
   - { id: aspect, term: aspect, plain: "the way a verb shows whether something is complete or still going" }

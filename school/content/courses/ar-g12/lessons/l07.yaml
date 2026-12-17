@@ -9,7 +9,7 @@ outcome:
   can: notice u, a and i endings on nouns and say what they often suggest
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
 terms:
   - { id: ending, term: ending, plain: "the last sound of a word, which can change with its job in the sentence" }
   - { id: clue, term: clue, plain: "a sign that points towards an answer without proving it" }

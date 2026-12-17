@@ -9,7 +9,7 @@ outcome:
   can: state what they know about a word of 20:114 and name what needs a scholar
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
 terms:
   - { id: certain, term: certainty, plain: "how sure you are, and why" }
   - { id: ending, term: ending, plain: "letters or vowels at the end of a word that carry part of its meaning or role" }
