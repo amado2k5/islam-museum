@@ -506,3 +506,11 @@ No person has checked any of these.
 - **Rules:** the conditional rules come from Wright (vol. 2) and Harder-Thatcher as read by an AI.
 - **Known limitation:** the transliteration does not mark long vowels or emphatic letters (ChatGPT, medium); the fully
   vowelled Arabic beside it does. Kept for a human Arabic teacher to decide.
+
+## Arabic 8 (`ar-g08`), 16 December 2026: for an Arabic teacher and a historian
+
+1. Every typed word, sentence and deliberate mistake form in `vocabulary.yaml`; many were worked out from rules.
+2. The rules on definiteness, case after prepositions, plural agreement and attached endings.
+3. The forms checked in Wiktionary only (Tangier, India, China, "he dictated").
+4. Ibn Battuta: the dates, the departure from Tangier, and the wording on China.
+

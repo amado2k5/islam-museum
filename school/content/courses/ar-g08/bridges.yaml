@@ -1,0 +1,62 @@
+intro: "Four short cards for anyone who would like a quick reminder. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: ar-g08.bridge.direction
+    title: "Right to left"
+    minutes: 2
+    idea: "Arabic is written and read from **right to left**. The first word you read is the one on the right."
+    question:
+      id: direction
+      prompt: "Where does an Arabic line begin?"
+      options:
+        - { id: right, text: "On the right.", correct: true, feedback: "Yes. You read towards the left." }
+        - { id: left, text: "On the left.", feedback: "That is where an English line begins." }
+        - { id: middle, text: "In the middle.", feedback: "A line begins at one edge." }
+      unsure: "Which way does your finger move?"
+      hint: "Think of the word Arabic is read from."
+    example: "In {w:p-old-house}, the noun is on the right."
+    used_in: "Every unit."
+  - id: ar-g08.bridge.the
+    title: "The"
+    minutes: 2
+    idea: "**al-** is Arabic for the. It joins the start of a word. Arabic has no word for a."
+    question:
+      id: the
+      prompt: "What does al- add to a noun?"
+      options:
+        - { id: the, text: "The meaning the.", correct: true, feedback: "Yes. It points to a known thing." }
+        - { id: a, text: "The meaning a.", feedback: "There is no word for a in Arabic." }
+        - { id: many, text: "The meaning many.", feedback: "Plurals are shown in other ways." }
+      unsure: "Is the thing already known?"
+      hint: "Ask which English word points to one known thing."
+    example: "{w:kitab} becomes {w:al-kitab}."
+    used_in: "Units 1 to 4 and 7."
+  - id: ar-g08.bridge.gender
+    title: "Feminine words"
+    minutes: 2
+    idea: "Many feminine words end with a **tied ta**, heard as -atun in the dictionary form. It is a common clue, not a sure test. With a feminine noun, the describing word has a feminine form too."
+    question:
+      id: gender
+      prompt: "Which ending often shows a feminine word?"
+      options:
+        - { id: atun, text: "-atun", correct: true, feedback: "Yes. It is written with a tied ta." }
+        - { id: hu, text: "-hu", feedback: "That ending means his." }
+        - { id: al, text: "al-", feedback: "That is at the start and means the." }
+      unsure: "Look at the end of the word."
+      hint: "Think of the word for a city."
+    example: "{w:madina}, a city."
+    used_in: "Units 2, 6 and 8."
+  - id: ar-g08.bridge.whose
+    title: "Whose?"
+    minutes: 2
+    idea: "A short ending joined to a noun can show **whose** it is: his, her, your, my."
+    question:
+      id: whose
+      prompt: "Where does the ending that means his go?"
+      options:
+        - { id: end, text: "At the end of the noun.", correct: true, feedback: "Yes. It joins the noun." }
+        - { id: start, text: "Before the noun.", feedback: "That is where al- goes." }
+        - { id: alone, text: "As a separate word after it.", feedback: "The ending is joined on." }
+      unsure: "Think of the word for his book."
+      hint: "Listen to the last part of the word."
+    example: "{w:kitab-hu}, his book."
+    used_in: "Units 5 to 8."

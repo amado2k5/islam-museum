@@ -1,0 +1,626 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "ar-g08",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). Doubts are logged at the potential severity the reviewer gave.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding and checked the sources where a finding turned on them (Thatcher's page images, the vocabulary file code point by code point, the museum record). Shared source records were changed by the signing AI; unit text was changed by two AI workers of the same model, each given its units and the decisions. The signing AI read the changed passages of the lessons it judged most sensitive and ran the checker and tests.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 377,
+    "committed": false
+  },
+  "request": "Course ar-g08 review. Sent to each reviewer with the whole course as PDF: background (the school, Arabic for Grade 8, ages 13 to 14, adjective agreement, attached pronouns, a short biography, editing a label, written by AI, reviewed by no person), and a request for every issue in the Arabic, grammar rules, biography facts, Qur'an content, safeguarding, teaching and assessment and consistency, each with an id, a severity, a location, the words at fault, evidence and a fix; the reviewer was asked not to approve the course and to say how many of the 377 pages it read in full.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ar-g08/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over one PDF: \"377 of 377 pages\", from extracted text with selected pages viewed.",
+      "said_it_did_not": "a character-by-character comparison of the Arabic with Tanzil's distribution, a visual check of every page, or a test of the live site; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 6,
+        "medium": 28,
+        "low": 7
+      },
+      "decisions": {
+        "fixed": 32,
+        "rejected": 2,
+        "deferred-low": 7
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ar-g08/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts in one chat; it first said it had read 325 pages, then the other 52 were sent and it said it had read 377 of 377.",
+      "said_it_did_not": "approve the course or confirm its religious accuracy",
+      "findings": {
+        "critical": 0,
+        "high": 4,
+        "medium": 12,
+        "low": 7
+      },
+      "decisions": {
+        "fixed": 12,
+        "rejected": 4,
+        "deferred-low": 7
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "AR-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ar-g08.u6.l21",
+      "summary": "Two classmates were given the plural ending.",
+      "decision": "fixed",
+      "change": "Cases with two people now have three or more; the lesson says two have their own endings, which the course does not teach."
+    },
+    {
+      "id": "AR-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ar-g08.u1.l4",
+      "summary": "The lamp question called the other word order wrong.",
+      "decision": "fixed",
+      "change": "The question now asks which line follows the noun-first pattern practised in the lesson."
+    },
+    {
+      "id": "AR-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "units 1, 3 and 8",
+      "summary": "Being definite was taught as having al- on both words.",
+      "decision": "fixed",
+      "change": "Now: the describing word matches in being definite; for ordinary nouns that means al- on both or neither, and a noun with an ending is already definite."
+    },
+    {
+      "id": "AR-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "units 6-8",
+      "summary": "A noun after a preposition was said always to end in -i.",
+      "decision": "fixed",
+      "change": "Now the genitive, heard as -i for the ordinary nouns practised, with Tangier named as an exception."
+    },
+    {
+      "id": "AR-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ar-g08.u4.l13",
+      "summary": "The nominative was equated with the doer.",
+      "decision": "fixed",
+      "change": "Now the form for the subject, what the sentence is about, which includes a doer."
+    },
+    {
+      "id": "AR-H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ar-g08.u7",
+      "summary": "The journey to China was stated as fact.",
+      "decision": "fixed",
+      "change": "Now what his account describes and historians dispute; India is used for supported examples."
+    },
+    {
+      "id": "AR-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "units 1 and 3",
+      "summary": "The article test for sentences was universal.",
+      "decision": "fixed",
+      "change": "Limited to the two-word patterns practised."
+    },
+    {
+      "id": "AR-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u8",
+      "summary": "Case agreement was missing from the editing checks.",
+      "decision": "fixed",
+      "change": "A case check in the simple forms taught was added to unit 8 and the exhibition."
+    },
+    {
+      "id": "AR-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u2",
+      "summary": "The feminine marker was given as the sound -atun.",
+      "decision": "fixed",
+      "change": "Now the tied ta, heard -atun in dictionary forms, a common clue and not a sure test."
+    },
+    {
+      "id": "AR-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u2.l7",
+      "summary": "Every place name was taught as feminine.",
+      "decision": "fixed",
+      "change": "Learn the gender of each name used; being a place name is not enough."
+    },
+    {
+      "id": "AR-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u4.l13",
+      "summary": "The dual was not mentioned.",
+      "decision": "fixed",
+      "change": "The lesson says two have their own form and plural here means three or more."
+    },
+    {
+      "id": "AR-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u4.l13",
+      "summary": "The women's plural ending was incomplete.",
+      "decision": "fixed",
+      "change": "-ātun is the subject form practised; elsewhere -ātin."
+    },
+    {
+      "id": "AR-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u4.l15",
+      "summary": "The rule for plural things had no scope.",
+      "decision": "fixed",
+      "change": "Stated as the normal Modern Standard Arabic pattern taught here."
+    },
+    {
+      "id": "AR-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lessons on endings",
+      "summary": "Tanwin was confused with any final n.",
+      "decision": "fixed",
+      "change": "Now the ending -un loses its n; a word's own n stays."
+    },
+    {
+      "id": "AR-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "course",
+      "summary": "Full vowel endings were not told apart from speech.",
+      "decision": "fixed",
+      "change": "The course page and adults' guide say these are fully vowelled teaching forms and final sounds are often not said in everyday speech."
+    },
+    {
+      "id": "AR-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u6.l21",
+      "summary": "The scope of -kum and -hum was unclear.",
+      "decision": "fixed",
+      "change": "Three or more boys or men or a mixed group; -nā for two or more."
+    },
+    {
+      "id": "AR-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u6.l23",
+      "summary": "Only two endings were said ever to change.",
+      "decision": "fixed",
+      "change": "Now the two changing endings practised here."
+    },
+    {
+      "id": "AR-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u6.l24",
+      "summary": "Rules for endings on min and ʿala were too broad.",
+      "decision": "fixed",
+      "change": "Limited to the endings practised; the forms for \"my\" are said to differ and are not taught."
+    },
+    {
+      "id": "AR-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u6.l23",
+      "summary": "Unfinished stems were glossed as whole phrases.",
+      "decision": "fixed",
+      "change": "Glossed as incomplete, for example \"from ... city\"."
+    },
+    {
+      "id": "AR-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u7.l26",
+      "summary": "Tangier's endings were not explained.",
+      "decision": "fixed",
+      "change": "Tangier is named as an exception that ends -a after \"in\"."
+    },
+    {
+      "id": "AR-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "vocabulary",
+      "summary": "The feminine word for long was missing.",
+      "decision": "fixed",
+      "change": "An entry tawila-f was added, apart from the word for a table."
+    },
+    {
+      "id": "AR-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "vocabulary",
+      "summary": "Notes on sentences described the wrong rule.",
+      "decision": "fixed",
+      "change": "The three notes now give the predicate rule with its pages."
+    },
+    {
+      "id": "AR-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "exhibition",
+      "summary": "The clear model did not write line 2.",
+      "decision": "fixed",
+      "change": "It now writes the corrected line. Changed in the lessons concerned."
+    },
+    {
+      "id": "AR-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u7.l25",
+      "summary": "The record card lacked the departure from Tangier.",
+      "decision": "fixed",
+      "change": "The card now says he set out from Tangier, from the museum record."
+    },
+    {
+      "id": "AR-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "exhibition",
+      "summary": "The rubric and models did not match the task.",
+      "decision": "fixed",
+      "change": "One added sentence in both models; supported by the record or said as an inference."
+    },
+    {
+      "id": "AR-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "course",
+      "summary": "Reading the script was not required.",
+      "decision": "fixed",
+      "change": "The course says reading the script is needed to edit a label, and the final task asks the learner to copy the corrected lines."
+    },
+    {
+      "id": "AR-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "listening advice",
+      "summary": "Who to ask was inconsistent.",
+      "decision": "fixed",
+      "change": "One sentence everywhere: a parent, a teacher or an adult a parent or carer approves; no private contact with strangers."
+    },
+    {
+      "id": "AR-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u4 check B",
+      "summary": "Qur'an 67:5 was not in the listed passages.",
+      "decision": "fixed",
+      "change": "The item was replaced with one on 67:15; 67:5 is no longer used."
+    },
+    {
+      "id": "AR-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u8.l30",
+      "summary": "A plural choice overlapped with gender.",
+      "decision": "fixed",
+      "change": "The question asks for the most exact rule."
+    },
+    {
+      "id": "AR-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u8.l29",
+      "summary": "The intended English did not match the Arabic.",
+      "decision": "fixed",
+      "change": "Now \"This is an old picture\". Changed in the lessons concerned."
+    },
+    {
+      "id": "AR-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u6.l23",
+      "summary": "Grammar and recitation of 67:15 were not told apart.",
+      "decision": "fixed",
+      "change": "The grammatical ending is -hi; recitation has further rules a qualified teacher can explain."
+    },
+    {
+      "id": "AR-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ar-g08.u7.l25",
+      "summary": "The completion date differs from the museum page.",
+      "decision": "fixed",
+      "change": "The course keeps 756 AH, in 1355 CE, and says the museum page gives a different conversion; the museum record is reported for correction."
+    },
+    {
+      "id": "AR-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lesson 2",
+      "summary": "Letters in the doubling explanation.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "several",
+      "summary": "Macrons and dots.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "vocabulary notes",
+      "summary": "Templated notes.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "vocabulary",
+      "summary": "Gloss of the faulty phrase.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lesson 28",
+      "summary": "Layout of four lines.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "exhibition page",
+      "summary": "Run-together headings.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "vocabulary",
+      "summary": "The word for traveller.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR-D01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "sources",
+      "summary": "Doubt: grammar attributions need checking against the pages.",
+      "decision": "rejected",
+      "reason": "No qualified reviewer is available to this session; the register states which pages were seen as images and that Thornton was read as machine text."
+    },
+    {
+      "id": "AR-D02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Qur'an examples",
+      "summary": "Doubt: the Arabic and translation need independent checking.",
+      "decision": "rejected",
+      "reason": "The verses are copied by tool from the frozen records and npm run snapshot:verify compares them; no qualified reader has checked them, and the course says so."
+    },
+    {
+      "id": "G-001",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "units 1 and 5",
+      "summary": "The joined article was written inconsistently.",
+      "decision": "fixed",
+      "change": "Written as l- after a space, matching the vocabulary; a capital I seen by the reviewer is the letter l in that font."
+    },
+    {
+      "id": "G-002",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ar-g08.u6",
+      "summary": "The rule for -hi was too narrow.",
+      "decision": "fixed",
+      "change": "Now after a short or long i sound or ay."
+    },
+    {
+      "id": "G-003",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ar-g08.u7",
+      "summary": "The word used for traveller usually means tourist.",
+      "decision": "fixed",
+      "change": "Replaced by musāfir, checked on Thatcher page 447, in the vocabulary and every lesson."
+    },
+    {
+      "id": "G-004",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ar-g08.u1.l3",
+      "summary": "The upright stroke in 1:6 was not explained.",
+      "decision": "fixed",
+      "change": "One line says it marks a long ā in this spelling."
+    },
+    {
+      "id": "G-005",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ar-g08.u2.l7",
+      "summary": "Country names with al- were not explained.",
+      "decision": "fixed",
+      "change": "A note says al- is part of those names. Changed in the lessons concerned."
+    },
+    {
+      "id": "G-006",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ar-g08.u4.l13",
+      "summary": "-ūna was glossed by doing.",
+      "decision": "fixed",
+      "change": "Same change as ChatGPT H05. Changed in the lessons concerned."
+    },
+    {
+      "id": "G-007",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ar-g08.u4.l14",
+      "summary": "The word without n needed reassurance.",
+      "decision": "rejected",
+      "reason": "The lesson already says it ends in -u with no n, and no task asks why."
+    },
+    {
+      "id": "G-008",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ar-g08.u5",
+      "summary": "-ī was never shown on a feminine noun.",
+      "decision": "fixed",
+      "change": "riḥlatī is shown where the endings are taught."
+    },
+    {
+      "id": "G-009",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "contents",
+      "summary": "Contents numbering looks garbled.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-010",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "several",
+      "summary": "Diacritics are inconsistent.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-011",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lesson 25",
+      "summary": "Date order.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-012",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lesson 24",
+      "summary": "lahu written joined.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-013",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Qur'an examples",
+      "summary": "Doubt: the verse 67:5 without context.",
+      "decision": "fixed",
+      "change": "67:5 is no longer used. Changed in the lessons concerned."
+    },
+    {
+      "id": "G-014",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "pages 326-377",
+      "summary": "The last 52 pages had not been read.",
+      "decision": "fixed",
+      "change": "They were sent again and the reviewer reported 377 of 377 pages read."
+    },
+    {
+      "id": "G-015",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ar-g08.u8 check B",
+      "summary": "A wrong vowel was reported in \"his city\".",
+      "decision": "rejected",
+      "reason": "The file has damma on the ta (checked code point by code point); the fault is in the reviewer's text extraction."
+    },
+    {
+      "id": "G-016",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ar-g08.u8 summary",
+      "summary": "A doubled letter and missing marks were reported.",
+      "decision": "rejected",
+      "reason": "The text is made from vocabulary entries whose code points were checked and are correct; the rendered pages show them. The kitābunhu entry does carry the tanwin it is meant to show."
+    },
+    {
+      "id": "G-017",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "exhibition and podcast",
+      "summary": "The tourist word continued.",
+      "decision": "fixed",
+      "change": "Same change as G-003. Changed in the lessons concerned."
+    },
+    {
+      "id": "G-018",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary",
+      "summary": "The feminine of long was replaced by table.",
+      "decision": "fixed",
+      "change": "An entry for the feminine word was added; the table entry stays."
+    },
+    {
+      "id": "G-019",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary",
+      "summary": "Four vowel or letter errors were reported.",
+      "decision": "rejected",
+      "reason": "All four entries were checked in the file code point by code point and are correct; the faults are in text extraction."
+    },
+    {
+      "id": "G-020",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary",
+      "summary": "The faulty \"his new book\" form was a correct sentence.",
+      "decision": "fixed",
+      "change": "The entry now has the nunation and says it is wrong only as the phrase."
+    },
+    {
+      "id": "G-021",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "check B",
+      "summary": "Parentheses and a glyph in the copy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-022",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast",
+      "summary": "Speaker tags need checking.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-023",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "vocabulary",
+      "summary": "Ending of Tangier.",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

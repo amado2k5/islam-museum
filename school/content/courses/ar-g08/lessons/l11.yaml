@@ -1,0 +1,161 @@
+id: ar-g08.u3.l11
+unit: ar-g08.u3
+number: 11
+slug: name-or-statement
+title: "A name or a statement?"
+question: "How do phrase and sentence differ?"
+outcome:
+  id: ar-g08.u3.o3
+  can: tell a phrase that names a thing from a sentence that says something about it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: phrase, term: phrase, plain: "words that name a thing, such as the old house" }
+  - { id: sentence, term: sentence, plain: "words that say something, such as the house is old" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: Two cards about a river
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two cards lie on a table in a made-up school museum. One card is meant as a **title**: it only names a river. The other is meant as a **fact**: it tells the visitor something about the river. The cards use the same two words. Only one small part differs.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess which card tells the visitor a fact."
+        options:
+          - { id: s, text: "{w:s-river-wide}", correct: true, feedback: "Yes. It says the river is wide." }
+          - { id: p, text: "{w:p-the-river-wide}", feedback: "This names the wide river. A title can do that, but it has not yet told you a fact about it." }
+        unsure: "Look at the second word on each card. How do they differ?"
+        hint: "Compare the start of the second word."
+
+  - id: read
+    title: Phrase or sentence
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **phrase** names a thing. A **sentence** says something about it. In the two-word patterns practised here you can tell them apart by looking for **al-** on each word.
+
+          Both patterns put the noun first and the adjective after it.
+      - type: gloss
+        term: phrase
+      - type: gloss
+        term: sentence
+      - type: figure
+        asset: ar-g08-u3-two-als
+      - type: compare
+        title: With al- on the noun
+        columns: [Phrase, Sentence]
+        rows:
+          - { label: "al- on the noun", cells: ["yes", "yes"] }
+          - { label: "al- on the adjective", cells: ["yes", "no"] }
+          - { label: "Example", cells: ["{w:p-the-river-wide}", "{w:s-river-wide}"] }
+          - { label: "English", cells: ["the wide river", "the river is wide"] }
+      - type: text
+        text: |
+          When neither word has al-, as in {w:p-river-wide}, it is a phrase too: *a wide river*.
+
+          A card can be a phrase and still be a good card: a title often just names a thing. It is wrong only if it fails to say what the writer meant.
+      - type: example
+        title: A worked example
+        setup: "You read {w:p-the-old-city} and want to know what kind of words it is."
+        moves:
+          - { label: Check the first word, text: "The word for city has al-." }
+          - { label: Check the second word, text: "The word for old has al- too." }
+          - { label: Decide, text: "Both have al-, so it is a phrase: the old city. It does not yet say anything about the city." }
+
+      - type: text
+        text: |
+          A quick test is to read your English aloud. *The old house* leaves you waiting: what about it? *The house is old* feels complete.
+
+          The test helps, but it works on your English. Check the Arabic too: find al- on the noun, then on the adjective. Keep what you can see, the letters, apart from what you work out, the meaning.
+
+          A writer chooses between the two by asking what the card is for. A name under an object may need only a phrase. A line that tells visitors something needs a sentence.
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar of 1911 gives the phrase the wide river and the sentence the river is wide. The course builds the other examples the same way. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Three trays
+    minutes: 3
+    blocks:
+      - type: sort
+        id: trays
+        evidence: guided
+        prompt: "Sort each card: a phrase with a, a phrase with the, or a sentence with is."
+        categories:
+          - { id: a, label: "Phrase: a or an" }
+          - { id: the, label: "Phrase: the" }
+          - { id: s, label: "Sentence: is" }
+        items:
+          - { id: one, text: "{w:p-a-old-house}", category: a, feedback: "No al- on either word: an old house." }
+          - { id: two, text: "{w:s-book-new}", category: s, feedback: "al- on the noun only: the book is new." }
+          - { id: three, text: "{w:p-old-house}", category: the, feedback: "al- on both: the old house." }
+          - { id: four, text: "{w:s-house-old}", category: s, feedback: "al- on the noun only: the house is old." }
+          - { id: five, text: "{w:p-river-wide}", category: a, feedback: "No al- on either word: a wide river." }
+          - { id: six, text: "{w:p-the-river-wide}", category: the, feedback: "al- on both: the wide river." }
+          - { id: seven, text: "{w:s-city-old}", category: s, feedback: "al- on the noun only: the city is old." }
+        after: "Ask about al- on the first word, then on the second."
+        hint: "Count the words with al- and notice which word it is."
+
+  - id: repair
+    title: Is that all?
+    minutes: 2
+    blocks:
+      - type: choice
+        id: stop
+        evidence: guided
+        prompt: "A friend begins to tell you a fact. They say {w:p-the-old-city} and stop. What would you expect?"
+        options:
+          - { id: more, text: "More words: so far the city is only named.", correct: true, feedback: "Yes. It names the old city. You are still waiting to hear what about it." }
+          - { id: fact, text: "Nothing more: the fact is that the city is old.", feedback: "That fact would be {w:s-city-old}, with no al- on old." }
+          - { id: any, text: "Nothing more: the fact is that a city is old.", feedback: "The city has al-, and al- on old makes a name, not a fact." }
+        unsure: "Is the thing only named, or is something said about it?"
+        hint: "Look at the start of the second word."
+
+  - id: transfer
+    title: A card about pottery
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card reads {w:l-pottery-old}. What does it do?"
+        options:
+          - { id: s, text: "It says the pottery is old.", correct: true, feedback: "Yes. al- is on the noun only, so it is a sentence." }
+          - { id: the, text: "It does no more than name the old pottery.", feedback: "For that, the word for old would need al- too." }
+          - { id: a, text: "It does no more than name some old pottery.", feedback: "The noun has al-, so it is the pottery, and the pattern states a fact." }
+        reason:
+          prompt: What shows it?
+          options:
+            - { id: first, text: "al- on the first word and not the second.", correct: true, feedback: "Yes. That is the sentence pattern." }
+            - { id: both, text: "al- on both words, which makes a statement.", feedback: "Look again: the second word has no al-." }
+            - { id: last, text: "The word for old comes last, so it means is.", feedback: "The adjective comes after the noun in phrases too. Order alone does not show it." }
+        unsure: "Which of the two words has al-?"
+        hint: "Check al- word by word."
+        retry:
+          prompt: "Another card reads {w:p-new-book}. What does it do?"
+          options:
+            - { id: a, text: "It names a new book.", correct: true, feedback: "Yes. No al- on either word, so it is a phrase with a." }
+            - { id: s, text: "It says that the book is new.", feedback: "That would need al- on the word for book only." }
+            - { id: the, text: "It names the one new book.", feedback: "For the new book, both words would need al-." }
+
+recall:
+  - { id: ar-g08.u3.l11.r1, q: "The noun has al-. How do you tell a phrase from a sentence?", a: "Look at the adjective. With al- it is a phrase. Without al- it is a sentence with is." }
+  - { id: ar-g08.u3.l11.r2, q: "What is {w:p-river-wide}?", a: "A phrase: a wide river. Neither word has al-." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns headed a, the and is. Write {w:p-a-old-house}, {w:p-old-house} and {w:s-house-old} in Latin letters in the right columns. Circle each al- or l- and say what it tells you.
+
+explore:
+  - title: Turn it round
+    text: "Change the title {w:p-the-old-city} into a fact. Say which letters you removed and what the new words mean."
+    answer: "Take al- off the word for old: {w:s-city-old}, the city is old."
+    source: "w:thornton-elementary-arabic"

@@ -243,6 +243,8 @@ blockquote p { margin: 0; }
 .example dl, .example-dl, .words, .register, .lines { margin: 0; display: grid; gap: 0.5rem; }
 .example dt, .example-dl dt, .words dt, .register dt, .lines dt { font-weight: 700; }
 .example dd, .example-dl dd, .words dd, .register dd, .lines dd { margin: 0; }
+/* A long web address in the sources list must wrap on a narrow screen. */
+.register { overflow-wrap: anywhere; }
 .words div { border-block-end: 1px solid var(--line); padding-block-end: 0.5rem; }
 .print-pack .compare, .answers .compare { inline-size: 100%; table-layout: fixed; }
 .compare th, .compare td { overflow-wrap: anywhere; }
@@ -390,6 +392,8 @@ html.js .lesson-bar { display: flex; }
 .q-list a, .src-list a { display: inline-block; padding-block: 0.2rem; }
 .src-list { padding-inline-start: 1.2em; }
 .register > div { border-block-end: 1px solid var(--line); padding-block-end: 0.6rem; }
+.register dt, .register dd, .register p { overflow-wrap: anywhere; min-inline-size: 0; }
+.register > div { min-inline-size: 0; }
 .open-q { color: var(--try); }
 .work-unit { border-block-start: 1px solid var(--line); }
 .work-lessons li { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; align-items: baseline; padding-block: 0.35rem; }

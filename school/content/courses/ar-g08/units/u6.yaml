@@ -1,0 +1,234 @@
+id: ar-g08.u6
+number: 6
+slug: unit-6
+title: More endings
+question: "How do endings work with groups, feminine words and small words?"
+intro: |
+  Tags for a club display, a card whose spelling changed and tiny words found in a drawer. In this unit you put endings for our, your and their on nouns, open the tied ta, hear when -hu turns into -hi, and join endings to in, from, on and for.
+lessons: [ar-g08.u6.l21, ar-g08.u6.l22, ar-g08.u6.l23, ar-g08.u6.l24]
+likely_error: "Writing a tied ta before an ending."
+repair: "Ask whether the t is still the last letter. If an ending follows it, write it as an open ta. Then check the sound before the ending: after an i sound, short or long, or ay, -hu and -hum become -hi and -him."
+summary_points:
+  - "-nā is our (two or more), -kum is your and -hum is their. -kum and -hum are for three or more boys or men, or a mixed group. Two people have other endings, not taught here."
+  - "A tied ta is written as an open ta before an attached ending, and is heard."
+  - "After an i sound, short or long, or ay, -hu becomes -hi and -hum becomes -him."
+  - "Endings join small words: minhu, fīhi, ʿalayhi, lahu. li stays lī for me."
+key_visual: ar-g08-u6-three-changes
+handout:
+  title: An ending checklist
+  task: |
+    Make a card with three questions: Who is the owner? Does the noun end in a tied ta? What sound comes before the ending? Use it to write their city, her picture and in his house. Check against {w:madina-hum}, {w:sura-ha} and {w:fi-baytihi}.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u6.inv
+  title: The club's display tags
+  minutes: 20
+  brief: "A made-up history club needs tags for a display. Work out the endings, check the spellings and write a short set of tags."
+  steps:
+    - id: owners
+      title: Who owns it?
+      minutes: 5
+      blocks:
+        - type: sort
+          id: owners
+          evidence: guided
+          prompt: "A club member, Rami, speaks. Which ending does each tag need?"
+          categories:
+            - { id: na, label: "-nā" }
+            - { id: kum, label: "-kum" }
+            - { id: hum, label: "-hum" }
+          items:
+            - { id: a, text: "Rami and his team own a book, and Rami is speaking of it.", category: na, feedback: "The speaker is an owner: our." }
+            - { id: b, text: "Rami tells a mixed group, face to face, about their house.", category: kum, feedback: "The listeners own it: your, to a group." }
+            - { id: c, text: "Rami tells a friend about a house that another family owns.", category: hum, feedback: "The owners are talked about: their." }
+            - { id: d, text: "Rami asks a whole team about the book the team owns.", category: kum, feedback: "The team is listening and owns it." }
+          hint: "Ask whether the owners are speaking, listening or talked about."
+    - id: spelling
+      title: Check the spellings
+      minutes: 5
+      blocks:
+        - type: sort
+          id: spelling
+          evidence: guided
+          prompt: "Some tags are spelled correctly and one is not. Sort them."
+          categories:
+            - { id: good, label: Ready to use }
+            - { id: fix, label: Needs a fix }
+          items:
+            - { id: a, text: "{w:madina-na}", category: good, feedback: "The t is open and the ending follows." }
+            - { id: b, text: "{w:x-tied-ta}", category: fix, feedback: "A mistake: the tied ta is kept before the ending. It should be {w:madina-hu}." }
+            - { id: c, text: "{w:sura-hu}", category: good, feedback: "The t is open before -hu." }
+            - { id: d, text: "{w:bayt-hum}", category: good, feedback: "This noun has no tied ta, and the ending is joined." }
+          hint: "For each tag, ask what letter comes just before the ending."
+    - id: first
+      title: Draft three tags
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: three-tags
+          prompt: "Write three tags: our house, their city and her picture."
+          model: |
+            {w:bayt-na}: our house.
+            {w:madina-hum}: their city.
+            {w:sura-ha}: her picture.
+          criteria:
+            - "Each tag has the ending for the right owner."
+            - "No noun with an ending has al-."
+            - "City and picture are written with an open ta."
+    - id: small
+      title: Add two small words
+      minutes: 5
+      blocks:
+        - type: choice
+          id: line
+          evidence: guided
+          prompt: "A tag says that something is in his city. Which line is right?"
+          options:
+            - { id: hi, text: "{w:fi-madinatihi}", correct: true, feedback: "Yes. After i the ending is -hi." }
+            - { id: hu, text: "fī madīnatihu", feedback: "This is a mistake: -hu has stayed after an i." }
+            - { id: hum, text: "fī madīnatihim", feedback: "This says in their city." }
+          unsure: "Who owns the city, and what sound comes before the ending?"
+          hint: "Check the owner, then the vowel before the ending."
+  product: "A set of tags: our house, their city, her picture and one line with a small word, each with its English meaning."
+  self_check:
+    - "I chose each ending by asking who owns the thing and who is speaking."
+    - "No tied ta stands before an ending."
+    - "After an i sound or ay I wrote -hi or -him."
+    - "I wrote the English meaning beside each tag."
+  paper: "Write each tag on a strip of paper with its meaning on the back. Mix them, read the Arabic side and check yourself."
+checks:
+  a:
+    id: ar-g08.u6.ca
+    title: Check A
+    items:
+      - id: ar-g08.u6.ca.1
+        goal: ar-g08.u6.o1
+        kind: recall
+        rationale: "Recall of the group endings, from lesson 21."
+        type: choice
+        prompt: "Which ending means their, for a mixed group?"
+        options:
+          - { id: hum, text: "-hum", correct: true, feedback: "Yes. It speaks about owners." }
+          - { id: kum, text: "-kum", feedback: "This speaks to the owners: your." }
+          - { id: na, text: "-nā", feedback: "This includes the speaker: our." }
+        unsure: "Think of the three tags about a house."
+        hint: "Ask which owners are only talked about."
+      - id: ar-g08.u6.ca.2
+        goal: ar-g08.u6.o4
+        kind: meaning
+        rationale: "Meaning of a joined word, from lesson 24."
+        type: choice
+        prompt: "What does {w:lana} mean?"
+        options:
+          - { id: us, text: "For us", correct: true, feedback: "Yes. la- from li, with -nā." }
+          - { id: them, text: "For them", feedback: "That would end in -hum." }
+          - { id: from, text: "From us", feedback: "From is min. This word starts with la-." }
+        unsure: "Split it into a small word and an ending."
+        hint: "Ask which small word, then which person."
+      - id: ar-g08.u6.ca.3
+        goal: ar-g08.u6.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Applies the -hi rule to a word of a verse shown with its English, from lesson 23. It asks about the word only."
+        type: choice
+        prompt: "In this verse, {w:q-rizqihi} means His provision. Why is its grammatical ending -hi? (Recitation has further rules that a qualified teacher can explain.)"
+        options:
+          - { id: i, text: "An i comes just before it.", correct: true, feedback: "Yes. The noun follows a preposition and is in the genitive form, with an i sound here, so -hu becomes -hi." }
+          - { id: their, text: "It speaks of a group of people.", feedback: "The ending for a group would be -hum or -him. This one means His." }
+          - { id: fem, text: "The noun is feminine.", feedback: "Gender of the noun does not turn -hu into -hi, and this word has no feminine ending." }
+        unsure: "Which sound is heard before the h?"
+        hint: "Ask what touches the ending."
+      - id: ar-g08.u6.ca.4
+        goal: ar-g08.u6.o2
+        kind: apply
+        rationale: "Spelling a feminine noun with an ending, from lesson 22."
+        type: choice
+        prompt: "A label must say her city, from {w:madina}. What do you do to the tied ta?"
+        options:
+          - { id: open, text: "Write it as an open ta.", correct: true, feedback: "Yes, then add -hā: {w:madina-ha}." }
+          - { id: keep, text: "Leave the tied ta as it is.", feedback: "A tied ta cannot stand before an ending." }
+          - { id: drop, text: "Remove it.", feedback: "The t is heard in the new word, so it stays." }
+        unsure: "Will the t still be the last letter?"
+        hint: "Ask where the t stands after you add the ending."
+      - id: ar-g08.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, a tied ta kept before an ending, on new words."
+        type: sort
+        prompt: "A museum helper plans four words. Which need a tied ta opened, and which have none to open?"
+        categories:
+          - { id: open, label: Open the tied ta }
+          - { id: none, label: No tied ta to change }
+        items:
+          - { id: a, text: "Her journey, from {w:rihla}", category: open, feedback: "The noun ends in a tied ta: {w:rihla-ha}." }
+          - { id: b, text: "Our book, from {w:kitab}", category: none, feedback: "The noun has no tied ta: {w:kitab-na}." }
+          - { id: c, text: "His picture, from {w:sura}", category: open, feedback: "The noun ends in a tied ta: {w:sura-hu}." }
+          - { id: d, text: "Their house, from {w:bayt}", category: none, feedback: "Its t is an ordinary letter already: {w:bayt-hum}." }
+        hint: "Look at how each noun is written on its own."
+  b:
+    id: ar-g08.u6.cb
+    title: Check B
+    items:
+      - id: ar-g08.u6.cb.1
+        goal: ar-g08.u6.o3
+        kind: recall
+        rationale: "Recall of the -hi rule, from lesson 23."
+        type: choice
+        prompt: "After which sounds does -hum become -him?"
+        options:
+          - { id: iay, text: "An i sound (short or long) or ay", correct: true, feedback: "Yes. The same rule turns -hu into -hi." }
+          - { id: ua, text: "u or a sound", feedback: "After these the ending keeps its u." }
+          - { id: n, text: "any n sound", feedback: "After the n of min the ending stays: {w:minhu}." }
+        unsure: "Think of in their house."
+        hint: "Say a joined word that has -him and listen before the h."
+      - id: ar-g08.u6.cb.2
+        goal: ar-g08.u6.o2
+        kind: meaning
+        rationale: "Reading a feminine noun with an ending, from lesson 22."
+        type: choice
+        prompt: "What does {w:madina-hum} mean?"
+        options:
+          - { id: their, text: "Their city", correct: true, feedback: "Yes. The tied ta of the city word has opened before -hum." }
+          - { id: our, text: "Our city", feedback: "Our ends in -nā." }
+          - { id: many, text: "Their cities", feedback: "The noun is still one city. The ending -hum tells about the owners, not the number of cities." }
+        unsure: "Separate the noun from the ending."
+        hint: "Ask what the ending tells about and what the noun tells about."
+      - id: ar-g08.u6.cb.3
+        goal: ar-g08.u6.o4
+        kind: source
+        show: "q:1:6"
+        rationale: "Takes the word us from the English shown and picks this course's joined word, from lesson 24. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning uses us. This course has a joined word for for us. Which is it? (It is not a word in the verse.)"
+        options:
+          - { id: lana, text: "{w:lana}", correct: true, feedback: "Yes. la- with -nā, the ending that includes the speaker." }
+          - { id: lahum, text: "{w:lahum}", feedback: "This means for them." }
+          - { id: lakum, text: "{w:lakum}", feedback: "This is said to a group: for you." }
+        unsure: "Which ending takes in the speaker?"
+        hint: "Ask who is speaking about whom."
+      - id: ar-g08.u6.cb.4
+        goal: ar-g08.u6.o1
+        kind: apply
+        rationale: "Choosing a group ending from a situation, from lesson 21."
+        type: choice
+        prompt: "A guide tells a mixed group, face to face, that a book is theirs. Which word?"
+        options:
+          - { id: kum, text: "{w:kitab-kum}", correct: true, feedback: "Yes. The owners are listening." }
+          - { id: hum, text: "{w:kitab-hum}", feedback: "This talks about owners to someone else." }
+          - { id: na, text: "{w:kitab-na}", feedback: "This would make the guide an owner." }
+        unsure: "Who hears the sentence?"
+        hint: "Ask whether the owners are spoken to or spoken about."
+      - id: ar-g08.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a mistake to find on a new word."
+        type: choice
+        prompt: "A card for his city reads {w:x-tied-ta}. It sounds right when read aloud. What is the right judgement?"
+        options:
+          - { id: fix, text: "Open the t before -hu.", correct: true, feedback: "Yes. The spelling on the card is wrong: a tied ta cannot come before an ending." }
+          - { id: fine, text: "Keep it, as it sounds right.", feedback: "Sound does not settle spelling here. The card keeps a tied ta before an ending, which is wrong." }
+          - { id: al, text: "Add al- to the front.", feedback: "A noun with an ending does not take al-, and the fault is in the t." }
+        unsure: "Look at the letter just before the ending."
+        hint: "Ask what the page shows that the ear cannot hear."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

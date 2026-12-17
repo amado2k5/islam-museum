@@ -1,0 +1,152 @@
+id: ar-g08.u6.l23
+unit: ar-g08.u6
+number: 23
+slug: when-hu-becomes-hi
+title: "When -hu becomes -hi"
+question: "Why does -hu become -hi?"
+outcome:
+  id: ar-g08.u6.o3
+  can: decide from the sound before the ending whether to use -hu or -hi, and -hum or -him
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: before, term: sound before, plain: "the vowel or vowel pair heard just ahead of the ending" }
+  - { id: preposition, term: preposition, plain: "a small word such as in or from that comes before a noun" }
+sources: ["w:thatcher-arabic-grammar", "q:67:15"]
+
+steps:
+  - id: open
+    title: The same book, a new ending
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra, a made-up pupil, writes two lines in her notebook: his book, and in his book. She expected the second line to be the first with one small word in front. The small word is there, but the end of the book word has changed too.
+      - type: words
+        title: Her two lines
+        entries: [kitab-hu, fi-kitabihi]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The owner is the same man in both lines. Guess: why did the ending change from -hu to -hi?"
+        options:
+          - { id: sound, text: "The sound in front of it changed.", correct: true, feedback: "Yes. There is now an i before the ending, and the ending follows it." }
+          - { id: owner, text: "A different person owns the book.", feedback: "Both lines mean his book. The owner has not changed." }
+          - { id: meaning, text: "The ending now means in.", feedback: "The meaning in comes from the separate small word at the front." }
+        unsure: "Say kitābuhu, then kitābihi. What do you hear just before the h?"
+        hint: "Ask what changed in the book word before the ending."
+
+  - id: read
+    title: The rule
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A **preposition** is a small word such as {w:fi}, in, or {w:min}, from. A noun after it takes the genitive form. For the ordinary singular nouns practised here, you hear that as -i.
+
+          Now add an ending to that noun. The **sound before** -hu is an i. After an i sound, short or long, or after the pair ay, **-hu becomes -hi** and **-hum becomes -him**. The meaning does not change.
+
+          So ask two separate questions. Who owns the thing? That picks his or their. What sound comes just before? That picks the u form or the i form of the ending.
+      - type: gloss
+        term: preposition
+      - type: gloss
+        term: before
+      - type: text
+        text: |
+          These are the two changing endings practised in this course. The ending -hā stays as it is: {w:fi-kitabiha}. And after other sounds -hu stays: {w:kitab-hu}, his book, and {w:minhu}, from him.
+      - type: words
+        title: After i and after ay
+        entries: [fi-baytihi, fi-baytihim, fi-madinatihi, alayhi]
+      - type: example
+        title: A worked example
+        setup: "You want to say in their house, about a family that is not listening to you."
+        moves:
+          - { label: Start, text: "{w:bayt-hum} means their house." }
+          - { label: Add the preposition, text: "Put {w:fi} in front. The house word is now in the form used after fī, with i before the ending." }
+          - { label: Change the ending, text: "After i, -hum becomes -him: {w:fi-baytihim}." }
+      - type: verse
+        ref: "q:67:15"
+        marks:
+          - words: [12]
+            label: "His provision, after the small word for from or of"
+        teach: "The marked word is {w:q-rizqihi}, His provision. It follows a preposition and has an i sound, so the grammatical ending is -hi. Recitation has further rules that a qualified teacher can explain."
+
+      - type: more
+        title: Where this comes from
+        text: "The change of -hu and -hum after an i sound or ay is described in Thatcher's grammar, a book from 1911. The course restates it in its own words."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Which ending is heard?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-hu-hi
+        evidence: guided
+        prompt: "Each start is shown with the ending cut off. Which form of his or their follows it?"
+        categories:
+          - { id: keep, label: "-hu or -hum" }
+          - { id: change, label: "-hi or -him" }
+        items:
+          - { id: a, text: "kitābu- (... book, with no small word before it)", category: keep, feedback: "The sound before is u, so the ending stays." }
+          - { id: b, text: "fī kitābi- (in ... book)", category: change, feedback: "The sound before is i, so the ending changes." }
+          - { id: c, text: "min- (from)", category: keep, feedback: "The sound before is n, not an i sound or ay, so it stays: {w:minhu}." }
+          - { id: d, text: "ʿalay- (on)", category: change, feedback: "The pair ay comes before, so it changes: {w:alayhi}." }
+          - { id: e, text: "min madīnati- (from ... city)", category: change, feedback: "The sound before is i: {w:min-madinatihi}." }
+          - { id: f, text: "baytu- (... house, with no small word before it)", category: keep, feedback: "The sound before is u, so it stays." }
+        after: "The preposition itself does not always bring the change. What counts is the sound right before the ending."
+        hint: "Read the last sound before the dash."
+
+  - id: repair
+    title: A half-changed line
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Yusra writes in his book as {w:x-fi-hu}. This is a mistake. She changed the noun to end in i but left -hu as it was. After i the ending must be -hi: {w:fi-kitabihi}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which line correctly says in his journey?"
+        options:
+          - { id: hi, text: "fī riḥlatihi", correct: true, feedback: "Yes. An i before the ending, so -hi: {w:fi-rihlatihi}." }
+          - { id: hu, text: "fī riḥlatihu", feedback: "This keeps -hu after an i. It is a mistake: the ending must be -hi." }
+          - { id: ha, text: "fī riḥlatihā", feedback: "This is correct Arabic for in her journey, not his." }
+        unsure: "Check the owner first, then the sound before the ending."
+        hint: "Ask who owns the journey, and what sound comes before the ending."
+
+  - id: transfer
+    title: On a new label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A label must say from his house. The start is min bayti- . Which ending completes it?"
+        options:
+          - { id: hi, text: "-hi", correct: true, feedback: "Yes. The i before it turns -hu into -hi." }
+          - { id: hu, text: "-hu", feedback: "-hu does not follow an i." }
+          - { id: him, text: "-him", feedback: "This is the form for their. The house is his." }
+        reason:
+          prompt: What decided the vowel of the ending?
+          options:
+            - { id: sound, text: "The i just before it.", correct: true, feedback: "Yes. The sound before the ending decides." }
+            - { id: owner, text: "The owner being a man.", feedback: "That chooses his, not which of -hu or -hi is heard." }
+            - { id: n, text: "The n at the end of min.", feedback: "The n is in another word. The sound right before the ending is what counts." }
+        unsure: "Which sound touches the ending?"
+        hint: "Decide two things apart: who owns it, and what sound comes before."
+        retry:
+          prompt: "A second label must say their house, with no small word before it. The start is baytu- . Which ending?"
+          options:
+            - { id: hum, text: "-hum", correct: true, feedback: "Yes. The sound before is u, so nothing changes." }
+            - { id: him, text: "-him", feedback: "The form with i comes only after an i sound or ay." }
+            - { id: hu, text: "-hu", feedback: "This means his. The house is theirs." }
+
+recall:
+  - { id: ar-g08.u6.l23.r1, q: "When does -hu become -hi, and -hum become -him?", a: "After an i sound, short or long, or after the pair ay." }
+  - { id: ar-g08.u6.l23.r2, q: "How do you say: in his book?", a: "{w:fi-kitabihi}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these starts on strips: kitābu-, fī kitābi-, min-, ʿalay-. Add the ending for his to each. Underline the sound before the ending, and say which strips changed -hu to -hi.

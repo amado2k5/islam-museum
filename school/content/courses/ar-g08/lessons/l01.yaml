@@ -1,0 +1,145 @@
+id: ar-g08.u1.l1
+unit: ar-g08.u1
+number: 1
+slug: the-card-on-the-shelf
+title: "The card on the shelf"
+question: "How do I find the noun and the describing word?"
+outcome:
+  id: ar-g08.u1.o1
+  can: "pick out the noun and the describing word in a short Arabic label"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: noun, term: noun, plain: "a word that names a thing, person or place" }
+  - { id: describing, term: describing word, plain: "a word that says what a noun is like; also called an adjective" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card with two words
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Dana and Rami are two made-up pupils who help with a class display. One card under a picture of water has two Arabic words. Dana knows that the card means a wide river, but she does not know which word means which.
+      - type: words
+        title: The card
+        entries: [p-river-wide]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: which word in {w:p-river-wide} is likely to name the river?"
+        options:
+          - { id: first, text: "The first word.", correct: true, feedback: "Yes. In this Arabic label the thing is named first and described second." }
+          - { id: second, text: "The second word.", feedback: "That is where it would sit in the English words a wide river. Arabic orders them differently here." }
+        unsure: "Do not assume Arabic keeps the English order. You will test this in a moment."
+        hint: "Ask whether the two languages must use the same order."
+
+  - id: read
+    title: Name first, description after
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **noun** names something: a river, a house, a book. A **describing word** (an adjective) says what that thing is like: wide, old, new.
+
+          In Arabic the describing word comes **after** its noun. English usually puts it before. So an Arabic label is read as *river, wide*, and we say it in English as *a wide river*.
+      - type: gloss
+        term: noun
+      - type: gloss
+        term: describing
+      - type: words
+        title: Words to build labels
+        entries: [nahr, arid, bayt, qadim, kitab, jadid]
+      - type: example
+        title: A worked example
+        setup: "A card reads {w:p-new-book}, and it means a new book."
+        moves:
+          - { label: Ask what is named, text: "A book is a thing. The word for it is {w:kitab}. That is the noun." }
+          - { label: Ask what it is like, text: "New tells what the book is like. The word {w:jadid} is the describing word." }
+          - { label: Check the order, text: "The noun stands first and the describing word follows it." }
+      - type: text
+        text: |
+          Two clues work together: the **meaning** (does the word name a thing, or tell what it is like?) and the **place** (in these short labels the noun is first). Meaning is the safer first clue, because a long text has many other words.
+
+          To check a label safely, look up each word, say which one names the thing, and only then look at the order. Do not guess from English habits.
+      - type: more
+        title: Where this comes from
+        text: "The course follows the rule about describing words in Thatcher's Arabic grammar, a book from 1911, and restates it in plain words. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the words
+    minutes: 4
+    blocks:
+      - type: words
+        title: Three more words
+        entries: [bab, kabir, saghir]
+      - type: sort
+        id: sort-kinds
+        evidence: guided
+        prompt: "Which words name a thing, and which say what a thing is like?"
+        categories:
+          - { id: noun, label: Noun }
+          - { id: desc, label: Describing word }
+        items:
+          - { id: a, text: "{w:bab}", category: noun, feedback: "It means a door. A door is a thing." }
+          - { id: b, text: "{w:kabir}", category: desc, feedback: "It means big. It tells what something is like." }
+          - { id: c, text: "{w:bayt}", category: noun, feedback: "It means a house, which is a thing." }
+          - { id: d, text: "{w:saghir}", category: desc, feedback: "It means small. It describes." }
+          - { id: e, text: "{w:kitab}", category: noun, feedback: "It means a book, a thing." }
+          - { id: f, text: "{w:qadim}", category: desc, feedback: "It means old. It describes." }
+        after: "To build a label you take a noun first and then a describing word."
+        hint: "Ask of each meaning whether you could point to it as a thing."
+
+  - id: repair
+    title: The English order
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Rami wants a label for an old lamp. He thinks in English, old then lamp, and writes {w:x-order}. This is wrong Arabic for the label: the describing word is in front of its noun. The fix is to put {w:misbah} first and {w:qadim} after it.
+
+          Notice what you can see, the two words and their order, and what you work out, which word is the noun. You work that out from the meanings.
+
+  - id: transfer
+    title: A new card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card in another case should mean a small door. Which label is built well?"
+        options:
+          - { id: good, text: "{w:bab} then {w:saghir}", correct: true, feedback: "Yes. The noun door comes first and small follows it." }
+          - { id: order, text: "{w:saghir} then {w:bab}", feedback: "This copies the English order. In this label the noun must come first." }
+          - { id: wrong, text: "{w:bab} then {w:kabir}", feedback: "The order is right, but the second word means big." }
+        reason:
+          prompt: Why is that label built well?
+          options:
+            - { id: after, text: "Thing first, then description.", correct: true, feedback: "Yes. That is the Arabic pattern in this lesson." }
+            - { id: short, text: "The shorter word always goes first.", feedback: "Length does not decide the order. The job of each word does." }
+            - { id: english, text: "It keeps the same order as English.", feedback: "English puts small before door. Arabic does the reverse here." }
+        unsure: "Find the thing first. Then find the word that means small."
+        hint: "Check two things: the meaning of each word and its job."
+        retry:
+          prompt: "Another case needs a label that means a big house. Which is built well?"
+          options:
+            - { id: good, text: "{w:bayt} then {w:kabir}", correct: true, feedback: "Yes. Noun first, then the describing word for big." }
+            - { id: order, text: "{w:kabir} then {w:bayt}", feedback: "The describing word cannot stand in front of its noun here." }
+            - { id: small, text: "{w:bayt} then {w:saghir}", feedback: "The order is right, but this says small." }
+
+recall:
+  - { id: ar-g08.u1.l1.r1, q: "Which comes first in a short Arabic label: the noun or the describing word?", a: "The noun comes first, and the describing word follows it." }
+  - { id: ar-g08.u1.l1.r2, q: "What two clues help you find the noun?", a: "Its meaning (it names a thing) and, in a short label, its place (first)." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these pairs in Latin letters: {w:p-river-wide}; {w:p-new-book}; {w:p-old-lamp}. Under each word write N for noun or D for describing word. Then write the English meaning, moving the describing word to the front.
+
+explore:
+  - title: Make a label of your own
+    text: "Choose a noun and a describing word from this lesson that you have not yet joined. Write them in the Arabic order and give the English meaning."
+    answer: "One example is {w:bayt} then {w:jadid}: a new house. Other pairs can be right too, as long as the noun comes first."

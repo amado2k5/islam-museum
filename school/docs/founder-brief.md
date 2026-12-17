@@ -272,3 +272,11 @@ The fourth Grade 11 course, Qur'an 11 (32 lessons on passages about justice, the
 ## Arabic 11, 16 December 2026
 
 The fifth Grade 11 course, Arabic 11 (32 lessons on conditional sentences, register and short speeches, ending with one argument adapted for two audiences), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No Arabic teacher has checked the language. An Arabic teacher should look first at the vocabulary file and the grammar rules. Going live is your deploy.
+
+## Arabic 8, 16 December 2026
+
+`ar-g08` ("Fix the label", adjective agreement, attached pronouns, a short life of Ibn Battuta, 32 lessons) is released
+in the repository on the AI-review route. ChatGPT reported 377 of 377 pages read; Gemini first reported 325 and,
+after the other 52 were sent, 377 of 377. No Arabic teacher has seen it. One museum record needs a correction: the
+page of `person/ibn-battuta-muhammad` converts a date of 756 AH to December 1357, which should be 1355.
+

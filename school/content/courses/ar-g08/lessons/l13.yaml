@@ -1,0 +1,147 @@
+id: ar-g08.u4.l13
+unit: ar-g08.u4
+number: 13
+slug: one-teacher-many-teachers
+title: "One teacher, many teachers"
+question: "How do people form a plural?"
+outcome:
+  id: ar-g08.u4.o1
+  can: form and choose the plural endings for teachers, men or mixed and women
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: plural, term: plural, plain: "the form of a word for three or more; two have their own forms, not taught here" }
+  - { id: sound, term: sound plural, plain: "a plural that keeps the word and adds an ending" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A sign with too few words
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami and Hana are two made-up helpers at a small museum. A new sign must speak about several teachers who are visiting. The helpers only have the word for one male teacher and the word for one female teacher. Before the sign goes up, they need the words for more than one.
+      - type: words
+        title: One person
+        entries: [muallim-n, muallima]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: how might Arabic turn a male teacher into several teachers?"
+        options:
+          - { id: end, text: "By adding an ending to the word.", correct: true, feedback: "Yes. For this word the letters you know stay, and an ending is added." }
+          - { id: front, text: "By putting a new sound at the front.", feedback: "The front stays as it is in this word. Look for a change at the other end." }
+          - { id: twice, text: "By saying the whole word two times.", feedback: "Arabic does not repeat the word to make this plural." }
+        unsure: "Think of where English often changes a word to mean more than one."
+        hint: "Which part of the word could grow while the rest stays?"
+
+  - id: read
+    title: Keep the word, add an ending
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A **plural** here is the form for three or more. Two people have their own endings, the dual, which this course does not teach. Some Arabic words keep their shape and add an ending. This is a **sound plural**: the word stays safe and whole.
+
+          For men, or men and women together, the ending is **-ūna** or **-īna**. Both mean three or more people. The job of the word in the sentence picks between them.
+      - type: gloss
+        term: plural
+      - type: gloss
+        term: sound
+      - type: words
+        title: Teachers
+        entries: [muallimun, muallimin, muallimat]
+      - type: text
+        text: |
+          **-ūna** is the form used for the subject, what the sentence is about (which includes a doer). **-īna** is used elsewhere, for example after a word such as {w:min}, "from".
+
+          For women the subject form practised here is **-ātun**; elsewhere it is -ātin. Listen for the long ā: one female teacher ends in -atun, several end in -ātun.
+
+          So two questions help you. First, who is in the group? Second, if it includes men, what job does the word have? You can see the ending on the page. Who is in the group is something the situation must tell you.
+      - type: example
+        title: A worked example
+        setup: "A card must say that something came from several teachers, men and women."
+        moves:
+          - { label: Start with one, text: "{w:muallim-n} is one male teacher." }
+          - { label: Ask who they are, text: "Men and women together take the same plural as men." }
+          - { label: Ask what the word does, text: "It comes after from, so it is not the subject. Use {w:muallimin}." }
+      - type: more
+        title: Where this comes from
+        text: "The course restates the plural endings from Thatcher's grammar, a book from 1911, and builds the teacher forms by its rule. Not every Arabic word takes these endings. No Arabic teacher has checked this course, and to hear the long vowels well, ask a parent, a teacher or an adult your parent or carer approves who knows Arabic. Never start private contact with strangers."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the endings
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-groups
+        evidence: guided
+        prompt: "Which group could each word name?"
+        categories:
+          - { id: one, label: One person }
+          - { id: mixed, label: Several men or a mixed group }
+          - { id: women, label: Several women }
+        items:
+          - { id: a, text: "{w:muallimun}", category: mixed, feedback: "-ūna is the plural for men or a mixed group." }
+          - { id: b, text: "{w:muallima}", category: one, feedback: "The short -atun marks one female teacher." }
+          - { id: c, text: "{w:muallimat}", category: women, feedback: "The long -ātun marks several women." }
+          - { id: d, text: "{w:muallimin}", category: mixed, feedback: "-īna is also the plural for men or a mixed group, when the word is not the subject." }
+          - { id: e, text: "{w:muallim-n}", category: one, feedback: "No plural ending: one male teacher." }
+        hint: "Look at the last sounds, and at how long the a is."
+
+  - id: repair
+    title: One ending is not for everyone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami writes {w:muallimun} for a group made only of women. That is a mistake here: this ending is for men or a mixed group. For women only, the sign needs {w:muallimat}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A list of three women who teach needs a heading: teachers. Which word fits?"
+        options:
+          - { id: women, text: "{w:muallimat}", correct: true, feedback: "Yes. A group of women takes -ātun." }
+          - { id: mixed, text: "{w:muallimun}", feedback: "This is for men or a mixed group." }
+          - { id: one, text: "{w:muallima}", feedback: "This names one female teacher, and the list has three." }
+        unsure: "Ask two things: how many, and who is in the group?"
+        hint: "Count first, then ask who is in the group."
+
+  - id: transfer
+    title: The thank-you card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card begins with {w:min}, from, and then names a group of men and women who teach. Which word comes next?"
+        options:
+          - { id: ina, text: "{w:muallimin}", correct: true, feedback: "Yes. A mixed group, and not the subject, so -īna." }
+          - { id: una, text: "{w:muallimun}", feedback: "This is the subject form. Here the word follows from." }
+          - { id: one, text: "{w:muallim-n}", feedback: "This is one teacher, and the card names a group." }
+        reason:
+          prompt: Why that word?
+          options:
+            - { id: case, text: "The group is mixed and the word follows from.", correct: true, feedback: "Yes. Who they are gives a sound plural; the place in the sentence gives -īna." }
+            - { id: size, text: "The group is large, so it needs the longer ending.", feedback: "The number above one does not choose between these two endings." }
+            - { id: women, text: "There are women in it, so it takes the women's form.", feedback: "The women's ending is for a group of women only." }
+        unsure: "How many are there, who are they, and is the word the subject?"
+        hint: "Check who is in the group, then what job the word has."
+        retry:
+          prompt: "Now a heading names the people the line is about, the teachers today: a group of men and women. Which word?"
+          options:
+            - { id: una, text: "{w:muallimun}", correct: true, feedback: "Yes. They are the subject, so -ūna." }
+            - { id: ina, text: "{w:muallimin}", feedback: "This form is used elsewhere. Here the teachers are the subject." }
+            - { id: at, text: "{w:muallimat}", feedback: "This names a group of women only." }
+
+recall:
+  - { id: ar-g08.u4.l13.r1, q: "Which endings make a sound plural for a mixed group, and which for women?", a: "-ūna (subject) or -īna (elsewhere) for men or a mixed group; -ātun for women in the subject form, -ātin elsewhere." }
+  - { id: ar-g08.u4.l13.r2, q: "When do you choose -īna and not -ūna?", a: "When the word is not the subject, for example after min, from." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: one person, men or mixed, women. Copy {w:muallim-n}, {w:muallima}, {w:muallimun}, {w:muallimin} and {w:muallimat} into the right columns. Underline each ending.
