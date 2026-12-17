@@ -1,0 +1,174 @@
+# The companion episode for Qur'an 5: a script only. No audio exists yet, and the page says so.
+id: qr-g05.podcast
+episode: QR-G05-EN-01
+course_edition: "2026.12-ai.1"
+title: "Stop, look, explain"
+language: en
+target_minutes: 6
+question: How do you explain an idea that returns?
+summary: |
+  A guide and a learner walk through Qur'an 5 in about six minutes. They talk about stopping, small signs, al-Duha, al-Sharh and a repeated idea. You pause and answer aloud. No verse is recited.
+key_ideas:
+  - A verse end is not always the end of a thought.
+  - Al-Duha and al-Sharh remember gifts and speak of care, effort and ease.
+  - A repeated idea can be explained with two references and no added claims.
+pause_questions:
+  - Where does your reading need to stop so the meaning stays whole?
+  - What idea returns, and in which two verses?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. No recording has been made. A recording needs two performers with a written release, or a disclosed licensed synthetic voice; no real child's voice.
+chapters:
+  - id: qr-g05.podcast.c1
+    start: "0:00"
+    title: "Where to stop"
+    action: "Say where you would stop and why."
+    lessons: [qr-g05.u1.l1, qr-g05.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Qur'an 5. It lasts about six minutes. Two voices talk. You can pause and answer aloud or in your head."
+      - who: guide
+        text: "First, something important. The school cannot play a recitation or check how you sound. A teacher or reciter is needed for that."
+      - who: learner
+        text: "So what can we do here?"
+      - who: guide
+        text: "We can look at where a thought ends, what some signs allow and what the verses say."
+      - who: learner
+        text: "Do I always stop when I run out of breath?"
+      - who: guide
+        text: "Always take a breath when you need one. When you can, plan a stop where the meaning is whole. A verse end is not always the end of a thought."
+      - who: learner
+        text: "How do I know?"
+      - who: guide
+        text: "Read a little further and see if the sentence still needs more. Then ask your teacher."
+      - who: learner
+        text: "And if my breath runs out before the thought is finished?"
+      - who: guide
+        text: "That can happen to anyone. Take a breath and ask your teacher how to carry on well."
+      - who: guide
+        text: "When you follow al-Sharh, notice where each verse ends. The reference above a verse gives its surah and verse numbers."
+  - id: qr-g05.podcast.c2
+    start: "1:00"
+    title: "Small signs"
+    action: "Name what you would do with an unknown sign."
+    lessons: [qr-g05.u2.l5, qr-g05.u2.l6]
+    lines:
+      - who: learner
+        text: "I saw tiny marks above some words. What are they?"
+      - who: guide
+        text: "Some are pause signs. In this course you meet three: jim, qli and sli. Jim allows stopping or going on equally."
+      - who: learner
+        text: "And the others?"
+      - who: guide
+        text: "Qli says stopping is better. Sli says going on is better. Unit 2 shows each one in a verse. The meanings follow the Tanzil list."
+      - who: learner
+        text: "What if I see a sign I do not know?"
+      - who: guide
+        text: "Look it up or ask. Do not guess."
+      - who: learner
+        text: "Are any of these three pause signs inside a verse of al-Duha or al-Sharh?"
+      - who: guide
+        text: "Not in the text we show. The vowel and other reading marks are still there. We learn these pause signs from other verses."
+      - who: learner
+        text: "So a sign is a helper, not a puzzle to guess."
+      - who: guide
+        text: "Yes. Printed copies may differ a little, so check the list in your own copy."
+  - id: qr-g05.podcast.c3
+    start: "2:00"
+    title: "Al-Duha"
+    action: "Say one thing the surah asks."
+    lessons: [qr-g05.u3.l9, qr-g05.u4.l14]
+    lines:
+      - who: guide
+        text: "Here are parts of al-Duha. It begins with the morning hours and the night. Then it tells Prophet Muhammad that his Lord has not left him and does not hate him."
+      - who: learner
+        text: "What else?"
+      - who: guide
+        text: "Later will be better for him than first, and his Lord will give until he is content. Ibn Kathir reads later as the life to come. The surah remembers shelter for him as an orphan. He was guided and given enough."
+      - who: learner
+        text: "Then what does it ask?"
+      - who: guide
+        text: "Not to treat an orphan harshly, not to drive away someone who asks, and to speak of the Lord's kindness."
+      - who: learner
+        text: "Is that for me too?"
+      - who: guide
+        text: "These words are said to Prophet Muhammad. Readers take the care as something to do too."
+      - who: learner
+        text: "Should I give money to anyone who asks?"
+      - who: guide
+        text: "Do not go anywhere with a stranger or give money without your grown-up. You may say no and move away."
+      - who: learner
+        text: "Can I retell the story of how the surah came?"
+      - who: guide
+        text: "Keep to what the verses say. A teacher can tell you more about what scholars explain."
+  - id: qr-g05.podcast.c4
+    start: "3:10"
+    title: "Al-Sharh"
+    action: "Say what goes with hardship."
+    lessons: [qr-g05.u5.l20, qr-g05.u6.l23]
+    lines:
+      - who: guide
+        text: "Al-Sharh asks, in meaning, whether the Lord did not make his heart wide. It recalls a load taken off and a name raised."
+      - who: learner
+        text: "I remember a line about hardship."
+      - who: guide
+        text: "Yes. With hardship comes ease. It is said twice, in verses five and six of surah 94."
+      - who: learner
+        text: "So ease comes after hardship?"
+      - who: guide
+        text: "The verses say with. Do not change that to only after. They also give no date."
+      - who: learner
+        text: "What about the end of the surah?"
+      - who: guide
+        text: "It asks him to give effort to the next thing when one is done. It asks him to turn to his Lord. Ibn Kathir reads this as turning to worship."
+      - who: learner
+        text: "I can try the next good thing after finishing one. I can rest too."
+      - who: guide
+        text: "The verses speak to Prophet Muhammad. You can still learn to notice help that comes beside a hard thing."
+  - id: qr-g05.podcast.c5
+    start: "4:10"
+    title: "Explain a repeated idea"
+    action: "Give two references for one idea."
+    lessons: [qr-g05.u7.l27, qr-g05.u8.l32]
+    lines:
+      - who: guide
+        text: "The two surahs share threads. Both remember gifts. The words your Lord come back in both."
+      - who: learner
+        text: "Can I pick ease for my explanation?"
+      - who: guide
+        text: "Yes. Ease returns inside al-Sharh, in 94:5 and 94:6. Care for an orphan returns inside al-Duha, in 93:6 and 93:9."
+      - who: learner
+        text: "Does the word ease also come in al-Duha?"
+      - who: guide
+        text: "No. Be exact about where each one returns."
+      - who: learner
+        text: "Here is mine. With hardship comes ease. It is in 94:5 and 94:6. I think I can keep trying."
+      - who: guide
+        text: "Good. You gave two references, added no claim and marked your own thought."
+      - who: learner
+        text: "And if a hard thing worries me a lot?"
+      - who: guide
+        text: "Tell a grown-up you trust. If that grown-up cannot help, tell another. If someone is in danger now, get help from an adult or emergency services."
+      - who: guide
+        text: "Now pause. Choose one idea, find its two verses and say it your way, just for yourself. Thank you for listening."
+      - who: learner
+        text: "Where can I check my verses?"
+      - who: guide
+        text: "Open the surah and find the verse numbers. Read the meaning, then compare it with your words."
+pronunciation:
+  - { term: al-Duha, say: "ad-DU-haa" }
+  - { term: al-Sharh, say: "ash-SHARH" }
+prohibited:
+  - "No Qur'an recitation by a machine voice."
+  - "No voice speaks as a prophet or a Companion."
+  - "No music."
+sources: ["q:93:1-11", "q:94:1-8", "w:tanzil-pause-marks", "w:tafsir-ibn-kathir-abridged"]
+disclosure: "This script was written by AI. No teacher or scholar has reviewed it, and no recording exists."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

@@ -1,0 +1,130 @@
+id: qr-g05.u3.l11
+unit: qr-g05.u3
+number: 11
+slug: what-is-promised
+title: "Later and more"
+question: "What is promised?"
+outcome:
+  id: qr-g05.u3.o11
+  can: restate the two promises in verses 93:4 and 93:5
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
+terms:
+  - { id: former, term: former, plain: "the first part, the one that came earlier" }
+  - { id: content, term: content, plain: "happy and at peace with what you have" }
+sources: ["q:93:4-5", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf plants a bean in a pot. At first only dark soil shows. He waits and waters it. Later a green shoot comes up.
+      - type: figure
+        asset: qr-g05-pic-garden-path
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verses 4 and 5 look ahead. What might they promise?"
+        options:
+          - { id: better, text: "Something good that comes later.", correct: true, feedback: "Yes. Now read the two promises." }
+          - { id: past, text: "A story about long ago.", feedback: "Think about the word will, which points forward." }
+          - { id: bean, text: "A new bean plant.", feedback: "The story has a bean. The verses speak to Prophet Muhammad." }
+        unsure: "Think of the waiting in the story."
+        hint: "Words that look ahead often use the word will."
+  - id: read
+    title: Read two verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:93:4-5"
+        teach_heading: What these verses say
+        teach: |
+          These words are spoken to Prophet Muhammad. What comes later will be better for him than what came first. Ibn Kathir explains this as the life to come. His Lord will give to him, so that he is *content*.
+        applies: |
+          These are promises made to him. Do not turn them into a promise that one of your own wishes will happen soon.
+      - type: gloss
+        term: former
+      - type: gloss
+        term: content
+      - type: text
+        text: |
+          Ibn Kathir explains that the life to come is better than this one. He also links the gift in verse 5 to the life to come. Ma'arif al-Qur'an says the gift is left open. So it can include much that he hoped for.
+      - type: text
+        text: |
+          Verse 4 compares two parts: the former and the later. The verse says the later part will be better for him.
+          Verse 5 then speaks of giving. The giving comes from his Lord. It leaves him content.
+      - type: more
+        title: What Ibn Kathir explains
+        text: "Ibn Kathir explains these gifts in the life to come. They are given to him, with good for his followers."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: What another commentary says
+        text: "Ma'arif al-Qur'an says the verse leaves the gift open, so it includes much that he hoped for."
+        source: "w:maarif-al-quran"
+      - type: figure
+        asset: qr-g05-u3-two-promises
+      - type: example
+        title: A worked example
+        setup: "Maryam restates verse 4 in small steps."
+        moves:
+          - { label: Find two parts, text: "There is a later part and a former part." }
+          - { label: Compare, text: "The later part is better for him." }
+          - { label: Say it, text: "For Prophet Muhammad, what comes later will be better." }
+          - { label: Explain, text: "Ibn Kathir reads this as the life to come." }
+  - id: try
+    title: Put them in order
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Think about the word will. It points to something still to come. Keep that word when you restate. Do not change it into a promise about your own day. These words are spoken to Prophet Muhammad.
+      - type: order
+        id: parts
+        evidence: guided
+        prompt: "Put these ideas in the order they appear in verses 4 and 5."
+        items:
+          - { id: better, text: "The later part is better than the former." }
+          - { id: give, text: "Your Lord will give to you." }
+          - { id: peace, text: "So you will be content." }
+        orders: [[better, give, peace]]
+        why: "Verse 4 speaks of the later part. Verse 5 speaks of the gift and then being content."
+        hint: "Start with verse 4."
+  - id: use
+    title: Try it yourself
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now choose between three cards. Look for both promises and for any extra words.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: "Which card restates the two promises with nothing added?"
+        options:
+          - { id: right, text: "Allah tells Prophet Muhammad that later is better for him. His Lord will give to him, so he is content.", correct: true, feedback: "Yes. Both promises are there. Ibn Kathir reads later as the life to come." }
+          - { id: date, text: "His Lord will give him everything by next week.", feedback: "No time is named in these verses." }
+          - { id: us, text: "Every wish of every person will come true.", feedback: "The words are spoken to Prophet Muhammad, and no such promise is made to everyone." }
+        unsure: "Ask who each card is about."
+        hint: "Check for extra times or extra people."
+        reason:
+          prompt: "Why is that your card?"
+          options:
+            - { id: fits, text: "It says both promises and keeps to whom they are made.", correct: true, feedback: "Yes. A good restatement keeps both." }
+            - { id: hope, text: "It gives the biggest hope.", feedback: "A bigger claim can go beyond the verses." }
+            - { id: easy, text: "It is easiest to remember.", feedback: "Easy to remember is not the same as accurate." }
+        retry:
+          prompt: "A friend says verse 5 gives a date for the gift. Which reply fits?"
+          options:
+            - { id: nodate, text: "The verse says He will give. It names no date.", correct: true, feedback: "Yes. Keep to what is written." }
+            - { id: tomorrow, text: "It says the gift comes tomorrow.", feedback: "Tomorrow is not named." }
+            - { id: none, text: "The verse says no gift will come.", feedback: "It says the opposite: His Lord will give." }
+recall:
+  - { id: qr-g05.u3.l11.r1, q: "What does verse 93:4 say about the later part?", a: "It will be better for Prophet Muhammad than the former." }
+  - { id: qr-g05.u3.l11.r2, q: "What will happen when his Lord gives, in verse 93:5?", a: "He will be content." }
+paper:
+  title: Without a screen
+  text: |
+    Draw an arrow pointing to the right. Write first at the tail and later at the tip. Under it, write what verse 5 promises.

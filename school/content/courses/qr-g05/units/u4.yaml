@@ -1,0 +1,230 @@
+id: qr-g05.u4
+number: 4
+slug: unit-4
+title: Remember and care
+question: What does al-Duha ask the reader to do?
+intro: |
+  The last verses of al-Duha remember gifts, then ask for care and thankful talk. You restate them and choose kind actions. To hear the words, ask a teacher or reciter. There is no recording here.
+lessons: [qr-g05.u4.l13, qr-g05.u4.l14, qr-g05.u4.l15, qr-g05.u4.l16]
+likely_error: "Treating a verse about care as only for one person."
+repair: "These verses speak to Prophet Muhammad. Many readers take the care as something to do too."
+summary_points:
+  - "Verses 6 to 8 remember shelter, guidance and being given enough."
+  - "Verse 9 asks that the orphan not be treated harshly."
+  - "Verse 10 asks that the one who asks not be driven away."
+  - "Verse 11 asks for talk about the Lord's kindness."
+key_visual: qr-g05-u4-care-three
+handout:
+  title: My three reason cards
+  task: |
+    Make three small cards. On each write one caring action for a made-up story, and one reason it fits verse 6, 9 or 10.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g05.u4.inv
+  title: Three reason cards
+  minutes: 20
+  brief: "You make three cards. Each card shows one kind action from a made-up story and one reason for it."
+  steps:
+    - id: gifts
+      title: Gifts first
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:93:6"
+          teach: Allah found Prophet Muhammad an orphan and protected him.
+        - type: choice
+          id: card-one
+          evidence: guided
+          prompt: "Card 1: a child is new and has no seat. Which action fits the shelter of verse 6?"
+          options:
+            - { id: seat, text: "Make room and say hello.", correct: true, feedback: "Yes. It is gentle." }
+            - { id: stare, text: "Stare and whisper.", feedback: "That can hurt." }
+            - { id: wait, text: "Wait for someone else to notice.", feedback: "A small kind act helps now." }
+          unsure: "Which action helps the child feel welcome?"
+          hint: "Think about what shelter gives."
+        - type: text
+          text: Now write card 1. Put your kind action on it. Add one reason that points to verse 6.
+    - id: orphan
+      title: Card 2, the orphan
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:93:9"
+          teach: The orphan is not to be treated harshly.
+        - type: text
+          text: If thinking about losing a parent feels hard, you can skip this card or talk with a grown-up you trust.
+        - type: teachback
+          id: reason
+          prompt: "Write one card: a kind action for a made-up orphan in a story, and a reason."
+          model: |
+            Share the game gently. The reason is that verse 93:9 says not to treat the orphan harshly. Many Muslims take this care as something to do too.
+          criteria:
+            - "The action is gentle."
+            - "The reason points to verse 93:9."
+            - "No real person is named."
+    - id: asks
+      title: Card 3, one who asks
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "q:93:10"
+          teach: The one who asks is not to be driven away.
+        - type: choice
+          id: card-three
+          evidence: independent
+          prompt: "A friend asks what a new word means. Which reply fits your third card?"
+          options:
+            - { id: help, text: "Say what you know, or ask a teacher together.", correct: true, feedback: "Yes. It does not push the friend away." }
+            - { id: push, text: "Tell the friend to stop asking.", feedback: "That drives the friend away." }
+            - { id: laugh, text: "Laugh that the friend does not know.", feedback: "Mocking is not gentle." }
+          unsure: "Which reply keeps the friend welcome?"
+          hint: "Look for a reply that stays open."
+          retry:
+            prompt: "A child asks how to play. Which reply fits?"
+            options:
+              - { id: show, text: "Show one step in a calm voice.", correct: true, feedback: "Yes. It is gentle." }
+              - { id: no, text: "Say: not you.", feedback: "That shuts the child out." }
+              - { id: walk, text: "Walk off.", feedback: "That leaves the child alone." }
+        - type: text
+          text: Now write card 3. Put your kind reply on it. Add one reason that points to verse 10.
+  product: "Three reason cards on paper."
+  self_check:
+    - "Each card shows one kind action."
+    - "Each card has one reason."
+    - "No card names a real person."
+  paper: "Cut or fold paper into three cards. Show a grown-up you trust if you like."
+checks:
+  a:
+    id: qr-g05.u4.ca
+    title: Check A
+    items:
+      - id: qr-g05.u4.ca.1
+        goal: qr-g05.u4.o13
+        kind: recall
+        rationale: "The three gifts, lesson 13."
+        type: choice
+        prompt: "What three gifts do verses 6 to 8 remember?"
+        options:
+          - { id: right, text: "Shelter, guidance and enough.", correct: true, feedback: "Yes." }
+          - { id: food, text: "Food, toys and games.", feedback: "Those are not named." }
+          - { id: one, text: "Shelter only.", feedback: "There are three verses and three gifts." }
+        unsure: "Think of one gift per verse."
+        hint: "Count one gift for each of three verses."
+      - id: qr-g05.u4.ca.2
+        goal: qr-g05.u4.o14
+        kind: meaning
+        rationale: "Meaning of verse 9, lesson 14."
+        type: choice
+        prompt: "What does verse 9 ask?"
+        options:
+          - { id: right, text: "Not to treat the orphan harshly.", correct: true, feedback: "Yes." }
+          - { id: avoid, text: "To stay away from the orphan.", feedback: "Care is asked, not distance." }
+          - { id: list, text: "To count orphans.", feedback: "No counting is asked." }
+        unsure: "What does oppress mean?"
+        hint: "Think about how to treat someone."
+      - id: qr-g05.u4.ca.3
+        goal: qr-g05.u4.o15
+        kind: source
+        show: "q:93:10"
+        rationale: "Reading verse 10, lesson 15."
+        type: choice
+        prompt: "With the verse shown, which sentence says what it teaches?"
+        options:
+          - { id: drive, text: "Do not drive the one who asks away.", correct: true, feedback: "Yes. Do not drive that person away." }
+          - { id: answer, text: "Drive the one who asks away.", feedback: "Look for the word not in the English." }
+          - { id: listen, text: "Answer only the people you like.", feedback: "The verse names no such limit." }
+        unsure: "Does the verse say to do it, or not to?"
+        hint: "Check each sentence against the word not in the English."
+      - id: qr-g05.u4.ca.4
+        goal: qr-g05.u4.o16
+        kind: apply
+        rationale: "Thankful talk, lesson 16."
+        type: choice
+        prompt: "A pupil sees a clear stream. Which words fit verse 11?"
+        options:
+          - { id: thanks, text: "I thank Allah for this clear water.", correct: true, feedback: "Yes." }
+          - { id: mine, text: "Only I may look at this water.", feedback: "That is not thankful talk." }
+          - { id: none, text: "Water is not worth a word.", feedback: "The verse asks for talk about kindness." }
+        unsure: "Look for a gift and thanks."
+        hint: "Which sentence gives thanks?"
+      - id: qr-g05.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for the likely error: care as only for one person."
+        type: choice
+        prompt: "A friend says care for the orphan is only for one person, so it does not matter to others. What fits?"
+        options:
+          - { id: share, text: "Say many Muslims take the care as something to do too.", correct: true, feedback: "Yes. It is spoken to Prophet Muhammad and many learn from it." }
+          - { id: never, text: "Agree that care is for nobody else.", feedback: "Ibn Kathir reports advice to be like a merciful father." }
+          - { id: only, text: "Say only grown-ups may be kind.", feedback: "Kindness is for all ages." }
+        unsure: "Think about what readers do with the verse."
+        hint: "Ask who the verse speaks to, and who can learn from it."
+  b:
+    id: qr-g05.u4.cb
+    title: Check B
+    items:
+      - id: qr-g05.u4.cb.1
+        goal: qr-g05.u4.o13
+        kind: recall
+        rationale: "Which verse remembers guidance, lesson 13."
+        type: choice
+        prompt: "Which verse remembers being guided?"
+        options:
+          - { id: seven, text: "Verse 7.", correct: true, feedback: "Yes." }
+          - { id: six, text: "Verse 6.", feedback: "Verse 6 remembers shelter." }
+          - { id: eight, text: "Verse 8.", feedback: "Verse 8 remembers being given enough." }
+        unsure: "Think about the order: shelter comes first."
+        hint: "It is the middle of the three."
+      - id: qr-g05.u4.cb.2
+        goal: qr-g05.u4.o14
+        kind: meaning
+        rationale: "Meaning of oppress, lesson 14."
+        type: choice
+        prompt: "What does oppress mean?"
+        options:
+          - { id: harsh, text: "To treat someone harshly or unfairly.", correct: true, feedback: "Yes." }
+          - { id: help, text: "To help someone gently.", feedback: "That is the opposite." }
+          - { id: ask, text: "To ask a question.", feedback: "That is a different word." }
+        unsure: "Think of the harsh column."
+        hint: "It is a way of treating someone."
+      - id: qr-g05.u4.cb.3
+        goal: qr-g05.u4.o15
+        kind: source
+        show: "q:93:10"
+        rationale: "Who counts as one who asks, lesson 15."
+        type: sort
+        prompt: "With the verse shown, sort these replies to a classmate."
+        categories:
+          - { id: fits, label: "Fits the verse" }
+          - { id: not, label: "Does not fit" }
+        items:
+          - { id: a, text: "Answer a classmate's question calmly.", category: fits, feedback: "Asking to learn counts, as commentators say." }
+          - { id: b, text: "Tell a classmate with a question to go away.", category: not, feedback: "That drives them away." }
+          - { id: c, text: "Say kindly when you can help.", category: fits, feedback: "This does not drive them away." }
+        hint: "Ask: does this push the person away?"
+      - id: qr-g05.u4.cb.4
+        goal: qr-g05.u4.o16
+        kind: apply
+        rationale: "Telling thanks from boasting, lesson 16."
+        type: choice
+        prompt: "A pupil is pleased with a new plant. Which words are thankful, not boasting?"
+        options:
+          - { id: thanks, text: "I thank Allah that this plant grew.", correct: true, feedback: "Yes." }
+          - { id: boast, text: "My plant is better than all of yours.", feedback: "This compares to win." }
+          - { id: scorn, text: "Your plants are silly.", feedback: "This mocks others." }
+        unsure: "Who does each sentence praise?"
+        hint: "Which sentence does not compare people?"
+      - id: qr-g05.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting: care is not only for one person."
+        type: choice
+        prompt: "A poster says: verses 9 and 10 do not matter today. Which answer fits?"
+        options:
+          - { id: learn, text: "Many Muslims learn gentle care from them today.", correct: true, feedback: "Yes. Readers take the care as something to do too." }
+          - { id: yes, text: "True, only the past matters.", feedback: "Readers still learn gentleness from these verses." }
+          - { id: money, text: "They only say how to spend money.", feedback: "Verse 9 is about the orphan and verse 10 about one who asks." }
+        unsure: "Think about what a reader can do with them."
+        hint: "Ask who might learn from these verses now."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

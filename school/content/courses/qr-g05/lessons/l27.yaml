@@ -1,0 +1,148 @@
+id: qr-g05.u7.l27
+unit: qr-g05.u7
+number: 27
+slug: your-lord
+title: A thread through both
+question: How does the name Lord link them?
+outcome:
+  id: qr-g05.u7.o27
+  can: find your Lord in four verses across the two surahs
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
+terms:
+  - { id: lord, term: Lord, plain: "a name used for Allah, the One who cares for and rules all" }
+  - { id: link, term: link, plain: "something that joins two parts" }
+sources: ["q:93:3", "q:93:5", "q:93:11", "q:94:8"]
+
+steps:
+  - id: open
+    title: A thread and beads
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mina threads wooden beads on a string. The beads differ in colour. One string runs through them all and holds them.
+      - type: figure
+        asset: qr-g05-pic-thread-beads
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might join two surahs, like a string joins beads?
+        options:
+          - { id: word, text: "A word or name that returns in both.", correct: true, feedback: "Yes. A returning word can be a thread to follow." }
+          - { id: page, text: "Being on the same page.", feedback: "Place on a page does not tell what they say." }
+          - { id: length, text: "Having the same number of verses.", feedback: "These two have different numbers of verses, and counting says little." }
+        unsure: Think about what is the same in both strings of words.
+        hint: Look for something that comes back.
+
+  - id: read
+    title: Find your Lord
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: lord
+      - type: verse
+        ref: "q:93:3"
+        marks:
+          - { words: [3], label: "The words meaning your Lord." }
+        teach: |
+          Allah tells Prophet Muhammad that his Lord has not left him and does not hate him.
+      - type: verse
+        ref: "q:93:5"
+        marks:
+          - { words: [3], label: "Your Lord again." }
+        teach: |
+          His Lord will give to him, so that he is content.
+      - type: verse
+        ref: "q:93:11"
+        marks:
+          - { words: [3], label: "Your Lord a third time." }
+        teach: |
+          The verse asks him to speak of his Lord's kindness.
+      - type: verse
+        ref: "q:94:8"
+        marks:
+          - { words: [2], label: "Your Lord, in the second surah." }
+        teach: |
+          This last verse of al-Sharh asks him to turn to his Lord and try to please Him.
+      - type: gloss
+        term: link
+      - type: text
+        text: |
+          The same name returns, so it is a *link*. The part meaning your stays the same. One small vowel before it changes, so the word can look different.
+
+          A teacher or reciter can help you hear the words. This course has no recording.
+      - type: figure
+        asset: qr-g05-u7-lord-places
+      - type: text
+        text: |
+          Think of a word that comes back in several notes from a friend. You would notice it. In the same way, you can notice words that return.
+
+          Verses 93:3 and 93:5 and 93:11 are in al-Duha. Verse 94:8 is in al-Sharh. So the name crosses from one surah to the next.
+
+          The number beside each place is the word number. Words are counted from the right, one by one. The marks in the verses show you where to look.
+      - type: example
+        title: A worked example
+        setup: "Adam checks one place."
+        moves:
+          - { label: Find, text: "He goes to verse 94:8." }
+          - { label: Count, text: "He counts to word 2, from the right." }
+          - { label: Check, text: "The marked word means your Lord." }
+
+  - id: try
+    title: Count the places
+    minutes: 3
+    blocks:
+      - type: choice
+        id: count
+        evidence: guided
+        prompt: Why do these four places link the two surahs?
+        options:
+          - { id: four, text: "The words your Lord come in verses of both.", correct: true, feedback: "Yes. Three places are in al-Duha and one is in al-Sharh." }
+          - { id: one, text: "All four verses are in al-Sharh.", feedback: "Look at the first numbers. Three start with 93." }
+          - { id: three, text: "The four verses use all the same words.", feedback: "The verses differ. Only some words come back." }
+        unsure: Look at the surah number before each colon.
+        hint: Think about where the returning words are found.
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Which surah has each verse?
+        categories:
+          - { id: duha, label: Al-Duha }
+          - { id: sharh, label: Al-Sharh }
+        items:
+          - { id: i1, text: "His Lord has not left him.", category: duha, feedback: "This is 93:3." }
+          - { id: i2, text: "Try to please your Lord.", category: sharh, feedback: "This is 94:8." }
+          - { id: i3, text: "Speak of your Lord's kindness.", category: duha, feedback: "This is 93:11." }
+        hint: Surah 93 is al-Duha and surah 94 is al-Sharh.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: thread-new
+        evidence: independent
+        prompt: "Two songs about a garden both say the word rain. How would you check they link?"
+        options:
+          - { id: check, text: "Read what each says about rain.", correct: true, feedback: "Yes. A shared word is a clue. You check what it means." }
+          - { id: enough, text: "The word rain is enough on its own.", feedback: "One song may welcome rain and one may hide from it." }
+          - { id: count, text: "Count the letters in rain.", feedback: "Letters do not show what the lines say." }
+        unsure: Could the same word be used in two different ways?
+        hint: A clue still needs checking.
+        retry:
+          prompt: "A new one. Two notes both say the word home. What do you do before linking them?"
+          options:
+            - { id: read, text: "Read each sentence and compare the meaning.", correct: true, feedback: "Yes. The meaning shows whether they really join." }
+            - { id: link, text: "Join them at once.", feedback: "A word can point to different things." }
+            - { id: size, text: "Choose the longer note.", feedback: "Length does not show a link." }
+
+recall:
+  - { id: qr-g05.u7.l27.r1, q: "Name the four verses that say your Lord in these lessons.", a: "93:3, 93:5, 93:11 and 94:8." }
+  - { id: qr-g05.u7.l27.r2, q: "Why can a returning name link two surahs?", a: "It joins them like a thread, and you can follow it from verse to verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a string with four beads. Write one reference on each bead: 93:3, 93:5, 93:11 and 94:8. Colour the last bead differently.

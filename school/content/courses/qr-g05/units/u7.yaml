@@ -1,0 +1,370 @@
+id: qr-g05.u7
+number: 7
+slug: unit-7
+title: Threads between surahs
+question: How do al-Duha and al-Sharh connect?
+intro: Al-Duha and al-Sharh can be read side by side. In this unit you compare their gifts and actions. You follow
+  the words your Lord. Then you learn what a theme is.
+lessons:
+- qr-g05.u7.l25
+- qr-g05.u7.l26
+- qr-g05.u7.l27
+- qr-g05.u7.l28
+likely_error: Matching by one word only.
+repair: Match by meaning and check the verse.
+summary_points:
+- Both surahs remember gifts, though the gifts differ.
+- Al-Duha speaks much of care and thanks. Al-Sharh asks for effort and turning to the Lord.
+- The words your Lord return in 93:3, 93:5, 93:11 and 94:8.
+- A theme is a big idea, so check the meaning and not only a word.
+key_visual: qr-g05-u7-circles
+handout:
+  title: Two circles card
+  task: Draw two circles that overlap. Head one al-Duha and the other al-Sharh. Put shared ideas in the middle.
+    Write a reference beside each idea.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g05.u7.inv
+  title: Draw two circles that overlap
+  minutes: 20
+  brief: Sort ideas from both surahs into two overlapping circles. The circles make three places. You may say or point to answers.
+  steps:
+  - id: gifts
+    title: Find the gifts
+    minutes: 7
+    blocks:
+    - type: source
+      ref: q:93:6-8
+      teach: Allah speaks to Prophet Muhammad of shelter, guidance and enough.
+    - type: source
+      ref: q:94:1-4
+      teach: He is told that his heart was made wide and a load was taken off. His name was raised.
+    - type: sort
+      prompt: Where does each idea belong?
+      categories:
+      - id: duha
+        label: Al-Duha only
+      - id: both
+        label: Both surahs
+      - id: sharh
+        label: Al-Sharh only
+      items:
+      - id: i1
+        text: Shelter for an orphan.
+        category: duha
+        feedback: Only al-Duha speaks of this.
+      - id: i2
+        text: Gifts are remembered.
+        category: both
+        feedback: Each surah recalls what was given.
+      - id: i3
+        text: Being given enough.
+        category: duha
+        feedback: This is 93:8.
+      - id: i4
+        text: A name is raised.
+        category: sharh
+        feedback: This is 94:4.
+      hint: Ask whether the other surah also says it.
+      id: gift-circles
+      evidence: guided
+  - id: lord
+    title: Follow your Lord
+    minutes: 6
+    blocks:
+    - type: source
+      ref: q:93:11
+      teach: He is asked to speak of his Lord's kindness.
+    - type: source
+      ref: q:94:8
+      teach: He is asked to turn to his Lord and try to please Him.
+    - type: choice
+      prompt: Where do the words your Lord go?
+      options:
+      - id: mid
+        text: In the middle, because both surahs use them.
+        feedback: Yes. Both surahs speak of your Lord.
+        correct: true
+      - id: duha
+        text: In al-Duha only.
+        feedback: Look at 94:8.
+      - id: sharh
+        text: In al-Sharh only.
+        feedback: Look at 93:11.
+      unsure: Check the two verses above.
+      hint: Are they in one circle or both?
+      id: lord-place
+      evidence: guided
+  - id: check
+    title: Check by meaning
+    minutes: 7
+    blocks:
+    - type: example
+      title: A worked example
+      setup: One pupil checked a middle idea.
+      moves:
+      - label: Idea
+        text: Gifts are remembered.
+      - label: Al-Duha
+        text: 93:6 recalls shelter.
+      - label: Al-Sharh
+        text: 94:4 recalls a raised name.
+    - type: teachback
+      id: middle
+      prompt: Say why one idea belongs in the middle. Give one verse from each surah.
+      model: Gifts are remembered in both. Al-Duha recalls shelter in 93:6. Al-Sharh recalls a heart made wide in
+        94:1.
+      criteria:
+      - I named one idea for both.
+      - I gave a reference from each surah.
+      - I checked the meaning, not only a word.
+    - type: choice
+      prompt: A friend puts an idea in the middle because one word matches. What next?
+      options:
+      - id: read
+        text: Read both verses and compare their meaning.
+        feedback: Yes. The meaning decides.
+        correct: true
+      - id: keep
+        text: Keep it in the middle without reading.
+        feedback: A word can be used for different things.
+      - id: drop
+        text: Remove every shared word.
+        feedback: A shared word can still be a useful clue.
+      unsure: What did you check above?
+      hint: Think about meaning.
+      retry:
+        prompt: A new one. Two verses both say did. Is that a shared theme?
+        options:
+        - id: 'no'
+          text: Not alone. Check what each verse is about.
+          feedback: Yes. A small word does not make a theme.
+          correct: true
+        - id: 'yes'
+          text: Yes, because the word is the same.
+          feedback: The word alone says little.
+        - id: size
+          text: Yes, if the verses are short.
+          feedback: Length does not decide a theme.
+      id: meaning
+      evidence: independent
+  product: Two overlapping circles with ideas and verse numbers.
+  self_check:
+  - Each idea is in the right circle.
+  - The middle ideas come from both surahs.
+  - Each idea has a verse number.
+  - I checked the meaning of each verse.
+  paper: Draw two large circles on a sheet. Write ideas inside them with their verse numbers.
+checks:
+  a:
+    id: qr-g05.u7.ca
+    title: Check A
+    items:
+    - id: qr-g05.u7.ca.1
+      goal: qr-g05.u7.o25
+      kind: recall
+      rationale: Recall from lesson 25 of the gifts.
+      type: choice
+      prompt: Which gift is remembered in al-Sharh?
+      options:
+      - id: wide
+        text: A heart made wide.
+        feedback: Yes. This is 94:1.
+        correct: true
+      - id: shelter
+        text: Shelter for an orphan.
+        feedback: That is in al-Duha.
+      - id: enough
+        text: Enough for someone poor.
+        feedback: That is 93:8.
+      unsure: Think of the two lists.
+      hint: Look at surah 94.
+    - id: qr-g05.u7.ca.2
+      goal: qr-g05.u7.o27
+      kind: meaning
+      rationale: Meaning of a returning name, from lesson 27.
+      type: choice
+      prompt: Why can the words your Lord link two surahs?
+      options:
+      - id: return
+        text: They come back in verses of both.
+        feedback: Yes. They join like a thread.
+        correct: true
+      - id: short
+        text: They are short.
+        feedback: Shortness does not link.
+      - id: first
+        text: They start each surah.
+        feedback: Neither surah starts with them.
+      unsure: Think of the beads.
+      hint: What comes back?
+    - id: qr-g05.u7.ca.3
+      goal: qr-g05.u7.o26
+      kind: source
+      rationale: Source use from lesson 26.
+      show: q:93:10
+      type: choice
+      prompt: What does the verse shown ask about the one who asks?
+      options:
+      - id: gentle
+        text: Do not drive that person away.
+        feedback: Yes. That is what 93:10 says.
+        correct: true
+      - id: give
+        text: Give away everything.
+        feedback: The verse does not say this.
+      - id: hide
+        text: Keep good things secret.
+        feedback: The verse says nothing like this.
+      unsure: Read the English again.
+      hint: Find the word that tells what not to do.
+    - id: qr-g05.u7.ca.4
+      goal: qr-g05.u7.o28
+      kind: apply
+      rationale: Applying lesson 28 on themes.
+      type: choice
+      prompt: 93:9 asks not to treat an orphan harshly. Which other verse remembers care for an orphan?
+      options:
+      - id: six
+        text: 93:6, shelter given to an orphan.
+        feedback: Yes. Both speak of care.
+        correct: true
+      - id: five
+        text: 94:5, ease with hardship.
+        feedback: That verse speaks of ease.
+      - id: one
+        text: 94:1, a heart made wide.
+        feedback: That is a gift, not care for an orphan.
+      unsure: Which verse speaks of an orphan?
+      hint: Read the reference cards in your mind.
+    - id: qr-g05.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at matching by one word.
+      type: choice
+      prompt: Two notes both say light. One is about a lamp. One is about a light bag. Do they share a theme?
+      options:
+      - id: 'no'
+        text: Not by the word alone.
+        feedback: Yes. The meanings differ.
+        correct: true
+      - id: 'yes'
+        text: Yes, both say light.
+        feedback: The word is used in two ways.
+      - id: lamp
+        text: Yes, both are about lamps.
+        feedback: The bag note has no lamp.
+      unsure: What does light mean in each?
+      hint: Check the meanings.
+  b:
+    id: qr-g05.u7.cb
+    title: Check B
+    items:
+    - id: qr-g05.u7.cb.1
+      goal: qr-g05.u7.o26
+      kind: recall
+      rationale: Recall from lesson 26.
+      type: choice
+      prompt: Which verses of al-Sharh ask for effort?
+      options:
+      - id: '78'
+        text: 94:7 and 94:8.
+        feedback: Yes. They ask to keep working and to please the Lord.
+        correct: true
+      - id: '12'
+        text: 94:1 and 94:2.
+        feedback: Those remember gifts.
+      - id: '34'
+        text: 94:3 and 94:4.
+        feedback: Those speak of a load and a name.
+      unsure: Think of the last verses.
+      hint: Effort comes near the end.
+    - id: qr-g05.u7.cb.2
+      goal: qr-g05.u7.o28
+      kind: meaning
+      rationale: Meaning of theme, from lesson 28.
+      type: choice
+      prompt: What is a theme?
+      options:
+      - id: idea
+        text: A big idea found in more than one place.
+        feedback: Yes.
+        correct: true
+      - id: word
+        text: Any word used once.
+        feedback: One use does not make a theme.
+      - id: number
+        text: The number of a verse.
+        feedback: That is a reference.
+      unsure: Think of the leaf basket.
+      hint: It holds different things together.
+    - id: qr-g05.u7.cb.3
+      goal: qr-g05.u7.o25
+      kind: source
+      rationale: Source use from lesson 25.
+      show: q:94:1-4
+      type: choice
+      prompt: What do the verses shown do?
+      options:
+      - id: gifts
+        text: Remember gifts given to Prophet Muhammad.
+        feedback: Yes. Heart, load and name are recalled.
+        correct: true
+      - id: orphan
+        text: Tell how to treat an orphan.
+        feedback: That is in al-Duha.
+      - id: night
+        text: Describe the night.
+        feedback: That is how al-Duha begins.
+      unsure: What do the verses list?
+      hint: Find what was done for him.
+    - id: qr-g05.u7.cb.4
+      goal: qr-g05.u7.o27
+      kind: apply
+      rationale: Applying lesson 27's four places.
+      type: sort
+      prompt: Which verses say your Lord?
+      categories:
+      - id: 'yes'
+        label: Says your Lord
+      - id: 'no'
+        label: Does not
+      items:
+      - id: i1
+        text: '93:3'
+        category: 'yes'
+        feedback: His Lord has not left him.
+      - id: i2
+        text: '93:6'
+        category: 'no'
+        feedback: This speaks of an orphan.
+      - id: i3
+        text: '94:8'
+        category: 'yes'
+        feedback: Turn to your Lord.
+      - id: i4
+        text: '94:5'
+        category: 'no'
+        feedback: This speaks of ease.
+      hint: Use the four places you counted.
+    - id: qr-g05.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at one-word matching.
+      type: choice
+      prompt: Two posters say water. One asks to save water. One shows a water game. Which link is fair?
+      options:
+      - id: check
+        text: They share a word, so read what each asks.
+        feedback: Yes. A word is only a clue.
+        correct: true
+      - id: same
+        text: They say the same thing.
+        feedback: Their aims differ.
+      - id: none
+        text: Words never matter.
+        feedback: They can be a useful clue.
+      unsure: What is each poster for?
+      hint: Compare the aims.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
