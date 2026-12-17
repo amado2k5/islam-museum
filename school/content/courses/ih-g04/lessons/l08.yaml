@@ -1,0 +1,115 @@
+id: ih-g04.u2.l8
+unit: ih-g04.u2
+number: 8
+slug: when-we-disagree
+title: Calm words
+question: What if we do not agree?
+outcome:
+  id: ih-g04.u2.o4
+  can: choose calm words for disagreeing while staying gentle
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+  - { id: disagree, term: disagree, plain: "to have a different idea from someone" }
+  - { id: stern, term: stern, plain: "harsh and hard, not gentle" }
+sources: ["q:3:159"]
+steps:
+  - id: open
+    title: Two ideas
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ih-g04-pic-box-den, caption: "A pretend den that two friends plan together." }
+      - type: story
+        text: |
+          Here is a pretend story. Two friends plan a den from boxes. One wants a door at the front. The other wants it at the side.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which words help them keep talking?
+        options:
+          - { id: calm, text: "I see it another way. Here is my reason.", correct: true, feedback: "Yes. It is calm and gives a reason." }
+          - { id: rude, text: "That is silly. Your idea is no good.", feedback: "Harsh words can end the talk." }
+          - { id: quit, text: "I will not play unless we do mine.", feedback: "That makes it hard to share ideas." }
+        unsure: "Which words leave room for the other friend?"
+        hint: "Which words are gentle and give a reason?"
+  - id: read
+    title: Gentle with people
+    minutes: 3
+    blocks:
+      - type: text
+        text: "In simple words: Prophet Muhammad was gentle with people. Stern means harsh. Dispersed means went away."
+      - type: source
+        ref: "q:3:159"
+        teach: |
+          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was gentle with them. If he had been harsh, they would have left. It also tells him to consult them.
+      - type: gloss
+        term: disagree
+      - type: gloss
+        term: stern
+      - type: text
+        text: |
+          People can disagree and still be gentle. Listen to the end. Say you see it another way. Give a calm reason. Gentle words help people stay and talk.
+      - type: figure
+        asset: ih-g04-u2-calm-words
+      - type: text
+        text: |
+          A different idea is not a fight. It can help find a better plan. Speak about the plan, not about the person. Gentle does not mean silent.
+      - type: safety
+        title: You may walk away
+        text: "These words are for safe choices with friends. If someone hurts, threatens, pushes or frightens you, stop. Walk away and tell a trusted adult. You do not have to agree or keep explaining."
+  - id: practise
+    title: Try the words
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A pretend pair choose a book. They want different ones."
+        moves:
+          - { label: Listen, text: "One hears the whole idea without cutting in." }
+          - { label: Speak calmly, text: "She says, I see it differently." }
+          - { label: Give a reason, text: "She says the other book is shorter." }
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the calm way in order.
+        items:
+          - { id: listen, text: "Listen to the end." }
+          - { id: say, text: "Say you see it another way." }
+          - { id: reason, text: "Give a calm reason." }
+        orders:
+          - [listen, say, reason]
+        why: "The picture numbers them one, two and three."
+        hint: "Look at the numbers above the boxes."
+  - id: try
+    title: Your turn
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: A teammate wants a different team colour. What can you say?
+        options:
+          - { id: calm, text: "I hear you. I prefer blue, because it shows up well.", correct: true, feedback: "Yes. It is gentle and gives a reason." }
+          - { id: stern, text: "No. We are using mine, and that is all.", feedback: "That is stern. It shuts the other out." }
+          - { id: mock, text: "Fine, have yours. I will just stop talking.", feedback: "Your idea and reason are never heard." }
+        reason:
+          prompt: Why is that a good answer?
+          options:
+            - { id: room, text: "It stays gentle and lets the talk go on.", correct: true, feedback: "Yes. It listens and explains." }
+            - { id: win, text: "It makes sure you win.", feedback: "Winning is not the aim of calm words." }
+        unsure: "Which answer is gentle and gives a reason?"
+        hint: "Check each answer for harsh words."
+        retry:
+          prompt: "Another one. A classmate suggests a plan you dislike. What can you say?"
+          options:
+            - { id: soft, text: "Tell me more. I have a different idea, because of the time.", correct: true, feedback: "Yes. It asks, then gives a reason." }
+            - { id: cut, text: "Stop talking. My plan is the only one.", feedback: "That is harsh and cuts them off." }
+            - { id: sneer, text: "Say yes, then quietly do your own plan.", feedback: "Your friend never hears your idea." }
+recall:
+  - { id: ih-g04.u2.l8.r1, q: "What are the three parts of the calm way?", a: "Listen to the end, say you see it another way, give a calm reason." }
+  - { id: ih-g04.u2.l8.r2, q: "What might happen with a stern leader, according to verse 3:159?", a: "People would have gone away from him." }
+paper:
+  title: Calm words card
+  text: |
+    Write three calm sentence starters on a card. Draw a small flower beside each. Practise them quietly to yourself.

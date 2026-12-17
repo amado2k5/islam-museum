@@ -1,0 +1,109 @@
+id: ih-g04.u1.l2
+unit: ih-g04.u1
+number: 2
+slug: choosing-abu-bakr
+title: How Abu Bakr was chosen
+question: How was Abu Bakr chosen?
+outcome:
+  id: ih-g04.u1.o2
+  can: tell a short, calm version of how Abu Bakr was chosen, in order
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+  - { id: report, term: report, plain: "something a named person told, written down in a collection" }
+  - { id: narrator, term: narrator, plain: "the person who tells a report" }
+sources: ["h:bukhari-3668-g04"]
+adult_note: "The full report in Sahih al-Bukhari tells of a death and a sharp dispute. Read it yourself before sharing it with a child."
+steps:
+  - id: open
+    title: A hard day
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sometimes a group loses someone very dear. People can feel very upset. They may not know what to do next. A calm voice can help them think.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might help a community choose a new leader?
+        options:
+          - { id: talk, text: "Calm words, and a meeting to talk it over.", correct: true, feedback: "Yes. Calm talk helps people think together." }
+          - { id: rush, text: "Ask only the people who already agree.", feedback: "Others may have ideas that need hearing." }
+          - { id: never, text: "Choose first, then ask people what they think.", feedback: "Then their ideas come too late to help." }
+        unsure: "Think about a group that needs a leader. What helps it?"
+        hint: "Ask what helps people think."
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ih-g04-pic-gathering-mats, caption: "A pretend place to sit and talk." }
+      - type: source
+        ref: "h:bukhari-3668-g04"
+        teach: |
+          A report in Sahih al-Bukhari (number 3668), narrated by Aishah, tells about this time. After Prophet Muhammad passed away, people were very upset. Abu Bakr reminded them that Allah is alive and does not die.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: narrator
+      - type: text
+        text: |
+          Some of the Helpers, people of Madinah, met to talk about who should lead. Abu Bakr and two other Companions joined them. People had different ideas. Then Umar pledged, or promised, to follow Abu Bakr. The people there pledged too. Abu Bakr became the first caliph.
+
+          This is the Sunni account. Other Muslims understand who should have led differently, and older grades explain it.
+      - type: figure
+        asset: ih-g04-u1-report-steps
+      - type: text
+        text: |
+          His words helped remind people of Allah. We can take a lesson in calm speech. This course does not tell every detail of the meeting.
+  - id: order
+    title: Put it in order
+    minutes: 2
+    blocks:
+      
+      - type: example
+        title: A worked example
+        setup: "A pretend note says: the club met after the gate broke."
+        moves:
+          - { label: Find the start, text: "The gate broke. That happened first." }
+          - { label: Find what followed, text: "The club met to talk about the gate." }
+          - { label: Check, text: "The word after shows which came later." }
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the report in order.
+        items:
+          - { id: passed, text: "Prophet Muhammad passed away." }
+          - { id: spoke, text: "Abu Bakr reminded people about Allah." }
+          - { id: chosen, text: "Abu Bakr was chosen as leader." }
+        orders:
+          - [passed, spoke, chosen]
+        why: "He spoke after Prophet Muhammad passed away. The report then tells how he was chosen."
+        hint: "Which one had to happen before people needed a new leader?"
+  - id: try
+    title: Say it your way
+    minutes: 3
+    blocks:
+      - type: choice
+        id: retell
+        evidence: independent
+        prompt: Which retelling stays with the report?
+        options:
+          - { id: calm, text: "People were upset. Abu Bakr reminded them about Allah. Later he was chosen.", correct: true, feedback: "Yes. It is short and in order." }
+          - { id: alone, text: "Everyone agreed at once, so there was nothing to talk about.", feedback: "The report says there were different ideas." }
+          - { id: order, text: "Abu Bakr was chosen. Then Prophet Muhammad passed away.", feedback: "The order is turned round. A new leader was needed afterwards." }
+        unsure: "Look at the three boxes. Which comes first?"
+        hint: "Check both the order and the talking."
+        retry:
+          prompt: "Another one. Which words did the report give about Abu Bakr?"
+          options:
+            - { id: live, text: "He reminded people that Allah is alive and does not die.", correct: true, feedback: "Yes. The report says this." }
+            - { id: town, text: "He told each group to keep its own leader.", feedback: "In the end, the people there pledged to one leader." }
+            - { id: book, text: "He told people they did not need a leader.", feedback: "The report tells how a leader was chosen." }
+recall:
+  - { id: ih-g04.u1.l2.r1, q: "Which report tells about this choice, and who narrated it?", a: "Sahih al-Bukhari, number 3668, narrated by Aishah." }
+  - { id: ih-g04.u1.l2.r2, q: "What did Abu Bakr remind the upset people?", a: "That Allah is alive and does not die." }
+paper:
+  title: Three-box strip
+  text: |
+    Fold a sheet into three boxes. Write one step in each box, in order. Write the report number 3668 underneath. Do not draw people.

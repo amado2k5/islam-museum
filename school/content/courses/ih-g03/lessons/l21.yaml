@@ -1,0 +1,164 @@
+id: ih-g03.u6.l21
+unit: ih-g03.u6
+number: 21
+slug: at-the-market
+title: At the market
+question: What happens at a market?
+outcome:
+  id: ih-g03.u6.o1
+  can: sort buying, selling and sharing at a market
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: market
+  term: market
+  plain: a place to buy and sell
+- id: trade
+  term: trade
+  plain: to buy and sell things
+sources:
+- h:bukhari-2049-g03
+steps:
+- id: open
+  title: A stall with baskets
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf looks at a drawing of an imagined market stall. There are baskets of dates and grain. There is cloth too. A small scale sits nearby. "What do people do here?" he asks. His mum says, "Watch and find the words."
+  - type: figure
+    asset: ih-g03-market
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do people mostly do at a market?
+    options:
+    - id: trade
+      text: Buy and sell things
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: sleep
+      text: Only keep their own things there
+      feedback: A stall with a scale is for passing things on.
+    - id: pray
+      text: Only give things away
+      feedback: Gifts can happen. A market has another main job.
+    unsure: Look at the baskets and the scale.
+    hint: A scale helps measure what is passed on.
+- id: read
+  title: Read about the market
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *market* is a place where people buy and sell. When people buy and sell, they *trade*. A buyer pays and gets a thing. A seller gives the thing and gets payment.
+
+      People can also share at a market. Here, sharing means letting someone use or have something free.
+
+      A report tells of a newcomer in Madinah. He asked to be shown the market. You will read his story in lesson 23.
+
+      A scale can help people measure what they buy. The drawing is not a picture from long ago.
+  - type: gloss
+    term: market
+  - type: gloss
+    term: trade
+  - type: source
+    ref: h:bukhari-2049-g03
+    teach_heading: What the report tells us
+    teach: A friend offered a newcomer half of what he owned. The newcomer asked Allah to bless him. Then he asked where the market was.
+  - type: example
+    title: Watch how
+    setup: A girl gives coins and gets a loaf of bread.
+    moves:
+    - label: What she does
+      text: She buys.
+    - label: What the baker does
+      text: The baker sells.
+- id: picture
+  title: Three market actions
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards name three things that can happen near a stall.
+  - type: figure
+    asset: ih-g03-u6-market
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: What is the first person in each moment doing?
+    categories:
+    - id: buy
+      label: Buying
+    - id: sell
+      label: Selling
+    - id: share
+      label: Sharing
+    items:
+    - id: coins
+      text: Noor pays coins for dates.
+      category: buy
+      feedback: She pays to get the dates.
+    - id: seller
+      text: A man gives cloth and gets coins.
+      category: sell
+      feedback: He gives goods and gets coins.
+    - id: gift
+      text: A girl lends her friend two crayons.
+      category: share
+      feedback: Nobody pays. She is sharing.
+    hint: Ask who pays and who gets.
+    unsure: Is there a price, or is it free?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami lets Ben use half of his crayons for free. What is this?
+    options:
+    - id: share
+      text: Sharing
+      correct: true
+      feedback: Yes. He shares and asks no price.
+    - id: buy
+      text: Buying
+      feedback: Sami does not pay for anything.
+    - id: sell
+      text: Selling
+      feedback: Sami asks for nothing back.
+    unsure: Does anyone pay?
+    hint: Think about whether anyone pays.
+    reason:
+      prompt: Why is it sharing?
+      options:
+      - id: free
+        text: He shares and asks no price.
+        correct: true
+        feedback: Yes. That is sharing.
+      - id: coins
+        text: Coins change hands.
+        feedback: No coins are in this story.
+    retry:
+      prompt: Huda pays for a basket at a stall. What is this?
+      options:
+      - id: buy
+        text: Buying
+        correct: true
+        feedback: Yes. She pays to get it.
+      - id: share
+        text: Sharing
+        feedback: She pays a price, so it is not free sharing.
+      - id: sell
+        text: Selling
+        feedback: The seller sells. Huda gets the basket.
+recall:
+- id: ih-g03.u6.l21.r1
+  q: What is a market?
+  a: A place to buy and sell.
+- id: ih-g03.u6.l21.r2
+  q: What word means to buy and sell?
+  a: Trade.
+paper:
+  title: My stall
+  text: Draw a stall with three things on it. Write buy next to one arrow. Write sell next to another. Say which thing you like drawing best.

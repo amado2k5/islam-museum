@@ -1,0 +1,167 @@
+id: qr-g03.u7.l26
+unit: qr-g03.u7
+number: 26
+slug: help-when-nobody-looks
+title: Help with no one watching
+question: Why help even when nobody looks?
+outcome:
+  id: qr-g03.u7.o2
+  can: give a reason for helping when nobody is watching
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: sincere
+  term: sincere
+  plain: doing good for Allah and to help, not for praise
+sources:
+- q:107:6
+steps:
+- id: open
+  title: A broom in the hall
+  minutes: 2
+  blocks:
+  - type: story
+    text: Crumbs lie on the classroom floor. Everyone has gone out to play. Yara takes the broom and dustpan. She sweeps the crumbs up. Nobody sees her. Her teacher will not know it was Yara. She puts the broom back and smiles.
+  - type: figure
+    asset: is-g03-broom
+    caption: A broom and dustpan on a clean floor.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Yara sweep when nobody sees?
+    options:
+    - id: good
+      text: Helping is good on its own.
+      correct: true
+      feedback: Yes. The floor is cleaner for everyone.
+    - id: prize
+      text: To win a prize.
+      feedback: Nobody saw her, so no prize was on its way.
+    - id: force
+      text: Because brooms must be used.
+      feedback: Think about the children who will come back.
+    unsure: Who will enjoy the clean floor?
+    hint: Think about why it still helps.
+- id: read
+  title: Read verse 6
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Verse 6 is about people who want to be seen. A *sincere* person does good for Allah and to help. It is not a show.
+
+      A kind act still helps when nobody sees it. Muslims believe Allah knows what we do. That is enough.
+
+      Yara did not need anyone to clap. The clean floor was enough. A quiet act can still make another person's day easier. You can choose such acts too. It can feel nice to be thanked. Help in front of others can be sincere too.
+  - type: source
+    ref: q:107:6
+    teach_heading: What the verse says
+    teach: This verse speaks of people who want to be seen.
+  - type: gloss
+    term: sincere
+  - type: words
+    title: Words from the surah
+    entries:
+    - yuraun
+  - type: example
+    title: Watch how
+    setup: Musa waters a plant at school.
+    moves:
+    - label: Who sees
+      text: Nobody is in the room.
+    - label: What helps
+      text: The plant gets water.
+    - label: Reason
+      text: Kindness still helps.
+- id: picture
+  title: Seen or not seen
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show two moments. A sincere act can happen in both.
+  - type: figure
+    asset: qr-g03-u7-nobody
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: What aim did each child say?
+    categories:
+    - id: 'yes'
+      label: To help
+    - id: 'no'
+      label: To be praised
+    - id: unknown
+      label: Cannot know
+    items:
+    - id: a
+      text: I tidy so the next child can read.
+      category: 'yes'
+      feedback: This aim is to help someone.
+    - id: b
+      text: I help so the teacher will praise me.
+      category: 'no'
+      feedback: This aim is praise.
+    - id: c
+      text: A child shares quietly and says nothing.
+      category: unknown
+      feedback: Quiet does not show the aim.
+    - id: d
+      text: Clap for me! Look how kind I am!
+      category: 'no'
+      feedback: This asks to be seen.
+    hint: Did the child tell us why?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ziad puts a fallen coat back on its hook. No one saw. Was it still worth it?
+    options:
+    - id: 'yes'
+      text: Yes, the coat stays clean and safe.
+      correct: true
+      feedback: Yes. The help is real even unseen.
+    - id: 'no'
+      text: No, because no one will praise him.
+      feedback: Praise is not the only good reason.
+    - id: later
+      text: Only if he tells the whole class.
+      feedback: Telling is not needed for help to count.
+    unsure: Who does the act help?
+    hint: Look at what changes for the coat.
+    reason:
+      prompt: What makes it worth doing?
+      options:
+      - id: helps
+        text: It helps someone, seen or not.
+        correct: true
+        feedback: Yes. A sincere act does not need eyes.
+      - id: seen
+        text: Only acts that people see count.
+        feedback: Think of Yara and the crumbs.
+    retry:
+      prompt: Hala straightens the books when nobody is there. Why is that good?
+      options:
+      - id: use
+        text: The next child can find them.
+        correct: true
+        feedback: Yes. Her help reaches others.
+      - id: praise
+        text: Someone will surely clap for her.
+        feedback: She may hear no praise, and it still helps.
+  - type: safety
+    title: Ask before you help
+    text: Follow your class rules. Ask a grown-up when you are not sure. Never lift heavy things or use sharp tools.
+recall:
+- id: qr-g03.u7.l26.r1
+  q: What does sincere mean?
+  a: Doing good for Allah and to help, not for praise.
+- id: qr-g03.u7.l26.r2
+  q: Why help when nobody looks?
+  a: The help is still real.
+paper:
+  title: A quiet act
+  text: Draw a quiet act of help. Write one reason it matters. Keep it to yourself if you like.

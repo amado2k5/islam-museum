@@ -1,0 +1,151 @@
+id: ih-g03.u3.l10
+unit: ih-g03.u3
+number: 10
+slug: why-pair-a-newcomer
+title: A reason for pairs
+question: Why pair a newcomer with a neighbour?
+outcome:
+  id: ih-g03.u3.o2
+  can: give one reason why pairing helped a newcomer
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: neighbour
+  term: neighbour
+  plain: a person who lives near you
+- id: support
+  term: support
+  plain: help for a person in need
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A new club
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ines is new at a club. She does not know where the water jug is. Oto has been coming for a year. The leader puts them in a pair.
+  - type: figure
+    asset: is-g03-water-jug
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Oto make a good partner for Ines?
+    options:
+    - id: a
+      text: He knows the place and can help.
+      correct: true
+      feedback: Yes. Someone who knows can show the way.
+    - id: b
+      text: He is new at the club too.
+      feedback: Oto has been coming for a year.
+    - id: c
+      text: He can drink all the water.
+      feedback: A partner helps Ines find it.
+    unsure: What does Oto know that Ines does not?
+    hint: How long has Oto been coming?
+- id: read
+  title: Read the reason
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Many newcomers had left their homes and things behind. Some had no home of their own in Madinah. They needed *support*. Support is help for a person in need.
+
+
+      A *neighbour* lives near you. The Ansar already lived in Madinah. They knew the town. So a newcomer paired with a helper had someone near.
+
+
+      Being near and knowing the way can help. Taking help is good. Nobody has to earn it first.'
+  - type: more
+    title: From the museum's record of the brotherhood
+    text: It says the newcomers came without houses or property. So each was made a brother to one of the helpers.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Tia is new at swim club.
+    moves:
+    - label: Her need
+      text: She does not know where the towels are.
+    - label: Her partner
+      text: Bo has been there for a year.
+    - label: The help
+      text: Bo shows her the towels.
+  - type: text
+    text: A pair can help in small ways. One can show a door. One can sit beside the other. Small help can matter on a first day.
+- id: picture
+  title: Join the two facts
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows two facts. Together they tell why a pair can help.
+  - type: figure
+    asset: ih-g03-u3-why
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which fact tells why the neighbour can help?
+    options:
+    - id: a
+      text: The neighbour knows the town
+      correct: true
+      feedback: Yes. Knowing the town helps the newcomer.
+    - id: b
+      text: The newcomer has a need
+      feedback: This tells why help is wanted.
+    - id: c
+      text: The pair works together
+      feedback: This is what can happen next.
+    unsure: Read the two cards on the left.
+    hint: Which card is about the one who can help?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Dev is new at the library. Who could help him find books?
+    options:
+    - id: a
+      text: A child who knows where books are
+      correct: true
+      feedback: Yes. That child can help Dev find things.
+    - id: b
+      text: A child who came for the first time
+      feedback: That child may not know the way yet.
+    - id: c
+      text: A child who likes the same books
+      feedback: Liking books does not show where they are.
+    unsure: What does Dev need to learn?
+    hint: Which child has learned where things are?
+    reason:
+      prompt: Why is that child a good partner?
+      options:
+      - id: a
+        text: They know what Dev needs to find.
+        correct: true
+        feedback: Yes. Knowing helps them support Dev.
+      - id: b
+        text: They are older than Dev.
+        feedback: Being older does not tell us they know the library.
+    retry:
+      prompt: Zoe is new at art club. Why pair her with Lee?
+      options:
+      - id: a
+        text: Lee can show where things are.
+        correct: true
+        feedback: Yes. Lee knows the club.
+      - id: b
+        text: Lee can do all of Zoe's art.
+        feedback: Zoe should get to try too.
+recall:
+- id: ih-g03.u3.l10.r1
+  q: What did many newcomers leave behind?
+  a: Their homes and things.
+- id: ih-g03.u3.l10.r2
+  q: Why could a helper support them?
+  a: The helper already lived in Madinah.
+paper:
+  title: Why pairs help
+  text: Draw a water jug and a path to it. Do not draw people. Write one reason a pair helps.

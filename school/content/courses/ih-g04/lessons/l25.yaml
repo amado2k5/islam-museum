@@ -1,0 +1,170 @@
+id: ih-g04.u7.l25
+unit: ih-g04.u7
+number: 25
+slug: where-is-basra
+title: A town on a drawn map
+question: Where is Basra?
+outcome:
+  id: ih-g04.u7.o1
+  can: find Basra on a drawn map by using its key
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: key
+  term: key
+  plain: a small box that says what each mark on a map means
+- id: record
+  term: record
+  plain: facts that people wrote down and kept
+sources:
+- w:ih04-towns
+adult_note: "Museum record used, on islam.museum: the place page for Basra. The school did not open the older works it cites."
+steps:
+- id: open
+  title: A map with marks
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend map club, Hana opens a drawn map. It has dots, names and a small box in one corner. She wants to find Basra.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help Hana most to read the marks?
+    options:
+    - id: box
+      text: The small box that explains each mark
+      correct: true
+      feedback: Yes. That box is called a key. It says what each mark means.
+    - id: big
+      text: The largest letters on the page
+      feedback: Large letters catch the eye. They do not say what a mark means.
+    - id: edge
+      text: The colour at the edge of the paper
+      feedback: The edge only frames the page. Look for something that explains the marks.
+    unsure: Think about what a mark needs, so that you know its meaning.
+    hint: "Ask: where would a map maker explain the marks?"
+- id: read
+  title: Read about Basra
+  minutes: 3
+  blocks:
+  - { type: figure, asset: ih-g04-pic-river-palms, caption: "An invented river bank. It is not Basra, and not evidence about the past." }
+  - type: text
+    text: Basra is a town in the south of Iraq. Today it is by a river, the Shatt al-Arab. The museum has a *record* about the town.
+  - type: gloss
+    term: record
+  - type: text
+    text: The record says Basra grew from a camp. A man called Utba ibn Ghazwan set up the camp. He did so on the orders of Umar ibn al-Khattab. Umar was then leading the Muslims. The old camp was some way from the big river. Canals were dug for water. Later, Basra became a big town. People traded there, and they studied Arabic grammar.
+  - type: more
+    title: Where this comes from
+    text: The town facts in this lesson come from Islam Museum's record about Basra.
+    source: w:ih04-towns
+  - type: text
+    text: A map is a drawing seen from above. On our map, the top is north. So east is to the right.
+  - type: gloss
+    term: key
+  - type: figure
+    asset: ih-g04-u7-map
+    caption: A drawn map. Not to scale. It has no coasts, rivers or borders.
+  - type: text
+    text: Look at each dot and its name. Basra is the dot furthest to the east. Fustat is to the west of the others. The map cannot tell us how far. Rivers are not drawn.
+  - type: example
+    title: Find Madinah
+    setup: Sami wants to find Madinah on the map.
+    moves:
+    - label: Read the key
+      text: A diamond means Madinah. A round dot means one of the new towns.
+    - label: Find the mark
+      text: He looks for the diamond.
+    - label: Check the name
+      text: The word beside it says Madinah.
+- id: try
+  title: What can a map show?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: shows
+    evidence: guided
+    prompt: Can you find each thing out from this map?
+    categories:
+    - id: 'yes'
+      label: The map shows it
+    - id: 'no'
+      label: The map does not show it
+    items:
+    - id: i1
+      text: Basra is to the east of Fustat.
+      category: 'yes'
+      feedback: Basra is further to the right, so it is further east.
+    - id: i2
+      text: Kufa is to the north of Basra.
+      category: 'yes'
+      feedback: Kufa is higher on the map, so it is further north.
+    - id: i3
+      text: How many days a walk would take.
+      category: 'no'
+      feedback: The map is not to scale and shows no roads.
+    - id: i4
+      text: What the houses in Basra looked like.
+      category: 'no'
+      feedback: A dot marks a place. It does not show any house.
+    hint: 'Ask: is this drawn or written on the map?'
+- id: new
+  title: Read a new key
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend park map has a key. A circle means a water tap. A triangle means a bench.
+  - type: choice
+    id: tap
+    evidence: independent
+    prompt: Noor wants water. Which mark should she look for?
+    options:
+    - id: circle
+      text: The circle
+      correct: true
+      feedback: Yes. The key says a circle means a water tap.
+    - id: triangle
+      text: The triangle
+      feedback: The key gives the triangle to benches.
+    - id: nearest
+      text: Whichever mark is closest to her
+      feedback: The closest mark could be a bench. Check what the key says.
+    unsure: Read the key once more. Which mark goes with water?
+    hint: "Ask: what does this key say about water?"
+    reason:
+      prompt: Why is that the right mark?
+      options:
+      - id: keysays
+        text: The key says what that mark means.
+        correct: true
+        feedback: Yes. The key is the reason.
+      - id: round
+        text: A circle looks like a drop of water.
+        feedback: A mark can have any shape. The key decides its meaning.
+      - id: first
+        text: Circles mean water on every map.
+        feedback: Each map chooses its own marks. Read its key.
+    retry:
+      prompt: 'Another park key says: a square is a gate, and a star is a book corner. Which mark shows the gate?'
+      options:
+      - id: square
+        text: The square
+        correct: true
+        feedback: Yes. You read the key and matched the mark.
+      - id: star
+        text: The star
+        feedback: The star stands for the book corner in this key.
+      - id: circle
+        text: The circle, as on the last map
+        feedback: Each map has its own key. Read this one.
+recall:
+- id: ih-g04.u7.l25.r1
+  q: What does the key of a map do?
+  a: It says what each mark on the map means.
+- id: ih-g04.u7.l25.r2
+  q: How did Basra begin, according to the museum record?
+  a: It grew from a camp that Utba ibn Ghazwan set up on the orders of Umar.
+paper:
+  title: A map with a key
+  text: Draw a pretend map with three places. Give each kind of place its own mark. Draw a key box that explains the marks. Write not to scale under it.

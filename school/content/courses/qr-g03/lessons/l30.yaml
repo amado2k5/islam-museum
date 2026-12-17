@@ -1,0 +1,162 @@
+id: qr-g03.u8.l30
+unit: qr-g03.u8
+number: 30
+slug: what-do-we-learn-from-al-maun
+title: Care and help
+question: What do we learn from al-Ma'un?
+outcome:
+  id: qr-g03.u8.o2
+  can: say that al-Ma'un teaches us to care and to help
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: attention
+  term: attention
+  plain: keeping your mind on what you are doing
+sources:
+- q:107:1-7
+steps:
+- id: open
+  title: A plate to share
+  minutes: 2
+  blocks:
+  - type: story
+    text: A bowl of dates sits on the table. Layla's uncle puts some on a small plate. "Who could enjoy these?" he asks. Layla thinks of the neighbour. She thinks of the new girl at school. They read al-Ma'un together.
+  - type: figure
+    asset: is-g03-dates-bowl
+    caption: A bowl of dates to share.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is al-Ma'un mostly asking people to do?
+    options:
+    - id: care
+      text: To care and help others.
+      correct: true
+      feedback: Yes. The verses show care for people in need.
+    - id: hoard
+      text: To keep everything for yourself.
+      feedback: The surah warns against refusing small kindnesses.
+    - id: quiet
+      text: Only to stay quiet all day.
+      feedback: Think about the orphan and the needy.
+    unsure: Who is named in verses 2 and 3?
+    hint: Think about people who need help.
+- id: read
+  title: Look at all seven verses
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Al-Ma'un has seven verses. It asks about someone who denies the religion. It is not a way to judge anyone.
+
+      It names pushing away orphans and not urging food. Verses 4 to 6 go together. They warn some who pray, not all who pray. The old word woe means a serious warning. Verse 7 is about refusing small things.
+
+      We can learn the opposite. We can welcome, help, pray with *attention* and share. You may pause, or skip a part that feels sad.
+  - type: source
+    ref: q:107:1-7
+    teach_heading: What the surah says
+    teach: The surah warns about unkind and careless acts, and about refusing small kindnesses.
+    applies: We can learn to welcome, help and share.
+  - type: gloss
+    term: attention
+  - type: example
+    title: Watch how
+    setup: Waleed turns a warning into a helpful act.
+    moves:
+    - label: Warning
+      text: Refusing small kindnesses.
+    - label: Opposite
+      text: Sharing small things.
+    - label: His act
+      text: Lending his crayons.
+- id: picture
+  title: Care in a ring
+  minutes: 3
+  blocks:
+  - type: text
+    text: Each small oval is one thing we can learn.
+  - type: figure
+    asset: qr-g03-u8-care
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which fits al-Ma'un?
+    categories:
+    - id: fit
+      label: Fits the lesson
+    - id: not
+      label: Does not fit
+    items:
+    - id: a
+      text: Making room for a lonely child
+      category: fit
+      feedback: This is the opposite of pushing away.
+    - id: b
+      text: Lending a thing that is not yours
+      category: not
+      feedback: Ask the owner. Lend only what is yours.
+    - id: c
+      text: Asking a teacher to help with food
+      category: fit
+      feedback: This urges others to help.
+    - id: d
+      text: Praying only to get praise
+      category: not
+      feedback: The surah warns about praying for show.
+    hint: Which acts help people?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is the best way to say what al-Ma'un teaches?
+    options:
+    - id: care
+      text: Care for people and mean what you do.
+      correct: true
+      feedback: Yes. Both help and a sincere heart are in it.
+    - id: look
+      text: Pray so others can see you.
+      feedback: The surah warns about that.
+    - id: alone
+      text: Help nobody but yourself.
+      feedback: The surah speaks of others in need.
+    unsure: Think of the four ovals.
+    hint: Which choice holds both help and honesty?
+    reason:
+      prompt: What in the surah shows this?
+      options:
+      - id: both
+        text: It speaks of people in need and of praying for show.
+        correct: true
+        feedback: Yes. You linked help and heart.
+      - id: none
+        text: It speaks of nobody.
+        feedback: It names the orphan and the needy.
+    retry:
+      prompt: A friend asks what al-Ma'un is about. What can you say?
+      options:
+      - id: need
+        text: It is about care for others and a true heart.
+        correct: true
+        feedback: Yes. That is a fair short answer.
+      - id: game
+        text: It is only about praying out loud.
+        feedback: It also speaks of the orphan and the needy.
+  - type: safety
+    title: Sharing food
+    text: Ask a grown-up before you share food. You do not have to give away your own.
+recall:
+- id: qr-g03.u8.l30.r1
+  q: How many verses are in al-Ma'un?
+  a: Seven.
+- id: qr-g03.u8.l30.r2
+  q: What does al-Ma'un teach us to do?
+  a: Care for others and help, with a true heart.
+paper:
+  title: Four circles
+  text: Draw four circles. Write one caring act in each. Choose one you like.

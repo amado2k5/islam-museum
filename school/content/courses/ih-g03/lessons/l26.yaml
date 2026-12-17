@@ -1,0 +1,157 @@
+id: ih-g03.u7.l26
+unit: ih-g03.u7
+number: 26
+slug: who-was-in-the-agreement
+title: Neighbours agree
+question: Who was in the town's agreement?
+outcome:
+  id: ih-g03.u7.o2
+  can: name Muslims and Jewish groups as parts of the agreement
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: jewish
+  term: Jewish neighbours
+  plain: neighbours who follow the Jewish faith
+- id: faith
+  term: faith
+  plain: what a person believes and follows
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Two doors
+  minutes: 2
+  blocks:
+  - type: story
+    text: Mina sees two front doors side by side. Flowers grow between them. "Two homes, very close," she says. Her aunt says, "Neighbours can be different and still be kind. Who were the neighbours in Madinah?" Mina looks at both doors.
+  - type: figure
+    asset: hd-g03-two-doors
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Did everyone in Madinah have the same faith?
+    options:
+    - id: 'no'
+      text: No, neighbours could have different faiths.
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: 'yes'
+      text: Yes, all had one faith.
+      feedback: Read on. The story of the town is richer than that.
+    - id: none
+      text: No, so they could not make promises.
+      feedback: Read on. Different neighbours did make promises.
+    unsure: Think about neighbours you read about.
+    hint: Neighbours need not be the same.
+- id: read
+  title: Read about the neighbours
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *faith* is what a person believes and follows. In Madinah there were Muslims. There were also *Jewish neighbours*. They had their own faith.
+
+      An agreement was made among them. It is often called the Constitution of Madinah. There were several Muslim and Jewish groups in it. They would live together and help each other.
+
+      So people of different faiths could make promises to each other.
+
+      They did not have to be the same. They could still live side by side.
+
+      A good neighbour can greet you, share with you and help you. These things do not need the same faith. You can be a kind neighbour too. A wave or a smile can be a good start.
+  - type: gloss
+    term: jewish
+  - type: gloss
+    term: faith
+  - type: more
+    title: What the museum's records say
+    text: Muslims and Jewish groups were in the agreement. They kept their own faiths and promised to help each other. Reports differ about some details.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Ravi says, "Only people like me can be good neighbours."
+    moves:
+    - label: Check it
+      text: Muslims and Jewish neighbours made promises to each other.
+    - label: Better sentence
+      text: Different neighbours can help each other.
+- id: picture
+  title: Who was in it
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards name two kinds of neighbours in the agreement.
+  - type: figure
+    asset: ih-g03-u7-who
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which neighbours were in the agreement?
+    options:
+    - id: both
+      text: Muslims and Jewish neighbours
+      correct: true
+      feedback: Yes. Muslims and Jewish groups agreed.
+    - id: one
+      text: Only Muslims
+      feedback: Another group was in it too. Look at the cards.
+    - id: far
+      text: Only visitors from a far land
+      feedback: The agreement was among neighbours in the town.
+    unsure: Read both cards.
+    hint: Think about neighbours with different faiths.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Two neighbours in a made-up village pray in different ways. Can they promise to help each other?
+    options:
+    - id: 'yes'
+      text: Yes, they can promise and keep it.
+      correct: true
+      feedback: Yes. Different neighbours can still help.
+    - id: 'no'
+      text: No, only people who pray alike can.
+      feedback: The town agreement joined different neighbours.
+    - id: later
+      text: Only if one changes faith
+      feedback: Nobody needs to change to keep a promise.
+    unsure: Think of the two groups in Madinah.
+    hint: Look at what the neighbours in Madinah did.
+    reason:
+      prompt: Why?
+      options:
+      - id: can
+        text: Different people can keep promises to each other.
+        correct: true
+        feedback: Yes. The town agreement shows this.
+      - id: same
+        text: Everyone in the village is the same.
+        feedback: The story says they pray in different ways.
+    retry:
+      prompt: A new neighbour has a different faith. What fits the lesson?
+      options:
+      - id: help
+        text: Be kind, with your grown-up nearby
+        correct: true
+        feedback: Yes. Good neighbours can help each other.
+      - id: ignore
+        text: Never say hello
+        feedback: A wave or a smile is one friendly way to begin.
+      - id: change
+        text: Ask them to change first
+        feedback: A kind neighbour does not ask that.
+recall:
+- id: ih-g03.u7.l26.r1
+  q: Who was in the agreement?
+  a: Muslims and Jewish groups, their neighbours.
+- id: ih-g03.u7.l26.r2
+  q: What is a faith?
+  a: What a person believes and follows.
+paper:
+  title: Two houses
+  text: Draw two houses with a path between them. Write Muslims on one and Jewish neighbours on the other. Write help on the path.

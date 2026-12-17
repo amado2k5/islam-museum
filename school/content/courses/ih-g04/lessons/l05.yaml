@@ -1,0 +1,175 @@
+id: ih-g04.u2.l5
+unit: ih-g04.u2
+number: 5
+slug: what-is-consultation
+title: Asking before deciding
+question: What is consultation?
+outcome:
+  id: ih-g04.u2.o1
+  can: sort examples into asking and listening, or deciding alone
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: consultation
+  term: consultation
+  plain: asking others and listening to them before deciding
+- id: counsel
+  term: counsel
+  plain: ideas and advice that people share
+sources:
+- q:42:38
+steps:
+- id: open
+  title: A class trip idea
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g04-pic-paint-box
+    caption: Paints for the pretend wall display.
+  - type: story
+    text: 'Here is a pretend story. A class wants to make a wall display. One pupil has already planned it all. Nobody else has been asked.
+
+      '
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could be missed if nobody else is asked?
+    options:
+    - id: ideas
+      text: Useful ideas and problems that others can see.
+      correct: true
+      feedback: Yes. Different people notice different things.
+    - id: paint
+      text: Nothing much, if the planner thought very hard.
+      feedback: Even careful planners can miss things.
+    - id: none
+      text: Only speed, because others would have the same ideas.
+      feedback: Different people often notice different things.
+    unsure: Think about a wall display. Who might notice a problem?
+    hint: Ask what other eyes might see.
+- id: read
+  title: Read the verse
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-pic-shared-table
+    caption: A pretend table for talking things over.
+  - type: text
+    text: 'In simple words: the verse says these believers talk their matters over. Affairs means matters. Bestowed means given. Asking takes a little time. It can help a group notice things one person missed. A kind question is a good start.'
+  - type: source
+    ref: q:42:38
+    teach: 'This verse describes people who answer the call of their Lord. One thing it says is that they talk things over together.
+
+      '
+  - type: gloss
+    term: consultation
+  - type: gloss
+    term: counsel
+  - type: text
+    text: 'Consultation means asking and listening. It does not mean copying the loudest voice. A person may still make the final decision after hearing others.
+
+      '
+  - type: figure
+    asset: ih-g04-u2-ask-or-alone
+  - type: text
+    text: 'Why ask at all? Other people may know something you do not. One may notice the time, another the cost. Listening does not mean every idea is used. It means each idea can be heard before the decision. A quiet person may have the idea that helps most.
+
+      '
+- id: sort
+  title: Sort the examples
+  minutes: 2
+  blocks:
+  - type: example
+    title: A worked example
+    setup: A pretend family wants a day out.
+    moves:
+    - label: Ask
+      text: Each person shares an idea.
+    - label: Listen
+      text: They hear why each idea might work.
+    - label: Decide
+      text: A plan is picked after the talking.
+  - type: sort
+    id: ways
+    evidence: guided
+    prompt: Is this asking and listening, or deciding alone?
+    categories:
+    - id: ask
+      label: Asking and listening
+    - id: alone
+      label: Deciding alone
+    items:
+    - id: a
+      text: A captain asks the team which day suits them.
+      category: ask
+      feedback: The captain asks before choosing.
+    - id: b
+      text: A boy picks the game and tells nobody.
+      category: alone
+      feedback: No one else was asked.
+    - id: c
+      text: A girl hears three ideas for the poster.
+      category: ask
+      feedback: She listens to others before choosing.
+    - id: d
+      text: A leader changes the club day without asking.
+      category: alone
+      feedback: Members had no chance to speak.
+    hint: Look for someone being asked or heard.
+- id: try
+  title: Your turn
+  minutes: 3
+  blocks:
+  - type: choice
+    id: apply
+    evidence: independent
+    prompt: Which plan shows consultation?
+    options:
+    - id: true
+      text: Ask members, hear their ideas, then choose a day.
+      correct: true
+      feedback: Yes. Asking and listening come before choosing.
+    - id: shout
+      text: Ask only friends who agree with you, then choose.
+      feedback: Others are never heard.
+    - id: solo
+      text: Choose a day, then tell everyone.
+      feedback: Telling after deciding is not asking.
+    reason:
+      prompt: Why is that consultation?
+      options:
+      - id: heard
+        text: Others are heard before the choice.
+        correct: true
+        feedback: Yes. Listening comes first.
+      - id: quick
+        text: It is the fastest way to finish.
+        feedback: Speed is not what makes it consultation.
+    unsure: Which plan asks before choosing?
+    hint: 'Check the order: ask, listen, choose.'
+    retry:
+      prompt: Another one. A pretend group needs a team name. Which is consultation?
+      options:
+      - id: ask
+        text: Each member offers a name, and all are heard.
+        correct: true
+        feedback: Yes. Everyone can speak first.
+      - id: one
+        text: Ask only the members who think like you.
+        feedback: The other members are left out.
+      - id: late
+        text: A name is printed before anyone is asked.
+        feedback: The choice was already made.
+recall:
+- id: ih-g04.u2.l5.r1
+  q: What is consultation?
+  a: Asking others and listening to them before deciding.
+- id: ih-g04.u2.l5.r2
+  q: What does verse 42:38 say about these people's affairs?
+  a: They are a matter of counsel, so they talk things over.
+paper:
+  title: Ask or alone
+  text: 'Fold a sheet into two parts. Write ask and listen on one, decide alone on the other. Add two pretend examples to each part.
+
+    '

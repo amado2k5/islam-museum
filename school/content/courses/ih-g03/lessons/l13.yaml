@@ -1,0 +1,150 @@
+id: ih-g03.u4.l13
+unit: ih-g03.u4
+number: 13
+slug: why-a-place-to-pray
+title: A place to gather
+question: Why did they need a place to pray?
+outcome:
+  id: ih-g03.u4.o1
+  can: give a reason why the Muslims built a mosque
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: mosque
+  term: mosque
+  plain: a place where Muslims pray together
+- id: pray
+  term: pray
+  plain: to worship Allah
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A resting camel
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sara sees a picture of a resting camel. Her grandfather tells a story. "A camel knelt at one spot," he says. "Later a mosque was built there."
+  - type: figure
+    asset: ih-g03-camel
+    caption: A made-up camel. It is not the camel in the story.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might people need when they want to pray together?
+    options:
+    - id: a
+      text: A place where they can gather
+      correct: true
+      feedback: Yes. A shared place helps them meet.
+    - id: b
+      text: A road that leads far away
+      feedback: A road helps people travel. It is not a meeting place.
+    - id: c
+      text: A stall for each person
+      feedback: Separate stalls do not bring them together.
+    unsure: Where can many people meet?
+    hint: Think about one spot for everyone.
+- id: read
+  title: Read about the mosque
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Muslims *pray* to Allah. To pray is to worship Allah. Muslims can pray together.
+
+
+      In Madinah, Prophet Muhammad and his companions built a *mosque*. Companions are people who knew him and followed him. A mosque is a place for Muslims to pray. They could learn there too.
+
+
+      At Quba, near Madinah, a mosque was founded earlier. This unit is about Prophet Muhammad''s mosque in Madinah itself.'
+  - type: more
+    title: From the museum's record of the mosque
+    text: The she-camel of Prophet Muhammad knelt where the mosque would stand. The land belonged to two boys who were orphans. Prophet Muhammad bought it from them.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: A club has no room to meet.
+    moves:
+    - label: Need
+      text: The members want to meet.
+    - label: Plan
+      text: They find one room that everyone can use.
+  - type: text
+    text: A building can meet a need. It gives people one place to come to. Why was this mosque useful? People could gather, pray and learn there.
+- id: picture
+  title: Look at the uses
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows things that happened at the mosque.
+  - type: figure
+    asset: ih-g03-u4-uses
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which is in the middle of the picture?
+    options:
+    - id: a
+      text: The mosque
+      correct: true
+      feedback: Yes. The uses join to the mosque.
+    - id: b
+      text: Learning
+      feedback: Learning is one use around it.
+    - id: c
+      text: Prayer
+      feedback: Prayer is one use around it.
+    unsure: Find the circle in the middle.
+    hint: All lines meet there.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Why was the mosque useful?
+    options:
+    - id: a
+      text: It was a place to pray and learn together
+      correct: true
+      feedback: Yes. It gave them one place to gather.
+    - id: b
+      text: It was a place to sell things
+      feedback: The record speaks of prayer and learning.
+    - id: c
+      text: It was a place for one family only
+      feedback: Many people used it together.
+    unsure: What did people do there?
+    hint: Think of gathering.
+    reason:
+      prompt: Why is one shared place useful?
+      options:
+      - id: a
+        text: People can meet there and learn together.
+        correct: true
+        feedback: Yes. A shared place helps a group.
+      - id: b
+        text: It means nobody needs a home.
+        feedback: A mosque and a home do different jobs.
+    retry:
+      prompt: A reading group wants to meet each week. What helps?
+      options:
+      - id: a
+        text: One room they all know
+        correct: true
+        feedback: Yes. Everyone can find it.
+      - id: b
+        text: A different secret spot each time
+        feedback: People may not find it.
+recall:
+- id: ih-g03.u4.l13.r1
+  q: What is a mosque?
+  a: A place for Muslims to pray.
+- id: ih-g03.u4.l13.r2
+  q: What did people do at the mosque?
+  a: They prayed and learned together.
+paper:
+  title: A place to meet
+  text: Draw a simple building with a door. Do not draw people. Write one reason people might gather there.
