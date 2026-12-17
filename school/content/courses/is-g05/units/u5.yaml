@@ -3,7 +3,7 @@ number: 5
 slug: unit-5
 title: A good fast
 question: What makes a fast a good fast?
-intro: Grade 4 showed that Ramadan is a month of fasting. In this unit you follow a fasting day from before dawn to sunset. You also think about words and getting ready.
+intro: Grade 4 showed that Ramadan is a month of fasting. In this unit you follow a fasting day from before dawn to sunset. You also think about words and getting ready. Fasting is a duty only after religious maturity, for people who can meet its conditions.
 lessons:
 - is-g05.u5.l17
 - is-g05.u5.l18
@@ -13,13 +13,13 @@ likely_error: Thinking a fast is only about food.
 repair: The reports ask for good speech too.
 summary_points:
 - Suhur is the meal before dawn. A report says there is a blessing in it.
-- Iftar ends the fast at sunset. A report says not to delay it.
+- The daily fasting period ends at sunset, when the fast is broken with iftar. A report says not to delay.
 - A good fast takes care of words and actions, not only food.
 - Families get ready together, with ease for those who are ill or travelling.
 key_visual: is-g05-u5-day-line
 handout:
   title: My fasting day line
-  task: Draw a long line across a sheet. Mark dawn at one end and sunset at the other. Put suhur before dawn and iftar at sunset. Between them write two calm sentences a fasting person could use.
+  task: Draw a long line. Mark dawn near the left and sunset near the right. Put suhur left of dawn and iftar at sunset. Between dawn and sunset write two calm sentences.
   needs: Paper and a pencil.
 investigation:
   id: is-g05.u5.inv
@@ -32,14 +32,17 @@ investigation:
     minutes: 9
     blocks:
     - type: story
-      text: The Rahman family is fasting today. You have four cards. Put them in order, then copy them onto a line.
+      text: The grown-ups in the Rahman family are fasting today. You have four cards. Put them in order, then copy them onto a line.
+    - type: safety
+      title: Who fasts?
+      text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
     - type: order
       id: day
       evidence: guided
       prompt: Put the day in order.
       items:
       - id: suhur
-        text: The family eats suhur.
+        text: The grown-ups eat suhur.
       - id: dawn
         text: Dawn comes.
       - id: day
@@ -58,7 +61,7 @@ investigation:
     minutes: 6
     blocks:
     - type: text
-      text: On a sheet, draw one long line. Write dawn at the left and sunset at the right. Put suhur just before dawn. Put iftar just after sunset.
+      text: 'Draw one long line with space at both ends. Write dawn near the left and sunset near the right. Put suhur left of dawn. Put iftar at sunset. In order it reads: suhur, dawn, the day, sunset and iftar.'
     - type: selfcheck
       id: line
       prompt: Check your line.
@@ -73,22 +76,22 @@ investigation:
     - type: choice
       id: middle
       evidence: independent
-      prompt: In the middle of the day, someone teases Idris. What goes on the line?
+      prompt: In the middle of the day, someone says something rude to Mr Idris. What goes on the line?
       options:
       - id: calm
-        text: '"I am fasting," said calmly.'
+        text: '"I am fasting," said calmly, twice.'
         correct: true
         feedback: Yes. That is the answer the report gives.
       - id: back
         text: A rude name back.
         feedback: The report says a fasting person should not behave badly.
-      - id: eat
-        text: A snack to feel better.
-        feedback: A snack would be food during the fasting day.
+      - id: hide
+        text: He stays upset and never asks anyone for help.
+        feedback: Anyone who is hurt or worried can ask for help.
       unsure: What does the first report about insults say?
       hint: Look for the calm answer.
       retry:
-        prompt: Another one. Someone asks Idris to say something false to get a turn. What goes on the line?
+        prompt: Another one. Someone asks Mr Idris to say something false to get a turn. What goes on the line?
         options:
         - id: truth
           text: He tells the truth and waits his turn.
@@ -104,7 +107,7 @@ investigation:
   self_check:
   - Suhur sits before dawn on my line.
   - Iftar sits at sunset.
-  - I added at least one calm or true sentence.
+  - I added two calm or true sentences.
   paper: Draw the line on paper. Write the four events under it in order. Add your two good sentences in the middle.
 checks:
   a:
@@ -155,7 +158,7 @@ checks:
       rationale: Source use from lesson 19.
       type: choice
       show: h:bukhari-1894
-      prompt: Read the report. What does it say a fasting person should say if someone insults them?
+      prompt: Read the report. What does it say a fasting person should say twice if insulted?
       options:
       - id: a
         text: That they are fasting.
@@ -165,7 +168,7 @@ checks:
         text: A sharper insult.
         feedback: The report says a fasting person should not behave badly.
       - id: c
-        text: That they will never speak to them again.
+        text: That they will answer after the fast has ended.
         feedback: The report does not say that.
       unsure: Read the report again, to the end.
       hint: Look for the words the person says about themselves.
@@ -193,7 +196,7 @@ checks:
       kind: apply
       rationale: Transfer task aimed at the error that a fast is only about food.
       type: choice
-      prompt: During a fast, a child says an untrue story about a friend. A classmate says, "It is fine. You did not eat anything." What is the best reply?
+      prompt: During a fast, Uncle Hamid tells an untrue story about a friend. Someone says, "It is fine. You did not eat anything." What is the best reply?
       options:
       - id: a
         text: A good fast cares about true words too, not only food.
@@ -221,7 +224,7 @@ checks:
       - id: a
         text: When the sun has set.
         correct: true
-        feedback: Yes. Iftar ends the fast at sunset.
+        feedback: Yes. The daily fasting period ends at sunset, and iftar breaks the fast.
       - id: b
         text: At dawn.
         feedback: Dawn is when the fast starts.
@@ -238,11 +241,11 @@ checks:
       prompt: Which picture of a good fast is closest?
       options:
       - id: a
-        text: Leaving food, and also taking care with words and actions.
+        text: No food or drink, for Allah, with true words and fair actions.
         correct: true
         feedback: Yes. Words and actions matter too.
       - id: b
-        text: Leaving food, and nothing else.
+        text: No food or drink, with any words at all.
         feedback: The reports ask for more than that.
       - id: c
         text: Never speaking all day.
@@ -262,8 +265,8 @@ checks:
         correct: true
         feedback: Yes. That is what the report says.
       - id: b
-        text: It helps people win races.
-        feedback: The report says nothing about races.
+        text: It gives strength, so nobody feels hungry all day.
+        feedback: An early meal may help, but the report gives a different reason.
       - id: c
         text: It must be a large meal.
         feedback: The report does not say how much to eat.
@@ -285,7 +288,7 @@ checks:
         feedback: Tired people may find the morning hard.
       - id: c
         text: Decide which friends must fast.
-        feedback: Each family guides its own children.
+        feedback: Nobody should press a friend to fast. Fasting is not required before maturity.
       unsure: Think about the early meal and about kindness.
       hint: Which job helps the family and is its own to do?
     - id: is-g05.u5.cb.5
@@ -293,7 +296,7 @@ checks:
       kind: apply
       rationale: Transfer task aimed at the error that a fast is only about food.
       type: choice
-      prompt: Hadi is fasting. He finds a coin and knows it belongs to his sister. What fits a good fast?
+      prompt: Mr Hadi is fasting. He finds a coin and knows it belongs to his sister. What fits a good fast?
       options:
       - id: a
         text: Give it back to her and say where he found it.
@@ -308,7 +311,4 @@ checks:
       unsure: Which choice is true in action?
       hint: Ask who the coin belongs to.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

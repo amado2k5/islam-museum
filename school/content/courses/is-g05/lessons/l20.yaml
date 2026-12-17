@@ -9,10 +9,7 @@ outcome:
   can: plan a helpful week with a grown-up, using what the sources say about Ramadan
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
 - id: Ramadan
   term: Ramadan
@@ -23,6 +20,7 @@ terms:
 sources:
 - h:bukhari-1923
 - q:2:185
+- h:bukhari-1894
 steps:
 - id: open
   title: One week to go
@@ -32,7 +30,7 @@ steps:
     text: |-
       Ramadan is one week away. In the kitchen, the Khalil family sits around the table with a blank sheet.
 
-      "What can we get ready?" asks Mum. Little Noor wants to help. So does her brother Adam. Their grandmother fasts in a different way this year, because she is unwell.
+      "What can we get ready?" asks Mum. Little Noor wants to help. So does her brother Adam. Their grandmother is unwell this year.
   - type: figure
     asset: is-g05-pic-ready-kitchen
   - type: choice
@@ -56,23 +54,31 @@ steps:
   title: Read what the sources say
   minutes: 3
   blocks:
+  - type: text
+    text: "In plain words: the Qur'an came in Ramadan. Sick people and travellers may fast later, because Allah wants ease."
   - type: source
     ref: q:2:185
-    teach: This verse says the Qur'an was sent down in Ramadan as guidance for people. Those who are present that month are to fast it. Someone who is ill or travelling makes up the days later. Allah wants ease for people, not hardship.
-    applies: The verse does not tell children what they must do. Families guide their children.
+    teach: "The verse also says those present for the month are to fast it, if the conditions are met."
+    applies: The verse gives no age. Fasting is not required before a person reaches maturity.
   - type: source
     ref: h:bukhari-1923
     teach: A report in Sahih al-Bukhari, number 1923, says Prophet Muhammad told people to eat suhur. There is a blessing in it.
     applies: So an early meal can be on a family's list.
+  - type: source
+    ref: h:bukhari-1894
+    teach: A report in Sahih al-Bukhari, number 1894, says a fasting person should not behave badly. If insulted, they say twice that they are fasting.
   - type: gloss
     term: Ramadan
   - type: gloss
     term: plan
   - type: text
     text: |-
-      The Khalil family thinks about ease. Grandmother is unwell, so they plan a quiet rest for her. She and a grown-up decide what is right for her.
+      The Khalil family thinks about ease. They ask Grandmother what would help her, and respect her choice. She can talk with a doctor and a scholar.
 
       Getting ready is not only about shopping. A family can talk about how they will speak and help.
+  - type: safety
+    title: Who fasts?
+    text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
   - type: figure
     asset: is-g05-u5-week-plan
   - type: example
@@ -118,7 +124,7 @@ steps:
     - id: s5
       text: Tell everyone they must do the same as you.
       category: not
-      feedback: People's days are different. Each person is guided by their family.
+      feedback: Nobody should press anyone. Fasting is not required before a person reaches maturity.
     after: Good plans care about food, words and people.
     hint: Ask if the idea makes the month gentler for someone.
   - type: choice
@@ -145,7 +151,7 @@ steps:
   - type: choice
     id: transfer
     evidence: independent
-    prompt: Sana's family will travel during part of Ramadan. What could they add to the plan?
+    prompt: The grown-ups in Sana's family will travel during part of Ramadan. What could they add to the plan?
     options:
     - id: ask
       text: Talk with a grown-up about travel days, because the verse names travellers.
@@ -156,7 +162,7 @@ steps:
       feedback: The verse gives a special mention to travellers. The plan can notice that.
     - id: kids
       text: Let the children decide alone who fasts.
-      feedback: Children are guided by their families. This is for the grown-ups.
+      feedback: Nobody should press a child. Travel days are for the grown-ups to plan.
     unsure: Which group does the verse name besides the ill?
     hint: Look at the word the verse uses for being on the road.
     retry:
@@ -168,7 +174,7 @@ steps:
         feedback: Yes. The verse names ill people and speaks of ease.
       - id: push
         text: Tell them they must do the same as everyone.
-        feedback: The verse names the ill for a different way.
+        feedback: The verse gives ill people other days. Nobody should push them.
       - id: forget
         text: Leave them out of the plan.
         feedback: They are part of the family. The plan can care for them.

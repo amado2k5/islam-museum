@@ -9,9 +9,9 @@ outcome:
   can: say in your own words the message that the messengers shared
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
-  - { id: messenger, term: messenger, plain: "a person Allah sends with a message for people" }
+  - { id: messenger, term: messenger, plain: "a person Allah chooses and sends with a message for people" }
   - { id: worship, term: worship, plain: "to honour and serve Allah, for example by praying" }
 sources: ["q:16:36", "q:21:25"]
 
@@ -44,16 +44,22 @@ steps:
     blocks:
       - type: text
         text: |
-          A *messenger* brings a message from Allah to people. The Qur'an speaks of many messengers, sent to different peoples. Here are two verses about what they taught.
+          A *messenger* brings a message from Allah to people. The Qur'an speaks of many messengers, sent to different peoples. Here are two verses about their shared call. The verses do not say that every detail they taught was the same.
+
+          False gods means anything people worship instead of Allah.
 
           Read both. Look for the words that are alike. Those words will help you say the shared message.
       - type: gloss
         term: messenger
+      - type: text
+        text: "In plain words: Allah sent a messenger to every nation, to say: serve Allah and keep away from false gods."
       - type: source
         ref: "q:16:36"
         teach_heading: What this verse says
         teach: "This verse says Allah raised a messenger in every nation. The message was to serve Allah and keep away from false gods."
         applies: "So the message was for every nation, not only for one."
+      - type: text
+        text: "In plain words: every earlier messenger was told that only Allah is God, so worship Him."
       - type: source
         ref: "q:21:25"
         teach_heading: What this verse says
@@ -122,8 +128,8 @@ steps:
         id: card
         prompt: "On paper, write the shared message in one sentence of your own."
         criteria:
-          - "My sentence names Allah."
-          - "My sentence is about worship."
+          - "My sentence says to worship Allah alone, and not other gods."
+          - "Nobody could read my sentence as allowing other gods too."
 
 recall:
   - { id: is-g05.u1.l2.r1, q: "What did every messenger ask people to do?", a: "To worship Allah alone, and to keep away from false gods." }

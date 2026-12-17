@@ -3,23 +3,24 @@ number: 4
 slug: unit-4
 title: What is fasting for?
 question: Why do Muslims fast?
-intro: This unit looks at fasting in the Qur'an. You will say what a fast is and name its hope. You will restate ease and see who may fast later.
+intro: This unit looks at fasting in the Qur'an. You will say what a fast is and name its purpose. You will restate ease and see who may fast later. Fasting Ramadan is a duty only after religious maturity, for people who can meet its conditions.
 lessons:
 - is-g05.u4.l13
 - is-g05.u4.l14
 - is-g05.u4.l15
 - is-g05.u4.l16
 likely_error: Thinking everyone, of any age, must fast.
-repair: The verses name the sick and the traveller. Children are guided by their families.
+repair: The verses name the sick and the traveller. Before religious maturity fasting is not required, and families help children learn.
 summary_points:
 - A fast means no food or drink from dawn to sunset, for Allah.
-- Qur'an 2:183 hopes fasting helps believers ward off evil.
+- Qur'an 2:183 gives fasting a purpose, that believers may ward off evil.
 - Qur'an 2:185 says Allah desires ease, not hardship.
-- The passage names the sick and the traveller, and families guide children.
+- The passage names the sick and the traveller. Fasting is not required before a person reaches maturity.
+- Nobody should press a child to fast. If unwell, hungry or thirsty, tell a trusted adult. Unsure families can ask someone knowledgeable.
 key_visual: is-g05-u4-fast-cards
 handout:
   title: My fasting reason card
-  task: Fold a sheet in half. On one side draw a day line from dawn to sunset. On the other, write one reason from the verses.
+  task: Fold a sheet in half. On one side write why fasting, from the verse. On the other, write the words about ease.
   needs: Paper and a pencil.
 investigation:
   id: is-g05.u4.inv
@@ -32,7 +33,10 @@ investigation:
     minutes: 7
     blocks:
     - type: story
-      text: A class wants a small card to explain fasting to a new friend. Three clue cards lie on the table.
+      text: A class wants a small card to explain fasting to a new friend. Four clue cards lie on the table.
+    - type: safety
+      title: Who fasts?
+      text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
     - type: inspect
       id: file
       prompt: Open each clue card.
@@ -41,11 +45,14 @@ investigation:
         label: 'Clue A: set for believers'
         reveal: Qur'an 2:183 says fasting is set for believers, as for people before them.
       - id: hope
-        label: 'Clue B: the hope'
+        label: 'Clue B: the purpose'
         reveal: The same verse says, so that they may ward off evil.
       - id: ease
         label: 'Clue C: ease'
         reveal: Qur'an 2:185 says Allah desires ease for you, not hardship.
+      - id: named
+        label: 'Clue D: who is named'
+        reveal: Qur'an 2:184-185 names the sick and travellers, who may fast other days. It gives children no age.
     - type: sort
       id: which
       evidence: guided
@@ -88,9 +95,9 @@ investigation:
     - type: teachback
       id: card
       prompt: 'Write or say your reason card. One side: why fast. Other side: how the passage speaks of ease.'
-      model: 'Why: the verse hopes believers may ward off evil. Ease: the passage says Allah desires ease for you, not hardship.'
+      model: 'Why: the verse gives a purpose, that believers may ward off evil. Ease: the passage says Allah desires ease for you, not hardship.'
       criteria:
-      - One side gives the hope from the verse.
+      - One side gives the purpose from the verse.
       - One side gives the words about ease.
       - Nothing is added to the verses.
   - id: fair
@@ -103,7 +110,7 @@ investigation:
       prompt: A friend says, "The card shows that everyone, at any age, must fast." What do you say?
       options:
       - id: check
-        text: The verses name the sick and the traveller, and give no age for children.
+        text: Clue D names the sick and the traveller, and gives no age for children.
         feedback: Yes. It keeps to what the verses say.
         correct: true
       - id: 'yes'
@@ -183,7 +190,7 @@ checks:
       rationale: Reading 2:185 for ease, from lesson 15.
       show: q:2:185
       type: choice
-      prompt: Which sentence fits this verse?
+      prompt: "In plain words: the verse speaks of Ramadan, and of people who are sick or travelling. Which sentence fits this verse?"
       options:
       - id: ease
         text: Allah desires ease for you, not hardship.
@@ -224,8 +231,8 @@ checks:
       prompt: A card says, "All people, young and old, must fast." What is fair to say?
       options:
       - id: named
-        text: The verses name the sick and the traveller, and families guide children.
-        feedback: Yes. It keeps to the verses and the lesson.
+        text: The verses name the sick and the traveller. Before maturity, fasting is not required.
+        feedback: Yes. It keeps to the verses and the general teaching.
         correct: true
       - id: right
         text: The card is right for everyone.
@@ -266,15 +273,15 @@ checks:
       prompt: The verse says fasting is set so that believers may ward off evil. What does may tell us?
       options:
       - id: hope
-        text: It is a hope for the believer.
-        feedback: Yes. It is the aim, not a promise.
+        text: It gives an aim for the believer, not a change that happens by itself.
+        feedback: Yes. A person also chooses and practises.
         correct: true
       - id: sure
         text: It will surely happen in one day.
         feedback: The word may is softer than that.
       - id: month
-        text: It is the month of May.
-        feedback: Here may is not a month.
+        text: Feeling hungry makes a person good by itself.
+        feedback: Hunger alone does not do this.
       unsure: Think of the plant that grows slowly.
       hint: Which choice does not promise too much?
     - id: is-g05.u4.cb.3
@@ -283,7 +290,7 @@ checks:
       rationale: Reading 2:185 for who makes up days.
       show: q:2:185
       type: choice
-      prompt: Which sentence does this verse say about a sick person?
+      prompt: "In plain words: the verse says who fasts the month, and what others may do. Which sentence does this verse say about a sick person?"
       options:
       - id: other
         text: The same number of other days.
@@ -305,8 +312,8 @@ checks:
       prompt: Leila asks if the passage says at what age she must start. Which answer is fair?
       options:
       - id: noage
-        text: The passage gives no age. A grown-up you trust can guide you.
-        feedback: Yes. It keeps to the verses.
+        text: The passage gives no age. General teaching says fasting is required only after religious maturity.
+        feedback: Yes. It says what the passage says, and what it does not.
         correct: true
       - id: seven
         text: The passage says seven.
@@ -315,28 +322,25 @@ checks:
         text: Children may never try.
         feedback: The passage does not say this.
       unsure: Did the verses give a number of years?
-      hint: Think about who guides children.
+      hint: Check what the passage says, then remember who must fast.
     - id: is-g05.u4.cb.5
       goal: transfer
       kind: apply
       rationale: Transfer of the likely error in a new setting.
       type: choice
-      prompt: A school club writes, "Every member must fast, sick or not." What should be changed?
+      prompt: A school club writes, "Every member must fast, sick or not." What should happen to this line?
       options:
       - id: fix
-        text: Take out sick or not, because the passage names the sick.
-        feedback: Yes. That matches the verses.
+        text: Take the whole line out. A club cannot make children fast, sick or well.
+        feedback: Yes. A club cannot make anyone a duty-holder, and the verses name the sick.
         correct: true
       - id: keep
-        text: Keep it, because clubs make rules.
-        feedback: A club line should not say more than the source does.
+        text: Keep it for the members who feel well.
+        feedback: No club should press members, and fasting is not required before maturity.
       - id: allno
-        text: Change it to nobody should fast.
+        text: Change it to say nobody should ever fast.
         feedback: That leaves out what the verse does say.
-      unsure: What does the passage say about sickness?
-      hint: Find the words that go against the verse.
+      unsure: Who must fast, and who does not have to yet?
+      hint: Think about both sickness and the age of club members.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

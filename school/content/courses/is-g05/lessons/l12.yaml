@@ -9,7 +9,7 @@ outcome:
   can: restate the report that compares prophets to brothers who share one religion
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: messenger, term: messenger, plain: "a person Allah sends with guidance" }
   - { id: religion, term: religion, plain: "a way of believing in God and living by that belief" }
@@ -44,7 +44,7 @@ steps:
       - type: source
         ref: "h:bukhari-3443"
         teach: |
-          A report in Sahih al-Bukhari (number 3443), narrated by Abu Hurayrah, records words of Prophet Muhammad. He said he is the closest of people to Jesus son of Mary. Muslims also call him Prophet Isa. The report compares prophets to brothers from one father. Their mothers differ, and their religion is one.
+          A report in Sahih al-Bukhari (number 3443), narrated by Abu Hurayrah, records words of Prophet Muhammad. He said he is the closest of people to Jesus son of Mary, in this world and the next. Muslims also call him Prophet Isa. The report compares prophets to brothers from one father. Their mothers differ, and their religion is one. This is a comparison, not a family tree.
       - type: gloss
         term: messenger
       - type: gloss
@@ -53,6 +53,8 @@ steps:
         term: compare
       - type: figure
         asset: is-g05-u3-one-religion
+      - type: text
+        text: "In plain words: Muslims believe in all the prophets. They do not accept some and reject others. Surrendered means giving oneself to Allah in peace."
       - type: source
         ref: "q:2:136"
         teach_heading: What the verse says
@@ -60,7 +62,7 @@ steps:
           This verse tells believers to say they believe in Allah and in what was revealed to them. It names Ibrahim, Isma'il, Ishaq, Ya'qub, the tribes, Musa and Isa. It speaks of what the prophets received from their Lord. It says believers make no distinction between any of them.
       - type: text
         text: |
-          Think of a family photo. The people in it are not the same person. Yet they belong together. The report uses a family picture like this to help us understand.
+          Think of brothers in a family. They are not the same person. Yet they belong together. The report uses a family picture like this to help us understand.
 
           So a good sentence keeps two ideas. The prophets are different people. Their religion is one. Losing either idea changes what the report says.
       - type: example
@@ -120,7 +122,7 @@ steps:
 
 recall:
   - { id: is-g05.u3.l12.r1, q: "How does the report in Bukhari 3443 compare the prophets?", a: "Like brothers from one father. Their mothers differ and their religion is one." }
-  - { id: is-g05.u3.l12.r2, q: "What does Qur'an 2:136 say believers make between the prophets?", a: "No distinction between any of them." }
+  - { id: is-g05.u3.l12.r2, q: "What does Qur'an 2:136 say believers make between the prophets?", a: "No distinction between any of them. They believe in them all." }
 
 paper:
   title: On paper

@@ -10,7 +10,7 @@ likely_error: "Choosing a rule before learning the need."
 repair: "Ask what each person needs, then choose."
 summary_points:
   - "Name the resource, the people and each need before you choose."
-  - "A rule may be equal shares, shares by need or taking turns."
+  - "A rule may be equal shares, shares by need, turns or a mix."
   - "A shared rule needs a check, and a kind change when it does not work."
   - "Verses 4:58 and 5:8 ask for justice. Verse 5:8 says dislike must not make you unfair."
 key_visual: is-g05-u8-solve-steps
@@ -31,7 +31,7 @@ investigation:
       blocks:
         - type: story
           text: |
-            The Ali family grows lettuce that dries out fast. The Karim family grows cactus that needs little water. They have one can between them.
+            This case is made up. A gardener says the Ali family's lettuce needs water often. The Karim family's cactus needs little. They have one can between them.
         - type: sort
           id: parts
           evidence: guided
@@ -73,19 +73,19 @@ investigation:
             - { label: Change, text: "If not, agree a new turn length together." }
         - type: teachback
           id: answer
-          prompt: "Write your answer for the garden: needs, rule, reason and check."
+          prompt: "Say or write your garden answer: needs, rule, reason and check."
           model: |
-            The lettuce needs water often and the cactus needs little. The families take turns with the can, and water by need. Once a week they look at the soil. They change the plan if a plant is too dry or wet.
+            The lettuce needs water often and the cactus needs little. The families take turns with the can, and water by need. They check the soil as often as the gardener says. They change the plan if a plant is too dry or wet.
           criteria:
             - "It names both needs."
             - "It gives a rule and a reason."
             - "It says how to check the rule."
-  product: A one-page answer with a garden drawing, a rule, a reason and a check.
+  product: A garden drawing or spoken answer, with a rule, a reason and a check.
   self_check:
     - "I named the thing, the people and the needs."
     - "My rule fits the needs."
-    - "I wrote when and how to check."
-  paper: "Draw the garden with two patches and one can. Write your answer beside it."
+    - "I wrote, drew or said when and how to check."
+  paper: "Draw the garden with two patches and one can. Write your answer beside it, or say it aloud."
 checks:
   a:
     id: is-g05.u8.ca
@@ -133,9 +133,9 @@ checks:
         kind: apply
         rationale: "Solving a new case, lesson 32."
         type: choice
-        prompt: "Three children want one swing. One leaves in two minutes. What is a fair start?"
+        prompt: "Three children want a swing. None has had a turn. One must go home in two minutes. What is fair?"
         options:
-          - { id: hear, text: "Ask each their need, then let the one leaving go first.", correct: true, feedback: "Yes. It hears all and fits the time." }
+          - { id: hear, text: "Ask each, then agree a short first turn for the one leaving.", correct: true, feedback: "Yes. It hears all and fits the time." }
           - { id: last, text: "Give it to the loudest child.", feedback: "Loudness is not a need." }
           - { id: equal, text: "Make all three wait until one gives up.", feedback: "Waiting does not solve it." }
         unsure: Who cannot wait?
@@ -186,7 +186,7 @@ checks:
         show: "q:5:8"
         rationale: "Source use: verse 5:8 on fairness toward disliked people, lesson 31."
         type: choice
-        prompt: "What does this verse say about people you dislike?"
+        prompt: "In plain words: be fair witnesses for Allah, even about people you strongly dislike. What does this verse say about people you dislike?"
         options:
           - { id: just, text: "Disliking them must not make you unfair.", correct: true, feedback: "Yes. You are still to be just." }
           - { id: skip, text: "You may leave them out of the rule.", feedback: "The verse says the opposite." }
@@ -198,11 +198,11 @@ checks:
         kind: apply
         rationale: "Solving and checking a new case, lesson 32."
         type: choice
-        prompt: "Two pupils share one stapler. One has two pages, one has thirty. Which answer is complete?"
+        prompt: "Two pupils share a stapler. One has one booklet, one has thirty. Which answer is complete?"
         options:
-          - { id: full, text: "Ask both, take turns, give the long job more time, then check.", correct: true, feedback: "Yes. It hears, chooses and checks." }
+          - { id: full, text: "Ask both, take turns, allow time each needs, then check.", correct: true, feedback: "Yes. It hears, chooses and checks." }
           - { id: rule, text: "Five minutes each, with no questions.", feedback: "It skips the needs and the check." }
-          - { id: keep, text: "The one with thirty pages keeps it.", feedback: "The other also has a need." }
+          - { id: keep, text: "The one with thirty booklets keeps it.", feedback: "The other also has a need." }
         unsure: Does the answer hear both, choose and check?
         hint: Look for all four steps.
       - id: is-g05.u8.cb.5
@@ -210,12 +210,12 @@ checks:
         kind: apply
         rationale: "Transfer aimed at choosing a rule too early."
         type: choice
-        prompt: "A rule gives every plant the same water. One plant is wilting and one is soaked. What do you do?"
+        prompt: "A rule gives every plant the same water. A gardener says one needs more, one less. What do you do?"
         options:
-          - { id: need, text: "Learn what each plant needs, then change the rule.", correct: true, feedback: "Yes. The rule did not fit the need." }
-          - { id: keep, text: "Keep the rule, because it is equal.", feedback: "Equal here is harming one plant." }
-          - { id: stop, text: "Stop watering both plants.", feedback: "The wilting plant still needs water." }
-        unsure: Why are the two plants so different?
-        hint: Think about what the rule failed to check.
+          - { id: need, text: "Check what each plant needs, then change the rule.", correct: true, feedback: "Yes. The rule did not fit the needs." }
+          - { id: keep, text: "Keep the rule, because it is equal.", feedback: "Equal amounts do not match what the gardener found." }
+          - { id: stop, text: "Stop watering both plants.", feedback: "Stopping does not give either plant what it needs." }
+        unsure: What did the gardener find out?
+        hint: Think about what the rule did not check.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

@@ -9,10 +9,10 @@ outcome:
   can: restate simply what Qur'an 9:128 and 3:159 say about how Prophet Muhammad cared for people
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: gentle, term: gentle, plain: "soft and kind in the way you treat someone" }
-  - { id: pardon, term: pardon, plain: "to let go of a wrong and not hold it against someone" }
+  - { id: pardon, term: pardon, plain: "to let go of a small wrong and not keep blaming someone" }
   - { id: consult, term: consult, plain: "to ask others what they think before you decide" }
 sources: ["q:9:128", "q:3:159"]
 
@@ -41,16 +41,20 @@ steps:
     title: Read two verses
     minutes: 4
     blocks:
+      - type: text
+        text: "In plain words: a messenger from among you has come. Your troubles are hard for him, and he cares for you."
       - type: source
         ref: "q:9:128"
         teach_heading: A caring messenger
         teach: |
-          This verse says a messenger came who is one of the people he speaks to. Muslims understand it to mean Prophet Muhammad. Their hardship weighs on him. He cares greatly about them. To the believers he is full of pity and merciful.
+          Muslims understand this messenger to be Prophet Muhammad. When people had hardship, it was hard for him. To the believers he is full of pity and merciful. Here, pity means tender care.
+      - type: text
+        text: "In plain words: by Allah's mercy, Prophet Muhammad was gentle with people. Lenient means gentle. Dispersed means scattered."
       - type: source
         ref: "q:3:159"
         teach_heading: A gentle way
         teach: |
-          This verse says that by Allah's mercy Prophet Muhammad was gentle with the people. If he had been harsh, they would have scattered from around him. It asks him to pardon them, ask forgiveness for them and consult them.
+          If he had been harsh, people would have scattered from around him. The verse asks him to pardon them, ask Allah to forgive them and consult them. Once he has decided, he is to trust Allah.
         applies: |
           We can learn about gentleness from this verse. It speaks to Prophet Muhammad about his own companions.
       - type: gloss
@@ -61,6 +65,11 @@ steps:
         term: consult
       - type: figure
         asset: is-g05-u3-gentle-acts
+      - type: text
+        text: "The diagram shows four points from the verse. We practise three: being gentle, pardoning and consulting."
+      - type: safety
+        title: Stay safe
+        text: "Pardon suits a small wrong, like a spill. Nobody has to put up with being hurt. If you feel unsafe, tell a grown-up you trust."
       - type: text
         text: |
           Both verses speak about care. One tells how much the messenger cared about people and their hardship. The other tells how gentleness helped people stay close.
@@ -119,7 +128,7 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: Which response uses all three ideas from the diagram?
+        prompt: Which response is gentle, pardons and consults?
         options:
           - { id: all, text: "Speak softly, forgive the accident, and ask how to protect the books.", correct: true, feedback: "Yes. Gentle, pardon and consult are all there." }
           - { id: two, text: "Speak softly and forgive, then decide the new rule alone.", feedback: "Two ideas are there. Who else has not been asked?" }
@@ -140,7 +149,7 @@ steps:
             - { id: decide, text: "Say it is fine and choose a new game yourself.", feedback: "Kind, but nobody was asked for ideas." }
 
 recall:
-  - { id: is-g05.u3.l10.r1, q: "What does Qur'an 9:128 say the messenger felt about people's hardship?", a: "Their hardship weighs on him, and he cares greatly about them." }
+  - { id: is-g05.u3.l10.r1, q: "What does Qur'an 9:128 say the messenger felt about people's hardship?", a: "It was hard for him, and he cared deeply for them." }
   - { id: is-g05.u3.l10.r2, q: "Name three things from Qur'an 3:159 about treating people.", a: "Being gentle, pardoning them and consulting them." }
 
 paper:

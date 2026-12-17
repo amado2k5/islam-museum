@@ -24,7 +24,7 @@ investigation:
   id: is-g05.u7.inv
   title: One magnifying glass
   minutes: 20
-  brief: "Three children on a nature walk have one magnifying glass. Work out a fair turn, and write a reason card."
+  brief: "Three children in class share one magnifying glass. Work out a fair turn, and write a reason card."
   steps:
     - id: needs
       title: Read the needs
@@ -32,19 +32,20 @@ investigation:
       blocks:
         - type: story
           text: |
-            Dina must draw a leaf before the walk ends. Omar wants to look at a stone. Hiba wants to look at a feather she found. There is one glass for all three.
+            The teacher puts a leaf, a stone and a feather on a table. Dina must draw the leaf before the lesson ends. Omar wants to look at the marks on the stone. Hiba wants to study the feather. There is one glass for all three.
         - type: sort
           id: facts
           evidence: guided
-          prompt: Which cards are needs, and which only say who spoke first?
+          prompt: Which cards are needs, and which only say who was first?
           categories:
             - { id: need, label: A need }
             - { id: speed, label: Only about who was first }
           items:
-            - { id: a, text: Dina must finish a drawing before the walk ends., category: need, feedback: "It says what Dina must do and by when." }
+            - { id: a, text: Dina must finish a drawing before the lesson ends., category: need, feedback: "It says what Dina must do and by when." }
             - { id: b, text: Omar shouted before the others., category: speed, feedback: "Shouting first tells nothing about what he needs." }
             - { id: c, text: Hiba wants to study the lines on a feather., category: need, feedback: "It says what she wants to use it for." }
-            - { id: d, text: Omar reached the glass first., category: speed, feedback: "Reaching first is not a need." }
+            - { id: d, text: Omar reached for the glass first., category: speed, feedback: "Reaching first is not a need." }
+            - { id: e, text: Omar wants to look at the marks on a stone., category: need, feedback: "It says what he wants to use it for." }
           hint: Ask whether the card says what the glass is for.
     - id: plan
       title: Choose a turn
@@ -68,16 +69,16 @@ investigation:
           title: A worked card
           setup: "A card for two children sharing one ruler."
           moves:
-            - { label: Each side, text: "I asked both what they need it for." }
-            - { label: Rule, text: "Neha first for two minutes, then Ali." }
-            - { label: Reason, text: "Neha only has one line to draw, and Ali has many." }
+            - { label: Each side, text: "I asked both. Neha has one line. Ali has many." }
+            - { label: Rule, text: "They agreed Neha goes first, briefly. Then Ali gets longer." }
+            - { label: Reason, text: "Her job is quick, and his needs more time." }
         - type: teachback
           id: card
           prompt: "Write your own reason card for the magnifying glass."
           model: |
-            I would ask each child what they need. Dina has a deadline, so she goes first for a short turn. Then Omar and Hiba take turns. I would check that everyone had a turn.
+            I would ask each child what they need. Dina must draw a leaf before the lesson ends, so she goes first. Then Omar looks at the stone and Hiba studies the feather. I would check that everyone had a turn.
           criteria:
-            - "It says what at least two children need."
+            - "It says what all three children need, or what to ask them."
             - "It gives a turn plan with a reason."
             - "It does not judge by who spoke or reached first."
   product: A reason card for a fair turn.
@@ -110,7 +111,7 @@ checks:
         type: choice
         prompt: "Which is a share by need?"
         options:
-          - { id: need, text: "The longer job gets more time.", correct: true, feedback: "Yes. The share follows what the job must have." }
+          - { id: need, text: "Sara needs longer to finish, so she gets more time.", correct: true, feedback: "Yes. The share follows what the job must have." }
           - { id: equal, text: "Each job gets the same time.", feedback: "That is an equal share." }
           - { id: first, text: "The first to ask gets the time.", feedback: "Asking first is not a need." }
         unsure: Which answer looks at the job itself?
@@ -118,12 +119,12 @@ checks:
       - id: is-g05.u7.ca.3
         goal: is-g05.u7.o26
         kind: source
-        show: "h:bukhari-2587"
+        show: "h:bukhari-2587-is-g05"
         rationale: "Source use from lesson 26: what the report asks of the father."
         type: choice
         prompt: "What does this report show Prophet Muhammad asking the father?"
         options:
-          - { id: all, text: "Whether he had given the like to all his children.", correct: true, feedback: "Yes. That is the question in the report." }
+          - { id: all, text: "Whether he had given the same kind of gift to all his children.", correct: true, feedback: "Yes. That is the question in the report." }
           - { id: cost, text: "Whether the gift had been expensive.", feedback: "The report does not mention the cost." }
           - { id: thanks, text: "Whether the son had thanked him.", feedback: "The report says nothing about thanks." }
         unsure: Look at the question about the children.
@@ -145,9 +146,9 @@ checks:
         kind: apply
         rationale: "Transfer aimed at the likely error of judging by who spoke first."
         type: choice
-        prompt: "At a craft table, Ana asks first for the glue. Ben's model will fall apart without it now. What is fair?"
+        prompt: "No turns are agreed. Ana asks first for the glue. Ben's model will fall apart without it now. What is fair?"
         options:
-          - { id: check, text: "Hear both, then let Ben go first for the urgent part.", correct: true, feedback: "Yes. The need matters more than who asked first." }
+          - { id: check, text: "Hear both. If Ana can wait, Ben goes first, then Ana.", correct: true, feedback: "Yes. The need matters more than who asked first." }
           - { id: ana, text: "Give it all to Ana, since she asked first.", feedback: "That judges by speed and misses Ben's need." }
           - { id: half, text: "Give each half a minute without asking.", feedback: "Equal time may not save the model." }
         unsure: What happens if Ben has to wait?
@@ -186,7 +187,7 @@ checks:
         show: "q:16:90"
         rationale: "Source use: verse 16:90 names justice and kindness, lesson 25."
         type: choice
-        prompt: "Which of these does this verse name?"
+        prompt: "In plain words: the verse lists things Allah asks of people, and things to avoid. Which of these does this verse name?"
         options:
           - { id: justice, text: "Justice and kindness.", correct: true, feedback: "Yes. Both are named in the verse." }
           - { id: cups, text: "How many cups each plant gets.", feedback: "The verse does not count cups." }
@@ -198,7 +199,7 @@ checks:
         kind: apply
         rationale: "Using the gather-and-measure way in a new setting, lesson 27."
         type: choice
-        prompt: "A group has a few biscuits spread across several bags. Which plan is like the Ash'aris' way?"
+        prompt: "A few craft buttons are spread across several bags. All agree to share. Which plan is like the Ash'aris' way?"
         options:
           - { id: gather, text: "Put them together and count out the same number to each.", correct: true, feedback: "Yes. Gather first, then share equally." }
           - { id: keep, text: "Leave each bag with its owner.", feedback: "Then some stay short." }
@@ -218,4 +219,4 @@ checks:
         unsure: Whose words are missing?
         hint: Who has not had a turn to speak?
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

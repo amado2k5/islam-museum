@@ -217,3 +217,12 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 ## Grade 4, 16 December 2026
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
+
+## Grade 5, `is-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Islamic Studies 5: 8 units, 32 lessons, 29 AI-made pictures and its own SVG diagrams. ChatGPT and Gemini read the
+whole review PDF (379 pages) and then a confirmation pass on the changed units; 228 findings are settled in
+`reviews/is-g05/review-log.json`. Signed off by an AI; no teacher or scholar has reviewed it and no child has tried
+it. Open points for a person: the fasting wording about maturity, "suhur is encouraged", the Ramadan start-date
+note, and the wrong options in Unit 4. A site-wide string ("Try the second set" also after form B) is a defect
+outside this course. Next: `hd-g05` (drafted on `school/grade5-wip`).

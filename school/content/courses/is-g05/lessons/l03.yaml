@@ -9,23 +9,21 @@ outcome:
   can: say that messengers brought good news, a warning and a fair way to live
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
-  - { id: good-news, term: good news, plain: "happy news about what Allah gives to those who do good" }
-  - { id: warning, term: warning, plain: "a word that tells people to take care before they go wrong" }
-  - { id: balance, term: Balance, plain: "a way of weighing things fairly, so nobody gets too little" }
+  - { id: good-news, term: good news, plain: "happy news from Allah for those who do good" }
+  - { id: warning, term: warning, plain: "a message to take care and turn away from wrong" }
+  - { id: balance, term: Balance, plain: "a sign of justice, which means doing what is right and fair" }
 sources: ["q:4:165", "q:57:25"]
 
 steps:
   - id: open
-    title: The new ride
+    title: The new trail
     minutes: 2
     blocks:
       - type: story
         text: |
           A guide welcomes a group to a new forest trail. She says, "There is a lovely lake at the end." Then she adds, "Stay on the path, because some stones are slippery."
-      - type: figure
-        asset: is-g05-pic-balance
       - type: choice
         id: predict
         evidence: predict
@@ -44,15 +42,21 @@ steps:
       - type: text
         text: |
           Messengers did more than share an idea. They came with things to help people live well. Two verses tell us about this. Read what each one names.
+      - type: text
+        text: |
+          The first verse says messengers brought good news and warning. So people could not say later that nobody had told them.
       - type: source
         ref: "q:4:165"
         teach_heading: What this verse says
-        teach: "This verse calls messengers bringers of good news and of warning. So after them, people had no excuse against Allah."
+        teach: "This verse calls messengers bringers of good news and of warning. It explains why Allah sent them. We do not judge anyone here."
         applies: "The word warning means a call to take care. The messengers told people clearly."
       - type: gloss
         term: good-news
       - type: gloss
         term: warning
+      - type: text
+        text: |
+          The next verse is long. It names clear proofs, the Scripture (a holy book) and the Balance. It says people should act with right measure, which means fairly.
       - type: source
         ref: "q:57:25"
         teach_heading: What this verse says
@@ -60,6 +64,8 @@ steps:
         applies: "The verse also speaks of iron and its uses. This lesson looks at the fair way of living."
       - type: gloss
         term: balance
+      - type: figure
+        asset: is-g05-pic-balance
       - type: example
         title: A worked example
         setup: "A pupil asks, \"What did the messengers bring?\""
@@ -89,7 +95,7 @@ steps:
         hint: "Ask if the sentence gives hope or asks you to take care."
       - type: text
         text: |
-          Now think of the Balance. It is about fairness. Two friends share grapes. Each should get a fair amount, not just the one who grabs first.
+          Now think of the Balance. It is linked with justice, not only with weighing things. Two friends share grapes. Each should get a fair amount, not just the one who grabs first.
 
   - id: use
     title: Try somewhere new

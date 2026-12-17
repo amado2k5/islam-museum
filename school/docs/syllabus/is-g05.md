@@ -73,9 +73,9 @@ Details that differ between families or schools of law are called different.
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 13 | What is a fast, in one sentence? | Restate what Grade 4 taught, then say what stops and when | 2:183; B8 |
-| 14 | What does the verse hope fasting will grow? | Name what 2:183 hopes for, in plain words | 2:183 |
+| 14 | What purpose does the verse give for fasting? | Name the purpose 2:183 gives, in plain words | 2:183 |
 | 15 | How does the passage speak of ease? | Restate that Allah desires ease | 2:185 |
-| 16 | Who is excused from fasting? | Say that the sick and the traveller are named, and families guide children | 2:184-185 |
+| 16 | Which people do these verses mention? | Say that the sick and the traveller are named, and families guide children | 2:184-185 |
 
 **Investigation:** make a reason card: one reason for fasting and one for ease. **Check:** A and B, five items each.
 **Likely error:** thinking everyone, of any age, must fast.
@@ -102,7 +102,7 @@ Details that differ between families or schools of law are called different.
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 21 | What is zakat? | Say that it is a yearly share some Muslims give | B8; 9:60 |
+| 21 | What is zakat? | Say that it is a yearly duty on enough wealth | B8; 9:60 |
 | 22 | What is sadaqah? | Say that it is a free gift; kind acts count | B6021 |
 | 23 | What kind of thing should we give? | Choose a good thing, not a spoiled one | 2:267 |
 | 24 | Why did the people in these verses feed others? | Restate 76:8-9 | 76:8-9 |

@@ -9,7 +9,7 @@ outcome:
   can: solve a new sharing case and explain how to check it
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: explain, term: explain, plain: "to say what you chose and why" }
 sources: ["q:4:58", "q:5:8"]
@@ -21,7 +21,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A library has one quiet corner with two cushions. Today four children want it. Maryam has a book to finish for a talk. Two friends want to read a joke book together. Tariq just wants to rest.
+          A library has one quiet corner with two cushions. Today four children want it. Maryam has a book to finish for a talk. Two friends want to read a joke book together. Tariq feels tired and wants to rest now.
       - type: text
         text: |
           You have not seen this case before. You do have tools. You can name things, ask questions, choose a rule and check it. Take them one at a time.
@@ -36,20 +36,23 @@ steps:
           - { id: seat, text: Which child sat down first., feedback: "Arriving first does not show who needs the corner." }
           - { id: pick, text: Which child you like best., feedback: "Liking someone is not a fair reason." }
         unsure: What do you not yet know about each child?
-        hint: Think about the four different reasons for coming.
+        hint: Think about why each child has come.
 
   - id: read
     title: Four steps
     minutes: 3
     blocks:
+      - type: text
+        text: |
+          In plain words, the first verse says to return trusts and judge justly. The second says strong dislike must not make you unfair.
       - type: source
         ref: "q:4:58"
         teach: |
-          This verse tells people to give back what was trusted to them. When they judge between people, they should judge justly.
+          The verse ends by saying that Allah hears and sees.
       - type: source
         ref: "q:5:8"
         teach: |
-          This verse tells believers to be steady witnesses for Allah in fairness. Strong dislike of some people must not make them unfair.
+          The verse also asks people to stand firm for Allah.
         applies: |
           These verses do not speak about cushions. They ask for justice. The steps below are one way to try.
       - type: text
@@ -61,11 +64,11 @@ steps:
         asset: is-g05-u8-solve-steps
       - type: example
         title: A worked example
-        setup: "Two children share one long jump pit for five more minutes."
+        setup: "Two children share one easel for twenty minutes."
         moves:
-          - { label: Needs, text: "Both want to practise." }
-          - { label: Rule and reason, text: "Jump in turns, so both get the pit." }
-          - { label: Check, text: "Count the jumps. Change the order if one gets fewer." }
+          - { label: Needs, text: "Both want to finish a painting." }
+          - { label: Rule and reason, text: "Take turns, so both get the easel." }
+          - { label: Check, text: "Ask if each finished. If not, change the turns." }
 
   - id: try
     title: Build a solution
@@ -87,13 +90,13 @@ steps:
       - type: choice
         id: card
         evidence: guided
-        prompt: "Maryam has a talk soon. The friends and Tariq have no deadline. Which rule fits?"
+        prompt: "Maryam has a talk soon. Tariq needs rest now. The friends can wait. There are two cushions. Which plan fits?"
         options:
-          - { id: maryam, text: "Maryam uses it first, then the others take turns.", correct: true, feedback: "Yes. It fits the need and still gives the others a turn." }
-          - { id: keep, text: "Maryam keeps it all day.", feedback: "Her need is real, but the others need a turn too." }
-          - { id: none, text: Nobody uses the corner until they agree., feedback: "That leaves everyone waiting, including Maryam." }
-        unsure: Who has a time limit?
-        hint: Think about who needs the corner soon and who can wait.
+          - { id: maryam, text: "Maryam and Tariq sit quietly first. Then the friends have a turn.", correct: true, feedback: "Yes. It uses both cushions and everyone gets a turn." }
+          - { id: keep, text: "Maryam keeps both cushions until her talk.", feedback: "Her need is real, but one cushion would do." }
+          - { id: none, text: "Each child has the corner alone, one at a time.", feedback: "That leaves a cushion empty while others wait." }
+        unsure: How many children can sit at once?
+        hint: Check each need, and count the seats.
 
   - id: transfer
     title: A new case
@@ -102,10 +105,10 @@ steps:
       - type: choice
         id: bench
         evidence: independent
-        prompt: "Two clubs want one bench in the yard at lunch. One club must paint a sign today. The other meets to chat every day. What is fair?"
+        prompt: "Two clubs want the big work table at lunch. Painting is allowed there. One must finish a sign today. One meets to chat. What is fair?"
         options:
-          - { id: paint, text: "Ask both, let the painters go first today, and check tomorrow.", correct: true, feedback: "Yes. It hears both, fits the need and plans a check." }
-          - { id: chat, text: "Give the bench to the chat club, because they meet every day.", feedback: "Meeting often does not show who needs it today." }
+          - { id: paint, text: "Ask both, give painters today, agree a chat time, and check.", correct: true, feedback: "Yes. It hears both, fits the need and plans a check." }
+          - { id: chat, text: "Give the table to the chat club, because they meet often.", feedback: "Meeting often does not show who needs it today." }
           - { id: fast, text: Whoever runs there first keeps it., feedback: "Running fast is not a reason." }
         reason:
           prompt: What makes that choice fair?
@@ -123,9 +126,10 @@ steps:
             - { id: grab, text: Let each one grab what they can., feedback: "Grabbing leaves the slower child with less." }
       - type: selfcheck
         id: paper-card
-        prompt: "Write your answer for the bench on paper in four short lines."
+        prompt: "For the work table, write four lines: Name it. Ask. Choose. Check."
         criteria:
           - I named the thing and the people.
+          - I wrote what each club needs, or what to ask.
           - I gave a rule with a reason.
           - I said how to check it.
 
@@ -136,4 +140,4 @@ recall:
 paper:
   title: On paper
   text: |
-    Invent a small case about one shared thing and two people. Write the four steps under it. Then swap the needs and see if your rule changes.
+    Invent a small case about one shared thing and two people. Write four lines: Name, Ask, Choose, Check. If you like, swap the needs and try again.

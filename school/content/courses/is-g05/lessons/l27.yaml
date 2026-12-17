@@ -9,9 +9,9 @@ outcome:
   can: put the steps of the Ash'ari sharing in order and say what made it fair
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
-  - { id: measure, term: measure, plain: "a cup or scoop used to give the same amount each time" }
+  - { id: measure, term: measure, plain: "a bowl, cup or scoop used to give the same amount each time" }
   - { id: tribe, term: tribe, plain: "a large group of families who belong together" }
 sources: ["h:bukhari-2486"]
 
@@ -22,10 +22,10 @@ steps:
     blocks:
       - type: story
         text: |
-          Four picnic bags are opened on the grass. One bag is full of dates. One has a few. Another is nearly empty. Yet all four families are hungry.
+          Four picnic bags are opened on the grass. One bag is full of dates. One has some. One has only a few. One is empty. All four families would like a snack.
       - type: text
         text: |
-          Someone says, "Each family should eat its own food." Is that the only way? Long ago, one group of families had a different answer when their food ran short. You will read about them. Look for what they did first, and what they did next. Picture the bags on the grass as you read. Ask who has plenty and who has little.
+          Someone says, "Each family should eat its own food." Is that the only way? Long ago, one group of people had a different answer when food ran short. You will read about them. Look for what they did first, and what they did next. Picture the bags on the grass as you read. Ask who has plenty and who has little.
       - type: figure
         asset: is-g05-pic-cloth-dates
       - type: choice
@@ -34,10 +34,10 @@ steps:
         prompt: What could the families do so that no one is left short?
         options:
           - { id: pool, text: "Put all the food together and share it out.", correct: true, feedback: "That is one good idea. You will read about people who did this." }
-          - { id: own, text: Each family eats only its own bag., feedback: "Then the nearly empty bag stays nearly empty. Think of another way." }
+          - { id: own, text: Each family eats only its own bag., feedback: "Then the empty bag stays empty. Think of another way." }
           - { id: fastest, text: Let the quickest eaters have the most., feedback: "Speed does not help the family with little." }
-        unsure: What happens to the bag with very little?
-        hint: Think about the family with almost nothing.
+        unsure: What happens to the bag with nothing?
+        hint: Check each plan against the empty bag.
 
   - id: read
     title: Read the report
@@ -46,14 +46,14 @@ steps:
       - type: source
         ref: "h:bukhari-2486"
         teach: |
-          A report in Sahih al-Bukhari, number 2486, is narrated by Abu Musa al-Ash'ari. It tells what the Ash'ari tribe did when food ran short. They gathered what they had in one cloth. Then they shared it equally with a measure. Prophet Muhammad praised them.
+          This is Sahih al-Bukhari, number 2486, from Abu Musa al-Ash'ari. Sometimes food ran short for the Ash'ari people, or their families in Madinah. Then they gathered what was left in one cloth. They shared it equally among themselves with a bowl. Prophet Muhammad praised them.
       - type: gloss
         term: tribe
       - type: gloss
         term: measure
       - type: text
         text: |
-          This is an equal share. Sometimes needs are very different. Here the families had joined their food. Then each got the same measure. Sharing this way can help when everyone is short together.
+          This is an equal share. They joined their food first. The report does not say that everyone had the same needs. Sharing this way can help when people are short together.
       - type: figure
         asset: is-g05-u7-one-cloth
       - type: example
@@ -98,9 +98,9 @@ steps:
       - type: choice
         id: paint
         evidence: independent
-        prompt: "A class is short of blue paint. Each table has a different amount left. Which plan is like the Ash'aris' way?"
+        prompt: "Tables have different amounts of the same blue paint. The teacher agrees to sharing. Which plan is like the Ash'aris' way?"
         options:
-          - { id: pool, text: "Pour it into one pot, then give each table the same spoonfuls.", correct: true, feedback: "Yes. Gather, then share with a measure." }
+          - { id: pool, text: "Pour it into one pot, then give each table equal level spoonfuls.", correct: true, feedback: "Yes. Gather, then share with a measure." }
           - { id: keep, text: Each table keeps what it has., feedback: "A table with almost none would stay short." }
           - { id: one, text: Give all the paint to the table that asked first., feedback: "That leaves the other tables with nothing." }
         reason:
@@ -114,7 +114,7 @@ steps:
         retry:
           prompt: "A new one. Some gardeners have a few seeds left, in different amounts. What is like the Ash'aris' way?"
           options:
-            - { id: pool, text: "Put all the seeds in one bowl, then count out equal handfuls.", correct: true, feedback: "Yes. Gather first, then share equally." }
+            - { id: pool, text: "Put all the seeds in one bowl, then count out the same number.", correct: true, feedback: "Yes. Gather first, then share equally." }
             - { id: keep, text: Each gardener keeps their own bag., feedback: "Some would have too few to plant." }
             - { id: throw, text: Plant every seed in one bed only., feedback: "That is not a share for each gardener." }
       - type: selfcheck
@@ -131,4 +131,4 @@ recall:
 paper:
   title: On paper
   text: |
-    Make three cards: food ran short, gather in one cloth, share with a measure. Mix them up. Put them back in order. Then count out equal little piles of buttons or beans.
+    Make three cards: food ran short, gather in one cloth, share with a measure. Mix them up. Put them back in order. Then count out equal little piles of buttons.

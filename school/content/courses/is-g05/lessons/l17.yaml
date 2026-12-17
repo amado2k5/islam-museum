@@ -2,24 +2,21 @@ id: is-g05.u5.l17
 unit: is-g05.u5
 number: 17
 slug: what-is-suhur
-title: Before the sun comes up
+title: Before dawn
 question: What is suhur?
 outcome:
   id: is-g05.u5.o17
   can: say that suhur is the meal before dawn and put a morning before dawn in order
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
 - id: suhur
   term: suhur
   plain: the meal eaten before dawn on a day of fasting
 - id: dawn
   term: dawn
-  plain: the first light of the day, before the sun rises
+  plain: the first true light of morning, before the sun rises
 - id: blessing
   term: blessing
   plain: good that Allah gives
@@ -40,7 +37,7 @@ steps:
   - type: choice
     id: predict
     evidence: predict
-    prompt: Why do you think the family eats before the sun comes up?
+    prompt: Why do you think the aunt eats before dawn?
     options:
     - id: before
       text: A fast starts at dawn, so this meal comes before it.
@@ -48,7 +45,7 @@ steps:
       feedback: That is where the lesson is going. Read on to find the name of this meal.
     - id: night
       text: Food tastes better at night than in the day.
-      feedback: Taste is not the reason here. Think about what starts when daylight comes.
+      feedback: Taste is not the reason here. Think about what starts at dawn.
     - id: late
       text: They forgot to eat supper the night before.
       feedback: This meal is planned, not forgotten. Think about the day that is coming.
@@ -61,7 +58,7 @@ steps:
   - type: source
     ref: h:bukhari-1923
     teach: A report in Sahih al-Bukhari, number 1923, comes from Anas ibn Malik. It says Prophet Muhammad told people to eat suhur. There is a blessing in it.
-    applies: The report speaks about the meal before dawn. It does not say which food to eat.
+    applies: The report encourages this meal and speaks of a blessing in it. It names no food.
   - type: gloss
     term: suhur
   - type: gloss
@@ -70,11 +67,16 @@ steps:
     term: blessing
   - type: text
     text: |-
-      On a fasting day, people do not eat or drink from dawn until sunset. Suhur comes before the fast begins.
+      A person who is fasting does not eat or drink from dawn until sunset. Suhur comes before the fast begins.
 
-      So suhur is part of getting ready. It is eaten while the sky is still dark. Families choose different foods. Some eat a lot, and some take only a little. A glass of water counts as something too.
+      Dawn comes before the sun rises. Grown-ups use a timetable to know when it is. A drawing is not a clock.
 
-      In many homes, someone wakes the others gently. Then there is time to eat without rushing. Suhur can be a calm start to a long day.
+      The report does not say how much to eat, or which food. Nobody should feel ashamed of missing suhur.
+
+      In many homes, someone wakes the others gently. Then there is time to eat without rushing.
+  - type: safety
+    title: Who fasts?
+    text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
   - type: figure
     asset: is-g05-u5-morning-strip
   - type: example
@@ -99,7 +101,7 @@ steps:
     - id: wake
       text: Hana wakes while it is dark.
     - id: eat
-      text: The family eats suhur together.
+      text: Hana's aunt eats suhur.
     - id: dawn
       text: Dawn comes.
     - id: fast
@@ -122,7 +124,7 @@ steps:
       feedback: Yes. That joins the time of the meal with what the report says.
     - id: rule
       text: It must be a big meal with many dishes.
-      feedback: The report does not say how much food to eat. A small meal can be suhur.
+      feedback: The report does not say how much food to eat.
     - id: sleep
       text: It helps people stay awake all day.
       feedback: The report does not speak about sleep. Look again at what it does say.
@@ -135,18 +137,18 @@ steps:
   - type: choice
     id: transfer
     evidence: independent
-    prompt: Sami sleeps at his cousin's home. A grown-up says, "Suhur is at five." What does that mean?
+    prompt: At Sami's cousin's home, a grown-up says the meal before dawn will be early tomorrow. What is this meal?
     options:
     - id: meal
-      text: A meal will be ready before dawn.
+      text: It is suhur, eaten before the fast starts.
       correct: true
-      feedback: Yes. Suhur is the meal before dawn, so it is planned early.
+      feedback: Yes. Suhur is the meal before dawn.
     - id: evening
-      text: A meal will be ready after the sun sets.
-      feedback: A meal after sunset has another name. Suhur is at the other end of the day.
+      text: It is iftar, eaten at sunset.
+      feedback: A meal at sunset has another name. Suhur is at the other end of the day.
     - id: noon
-      text: A meal will be ready in the middle of the day.
-      feedback: Fasting people do not eat in the middle of the day. Look at when suhur is eaten.
+      text: It is lunch, in the middle of the day.
+      feedback: A fasting person does not eat then. Look at when suhur is eaten.
     unsure: Think about the first word the lesson taught. When is that meal?
     hint: Is suhur before the fast, or after it?
     retry:

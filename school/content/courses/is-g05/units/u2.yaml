@@ -12,7 +12,8 @@ summary_points:
   - "Verse 19:54 says Isma'il kept his promise."
   - "Musa asked for his brother Harun to help with a big task."
   - "The end of verse 38:44 says Ayyub was steadfast and kept turning back to Allah."
-  - "Sulayman asked to be thankful for Allah's favour and to do good."
+  - "Sulayman asked to thank Allah for favour to him and his parents."
+  - "He also asked to do good, and by Allah's mercy to join His good servants."
 key_visual: is-g05-u2-four-names
 handout:
   title: Four signs
@@ -31,18 +32,18 @@ investigation:
       blocks:
         - type: story
           text: |
-            Draw the first two signs. One is about Isma'il and one is about Musa.
+            Draw the first two signs. One is about Isma'il (verse 19:54). One is about Musa (verses 20:29 to 32).
         - type: sort
           id: qualities
           evidence: guided
-          prompt: Which sentence goes on which sign?
+          prompt: "Which lesson passage does each sentence come from?"
           categories:
             - { id: ismail, label: "Isma'il's sign" }
             - { id: musa, label: "Musa's sign" }
           items:
             - { id: s1, text: "He kept his promise.", category: ismail, feedback: "Verse 19:54 says this." }
             - { id: s2, text: "He asked for a helper.", category: musa, feedback: "Verses 20:29 to 32 say this." }
-            - { id: s3, text: "He was a messenger and a prophet.", category: ismail, feedback: "Verse 19:54 says this about Isma'il." }
+            - { id: s3, text: "The verse calls him both a messenger and a prophet.", category: ismail, feedback: "Verse 19:54 says this. The verses you read about Musa do not use these words." }
             - { id: s4, text: "He asked that his task be shared.", category: musa, feedback: "Verse 20:32 says this." }
           hint: "Ask which verse speaks of a promise and which speaks of a helper."
     - id: more
@@ -123,7 +124,7 @@ checks:
         show: "q:19:54"
         rationale: "Reading the verse about Isma'il, from lesson 5."
         type: choice
-        prompt: "Read the verse. Which sentence is in it?"
+        prompt: "In plain words: the verse remembers Isma'il and how he behaved. Read the verse. Which sentence is in it?"
         options:
           - { id: kept, text: "Isma'il kept his promise.", correct: true, feedback: "Yes. The verse says this." }
           - { id: well, text: "Isma'il promised to water a garden.", feedback: "The verse does not say what he promised." }
@@ -188,7 +189,7 @@ checks:
         show: "q:20:29-32"
         rationale: "Reading Musa's request, from lesson 6."
         type: choice
-        prompt: "Read the verses. What does Musa ask Harun to do with the task?"
+        prompt: "In plain words: Musa asks for his brother to help with his task. Read the verses. The old word henchman means a helper. What does Musa ask Harun to do with the task?"
         options:
           - { id: share, text: "Share it with him.", correct: true, feedback: "Yes. Verse 20:32 says so." }
           - { id: take, text: "Take it away from him fully.", feedback: "Musa asks for help, not to be replaced." }
@@ -200,10 +201,10 @@ checks:
         kind: apply
         rationale: "Applying patience in a mild new setting, from lesson 7."
         type: choice
-        prompt: "Sami is learning a hard song. Which choice shows steady patience?"
+        prompt: "Sami is learning a hard poem. Which choice shows steady patience?"
         options:
           - { id: practise, text: "Practise a little each day and ask for help when stuck.", correct: true, feedback: "Yes. He keeps going calmly and gets help." }
-          - { id: shout, text: "Shout at the music and quit.", feedback: "That does not keep going." }
+          - { id: shout, text: "Shout at the page and quit.", feedback: "That does not keep going." }
           - { id: hide, text: "Pretend he knows it and never try again.", feedback: "Pretending does not help him learn." }
         unsure: "Which choice keeps doing the good thing?"
         hint: "Patience keeps going, and it can ask for help."
@@ -220,4 +221,4 @@ checks:
         unsure: "What does verse 27:19 say Sulayman did when he heard the ant?"
         hint: "Compare each part of the poster with the verse."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

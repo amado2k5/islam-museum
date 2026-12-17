@@ -9,23 +9,23 @@ outcome:
   can: say what the report asks a parent about gifts to children
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
-  - { id: witness, term: witness, plain: "a person who sees something and can say it happened" }
+  - { id: witness, term: witness, plain: "a person who sees something happen and can say it is true" }
   - { id: just, term: just, plain: "fair to everyone who should be treated fairly" }
-sources: ["h:bukhari-2587"]
+sources: ["h:bukhari-2587-is-g05"]
 
 steps:
   - id: open
-    title: One gift, one child
+    title: A gift for al-Nu'man
     minutes: 2
     blocks:
       - type: story
         text: |
-          Long ago, a father gave his son al-Nu'man a gift. His mother asked for Prophet Muhammad to be a witness to it. Prophet Muhammad asked the father a question first.
+          Al-Nu'man ibn Bashir told about a gift from his father. His mother would not agree to it unless Prophet Muhammad was a witness. So his father went to ask.
       - type: text
         text: |
-          A gift is a happy thing. Yet one gift can matter to more than one person. As you read, look for who else the question is about. Then ask why that matters. The story is short, so read every line with care.
+          A gift is a happy thing. What might someone ask before agreeing to watch it being given? Make your guess, then read every line with care. The story is short.
       - type: figure
         asset: is-g05-pic-wrapped-gift
       - type: choice
@@ -33,36 +33,36 @@ steps:
         evidence: predict
         prompt: What do you think Prophet Muhammad asked about?
         options:
-          - { id: others, text: Whether the father gave the same to all his children., correct: true, feedback: "Yes. You will see that this was the question." }
-          - { id: price, text: How much money the gift had cost., feedback: "The question was not about price. Think about who else might have been waiting." }
-          - { id: wrap, text: Whether the boy liked the gift., feedback: "The question was about more than one child. Read on." }
-        unsure: Think about who else lives in that family.
-        hint: A gift to one person can matter to other people too.
+          - { id: others, text: Whether the father gave the same kind of gift to all his children., correct: true, feedback: "Yes. You will see that this was the question." }
+          - { id: price, text: Whether the father could pay for the gift., feedback: "The report does not speak about money. Read on." }
+          - { id: wrap, text: Whether the boy had done something to earn it., feedback: "The report does not speak about earning it. Read on." }
+        unsure: Picture the whole family, not only the gift.
+        hint: Ask what would make this gift fair.
 
   - id: read
     title: Read the report
     minutes: 3
     blocks:
       - type: source
-        ref: "h:bukhari-2587"
+        ref: "h:bukhari-2587-is-g05"
         teach: |
-          A report in Sahih al-Bukhari, number 2587, comes from al-Nu'man ibn Bashir. His father gave him a gift. His mother asked for Prophet Muhammad to witness it. Prophet Muhammad asked if he gave the like to all his children. The father said no. Prophet Muhammad told him to be mindful of Allah and just to his children. The father took the gift back.
+          This is Sahih al-Bukhari, number 2587. Al-Nu'man's father gave him a gift. Al-Nu'man's mother wanted Prophet Muhammad to witness it. Prophet Muhammad asked the father a question. Had all his children been given the same kind of gift? The father said no. Prophet Muhammad told him to be mindful of Allah and just to his children. The father took the gift back.
       - type: gloss
         term: witness
       - type: gloss
         term: just
       - type: text
         text: |
-          The report is about a father and his children. It does not say the gift was bad. The question was about the other children. Being *just* means they matter too.
+          The report does not say the gift was bad. Being *just* means the other children matter too. It does not speak about gifts for different needs. It is not for a child to judge a parent or take a gift.
       - type: figure
         asset: is-g05-u7-gift-strip
       - type: example
         title: A worked example
-        setup: "A grown-up buys one new paintbrush. Three children paint every week."
+        setup: "A grown-up buys one new paintbrush. Three children do the same painting job."
         moves:
-          - { label: Ask, text: "Does each child have what the others have?" }
+          - { label: Ask, text: "Does each child need a brush for the job?" }
           - { label: Think, text: "If only one gets a new brush, the others may miss out." }
-          - { label: Change, text: "Give each the like, or talk it over before choosing." }
+          - { label: Change, text: "Give each the same, or talk it over. Say what makes it fair." }
 
   - id: try
     title: Put it in order
@@ -101,7 +101,7 @@ steps:
         evidence: independent
         prompt: "A club leader has three helpers who did the same job. She gives new scissors to only one. What should she ask herself first?"
         options:
-          - { id: each, text: "Have I given each helper the like?", correct: true, feedback: "Yes. It looks at all who should be treated fairly." }
+          - { id: each, text: "Have I given each helper the same?", correct: true, feedback: "Yes. It looks at all who should be treated fairly." }
           - { id: quiet, text: "Will the other two notice?", feedback: "Fairness matters even if nobody notices." }
           - { id: favour, text: "Which helper do I like most?", feedback: "Liking one more does not make a share fair." }
         reason:
@@ -111,11 +111,11 @@ steps:
             - { id: cheap, text: It saves money., feedback: "The report is not about money. It is about fair treatment." }
             - { id: fast, text: It lets her decide faster., feedback: "Speed is not the aim. Fairness is." }
         unsure: How many helpers did the same job?
-        hint: Think about the two helpers with old scissors.
+        hint: Think about everyone who did the job.
         retry:
           prompt: "A new one. A coach gives stickers to one of two players who both practised. What should the coach do first?"
           options:
-            - { id: check, text: Think about whether both players got the like., correct: true, feedback: "Yes. Both practised, so both matter." }
+            - { id: check, text: Think about whether both players got the same., correct: true, feedback: "Yes. Both practised, so both matter." }
             - { id: hide, text: Ask the first player to keep the stickers secret., feedback: "Hiding it does not make it fair." }
             - { id: louder, text: Give the stickers to whoever asks loudest., feedback: "Asking loudly is not a reason." }
       - type: selfcheck
@@ -126,8 +126,8 @@ steps:
           - My reason mentions being just.
 
 recall:
-  - { id: is-g05.u7.l26.r1, q: "In the report, what did Prophet Muhammad ask the father?", a: Whether he had given the like to all his children. }
-  - { id: is-g05.u7.l26.r2, q: Why did the father take the gift back?, a: "He was told to be just to his children, and he had not given the like to all of them." }
+  - { id: is-g05.u7.l26.r1, q: "In the report, what did Prophet Muhammad ask the father?", a: Whether he had given the same kind of gift to all his children. }
+  - { id: is-g05.u7.l26.r2, q: Why did the father take the gift back?, a: "He was told to be just to his children, and he had not given all of them the same." }
 
 paper:
   title: On paper

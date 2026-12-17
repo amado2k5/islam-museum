@@ -9,7 +9,7 @@ outcome:
   can: say that asking for help with a big task is a good thing
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: task, term: task, plain: "a job that has to be done" }
   - { id: helper, term: helper, plain: "someone who shares the work with you" }
@@ -30,11 +30,11 @@ steps:
         evidence: predict
         prompt: What is a sensible first step?
         options:
-          - { id: ask, text: "Ask a grown-up or a classmate to help.", correct: true, feedback: "Yes. A big job goes better when someone shares it." }
+          - { id: ask, text: "Ask a grown-up how to do it safely, and who can help.", correct: true, feedback: "Yes. A grown-up can plan it safely, and others can share the job." }
           - { id: alone, text: "Do it all alone to show he is strong.", feedback: "He could get very tired. Asking for help is not weakness." }
           - { id: leave, text: "Walk away and hope it gets done.", feedback: "The chairs will stay. Someone needs to know." }
         unsure: "What would make the job lighter?"
-        hint: "Count the chairs, then count the pupils."
+        hint: "Compare the size of the job with one pupil on his own."
 
   - id: read
     title: Read about Prophet Musa
@@ -45,20 +45,25 @@ steps:
           Some jobs are too big for one person. In these verses Prophet Musa has a big task. He asks Allah for a helper.
 
           Read what he asks. Look for who the helper is, and what the helper should do with the task.
+      - type: text
+        text: |
+          One word in these verses is old. Here, henchman means a trusted helper, not a bad person.
+
+          Musa asks Allah to appoint his brother Harun to help him with an important task.
       - type: source
         ref: "q:20:29-32"
         teach_heading: What these verses say
         teach: "Prophet Musa asks for a helper from his family, his brother Harun. He asks that Harun make him strong and share his task."
-        applies: "The word henchman here means a helper. The verses do not say anything more about how Musa felt."
+        applies: "The verses do not say anything about how Musa felt."
       - type: gloss
         term: task
       - type: gloss
         term: helper
       - type: text
         text: |
-          Musa asked for two things. He asked for strength, and he asked to share the work. Asking for help is a good thing to do.
+          Musa asked Allah for a helper from his family. He asked that Harun make him strong and share his task. Asking for help is a good thing to do.
 
-          A helper is not there to do everything. The work is shared, and each person has a part to do. You can ask politely and say clearly what you need.
+          Often a helper shares the work, and each person has a part. Sometimes a grown-up must do the whole job, because it is unsafe or too hard for you. Asking for the help you need is fine.
       - type: example
         title: A worked example
         setup: "Lay the table for a big family meal."
@@ -108,9 +113,9 @@ steps:
         unsure: "What did Musa ask a helper to do with his task?"
         hint: "Think about the two things Musa asked for."
         retry:
-          prompt: "Another one. A box of books is heavy and Sam cannot lift it alone. What should he do?"
+          prompt: "Another one. A box of books is too heavy for Sam. What should he do?"
           options:
-            - { id: ask, text: "Ask someone to carry one side with him.", correct: true, feedback: "Yes. Sharing the weight helps both people." }
+            - { id: ask, text: "Ask a grown-up to move it safely.", correct: true, feedback: "Yes. A grown-up can decide how to move it, so nobody gets hurt." }
             - { id: drag, text: "Drag it quickly and hope nothing breaks.", feedback: "He might hurt himself or the books. Ask first." }
             - { id: wait, text: "Sit by the box without telling anyone.", feedback: "Nobody will know he needs help. Say so." }
       - type: selfcheck

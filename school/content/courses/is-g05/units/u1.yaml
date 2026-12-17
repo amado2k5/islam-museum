@@ -12,7 +12,7 @@ summary_points:
   - "A guess has not been checked. A guide knows the way and can be checked."
   - "Verse 21:107 says Prophet Muhammad was sent as a mercy for all peoples."
   - "Messengers to different nations taught people to worship Allah alone."
-  - "Messengers brought good news, warning and a fair way to live."
+  - "Messengers brought good news and warning, and the Balance, which is linked with justice."
   - "The Qur'an names some messengers and not others."
 key_visual: is-g05-u1-why-guidance
 handout:
@@ -24,7 +24,7 @@ investigation:
   id: is-g05.u1.inv
   title: Make a guidance card
   minutes: 20
-  brief: "Make a card that shows three places a person can look for a good way. Keep guesses out of it."
+  brief: "Make a card that shows three sources of help for finding a good way. Keep guesses out of it."
   steps:
     - id: think
       title: Guess or guide
@@ -42,7 +42,8 @@ investigation:
             - { id: guess, label: "Only a guess" }
           items:
             - { id: s1, text: "A grown-up you trust who knows about it.", category: place, feedback: "You can ask and check what they say." }
-            - { id: s2, text: "The verses of the Qur'an that a teacher shows you.", category: place, feedback: "Muslims look to the Qur'an for guidance." }
+            - { id: s2, text: "A trusted teacher who reads a verse with you and explains it.", category: place, feedback: "Muslims look to the Qur'an for guidance. A teacher can help with its meaning." }
+            - { id: s5, text: "A new official sign, when you need directions.", category: place, feedback: "A sign like this can be read and checked." }
             - { id: s3, text: "A feeling that the left side is luckier.", category: guess, feedback: "A feeling is not a check." }
             - { id: s4, text: "What the loudest voice said.", category: guess, feedback: "A loud voice does not show that someone knows." }
           hint: "Ask if you could check each one."
@@ -71,7 +72,7 @@ investigation:
           id: card
           prompt: "Write three places on your card. Add one sentence about why each can be checked."
           model: |
-            First, a grown-up I trust, because I can ask and listen. Second, a sign or a helper who knows the place, because I can look. Third, verses that a teacher shows me, because I can read them.
+            First, a grown-up I trust, because I can ask and listen. Second, a sign or a helper who knows the place, because I can look. Third, a trusted teacher who reads a verse with me, because we can check where it is.
           criteria:
             - "It names three places."
             - "Each has a reason it can be checked."
@@ -117,7 +118,7 @@ checks:
         show: "q:40:78"
         rationale: "Using a verse about messengers named and not named, from lesson 4."
         type: choice
-        prompt: "Read the verse. Which sentence does it support?"
+        prompt: "In plain words: Allah told of some messengers and not others. Read the verse. Which sentence does it support?"
         options:
           - { id: some, text: "Some messengers are told to us, and some are not.", correct: true, feedback: "Yes. The verse says exactly this." }
           - { id: all, text: "All messengers are named in the Qur'an.", feedback: "Look at the words about messengers not told." }
@@ -182,13 +183,13 @@ checks:
         show: "q:57:25"
         rationale: "Using a verse about what messengers were given, from lesson 3."
         type: choice
-        prompt: "Read the verse. What is the Balance linked to?"
+        prompt: "In plain words: messengers came with proofs, a Book and a Balance, so people act fairly. Read the verse. What is the Balance linked to?"
         options:
           - { id: fair, text: "People acting with right measure.", correct: true, feedback: "Yes. The verse links them." }
           - { id: race, text: "Winning races.", feedback: "The verse does not speak of races." }
           - { id: size, text: "Building the tallest houses.", feedback: "The verse does not speak of houses." }
-        unsure: "Find the words just after the Balance."
-        hint: "Read what the Balance is meant to help mankind do."
+        unsure: "Read the whole sentence that names the Balance."
+        hint: "Read that sentence to its end, then compare each choice with it."
       - id: is-g05.u1.cb.4
         goal: is-g05.u1.o4
         kind: apply
@@ -199,8 +200,8 @@ checks:
           - { id: hud, text: "Hud", correct: true, feedback: "Yes. These three verses do not name Hud." }
           - { id: yunus, text: "Yunus", feedback: "Verse 6:86 names Jonah, who is Yunus." }
           - { id: lut, text: "Lut", feedback: "Verse 6:86 names Lot, who is Lut." }
-        unsure: "Think of the English names Jonah and Lot."
-        hint: "Two of these names have English forms in verse 6:86."
+        unsure: "Read the names in the verses one at a time."
+        hint: "Look in the chart for each card name, or its English form."
       - id: is-g05.u1.cb.5
         goal: transfer
         kind: apply
@@ -214,4 +215,4 @@ checks:
         unsure: "What does verse 4:164 say about messengers not mentioned?"
         hint: "Think about the difference between being named and being sent."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

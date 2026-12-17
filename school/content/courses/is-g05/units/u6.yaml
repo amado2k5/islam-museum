@@ -12,10 +12,10 @@ lessons:
 likely_error: Thinking giving needs money.
 repair: A kind act is a gift too.
 summary_points:
-- Zakat is a set share of wealth that some Muslims give each year.
-- Sadaqah is a gift anyone may give, and every good deed counts.
+- Zakat is a duty share when a Muslim's wealth is enough and other conditions are met.
+- Here, sadaqah means voluntary giving, and every good deed counts.
 - Give good things, not spoiled ones.
-- Some people described in the Qur'an fed others and wished for no thanks.
+- Some people described in the Qur'an fed others and wished for no reward or thanks from them.
 key_visual: is-g05-u6-two-gifts
 handout:
   title: Two kinds of giving
@@ -32,7 +32,7 @@ investigation:
     minutes: 8
     blocks:
     - type: text
-      text: Zakat is a set share that some Muslims give each year. Sadaqah can be any good gift or kind act, at any time.
+      text: Zakat is a duty share for Muslims who have enough wealth. Here, sadaqah means voluntary giving, a gift or kind act a person chooses.
     - type: sort
       id: which
       evidence: guided
@@ -44,9 +44,13 @@ investigation:
         label: Sadaqah
       items:
       - id: a1
-        text: A share of wealth set aside each year.
+        text: A share that is due from a Muslim with enough wealth.
         category: zakat
-        feedback: That is a set yearly share.
+        feedback: Zakat is a duty.
+      - id: a5
+        text: Choosing to give a few coins to a food bank.
+        category: sadaqah
+        feedback: A chosen gift is sadaqah.
       - id: a2
         text: Helping carry bags.
         category: sadaqah
@@ -59,7 +63,7 @@ investigation:
         text: Reading to a small child.
         category: sadaqah
         feedback: Time given kindly is a good deed.
-      hint: Ask whether it is a set yearly share.
+      hint: Ask whether it is due or chosen.
   - id: list
     title: Make the list
     minutes: 7
@@ -126,23 +130,23 @@ checks:
       prompt: Which of these describes zakat?
       options:
       - id: a
-        text: A set share of wealth that some Muslims give each year.
+        text: A share of wealth that Muslims who have enough must give.
         correct: true
         feedback: Yes. That is zakat.
       - id: b
-        text: Any smile to a friend.
-        feedback: A smile can be a good deed, but zakat is a set share.
+        text: A gift anyone may choose to give or not.
+        feedback: A chosen gift is good, but zakat is a duty.
       - id: c
-        text: A prize for good work.
-        feedback: A prize is not a share given to others.
-      unsure: Think about the share and how often.
-      hint: It is checked once a year.
+        text: A share that every person must give, rich or poor.
+        feedback: Zakat is due only from those whose wealth is enough.
+      unsure: Think about who must give it.
+      hint: Ask whether a person may skip it.
     - id: is-g05.u6.ca.2
       goal: is-g05.u6.o22
       kind: meaning
       rationale: Meaning of sadaqah, from lesson 22.
       type: choice
-      prompt: Which is the best meaning of sadaqah?
+      prompt: In this unit, what does sadaqah mean?
       options:
       - id: a
         text: A gift or good act that a person chooses to give.
@@ -152,8 +156,8 @@ checks:
         text: Only a large sum of money.
         feedback: The report says every good deed is charity.
       - id: c
-        text: A fee for a school trip.
-        feedback: A fee is paid for something, so it is not a gift.
+        text: A set share of wealth that is due once a year.
+        feedback: A set share that is due describes zakat.
       unsure: Does it need money?
       hint: Think of kind acts too.
     - id: is-g05.u6.ca.3
@@ -162,7 +166,7 @@ checks:
       rationale: Source use from lesson 23.
       type: choice
       show: q:2:267
-      prompt: Read the verse. What does it say about choosing what to give?
+      prompt: "In plain words: the verse is about which things to choose when giving. Read the verse. What does it say about choosing what to give?"
       options:
       - id: a
         text: Give from good things, not bad things you would not happily take.
@@ -184,7 +188,7 @@ checks:
       prompt: Lina brings soup to a tired neighbour. Which reason fits verses 76:8 and 76:9?
       options:
       - id: a
-        text: For Allah's sake, asking for no thanks or reward.
+        text: For Allah's sake, asking no thanks or reward from the neighbour.
         correct: true
         feedback: Yes. That matches the verses.
       - id: b
@@ -223,19 +227,19 @@ checks:
       kind: recall
       rationale: Recall of sadaqah from lesson 22.
       type: choice
-      prompt: Which is true about sadaqah?
+      prompt: Which is true about voluntary sadaqah?
       options:
       - id: a
-        text: It can be given any time and can be a kind act.
+        text: It can be chosen any day and can be a kind act.
         correct: true
         feedback: Yes. It has no set day or share.
       - id: b
-        text: It is given only once a year.
-        feedback: That is how zakat is described.
+        text: It is a duty only for people with enough wealth.
+        feedback: That describes zakat.
       - id: c
-        text: It must always be food.
+        text: It counts only when money or food is handed over.
         feedback: It can be money, help or a kind word.
-      unsure: Think about the set share and the free gift.
+      unsure: Think about duty and choice.
       hint: Is there a set day?
     - id: is-g05.u6.cb.2
       goal: is-g05.u6.o21
@@ -262,7 +266,7 @@ checks:
       rationale: Source use from lesson 24.
       type: choice
       show: q:76:8-9
-      prompt: Read the verses. What do the givers say they do not wish for?
+      prompt: "In plain words: some people feed a person in need, an orphan and a prisoner, for Allah. Needy wretch is old wording; never call anyone that. Read the verses. What do the givers say they do not wish for?"
       options:
       - id: a
         text: Reward or thanks from those they feed.
@@ -284,7 +288,7 @@ checks:
       prompt: A giving box needs food. Which one should go in?
       options:
       - id: a
-        text: A sealed, clean packet of pasta.
+        text: A sealed packet of pasta, in date, that a grown-up has checked.
         correct: true
         feedback: Yes. It is good and safe.
       - id: b
@@ -300,10 +304,10 @@ checks:
       kind: apply
       rationale: Transfer task aimed at the error that giving needs money.
       type: choice
-      prompt: A class wants to help an elderly neighbour with no money at all. What could they do?
+      prompt: A class has no money to spend. It wants to help an elderly neighbour. What could it do?
       options:
       - id: a
-        text: Help tidy the garden together, with grown-ups.
+        text: Offer to tidy the garden with grown-ups, if the neighbour says yes.
         correct: true
         feedback: Yes. Time and help are good deeds.
       - id: b
@@ -315,7 +319,4 @@ checks:
       unsure: What can they give with their hands and time?
       hint: Think of kind acts.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

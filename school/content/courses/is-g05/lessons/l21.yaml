@@ -6,17 +6,14 @@ title: A share that is set aside
 question: What is zakat?
 outcome:
   id: is-g05.u6.o21
-  can: say that zakat is a yearly share of wealth that some Muslims give
+  can: say that zakat is a duty share of wealth for Muslims who have enough
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
 - id: zakat
   term: zakat
-  plain: a set share of wealth that some Muslims give each year, mainly to help people in need
+  plain: a share of wealth that Muslims who have enough must give to others
 - id: wealth
   term: wealth
   plain: money and other things a person owns
@@ -35,7 +32,7 @@ steps:
     text: |-
       Amina sees her grandfather count some coins into a jar. He writes something on a small card. "Is that for a new toy?" she asks.
 
-      "No," he says, smiling. "This is a share that goes to others. I check it once a year."
+      "No," he says, smiling. "This is a share that goes to others. I check my savings once a year."
   - type: figure
     asset: is-g05-pic-coin-jar
   - type: choice
@@ -62,19 +59,21 @@ steps:
   - type: source
     ref: h:bukhari-8
     teach: A report in Sahih al-Bukhari, number 8, comes from Abdullah ibn Umar. It says Islam is built on five. They are the testimony of faith, prayer, zakat, Hajj and fasting in Ramadan.
-    applies: So zakat is one of the five. It is not a small side matter.
+    applies: So zakat is one of the five. For Muslims who have enough wealth, it is a duty, not a free choice.
   - type: gloss
     term: zakat
   - type: gloss
     term: wealth
   - type: gloss
     term: share
+  - type: text
+    text: "In plain words: this giving is for the poor, people in need and some other groups. It is a duty from Allah."
   - type: source
     ref: q:9:60
-    teach: This verse tells who alms may go to. It names the poor, the needy and others, including travellers. Muslims read it as a list for zakat.
+    teach: Alms here means gifts for others. The verse names eight groups. Among them are the poor, the needy, people with debts and the wayfarer, or traveller. Here that means debts that qualify and travellers in need. Muslims read it as the list for zakat.
     applies: The verse says who receives. It does not say how much to give.
   - type: text
-    text: Zakat is not given by everyone. It is for people who have enough wealth, and teachers explain the rules. Children are not asked to work it out. A grown-up can explain how your family gives.
+    text: Zakat is a duty when a Muslim's wealth is enough and other conditions are met. A yearly savings check is only one example. It does not describe every kind of zakat. Grown-ups can ask a trusted scholar. Working it out is a grown-up job. A grown-up you trust can tell you more.
   - type: figure
     asset: is-g05-u6-zakat-path
   - type: example
@@ -106,9 +105,9 @@ steps:
       category: 'yes'
       feedback: That is what zakat is.
     - id: s2
-      text: Something some Muslims give once a year.
-      category: 'yes'
-      feedback: It is checked and given each year.
+      text: A gift you may choose to give or not.
+      category: 'no'
+      feedback: Zakat is a duty for Muslims who have enough.
     - id: s3
       text: A present you buy for your own birthday.
       category: 'no'
@@ -121,8 +120,8 @@ steps:
       text: A prize for winning a game.
       category: 'no'
       feedback: A prize is not a share of wealth for people in need.
-    after: Zakat is a share set aside each year.
-    hint: Ask who receives it and how often.
+    after: Zakat is a share that is due from those with enough wealth.
+    hint: Ask who receives it, and whether it can be skipped.
   - type: choice
     id: card
     evidence: guided
@@ -165,22 +164,22 @@ steps:
       prompt: Another one. Which of these is a zakat plan?
       options:
       - id: year
-        text: Each year, set aside a share for people the verse names.
+        text: Set aside the share that is due, for people the verse names.
         correct: true
-        feedback: Yes. That is a yearly share for others.
+        feedback: Yes. That is a share that is due to others.
       - id: once
         text: Give away a toy you no longer like, once.
-        feedback: That is a kind act, but zakat is a set share each year.
+        feedback: That is a kind act you choose. Zakat is a share that is due.
       - id: save
         text: Save for a bicycle every week.
         feedback: That is saving for yourself.
 recall:
 - id: is-g05.u6.l21.r1
   q: What is zakat?
-  a: A set share of wealth that some Muslims give each year, mainly to help people in need.
+  a: A share of wealth that Muslims who have enough must give. It goes to groups such as the poor.
 - id: is-g05.u6.l21.r2
   q: Name two groups that verse 9:60 lists.
-  a: For example, the poor and the needy. It also lists travellers and others.
+  a: For example, the poor and the needy. It also lists people with qualifying debts and travellers in need.
 paper:
   title: A zakat picture
   text: Draw a jar with a part marked off with a line. Write the word zakat beside the part. Under it write two groups the verse names. Do not write any amount.

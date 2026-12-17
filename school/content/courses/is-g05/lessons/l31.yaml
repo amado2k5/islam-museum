@@ -9,9 +9,9 @@ outcome:
   can: plan a way to check a shared rule and change it kindly
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
-  - { id: witness, term: witness, plain: "a person who says truthfully what they saw" }
+  - { id: witness, term: witness, plain: "a person who tells the truth about what they know" }
   - { id: check, term: check, plain: "to look again and see if something is working" }
 sources: ["q:5:8"]
 
@@ -27,7 +27,7 @@ steps:
         text: |
           Was the rule forgotten? Did someone miss a day? Nobody knows yet. A rule needs care after it is made. Someone has to look at it again.
       - type: figure
-        asset: is-g05-pic-game-shelf
+        asset: is-g05-u8-game-shelf
       - type: choice
         id: predict
         evidence: predict
@@ -43,10 +43,13 @@ steps:
     title: Read about justice
     minutes: 3
     blocks:
+      - type: text
+        text: |
+          Here is the verse in plain words. Stand firm for Allah and be fair witnesses. Even strong dislike must not make you unfair.
       - type: source
         ref: "q:5:8"
         teach: |
-          This verse tells believers to be steady witnesses for Allah in fairness. Strong dislike of some people must not make them unfair. They are told to be just.
+          The verse says being just is closer to your duty to Allah. Allah knows what you do.
         applies: |
           A game shelf is small. The idea still fits: judge the rule fairly, even with people you do not get on with.
       - type: gloss
@@ -55,14 +58,14 @@ steps:
         term: check
       - type: text
         text: |
-          A shared rule lasts when people *check* it. Pick a day to look. Ask: Is the rule being followed? Is it fair to each? If not, change it together, in kind words. A fair check is the same for friends and others.
+          A shared rule lasts when people *check* it. Pick a day to look. Ask: Is the rule being followed? Is it fair to each? If not, change it together, in kind words. Use the same fair standard for friends and others.
       - type: figure
         asset: is-g05-u8-check-loop
       - type: example
         title: A worked example
         setup: "A rule says each person waters the class plant one day."
         moves:
-          - { label: Check, text: "On Friday, the soil is dry on Wednesday's side of the chart." }
+          - { label: Check, text: "On Friday the soil is dry. Wednesday has no tick." }
           - { label: Ask, text: "Wednesday's helper says they were away." }
           - { label: Change, text: "Add a backup helper for days when someone is away." }
       - type: safety
@@ -105,11 +108,11 @@ steps:
       - type: choice
         id: bikes
         evidence: independent
-        prompt: "A group shares two scooters with turns of five minutes. Some turns run long. What is a good next step?"
+        prompt: "A group shares two easels with turns of five minutes. Some turns run long. What is a good next step?"
         options:
           - { id: timer, text: "Check together with a timer, then adjust the rule if needed.", correct: true, feedback: "Yes. It checks first and then changes together." }
-          - { id: ban, text: Stop all turns for good., feedback: "That punishes everyone and fixes nothing." }
-          - { id: one, text: One person decides secretly who rides., feedback: "A shared rule works best when people can see it." }
+          - { id: ban, text: Stop all turns for good., feedback: "Then nobody gets a turn, and nothing is checked." }
+          - { id: one, text: One person decides secretly who paints., feedback: "A shared rule works best when people can see it." }
         reason:
           prompt: Why is that step a good one?
           options:

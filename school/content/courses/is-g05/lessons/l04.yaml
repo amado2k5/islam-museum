@@ -9,7 +9,7 @@ outcome:
   can: find names of prophets in cited verses, and say that not every messenger is named
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: prophet, term: prophet, plain: "a person Allah chose and gave a message to" }
   - { id: named, term: named, plain: "called by name" }
@@ -44,17 +44,25 @@ steps:
         text: |
           Some names come up in these verses, and you may know a few of them. Muslims often use the Arabic forms. The English meaning uses other forms, such as Noah for Nuh.
 
-          Look at what each verse says about names. Then look at the list of names.
+          The Qur'an uses both words, prophet and messenger. This lesson does not explain the difference.
+
+          Look at what each verse says about names. You do not need to learn every name.
+      - type: text
+        text: "In plain words: Allah has told about some messengers and not others, and spoke directly to Musa."
       - type: source
         ref: "q:4:164"
         teach_heading: What this verse says
         teach: "This verse says Allah has told about some messengers before, and not about others. It also says Allah spoke directly to Musa."
         applies: "So there are messengers whose names we are not told."
+      - type: text
+        text: "In plain words: these verses name many earlier people who were guided and did good."
       - type: source
         ref: "q:6:84-86"
         teach_heading: What these verses say
         teach: "These verses name seventeen people whom Muslims know as prophets. They include Nuh, Dawud, Yusuf, Musa and Isa."
         applies: "The verses praise them as guided and good. They give names, not full stories."
+      - type: text
+        text: "In plain words: Allah told Prophet Muhammad about some earlier messengers, but not about all of them."
       - type: source
         ref: "q:40:78"
         teach_heading: What this verse says
@@ -88,8 +96,8 @@ steps:
         items:
           - { id: i1, text: "Yunus (Jonah)", category: in, feedback: "Verse 6:86 names Jonah, who is Yunus." }
           - { id: i2, text: "Sulayman (Solomon)", category: in, feedback: "Verse 6:84 names Solomon, who is Sulayman." }
-          - { id: i3, text: "Hud", category: out, feedback: "These three verses do not name Hud. Other parts of the Qur'an may." }
-          - { id: i4, text: "Prophet Muhammad", category: out, feedback: "These three verses do not include his name." }
+          - { id: i3, text: "Hud", category: out, feedback: "Hud is named elsewhere in the Qur'an, but not in these three verses." }
+          - { id: i4, text: "Prophet Muhammad", category: out, feedback: "Not in these three verses. The Qur'an does name him in other places." }
         hint: "Use the labelled chart and the English verses."
 
   - id: use

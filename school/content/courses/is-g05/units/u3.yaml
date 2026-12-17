@@ -3,7 +3,7 @@ number: 3
 slug: unit-3
 title: Prophet Muhammad, a mercy
 question: How is Prophet Muhammad described in these verses?
-intro: This unit reads four passages about Prophet Muhammad and the messengers. You will meet mercy, gentleness, a good example and one family picture. Each idea becomes something you can do.
+intro: This unit reads Qur'an verses and one report about Prophet Muhammad and the messengers. You will meet mercy, gentleness, a good example and one family picture. Each idea becomes something you can do.
 lessons:
 - is-g05.u3.l9
 - is-g05.u3.l10
@@ -12,20 +12,20 @@ lessons:
 likely_error: Thinking respect means only saying words.
 repair: Following is also doing. A good word helps most when a fair act goes with it.
 summary_points:
-- Qur'an 21:107 says Prophet Muhammad was sent as a mercy for the peoples.
+- Qur'an 21:107 says Prophet Muhammad was sent as a mercy to all peoples.
 - Qur'an 9:128 and 3:159 speak of his care and gentleness with people.
-- Qur'an 33:21 calls the messenger of Allah a good example for believers to follow.
+- Qur'an 33:21 calls the messenger of Allah a good example. It is for those who look to Allah and the Last Day.
 - A report compares prophets to brothers from one father, with one religion.
 key_visual: is-g05-u3-four-cards
 handout:
   title: My good quality plan
-  task: Fold a sheet into three. Write a good quality, a place and a small act. Draw a star by the act you will try first. Keep it about a made-up pupil.
+  task: Fold a sheet into three. Write a good quality, a place and a small act. Keep it about a made-up pupil. Draw a star by the act that pupil could try first.
   needs: Paper and a pencil.
 investigation:
   id: is-g05.u3.inv
   title: A thank-you for guidance
   minutes: 20
-  brief: Gather what the verses show about Prophet Muhammad. Then write a two-line thank-you for guidance, and plan one good act.
+  brief: Gather what the verses show about Prophet Muhammad. Then write a two-line thank-you for a made-up Muslim pupil, with one good act.
   steps:
   - id: gather
     title: Gather the clues
@@ -87,7 +87,7 @@ investigation:
         text: I will help the next new pupil find it.
     - type: teachback
       id: thanks
-      prompt: Write two lines. Line 1 thanks Allah for guidance. Line 2 names one good act.
+      prompt: Write two lines for a made-up Muslim pupil, or for yourself if you like. Line 1 thanks Allah for guidance. Line 2 names one good act.
       model: Thank you, Allah, for guidance and for a good example. I will try to speak gently when someone makes a mistake.
       criteria:
       - Line 1 thanks for guidance.
@@ -146,18 +146,18 @@ checks:
       type: choice
       prompt: What does Qur'an 21:107 say Prophet Muhammad was sent as?
       options:
+      - id: king
+        text: A king over one city.
+        feedback: The verse does not call him a king or name a city.
       - id: mercy
         text: A mercy for the peoples.
         feedback: Yes. That is how the verse puts it.
         correct: true
-      - id: king
-        text: A king over one city.
-        feedback: The verse does not call him a king or name a city.
       - id: judge
         text: A judge of who is good.
         feedback: Look for the word the verse uses about how he was sent.
       unsure: Think of the rain on the garden.
-      hint: Which word did the lesson teach for kindness and care?
+      hint: Read the verse again and find how he was sent.
     - id: is-g05.u3.ca.2
       goal: is-g05.u3.o10
       kind: meaning
@@ -165,16 +165,16 @@ checks:
       type: choice
       prompt: What does it mean to consult people?
       options:
-      - id: ask
-        text: To ask what they think before you decide.
-        feedback: Yes. That is consulting.
-        correct: true
       - id: tell
         text: To tell them your choice after it is made.
         feedback: Telling after deciding is not asking.
       - id: avoid
         text: To keep away from them when they disagree.
         feedback: Consulting brings people in.
+      - id: ask
+        text: To ask what they think before you decide.
+        feedback: Yes. That is consulting.
+        correct: true
       unsure: Which one invites ideas?
       hint: Ask who speaks before the decision.
     - id: is-g05.u3.ca.3
@@ -183,7 +183,7 @@ checks:
       rationale: Restating 33:21 from lesson 11.
       show: q:33:21
       type: choice
-      prompt: Which sentence fits this verse?
+      prompt: "In plain words: the verse speaks of an example for believers. Which sentence fits this verse?"
       options:
       - id: example
         text: The believers have a good example in the messenger of Allah.
@@ -202,15 +202,15 @@ checks:
       kind: apply
       rationale: Applying the family picture of lesson 12.
       type: choice
-      prompt: A card shows Musa and Isa as two brothers in a family picture. What is shared?
+      prompt: A card has the names Musa and Isa beside the report's comparison to brothers. What is shared?
       options:
+      - id: person
+        text: Everything, so they are one person.
+        feedback: Brothers are two different people.
       - id: religion
         text: Their religion.
         feedback: Yes. The report says their religion is one.
         correct: true
-      - id: person
-        text: They are the same person.
-        feedback: Brothers are two different people.
       - id: place
         text: They lived in the same house.
         feedback: The report gives no house.
@@ -223,16 +223,16 @@ checks:
       type: choice
       prompt: Noor says she respects the classroom rules about kindness. Which act shows it?
       options:
-      - id: invite
-        text: Inviting a pupil who is alone to join her group.
-        feedback: Yes. It is kindness that can be seen.
-        correct: true
       - id: poster
         text: Making a poster that says Be Kind, and ignoring a pupil who is alone.
         feedback: A poster is words. The pupil is still alone.
       - id: say
         text: Saying that kindness matters many times.
         feedback: Saying it is a start. Doing it shows it.
+      - id: invite
+        text: Inviting a pupil who is alone to join her group.
+        feedback: Yes. It is kindness that can be seen.
+        correct: true
       unsure: What would the lonely pupil notice?
       hint: Look for an act that helps someone.
   b:
@@ -246,18 +246,18 @@ checks:
       type: choice
       prompt: In Qur'an 21:107, who is the mercy for?
       options:
-      - id: peoples
-        text: The peoples.
-        feedback: Yes. The verse ends with the peoples.
-        correct: true
       - id: family
         text: One family only.
         feedback: That is much smaller than the verse says.
       - id: teachers
         text: Teachers only.
         feedback: No job is named in the verse.
+      - id: peoples
+        text: The peoples.
+        feedback: Yes. The verse ends with the peoples.
+        correct: true
       unsure: Think of the wide part of the verse.
-      hint: Remember the third box in the diagram.
+      hint: Think about how the verse ends.
     - id: is-g05.u3.cb.2
       goal: is-g05.u3.o10
       kind: meaning
@@ -266,7 +266,7 @@ checks:
       prompt: What does it mean to pardon someone?
       options:
       - id: letgo
-        text: To let go of a wrong and not hold it against them.
+        text: To let go of a small wrong and not keep blaming them.
         feedback: Yes. That is pardon.
         correct: true
       - id: remind
@@ -283,19 +283,19 @@ checks:
       rationale: Reading 3:159 for the quality of gentleness.
       show: q:3:159
       type: choice
-      prompt: Which quality can a person copy from this verse?
+      prompt: "In plain words: the verse tells how Prophet Muhammad treated people around him. Which quality can a person copy from this verse?"
       options:
+      - id: harsh
+        text: Being harsh so people listen.
+        feedback: The verse says harshness would scatter people.
       - id: gentle
         text: Being gentle with people.
         feedback: Yes. The verse speaks of being gentle.
         correct: true
-      - id: harsh
-        text: Being harsh so people listen.
-        feedback: The verse says harshness would scatter people.
       - id: secret
         text: Keeping every plan secret.
         feedback: The verse asks to consult people.
-      unsure: Read about being gentle and harsh.
+      unsure: Read the first part of the verse again.
       hint: Which way of speaking keeps people close?
     - id: is-g05.u3.cb.4
       goal: is-g05.u3.o12
@@ -304,16 +304,16 @@ checks:
       type: choice
       prompt: A pupil says, "Prophets are like brothers, so they are all one person." What is wrong?
       options:
-      - id: different
-        text: Brothers are different people, even with one religion.
-        feedback: Yes. The report keeps the difference.
-        correct: true
       - id: nothing
         text: Nothing is wrong.
         feedback: Think about what a family picture shows.
       - id: religion
         text: The report says their religions are different.
         feedback: Read it again. It says their religion is one.
+      - id: different
+        text: Brothers are different people, even with one religion.
+        feedback: Yes. The report keeps the difference.
+        correct: true
       unsure: Can brothers be two people?
       hint: Find the part that differs and the part that is shared.
     - id: is-g05.u3.cb.5
@@ -323,20 +323,17 @@ checks:
       type: choice
       prompt: Sami says he loves the gentle example. Then he mocks a friend who drops a cup. What helps most?
       options:
+      - id: tell
+        text: Telling the friend that gentleness is important.
+        feedback: Telling does not undo the mocking.
       - id: sorry
         text: Saying sorry, helping pick up and speaking gently next time.
         feedback: Yes. That is following by doing.
         correct: true
-      - id: tell
-        text: Telling the friend that gentleness is important.
-        feedback: Telling does not undo the mocking.
       - id: forget
         text: Forgetting about it, because he meant well.
         feedback: Meaning well is not the same as acting well.
       unsure: What does the friend need now?
       hint: Look for words and actions together.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

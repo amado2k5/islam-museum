@@ -86,13 +86,15 @@ chapters:
       - who: learner
         text: "Do children have to fast?"
       - who: guide
-        text: "Your own family helps with that. The verses also name the sick and the traveller, who may fast later. A meal before dawn is called suhur. The meal at sunset is called iftar."
+        text: "Only once a person has reached maturity, grown up in the religious sense, and can meet its conditions. Before that it is not required. A report says nothing is written against a child before puberty. Several hadith scholars have graded this report sound. Nobody should press a child to fast. If you feel unwell, hungry or thirsty, tell a grown-up you trust straight away. Families who are unsure can ask someone knowledgeable."
+      - who: guide
+        text: "The verses also name the sick and the traveller, who may fast later. Fasting is worship for Allah. Those who fast take no food or drink from dawn to sunset. A meal before dawn is called suhur. The meal at sunset is called iftar."
       - who: learner
         text: "My cousin says fasting is only about food."
       - who: guide
         text: "A report asks for more. A fasting person should leave false words and bad behaviour too."
       - who: guide
-        text: "A verse also hopes that fasting will help people guard against what is wrong. That hope is about how a person behaves."
+        text: "That aim of guarding against wrong is about how a person behaves, not only about food."
       - who: learner
         text: "What would that look like at home?"
       - who: guide
@@ -108,7 +110,7 @@ chapters:
     lessons: [is-g05.u6.l21, is-g05.u6.l22]
     lines:
       - who: guide
-        text: "Zakat is a set share that some Muslims give each year. Sadaqah is a free gift. A report says every good deed is sadaqah."
+        text: "Zakat is a duty for Muslims who have enough wealth. It is a set share. Here, sadaqah means voluntary giving. A report says every good deed is sadaqah."
       - who: learner
         text: "So helping carry bags counts?"
       - who: guide
@@ -117,10 +119,6 @@ chapters:
         text: "And when I give something, it should be good, not broken or spoiled."
       - who: guide
         text: "That is what a verse asks: give from good things."
-      - who: learner
-        text: "Is it better to give in secret?"
-      - who: guide
-        text: "A verse says hidden giving is better for you. It also says open giving is good. Think about the person receiving, and be kind."
       - who: learner
         text: "My list has a smile, some help and an old book."
       - who: guide
@@ -140,7 +138,7 @@ chapters:
       - who: learner
         text: "I will try it with our garden bench."
       - who: guide
-        text: "Pause now. What is shared, who needs it, and which rule would you choose? Thank you for listening."
+        text: "Pause now. What is shared, who needs it, and which rule would you choose?"
       - who: learner
         text: "What if two people both say they need it most?"
       - who: guide
@@ -150,9 +148,9 @@ chapters:
       - who: guide
         text: "Set a day to check. If it did not work, change it kindly. That is part of being fair."
       - who: learner
-        text: "So for the jug, the thirsty friend gets more today, and we check tomorrow."
+        text: "So for the jug, both get enough, and the thirsty friend gets more. We check right away."
       - who: guide
-        text: "That is a good answer, because it gives a reason."
+        text: "That is a good answer, because it gives a reason. Thank you for listening."
 pronunciation:
   - { term: suhur, say: "soo-HOOR" }
   - { term: iftar, say: "if-TAAR" }
@@ -162,7 +160,7 @@ prohibited:
   - "No Qur'an recitation by a machine voice."
   - "No voice speaks as a prophet or a Companion."
   - "No music."
-sources: ["q:16:36", "q:4:164-165", "q:21:107", "q:2:183-185", "h:bukhari-1903", "h:bukhari-6021", "q:2:267", "h:bukhari-2486"]
+sources: ["q:16:36", "q:4:164-165", "q:21:107", "q:2:183-185", "h:bukhari-1903", "h:bukhari-1919", "h:bukhari-1923", "h:bukhari-1954", "h:bukhari-1957", "h:abudawud-4398", "h:bukhari-8", "q:9:60", "h:bukhari-6021", "q:2:267", "h:bukhari-2486"]
 disclosure: "This script was written by AI and checked by AI. No teacher or scholar has reviewed it, and no recording exists."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

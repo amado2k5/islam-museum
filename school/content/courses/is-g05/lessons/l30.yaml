@@ -9,7 +9,7 @@ outcome:
   can: choose a sharing rule that fits the needs and give a reason
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: rule, term: rule, plain: "a way of doing something that people agree to follow" }
   - { id: turn, term: turn, plain: "your time to use something, before someone else uses it" }
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Three small plots share one tap. Amir grows thirsty tomatoes. Rana has dry, new seeds. Jad has a few hardy herbs. Each wants water this afternoon.
+          Three small plots share one tap. A gardener has checked them. Amir's tomatoes need lots of water. Rana's new seeds, under the soil, need a little. Jad's herbs need only a little.
       - type: text
         text: |
           The tap can fill only one can at a time. The gardeners must agree on a way to share. A good way helps each plot, and everyone can say why.
@@ -33,11 +33,11 @@ steps:
         evidence: predict
         prompt: Which rule would you try first?
         options:
-          - { id: need, text: Give each plot water by what it needs., correct: true, feedback: "That is a good start. You will test it against other rules." }
+          - { id: need, text: "Take turns at the tap, and give each plot what it needs.", correct: true, feedback: "That is a good start. You will test it against other rules." }
           - { id: first, text: Whoever reaches the tap first uses it all., feedback: "Then the others may get nothing today." }
           - { id: same, text: "One minute each, without looking at the plots.", feedback: "It is equal, but the plots are very different." }
-        unsure: Look at what each gardener grows.
-        hint: Think about which plants could wait longest.
+        unsure: What did the gardener say about each plot?
+        hint: Use what the gardener found out about each plot.
 
   - id: read
     title: Read and compare
@@ -47,10 +47,13 @@ steps:
         ref: "h:bukhari-2486"
         teach: |
           A report in Sahih al-Bukhari, number 2486, is narrated by Abu Musa al-Ash'ari. When food ran short, the Ash'ari tribe gathered it in one cloth. They shared it equally with a measure. Prophet Muhammad praised them.
+      - type: text
+        text: |
+          Here is the next verse in plain words. Allah asks for justice, kindness and help for relatives. Keep away from shameful, harmful and wrong actions.
       - type: source
         ref: "q:16:90"
         teach: |
-          This verse says Allah asks for justice and kindness, and for giving to relatives. It also tells people to stay away from shameful and wrong things.
+          The verse ends by saying this is advice to remember.
         applies: |
           Neither source chooses a garden rule. They give ideas to think with: justice, kindness and careful sharing.
       - type: gloss
@@ -59,7 +62,7 @@ steps:
         term: turn
       - type: text
         text: |
-          Three rules are common. Equal shares give the same amount. Shares by need follow what each must have. Taking *turns* lets each use the thing in order. A good rule fits the case.
+          Three rules are common. Equal shares give the same amount. Shares by need follow what each must have. Taking *turns* lets each use the thing in order. A good rule can mix these.
       - type: figure
         asset: is-g05-u8-rule-table
       - type: example
@@ -77,16 +80,16 @@ steps:
       - type: sort
         id: match
         evidence: guided
-        prompt: Which rule fits each case best?
+        prompt: Which kind of rule answers each question?
         categories:
           - { id: equal, label: Equal shares }
           - { id: need, label: Shares by need }
           - { id: turns, label: Take turns }
         items:
           - { id: i1, text: Six identical stickers for two children with the same job., category: equal, feedback: "The jobs match, so three each fits." }
-          - { id: i2, text: "Water for a thirsty bed and a damp bed.", category: need, feedback: "The beds lack different amounts." }
-          - { id: i3, text: One small watering can for two gardeners., category: turns, feedback: "A can cannot be cut in half, so they use it in order." }
-          - { id: i4, text: "Blue paint for a sky and for a tiny flag.", category: need, feedback: "A sky takes much more paint than a tiny flag." }
+          - { id: i2, text: "How much water for a thirsty bed and a damp bed.", category: need, feedback: "The beds lack different amounts." }
+          - { id: i3, text: "Who uses one watering can first and next.", category: turns, feedback: "A can cannot be cut in half, so they use it in order." }
+          - { id: i4, text: "How much blue paint for a sky and a tiny flag.", category: need, feedback: "A sky takes much more paint than a tiny flag." }
         hint: "Ask two things. Can it be split? Are the needs alike?"
       - type: choice
         id: card
@@ -106,9 +109,9 @@ steps:
       - type: choice
         id: headphones
         evidence: independent
-        prompt: "Two pupils share one set of headphones. Both must listen to a ten minute story. Which rule fits?"
+        prompt: "Two pupils have one set of headphones and no speaker. Each must hear a ten minute story. There is time. Which rule fits?"
         options:
-          - { id: turns, text: "One listens first, then the other.", correct: true, feedback: "Yes. It cannot be split, and both need all ten minutes." }
+          - { id: turns, text: "Agree who listens first, then swap.", correct: true, feedback: "Yes. It cannot be split, and both need all ten minutes." }
           - { id: half, text: Each listens to five minutes and stops., feedback: "Then neither hears the whole story." }
           - { id: fast, text: The faster pupil keeps the headphones., feedback: "Then one pupil gets nothing." }
         reason:
@@ -117,8 +120,8 @@ steps:
             - { id: whole, text: Each needs the whole story and only one set exists., correct: true, feedback: "Yes. It fits both the thing and the needs." }
             - { id: fun, text: Turns are always more fun., feedback: "Fun is not the reason here." }
             - { id: quiet, text: It keeps the room quiet., feedback: "Quiet is nice, but the question is about fairness." }
-        unsure: Can the headphones be cut in two?
-        hint: Check what each pupil must finish.
+        unsure: Can both listen at once with one set?
+        hint: Check what each pupil must finish, and what can be shared.
         retry:
           prompt: "A new one. Two helpers pack the same size of box. There are eight rolls of tape. Which rule fits?"
           options:
@@ -129,7 +132,7 @@ steps:
         id: paper-card
         prompt: "Write a rule card on paper for the three plots. Add one reason."
         criteria:
-          - My card states one clear rule.
+          - My card says who goes when and how much water.
           - My reason speaks about the plants.
 
 recall:
@@ -139,4 +142,4 @@ recall:
 paper:
   title: On paper
   text: |
-    Draw three boxes. Label them equal, need and turns. Write one example case in each box. Circle the rule that fits the garden tap, and write why.
+    Draw three boxes. Label them equal, need and turns. Write one example case in each box. Circle the two rules you would mix for the garden tap. Write why.

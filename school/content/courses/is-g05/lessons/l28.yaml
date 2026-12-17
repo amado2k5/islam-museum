@@ -9,7 +9,7 @@ outcome:
   can: ask a fair question of each side before deciding
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: judge, term: judge, plain: "to decide what is right between people" }
   - { id: side, term: side, plain: "one person's part of a story, as they see it" }
@@ -43,12 +43,19 @@ steps:
     title: Read about judging justly
     minutes: 3
     blocks:
+      - type: text
+        text: |
+          Here is the verse in plain words. Give back what was trusted to you. When you judge between people, be just.
       - type: source
         ref: "q:4:58"
         teach: |
-          This verse tells people to give back what was trusted to them. When they judge between people, they should judge justly. It ends by saying that Allah hears and sees.
+          The verse ends by saying that Allah hears and sees.
         applies: |
           The verse asks for justice. It does not list the steps. Hearing each side is one sensible way to try.
+      - type: safety
+        title: Small quarrels only
+        text: |
+          These steps are for small, safe quarrels. If someone is hurt, threatened or frightened, tell a trusted grown-up straight away. You do not need to question anyone.
       - type: gloss
         term: judge
       - type: gloss
@@ -115,11 +122,11 @@ steps:
         unsure: Who has not spoken yet?
         hint: Count how many people are in the story and how many have spoken.
         retry:
-          prompt: "A new one. A friend says, \"He took my eraser.\" You did not see it happen. What is fair?"
+          prompt: "A new one. A friend says, \"I lent him my eraser and it is not back.\" What is fair?"
           options:
-            - { id: ask, text: Ask him what happened before you decide., correct: true, feedback: "Yes. He may have a reason you do not know." }
+            - { id: ask, text: Ask him about the eraser before you decide., correct: true, feedback: "Yes. He may know something you do not." }
             - { id: believe, text: Believe your friend and tell others., feedback: "Passing it on before hearing him could be unfair." }
-            - { id: grab, text: Take the eraser back from his desk., feedback: "Taking things does not show what happened." }
+            - { id: grab, text: Take the eraser from his desk., feedback: "Taking things does not show what happened." }
       - type: selfcheck
         id: paper-card
         prompt: "Write two questions on paper, one for each side. Use kind words."
@@ -134,4 +141,4 @@ recall:
 paper:
   title: On paper
   text: |
-    Draw a table with two chairs and one box of pencils. Above each chair, write one question you would ask. Under the table, write what you would decide after hearing both answers.
+    Draw a table with two chairs and one box of pencils. Above each chair, write one question you would ask. Then finish this: If Lina's map is due today, then we could...

@@ -9,7 +9,7 @@ outcome:
   can: compare an equal share with a share that fits each need
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: equal, term: equal, plain: "the same amount for each one" }
   - { id: need, term: need, plain: "what someone or something must have to do well" }
@@ -48,7 +48,11 @@ steps:
     blocks:
       - type: text
         text: |
-          Sharing can mean two things. An *equal* share gives the same amount to each. A share by *need* gives each what it must have. Sometimes these match. Sometimes they do not.
+          Sharing can mean two things. An *equal* share gives the same amount to each. A share by *need* gives each what it must have. Sometimes one share is both.
+
+          In our made-up story, a gardener checks the plants. Today the big one needs three cups. The seedling needs one. Count with paper cups, not water.
+
+          Here is the first verse in plain words. Give back what was trusted to you. When you judge between people, be just.
       - type: gloss
         term: equal
       - type: gloss
@@ -56,11 +60,14 @@ steps:
       - type: source
         ref: "q:4:58"
         teach: |
-          This verse tells people to give back what was trusted to them. When they judge between people, they should judge justly.
+          The verse ends by saying that Allah hears and sees.
+      - type: text
+        text: |
+          Here is the next verse in plain words. Allah asks for justice, kindness and help for relatives. Keep away from shameful, harmful and wrong actions.
       - type: source
         ref: "q:16:90"
         teach: |
-          This verse says Allah asks for justice and kindness, and for giving to relatives. It also tells people to stay away from shameful and wrong things.
+          The verse ends by saying this is advice to remember.
         applies: |
           These verses do not count cups of water. They ask people to be just. Looking at each need is one way to try.
       - type: gloss
@@ -69,7 +76,7 @@ steps:
         asset: is-g05-u7-water-needs
       - type: example
         title: A worked example
-        setup: "Two pupils share eight sheets of paper. One is making a huge poster. One is making a small card."
+        setup: "Two pupils share eight sheets. The poster needs six. The card needs two."
         moves:
           - { label: Equal share, text: "Four sheets each. The card maker has sheets left over." }
           - { label: Share by need, text: "Six sheets for the poster and two for the card." }
@@ -82,22 +89,22 @@ steps:
       - type: sort
         id: kinds
         evidence: guided
-        prompt: Is each share equal, or does it fit a need?
+        prompt: Is it the same amount for each, or changed to fit a known need?
         categories:
-          - { id: same, label: Equal share }
-          - { id: fits, label: Fits a need }
+          - { id: same, label: Same amount }
+          - { id: fits, label: Changed for a need }
         items:
           - { id: i1, text: "Each of three children gets five minutes on the swing.", category: same, feedback: "Everyone has the same amount of time." }
-          - { id: i2, text: "The child with a long drawing gets more time with the ruler.", category: fits, feedback: "The amount follows the size of the job." }
-          - { id: i3, text: "Two plants get one cup each.", category: same, feedback: "The amounts match, whatever the plants are like." }
-          - { id: i4, text: "The dry plant gets more water than the damp one.", category: fits, feedback: "The water follows what each plant lacks." }
+          - { id: i2, text: "A long drawing needs the ruler longer, so its artist gets more time.", category: fits, feedback: "The amount follows the size of the job." }
+          - { id: i3, text: "Two plants get one cup each. Nobody has checked their needs.", category: same, feedback: "The amounts match. Checking would show if that fits." }
+          - { id: i4, text: "A gardener finds one pot dry and one damp. The dry one gets more.", category: fits, feedback: "The water follows what each plant lacks." }
         hint: Ask if the amounts match, or if they follow what each one lacks.
       - type: choice
         id: card
         evidence: guided
-        prompt: "Nadia's card says: Give the big plant three cups and the seedling one. Why?"
+        prompt: "The gardener says three cups and one cup. Why is that share fair?"
         options:
-          - { id: need, text: "A bigger plant can use more water, and a small one can use less.", correct: true, feedback: "Yes. The reason looks at each plant." }
+          - { id: need, text: "It gives each plant what the gardener found it needs.", correct: true, feedback: "Yes. The reason uses what was checked." }
           - { id: more, text: "Bigger things should always get more of everything.", feedback: "Size is a clue here, but not a rule for all sharing." }
           - { id: even, text: "Three and one make four, so the jug ends empty.", feedback: "The numbers add up, but that does not say why the share is fair." }
         unsure: Which reason talks about what the plants need?
@@ -110,25 +117,25 @@ steps:
       - type: choice
         id: fair-time
         evidence: independent
-        prompt: "Two children share thirty minutes with one glue gun. Omar has one small piece to stick. Sara has ten. What is a fair plan?"
+        prompt: "Two children share one pair of safety scissors. Omar has one shape to cut. Sara has ten and needs longer. What is fair?"
         options:
-          - { id: fit, text: "Ask both how long they need, then give Sara more time.", correct: true, feedback: "Yes. It checks the need and lets both speak." }
-          - { id: half, text: "Give fifteen minutes each and do not look at the jobs.", feedback: "Equal time may leave Sara unfinished while Omar waits with nothing to do." }
-          - { id: fast, text: "Let whoever reaches the glue gun first keep it.", feedback: "Speed does not show who needs it. Look at each job." }
+          - { id: fit, text: "Agree turns with both, giving Sara longer.", correct: true, feedback: "Yes. It fits the need, and both get a turn." }
+          - { id: half, text: "Give equal turns and do not look at the jobs.", feedback: "Equal time may leave Sara unfinished while Omar waits with nothing to do." }
+          - { id: fast, text: "Let whoever reaches the scissors first keep them.", feedback: "Speed does not show who needs it. Look at each job." }
         reason:
           prompt: Why is that plan fair?
           options:
             - { id: each, text: It looks at what each child has to do., correct: true, feedback: "Yes. The share follows the need." }
             - { id: quiet, text: It stops anyone from talking., feedback: "Fair sharing needs people to say what they need." }
             - { id: same, text: It makes the minutes exactly match., feedback: "Matching minutes is equal. It may not fit the jobs." }
-        unsure: Count the pieces each child has to stick.
+        unsure: What did the question tell you about each child?
         hint: Think about how big each job is.
         retry:
-          prompt: "A new one. A class has ten crayons. One pupil colours a tiny badge. Another colours a wide banner. What is fair?"
+          prompt: "A new one. Two pupils share crayons. A badge needs red. A banner needs blue and green. Both want black. What is fair?"
           options:
-            - { id: fit, text: "Ask each what colours they need, then share.", correct: true, feedback: "Yes. You learn the need before you share." }
-            - { id: five, text: "Give five crayons each and say nothing more.", feedback: "That is equal. It may not suit the banner or the badge." }
-            - { id: none, text: "Keep the crayons away until nobody asks.", feedback: "Nobody gets to finish. Find out what each one needs." }
+            - { id: fit, text: "Each takes the colours needed, and they take turns with black.", correct: true, feedback: "Yes. It fits each picture and shares what both want." }
+            - { id: five, text: "Give each the same number, whatever colour they are.", feedback: "That is equal. A picture may miss its colour." }
+            - { id: none, text: "Give the black crayon to the banner, because it is bigger.", feedback: "Both want black. Size alone does not settle it." }
       - type: selfcheck
         id: paper-card
         prompt: "Draw your two pots on paper. Write how many cups each gets, and why."
@@ -143,4 +150,4 @@ recall:
 paper:
   title: On paper
   text: |
-    Draw a jug with four cups. Draw a big plant and a tiny seedling. First share the cups equally. Then share them by need. Under each drawing, write one sentence that says why.
+    Draw four paper cups. Draw a big plant and a tiny seedling. First share the cups equally. Then use the gardener's three and one. Under each drawing, write why.

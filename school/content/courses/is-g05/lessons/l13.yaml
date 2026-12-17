@@ -9,12 +9,12 @@ outcome:
   can: say in one sentence what a fast is, what stops and when
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: fast, term: fast, plain: "for Muslims, going without food and drink from dawn to sunset, for Allah" }
-  - { id: dawn, term: dawn, plain: "the first light of morning" }
+  - { id: dawn, term: dawn, plain: "the first true light of morning, before the sun rises" }
   - { id: sunset, term: sunset, plain: "when the sun goes down in the evening" }
-sources: ["q:2:183", "h:bukhari-8"]
+sources: ["q:2:183", "h:bukhari-8", "h:abudawud-4398", "h:bukhari-1919", "h:bukhari-1954"]
 
 steps:
   - id: open
@@ -25,7 +25,7 @@ steps:
         text: |
           Ilyas is asked, "What is a fast?" He says, "It is when you skip lunch because you are busy." His sister shakes her head.
       - type: figure
-        asset: is-g05-pic-bread-and-water
+        asset: is-g05-pic-suhur-table
       - type: choice
         id: predict
         evidence: predict
@@ -41,49 +41,59 @@ steps:
     title: Read about the fast
     minutes: 4
     blocks:
+      - type: text
+        text: "In plain words: believers are told to fast, as earlier people were, so they may keep from wrong."
       - type: source
         ref: "q:2:183"
         teach_heading: What the verse says
-        teach: |
-          This verse speaks to believers. It says fasting is set for them, as it was set for people before them.
+        teach: "This verse speaks to believers. Read its plain meaning beside the old words."
       - type: source
         ref: "h:bukhari-8"
         teach: |
           A report in Sahih al-Bukhari (number 8), narrated by Abdullah ibn Umar, says Islam is built on five things. Fasting Ramadan is one of them.
+      - type: source
+        ref: "h:abudawud-4398"
+        teach: |
+          A report in Sunan Abi Dawud (number 4398), from Aishah, speaks of a child. A child is not held to account before puberty. Puberty is the change into a young adult. Several hadith scholars grade this report sound.
+      - type: source
+        ref: "h:bukhari-1919"
+        teach: |
+          A report in Sahih al-Bukhari (number 1919), from Aishah, says people could eat and drink until the dawn call.
+      - type: source
+        ref: "h:bukhari-1954"
+        teach: |
+          Another report (number 1954), from Umar, says a fasting person breaks the fast when the sun has set.
       - type: gloss
         term: fast
       - type: gloss
         term: dawn
       - type: gloss
         term: sunset
-      - type: figure
-        asset: is-g05-u4-day-line
       - type: text
         text: |
-          Ramadan is a month. During Ramadan, many Muslims stop eating and drinking at dawn. They eat and drink again after sunset.
+          In the month of Ramadan, adults who fast stop eating and drinking at dawn. They eat and drink again after sunset.
 
-          A clear one-sentence answer has three parts. It says what stops, when it starts and when it ends. Families decide how a child learns about fasting. A grown-up you trust can tell you how your family does it.
+          A clear answer says what stops, when it starts, when it ends and why. The verse here does not give the times. The two reports help with them.
+
+          A fast is not the same as being too busy to eat. A person who fasts does it on purpose, for Allah.
       - type: safety
-        title: Feeling unwell
-        text: |
-          If you feel unwell, dizzy or very weak, tell a grown-up you trust straight away. You do not need to wait.
-      - type: text
-        text: |
-          Think of a morning in Ramadan. A family may eat a meal before the light comes. Then the fast begins. At sunset the family breaks the fast and eats again.
-
-          Fasting is not the same as being too busy to eat. A person who fasts does it on purpose, for Allah. The start and the end are both clear.
+        title: Who fasts?
+        text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
       - type: example
         title: A worked example
         setup: "Dina builds one sentence from the day line."
         moves:
           - { label: What stops, text: "Eating and drinking." }
           - { label: When, text: "From dawn to sunset." }
-          - { label: One sentence, text: "A fast means no food or drink from dawn to sunset." }
+          - { label: Why, text: "For Allah." }
+          - { label: One sentence, text: "A fast means no food or drink from dawn to sunset, for Allah." }
 
   - id: try
     title: Order the day
     minutes: 2
     blocks:
+      - type: figure
+        asset: is-g05-u4-day-line
       - type: order
         id: day
         evidence: guided
@@ -109,19 +119,19 @@ steps:
         evidence: independent
         prompt: Which sentence is the clearest and most complete?
         options:
-          - { id: full, text: "Muslims who fast have no food or drink from dawn to sunset.", correct: true, feedback: "Yes. It says who, what stops and when." }
-          - { id: partial, text: "Muslims who fast eat less at lunch.", feedback: "This misses drink and the times." }
-          - { id: night, text: "Muslims who fast have no food or drink all night.", feedback: "Check which part of the day the day line shows." }
+          - { id: full, text: "Muslims who fast have no food or drink from dawn to sunset, for Allah.", correct: true, feedback: "Yes. It says who, what stops, when and why." }
+          - { id: partial, text: "Muslims who fast eat less at lunch, for Allah.", feedback: "This misses drink and the times." }
+          - { id: night, text: "Muslims who fast have no food or drink all night, for Allah.", feedback: "Check which part of the day the day line shows." }
         reason:
           prompt: What makes your sentence complete?
           options:
-            - { id: three, text: "It tells what stops, when it starts and when it ends.", correct: true, feedback: "Yes. Those are the three parts." }
+            - { id: three, text: "It tells what stops, when it starts, when it ends and why.", correct: true, feedback: "Yes. Those are the four parts." }
             - { id: long, text: "It is long.", feedback: "A long sentence can still miss a part." }
             - { id: food, text: "It names a meal.", feedback: "A meal name does not give the times." }
-        unsure: "Look for the three parts in each sentence."
+        unsure: "Look for each part of a clear answer in every sentence."
         hint: "Which sentence names both the start and the end?"
         retry:
-          prompt: "Another one. A card says, \"A fast is no food from dawn to sunset.\" What should be added?"
+          prompt: "Another one. A card says, \"A fast is no food from dawn to sunset, for Allah.\" What should be added?"
           options:
             - { id: drink, text: "Drink also stops.", correct: true, feedback: "Yes. A fast leaves both food and drink." }
             - { id: sleep, text: "Sleep also stops.", feedback: "Sleeping is not part of what stops." }

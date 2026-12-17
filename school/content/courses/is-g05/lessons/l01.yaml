@@ -9,9 +9,9 @@ outcome:
   can: tell a guess from a guide, and choose who to ask when not sure
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
-  - { id: guess, term: guess, plain: "an idea that nobody has checked yet" }
+  - { id: guess, term: guess, plain: "an idea you have not checked, so you are not sure of it" }
   - { id: guide, term: guide, plain: "someone or something that knows the way and can be checked" }
   - { id: guidance, term: guidance, plain: "help that shows a good way to go" }
 sources: ["q:21:107", "q:16:36"]
@@ -52,18 +52,25 @@ steps:
     blocks:
       - type: text
         text: |
-          Sometimes we are not sure which way is good. Muslims believe that Allah does not leave people with only guesses. He sends help to find a good way.
+          Sometimes we are not sure which way is good. Muslims believe that Allah does not leave people with only guesses. He sends help to find a good way. Muslims believe this guidance is different from people's advice.
+
+          A sign or a helper can be out of date, so it is still wise to check.
 
           In this lesson you will meet two verses about that help. Read them slowly. Then you will sort some ideas of your own.
+      - type: text
+        text: "In plain words: Allah tells Prophet Muhammad he was sent as a mercy to all peoples."
       - type: source
         ref: "q:21:107"
         teach_heading: What this verse says
         teach: "This verse speaks to Prophet Muhammad. It says he was sent only as a mercy for all peoples."
         applies: "A mercy is a great kindness. So this verse shows guidance coming as a kindness."
+      - type: text
+        text: |
+          The next verse uses old words. It says a messenger came to every nation. Some people were guided and some were not. It ends with a warning about people who called the messengers untrue.
       - type: source
         ref: "q:16:36"
         teach_heading: What this verse says
-        teach: "This verse says Allah raised a messenger in every nation. Each one called people to serve Allah and keep away from false gods. Some people were guided. Others went wrong."
+        teach: "This verse says Allah raised a messenger in every nation. Each one called people to serve Allah and keep away from false gods. Allah guided some of them. Others stayed in error."
         applies: "Here guidance comes through messengers. We do not use this verse to judge anyone today."
       - type: gloss
         term: guidance
@@ -125,7 +132,7 @@ steps:
         retry:
           prompt: "Another one. Omar is not sure which bus goes to the pool. What should he do?"
           options:
-            - { id: ask, text: "Read the bus stop board, or ask the driver.", correct: true, feedback: "Yes. The board and the driver know the route." }
+            - { id: ask, text: "With your grown-up, read the bus stop board or ask the driver.", correct: true, feedback: "Yes. The board and the driver know the route." }
             - { id: hop, text: "Get on the first bus and hope it goes there.", feedback: "Hoping is a guess. A wrong bus can take him far away." }
             - { id: colour, text: "Choose the bus whose colour he likes best.", feedback: "A colour does not tell where a bus goes." }
       - type: selfcheck

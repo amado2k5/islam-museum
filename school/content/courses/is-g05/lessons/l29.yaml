@@ -9,7 +9,7 @@ outcome:
   can: name the shared thing, the people and what each one needs
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
 terms:
   - { id: resource, term: resource, plain: "something people use, such as water, time, space or tools" }
   - { id: case, term: case, plain: "a small story with a problem to think about" }
@@ -22,10 +22,10 @@ steps:
     blocks:
       - type: story
         text: |
-          The art club has one long table. Today three pupils want it. Hana has a wide poster to paint. Bilal wants to cut small paper shapes. Zaid is waiting to dry a model.
+          The art club has one long table. Today three pupils want it. Hana has a wide poster to paint. Bilal wants to cut small paper shapes. Zaid has a small clay pot to dry.
       - type: text
         text: |
-          Everyone begins to talk at once. Hana spreads out her paper. Bilal reaches for the scissors. Zaid holds his model and looks for a safe spot. How can you sort this out? Start by naming what you can see. Keep the choosing for later. A clear list helps everyone. Read the story once more if you need to.
+          Everyone begins to talk at once. Hana spreads out her paper. Bilal reaches for the scissors. Zaid holds his pot and looks for a safe spot. How can you sort this out? Start by naming what you can see. Keep the choosing for later. A clear list helps everyone. Read the story once more if you need to.
       - type: figure
         asset: is-g05-pic-art-table
       - type: choice
@@ -43,15 +43,16 @@ steps:
     title: Read about a trust
     minutes: 3
     blocks:
+      - type: text
+        text: "In plain words: give back what was trusted to you, and judge between people justly."
       - type: source
         ref: "q:4:58"
-        teach: |
-          This verse tells people to give back what was trusted to them. When they judge between people, they should judge justly.
+        teach: "Look for two duties in this verse: one about trusts and one about judging."
         applies: |
           A club table is looked after together. The verse does not speak about art tables. It does ask for justice.
       - type: text
         text: |
-          Start a sharing *case* with three questions. What is the *resource*? Who wants to use it? What does each one need? Fair sharing means looking at what each person needs. Do not choose a rule yet. First learn the needs.
+          Start a sharing *case* with three questions. What is the *resource*? Who wants to use it? What does each one need? A need helps someone do their task. A wish is something nice to have. Also ask about deadlines and rules already agreed. Do not choose a rule yet.
       - type: gloss
         term: case
       - type: gloss
@@ -64,7 +65,7 @@ steps:
         moves:
           - { label: Resource, text: "The patch of grass." }
           - { label: People, text: "The younger class and the older class." }
-          - { label: Needs, text: "One wants to run. One wants to sit and read." }
+          - { label: Needs, text: "One needs open space for a team task. One needs a still spot." }
 
   - id: try
     title: Sort the facts
@@ -82,7 +83,8 @@ steps:
           - { id: i1, text: The long art table, category: thing, feedback: "It is the thing all three want." }
           - { id: i2, text: "Hana, Bilal and Zaid", category: people, feedback: "They are the ones sharing." }
           - { id: i3, text: Hana needs a wide space for her poster., category: need, feedback: "This says what Hana must have to work." }
-          - { id: i4, text: Zaid needs a still corner for his model., category: need, feedback: "This says what Zaid must have." }
+          - { id: i4, text: Zaid needs a still corner for his clay pot., category: need, feedback: "This says what Zaid must have." }
+          - { id: i5, text: Bilal needs a small space to cut paper safely., category: need, feedback: "This says what Bilal must have to work." }
         hint: Ask whether the card names a thing, a person or what someone must have.
       - type: choice
         id: card
@@ -116,9 +118,9 @@ steps:
         unsure: Look for the thing that both people want to use.
         hint: A need is what someone must have. A rule says what to do.
         retry:
-          prompt: "A new one. Two children want to use one skipping rope. One wants to practise for a show. One wants to play. Which is a need?"
+          prompt: "A new one. Two children want one skipping rope. One must practise today for a show. One would like to play. Which is a need?"
           options:
-            - { id: need, text: One child needs time to practise the show., correct: true, feedback: "Yes. It says what the child must have." }
+            - { id: need, text: One child needs time today to practise., correct: true, feedback: "Yes. It says what the child must have." }
             - { id: rope, text: The skipping rope., feedback: "The rope is the shared thing, not a need." }
             - { id: turns, text: Ten minutes each., feedback: "That is a rule. First name the needs." }
       - type: selfcheck
