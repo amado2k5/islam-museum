@@ -1,0 +1,142 @@
+id: hd-g05.u7.l28
+unit: hd-g05.u7
+number: 28
+slug: paraphrase-and-check
+title: Say it, then check it
+question: Can you paraphrase a report about mercy?
+outcome:
+  id: hd-g05.u7.o28
+  can: paraphrase a report about mercy and check it
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+  - { id: check, term: check, plain: "to compare your words with the report, part by part" }
+  - { id: people, term: mankind, plain: "people in general" }
+sources: ["h:bukhari-7376"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Layla and a grown-up sit at the kitchen table. One card holds a report. Layla's card is empty. She wants to fill it with her own words. Then they will compare the two cards together.
+      - type: text
+        text: |
+          The grown-up does not mark her card right or wrong at once. First they read it slowly together.
+      - type: figure
+        asset: hd-g05-pic-two-cards
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Layla do after she writes her card?
+        options:
+          - { id: compare, text: "Compare it with the report, one part at a time.", correct: true, feedback: "Yes. Checking helps her find a lost or added idea." }
+          - { id: hide, text: "Put the report away for good.", feedback: "Then nobody can tell whether her words match." }
+          - { id: longer, text: "Make her card as long as she can.", feedback: "A longer card can gather extra ideas. Length is not a check." }
+        unsure: How could Layla find out whether a part is missing?
+        hint: Think about what she would need next to her card.
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-7376"
+        teach: |
+          Jarir ibn Abdullah narrated this report. It is in Sahih al-Bukhari, number 7376. It says that Prophet Muhammad taught this. Allah does not show mercy to one who does not show mercy to people.
+      - type: gloss
+        term: people
+      - type: text
+        text: |
+          The report speaks of Allah's mercy, and of mercy shown to others. It speaks of *mankind*, which means people. It does not speak only of family or friends.
+      - type: text
+        text: |
+          A good paraphrase may sound quite different from the report. That is fine. What matters is that every part is still there and nothing new has slipped in.
+      - type: safety
+        title: A kind reminder
+        text: |
+          This report asks us to be kind to people. We do not use it to judge anyone. One unkind moment does not mean you are shut out of Allah's mercy. You can say sorry, make amends and ask Allah to forgive you. If someone hurts you, it is not your fault. Tell a grown-up you trust.
+      - type: figure
+        asset: hd-g05-u7-check-strip
+      - type: text
+        text: |
+          To *check*, ask three questions. Did I keep every part? Did I add anything? Did I leave out quotation marks around my own words?
+      - type: gloss
+        term: check
+      - type: example
+        title: A worked example
+        setup: "Layla writes: Allah is merciful to people who are merciful to their friends."
+        moves:
+          - { label: Check the people, text: "The report speaks of people, not only friends." }
+          - { label: Check the parts, text: "Her line turns the meaning around. It loses what the report says will not happen." }
+          - { label: Fix, text: "Allah does not give mercy to someone who gives none to people." }
+
+  - id: try
+    title: Check three drafts
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now look at some drafts from a made-up class. Each writer tried hard. Some need one small fix.
+      - type: sort
+        id: drafts
+        evidence: guided
+        prompt: What is wrong with each draft of report 7376, if anything?
+        categories:
+          - { id: ok, label: Good to use }
+          - { id: fix, label: Needs a fix }
+        items:
+          - { id: i1, text: "Allah will not show mercy to a person who shows none to people.", category: ok, feedback: "Both parts are kept, and it says people." }
+          - { id: i2, text: "Allah will not show mercy to someone who is unkind to their family.", category: fix, feedback: "Family is too small. The report says people." }
+          - { id: i3, text: "Mercy is something nice.", category: fix, feedback: "The parts of the report are gone." }
+          - { id: i4, text: "If you give no mercy to people, Allah does not give you mercy.", category: ok, feedback: "The same meaning, in new words." }
+        hint: Ask who receives mercy in the report, and what does not happen.
+      - type: choice
+        id: fixit
+        evidence: guided
+        prompt: "A draft says: Allah does not show mercy to one who shows none to people, because He saw them. What should you cut?"
+        options:
+          - { id: because, text: "The words that give a reason: because He saw them.", correct: true, feedback: "Yes. The report gives no such reason." }
+          - { id: allah, text: "The name Allah.", feedback: "Allah is named in the report. Keep the name." }
+          - { id: not, text: "The word not.", feedback: "Cutting it turns the meaning around." }
+        unsure: Which words would you not find in the report?
+        hint: Look for a word that starts an explanation.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: team
+        evidence: independent
+        prompt: "A team card says: A player who does not share the ball will not be passed to. Which paraphrase passes the check?"
+        options:
+          - { id: good, text: "If you keep the ball to yourself, others will not pass it to you.", correct: true, feedback: "Yes. Both parts stay, in new words, with nothing extra." }
+          - { id: coach, text: "If you do not pass, the coach will be upset.", feedback: "The coach was added, and the card's second part is gone." }
+          - { id: nice, text: "Passing the ball is a nice thing.", feedback: "Both parts of the card are missing." }
+        reason:
+          prompt: What did you check?
+          options:
+            - { id: both, text: "Every part kept and nothing added.", correct: true, feedback: "Yes. Those two checks do most of the work." }
+            - { id: feel, text: "That it feels kind.", feedback: "A kind feeling can hide a changed meaning." }
+            - { id: words, text: "That it uses the same words.", feedback: "A paraphrase uses new words. Check the meaning." }
+        unsure: Name the two parts of the card first.
+        hint: Look for a part that has gone and a part that is new.
+        retry:
+          prompt: "A new one. A garden sign says: Plants that get no water will not grow. Which paraphrase passes?"
+          options:
+            - { id: good, text: "Without water, a plant does not grow.", correct: true, feedback: "Yes. Both parts are there, and nothing is added." }
+            - { id: sun, text: "Without water and sun, a plant does not grow.", feedback: "Sun was added. The sign does not say it." }
+            - { id: half, text: "Plants need care.", feedback: "Water and growing are both gone." }
+
+recall:
+  - { id: hd-g05.u7.l28.r1, q: "Who does report 7376 say should receive mercy from us?", a: "People. It speaks of mankind, not only family or friends." }
+  - { id: hd-g05.u7.l28.r2, q: "Name two checks for a paraphrase.", a: "Did I keep every part? Did I add anything?" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards. On one, write Sahih al-Bukhari 7376. On the other, write its meaning in your own words. Tick a box for every part kept and nothing added.

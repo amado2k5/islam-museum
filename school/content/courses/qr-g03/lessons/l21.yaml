@@ -1,0 +1,163 @@
+id: qr-g03.u6.l21
+unit: qr-g03.u6
+number: 21
+slug: what-does-al-maun-ask
+title: A surah that asks
+question: What does al-Ma'un ask about?
+outcome:
+  id: qr-g03.u6.o1
+  can: find the question at the start of al-Ma'un
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: religion
+  term: religion
+  plain: what a person believes about God and how to live
+- id: deny
+  term: deny
+  plain: to say that something is not true
+adult_note: 'This warning is not a way to judge anyone''s faith. Pickthall renders the same Arabic word as Judgment in 1:4. No scholar has checked this lesson.'
+sources:
+- q:107:1
+- q:1:4
+steps:
+- id: open
+  title: An open book
+  minutes: 2
+  blocks:
+  - type: story
+    text: Dina's aunt opens a big book on the table. "This surah starts with a question," she says. Dina likes questions. She listens to the English meaning. "Have you seen the one who denies the religion?" her aunt reads. "Let us see what comes next."
+  - type: figure
+    asset: is-g03-big-book
+    caption: An open book with a ribbon.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: A surah begins with a question. What might come next?
+    options:
+    - id: show
+      text: How that person treats others.
+      correct: true
+      feedback: Yes. The next verses show how someone acts.
+    - id: food
+      text: The person's name.
+      feedback: The surah gives no name. Think about actions.
+    - id: game
+      text: Where the person lives.
+      feedback: The surah gives no place. Think about actions.
+    unsure: What might follow a question about someone?
+    hint: Think about how people treat each other.
+- id: read
+  title: Read the first verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      This surah is called al-Ma'un. Its first verse is a question. To *deny* is to say something is not true. In this old English, belieth means denies.
+
+      *Religion* is what a person believes about God and how to live. The word here can also mean the Judgment. That is the Day of Judgment, named in al-Fatihah.
+
+      Then the surah speaks about people in need. This verse is not for judging anyone's faith. A grown-up who recites can help you listen.
+  - type: source
+    ref: q:107:1
+    teach_heading: What the question says
+    teach: 'This verse asks: have you seen the one who denies the religion?'
+  - type: source
+    ref: q:1:4
+    teach_heading: The same word in al-Fatihah
+    teach: Here the same Arabic word is read as Judgment.
+  - type: gloss
+    term: religion
+  - type: gloss
+    term: deny
+  - type: words
+    title: Words from the surah
+    entries:
+    - din
+  - type: example
+    title: Watch how
+    setup: Tariq wants to find the question.
+    moves:
+    - label: Where
+      text: It is in verse 1.
+    - label: Ask
+      text: Have you seen the one who denies?
+    - label: Next
+      text: Read on to learn how that person acts.
+- id: picture
+  title: Ask and then show
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show the start of the surah. A grown-up who recites can help you listen.
+  - type: figure
+    asset: qr-g03-u6-question
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which verse holds the question?
+    options:
+    - id: one
+      text: Verse 1.
+      correct: true
+      feedback: Yes. The surah starts by asking.
+    - id: two
+      text: Verse 2.
+      feedback: Verse 2 speaks of the orphan. Look at the first card.
+    - id: three
+      text: Verse 3.
+      feedback: Verse 3 speaks of the needy. Look at the first card.
+    unsure: Read the first card.
+    hint: The question comes before everything else.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend says, "This surah starts with a story about a game." What do you say?
+    options:
+    - id: ask
+      text: It starts with a question about denying the religion.
+      correct: true
+      feedback: Yes. You found the question.
+    - id: game
+      text: It starts by telling us to feed people.
+      feedback: Food comes in verse 3. Look at verse 1.
+    - id: end
+      text: It starts by naming an orphan.
+      feedback: The orphan comes in verse 2.
+    unsure: How does verse 1 begin?
+    hint: It asks if you have seen someone.
+    reason:
+      prompt: What shows it is a question?
+      options:
+      - id: seen
+        text: It asks, have you seen this person?
+        correct: true
+        feedback: Yes. It asks the listener to look.
+      - id: long
+        text: It is a long verse.
+        feedback: Length does not make a question. Look at the asking words.
+    retry:
+      prompt: Where should you look to find the surah's question?
+      options:
+      - id: first
+        text: In the first verse.
+        correct: true
+        feedback: Yes. The question opens the surah.
+      - id: last
+        text: Only in the last verse.
+        feedback: The question does not wait until the end. Look earlier.
+recall:
+- id: qr-g03.u6.l21.r1
+  q: How does al-Ma'un begin?
+  a: With a question about someone who denies the religion.
+- id: qr-g03.u6.l21.r2
+  q: What does deny mean?
+  a: To say that something is not true.
+paper:
+  title: My question mark
+  text: Draw a big question mark. Inside it, write what verse 1 asks about. Use your own words.

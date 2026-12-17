@@ -30,8 +30,8 @@ courses:
   - { id: is-g12, grade: g12, subject: islamic-studies, status: published }
   # Qur'an
   - { id: qr-g01, grade: g01, subject: quran, status: pilot }
-  - { id: qr-g02, grade: g02, subject: quran, status: planned }
-  - { id: qr-g03, grade: g03, subject: quran, status: planned }
+  - { id: qr-g02, grade: g02, subject: quran, status: published }
+  - { id: qr-g03, grade: g03, subject: quran, status: published }
   - { id: qr-g04, grade: g04, subject: quran, status: published }
   - { id: qr-g05, grade: g05, subject: quran, status: planned }
   - { id: qr-g06, grade: g06, subject: quran, status: published }
@@ -44,7 +44,7 @@ courses:
   # Arabic
   - { id: ar-g01, grade: g01, subject: arabic, status: pilot }
   - { id: ar-g02, grade: g02, subject: arabic, status: planned }
-  - { id: ar-g03, grade: g03, subject: arabic, status: planned }
+  - { id: ar-g03, grade: g03, subject: arabic, status: published }
   - { id: ar-g04, grade: g04, subject: arabic, status: planned }
   - { id: ar-g05, grade: g05, subject: arabic, status: planned }
   - { id: ar-g06, grade: g06, subject: arabic, status: published }
@@ -56,7 +56,7 @@ courses:
   - { id: ar-g12, grade: g12, subject: arabic, status: published }
   # Islamic History
   - { id: ih-g01, grade: g01, subject: islamic-history, status: pilot }
-  - { id: ih-g02, grade: g02, subject: islamic-history, status: planned }
+  - { id: ih-g02, grade: g02, subject: islamic-history, status: published }
   - { id: ih-g03, grade: g03, subject: islamic-history, status: published }
   - { id: ih-g04, grade: g04, subject: islamic-history, status: published }
   - { id: ih-g05, grade: g05, subject: islamic-history, status: planned }
@@ -72,7 +72,7 @@ courses:
   - { id: hd-g02, grade: g02, subject: hadith, status: published }
   - { id: hd-g03, grade: g03, subject: hadith, status: published }
   - { id: hd-g04, grade: g04, subject: hadith, status: published }
-  - { id: hd-g05, grade: g05, subject: hadith, status: planned }
+  - { id: hd-g05, grade: g05, subject: hadith, status: published }
   - { id: hd-g06, grade: g06, subject: hadith, status: published }
   - { id: hd-g07, grade: g07, subject: hadith, status: published }
   - { id: hd-g08, grade: g08, subject: hadith, status: pilot }

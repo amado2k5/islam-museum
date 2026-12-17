@@ -1,0 +1,167 @@
+id: qr-g03.u5.l19
+unit: qr-g03.u5
+number: 19
+slug: how-does-verse-three-answer
+title: An answer to unkind words
+question: How does verse 3 answer unkind words?
+outcome:
+  id: qr-g03.u5.o3
+  can: say that verse 3 names the unkind one as cut off, not Prophet Muhammad
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: insult
+  term: insult
+  plain: an unkind word meant to hurt
+adult_note: 'Sources: Pickthall 1930. The verse is about one who insulted Prophet Muhammad. It promises nothing about other people. Not checked by a scholar.'
+sources:
+- q:108:3
+steps:
+- id: open
+  title: A quiet corner
+  minutes: 2
+  blocks:
+  - type: story
+    text: Nabil sits in a quiet corner on a round cushion. A classmate said something unkind about his drawing. Nabil feels sad. His grandpa sits down beside him. "Unkind words do not make a thing true," says Grandpa. Then he reads the last verse of al-Kawthar.
+  - type: figure
+    asset: is-g03-quiet-corner
+    caption: A quiet corner with a cushion.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Grandpa will read an answer to unkind words. What might it show?
+    options:
+    - id: not
+      text: Unkind words are not always true.
+      correct: true
+      feedback: Yes. Read the verse to see the answer.
+    - id: 'true'
+      text: Every unkind word is true.
+      feedback: Grandpa said words do not make a thing true.
+    - id: shout
+      text: Shouting back is best.
+      feedback: Grandpa is calm. Think about a calm answer.
+    unsure: What did Grandpa say about unkind words?
+    hint: Read his words in the story again.
+- id: read
+  title: Read the last verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Some people spoke unkindly about Prophet Muhammad. An *insult* is an unkind word meant to hurt. The surah answers. The one who insulted him is cut off, not Prophet Muhammad.
+
+      *Posterity* means those who come after you. This verse does not judge anyone for having no children. It is not about your classmates.
+
+      A lesson we can learn: unkind words do not decide anyone's worth. It is okay to feel hurt. You can walk away and find help.
+  - type: source
+    ref: q:108:3
+    teach_heading: What the verse says
+    teach: This verse says the one who insults Prophet Muhammad is the one cut off. He is not cut off.
+  - type: gloss
+    term: insult
+  - type: words
+    title: Words from the surah
+    entries:
+    - shani
+    - abtar
+  - type: example
+    title: Watch how
+    setup: Lina wants to explain the verse calmly.
+    moves:
+    - label: What happened
+      text: Unkind words were said.
+    - label: The answer
+      text: The surah stood by Prophet Muhammad.
+    - label: A lesson for us
+      text: Unkind words do not decide anyone's worth.
+- id: picture
+  title: Words and an answer
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show what happened. The last card shows what the surah says.
+  - type: figure
+    asset: qr-g03-u5-words
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: A classmate says something mean about a drawing. What helps?
+    categories:
+    - id: helps
+      label: Helps
+    - id: not
+      label: Does not help
+    items:
+    - id: a
+      text: Walk away for a while.
+      category: helps
+      feedback: Moving away can keep you calm.
+    - id: b
+      text: Say something mean back.
+      category: not
+      feedback: That adds more hurt.
+    - id: c
+      text: Ask a grown-up to help.
+      category: helps
+      feedback: Asking for help is wise.
+    - id: d
+      text: Keep it secret for a long time.
+      category: not
+      feedback: A trusted grown-up can help you.
+    hint: Which acts keep a child safe and calm?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A classmate makes a mean comment about a drawing. What can help most?
+    options:
+    - id: tell
+      text: Know it does not decide your worth. Get help.
+      correct: true
+      feedback: Yes. A mean comment is not proof, and help is near.
+    - id: believe
+      text: Stop drawing and never show anyone.
+      feedback: A comment is not proof. A grown-up can help.
+    - id: back
+      text: Say something mean about their drawing.
+      feedback: That adds more hurt. A calm way is better.
+    unsure: Is an unkind word always true?
+    hint: Think about calm help.
+    reason:
+      prompt: Why is that wise?
+      options:
+      - id: proof
+        text: An unkind word does not prove anything.
+        correct: true
+        feedback: Yes. You can check, and you can ask for help.
+      - id: loud
+        text: The loudest words are always right.
+        feedback: Loud words can still be wrong.
+    retry:
+      prompt: The mean comments keep coming. What can a child do?
+      options:
+      - id: may
+        text: Tell a grown-up again, or tell another one.
+        correct: true
+        feedback: Yes. Keep asking until someone helps.
+      - id: 'yes'
+        text: Give up and tell nobody.
+        feedback: You do not have to carry it alone.
+  - type: safety
+    title: If words hurt
+    text: You can skip this or pause. You do not need to tell us about yourself. If words hurt, tell a grown-up you trust.
+recall:
+- id: qr-g03.u5.l19.r1
+  q: Who were the unkind words about?
+  a: Prophet Muhammad.
+- id: qr-g03.u5.l19.r2
+  q: Who does the verse say is cut off?
+  a: The one who insulted him, not Prophet Muhammad.
+paper:
+  title: A calm sentence
+  text: 'Write one calm sentence for a story child. Then write who could help: a grown-up.'

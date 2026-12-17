@@ -1,0 +1,154 @@
+id: ar-g03.u4.l15
+unit: ar-g03.u4
+number: 15
+slug: nahnu-means-we
+title: Nahnu means we
+question: How do you say we?
+outcome:
+  id: ar-g03.u4.o3
+  can: choose nahnu for a group that includes the made-up speaker
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Sharing on a cloth
+  minutes: 2
+  blocks:
+  - type: story
+    text: Karim is a made-up boy. He and two puppets sit by many bowls on a cloth. Karim wants to talk about all of them. He includes himself too. He needs a word for we.
+  - type: figure
+    asset: hd-g03-sharing-cloth
+    caption: Bowls on one cloth.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who does we include?
+    options:
+    - id: me
+      text: The speaker and others.
+      correct: true
+      feedback: Yes. We means me with other people.
+    - id: them
+      text: Only other people.
+      feedback: Then the speaker would not be part of it.
+    - id: one
+      text: Only the speaker.
+      feedback: That is the word I.
+    unsure: Think about saying we in English.
+    hint: Is the speaker part of the group?
+- id: read
+  title: Meet nahnu
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The word {w:nahnu} means we. It is for the speaker and others together. It can be for boys, girls or both.
+
+
+      Compare it with {w:ana}, which means I. Ask a grown-up or teacher to say {w:nahnu} slowly. Then you say it.'
+  - type: words
+    title: We
+    entries:
+    - nahnu
+    - ana
+  - type: text
+    text: Picture a team of puppets building a tower. One puppet says, this tower is ours. It is part of the team. So it can use nahnu. The word holds the speaker and the others. If the speaker is not in the group, do not use it. Say the word again with your helper. Then point to yourself and the puppets.
+  - type: more
+    title: Where this comes from
+    text: The word is listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Karim talks about himself and two puppets.
+    moves:
+    - label: Count the group
+      text: Karim is in it, with others.
+    - label: Choose
+      text: He picks nahnu.
+    - label: Say it
+      text: We means nahnu.
+- id: picture
+  title: Look at the ring
+  minutes: 3
+  blocks:
+  - type: text
+    text: The middle shows the word. Around it is the group. Karim, the speaker, is in it.
+  - type: figure
+    asset: ar-g03-u4-nahnu-ring
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who is in the ring with the speaker?
+    options:
+    - id: f
+      text: Two puppets
+      correct: true
+      feedback: Yes. The group is Karim and two puppets.
+    - id: 'no'
+      text: Nobody at all
+      feedback: Then there would be no group for we.
+    - id: tree
+      text: A tree
+      feedback: The ring shows Karim and two puppets.
+    unsure: Read each circle around the middle.
+    hint: Count the circles around the middle.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina speaks about herself and Sami. Which word?
+    options:
+    - id: n
+      text: '{w:nahnu}'
+      correct: true
+      feedback: Yes. Lina is in the group.
+    - id: a
+      text: '{w:ana}'
+      feedback: Ana means I alone.
+    - id: h
+      text: '{w:huwa}'
+      feedback: Huwa means he alone.
+    unsure: How many people is Lina talking about?
+    hint: She includes herself.
+    reason:
+      prompt: Why?
+      options:
+      - id: inc
+        text: Lina and Sami are a group with her in it.
+        correct: true
+        feedback: Yes. That is we.
+      - id: lina
+        text: Lina is a girl.
+        feedback: Being a girl does not choose we.
+    retry:
+      prompt: Two made-up children talk about their team. Which word starts it?
+      options:
+      - id: n
+        text: '{w:nahnu}'
+        correct: true
+        feedback: Yes. They are part of the team.
+      - id: s
+        text: '{w:hiya}'
+        feedback: Hiya means she.
+      - id: y
+        text: '{w:anta}'
+        feedback: Anta means you.
+recall:
+- id: ar-g03.u4.l15.r1
+  q: What does nahnu mean?
+  a: We.
+- id: ar-g03.u4.l15.r2
+  q: Is the speaker part of we?
+  a: Yes.
+paper:
+  title: A group picture
+  text: Draw three dots in a circle. Write nahnu in the middle. Faces are not needed. Say the word to a grown-up. You can also copy the Arabic word.

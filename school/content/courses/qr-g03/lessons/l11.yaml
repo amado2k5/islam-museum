@@ -1,0 +1,163 @@
+id: qr-g03.u3.l11
+unit: qr-g03.u3
+number: 11
+slug: the-long-ee
+title: Ya holds it
+question: What can a ya do after a kasra?
+outcome:
+  id: qr-g03.u3.o3
+  can: spot a ya after a kasra and say it makes a long ee
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: ya
+  term: ya
+  plain: an Arabic letter that can follow a kasra
+sources:
+- q:107:2
+- q:107:3
+steps:
+- id: open
+  title: A basket to share
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      A basket holds flat bread, fruit and a jar. Sami helps his aunt pack it to share. His aunt reads two words from al-Ma'un. Sami hears a long ee in each.
+  - type: figure
+    asset: is-g03-food-basket
+    caption: A basket of food to share.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could make an i sound long?
+    options:
+    - id: ya
+      text: A ya after a kasra.
+      correct: true
+      feedback: Yes. Ya is the partner of the kasra.
+    - id: waw
+      text: A waw after a kasra.
+      feedback: Waw goes with the damma. Think of another letter.
+    - id: line
+      text: A line over the whole word.
+      feedback: Look for a letter after the sign.
+    unsure: Think about which letter is left to meet.
+    hint: We met alif and waw. A third letter remains.
+- id: read
+  title: Read about the long ee
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *ya* is a letter: {w:ya}. In our practice words, that ya has no sign of its own.
+      After a kasra, it can make a long ee. In Arabic, the ya comes next, on the left.
+
+      Here is ba with that shape: {w:long-i}. Compare it with ba with just a kasra: {w:ba-i}.
+
+      The school cannot play the sound. A grown-up or teacher who recites shows how long to hold it.
+      No reciter today? You can still look, point and write.
+  - type: gloss
+    term: ya
+  - type: words
+    title: Two words with a long ee
+    entries:
+    - yatim
+    - miskin
+  - type: text
+    text: |
+      Al-yatim means the orphan. Al-miskin means the needy person. In both, a ya follows a kasra.
+      The Latin letters do not show every long sound.
+  - type: text
+    text: |
+      Now you have met three helpers. Alif helps the aa sound. Waw helps the oo sound. Ya helps the ee sound. Listen first, then try. You can try the word again after your reciter. Small steps are fine. A grown-up can listen too.
+  - type: example
+    title: Watch how
+    setup: Aya sees a kasra and then a ya.
+    moves:
+    - label: What she notices
+      text: A line under, then a ya.
+    - label: What she says
+      text: This should be a long ee.
+- id: picture
+  title: The pieces
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows the pieces of a long ee.
+  - type: figure
+    asset: qr-g03-u3-long-i
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which sign comes before the ya?
+    options:
+    - id: kasra
+      text: A kasra.
+      correct: true
+      feedback: Yes. The first card says kasra.
+    - id: fatha
+      text: A fatha.
+      feedback: A fatha is a partner for alif.
+    - id: damma
+      text: A damma.
+      feedback: A damma is a partner for waw.
+    unsure: Look at the first card.
+    hint: It sits below.
+- id: try
+  title: Short or long?
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Tala sees {w:ba-i} and {w:long-i}. Which is the long one?
+    options:
+    - id: long
+      text: The one with the ya.
+      correct: true
+      feedback: Yes. The ya makes it longer.
+    - id: short
+      text: The one with no ya.
+      feedback: It has only the kasra, so it is short.
+    - id: none
+      text: Neither is long.
+      feedback: Look for the ya. It changes one of them.
+    reason:
+      prompt: Why?
+      options:
+      - id: ya
+        text: A ya follows the kasra.
+        correct: true
+        feedback: Yes. That makes a long ee.
+      - id: dots
+        text: Any dots make a long sound.
+        feedback: Dots help name letters. They do not show length.
+    unsure: Find the extra letter.
+    hint: Which has two letters?
+    retry:
+      prompt: After a kasra comes a ya. What sound do you expect?
+      options:
+      - id: ee
+        text: A long ee.
+        correct: true
+        feedback: Yes. Ask a reciter to say it.
+      - id: oo
+        text: A long oo.
+        feedback: Long oo comes from damma and waw.
+      - id: a
+        text: A short a.
+        feedback: A short a has a fatha and no helper.
+recall:
+- id: qr-g03.u3.l11.r1
+  q: Which letter makes a long ee after a kasra?
+  a: Ya.
+- id: qr-g03.u3.l11.r2
+  q: Name one word with a long ee.
+  a: Yatim or miskin.
+paper:
+  title: Ya card
+  text: |
+    Copy {w:long-i}. Circle the ya. Write long ee under it.

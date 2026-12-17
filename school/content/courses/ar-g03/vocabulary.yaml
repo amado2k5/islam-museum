@@ -1,0 +1,260 @@
+id: ar-g03.vocabulary
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+entries:
+  - id: alif
+    letter: true
+    ar: "ا"
+    translit: "alif"
+    meaning: "the letter alif"
+    verified: "The letter and its vowel sign, written by the AI. No Arabic teacher has checked it."
+  - id: waw
+    letter: true
+    ar: "و"
+    translit: "waaw"
+    meaning: "the letter waw"
+    verified: "The letter and its vowel sign, written by the AI. No Arabic teacher has checked it."
+  - id: ya
+    letter: true
+    ar: "ي"
+    translit: "yaaʾ"
+    meaning: "the letter ya"
+    verified: "The letter and its vowel sign, written by the AI. No Arabic teacher has checked it."
+  - id: ba-a
+    letter: true
+    ar: "بَ"
+    translit: "ba"
+    meaning: "the letter baaʾ with the mark above, fatha"
+    verified: "The letter and its vowel sign, written by the AI. No Arabic teacher has checked it."
+  - id: ba-i
+    letter: true
+    ar: "بِ"
+    translit: "bi"
+    meaning: "the letter baaʾ with the mark below, kasra"
+    verified: "The letter and its vowel sign, written by the AI. No Arabic teacher has checked it."
+  - id: ba-u
+    letter: true
+    ar: "بُ"
+    translit: "bu"
+    meaning: "the letter baaʾ with the round mark above, damma"
+    verified: "The letter and its vowel sign, written by the AI. No Arabic teacher has checked it."
+  - id: ana
+    ar: "أَنَا"
+    translit: "ana"
+    meaning: "I"
+    note: "The last alif is often said short. Follow your helper."
+    verified: "Thatcher, Arabic Grammar of the Written Language (1911), p. 31: the personal pronouns, read on the page image."
+  - id: anta
+    ar: "أَنْتَ"
+    translit: "anta"
+    meaning: "you, to a boy or man"
+    verified: "Thatcher, Arabic Grammar of the Written Language (1911), p. 31: the personal pronouns, read on the page image."
+  - id: anti
+    ar: "أَنْتِ"
+    translit: "anti"
+    meaning: "you, to a girl or woman"
+    verified: "Thatcher, Arabic Grammar of the Written Language (1911), p. 31: the personal pronouns, read on the page image."
+  - id: huwa
+    ar: "هُوَ"
+    translit: "huwa"
+    meaning: "he"
+    verified: "Thatcher, Arabic Grammar of the Written Language (1911), p. 31: the personal pronouns, read on the page image."
+  - id: hiya
+    ar: "هِيَ"
+    translit: "hiya"
+    meaning: "she"
+    verified: "Thatcher, Arabic Grammar of the Written Language (1911), p. 31: the personal pronouns, read on the page image."
+  - id: nahnu
+    ar: "نَحْنُ"
+    translit: "nahnu"
+    meaning: "we"
+    verified: "Thatcher, Arabic Grammar of the Written Language (1911), p. 31: the personal pronouns, read on the page image."
+  - id: bab
+    ar: "بَاب"
+    translit: "baab"
+    meaning: "a door"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: kitab
+    ar: "كِتَاب"
+    translit: "kitaab"
+    meaning: "a book"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: dik
+    ar: "دِيك"
+    translit: "diik"
+    meaning: "a rooster"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: fil
+    ar: "فِيل"
+    translit: "fiil"
+    meaning: "an elephant"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: tut
+    ar: "تُوت"
+    translit: "tuut"
+    meaning: "mulberries, a fruit"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: talib
+    ar: "طَالِب"
+    translit: "taalib"
+    meaning: "a pupil (a boy)"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: taliba
+    ar: "طَالِبَة"
+    translit: "taaliba"
+    meaning: "a pupil (a girl)"
+    note: "Look for the little round letter at the end."
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: muallim
+    ar: "مُعَلِّم"
+    translit: "muʿallim"
+    meaning: "a teacher (a man)"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: muallima
+    ar: "مُعَلِّمَة"
+    translit: "muʿallima"
+    meaning: "a teacher (a woman)"
+    note: "Look for the little round letter at the end."
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: sami
+    ar: "سَامِي"
+    translit: "Saamii"
+    meaning: "Sami, a made-up name"
+    verified: "A made-up name written by the AI."
+  - id: lina
+    ar: "لِينَا"
+    translit: "Liinaa"
+    meaning: "Lina, a made-up name"
+    verified: "A made-up name written by the AI."
+  - id: salam
+    ar: "السَّلَامُ عَلَيْكُمْ"
+    translit: "as-salaamu ʿalaykum"
+    meaning: "hello, peace be on you"
+    note: "A set greeting. It is used for one person or many."
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: salam-reply
+    ar: "وَعَلَيْكُمُ السَّلَام"
+    translit: "wa-ʿalaykumu s-salaam"
+    meaning: "and peace be on you"
+    verified: "A common phrase written by the AI. Not checked against a reference grammar, and no Arabic teacher has checked it."
+  - id: shukran
+    ar: "شُكْرًا"
+    translit: "shukran"
+    meaning: "thank you"
+    note: "The ending is special. Say shukran. You learn that sign later."
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: fadlak
+    ar: "مِنْ فَضْلِكَ"
+    translit: "min fadlika"
+    meaning: "please, to a boy"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: fadlik
+    ar: "مِنْ فَضْلِكِ"
+    translit: "min fadliki"
+    meaning: "please, to a girl"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: naam
+    ar: "نَعَمْ"
+    translit: "naʿam"
+    meaning: "yes"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: la
+    ar: "لَا"
+    translit: "laa"
+    meaning: "no"
+    verified: "Spelling and meaning read in the Arabic entry of Wiktionary (en), 17 December 2026. No Arabic teacher has checked it."
+  - id: iqra
+    ar: "اِقْرَأْ"
+    translit: "iqraʾ"
+    meaning: "read, to a boy"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: iqrai
+    ar: "اِقْرَئِي"
+    translit: "iqraʾii"
+    meaning: "read, to a girl"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: uktub
+    ar: "اُكْتُبْ"
+    translit: "uktub"
+    meaning: "write, to a boy"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: uktubi
+    ar: "اُكْتُبِي"
+    translit: "uktubii"
+    meaning: "write, to a girl"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: isma
+    ar: "اِسْمَعْ"
+    translit: "ismaʿ"
+    meaning: "listen, to a boy"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: ismai
+    ar: "اِسْمَعِي"
+    translit: "ismaʿii"
+    meaning: "listen, to a girl"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: unzur
+    ar: "اُنْظُرْ"
+    translit: "unzur"
+    meaning: "look, to a boy"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: unzuri
+    ar: "اُنْظُرِي"
+    translit: "unzurii"
+    meaning: "look, to a girl"
+    verified: "Built by the rule for commands in Thatcher (1911), p. 84 (read on the page image). The form for a girl ends in a long i. In read, the hamza seat changes too. No Arabic teacher has checked it."
+  - id: s-ana-talib
+    ar: "أَنَا طَالِب"
+    translit: "ana taalib"
+    meaning: "I am a pupil (a boy says it)"
+    verified: "Two words from this list put side by side. In a simple sentence about now, Arabic needs no word for am. Not checked by an Arabic teacher."
+  - id: s-ana-taliba
+    ar: "أَنَا طَالِبَة"
+    translit: "ana taaliba"
+    meaning: "I am a pupil (a girl says it)"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."
+  - id: s-huwa-muallim
+    ar: "هُوَ مُعَلِّم"
+    translit: "huwa muʿallim"
+    meaning: "he is a teacher"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."
+  - id: s-hiya-muallima
+    ar: "هِيَ مُعَلِّمَة"
+    translit: "hiya muʿallima"
+    meaning: "she is a teacher"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."
+  - id: long-a
+    ar: "بَا"
+    translit: "baa"
+    meaning: "b with fatha, then alif: a long a sound"
+    verified: "A practice sound, not a word. Written by the AI."
+  - id: long-u
+    ar: "بُو"
+    translit: "buu"
+    meaning: "b with damma, then waw: a long u sound"
+    verified: "A practice sound, not a word. Written by the AI."
+  - id: long-i
+    ar: "بِي"
+    translit: "bii"
+    meaning: "b with kasra, then ya: a long i sound"
+    verified: "A practice sound, not a word. Written by the AI."
+  - id: s-ana-sami
+    ar: "أَنَا سَامِي"
+    translit: "ana Saamii"
+    meaning: "I am Sami"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."
+  - id: s-ana-lina
+    ar: "أَنَا لِينَا"
+    translit: "ana Liinaa"
+    meaning: "I am Lina"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."
+  - id: s-huwa-talib
+    ar: "هُوَ طَالِب"
+    translit: "huwa taalib"
+    meaning: "he is a pupil"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."
+  - id: s-hiya-taliba
+    ar: "هِيَ طَالِبَة"
+    translit: "hiya taaliba"
+    meaning: "she is a pupil"
+    verified: "Two words from this list put side by side. Not checked by an Arabic teacher."

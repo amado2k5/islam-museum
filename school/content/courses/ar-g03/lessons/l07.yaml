@@ -1,0 +1,171 @@
+id: ar-g03.u2.l7
+unit: ar-g03.u2
+number: 7
+slug: sort-three-long-letters
+title: Which letter is it?
+question: Which of three letters do you see?
+outcome:
+  id: ar-g03.u2.o3
+  can: sort words by the letter that makes their sound long
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Three piles
+  minutes: 2
+  blocks:
+  - type: story
+    text: Karim is a made-up boy. He has a box of crayons and three cups. He sorts the crayons into the cups. Next his grandfather gives him word cards. Karim wants to sort them into three piles too.
+  - type: figure
+    asset: is-g03-crayons
+    caption: A box of crayons.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How could Karim sort the word cards?
+    options:
+    - id: long
+      text: By the letter that makes a sound long.
+      correct: true
+      feedback: Yes. Alif, waw and ya each make their own pile.
+    - id: size
+      text: By the size of the card.
+      feedback: Card size tells nothing about the sounds.
+    - id: colour
+      text: By the colour of the ink.
+      feedback: Colour does not change a sound.
+    unsure: Think about what can stretch a sound.
+    hint: There are three helper letters.
+- id: read
+  title: Three helpers
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Three letters can make a short sound long. {w:alif} follows fatha. {w:waw} follows damma. {w:ya} follows kasra.
+
+
+      In our practice words, waw and ya have no sign when they do this. With a vowel sign of their own, they say w or y.'
+  - type: words
+    title: One of each
+    entries:
+    - bab
+    - tut
+    - dik
+  - type: text
+    text: Sorting takes three small steps. Say the word with your helper. Listen for the sound that lasts. Then look for the letter that goes with it. If you are not sure, look again. There is no hurry.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 explains the three long vowels.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Karim holds the card {w:fil}.
+    moves:
+    - label: Look at the sign
+      text: The first letter has a kasra.
+    - label: Look next to it
+      text: A ya follows it.
+    - label: Pick the pile
+      text: It goes in the ya pile.
+- id: picture
+  title: Sort the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three picture cards. Each one shows a letter and its long sound. Ask your helper to say each word.
+  - type: figure
+    asset: ar-g03-u2-three-long
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which letter makes each sound long?
+    categories:
+    - id: a
+      label: Alif
+    - id: w
+      label: Waw
+    - id: y
+      label: Ya
+    items:
+    - id: s1
+      text: '{w:kitab}'
+      category: a
+      feedback: The alif follows the fatha.
+    - id: s2
+      text: '{w:tut}'
+      category: w
+      feedback: The waw follows the damma.
+    - id: s3
+      text: '{w:dik}'
+      category: y
+      feedback: The ya follows the kasra.
+    - id: s4
+      text: '{w:bab}'
+      category: a
+      feedback: The alif follows the fatha.
+    - id: s5
+      text: '{w:fil}'
+      category: y
+      feedback: The ya follows the kasra.
+    hint: Find the letter after the small sign.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A new card says {w:talib}. Which pile does it go in?
+    options:
+    - id: a
+      text: The alif pile
+      correct: true
+      feedback: Yes. An alif follows the first fatha.
+    - id: w
+      text: The waw pile
+      feedback: There is no waw in this word.
+    - id: y
+      text: The ya pile
+      feedback: This word has no ya.
+    unsure: Look at the letter after the first sign.
+    hint: What tall letter is in this word?
+    reason:
+      prompt: How do you know?
+      options:
+      - id: see
+        text: I can see the alif after a fatha.
+        correct: true
+        feedback: Yes. The helper letter shows the pile.
+      - id: len
+        text: The word is long to write.
+        feedback: The length of writing does not choose the pile.
+    retry:
+      prompt: A card says {w:long-u}. Which pile?
+      options:
+      - id: w
+        text: The waw pile
+        correct: true
+        feedback: Yes. A waw follows the damma.
+      - id: a
+        text: The alif pile
+        feedback: There is no alif here.
+      - id: y
+        text: The ya pile
+        feedback: There is no ya here.
+recall:
+- id: ar-g03.u2.l7.r1
+  q: Which letter follows kasra to make a long i?
+  a: Ya.
+- id: ar-g03.u2.l7.r2
+  q: Which letter follows damma to make a long u?
+  a: Waw.
+paper:
+  title: Three piles on paper
+  text: Make three boxes named alif, waw and ya. Write baa, buu and bii in the right boxes. No scissors are needed.

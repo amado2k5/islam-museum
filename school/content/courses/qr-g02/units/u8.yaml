@@ -1,0 +1,262 @@
+id: qr-g02.u8
+number: 8
+slug: unit-8
+title: Follow and tell
+question: Can you follow a line and tell its message?
+intro: Follow a surah with your finger and say its message.
+lessons:
+- qr-g02.u8.l29
+- qr-g02.u8.l30
+- qr-g02.u8.l31
+- qr-g02.u8.l32
+likely_error: Thinking following means knowing all words by heart.
+repair: Following is for learning, step by step.
+summary_points:
+- Follow from right to left.
+- 'Al-Fatihah: praise and guidance.'
+- 'Al-Falaq: keep us safe.'
+- 'Al-Nas: safety from whispers.'
+key_visual: is-g02-closed-quran
+handout:
+  title: My surah
+  task: Choose one surah and tell its message.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: qr-g02.u8.inv
+  title: Follow and tell
+  minutes: 10
+  brief: Follow one surah with a grown-up.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar chooses al-Falaq.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Choose
+      - id: i2
+        text: Follow
+      - id: i3
+        text: Tell
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Choose, follow, tell.
+      hint: Think how we start.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He tells Mum its message.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What is it?
+      options:
+      - id: a
+        text: Ask to be kept safe
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ask for food
+        feedback: The surah asks for safety.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the word refuge.
+  product: A message told.
+  self_check:
+  - I chose a surah.
+  - I followed it.
+  - I told its message.
+  paper: Draw a lamp, sky or path.
+checks:
+  a:
+    id: qr-g02.u8.ca
+    title: Check A
+    items:
+    - id: qr-g02.u8.ca.1
+      goal: qr-g02.u8.o1
+      kind: recall
+      rationale: Checks follow al-Fatihah with a finger.
+      type: choice
+      prompt: Which surah praises Allah and asks guidance?
+      options:
+      - id: a
+        text: al-Fatihah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: al-Nas
+        feedback: Al-Nas asks the Lord of people.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the straight path.
+    - id: qr-g02.u8.ca.2
+      goal: qr-g02.u8.o2
+      kind: meaning
+      rationale: Checks follow al-Falaq and say its message.
+      type: choice
+      prompt: Which surah asks the Lord of daybreak?
+      options:
+      - id: a
+        text: al-Falaq
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: al-Fatihah
+        feedback: Al-Fatihah praises Allah and asks guidance.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think what Falaq means.
+    - id: qr-g02.u8.ca.3
+      goal: qr-g02.u8.o3
+      kind: source
+      rationale: Checks follow al-Nas and say its message.
+      show: q:114:1
+      type: choice
+      prompt: Ask a grown-up. Whom do we ask?
+      options:
+      - id: a
+        text: Lord of people
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Lord of daybreak
+        feedback: That is how al-Falaq begins.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about al-Nas.
+    - id: qr-g02.u8.ca.4
+      goal: qr-g02.u8.o4
+      kind: apply
+      rationale: Checks follow one verse and tell the surah's message.
+      type: choice
+      prompt: You follow a line. Where do you start?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On the left
+        feedback: English starts there. Arabic starts right.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: It differs from English.
+    - id: qr-g02.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new surah. What helps you begin?
+      options:
+      - id: a
+        text: Follow it with a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say it fast alone
+        feedback: Go slowly with a grown-up.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Who can help you?
+  b:
+    id: qr-g02.u8.cb
+    title: Check B
+    items:
+    - id: qr-g02.u8.cb.1
+      goal: qr-g02.u8.o1
+      kind: recall
+      rationale: Checks follow al-Fatihah with a finger.
+      type: choice
+      prompt: Which surah speaks of a whisperer?
+      options:
+      - id: a
+        text: al-Nas
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: al-Fatihah
+        feedback: Al-Fatihah praises Allah and asks guidance.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of a quiet voice.
+    - id: qr-g02.u8.cb.2
+      goal: qr-g02.u8.o2
+      kind: meaning
+      rationale: Checks follow al-Falaq and say its message.
+      type: choice
+      prompt: Can you follow without knowing all by heart?
+      options:
+      - id: a
+        text: 'Yes'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: 'No'
+        feedback: You can follow while still learning.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Following is for learning.
+    - id: qr-g02.u8.cb.3
+      goal: qr-g02.u8.o3
+      kind: source
+      rationale: Checks follow al-Nas and say its message.
+      show: q:113:1
+      type: choice
+      prompt: Ask a grown-up. Whom do we ask?
+      options:
+      - id: a
+        text: The Lord of daybreak
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The Lord of people
+        feedback: That is how al-Nas begins.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about al-Falaq.
+    - id: qr-g02.u8.cb.4
+      goal: qr-g02.u8.o4
+      kind: apply
+      rationale: Checks follow one verse and tell the surah's message.
+      type: choice
+      prompt: What do you say after following al-Falaq?
+      options:
+      - id: a
+        text: Keep us safe
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Give us food
+        feedback: Listen for what it asks.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the word refuge.
+    - id: qr-g02.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend cannot read it yet. What helps?
+      options:
+      - id: a
+        text: Listen with a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Skip it for good
+        feedback: You can listen and try again.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Who can help them?
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json

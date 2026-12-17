@@ -9,7 +9,7 @@ import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
 import { build as esbuild } from "esbuild";
-import { SCHOOL, sha256, walk, writeFile, exists, stableJson } from "./lib/util.mjs";
+import { SCHOOL, sha256, nameHash, walk, writeFile, exists, stableJson } from "./lib/util.mjs";
 import { loadSite, LOCALES, RTL } from "./lib/load.mjs";
 import { checkSite, flatten } from "./lib/schema.mjs";
 import { makeUi } from "./lib/ui.mjs";
@@ -86,7 +86,7 @@ export async function buildSite(opts = {}) {
   if (sourcesFor && (target === "release" || !listed.some((c) => c.id === sourcesFor))) return { ok: false, stage: "check", errors: [`sourcesFor: "${sourcesFor}" is not a course of this preview`], warnings: [] };
 
   // 3. Data files the browser scripts read: interface dictionaries, search index, course outline.
-  const hashed = (name, ext, data) => { const file = `assets/${name}.${sha256(data).slice(0, 10)}.${ext}`; emit(file, data); return `/${file}`; };
+  const hashed = (name, ext, data) => { const file = `assets/${name}.${nameHash(sha256(data))}.${ext}`; emit(file, data); return `/${file}`; };
   const en = shipped(flatten(site.i18n.en));
   const dicts = {};
   // A menu language no native speaker has approved is labelled as such, or left out of a release
@@ -138,7 +138,7 @@ export async function buildSite(opts = {}) {
         if (!exists(src)) throw new Error(`Picture "${id}" has no file in assets/art/`);
         const data = readFileSync(src), size = webpSize(data);
         if (!size) throw new Error(`Picture "${id}" is not a WebP file`);
-        const file = `assets/art/${a.file.replace(/\.webp$/i, "")}.${sha256(data).slice(0, 10)}.webp`;
+        const file = `assets/art/${a.file.replace(/\.webp$/i, "")}.${nameHash(sha256(data))}.webp`;
         if (!emitted.has(file)) emit(file, data); // two register entries may name one file
         pic = { src: `/${file}`, width: size.width, height: size.height };
       }

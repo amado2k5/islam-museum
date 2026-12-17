@@ -1,0 +1,177 @@
+id: qr-g02.u8.l30
+unit: qr-g02.u8
+number: 30
+slug: follow-falaq
+title: Follow al-Falaq
+question: Can you follow al-Falaq?
+outcome:
+  id: qr-g02.u8.o2
+  can: follow al-Falaq and say its message
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:113:1-5
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What do we ask in al-Falaq?
+    options:
+    - id: a
+      text: To be kept safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: To get a sunny day
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-five-verses
+  - type: story
+    text: 'Now follow al-Falaq.
+
+
+      It has five verses.
+
+
+      Start at verse one.
+
+
+      Move your finger right to left.
+
+
+      A grown-up recites slowly.
+
+
+      At the end say the message.
+
+
+      Ask Allah to keep us safe.
+
+
+      Lina follows each verse.
+
+
+      She says the message aloud.
+
+
+      Well done.
+
+
+      If you get lost, that is fine.
+
+
+      Find the number and start again.
+
+
+      You do not need to rush.
+
+
+      Ask a grown-up to read it again.'
+  - type: figure
+    asset: qr-g02-morning-strip
+  - type: figure
+    asset: qr-g02-arrow-right-left
+  - type: source
+    ref: q:113:1-5
+    teach_heading: In plain words
+    teach: All five verses. Start below the opening words.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina follows.
+    moves:
+    - label: Follow
+      text: Five verses.
+    - label: Tell
+      text: Ask Allah to keep us safe.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Start at verse one
+    - id: i2
+      text: Follow to verse five
+    - id: i3
+      text: Say the message
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Start, follow, tell.
+    hint: What do you do before following?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is the message?
+    options:
+    - id: a
+      text: Ask Allah to keep us safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Give us a sunny day
+      feedback: It asks for safety from harm.
+    - id: c
+      text: Give us a good sleep
+      feedback: It asks for safety from harm.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
+    retry:
+      prompt: After following, what do you do?
+      options:
+      - id: a
+        text: Say the message
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Start something else
+        feedback: First tell the message.
+      - id: c
+        text: Run off
+        feedback: First tell the message.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the message of al-Falaq.
+recall:
+- id: qr-g02.u8.l30.r1
+  q: How many verses?
+  a: Five.
+- id: qr-g02.u8.l30.r2
+  q: Say its message.
+  a: Ask Allah to keep us safe.
+paper:
+  title: Falaq picture
+  text: Draw a morning sky.
+adult_note: Ask your child for the message.

@@ -1,0 +1,279 @@
+id: ar-g03.u5
+number: 5
+slug: unit-5
+title: Hello and thank you
+question: Which words help us be polite?
+intro: You learn a greeting and its reply. You learn thank you, please, yes and no.
+lessons:
+- ar-g03.u5.l17
+- ar-g03.u5.l18
+- ar-g03.u5.l19
+- ar-g03.u5.l20
+likely_error: Thinking greetings are only for adults.
+repair: A greeting is for anyone. A child can greet too.
+summary_points:
+- '{w:salam} greets.'
+- '{w:salam-reply} replies.'
+- '{w:shukran} means thank you.'
+- 'Please: {w:fadlak} to a boy, {w:fadlik} to a girl.'
+- '{w:naam} means yes, and {w:la} means no.'
+key_visual: ar-g03-u5-greet
+handout:
+  title: My polite words
+  task: Write the greeting, the reply and thank you. Draw a picture for each.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g03.u5.inv
+  title: Four polite word cards
+  minutes: 15
+  brief: Make four cards of polite words. Each card shows the word and a small drawing.
+  steps:
+  - id: plan
+    title: Choose the words
+    minutes: 5
+    blocks:
+    - type: text
+      text: 'Pick four words or phrases from this unit. Greeting or reply: {w:salam} or {w:salam-reply}. Thanks: {w:shukran}. Please: {w:fadlak} or {w:fadlik}. Yes or no: {w:naam} or {w:la}.'
+    - type: choice
+      id: pick
+      evidence: guided
+      prompt: Which card fits when someone helps you?
+      options:
+      - id: s
+        text: '{w:shukran}'
+        correct: true
+        feedback: Yes. It means thank you.
+      - id: n
+        text: '{w:la}'
+        feedback: That means no.
+      - id: g
+        text: '{w:salam}'
+        feedback: That is a greeting.
+      unsure: Which word do you say after help?
+      hint: Think of thanks.
+  - id: make
+    title: Make the cards
+    minutes: 7
+    blocks:
+    - type: text
+      text: Fold paper into four parts, or use scraps. Write one card on each. Draw a small picture.
+    - type: text
+      text: Ask a grown-up or teacher to say each word with you.
+  product: Four polite word cards.
+  self_check:
+  - Each card has one word or phrase.
+  - Each card has a drawing.
+  - I can say what each word means.
+  paper: Draw four boxes. Write one word or phrase in each. Draw beside it.
+checks:
+  a:
+    id: ar-g03.u5.ca
+    title: Check A
+    items:
+    - id: ar-g03.u5.ca.1
+      goal: ar-g03.u5.o1
+      kind: recall
+      rationale: The reply from lesson 17.
+      type: choice
+      prompt: Which words answer {w:salam}?
+      options:
+      - id: a
+        text: '{w:salam-reply}'
+        correct: true
+        feedback: Yes. That is the reply.
+      - id: b
+        text: '{w:shukran}'
+        feedback: That means thank you.
+      - id: c
+        text: '{w:la}'
+        feedback: That means no.
+      unsure: Which words come back?
+      hint: The reply gives the good wish back.
+    - id: ar-g03.u5.ca.2
+      goal: ar-g03.u5.o4
+      kind: meaning
+      rationale: The meaning of the word for yes.
+      type: choice
+      prompt: What does {w:naam} mean?
+      options:
+      - id: a
+        text: Yes.
+        correct: true
+        feedback: Yes. It agrees.
+      - id: b
+        text: No.
+        feedback: The word for no is a different word.
+      - id: c
+        text: Thank you.
+        feedback: Thank you has its own word.
+      unsure: Think of an answer to a question.
+      hint: It agrees.
+    - id: ar-g03.u5.ca.3
+      goal: ar-g03.u5.o2
+      kind: source
+      rationale: A verse about giving thanks, linked to thank you.
+      show: q:2:152
+      type: choice
+      prompt: "You need not read the Arabic. The verse uses a different word about giving thanks. In everyday talk, which word means thank you?"
+      options:
+      - id: a
+        text: "{w:shukran}"
+        correct: true
+        feedback: "Yes. Shukran means thank you."
+      - id: b
+        text: "{w:naam}"
+        feedback: "That means yes."
+      - id: c
+        text: "{w:fadlak}"
+        feedback: "That means please, to a boy."
+      unsure: "Which word do you say after help?"
+      hint: "Think of the story with the basket."
+    - id: ar-g03.u5.ca.4
+      goal: ar-g03.u5.o3
+      kind: apply
+      rationale: Please to a girl.
+      type: choice
+      prompt: Sami asks Lina for a crayon. Which please?
+      options:
+      - id: a
+        text: '{w:fadlik}'
+        correct: true
+        feedback: Yes. Lina is a girl.
+      - id: b
+        text: '{w:fadlak}'
+        feedback: That is for a boy.
+      - id: c
+        text: '{w:naam}'
+        feedback: That means yes.
+      unsure: Who is listening?
+      hint: Think about who hears it.
+    - id: ar-g03.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Yes and no used for a new question.
+      type: sort
+      prompt: The cup has no water. Which answer is true?
+      categories:
+      - id: y
+        label: naʿam, yes
+      - id: n
+        label: laa, no
+      items:
+      - id: s1
+        text: Is the cup empty?
+        category: y
+        feedback: It has nothing in it.
+      - id: s2
+        text: Is the cup full?
+        category: n
+        feedback: It is not full.
+      - id: s3
+        text: Is there water in it?
+        category: n
+        feedback: Empty means no water.
+      hint: Picture an empty cup.
+  b:
+    id: ar-g03.u5.cb
+    title: Check B
+    items:
+    - id: ar-g03.u5.cb.1
+      goal: ar-g03.u5.o2
+      kind: recall
+      rationale: The word for thank you.
+      type: choice
+      prompt: Which word do you say after a kind help?
+      options:
+      - id: a
+        text: '{w:shukran}'
+        correct: true
+        feedback: Yes. It thanks someone.
+      - id: b
+        text: '{w:la}'
+        feedback: That word means no.
+      - id: c
+        text: '{w:naam}'
+        feedback: That word means yes.
+      unsure: Think about being glad.
+      hint: It is a thank you.
+    - id: ar-g03.u5.cb.2
+      goal: ar-g03.u5.o4
+      kind: meaning
+      rationale: The meaning of la.
+      type: choice
+      prompt: What does {w:la} mean?
+      options:
+      - id: a
+        text: No.
+        correct: true
+        feedback: Yes. It is a short no.
+      - id: b
+        text: Yes.
+        feedback: Yes is naʿam.
+      - id: c
+        text: Thank you.
+        feedback: Thank you is shukran.
+      unsure: Is it a yes or a no?
+      hint: It is very short.
+    - id: ar-g03.u5.cb.3
+      goal: ar-g03.u5.o1
+      kind: source
+      rationale: A verse with the word Peace, linked to greeting.
+      show: q:97:5
+      type: choice
+      prompt: "You need not read the Arabic. The verse speaks of peace. Our greeting uses the same idea. Which phrase wishes peace?"
+      options:
+      - id: a
+        text: "{w:salam}"
+        correct: true
+        feedback: "Yes. This greeting wishes peace."
+      - id: b
+        text: "{w:shukran}"
+        feedback: "That means thank you."
+      - id: c
+        text: "{w:fadlak}"
+        feedback: "That means please, to a boy."
+      unsure: "Which phrase do people say on meeting?"
+      hint: "Think of the two front doors."
+    - id: ar-g03.u5.cb.4
+      goal: ar-g03.u5.o3
+      kind: apply
+      rationale: Please to a boy.
+      type: choice
+      prompt: Lina asks Sami for a ruler. Which please?
+      options:
+      - id: a
+        text: '{w:fadlak}'
+        correct: true
+        feedback: Yes. Sami is a boy.
+      - id: b
+        text: '{w:fadlik}'
+        feedback: That is for a girl.
+      - id: c
+        text: '{w:la}'
+        feedback: That means no.
+      unsure: Who is listening?
+      hint: Think about who hears it.
+    - id: ar-g03.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A polite exchange in a new setting.
+      type: order
+      prompt: A friend brings Lina a chair. Put the talk in order.
+      items:
+      - id: g
+        text: Lina says the greeting.
+      - id: r
+        text: The friend replies.
+      - id: h
+        text: The friend gives the chair.
+      - id: t
+        text: Lina says thank you.
+      orders:
+      - - g
+        - r
+        - h
+        - t
+      why: Greet, reply, help, then thank.
+      hint: Thanks come after the help.
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }

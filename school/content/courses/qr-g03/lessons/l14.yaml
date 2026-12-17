@@ -1,0 +1,164 @@
+id: qr-g03.u4.l14
+unit: qr-g03.u4
+number: 14
+slug: who-the-gift-was-for
+title: A gift with a receiver
+question: Who was the gift for?
+outcome:
+  id: qr-g03.u4.o2
+  can: say that the gift of al-Kawthar was for Prophet Muhammad
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: gift
+  term: gift
+  plain: something good given freely to someone
+adult_note: 'Who is addressed, and what We means, are the usual Sunni understanding. Pickthall does not say it. No scholar has checked this lesson.'
+sources:
+- q:108:1
+steps:
+- id: open
+  title: A parcel at the door
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      A small parcel wrapped in string waits on a doorstep. Ali sees it and asks who it is for. A gift always goes to someone. Then he thinks about the gift in al-Kawthar.
+  - type: figure
+    asset: is-g03-letters-parcel
+    caption: A parcel waiting on a doorstep.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What question does Ali ask about a gift?
+    options:
+    - id: who
+      text: Who is it for?
+      correct: true
+      feedback: Yes. A gift goes to someone.
+    - id: cost
+      text: What is inside it?
+      feedback: He may wonder that. The story asks who gets it.
+    - id: colour
+      text: When will it be opened?
+      feedback: The story says he asks who it is for.
+    unsure: Read the story again.
+    hint: It is a question about a person.
+- id: read
+  title: Read about the gift
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *gift* is something good given freely to someone. Al-Kawthar is about a gift.
+
+      The verse speaks to one person. Muslims understand that person is Prophet Muhammad. Muslims understand that Allah is speaking, using We.
+
+      Allah is one. Here We shows His greatness. It does not mean more than one God.
+  - type: gloss
+    term: gift
+  - type: source
+    ref: q:108:1
+    teach_heading: Look for the you
+    teach: |
+      The verse says We have given you Abundance. In this old English, thee means you. It speaks to Prophet Muhammad.
+  - type: words
+    title: The giving word
+    entries:
+    - atayna
+  - type: text
+    text: |
+      The word a'taynaka means We have given you.
+  - type: text
+    text: |
+      A gift is different from a trade. Nobody has to pay for a gift. Read the verse again. Find the word thee. It means you. Then say in your words who received the gift.
+  - type: example
+    title: Watch how
+    setup: Hamza reads the verse and asks who you means.
+    moves:
+    - label: What he finds
+      text: The verse speaks to one person.
+    - label: What he learns
+      text: Muslims understand it is Prophet Muhammad.
+- id: picture
+  title: Follow the gift
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows the gift on its way.
+  - type: figure
+    asset: qr-g03-u4-gift-path
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who does the strip say the gift goes to?
+    options:
+    - id: pm
+      text: Prophet Muhammad
+      correct: true
+      feedback: Yes. The last card names him.
+    - id: ali
+      text: Whoever reads the verse
+      feedback: A reader says the words. Read the last card.
+    - id: nobody
+      text: Everyone in the same way
+      feedback: This verse speaks to one person.
+    unsure: Read the last card.
+    hint: It is where the arrows end.
+- id: try
+  title: Answer a friend
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Nida asks who al-Kawthar was given to. What can you say?
+    options:
+    - id: pm
+      text: Muslims understand it was Prophet Muhammad.
+      correct: true
+      feedback: Yes. The verse speaks to him.
+    - id: all
+      text: It was given to whoever reads it aloud.
+      feedback: A reader says the words. The verse speaks to Prophet Muhammad.
+    - id: me
+      text: It was given to every person alike.
+      feedback: The verse speaks to one person.
+    reason:
+      prompt: What in the verse helps?
+      options:
+      - id: you
+        text: It says We have given you.
+        correct: true
+        feedback: Yes. It speaks to one person.
+      - id: num
+        text: It has the number 1.
+        feedback: The number shows the verse. It does not show who.
+    unsure: Think about who the verse speaks to.
+    hint: Look at the last card on the strip.
+    retry:
+      prompt: In verse 1, who gave the Abundance, as Muslims understand it?
+      options:
+      - id: a
+        text: Allah
+        correct: true
+        feedback: Yes. Muslims understand We means Allah here.
+      - id: b
+        text: Prophet Muhammad
+        feedback: He is the one who received it.
+      - id: c
+        text: The reciter
+        feedback: A reciter reads the words. They did not give the gift.
+recall:
+- id: qr-g03.u4.l14.r1
+  q: Who was the gift for?
+  a: Prophet Muhammad.
+- id: qr-g03.u4.l14.r2
+  q: What was the gift?
+  a: Abundance, much good.
+paper:
+  title: Gift label
+  text: |
+    Draw a gift box with a label. Write the name of the gift inside. Write who it was for.

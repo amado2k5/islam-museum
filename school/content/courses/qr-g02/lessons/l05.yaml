@@ -1,0 +1,199 @@
+id: qr-g02.u2.l5
+unit: qr-g02.u2
+number: 5
+slug: boat-letters
+title: Little boats
+question: Which letters look like little boats?
+outcome:
+  id: qr-g02.u2.o1
+  can: sort ba, ta, tha by their dots
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:1:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: figure
+    asset: qr-g02-family-boats
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at these boats. What makes them different?
+    options:
+    - id: a
+      text: The dots
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The ink colour
+      feedback: Colour does not name a letter.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Look closely at each boat.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-family-boats
+  - type: story
+    text: 'Some letters share a shape.
+
+
+      Ba, ta and tha look like boats.
+
+
+      Their dots tell them apart.
+
+
+      Ba has one dot under.
+
+
+      Ta has two dots above.
+
+
+      Tha has three dots above.
+
+
+      These shapes are for letters on their own.
+
+
+      Inside a word, shapes can change.
+
+
+      Lina points to the dots.
+
+
+      Look at the boat shape first.
+
+
+      Then look above and below it.
+
+
+      Count the dots with one finger.
+
+
+      Say the name of the letter.'
+  - type: figure
+    asset: qr-g02-forms-ba
+  - type: figure
+    asset: qr-g02-dot-counts
+  - type: words
+    title: Words to see
+    entries:
+    - ba
+    - ta
+    - tha
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: Word one starts with ba. A grown-up can point.
+  - type: example
+    title: Watch how
+    setup: Watch how to sort.
+    moves:
+    - label: Look
+      text: At the shape.
+    - label: Count
+      text: The dots.
+    - label: Say
+      text: The name.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort by dots.
+    categories:
+    - id: under
+      label: Dot under
+    - id: above
+      label: Dots above
+    items:
+    - id: i1
+      text: ba
+      category: under
+      feedback: Yes. One under.
+      picture: qr-g02-letter-ba
+    - id: i2
+      text: ta
+      category: above
+      feedback: Yes. Two above.
+      picture: qr-g02-letter-ta
+    - id: i3
+      text: tha
+      category: above
+      feedback: Yes. Three above.
+      picture: qr-g02-letter-tha
+    hint: Look over and under each boat.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which of these boats has one dot under?
+    options:
+    - id: a
+      text: ba
+      picture: qr-g02-letter-ba
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: ta
+      picture: qr-g02-letter-ta
+      feedback: 'That is ta: two dots above.'
+    - id: c
+      text: tha
+      picture: qr-g02-letter-tha
+      feedback: 'That is tha: three dots above.'
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Count the dots on each one.
+    retry:
+      prompt: Which of these boats has three dots above?
+      options:
+      - id: a
+        text: tha
+        picture: qr-g02-letter-tha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ba
+        picture: qr-g02-letter-ba
+        feedback: 'That is ba: one dot under.'
+      - id: c
+        text: ta
+        picture: qr-g02-letter-ta
+        feedback: 'That is ta: two dots above.'
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to ba, ta and tha.
+recall:
+- id: qr-g02.u2.l5.r1
+  q: Which letter has a dot under?
+  a: ba.
+- id: qr-g02.u2.l5.r2
+  q: How many dots has ta?
+  a: Two.
+paper:
+  title: Dot boats
+  text: Draw three boats with 1, 2 and 3 dots.
+adult_note: Say each letter name. A reciter can say each sound.

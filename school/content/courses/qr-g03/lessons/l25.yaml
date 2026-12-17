@@ -1,0 +1,160 @@
+id: qr-g03.u7.l25
+unit: qr-g03.u7
+number: 25
+slug: what-does-the-surah-warn-about
+title: A plain warning
+question: What does the surah warn about?
+outcome:
+  id: qr-g03.u7.o1
+  can: say that the surah warns about neglecting prayer and praying for show
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: show
+  term: for show
+  plain: done so people will think highly of you, not for Allah
+- id: heedless
+  term: heedless
+  plain: not caring about something, so you leave it aside
+sources:
+- q:107:4-6
+steps:
+- id: open
+  title: Before the prayer
+  minutes: 2
+  blocks:
+  - type: story
+    text: A folded prayer mat waits on the floor. Kamal's uncle unrolls it gently. "Prayer is for Allah," he says. Kamal asks, "What if someone prays so others will clap?" His uncle reads a short part of al-Ma'un. It speaks about that very thing.
+  - type: figure
+    asset: is-g03-prayer-mat
+    caption: A folded prayer mat.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the verses say about praying just to be seen?
+    options:
+    - id: warn
+      text: That it is not a good aim.
+      correct: true
+      feedback: Yes. The surah warns about praying for show.
+    - id: best
+      text: That it is the best way.
+      feedback: His uncle said prayer is for Allah.
+    - id: none
+      text: That prayer does not matter.
+      feedback: The surah cares about how people pray.
+    unsure: Who did his uncle say prayer is for?
+    hint: Think about the word just.
+- id: read
+  title: Read verses 4 to 6
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      These verses are a warning. It is about some people who pray, not all who pray. They are *heedless* of their prayer. They also want to be seen. To do something *for show* is to want people to think highly of you.
+
+      The old word woe tells us this is a serious warning. A wandering thought while you are learning is not what this lesson is about.
+
+      We cannot see into hearts. Being seen while doing good does not make it wrong. You can pause and talk with a grown-up you trust.
+  - type: source
+    ref: q:107:4-6
+    teach_heading: What the verse says
+    teach: These verses warn people who pray but are heedless of their prayer. They want to be seen.
+  - type: gloss
+    term: show
+  - type: gloss
+    term: heedless
+  - type: words
+    title: Words from the surah
+    entries:
+    - musallin
+    - sahun
+    - yuraun
+  - type: example
+    title: Watch how
+    setup: Rana hears two story children say their aim.
+    moves:
+    - label: First
+      text: I pray so people will praise me.
+    - label: Second
+      text: I pray to turn to Allah.
+    - label: Rana
+      text: The first aim is for show.
+- id: picture
+  title: Two aims
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show two aims. Only one is what prayer is for.
+  - type: figure
+    asset: qr-g03-u7-show
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What does the surah warn about?
+    options:
+    - id: show
+      text: Praying only for show.
+      correct: true
+      feedback: Yes. It warns about wanting to be seen.
+    - id: quiet
+      text: Praying in a quiet room.
+      feedback: A quiet room is fine. Look at the second card.
+    - id: short
+      text: Praying with a short surah.
+      feedback: The surah does not warn about short surahs.
+    unsure: Which card is about being looked at?
+    hint: Think about wanting praise.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which story child says a sincere aim?
+    options:
+    - id: own
+      text: Sami says he prays to turn to Allah.
+      correct: true
+      feedback: Yes. His words tell us his aim.
+    - id: judge
+      text: Lea says she prays to look better than others.
+      feedback: That aim is about people looking.
+    - id: loud
+      text: Adam says he prays so all will praise him.
+      feedback: Wanting praise is what the surah warns about.
+    unsure: What did each child say?
+    hint: Listen for an aim that is not praise.
+    reason:
+      prompt: How do we know his aim here?
+      options:
+      - id: cannot
+        text: He told us in the story.
+        correct: true
+        feedback: Yes. Without that, we could not know.
+      - id: easy
+        text: He looks like a good boy.
+        feedback: Looks do not show an aim.
+    retry:
+      prompt: A classmate prays where others can see. What can you know?
+      options:
+      - id: self
+        text: Only that they pray. Their aim is hidden.
+        correct: true
+        feedback: Yes. Being seen does not make it wrong.
+      - id: tell
+        text: That they are showing off.
+        feedback: We cannot know that. It could hurt them.
+adult_note: The warning returns in the unit checks and Unit 8. Do not use it to judge the child or anyone. A child should tell you if anyone behaves in a way that hurts or worries them.
+recall:
+- id: qr-g03.u7.l25.r1
+  q: What does the surah warn about?
+  a: Neglecting prayer, and praying only for show.
+- id: qr-g03.u7.l25.r2
+  q: Can we tell who prays for show?
+  a: No. We cannot see their aim.
+paper:
+  title: My aim
+  text: Draw a small heart. Write beside it one good aim for prayer.

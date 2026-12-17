@@ -1,0 +1,173 @@
+id: qr-g02.u5.l17
+unit: qr-g02.u5
+number: 17
+slug: darkness-comes
+title: When it gets dark
+question: Does al-Falaq name the night?
+outcome:
+  id: qr-g02.u5.o1
+  can: say the verse names the darkness coming
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:113:3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: At night the sky turns dark. Is that normal?
+    options:
+    - id: a
+      text: Yes, it is normal
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: No, it is strange
+      feedback: Night comes every day.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about every evening.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-night
+  - type: story
+    text: 'Night is normal.
+
+
+      It comes every day.
+
+
+      Verse three is about darkness coming.
+
+
+      It asks safety from harm in the dark.
+
+
+      It is okay to feel worried.
+
+
+      You can call a grown-up you trust.
+
+
+      Sami sees the sky get dark.
+
+
+      He switches on a small lamp.
+
+
+      He asks Allah for safety.
+
+
+      Then he goes to sleep.
+
+
+      Morning will come.'
+  - type: figure
+    asset: is-g02-lamp
+  - type: figure
+    asset: is-g02-bed
+  - type: verse
+    ref: q:113:3
+    numbered: true
+    teach: This verse names darkness when it comes.
+  - type: example
+    title: Watch how
+    setup: Watch Sami at bedtime.
+    moves:
+    - label: Lamp
+      text: A small lamp.
+    - label: Ask
+      text: Please keep me safe.
+    - label: Sleep
+      text: Eyes close.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put Sami's evening in order.
+    items:
+    - id: i1
+      text: The sky gets dark
+    - id: i2
+      text: Sami's lamp goes on
+    - id: i3
+      text: Sami goes to sleep
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Sky, lamp, sleep.
+    hint: Think of Sami's story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Verse three asks safety from what?
+    options:
+    - id: a
+      text: Harm when darkness comes
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Harm from morning light
+      feedback: Verse three speaks of darkness.
+    - id: c
+      text: Harm from a midday sun
+      feedback: Verse three speaks of darkness.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about verse three.
+    retry:
+      prompt: It is dark and you feel unsure. What helps?
+      options:
+      - id: a
+        text: Ask Allah and call a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it to yourself
+        feedback: A grown-up you trust can help.
+      - id: c
+        text: Wait alone by the door
+        feedback: Call a grown-up you trust.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Please keep me safe tonight."
+  - type: safety
+    title: Stay safe
+    text: If you wake and feel unsafe, call a grown-up you trust.
+recall:
+- id: qr-g02.u5.l17.r1
+  q: Is night a bad thing?
+  a: No. Night is normal.
+- id: qr-g02.u5.l17.r2
+  q: What helps at night?
+  a: Ask Allah and a grown-up.
+paper:
+  title: Night lamp
+  text: Draw a lamp and a bed.
+adult_note: Offer calm words at bedtime.

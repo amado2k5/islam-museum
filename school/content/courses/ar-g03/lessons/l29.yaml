@@ -1,0 +1,158 @@
+id: ar-g03.u8.l29
+unit: ar-g03.u8
+number: 29
+slug: line-one
+title: By the open door
+question: What goes in line one?
+outcome:
+  id: ar-g03.u8.o1
+  can: use the greeting as line one of an introduction
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: introduction
+  term: introduction
+  plain: a short way to say who you are
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: Shoes are lined up beside an open door. Sami walks in to a new class. He wants to tell them who he is. He is nervous, but he has a plan.
+  - type: figure
+    asset: is-g03-shoes-door
+    caption: Shoes beside an open door.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Sami say first?
+    options:
+    - id: greet
+      text: A greeting.
+      correct: true
+      feedback: Yes. Say hello before you say more.
+    - id: bye
+      text: Goodbye.
+      feedback: Goodbye comes when you leave.
+    - id: 'yes'
+      text: Only the word yes.
+      feedback: Yes answers a question. No one has asked one yet.
+    unsure: What do you say when you come in?
+    hint: Think about how a meeting begins.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      An *introduction* is a short way to say who you are. Ours has two lines. Line one is a greeting. Line two says your made-up name.
+
+      Sami starts with {w:salam}. That is line one. The others can say {w:salam-reply}. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Line one
+    entries:
+    - salam
+    - salam-reply
+  - type: gloss
+    term: introduction
+  - type: example
+    title: Watch how
+    setup: Sami comes into class.
+    moves:
+    - label: Line one
+      text: '{w:salam}'
+    - label: The class
+      text: '{w:salam-reply}'
+    - label: Next
+      text: Now Sami can say line two.
+  - type: text
+    text: The names in this course are made up. You never need to use your own name. A grown-up or teacher can help you practise line one. You can also wave or smile when you greet. You may also write the greeting or show the card. If you forget a word, look at your card and try again. A short start is a good start. Try it with your helper.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows the two lines in order.
+  - type: figure
+    asset: ar-g03-u8-line-one
+    caption: Greet first. Say a name second.
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the introduction in order.
+    items:
+    - id: in
+      text: Sami walks in.
+    - id: one
+      text: He says the greeting.
+    - id: two
+      text: He says ana and a name.
+    orders:
+    - - in
+      - one
+      - two
+    why: He comes in, greets and then says his name.
+    hint: Look at the two cards in the picture.
+    unsure: Which line comes before the name?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina joins a reading club. What is her line one?
+    options:
+    - id: s
+      text: '{w:salam}'
+      correct: true
+      feedback: Yes. A greeting opens the introduction.
+    - id: a
+      text: '{w:shukran}'
+      feedback: That means thank you. It can come later.
+    - id: n
+      text: '{w:la}'
+      feedback: That means no.
+    unsure: What opens a meeting?
+    hint: Line one is a greeting.
+    reason:
+      prompt: Why greet first?
+      options:
+      - id: open
+        text: A greeting opens the talk.
+        correct: true
+        feedback: Yes. It says hello before the name.
+      - id: long
+        text: It is the longest word.
+        feedback: Length does not decide the order.
+    retry:
+      prompt: A boy made up for the story, Zayd, joins a team. What is his line one?
+      options:
+      - id: s
+        text: '{w:salam}'
+        correct: true
+        feedback: Yes. Greet first.
+      - id: a
+        text: '{w:ana}'
+        feedback: That starts line two. What comes before it?
+      - id: y
+        text: '{w:naam}'
+        feedback: That means yes.
+recall:
+- id: ar-g03.u8.l29.r1
+  q: What goes in line one?
+  a: The greeting.
+- id: ar-g03.u8.l29.r2
+  q: Which words greet?
+  a: '{w:salam}'
+paper:
+  title: Line one
+  text: Draw a door. Write as-salaamu ʿalaykum above it. You may copy the Arabic.

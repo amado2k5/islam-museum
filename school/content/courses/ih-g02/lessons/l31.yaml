@@ -1,0 +1,177 @@
+id: ih-g02.u8.l31
+unit: ih-g02.u8
+number: 31
+slug: madinah-event
+title: What happened in Madinah?
+question: What happened in Madinah?
+outcome:
+  id: ih-g02.u8.o3
+  can: say one thing that happened in Madinah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:museum-hijra-ihg02
+- h:bukhari-3932-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which of these happened at the end of the journey?
+    options:
+    - id: a
+      text: People came to greet him.
+      correct: true
+      feedback: Yes. That was in Madinah.
+    - id: b
+      text: He waited three nights.
+      feedback: That was in the cave.
+    unsure: That is fine. Hear the story again.
+    hint: Think what happened when he arrived.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-madinah
+  - type: story
+    text: 'The travellers reached Madinah.
+
+
+      People came to greet Prophet Muhammad.
+
+
+      He stayed for a while in Abu Ayyub''s house.
+
+
+      A mosque was built in the town.
+
+
+      Muslims could pray together there.
+
+
+      Now a made-up story of today.
+
+
+      Omar matches a card to Madinah.
+
+
+      He picks a card with date palms.
+
+
+      He says, "Madinah."
+
+
+      Grandpa smiles at him.
+
+
+      Omar tells Grandpa why he chose it.
+
+
+      He says the town had palms in the story.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar matches today.
+    moves:
+    - label: Card
+      text: A card with palms.
+    - label: Place
+      text: He says, "Madinah."
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-hijra-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3932-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match each thing to its place.
+    categories:
+    - id: mad
+      label: Madinah
+    - id: before
+      label: Before Madinah
+    items:
+    - id: i1
+      text: People greet him
+      category: mad
+      feedback: Yes. In Madinah.
+    - id: i2
+      text: Waiting in the cave
+      category: before
+      feedback: Yes. On the way.
+    - id: i3
+      text: Building a mosque
+      category: mad
+      feedback: Yes. In Madinah.
+    hint: Think if it was after they arrived.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where did the travellers stay for a while at the end?
+    options:
+    - id: a
+      text: In a house in Madinah.
+      correct: true
+      feedback: Yes. Abu Ayyub's house.
+    - id: b
+      text: On a ship at sea.
+      feedback: The last stop was in Madinah.
+    unsure: That is fine. Hear the story again.
+    hint: Think of who had him stay.
+    retry:
+      prompt: Where was the mosque built after this journey?
+      options:
+      - id: a
+        text: In Madinah.
+        correct: true
+        feedback: Yes. In the town.
+      - id: b
+        text: In the cave.
+        feedback: The cave was on the way.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one thing from Madinah.
+  - type: figure
+    asset: ih-g02-palm-trees
+    caption: Palms like these grow in many places.
+  - type: figure
+    asset: ih-g02-map-madinah
+recall:
+- id: ih-g02.u8.l31.r1
+  q: Where was the mosque built?
+  a: In Madinah.
+- id: ih-g02.u8.l31.r2
+  q: Who had him stay?
+  a: Abu Ayyub.
+paper:
+  title: Madinah card
+  text: Draw a palm and a mosque door.
+adult_note: Ask your child to say one thing about Madinah.

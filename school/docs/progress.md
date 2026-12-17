@@ -271,6 +271,13 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 - `hd-g04` **released in the repository** on its AI review; `reviews/hd-g04/`, `docs/evidence/2026-12-16/checks-hd-g04.md`. Next: `ih-g04` (in review), `qr-g04`, `ar-g04`.
 
 **Grade 3, Hadith (`hd-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/hd-g03/`). No teacher or scholar has reviewed it and no child has tried it. Not deployed.
+
+## Grade 5, `hd-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Hadith 5: 32 lessons, AI-made pictures and SVG diagrams; reviewed by ChatGPT and Gemini (whole PDF, then a
+confirmation pass), signed off by an AI. No teacher or scholar has reviewed it and no child has tried it. For a
+person to look at: the wording about mercy and the report of al-Bukhari 5998, and Qur'an 39:53 applied to the
+warning, which is the course's own reading. Next: `ih-g05`.
 - Grade 2, 17 December 2026: Hadith 2 (`hd-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 311 pages); `reviews/hd-g02/`. 95 findings: 84 fixed, 5 rejected with reasons, 6 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Islamic History (`ih-g02`).
 
 **Grade 3, Islamic History (`ih-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/ih-g03/`); ChatGPT did not check the revised copy. No teacher or scholar has reviewed it and no child has tried it. Not deployed.
@@ -282,6 +289,15 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 ## Grade 4, ih-g04 released, 17 December 2026
 
 - `ih-g04` **released in the repository** on its AI review; `reviews/ih-g04/`, `docs/evidence/2026-12-16/checks-ih-g04.md`. Next: `qr-g04` (drafted), `ar-g04`.
+
+**Grade 3, Qur'an (`qr-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/qr-g03/`); neither checked the revised copy. No teacher, reciter or scholar has reviewed it and no child has tried it. Not deployed.
+- Grade 2, 17 December 2026: Islamic History 2 (`ih-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 302 pages); `reviews/ih-g02/`. 140 findings and notes: 132 fixed, 7 rejected with reasons, 1 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Qur'an (`qr-g02`).
+
+
+**Grade 3, Arabic (`ar-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/ar-g03/`); neither checked the revised copy. No Arabic teacher has checked it and no child has tried it. Not deployed. With this all five Grade 3 courses are released in the repository.
+
+**Grade 3, closing notes, 17 December 2026.** All five Grade 3 courses are released in the repository (not deployed). The Latin spelling rule chosen for `ar-g03` while settling its reviews: long vowels doubled (aa, ii, uu), ʿ for ayn, ʾ for hamza inside or at the end of a word, no dotted letters; an Arabic teacher should confirm it. Diagrams redrawn after the AI reviews say in the picture register that the new version was not reviewed. Open for a person: Arabic forms and spellings (`ar-g03`); tafsir-level wording in `qr-g03` (yatim, "We", al-Kawthar's river report) and the huwa note in `ar-g03.u4`; the reports summarised in `hd-g03` and `ih-g03`; and a trial with children for reading level and lesson length.
+- Grade 2, 17 December 2026: Qur'an 2 (`qr-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 312 pages; Gemini after being given its last ten pages as a second file); `reviews/qr-g02/`. 99 findings: 78 fixed, 14 rejected with reasons, 7 low ones deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Arabic (`ar-g02`).
 
 ## Grade 4, qr-g04 released, 17 December 2026
 

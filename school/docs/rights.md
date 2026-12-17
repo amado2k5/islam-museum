@@ -314,6 +314,15 @@ exist); and that no picture resembles another person's work. This is not legal a
 
 - 14 pictures made with ChatGPT on 16 and 17 December 2026 (WebP, `assets/register.d/ih-g04-pics.yaml`, each with its exact prompt and who looked at it), plus pictures shared with other Grade 4 courses, and 32 SVG drawings written as code. Terms of the tool as recorded under D43. No person, writing or real named place.
 - Reports from the two Sahihs, numbers checked in the open dataset, restated, never quoted.
+## Islamic History 2 (`ih-g02`), 17 December 2026
+
+- Pictures: its own ChatGPT pictures and SVG drawings (`assets/register.d/ih-g02.yaml`, each generated picture with its exact prompt and who looked at it), on the terms of D43, together with pictures of the other Grade 2 courses shown again. No third-party picture.
+- Reports from Sahih al-Bukhari, numbers checked in the open dataset, restated, never quoted. Museum records (CC0 data, CC BY-SA 4.0 prose) restated in the school's own words.
+
+## Qur'an 2 (`qr-g02`), 17 December 2026
+
+- Pictures: SVG drawings made for the course (`assets/register.d/qr-g02.yaml`) and pictures of the other Grade 2 courses shown again. No third-party picture.
+- Qur'an text comes only from the frozen records, shown whole with Pickthall (1930); verses 41:37 and 72:11 were added to `sources/quran.refs.yaml`.
 
 ## Qur'an for Grade 4, "Al-Fil, Quraysh and two signs" (`qr-g04`)
 

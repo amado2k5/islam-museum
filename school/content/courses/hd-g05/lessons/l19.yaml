@@ -1,0 +1,155 @@
+id: hd-g05.u5.l19
+unit: hd-g05.u5
+number: 19
+slug: a-generous-wish
+title: A generous wish
+question: What should a person wish for others?
+outcome:
+  id: hd-g05.u5.o19
+  can: choose a generous wish and link it to a report and a verse
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- {id: generous, term: generous, plain: glad to give or share widely}
+- {id: wish, term: wish, plain: a hope that something good will happen}
+sources:
+- h:bukhari-6010
+- q:21:107
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up class is making cards before a school trip. Yusra writes a wish for a good day. She thinks about whose names to put inside.
+  - type: figure
+    asset: hd-g05-pic-fruit-table
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which wish do you think is the most generous?
+    options:
+    - id: all
+      text: I hope everyone on the trip has a good day.
+      correct: true
+      feedback: Yes. Read on to see which sources fit this idea.
+    - id: mine
+      text: I hope I have the best day on the trip.
+      feedback: It is fine to hope for a good day. This one stops at one person.
+    - id: two
+      text: I hope my best friend and I have a good day.
+      feedback: This one has room for a friend. Who else is on the trip?
+    unsure: Count how many people each wish has room for.
+    hint: Which wish reaches the most people?
+- id: read
+  title: Read a report and a verse
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-6010
+    teach: A report in Sahih al-Bukhari (number 6010), narrated by Abu Hurayrah, tells of a man. He prayed for two people only. After the prayer, Prophet Muhammad told him he had narrowed something very wide.
+  - type: text
+    text: The next verse uses old words. In plain words, Allah sent Prophet Muhammad as a mercy to all the worlds.
+  - type: source
+    ref: q:21:107
+    teach: In this verse, Allah says He sent Prophet Muhammad as nothing but a mercy. The old words the peoples mean all the worlds.
+    applies: The verse is about why Prophet Muhammad was sent. We notice one thing here. It speaks of mercy for peoples, many and not just a few.
+  - type: gloss
+    term: wish
+  - type: gloss
+    term: generous
+  - type: figure
+    asset: hd-g05-u5-wish-rings
+  - type: text
+    text: |-
+      A generous wish leaves room. It can include a friend, a new pupil and someone you do not know well. It can still include you.
+
+      Many Muslims ask Allah for good things for others as well as for themselves.
+  - type: example
+    title: A worked example
+    setup: Omar makes a narrow wish wider.
+    moves:
+    - label: Narrow wish
+      text: I hope my team enjoys the games.
+    - label: Who is left out
+      text: The other team and the helpers.
+    - label: Wider wish
+      text: I hope everyone at the games enjoys them.
+  - type: text
+    text: |-
+      Think about Yusra and her cards. She can name one person, or she can write words that reach the whole class.
+
+      A card to one friend is not wrong. The man in the report asked that nobody else get mercy. Before she writes, Yusra can ask who will read it.
+- id: try
+  title: Widen the wish
+  minutes: 2
+  blocks:
+  - type: sort
+    id: rings
+    evidence: guided
+    prompt: Sort these wishes. How far does each one reach?
+    categories:
+    - {id: few, label: Only one or a few people}
+    - {id: many, label: Everyone in the group}
+    items:
+    - {id: a, text: I hope my row gets a good lunch., category: few, feedback: This stops at one row.}
+    - {id: b, text: I hope the whole class gets a good lunch., category: many, feedback: Every pupil in the class is inside it.}
+    - {id: c, text: I hope my two friends feel welcome., category: few, feedback: 'Two friends are inside it, and the rest are outside.'}
+    - {id: d, text: I hope all who come today feel welcome., category: many, feedback: Nobody who comes is left out.}
+    hint: Ask who is inside each wish.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up club has a new member who does not know anyone yet. Ali writes a wish on the board.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which wish is the most generous for this club?
+    options:
+    - id: new
+      text: May all of us, new and old, enjoy the club.
+      correct: true
+      feedback: Yes. It has room for the new member and everyone else.
+    - id: old
+      text: May those of us who have been here longest enjoy the club.
+      feedback: The new member is left outside this wish.
+    - id: friend
+      text: May the new member enjoy it, and nobody else needs to.
+      feedback: It turns to one person and shuts the others out.
+    unsure: Imagine each person in the club reading the board.
+    hint: Who could read the wish and not be in it?
+    reason:
+      prompt: Which idea from the lesson helps here?
+      options:
+      - id: wide
+        text: Mercy is wide, so a kind wish can leave room for others.
+        correct: true
+        feedback: Yes. The man in the report was told he had narrowed something wide.
+      - id: me
+        text: A wish may never say anything about the person who makes it.
+        feedback: A generous wish can still include you.
+      - id: loud
+        text: A wish is generous when it is written in big letters.
+        feedback: Size of writing does not change who is inside.
+    retry:
+      prompt: Another one. A made-up family has guests. Which wish is most generous?
+      options:
+      - id: all
+        text: May everyone at this table have a happy evening.
+        correct: true
+        feedback: Yes. Family and guests are all inside it.
+      - id: home
+        text: May the people who live here have a happy evening.
+        feedback: The guests are left out of this one.
+      - id: one
+        text: May the eldest person here have a happy evening.
+        feedback: It is kind to one person, but it stops there.
+recall:
+- {id: hd-g05.u5.l19.r1, q: 'What did Prophet Muhammad say the man had done with something very wide?', a: 'He had narrowed it, by asking for mercy for two people only.'}
+- {id: hd-g05.u5.l19.r2, q: 'What does verse 107 of surah 21 call the sending of Prophet Muhammad?', a: A mercy for the peoples.}
+paper:
+  title: Without a screen
+  text: Fold a paper in half. On the left, write a wish for one person. On the right, write it again with room for more people. Draw a ring round each wish. Make the right ring wider.

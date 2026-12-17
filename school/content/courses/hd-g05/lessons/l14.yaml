@@ -1,0 +1,171 @@
+id: hd-g05.u4.l14
+unit: hd-g05.u4
+number: 14
+slug: mercy-in-the-heart
+title: Mercy in the heart
+question: What did Aishah report about mercy in the heart?
+outcome:
+  id: hd-g05.u4.o14
+  can: retell report 5998 truthfully and gently, without judging any family
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- id: mercy
+  term: mercy
+  plain: kind care for someone, shown in what you do
+sources:
+- h:bukhari-5998
+- q:39:53
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Yusuf and a grown-up plant a seed together. The grown-up shows him where to put it.
+
+      Yusuf says, "You helped me." That was a way of caring.
+  - type: figure
+    asset: hd-g05-pic-planting-together
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which of these can show care?
+    options:
+    - id: many
+      text: Many things, such as helping, listening or a kind word.
+      correct: true
+      feedback: Yes. Care can be shown in many ways.
+    - id: one
+      text: Only a kiss, and nothing else.
+      feedback: A kiss is one way. Helping and listening can show care too.
+    - id: gift
+      text: Only a costly present.
+      feedback: Care does not need money. Think of small helpful acts.
+    unsure: Think of something kind that costs nothing.
+    hint: Care is more than one action.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Mercy* is kind care, shown in what we do. Aishah passed on a short report about it. She is its narrator.'
+  - type: source
+    ref: h:bukhari-5998
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari, number 5998, is narrated by Aishah. A desert Arab said that they did not kiss children. Prophet Muhammad answered that he could not put mercy back into a heart. This was a heart from which Allah had removed mercy.
+    applies: A desert Arab means an Arab who lived out in the desert. The answer was strong. It shows that mercy matters greatly.
+  - type: source
+    ref: q:39:53
+    teach: In plain words, this verse tells people not to give up hope of Allah's mercy.
+    applies: So we do not read the report to mean that one unkind moment shuts you out. You can say sorry, make amends and ask Allah to forgive you.
+  - type: gloss
+    term: mercy
+  - type: text
+    text: |-
+      This was an answer to one man, long ago. It is not about your family.
+
+      Some families kiss often. Others show care in other ways. No pupil can see into anyone's heart.
+  - type: example
+    title: A worked example
+    setup: Retell the man's part in your own words.
+    moves:
+    - label: Who?
+      text: A desert Arab.
+    - label: What did he say?
+      text: That they did not kiss children.
+    - label: Check
+      text: Do not add that he was cruel. The report does not use that word.
+  - type: safety
+    title: If home feels unsafe
+    text: Nobody has to hug or kiss. You may move away. If someone hurts or frightens you, tell a grown-up you trust. You do not need proof.
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: hd-g05-u4-heart-report
+  - type: order
+    id: order
+    evidence: guided
+    prompt: Put the retelling in order.
+    items:
+    - id: i1
+      text: A desert Arab spoke to Prophet Muhammad.
+    - id: i2
+      text: He said that they did not kiss children.
+    - id: i3
+      text: Prophet Muhammad answered that he could not put mercy back into such a heart.
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: The man speaks first, and the answer follows what he said.
+    hint: An answer comes after the words it answers.
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: Mariam wants to share this report with a younger cousin. She wants to be true and gentle.
+  - type: choice
+    id: share
+    evidence: independent
+    prompt: Which should Mariam say?
+    options:
+    - id: 'true'
+      text: A man said they did not kiss children. Prophet Muhammad said he could not put back mercy Allah had removed.
+      correct: true
+      feedback: Yes. It keeps the man's words and the answer, and blames no listener.
+    - id: swap
+      text: Aishah said she did not kiss children, and Prophet Muhammad agreed with her.
+      feedback: Aishah tells the report. A desert Arab spoke the words about kissing.
+    - id: soft
+      text: Prophet Muhammad said mercy does not matter much.
+      feedback: This changes the answer. The report shows that mercy matters.
+    unsure: Choose words that are true and that fit any home.
+    hint: Check who said what, and what the answer was.
+    reason:
+      prompt: Why is that the best way?
+      options:
+      - id: both
+        text: It keeps the report and does not judge anyone listening.
+        correct: true
+        feedback: Right. Truth and gentleness can go together.
+      - id: hide
+        text: It leaves out the answer, so it is shorter.
+        feedback: The answer is an important part. It stays in.
+      - id: guess
+        text: It adds what the man did later.
+        feedback: The report does not say what he did later.
+    retry:
+      prompt: A pupil says, "Hugging is the only mercy." What is a careful reply?
+      options:
+      - id: ways
+        text: Care can show in many ways, such as helping and listening.
+        correct: true
+        feedback: Yes. The report does not name one only way.
+      - id: 'yes'
+        text: The report says hugging is the one way to care.
+        feedback: The report speaks of kissing and mercy. It gives no such rule.
+      - id: 'no'
+        text: Mercy is only a feeling that nobody can see.
+        feedback: Mercy can be seen in what a person does.
+  - type: selfcheck
+    id: list
+    prompt: Write or draw three ways a person can show care.
+    criteria:
+    - My three ways are different.
+    - I named no real person or home.
+recall:
+- id: hd-g05.u4.l14.r1
+  q: Who is the narrator of report 5998?
+  a: Aishah.
+- id: hd-g05.u4.l14.r2
+  q: What did the desert Arab say?
+  a: That they did not kiss children.
+paper:
+  title: Without a screen
+  text: Draw a large heart shape on paper. Inside it, write three kind actions that a made-up person could do.
