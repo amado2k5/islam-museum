@@ -8,7 +8,7 @@ outcome:
   id: qr-g03.u7.o2
   can: give a reason for helping when nobody is watching
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -16,7 +16,7 @@ review:
 terms:
 - id: sincere
   term: sincere
-  plain: really meaning it, and not doing it for praise
+  plain: doing good for Allah and to help, not for praise
 sources:
 - q:107:6
 steps:
@@ -52,11 +52,11 @@ steps:
   blocks:
   - type: text
     text: |
-      Verse 6 is about people who want to be seen. A *sincere* person means what they do. Their help is not a show.
+      Verse 6 is about people who want to be seen. A *sincere* person does good for Allah and to help. It is not a show.
 
       A kind act still helps when nobody sees it. Muslims believe Allah knows what we do. That is enough.
 
-      Yara did not need anyone to clap. The clean floor was enough. A quiet act can still make another person's day easier. You can choose such acts too. It can feel nice to be thanked. But help is still good without it.
+      Yara did not need anyone to clap. The clean floor was enough. A quiet act can still make another person's day easier. You can choose such acts too. It can feel nice to be thanked. Help in front of others can be sincere too.
   - type: source
     ref: q:107:6
     teach_heading: What the verse says
@@ -88,30 +88,32 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Which child is sincere?
+    prompt: What aim did each child say?
     categories:
     - id: 'yes'
-      label: Sincere
+      label: To help
     - id: 'no'
-      label: For show
+      label: To be praised
+    - id: unknown
+      label: Cannot know
     items:
     - id: a
-      text: Picks up litter when alone.
+      text: I tidy so the next child can read.
       category: 'yes'
-      feedback: The act helps, with no one to praise it.
+      feedback: This aim is to help someone.
     - id: b
-      text: Helps only if a teacher is looking.
+      text: I help so the teacher will praise me.
       category: 'no'
-      feedback: This help waits for eyes.
+      feedback: This aim is praise.
     - id: c
-      text: Shares quietly with a friend.
-      category: 'yes'
-      feedback: A quiet gift is still a real gift.
+      text: A child shares quietly and says nothing.
+      category: unknown
+      feedback: Quiet does not show the aim.
     - id: d
-      text: Shouts, look how kind I am!
+      text: Clap for me! Look how kind I am!
       category: 'no'
       feedback: This asks to be seen.
-    hint: Would the child help if no one saw?
+    hint: Did the child tell us why?
 - id: try
   title: Try a new one
   minutes: 2
@@ -155,11 +157,11 @@ steps:
         feedback: She may hear no praise, and it still helps.
   - type: safety
     title: Ask before you help
-    text: Ask a grown-up first. Never lift heavy things or use sharp tools.
+    text: Follow your class rules. Ask a grown-up when you are not sure. Never lift heavy things or use sharp tools.
 recall:
 - id: qr-g03.u7.l26.r1
   q: What does sincere mean?
-  a: Really meaning it, not doing it for praise.
+  a: Doing good for Allah and to help, not for praise.
 - id: qr-g03.u7.l26.r2
   q: Why help when nobody looks?
   a: The help is still real.

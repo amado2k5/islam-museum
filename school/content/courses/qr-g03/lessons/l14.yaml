@@ -17,6 +17,7 @@ terms:
 - id: gift
   term: gift
   plain: something good given freely to someone
+adult_note: 'Who is addressed, and what We means, are the usual Sunni understanding. Pickthall does not say it. No scholar has checked this lesson.'
 sources:
 - q:108:1
 steps:
@@ -40,11 +41,11 @@ steps:
       correct: true
       feedback: Yes. A gift goes to someone.
     - id: cost
-      text: How much did the string cost?
-      feedback: The string is small. He asks who gets the gift.
+      text: What is inside it?
+      feedback: He may wonder that. The story asks who gets it.
     - id: colour
-      text: Why is the door that colour?
-      feedback: Ali is looking at the parcel.
+      text: When will it be opened?
+      feedback: The story says he asks who it is for.
     unsure: Read the story again.
     hint: It is a question about a person.
 - id: read
@@ -56,6 +57,8 @@ steps:
       A *gift* is something good given freely to someone. Al-Kawthar is about a gift.
 
       The verse speaks to one person. Muslims understand that person is Prophet Muhammad. Muslims understand that Allah is speaking, using We.
+
+      Allah is one. Here We shows His greatness. It does not mean more than one God.
   - type: gloss
     term: gift
   - type: source
@@ -72,7 +75,7 @@ steps:
       The word a'taynaka means We have given you.
   - type: text
     text: |
-      A gift is different from a trade. Nobody has to pay for a gift. The verse says Abundance was given. It says who it was given to with one small word. Read the verse again. Find the word that shows someone is receiving. Then say it in your words.
+      A gift is different from a trade. Nobody has to pay for a gift. Read the verse again. Find the word thee. It means you. Then say in your words who received the gift.
   - type: example
     title: Watch how
     setup: Hamza reads the verse and asks who you means.
@@ -100,11 +103,11 @@ steps:
       correct: true
       feedback: Yes. The last card names him.
     - id: ali
-      text: Ali, from the story
-      feedback: Ali only looked at a parcel. Read the last card.
+      text: Whoever reads the verse
+      feedback: A reader says the words. Read the last card.
     - id: nobody
-      text: Nobody at all
-      feedback: The strip ends with a person.
+      text: Everyone in the same way
+      feedback: This verse speaks to one person.
     unsure: Read the last card.
     hint: It is where the arrows end.
 - id: try
@@ -121,11 +124,11 @@ steps:
       correct: true
       feedback: Yes. The verse speaks to him.
     - id: all
-      text: Each person is given the same parcel.
-      feedback: The verse speaks to one person with you.
+      text: It was given to whoever reads it aloud.
+      feedback: A reader says the words. The verse speaks to Prophet Muhammad.
     - id: me
-      text: It was given to the parcel.
-      feedback: A parcel is not a person the verse speaks to.
+      text: It was given to every person alike.
+      feedback: The verse speaks to one person.
     reason:
       prompt: What in the verse helps?
       options:
@@ -146,11 +149,11 @@ steps:
         correct: true
         feedback: Yes. Muslims understand We means Allah here.
       - id: b
-        text: A grain farmer
-        feedback: The verse is not about a farmer.
+        text: Prophet Muhammad
+        feedback: He is the one who received it.
       - id: c
-        text: A postman
-        feedback: The verse is not about post.
+        text: The reciter
+        feedback: A reciter reads the words. They did not give the gift.
 recall:
 - id: qr-g03.u4.l14.r1
   q: Who was the gift for?

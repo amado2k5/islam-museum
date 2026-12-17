@@ -8,7 +8,7 @@ outcome:
   id: qr-g03.u7.o4
   can: choose something that is safe to lend and ask first
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -54,14 +54,14 @@ steps:
     text: |
       Verse 7 speaks against refusing small kindnesses. To *lend* is to let someone use a thing and give it back.
 
-      Kindness should also be safe. Do not lend medicine, sharp tools or things that are not yours. You can always ask a grown-up. Saying no to something unsafe is wise.
+      Kindness should also be safe. Do not lend medicine, sharp tools or things that are not yours. You can always ask a grown-up. Saying no to something unsafe is wise. You can also say no if you need your thing now.
 
       A good lender is careful and kind. Check the thing, then check who owns it. Ask a grown-up if you are not sure. Then lend it with a kind face.
   - type: source
     ref: q:107:7
     teach_heading: What the verse says
     teach: This verse says those people refuse small kindnesses.
-    applies: You can share small, safe things. This verse does not ask you to lend unsafe things.
+    applies: You can choose to share small, safe things. This verse does not ask you to lend unsafe things.
   - type: gloss
     term: lend
   - type: example
@@ -144,12 +144,12 @@ steps:
       prompt: A child asks for your cough sweets. What is safe?
       options:
       - id: grown
-        text: Ask a grown-up to decide.
+        text: Do not give them. Tell your teacher.
         correct: true
-        feedback: Yes. A grown-up knows what is safe.
+        feedback: Yes. They can be medicine. A grown-up can help that child.
       - id: share
-        text: Give a handful at once.
-        feedback: Sweets like these can be medicine. Ask first.
+        text: Give one if the child promises to be careful.
+        feedback: A promise does not make medicine safe to share.
   - type: safety
     title: Stay safe
     text: If anything feels unsafe, do not lend it. Tell a grown-up you trust.

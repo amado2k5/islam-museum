@@ -30,7 +30,8 @@ steps:
   blocks:
   - type: story
     text: |
-      Dina walks on a garden path. One way is short and one way is long. Her teacher says some sounds are short and some are long. Dina asks how a page can show that.
+      Dina sees a garden path split two ways. She wonders which way is longer.
+      Her teacher says some sounds are short and some are long. Dina asks how a page can show that.
   - type: figure
     asset: is-g03-garden-paths
     caption: A path that splits into two ways.
@@ -59,9 +60,17 @@ steps:
     text: |
       A *long sound* is held a bit longer. An *alif* is a tall straight letter: {w:alif}.
 
-      When alif follows a fatha, we hear a long aa. Here is ba with that shape: {w:long-a}.
+      In our practice words, the alif has no sign of its own.
+      After a fatha, it can make a long aa. Here is ba with that shape: {w:long-a}.
+      In Arabic, the helper comes next, on the left.
 
       The school cannot play the sound. A grown-up or teacher who recites shows how long to hold it.
+      No reciter today? You can still look, point and write.
+  - type: words
+    title: Short and long
+    entries:
+    - ba-a
+    - long-a
   - type: gloss
     term: long
   - type: gloss
@@ -74,6 +83,7 @@ steps:
   - type: text
     text: |
       Shani'aka is in al-Kawthar. Salatihim is in al-Ma'un. In both, an alif follows a fatha.
+      The Latin letters do not show every long sound.
   - type: text
     text: |
       Do not try to measure it alone. Listen to your reciter first. Then try to copy what you heard. It is fine to try more than once. Listen for how long the sound goes. Then say the word slowly.
@@ -165,4 +175,4 @@ recall:
 paper:
   title: Short line, long line
   text: |
-    Draw a short line and write ba. Draw a long line and write baa.
+    Copy {w:ba-a} and {w:long-a}. Write short by one and long by the other.

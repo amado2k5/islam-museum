@@ -8,7 +8,7 @@ outcome:
   id: qr-g03.u8.o2
   can: say that al-Ma'un teaches us to care and to help
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -52,15 +52,16 @@ steps:
   blocks:
   - type: text
     text: |
-      Al-Ma'un has seven verses. It asks about denying the religion. Then it shows acts that do not fit. Pushing away orphans, not urging food, praying for show and refusing small things.
+      Al-Ma'un has seven verses. It asks about someone who denies the religion. It is not a way to judge anyone.
 
-      We can learn the opposite. We can welcome, help, pray with *attention* and share.
+      It names pushing away orphans and not urging food. Verses 4 to 6 go together. They warn some who pray, not all who pray. The old word woe means a serious warning. Verse 7 is about refusing small things.
 
-      These verses show care in more than one way. Care can be a welcome or a meal. It can be attention in prayer. It can be a lent pencil. All of them help. You can start with just one of these acts. Small steps are good steps.
+      We can learn the opposite. We can welcome, help, pray with *attention* and share. You may pause, or skip a part that feels sad.
   - type: source
     ref: q:107:1-7
     teach_heading: What the surah says
     teach: The surah warns about unkind and careless acts, and about refusing small kindnesses.
+    applies: We can learn to welcome, help and share.
   - type: gloss
     term: attention
   - type: example
@@ -96,9 +97,9 @@ steps:
       category: fit
       feedback: This is the opposite of pushing away.
     - id: b
-      text: Refusing to lend a safe pencil
+      text: Lending a thing that is not yours
       category: not
-      feedback: The surah warns about refusing small things.
+      feedback: Ask the owner. Lend only what is yours.
     - id: c
       text: Asking a teacher to help with food
       category: fit
@@ -147,11 +148,14 @@ steps:
         correct: true
         feedback: Yes. That is a fair short answer.
       - id: game
-        text: It is about a game with cards.
-        feedback: No game is in the surah.
+        text: It is only about praying out loud.
+        feedback: It also speaks of the orphan and the needy.
+  - type: safety
+    title: Sharing food
+    text: Ask a grown-up before you share food. You do not have to give away your own.
 recall:
 - id: qr-g03.u8.l30.r1
-  q: How many verses has al-Ma'un?
+  q: How many verses are in al-Ma'un?
   a: Seven.
 - id: qr-g03.u8.l30.r2
   q: What does al-Ma'un teach us to do?

@@ -6,7 +6,7 @@ title: An answer to unkind words
 question: How does verse 3 answer unkind words?
 outcome:
   id: qr-g03.u5.o3
-  can: say that verse 3 answers unkind words, and that the unkind talk would not last
+  can: say that verse 3 names the unkind one as cut off, not Prophet Muhammad
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -17,6 +17,7 @@ terms:
 - id: insult
   term: insult
   plain: an unkind word meant to hurt
+adult_note: 'Sources: Pickthall 1930. The verse is about one who insulted Prophet Muhammad. It promises nothing about other people. Not checked by a scholar.'
 sources:
 - q:108:3
 steps:
@@ -52,15 +53,15 @@ steps:
   blocks:
   - type: text
     text: |
-      Some people spoke unkindly about Prophet Muhammad. An *insult* is an unkind word meant to hurt. The surah answers. It says their words would not last.
+      Some people spoke unkindly about Prophet Muhammad. An *insult* is an unkind word meant to hurt. The surah answers. The one who insulted him is cut off, not Prophet Muhammad.
 
-      The old English says that the insulter is the one cut off. It is not about you or your friends.
+      *Posterity* means those who come after you. This verse does not judge anyone for having no children. It is not about your classmates.
 
-      The surah does not ask you to argue back. Its answer is short and calm. A calm answer can help you feel steady. You can also walk away and find help.
+      A lesson we can learn: unkind words do not decide anyone's worth. It is okay to feel hurt. You can walk away and find help.
   - type: source
     ref: q:108:3
     teach_heading: What the verse says
-    teach: This verse says the one who insults Prophet Muhammad is the one cut off.
+    teach: This verse says the one who insults Prophet Muhammad is the one cut off. He is not cut off.
   - type: gloss
     term: insult
   - type: words
@@ -76,8 +77,8 @@ steps:
       text: Unkind words were said.
     - label: The answer
       text: The surah stood by Prophet Muhammad.
-    - label: What we learn
-      text: Those words would not last.
+    - label: A lesson for us
+      text: Unkind words do not decide anyone's worth.
 - id: picture
   title: Words and an answer
   minutes: 3
@@ -89,30 +90,30 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Sort each sentence.
+    prompt: A classmate says something mean about a drawing. What helps?
     categories:
-    - id: unkind
-      label: An unkind word
-    - id: answer
-      label: A calm answer
+    - id: helps
+      label: Helps
+    - id: not
+      label: Does not help
     items:
     - id: a
-      text: You cannot do anything right.
-      category: unkind
-      feedback: This is meant to hurt.
+      text: Walk away for a while.
+      category: helps
+      feedback: Moving away can keep you calm.
     - id: b
-      text: Those words will not last.
-      category: answer
-      feedback: This is calm, like the surah's answer.
+      text: Say something mean back.
+      category: not
+      feedback: That adds more hurt.
     - id: c
-      text: I will ask a grown-up to help.
-      category: answer
-      feedback: Asking for help is calm and wise.
+      text: Ask a grown-up to help.
+      category: helps
+      feedback: Asking for help is wise.
     - id: d
-      text: Nobody likes your work.
-      category: unkind
-      feedback: This is meant to hurt, and it may not be true.
-    hint: Which sentences try to hurt?
+      text: Keep it secret for a long time.
+      category: not
+      feedback: A trusted grown-up can help you.
+    hint: Which acts keep a child safe and calm?
 - id: try
   title: Try a new one
   minutes: 2
@@ -120,17 +121,17 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A child hears, "Your work is no good." What can help most?
+    prompt: A classmate makes a mean comment about a drawing. What can help most?
     options:
     - id: tell
-      text: Know it may not be true, and tell a grown-up.
+      text: Know it does not decide your worth. Get help.
       correct: true
-      feedback: Yes. Unkind words may be wrong, and help is near.
+      feedback: Yes. A mean comment is not proof, and help is near.
     - id: believe
-      text: Believe it and stop trying.
-      feedback: An unkind word is not proof. Think about the surah.
+      text: Stop drawing and never show anyone.
+      feedback: A comment is not proof. A grown-up can help.
     - id: back
-      text: Say something even more unkind.
+      text: Say something mean about their drawing.
       feedback: That adds more hurt. A calm way is better.
     unsure: Is an unkind word always true?
     hint: Think about calm help.
@@ -145,25 +146,25 @@ steps:
         text: The loudest words are always right.
         feedback: Loud words can still be wrong.
     retry:
-      prompt: Someone says, "No one will ever remember you." What can you think?
+      prompt: The mean comments keep coming. What can a child do?
       options:
       - id: may
-        text: That is unkind, and it may not be true.
+        text: Tell a grown-up again, or tell another one.
         correct: true
-        feedback: Yes. You can tell a grown-up you trust.
+        feedback: Yes. Keep asking until someone helps.
       - id: 'yes'
-        text: It must be true because they said it.
-        feedback: Saying a thing does not make it so.
+        text: Give up and tell nobody.
+        feedback: You do not have to carry it alone.
   - type: safety
     title: If words hurt
-    text: Unkind words can hurt. You can tell a grown-up you trust. You do not need to fix it alone.
+    text: You can skip this or pause. You do not need to tell us about yourself. If words hurt, tell a grown-up you trust.
 recall:
 - id: qr-g03.u5.l19.r1
   q: Who were the unkind words about?
   a: Prophet Muhammad.
 - id: qr-g03.u5.l19.r2
-  q: What does the surah say about those words?
-  a: They would not last.
+  q: Who does the verse say is cut off?
+  a: The one who insulted him, not Prophet Muhammad.
 paper:
   title: A calm sentence
-  text: 'Write one calm sentence to say when words are unkind. Then write whom you could tell: a grown-up.'
+  text: 'Write one calm sentence for a story child. Then write who could help: a grown-up.'

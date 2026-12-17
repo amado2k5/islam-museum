@@ -24,12 +24,14 @@ sources:
 - q:108:3
 steps:
 - id: open
-  title: A round little sign
+  title: A curled little sign
   minutes: 2
   blocks:
   - type: story
     text: |
-      Kareem has three round coins on a small cloth. He looks at a page with his teacher. One tiny sign looks round, like a little curl. He asks what sound it makes.
+      Kareem puts his three coins on a small cloth. He looks at a page with his teacher.
+      He sees a tiny sign with a curl. It is not flat like a line.
+      He asks what sound it makes.
   - type: figure
     asset: is-g03-coins
     caption: Three round coins on a cloth.
@@ -43,11 +45,11 @@ steps:
       correct: true
       feedback: Yes. It guides the sound.
     - id: money
-      text: How many coins to count.
-      feedback: The coins are on the cloth. The sign is about sound.
+      text: A long sound to hold.
+      feedback: These small signs are for short sounds.
     - id: pause
-      text: To stop reading forever.
-      feedback: The sign belongs to a letter, not to the end.
+      text: The end of a verse.
+      feedback: A verse number marks the end. This sign belongs to a letter.
     unsure: What did the other signs do?
     hint: Think about saying a letter.
 - id: read
@@ -76,6 +78,7 @@ steps:
       label: The last word. It ends with a damma.
     teach: |
       Look at the two marked words. Find the little curls above the letters.
+      The last curl is written. A reciter who stops there may sound different.
   - type: text
     text: |
       Look at the shape first, then the place. A curl on top is the damma. A straight line on top is the fatha. A reciter can show how each one sounds. Draw the curl in the air with your finger. Then say its name. Look once more before you answer.
@@ -84,7 +87,7 @@ steps:
     setup: Salma sees a small curl above a letter.
     moves:
     - label: What she notices
-      text: It is round and on top.
+      text: It is curled and on top.
     - label: What she says
       text: This is a damma, for a short u.
 - id: picture
@@ -120,7 +123,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Jana sees {w:ba-u}. What short sound does she hear from a reciter?
+    prompt: Jana sees {w:ba-u}. Which short sound does its sign show?
     options:
     - id: bu
       text: bu

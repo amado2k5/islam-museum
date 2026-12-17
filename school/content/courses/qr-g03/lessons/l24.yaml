@@ -52,7 +52,7 @@ steps:
   blocks:
   - type: text
     text: |
-      The first three verses of al-Ma'un speak about the religion and about others. One person pushes away an orphan. That person does not urge others to feed the needy.
+      The first three verses of al-Ma'un speak about the religion and about others. One person pushes away an orphan. That person does not urge others to feed the needy. Urgeth means urges.
 
       Care means noticing a need and helping kindly. Children can care in small ways. You do not need to be grown up.
 
@@ -68,17 +68,17 @@ steps:
     setup: Noor wants to turn a verse into an act.
     moves:
     - label: Verse idea
-      text: Do not push people away.
-    - label: School act
-      text: Make room in the line.
+      text: Do not push an orphan away.
+    - label: A lesson for school
+      text: Make room, if there is space.
     - label: Result
-      text: Nobody is left out.
+      text: Someone may feel welcome.
 - id: picture
   title: Small acts in a ring
   minutes: 3
   blocks:
   - type: text
-    text: Look at the ring. Each small oval is one way to care.
+    text: Look at the ring. These are our examples, not words of the verses.
   - type: figure
     asset: qr-g03-u6-school
   - type: sort
@@ -122,8 +122,8 @@ steps:
       correct: true
       feedback: Yes. You notice a need and help.
     - id: laugh
-      text: Laugh and walk on.
-      feedback: Laughing can make them feel small.
+      text: Tell them to be more careful.
+      feedback: That does not help with the books.
     - id: watch
       text: Watch and say nothing.
       feedback: Looking is a start, but the child needs a hand.

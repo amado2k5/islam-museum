@@ -65,7 +65,9 @@ steps:
     ref: q:108:1-3
     teach_heading: The whole surah
     teach: |
-      Here are all the verses of al-Kawthar. There are three of them. The first speaks of a gift. The second says to pray and give. The third answers unkind words.
+      Here are all the verses of al-Kawthar. There are three of them. The opening line is not one of the three.
+      In simple words, verse 1 speaks of a gift. Verse 2 says to pray and sacrifice.
+      Verse 3 answers someone who spoke unkindly.
   - type: gloss
     term: ayah
   - type: text
@@ -85,7 +87,8 @@ steps:
   blocks:
   - type: text
     text: |
-      The strip shows the parts of the surah, in order.
+      These cards are in English, so card 1 is on the left.
+      Inside an Arabic verse, start on the right.
   - type: figure
     asset: qr-g03-u1-verses
   - type: choice

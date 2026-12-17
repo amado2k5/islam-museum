@@ -26,7 +26,7 @@ steps:
   blocks:
   - type: story
     text: |
-      Sara has a school bag with a pencil and a closed notebook. She writes a title on the notebook. A title helps her find it. She asks what the short surah is called.
+      Sara has a school bag with a pencil and a closed notebook. It has no title yet. A title would help her find it. She asks what the short surah is called.
   - type: figure
     asset: is-g03-school-bag
     caption: A bag, a pencil and a notebook.
@@ -40,11 +40,11 @@ steps:
       correct: true
       feedback: Yes. It can be a word in the verses.
     - id: bag
-      text: From the bag it is in.
-      feedback: The bag holds Sara's things, not the surah.
+      text: From how many verses it has.
+      feedback: A count helps, but think about the words inside.
     - id: number
-      text: From the pencil in the bag.
-      feedback: A pencil does not name a chapter.
+      text: From whoever reads it first.
+      feedback: A reader does not name the chapter.
     unsure: Think about how you name your own things.
     hint: A name can come from what is inside.
 - id: read
@@ -65,7 +65,7 @@ steps:
       - 3
       label: The word al-kawthar, which names the surah.
     teach: |
-      Look at the third word after the opening line. It is al-kawthar. It gives the surah its name.
+      The opening line is not counted as a verse here. Look at the third word after it. It is al-kawthar. It gives the surah its name.
   - type: text
     text: |
       The number 108 helps you find the surah too. The number and the name go together.
@@ -123,8 +123,8 @@ steps:
       text: Look for the longest chapter.
       feedback: Al-Kawthar is very short.
     - id: y
-      text: Look for a parcel picture.
-      feedback: A picture is not the name of a surah.
+      text: Look for any chapter about prayer.
+      feedback: Many chapters speak of prayer. Look for the name.
     reason:
       prompt: Why that name?
       options:
@@ -149,7 +149,7 @@ steps:
         feedback: Al-Fatihah means the Opening.
       - id: m
         text: Al-Ma'un
-        feedback: Al-Ma'un is about small kindnesses.
+        feedback: Al-Ma'un is named from a word in its last verse.
 recall:
 - id: qr-g03.u4.l16.r1
   q: What is this surah called?

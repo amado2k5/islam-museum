@@ -43,11 +43,11 @@ steps:
       correct: true
       feedback: Yes. The place of a sign changes the sound.
     - id: mistake
-      text: A printing mistake.
-      feedback: The line is there on purpose.
+      text: The same sound as a line above.
+      feedback: The place is different, so the sound is different.
     - id: end
-      text: The end of the book.
-      feedback: A book does not end at one letter.
+      text: The end of a verse.
+      feedback: A verse number marks the end. This line guides a sound.
     unsure: Think about a line above and a line below.
     hint: Signs help a reader make sounds.
 - id: read
@@ -96,18 +96,18 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Which card tells where the kasra sits?
+    prompt: Leen wants to find a kasra. Where should she look?
     options:
     - id: below
-      text: Kasra sits below.
+      text: Under the letter.
       correct: true
-      feedback: Yes. Under the letter.
-    - id: sound
-      text: It says a short i.
-      feedback: That card tells the sound, not the place.
+      feedback: Yes. A kasra sits below.
     - id: above
-      text: Kasra sits above.
-      feedback: The card says below.
+      text: Above the letter.
+      feedback: A fatha sits there. The kasra sits below.
+    - id: number
+      text: Beside the verse number.
+      feedback: Signs sit with letters, not numbers.
     unsure: Find the card about place.
     hint: Which card has the word sits?
 - id: try
@@ -151,7 +151,7 @@ steps:
       feedback: A short a comes with a line above.
     - id: u
       text: It has a short u sound.
-      feedback: A short u has a round sign, not a line below.
+      feedback: A short u has a curled sign, not a line below.
     reason:
       prompt: Why?
       options:

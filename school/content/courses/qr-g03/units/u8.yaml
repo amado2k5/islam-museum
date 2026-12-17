@@ -10,7 +10,7 @@ lessons:
 - qr-g03.u8.l31
 - qr-g03.u8.l32
 likely_error: Thinking reciting is separate from how we act.
-repair: What we recite asks something of what we do.
+repair: What we recite can give us ideas for what to do.
 summary_points:
 - Al-Kawthar teaches us to thank and pray.
 - Al-Ma'un teaches us to care and to help.
@@ -19,13 +19,13 @@ summary_points:
 key_visual: qr-g03-u8-card
 handout:
   title: Care card
-  task: Fold a card in half. Write a surah theme and one act of care. Think of a safe person.
+  task: Fold a card. Write a surah theme and one safe act. A helper can be a teacher.
   needs: Paper and a pencil. Colours are optional.
 investigation:
   id: qr-g03.u8.inv
   title: Make your care card
   minutes: 15
-  brief: Make a care card with a surah theme and one act. Think of a safe helper.
+  brief: Make a care card with a surah theme and one safe act.
   steps:
   - id: pick
     title: Pick a theme
@@ -44,15 +44,15 @@ investigation:
         label: Al-Ma'un
       items:
       - id: a
-        text: Give thanks and pray.
+        text: Pray to your Lord.
         category: k
-        feedback: Verses 1 and 2 of al-Kawthar.
+        feedback: Verse 2 of al-Kawthar.
       - id: b
         text: Share small things.
         category: m
         feedback: The end of al-Ma'un.
       - id: c
-        text: Make room for an orphan.
+        text: Do not push an orphan away.
         category: m
         feedback: Al-Ma'un speaks of the orphan.
       - id: d
@@ -68,18 +68,18 @@ investigation:
       asset: qr-g03-u8-card
     - type: teachback
       id: card
-      prompt: Write two sentences for your care card. Name the safe person only if you like.
-      model: Al-Ma'un warns against refusing small kindnesses. I will lend a crayon with a grown-up's help.
+      prompt: Write two sentences for your care card. Use no real names.
+      model: Al-Ma'un warns against refusing small kindnesses. I will lend a spare crayon.
       criteria:
-      - The card names a surah theme.
-      - The card names one act of care.
-      - A safe grown-up is part of the plan.
+      - The first sentence names a surah theme.
+      - The second names one safe act.
+      - Any helper is a role, such as a teacher.
   product: A care card with two sentences.
   self_check:
   - My card has a surah theme.
   - My card has one act of care.
   - My act is safe.
-  - I thought of a grown-up I trust.
+  - I know who could help if I need it.
   paper: Fold a paper. Write the theme on one side. Write the act on the other.
 checks:
   a:
@@ -98,11 +98,11 @@ checks:
         correct: true
         feedback: Yes. Good was given, so pray.
       - id: keep
-        text: To keep everything.
-        feedback: The surah speaks of giving.
+        text: To keep every good thing.
+        feedback: The surah calls for sacrifice, which means offering.
       - id: shout
-        text: To shout at others.
-        feedback: The surah is calm.
+        text: To answer insults with insults.
+        feedback: The surah does not ask that.
       unsure: Think of the gift.
       hint: Then comes a call to pray.
     - id: qr-g03.u8.ca.2
@@ -130,18 +130,18 @@ checks:
       rationale: Verse to act matching.
       show: q:107:7
       type: choice
-      prompt: Read the verse. Which act does it guide?
+      prompt: Read the meaning. Which act is the opposite of refusing?
       options:
       - id: lend
-        text: Lending a small, safe thing.
+        text: Lending a spare, safe thing.
         correct: true
         feedback: Yes. It is a small kindness.
       - id: boast
-        text: Praying so people praise you.
-        feedback: That is warned about.
+        text: Lending a thing that is not yours.
+        feedback: Only lend what is yours.
       - id: keep
-        text: Keeping all your crayons hidden.
-        feedback: The verse speaks against refusing.
+        text: Praying so people praise you.
+        feedback: That is warned about in verse 6.
       unsure: Think of small kindnesses.
       hint: What can neighbours share?
     - id: qr-g03.u8.ca.4
@@ -159,8 +159,8 @@ checks:
         text: Al-Ma'un has seven verses.
         feedback: That is a fact, not an act.
       - id: wish
-        text: I like the colour blue.
-        feedback: That is not care.
+        text: I know the word orphan.
+        feedback: Knowing a word is not yet an act.
       unsure: Which one does something for others?
       hint: Look for an action.
     - id: qr-g03.u8.ca.5
@@ -178,8 +178,8 @@ checks:
         text: That is right, they never meet.
         feedback: Al-Ma'un speaks about acts.
       - id: only
-        text: Only loud reciting changes things.
-        feedback: Loudness is not the point.
+        text: Only the sound matters, never acts.
+        feedback: Al-Ma'un speaks about acts.
       unsure: What did al-Ma'un say to share?
       hint: Think about acts in the surah.
   b:
@@ -194,15 +194,15 @@ checks:
       prompt: After the gift in al-Kawthar, what is asked?
       options:
       - id: pg
-        text: Pray and give.
+        text: Pray and sacrifice.
         correct: true
-        feedback: Yes. Verse 2 asks both.
+        feedback: Yes. Verse 2 has both.
       - id: sleep
-        text: Sleep.
-        feedback: Sleep is not asked.
+        text: Keep the gift and say nothing.
+        feedback: Read what verse 2 says.
       - id: run
-        text: Run.
-        feedback: Running is not asked.
+        text: Answer the insulter.
+        feedback: Verse 3 speaks of the insulter. It asks no answer of you.
       unsure: Think of verse 2.
       hint: It has two actions.
     - id: qr-g03.u8.cb.2
@@ -220,8 +220,8 @@ checks:
         text: A gift of much good.
         feedback: That is al-Kawthar.
       - id: night
-        text: Watching the stars.
-        feedback: Stars are not in the surah.
+        text: Following an Arabic line.
+        feedback: That is a reading skill, not this surah.
       unsure: Think of the seven verses.
       hint: Who is named in them?
     - id: qr-g03.u8.cb.3
@@ -230,18 +230,18 @@ checks:
       rationale: Matching another verse.
       show: q:108:2
       type: choice
-      prompt: Read the verse. Which act fits?
+      prompt: Read the meaning. What does this verse ask?
       options:
       - id: pray
-        text: Praying and giving to your Lord.
+        text: Prayer and sacrifice for the Lord.
         correct: true
-        feedback: Yes. The verse asks both.
+        feedback: Yes. The verse names both.
       - id: hide
-        text: Hiding good things.
-        feedback: The verse asks to give.
+        text: Lending a thing to a neighbour.
+        feedback: That fits verse 107:7.
       - id: fight
-        text: Arguing with a friend.
-        feedback: Arguing is not in the verse.
+        text: Feeding the needy.
+        feedback: That is in verse 107:3.
       unsure: Look for two actions.
       hint: One is prayer.
     - id: qr-g03.u8.cb.4
@@ -268,21 +268,21 @@ checks:
       kind: apply
       rationale: Likely error in a new setting.
       type: choice
-      prompt: A child recites a surah and then refuses to share a crayon. What might help?
+      prompt: A story child has a spare crayon. Her friend has none. What fits al-Ma'un?
       options:
       - id: think
-        text: Think of the surah and share the crayon.
+        text: Offer the spare crayon.
         correct: true
-        feedback: Yes. Words can guide an act.
+        feedback: Yes. It is a small, safe kindness.
       - id: forget
-        text: Forget the surah at playtime.
-        feedback: The surah can stay with us.
+        text: Offer another child's crayon.
+        feedback: That one is not hers to offer.
       - id: boast
-        text: Tell others how well they recited.
-        feedback: Boasting is not the point.
+        text: Tell the friend she should have brought one.
+        feedback: That does not help.
       unsure: What does al-Ma'un say about small things?
-      hint: Recitation can guide acts.
-updated: '2026-12-16'
+      hint: Look for safe help.
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

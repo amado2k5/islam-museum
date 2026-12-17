@@ -40,8 +40,8 @@ steps:
       correct: true
       feedback: Yes. You may remember it from earlier lessons.
     - id: story
-      text: A story about a garden.
-      feedback: Al-Fatihah is short. It does not start with a garden story.
+      text: Words asking for help.
+      feedback: Asking for help comes later. Think of the first words.
     - id: list
       text: A list of rules.
       feedback: Think about the first words you heard.
@@ -56,8 +56,11 @@ steps:
       *Al-Fatihah* means the Opening. It is the first surah. You may remember it from before.
 
       Many Muslims begin good things by saying Allah's name. Al-Fatihah begins with it too.
+      On our pages, that opening line is verse 1 of al-Fatihah.
+      In al-Kawthar, the opening line has no number.
 
       Ask a grown-up or teacher who recites to say the first three verses. Listen first.
+      No reciter today? You can still look, point and write.
   - type: gloss
     term: fatihah
   - type: source
@@ -82,11 +85,31 @@ steps:
   blocks:
   - type: text
     text: |
-      The strip shows three small steps for practising. You can do them at your own pace.
+      The strip shows one way to practise. You can do the steps in your own way.
   - type: figure
     asset: qr-g03-u1-opening-steps
-  - type: order
+  - type: choice
     id: guided
+    evidence: guided
+    prompt: Zayn wants to know what one word means. Which card helps most?
+    options:
+    - id: ask
+      text: Ask about one thing.
+      correct: true
+      feedback: Yes. A question can tell him the meaning.
+    - id: follow
+      text: Follow with a finger.
+      feedback: That keeps his place. It does not tell the meaning.
+    - id: listen
+      text: Listen to a reciter.
+      feedback: That gives him the sound. He wants the meaning.
+    unsure: Which card is about finding out?
+    hint: Think about what you do with a question.
+  - type: text
+    text: |
+      Now think about the verses of al-Fatihah.
+  - type: order
+    id: guided2
     evidence: guided
     prompt: Put these in the order the Fatihah gives them.
     items:

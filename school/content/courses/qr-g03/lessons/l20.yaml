@@ -54,7 +54,7 @@ steps:
     text: |
       Al-Kawthar has three verses. It is one of the shortest surahs. Each verse does one job.
 
-      The first verse tells of a gift. The second asks for prayer and giving. The third answers unkind words. To put things in *order* is to say what comes first, next and last.
+      The first verse tells of a gift. The second asks for prayer and sacrifice. The third answers an unkind person. To put things in *order* is to say what comes first, next and last.
 
       A grown-up who can recite helps you hear it. This page cannot play it.
 
@@ -62,7 +62,7 @@ steps:
   - type: source
     ref: q:108:1-3
     teach_heading: What the surah says
-    teach: Allah has given much good. So pray to your Lord and give. The insulter is the one cut off.
+    teach: Allah has given much good. So pray to your Lord, and sacrifice. The insulter is the one cut off.
   - type: gloss
     term: order
   - type: example
@@ -91,7 +91,7 @@ steps:
     - id: gift
       text: The gift of much good
     - id: ask
-      text: The ask to pray and give
+      text: The ask to pray and sacrifice
     - id: answer
       text: The answer to unkind words
     orders:
@@ -112,7 +112,7 @@ steps:
     - id: swap
       text: The gift comes before the ask.
       correct: true
-      feedback: Yes. The gift is first, then prayer and giving.
+      feedback: Yes. The gift is first, then prayer and sacrifice.
     - id: end
       text: The answer should come first.
       feedback: The answer is the last verse. Look at the start.
@@ -143,7 +143,7 @@ steps:
         feedback: The gift opens the surah.
 recall:
 - id: qr-g03.u5.l20.r1
-  q: How many verses has al-Kawthar?
+  q: How many verses are in al-Kawthar?
   a: Three.
 - id: qr-g03.u5.l20.r2
   q: What are its three parts in order?

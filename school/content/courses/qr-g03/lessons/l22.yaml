@@ -42,11 +42,11 @@ steps:
       correct: true
       feedback: Yes. The surah speaks against pushing an orphan away.
     - id: fine
-      text: That it is a fine thing.
-      feedback: Huda did the opposite. Think about how the boy feels.
+      text: That it matters only for grown-ups.
+      feedback: Huda is a child, and she made room.
     - id: rule
-      text: That it is a game rule.
-      feedback: This is about real kindness, not a game.
+      text: That it is fine if nobody sees.
+      feedback: A child feels it, seen or not.
     unsure: How would the boy feel if pushed away?
     hint: Think about Huda's choice.
 - id: read
@@ -57,15 +57,17 @@ steps:
     text: |
       An *orphan* is a child whose parent has died. An orphan needs care, like every child.
 
-      Verse 2 is about someone who is unkind to an orphan. To *push away* is to treat a person as not wanted. The old English word is repelleth.
+      You can skip this story or pause. You do not need to tell us about your family.
+
+      Verse 2 is about someone who is unkind to an orphan. To *push away* is to treat a person as not wanted.
 
       Not every child who is alone is an orphan. Kindness is for them too.
 
-      Small things can welcome someone. You can smile, wave or make room. You can ask them to join your game.
+      Small things can welcome someone. You can smile, wave or make room. You can ask them to join your game. Nobody has to join.
   - type: source
     ref: q:107:2
     teach_heading: What the verse says
-    teach: This verse says the one who denies pushes the orphan away.
+    teach: This verse says the one who denies pushes the orphan away. Repelleth means pushes away.
   - type: gloss
     term: orphan
   - type: gloss
@@ -78,10 +80,10 @@ steps:
     title: Watch how
     setup: Jad reads the verse and thinks of kindness.
     moves:
-    - label: Verse
+    - label: The verse
       text: Someone pushes the orphan away.
-    - label: Opposite
-      text: We can make room.
+    - label: A lesson for us
+      text: We can make room for anyone.
     - label: Act
       text: Say, come and join us.
 - id: picture
@@ -115,7 +117,7 @@ steps:
       category: in
       feedback: Sharing a turn says you are welcome.
     - id: d
-      text: Say, you cannot play with us.
+      text: Say, we do not want you.
       category: out
       feedback: These words push someone away.
     hint: Ask whether the child feels wanted.
@@ -158,12 +160,12 @@ steps:
         correct: true
         feedback: Yes. You made room.
       - id: 'no'
-        text: Say your group is closed.
+        text: Tell them to go and sit far away.
         feedback: That pushes them away.
   - type: safety
     title: Ask for help
-    text: If someone is being left out or hurt, tell a grown-up you trust. They can help.
-adult_note: An orphan is mentioned here. Speak gently, and do not ask about the child's family.
+    text: If a group is full, help find another one or ask a teacher. If someone is hurt, tell a grown-up you trust.
+adult_note: In Islamic learning, yatim usually means a child who lost a father while young. Speak gently. Do not ask about family.
 recall:
 - id: qr-g03.u6.l22.r1
   q: Who is an orphan?

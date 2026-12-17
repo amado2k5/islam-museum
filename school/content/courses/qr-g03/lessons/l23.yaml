@@ -59,7 +59,11 @@ steps:
 
       Verse 3 says the one who denies does not urge others to feed the needy. So care can be more than giving food yourself. You can also remind others kindly.
 
-      Food helps a person grow, learn and play. That is why feeding matters. You may not have food to give. You can still ask a grown-up to help.
+      Food helps a person grow, learn and play. That is why feeding matters. You do not have to give your own food.
+
+      If someone asks for help or says they are hungry, tell a teacher. Never share food without a grown-up's check. Some food can make a person ill.
+
+      You can skip this story or pause. You do not need to tell us about yourself.
   - type: source
     ref: q:107:3
     teach_heading: What the verse says
@@ -77,7 +81,7 @@ steps:
     setup: Ilyas has no food to give. He can still care.
     moves:
     - label: Notice
-      text: A child has no snack.
+      text: A child says they are hungry.
     - label: Urge
       text: He asks a teacher to help.
     - label: Reason
@@ -93,19 +97,19 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put the helping steps in order.
+    prompt: Put the steps in the order the strip shows.
     items:
     - id: see
-      text: Notice that someone needs food
+      text: Hear that someone needs food
     - id: tell
       text: Tell a grown-up you trust
     - id: share
-      text: Share food with their help
+      text: A grown-up checks and gives food
     orders:
     - - see
       - tell
       - share
-    why: First you notice. Then a grown-up helps. Then food is shared safely.
+    why: This is one safe way. A grown-up checks the food.
     hint: What must happen before you can help?
 - id: try
   title: Try a new one
@@ -121,11 +125,11 @@ steps:
       correct: true
       feedback: Yes. You urge others to help, as the surah speaks of.
     - id: wait
-      text: Do nothing, since you have no food.
-      feedback: You can still ask someone who can help.
+      text: Wait until you have spare food.
+      feedback: You can ask someone who can help now.
     - id: laugh
-      text: Point and laugh about it.
-      feedback: That would hurt them. Think of kindness.
+      text: Ask the class why they have no food.
+      feedback: That could shame them. Tell a teacher quietly.
     unsure: Who could help if you cannot?
     hint: Think about the word urge.
     reason:
@@ -146,8 +150,8 @@ steps:
         correct: true
         feedback: Yes. You help others to care.
       - id: stop
-        text: Say it is not your matter.
-        feedback: The surah speaks of urging others. Try again.
+        text: Think only grown-ups can speak about it.
+        feedback: A child can remind a grown-up too.
 recall:
 - id: qr-g03.u6.l23.r1
   q: What does needy mean?

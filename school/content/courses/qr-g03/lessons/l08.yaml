@@ -42,8 +42,8 @@ steps:
       correct: true
       feedback: Yes. Look across its verses.
     - id: box
-      text: Inside the crayon box.
-      feedback: The box has crayons. The signs are in words.
+      text: Only in verse 1.
+      feedback: Look across all three verses.
     - id: numbers
       text: Only in the verse numbers.
       feedback: Numbers are not letter signs.
@@ -58,6 +58,7 @@ steps:
       A *short sound* is not held long. Three signs give short sounds: fatha, kasra and damma.
 
       You can find one on each marked word below.
+      You will see other marks too. They can wait.
   - type: gloss
     term: short
   - type: verse
@@ -86,7 +87,8 @@ steps:
       Last, verse 3. Look for a little curl on top.
   - type: text
     text: |
-      You do not need to find each sign at once. Look for one sign at a time. First look on top for lines. Then look underneath. Then look for curls. Take your time and ask for help. You can point to each sign you find. Tell its name to a grown-up. That is good work.
+      Look for one sign at a time. First look on top for lines.
+      Then look underneath. Then look for curls. Ask for help if you like.
   - type: example
     title: Watch how
     setup: Huda wants to find a damma.
@@ -101,7 +103,7 @@ steps:
   blocks:
   - type: text
     text: |
-      The picture sums up the three signs around one letter.
+      The picture shows where each sign sits by a letter.
   - type: figure
     asset: qr-g03-u2-three-signs
   - type: sort
@@ -126,7 +128,7 @@ steps:
       text: Damma
       category: top
       feedback: It is a curl on top.
-    hint: Use the ring picture.
+    hint: Use the three boxes.
 - id: try
   title: One below
   minutes: 2
@@ -134,30 +136,30 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Karim wants a sign that sits below. Which does he need?
+    prompt: Look at the first word of verse 2. Which sign is on its first letter?
     options:
-    - id: k
-      text: Kasra
-      correct: true
-      feedback: Yes. Kasra sits below.
     - id: f
       text: Fatha
-      feedback: Fatha sits above.
+      correct: true
+      feedback: Yes. A small line sits above it.
+    - id: k
+      text: Kasra
+      feedback: A kasra sits below. Look above that letter.
     - id: d
       text: Damma
-      feedback: Damma sits above, with a curl.
+      feedback: A damma curls. This line is straight.
     reason:
       prompt: Which clue helped?
       options:
       - id: place
-        text: Where the sign sits.
+        text: A straight line sits above the letter.
         correct: true
-        feedback: Yes. Place tells the kasra apart.
+        feedback: Yes. That is a fatha.
       - id: word
-        text: The longest word.
-        feedback: Word length does not tell the sign.
-    unsure: Look at the ring picture again.
-    hint: Find the word below.
+        text: It is the first word.
+        feedback: The place of a word does not name its sign.
+    unsure: Count the words from the right.
+    hint: Is the sign above or below? Is it curled?
     retry:
       prompt: Which two signs sit above a letter?
       options:

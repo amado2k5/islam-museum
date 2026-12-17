@@ -10,11 +10,11 @@ lessons:
 - qr-g03.u7.l27
 - qr-g03.u7.l28
 likely_error: Thinking we can tell who prays for show.
-repair: We never judge others. We only check our own heart.
+repair: We cannot see another person's aim. We can think kindly about our own.
 summary_points:
-- The surah warns against praying only for show.
-- A sincere person helps even when nobody looks.
-- Al-ma'un means small kindnesses, such as things neighbours share.
+- The surah warns about neglecting prayer and praying for show.
+- A sincere person does good for Allah, not for praise.
+- One example of al-ma'un is lending a cup.
 - Lend only what is safe and yours.
 key_visual: qr-g03-u7-small
 handout:
@@ -68,12 +68,12 @@ investigation:
       asset: qr-g03-u7-small
     - type: teachback
       id: mine
-      prompt: Write three things to share. Say who could help you.
-      model: I could lend a crayon, a book or a cup. A grown-up can help me ask.
+      prompt: Write three things to share. Add a helper, such as a teacher.
+      model: I could lend a spare crayon, a book or a cup. A teacher can help me.
       criteria:
       - There are three small things.
       - Each thing is safe to share.
-      - A grown-up is named as a helper.
+      - A helper is there, with no real name.
   product: A list of small things to share.
   self_check:
   - My list has three things.
@@ -98,8 +98,8 @@ checks:
         correct: true
         feedback: Yes. It warns about wanting to be seen.
       - id: dawn
-        text: Praying in the morning.
-        feedback: Morning prayer is not the warning.
+        text: Praying while still learning how.
+        feedback: Learning is not the warning.
       - id: short
         text: Reading short surahs.
         feedback: That is not the warning.
@@ -113,15 +113,15 @@ checks:
       prompt: What does sincere mean?
       options:
       - id: mean
-        text: Really meaning what you do.
+        text: Doing good for Allah, not for praise.
         correct: true
-        feedback: Yes. It is not for praise.
+        feedback: Yes. That is being sincere.
       - id: loud
-        text: Speaking very loudly.
-        feedback: Loudness is not the meaning.
+        text: Doing good only where people see.
+        feedback: That waits for people to look.
       - id: fast
-        text: Doing things very fast.
-        feedback: Speed is not the meaning.
+        text: Doing good to win a prize.
+        feedback: That is for the prize.
       unsure: Think of Yara and her broom.
       hint: It is about your aim.
     - id: qr-g03.u7.ca.3
@@ -130,18 +130,18 @@ checks:
       rationale: Reading verse 7.
       show: q:107:7
       type: choice
-      prompt: Read the verse. What do those people refuse?
+      prompt: Read the meaning. Which words tell what they refuse?
       options:
       - id: small
         text: Small kindnesses.
         correct: true
-        feedback: Yes. Such as things neighbours share.
+        feedback: Yes. Such as a thing a neighbour borrows.
       - id: sleep
-        text: Sleep.
-        feedback: Sleep is not in the verse.
+        text: Their prayer.
+        feedback: Prayer is in verse 5. Look at this verse.
       - id: school
-        text: School.
-        feedback: School is not in the verse.
+        text: To be seen.
+        feedback: That is in verse 6.
       unsure: Look for the last words.
       hint: Think of small things.
     - id: qr-g03.u7.ca.4
@@ -149,10 +149,10 @@ checks:
       kind: apply
       rationale: Safe lending.
       type: choice
-      prompt: Which would you lend without asking a grown-up first?
+      prompt: Which is an ordinary, safe thing to lend in class?
       options:
       - id: pen
-        text: Your own pencil.
+        text: Your own spare pencil.
         correct: true
         feedback: Yes. It is safe and yours.
       - id: phone
@@ -210,18 +210,18 @@ checks:
       kind: meaning
       rationale: Sincere help.
       type: choice
-      prompt: Which help is sincere?
+      prompt: Which act helps even when nobody sees?
       options:
       - id: own
         text: Picking up litter when alone.
         correct: true
         feedback: Yes. It helps without praise.
       - id: cheer
-        text: Helping only for cheers.
-        feedback: That help waits for praise.
+        text: Helping only while a teacher watches.
+        feedback: That help needs someone to see.
       - id: boast
-        text: Helping, then boasting.
-        feedback: Boasting asks for praise.
+        text: Saying you will help, then not helping.
+        feedback: No help happens there.
       unsure: Would the child do it unseen?
       hint: Think of the broom.
     - id: qr-g03.u7.cb.3
@@ -230,34 +230,34 @@ checks:
       rationale: Reading verse 6.
       show: q:107:6
       type: choice
-      prompt: Read the verse. What is it about?
+      prompt: Read the verse. Which warning is this?
       options:
       - id: see
-        text: People who want to be seen.
+        text: Praying so as to be looked at.
         correct: true
-        feedback: Yes. They act for show.
+        feedback: Yes. The meaning speaks of being seen.
       - id: rain
-        text: People who wait for rain.
-        feedback: Rain is not there.
+        text: Pushing an orphan away.
+        feedback: That is verse 2.
       - id: work
-        text: People who work hard.
-        feedback: Work is not the point.
-      unsure: Look for the word seen.
+        text: Not lending small things.
+        feedback: That is verse 7.
+      unsure: Which words in the meaning are about looking?
       hint: It is about looking.
     - id: qr-g03.u7.cb.4
       goal: qr-g03.u7.o4
       kind: apply
       rationale: Small kindness in action.
       type: choice
-      prompt: A friend asks to borrow your own eraser. What fits?
+      prompt: A friend asks to borrow your spare eraser. You are happy to. What fits?
       options:
       - id: 'yes'
-        text: Lend it kindly.
+        text: Lend it and ask for it back.
         correct: true
         feedback: Yes. It is a small, safe kindness.
       - id: 'no'
-        text: Say no for no reason.
-        feedback: The surah speaks against refusing small things.
+        text: Lend them another child's eraser.
+        feedback: That one is not yours to lend.
       - id: take
         text: Take their ruler first.
         feedback: That is not kind.
@@ -282,7 +282,7 @@ checks:
         feedback: We cannot see either heart.
       unsure: Can anyone see a heart?
       hint: We judge ourselves, not others.
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

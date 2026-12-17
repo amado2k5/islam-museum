@@ -3,18 +3,18 @@ number: 5
 slug: unit-5
 title: Al-Kawthar's answer
 question: What does the surah ask and promise?
-intro: Al-Kawthar tells of a gift. Then it asks for prayer and giving. It also answers unkind words.
+intro: Al-Kawthar tells of a gift. Then it asks for prayer and sacrifice. It also answers an unkind person.
 lessons:
 - qr-g03.u5.l17
 - qr-g03.u5.l18
 - qr-g03.u5.l19
 - qr-g03.u5.l20
 likely_error: Thinking unkind words are true.
-repair: 'The surah answers: they do not last. Unkind words are not proof of anything.'
+repair: Unkind words are not proof of anything. A trusted grown-up can help.
 summary_points:
-- Verse 2 asks us to pray to our Lord and give to Him.
+- Verse 2 says to pray to your Lord, and sacrifice.
 - Prayer after a gift can be a way of giving thanks.
-- Verse 3 answers unkind words about Prophet Muhammad.
+- Verse 3 says his insulter is cut off, not Prophet Muhammad.
 - The three parts are gift, ask and answer.
 key_visual: qr-g03-u5-three-parts
 handout:
@@ -54,11 +54,11 @@ investigation:
         category: a
         feedback: Verse 2 asks for prayer.
       - id: three
-        text: Give to your Lord.
+        text: Sacrifice for your Lord.
         category: a
-        feedback: Verse 2 asks for giving.
+        feedback: Verse 2 says sacrifice.
       - id: four
-        text: Unkind words would not last.
+        text: The insulter is cut off.
         category: r
         feedback: Verse 3 answers them.
       hint: Think of the three verses in order.
@@ -71,7 +71,7 @@ investigation:
     - type: teachback
       id: tell
       prompt: Draw your strip. Then say one sentence about each part.
-      model: The first part tells of a gift of much good. The second asks to pray and give. The third answers unkind words.
+      model: The first part tells of a gift of much good. The second says to pray and sacrifice. The third answers an insulter.
       criteria:
       - There are three parts in the order of the surah.
       - Each part has a few words of its own.
@@ -80,7 +80,7 @@ investigation:
   self_check:
   - My strip has three parts.
   - The gift comes first.
-  - The ask has both pray and give.
+  - The ask has both pray and sacrifice.
   - The answer is calm.
   paper: Draw three boxes on a page. Write gift, ask and answer. Say one sentence for each.
 checks:
@@ -96,15 +96,15 @@ checks:
       prompt: What does verse 2 of al-Kawthar ask?
       options:
       - id: both
-        text: To pray to your Lord and give.
+        text: To pray to your Lord and sacrifice.
         correct: true
         feedback: Yes. There are two asks.
       - id: pray
-        text: Only to sleep.
-        feedback: Rest is not in the verse. Think again.
+        text: Only to pray.
+        feedback: Prayer is there. The verse says one more thing.
       - id: count
-        text: To count the stars.
-        feedback: That is not in the verse.
+        text: To feed the needy.
+        feedback: That idea is in al-Ma'un.
       unsure: Think of two actions.
       hint: One is prayer.
     - id: qr-g03.u5.ca.2
@@ -119,11 +119,11 @@ checks:
         correct: true
         feedback: Yes. Thanks can follow good.
       - id: pay
-        text: To buy the gift back.
-        feedback: The surah does not speak of buying it.
+        text: It pays the price of the gift.
+        feedback: The surah does not speak of a price.
       - id: lose
-        text: To make the gift go away.
-        feedback: Prayer does not do that here.
+        text: It is how the gift is first got.
+        feedback: Verse 1 says the gift was already given.
       unsure: What do you do when someone is kind?
       hint: Think of thank you.
     - id: qr-g03.u5.ca.3
@@ -137,13 +137,13 @@ checks:
       - id: unkind
         text: Unkind words about Prophet Muhammad.
         correct: true
-        feedback: Yes. It says those words would not last.
+        feedback: Yes. It says the insulter is cut off.
       - id: rain
-        text: A question about rain.
-        feedback: Rain is not in this verse.
+        text: A question about who gave the gift.
+        feedback: Verse 1 speaks of the gift. Look at this verse.
       - id: food
-        text: A question about food.
-        feedback: Food is not in this verse.
+        text: A call to pray.
+        feedback: The call to pray is in verse 2.
       unsure: Look for the word insulter.
       hint: Someone said something unkind.
     - id: qr-g03.u5.ca.4
@@ -170,18 +170,18 @@ checks:
       kind: apply
       rationale: 'Aimed at the likely error: unkind words taken as true.'
       type: choice
-      prompt: Someone says to a child, "You are useless." What is a wise thought?
+      prompt: A classmate makes a mean comment about a drawing. What is wise?
       options:
       - id: not
-        text: That may not be true. I will tell a grown-up.
+        text: It does not decide my worth. I can get help.
         correct: true
         feedback: Yes. Words are not proof, and help is near.
       - id: 'yes'
-        text: It must be true because it was said.
+        text: It must be right because it was said.
         feedback: Saying a thing does not make it so.
       - id: join
-        text: I will say the same to someone else.
-        feedback: That would hurt another person.
+        text: I should say something mean back.
+        feedback: That would add more hurt.
       unsure: Does saying something make it true?
       hint: Think of calm help.
   b:
@@ -196,15 +196,15 @@ checks:
       prompt: In verse 2, what goes with praying?
       options:
       - id: give
-        text: Giving to your Lord.
+        text: Sacrifice.
         correct: true
-        feedback: Yes. Pray and give.
+        feedback: Yes. Pray, and sacrifice.
       - id: run
-        text: Running a race.
-        feedback: The verse does not say this.
+        text: Feeding the needy.
+        feedback: That idea is in al-Ma'un.
       - id: talk
-        text: Talking all day.
-        feedback: The verse does not say this.
+        text: Answering unkind words.
+        feedback: That is the job of verse 3.
       unsure: The verse has two actions.
       hint: Think of the second one.
     - id: qr-g03.u5.cb.2
@@ -270,7 +270,7 @@ checks:
       kind: apply
       rationale: Aimed at the likely error in a new setting.
       type: choice
-      prompt: A note says, "Nobody wants you here." What helps?
+      prompt: A child finds a mean note. What helps?
       options:
       - id: help
         text: Show it to a grown-up you trust.

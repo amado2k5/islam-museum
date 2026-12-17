@@ -16,7 +16,7 @@ review:
 terms:
 - id: helper
   term: helper letter
-  plain: alif, waw or ya after a matching sign
+  plain: alif, waw or ya with no sign, after a matching sign
 sources:
 - q:107:5
 - q:107:2
@@ -56,9 +56,11 @@ steps:
     text: |
       A *helper letter* follows a matching sign. Alif goes with fatha. Waw goes with damma. Ya goes with kasra.
 
-      The sign alone is short. The sign with its helper is long.
+      In our practice shapes, the sign alone is short.
+      With its helper, it is long. A helper has no sign of its own.
 
       You do not have to measure the length alone. The school cannot play the sound. A grown-up or teacher who recites shows how long to hold it.
+      No reciter today? You can still look, point and write.
   - type: gloss
     term: helper
   - type: words
@@ -80,7 +82,9 @@ steps:
       Ask your reciter to say each word. Listen for the parts that last longer.
   - type: text
     text: |
-      Look for the sign first. Then look at the letter after it. Is it a matching helper? If yes, call the sound long. If not, call it short. Then ask a reciter.
+      Look for the sign first. Then look at the letter after it.
+      Does it match our examples? Then the sound can be long.
+      Not sure? Leave it for your teacher. Do not guess.
   - type: example
     title: Watch how
     setup: Jad sorts a shape with a kasra and a ya.
@@ -157,7 +161,7 @@ steps:
     unsure: Is there a helper letter?
     hint: Who can show the length?
     retry:
-      prompt: A letter has a fatha and no helper. Short or long?
+      prompt: Here is {w:ba-a}. It has no helper. Short or long?
       options:
       - id: s
         text: Short.
@@ -165,7 +169,7 @@ steps:
         feedback: Yes. The sign is alone.
       - id: l
         text: Long.
-        feedback: A long sound needs a helper letter.
+        feedback: This practice shape has no helper.
       - id: x
         text: No sound.
         feedback: The fatha still gives a short a.

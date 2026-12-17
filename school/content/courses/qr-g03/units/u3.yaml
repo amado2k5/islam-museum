@@ -4,7 +4,8 @@ slug: unit-3
 title: Long sounds
 question: What shows that a sound is longer?
 intro: |
-  Some sounds are held a bit longer. You learn how alif, waw and ya can help. You sort short and long shapes.
+  Do Unit 2 first. Some sounds are held a bit longer.
+  You learn how alif, waw and ya can help. You sort short and long shapes.
 lessons:
 - qr-g03.u3.l9
 - qr-g03.u3.l10
@@ -13,9 +14,9 @@ lessons:
 likely_error: Thinking a child must measure the length alone.
 repair: A teacher or reciter shows how long to hold it.
 summary_points:
-- Alif after a fatha makes a long aa.
-- Waw after a damma makes a long oo.
-- Ya after a kasra makes a long ee.
+- In our examples, alif after a fatha makes a long aa.
+- In our examples, waw after a damma makes a long oo.
+- In our examples, ya after a kasra makes a long ee.
 - A reciter shows how long to hold a sound.
 key_visual: qr-g03-u3-short-long
 handout:
@@ -25,7 +26,7 @@ handout:
   needs: Paper and a pencil.
 investigation:
   id: qr-g03.u3.inv
-  title: Two lines for two words
+  title: Short and long pairs
   minutes: 15
   brief: Show short and long with a short line and a long line.
   steps:
@@ -66,23 +67,25 @@ investigation:
       asset: qr-g03-u3-short-long
     - type: text
       text: |
-        Draw a short line and a long line. Beside them, write two words from the lessons. Use yatim and sahun. Say where each is long.
+        Copy {w:ba-a} by a short line. Copy {w:long-a} by a long line.
+        Do the same with {w:ba-i} and {w:long-i}. Circle each helper letter.
     - type: teachback
       id: tell
       prompt: Show your lines and tell what makes a sound long.
       model: |
-        Yatim has a ya after a kasra. Sahun has a waw after a damma. A reciter shows how long.
+        The alif makes baa longer than ba. The ya makes bii longer than bi.
+        A reciter shows how long.
       criteria:
-      - It has a short line and a long line.
-      - It names a helper letter.
+      - Each long shape is by a long line.
+      - It circles the helper letters.
       - It says a reciter can show the length.
-  product: A page with a short line, a long line and two words.
+  product: A page with two short shapes and two long shapes.
   self_check:
-  - I drew two lines.
-  - I named a helper letter.
-  - I asked a reciter for the sound.
+  - I matched short and long lines.
+  - I circled the helper letters.
+  - I asked a reciter, or saved the sound for later.
   - I did not have to time it alone.
-  paper: Draw two lines, one short and one long. Write a helper letter's name under the long one.
+  paper: Copy {w:ba-u} and {w:long-u}. Circle the waw.
 checks:
   a:
     id: qr-g03.u3.ca
@@ -132,7 +135,7 @@ checks:
       show: q:107:5
       rationale: Finding the long oo in a verse.
       type: choice
-      prompt: This verse has the word sahun. Which letter holds the long oo?
+      prompt: Find sahun, the last word. Which letter comes just before its last letter?
       options:
       - id: w
         text: Waw.
@@ -232,7 +235,7 @@ checks:
       show: q:107:2
       rationale: Spotting a long sound in a given verse.
       type: choice
-      prompt: This verse has the word yatim. Which letter helps its long ee?
+      prompt: Find al-yatim, the last word. Which letter comes just before its last letter?
       options:
       - id: y
         text: Ya.
@@ -276,20 +279,20 @@ checks:
       kind: apply
       rationale: Transfer of the rule to a friend.
       type: choice
-      prompt: A friend sees a kasra with no ya. Is it long?
+      prompt: A friend sees {w:ba-i}. No ya follows. What fits?
       options:
       - id: n
-        text: No, it is short without a helper.
+        text: It is our short shape.
         correct: true
-        feedback: Yes. It needs a ya to be long.
+        feedback: Yes. Our long shape has a ya after it.
       - id: y
-        text: Yes, any line makes it long.
-        feedback: A line alone gives a short sound.
+        text: It is long, because the line is below.
+        feedback: The line gives a short i. Look for a ya.
       - id: m
-        text: Only if the page is big.
-        feedback: Page size does not change sounds.
+        text: It is long, because ba is always long.
+        feedback: Ba can be short or long. Look for a helper.
       unsure: What made the long ee?
-      hint: There must be a partner.
+      hint: Look for a second letter.
 updated: '2026-12-16'
 review:
   status: draft

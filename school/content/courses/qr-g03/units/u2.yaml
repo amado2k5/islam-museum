@@ -4,14 +4,15 @@ slug: unit-2
 title: Three short signs
 question: What do the little signs above and below say?
 intro: |
-  Small marks help a reader make sounds. You meet the fatha, the kasra and the damma. You find all three in al-Kawthar.
+  Do Unit 1 first. You meet three small signs: fatha, kasra and damma.
+  You find all three in al-Kawthar. Other marks have jobs you learn later.
 lessons:
 - qr-g03.u2.l5
 - qr-g03.u2.l6
 - qr-g03.u2.l7
 - qr-g03.u2.l8
 likely_error: Thinking the signs are decoration.
-repair: The signs tell a reader which short sound to make.
+repair: These three signs tell a reader which short sound to make.
 summary_points:
 - A fatha sits above and says a short a.
 - A kasra sits below and says a short i.
@@ -128,22 +129,22 @@ checks:
       goal: qr-g03.u2.o3
       kind: source
       show: q:108:3
-      rationale: Finding the damma in verse 3.
+      rationale: Reading the sign on a letter in the verse itself.
       type: choice
-      prompt: Verse 3 has a damma. What is a damma like?
+      prompt: Look at the third word. Which sign sits on its first letter?
       options:
       - id: c
-        text: A tiny curl above a letter.
+        text: Damma.
         correct: true
-        feedback: Yes. It is the curled sign.
+        feedback: Yes. A small curl sits above that letter.
       - id: s
-        text: A line under a letter.
-        feedback: That is the kasra.
+        text: Kasra.
+        feedback: A kasra sits below. Look above that letter.
       - id: t
-        text: A very large letter.
-        feedback: A damma is a small sign.
-      unsure: Think of the three coins and the curl.
-      hint: It is small and round.
+        text: Fatha.
+        feedback: A fatha is a straight line. This sign curls.
+      unsure: Count the words from the right.
+      hint: Is the sign straight or curled?
     - id: qr-g03.u2.ca.4
       goal: qr-g03.u2.o4
       kind: apply
@@ -171,7 +172,7 @@ checks:
       prompt: A friend says the signs are only pretty. What is better to say?
       options:
       - id: t
-        text: They tell which short sound to make.
+        text: These three tell which short sound to make.
         correct: true
         feedback: Yes. They help a reader.
       - id: p
@@ -228,22 +229,22 @@ checks:
       goal: qr-g03.u2.o4
       kind: source
       show: q:108:2
-      rationale: Finding signs in a verse.
+      rationale: Reading the sign on a letter in the verse itself.
       type: choice
-      prompt: Where can you look for a kasra in this verse?
+      prompt: Look at the second word. Which sign goes with its first letter?
       options:
       - id: b
-        text: Under a letter.
+        text: Kasra.
         correct: true
-        feedback: Yes. Look under.
+        feedback: Yes. A small line sits under that letter.
       - id: t
-        text: Only on top of letters.
-        feedback: A kasra is under.
+        text: Fatha.
+        feedback: A fatha sits above. Look under that letter.
       - id: n
-        text: In the verse number.
-        feedback: Signs sit by letters.
-      unsure: Where does a kasra sit?
-      hint: Look low.
+        text: Damma.
+        feedback: A damma is a curl above. Look under that letter.
+      unsure: Count the words from the right.
+      hint: Look above and below that letter.
     - id: qr-g03.u2.cb.4
       goal: qr-g03.u2.o3
       kind: apply

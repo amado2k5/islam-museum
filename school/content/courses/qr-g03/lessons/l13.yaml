@@ -17,8 +17,10 @@ terms:
 - id: abundance
   term: abundance
   plain: much good, more than a little
+adult_note: 'Sources: Pickthall gives Abundance. The river comes from al-Bukhari 4966, a Companion''s explanation. No scholar has checked this lesson.'
 sources:
 - q:108:1
+- h:bukhari-4966-g03
 steps:
 - id: open
   title: Full ears of grain
@@ -55,7 +57,7 @@ steps:
     text: |
       *Abundance* means much good, more than a little. In al-Kawthar, verse 1 speaks of this.
 
-      The English meaning uses the word Abundance. It does not list the things inside it.
+      This gift was special. It was given to Prophet Muhammad. We can thank Allah for good things too.
 
       A person might think a gift must be money. Good can be of many kinds.
   - type: gloss
@@ -65,13 +67,17 @@ steps:
     teach_heading: What the verse says
     teach: |
       The verse says that We have given you Abundance. The gift is al-kawthar. It is a word for much good.
+  - type: source
+    ref: h:bukhari-4966-g03
+    teach_heading: More about the gift
+    teach: Ibn Abbas, a Companion, explained al-Kawthar. It is the good Allah gave Prophet Muhammad. The same report says a river in Paradise is part of it.
   - type: words
     title: The word
     entries:
     - kawthar
   - type: text
     text: |
-      A full basket has many things in it. So does abundance. You can think of good things you notice. Those are examples, not words from the verse. The word al-kawthar is short. Its meaning is big. Read the meaning once more.
+      You can think of good things you notice. Those are our examples. They are not words from the verse.
   - type: example
     title: Watch how
     setup: Sami says the gift must be money.
@@ -92,20 +98,20 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: What does the middle of the picture say?
+    prompt: What do the cards around the middle show?
     options:
     - id: much
-      text: Much good
+      text: Much good can be of many kinds.
       correct: true
-      feedback: Yes. Good things gather around it.
+      feedback: Yes. These are our examples of good.
     - id: money
-      text: Only money
-      feedback: No card says only money.
+      text: The verse lists these four things.
+      feedback: The verse does not list them. They are examples.
     - id: one
-      text: One toy
-      feedback: The picture shows many kinds of good.
-    unsure: Look at the centre circle.
-    hint: Read the middle words.
+      text: Only one of them is good.
+      feedback: Each card shows a kind of good.
+    unsure: Look at all the cards, one by one.
+    hint: Are the cards all the same kind?
 - id: try
   title: Say it in your words
   minutes: 2

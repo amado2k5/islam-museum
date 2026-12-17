@@ -8,7 +8,7 @@ outcome:
   id: qr-g03.u8.o3
   can: match a verse to a kind act
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -55,13 +55,13 @@ steps:
     text: |
       A verse can *guide* an act. That means it helps show what to do.
 
-      Verse 108:2 asks us to pray and give to our Lord. Verse 107:7 speaks against refusing small kindnesses. Each one can lead to an action you can see.
+      Verse 108:2 calls for prayer and sacrifice. It speaks first to Prophet Muhammad. From it we can learn to pray with thanks. Verse 107:7 speaks against refusing small kindnesses.
 
-      Read the verse first and notice what it asks. Then pick one act you can really do. Keep the act small and safe. A grown-up can help you choose it. You can talk about your choice with a grown-up you trust. Then try it.
+      Read the verse first and notice what it says. Then you can plan one small, safe act. You choose whether to try it, with help. You do not have to tell anyone.
   - type: source
     ref: q:108:2
     teach_heading: Verse 108:2
-    teach: Pray to your Lord and give.
+    teach: Pray to your Lord and sacrifice.
   - type: source
     ref: q:107:7
     teach_heading: Verse 107:7
@@ -92,27 +92,27 @@ steps:
     prompt: Which verse guides each act best?
     categories:
     - id: k
-      label: 108:2 pray and give
+      label: 108:2 pray, sacrifice
     - id: m
       label: 107:7 small kindness
     items:
     - id: a
-      text: Lend your eraser to a classmate.
+      text: Lend your spare eraser to a classmate.
       category: m
       feedback: This is a small thing shared.
     - id: b
-      text: Join a time of prayer to thank Allah.
+      text: Join a time of prayer to Allah.
       category: k
-      feedback: Verse 108:2 asks for prayer.
+      feedback: Verse 108:2 speaks of prayer.
     - id: c
-      text: Give water to a thirsty friend.
+      text: Lend a cup to a neighbour.
       category: m
-      feedback: A cup of water is a small kindness.
+      feedback: A cup is a small kindness.
     - id: d
-      text: Pray and give thanks for good food.
+      text: Pray to thank Allah after a meal.
       category: k
-      feedback: This follows the ask to pray and give.
-    hint: Is it about prayer and giving to Allah, or a small share?
+      feedback: This learns from the call to pray.
+    hint: Is it prayer to Allah, or a small thing shared?
 - id: try
   title: Try a new one
   minutes: 2

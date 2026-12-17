@@ -29,7 +29,7 @@ steps:
   blocks:
   - type: story
     text: |
-      Adam sits beside Grandma with a big open book. He wants to find a line of the Qur'an. He puts his finger on the left side. Grandma smiles. She says Arabic goes the other way. Adam moves his finger to the right side.
+      Adam sits beside Grandma with a big open book. Grandma turns to a page with Arabic. He puts his finger on the left side. Grandma smiles. She says Arabic goes the other way. Adam moves his finger to the right side.
   - type: figure
     asset: is-g03-big-book
     caption: A big book lies open on the table.
@@ -61,11 +61,13 @@ steps:
       To *follow* is to keep your finger with the words. You do not need to read every word yet.
 
       A grown-up or teacher who recites can help you. The school cannot play the sound.
+      No reciter today? You can still look, point and write.
   - type: source
     ref: q:108:1
     teach_heading: Your first line
     teach: |
-      This is verse 1 of al-Kawthar. It says Allah has given Abundance. Look at where the Arabic starts. The first word is on the right.
+      This is verse 1 of al-Kawthar. It says Allah has given Abundance. An opening line comes first. It has no number here.
+      Look at where the Arabic starts. The first word is on the right.
   - type: gloss
     term: arabic
   - type: gloss
@@ -124,8 +126,8 @@ steps:
       text: Start reading from the left end.
       feedback: That is how English goes. Arabic starts on the right.
     - id: turn
-      text: Turn the page upside down.
-      feedback: The page stays as it is. Only the starting side changes.
+      text: Start in the middle of the line.
+      feedback: A line has a start at one end, not the middle.
     reason:
       prompt: Why does he move it?
       options:

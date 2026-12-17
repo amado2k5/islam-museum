@@ -8,7 +8,7 @@ outcome:
   id: qr-g03.u8.o1
   can: say that al-Kawthar teaches us to thank and to pray
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -37,13 +37,13 @@ steps:
     - id: thank
       text: Thanks for good things.
       correct: true
-      feedback: Yes. A gift leads to prayer and giving.
+      feedback: Yes. A gift leads to prayer and sacrifice.
     - id: race
-      text: Winning a race.
-      feedback: No race is in the surah.
+      text: Keeping good things secret.
+      feedback: Think about what follows the gift.
     - id: sleep
-      text: Sleeping longer.
-      feedback: Think about the gift in the first verse.
+      text: Asking for more and more.
+      feedback: The surah begins with much good already given.
     unsure: What did the first verse tell about?
     hint: Think about what people do after a gift.
 - id: read
@@ -52,15 +52,16 @@ steps:
   blocks:
   - type: text
     text: |
-      A *theme* is the main idea. Al-Kawthar speaks of much good given. Then it asks for prayer and giving. It also answers unkind words.
+      A *theme* is the main idea. In al-Kawthar, Allah speaks to Prophet Muhammad. Much good was given. Then comes a call to pray and sacrifice. To sacrifice is to offer a gift for Allah. Many Muslims link this with Eid al-Adha. Grown-ups take care of that.
 
-      So one theme is to be thankful and to pray. The surah can stay in your mind all day. To hear it recited, ask a grown-up or teacher.
+      So one theme we can learn is to be thankful and to pray. You can be thankful and still feel sad.
 
-      You can remember this theme in ordinary moments. Say thank you after a meal. Pray if it is your time to pray. Give something small to someone who needs it. A short surah can stay with you. It can help you choose well.
+      The last verse says without posterity. Posterity means those who come after a person. Those words are only about the one who insulted him.
   - type: source
     ref: q:108:1-3
     teach_heading: What the surah says
-    teach: Much good was given. So pray to your Lord and give. The insulter is the one cut off.
+    teach: Much good was given. So pray to your Lord and sacrifice. The insulter is the one cut off.
+    applies: We learn to thank Allah and to pray.
   - type: gloss
     term: theme
   - type: example
@@ -70,9 +71,9 @@ steps:
     - label: Gift
       text: Much good was given.
     - label: Ask
-      text: Pray and give.
+      text: Pray and sacrifice.
     - label: Theme
-      text: Be thankful and pray.
+      text: We can learn thanks and prayer.
 - id: picture
   title: Two lessons to hold
   minutes: 3
@@ -92,12 +93,12 @@ steps:
       feedback: Yes. Good was given, so pray.
     - id: pg
       text: Take and keep.
-      feedback: The surah asks for giving, not keeping.
+      feedback: The surah calls for prayer and sacrifice, not keeping.
     - id: sh
-      text: Shout and argue.
-      feedback: The surah answers unkind words calmly.
+      text: Boast and forget.
+      feedback: Boasting does not thank the giver.
     unsure: Look at the two cards.
-    hint: Think about what the surah asks.
+    hint: Think about what follows the gift.
 - id: try
   title: Try a new one
   minutes: 2
@@ -148,4 +149,4 @@ recall:
   a: Be thankful and pray.
 paper:
   title: Thank you list
-  text: Write two good things. Then write one way to say thank you.
+  text: Write two good things, real or made up. Then write one way to say thank you.

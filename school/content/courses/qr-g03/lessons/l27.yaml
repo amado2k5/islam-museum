@@ -6,9 +6,9 @@ title: Small things neighbours share
 question: What is a small kindness?
 outcome:
   id: qr-g03.u7.o3
-  can: say that al-ma'un means small things that neighbours share
+  can: give an example of al-ma'un, such as a small thing neighbours share
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -57,9 +57,9 @@ steps:
     text: |
       Al-Ma'un ends with verse 7. It speaks of people who *refuse* small kindnesses. That means they say no and do not give.
 
-      Many explain al-ma'un as small things that *neighbours* share. A cup or a broom can be such a thing. A neighbour is someone near you.
+      Many explain al-ma'un as small things that *neighbours* share. A cup or a broom is one example. It is not the only kind of help. A neighbour is someone near you.
 
-      A small thing can matter a lot to someone. A borrowed pencil lets a friend finish writing. A borrowed broom lets a neighbour clean the step. Small help adds up. You can ask a grown-up before you lend or borrow. That is a kind first step.
+      A small thing can matter a lot to someone. A borrowed pencil lets a friend finish writing. A borrowed broom lets a neighbour clean the step. Small help adds up. Sometimes you need your own thing. You can say no kindly. A teacher can help find another way.
   - type: source
     ref: q:107:7
     teach_heading: What the verse says
@@ -114,15 +114,15 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A classmate forgot a ruler. What is a small kindness?
+    prompt: A classmate forgot a ruler. You have a spare one. What is a small kindness?
     options:
     - id: lend
       text: Lend your spare ruler.
       correct: true
       feedback: Yes. A small thing can help a lot.
     - id: keep
-      text: Say no, and keep it in your bag.
-      feedback: The surah speaks against refusing small kindnesses.
+      text: Lend a friend's ruler without asking.
+      feedback: That ruler is not yours to lend.
     - id: tease
       text: Tease them for forgetting.
       feedback: That would hurt them.
@@ -146,12 +146,12 @@ steps:
         correct: true
         feedback: Yes. A grown-up helps you share safely.
       - id: hide
-        text: Hide the salt and say nothing.
-        feedback: Hiding it refuses a small kindness.
+        text: Take some and hand it over without asking.
+        feedback: Ask first. The salt is for the whole home.
 recall:
 - id: qr-g03.u7.l27.r1
-  q: What does al-ma'un mean?
-  a: Small kindnesses, such as things neighbours share.
+  q: What is one example of al-ma'un?
+  a: Lending a small thing, such as a cup to a neighbour.
 - id: qr-g03.u7.l27.r2
   q: What does refuse mean?
   a: To say no and not give.

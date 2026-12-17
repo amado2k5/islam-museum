@@ -4,7 +4,7 @@ slug: unit-1
 title: Listening and following
 question: How do we follow a line of the Qur'an?
 intro: |
-  You learn where an Arabic line starts. You practise good listening. You find a surah and its verses. You recall how al-Fatihah begins.
+  You learn where an Arabic line starts. You practise good listening. You find a surah and its verses. You recall how al-Fatihah begins. It helps to take Units 1 to 3 in order.
 lessons:
 - qr-g03.u1.l1
 - qr-g03.u1.l2
@@ -35,11 +35,11 @@ investigation:
     blocks:
     - type: text
       text: |
-        The card has three parts. Put them in a sensible order.
+        The card has three parts. Put them in one good order.
     - type: order
       id: path
       evidence: guided
-      prompt: Put these steps in order.
+      prompt: Put these steps in one good order.
       items:
       - id: listen
         text: Listen to a reciter.
@@ -51,8 +51,17 @@ investigation:
       - - listen
         - follow
         - ask
-      why: First you hear. Then you follow. Then you ask.
-      hint: Which step needs a sound first?
+      - - follow
+        - listen
+        - ask
+      - - listen
+        - ask
+        - follow
+      - - ask
+        - listen
+        - follow
+      why: More than one order can work. You may listen and follow together.
+      hint: Which order would help you?
   - id: make
     title: Draw your card
     minutes: 10
@@ -140,7 +149,7 @@ checks:
         text: Four.
         feedback: Count the verse numbers again.
       unsure: Look at each numbered verse.
-      hint: Count them one at a time.
+      hint: Count the verse numbers. The opening line has no number here.
     - id: qr-g03.u1.ca.4
       goal: qr-g03.u1.o2
       kind: apply
@@ -149,7 +158,7 @@ checks:
       prompt: Rami hears a teacher recite. His friend whispers a joke. What helps Rami?
       options:
       - id: q
-        text: Look at the place and listen.
+        text: Listen in the way that helps him.
         correct: true
         feedback: Yes. His attention stays with the words.
       - id: j
@@ -159,7 +168,7 @@ checks:
         text: Tap loudly on the table.
         feedback: Tapping hides the sound.
       unsure: What keeps your ears on the words?
-      hint: Think about quiet and looking.
+      hint: Think about quiet and listening.
     - id: qr-g03.u1.ca.5
       goal: transfer
       kind: apply
@@ -175,8 +184,8 @@ checks:
         text: No, she must say it alone first.
         feedback: Listening counts too.
       - id: w
-        text: Only when she is older than her teacher.
-        feedback: There is no such rule in our lessons.
+        text: Only if she can already read every word.
+        feedback: She can join by listening before she reads.
       unsure: Think about Yusuf and his uncle.
       hint: What can her ears do?
   b:
@@ -214,11 +223,11 @@ checks:
         correct: true
         feedback: Yes. It is said out loud.
       - id: h
-        text: To hide a book.
-        feedback: Hiding a book is not reciting.
+        text: To read silently with no voice.
+        feedback: Reciting is said aloud.
       - id: d
-        text: To draw a line.
-        feedback: Drawing is not saying words aloud.
+        text: To listen to another person.
+        feedback: That is listening. Reciting is saying the words.
       unsure: Think of a teacher speaking.
       hint: It uses the voice.
     - id: qr-g03.u1.cb.3
@@ -237,8 +246,8 @@ checks:
         text: Praise for Allah.
         feedback: Praise comes in the next verse.
       - id: g
-        text: A garden story.
-        feedback: There is no garden story in this verse.
+        text: Words asking for help.
+        feedback: Asking for help comes later in the surah.
       unsure: Read the start of the verse.
       hint: It is about who we begin with.
     - id: qr-g03.u1.cb.4

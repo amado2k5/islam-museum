@@ -6,7 +6,7 @@ title: Two things to do
 question: What does verse 2 ask?
 outcome:
   id: qr-g03.u5.o1
-  can: say that verse 2 asks for prayer and giving to your Lord
+  can: say that verse 2 asks for prayer and sacrifice to your Lord
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -19,7 +19,8 @@ terms:
   plain: a name for Allah, who made us and cares for us
 - id: sacrifice
   term: sacrifice
-  plain: to give something up for Allah
+  plain: an offering made for Allah
+adult_note: 'Sources: Pickthall says sacrifice. The Eid al-Adha link is a common explanation, not checked by a scholar. This course teaches no how-to.'
 sources:
 - q:108:2
 steps:
@@ -42,11 +43,11 @@ steps:
       correct: true
       feedback: Yes. Prayer is one of the two things. Read on to find the other.
     - id: sleep
-      text: To sleep early.
-      feedback: Rest is good, but think about why the mat is there.
+      text: To go on a long walk.
+      feedback: Think about why the mat is there.
     - id: sing
-      text: To sing loudly.
-      feedback: Hana listens to a line of the Qur'an. Think about the mat.
+      text: To tell a long story.
+      feedback: Think about what a mat is used for.
     unsure: Look at what is folded on the floor. What is it used for?
     hint: Think about what people do on a mat like this.
 - id: read
@@ -57,13 +58,13 @@ steps:
     text: |
       This is the second verse of al-Kawthar. It comes after the news of a great gift. Your *Lord* is Allah, who made you and cares for you.
 
-      The old English uses the word *sacrifice*. To sacrifice is to give something up for Allah. Many Muslims link this verse with a gift at Eid al-Adha.
+      The meaning uses the word *sacrifice*. A sacrifice is an offering made for Allah. Many Muslims link this verse with Eid al-Adha.
 
-      Notice that the two asks go together. One is prayer and one is giving. Both are done for your Lord. A grown-up who recites can read the verse aloud for you.
+      The verse speaks to Prophet Muhammad. We can learn from it. A grown-up who recites can read it aloud for you.
   - type: source
     ref: q:108:2
     teach_heading: What the verse says
-    teach: This verse says to pray to your Lord. It also says to give to Him.
+    teach: This verse says to pray to your Lord, and sacrifice.
   - type: gloss
     term: lord
   - type: gloss
@@ -81,9 +82,9 @@ steps:
     - label: First ask
       text: Pray to your Lord.
     - label: Second ask
-      text: Give to your Lord.
+      text: Sacrifice.
     - label: Say both
-      text: The verse asks for prayer and giving.
+      text: The verse asks for prayer and sacrifice.
 - id: picture
   title: Two cards
   minutes: 3
@@ -107,17 +108,17 @@ steps:
       category: asked
       feedback: The verse says to pray to your Lord.
     - id: g
-      text: Give to your Lord
+      text: Sacrifice for your Lord
       category: asked
-      feedback: The verse also asks for giving.
+      feedback: The verse also says sacrifice.
     - id: c
-      text: Count the stars
+      text: Feed the needy
       category: not
-      feedback: Stars are lovely, but this verse does not ask that.
+      feedback: That idea is in al-Ma'un, not in this verse.
     - id: r
-      text: Run very fast
+      text: Answer unkind words
       category: not
-      feedback: Running is fun. This verse does not speak of it.
+      feedback: Verse 3 does that, not verse 2.
     hint: Look at the two cards again.
 - id: try
   title: Try a new one
@@ -129,47 +130,47 @@ steps:
     prompt: Zayd says, "Verse 2 only asks us to pray." What would you tell him?
     options:
     - id: both
-      text: It asks for prayer and for giving.
+      text: It asks for prayer and for sacrifice.
       correct: true
       feedback: Yes. There are two asks, and you named both.
     - id: give
-      text: It only asks us to give.
-      feedback: Giving is there, but look at the first word of the asking.
+      text: It only asks for sacrifice.
+      feedback: Sacrifice is there, but prayer is too.
     - id: none
-      text: It asks us to do nothing.
-      feedback: The verse does ask. Read its plain words again.
+      text: It only tells of a gift.
+      feedback: Verse 1 tells of the gift. Read verse 2 again.
     unsure: How many cards did you see?
     hint: The verse joins two actions with the word "and".
     reason:
       prompt: Why do you say that?
       options:
       - id: two
-        text: The verse names praying and also giving.
+        text: The verse names praying and also sacrifice.
         correct: true
         feedback: Yes. You went back to the words of the verse.
       - id: like
         text: Zayd likes prayer best.
         feedback: What someone likes does not change the words. Check the verse.
     retry:
-      prompt: Ana says, "Verse 2 only asks us to give." What is missing?
+      prompt: Ana says, "Verse 2 only says sacrifice." What is missing?
       options:
       - id: pray
         text: Praying to your Lord.
         correct: true
         feedback: Yes. Prayer comes first in the verse.
       - id: money
-        text: Counting money.
-        feedback: The verse does not speak of counting money.
+        text: Feeding the needy.
+        feedback: That idea is in al-Ma'un, not in this verse.
       - id: nothing
         text: Nothing is missing.
         feedback: Read the verse again. It names two things.
 recall:
 - id: qr-g03.u5.l17.r1
   q: What two things does verse 2 of al-Kawthar ask?
-  a: To pray to your Lord and to give to Him.
+  a: To pray to your Lord and sacrifice.
 - id: qr-g03.u5.l17.r2
   q: What does sacrifice mean here?
-  a: To give something up for Allah.
+  a: An offering made for Allah.
 paper:
   title: Two boxes
-  text: Draw two boxes. In one, write pray. In the other, write give. Under them, write whom the verse names.
+  text: Draw two boxes. In one, write pray. In the other, write sacrifice. Under them, write whom the verse names.

@@ -13,7 +13,7 @@ lessons:
 likely_error: Thinking the gift is only money.
 repair: Abundance means much good, of many kinds.
 summary_points:
-- Al-Kawthar means abundance, much good.
+- Al-Kawthar means much good, and a river in Paradise is part of it.
 - Muslims understand the gift was for Prophet Muhammad.
 - We can notice good things and give thanks.
 - The surah name comes from a word in verse 1.
@@ -117,17 +117,17 @@ checks:
       prompt: What does thankful mean?
       options:
       - id: g
-        text: Glad for good and wanting to say so.
+        text: Noticing good and valuing it.
         correct: true
-        feedback: Yes. Glad and saying so.
+        feedback: Yes. That is being thankful.
       - id: s
-        text: Sleepy after lunch.
-        feedback: Sleepy is not the same as thankful.
+        text: Getting every thing you ask for.
+        feedback: Getting things is not the same as valuing them.
       - id: a
-        text: Angry at a friend.
-        feedback: That is a different feeling.
+        text: Never feeling sad.
+        feedback: A person can feel sad and still be thankful.
       unsure: Think of Mona and the cup.
-      hint: It is a glad feeling.
+      hint: It starts with noticing.
     - id: qr-g03.u4.ca.3
       goal: qr-g03.u4.o2
       kind: source
@@ -142,10 +142,10 @@ checks:
         feedback: Yes. The verse speaks to him.
       - id: r
         text: A reciter in class.
-        feedback: The reciter says the words. They speak to him.
+        feedback: A reciter reads Allah's words. Here they speak to Prophet Muhammad.
       - id: e
-        text: Each animal in a field.
-        feedback: The verse speaks to one person.
+        text: Each person who hears it.
+        feedback: We can learn from it, but it speaks to one person.
       unsure: Think of the gift strip.
       hint: It ends with a name.
     - id: qr-g03.u4.ca.4
@@ -160,11 +160,11 @@ checks:
         correct: true
         feedback: Yes. The word for abundance.
       - id: n
-        text: From the number of pages.
-        feedback: Pages do not give the name.
+        text: From the number of verses.
+        feedback: It has three verses. They do not give the name.
       - id: c
-        text: From a colour on the cover.
-        feedback: The name comes from a word.
+        text: From the number 108.
+        feedback: The number helps find it. The name comes from a word.
       unsure: Look at the name path.
       hint: Verse 1 has the word.
     - id: qr-g03.u4.ca.5
@@ -202,11 +202,11 @@ checks:
         correct: true
         feedback: Yes.
       - id: f
-        text: A wheat farmer.
-        feedback: The verse is not about a farmer.
+        text: The person who recites it.
+        feedback: A reciter reads it. The gift was not given by reading.
       - id: g
-        text: A grandpa in a story.
-        feedback: Stories are not in the verse.
+        text: Every person alike.
+        feedback: The verse speaks to one person.
       unsure: Think of who the verse speaks to.
       hint: Muslims call him a prophet.
     - id: qr-g03.u4.cb.2
@@ -234,7 +234,7 @@ checks:
       show: q:108:1
       rationale: Using verse 1 for the name.
       type: choice
-      prompt: Which word of this verse gives the surah its name?
+      prompt: The meaning says Abundance. Which Arabic word, in Latin letters, gives the name?
       options:
       - id: k
         text: al-kawthar
@@ -246,8 +246,8 @@ checks:
       - id: a
         text: a'taynaka, We have given
         feedback: That word means We have given you.
-      unsure: Find the word about plenty.
-      hint: It is near the end.
+      unsure: Read the English meaning again.
+      hint: The name of the surah helps you.
     - id: qr-g03.u4.cb.4
       goal: qr-g03.u4.o3
       kind: apply
@@ -256,15 +256,15 @@ checks:
       prompt: Ola gets a warm meal. Which is thankful?
       options:
       - id: t
-        text: Say thank you and enjoy it.
+        text: Say thank you for it.
         correct: true
         feedback: Yes. She notices good.
       - id: p
-        text: Push it away without a word.
-        feedback: That does not show thanks.
+        text: Say thanks only for a bigger meal.
+        feedback: A small good thing counts too.
       - id: s
-        text: Say it does not matter at all.
-        feedback: Noticing is part of thanks.
+        text: Complain that it is not sweet.
+        feedback: That does not notice the good in it.
       unsure: What would Mona do?
       hint: Notice and say.
     - id: qr-g03.u4.cb.5

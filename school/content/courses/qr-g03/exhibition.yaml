@@ -2,7 +2,7 @@ id: qr-g03.exhibition
 title: My care card
 minutes: 30
 intro: |
-  This is the last piece of the course. You make a care card. It has a surah theme, one act of care and one safe person.
+  This is the last piece of the course. You make a care card. It has a surah theme and one safe act of care. It can name a helper.
 
   Nothing is typed. Nobody collects your card, and there are no marks. The page cannot hear you. A teacher or reciter must listen if you recite.
 steps:
@@ -10,12 +10,14 @@ steps:
   text: Choose one source card. Say its idea in simple words. About 5 minutes.
 - title: Pick an act.
   text: Choose a case card. Plan one small act of care. About 5 minutes.
-- title: Pick a safe person.
-  text: Think of a grown-up you trust. They can help you do the act. About 5 minutes.
+- title: Add a helper.
+  text: Think of a role, like a teacher. Write no real name. About 5 minutes.
 - title: Write your card.
   text: Write one sentence for the theme. Write one for the act. Draw something small. About 10 minutes.
 - title: Check and keep.
-  text: Look at the checklist. Fix one sentence if you want. Keep your card. About 5 minutes.
+  text: Look at the checklist. You choose whether to try your act. About 5 minutes.
+- title: Look back, if you like.
+  text: Show where an Arabic line starts. Name one of the three small signs. A reciter helps with sounds.
 cards:
   sources:
   - id: src-gift
@@ -23,13 +25,13 @@ cards:
     ref: q:108:1
     prompt: What was given in this verse?
   - id: src-ask
-    label: Pray and give
+    label: Pray and sacrifice
     ref: q:108:2
     prompt: What two things does this verse ask?
   - id: src-orphan
     label: The orphan
     ref: q:107:2
-    prompt: What should we not do to an orphan?
+    prompt: What does this person do to the orphan?
   - id: src-feed
     label: Feeding the needy
     ref: q:107:3
@@ -46,7 +48,7 @@ cards:
   - id: place-plate
     label: A plate
     prompt: A plate to share.
-    caution: The plate reminds you. A grown-up helps with food.
+    caution: Ask a grown-up before you share food.
   - id: place-crayon
     label: A crayon box
     prompt: Crayons you can lend.
@@ -62,7 +64,7 @@ cards:
   - id: place-card
     label: A folded card
     prompt: A card to keep your words.
-    caution: The card only reminds you. The act is what you do.
+    caution: The card holds a plan. You choose whether to try it.
   cases:
   - id: case-pencil
     label: No pencil
@@ -74,8 +76,8 @@ cards:
     label: Dropped books
     prompt: A story friend drops some books.
   - id: case-food
-    label: No snack
-    prompt: A story child has no snack. Who could help?
+    label: Hungry
+    prompt: A story child says she is hungry. Which grown-up could help?
   - id: case-thanks
     label: A good meal
     prompt: A story child wants to say thank you after a meal.
@@ -88,10 +90,10 @@ example:
 models:
 - level: clear
   label: Al-Ma'un warns against refusing small kindnesses. I will lend a crayon.
-  comment: Clear. It has a theme and an act. Add a safe person to make it stronger.
+  comment: Clear. It has a theme and a safe act.
 - level: strong
-  label: Al-Kawthar asks us to pray and give, as 108:2 says. I will share fruit with a neighbour. My aunt can help me.
-  comment: Strong. It names a source, one act and a safe person.
+  label: Al-Ma'un verse 107:7 warns against refusing small kindnesses. I will lend a spare crayon, and a teacher can help.
+  comment: Strong. It names the verse, one safe act and a helper.
 rubric:
 - criterion: The source
   look: I do not say which surah it is from.
@@ -101,16 +103,16 @@ rubric:
   look: I have no act.
   clear: I name one small act.
   strong: My act fits my theme.
-- criterion: The safe person
-  look: I have no helper.
-  clear: I think of a grown-up I trust.
-  strong: I know how they can help.
+- criterion: A safe plan
+  look: My act could be unsafe.
+  clear: My act is safe.
+  strong: I know when to ask a helper.
 - criterion: The limit
   look: I think the site checked my reciting.
-  clear: I know a teacher must hear me.
+  clear: I know the page did not hear me.
   strong: I keep my theme and act apart from how I sound.
-paper: Fold a card in two. Write the theme on one side and the act on the other. Add your safe person. No names are needed.
-updated: '2026-12-16'
+paper: Fold a card in two. Write the theme on one side and the act on the other. No names are needed.
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

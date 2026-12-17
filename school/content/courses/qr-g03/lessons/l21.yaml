@@ -20,15 +20,17 @@ terms:
 - id: deny
   term: deny
   plain: to say that something is not true
+adult_note: 'This warning is not a way to judge anyone''s faith. Pickthall renders the same Arabic word as Judgment in 1:4. No scholar has checked this lesson.'
 sources:
 - q:107:1
+- q:1:4
 steps:
 - id: open
   title: An open book
   minutes: 2
   blocks:
   - type: story
-    text: Dina's aunt opens a big book on the table. "This surah starts with a question," she says. Dina likes questions. She listens to the English meaning. "Have you seen someone who says the religion is not true?" her aunt asks. "Let us see what comes next."
+    text: Dina's aunt opens a big book on the table. "This surah starts with a question," she says. Dina likes questions. She listens to the English meaning. "Have you seen the one who denies the religion?" her aunt reads. "Let us see what comes next."
   - type: figure
     asset: is-g03-big-book
     caption: An open book with a ribbon.
@@ -42,12 +44,12 @@ steps:
       correct: true
       feedback: Yes. The next verses show how someone acts.
     - id: food
-      text: A list of tasty food.
-      feedback: Feeding comes later, but this is not a menu. Think about people.
+      text: The person's name.
+      feedback: The surah gives no name. Think about actions.
     - id: game
-      text: The rules of a game.
-      feedback: This is about how a person lives. Think again.
-    unsure: What could help you know a person?
+      text: Where the person lives.
+      feedback: The surah gives no place. Think about actions.
+    unsure: What might follow a question about someone?
     hint: Think about how people treat each other.
 - id: read
   title: Read the first verse
@@ -55,15 +57,19 @@ steps:
   blocks:
   - type: text
     text: |
-      This surah is called al-Ma'un. Its first verse is a question. To *deny* is to say something is not true. *Religion* is what a person believes about God and how to live.
+      This surah is called al-Ma'un. Its first verse is a question. To *deny* is to say something is not true. In this old English, belieth means denies.
 
-      Then the surah speaks about two people in need.
+      *Religion* is what a person believes about God and how to live. The word here can also mean the Judgment. That is the Day of Judgment, named in al-Fatihah.
 
-      A question can help you stop and think. You do not need to point at anyone. Think about your own acts instead. A grown-up who recites can help you listen to it.
+      Then the surah speaks about people in need. This verse is not for judging anyone's faith. A grown-up who recites can help you listen.
   - type: source
     ref: q:107:1
     teach_heading: What the question says
     teach: 'This verse asks: have you seen the one who denies the religion?'
+  - type: source
+    ref: q:1:4
+    teach_heading: The same word in al-Fatihah
+    teach: Here the same Arabic word is read as Judgment.
   - type: gloss
     term: religion
   - type: gloss
@@ -121,11 +127,11 @@ steps:
       correct: true
       feedback: Yes. You found the question.
     - id: game
-      text: Yes, it starts with a game.
-      feedback: Look at verse 1 again. No game is there.
+      text: It starts by telling us to feed people.
+      feedback: Food comes in verse 3. Look at verse 1.
     - id: end
-      text: It has no question at all.
-      feedback: Verse 1 begins by asking. Read it again.
+      text: It starts by naming an orphan.
+      feedback: The orphan comes in verse 2.
     unsure: How does verse 1 begin?
     hint: It asks if you have seen someone.
     reason:
@@ -147,7 +153,7 @@ steps:
         feedback: Yes. The question opens the surah.
       - id: last
         text: Only in the last verse.
-        feedback: The last verse speaks of small kindnesses. Look earlier.
+        feedback: The question does not wait until the end. Look earlier.
 recall:
 - id: qr-g03.u6.l21.r1
   q: How does al-Ma'un begin?
