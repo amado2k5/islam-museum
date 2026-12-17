@@ -11,7 +11,7 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: root, term: root, plain: "the three letters that a family of words is built on" }
+  - { id: root, term: root, plain: "the letters, usually three, that a family of words is built on" }
   - { id: form, term: form, plain: "a pattern that builds one kind of verb from a root" }
   - { id: reflexive, term: reflexive, plain: "the action comes back to the one who does it" }
 sources: ["w:thatcher-arabic-grammar", "q:12:67"]
@@ -44,11 +44,11 @@ steps:
     blocks:
       - type: text
         text: |
-          Arabic builds verbs from a **root** of three letters. The root ʿ-l-m is about knowing. A **form** is a pattern that adds to the root and changes the meaning.
+          Arabic builds verbs from a **root**, usually three letters. The root ʿ-l-m is about knowing. A **form** is a pattern that adds to the root and changes the meaning.
 
           Form II doubles the middle letter. It often means making someone do or become something. So {w:allama} means he taught: he made someone know.
 
-          The simple verb, {w:kataba} for example, is called form I. It has only its three root letters.
+          The simple verb, {w:kataba} for example, is called form I. It has only its root letters.
 
           Form V puts ta- in front of form II. Its pattern is tafaʿʿala. It is usually the **reflexive** of form II. So {w:taallama} means he learned: he took in knowledge or a skill, with a teacher or alone.
       - type: gloss

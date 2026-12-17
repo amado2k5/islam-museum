@@ -7,7 +7,7 @@ intro: |
   A broken cup, a hidden letter, a welcome desk and a card with no number. In this unit you meet three longer verb shapes, forms VII, VIII and X, and practise finding the root inside them.
 lessons: [ar-g09.u4.l13, ar-g09.u4.l14, ar-g09.u4.l15, ar-g09.u4.l16]
 likely_error: "Taking the added t of VIII for a part of the root."
-repair: "Set aside the t that comes after the first root letter, then check that three root letters remain. Look the verb up when the letters leave doubt."
+repair: "Set aside the t that comes after the first root letter, then check that a root remains, usually three letters. Look the verb up when the letters leave doubt."
 summary_points:
   - "Form VII adds n before the root and generally has a passive sense."
   - "Form VIII puts a t after the first root letter and is usually the reflexive of form I."
@@ -34,10 +34,13 @@ investigation:
             Form VII adds n before the root and generally has a passive sense: something happens to the subject.
         - type: teachback
           id: card-seven
-          prompt: "Make two cards, for {w:inkasara} and {w:insarafa}. On each write the Latin spelling, the added letters, the root and the English."
+          prompt: "Make two cards, for {w:inkasara} and {w:insarafa}. On each write four things: the Latin spelling, the added letters and their place, the root and the English."
           model: |
-            {w:inkasara}: added in-; root k, s, r; it broke.
-            {w:insarafa}: added in-; root ṣ, r, f; he left.
+            {w:inkasara}
+            Spelling: inkasara. Added: n before the root, with a short i to start (in-). Root: k, s, r. English: it broke.
+
+            {w:insarafa}
+            Spelling: inṣarafa. Added: n before the root, with a short i to start (in-). Root: ṣ, r, f. English: he left.
           criteria:
             - "Each card names the added in-."
             - "Each card has three root letters."
@@ -51,12 +54,15 @@ investigation:
             Form VIII puts a t after the first root letter. Do not count that t as part of the root.
         - type: teachback
           id: card-eight
-          prompt: "Make two cards, for {w:iqtaraba} and {w:intazara}. Circle the t and write the root."
+          prompt: "Make two cards, for {w:iqtaraba} and {w:intazara}. On each write the Latin spelling, the added letters and their place, the root and the English. Circle or name the added t."
           model: |
-            {w:iqtaraba}: t after q; root q, r, b; he came near.
-            {w:intazara}: t after n; root n, ẓ, r; he waited for.
+            {w:iqtaraba}
+            Spelling: iqtaraba. Added: t after q, the first root letter, with a short i to start. Root: q, r, b. English: he came near.
+
+            {w:intazara}
+            Spelling: intaẓara. Added: t after n, the first root letter, with a short i to start. Root: n, ẓ, r. English: he waited for.
           criteria:
-            - "The t is circled on both cards."
+            - "The t is circled or named on both cards."
             - "The t is not in either root."
             - "The n stays in the root of the second verb."
     - id: ten
@@ -68,12 +74,15 @@ investigation:
             Form X adds s and t before the root. It often means asking, considering something so, or causing.
         - type: teachback
           id: card-ten
-          prompt: "Make two cards, for {w:istafhama} and {w:istahsana}. Write the root and the sense each shows."
+          prompt: "Make two cards, for {w:istafhama} and {w:istahsana}. On each write the Latin spelling, the added letters and their place, the root, the English and the sense it shows."
           model: |
-            {w:istafhama}: root f, h, m; asking, in order to understand.
-            {w:istahsana}: root ḥ, s, n; considering something good.
+            {w:istafhama}
+            Spelling: istafhama. Added: s and t before the root, with a short i to start. Root: f, h, m. English: he asked in order to understand. Sense: asking.
+
+            {w:istahsana}
+            Spelling: istaḥsana. Added: s and t before the root, with a short i to start. Root: ḥ, s, n. English: he thought something good. Sense: considering.
           criteria:
-            - "Both cards take away sta."
+            - "Both cards name the added s and t."
             - "Each card names one sense."
             - "The two senses differ."
     - id: check
@@ -201,15 +210,15 @@ checks:
         goal: ar-g09.u4.o14
         kind: source
         show: "q:12:17"
-        rationale: "Links a form VIII word shown in its verse to a usual meaning, from lesson 14. It asks about the word only."
+        rationale: "Finds the added t of form VIII in an Arabic word of the verse shown, from lesson 14. It asks about the word only."
         type: choice
-        prompt: "In the English, \"racing one with another\" stands for a form VIII verb. Which usual sense of form VIII does it show?"
+        prompt: "The Arabic word in the verse behind \"racing one with another\" is nastabiqu, we race one another. Which added letter shows form VIII?"
         options:
-          - { id: each, text: "Doing it with one another.", correct: true, feedback: "Yes. The English says one with another." }
-          - { id: ask, text: "Asking for something to be done.", feedback: "The English has no request here." }
-          - { id: passive, text: "Having something done to them.", feedback: "The speakers are doing the racing." }
-        unsure: "Who races whom?"
-        hint: "Read the words that follow racing."
+          - { id: t, text: "The t after s, the first root letter.", correct: true, feedback: "Yes. The root is s, b, q, and na- shows we." }
+          - { id: st, text: "The s and t together, before the root.", feedback: "That would be form X. Here s belongs to the root." }
+          - { id: n, text: "The n at the start, before the root.", feedback: "This n is part of na-, which shows we." }
+        unsure: "Which letters belong to the root for racing?"
+        hint: "Think of the verbs for going ahead and racing."
       - id: ar-g09.u4.cb.4
         goal: ar-g09.u4.o16
         kind: apply

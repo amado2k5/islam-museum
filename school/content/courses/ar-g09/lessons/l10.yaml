@@ -32,7 +32,7 @@ steps:
         evidence: predict
         prompt: "Which verb might fit a caption saying that both friends write to each other?"
         options:
-          - { id: six, text: "{w:takaataba}", correct: true, feedback: "Yes. It says that they wrote to one another." }
+          - { id: six, text: "{w:takaataba}", correct: true, feedback: "Yes. This singular verb shows writing both ways; a subject of two goes with it." }
           - { id: three, text: "{w:kaataba}", feedback: "Form III aims the writing at someone. It does not show a reply." }
           - { id: one, text: "{w:kataba}", feedback: "This says only that someone wrote. It does not point at another person." }
         unsure: "Which meaning has two sides in it?"
@@ -50,7 +50,7 @@ steps:
 
           Form VI puts ta- in front of form III. Its pattern is tafāʿala. It is usually the form III action shared: each one does it and each one receives it. English says **one another** or each other.
 
-          Here the **subject** names two or more. A verb that stands first stays singular, even before a plural, two, or a **collective**. So a singular shape does not tell you how many act; form VI carries the shared sense.
+          Here the **subject** names two or more. In standard written Arabic, a verb that comes before its dual or plural noun subject normally stays singular in number. A **collective** can be a subject too. When the verb alone says they, for men or a mixed group, its past ends in -ū.
 
           The two sides need not both be the subject. Arabic can also name one side after maʿa, with.
       - type: gloss
@@ -93,9 +93,9 @@ steps:
           - { id: six, label: Form VI }
         items:
           - { id: a, text: "{w:saabaqa}", category: three, feedback: "A long ā, but no ta-: he raced against someone." }
-          - { id: b, text: "{w:tasaabaqa}", category: six, feedback: "ta- and a long ā: they raced one another." }
+          - { id: b, text: "{w:tasaabaqa}", category: six, feedback: "ta- and a long ā: the shared shape, for racing one another." }
           - { id: c, text: "{w:saaada}", category: three, feedback: "No ta- in front: he helped someone." }
-          - { id: d, text: "{w:tahaadatha}", category: six, feedback: "ta- and a long ā: they talked together." }
+          - { id: d, text: "{w:tahaadatha}", category: six, feedback: "ta- and a long ā: the shared shape, for talking together." }
           - { id: e, text: "{w:shaahada}", category: three, feedback: "No ta- in front: he saw or watched." }
           - { id: f, text: "{w:u3-taawana}", category: six, feedback: "ta- and a long ā: helped one another." }
         hint: "Look for ta- before the first root letter."
@@ -119,8 +119,8 @@ steps:
         evidence: independent
         prompt: "Some invented children in a park each try to run faster than the others. Which verb fits a caption that begins with the verb and then names al-awlādu, the children?"
         options:
-          - { id: six, text: "{w:tasaabaqa}", correct: true, feedback: "Yes. They raced one another: each raced and each was raced." }
-          - { id: three, text: "{w:saabaqa}", feedback: "Form III races against someone else, who must be named too. It does not say the children raced each other." }
+          - { id: six, text: "{w:tasaabaqa}", correct: true, feedback: "Yes. Before al-awlādu it says the children raced one another." }
+          - { id: three, text: "{w:saabaqa}", feedback: "Form III aims the race at an opponent. It does not say the children raced each other." }
           - { id: five, text: "{w:taqaddama}", feedback: "Form V: came forward. It has no sense of racing each other." }
         reason:
           prompt: "What made you choose?"
@@ -133,13 +133,13 @@ steps:
         retry:
           prompt: "Another one. Invented students sit and talk with each other after class. Which verb fits before ṭ-ṭullābu, the students?"
           options:
-            - { id: six, text: "{w:tahaadatha}", correct: true, feedback: "Yes. They talked together." }
+            - { id: six, text: "{w:tahaadatha}", correct: true, feedback: "Yes. Before ṭ-ṭullābu it says the students talked together." }
             - { id: four, text: "{w:akhbara}", feedback: "This means told someone. The talk goes one way." }
             - { id: five, text: "{w:tadhakkara}", feedback: "This means remembered. It is not about talking together." }
 
 recall:
   - { id: ar-g09.u3.l10.r1, q: "What is the shape of a form VI verb in the past?", a: "ta- in front and a long ā after the first root letter: tafāʿala." }
-  - { id: ar-g09.u3.l10.r2, q: "What does {w:takaataba} say that {w:kaataba} does not?", a: "That the writing goes both ways: they wrote to one another." }
+  - { id: ar-g09.u3.l10.r2, q: "What does {w:takaataba} say that {w:kaataba} does not?", a: "That the writing goes both ways. The verb is singular; the plural form, for they, ends in -ū." }
 
 paper:
   title: Without a screen

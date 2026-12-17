@@ -52,13 +52,16 @@ investigation:
       blocks:
         - type: teachback
           id: table
-          prompt: "Make a table of form I and form II for k-s-r and ʿ-l-m. Write each word in Latin letters with its meaning, and underline the doubled letter."
+          prompt: "Make a table of form I and form II for k-s-r and ʿ-l-m. Give one row per root, with columns for form I, form II, the doubled letter and the change of meaning. Use Latin letters, and circle or name the doubled letter."
           model: |
-            {w:kasara}, he broke. {w:kassara}, he smashed into pieces: the doubled s strengthens the action.
-            {w:alima}, he came to know. {w:allama}, he taught: the doubled l makes someone come to know.
+            Root | Form I | Form II | Doubled letter | Change
+
+            k-s-r | {w:kasara}, he broke | {w:kassara}, he smashed into pieces | s | the action is stronger
+
+            ʿ-l-m | {w:alima}, he came to know | {w:allama}, he taught | l | someone is made to come to know
           criteria:
             - "Each pair shows form I beside form II."
-            - "The doubled letter is underlined."
+            - "The doubled letter is circled or named."
             - "Each pair says how the meaning moved."
     - id: file
       title: Finish the file
@@ -71,7 +74,7 @@ investigation:
             Card 1, root k-t-b: {w:kataba}, he wrote; {w:maktaba}, a library.
             Card 2, root k-s-r: {w:kasara}, he broke; {w:kassara}, he smashed.
             Card 3, root ʿ-l-m: {w:alima}, he came to know; {w:allama}, he taught.
-            To find the root of the form II verb, I set aside the doubled copy and keep three letters.
+            To find the root of the form II verb, I set aside the doubled copy and keep three letters, the usual length of a root.
             A library and writing share a root, but one is a place and one is an action.
           criteria:
             - "Three cards each show a root and at least two words."
@@ -80,7 +83,7 @@ investigation:
   product: "A paper file of three root cards with a form I and form II table."
   self_check:
     - "Each card shows one root and words that share it."
-    - "I underlined the doubled letter in every form II verb."
+    - "I circled or named the doubled letter in every form II verb."
     - "I compared my Latin spellings with the models."
     - "I did not treat words with one root as meaning the same."
   paper: "Use one sheet folded into three parts, one part for each root, and keep the table on the back."

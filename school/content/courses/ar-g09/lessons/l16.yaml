@@ -31,7 +31,7 @@ steps:
         evidence: predict
         prompt: "What should they check before they choose a box?"
         options:
-          - { id: root, text: "Whether three root letters remain after the added ones.", correct: true, feedback: "Yes. That is the test that separates similar fronts." }
+          - { id: root, text: "Whether a root, usually three letters, remains.", correct: true, feedback: "Yes. That is the test that separates similar fronts." }
           - { id: front, text: "Only the first few letters, which name the form.", feedback: "Two different forms can start with the same sounds." }
           - { id: long, text: "How long the word is compared with the others.", feedback: "Forms VIII and X can be equally long." }
         unsure: "What do all these patterns add to?"
@@ -45,7 +45,7 @@ steps:
         text: |
           A **pattern** is the shape that holds the root: its vowels and any added letters. To name a form, work in order.
 
-          First, in the present, note the vowel of the **person prefix**, such as ya- or yu-, then set the prefix aside. Second, compare the whole shape with the past and present patterns. Added letters are a clue, not a proof. Third, check that three root letters remain. Fourth, look the verb up.
+          First, in the present, note the vowel of the **person prefix**, such as ya- or yu-, then set the prefix aside. Second, compare the whole shape with the past and present patterns. Added letters are a clue, not a proof. Third, check that the root letters remain, usually three. Fourth, look the verb up.
       - type: gloss
         term: pattern
       - type: gloss
@@ -149,7 +149,7 @@ steps:
             - { id: five, text: "Form V.", feedback: "Form V has ta- in front and a doubled middle letter." }
 
 recall:
-  - { id: ar-g09.u4.l16.r1, q: "What are the steps for naming a form?", a: "Note the prefix vowel and set the prefix aside, compare the shape with the past and present patterns, check for three root letters, then look the verb up." }
+  - { id: ar-g09.u4.l16.r1, q: "What are the steps for naming a form?", a: "Note the prefix vowel and set the prefix aside, compare the shape with the past and present patterns, check for a root of usually three letters, then look the verb up." }
   - { id: ar-g09.u4.l16.r2, q: "Why is a verb that starts ist- not always form X?", a: "The s can be the first root letter with an added t after it, as in form VIII." }
 
 paper:

@@ -72,7 +72,7 @@ investigation:
       blocks:
         - type: teachback
           id: inv-now
-          prompt: "Write the present of {w:taallama} and of {w:tahaadatha} in Latin letters. Underline the added part and say which vowels the prefix and second root letter take."
+          prompt: "Write the present of {w:taallama} and of {w:tahaadatha} in Latin letters. Name the added part and say which vowels the prefix and second root letter take."
           model: |
             {w:taallama-pres} and {w:tahaadatha-pres}. The added part is ya-. The prefix takes a, and so does the second root letter. The ta- of the form stays in both.
           criteria:
@@ -89,7 +89,7 @@ investigation:
           prompt: "The board needs a caption for children who raced one another. Which verb goes before al-awlādu?"
           options:
             - { id: six, text: "{w:tasaabaqa}", correct: true, feedback: "Yes. The race is shared." }
-            - { id: three, text: "{w:saabaqa}", feedback: "This aims at one opponent, who must then be named." }
+            - { id: three, text: "{w:saabaqa}", feedback: "This aims the race at an opponent, not at one another." }
             - { id: five, text: "{w:tafarraqa}", feedback: "This means split up, not raced." }
           unsure: "Who races whom?"
           hint: "Ask whether the action goes one way or between them."

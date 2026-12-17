@@ -27,13 +27,13 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "Guess: one Arabic word means before and can stand in front of a thing. Do you think the same form is enough in front of an action?"
+        prompt: "Guess: one Arabic word means before and can stand in front of a noun phrase. Is the same form enough in front of a verb clause?"
         options:
-          - { id: more, text: "No, an extra small word usually comes first.", correct: true, feedback: "Yes. Before an action, the word an is added. You will see it below." }
+          - { id: more, text: "No, an extra small word usually comes first.", correct: true, feedback: "Yes. Before a verb clause, the word an is added. You will see it below." }
           - { id: same, text: "Yes, nothing about the word ever changes.", feedback: "Keep this guess in mind and look at the two model sentences with before." }
-          - { id: none, text: "No, Arabic has no word at all for before actions.", feedback: "Arabic has a way, and this lesson shows it." }
+          - { id: none, text: "No, Arabic has no way to say before with a verb.", feedback: "Arabic has a way, and this lesson shows it." }
         unsure: "Compare before the meal with before she went out in English."
-        hint: "Think about whether the next word is a thing or an action."
+        hint: "Think about whether a noun phrase or a verb clause comes next."
 
   - id: read
     title: Words for time

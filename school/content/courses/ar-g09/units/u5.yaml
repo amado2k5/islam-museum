@@ -64,14 +64,14 @@ investigation:
       blocks:
         - type: teachback
           id: account
-          prompt: "In English, write five or six sentences about the club's afternoon using the four events. Under every join write the Arabic word from the unit in Latin letters. Use at least one order word, one time word, one reason or aim, and one contrast or choice."
+          prompt: "In English, write five or six sentences about the club's afternoon using the four events. After each joining word, write in brackets the Arabic word from the unit in Latin letters. Use at least one order word, one time word, one reason or aim, and one contrast or choice."
           model: |
             The club opened its door, and (wa) the visitors came in. A pupil met them, then (thumma) showed them the books. Before (qabla) the tea, they looked at a map. The room was large, but (lakin) it soon filled up. They stayed because (li-anna) the books were interesting. In the end they left.
           criteria:
             - "The events are in an order that makes sense."
             - "Each join has a word from the unit that does the job of that place."
             - "No word for but stands where the sentence gives a reason."
-  product: "A short account of five or six English sentences with the Arabic connector written under each join."
+  product: "A short account of five or six English sentences with the Arabic connector in brackets after each join."
   self_check:
     - "I used an order word and a time word."
     - "I used a reason or aim, and a contrast or choice."

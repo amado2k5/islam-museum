@@ -71,6 +71,22 @@ investigation:
             2. {w:u2-s-saaada}
 
             3. {w:u2-s-saabaqa}
+        - type: teachback
+          id: marks
+          prompt: "For all three sentences, write out the V, the D and the A in Latin letters. Then compare."
+          model: |
+            {w:u2-s-adkhala}
+            V: adkhala. D: l-murshidu, the guide. A: z-zāʾira, the visitor.
+
+            {w:u2-s-saaada}
+            V: yusāʿidu. D: Karīmun. A: abāhu, his father. The garden is the place, so it gets no letter.
+
+            {w:u2-s-saabaqa}
+            V: sābaqa. D: Karīmun. A: Samīran. The garden is the place, so it gets no letter.
+          criteria:
+            - "Each sentence has one V, one D and one A."
+            - "Each D is the one who does the action."
+            - "No place is marked as the one acted on."
         - type: choice
           id: check-one
           evidence: guided

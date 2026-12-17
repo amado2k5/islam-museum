@@ -11,7 +11,7 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: root, term: root, plain: "the three letters that a family of words shares" }
+  - { id: root, term: root, plain: "the letters, usually three, that a family of words shares" }
   - { id: form, term: form, plain: "a numbered verb pattern, such as form I or form VII" }
   - { id: passive, term: passive sense, plain: "a meaning where something happens to the subject" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -44,9 +44,9 @@ steps:
     blocks:
       - type: text
         text: |
-          Many Arabic verbs grow from a **root** of three letters. The simple verb is form I. Longer verbs add letters to the root, and each pattern has a number, called its **form**.
+          Many Arabic verbs grow from a **root**, usually three letters. The simple verb is form I. Longer verbs add letters to the root, and each pattern has a number, called its **form**.
 
-          Form VII adds **n** before the first root letter, with a short vowel in front to help you start. Its pattern is infaʿala. The letters f, ʿ and l stand for the three root letters.
+          Form VII adds **n** before the first root letter, with a short vowel in front to help you start. Its pattern is infaʿala. The letters f, ʿ and l stand for root letters.
       - type: text
         text: |
           Form VII began as a meaning that turns back on the subject. It generally has a **passive sense**: something happens to the subject, and the verb does not say who caused it. {w:kasara} describes breaking something. {w:inkasara} describes something breaking.

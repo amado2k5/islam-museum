@@ -71,9 +71,17 @@ investigation:
           entries: [u6-c-4]
         - type: teachback
           id: card
-          prompt: "Make a grid with rows for who, did what, where, when, and who said what. Fill it from all the lost-cat sentences, in English. Put a dash in any box the item leaves empty."
+          prompt: "Make a grid with rows for who, did what, where, when, and who said what. Write one line for each row, from all the lost-cat sentences, in English. Put a dash in any box the item leaves empty."
           model: |
-            Who and did what: Salma's cat went out of the house; Salma searched; Karim found her. Where: the house, the street and the market, behind the library. When: Sunday; in the evening. Said: Salma said she was very happy. The item does not say on which day the cat was found.
+            Who: Salma's cat; Salma; Karim.
+
+            Did what: the cat went out of the house; Salma searched for her; Karim found her.
+
+            Where: out of the house; in the street and the market; behind the library.
+
+            When: she went out on Sunday; she was found in the evening. The item does not say on which day.
+
+            Who said what: Salma said that she was very happy.
           criteria:
             - "Each action has the right doer."
             - "No hour, colour or reason has been added."
@@ -84,14 +92,25 @@ investigation:
       blocks:
         - type: teachback
           id: story
-          prompt: "Write a news card: a headline and three sentences in English. Under it, copy the Latin spelling of two Arabic sentences from the item that support your card."
+          prompt: "Write a news card: a headline and three sentences in English. Under each sentence, copy the Latin spelling of every Arabic sentence from the item that supports it."
           model: |
-            Headline: A small cat returns home. Salma's cat left the house on Sunday. Salma searched in the street and the market, and in the evening Karim found her behind the library. Salma said she was very happy. Supporting lines: {w:u6-c-3} and {w:u6-c-4}.
+            Headline: A small cat returns home.
+            {w:u6-c-head}
+
+            1. Salma's cat left the house on Sunday.
+            {w:u6-c-1}
+
+            2. Salma searched in the street and the market, and in the evening Karim found her behind the library.
+            {w:u6-c-2}
+            {w:u6-c-3}
+
+            3. Salma said she was very happy.
+            {w:u6-c-4}
           criteria:
             - "The headline is short and adds nothing."
-            - "Every English sentence is backed by an Arabic sentence."
+            - "Every English sentence has its supporting Arabic under it."
             - "What was said is marked as said."
-  product: "A news card with a headline, three English sentences and two supporting Arabic sentences in Latin spelling."
+  product: "A news card with a headline, three English sentences, each with its supporting Arabic in Latin spelling."
   self_check:
     - "My headline is short and adds nothing."
     - "Each action has the right person."
