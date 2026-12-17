@@ -1,0 +1,2 @@
+### Added
+- Islam Museum School has its Grade 9 Arabic course in the repository: "Verb families and linked accounts" (32 lessons on the derived verb forms, the joining words, short invented news items and letters, and summarising a short account). ChatGPT and Gemini read all of it and it is signed off as an AI review; no Arabic teacher has read it, and it has no recording. With it all five Grade 9 courses are released. It goes live only when the school is next deployed.
