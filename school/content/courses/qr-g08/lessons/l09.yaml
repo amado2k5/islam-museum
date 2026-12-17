@@ -1,0 +1,156 @@
+id: qr-g08.u3.l9
+unit: qr-g08.u3
+number: 9
+slug: when-continuing-is-preferred
+title: Carry on if you can
+question: Where is continuing preferred?
+outcome:
+  id: qr-g08.u3.o1
+  can: find a place marked sili in the passage and say what the mark allows and what it prefers
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: stopmark, term: stop mark, plain: "a small sign printed in the text that gives guidance about pausing" }
+  - { id: sili, term: sili, plain: "the mark that means you may stop, but continuing is preferred" }
+  - { id: preferred, term: preferred, plain: "judged the better choice, though the other is still allowed" }
+sources: ["q:49:1", "q:49:12", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Two readers, one mark
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils look at a printed verse with a small sign above one place. One says, "A sign means I have to stop." The other says, "Maybe it is only giving advice." Neither has checked what this sign means.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the second pupil should do to find out?
+        options:
+          - { id: look, text: "Look up what that particular sign means.", correct: true, feedback: "That is a safe first step. Different signs give different guidance." }
+          - { id: guess, text: "Treat every small sign in the text as an order to stop there.", feedback: "Signs do not all say the same thing. Find out what this one says before deciding." }
+          - { id: ignore, text: "Leave all signs out, since they are too small to matter much.", feedback: "A small sign can still carry useful guidance. Find out what it says." }
+        unsure: "Think about how you would learn the meaning of a road sign you had never seen."
+        hint: "Ask what you need to know about a sign before following it."
+
+  - id: read
+    title: What sili says
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The school's text of the Qur'an prints small **stop marks**. In al-Hujurat verses 1 to 13 only two kinds occur. One is called **sili**. Tanzil, the project whose text the school uses, explains it: you may stop there, but continuing is **preferred**.
+
+          So sili says two things. Stopping is allowed. Carrying on is the better choice. It is not an order to stop, and it does not forbid stopping.
+      - type: more
+        title: Where the meanings come from
+        text: "Tanzil, whose text the school uses, has a page on its pause marks. The school restates two entries from it. Other marks exist in other places and do not occur in these thirteen verses. An AI read the page."
+        source: "w:tanzil-pause-marks"
+      - type: gloss
+        term: stopmark
+      - type: gloss
+        term: sili
+      - type: gloss
+        term: preferred
+      - type: verse
+        ref: "q:49:1"
+        numbered: true
+        marks:
+          - { words: [9], label: "The sili mark comes after this word." }
+        teach: |
+          This verse tells believers not to be forward in the presence of Allah and His messenger, and to keep their duty to Allah. It says that Allah is Hearer and Knower.
+      - type: figure
+        asset: qr-g08-u3-stop-chart
+      - type: example
+        title: A worked example
+        setup: "A pupil reaches word 9 of verse 49:1 and has enough breath to go on."
+        moves:
+          - { label: Name, text: "The mark after word 9 is sili." }
+          - { label: Recall, text: "Sili: stopping is allowed, continuing is preferred." }
+          - { label: Plan, text: "With enough breath, the pupil plans to carry on to word 10." }
+      - type: text
+        text: |
+          These marks come from the school's Tanzil text, not from a poem. Ibn al-Jazari's poem on recitation says that no stop in the Qur'an is obligatory or forbidden except for a reason. That line does not list the reasons; a teacher can explain. A mark is guidance to read with care. A page cannot hear you, and this course has no recording, so ask a qualified listener how your pause sounds.
+      - type: more
+        title: About the poem
+        text: "Ibn al-Jazari's poem on recitation is restated here in plain words. An AI read it. No reciter or teacher has checked how the school restates it."
+        source: "w:muqaddima-jazariyya"
+
+  - id: try
+    title: Sort the claims
+    minutes: 3
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Which claims does the sili mark support?
+        categories:
+          - { id: yes, label: "Sili says this" }
+          - { id: no, label: "Sili does not say this" }
+        items:
+          - { id: may, text: "You may stop at this place.", category: yes, feedback: "Stopping is allowed here." }
+          - { id: better, text: "Carrying on is the better choice here.", category: yes, feedback: "Continuing is preferred." }
+          - { id: must, text: "You must stop at this place.", category: no, feedback: "Nothing in the mark orders a stop." }
+          - { id: never, text: "Stopping here is not allowed.", category: no, feedback: "Stopping is allowed, even though continuing is preferred." }
+        hint: "Hold both halves of the meaning together."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mixup
+        evidence: guided
+        prompt: "A classmate says, \"I saw the sili mark, so I stopped, because a mark means stop.\" What is a good reply?"
+        options:
+          - { id: allowed, text: "\"You were allowed to, but this mark prefers that you carry on.\"", correct: true, feedback: "Yes. The stop was allowed, and the reason given for it was mistaken." }
+          - { id: wrong, text: "\"You broke a rule, because this mark forbids any pause at that place.\"", feedback: "Sili does not forbid stopping. It only says which choice is preferred." }
+          - { id: right, text: "\"Good, each printed mark is a place where a reader has to pause.\"", feedback: "A mark gives guidance, and not every mark asks for a pause. Sili prefers carrying on." }
+        unsure: "What are the two halves of the meaning of sili?"
+        hint: "Ask whether the mark gave an order."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:49:12"
+        numbered: true
+        marks:
+          - { words: [11], label: "The sili mark comes after this word." }
+          - { words: [17], label: "A jim mark comes after this word: stopping and continuing are both allowed." }
+        teach: |
+          This verse tells believers to avoid much suspicion, not to spy and not to backbite one another, and to keep their duty to Allah.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In verse 49:12, a reader has plenty of breath and wants to follow the preference of the mark after word 11. What should she do?"
+        options:
+          - { id: on, text: "Carry on from word 11 to word 12.", correct: true, feedback: "Yes. The mark there is sili, so continuing is preferred." }
+          - { id: stop, text: "Stop after word 11, because a mark is there.", feedback: "Stopping is allowed, but the preference of sili is to continue." }
+          - { id: early, text: "Stop one word earlier, to stay away from the mark.", feedback: "Nothing asks for that. The mark prefers carrying on past word 11." }
+        reason:
+          prompt: "Why does that follow the mark?"
+          options:
+            - { id: sili, text: "Sili allows a stop but prefers continuing.", correct: true, feedback: "Yes. That is the whole meaning of the mark." }
+            - { id: ban, text: "Sili forbids a reader to pause at word 11.", feedback: "It does not forbid. It states a preference." }
+            - { id: order, text: "Every mark tells a reader what must be done.", feedback: "Sili gives guidance and leaves the choice open." }
+        unsure: "Look at the label on word 11 and recall what that mark means."
+        hint: "Ask which choice the mark calls better."
+        retry:
+          prompt: "Another reader says the mark after word 11 of verse 49:12 means he is not allowed to pause there. Which reply fits?"
+          options:
+            - { id: may, text: "He may pause, though carrying on is preferred.", correct: true, feedback: "Yes. Sili allows the stop." }
+            - { id: yes, text: "He is right, so he must never pause at that place.", feedback: "The mark does not forbid it." }
+            - { id: must, text: "He has it backwards, since he has to pause.", feedback: "The mark does not order a pause either." }
+
+recall:
+  - { id: qr-g08.u3.l9.r1, q: "What does the sili mark say?", a: "You may stop there, but continuing is preferred." }
+  - { id: qr-g08.u3.l9.r2, q: "After which word of verse 49:1 is there a sili mark?", a: "After word 9, counting as the school counts words." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the word sili at the top of a page. Under it, write one line for what the mark allows and one line for what it prefers. Then, in a printed copy of verse 49:1, count to word 9 from the first word after the opening line, and ask a teacher or an adult you trust to check your place.

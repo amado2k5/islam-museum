@@ -1,0 +1,136 @@
+id: ih-g08.u7.l26
+unit: ih-g08.u7
+number: 26
+slug: a-welcome-at-mogadishu
+title: A welcome from the boats
+question: What did Ibn Battuta report from Mogadishu?
+outcome:
+  id: ih-g08.u7.o2
+  can: retell the welcome Ibn Battuta describes, naming him as the source and not adding to it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: host, term: host, plain: "a person who receives a guest and looks after them" }
+  - { id: qadi, term: qadi, plain: "a judge who decides cases by Islamic law" }
+  - { id: custom, term: custom, plain: "the usual way people do something in a place" }
+sources: ["w:lee-ibn-battuta-1829", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A ship arrives
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Imagine reading an old travel book. A ship comes near a port called Mogadishu. Before the travellers reach the shore, something is already happening.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A traveller says young men came out to meet the arriving ships. What would you want to know next?
+        options:
+          - { id: purpose, text: "What the young men did and why, in the traveller's own telling.", correct: true, feedback: "Yes. A good next step is to find what the source itself says, before supposing anything." }
+          - { id: danger, text: "How the ships defended themselves from the young men.", feedback: "This supposes an attack that nobody has reported. Find out what the meeting was first." }
+          - { id: same, text: "Which other ports did the same, so it can be taken as true of all.", feedback: "One report is about one place. It cannot be spread over every port." }
+        unsure: "What has been said so far, and what has not?"
+        hint: "Do not fill the gap yet. Ask what the source goes on to say."
+
+  - id: read
+    title: Read the account
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          *Ibn Battuta* was a traveller from Tangier, born in 703 AH (1304 CE). His travel book was dictated after his journeys and finished in 756 AH (about 1355 CE). He says he reached Mogadishu from Zayla after fifteen days at sea, and calls it a very large city.
+      - type: gloss
+        term: custom
+      - type: gloss
+        term: host
+      - type: text
+        text: |
+          He describes a *custom*. When a ship came near, young men of the city went out to it. Each one took a merchant as his guest and became that merchant's *host*.
+      - type: gloss
+        term: qadi
+      - type: text
+        text: |
+          Ibn Battuta was a scholar, not a merchant. He says the *qadi* of the city came down to the beach with his students. The translation says the qadi took him to the sultan, whom people there called Shaykh. At the palace a servant carried the news in, and the sultan ordered that he stay in a house for students nearby, with carpets and food from the palace. The sultan also sent clothes, and after that Ibn Battuta was presented to him. Ibn Battuta says he stayed some days as the king's guest.
+      - type: example
+        title: A worked example
+        setup: "How can you retell one part without adding to it?"
+        moves:
+          - { label: Who says, text: "Ibn Battuta says." }
+          - { label: What, text: "Young men went out to arriving ships and each became a merchant's host." }
+          - { label: Stop there, text: "He does not tell us how every port behaved, or what the young men thought." }
+      - type: more
+        title: Two tellings of the welcome
+        source: "w:museum-records"
+        text: |
+          The museum's record, which cites a printed Arabic edition of 1958 that the school did not open, adds details. Each young man carried a covered dish of food and said that the merchant was his guest. The sultan's boat also went out to ask where a ship came from and what it carried.
+      - type: more
+        title: The older translation
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          Samuel Lee's English translation of 1829 was made from a shortened Arabic text. It also says that rose water was offered to the visitor, which it calls a great honour.
+
+  - id: try
+    title: Put the welcome in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: welcome
+        evidence: guided
+        prompt: Put Ibn Battuta's arrival in the order he tells it.
+        items:
+          - { id: student, text: "He is lodged in a house for students." }
+          - { id: ship, text: "His ship comes to Mogadishu." }
+          - { id: young, text: "Young men go out to meet the ship." }
+          - { id: qadi, text: "The qadi comes to the beach with students." }
+        orders:
+          - [ship, young, qadi, student]
+        why: "The ship approaches and the young men go out. Then the qadi comes to the beach, and Ibn Battuta comes to stay in the students' house."
+        hint: "Think about who comes out to the ship, and who waits for news on shore."
+        unsure: "Which of the four could not happen until the others had?"
+
+  - id: repair
+    title: One visitor, one welcome
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "Everyone who came to Mogadishu was welcomed this way." The report does not show that. Ibn Battuta tells of the custom for merchants and of his own welcome as a scholar. He was one visitor, who stayed some days.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up letter says: \"In the town of Lantern, a woman met me at the gate and gave me bread. She was my host for three days.\" Which retelling keeps to it?"
+        options:
+          - { id: keep, text: "The writer says a woman met them with bread and hosted them for three days.", correct: true, feedback: "Yes. It names the writer as the source and keeps the detail and the length of stay." }
+          - { id: all, text: "In Lantern, every visitor is met at the gate and given bread for three days.", feedback: "The letter speaks of one visit. It does not tell what happens to everyone." }
+          - { id: kind, text: "The writer says a kind woman met them because Lantern's people love strangers.", feedback: "The reason, and a view about all the people, are added. The letter does not give them." }
+        reason:
+          prompt: Why is that the fair retelling?
+          options:
+            - { id: source, text: "It says who reports it and adds nothing the letter does not say.", correct: true, feedback: "Yes. That is what keeping to a source means." }
+            - { id: short, text: "It is short, and short retellings are always true.", feedback: "A short sentence can still be wrong. What matters is whether it matches the source." }
+            - { id: praise, text: "It says something nice about the writer's host.", feedback: "Praise is not the test. Matching what was written is." }
+        unsure: "Compare each sentence with the letter. Which words are new?"
+        hint: "Point to the words in the letter for every part of the retelling."
+        retry:
+          prompt: "Another one. A made-up diary says, \"At Ferry Town the ferryman lent me his cart for a day.\" Which keeps to it?"
+          options:
+            - { id: keep, text: "The diarist says a ferryman lent them a cart for one day.", correct: true, feedback: "Yes. It names the source and stops where the diary stops." }
+            - { id: all, text: "Ferry Town's people lend carts to anyone who asks.", feedback: "One loan to one person does not show what everyone does." }
+            - { id: free, text: "The diarist says the ferryman always lent carts for free.", feedback: "The diary says one day. It says nothing about other times or about payment." }
+
+recall:
+  - { id: ih-g08.u7.l26.r1, q: "What does Ibn Battuta say young men did when a ship came near Mogadishu?", a: "They went out to it, and each took a merchant as his guest and became that merchant's host." }
+  - { id: ih-g08.u7.l26.r2, q: "Where does Ibn Battuta say he was lodged?", a: "In a house for students near the sultan's palace." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four cards: "ship arrives", "young men go out", "qadi on the beach", "students' house". Mix them, then lay them in order. Under the row write "Ibn Battuta says". Add one card with a sentence his account does not prove, such as "every visitor was welcomed like this", and set it apart.

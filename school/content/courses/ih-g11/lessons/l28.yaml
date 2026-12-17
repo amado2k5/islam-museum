@@ -1,0 +1,132 @@
+id: ih-g11.u7.l28
+unit: ih-g11.u7
+number: 28
+slug: behind-the-date
+title: Behind the date
+question: What does a date of independence not say?
+outcome:
+  id: ih-g11.u7.o4
+  can: name what a single date of independence leaves out and write an honest label
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: recognise, term: recognise, plain: "to accept formally that something is so" }
+  - { id: omission, term: omission, plain: "something that is left out" }
+  - { id: label, term: label, plain: "a short note that tells a visitor what they are looking at" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One year on a plaque
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil designs a plaque: "Independence: 1945." His classmate asks, "Is that all there is to say?" He answers, "A date is exact, so it says everything."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the plaque leave out?
+        options:
+          - { id: steps, text: "The steps before and after, and who did what.", correct: true, feedback: "Good. Test this against the records that follow." }
+          - { id: nothing, text: "Nothing, because a date is exact.", feedback: "Exact is not the same as complete. A date gives a point in time." }
+          - { id: size, text: "Only the size of the plaque.", feedback: "Think about the history, not the object." }
+        unsure: "Ask what a visitor might still want to know."
+        hint: "Think about who, what and what came next."
+
+  - id: read
+    title: Read two cases
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: recognise
+      - type: gloss
+        term: omission
+      - type: gloss
+        term: label
+      - type: text
+        text: |
+          Indonesia: after the Japanese occupation of 1942 to 1945, Sukarno and Mohammad Hatta proclaimed independence on 17 August 1945 (in 1364 AH, converted). The record says Sukarno led resistance to the Dutch attempt to restore colonial rule until the Netherlands recognised independence in 1949 (about 1369 AH, converted). So 1945 names the proclamation, not the recognition.
+      - type: text
+        text: |
+          Morocco: the record gives 1956 (about 1375 AH, converted) for independence, negotiated with France and Spain. Its ruler took the title of king in 1957. A plaque saying only "1956" would not say how it came, with whom, or what changed next.
+      - type: text
+        text: |
+          A date does not say how people felt, or whether daily life changed at once. When the sources do not show these, say so.
+      - type: text
+        text: |
+          Why does this matter? A reader who sees one year may think that everything happened at once: the announcement, its acceptance, a new government and new habits of daily life. These can be separate steps, and some may take years. An honest label does not try to say everything. It says which step its date marks, and it admits what it leaves to other sources. That makes the label short and fair.
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: |
+          These facts come from the museum's records person/sukarno and person/mohammed-v-of-morocco, which rest on Wikipedia and Wikidata. No historian has checked these lessons.
+      - type: example
+        title: A worked example
+        setup: "Turn a bare date into an honest label."
+        moves:
+          - { label: Bare, text: "Indonesia, 1945." }
+          - { label: Better, text: "Indonesia: independence proclaimed 17 August 1945; recognised by the Netherlands in 1949." }
+          - { label: Still left out, text: "How people lived through those years." }
+
+  - id: try
+    title: Stated or left out
+    minutes: 4
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: A label reads "Morocco, 1956, independence." Sort each point.
+        categories:
+          - { id: yes, label: "The label states it" }
+          - { id: no, label: "The label leaves it out" }
+        items:
+          - { id: s1, text: "The year of independence.", category: yes, feedback: "1956 is on the label." }
+          - { id: s2, text: "The place.", category: yes, feedback: "Morocco is named." }
+          - { id: s3, text: "That independence was negotiated.", category: no, feedback: "The label does not say how it came about." }
+          - { id: s4, text: "That a ruler took a new title a year later.", category: no, feedback: "The label stops at 1956." }
+          - { id: s5, text: "What families thought at the time.", category: no, feedback: "Nothing on the label speaks of this." }
+        hint: "Point to the words on the label for each item."
+      - type: teachback
+        id: label
+        prompt: Write a label of two sentences for Morocco that says one thing more than the date.
+        model: "Morocco: independence negotiated with France and Spain in 1956. Its ruler took the title of king in 1957; this label does not describe daily life."
+        criteria:
+          - "It gives the place and the date."
+          - "It adds a step from the lesson."
+          - "It names one thing it does not tell."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up poster says: "Kuri, 1966: free." A made-up file holds a speech of 1966 declaring freedom and a treaty of 1968 in which the former rulers accepted it.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: Which revision is the most honest?
+        options:
+          - { id: both, text: "Kuri: freedom declared in 1966; accepted by the former rulers in 1968.", correct: true, feedback: "Yes. It names both steps and claims nothing more." }
+          - { id: late, text: "Kuri: free only from 1968; the 1966 speech changed nothing.", feedback: "The file does not show that the speech changed nothing." }
+          - { id: all, text: "Kuri: in 1966 everything in the country changed.", feedback: "A declaration does not show that everything changed." }
+        unsure: "Which version keeps both dates and adds no judgement?"
+        hint: "Count the events in the file and the claims each version makes."
+        retry:
+          prompt: "A made-up file: a flag was raised in 1970; an agreement was signed in 1971. Which label is honest?"
+          options:
+            - { id: two, text: "Flag raised in 1970; agreement signed in 1971.", correct: true, feedback: "Yes. Both steps, no judgement." }
+            - { id: one, text: "Independent in 1970, and nothing happened after.", feedback: "The file shows a later step." }
+            - { id: felt, text: "In 1970 everyone felt free.", feedback: "The file says nothing about feelings." }
+
+recall:
+  - { id: ih-g11.u7.l28.r1, q: "What do 1945 and 1949 mark in the Indonesian record?", a: "1945 is the proclamation of independence; 1949 is the Netherlands' recognition." }
+  - { id: ih-g11.u7.l28.r2, q: "Name one thing a single date does not say.", a: "For example, how independence came, what came next or how people lived." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a date and a place on a slip. On the back list three things the slip does not say. Then write a second label that adds one of them from the lesson.

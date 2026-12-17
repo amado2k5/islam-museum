@@ -1,0 +1,155 @@
+id: qr-g08.u4.l16
+unit: qr-g08.u4
+number: 16
+slug: pauses-in-verses-6-to-8
+title: Pauses in verses 6 to 8
+question: Where can you pause in verses 6 to 8?
+outcome:
+  id: qr-g08.u4.o4
+  can: find the printed stop marks in verses 6 to 8 and say what they allow
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: mark, term: stop mark, plain: "a small sign in the printed text about pausing" }
+  - { id: jim, term: jim mark, plain: "the mark that Tanzil explains as allowing both stopping and continuing" }
+  - { id: breath, term: place to go back to, plain: "where a reader starts again after having to stop" }
+sources: ["q:49:6", "q:49:7", "q:49:8", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: One long verse
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil looks at verse 7. It has twenty-eight words. She wonders whether the print shows anywhere that she may pause.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a small mark inside a verse to tell her?
+        options:
+          - { id: may, text: "Whether pausing there is allowed.", correct: true, feedback: "Yes. You will see which of these the marks here say." }
+          - { id: must, text: "That every reader has to stop at it, each time.", feedback: "Marks differ in what they say. Read what this one means before deciding." }
+          - { id: sound, text: "Whether her voice has said the words well.", feedback: "A printed mark cannot hear anyone. It is about where to pause." }
+        unsure: "Think about what ink on a page can tell."
+        hint: "Ask what a mark could say before anyone has read aloud."
+
+  - id: read
+    title: The marks in these verses
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Tanzil's page on pause marks explains the **jim mark**: stopping and continuing are both allowed. It is the only kind of **stop mark** in verses 6 to 8. The end of each verse is shown by its number.
+
+          Words are counted from 1, at the spaces. Marks are not counted.
+
+          So a note such as after word 5 means: count five words from the start of the verse, then look just after the fifth. A mark tells you about that one place. It does not tell you how to say any letter, and it does not say what you must do elsewhere in the verse.
+      - type: gloss
+        term: mark
+      - type: gloss
+        term: jim
+      - type: verse
+        ref: "q:49:6"
+        numbered: true
+        teach: |
+          Verse 6 has seventeen words and no stop mark inside it. It asks believers to verify news that a wrongdoer brings.
+      - type: verse
+        ref: "q:49:7"
+        numbered: true
+        marks:
+          - { words: [5], label: "A jim mark follows this word." }
+          - { words: [25], label: "A jim mark follows this word." }
+      - type: verse
+        ref: "q:49:8"
+        numbered: true
+        marks:
+          - { words: [4], label: "A jim mark follows this word." }
+      - type: text
+        text: |
+          Ibn al-Jazari's poem on recitation says that no stop in the Qur'an is obligatory or forbidden except for a reason. That line does not list the reasons; a teacher can explain. The marks here come from the school's Tanzil text, not from the poem.
+
+          What if your breath runs out where no mark is printed, for example in verse 6? Ask a teacher where to stop and where is your **place to go back to**. The poem says that a reader who is forced into a poor stop goes back and starts from before. A teacher can say which places are poor; this course does not.
+
+          This course cannot hear you. A qualified listener can tell you whether your stopping is sound.
+      - type: gloss
+        term: breath
+      - type: more
+        title: Where the mark's meaning comes from
+        text: "The meaning of the jim mark is restated from Tanzil's page on pause marks."
+        source: "w:tanzil-pause-marks"
+      - type: more
+        title: Where the advice on stopping comes from
+        text: "The points about stopping are restated from Ibn al-Jazari's poem. An AI read it, and no reciter or teacher has checked how the school restates it."
+        source: "w:muqaddima-jazariyya"
+      - type: example
+        title: A worked example
+        setup: "Find the pauses that the print shows in verse 7."
+        moves:
+          - { label: Look, text: "Search the verse for small marks between words." }
+          - { label: Count, text: "The first follows word 5. The second follows word 25." }
+          - { label: Read, text: "Both are jim: you may stop or continue." }
+
+  - id: try
+    title: What is printed there?
+    minutes: 2
+    blocks:
+      - type: sort
+        id: printed
+        evidence: guided
+        prompt: Use the three verses above. What is printed after each word?
+        categories:
+          - { id: jim, label: "A jim mark" }
+          - { id: none, label: "No mark" }
+        items:
+          - { id: a, text: "Verse 7, after word 5", category: jim, feedback: "The print has a jim mark here." }
+          - { id: b, text: "Verse 6, after word 8", category: none, feedback: "Verse 6 has no mark inside it." }
+          - { id: c, text: "Verse 8, after word 4", category: jim, feedback: "The print has a jim mark here." }
+          - { id: d, text: "Verse 7, after word 12", category: none, feedback: "The two marks of verse 7 follow words 5 and 25." }
+        hint: "Look back at the word numbers and the small signs."
+
+  - id: repair
+    title: A tempting mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"There is a mark after word 4 of verse 8, so I have to stop there.\" What is a good reply?"
+        options:
+          - { id: either, text: "\"A jim: stop or carry on.\"", correct: true, feedback: "Yes. A jim allows both." }
+          - { id: never, text: "\"It is a jim: you are not to stop there.\"", feedback: "A jim does not forbid a stop. Both are allowed." }
+          - { id: cont, text: "\"It is a jim: carrying on is always better.\"", feedback: "That would be a different mark. The jim does not prefer either." }
+        unsure: "Which choices does a jim leave open?"
+        hint: "Ask what Tanzil says about this particular mark."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In another verse, 49:5, a jim mark follows word 9. A pupil reading it asks what the print says. Which answer fits?"
+        options:
+          - { id: both, text: "After word 9 she may pause, or she may read on.", correct: true, feedback: "Yes. The same mark says the same thing in another verse." }
+          - { id: stop, text: "After word 9 she is required to pause every time.", feedback: "A jim does not require a stop." }
+          - { id: only, text: "Word 9 is the only place she could ever take a breath.", feedback: "A mark says something about one place. It does not rule on every other place." }
+        unsure: "Recall what a jim allows."
+        hint: "Ask what the mark's name tells you."
+        retry:
+          prompt: "In verse 49:3, a jim mark follows word 13. A pupil wants to read past it without pausing. What does the print say?"
+          options:
+            - { id: ok, text: "That is allowed by this mark.", correct: true, feedback: "Yes. Continuing and stopping are both allowed." }
+            - { id: no, text: "That breaks the rule of this mark.", feedback: "A jim does not require a pause." }
+            - { id: unknown, text: "A jim mark says nothing about pausing.", feedback: "It does: it allows both stopping and continuing." }
+
+recall:
+  - { id: qr-g08.u4.l16.r1, q: "What does a jim mark say?", a: "Stopping and continuing are both allowed." }
+  - { id: qr-g08.u4.l16.r2, q: "Where are the marks in verses 7 and 8?", a: "In verse 7 after words 5 and 25; in verse 8 after word 4." }
+
+paper:
+  title: A pause map
+  text: |
+    Write 6, 7 and 8 down the side of a page. Next to each verse number write the word numbers that have a mark after them, or write none. Add one question you would ask a qualified listener.

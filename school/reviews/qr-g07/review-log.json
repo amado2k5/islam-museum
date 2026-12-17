@@ -1,0 +1,380 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g07",
+ "scope": "The whole course: 8 units, 32 lessons, investigations, checks, refreshers, exhibition, podcast script and adults' guide.",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction).",
+ "how_it_was_settled": "Claude Sonnet 5.5 settled every finding itself against the verses, the tagging table and the sources. After the changes each reviewer was sent a summary in the same chat on 16 December 2026. Gemini reported no new problem of medium severity or worse; ChatGPT reported none either.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 367,
+  "committed": false
+ },
+ "request": "Course qr-g07. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Qur'an for Grade 7 (ages 12 to 13), \"Tag the sounds, explain the passage\": 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition and a podcast script. It reads surah al-Mulk verses 15 to 30 in the Tanzil text (reading of Hafs from Asim) with Pickthall's 1930 English, teaches the four rules of nun sakinah and tanwin, and asks the learner to tag examples and explain the passage. There is no recording and the course cannot check recitation. It is free, self-paced, asks for no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so. The lessons were drafted by an AI model. No teacher, reciter or scholar has reviewed them.\n\nThe attached PDF is the course as a learner can read it. Every hint, model answer, feedback panel and branch is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by its feedback. The grey line above each page gives its address, record id and file. The Sources appendix is the school's one shared Sources page, so it also lists works of other courses.\n\nPlease read every page in full and list every issue you find, in particular:\n1. Tajwid: check EVERY tag (verse, word number, next letter, rule) and every statement of a rule against the verse shown; missed cases; rules stated wrongly or too absolutely. Word numbers count from 1 and skip pause marks.\n2. Meaning: restatements of a verse that add, drop or change something; commentary presented as the verse; wrong attributions; anything misquoted.\n3. Sunni scholarship and balance, and tone about verses of warning: nothing dramatised, no real person or group judged.\n4. Suitability for ages 12 to 13: reading level and tone; anything frightening, shaming or intrusive. No task should ask a child for private details.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful or wrong feedback; hints that give the answer away; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\nSeverity: critical = serious harm to a child, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\nSeparate confirmed problems from doubts. Judge Arabic only from the page images, not the extracted text layer. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly how many pages you read in full. If anything was cut off, say which pages.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g07/chatgpt-review-2026-12-16.md",
+   "findings": {
+    "critical": 0,
+    "high": 3,
+    "medium": 15,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 18,
+    "rejected": 0,
+    "deferred-low": 4
+   },
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "passes": "One pass in one chat over all 367 pages, then one check of the summary of changes.",
+   "said_it_did_not": "inspect every full page as an image; it did not approve the course",
+   "verdict_on_the_draft_it_read": "It asked for the corrections before release."
+  },
+  {
+   "by": "Gemini",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g07/gemini-review-2026-12-16.md",
+   "findings": {
+    "critical": 0,
+    "high": 1,
+    "medium": 5,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 4,
+    "rejected": 2,
+    "deferred-low": 7
+   },
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "passes": "The PDF in two parts, one per message; it said it had read every page of each part. Then one check of the summary of changes.",
+   "said_it_did_not": "approve the course or confirm religious accuracy"
+  }
+ ],
+ "issues": [
+  {
+   "id": "C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u3.l11, u7.l28, unit 7",
+   "summary": "The mark after 67:30 word 10 was explained without support",
+   "decision": "fixed",
+   "change": "The explanation is removed: the lessons say none of the four rules applies at that stop, and iqlab is taught from 67:19."
+  },
+  {
+   "id": "C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l23",
+   "summary": "Safeguarding note stopped at one adult",
+   "decision": "fixed",
+   "change": "The note now says to tell another adult if the first does not help, and to get emergency help if someone is in danger."
+  },
+  {
+   "id": "C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u3.l9",
+   "summary": "A sorting task had two defensible answers",
+   "decision": "fixed",
+   "change": "The two observation items now describe a pigeon in a yard, which the verse does not report, so each item has one group."
+  },
+  {
+   "id": "C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1, u4, u5",
+   "summary": "The diagram left out the same-word case of a clear nun",
+   "decision": "fixed",
+   "change": "Lesson 19 now states the same-word case, and the diagram says to try the other rules rather than \"not izhar\"."
+  },
+  {
+   "id": "C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l2",
+   "summary": "Nun sakinah recognised only by missing marks",
+   "decision": "fixed",
+   "change": "Lesson 2 now says a nun with a shadda is doubled, has its own rule and is not sakinah."
+  },
+  {
+   "id": "C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "several lessons",
+   "summary": "A stop described as \"no rule\" at all",
+   "decision": "fixed",
+   "change": "The wording now says none of these four rules applies across the stop, and that a teacher can show how the word is said."
+  },
+  {
+   "id": "C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20, u7.l28",
+   "summary": "Cases across verse ends not taught",
+   "decision": "fixed",
+   "change": "Counts now state that the reader stops at each verse end, and lesson 28 shows reading on from 67:19 into 67:20."
+  },
+  {
+   "id": "C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8.l31",
+   "summary": "No complete checking key for the passage",
+   "decision": "fixed",
+   "change": "Lesson 31 now ends with a key of every case in verses 15 to 30, built from the verified table."
+  },
+  {
+   "id": "C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "The strong model did not meet the final task",
+   "decision": "fixed",
+   "change": "The strong model now covers verses 67:29 and 67:30 with every case, the meaning and the commentary named."
+  },
+  {
+   "id": "C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2, u8, podcast",
+   "summary": "Restatements of 67:16-18 dropped parts",
+   "decision": "fixed",
+   "change": "The model sentences now keep who does what, the warning to be known and how earlier denial was answered."
+  },
+  {
+   "id": "C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3, u8, podcast",
+   "summary": "Statements omitted from 67:19-21",
+   "decision": "fixed",
+   "change": "The restatements now keep that He sees all things, that the disbelievers are deluded and that they stay set in pride."
+  },
+  {
+   "id": "C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l5, u5.l17, u8",
+   "summary": "Restatements left out resurrection and creation",
+   "decision": "fixed",
+   "change": "The model answers for 67:15 and 67:23 now name the raising of the dead and that He brought people into being."
+  },
+  {
+   "id": "C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l13",
+   "summary": "\"Beaten road\" explained as worn by feet",
+   "decision": "fixed",
+   "change": "The lesson now says it is Pickthall's wording and that the Arabic speaks of a straight path, as Ibn Kathir explains."
+  },
+  {
+   "id": "C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21",
+   "summary": "The promised event was left vague",
+   "decision": "fixed",
+   "change": "The lesson now says Ibn Kathir explains the question as about the gathering and the Day of Judgement, named as commentary."
+  },
+  {
+   "id": "C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6, u7, u8",
+   "summary": "Later summaries dropped clauses",
+   "decision": "fixed",
+   "change": "The summaries of 67:25, 67:27 and 67:29 keep the condition asked and who will come to know."
+  },
+  {
+   "id": "C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "podcast",
+   "summary": "Hiding described as speaking softly",
+   "decision": "fixed",
+   "change": "The line now says the nun is neither fully clear nor merged, with a nasal sound, and is not just quieter."
+  },
+  {
+   "id": "C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l1",
+   "summary": "A task asked for a person's name",
+   "decision": "fixed",
+   "change": "The task now asks for the kind of person to ask, such as a parent or a trusted teacher, with no names."
+  },
+  {
+   "id": "C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "marked verses",
+   "summary": "Labels sat close to the Arabic marks",
+   "decision": "fixed",
+   "change": "Verses with marked words now have more line height in the style sheet, on screen and in print."
+  },
+  {
+   "id": "QR7-P1-001",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1.l2",
+   "summary": "The sukun called a small round mark",
+   "decision": "fixed",
+   "change": "The text now calls it a small sukun mark and says its shape differs between printings."
+  },
+  {
+   "id": "QR7-P1-002",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2.l7",
+   "summary": "Iqlab stated without hiding or nasal sound",
+   "decision": "fixed",
+   "change": "Lesson 7 now says the n turns into a hidden mim sound with a nasal sound."
+  },
+  {
+   "id": "QR7-P1-003",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2.l8",
+   "summary": "No per-verse count for the seven ikhfa cases",
+   "decision": "fixed",
+   "change": "The paper task now gives the count for each of verses 15 to 18."
+  },
+  {
+   "id": "R-101",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u5.l19 table",
+   "summary": "Letters shown as other characters",
+   "decision": "rejected",
+   "reason": "The page image shows the six letters correctly; the fault is in how the PDF stores Arabic text, not in the course."
+  },
+  {
+   "id": "R-102",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u7.l28",
+   "summary": "What begins with ba after 67:30 not said",
+   "decision": "fixed",
+   "change": "The course no longer explains that mark at all, so nothing is left unexplained."
+  },
+  {
+   "id": "R-103",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "several pages",
+   "summary": "Verses garbled in the PDF text layer",
+   "decision": "rejected",
+   "reason": "The verses are the frozen records shown unchanged; the page images are correct and only the extracted PDF text is scrambled."
+  },
+  {
+   "id": "C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "QR7-P1-004",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "QR7-P1-005",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "QR7-P1-006",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "QR7-P1-007",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "R-104",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "R-105",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "R-106",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

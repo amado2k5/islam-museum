@@ -1,0 +1,44 @@
+# Unit 5 pictures for hd-g12. Same fields as assets/register.yaml. Drawn for this course.
+assets:
+- id: hd-g12-u5-two-labels
+  kind: diagram
+  file: hd-g12-u5-two-labels.svg
+  status: original
+  title: Named labels for one report
+  concept: Each grading stays with the person who gave it.
+  alt_before: 'A table headed Tirmidhi 2317: recorded labels. Four rows pair a name with a label: Ahmad Shakir, sound; al-Albani, sound; Bashar Awwad Maruf, fair; Zubayr Ali Zai, weak.'
+  text_equivalent:
+  - The report is Tirmidhi 2317.
+  - 'Ahmad Shakir: sound.'
+  - 'al-Albani: sound.'
+  - 'Bashar Awwad Maruf: fair.'
+  - 'Zubayr Ali Zai: weak.'
+  caption: Labels as recorded in the open dataset. The table counts and judges nothing.
+  misconception: That the label with more names wins.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material.
+  reviewer: 'Pending: a scholar to confirm the labels against printed editions.'
+  used_in:
+  - hd-g12.u5
+  - hd-g12.u5.l17
+- id: hd-g12-u5-two-chains
+  kind: diagram
+  file: hd-g12-u5-two-chains.svg
+  status: original
+  title: Two chains of names
+  concept: The two numbers give the teaching through different names.
+  alt_before: 'Two columns of names joined by lines. Under 2317: Prophet Muhammad, Abu Hurayrah, Abu Salamah, al-Zuhri, Qurrah, al-Awza''i, later names. Under 2318: Prophet Muhammad, a dashed box saying
+    no Companion named, Ali ibn al-Husayn, al-Zuhri, Malik, Qutaybah.'
+  text_equivalent:
+  - 2317 passes through Abu Hurayrah, Abu Salamah, al-Zuhri, Qurrah and al-Awza'i, then later names.
+  - 2318 passes through Ali ibn al-Husayn, al-Zuhri, Malik and Qutaybah.
+  - 2318 names no Companion between Ali ibn al-Husayn and Prophet Muhammad.
+  - Both pass through al-Zuhri.
+  caption: A sketch of the names, not a judgement of either chain.
+  misconception: That a picture of names shows whether a chain is sound.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material.
+  reviewer: 'Pending: a scholar to confirm the names and their order.'
+  used_in:
+  - hd-g12.u5.l18
+  - hd-g12.u5.l19

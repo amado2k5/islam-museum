@@ -1,0 +1,150 @@
+id: ih-g12.u4.l15
+unit: ih-g12.u4
+number: 15
+slug: the-middle-age
+title: The middle age
+question: What does a young population mean?
+outcome:
+  id: ih-g12.u4.o3
+  can: explain what a median age shows and name things it does not show
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: median, term: median age, plain: "the middle age of a group: at least half are that age or younger, and at least half that age or older" }
+  - { id: young, term: young population, plain: "a population with a low median age compared with another" }
+  - { id: assistant, term: AI assistant, plain: "a computer program that answers in sentences; it can be wrong and must be checked" }
+sources: ["w:ih12-pew-change"]
+
+steps:
+  - id: open
+    title: A quick summary
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor, a made-up student, reads that the median age of Muslims is 24. She asks an AI assistant to explain. It answers, "This means that most Muslims are about 24 years old."
+
+          The answer sounds smooth. Noor decides to check it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does a median age of 24 say?
+        options:
+          - id: half
+            text: At least half are 24 or younger, and at least half are 24 or older.
+            correct: true
+            feedback: "Yes. The median is the dividing point of the group."
+          - id: most
+            text: More than half of the group is exactly 24 years old.
+            feedback: "The median divides a group. It does not say many people share that age."
+          - id: max
+            text: Nobody in the group is very much older than 24.
+            feedback: "Many are older than 24, and some may be much older."
+        unsure: "Line five people up by age. Which one is the middle?"
+        hint: "Ask what the word median picks out."
+
+  - id: read
+    title: Read with care
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Pew Research Center, in a report published in 2025, gives a median age in 2020 of 24.1 for Muslims and 30.6 for the world's people as a whole.
+
+          So Muslims, taken together, were younger. Keep ages in mind when you read other figures about the two groups.
+      - type: more
+        title: The source
+        text: "Pew Research Center, Islam was the world's fastest-growing religion from 2010 to 2020, June 2025. The school states the two median ages in its own words."
+        source: w:ih12-pew-change
+      - type: gloss
+        term: median
+      - type: gloss
+        term: young
+      - type: gloss
+        term: assistant
+      - type: text
+        text: |
+          These two numbers do *not* tell you the age of any one person, the ages in any one country, why the ages differ, or what will happen next. "Young" is also a comparison. It means younger than the other group here, not young by every measure.
+
+          An AI assistant can help you word a question. It is not a source. Find the original, check each claim against it, and say honestly how you used the assistant.
+      - type: example
+        title: A worked example
+        setup: "Noor checks the answer and writes a note."
+        moves:
+          - { label: The claim, text: "Most Muslims are about 24." }
+          - { label: The check, text: "Pew gives a median of 24, which only splits the group in half." }
+          - { label: The note, text: "I used an AI assistant for a first explanation. It was wrong, and I corrected it from Pew." }
+
+  - id: try
+    title: Supported or not?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-age
+        evidence: guided
+        prompt: Which statements follow from the two median ages alone?
+        categories:
+          - { id: yes, label: Follows }
+          - { id: no, label: Does not follow }
+        items:
+          - { id: lower, text: "The median age for Muslims was lower than the world's.", category: yes, feedback: "24.1 is lower than 30.6." }
+          - { id: half, text: "At least half of Muslims were about 24 or younger.", category: yes, feedback: "That is what a median of 24 means." }
+          - { id: all, text: "Every Muslim country has a median age of 24.", category: no, feedback: "One figure for a whole group says nothing about each country." }
+          - { id: cause, text: "Faith is the reason why the two ages differ.", category: no, feedback: "The figures describe. They give no cause." }
+          - { id: future, text: "Muslims will be the younger group for a hundred years.", category: no, feedback: "Nothing here looks that far ahead." }
+        hint: "Ask whether the two numbers are enough, or whether something else is needed."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone says, "A young population means a population of children." It does not. A median of 24 means at least half are 24 or older, so many adults of every age are in the group. Compare the word *young* with what it is measured against before you use it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up sailing club has a median age of 40. A made-up rowing club has a median age of 22.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement is safe?
+        options:
+          - id: split
+            text: "About half of the rowers are under 22."
+            correct: true
+            feedback: "Yes. That is what the median tells you."
+          - id: oldest
+            text: "The oldest rower is younger than the oldest sailor."
+            feedback: "A median says nothing about the oldest member."
+          - id: cause
+            text: "Rowing keeps its members younger than sailing does."
+            feedback: "No cause is given. Perhaps the clubs simply draw different people."
+        reason:
+          prompt: Why?
+          options:
+            - { id: middle, text: "A median gives the middle point of a group and nothing about its ends.", correct: true, feedback: "Yes. It is one figure about the middle." }
+            - { id: both, text: "A median gives the youngest and the oldest age found within a group.", feedback: "That is a range, which is a different figure." }
+            - { id: total, text: "A median gives the total of all the ages of the members added up.", feedback: "Adding ages is not how a median is found." }
+        unsure: "What exactly does the middle point split?"
+        hint: "Ask what the median can and cannot reach."
+        retry:
+          prompt: "Another one. A made-up town has a median age of 50. Which statement is safe?"
+          options:
+            - { id: older, text: "At least half of its people are 50 or older.", correct: true, feedback: "Yes. That is what a median of 50 tells you." }
+            - { id: nobaby, text: "There are no young children living in it.", feedback: "Half of the town is younger than 50, and children could be among them." }
+            - { id: most, text: "Most people there are exactly 50 years old.", feedback: "A median does not say that many share one age." }
+
+recall:
+  - { id: ih-g12.u4.l15.r1, q: "What median ages does Pew give for Muslims and for the world, in 2020?", a: "24.1 for Muslims and 30.6 for the world's people as a whole." }
+  - { id: ih-g12.u4.l15.r2, q: "What should you do with an AI assistant's explanation of a figure?", a: "Check it against the original source and say honestly how you used the assistant." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write seven made-up ages and put them in order. Circle the middle one. Change the oldest to 90 and see whether the middle one moves. Then write in one sentence what the median does not tell you.

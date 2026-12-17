@@ -1,0 +1,234 @@
+id: qr-g08.u4
+number: 4
+slug: unit-4
+title: Check before you act
+question: What do verses 6 to 8 say to do with news?
+intro: |
+  News can arrive fast and feel urgent. In this unit you read verses 6 to 8 of surah al-Hujurat, work out why verse 6 asks for checking, restate what verses 7 and 8 say the believers were given, and find where the print shows a pause. The course cannot check your recitation.
+lessons: [qr-g08.u4.l13, qr-g08.u4.l14, qr-g08.u4.l15, qr-g08.u4.l16]
+likely_error: "Believing news because it is exciting or because a friend sent it."
+repair: "Ask who would really know, and who could be hurt if it is mistaken. A trusted friend can pass on a mistake without meaning to."
+summary_points:
+  - "Verse 6 asks believers to verify news that a wrongdoer brings, so that they do not harm people in ignorance and regret it."
+  - "Verse 7 says Allah made faith dear to the believers and unbelief, wrongdoing and disobedience hateful to them, and such are the rightly guided; verse 8 calls this a bounty and a grace from Allah."
+  - "In verses 6 to 8, jim marks follow word 5 and word 25 of verse 7 and word 4 of verse 8. A jim allows stopping or continuing."
+  - "Checking is no reason to delay telling a trusted adult when someone may be in danger."
+key_visual: qr-g08-u4-check-path
+handout:
+  title: My check card
+  task: |
+    Make a card with four lines: What did I receive? Where did it start? Who would really know? Who could be hurt if it is mistaken? Fill it in for an invented message. At the bottom, write what to do at once if someone may be in danger.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g08.u4.inv
+  title: The message that went round
+  minutes: 20
+  brief: "An invented message goes round a school club: \"The show is cancelled. One of the helpers lost the costumes.\" Work out what is known and make a plan."
+  steps:
+    - id: known
+      title: What do we know?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: known-sort
+          evidence: guided
+          prompt: "You have read the message and seen that the costume box is not on its shelf. Sort each sentence."
+          categories:
+            - { id: seen, label: "I saw this myself" }
+            - { id: told, label: "I have not checked this" }
+          items:
+            - { id: box, text: "The costume box is not on its shelf.", category: seen, feedback: "You looked at the shelf." }
+            - { id: off, text: "The show is cancelled.", category: told, feedback: "Only the message says this." }
+            - { id: lost, text: "A helper lost the costumes.", category: told, feedback: "An empty shelf does not show who moved the box, or that it is lost." }
+            - { id: got, text: "A message about the show reached me.", category: seen, feedback: "You read it. That shows it was sent, not that it is true." }
+          hint: "Ask what your own eyes showed you."
+    - id: harm
+      title: Who could be hurt?
+      minutes: 8
+      blocks:
+        - type: verse
+          ref: "q:49:6"
+          marks:
+            - { words: [8], label: "Verify." }
+            - { words: [17], label: "Regret." }
+          teach: |
+            The verse asks believers to verify a wrongdoer's news so that they do not harm people in ignorance and regret it. We borrow its reason: who could be harmed here if the message is mistaken?
+        - type: choice
+          id: harm-choice
+          evidence: guided
+          prompt: "Who is most directly put at risk by the second sentence of the message?"
+          options:
+            - { id: helper, text: "The helpers, who may be blamed.", correct: true, feedback: "Yes. It says one of them lost the costumes." }
+            - { id: box, text: "The costume box and its lid.", feedback: "The reason in the verse is about harm to people." }
+            - { id: me, text: "Nobody, since no name is given.", feedback: "Every helper could be suspected, even without a name." }
+          unsure: "Read the second sentence of the message again."
+          hint: "Ask whom that sentence points at."
+    - id: plan
+      title: Write the check
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: plan-say
+          prompt: "Write a short plan: whom you would ask, what you would ask, and what you would do with the message meanwhile."
+          model: |
+            I would ask the club leader whether the show is still on and where the costume box is. Meanwhile I would not pass the message on, and I would not say that any helper lost anything.
+          criteria:
+            - "It asks someone who would really know."
+            - "It does not pass the message on before the check."
+            - "It blames nobody."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "A friend says, \"I will tell everyone the show may be cancelled. Saying may makes it safe.\" What do you answer?"
+          options:
+            - { id: hold, text: "Wait: the word may still spreads it.", correct: true, feedback: "Yes. People may act on it before anyone has checked." }
+            - { id: fine, text: "Go ahead: may means nobody can be misled.", feedback: "Readers can easily drop the word may and plan around the news." }
+            - { id: add, text: "Go ahead, and add the helper's name.", feedback: "That adds blame on something nobody has checked." }
+          unsure: "What will a reader do after reading it?"
+          hint: "Ask whether the added word tells anyone what is true."
+          retry:
+            prompt: "Another friend wants to share the message with a question mark at the end. What do you answer?"
+            options:
+              - { id: ask, text: "Ask the club leader instead of the group.", correct: true, feedback: "Yes. The question goes to someone who can answer it." }
+              - { id: mark, text: "Share it: a question mark makes it harmless.", feedback: "The claim about a helper still travels with it." }
+              - { id: vote, text: "Share it and let the group vote.", feedback: "A vote does not show what happened." }
+  product: "A written plan for checking the message, with whom to ask, what to ask and what not to pass on."
+  self_check:
+    - "What I saw is kept apart from what I was told."
+    - "My plan asks someone who would know."
+    - "Nobody is blamed before the check."
+  paper: "Write the invented message at the top of a page. Draw two columns, what I saw and what I have not checked. Under them write who could be hurt, then your plan for checking."
+checks:
+  a:
+    id: qr-g08.u4.ca
+    title: Check A
+    items:
+      - id: qr-g08.u4.ca.1
+        goal: qr-g08.u4.o1
+        kind: recall
+        rationale: "Recall of the instruction in verse 6, from lesson 13."
+        type: choice
+        prompt: "What does verse 6 ask believers to do with news that a wrongdoer brings?"
+        options:
+          - { id: v, text: "Verify it before they act on it.", correct: true, feedback: "Yes. That is the instruction of the verse." }
+          - { id: s, text: "Pass it on so that others can judge it.", feedback: "That spreads it before anyone knows whether it is true." }
+          - { id: b, text: "Believe it if it sounds likely enough.", feedback: "Sounding likely is not the same as checked." }
+        unsure: "Think about what comes before acting."
+        hint: "Ask what the verse wants done first."
+      - id: qr-g08.u4.ca.2
+        goal: qr-g08.u4.o3
+        kind: meaning
+        rationale: "Meaning of bounty in verse 8, from lesson 15."
+        type: choice
+        prompt: "Verse 8 speaks of a bounty from Allah. What is a bounty?"
+        options:
+          - { id: g, text: "A generous gift.", correct: true, feedback: "Yes. The verse joins it with grace." }
+          - { id: p, text: "A payment that someone has earned.", feedback: "A payment is owed for something. The word here points to giving." }
+          - { id: t, text: "A test that brings trouble.", feedback: "Trouble is what verse 7 says following their wishes would bring. A bounty is something given." }
+        unsure: "Think of the word that goes with it: grace."
+        hint: "Ask whether the thing is given, owed or imposed."
+      - id: qr-g08.u4.ca.3
+        goal: qr-g08.u4.o2
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading the reason for checking in verse 6, from lesson 14."
+        type: choice
+        prompt: "What does this verse give as the reason to verify?"
+        options:
+          - { id: h, text: "To avoid harm done in ignorance, and regret.", correct: true, feedback: "Yes. The verse looks ahead to harm and to regret." }
+          - { id: w, text: "So that whoever brought the news can then be punished.", feedback: "The verse speaks of harm done by those who act, not of punishing the messenger." }
+          - { id: c, text: "So that the believers can be first to hear what happened.", feedback: "Being first is not mentioned. Look at what follows the instruction." }
+        unsure: "Read the second half of the verse."
+        hint: "Ask what the verse wants to prevent."
+      - id: qr-g08.u4.ca.4
+        goal: qr-g08.u4.o4
+        kind: apply
+        rationale: "Using the mark table of lesson 16."
+        type: choice
+        prompt: "A jim mark follows word 25 of verse 7. A pupil wants to pause there. What does the mark say?"
+        options:
+          - { id: y, text: "She may pause, or read on.", correct: true, feedback: "Yes. A jim allows both." }
+          - { id: n, text: "She is not allowed to pause there.", feedback: "A jim does not forbid a stop." }
+          - { id: m, text: "She has no choice but to pause.", feedback: "A jim does not require a stop." }
+        unsure: "Recall what a jim allows."
+        hint: "Ask how many choices this mark leaves open."
+      - id: qr-g08.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: believing news because a friend sent it."
+        type: choice
+        prompt: "Your cousin sends news that a family visit is off. It is exciting because you now have a free day. What should you do first?"
+        options:
+          - { id: c, text: "Ask the adult who arranges the visit.", correct: true, feedback: "Yes. That person would know, and your wish for a free day does not decide it." }
+          - { id: p, text: "Make new plans, since your cousin is honest.", feedback: "An honest person can pass on a mistake." }
+          - { id: s, text: "Share it with your friends to hear their views.", feedback: "Friends who were not told cannot confirm it, and sharing spreads it." }
+        unsure: "Who would really know?"
+        hint: "Ask what you know, apart from how you feel about it."
+  b:
+    id: qr-g08.u4.cb
+    title: Check B
+    items:
+      - id: qr-g08.u4.cb.1
+        goal: qr-g08.u4.o3
+        kind: recall
+        show: "q:49:7"
+        rationale: "Finding what was made hateful, from lesson 15."
+        type: choice
+        prompt: "Read this verse. Which list matches the things it says were made hateful to the believers?"
+        options:
+          - { id: d, text: "Unbelief, wrongdoing and disobedience.", correct: true, feedback: "Yes. The verse names these three together." }
+          - { id: h, text: "Unbelief, hardship and disobedience.", feedback: "Hardship is what following their wishes would bring. It is not in the list." }
+          - { id: q, text: "Wrongdoing, news and disagreement.", feedback: "Verse 6 asks for checking news. Look for the list in this verse." }
+        unsure: "Find where the verse turns from what was made dear."
+        hint: "Read to the end of the verse and notice the turn."
+      - id: qr-g08.u4.cb.2
+        goal: qr-g08.u4.o1
+        kind: meaning
+        rationale: "Meaning of verify, from lesson 13."
+        type: choice
+        prompt: "What does it mean to verify a piece of news?"
+        options:
+          - { id: f, text: "To find out whether it is true.", correct: true, feedback: "Yes. You do this before relying on it." }
+          - { id: r, text: "To repeat it in exactly the same words.", feedback: "Exact copying keeps the words and leaves the truth unknown." }
+          - { id: d, text: "To reject it until it is proved false.", feedback: "Verifying does not decide the answer before looking." }
+        unsure: "Think about what you do not yet know."
+        hint: "Ask what a check is meant to settle."
+      - id: qr-g08.u4.cb.3
+        goal: qr-g08.u4.o4
+        kind: source
+        show: "q:49:8"
+        rationale: "Finding and reading a printed mark in verse 8, from lesson 16."
+        type: choice
+        prompt: "Find the stop mark in this verse, counting words from the right. Which line is right?"
+        options:
+          - { id: b, text: "After word 4: stop or go on.", correct: true, feedback: "Yes. It is a jim, which allows both." }
+          - { id: p, text: "After word 4: going on is preferred.", feedback: "That describes sili. Compare the shape of the mark." }
+          - { id: e, text: "After word 5: stop or go on.", feedback: "Count again. The mark follows the word before that." }
+        unsure: "Look for the small sign, then recall what its shape says."
+        hint: "Count from the first word until you reach the small sign."
+      - id: qr-g08.u4.cb.4
+        goal: qr-g08.u4.o2
+        kind: apply
+        rationale: "Applying the reason for checking, from lesson 14."
+        type: choice
+        prompt: "A boy is told a classmate copied his drawing, and is about to complain loudly. Which thought uses the reason in verse 6?"
+        options:
+          - { id: h, text: "I could hurt him in error and regret it.", correct: true, feedback: "Yes. It looks ahead to harm and regret before acting." }
+          - { id: l, text: "If I complain first, people will believe me.", feedback: "That is about winning, not about whether it is true." }
+          - { id: s, text: "If many say it, nobody can blame me.", feedback: "Numbers do not show that it is true." }
+        unsure: "Who carries the risk if the claim is mistaken?"
+        hint: "Ask which thought looks at what could follow."
+      - id: qr-g08.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: believing news because it is exciting."
+        type: choice
+        prompt: "A surprising message says a school trip now has a free extra day. A pupil wants to tell everyone. What is best?"
+        options:
+          - { id: o, text: "Ask a teacher before saying anything.", correct: true, feedback: "Yes. Happy news also needs checking before it is passed on." }
+          - { id: y, text: "Tell everyone, since good news can harm nobody.", feedback: "If it is mistaken, families may plan around it and be let down." }
+          - { id: m, text: "Tell only close friends, so it stays a small matter.", feedback: "Unchecked news can travel further from a few people." }
+        unsure: "Does being pleasant make news true?"
+        hint: "Ask what could follow if it is mistaken."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

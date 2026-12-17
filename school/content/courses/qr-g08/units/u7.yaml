@@ -1,0 +1,231 @@
+id: qr-g08.u7
+number: 7
+slug: unit-7
+title: Unseen harm
+question: What does verse 12 protect?
+intro: |
+  Some harm happens where the person cannot see it or answer it. In this unit you read verse 49:12 on suspicion, spying and backbiting. You tell what was observed from what was added, sort hard cases, and find the four stop marks printed in the verse.
+lessons: [qr-g08.u7.l25, qr-g08.u7.l26, qr-g08.u7.l27, qr-g08.u7.l28]
+likely_error: "Thinking something true is always fine to say."
+repair: "Ask more than \"Is it true?\". Backbiting is saying about someone who is not there something true that they would dislike. Telling a trusted adult to stop harm is different."
+summary_points:
+  - "Verse 49:12 says to avoid much suspicion, as some suspicion is a sin. Ibn Kathir explains that baseless suspicion about others is meant."
+  - "The verse says not to spy. A report adds a warning against searching for faults."
+  - "Backbiting: saying of someone absent a true thing they would dislike; if untrue, it is a false accusation (Muslim 2589). Al-Nawawi writes that speaking up to stop a wrong is allowed."
+  - "Verse 12 has one sili mark and three jim marks. None of them orders a stop."
+  - "Our reading of the unit question: each of these limits can guard a person who is not able to answer."
+key_visual: qr-g08-u7-three-limits
+handout:
+  title: Before I think, look or speak
+  task: |
+    Make a card with three rows: think, look, speak. In each row, write one question to ask yourself and one made-up example. On the back, write the four stop places in verse 49:12 and the name of each mark.
+  needs: Paper, a pen and a printed copy of verse 49:12.
+investigation:
+  id: qr-g08.u7.inv
+  title: The missing poster
+  minutes: 20
+  brief: "In a made-up club, a poster for an event has gone from the wall. Some members think Karim took it down. Build a card that says what is known and what to do next."
+  steps:
+    - id: known
+      title: What is known
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            At 3 o'clock the poster was on the wall. At 4 it was gone. A member saw Karim standing near the wall at half past 3. Nobody saw anyone touch the poster.
+        - type: sort
+          id: known-sort
+          evidence: guided
+          prompt: Sort each sentence for your card.
+          categories:
+            - { id: seen, label: "Observed" }
+            - { id: added, label: "Added, not observed" }
+          items:
+            - { id: a, text: "The poster was gone at 4 o'clock.", category: seen, feedback: "This is in the account." }
+            - { id: b, text: "Karim took the poster down.", category: added, feedback: "Nobody saw anyone touch it." }
+            - { id: c, text: "Karim was near the wall at half past 3.", category: seen, feedback: "A member saw this." }
+            - { id: d, text: "Karim wanted the event to fail.", category: added, feedback: "Nothing shows what he wanted." }
+          hint: "Ask whether anyone saw or heard it."
+    - id: look
+      title: A way to find out
+      minutes: 7
+      blocks:
+        - type: choice
+          id: find-out
+          evidence: guided
+          prompt: Which next step neither spies nor accuses?
+          options:
+            - { id: ask, text: "Ask the club leader whether anyone moved it.", correct: true, feedback: "Yes. It asks openly and names nobody as guilty." }
+            - { id: bag, text: "Look in Karim's bag while he is at practice.", feedback: "His bag was not offered to you. This secretly searches it." }
+            - { id: tell, text: "Ask members whether they also think he did it.", feedback: "This spreads a suspicion about him that nothing supports." }
+          unsure: "Think of who might know and can be asked openly."
+          hint: "Ask what each step does to Karim."
+    - id: card
+      title: Finish the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "On your card, write two observed facts, one thing nobody knows, and one next step."
+          model: |
+            Observed: the poster was gone at 4, and Karim was near the wall at half past 3. Not known: who moved it, or why. Next step: ask the club leader openly.
+          criteria:
+            - "The facts listed were seen or heard."
+            - "No one is said to have taken the poster."
+            - "The next step is open and searches nobody's things."
+        - type: choice
+          id: say
+          evidence: independent
+          prompt: "Later the leader says she took the poster to fix a date. A member had already told others that Karim took it. What should that member do?"
+          options:
+            - { id: correct, text: "Tell those people it was not so, and say sorry.", correct: true, feedback: "Yes. It was not so, and the people who heard it need to know." }
+            - { id: quiet, text: "Say nothing more, since the poster has turned up.", feedback: "Those who heard it may still believe it." }
+            - { id: true, text: "Repeat that Karim was near the wall, as that is true.", feedback: "Repeating it may keep the suspicion alive." }
+          unsure: "Think about what the listeners still believe."
+          hint: "Ask what would put it right for Karim."
+          retry:
+            prompt: "A member told a friend that a girl broke a chair. It was already broken when she arrived. What should the member do?"
+            options:
+              - { id: correct, text: "Tell the friend that it was not true.", correct: true, feedback: "Yes. This takes the false claim back." }
+              - { id: wait, text: "Wait and see whether the friend forgets.", feedback: "The friend may remember it and pass it on." }
+              - { id: other, text: "Say that she could have broken it anyway.", feedback: "That adds a new suspicion with nothing behind it." }
+  product: "A card with what was observed, what is not known and one open next step."
+  self_check:
+    - "Each observed fact was seen or heard by someone."
+    - "No guess about Karim is written as fact."
+    - "No step looks into anyone's private things."
+    - "A false claim, once spread, is taken back."
+  paper: "Copy the story times onto paper. Make two columns, Observed and Added, and write the four sentences in them. Under the table, write one next step that asks openly."
+checks:
+  a:
+    id: qr-g08.u7.ca
+    title: Check A
+    items:
+      - id: qr-g08.u7.ca.1
+        goal: qr-g08.u7.o4
+        kind: recall
+        rationale: "Recall of the meaning of jim, from lesson 28."
+        type: choice
+        prompt: "What does the jim stop mark allow?"
+        options:
+          - { id: both, text: "Stopping or continuing.", correct: true, feedback: "Yes. Both are allowed." }
+          - { id: stop, text: "Stopping, and nothing else.", feedback: "Jim does not order a stop." }
+          - { id: go, text: "Continuing, and nothing else.", feedback: "Jim does not forbid a stop." }
+        unsure: "Think of verse 49:12."
+        hint: "Ask how many choices jim leaves open."
+      - id: qr-g08.u7.ca.2
+        goal: qr-g08.u7.o3
+        kind: meaning
+        rationale: "Meaning of backbiting in the report, from lesson 27."
+        type: choice
+        prompt: "In the report of Muslim 2589, what is backbiting?"
+        options:
+          - { id: dislike, text: "Saying a true thing an absent person dislikes.", correct: true, feedback: "Yes. An untrue thing would be a false accusation." }
+          - { id: invent, text: "Making up a story about someone.", feedback: "The report calls an untrue claim a false accusation." }
+          - { id: any, text: "Mentioning anyone who is absent.", feedback: "The report speaks of what the person dislikes." }
+        unsure: "Recall the question about truth."
+        hint: "Ask whose feeling the report mentions."
+      - id: qr-g08.u7.ca.3
+        goal: qr-g08.u7.o2
+        kind: source
+        show: "q:49:12"
+        rationale: "Reading what the verse says about finding things out, from lesson 26."
+        type: choice
+        prompt: "A pupil wants to search a friend's private notes. Which words of the verse speak most directly to this?"
+        options:
+          - { id: spy, text: "The words that say not to spy.", correct: true, feedback: "Yes. Searching private notes is seeking what was not shared." }
+          - { id: flesh, text: "The picture of a dead brother's flesh.", feedback: "That picture is joined to backbiting, which is about talk." }
+          - { id: mercy, text: "The words that God is Merciful.", feedback: "These words are true of the ending, but do not name an act." }
+        unsure: "Look for the words about an act of finding out."
+        hint: "Ask what the pupil wants to do: speak, or find out?"
+      - id: qr-g08.u7.ca.4
+        goal: qr-g08.u7.o1
+        kind: apply
+        rationale: "Observed and added, from lesson 25."
+        type: choice
+        prompt: "A friend did not wave back across the yard. Which thought stays with what was observed?"
+        options:
+          - { id: seen, text: "\"I waved and she did not wave back.\"", correct: true, feedback: "Yes. No reason is added." }
+          - { id: angry, text: "\"She is angry with me about something.\"", feedback: "Her feelings were not observed." }
+          - { id: saw, text: "\"She saw me and decided to ignore me.\"", feedback: "Nothing shows that she saw the wave." }
+        unsure: "Remove every reason."
+        hint: "Ask what a camera would record."
+      - id: qr-g08.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: true does not settle it."
+        type: choice
+        prompt: "A boy wants to tell his cousins, truthfully, that a neighbour's child wets the bed. The child would hate this. There is no safety concern that needs it to be told. What fits?"
+        options:
+          - { id: no, text: "Do not tell it; being true is not enough.", correct: true, feedback: "Yes. The child would dislike it, and no harm is being stopped." }
+          - { id: yes, text: "Tell it, because every word of it is true.", feedback: "In the report, a true thing the person dislikes is backbiting." }
+          - { id: few, text: "Tell it to one cousin and ask for secrecy.", feedback: "One listener still hears it, and nothing needs it to be told." }
+        unsure: "Think of the question about truth."
+        hint: "Ask how the child would take it and what the telling is for."
+  b:
+    id: qr-g08.u7.cb
+    title: Check B
+    items:
+      - id: qr-g08.u7.cb.1
+        goal: qr-g08.u7.o1
+        kind: recall
+        rationale: "Recall of what the verse says about suspicion, from lesson 25."
+        type: choice
+        prompt: "What does verse 49:12 say about suspicion?"
+        options:
+          - { id: much, text: "Avoid much of it, because some of it is a sin.", correct: true, feedback: "Yes. It does not say that all of it is." }
+          - { id: all, text: "Avoid all of it, because some of it is a sin.", feedback: "Check the amount the verse asks believers to avoid." }
+          - { id: every, text: "Avoid much of it, because all of it is a sin.", feedback: "Check how much of it the verse calls a sin." }
+        unsure: "Say the verse's two amounts to yourself."
+        hint: "Compare the options word by word."
+      - id: qr-g08.u7.cb.2
+        goal: qr-g08.u7.o3
+        kind: meaning
+        rationale: "The difference from a false accusation, from lesson 27."
+        type: choice
+        prompt: "A pupil says something untrue and disliked about a classmate. What does the report of Muslim 2589 call it?"
+        options:
+          - { id: false, text: "A false accusation.", correct: true, feedback: "Yes. The report keeps this apart from backbiting." }
+          - { id: back, text: "Backbiting, as it is disliked.", feedback: "The report names a true disliked thing as backbiting." }
+          - { id: spy, text: "Spying on the classmate.", feedback: "Spying is about finding out, not about saying." }
+        unsure: "Recall the two names in the report."
+        hint: "Ask whether the thing said is so."
+      - id: qr-g08.u7.cb.3
+        goal: qr-g08.u7.o4
+        kind: source
+        show: "q:49:12"
+        rationale: "Finding a mark on the printed verse and reading it, from lesson 28."
+        type: choice
+        prompt: "A reader pauses at the first stop mark printed in this verse. Which note about it is right?"
+        options:
+          - { id: pref, text: "It follows word 11; continuing was preferred.", correct: true, feedback: "Yes. It is sili: a stop is allowed, and going on is preferred." }
+          - { id: either, text: "It follows word 11; neither choice is preferred.", feedback: "Look closely at which of the two signs is printed there." }
+          - { id: later, text: "It follows word 17; neither choice is preferred.", feedback: "There is an earlier sign. Count from the start." }
+        unsure: "Count the words from the start to the first sign."
+        hint: "Find the first small sign, then name it."
+      - id: qr-g08.u7.cb.4
+        goal: qr-g08.u7.o2
+        kind: apply
+        rationale: "Applying the two questions about spying, from lesson 26."
+        type: choice
+        prompt: "Which action secretly seeks what a person has not shared?"
+        options:
+          - { id: diary, text: "Reading a brother's diary while he is out.", correct: true, feedback: "Yes. It is private and he did not offer it." }
+          - { id: board, text: "Reading a notice he pinned up for the family.", feedback: "He put it there to be read." }
+          - { id: ask, text: "Asking him openly what he has been writing.", feedback: "He can choose whether to answer." }
+        unsure: "Ask who chose to share."
+        hint: "Ask whether he knows and agrees."
+      - id: qr-g08.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a case where telling is right."
+        type: choice
+        prompt: "A girl knows two true things about a classmate: that he sings badly, and that an older pupil keeps taking his lunch money. What fits?"
+        options:
+          - { id: money, text: "Tell an adult about the money; leave the singing.", correct: true, feedback: "Yes. One telling stops harm. The other only mentions him in a way he may dislike." }
+          - { id: both, text: "Tell friends both things, since both are true.", feedback: "Truth alone does not make either one fit to spread." }
+          - { id: none, text: "Say nothing of either, as both would be backbiting.", feedback: "Speaking to a trusted adult to stop harm is allowed." }
+        unsure: "Which thing is harming him?"
+        hint: "Ask what each telling would be for."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

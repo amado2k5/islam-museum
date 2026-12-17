@@ -1,0 +1,68 @@
+id: qr-g08.exhibition
+title: Explain two verses in context
+minutes: 45
+intro: |
+  This is the last piece of the course. You choose two verses from al-Hujurat 1 to 13, show where each sits in the passage, mark the stops printed in them, and explain what they say.
+
+  Nobody collects your work and there is nothing to upload. At the end you compare it with two models and improve one claim.
+steps:
+  - title: Choose two verses.
+    text: "Pick two verses that you want someone else to understand. About 5 minutes."
+  - title: Place them.
+    text: "For each, say what comes before it and what comes after it in the passage. About 10 minutes."
+  - title: Mark the stops.
+    text: "Note each stop mark by word number and what it says. If a verse has none, say so. About 8 minutes."
+  - title: Explain.
+    text: "Say what each verse says, then what a commentary explains, then one thing the verse does not say. About 15 minutes."
+  - title: Check and revise.
+    text: "Read the models and the checklist. Change one claim that says more than the verse. About 7 minutes."
+cards:
+  sources:
+    - { id: src-news, label: "News", ref: "q:49:6", prompt: "What are believers told to do, and what reason is given?" }
+    - { id: src-peace, label: "Peace", ref: "q:49:10", prompt: "What are believers called, and what follows from it?" }
+    - { id: src-names, label: "Mocking and names", ref: "q:49:11", prompt: "What is forbidden, and why might the person mocked matter?" }
+    - { id: src-talk, label: "Suspicion and talk", ref: "q:49:12", prompt: "What are believers told to avoid, and which picture is used?" }
+    - { id: src-people, label: "All people", ref: "q:49:13", prompt: "Who is addressed, and what makes a person honoured?" }
+  places:
+    - { id: place-before, label: "What comes before", prompt: "What does the verse just before yours speak about?", caution: "Say only what that verse says." }
+    - { id: place-after, label: "What comes after", prompt: "What does the verse just after yours speak about?", caution: "Do not invent a link." }
+    - { id: place-address, label: "Who is addressed", prompt: "Does your verse speak to believers or to all people?", caution: "Read the opening words." }
+    - { id: place-stop, label: "Stop marks", prompt: "After which words does your verse have a mark?", caution: "A mark is not an order to stop." }
+  cases:
+    - { id: case-alone, label: "One verse alone", prompt: "A classmate explains a verse without the verses around it." }
+    - { id: case-add, label: "An added idea", prompt: "A summary says verse 12 bans all talk about other people." }
+    - { id: case-claim, label: "A big claim", prompt: "A friend says your marked stops prove your recitation is correct." }
+    - { id: case-blame, label: "Pointing at someone", prompt: "A learner wants to name a classmate as the kind of person a verse warns about." }
+example:
+  theme: "How can speech protect people?"
+  source: "Verse 49:6 tells believers to check news brought by a wrongdoer, so that they do not harm people in ignorance and afterward repent of what they did."
+  place: "Verse 6 follows verses about manners with the messenger, and verse 7 goes on to say that the messenger is among them."
+  case: "A friend sends a claim about a classmate. Checking first comes before passing it on; that is our use of the verse."
+  link: "I can say what the verse says, what I take from it, and that it does not mention phones."
+models:
+  - level: clear
+    label: "Verse 49:6 comes after manners with the messenger. If a wrongdoer brings news, check it, so that you do not harm people in ignorance and afterward repent of it. No stop mark. Verse 49:12 comes after mocking (verse 11). Avoid much suspicion, as some is a sin; do not spy; do not backbite, like eating a dead brother's flesh, which you would hate. Be mindful of God, who accepts repentance, Merciful. Marks after words 11, 17, 25, 27."
+    comment: "Clear. Both verses are placed and restated without adding to them. To make it strong, name a commentary, say what each mark allows and add one thing each verse does not say."
+  - level: strong
+    label: "49:6: after verses 1 to 5, before 7. Believers: if a wrongdoer brings news, check it, lest you harm people unknowingly and later repent of it. Ibn Kathir: check before deciding. No mark. Not said: all news is false. 49:12: between verses 11 and 13. Believers: avoid much suspicion; some is sin. Do not spy or backbite. Would you eat your dead brother's flesh? You would hate it. Be mindful of God, who accepts repentance, Merciful. Ibn Kathir: baseless suspicion. After 11, going on is preferred; 17, 25, 27 either. Not said: that harm may not be reported."
+    comment: "Strong. Each verse has its place, its plain words, a named commentary, its stops and a limit, all kept apart. My marks do not check my voice: a qualified teacher does that."
+rubric:
+  - criterion: Place
+    look: "The verses stand alone."
+    clear: "I say what comes before and after."
+    strong: "I show how the neighbouring verses help, without inventing links."
+  - criterion: Meaning
+    look: "I added ideas to the verse."
+    clear: "My sentences keep to the translation."
+    strong: "I name who explains anything beyond it."
+  - criterion: Stops
+    look: "I missed marks or called them orders."
+    clear: "I give each mark by word number."
+    strong: "I say what each mark allows and leave the rest to a teacher."
+  - criterion: Honesty
+    look: "I claim my reading is correct."
+    clear: "I say a qualified teacher is needed to check my reading."
+    strong: "I also say one thing my verses do not settle."
+paper: "Fold a page in two, one half for each verse. In each half write: before, after, says, commentary, does not say, stops."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

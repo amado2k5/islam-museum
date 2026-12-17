@@ -1,0 +1,129 @@
+id: hd-g12.u8.l32
+unit: hd-g12.u8
+number: 32
+slug: a-careful-reader
+title: A careful reader
+question: What would a careful reader challenge, and what comes next?
+outcome:
+  id: hd-g12.u8.o4
+  can: revise a dossier in answer to a careful challenge and name a way to study further
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: challenge, term: challenge, plain: "a reasonable question that tests whether a claim holds" }
+  - { id: revise, term: to revise, plain: "to change your work after checking it again, and say what changed" }
+sources: ["q:39:17-18"]
+
+steps:
+  - id: open
+    title: A question from a friend
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hana reads Zara's essay and asks, "You wrote that all collections carry this report. Which ones did you open?" Zara opened two. She wants to explain that she meant most of them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the strongest response for Zara?
+        options:
+          - { id: change, text: "Change the sentence to name only the two she opened.", correct: true, feedback: "Yes. It makes the claim match what she did and keeps her trustworthy." }
+          - { id: defend, text: "Say that all is a common way of speaking and leave it.", feedback: "A dossier is checked word by word, and all says more than two." }
+          - { id: add, text: "List more collections from memory so that all becomes right.", feedback: "That adds claims she has not checked." }
+        unsure: "What did Zara actually open?"
+        hint: "Compare the claim with her own search record."
+
+  - id: read
+    title: Read the verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:39:17-18"
+        teach_heading: Listening and choosing
+        teach: |
+          These verses give glad tidings to those who put away false gods and turn to Allah in repentance. They ask for good tidings to be given to His servants who hear advice and follow the best of it, and call them guided and people of understanding.
+        applies: |
+          The verses are not about essays. This lesson takes one habit from them: hear a criticism, then keep what is best in it.
+      - type: gloss
+        term: challenge
+      - type: gloss
+        term: revise
+      - type: text
+        text: |
+          A careful reader may ask: Did you open that? Is this the report or your comment? Whose grading is this? What is the strongest other view? What did you not check? Answer each by changing the text, or by explaining why it stands. Keep a short revision note of what changed and why, and say if an AI assistant helped and what you checked yourself.
+      - type: example
+        title: A worked example
+        setup: "A reader says Imran's essay treats a report on neighbours as a rule for flatmates."
+        moves:
+          - { label: Weigh it, text: "The report names a neighbour; flatmates are not mentioned." }
+          - { label: Change, text: "Mark the link to flatmates as my own step." }
+          - { label: Note, text: "Revised one sentence after a reader's question." }
+      - type: more
+        title: What comes next
+        text: |
+          If you want to go further, Open Islamic Education is a free, non-degree programme of study. Its first-year hadith course, HAD101, reads al-Nawawi's Forty in full. Any undergraduate course will expect you to read with notes, give references, argue fairly and do honest work. Finishing this course or Grade 12 gives no certificate and does not admit anyone to anything. It is practice, and you can keep practising.
+
+  - id: try
+    title: Match the challenge to a fix
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fixes
+        evidence: guided
+        prompt: "Which fix answers each reader's question?"
+        categories:
+          - { id: ref, label: Add or correct a reference }
+          - { id: mark, label: Mark my own view }
+          - { id: cut, label: Narrow or remove a claim }
+        items:
+          - { id: num, text: "Which collection and number is this?", category: ref, feedback: "A reader cannot check without them." }
+          - { id: whose, text: "Is that the report or your opinion?", category: mark, feedback: "Label your own words." }
+          - { id: every, text: "You say every scholar agrees. Did you read them all?", category: cut, feedback: "Say only what you read." }
+          - { id: grade, text: "Who calls it weak, and where did you see that?", category: ref, feedback: "Give the scholar's name and where you read it." }
+          - { id: proof, text: "Does this really show the saying is false?", category: cut, feedback: "Not traced is not proof." }
+        hint: "Ask whether the trouble is a gap, a blur or a claim too big."
+
+  - id: repair
+    title: A challenge is not an attack
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It can feel as though a question means your work has failed. It usually means someone read it closely. You need not accept every point: weigh it, check the source again, and either change the text or give your reason. You still do not grade any chain; you report who graded it and how. The strongest other view deserves its best wording, so try writing it as its holder would put it before you answer.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A reader tells Omar, \"Your essay ignores that someone could see this report as being about belief, not manners.\" What fits?"
+        options:
+          - { id: state, text: "State that view fairly, note his limits, and then answer it.", correct: true, feedback: "Yes. An argument is stronger when it meets the best other view honestly." }
+          - { id: drop, text: "Remove his own view, since any other view means he was wrong.", feedback: "Another view does not show his is wrong. It needs weighing." }
+          - { id: mock, text: "Mention the view briefly so as to show how weak it sounds.", feedback: "A fair account puts the other view at its strongest." }
+        reason:
+          prompt: Why is that the fair way?
+          options:
+            - { id: weigh, text: "A reader can then weigh both and see the limits.", correct: true, feedback: "Yes. It respects the reader's judgement." }
+            - { id: long, text: "A longer essay with more views always earns more trust.", feedback: "Length and number of views are not the measure." }
+            - { id: peace, text: "Agreeing with every reader is the way to avoid any argument.", feedback: "Fairness does not mean giving way on each point." }
+        unsure: "Can Omar describe the view so that its holder would agree?"
+        hint: "Think about what an honest reader would need."
+        retry:
+          prompt: "Another one. A reader notes that Maya's table gives no date for what she read online. What fits?"
+          options:
+            - { id: date, text: "Check her notes or reopen it, and record the date she read.", correct: true, feedback: "Yes. It completes the reference from something she actually did." }
+            - { id: guess, text: "Put in any recent date, since the exact day hardly matters here.", feedback: "An invented date is a false claim." }
+            - { id: skip, text: "Say that dates belong only to printed books, not to web pages.", feedback: "A web reference gives the date it was read." }
+
+recall:
+  - { id: hd-g12.u8.l32.r1, q: "Give two questions a careful reader might ask of a dossier.", a: "For example: did you open that; is this the report or your comment; whose grading is this; what did you not check." }
+  - { id: hd-g12.u8.l32.r2, q: "What habit does this lesson take from 39:17-18?", a: "Hearing advice and following the best of it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one claim from your dossier. Under it, write the hardest honest question a reader could ask. Answer it by changing the claim or giving a reason, and add a revision note of one line. Then write one thing you would study next and when.

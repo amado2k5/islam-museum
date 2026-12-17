@@ -1,0 +1,153 @@
+id: ih-g12.u3.l10
+unit: ih-g12.u3
+number: 10
+slug: the-families-who-joined-later
+title: The families who joined later
+question: How do families change a community?
+outcome:
+  id: ih-g12.u3.o2
+  can: set out what is recorded about families joining workers in West Germany, and where the record stops
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: recruitment, term: recruitment agreement, plain: "an agreement between states about taking people on for work" }
+  - { id: community, term: community, plain: "people who share a place, a tie or a practice" }
+  - { id: limit, term: limit of a source, plain: "something the source does not tell you, even if you would like to know it" }
+sources: ["w:ih12-bpb-recruitment", "w:ih12-aa-1964"]
+
+steps:
+  - id: open
+    title: After the stop
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kemal and Ines, two made-up students, are drawing a time line. Kemal reads that the recruiting of workers stopped in 1973. He draws a line and writes under it: "After this, nobody else arrived."
+
+          Ines says they should check that before the ink dries.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does the end of recruiting workers show that nobody else arrived?
+        options:
+          - id: no
+            text: No. Recruiting workers is one way of arriving, not the only one.
+            correct: true
+            feedback: "Yes. The end of one route says nothing by itself about other routes."
+          - id: yes
+            text: Yes. Once recruiting ended, there was no more reason to travel.
+            feedback: "People can have other reasons to travel. You would need a record of arrivals to say that."
+          - id: all-left
+            text: Yes. Once recruiting ended, the workers must all have gone home.
+            feedback: "An end to taking on new workers does not by itself move anyone who is already there."
+        unsure: "Think of a club that stops inviting new members. Could others still come to its events?"
+        hint: "Ask what exactly stopped."
+
+  - id: read
+    title: Read the record
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The Bundeszentrale fuer politische Bildung (bpb), in Germany, reports the following. West Germany and Turkey signed a recruitment agreement on 30 October 1961, for work limited in time. About 870,000 workers came from Turkey before recruitment stopped in 1973. In the same period about half a million people went back.
+
+          bpb says that contracts were at first limited to two years, but that many firms soon set that rule aside. The German Foreign Office says that the two-year limit first planned was set aside in 1964. Some family members may have come earlier; after the stop, many, mainly women and children, joined workers between 1974 and 1980.
+      - type: more
+        title: Where these facts come from
+        text: "Bundeszentrale fuer politische Bildung, a page in German about the 1961 recruitment agreement, read by the AI that wrote this course on 16 December 2026. The school states the facts in its own words."
+        source: w:ih12-bpb-recruitment
+      - type: more
+        title: A second official account
+        source: "w:ih12-aa-1964"
+        text: "A German Foreign Office page on the agreement, restated in the school's words."
+      - type: gloss
+        term: recruitment
+      - type: gloss
+        term: community
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          Here is the limit. The page counts workers who came from Turkey. These facts give no number for the family members and say nothing about anyone's faith. They do not say what any family did after arriving. A community with children and partners *may* have new needs, such as places to learn or meet. That is a question to research, not a finding.
+      - type: example
+        title: A worked example
+        setup: "Ines writes one line for 1974 to 1980."
+        moves:
+          - { label: Recorded, text: "Many family members, mainly women and children, joined workers (bpb)." }
+          - { label: A question, text: "What changed for schools where they lived?" }
+          - { label: Not written, text: "How anyone felt, or how many family members came." }
+
+  - id: try
+    title: Put the years in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-years
+        evidence: guided
+        prompt: Put these recorded events in order, earliest first.
+        items:
+          - { id: stop, text: "Recruitment of workers stops." }
+          - { id: join, text: "The period in which many family members join workers comes to an end." }
+          - { id: sign, text: "West Germany and Turkey sign a recruitment agreement." }
+          - { id: start, text: "The period in which many family members join workers begins." }
+        orders:
+          - [sign, stop, start, join]
+        why: "The agreement was signed in 1961, recruitment stopped in 1973, and the family movement in the record runs from 1974 to 1980."
+        hint: "Find the year that goes with each line."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Kemal now writes, "They came for a short time, so they all left." The record does not say that. About half a million people went back before 1973 ended recruitment, while about 870,000 workers had come. These are two separate totals, and they do not show what each person did later. A plan for temporary work is not a record of what happened.
+      - type: figure
+        asset: ih-g12-u3-years
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up town record says: "A factory hired seasonal staff until 2005. From 2006 to 2009, many relatives of staff moved into the town."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A reader wants one more sentence for the town's history. Which one is fair?
+        options:
+          - id: later
+            text: "Arrivals went on after hiring ended, as relatives moved in."
+            correct: true
+            feedback: "Yes. The record gives the later movement and the years."
+          - id: needs
+            text: "The new relatives made the town build two more schools."
+            feedback: "Schools are not mentioned. This could be a question to research."
+          - id: happy
+            text: "Families came because the town had made them feel at home."
+            feedback: "The record gives no reason and no feelings."
+        reason:
+          prompt: Why?
+          options:
+            - { id: record, text: "It says only what the record dates and describes.", correct: true, feedback: "Yes. It keeps to the record and leaves causes open." }
+            - { id: likely, text: "It is the sentence that seems most likely to a reader.", feedback: "Seeming likely is not the same as being recorded." }
+            - { id: kind, text: "It is the sentence that speaks most kindly of the town.", feedback: "Kindness does not tell you whether a claim is supported." }
+        unsure: "Take each sentence and look for its words in the record."
+        hint: "Ask which sentence needs nothing that you have to supply."
+        retry:
+          prompt: "Another one. A made-up club record says: \"The club stopped advertising for members in 2015. In 2016, 30 people joined.\" Which sentence is fair?"
+          options:
+            - { id: joined, text: "People still joined in the year after the adverts stopped.", correct: true, feedback: "Yes. The two facts sit side by side, with no cause added." }
+            - { id: better, text: "Stopping the adverts is what brought 30 people to the club.", feedback: "One event coming first does not show that it caused the next." }
+            - { id: none, text: "Nobody could have joined after the adverts had been stopped.", feedback: "The record says that 30 people joined." }
+
+recall:
+  - { id: ih-g12.u3.l10.r1, q: "According to bpb, what happened between 1974 and 1980 after recruitment stopped?", a: "Many family members, mainly women and children, joined workers." }
+  - { id: ih-g12.u3.l10.r2, q: "Give one limit of the facts in this lesson.", a: "They give no number of family members, say nothing about faith and do not say what families did after arriving." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a time line with 1961, 1973, 1974 and 1980. Beside each, write one recorded fact. In a different colour, or with a question mark, write two questions you would still need to research.

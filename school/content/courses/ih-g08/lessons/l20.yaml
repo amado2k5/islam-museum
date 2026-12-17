@@ -1,0 +1,137 @@
+id: ih-g08.u5.l20
+unit: ih-g08.u5
+number: 20
+slug: whose-voice-is-missing
+title: Who is not speaking?
+question: Whose voice is missing?
+outcome:
+  id: ih-g08.u5.o4
+  can: name what one visitor's report cannot tell and whose own words are not in it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: voice, term: voice, plain: "what people say for themselves" }
+  - { id: account, term: account, plain: "a person's telling of what happened" }
+sources: [ "w:museum-records" ]
+
+steps:
+  - id: open
+    title: One side of a story
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil hears from a friend that two neighbours quarrelled. The friend heard it from one of the neighbours.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has the pupil not heard?
+        options:
+          - { id: other, text: "The other neighbour's own telling.", correct: true, feedback: "Yes. Only one side has reached the pupil." }
+          - { id: louder, text: "The same story told more loudly.", feedback: "Loudness adds nothing new." }
+          - { id: nothing, text: "Nothing, because the friend is honest.", feedback: "An honest friend can still pass on only one side." }
+        unsure: "Count the people in the quarrel and the people who have spoken."
+        hint: "Who was in the quarrel?"
+
+  - id: read
+    title: Who speaks in the report
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Ibn Battuta tells that Mansa Sulayman grew angry with his senior wife, called Qasa, which means queen. She had shared in the kingship. The sultan imprisoned her and put another wife in her place. Later she was accused of writing to a cousin of the sultan to remove him, and she took shelter in the preacher's house.
+
+          This is a quarrel at a royal court as a visitor reports it. The museum's record gives no account from Qasa herself.
+      - type: more
+        title: Where this comes from
+        text: A quarrel at court.
+        source: w:museum-records
+      - type: gloss
+        term: voice
+      - type: gloss
+        term: account
+      - type: text
+        text: |
+          Other people are in his pages but we do not hear their own accounts. At Taghaza he says the only people living there were people enslaved by the Massufa, digging salt. We have no record here of what they would have said. He says travellers on the road bought food from village women; we do not have their words either.
+
+          Even his own words reach us through a writer. Ibn Juzayy says he put the meaning in his own wording, sometimes keeping the exact words, and did not test whether the reports were true.
+
+          Almost all these accounts come from visitors or later writers. Local people's own accounts are mostly missing from the sources used here.
+      - type: example
+        title: A worked example
+        setup: "A claim: the queen wrote to the sultan's cousin."
+        moves:
+          - { label: What the report says, text: "Ibn Battuta says she was accused of it." }
+          - { label: What it does not show, text: "An accusation does not show that she did it." }
+          - { label: Who is missing, text: "Her own account." }
+
+  - id: inspect
+    title: Look for gaps
+    minutes: 3
+    blocks:
+      - type: case
+        id: gaps
+        evidence: guided
+        prompt: Choose a person in the report and ask what we know from them.
+        branches:
+          - id: queen
+            label: Qasa, the senior wife
+            outcome: "We hear that she was imprisoned and accused. We have no words of hers in this record."
+          - id: worker
+            label: A salt worker at Taghaza
+            outcome: "We hear that the workers were enslaved and dug salt. We have no worker's own telling."
+          - id: visitor
+            label: Ibn Battuta
+            outcome: "We have his telling, passed through a writer. It covers what he met, was told and thought."
+
+  - id: repair
+    title: Silence is not proof
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A gap is not permission to invent. Do not write what the queen "must have felt". Also, a missing voice does not show that the visitor was lying. It shows what this record cannot tell us.
+      - type: safety
+        title: About slavery
+        text: |
+          Slavery took away a person's freedom. They were treated as property, or controlled like it, and could be forced to work. It was a serious harm. If this worries you, or someone is being forced to work or kept somewhere: Tell a trusted adult. If they do not help, or are part of the problem, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up school report says: "The visitor says the cooks were slow." No cook was asked.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which question best finds a missing voice?
+        options:
+          - { id: cooks, text: "What would the cooks say about that day?", correct: true, feedback: "Yes. The cooks are spoken about and have not spoken." }
+          - { id: again, text: "Will the visitor repeat that the cooks were slow?", feedback: "The same speaker again gives no new side." }
+          - { id: ban, text: "Should the visitor's report be thrown away?", feedback: "Keep it as one view, and add what else can be found." }
+        reason:
+          prompt: Why not decide now that the visitor was wrong?
+          options:
+            - { id: open, text: "A missing side leaves the question open; it does not settle it.", correct: true, feedback: "Right." }
+            - { id: polite, text: "A visitor is always right about strangers.", feedback: "A visitor can be mistaken." }
+            - { id: never, text: "Cooks could never have anything useful to say.", feedback: "They were there and may know things the visitor did not." }
+        unsure: "Who is talked about? Who is talking?"
+        hint: "Look for people in the sentence who never speak."
+        retry:
+          prompt: "Another one. \"A traveller says the ferry workers argued.\" What should a careful pupil look for?"
+          options:
+            - { id: work, text: "An account from the ferry workers themselves.", correct: true, feedback: "Yes." }
+            - { id: more, text: "A second copy of the traveller's book.", feedback: "A copy holds the same voice." }
+            - { id: guess, text: "A guess about why they argued.", feedback: "A guess adds no one's real account." }
+
+recall:
+  - { id: ih-g08.u5.l20.r1, q: "Name one person or group in Ibn Battuta's Mali report whose own account we do not have here.", a: "For example: Qasa the senior wife, the salt workers at Taghaza, or the village women who sold food." }
+  - { id: ih-g08.u5.l20.r2, q: "Does a missing voice show that the visitor was lying?", a: "No. It shows what this record cannot tell. The question stays open." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes: the queen Qasa, the salt workers, Ibn Battuta. Under each write one thing the report says about them. Then mark which box holds a person's own telling. The answers are on the answer page for this lesson.

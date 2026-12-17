@@ -1,0 +1,151 @@
+id: qr-g08.u7.l25
+unit: qr-g08.u7
+number: 25
+slug: when-a-suspicion-is-unfair
+title: A guess about someone
+question: When is a suspicion unfair?
+outcome:
+  id: qr-g08.u7.o1
+  can: tell what was observed apart from a suspicion that has nothing to support it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: suspicion, term: suspicion, plain: "thinking that someone may have done something wrong, before you know" }
+  - { id: observe, term: observation, plain: "what you yourself saw or heard, with nothing added" }
+  - { id: baseless, term: baseless, plain: "having nothing real to support it" }
+sources: ["q:49:12", "h:bukhari-6064", "h:bukhari-5269", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: An empty seat
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Salma saved a seat for her friend at lunch. The friend walked past and sat at another table. Salma thought, "She is tired of me."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of this did Salma see with her own eyes?
+        options:
+          - { id: sat, text: "Her friend sat at another table.", correct: true, feedback: "Yes. That is what happened in front of her. The reason for it was not shown." }
+          - { id: tired, text: "Her friend is now tired of her.", feedback: "This is Salma's explanation. Ask whether anyone saw or heard it." }
+          - { id: both, text: "Both the seat and the reason for it.", feedback: "A choice of seat can be seen. A reason inside someone cannot." }
+        unsure: "Think of what a camera would have recorded."
+        hint: "Ask what could be seen, and what was added afterwards."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:12"
+        teach: |
+          This verse speaks to believers. It tells them to avoid much suspicion, because some suspicion is a sin. It goes on to forbid spying and backbiting, and compares backbiting to eating the flesh of a dead brother, which they would hate. It tells them to be mindful of God, who accepts repentance and is Merciful.
+        applies: |
+          This lesson takes only the first part. The verse does not say that every suspicion is a sin, and it does not list which ones are.
+      - type: text
+        text: |
+          Ibn Kathir explains that the verse means **baseless** **suspicion** about how other people behave.
+
+          A report in Sahih al-Bukhari (number 6064), narrated by Abu Hurayrah, says that Prophet Muhammad warned against suspicion, calling it the most false kind of talk.
+      - type: text
+        text: |
+          Ask yourself two things before you treat a thought as fact. What did I see or hear? What did I add to it? The second part may be wrong, even when the first part is right.
+      - type: source
+        ref: "h:bukhari-5269"
+        teach: |
+          A report in Sahih al-Bukhari (number 5269), narrated by Abu Hurayrah, says that God has pardoned this community for what their souls whisper to them, as long as they do not act on it or speak of it.
+        applies: |
+          A thought can come without being chosen. The verse warns against holding and building on a suspicion that has nothing to support it.
+      - type: more
+        title: Where this comes from
+        text: "Sahih al-Bukhari, number 6064. The report also warns against spying and searching for faults."
+        source: "h:bukhari-6064"
+      - type: more
+        title: The commentary
+        text: "Ibn Kathir's commentary, read in an English abridgement, speaks of suspicion about the conduct of family, relatives and other people."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: gloss
+        term: suspicion
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: baseless
+      - type: figure
+        asset: qr-g08-u7-three-limits
+      - type: example
+        title: A worked example
+        setup: "A pupil cannot find his ruler. He saw his neighbour using a ruler and thinks, \"He took mine.\""
+        moves:
+          - { label: Observed, text: "His ruler is missing, and his neighbour is using a ruler." }
+          - { label: Added, text: "That it is the same ruler, and that it was taken. Nothing shows either." }
+          - { label: Next, text: "Look in his own bag and desk, and ask politely without accusing." }
+
+  - id: try
+    title: Seen or added?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: seen-added
+        evidence: guided
+        prompt: "A team message was sent in the afternoon. By bedtime a boy had not replied to it. Sort each sentence."
+        categories:
+          - { id: seen, label: "Observed" }
+          - { id: added, label: "Added, with nothing to support it" }
+        items:
+          - { id: a, text: "No reply from him had arrived by bedtime.", category: seen, feedback: "Anyone looking at the messages could check this." }
+          - { id: b, text: "He thinks he is too good for the team.", category: added, feedback: "Nothing he did or said shows what he thinks." }
+          - { id: c, text: "The message was sent in the afternoon.", category: seen, feedback: "The time of a message can be checked." }
+          - { id: d, text: "He read it and chose to ignore everyone.", category: added, feedback: "Nothing here shows that he read it, or why he did not answer." }
+        hint: "Ask of each sentence: what would let someone else check this?"
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Salma says, \"I thought it and may be right, so I can treat it as true.\" What is the best reply?"
+        options:
+          - { id: check, text: "Ask what supports it, and do not build on a bare guess.", correct: true, feedback: "Yes. A thought can come without being chosen. The verse warns against holding and building on baseless suspicion." }
+          - { id: sin, text: "You did wrong the moment the thought came into your head.", feedback: "A thought can arrive unchosen. The warning is about holding it and building on it without grounds." }
+          - { id: right, text: "If it later turns out true, it was well founded from the start.", feedback: "Being right later does not show that there was anything to support it at the time." }
+        unsure: "Think about what she does with the thought."
+        hint: "Ask whether the thought has anything to support it."
+      - type: safety
+        title: A real worry is different
+        text: |
+          If you see or hear something that makes you think someone may be hurt or in danger, tell a trusted adult straight away. You may report it even if it happened only once, without proof and without confronting anyone first. Say what you saw and heard, and let the adult look into it. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two classmates stop talking as Idris walks up. He did not hear what they were saying. Which thought stays with what he observed?"
+        options:
+          - { id: stopped, text: "\"They went quiet when I came. I do not know why.\"", correct: true, feedback: "Yes. It records what happened and leaves the reason open." }
+          - { id: about, text: "\"They were saying bad things about me just before.\"", feedback: "He did not hear the words, so this is added." }
+          - { id: like, text: "\"Those two have never really liked having me near.\"", feedback: "One moment of quiet does not show what they feel, now or before." }
+        unsure: "Remove every word about reasons and see what is left."
+        hint: "Ask what reached his eyes and ears."
+        retry:
+          prompt: "A girl's drawing is torn. She saw her brother near the table earlier, but nobody saw it happen. Which thought stays with what she observed?"
+          options:
+            - { id: near, text: "\"It is torn. He was near. I did not see how.\"", correct: true, feedback: "Yes. Both facts are kept, and nothing is added about who did it." }
+            - { id: did, text: "\"He was the one who was there, so he tore it.\"", feedback: "Being near is not the same as doing it. Nobody saw it happen." }
+            - { id: meant, text: "\"He tore it on purpose because he was annoyed.\"", feedback: "This adds the act, the purpose and the feeling. None was observed." }
+
+recall:
+  - { id: qr-g08.u7.l25.r1, q: "What does verse 49:12 say about suspicion?", a: "Avoid much suspicion, because some suspicion is a sin." }
+  - { id: qr-g08.u7.l25.r2, q: "What does Ibn Kathir explain is meant by the suspicion in this verse?", a: "Baseless suspicion about how other people behave." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short scene about two made-up pupils. Fold a page into two columns, "Observed" and "Added". Put each sentence of your scene in one column. Then write one fair question one pupil could ask the other. Use no real names.

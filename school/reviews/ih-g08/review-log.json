@@ -1,0 +1,707 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "ih-g08",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's seven doubts are logged at the potential severity it gave.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding and checked the sources where a finding turned on them (the museum's Arabic records and Lee's translation). Shared source records were changed by the signing AI; unit text was changed by four AI workers of the same model, each given its units and the decisions. The signing AI read the changed passages of the lessons it judged most sensitive and ran the checker and tests.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 317,
+    "committed": false
+  },
+  "request": "Course ih-g08 review. Sent to each reviewer with the whole course as PDF: background (the school, Islamic History for Grade 8, ages 13 to 14, the Sunni frame, written by AI, reviewed by no person), and a request for every issue in Qur'an and hadith references and restatements, facts including other faiths, Sunni scholarship, suitability and safeguarding, teaching and assessment, and internal consistency, each with an id, a severity, a location, the words at fault, evidence and a fix; the reviewer was asked not to approve the course and to say how many of the 317 pages it read in full.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ih-g08/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over one PDF: \"317 of 317 pages read in full\".",
+      "said_it_did_not": "a character-by-character comparison of the Arabic with Tanzil's distribution, a visual check of every page, or a test of the live site; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 10,
+        "medium": 33,
+        "low": 7
+      },
+      "decisions": {
+        "fixed": 41,
+        "rejected": 2,
+        "deferred-low": 7
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ih-g08/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts in one chat; it said it had read all 317 pages and nothing was cut off. A usage limit notice appeared once the answer was complete.",
+      "said_it_did_not": "approve the course or confirm its religious accuracy",
+      "findings": {
+        "critical": 0,
+        "high": 4,
+        "medium": 12,
+        "low": 7
+      },
+      "decisions": {
+        "fixed": 15,
+        "rejected": 1,
+        "deferred-low": 7
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "IH-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u3 lessons 10-11",
+      "summary": "Barmandana was placed among Ghana's kings.",
+      "decision": "fixed",
+      "change": "The claim was removed everywhere: the museum's Ghana record places him there, reviewers say Ibn Khaldun places him with Mali, and the school has not checked either."
+    },
+    {
+      "id": "IH-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u4.l16",
+      "summary": "Ibn Khaldun was cited for building the Djinguereber mosque.",
+      "decision": "fixed",
+      "change": "The lesson now separates the record's link to the mosque from what is reported of Ibn Khaldun (a domed building for the king), and no check says he said it."
+    },
+    {
+      "id": "IH-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u4.l14",
+      "summary": "Enslaved women were described as attendants.",
+      "decision": "fixed",
+      "change": "Lesson 14 and the unit say many in the procession were enslaved and report a count of over twelve thousand enslaved women, which cannot be checked; a safety box follows."
+    },
+    {
+      "id": "IH-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u1.l2 and u5.l18",
+      "summary": "Trusted informants were claimed for the wrong gift.",
+      "decision": "fixed",
+      "change": "The claim of trusted informants was removed; the gift is a report about an earlier ruler that he did not see."
+    },
+    {
+      "id": "IH-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u6.l22",
+      "summary": "Umar was presented as the Tuareg chief.",
+      "decision": "fixed",
+      "change": "Umar is now the chief of the city, which the Tuareg held, asking Songhay for protection."
+    },
+    {
+      "id": "IH-H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u2 investigation",
+      "summary": "The model used evidence no card gave.",
+      "decision": "fixed",
+      "change": "A card with the report of enslaved salt workers was added."
+    },
+    {
+      "id": "IH-H07",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08 exhibition",
+      "summary": "The strong model drew one solid line from Zayla to Kilwa.",
+      "decision": "fixed",
+      "change": "The model names the three legs through Mogadishu and Mombasa separately and adds local evidence and what would help."
+    },
+    {
+      "id": "IH-H08",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "safety boxes",
+      "summary": "Safety advice did not say what to do if the first adult does not help.",
+      "decision": "fixed",
+      "change": "Safety boxes use one sentence: tell another adult, call emergency services in immediate danger, no proof or confrontation needed."
+    },
+    {
+      "id": "IH-H09",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g08.u7.l26",
+      "summary": "The order of the Mogadishu welcome was over-precise.",
+      "decision": "fixed",
+      "change": "The ordering uses only steps the translation gives and no longer depends on when he met the ruler."
+    },
+    {
+      "id": "IH-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "desert map and lessons",
+      "summary": "Ghana's position looked certain.",
+      "decision": "fixed",
+      "change": "Captions and lessons say the old city's place is uncertain and that the river being the Niger is the record's identification."
+    },
+    {
+      "id": "IH-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u3",
+      "summary": "Religion in Ghana was drawn from two accounts only.",
+      "decision": "fixed",
+      "change": "Added that two accounts cannot show how everyone lived or worshipped. No further account was added because none had been read."
+    },
+    {
+      "id": "IH-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u3",
+      "summary": "The Banu Salih story lacked its reservation.",
+      "decision": "fixed",
+      "change": "It is now a tradition Ibn Khaldun passes on, with the note that Ibn Hazm did not mention it."
+    },
+    {
+      "id": "IH-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "units 3-4",
+      "summary": "The date 1235 looked like a plain conversion.",
+      "decision": "fixed",
+      "change": "Called an approximate date worked out by later reckoning; the two AH years show the approximation."
+    },
+    {
+      "id": "IH-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u6.l22",
+      "summary": "1468 and 1469 were shown as a conflict.",
+      "decision": "fixed",
+      "change": "The lesson says 873 AH covers parts of both, so the records may not disagree."
+    },
+    {
+      "id": "IH-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u4.l14",
+      "summary": "Departure, pilgrimage and return were mixed.",
+      "decision": "fixed",
+      "change": "The lesson says the two years may refer to different stages or the sources may differ."
+    },
+    {
+      "id": "IH-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u2.l6",
+      "summary": "The ten days read as the whole leg.",
+      "decision": "fixed",
+      "change": "Now one part of the way, not the whole crossing."
+    },
+    {
+      "id": "IH-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u2.l8",
+      "summary": "Wording about the enslaved workers was imprecise.",
+      "decision": "fixed",
+      "change": "\"People enslaved by the Massufa\", with no claim about their own people. The extra food item the reviewer named was not added because the school has not checked it."
+    },
+    {
+      "id": "IH-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u5.l17",
+      "summary": "The book's completion was compressed.",
+      "decision": "fixed",
+      "change": "The telling ended around 756 AH and Ibn Juzayy then set it out as a book."
+    },
+    {
+      "id": "IH-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u8.l29",
+      "summary": "Zafar was not placed.",
+      "decision": "fixed",
+      "change": "Described as an old city on the south coast of Arabia that writers then counted with Yemen."
+    },
+    {
+      "id": "IH-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u6.l23",
+      "summary": "A mosque date stood for the start of teaching.",
+      "decision": "fixed",
+      "change": "The lesson says a building date does not show when teaching began and cites the modern history with its \"about\"."
+    },
+    {
+      "id": "IH-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "Claims were hard to trace.",
+      "decision": "fixed",
+      "change": "The source register now lists the museum records each part of this course rests on."
+    },
+    {
+      "id": "IH-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u1",
+      "summary": "\"Eyewitness fact\" treated sight as proof.",
+      "decision": "fixed",
+      "change": "Now \"what he says he saw or did\"; being there is not proof of every statement."
+    },
+    {
+      "id": "IH-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u5",
+      "summary": "The travel account was called a diary.",
+      "decision": "fixed",
+      "change": "Now \"travel account\"; diaries in tasks are said to be made up."
+    },
+    {
+      "id": "IH-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u2.l7",
+      "summary": "Inference and guess shared a category.",
+      "decision": "fixed",
+      "change": "Three groups: the source says it, a reasonable inference, not supported."
+    },
+    {
+      "id": "IH-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u7.l28",
+      "summary": "Archaeological evidence at Kilwa is thin.",
+      "decision": "rejected",
+      "reason": "The school has no checked archaeological record to add; the lesson says so plainly and uses only the recorded ruins, and it is listed for a historian."
+    },
+    {
+      "id": "IH-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "maps",
+      "summary": "A solid line mixed legs and whole journeys.",
+      "decision": "fixed",
+      "change": "Legends, captions and lessons now say a solid line joins places a source links by road or journey, with stops left out."
+    },
+    {
+      "id": "IH-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u6 check A",
+      "summary": "The coin question used its find place.",
+      "decision": "fixed",
+      "change": "The question is about the coin and the record of where it was found."
+    },
+    {
+      "id": "IH-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u7 check B",
+      "summary": "Length of stay measured reliability.",
+      "decision": "fixed",
+      "change": "The keyed answer notes different chances to observe, then weighs each statement."
+    },
+    {
+      "id": "IH-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u8.l30",
+      "summary": "\"Condition\" was defined as a necessity.",
+      "decision": "fixed",
+      "change": "Now a circumstance under which a statement applies; the source says nothing about other winds."
+    },
+    {
+      "id": "IH-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u2.l8",
+      "summary": "The definition of slavery was narrow.",
+      "decision": "fixed",
+      "change": "Now a person deprived of freedom and treated as property or controlled like it, who could be forced to work and exploited."
+    },
+    {
+      "id": "IH-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "course",
+      "summary": "Societies appear mostly through outsiders.",
+      "decision": "fixed",
+      "change": "The course page and lesson 20 say most accounts are by visitors and later writers and local accounts are mostly missing."
+    },
+    {
+      "id": "IH-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u7.l27",
+      "summary": "The Kilwa ruler was only praised.",
+      "decision": "fixed",
+      "change": "Added that the traveller also reports victories over neighbours whose side is not told."
+    },
+    {
+      "id": "IH-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u5.l19",
+      "summary": "A local custom could be read as Islamic law.",
+      "decision": "fixed",
+      "change": "Named as his report of a local custom, not a rule of Islamic inheritance."
+    },
+    {
+      "id": "IH-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "49:6 was missing from the course's verse list.",
+      "decision": "fixed",
+      "change": "The affected checks now use 17:36, which the lessons list; one check about reports still shows 49:6 with its reference."
+    },
+    {
+      "id": "IH-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "checks",
+      "summary": "Scenarios labelled a child a troublemaker.",
+      "decision": "fixed",
+      "change": "Replaced with neutral scenarios about uncertain information."
+    },
+    {
+      "id": "IH-M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "unit 8 and exhibition",
+      "summary": "Comparing two routes asked for one source.",
+      "decision": "fixed",
+      "change": "A source for each route and one item of local evidence are required; models meet the rubric."
+    },
+    {
+      "id": "IH-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "contents",
+      "summary": "Clipped contents numbers.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lessons",
+      "summary": "Repeated heading.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "course page",
+      "summary": "Total time.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lessons 3 and 21",
+      "summary": "Spellings of Kukah.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "maps",
+      "summary": "No north arrow or coast.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "refreshers",
+      "summary": "A lunar year spans two years.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "recitation notes",
+      "summary": "Who to ask to recite.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH-D01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "desert map",
+      "summary": "Doubt: each solid link needs an exact passage.",
+      "decision": "fixed",
+      "change": "Captions now say what a solid line claims; the register names the records each link rests on. No person has checked the passages."
+    },
+    {
+      "id": "IH-D02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u6.l24",
+      "summary": "Doubt: the manuscript catalogue count.",
+      "decision": "fixed",
+      "change": "The lesson says the count and date are what the museum's record reports from a catalogue listing."
+    },
+    {
+      "id": "IH-D03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u5.l17",
+      "summary": "Doubt: travel \"at a sultan's command\".",
+      "decision": "fixed",
+      "change": "Removed; the sources used do not settle why he went."
+    },
+    {
+      "id": "IH-D04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "mosque dates",
+      "summary": "Doubt: which building phase the dates refer to.",
+      "decision": "fixed",
+      "change": "Given as dates the records report, with \"about\"; a building date is not used to show teaching."
+    },
+    {
+      "id": "IH-D05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u4 investigation",
+      "summary": "Doubt: whether Ibn Khaldun saw the reception.",
+      "decision": "fixed",
+      "change": "Nothing says or implies he witnessed it."
+    },
+    {
+      "id": "IH-D06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u1.l3",
+      "summary": "Doubt: al-Bakri's biography.",
+      "decision": "rejected",
+      "reason": "Stated in the lesson as the museum record's account citing the Encyclopaedia of Islam, which the school did not open; listed for a historian."
+    },
+    {
+      "id": "IH-D07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g08.u3.l9",
+      "summary": "Doubt: the town name \"Mill\".",
+      "decision": "fixed",
+      "change": "Now a town the museum's record calls Mill, with the spelling marked uncertain."
+    },
+    {
+      "id": "G-001",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ih-g08.u6.l23",
+      "summary": "Sankore's date lost its modern source.",
+      "decision": "fixed",
+      "change": "The modern history and its \"about\" are named in both lessons."
+    },
+    {
+      "id": "G-002",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "units 3-4",
+      "summary": "Barmandana and the Mali dates.",
+      "decision": "fixed",
+      "change": "Same fix as ChatGPT H01 and M04. Changed in the records named under location."
+    },
+    {
+      "id": "G-003",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ih-g08.u8.l29",
+      "summary": "Zafar read as one continuous voyage.",
+      "decision": "fixed",
+      "change": "The lessons say the translation names Zafar after Kilwa and the travels were in stages."
+    },
+    {
+      "id": "G-004",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ih-g08.u7.l27",
+      "summary": "\"Jammoon\" presented without its spelling source.",
+      "decision": "fixed",
+      "change": "Named as Lee's spelling. Changed in the records named under location."
+    },
+    {
+      "id": "G-005",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "course",
+      "summary": "Claims rest on unreviewed records.",
+      "decision": "fixed",
+      "change": "The course perspective and the adults' guide say the claims may change when a historian checks them."
+    },
+    {
+      "id": "G-006",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g08.u3.l9",
+      "summary": "The Niger identification looked like al-Idrisi's own.",
+      "decision": "fixed",
+      "change": "Said to be the museum record's identification."
+    },
+    {
+      "id": "G-007",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g08.u3.l9",
+      "summary": "Hearing a complaint is not only seeing.",
+      "decision": "fixed",
+      "change": "The claim moved to \"needs more than looking\"."
+    },
+    {
+      "id": "G-008",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "units 4 and 6",
+      "summary": "A modern history read like a chronicle.",
+      "decision": "fixed",
+      "change": "Called a modern history every time. Changed in the records named under location."
+    },
+    {
+      "id": "G-009",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "unit 5",
+      "summary": "Judgements lost their speaker.",
+      "decision": "fixed",
+      "change": "Each is now \"Ibn Battuta judged\" or \"called\"."
+    },
+    {
+      "id": "G-010",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g08.u5.l20",
+      "summary": "A court quarrel appeared without context.",
+      "decision": "fixed",
+      "change": "One sentence says it is a royal court quarrel as a visitor reports it."
+    },
+    {
+      "id": "G-011",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "units 2 and 5",
+      "summary": "Taghaza's people read as a census.",
+      "decision": "fixed",
+      "change": "A short account may mention only those the writer noticed."
+    },
+    {
+      "id": "G-012",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g08.u6.l24",
+      "summary": "Source of the manuscript count.",
+      "decision": "fixed",
+      "change": "Same fix as ChatGPT D02. Changed in the records named under location."
+    },
+    {
+      "id": "G-013",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g08.u8.l29",
+      "summary": "The Zheng He box lacked framing.",
+      "decision": "fixed",
+      "change": "Marked as a later, separate account not used elsewhere and not checked."
+    },
+    {
+      "id": "G-014",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "checks",
+      "summary": "The same verse scenario repeated.",
+      "decision": "fixed",
+      "change": "Scenarios were varied and made neutral (ChatGPT M26)."
+    },
+    {
+      "id": "G-015",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g08.u7.l25",
+      "summary": "The Swahili coast was defined by modern borders.",
+      "decision": "fixed",
+      "change": "The coast is defined in different ways; countries only locate places."
+    },
+    {
+      "id": "G-016",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "exhibition page",
+      "summary": "Card choices run together.",
+      "decision": "rejected",
+      "reason": "A matter of the page template shared by every course, not of this course's text; the steps say which cards to pick."
+    },
+    {
+      "id": "G-017",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "contents",
+      "summary": "Numbering clipped.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-018",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "review ids",
+      "summary": "l looks like 1.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-019",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lesson 7",
+      "summary": "Distractor wording.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-020",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lesson 15",
+      "summary": "Typo in mithqals.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-021",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Spelling in Lee's title.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-022",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast",
+      "summary": "Speaker turns.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-023",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Cut line in the copy.",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

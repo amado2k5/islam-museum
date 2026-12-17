@@ -1,0 +1,681 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "hd-g10",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's eight unresolved source doubts (D01 to D08) are not counted by it as findings and were not acted on; the classical passages were read by the writing AI in OpenITI digital texts, not in printed books.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding, read for itself the Arabic passages a fix rests on (Muslim's introduction, Nuzhat al-Nazar, Jami al-Ulum wa-al-Hikam), had one AI worker of the same model apply the decided fixes, and sent the changed text back to both reviewers in the same chats. Gemini raised two further points and ChatGPT five (C2); all but one were fixed. The last fixes were not sent back again. The checker and the tests were then run.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 307,
+    "committed": false
+  },
+  "request": "Course hd-g10. You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Hadith for Grade 10 (ages 15 to 16), \"How was it chosen, and how was it judged?\": compilers' own statements of method (Muslim's introduction, Abu Dawud's letter to the people of Makkah, al-Tirmidhi's short work on his terms), scholars' classifications (Ibn al-Salah, Ibn Hajar), attribution, and one grading of al-Tirmidhi that Ibn Rajab questioned. It has 8 units and 32 lessons of about 20 minutes, a 30-minute project done alone and two check forms per unit, refresher cards, a final exhibition, a podcast script and a guide for adults. It is free, self-paced, in English, and teaches from within mainstream Sunni Islam; it gives no ruling, names no winner between scholars, and no learner is asked to grade a report. No hadith translation is reproduced: each report is described in the school's words and cited by number. The lessons were drafted by an AI model; classical Arabic works are cited by volume and page and restated, not quoted. No teacher or scholar has reviewed them. The attached PDF is the whole course as a learner can read it (307 pages), with every hint, answer and feedback panel open; the right option is marked [Correct answer]; the grey line above each page gives its address, record id and file. Please read every one of the 307 pages in full and list every issue you find, in particular: (1) Hadith and Qur'an: wrong or unverifiable collection, number, narrator or verse; retellings that add to, narrow or soften a report or verse. (2) Statements about Muslim, Abu Dawud, al-Tirmidhi, Ibn al-Salah, Ibn Hajar and Ibn Rajab: accurate, fair and supported by the page cited; any grading stated without its holder. (3) Sunni scholarship: positions misrepresented, a difference presented as the only view, rulings in the school's voice, sectarian slant. (4) Facts: names, dates, terms. (5) Suitability for ages 15 to 16 and safeguarding. (6) Teaching and assessment: wrong answer keys, keys the stimulus does not settle, two defensible answers, unhelpful feedback, hints or silly options that give the answer away, repetition, gaps. (7) Internal consistency. For each finding give: an ID (C-H01, C-M01, C-L01); severity (critical, high, medium or low); location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence, saying when you are unsure; and a proposed fix. Critical = serious harm to a young person or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect. Low = a local presentation improvement. Do not approve the course. Start with a short table of counts by severity, then state how many of the 307 pages you read in full; if not all, say which remain.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/hd-g10/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over the whole PDF (it said 307 of 307 pages), then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course, authenticate every printed edition, page or grading, or test the live pages",
+      "findings": {
+        "critical": 0,
+        "high": 13,
+        "medium": 31,
+        "low": 8
+      },
+      "decisions": {
+        "fixed": 42,
+        "rejected": 2,
+        "deferred-low": 8
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/hd-g10/gemini-review-2026-12-16.md",
+      "passes": "The course in three PDF parts in one chat (101, 101 and 109 pages, 311 in all; the same text printed in parts); it said it read all. Then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 4,
+        "medium": 9,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 10,
+        "rejected": 3,
+        "deferred-low": 5
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "C-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 22, A question about one link, hd-g10.u6.l22, p. 192; Lesson 24, Two assessments, one account, hd-g10.u6.l24, p. 202; recurring throughout Units 6–8 and the supporting materials.",
+      "summary": "Ibn Rajab's position is overstated",
+      "decision": "fixed",
+      "change": "Ibn Rajab is now said to record al-Tirmidhi's hasan without challenging it there, and to call the sahih found in some copies far-fetched."
+    },
+    {
+      "id": "C-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 21, The report and its grade, hd-g10.u6.l21, p. 188, chain-ordering activity.",
+      "summary": "An unestablished transmission is presented as established",
+      "decision": "fixed",
+      "change": "The chain is now described as the order reported, not as proven hearing."
+    },
+    {
+      "id": "C-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 15, Problems that do not show at a glance, hd-g10.u4.l15, pp. 129–130; Unit 4 Check A, hd-g10.u4 check A, p. 144.",
+      "summary": "Ibn Hajar's definition of an irregular report is incomplete",
+      "decision": "fixed",
+      "change": "An irregular report is now what an accepted narrator relates against a preferred one, and the cases say so."
+    },
+    {
+      "id": "C-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 4, Classifications, hd-g10.u4, p. 116; Lesson 14, Where is the gap?, hd-g10.u4.l14, pp. 123–124.",
+      "summary": "The suspended-chain diagram contains a second, unintended gap",
+      "decision": "fixed",
+      "change": "The diagram now shows a companion in the suspended chain; the text allows the whole chain to be missing and says gaps can overlap."
+    },
+    {
+      "id": "C-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 2, The order Muslim set out, hd-g10.u1.l2, pp. 16–17; Unit 1 Check B, hd-g10.u1 check B, p. 38.",
+      "summary": "Questions about Muslim's narrator groups cannot be answered from their premises",
+      "decision": "fixed",
+      "change": "Lesson 2 now states uprightness for both groups and adds whom Muslim leaves out, with an assessment group for it."
+    },
+    {
+      "id": "C-H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 13, What a sound report needs, hd-g10.u4.l13, p. 120.",
+      "summary": "An unidentified copier is incorrectly classified as a missing link",
+      "decision": "fixed",
+      "change": "The case now has an omitted step, not an unknown copier."
+    },
+    {
+      "id": "C-H07",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 3 Check A, hd-g10.u3 check A, p. 108, question 4.",
+      "summary": "Two answers about transmission routes are defensible",
+      "decision": "fixed",
+      "change": "The rejected option now says sixty separate routes that share no one."
+    },
+    {
+      "id": "C-H08",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 25, Two copies, two gradings, hd-g10.u7.l25, p. 221.",
+      "summary": "An unlocatable reference is marked as traceable",
+      "decision": "fixed",
+      "change": "The reference now gives book, volume, pages and printing."
+    },
+    {
+      "id": "C-H09",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 7 Check B, hd-g10.u7 check B, p. 247, question 1.",
+      "summary": "The correct answer requires information the learner does not have",
+      "decision": "fixed",
+      "change": "The answer now says which edition was read and that the handout names no other copy."
+    },
+    {
+      "id": "C-H10",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 27, Reporting and grading, hd-g10.u7.l27, p. 229.",
+      "summary": "The learner is credited with evidence she has not obtained",
+      "decision": "fixed",
+      "change": "Hana has read the names; a grading needs a named source."
+    },
+    {
+      "id": "C-H11",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 20, Who said it is sound?, hd-g10.u5.l20, p. 169; Unit 5 Check B, hd-g10.u5 check B, p. 180; source register, p. 298.",
+      "summary": "Religious maturity is expressed ambiguously",
+      "decision": "fixed",
+      "change": "The child is now until puberty, and religious accountability is explained."
+    },
+    {
+      "id": "C-H12",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Final exhibition and self-review rubric, hd-g10 exhibition, p. 292.",
+      "summary": "The final Strong model does not meet its own rubric",
+      "decision": "fixed",
+      "change": "The strong model now meets its rubric: narrator, edition, page, open question and whom to ask."
+    },
+    {
+      "id": "C-H13",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 6, Reports with a gap, hd-g10.u2.l6, p. 52.",
+      "summary": "Traceability is confused with established reliability",
+      "decision": "fixed",
+      "change": "The written record now gives more to check and is not yet proved right."
+    },
+    {
+      "id": "C-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 9, A word with a definition, hd-g10.u3.l9, pp. 80–83; Lesson 10, hd-g10.u3.l10, p. 86; podcast, p. 294.",
+      "summary": "Scope of al-Tirmidhi's definition of hasan",
+      "decision": "fixed",
+      "change": "The lessons now say scholars have explained al-Tirmidhi's combined terms in different ways, and keep the other routes' similar meaning."
+    },
+    {
+      "id": "C-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 22, hd-g10.u6.l22, p. 192; Lesson 24, hd-g10.u6.l24, p. 202; Lesson 30, hd-g10.u8.l30, pp. 260–263.",
+      "summary": "Ibn Rajab's criticism of al-Hakim is incompletely explained",
+      "decision": "fixed",
+      "change": "The al-Hakim criticism now says al-Bukhari did not use the narrator and Muslim only in his introduction."
+    },
+    {
+      "id": "C-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Sources used in the course, source registers, pp. 297–305; particularly Lessons 10, 20, 25 and 30.",
+      "summary": "Source traceability is below the standard being taught",
+      "decision": "rejected",
+      "reason": "The register names editions and pages and where each grading was read, and dataset gradings are labelled as the dataset's record. Lesson 20 now names the dataset."
+    },
+    {
+      "id": "C-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 1 Check B, hd-g10.u1 check B, p. 38; final exhibition, hd-g10 exhibition, p. 291.",
+      "summary": "The condition in Qur'an 49:6 is lost in some applications",
+      "decision": "fixed",
+      "change": "The wrongdoer condition of 49:6 is restored in each application."
+    },
+    {
+      "id": "C-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 27, Reporting and grading, hd-g10.u7.l27, p. 230; Lesson 31, hd-g10.u8.l31, p. 265.",
+      "summary": "The immediate context of Qur'an 16:43 needs a fuller explanation",
+      "decision": "fixed",
+      "change": "16:43's followers of the Remembrance are explained from Ibn Kathir, by name."
+    },
+    {
+      "id": "C-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 4, What the Sunan is about, hd-g10.u1.l4, p. 26.",
+      "summary": "Abu Dawud's report count is given an uncertain arithmetic interpretation",
+      "decision": "fixed",
+      "change": "The two figures are given separately and not added up."
+    },
+    {
+      "id": "C-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 6, hd-g10.u2.l6, p. 50; Lesson 14, hd-g10.u4.l14, pp. 123–126; Lesson 17, hd-g10.u5.l17, p. 154.",
+      "summary": "Definitions of Companion and successor are insufficiently precise",
+      "decision": "fixed",
+      "change": "Companion and successor are now defined as Ibn Hajar's, in simple words."
+    },
+    {
+      "id": "C-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 6, Reports with a gap, hd-g10.u2.l6, p. 50.",
+      "summary": "A connected chain is not merely a list of names",
+      "decision": "fixed",
+      "change": "A connected chain is now said to be more than a list of names."
+    },
+    {
+      "id": "C-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 7, What he would point out, hd-g10.u2.l7, pp. 56–57.",
+      "summary": "Abu Dawud's statement about rejected reports loses a qualification",
+      "decision": "fixed",
+      "change": "The munkar sentence now follows Abu Dawud's wording."
+    },
+    {
+      "id": "C-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 7, hd-g10.u2.l7, pp. 56–59; Lesson 8, hd-g10.u2.l8, pp. 61–64.",
+      "summary": "The disputed meaning of Abu Dawud's salih is insufficiently developed",
+      "decision": "fixed",
+      "change": "The lessons now say scholars have differed over what fit covers, without deciding."
+    },
+    {
+      "id": "C-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 8, What the letter leaves open, hd-g10.u2.l8, p. 61; podcast, hd-g10 podcast, p. 294.",
+      "summary": "Abu Dawud's admission of limits is broadened beyond its immediate wording",
+      "decision": "fixed",
+      "change": "Abu Dawud is now said to have sometimes not come upon or understood something."
+    },
+    {
+      "id": "C-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 19, Three names on one card, hd-g10.u5.l19, p. 164.",
+      "summary": "The hadith of intentions can be misunderstood as guaranteeing desired outcomes",
+      "decision": "fixed",
+      "change": "The reward is according to the intention, not a worldly outcome."
+    },
+    {
+      "id": "C-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 31, What stays open, hd-g10.u8.l31, p. 265; Unit 8 Check A, hd-g10.u8 check A, p. 278; source register, p. 298.",
+      "summary": "Sahih al-Bukhari 100 is narrowed to generic uninformed answers",
+      "decision": "fixed",
+      "change": "The lesson now says religious verdicts, when no scholar remains."
+    },
+    {
+      "id": "C-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 8 investigation, hd-g10.u8 investigation, pp. 274–275; final exhibition, hd-g10 exhibition, p. 292; podcast, p. 295.",
+      "summary": "A significant element of al-Tirmidhi 1987 disappears from model restatements",
+      "decision": "fixed",
+      "change": "All three teachings of the report are kept in the model restatements."
+    },
+    {
+      "id": "C-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition, hd-g10 exhibition, p. 292; podcast, hd-g10 podcast, p. 295.",
+      "summary": "The direction of the manuscript-variant attribution is reversed",
+      "decision": "fixed",
+      "change": "The direction of the copy variant is now as Ibn Rajab gives it."
+    },
+    {
+      "id": "C-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28, A confident message, hd-g10.u7.l28, p. 236.",
+      "summary": "Safeguarding advice for threatening messages is incomplete",
+      "decision": "fixed",
+      "change": "Fuller safeguarding advice for threatening messages is added."
+    },
+    {
+      "id": "C-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 3, Passing on all you hear, hd-g10.u1.l3, pp. 20–22.",
+      "summary": "Reporting a safety concern is not distinguished from spreading a rumour",
+      "decision": "fixed",
+      "change": "A safety block now separates reporting a danger from spreading a rumour."
+    },
+    {
+      "id": "C-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 5 investigation, The attribution sheet, hd-g10.u5 investigation, pp. 173–174.",
+      "summary": "The Unit 5 project instructions do not match the required output",
+      "decision": "fixed",
+      "change": "The project now gives a worked first row and asks for the other three."
+    },
+    {
+      "id": "C-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28, hd-g10.u7.l28, p. 235.",
+      "summary": "The scope of a scholarly grading is presented too narrowly",
+      "decision": "fixed",
+      "change": "The scope of a grading now allows a chain, a wording or a report with its routes."
+    },
+    {
+      "id": "C-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28, hd-g10.u7.l28, pp. 234–235.",
+      "summary": "Confident wording is treated as evidence of the writer's feelings",
+      "decision": "fixed",
+      "change": "The option now says tone shows how a claim is put, not what the writer believes."
+    },
+    {
+      "id": "C-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 7 Check A, hd-g10.u7 check A, p. 245, question 4.",
+      "summary": "Verification is presented as impossible without a complete attribution",
+      "decision": "fixed",
+      "change": "The feedback now says the grading cannot yet be verified and what to do."
+    },
+    {
+      "id": "C-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition and self-review rubric, hd-g10 exhibition, p. 291.",
+      "summary": "The final exhibition contains incompatible task instructions",
+      "decision": "fixed",
+      "change": "The graded report is now the required source; the verses are optional. The shared card heading was not renamed."
+    },
+    {
+      "id": "C-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 32 retry, hd-g10.u8.l32, p. 272; Unit 8 Check B, hd-g10.u8 check B, p. 283; Quick refreshers, hd-g10 refreshers, p. 289.",
+      "summary": "Model attribution sentences contain placeholders instead of usable references",
+      "decision": "fixed",
+      "change": "The model sentences now give complete references, invented or real."
+    },
+    {
+      "id": "C-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Recurring across Units 3–8; examples include Lesson 9, hd-g10.u3.l9, pp. 82–83; Lesson 12, hd-g10.u3.l12, pp. 98–100; Unit 6 Check B, hd-g10.u6 check B, pp. 212–215.",
+      "summary": "Several assessments test recognition of obvious wording rather than the intended skill",
+      "decision": "fixed",
+      "change": "Distractors in the named examples are now plausible misreadings."
+    },
+    {
+      "id": "C-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 5 Check B, hd-g10.u5 check B, p. 180, question 3.",
+      "summary": "A source-reading question omits the relevant source evidence",
+      "decision": "fixed",
+      "change": "The question now shows the gradings it asks about."
+    },
+    {
+      "id": "C-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 12, Which book do you open?, hd-g10.u3.l12, p. 97.",
+      "summary": "The composition of the Six Books is presented without its historical qualification",
+      "decision": "fixed",
+      "change": "The lesson now says scholars did not always name the same sixth book."
+    },
+    {
+      "id": "C-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Cover and contents, p. 1; no grey-line record",
+      "summary": "The rendered contents list clips the leading digits of two-digit item numbers. Increase the left margin or list-marker space.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Course page, hd-g10, p. 3",
+      "summary": "The stated duration of 16 hours 45 minutes counts one check per unit but not the second forms or refreshers. Explicitly state which activities are optional and excluded from the estimate.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Unit check B pages, including Unit 1, hd-g10.u1 check B",
+      "summary": "References to trying the second set are confusing when the learner is already completing the second form. Use form-specific navigation instructions.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 18, hd-g10.u5.l18, p. 159",
+      "summary": "The suggestion that \"he added\" clearly distinguishes speakers is insufficient when the pronoun could refer to either person. Name the person who added the words.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 14, hd-g10.u4.l14, pp. 125–126",
+      "summary": "Feedback says that \"the teacher is named\" and \"the founder is named,\" although they are identified only by roles. The placeholder \"said this\" also causes confusion over whether the actual words have been supplied. Give the saying and distinguish personal names from role descriptions.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 4, hd-g10.u1.l4, p. 26",
+      "summary": "\"Legal ruling\" is defined only through required, allowed and forbidden actions. Mention recommended and disliked actions as well, without turning the lesson into instruction on legal rulings.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lessons 20 and 21, hd-g10.u5.l20 and hd-g10.u6.l21, pp. 169, 187–188",
+      "summary": "Some individuals are referred to by abbreviated names, including \"Habib\" and \"Abd al-Hamid.\" Provide their full names on first appearance and retain the shortened forms thereafter.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 8, hd-g10.u2.l8, p. 64, and recurring lesson endings",
+      "summary": "The heading \"Without a screen: Without a screen\" repeats unnecessarily. Remove the duplicate label.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C2-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g10 lessons 4, 6, 14, 22, 30",
+      "summary": "The successor definition omits faith",
+      "decision": "fixed",
+      "change": "Now someone who met a companion as a Muslim, as Ibn Hajar's definition carries over."
+    },
+    {
+      "id": "C2-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g10.u2.l7",
+      "summary": "The munkar sentence reads as a condition",
+      "decision": "fixed",
+      "change": "Now he says he points it out as such, and that there is nothing else like it in the chapter."
+    },
+    {
+      "id": "C2-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g10.u2.l7 and l8",
+      "summary": "The disagreement over salih is not explained",
+      "decision": "rejected",
+      "reason": "The explanation rests on a work of Ibn Hajar the course did not open; the lesson says scholars differ and decides nothing."
+    },
+    {
+      "id": "C2-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g10.u5.l20",
+      "summary": "The sleeper has no end condition",
+      "decision": "fixed",
+      "change": "Now a sleeper until they wake, matching the other two clauses."
+    },
+    {
+      "id": "C2-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g10.u1.l2",
+      "summary": "The sorting item drops Muslim's \"or most of them\"",
+      "decision": "fixed",
+      "change": "Now accused by scholars of hadith, or by most of them."
+    },
+    {
+      "id": "G-H01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "hd-g10.u1.l4, u3.l12",
+      "summary": "Abu Dawud's subject restated as only legal rulings",
+      "decision": "fixed",
+      "change": "Kept as his own statement, 'he says'; the letter itself says only rulings, so it was not softened to 'primarily'."
+    },
+    {
+      "id": "G-H02",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "hd-g10.u3.l9 and l10",
+      "summary": "Tension between the hasan definition and hasan gharib",
+      "decision": "fixed",
+      "change": "The lessons now say scholars have explained al-Tirmidhi's combined terms in different ways, and keep the other routes' similar meaning."
+    },
+    {
+      "id": "G-H03",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "hd-g10.u1.l2 and checks",
+      "summary": "Muslim's third, excluded group is missing",
+      "decision": "fixed",
+      "change": "Lesson 2 now states uprightness for both groups and adds whom Muslim leaves out, with an assessment group for it."
+    },
+    {
+      "id": "G-H04",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "hd-g10.u4.l14",
+      "summary": "A suspended report may omit the whole chain",
+      "decision": "fixed",
+      "change": "The diagram now shows a companion in the suspended chain; the text allows the whole chain to be missing and says gaps can overlap."
+    },
+    {
+      "id": "G-M01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g10.u1.l3",
+      "summary": "Feedback does not fit the unchecked-note nuance",
+      "decision": "fixed",
+      "change": "The feedback now says why sending it to everyone fails the standard the lesson states."
+    },
+    {
+      "id": "G-M02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g10.u1.l4",
+      "summary": "A sent report defined vaguely",
+      "decision": "fixed",
+      "change": "Now a successor, as in unit 2 and unit 4."
+    },
+    {
+      "id": "G-M03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Contents and file names",
+      "summary": "Numbering and record ids garbled",
+      "decision": "rejected",
+      "reason": "The files and ids are correct; the PDF's text layer reads the letter l as 1 and clips list numbers."
+    },
+    {
+      "id": "G-M04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g10.u5.l18",
+      "summary": "No link to al-Bukhari 165 as a real example",
+      "decision": "fixed",
+      "change": "Lesson 18 now points back to the report of lesson 17."
+    },
+    {
+      "id": "G-M05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g10.u6.l21",
+      "summary": "hasan sahih not placed beside the definition",
+      "decision": "fixed",
+      "change": "The lessons now say scholars have explained al-Tirmidhi's combined terms in different ways, and keep the other routes' similar meaning."
+    },
+    {
+      "id": "G-M06",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Contents and lesson headers",
+      "summary": "Numbering and record ids garbled",
+      "decision": "rejected",
+      "reason": "Same PDF text-layer artefact as G-M03; the files are correct."
+    },
+    {
+      "id": "G-M07",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Sources page of the review copy",
+      "summary": "The source list mixes other courses",
+      "decision": "rejected",
+      "reason": "The register of works is shared by the whole school and each note names its course."
+    },
+    {
+      "id": "G-M08",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g10.u8.l30",
+      "summary": "A comma splice introduced by a fix",
+      "decision": "fixed",
+      "change": "The comma is now a full stop, so the two sentences stand apart."
+    },
+    {
+      "id": "G-M09",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g10.u5.l20",
+      "summary": "The sleeper clause lost its end",
+      "decision": "fixed",
+      "change": "Now a sleeper until they wake, like the other two clauses."
+    },
+    {
+      "id": "G-L01",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Units 1 to 3",
+      "summary": "Some distractors are easy to reject",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L02",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Course page",
+      "summary": "No human review and no recitation",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Units 4 to 6",
+      "summary": "Some distractors are easy to reject",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Units 7 and 8",
+      "summary": "Distractors and clipped headings in the PDF",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Exhibition, podcast, sources",
+      "summary": "Media and scholar checks pending",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

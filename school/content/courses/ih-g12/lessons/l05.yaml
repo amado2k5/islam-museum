@@ -1,0 +1,152 @@
+id: ih-g12.u2.l5
+unit: ih-g12.u2
+number: 5
+slug: two-dates-on-the-timeline
+title: Two dates on the time line
+question: What was a labour agreement?
+outcome:
+  id: ih-g12.u2.o1
+  can: date the 1961 and 1964 agreements and say what each source tells about them
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: labour-agreement, term: labour agreement, plain: "an agreement between governments about people going from one country to work in another" }
+  - { id: recruitment, term: recruitment, plain: "finding and taking on people to do work" }
+  - { id: time-limited, term: time-limited, plain: "set to last for a fixed time, not for ever" }
+sources: ["w:ih12-bpb-recruitment", "w:ih12-belgium-1964"]
+
+steps:
+  - id: open
+    title: One word on a time line
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami is building a time line. Beside three dates from the 1960s he writes the same label: "time-limited work agreement". His partner asks whether all three sources say "time-limited".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why is her question a good one?
+        options:
+          - id: each
+            text: A detail from one agreement may not be stated for the others.
+            correct: true
+            feedback: "Yes. Each entry should carry only what its own source says."
+          - id: same
+            text: Agreements made in the same decade are always written the same way.
+            feedback: "Nothing shows that. A decade is not a single text."
+          - id: later
+            text: A time line should hold only dates, with no words beside them.
+            feedback: "A time line may say what happened, as long as a source supports it."
+        unsure: "Where did the word time-limited come from?"
+        hint: "Ask which source each word of a label came from."
+
+  - id: read
+    title: Three signatures
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          On 30 October 1961 West Germany and Turkey signed a recruitment agreement for time-limited work. This is according to the Federal Agency for Civic Education in Germany, known by its German initials, bpb.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-bpb-recruitment"
+        text: "A bpb page on the 1961 agreement, restated in the school's words. bpb is a German federal agency."
+      - type: text
+        text: |
+          Belgium's Foreign Affairs department says that Belgium signed an agreement with Morocco on 18 February 1964, and one with Turkey on 16 July 1964. It calls these migration agreements. It is a government department telling of its own country.
+
+          The facts given here do not say that the Belgian agreements were time-limited, or what terms they set.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-belgium-1964"
+        text: "A page of FPS Foreign Affairs, Belgium: Sixty years of migration agreements with Türkiye and Morocco."
+      - type: text
+        text: |
+          Why read two sources side by side? Each tells about its own agreements. The words "time-limited" belong to the 1961 account. To use them for 1964, you would need a source that says so. Keeping each detail with its own source stops one entry from quietly borrowing from another.
+      - type: gloss
+        term: labour-agreement
+      - type: gloss
+        term: recruitment
+      - type: gloss
+        term: time-limited
+      - type: figure
+        asset: ih-g12-u2-timeline
+      - type: example
+        title: A worked example
+        setup: "Write the 1961 entry."
+        moves:
+          - { label: Date, text: "30 October 1961." }
+          - { label: Who and what, text: "West Germany and Turkey sign a recruitment agreement for time-limited work." }
+          - { label: Source, text: "bpb, the German federal agency's page on the agreement." }
+
+  - id: try
+    title: Order the dates
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-dates
+        evidence: guided
+        prompt: Put the three signatures in order, earliest first.
+        items:
+          - { id: tr64, text: "Belgium signs an agreement with Turkey" }
+          - { id: de61, text: "West Germany signs an agreement with Turkey" }
+          - { id: ma64, text: "Belgium signs an agreement with Morocco" }
+        orders:
+          - [de61, ma64, tr64]
+        why: "The dates are 30 October 1961, 18 February 1964 and 16 July 1964. In 1964, February comes before July."
+        hint: "Compare the years first, then the months."
+
+  - id: repair
+    title: Signed is not finished
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A signed agreement records what two governments agreed to do. It does not say how many people went, how long they stayed or what they hoped. For those you need other sources. An agreement is the start of a question, not the end of the story.
+
+          When you write an entry, give the date, the states, the action and the source. Then stop. If you want to add a fifth thing, such as how long the work was to last, first find the source that says it, and name that source in the same entry.
+
+  - id: transfer
+    title: Another agreement
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up record says two states, Norland and Sudia, signed a work agreement in May 1970. Which statement rests on it alone?"
+        options:
+          - id: signed
+            text: In May 1970 the two states signed an agreement about work.
+            correct: true
+            feedback: "Yes. It states the signing and no more."
+          - id: many
+            text: In May 1970 many workers began to move from Sudia to Norland.
+            feedback: "A signature does not show how many moved, or when."
+          - id: stay
+            text: In May 1970 workers were promised that they could stay for good.
+            feedback: "Nothing about the terms is given."
+        reason:
+          prompt: Why?
+          options:
+            - { id: scope, text: "The record shows a signing, not what came after or its terms.", correct: true, feedback: "Yes. Keep the claim as narrow as the record." }
+            - { id: names, text: "Records about made-up states cannot be used to say anything at all.", feedback: "The task is to read what this record shows." }
+            - { id: may, text: "May is too early in a year for workers to have travelled.", feedback: "No source says that." }
+        unsure: "What did someone do in May 1970, according to the record?"
+        hint: "Underline the verb in the record."
+        retry:
+          prompt: "Another one. A made-up paper says a company opened a hiring office in 1968. What does it support?"
+          options:
+            - { id: office, text: "A hiring office was opened in 1968.", correct: true, feedback: "Yes. That is what the paper says." }
+            - { id: hired, text: "Hundreds of people were hired there in 1968.", feedback: "An open office is not a number of people hired." }
+            - { id: liked, text: "People in the area were glad to work for the company.", feedback: "The paper says nothing about feelings." }
+
+recall:
+  - { id: ih-g12.u2.l5.r1, q: "What did West Germany and Turkey sign on 30 October 1961?", a: "A recruitment agreement for time-limited work, according to bpb." }
+  - { id: ih-g12.u2.l5.r2, q: "Which two agreements did Belgium sign in 1964, and when?", a: "One with Morocco on 18 February and one with Turkey on 16 July, according to Belgian Foreign Affairs." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line from 1960 to 1970. Mark the three signatures with their dates. Under each, write its source and one thing that source does not tell you.

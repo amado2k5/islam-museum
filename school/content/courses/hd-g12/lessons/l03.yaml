@@ -1,0 +1,135 @@
+id: hd-g12.u1.l3
+unit: hd-g12.u1
+number: 3
+slug: the-read-on-line
+title: The read-on line
+question: What is the difference between a printed edition and a website?
+outcome:
+  id: hd-g12.u1.o3
+  can: write an honest line saying where a report was read, when, and what was not checked
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: printed, term: printed edition, plain: "a published book form of a work, with named people, a publisher and fixed pages" }
+  - { id: dataset, term: open dataset, plain: "a set of files that anyone may copy and search" }
+  - { id: readon, term: read-on line, plain: "a sentence saying where you actually read something, and when" }
+sources: ["h:bukhari-13"]
+
+steps:
+  - id: open
+    title: A copied reference
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farid, 17, finds Sahih al-Bukhari 13 on a website. In his essay he cites a printed volume with a page number. He copied that page number from a stranger's post. He has never seen the volume.
+
+          "It looks more serious this way," he says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the problem with Farid's line?
+        options:
+          - { id: claim, text: "It says he read something that he never opened.", correct: true, feedback: "Yes. A reference is also a claim about what you looked at." }
+          - { id: print, text: "Printed volumes should not be cited in school essays.", feedback: "Printed editions are very good things to cite, when you have read them." }
+          - { id: page, text: "Page numbers are less exact than web pages.", feedback: "A page in a named edition is exact. Ask instead what Farid actually did." }
+        unsure: "What would a reader believe Farid had done?"
+        hint: "Compare what the line says with what happened."
+
+  - id: read
+    title: Two kinds of place
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: The report being cited
+        teach: |
+          Sahih al-Bukhari 13, narrated by Anas ibn Malik, says that true belief is tied to wanting for one's brother the good one wants for oneself. The school read it in Arabic and English in an open dataset on 16 December 2026.
+        applies: |
+          The school's record also says that a scholar's check against a printed edition is still pending. So the school claims the dataset reading and no more.
+      - type: gloss
+        term: printed
+      - type: gloss
+        term: dataset
+      - type: gloss
+        term: readon
+      - type: text
+        text: |
+          A *printed edition* stays the same: its page can be found again in that printing. A website or a set of files can be corrected or changed, so you note the date you read it. The open dataset is useful, but it is not a printed scholarly edition.
+
+          Neither kind of place excuses you from saying which one you used.
+      - type: example
+        title: A worked example
+        setup: "A learner read the report in the open dataset only."
+        moves:
+          - { label: Reference, text: "Sahih al-Bukhari 13, narrated by Anas ibn Malik." }
+          - { label: Read-on line, text: "Read in the fawazahmed0 hadith-api dataset (commit df57907), 16 December 2026." }
+          - { label: Limit, text: "Not checked in a printed edition." }
+      - type: safety
+        title: While you search
+        text: |
+          You do not need to give your name, contact details or money to anyone to practise this. If a page asks for them, close it and ask an adult you trust.
+
+  - id: try
+    title: Put the line together
+    minutes: 4
+    blocks:
+      - type: sort
+        id: honest
+        evidence: guided
+        prompt: "Amira read a report on a website on 3 March. She has not opened any book. Which sentences may she write?"
+        categories:
+          - { id: may, label: She may write it }
+          - { id: not, label: She may not write it }
+        items:
+          - { id: site, text: "Read on a website on 3 March.", category: may, feedback: "It says exactly what she did." }
+          - { id: limit, text: "I did not check a printed edition.", category: may, feedback: "A stated limit helps the reader know what to check next." }
+          - { id: page, text: "See the printed volume, page 12.", category: not, feedback: "She has not seen that page." }
+          - { id: all, text: "All editions give this same wording.", category: not, feedback: "She read one place. She cannot speak for all." }
+          - { id: note, text: "The site shows the number I have cited.", category: may, feedback: "This reports what she saw, and only that." }
+        hint: "For each, ask: did she see this herself?"
+
+  - id: repair
+    title: Honest is not weak
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some people fear that naming a website makes their work look poor. A plain line is worth more than a borrowed page number. It tells a reader where to check, and what still needs checking. If you later open a printed edition, update the line.
+
+  - id: transfer
+    title: A leaflet
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Noor helps with a leaflet. A volunteer gives her a book reference with a page number for a saying. Noor has not seen the book. She has read the report in an open dataset. What should the leaflet say?"
+        options:
+          - { id: mine, text: "The reference, \"read in an open dataset\" and the date.", correct: true, feedback: "Yes. It states her own reading. The volunteer's page can be added once someone has checked it." }
+          - { id: theirs, text: "The book and page, since a printed book looks far more dependable.", feedback: "Nobody in this story has confirmed that page to her. It would be an unchecked claim." }
+          - { id: none, text: "No source at all, to avoid any risk of error.", feedback: "Then no reader can check anything. Say what was read." }
+        reason:
+          prompt: Why that line?
+          options:
+            - { id: did, text: "A citation reports what the writer has read.", correct: true, feedback: "Yes. You cite your own reading, and label anything passed to you." }
+            - { id: web, text: "Online texts are always better than books.", feedback: "They are not. The point is what was actually read." }
+            - { id: trust, text: "A volunteer's page numbers are always wrong.", feedback: "It may well be right. It is simply not yet checked by the writer." }
+        unsure: "Which of the two places has Noor herself looked at?"
+        hint: "Ask whose reading each option reports."
+        retry:
+          prompt: "Another one. Tomas opened a printed edition in a library and read the entry. A month earlier he had seen it online. What should his line name?"
+          options:
+            - { id: print, text: "The printed edition he read, with its details.", correct: true, feedback: "Yes. He has read it, so he can name it, with publisher or editor, year and page." }
+            - { id: online, text: "Only the website, since he saw it there first.", feedback: "Seeing it first does not stop him citing the edition he has now read." }
+            - { id: blend, text: "A page number placed beside the website name.", feedback: "That mixes two places. A reader could not tell which page belongs where." }
+
+recall:
+  - { id: hd-g12.u1.l3.r1, q: "Why do you note the date when you read a website or dataset?", a: "Because it can be corrected or changed, so the date says which state you saw." }
+  - { id: hd-g12.u1.l3.r2, q: "What may you cite as read?", a: "Only what you yourself opened and read. Say what was not checked." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a learner who read one report in one place. Write their reference, their read-on line with a made-up date, and one limit. Then write a dishonest version and circle the words that claim too much.

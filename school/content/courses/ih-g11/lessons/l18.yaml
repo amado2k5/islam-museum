@@ -1,0 +1,142 @@
+id: ih-g11.u5.l18
+unit: ih-g11.u5
+number: 18
+slug: a-new-method-and-a-newspaper
+title: A new method and a newspaper
+question: What was Gasprinsky's new method?
+outcome:
+  id: ih-g11.u5.o2
+  can: connect Gasprinsky's school method with his newspaper without claiming more than the record says
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: method, term: method, plain: "a way of doing something, such as a way of teaching" }
+  - { id: mother-tongue, term: mother tongue, plain: "the language a person learns first, at home" }
+sources: ["w:museum-records", "w:tdv-gaspirali"]
+
+steps:
+  - id: open
+    title: Reading without understanding
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up lesson, Timur can say every word on a page aloud. When his aunt asks what the page means, he does not know. She says, "Perhaps the lesson should start from the words you already speak."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What change would help Timur most to read with understanding?
+        options:
+          - id: own
+            text: Practise reading in the language he already speaks and understands.
+            correct: true
+            feedback: "Yes. A familiar language lets a learner link the marks on the page to meaning."
+          - id: louder
+            text: Practise saying the same page louder and faster every day.
+            feedback: "Speed helps with sounds. It does not by itself give meaning."
+          - id: longer
+            text: Move to a longer and harder page as soon as possible.
+            feedback: "A harder page adds more unknown words. Understanding comes from a place he can reach."
+        unsure: "Which of these changes what the words mean to him, not only how he says them?"
+        hint: "Ask what a reader needs in order to understand."
+
+  - id: read
+    title: Read what the record says
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Ismail Gasprinsky (1851 to 1914, about 1267 to 1332 AH, converted) was a Crimean Tatar teacher and publisher. Crimea was then part of the Russian Empire.
+
+          He criticised the older way of teaching in Muslim schools, which focused much on religion. He devised a new *method*, known as usul-u jadid. It taught letters by their sounds (in Turkish, usul-i savtiyye, the sound method), so that children could read well in their *mother tongue*. It also changed what was taught.
+      - type: text
+        text: |
+          In 1883 (1300 AH, converted) he began a newspaper called Terciman, meaning "the translator". It lasted until 1918. He used a simplified Turkic language in his publishing, so that more people could follow it. Terciman had subscribers in the Caucasus, among other Muslims of the Russian Empire, and in Egypt and Iran.
+      - type: text
+        text: "Keep the two projects separate while you read, then ask how they relate. A school teaches a child in a room. A newspaper reaches people who can already read, or who have someone to read it to them. Both can spread ideas, but in different ways and to different people. The record shows one person who cared about both. It does not show how much either one changed daily life."
+      - type: gloss
+        term: method
+      - type: gloss
+        term: mother-tongue
+      - type: more
+        title: What the museum records say
+        text: "Museum record person/ismail-gasprinsky draws on Wikipedia and Wikidata. It gives the newspaper's years and where it had subscribers, not how many people read it."
+        source: w:museum-records
+      - type: more
+        title: The sound method
+        text: "The Turkish TDV Encyclopaedia of Islam says Gasprinsky used a method he called usul-i savtiyye, teaching by sounds, in his first new school."
+        source: w:tdv-gaspirali
+      - type: example
+        title: A worked example
+        setup: "A pupil writes, \"The newspaper was his school method.\" Separate the two."
+        moves:
+          - { label: The method, text: "A way of teaching children to read in their mother tongue." }
+          - { label: The newspaper, text: "Printed news and ideas that readers could follow." }
+          - { label: The link, text: "Both came from one person who argued for education." }
+          - { label: Limit, text: "The record does not say that the newspaper was used as a school book." }
+
+  - id: try
+    title: School or print
+    minutes: 5
+    blocks:
+      - type: sort
+        id: school-print
+        evidence: guided
+        prompt: Put each detail under the project it describes.
+        categories:
+          - { id: school, label: The school method }
+          - { id: paper, label: The newspaper }
+        items:
+          - { id: tongue, text: "Children learn to read in their mother tongue.", category: school, feedback: "This is the heart of the method." }
+          - { id: subjects, text: "What is taught in the classroom is changed.", category: school, feedback: "The method came with changes to the lessons." }
+          - { id: began, text: "It began in 1883.", category: paper, feedback: "That is the year Terciman started." }
+          - { id: readers, text: "People in Egypt and Iran subscribed to it.", category: paper, feedback: "Subscribers receive a publication." }
+          - { id: simple, text: "Its language was made simpler so that more people could follow it.", category: paper, feedback: "The record ties the simpler language to his publishing." }
+        hint: "Ask whether the detail is about a classroom or a printed sheet."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a made-up town, a teacher writes a new reading book in the local language. A year later, the same teacher starts a monthly leaflet for grown-ups.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What can be said about the two, from these two sentences alone?
+        options:
+          - id: two
+            text: "The teacher made two things for reading; we are not told the leaflet is used in class."
+            correct: true
+            feedback: "Yes. They share a maker and an interest in reading. Nothing more is stated."
+          - id: class
+            text: "The leaflet must be the second lesson book, since one teacher made both."
+            feedback: "Sharing a maker does not show they were used together."
+          - id: all
+            text: "Everyone in the town can now read, since there is a book and a leaflet."
+            feedback: "A book and a leaflet are offered. They do not show who used them."
+        reason:
+          prompt: Why?
+          options:
+            - { id: stated, text: "Only what the sentences state can be claimed about use.", correct: true, feedback: "Yes. The link you can show is the maker." }
+            - { id: adults, text: "Grown-ups never learn anything from a leaflet.", feedback: "Nothing shows that. The point is what the sentences say." }
+        unsure: "What do the two sentences say about who uses the leaflet?"
+        hint: "Find what is said and what is only likely."
+        retry:
+          prompt: "Another one. A note says: \"A club prints a bulletin, and its members run an evening class.\" What is fair?"
+          options:
+            - { id: both, text: "The club does both; the note does not say the class reads the bulletin.", correct: true, feedback: "Yes. The same group does both, and no more is shown." }
+            - { id: lesson, text: "The bulletin is the class's lesson book, so every learner reads it.", feedback: "The note does not say that." }
+            - { id: none, text: "The bulletin and class cannot be connected in any way at all.", feedback: "They share a maker. That is a real connection." }
+
+recall:
+  - { id: ih-g11.u5.l18.r1, q: "What did Gasprinsky's new method teach children to do?", a: "To read well in their mother tongue by learning the letters' sounds, with changes to what was taught." }
+  - { id: ih-g11.u5.l18.r2, q: "What was Terciman, and when did it begin?", a: "A newspaper that Gasprinsky began in 1883, about 1300 AH converted." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns, "school method" and "newspaper". Write three facts in each from memory, then check them. Under both columns write one line beginning "The record does not say".
