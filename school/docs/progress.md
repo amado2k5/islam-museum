@@ -235,3 +235,5 @@ Grade 1, 17 December 2026: **`is-g01` released** on the AI review route (D20): C
 Grade 1, 17 December 2026: **`hd-g01` released** on the AI review route (D20); log in `reviews/hd-g01/review-log.json`.
 
 Grade 1, 17 December 2026: **`ih-g01` released** on the AI review route (D20); log in `reviews/ih-g01/review-log.json`.
+
+Grade 1, 17 December 2026: **`qr-g01` released** on the AI review route (D20); log in `reviews/qr-g01/review-log.json`.

@@ -281,3 +281,7 @@ exist); and that no picture resembles another person's work. This is not legal a
 ## Islamic History 1: First, then next (`ih-g01`), 17 December 2026
 
 21 pictures made with ChatGPT's image tool and 15 drawings written as code by an AI, each recorded in `assets/register.d/ih-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Qur'an 1: Listen and learn (`qr-g01`), 17 December 2026
+
+7 pictures made with ChatGPT's image tool and 14 drawings written as code by an AI, each recorded in `assets/register.d/qr-g01.yaml`, on the terms recorded above. No third-party picture or recording.
