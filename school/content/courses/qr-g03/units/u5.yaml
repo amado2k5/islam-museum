@@ -1,0 +1,288 @@
+id: qr-g03.u5
+number: 5
+slug: unit-5
+title: Al-Kawthar's answer
+question: What does the surah ask and promise?
+intro: Al-Kawthar tells of a gift. Then it asks for prayer and sacrifice. It also answers an unkind person.
+lessons:
+- qr-g03.u5.l17
+- qr-g03.u5.l18
+- qr-g03.u5.l19
+- qr-g03.u5.l20
+likely_error: Thinking unkind words are true.
+repair: Unkind words are not proof of anything. A trusted grown-up can help.
+summary_points:
+- Verse 2 says to pray to your Lord, and sacrifice.
+- Prayer after a gift can be a way of giving thanks.
+- Verse 3 says his insulter is cut off, not Prophet Muhammad.
+- The three parts are gift, ask and answer.
+key_visual: qr-g03-u5-three-parts
+handout:
+  title: Three-part strip
+  task: Fold a long strip into three parts. Write gift, ask and answer. Draw one small picture in each part.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g03.u5.inv
+  title: Make a surah strip
+  minutes: 15
+  brief: Make a three-part strip for al-Kawthar. It shows gift, ask and answer.
+  steps:
+  - id: sort
+    title: Sort the ideas
+    minutes: 5
+    blocks:
+    - type: text
+      text: Each idea belongs to one part of the surah. Sort them first.
+    - type: sort
+      id: parts
+      evidence: guided
+      prompt: Which part does each idea belong to?
+      categories:
+      - id: g
+        label: The gift
+      - id: a
+        label: The ask
+      - id: r
+        label: The answer
+      items:
+      - id: one
+        text: Much good was given.
+        category: g
+        feedback: Verse 1 tells of the gift.
+      - id: two
+        text: Pray to your Lord.
+        category: a
+        feedback: Verse 2 asks for prayer.
+      - id: three
+        text: Sacrifice for your Lord.
+        category: a
+        feedback: Verse 2 says sacrifice.
+      - id: four
+        text: The insulter is cut off.
+        category: r
+        feedback: Verse 3 answers them.
+      hint: Think of the three verses in order.
+  - id: make
+    title: Draw your strip
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u5-three-parts
+    - type: teachback
+      id: tell
+      prompt: Draw your strip. Then say one sentence about each part.
+      model: The first part tells of a gift of much good. The second says to pray and sacrifice. The third answers an insulter.
+      criteria:
+      - There are three parts in the order of the surah.
+      - Each part has a few words of its own.
+      - The answer part is calm.
+  product: A three-part strip for al-Kawthar.
+  self_check:
+  - My strip has three parts.
+  - The gift comes first.
+  - The ask has both pray and sacrifice.
+  - The answer is calm.
+  paper: Draw three boxes on a page. Write gift, ask and answer. Say one sentence for each.
+checks:
+  a:
+    id: qr-g03.u5.ca
+    title: Check A
+    items:
+    - id: qr-g03.u5.ca.1
+      goal: qr-g03.u5.o1
+      kind: recall
+      rationale: Recall of verse 2 from lesson 17.
+      type: choice
+      prompt: What does verse 2 of al-Kawthar ask?
+      options:
+      - id: both
+        text: To pray to your Lord and sacrifice.
+        correct: true
+        feedback: Yes. There are two asks.
+      - id: pray
+        text: Only to pray.
+        feedback: Prayer is there. The verse says one more thing.
+      - id: count
+        text: To feed the needy.
+        feedback: That idea is in al-Ma'un.
+      unsure: Think of two actions.
+      hint: One is prayer.
+    - id: qr-g03.u5.ca.2
+      goal: qr-g03.u5.o2
+      kind: meaning
+      rationale: Meaning of prayer after a gift, lesson 18.
+      type: choice
+      prompt: Why might prayer come after a gift?
+      options:
+      - id: thank
+        text: It is a way of giving thanks.
+        correct: true
+        feedback: Yes. Thanks can follow good.
+      - id: pay
+        text: It pays the price of the gift.
+        feedback: The surah does not speak of a price.
+      - id: lose
+        text: It is how the gift is first got.
+        feedback: Verse 1 says the gift was already given.
+      unsure: What do you do when someone is kind?
+      hint: Think of thank you.
+    - id: qr-g03.u5.ca.3
+      goal: qr-g03.u5.o3
+      kind: source
+      rationale: Reading verse 3, lesson 19.
+      show: q:108:3
+      type: choice
+      prompt: Read the verse. What does it answer?
+      options:
+      - id: unkind
+        text: Unkind words about Prophet Muhammad.
+        correct: true
+        feedback: Yes. It says the insulter is cut off.
+      - id: rain
+        text: A question about who gave the gift.
+        feedback: Verse 1 speaks of the gift. Look at this verse.
+      - id: food
+        text: A call to pray.
+        feedback: The call to pray is in verse 2.
+      unsure: Look for the word insulter.
+      hint: Someone said something unkind.
+    - id: qr-g03.u5.ca.4
+      goal: qr-g03.u5.o4
+      kind: apply
+      rationale: Order of the surah, lesson 20.
+      type: choice
+      prompt: Which list is in the surah's order?
+      options:
+      - id: ok
+        text: Gift, ask, answer.
+        correct: true
+        feedback: Yes. This follows verses 1, 2 and 3.
+      - id: 'no'
+        text: Answer, gift, ask.
+        feedback: The answer is last.
+      - id: no2
+        text: Ask, answer, gift.
+        feedback: The gift is first.
+      unsure: What did verse 1 tell about?
+      hint: The gift opens the surah.
+    - id: qr-g03.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: unkind words taken as true.'
+      type: choice
+      prompt: A classmate makes a mean comment about a drawing. What is wise?
+      options:
+      - id: not
+        text: It does not decide my worth. I can get help.
+        correct: true
+        feedback: Yes. Words are not proof, and help is near.
+      - id: 'yes'
+        text: It must be right because it was said.
+        feedback: Saying a thing does not make it so.
+      - id: join
+        text: I should say something mean back.
+        feedback: That would add more hurt.
+      unsure: Does saying something make it true?
+      hint: Think of calm help.
+  b:
+    id: qr-g03.u5.cb
+    title: Check B
+    items:
+    - id: qr-g03.u5.cb.1
+      goal: qr-g03.u5.o1
+      kind: recall
+      rationale: Recall of the two asks.
+      type: choice
+      prompt: In verse 2, what goes with praying?
+      options:
+      - id: give
+        text: Sacrifice.
+        correct: true
+        feedback: Yes. Pray, and sacrifice.
+      - id: run
+        text: Feeding the needy.
+        feedback: That idea is in al-Ma'un.
+      - id: talk
+        text: Answering unkind words.
+        feedback: That is the job of verse 3.
+      unsure: The verse has two actions.
+      hint: Think of the second one.
+    - id: qr-g03.u5.cb.2
+      goal: qr-g03.u5.o2
+      kind: meaning
+      rationale: Thanks as the meaning of prayer after a gift.
+      type: choice
+      prompt: A gift is given, and then So comes. What does that show?
+      options:
+      - id: link
+        text: The prayer follows from the gift.
+        correct: true
+        feedback: Yes. So links the two.
+      - id: stop
+        text: The gift is over and forgotten.
+        feedback: So points back to the gift.
+      - id: other
+        text: The two verses are not linked.
+        feedback: Look at the word So again.
+      unsure: What job does the word So do?
+      hint: It joins two ideas.
+    - id: qr-g03.u5.cb.3
+      goal: qr-g03.u5.o3
+      kind: source
+      rationale: Reading verse 3 again.
+      show: q:108:3
+      type: choice
+      prompt: Who does the verse say is cut off?
+      options:
+      - id: insulter
+        text: The one who insults.
+        correct: true
+        feedback: Yes. It is the insulter, not Prophet Muhammad.
+      - id: proph
+        text: Prophet Muhammad.
+        feedback: The verse says it is not him.
+      - id: all
+        text: Everyone who listens.
+        feedback: The verse speaks of the insulter.
+      unsure: Read the words not thou.
+      hint: The verse names someone unkind.
+    - id: qr-g03.u5.cb.4
+      goal: qr-g03.u5.o4
+      kind: apply
+      rationale: Using the three parts.
+      type: choice
+      prompt: A child says, "This part asks us to pray." Which part is it?
+      options:
+      - id: ask
+        text: The ask.
+        correct: true
+        feedback: Yes. Verse 2 is the ask.
+      - id: gift
+        text: The gift.
+        feedback: The gift tells what was given.
+      - id: ans
+        text: The answer.
+        feedback: The answer is about unkind words.
+      unsure: Which part has pray in it?
+      hint: Verse 2 is in the middle.
+    - id: qr-g03.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the likely error in a new setting.
+      type: choice
+      prompt: A child finds a mean note. What helps?
+      options:
+      - id: help
+        text: Show it to a grown-up you trust.
+        correct: true
+        feedback: Yes. You do not have to carry it alone.
+      - id: believe
+        text: Decide it is certainly true.
+        feedback: A note is not proof.
+      - id: hide
+        text: Keep it secret and worry.
+        feedback: A trusted grown-up can help you.
+      unsure: Who can help with hurtful words?
+      hint: Think of someone you trust.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }

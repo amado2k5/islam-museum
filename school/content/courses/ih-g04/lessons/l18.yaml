@@ -1,0 +1,152 @@
+id: ih-g04.u5.l18
+unit: ih-g04.u5
+number: 18
+slug: zayds-careful-work
+title: Careful work
+question: Who was asked to gather it?
+outcome:
+  id: ih-g04.u5.o2
+  can: say what care Zayd took when he gathered the Qur'an
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: collect
+  term: collect
+  plain: to find things and put them together
+- id: palm-stalk
+  term: palm stalk
+  plain: the strong stem of a palm leaf, which can be written on
+- id: source
+  term: source
+  plain: a place where information comes from
+sources:
+- h:bukhari-4986-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami is making a list of every bird song his pretend club knows. Some are in a notebook. Some are only in members' memories. He wants a list that other members can trust.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which is the most careful way for Sami to make the list?
+    options:
+    - id: both
+      text: Look in the notebook and also ask the members who remember.
+      correct: true
+      feedback: Yes. Then neither place is left out.
+    - id: book
+      text: Copy the notebook and stop there.
+      feedback: That misses the songs that live only in memory.
+    - id: guess
+      text: Write what Sami thinks the songs must be.
+      feedback: A guess can add mistakes. Careful work goes to people and writing.
+    unsure: Where are the songs kept now?
+    hint: Ask who or what holds each song.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - { type: figure, asset: ih-g04-pic-writing-materials, caption: "Things like these could be written on." }
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Abu Bakr asked Zayd. He was to gather the Qur'an. Zayd collected it from writing on palm stalks and flat stones. He also collected it from people who knew it by heart.
+    applies: 'This shows care: he used more than one source. We do not add other steps that the report does not tell.'
+  - type: gloss
+    term: collect
+  - type: gloss
+    term: palm-stalk
+  - type: gloss
+    term: source
+  - type: text
+    text: The gathered pages then stayed with Abu Bakr. Later they stayed with Umar, and then with Hafsah.
+  - type: text
+    text: Zayd had a big job. He did not rely on one place only. Writing can help memory. Memory can help with writing. Looking in both is a careful way to work. Read the report once more and spot both places.
+  - type: figure
+    asset: ih-g04-u5-pages-path
+  - type: example
+    title: A worked example
+    setup: A pupil wants a full list of the class garden plants.
+    moves:
+    - label: One source
+      text: The labels in the garden show some names.
+    - label: Another source
+      text: Classmates remember plants with no label. Use both.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which sentence best says why Zayd's way was careful?
+    options:
+    - id: two
+      text: He used writing and also people who knew it by heart.
+      correct: true
+      feedback: Yes. He used more than one source.
+    - id: fast
+      text: He finished in a single afternoon.
+      feedback: The report gives no time. Keep to what it says.
+    - id: alone
+      text: He wrote it all from his own memory only.
+      feedback: The report says he collected from writing and from other people too.
+    unsure: Where did Zayd look?
+    hint: The report names two kinds of places.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-red-notebook, caption: "A picture to look at." }
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend museum wants to record an old family game. Which plan takes the most care?
+    options:
+    - id: many
+      text: Read the old notes and also ask people who played it.
+      correct: true
+      feedback: Yes. Two kinds of source help to check the record.
+    - id: one
+      text: Ask one person once and write nothing else down.
+      feedback: One source can leave parts out. There are other places to look.
+    - id: new
+      text: Make up any missing rules so the list looks full.
+      feedback: Made-up rules are not the old game. A gap is better than a made-up part.
+    unsure: Where could the rules of the game be kept?
+    hint: Zayd did not look in only one place.
+    reason:
+      prompt: Why is that plan careful?
+      options:
+      - id: sources
+        text: It uses more than one source.
+        correct: true
+        feedback: Yes. That is the same care the report shows.
+      - id: long
+        text: It takes a very long time.
+        feedback: Time alone does not make work careful. Looking in more places does.
+    retry:
+      prompt: A pretend team is listing all the recipes of a school fair. What takes the most care?
+      options:
+      - id: cards
+        text: Read the recipe cards and also ask the cooks.
+        correct: true
+        feedback: Yes. Cards and cooks are two sources.
+      - id: pick
+        text: List only the recipes you like best.
+        feedback: Then the list is not complete. Care means looking for every part.
+recall:
+- id: ih-g04.u5.l18.r1
+  q: Name two kinds of places Zayd collected from.
+  a: Writing, such as palm stalks and flat stones, and people who knew it by heart.
+- id: ih-g04.u5.l18.r2
+  q: Where did the pages stay after Abu Bakr?
+  a: With Umar, and then with Hafsah.
+paper:
+  title: Make a source card
+  text: Fold a sheet in two. Write writing on one side and memory on the other. Under each, list one thing you could check for a pretend club.

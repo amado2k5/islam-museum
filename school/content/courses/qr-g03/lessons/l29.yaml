@@ -1,0 +1,149 @@
+id: qr-g03.u8.l29
+unit: qr-g03.u8
+number: 29
+slug: what-do-we-learn-from-al-kawthar
+title: Thank and pray
+question: What do we learn from al-Kawthar?
+outcome:
+  id: qr-g03.u8.o1
+  can: say that al-Kawthar teaches us to thank and to pray
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: theme
+  term: theme
+  plain: the main idea of a text
+sources:
+- q:108:1-3
+steps:
+- id: open
+  title: Morning light
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sunlight comes through an open window. Hadi sees the hills outside. He thinks of good things he has. He has water, a warm breakfast and a friend. His grandma reads al-Kawthar. "What is one big idea here?" she asks.
+  - type: figure
+    asset: is-g03-sunrise-window
+    caption: An open window at sunrise.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the big idea be?
+    options:
+    - id: thank
+      text: Thanks for good things.
+      correct: true
+      feedback: Yes. A gift leads to prayer and sacrifice.
+    - id: race
+      text: Keeping good things secret.
+      feedback: Think about what follows the gift.
+    - id: sleep
+      text: Asking for more and more.
+      feedback: The surah begins with much good already given.
+    unsure: What did the first verse tell about?
+    hint: Think about what people do after a gift.
+- id: read
+  title: Find the big idea
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *theme* is the main idea. In al-Kawthar, Allah speaks to Prophet Muhammad. Much good was given. Then comes a call to pray and sacrifice. To sacrifice is to offer a gift for Allah. Many Muslims link this with Eid al-Adha. Grown-ups take care of that.
+
+      So one theme we can learn is to be thankful and to pray. You can be thankful and still feel sad.
+
+      The last verse says without posterity. Posterity means those who come after a person. Those words are only about the one who insulted him.
+  - type: source
+    ref: q:108:1-3
+    teach_heading: What the surah says
+    teach: Much good was given. So pray to your Lord and sacrifice. The insulter is the one cut off.
+    applies: We learn to thank Allah and to pray.
+  - type: gloss
+    term: theme
+  - type: example
+    title: Watch how
+    setup: Ruba finds a theme.
+    moves:
+    - label: Gift
+      text: Much good was given.
+    - label: Ask
+      text: Pray and sacrifice.
+    - label: Theme
+      text: We can learn thanks and prayer.
+- id: picture
+  title: Two lessons to hold
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show two things this surah can teach.
+  - type: figure
+    asset: qr-g03-u8-thank-pray
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which pair fits al-Kawthar best?
+    options:
+    - id: tp
+      text: Thank and pray.
+      correct: true
+      feedback: Yes. Good was given, so pray.
+    - id: pg
+      text: Take and keep.
+      feedback: The surah calls for prayer and sacrifice, not keeping.
+    - id: sh
+      text: Boast and forget.
+      feedback: Boasting does not thank the giver.
+    unsure: Look at the two cards.
+    hint: Think about what follows the gift.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which act follows al-Kawthar's theme?
+    options:
+    - id: thank
+      text: Saying thanks to Allah after a good day.
+      correct: true
+      feedback: Yes. Good things can lead to thanks.
+    - id: brag
+      text: Bragging that you got everything yourself.
+      feedback: Bragging forgets the giver.
+    - id: mock
+      text: Mocking someone who has less.
+      feedback: The theme is thankfulness, not mocking.
+    unsure: What does the surah ask after a gift?
+    hint: Think about thanks.
+    reason:
+      prompt: How does it follow the theme?
+      options:
+      - id: giver
+        text: It remembers who gave the good.
+        correct: true
+        feedback: Yes. Thanks looks back to the giver.
+      - id: loud
+        text: It is the loudest choice.
+        feedback: Loudness is not the point.
+    retry:
+      prompt: After a lovely meal, what fits the surah?
+      options:
+      - id: pray
+        text: Say thanks to Allah, and help if you can.
+        correct: true
+        feedback: Yes. Thanks can also lead to giving.
+      - id: waste
+        text: Leave food to be thrown away.
+        feedback: That does not show thanks.
+recall:
+- id: qr-g03.u8.l29.r1
+  q: What is a theme?
+  a: The main idea of a text.
+- id: qr-g03.u8.l29.r2
+  q: What theme does al-Kawthar give?
+  a: Be thankful and pray.
+paper:
+  title: Thank you list
+  text: Write two good things, real or made up. Then write one way to say thank you.

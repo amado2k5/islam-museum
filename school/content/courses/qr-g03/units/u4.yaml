@@ -1,0 +1,290 @@
+id: qr-g03.u4
+number: 4
+slug: unit-4
+title: Al-Kawthar's gift
+question: What does al-Kawthar say was given?
+intro: |
+  You meet the word al-Kawthar. You learn who the gift was for. You choose good things to be thankful for.
+lessons:
+- qr-g03.u4.l13
+- qr-g03.u4.l14
+- qr-g03.u4.l15
+- qr-g03.u4.l16
+likely_error: Thinking the gift is only money.
+repair: Abundance means much good, of many kinds.
+summary_points:
+- Al-Kawthar means much good, and a river in Paradise is part of it.
+- Muslims understand the gift was for Prophet Muhammad.
+- We can notice good things and give thanks.
+- The surah name comes from a word in verse 1.
+key_visual: qr-g03-u4-much-good
+handout:
+  title: A jar of good things
+  task: |
+    Draw a big jar. Fill it with drawings of good things. Do not write words inside the jar.
+  needs: Paper, crayons and a pencil.
+investigation:
+  id: qr-g03.u4.inv
+  title: A jar of good things
+  minutes: 15
+  brief: Draw a jar filled with good things, with no words.
+  steps:
+  - id: think
+    title: Choose good things
+    minutes: 5
+    blocks:
+    - type: sort
+      id: kinds
+      evidence: guided
+      prompt: Is it a good thing to be thankful for?
+      categories:
+      - id: good
+        label: A good thing
+      - id: not
+        label: Not a good thing
+      items:
+      - id: water
+        text: Fresh water
+        category: good
+        feedback: Water helps us.
+      - id: friend
+        text: A kind friend
+        category: good
+        feedback: Kindness is good.
+      - id: spill
+        text: A spilled drink on the floor
+        category: not
+        feedback: A spill is a mess.
+      - id: learn
+        text: Learning a new word
+        category: good
+        feedback: Learning is good.
+      hint: Ask what helps people.
+  - id: draw
+    title: Draw the jar
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u4-much-good
+    - type: text
+      text: |
+        Draw a big jar on a page. Draw at least four good things inside. Use no words. Then tell a grown-up you trust about one.
+    - type: teachback
+      id: tell
+      prompt: Show your jar and say what abundance means.
+      model: |
+        Abundance means much good. My jar has water, a book, bread and the sun.
+      criteria:
+      - It has a jar.
+      - It shows many kinds of good.
+      - It uses no words inside.
+  product: A jar drawing with no words inside.
+  self_check:
+  - My jar has many kinds of good.
+  - It is not only money.
+  - I put no words in the jar.
+  - I can say what abundance means.
+  paper: Draw a jar. Draw four good things inside it.
+checks:
+  a:
+    id: qr-g03.u4.ca
+    title: Check A
+    items:
+    - id: qr-g03.u4.ca.1
+      goal: qr-g03.u4.o1
+      kind: recall
+      rationale: Recall of the meaning of al-Kawthar.
+      type: choice
+      prompt: What does al-Kawthar mean?
+      options:
+      - id: a
+        text: Abundance, much good.
+        correct: true
+        feedback: Yes. Much good.
+      - id: b
+        text: A small coin.
+        feedback: It is about plenty, not one coin.
+      - id: c
+        text: A long road.
+        feedback: It is not about a road.
+      unsure: Think of the wheat.
+      hint: It means a lot of good.
+    - id: qr-g03.u4.ca.2
+      goal: qr-g03.u4.o3
+      kind: meaning
+      rationale: Meaning of thankful from lesson 15.
+      type: choice
+      prompt: What does thankful mean?
+      options:
+      - id: g
+        text: Noticing good and valuing it.
+        correct: true
+        feedback: Yes. That is being thankful.
+      - id: s
+        text: Getting every thing you ask for.
+        feedback: Getting things is not the same as valuing them.
+      - id: a
+        text: Never feeling sad.
+        feedback: A person can feel sad and still be thankful.
+      unsure: Think of Mona and the cup.
+      hint: It starts with noticing.
+    - id: qr-g03.u4.ca.3
+      goal: qr-g03.u4.o2
+      kind: source
+      show: q:108:1
+      rationale: Who the verse speaks to.
+      type: choice
+      prompt: This verse says We have given you. Who do Muslims understand you to be?
+      options:
+      - id: p
+        text: Prophet Muhammad.
+        correct: true
+        feedback: Yes. The verse speaks to him.
+      - id: r
+        text: A reciter in class.
+        feedback: A reciter reads Allah's words. Here they speak to Prophet Muhammad.
+      - id: e
+        text: Each person who hears it.
+        feedback: We can learn from it, but it speaks to one person.
+      unsure: Think of the gift strip.
+      hint: It ends with a name.
+    - id: qr-g03.u4.ca.4
+      goal: qr-g03.u4.o4
+      kind: apply
+      rationale: Applying the surah name.
+      type: choice
+      prompt: A new friend asks where the name al-Kawthar comes from. What do you say?
+      options:
+      - id: w
+        text: From a word in verse 1.
+        correct: true
+        feedback: Yes. The word for abundance.
+      - id: n
+        text: From the number of verses.
+        feedback: It has three verses. They do not give the name.
+      - id: c
+        text: From the number 108.
+        feedback: The number helps find it. The name comes from a word.
+      unsure: Look at the name path.
+      hint: Verse 1 has the word.
+    - id: qr-g03.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Addresses the error that the gift is only money.
+      type: choice
+      prompt: Zed says abundance only means lots of money. What helps?
+      options:
+      - id: m
+        text: Much good can be of many kinds.
+        correct: true
+        feedback: Yes. Money is only one kind.
+      - id: y
+        text: He is right, only money counts.
+        feedback: Abundance is much good, not only money.
+      - id: z
+        text: Abundance means nothing good.
+        feedback: It means much good.
+      unsure: Think of the many cards around the circle.
+      hint: What else is good?
+  b:
+    id: qr-g03.u4.cb
+    title: Check B
+    items:
+    - id: qr-g03.u4.cb.1
+      goal: qr-g03.u4.o2
+      kind: recall
+      rationale: Recall of who the gift was for.
+      type: choice
+      prompt: Who was the gift in al-Kawthar for, as Muslims understand it?
+      options:
+      - id: p
+        text: Prophet Muhammad.
+        correct: true
+        feedback: Yes.
+      - id: f
+        text: The person who recites it.
+        feedback: A reciter reads it. The gift was not given by reading.
+      - id: g
+        text: Every person alike.
+        feedback: The verse speaks to one person.
+      unsure: Think of who the verse speaks to.
+      hint: Muslims call him a prophet.
+    - id: qr-g03.u4.cb.2
+      goal: qr-g03.u4.o1
+      kind: meaning
+      rationale: Meaning of abundance.
+      type: choice
+      prompt: What is abundance?
+      options:
+      - id: m
+        text: Much good.
+        correct: true
+        feedback: Yes.
+      - id: n
+        text: No good.
+        feedback: That is the opposite.
+      - id: o
+        text: One thing only.
+        feedback: Abundance is much.
+      unsure: A little or a lot?
+      hint: Think of wheat heads.
+    - id: qr-g03.u4.cb.3
+      goal: qr-g03.u4.o4
+      kind: source
+      show: q:108:1
+      rationale: Using verse 1 for the name.
+      type: choice
+      prompt: The meaning says Abundance. Which Arabic word, in Latin letters, gives the name?
+      options:
+      - id: k
+        text: al-kawthar
+        correct: true
+        feedback: Yes. The last word.
+      - id: i
+        text: The first word after the opening.
+        feedback: That word does not name the surah.
+      - id: a
+        text: a'taynaka, We have given
+        feedback: That word means We have given you.
+      unsure: Read the English meaning again.
+      hint: The name of the surah helps you.
+    - id: qr-g03.u4.cb.4
+      goal: qr-g03.u4.o3
+      kind: apply
+      rationale: Choosing thanks in a new scene.
+      type: choice
+      prompt: Ola gets a warm meal. Which is thankful?
+      options:
+      - id: t
+        text: Say thank you for it.
+        correct: true
+        feedback: Yes. She notices good.
+      - id: p
+        text: Say thanks only for a bigger meal.
+        feedback: A small good thing counts too.
+      - id: s
+        text: Complain that it is not sweet.
+        feedback: That does not notice the good in it.
+      unsure: What would Mona do?
+      hint: Notice and say.
+    - id: qr-g03.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a new scene of good.
+      type: choice
+      prompt: A sunny morning and clean water. Which is true?
+      options:
+      - id: b
+        text: Both are good things to thank for.
+        correct: true
+        feedback: Yes. Good comes in many kinds.
+      - id: o
+        text: Only one of them can count.
+        feedback: Both are good.
+      - id: n
+        text: Neither counts, as they are not money.
+        feedback: Good is not only money.
+      unsure: Think of the jar.
+      hint: Many things fit.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }

@@ -1,0 +1,287 @@
+id: qr-g03.u2
+number: 2
+slug: unit-2
+title: Three short signs
+question: What do the little signs above and below say?
+intro: |
+  Do Unit 1 first. You meet three small signs: fatha, kasra and damma.
+  You find all three in al-Kawthar. Other marks have jobs you learn later.
+lessons:
+- qr-g03.u2.l5
+- qr-g03.u2.l6
+- qr-g03.u2.l7
+- qr-g03.u2.l8
+likely_error: Thinking the signs are decoration.
+repair: These three signs tell a reader which short sound to make.
+summary_points:
+- A fatha sits above and says a short a.
+- A kasra sits below and says a short i.
+- A damma is a curl above and says a short u.
+- A teacher or reciter shows each sound.
+key_visual: qr-g03-u2-three-signs
+handout:
+  title: Three sign cards
+  task: |
+    Make three cards. Draw one sign on each card. Write its name and its short sound.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g03.u2.inv
+  title: Three sign cards
+  minutes: 15
+  brief: Make one card for each of the three signs.
+  steps:
+  - id: sorting
+    title: Sort the signs
+    minutes: 5
+    blocks:
+    - type: sort
+      id: where
+      evidence: guided
+      prompt: Where does each sign sit?
+      categories:
+      - id: top
+        label: Above the letter
+      - id: low
+        label: Below the letter
+      items:
+      - id: f
+        text: Fatha
+        category: top
+        feedback: It is a line on top.
+      - id: k
+        text: Kasra
+        category: low
+        feedback: It is a line underneath.
+      - id: d
+        text: Damma
+        category: top
+        feedback: It is a curl on top.
+      hint: Think of the lessons about each sign.
+  - id: make
+    title: Draw three cards
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u2-three-signs
+    - type: text
+      text: |
+        Make three cards. Draw a box for a letter on each. Add one sign. Write its name and sound.
+    - type: teachback
+      id: tell
+      prompt: Show your cards and tell what each sign says.
+      model: |
+        The fatha says a short a. The kasra says a short i. The damma says a short u.
+      criteria:
+      - It has three cards.
+      - Each sign is in the right place.
+      - Each card names a short sound.
+  product: Three small sign cards.
+  self_check:
+  - I made three cards.
+  - The kasra is below.
+  - The damma is a little curl.
+  - Each card has a sound.
+  paper: Draw three boxes. Put one sign in the right place on each.
+checks:
+  a:
+    id: qr-g03.u2.ca
+    title: Check A
+    items:
+    - id: qr-g03.u2.ca.1
+      goal: qr-g03.u2.o1
+      kind: recall
+      rationale: Recall of the fatha from lesson 5.
+      type: choice
+      prompt: Where does the fatha sit?
+      options:
+      - id: a
+        text: Above a letter.
+        correct: true
+        feedback: Yes. It sits on top.
+      - id: b
+        text: Below a letter.
+        feedback: That is the kasra.
+      - id: c
+        text: Beside the verse number.
+        feedback: Signs sit near letters, not numbers.
+      unsure: Think of the leaves above the bench.
+      hint: It is up.
+    - id: qr-g03.u2.ca.2
+      goal: qr-g03.u2.o2
+      kind: meaning
+      rationale: Meaning of kasra from lesson 6.
+      type: choice
+      prompt: What sound does a kasra give?
+      options:
+      - id: i
+        text: A short i.
+        correct: true
+        feedback: Yes. A kasra gives a short i.
+      - id: a
+        text: A short a.
+        feedback: That is the fatha.
+      - id: u
+        text: A short u.
+        feedback: That is the damma.
+      unsure: Think of the sign under a letter.
+      hint: It is not a or u.
+    - id: qr-g03.u2.ca.3
+      goal: qr-g03.u2.o3
+      kind: source
+      show: q:108:3
+      rationale: Reading the sign on a letter in the verse itself.
+      type: choice
+      prompt: Look at the third word. Which sign sits on its first letter?
+      options:
+      - id: c
+        text: Damma.
+        correct: true
+        feedback: Yes. A small curl sits above that letter.
+      - id: s
+        text: Kasra.
+        feedback: A kasra sits below. Look above that letter.
+      - id: t
+        text: Fatha.
+        feedback: A fatha is a straight line. This sign curls.
+      unsure: Count the words from the right.
+      hint: Is the sign straight or curled?
+    - id: qr-g03.u2.ca.4
+      goal: qr-g03.u2.o4
+      kind: apply
+      rationale: Applying the signs to a new letter shape.
+      type: choice
+      prompt: Which sign goes with {w:ba-i}?
+      options:
+      - id: k
+        text: Kasra.
+        correct: true
+        feedback: Yes. The line sits below.
+      - id: f
+        text: Fatha.
+        feedback: A fatha sits above.
+      - id: d
+        text: Damma.
+        feedback: A damma is a curl above.
+      unsure: Look where the sign sits.
+      hint: Above or below?
+    - id: qr-g03.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Addresses the error that signs are decoration.
+      type: choice
+      prompt: A friend says the signs are only pretty. What is better to say?
+      options:
+      - id: t
+        text: These three tell which short sound to make.
+        correct: true
+        feedback: Yes. They help a reader.
+      - id: p
+        text: They only fill empty space.
+        feedback: Each sign has a job.
+      - id: n
+        text: They count the verses.
+        feedback: Numbers count verses, not signs.
+      unsure: Think of ba, bi and bu.
+      hint: The letter is the same. What changes?
+  b:
+    id: qr-g03.u2.cb
+    title: Check B
+    items:
+    - id: qr-g03.u2.cb.1
+      goal: qr-g03.u2.o2
+      kind: recall
+      rationale: Recall of the kasra position.
+      type: choice
+      prompt: Which sign sits below a letter?
+      options:
+      - id: k
+        text: Kasra.
+        correct: true
+        feedback: Yes. Below.
+      - id: f
+        text: Fatha.
+        feedback: Fatha sits above.
+      - id: d
+        text: Damma.
+        feedback: Damma sits above.
+      unsure: Think of the mat on the floor.
+      hint: It is under.
+    - id: qr-g03.u2.cb.2
+      goal: qr-g03.u2.o1
+      kind: meaning
+      rationale: Meaning of a short sound from the fatha.
+      type: choice
+      prompt: What does a fatha help you say?
+      options:
+      - id: a
+        text: A short a.
+        correct: true
+        feedback: Yes. A short a.
+      - id: i
+        text: A short i.
+        feedback: That is the kasra.
+      - id: z
+        text: Nothing at all.
+        feedback: It gives a sound.
+      unsure: Remember Rami under the tree.
+      hint: The mark is above.
+    - id: qr-g03.u2.cb.3
+      goal: qr-g03.u2.o4
+      kind: source
+      show: q:108:2
+      rationale: Reading the sign on a letter in the verse itself.
+      type: choice
+      prompt: Look at the second word. Which sign goes with its first letter?
+      options:
+      - id: b
+        text: Kasra.
+        correct: true
+        feedback: Yes. A small line sits under that letter.
+      - id: t
+        text: Fatha.
+        feedback: A fatha sits above. Look under that letter.
+      - id: n
+        text: Damma.
+        feedback: A damma is a curl above. Look under that letter.
+      unsure: Count the words from the right.
+      hint: Look above and below that letter.
+    - id: qr-g03.u2.cb.4
+      goal: qr-g03.u2.o3
+      kind: apply
+      rationale: Applying the damma to a new letter.
+      type: choice
+      prompt: A friend hears bu. Which sign fits?
+      options:
+      - id: d
+        text: Damma.
+        correct: true
+        feedback: Yes. Damma says u.
+      - id: f
+        text: Fatha.
+        feedback: Fatha says a.
+      - id: k
+        text: Kasra.
+        feedback: Kasra says i.
+      unsure: Which sound is u?
+      hint: It is a curl.
+    - id: qr-g03.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of signs to a new need.
+      type: choice
+      prompt: A page shows letters with signs. What should Ben do to get the sound right?
+      options:
+      - id: r
+        text: Look at the signs and ask a reciter.
+        correct: true
+        feedback: Yes. Both help him.
+      - id: s
+        text: Skip all the signs.
+        feedback: Skipping loses the clue to the sound.
+      - id: g
+        text: Choose any sound he likes.
+        feedback: The signs tell the sound.
+      unsure: Who can show a sound?
+      hint: Signs and a teacher both help.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }

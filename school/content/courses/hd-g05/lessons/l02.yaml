@@ -1,0 +1,195 @@
+id: hd-g05.u1.l2
+unit: hd-g05.u1
+number: 2
+slug: a-book-of-reports
+title: A book of reports
+question: What is a collection?
+outcome:
+  id: hd-g05.u1.o2
+  can: say that a collection is a written work of reports, with smaller parts inside
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- id: collection
+  term: collection
+  plain: a written work in which a scholar gathered many reports
+- id: part
+  term: book inside a collection
+  plain: a named part of a collection that holds reports on one subject
+sources:
+- h:bukhari-6013
+- h:bukhari-7376
+- w:museum-records
+steps:
+- id: open
+  title: The shell box
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zara keeps shells in a box with small sections. Each section has one kind of shell.
+
+      Her grandfather says, a collection of reports is a little like this. It gathers many things and keeps them in order.
+  - type: figure
+    asset: hd-g05-pic-shell-tray
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a collection of reports is?
+    options:
+    - id: gathered
+      text: A written work where a scholar gathered many reports.
+      correct: true
+      feedback: Yes. It gathers reports and keeps them in order.
+    - id: one
+      text: One single report written on one page.
+      feedback: One report is one item. A collection holds many of them.
+    - id: verses
+      text: Another name for the Qur'an.
+      feedback: The Qur'an is not a collection of reports. A report collection is a separate work.
+    unsure: Think about the box of shells. What does it gather?
+    hint: A collection holds more than one thing.
+- id: read
+  title: Inside a collection
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      Sahih al-Bukhari is a *collection*. A scholar called al-Bukhari gathered reports into it. It is large, so it is divided into parts.
+
+      Each part is called a book and has a subject. So one collection holds many books. These books are not separate shelves of different works.
+  - type: text
+    text: Think of a library shelf. One work can be very long, so its parts help you find your way. A reader opens the right part, then looks for the number. That saves time, and it helps another reader check.
+  - type: gloss
+    term: collection
+  - type: gloss
+    term: part
+  - type: figure
+    asset: hd-g05-u1-collection
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: From the book about good manners
+    teach: This report is in the book about good manners. It says that whoever does not show mercy will not be shown mercy.
+    applies: Jarir ibn Abdullah narrated it. Its number is 6013.
+  - type: source
+    ref: h:bukhari-7376
+    teach_heading: From a book about Allah's oneness
+    teach: This report says Allah does not show mercy to someone who does not show mercy to people.
+    applies: It is also in Sahih al-Bukhari, at number 7376. Its subject part is different.
+  - type: more
+    title: About the size
+    source: w:museum-records
+    text: The museum's records say Sahih al-Bukhari has 97 books. A book here means a part of the collection. Some editions count and number differently.
+  - type: example
+    title: A worked example
+    setup: A card shows Book 78, about good manners, and number 6013.
+    moves:
+    - label: Collection
+      text: Sahih al-Bukhari.
+    - label: Book
+      text: Good manners, a part inside it.
+    - label: Report
+      text: The one numbered 6013.
+- id: try
+  title: What is what?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zara writes three cards. She wants to sort them by size, from big to small.
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Is each one a whole collection, a part inside it, or one report?
+    categories:
+    - id: coll
+      label: Collection
+    - id: book
+      label: Part (book)
+    - id: one
+      label: One report
+    items:
+    - id: s1
+      text: Sahih al-Bukhari
+      category: coll
+      feedback: It is the name of the whole work.
+    - id: s2
+      text: The book about good manners
+      category: book
+      feedback: It is a subject part inside the work.
+    - id: s3
+      text: Report number 6013
+      category: one
+      feedback: It is one report.
+    - id: s4
+      text: Report number 7376
+      category: one
+      feedback: It is one report, in another part.
+    hint: Start with the biggest thing. Then look inside it.
+- id: use
+  title: A new shelf
+  minutes: 2
+  blocks:
+  - type: story
+    text: Her friend Hadi has read one report about mercy. He thinks he has seen a whole collection.
+  - type: choice
+    id: cards
+    evidence: independent
+    prompt: Hadi says, "A collection is just one report about mercy." What is the best reply?
+    options:
+    - id: many
+      text: A collection holds many reports, sorted into parts.
+      correct: true
+      feedback: Yes. One report is only one item inside.
+    - id: mercy
+      text: A collection holds only reports about mercy.
+      feedback: It has parts on many subjects, not only mercy.
+    - id: 'yes'
+      text: That is right, if the report is important.
+      feedback: A report does not become a collection by being important.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: inside
+        text: Reports 6013 and 7376 are both inside one larger work.
+        correct: true
+        feedback: Right. Two reports are already more than one.
+      - id: long
+        text: Collections are written with long words.
+        feedback: Word length is not what makes a collection.
+      - id: friend
+        text: A friend told Hadi so.
+        feedback: Check the card, not only what someone says.
+    unsure: Think about the two reports you read. Where are they?
+    hint: Count what the collection holds.
+    retry:
+      prompt: A class puts many short poems about rain in one bound book. What is that like?
+      options:
+      - id: like
+        text: Like a collection, because it gathers many items.
+        correct: true
+        feedback: Yes. It gathers many items in one work.
+      - id: report
+        text: Like one report, because all the poems are about rain.
+        feedback: Many poems are many items, not one.
+      - id: not
+        text: Like nothing, because poems are not reports.
+        feedback: The idea of gathering still fits, even for poems.
+  - type: teachback
+    id: draw
+    prompt: Draw a big box for a collection. Add two small boxes for parts.
+    model: The big box is Sahih al-Bukhari. One small box is good manners, with report 6013. Another small box holds report 7376.
+    criteria:
+    - My big box names the collection.
+    - I show at least two parts.
+    - A report number sits inside a part.
+recall:
+- id: hd-g05.u1.l2.r1
+  q: What is a collection?
+  a: A written work in which a scholar gathered many reports.
+- id: hd-g05.u1.l2.r2
+  q: In a collection, what is a book?
+  a: A named part that holds reports on one subject.
+paper:
+  title: Without a screen
+  text: Make a shelf card. Write Sahih al-Bukhari at the top. Add two boxes below for parts. Put number 6013 in one box and 7376 in the other.

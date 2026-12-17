@@ -1,0 +1,280 @@
+id: ih-g04.u2
+number: 2
+slug: unit-2
+title: Asking before deciding
+question: Why consult before deciding?
+intro: This unit reads two verses about talking together. You meet consultation, a fair way to choose, and calm
+  words for disagreeing.
+lessons:
+- ih-g04.u2.l5
+- ih-g04.u2.l6
+- ih-g04.u2.l7
+- ih-g04.u2.l8
+likely_error: Thinking that consulting means doing what the loudest person says.
+repair: Consulting is listening to many people, then deciding with care.
+summary_points:
+- Consultation means asking and listening before deciding.
+- Verse 3:159 names consulting, deciding and trusting; trust goes on as we act.
+- A fair way gives everyone a chance to share and counts each person once.
+- Calm words and a reason help people disagree gently.
+key_visual: ih-g04-u2-three-steps
+handout:
+  title: Consultation card
+  task: 'Draw three boxes: ask, listen, decide. Write one pretend example in each.'
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u2.inv
+  title: The consultation card
+  minutes: 12
+  brief: 'Make a card a pretend club can use: ask, listen, decide.'
+  steps:
+  - id: read
+    title: Look at the steps
+    minutes: 3
+    blocks:
+    - type: text
+      text: 'A pretend club wants to choose a game. Verse 42:38 speaks of counsel. Your card has three words: ask,
+        listen, decide.'
+    - type: figure
+      asset: ih-g04-u2-ask-or-alone
+  - id: order
+    title: Order the card
+    minutes: 4
+    blocks:
+    - type: order
+      id: card
+      evidence: guided
+      prompt: Put the card in order.
+      items:
+      - id: decide
+        text: Decide with care.
+      - id: ask
+        text: Ask people for ideas, spoken, written or pointed.
+      - id: listen
+        text: Listen to each idea.
+      orders:
+      - - ask
+        - listen
+        - decide
+      why: You ask before you can listen. You decide after listening.
+      hint: What must happen before you can listen?
+  - id: make
+    title: Make your card
+    minutes: 5
+    blocks:
+    - type: selfcheck
+      id: mine
+      prompt: Make your card, then check it.
+      criteria:
+      - It says ask, listen and decide.
+      - Each word has a pretend example.
+      - It has calm words for a different idea.
+  product: A card with three steps and an example for each.
+  self_check:
+  - My card shows the three words in order.
+  - Everyone in my pretend club can share, by talking or another way, or pass.
+  - My card has one calm sentence.
+  paper: Draw the card on paper. Add one calm sentence at the bottom.
+checks:
+  a:
+    id: ih-g04.u2.ca
+    title: Check A
+    items:
+    - id: ih-g04.u2.ca.1
+      goal: ih-g04.u2.o1
+      kind: recall
+      rationale: Recall of the term.
+      type: choice
+      prompt: What is consultation?
+      options:
+      - id: ask
+        text: Asking others and listening before deciding.
+        feedback: Yes. That is the meaning.
+        correct: true
+      - id: tell
+        text: Telling others what has already been decided.
+        feedback: That is telling, not asking.
+      - id: loud
+        text: Copying the idea that sounds loudest.
+        feedback: Loudness is not listening.
+      unsure: Think of the two sides picture.
+      hint: What happens before the choice?
+    - id: ih-g04.u2.ca.2
+      goal: ih-g04.u2.o2
+      kind: meaning
+      rationale: Meaning of the decision step.
+      type: choice
+      prompt: Verse 3:159 says "thou art resolved". What does that mean?
+      options:
+      - id: dec
+        text: You have decided.
+        feedback: Yes. Resolved means decided.
+        correct: true
+      - id: angry
+        text: You are still asking.
+        feedback: Asking comes before deciding.
+      - id: forget
+        text: You have changed your mind.
+        feedback: It means the mind is made up.
+      unsure: Think of the three steps.
+      hint: Look at the words just before "put thy trust".
+    - id: ih-g04.u2.ca.3
+      goal: ih-g04.u2.o4
+      kind: source
+      rationale: Source on gentleness and consulting.
+      show: q:3:159
+      type: choice
+      prompt: Read the verse. What does it tell Prophet Muhammad to do with those around him?
+      options:
+      - id: consult
+        text: Consult them about matters.
+        feedback: Yes. That is in the verse.
+        correct: true
+      - id: shout
+        text: Decide without them, to save trouble.
+        feedback: The verse tells him to consult them.
+      - id: leave
+        text: Do whatever most of them say.
+        feedback: The verse tells him to consult them.
+      unsure: Read the part about consulting.
+      hint: It is about asking.
+    - id: ih-g04.u2.ca.4
+      goal: ih-g04.u2.o3
+      kind: apply
+      rationale: Choosing a fair way.
+      type: choice
+      prompt: A pretend club must pick a day. Which way is fair?
+      options:
+      - id: all
+        text: Everyone may share, then each willing person votes once.
+        feedback: Yes. Everyone gets the same say.
+        correct: true
+      - id: one
+        text: The first member picks alone.
+        feedback: Others had no say.
+      - id: twice
+        text: The members who will host get two votes.
+        feedback: That is not equal.
+      unsure: Who has a say in each?
+      hint: Think of one person, one vote.
+    - id: ih-g04.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Calm words in a new case.
+      type: choice
+      prompt: Two pretend friends want different games. What can one say?
+      options:
+      - id: calm
+        text: I see it another way. Here is why.
+        feedback: Yes. It is calm and gives a reason.
+        correct: true
+      - id: 'no'
+        text: No. We play mine only.
+        feedback: That is harsh.
+      - id: mean
+        text: Your game is silly.
+        feedback: That hurts and ends the talk.
+      unsure: Which is gentle and gives a reason?
+      hint: Check for harsh words.
+  b:
+    id: ih-g04.u2.cb
+    title: Check B
+    items:
+    - id: ih-g04.u2.cb.1
+      goal: ih-g04.u2.o2
+      kind: recall
+      rationale: Recall of the order.
+      type: choice
+      prompt: Which three steps come in verse 3:159?
+      options:
+      - id: ok
+        text: Consult, decide, trust in Allah.
+        feedback: Yes. That is the order.
+        correct: true
+      - id: mix
+        text: Trust, decide, consult.
+        feedback: The order is the other way round.
+      - id: two
+        text: Decide, then never ask.
+        feedback: The verse speaks of consulting first.
+      unsure: Think of the three boxes.
+      hint: Start by asking.
+    - id: ih-g04.u2.cb.2
+      goal: ih-g04.u2.o4
+      kind: meaning
+      rationale: Meaning of lenient.
+      type: choice
+      prompt: What does lenient mean?
+      options:
+      - id: g
+        text: Gentle and not harsh.
+        feedback: Yes. It is the opposite of stern.
+        correct: true
+      - id: s
+        text: Harsh and fierce.
+        feedback: That is stern.
+      - id: q
+        text: Agreeing with all that people say.
+        feedback: It is about how you treat people.
+      unsure: Think of the gentle leader.
+      hint: It is the opposite of stern.
+    - id: ih-g04.u2.cb.3
+      goal: ih-g04.u2.o1
+      kind: source
+      rationale: Reading 42:38.
+      show: q:42:38
+      type: choice
+      prompt: Read the verse. Which words go with it?
+      options:
+      - id: c
+        text: Their affairs are a matter of counsel.
+        feedback: Yes. The verse says this.
+        correct: true
+      - id: v
+        text: A group must vote on every matter.
+        feedback: The verse does not say that.
+      - id: a
+        text: All must agree before anything happens.
+        feedback: The verse speaks of counsel.
+      unsure: Look for the word counsel.
+      hint: Find what it says about affairs.
+    - id: ih-g04.u2.cb.4
+      goal: ih-g04.u2.o3
+      kind: apply
+      rationale: Applying one person, one vote.
+      type: choice
+      prompt: A pretend team votes. One child raises two hands. What is fair?
+      options:
+      - id: one
+        text: Count the child once.
+        feedback: Yes. One vote each.
+        correct: true
+      - id: two
+        text: Count two votes.
+        feedback: That gives more say to one person.
+      - id: stop
+        text: Let every child raise two hands.
+        feedback: One vote each is the fair way.
+      unsure: How many votes each?
+      hint: Think of equal say.
+    - id: ih-g04.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a family choice.
+      type: choice
+      prompt: A pretend family picks a picnic spot. What shows consultation?
+      options:
+      - id: ask
+        text: Ask each person and listen before choosing.
+        feedback: Yes. Asking comes first.
+        correct: true
+      - id: say
+        text: Choose a spot, then tell everyone.
+        feedback: That is telling after deciding.
+      - id: pet
+        text: Choose the spot named last.
+        feedback: Order of naming is not listening.
+      unsure: When are people asked?
+      hint: Look for asking before choosing.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }

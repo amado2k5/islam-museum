@@ -1,0 +1,175 @@
+id: ih-g04.u4.l14
+unit: ih-g04.u4
+number: 14
+slug: same-reading
+title: Copies for many places
+question: What did Uthman care for?
+outcome:
+  id: ih-g04.u4.o2
+  can: say why Uthman had written copies of the Qur'an made and sent out
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: copy
+  term: copy
+  plain: something written again to be the same as the first
+- id: province
+  term: province
+  plain: a large part of a land with its own towns
+sources:
+- h:bukhari-4987-g04
+steps:
+- id: open
+  title: Two song sheets
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Two classes learn one poem. Their sheets have some lines written differently. They begin to argue about which is right.
+
+      Nobody is in trouble. The class just needs one careful plan.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help settle the argument?
+    options:
+    - id: copy
+      text: Make careful copies of one trusted sheet.
+      correct: true
+      feedback: Yes. Then everyone starts from the same words.
+    - id: own
+      text: Let each child write lines from memory.
+      feedback: Memory can differ from child to child.
+    - id: hide
+      text: Let the class with more pupils decide.
+      feedback: A bigger class can still have a mistake on its sheet.
+    unsure: Where should everyone's words come from?
+    hint: Think about one trusted sheet.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
+  - type: source
+    ref: h:bukhari-4987-g04
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells of a worry. A Companion named Hudhayfah saw disagreements over how the Qur'an was recited. He asked Uthman to act. Uthman borrowed Hafsah's pages, and a team including Zayd wrote copies. Then he returned the pages and sent a copy to each province.
+    applies: In this course, Uthman is remembered for this care. He did not want disagreements over the Qur'an to divide people.
+  - type: text
+    text: |-
+      Hafsah was Umar's daughter and a wife of Prophet Muhammad. She had the gathered pages of the Qur'an.
+
+      Think about why copies mattered. A province is a large part of a land. There were several provinces.
+
+      So one trusted set of pages was used to make copies. Zayd was on the team that wrote them.
+
+      The pages went back to Hafsah. Each province then got a copy.
+
+      Muslims have recognised ways of reciting the Qur'an. These copies did not mean every sound had to be the same.
+
+      Careful work like this needs patience and more than one person.
+  - type: more
+    title: Who is who
+    text: "Umar was the second caliph, and Uthman the third. Hafsah was Umar's daughter. Zayd was on the team that wrote the copies."
+    source: h:bukhari-4987-g04
+  - type: gloss
+    term: copy
+  - type: gloss
+    term: province
+  - type: figure
+    asset: ih-g04-u4-copies
+  - type: example
+    title: A worked example
+    setup: A school wants one timetable in every room.
+    moves:
+    - label: Source
+      text: Take the trusted timetable.
+    - label: Copy
+      text: Write careful copies.
+    - label: Send
+      text: Put one in each room.
+- id: try
+  title: What was done?
+  minutes: 3
+  blocks:
+  - type: order
+    id: copying
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: worry
+      text: Some worry about different reading.
+    - id: borrow
+      text: Uthman borrows Hafsah's pages.
+    - id: write
+      text: A team writes copies.
+    - id: back
+      text: Uthman returns the pages to Hafsah.
+    - id: send
+      text: A copy goes to each province.
+    orders:
+    - - worry
+      - borrow
+      - write
+      - back
+      - send
+    why: The worry comes first. The pages are borrowed, copied and returned. Then the copies are sent.
+    hint: For each step, ask what had to happen before it.
+- id: new
+  title: A class rule
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend club has one rule sheet. New rooms need it too. What is best?
+    options:
+    - id: same
+      text: Make careful copies of the trusted sheet for each room.
+      correct: true
+      feedback: Yes. Each room reads the same rules.
+    - id: guess
+      text: Ask each room to guess the rules.
+      feedback: Guesses will differ.
+    - id: one
+      text: Ask someone to tell each room the rules from memory.
+      feedback: Spoken memory may change. A checked copy is easier to compare.
+    unsure: How can all rooms read the same words?
+    hint: Think about what the team did with the pages.
+    reason:
+      prompt: Why were copies made in the report?
+      options:
+      - id: alike
+        text: So that disagreements over the Qur'an would not divide Muslims.
+        correct: true
+        feedback: Yes. That is the worry the report names.
+      - id: pretty
+        text: Because Hafsah's pages had been lost.
+        feedback: The report says Hafsah had them, and they were returned.
+      - id: sell
+        text: So that each family could have its own copy.
+        feedback: The report does not say that.
+    retry:
+      prompt: Another one. A library has one recipe list. Two kitchens need it. What is best?
+      options:
+      - id: copy
+        text: Copy the list carefully for both kitchens.
+        correct: true
+        feedback: Yes. Both kitchens read the same words.
+      - id: memory
+        text: Let each cook write it from memory.
+        feedback: Memory may differ.
+      - id: cut
+        text: Send the list to one kitchen and tell the other about it.
+        feedback: The second kitchen would have nothing to check.
+recall:
+- id: ih-g04.u4.l14.r1
+  q: Why did Uthman have copies made?
+  a: So that disagreements over the Qur'an would not divide Muslims.
+- id: ih-g04.u4.l14.r2
+  q: Whose pages did he borrow?
+  a: Hafsah's pages. He returned them afterwards.
+paper:
+  title: Copy with care
+  text: Write one short line about sharing. Copy it twice, slowly. Check that all three lines match.

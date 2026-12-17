@@ -1,0 +1,143 @@
+id: hd-g05.u8.l30
+unit: hd-g05.u8
+number: 30
+slug: say-it-carefully
+title: Telling a friend
+question: How do you say what it teaches, carefully?
+outcome:
+  id: hd-g05.u8.o30
+  can: say what a report teaches without stretching it
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+  - { id: teaching, term: teaching, plain: "the main thing a report wants us to learn" }
+  - { id: stretch, term: stretch, plain: "to make something say more than it does" }
+sources: ["h:bukhari-5997"]
+
+steps:
+  - id: open
+    title: A friend asks
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Kareem has read a report about mercy at home one quiet evening. His friend asks what it teaches. Kareem wants to answer with care. He does not want to say more than the report says. He also does not want to leave out the part that matters most.
+      - type: text
+        text: |
+          He has a moment to think first. He reads the report once more, slowly.
+      - type: figure
+        asset: hd-g05-pic-telling-friend
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What helps Kareem answer with care?
+        options:
+          - { id: tell, text: "Saying what happened, then what was taught.", correct: true, feedback: "Yes. The order keeps the story and the teaching apart." }
+          - { id: big, text: "Saying the report answers every question about mercy.", feedback: "One report does not answer everything. That stretches it." }
+          - { id: own, text: "Saying only his own opinion.", feedback: "His opinion is not the report. His friend asked about the report." }
+        unsure: What did the friend ask for?
+        hint: Think about what the friend wants to know first.
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-5997"
+        teach: |
+          Abu Hurayrah narrated this report in Sahih al-Bukhari, number 5997. Prophet Muhammad kissed al-Hasan ibn Ali. A man with him said he had ten children and had never kissed one. Prophet Muhammad said that whoever shows no mercy is shown none.
+      - type: text
+        text: |
+          A report often has a moment and a *teaching*. The moment is what happened. The teaching is what was said about it.
+
+          Say both, in that order. Do not *stretch* the teaching into a rule about every family.
+
+          A short summary may pick one part. A full retelling keeps every part.
+      - type: safety
+        title: A kind reminder
+        text: |
+          This report asks us to be kind. It is not for judging a family. You may say no to a kiss or a hug.
+      - type: gloss
+        term: teaching
+      - type: gloss
+        term: stretch
+      - type: text
+        text: |
+          Big words like every, all, never and always can stretch a report. So can a new rule. Use them only if the report uses them.
+      - type: figure
+        asset: hd-g05-u8-three-beats
+      - type: example
+        title: A worked example
+        setup: "Kareem tells his friend about report 5997."
+        moves:
+          - { label: Who and where, text: "Abu Hurayrah narrated it, in Sahih al-Bukhari 5997." }
+          - { label: What happened, text: "Prophet Muhammad kissed al-Hasan ibn Ali. A man said he had never kissed his ten children." }
+          - { label: The teaching, text: "Prophet Muhammad said that whoever shows no mercy is shown none." }
+
+  - id: try
+    title: Stretched or careful
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Kareem hears some answers from his classmates. Some keep close to the report. Some go much further than it does.
+      - type: sort
+        id: care
+        evidence: guided
+        prompt: Does each answer keep to the report or stretch it?
+        categories:
+          - { id: careful, label: Careful }
+          - { id: stretch, label: Stretched }
+        items:
+          - { id: i1, text: "The report links showing mercy with being shown mercy.", category: careful, feedback: "That is what the report says." }
+          - { id: i2, text: "The report sets a time each day for kissing.", category: stretch, feedback: "The report gives no daily rule." }
+          - { id: i3, text: "A man said he had never kissed his ten children.", category: careful, feedback: "This is part of the moment." }
+          - { id: i4, text: "The report is about every kind of hug.", category: stretch, feedback: "Hugs are not named. Every kind goes too far." }
+        hint: Look for words like every, all and always. Then check the report.
+      - type: choice
+        id: best
+        evidence: guided
+        prompt: Which answer is the best one for a friend?
+        options:
+          - { id: both, text: "Prophet Muhammad kissed al-Hasan. A man said he never kissed his ten children. Prophet Muhammad said whoever shows no mercy is shown none.", correct: true, feedback: "Yes. It gives the moment and then the teaching." }
+          - { id: only, text: "It is about a man.", feedback: "Too thin. The teaching has gone." }
+          - { id: rule, text: "It says families must always be the same.", feedback: "The report says nothing like that." }
+        unsure: Which answer has a moment and a teaching?
+        hint: A good answer lets the friend picture what happened and learn something.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: story
+        evidence: independent
+        prompt: "In a story, a gardener waters a dry plant and says: Care helps things grow. Which retelling is careful?"
+        options:
+          - { id: good, text: "A gardener watered a dry plant and said care helps things grow.", correct: true, feedback: "Yes. The moment and the teaching are both there, with nothing extra." }
+          - { id: all, text: "A gardener said every dry plant can be saved.", feedback: "Every plant stretches the words." }
+          - { id: none, text: "There was a plant in the story.", feedback: "The teaching has been left out." }
+        reason:
+          prompt: What makes it careful?
+          options:
+            - { id: size, text: "It says no more than the story says.", correct: true, feedback: "Yes. It keeps the same size of idea." }
+            - { id: grand, text: "It sounds important.", feedback: "Sounding important can hide stretching." }
+            - { id: short, text: "It has few words.", feedback: "Few words can still lose the teaching." }
+        unsure: Which option adds the word every?
+        hint: Compare the size of each claim with the story.
+        retry:
+          prompt: "A new one. A baker shares bread and says: There is enough for us both. Which retelling is careful?"
+          options:
+            - { id: good, text: "A baker shared bread and said there was enough for two.", correct: true, feedback: "Yes. It keeps the moment and the words' meaning." }
+            - { id: all, text: "A baker said bread never runs out.", feedback: "Never was not said. It stretches." }
+            - { id: none, text: "A baker likes to bake.", feedback: "The sharing has gone." }
+
+recall:
+  - { id: hd-g05.u8.l30.r1, q: "What two things should you say about a report?", a: "What happened, and what was taught." }
+  - { id: hd-g05.u8.l30.r2, q: "What does it mean to stretch a report?", a: "To make it say more than it does." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row. Write who told report 5997 in the first. Write what happened in the second. Write the teaching in the third.

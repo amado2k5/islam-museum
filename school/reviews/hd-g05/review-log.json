@@ -1,0 +1,895 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "hd-g05",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "Findings were settled by AI workers of the same model as the signing AI, split by unit and one for course-wide findings, each given the findings, its records and the shared decisions. Where two workers disagreed the signing AI took the record that was changed. The signing AI merged the decisions, checked that every finding had exactly one, and ran the checker and tests.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 365,
+  "committed": false,
+  "supplement": "a revised 366-page PDF, sent to both reviewers for a confirmation pass; not committed"
+ },
+ "request": "hd-g05 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Hadith for Grade 5 (children of about 10 to 11), \"Mercy and promises\": 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, four refreshers, a final task and a podcast script. It is free, self-paced, needs no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised Sunni practices differ, lessons should say so and give no ruling of their own. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them and no child has tried them. Some pictures were made with an AI image tool.\n\nThe attached PDF is the whole course as a learner can read it (365 pages; it may be sent in three parts). Every hint, model answer and feedback panel is shown open. The right option is marked \"[Correct answer]\". The grey line above each page gives its address, record id and file.\n\nPlease review the WHOLE PDF and list every issue: (a) Qur'an and hadith references and restatements (wrong references, restatements that add to, soften or distort, misattributions); (b) facts; (c) Sunni scholarship, recognised differences, rulings in the school's voice; (d) wording; (e) answer keys (none or two defensible answers, hints that give the answer away) and consistency.\n\nAlso review it as a teacher of children of 10 to 11 would, lesson by lesson: (1) any sentence, word or idea a child of that age cannot follow when reading alone; (2) any lesson too long, or asking a skill the child does not have (reading alone, writing, typing, dates, maps, abstract comparison); (3) anything frightening, shaming, or a ruling about the child's own duty; (4) look at every picture: does it help the task, could a child misread it, does any show writing or anything a Muslim family might object to; (5) does it begin from what Grade 4 ends with (Sunnah and reports; honesty; care for animals; telling a report from what a person adds) and stop before what Grade 6 teaches (the hadith of Jibril; intentions and speech; chains of narrators and text); (6) what would a child of this age enjoy here, and where would they give up? A finding about age, fear, shame or a picture is not \"low\" by default: rate it by what it would do to a child.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix. Do not approve the course. State at the end how many pages you read in full, as \"N of N pages\", and what you did not check.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g05/chatgpt-review-2026-12-16.md",
+   "passes": "Read all 365 pages (\"365 of 365 pages\", from extracted text with repeated boilerplate compressed). A confirmation pass compared the text of all 366 pages of the revised PDF and checked the changed places.",
+   "said_it_did_not": "the live site, audio, exact Arabic against the Tanzil source, printed hadith editions, the full Grade 4 and Grade 6 courses, any trial with children",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 12,
+    "medium": 54,
+    "low": 8
+   },
+   "decisions": {
+    "fixed": 63,
+    "rejected": 3,
+    "deferred-low": 8
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g05/gemini-review-2026-12-16.md",
+   "passes": "Read all 365 pages after one follow-up; a confirmation pass on the revised 366 pages reported no finding rated medium or worse.",
+   "said_it_did_not": "a pixel-level comparison of the pictures with their source files",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 1,
+    "high": 4,
+    "medium": 5,
+    "low": 8
+   },
+   "decisions": {
+    "fixed": 5,
+    "rejected": 5,
+    "deferred-low": 8
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "HD-G05-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l1, l19 (33:21, 21:107)",
+   "summary": "Archaic Pickthall wording and only part of the verse explained.",
+   "decision": "fixed",
+   "change": "Lesson 1: added a plain-meaning sentence before Qur'an 33:21 and noted that the verse also speaks of remembering Allah. The 21:107 part (lesson 19) is outside units 1-3. Lesson 19 now gives the plain meaning of 21:107 (mercy to all the worlds) before the verse. Lesson 1 plain meaning and remembrance were added by the units 1-3 helper."
+  },
+  {
+   "id": "HD-G05-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page, u1, l4, source registers",
+   "summary": "Two collections are advertised but only Bukhari reports are used.",
+   "decision": "fixed",
+   "change": "Lesson 4 now says the numbered reports in the course are from Sahih al-Bukhari and a similar teaching can be in more than one collection; u1 key picture caption reworded. Course page text is for the course-level helper. Course perspective now says the child learns both collection names and every numbered report is from Sahih al-Bukhari."
+  },
+  {
+   "id": "HD-G05-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l2, l5, l6, l29",
+   "summary": "Numbering and the word book depend on the edition.",
+   "decision": "fixed",
+   "change": "Lessons 2 and 5 now say editions count and number differently and that the cards use one common numbering; lesson 6 already said so. Lesson 29 no longer says numbers go up as pages turn; it says printed books may number differently. Lessons 2 and 5 were handled by the units 1-3 helper."
+  },
+  {
+   "id": "HD-G05-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l6, l7, u2",
+   "summary": "Narrator name alone does not verify that the right report was found.",
+   "decision": "fixed",
+   "change": "Lesson 6 (text, order item, recall), u2 summary, find-path drawing and check B now check number, narrator and subject; lesson 6 says the narrator alone is not enough."
+  },
+  {
+   "id": "HD-G05-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l8 retry question",
+   "summary": "The theme \"kissing\" fits both 5997 and 5998.",
+   "decision": "fixed",
+   "change": "The retry prompt now names the report about the man with ten children, which only fits 5997."
+  },
+  {
+   "id": "HD-G05-018",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l1 picture",
+   "summary": "Shelf picture could suggest books are told apart by look.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on. Lesson feedback already says appearance does not show what is written."
+  },
+  {
+   "id": "HD-G05-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l10, l11",
+   "summary": "A claim missing from the lesson was labelled made up.",
+   "decision": "fixed",
+   "change": "Lesson 10 sort now reads \"Not in the lesson\", and the text says a missing sentence is one we cannot show here, not a proven falsehood."
+  },
+  {
+   "id": "HD-G05-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l10, l11, u3 check A",
+   "summary": "Companion definition lacks remaining a Muslim.",
+   "decision": "fixed",
+   "change": "Definition in lessons 10 and 11 and u3 check A now says met Prophet Muhammad, believed in him and stayed a Muslim."
+  },
+  {
+   "id": "HD-G05-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l3, l9, l12, l23, podcast",
+   "summary": "Roles oversimplified: chain, actions without speech, overlapping roles.",
+   "decision": "fixed",
+   "change": "Lesson 3 says many people passed reports on and cards name one Companion; speaker definition now covers words or actions; lesson 12 says one person can hold more than one job. Lesson 23 and podcast are outside units 1-3. Refresher and podcast now say the speaker is the person whose words are told and that one person can hold two jobs; our cards name them separately. Lessons 3 and 12 were handled by the units 1-3 helper; lesson 23 already keeps the roles apart."
+  },
+  {
+   "id": "HD-G05-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l3, l4, l10, l11",
+   "summary": "Dates and nickname origin unexplained or stated too firmly.",
+   "decision": "fixed",
+   "change": "Checked museum records: Muslim has several birth years (about 817-821), not two; nickname is now \"one report says\"; AH 194 is explained as about 810; Daws placed in Yemen. Adults guide now says life facts come from the museum records, no historian has checked them for this course, and a child need not remember years. Lesson wording was handled by the units 1-3 helper."
+  },
+  {
+   "id": "HD-G05-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l11, u3 check B (also l13, l14, l30)",
+   "summary": "Some wrong answers are implausible or odd.",
+   "decision": "fixed",
+   "change": "In lesson 11 and u3 check B replaced \"the man who collected\", \"born on a Friday\" and \"ten children\" with plausible role mix-ups. Lessons 13, 14 and 30 are outside units 1-3. Lesson 30 loaded items about every parent and people not being kind were replaced with plain mistakes. Units 3 and 4 items were handled by those helpers."
+  },
+  {
+   "id": "HD-G05-049",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l9, l12, podcast",
+   "summary": "Simplified role diagram could look like the whole chain.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on. The diagrams already show later people and the u1 caption says other narrators stand between. Low severity; not acted on under the settling brief."
+  },
+  {
+   "id": "HD-G05-051",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l4, l5, l27 pictures",
+   "summary": "Picture metaphors need clearer labels.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on. No picture is regenerated and the analogies are explained in the lesson text. Low severity; not acted on under the settling brief."
+  },
+  {
+   "id": "HD-G05-053",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l3, l10, l11 pictures",
+   "summary": "Generic scenes might be taken as historical reconstructions.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on. The pictures are modern objects and animals with no person in them. Low severity; not acted on under the settling brief."
+  },
+  {
+   "id": "HD-G05-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l1-l4, l9-l12, l21, l27",
+   "summary": "New words, names and long feedback make solo reading hard.",
+   "decision": "rejected",
+   "reason": "Lessons 1-12 keep the Grade 5 house limits: at most three glossed terms, sentences of 20 words or fewer, core words within range. The hard verse in lesson 1 got a plain meaning under 008. Lessons keep the house limits of at most three glossed terms and sentences of 20 words or fewer; hard verses have plain meanings first, added under other findings."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "l4",
+   "summary": "Sahih is used in titles without being explained.",
+   "decision": "fixed",
+   "change": "Lesson 4 now says Sahih is in both titles and means sound, or reliable."
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l3, l4",
+   "summary": "Birth years are confusing: AH not converted, 820 against 817 or 821.",
+   "decision": "fixed",
+   "change": "Lesson 3 explains 194 AH as about 810; lesson 4 says the exact year is not certain and the records range from about 817 to 821."
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2 check B item 5",
+   "summary": "LaTeX markup appears around report 44.",
+   "decision": "rejected",
+   "reason": "The record holds plain text, \"report 44\" in ordinary quotation marks, with no math markup; it is an artefact of the reviewer's PDF reading."
+  },
+  {
+   "id": "G-13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l1 picture",
+   "summary": "Six books in the picture may hint at the Six Books.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on. The picture is not regenerated and the lesson does not ask the child to count."
+  },
+  {
+   "id": "HD-G05-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l13",
+   "summary": "Lesson implied report 5997 does not name the man",
+   "decision": "fixed",
+   "change": "Checked 5997: it names al-Aqra ibn Habis. The reading note now says our short version leaves out his name and gives it."
+  },
+  {
+   "id": "HD-G05-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l14, u4.l13",
+   "summary": "5998 answer vague and wrong options judged families",
+   "decision": "fixed",
+   "change": "Marked retelling now states the answer about mercy Allah removed. Family-judging and duty-to-kiss wrong options replaced with plain mistakes. Safety box says nobody has to hug or kiss."
+  },
+  {
+   "id": "HD-G05-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l14",
+   "summary": "A man's words were widened to his whole people",
+   "decision": "fixed",
+   "change": "Teaching, order item, example, recall, diagram and its text now say the desert Arab said they did not kiss children. The source register entry was not edited (add-only)."
+  },
+  {
+   "id": "HD-G05-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l18",
+   "summary": "Hundred squares could make mercy seem a measurable store",
+   "decision": "fixed",
+   "change": "Numbers kept because report 6000 states them. Added that squares only count and do not measure mercy. Paper task no longer colours squares; caption updated. Podcast now names report 6000 and says we do not measure Allah's mercy. Lesson and check changes are recorded by the units 4-6 helper."
+  },
+  {
+   "id": "HD-G05-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l17, u5.l19, unit 5",
+   "summary": "6010 exclusion blurred, personal wishes could seem wrong",
+   "decision": "fixed",
+   "change": "Text and unit summary now state the man asked that nobody else get mercy. Hoping a friend gets better is said to be fine. The ring is labelled our picture. Unit 8 lines are outside this helper. Lesson 32, Unit 8 check A and the podcast now say the man asked for only himself and Prophet Muhammad. The distractor is now wishing a friend well and nobody else, with feedback that wishing a friend well is fine."
+  },
+  {
+   "id": "HD-G05-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20",
+   "summary": "16:90 gloss vague and hard to follow",
+   "decision": "fixed",
+   "change": "Plain meaning now names fairness, doing good, giving to family, and forbidding shameful acts, wrong acts and mistreating people."
+  },
+  {
+   "id": "HD-G05-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l21, unit 6",
+   "summary": "Oath and covenant verses read as blanket rules for children",
+   "decision": "fixed",
+   "change": "Lesson 21 now says the verses speak of serious promises and our cases are our own examples. Added a safe-promises box there and a unit summary point. Podcast is course-level. Podcast now says a covenant is a serious agreement, and never to keep a promise that would hurt someone or keep harm secret. Lesson changes are recorded by the units 4-6 helper."
+  },
+  {
+   "id": "HD-G05-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21",
+   "summary": "Orphan defined loosely",
+   "decision": "fixed",
+   "change": "Gloss now reads: a child whose father or parents have died."
+  },
+  {
+   "id": "HD-G05-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l22, unit 6",
+   "summary": "Promise retellings dropped the Bahrain condition and debts",
+   "decision": "fixed",
+   "change": "Order item, worked example, unit strip text and summary keep the Bahrain money. Announcement now says promised or owed. Unit 8 parts are outside this helper. Lesson 32 (source wording and worked example), Unit 8 investigation model, podcast, exhibition model and Unit 7 investigation now keep \"if it came from Bahrain\" and the later payment."
+  },
+  {
+   "id": "HD-G05-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l22",
+   "summary": "Story could suggest a child must pay another person's promise",
+   "decision": "fixed",
+   "change": "Added that Abu Bakr paid from money in his care, and our own note that a child need not pay another person's promise. Lesson 32 now says the report does not ask a child to keep another person's promise and that our use is about the child's own. Unit 6 notes are recorded by the units 4-6 helper."
+  },
+  {
+   "id": "HD-G05-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l13, u4.l16",
+   "summary": "Short summaries marked as complete retellings",
+   "decision": "fixed",
+   "change": "Marked retelling in lesson 13 now keeps all three events. Lesson 16 teaching now states the mercy saying in full. Lesson 30 is outside this helper. Lesson 30 worked example and marked answer now keep the kiss, the ten children and the teaching, and the text says a short summary may pick one part but a full retelling keeps every part."
+  },
+  {
+   "id": "HD-G05-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "Music wrong option raised a disputed matter",
+   "decision": "fixed",
+   "change": "Scenario now concerns a loud game; the music ruling option is replaced."
+  },
+  {
+   "id": "HD-G05-029",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l16, unit 4 investigation",
+   "summary": "Mercy tasks should not override a child's boundaries",
+   "decision": "fixed",
+   "change": "Investigation door task now has a grown-up near. Lesson 16 says stepping away to get help is fine; lesson 14 says a child may move away. Visitor case is in unit 8. Lesson 31 answer is now to stay where grown-ups can see you and tell a teacher; the safety box says the child may step away and say no. Unit 4 parts were handled by the units 4-6 helper."
+  },
+  {
+   "id": "HD-G05-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l15, u5.l19 pictures",
+   "summary": "Food sharing raised trust, allergy and consent questions",
+   "decision": "fixed",
+   "change": "Picture text now says the older person is known and trusted, a grown-up checked the food, and anyone may say no. Adults guide now asks for an allergy and permission check before sharing real food and says no is fine. Lesson picture text was handled by the units 4-6 helper."
+  },
+  {
+   "id": "HD-G05-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16, unit 6 investigation",
+   "summary": "Help examples lacked safety conditions",
+   "decision": "fixed",
+   "change": "Added never climb; call a grown-up for glass, wet floors, heat or heavy things. Investigation chairs are now set out with a grown-up. Lesson 31 high-shelf answer now asks a grown-up to reach the book. Units 4-6 parts were handled by that helper."
+  },
+  {
+   "id": "HD-G05-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20",
+   "summary": "Kind and fair forced into separate categories",
+   "decision": "fixed",
+   "change": "Sort now has a Both category with an overlapping item and feedback that a turn can also be kind."
+  },
+  {
+   "id": "HD-G05-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20, unit 5 investigation",
+   "summary": "Disability examples assumed needs",
+   "decision": "fixed",
+   "change": "Large-print reader has asked for more time; Mina is asked what helps; wheelchair user chose the seat; picture text says she told of the sore wrist."
+  },
+  {
+   "id": "HD-G05-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21, unit 6 check B",
+   "summary": "Opening words I will treated as enough for a promise",
+   "decision": "fixed",
+   "change": "Added that I will probably see rain is only a guess. Sort and check hints now ask who takes on a job."
+  },
+  {
+   "id": "HD-G05-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 6 check B",
+   "summary": "Free evening question did not say how long help takes",
+   "decision": "fixed",
+   "change": "Stem now says each help would take the whole evening."
+  },
+  {
+   "id": "HD-G05-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l24",
+   "summary": "One message order presented as the only right one",
+   "decision": "fixed",
+   "change": "Two orders are accepted; the prompt and explanation say either of the first two parts may come first."
+  },
+  {
+   "id": "HD-G05-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l24, unit 6 check A",
+   "summary": "New times in messages were not shown to be realistic",
+   "decision": "fixed",
+   "change": "Stems now give the facts: cousin brings the book Tuesday, Reem can finish by Thursday, Sam is free at four, more glue can be bought tonight."
+  },
+  {
+   "id": "HD-G05-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 6 investigation",
+   "summary": "Chairs outcome was assumed, not shown",
+   "decision": "fixed",
+   "change": "Added a fourth note saying Lina and a grown-up set out all ten chairs before nine; model answer matches."
+  },
+  {
+   "id": "HD-G05-052",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u6.l22, u6.l23 picture",
+   "summary": "Coin picture could suggest the real count",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the brief."
+  },
+  {
+   "id": "HD-G05-054",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u5.l20 picture register",
+   "summary": "Alt text could better serve the task",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the brief. The wrist line was changed under HD-G05-034."
+  },
+  {
+   "id": "G-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u6.l21, u6.l24",
+   "summary": "Archaic words in 16:91 left unexplained",
+   "decision": "fixed",
+   "change": "Lesson 21 now gives a plain meaning of 16:91: keep the covenant, do not break a solemn oath, Allah watches over it."
+  },
+  {
+   "id": "G-07",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u5.l20",
+   "summary": "16:90 narrowed and review question clumsy",
+   "decision": "fixed",
+   "change": "Teaching now names giving to family; recall question reworded to ask which two things from verse 90 the lesson used."
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4 lessons, u6.l24 (also l31)",
+   "summary": "Safety notes read abruptly inside lessons",
+   "decision": "rejected",
+   "reason": "Each note is already its own safety block with a title, separate from the retelling. Display styling is in school/src, outside this task. Each note is already its own titled safety block with a bordered style (.safety in src/styles/site.css), separate from the report retelling."
+  },
+  {
+   "id": "G-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit 6 summary",
+   "summary": "Same recall question appears twice",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the brief."
+  },
+  {
+   "id": "G-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u5.l17, unit 5 summary",
+   "summary": "Outcome wording says in own words",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the brief."
+  },
+  {
+   "id": "HD-G05-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "L30 diagram, refreshers, podcast, final task",
+   "summary": "Negative warning turned into a promised reward.",
+   "decision": "fixed",
+   "change": "Refresher question, correct option and example now keep the negative condition and result. The three-beats diagram and its text say no mercy shown, none received. Podcast converse is now marked wrong with the reason. Lesson 30 marked answer keeps the negative form."
+  },
+  {
+   "id": "HD-G05-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "L1, L15, L25, L28, L30, refreshers",
+   "summary": "Repeated mercy warning may frighten a child or blame a victim.",
+   "decision": "fixed",
+   "change": "Added a short gentle reminder (not for judging a person; being hurt is not your fault; tell a grown-up) in L25, L28, L30, the adults guide, L1 and the refresher example; L15 already carries one. No theology of repentance was added, as no cited report states it. Scholar review still pending."
+  },
+  {
+   "id": "HD-G05-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L25",
+   "summary": "Marked diagnosis overlooks that both parts are missing.",
+   "decision": "fixed",
+   "change": "The correct option now says both parts are lost and the feedback says the line is advice."
+  },
+  {
+   "id": "HD-G05-025",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "L28",
+   "summary": "Removing the cause still leaves a changed 7376 paraphrase.",
+   "decision": "fixed",
+   "change": "The draft sentence is now an accurate paraphrase with only the added cause, and the sorted draft says people rather than others. A gentle reminder box was added."
+  },
+  {
+   "id": "HD-G05-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U7 examples",
+   "summary": "Paraphrase examples change agency or force.",
+   "decision": "fixed",
+   "change": "Removed \"might forget\" (L25), changed water to water bottle (L27), \"never pass\" to keeping the ball (L28), and rewrote the plant sign and retellings (U7 check B) so subject and result match."
+  },
+  {
+   "id": "HD-G05-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L27",
+   "summary": "Ben scenario assumes content that was never supplied.",
+   "decision": "fixed",
+   "change": "The prompt now says Ben remembers the teacher asked the class to walk, not run, in the hall, but forgets the exact words."
+  },
+  {
+   "id": "HD-G05-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L31",
+   "summary": "Keeping a spare pencil treated as lacking mercy.",
+   "decision": "fixed",
+   "change": "The item is now hiding the class spare pencils, which are there for anyone who needs one, from a pupil who has none."
+  },
+  {
+   "id": "HD-G05-040",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Final exhibition",
+   "summary": "Final task cannot be completed consistently under its rubric.",
+   "decision": "fixed",
+   "change": "Source cards are now four reports (6013, 5997, 6010, 2296), the unsourced-saying case is replaced by a promise case, report and case kinds are matched, collector is asked and in the rubric, and the two models are one mercy and one promise example."
+  },
+  {
+   "id": "HD-G05-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Exhibition, L29, L6",
+   "summary": "Final product does not show independent retrieval.",
+   "decision": "fixed",
+   "change": "The reference step now asks the child to cover the card, say it again and check the report, with an adult optional. Lesson 29 paper task no longer depends on an adult. No mini-library was built."
+  },
+  {
+   "id": "HD-G05-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast",
+   "summary": "Podcast source list and spoken citations incomplete.",
+   "decision": "fixed",
+   "change": "Added 6000, 6013 and 2683 to sources, spoke the report numbers and verse number, and added the Bahrain condition and safety lines."
+  },
+  {
+   "id": "HD-G05-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Adults guide, course page",
+   "summary": "Independent reading assumed; Listen and podcast confused.",
+   "decision": "fixed",
+   "change": "Guide now says some children need help, and that Listen reads the page with a device voice (src/client/listen.js) and is not the unrecorded podcast."
+  },
+  {
+   "id": "HD-G05-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page",
+   "summary": "Stated duration of about 8 hours undercounts.",
+   "decision": "fixed",
+   "change": "Now about 10 hours (eight units of about 68 minutes plus a 40-minute final task), labelled a plan and not a measured time."
+  },
+  {
+   "id": "HD-G05-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page, L8, U7, U8",
+   "summary": "Goals assess recognition more than production.",
+   "decision": "rejected",
+   "reason": "Production is already asked for: every lesson has an off-screen writing or drawing task, unit investigations have a teachback with a hidden model and criteria, and the final task is written by the child."
+  },
+  {
+   "id": "HD-G05-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "All unit checks",
+   "summary": "Some hints name the distinguishing option.",
+   "decision": "fixed",
+   "change": "Hints in U7 check A, U5 check A item 1 and U6 check A items 1 and 3 now give a strategy. Other check hints read were strategies. Showing the answer panel is site behaviour and nothing is scored."
+  },
+  {
+   "id": "HD-G05-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page, U1, refreshers",
+   "summary": "No starting check for Grade 4 foundations.",
+   "decision": "fixed",
+   "change": "Adults guide gained a short \"Before Unit 1\" box with two opening questions and says no earlier course is needed. Refreshers stay four cards, as the format requires."
+  },
+  {
+   "id": "HD-G05-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Picture register, adults guide",
+   "summary": "No route for families avoiding animate pictures.",
+   "decision": "fixed",
+   "change": "Adults guide now says some families prefer not to use drawings of people or animals and that each picture has a text description to use instead."
+  },
+  {
+   "id": "HD-G05-057",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Contents, L17, final task",
+   "summary": "Export layout needs cleanup.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. These are effects of the review PDF export."
+  },
+  {
+   "id": "HD-G05-058",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Podcast",
+   "summary": "Closing comes before the last questions.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. "
+  },
+  {
+   "id": "HD-G05-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "All investigations",
+   "summary": "Models allow copying instead of investigating.",
+   "decision": "rejected",
+   "reason": "The teachback model sits in a closed panel opened after the child writes (src/lib/render/blocks.mjs), worked examples use a different case, and no real friend, printer or family detail is needed."
+  },
+  {
+   "id": "HD-G05-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Refreshers, adults guide, L29, podcast",
+   "summary": "Reference rules less accurate than lessons; no route when unsure.",
+   "decision": "fixed",
+   "change": "Refresher definition now says said, did or approved; the Qur'an reference feedback names surah and ayah; podcast offers a trusted grown-up; Unit 8 repair no longer says a reader cannot find a report without both."
+  },
+  {
+   "id": "HD-G05-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page, unit pages",
+   "summary": "Unlocked navigation presented as no prerequisites.",
+   "decision": "fixed",
+   "change": "Course page now says nothing is locked but new learners should go in order, because later lessons use earlier skills."
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Course page lesson list",
+   "summary": "Lesson numbers look garbled and a stray 10 appears.",
+   "decision": "rejected",
+   "reason": "The list is built by the site template from unit position and course lesson number; the run-together numbers and wrapped minutes come from the PDF export, not from course records."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "PDF pages 340-365",
+   "summary": "Pages missing from the supplied files.",
+   "decision": "rejected",
+   "reason": "The reviewer received pages 340-365 in a second upload and reviewed them (second answer, G-15 to G-18)."
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Across lessons",
+   "summary": "Honorific glyph missing on many PDF pages.",
+   "decision": "rejected",
+   "reason": "Course files type no honorific; the site adds it in src/lib/text.mjs with a spoken label. Blank gaps are a font effect of the review PDF export."
+  },
+  {
+   "id": "G-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "All lessons",
+   "summary": "\"Without a screen\" heading appears twice.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. The label comes from the site template."
+  },
+  {
+   "id": "G-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 7",
+   "summary": "Unit 7 repeats one skill on the same two reports.",
+   "decision": "fixed",
+   "change": "The Unit 7 investigation second step now works on the promise report 2296 instead of 5997, with new sorted sentences. Lesson order and outcomes are unchanged."
+  },
+  {
+   "id": "G-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Picture register",
+   "summary": "Recorded generation prompt has a garbled id.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. "
+  },
+  {
+   "id": "G-16",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "SVG register entries",
+   "summary": "Credit and pending wording differ between entries.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. "
+  },
+  {
+   "id": "G-17",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Picture register prompts",
+   "summary": "Repeated negative constraints in prompts.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. "
+  },
+  {
+   "id": "G-18",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Picture register",
+   "summary": "AI appears as Al in the PDF text.",
+   "decision": "deferred-low",
+   "reason": "Low severity; not acted on under the settling brief. "
+  },
+  {
+   "id": "HD-G05-003-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l14, u7.l28, refreshers, adults",
+   "summary": "A child may read the mercy warning as permanent loss of Allah's mercy",
+   "decision": "fixed",
+   "change": "Added a reassurance after the warning in L14, L28, the own-words refresher and the adults' guide: one unkind moment does not shut you out; say sorry, make amends, ask forgiveness. L14 now cites Qur'an 39:53 (read in the snapshot). No scholar has checked it."
+  },
+  {
+   "id": "HD-G05-005-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "shared source entry bukhari-5998",
+   "summary": "Source card says 'his people', generalising the man's words",
+   "decision": "fixed",
+   "change": "Changed the shared entry in sources/hadith.yaml to say that they did not kiss children; every card generated from it follows. Kept 'a desert Arab' as in the lessons."
+  },
+  {
+   "id": "HD-G05-006-c",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l18, u5 check A, podcast",
+   "summary": "Bead jar and counted squares make mercy look like a divisible amount",
+   "decision": "fixed",
+   "change": "Removed the bead jar, the square grid, the 'part = share of a whole' gloss and the coloured-square cue. New opening is a gentle act near a kitten; the diagram is a four-step text strip of the report ending with the mare. Text says mercy is very great and we do not try to measure it. No scholar explanation was added, as none was read."
+  },
+  {
+   "id": "HD-G05-007-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l17, u8.l32, u8 check A",
+   "summary": "Short paraphrases drop the prayer, the two named, the exclusion or Allah's mercy",
+   "decision": "fixed",
+   "change": "Replaced them with a two-sentence model: prayer for himself and Prophet Muhammad only and nobody else; after the prayer he was told he had narrowed Allah's very wide mercy. Updated feedback, unit summary and podcast; the lesson says the request was what was narrow."
+  },
+  {
+   "id": "HD-G05-011-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21",
+   "summary": "17:34 omits 'until grown'; 16:91 wording is hard",
+   "decision": "fixed",
+   "change": "Plain meaning of 17:34 now keeps the orphan's money protected until the child is grown up. 16:91 explains covenant as a serious promise and oath as a very serious promise calling on Allah. Not checked by a scholar."
+  },
+  {
+   "id": "HD-G05-012-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hadith.yaml 2296, l32, exhibition, podcast, u7, u8",
+   "summary": "Shared card says 'when' and drops the debt call; short models drop events",
+   "decision": "fixed",
+   "change": "Source entry now says 'if' and 'promised or owed' (checked in the Arabic of 2296 in the open dataset). Full models include the call and Jabir coming and name who died; short cards are marked 'In short'."
+  },
+  {
+   "id": "HD-G05-019-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l10",
+   "summary": "A record saying something is treated as making it a fact",
+   "decision": "fixed",
+   "change": "Worked example now separates what the record tells from what is proved, using the kitten tradition; the plain-fact paragraph says a fact also needs reliable evidence."
+  },
+  {
+   "id": "HD-G05-021-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l12, refreshers, podcast",
+   "summary": "Podcast confirms three jobs means three people; definitions omit actions",
+   "decision": "fixed",
+   "change": "Podcast answer now says one person may have more than one job. Podcast and refresher use 'words or actions'. Cards are said to name one Companion narrator while others passed reports on too."
+  },
+  {
+   "id": "HD-G05-033-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20 sort",
+   "summary": "'Each pupil gets a turn' keyed only Fair though Both is defensible",
+   "decision": "fixed",
+   "change": "That item is now keyed Both with a reason; added a fair-only item about counting turns; replaced the tease item, which was also a fairness matter, with a cheering word."
+  },
+  {
+   "id": "HD-G05-039-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6 investigation",
+   "summary": "Feedback calls a timely finish untrue; note count wrong",
+   "decision": "fixed",
+   "change": "The fourth note is marked as written later, the message question is set before Lina helped, the feedback says Idris does not yet know and should ask for help, and the paper task says four notes."
+  },
+  {
+   "id": "HD-G05-040-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8.l32, u8 investigation, exhibition",
+   "summary": "Practice cards omit the collector; 6010 has no matching case",
+   "decision": "fixed",
+   "change": "Added al-Bukhari as collector to the L32 and investigation cards, handout, checklists and paper task, and added a class-wish inclusion case to the exhibition for report 6010."
+  },
+  {
+   "id": "HD-G05-041-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l6, u8.l29, exhibition",
+   "summary": "Covering a card tests memory, not finding by collection and number",
+   "decision": "fixed",
+   "change": "Added a mixed-order practice shelf of four retold reports to L29 with a find-by-number question, and to the exhibition as a step; the card is now checked against the shelf. L29 paper task uses it. L6 keeps its index order task."
+  },
+  {
+   "id": "HD-G05-048-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "adults' guide, u1.l1",
+   "summary": "No learner-facing bridge for Sunnah, honesty and animal care",
+   "decision": "fixed",
+   "change": "Added an optional 'Before you start' panel in Lesson 1 with the Sunnah and a report, a made-up honesty example and the thirsty-dog report (Bukhari 2363, existing source entry); the adults' guide mentions it."
+  },
+  {
+   "id": "HD-G05-059-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8 investigation, refreshers",
+   "summary": "Says nobody can find a report without a reference; 'bigger part' hint",
+   "decision": "fixed",
+   "change": "Feedback now says a reader can find the report with them; the Qur'an hint says the surah number comes first, then the ayah number."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

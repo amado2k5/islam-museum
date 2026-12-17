@@ -1,0 +1,200 @@
+id: hd-g05.u1.l1
+unit: hd-g05.u1
+number: 1
+slug: a-report-or-a-verse
+title: A report or a verse?
+question: What is a hadith, and where can you find it written?
+outcome:
+  id: hd-g05.u1.o1
+  can: tell a report about Prophet Muhammad from a verse of the Qur'an
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- id: hadith
+  term: hadith
+  plain: a report about something Prophet Muhammad said, did or accepted
+- id: verse
+  term: verse
+  plain: one numbered part of the Qur'an
+sources:
+- q:33:21
+- h:bukhari-2363-g04
+- h:bukhari-6013
+steps:
+- id: open
+  title: Two cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Lina finds two cards in a box at home. One card says it comes from the Qur'an. The other says it comes from Sahih al-Bukhari.
+
+      She wonders, are these the same kind of writing?
+  - type: figure
+    asset: hd-g05-pic-shelf
+  - type: more
+    title: 'Before you start: three reminders'
+    source: h:bukhari-2363-g04
+    text: |-
+      The Sunnah means the way of Prophet Muhammad. A report is one telling that helps us learn about it.
+
+      Honesty means saying what is true. Suppose Omar spills water and says, "I did it." That is our own example.
+
+      A report tells of a thirsty man who gave a thirsty dog water, and Allah forgave him. It teaches care for animals. It is Sahih al-Bukhari, number 2363.
+
+      If these feel new, ask a grown-up you trust to read them with you.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think about the two cards?
+    options:
+    - id: two
+      text: They are two kinds of writing, so each card needs its own label.
+      correct: true
+      feedback: Yes. A verse belongs to the Qur'an. A report is found in a collection of reports.
+    - id: same
+      text: They are the same, because both are about being good.
+      feedback: Both may teach goodness. Still, they are kept in different places and named in different ways.
+    - id: old
+      text: The older looking card must be the verse.
+      feedback: How a card looks does not tell what is written on it. Look at where it says it comes from.
+    unsure: Read where each card says it comes from.
+    hint: Look at the two names on the cards.
+- id: read
+  title: Read and compare
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      Muslims believe the Qur'an is the word of Allah. It is divided into surahs, and each surah has numbered verses.
+
+      A *hadith* is different. It is a report about something Prophet Muhammad said, did or accepted. People passed reports on, and scholars gathered them into written collections.
+  - type: text
+    text: Both cards can be read with care. They are not named in the same way. A verse is found by its surah and verse number. A report is found by its collection and number.
+  - type: text
+    text: The next verse uses old English. In plain words, Allah's messenger is a good example. That is for people who hope in Allah and the Last Day.
+  - type: source
+    ref: q:33:21
+    teach_heading: What this verse says
+    teach: The messenger here is Prophet Muhammad. The verse also speaks of remembering Allah much.
+    applies: So Muslims care about reports of what Prophet Muhammad did. The verse itself is part of the Qur'an, not a hadith.
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: A report in a collection
+    teach: This report is in Sahih al-Bukhari, number 6013. Jarir ibn Abdullah narrated it. It says that whoever does not show mercy will not be shown mercy.
+    applies: Mercy means caring and being kind. These words ask us to be kind, and we do not use them to judge a person. This card tells us a collection and a number.
+  - type: gloss
+    term: hadith
+  - type: gloss
+    term: verse
+  - type: figure
+    asset: hd-g05-u1-report-or-verse
+  - type: example
+    title: A worked example
+    setup: A card says, "Surah 33, verse 21."
+    moves:
+    - label: Look for
+      text: The words surah and verse.
+    - label: Decide
+      text: This points to the Qur'an.
+    - label: Check
+      text: A report would name a collection and a number.
+- id: try
+  title: Sort the cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina makes two piles on the table. One pile is for verses. The other is for reports.
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Where does each card point? Sort them.
+    categories:
+    - id: quran
+      label: The Qur'an
+    - id: report
+      label: A collection of reports
+    items:
+    - id: s1
+      text: Surah 33, verse 21
+      category: quran
+      feedback: Surah and verse are the Qur'an's parts.
+    - id: s2
+      text: Sahih al-Bukhari, number 6013
+      category: report
+      feedback: This names a collection and a number.
+    - id: s3
+      text: Surah 16, verse 90
+      category: quran
+      feedback: Again, a surah and a verse.
+    - id: s4
+      text: Sahih al-Bukhari, number 7376
+      category: report
+      feedback: A collection name shows that this is a report.
+    hint: Look for the words surah, verse or a collection name.
+- id: use
+  title: A new card
+  minutes: 2
+  blocks:
+  - type: story
+    text: Idris has a new card from a friend. He wants to put it in the right pile.
+  - type: choice
+    id: label
+    evidence: independent
+    prompt: 'Idris reads a card: "Sahih al-Bukhari, number 5997." Which label should it get?'
+    options:
+    - id: report
+      text: Report, in a collection
+      correct: true
+      feedback: Yes. It names a collection of reports and a number.
+    - id: verse
+      text: Verse of the Qur'an
+      feedback: A verse is named by surah and verse number. This card names Sahih al-Bukhari.
+    - id: story
+      text: A story with no home
+      feedback: It does have a home. The card says where to look.
+    reason:
+      prompt: Why is that the right label?
+      options:
+      - id: coll
+        text: The card names a collection of reports.
+        correct: true
+        feedback: Right. The name tells you where it is written.
+      - id: num
+        text: Every card with a number is a report.
+        feedback: Verses have numbers too. The name matters as well.
+      - id: short
+        text: The card is very short.
+        feedback: Length does not tell what kind of writing it is.
+    unsure: What does the card name first?
+    hint: Think about what the name Sahih al-Bukhari is.
+    retry:
+      prompt: Another card says, "Surah 21, verse 107." Which label should it get?
+      options:
+      - id: verse
+        text: Verse of the Qur'an
+        correct: true
+        feedback: Yes. It names a surah and a verse.
+      - id: report
+        text: Report, in a collection
+        feedback: A report card would name a collection, such as Sahih al-Bukhari.
+      - id: none
+        text: No label is possible
+        feedback: The card gives a surah and a verse, so you can label it.
+  - type: selfcheck
+    id: cards
+    prompt: On paper, make one verse card and one report card. Write where each comes from.
+    criteria:
+    - My verse card names a surah and a verse.
+    - My report card names a collection and a number.
+recall:
+- id: hd-g05.u1.l1.r1
+  q: What is a hadith?
+  a: A report about something Prophet Muhammad said, did or accepted.
+- id: hd-g05.u1.l1.r2
+  q: Name one difference between a verse card and a report card.
+  a: A verse card names a surah and verse. A report card names a collection and a number.
+paper:
+  title: Without a screen
+  text: Fold a sheet into two halves. Label one half Qur'an and the other Reports. Under Qur'an write Surah 33, verse 21. Under Reports write Sahih al-Bukhari, number 6013.
