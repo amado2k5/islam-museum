@@ -1,0 +1,123 @@
+id: ar-g10.u7.l27
+unit: ar-g10.u7
+number: 27
+slug: thanks-and-a-respectful-close
+title: Thank and close
+question: "How do I close?"
+outcome:
+  id: ar-g10.u7.o27
+  can: close a formal letter with thanks and a respectful ending
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: closing, term: closing, plain: "the last lines of a letter, which thank the reader and take leave" }
+  - { id: possessive-pair, term: possessive pair, plain: "two nouns where the second tells whose or what kind, as in \"the door of the museum\"" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A letter that stops
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up letter from Sami asks for a museum visit and then simply stops after the question about the time. There is no thanks and no goodbye.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make the end of this letter more polite?
+        options:
+          - { id: thank, text: "Thank the reader, then take leave with respect.", correct: true, feedback: "Yes. Readers give time to a letter, and a close can thank them for it." }
+          - { id: repeat, text: "Ask the same question a second time.", feedback: "Repeating it can sound impatient. Think about what the reader has given you." }
+          - { id: stop, text: "Leave it as it is, because short is polite.", feedback: "Short can be good, but stopping at a question leaves no thanks and no leave-taking." }
+        unsure: "Think of how you end a talk with an adult who helped you."
+        hint: "Ask what the reader has given by reading."
+
+  - id: read
+    title: Two closing lines
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: closing
+      - type: gloss
+        term: possessive-pair
+      - type: words
+        title: Words for this lesson
+        entries: [l5, l6]
+      - type: text
+        text: |
+          The first closing line thanks: {w:l5} It means "And thank you very much for your time." The ending -kum in waqtikum, "your time", is the polite plural again.
+
+          The second takes leave: {w:l6} It means "Please accept my highest respect." Its first word is an imperative in form, used here as a courtesy. Treat the line as one set phrase.
+
+          Inside it you can spot endings you know. After the preposition bi- the word qabūli ends in -i. The words fāʾiqi and al-iḥtirāmi are genitive too, because each is the second noun of a possessive pair.
+
+          These are common modern formulas written from an AI's knowledge. No reference was opened for them and no Arabic teacher has checked them.
+      - type: text
+        text: |
+          Read the two lines in order. The thanks looks back at what the reader has given: time spent reading. The respectful line then ends the letter. Nothing new should be asked after it.
+      - type: example
+        title: A worked example
+        setup: "Sami has asked about the time. He now ends the letter."
+        moves:
+          - { label: Thank, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)." }
+          - { label: Take leave, text: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)." }
+          - { label: Sign, text: "He writes an invented first name under the closing." }
+      - type: more
+        title: Where the endings come from
+        text: "Thatcher's grammar of 1911 is the course's source for the -i after a preposition and in a possessive pair. It is not the source for the letter formulas."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: The order of the end
+    minutes: 4
+    blocks:
+      - type: order
+        id: end
+        evidence: guided
+        prompt: "Put the end of the letter in order: first the question about a time, then the thanks, and last the words of respect."
+        items:
+          - { id: respect, text: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)" }
+          - { id: time, text: "arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi (I hope you will tell me a suitable time)" }
+          - { id: thanks, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)" }
+        orders:
+          - [time, thanks, respect]
+        why: "The business ends first, then the thanks, then the leave-taking."
+        hint: "The line of respect is the very last thing the reader sees."
+
+  - id: repair
+    title: Not a chat
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Bye!" or "See you" would end a note to a friend. In this template a letter to a director ends with thanks and the respectful line. A possible mix-up is to move the respect line to the top; it is a closing, so keep it at the end.
+
+  - id: elsewhere
+    title: A second letter
+    minutes: 4
+    blocks:
+      - type: choice
+        id: last-lines
+        evidence: independent
+        prompt: "A made-up letter asks a director a question about an exhibition. Which lines should end it?"
+        options:
+          - { id: both, text: "The thanks, then the respectful line.", correct: true, feedback: "Yes. It thanks for the time and takes leave formally." }
+          - { id: swap, text: "The greeting, then the address line.", feedback: "Those open a letter. They do not close it." }
+          - { id: casual, text: "A cheerful goodbye as to a friend.", feedback: "The reader is a director the writer does not know, so keep the formal close." }
+        unsure: "Look at the two lines that end the worked example."
+        hint: "Ask what a letter does last."
+        retry:
+          prompt: "A made-up draft ends with the respect line, then the thanks. What should change?"
+          options:
+            - { id: order, text: "Put the thanks first and the respect line last.", correct: true, feedback: "Yes. The respectful line is the final leave-taking." }
+            - { id: drop, text: "Delete the thanks and keep one line.", feedback: "Thanks are part of a polite close." }
+            - { id: top, text: "Move the respect line up to the greeting.", feedback: "It is a closing line, not an opening one." }
+
+recall:
+  - { id: ar-g10.u7.l27.r1, q: "Which line thanks the reader, and what does it mean?", a: "wa-shukran jazīlan ʿalā waqtikum: And thank you very much for your time." }
+  - { id: ar-g10.u7.l27.r2, q: "Why does qabūli end in -i?", a: "It comes after the preposition bi-." }
+paper:
+  title: The end of a letter
+  text: "Write the two closing lines in Latin letters with their meanings. Circle each word that ends in -i and say, for each, whether it follows a preposition or is the second noun of a pair."

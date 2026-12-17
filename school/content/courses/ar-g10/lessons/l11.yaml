@@ -1,0 +1,138 @@
+id: ar-g10.u3.l11
+unit: ar-g10.u3
+number: 11
+slug: girls-and-women-allati
+title: The label writers
+question: "A group of girls or women?"
+outcome:
+  id: ar-g10.u3.o11
+  can: "choose the relative pronoun for a group of girls or women"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: feminine, term: feminine, plain: "the grammar group that nouns such as girl belong to" }
+  - { id: clause, term: relative clause, plain: "a small sentence inside a bigger one that picks out or describes a noun" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Who wrote the labels?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up museum club, the labels for the sand clock and the pen were written by a group of girls. A thank-you card should say which girls are meant: the girl students who wrote the labels.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which word do you expect for who, when it describes a group of girls?"
+        options:
+          - { id: women, text: "{w:allatina}: a group of women or girls", correct: true, feedback: "Yes. Arabic has a separate word for a group of women or girls." }
+          - { id: one, text: "{w:allati}: one feminine, or a plural of things", feedback: "This word serves one girl, or several things. A group of girls has its own word." }
+          - { id: group, text: "{w:alladhina}: men or a mixed group", feedback: "A group made up only of women or girls takes allātī." }
+        unsure: "Read the meaning next to each word and ask which one fits several girls."
+        hint: "Ask whether the group is people, things or women in particular."
+
+  - id: read
+    title: The word for women and girls
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: feminine
+      - type: gloss
+        term: clause
+      - type: words
+        title: Words for this lesson
+        entries: [allatina, allati, s9]
+      - type: text
+        text: |
+          For a group of women or girls, the relative pronoun is {w:allatina}. It is not the same as {w:allati}: allātī has a long ā in the middle, while allatī has a short a.
+
+          Here is the card: {w:s9} The noun is al-ṭālibātu, the girl students. The long ā of -āt- marks the sound feminine plural, so al-ṭālibātu and nashīṭātun differ from the singular al-ṭālibatu. The clause is katabna al-biṭāqāti, wrote the labels. The verb ending -na means a group of women, so the verb shows its subject. The labels, al-biṭāqāti, are the object: a feminine plural in the accusative, ending in -i. The last word, nashīṭātun, says the students are active.
+      - type: text
+        text: |
+          A verb can show who is meant through its ending. In this card the ending -na on katabna belongs to a group of women, while -ū, as in waṣalū, belongs to men or a mixed group.
+      - type: example
+        title: A worked example
+        setup: "Take the card {w:s9} and check each part."
+        moves:
+          - { label: The noun, text: "Al-ṭālibātu, the girl students: more than one, and feminine." }
+          - { label: The relative pronoun, text: "Allātī, the word for a group of women or girls." }
+          - { label: The clause, text: "Katabna al-biṭāqāti: wrote the labels." }
+          - { label: The news, text: "Nashīṭātun: are active." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 gives the relative pronouns, including the plural for women, in lesson 31. This course restates it in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which word, which noun?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: "Choose the most exact word for each description."
+        categories:
+          - { id: women, label: "allātī for a group of women or girls" }
+          - { id: onething, label: "allatī for one feminine or a plural of things" }
+          - { id: people, label: "alladhīna for men or a mixed group" }
+        items:
+          - { id: i1, text: "the girl students who wrote the labels", category: women, feedback: "A group made up of girls takes the word for women and girls." }
+          - { id: i2, text: "the one girl student who drew the map", category: onething, feedback: "One feminine noun takes allatī." }
+          - { id: i3, text: "the maps that the students drew", category: onething, feedback: "A plural of things also takes allatī, the word for one feminine." }
+          - { id: i4, text: "the visitors, men and women, who arrived in the morning", category: people, feedback: "A mixed group takes alladhīna." }
+        hint: "For each, ask: how many, and people or things?"
+      - type: order
+        id: card
+        evidence: guided
+        prompt: "Rebuild the card: the girl students who wrote the labels are active."
+        items:
+          - { id: a, text: "al-ṭālibātu (the girl students)" }
+          - { id: b, text: "allātī (who, women or girls)" }
+          - { id: c, text: "katabna al-biṭāqāti (wrote the labels)" }
+          - { id: d, text: "nashīṭātun (are active)" }
+        orders:
+          - [a, b, c, d]
+        why: "Noun, relative pronoun, clause, then what is said about the noun."
+        hint: "Ask what the card is about, then which ones."
+
+  - id: repair
+    title: One letter of difference
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The easy slip is to read allātī as allatī, the word for one feminine noun or a plural of things. Check the long ā in the middle, then ask what the noun is: one girl, several maps, or several girls? Only the last takes allātī.
+
+  - id: elsewhere
+    title: A new card
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A second card is planned for a group of girls who drew a map for the hall.
+      - type: choice
+        id: drew
+        evidence: independent
+        prompt: "Which relative pronoun belongs after the girls on this card?"
+        options:
+          - { id: women, text: "{w:allatina}: a group of women or girls", correct: true, feedback: "Yes. The noun is a group of girls." }
+          - { id: one, text: "{w:allati}: one feminine, or a plural of things", feedback: "The card is about several girls, who are people, not one girl or several things." }
+          - { id: male, text: "{w:alladhani}: two masculine", feedback: "That word is for two masculine nouns. The card is about girls." }
+        unsure: "Say who the noun is and how many there are."
+        hint: "Look at the noun before the clause and ask what it names."
+        retry:
+          prompt: "Now the card is about one girl who drew the map. Which word belongs after her?"
+          options:
+            - { id: one, text: "{w:allati}: one feminine, or a plural of things", correct: true, feedback: "Yes. One girl is one feminine noun." }
+            - { id: women, text: "{w:allatina}: a group of women or girls", feedback: "There is only one girl here." }
+            - { id: male, text: "{w:alladhi}: one masculine", feedback: "The noun is a girl, so it takes the feminine word." }
+
+recall:
+  - { id: ar-g10.u3.l11.r1, q: "Which relative pronoun goes with a group of women or girls?", a: "Allātī, with a long ā in the middle, unlike allatī for one feminine noun or a plural of things." }
+  - { id: ar-g10.u3.l11.r2, q: "What should you ask when you meet a feminine relative pronoun?", a: "What is the noun before it: one girl, several things or several girls?" }
+paper:
+  title: Sort on paper
+  text: "Write these on four slips: one girl, a group of girls, several maps, a group of women visitors. Put each slip under the relative pronoun that fits, then check against the word tables in this lesson."

@@ -1,0 +1,142 @@
+id: ar-g10.u3.l9
+unit: ar-g10.u3
+number: 9
+slug: two-visitors-dual
+title: Two at the map table
+question: "Two visitors: which word?"
+outcome:
+  id: ar-g10.u3.o9
+  can: "use alladhāni and the dual endings for two masculine people or things"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: dual, term: dual, plain: "the form for exactly two" }
+  - { id: relative, term: relative clause, plain: "a small sentence inside a bigger one that picks out or describes a noun" }
+  - { id: subject, term: nominative, plain: "the case of a subject and of what is said about it" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two names at one table
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At the made-up museum, two visitors have drawn a map of the hall together. Now a card needs one sentence to say which visitors are present: the two who drew the map. You met {w:alladhi} for one man or boy. Here there are two.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which of these do you expect the card to use for two male visitors who are its subject?"
+        options:
+          - { id: two, text: "{w:alladhani}", correct: true, feedback: "Yes. Arabic has its own word for two, and this is the one for two masculine in the nominative." }
+          - { id: one, text: "{w:alladhi}", feedback: "That word is for one masculine noun. Count the visitors again." }
+          - { id: many, text: "{w:alladhina}", feedback: "That word is for a group of men or a mixed group. Arabic keeps a separate form for exactly two." }
+        unsure: "Count the people the card is about, then ask whether Arabic has a form for that number."
+        hint: "Ask how many people the clause describes."
+
+  - id: read
+    title: The form for two
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: dual
+      - type: gloss
+        term: relative
+      - type: gloss
+        term: subject
+      - type: words
+        title: Words for this lesson
+        entries: [alladhani, alladhayni, allatani, allatayni, s7, s24, s25]
+      - type: figure
+        asset: ar-g10-u3-number-board
+      - type: text
+        text: |
+          Arabic has a special form for two, called the *dual*. A dual noun ends in *-āni* in the *nominative* case, and in *-ayni* in the accusative and genitive, the other two cases.
+
+          The relative pronoun changes too. Two masculine take alladhāni (nominative) or alladhayni (accusative, genitive). Two feminine take allatāni or allatayni. This lesson practises alladhāni.
+
+          Look at the card: {w:s7} First comes al-zāʾirāni, the two visitors. Then alladhāni. Then the clause: rasamā al-kharīṭata, drew the map. The verb ends in -ā, an attached subject ending meaning the two of them, so no extra pronoun is needed. The last word, ḥāḍirāni, says they are present.
+      - type: example
+        title: A worked example
+        setup: "Take the card {w:s7} Find the two-people pattern."
+        moves:
+          - { label: Find the noun, text: "Al-zāʾirāni means the two visitors. It ends in -āni, so it is dual, nominative." }
+          - { label: Find the relative pronoun, text: "Alladhāni means who, for two masculine in the nominative." }
+          - { label: Find what is said, text: "Ḥāḍirāni (present) also ends in -āni, because it speaks of the same two." }
+      - type: more
+        title: Where this comes from
+        text: "An old English grammar of Arabic, by G. W. Thatcher (1911), sets out the relative pronouns in its lesson 31 and the case endings in lessons 6 and 7. This course restates the point in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put the pieces back
+    minutes: 5
+    blocks:
+      - type: order
+        id: rebuild
+        evidence: guided
+        prompt: "Rebuild the card that means: the two visitors who drew the map are present."
+        items:
+          - { id: a, text: "al-zāʾirāni (the two visitors)" }
+          - { id: b, text: "alladhāni (who, two)" }
+          - { id: c, text: "rasamā al-kharīṭata (drew the map)" }
+          - { id: d, text: "ḥāḍirāni (are present)" }
+        orders:
+          - [a, b, c, d]
+        why: "The noun comes first, then the relative pronoun, then the clause about that noun, then what the whole sentence says about them."
+        hint: "Ask what the sentence is about before you ask which ones."
+      - type: sort
+        id: endings
+        evidence: guided
+        prompt: "Sort these words from the lesson by their dual ending."
+        categories:
+          - { id: subj, label: "-āni: nominative" }
+          - { id: other, label: "-ayni: accusative or genitive" }
+        items:
+          - { id: i1, text: "al-zāʾirāni (the two visitors)", category: subj, feedback: "It ends in -āni and it is what the sentence is about." }
+          - { id: i2, text: "kitābāni (two books, in: these are two useful books)", category: subj, feedback: "It tells what these are, so it takes the nominative." }
+          - { id: i3, text: "kitābayni (two books, in: I read two books)", category: other, feedback: "The books receive the reading, so the word ends in -ayni." }
+          - { id: i4, text: "ḥāḍirāni (present, of two)", category: subj, feedback: "It says something about the two visitors and ends in -āni." }
+        hint: "Look at the last letters of each word, then ask what role it has."
+
+  - id: repair
+    title: Count before you choose
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to use the one-person word for two. English uses "who" for any number, so it gives no warning. In Arabic, count first. One man: {w:alladhi}. Two men: {w:alladhani}. A group of men or a mixed group: {w:alladhina}.
+
+          A second slip is to change the noun and forget the relative pronoun, or the other way round. Both show the number, and so do the words that describe the two. Check all of them.
+
+  - id: elsewhere
+    title: A new card
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Another made-up card is being planned. It will speak about two teachers, both men, who made the labels. The planner has written the English and now needs the Arabic word for "who".
+      - type: choice
+        id: teachers
+        evidence: independent
+        prompt: "Which word should the planner use for these two male teachers, as the subject of the sentence?"
+        options:
+          - { id: two, text: "{w:alladhani}", correct: true, feedback: "Yes. Two masculine, in the nominative." }
+          - { id: group, text: "{w:alladhina}", feedback: "This is for a group of men or a mixed group. The dual has its own word." }
+          - { id: one, text: "{w:alladhi}", feedback: "This is for one. The teachers are two." }
+        unsure: "Count the teachers, then look at the three words and their meanings."
+        hint: "Ask how many, and what role the two have in the sentence."
+        retry:
+          prompt: "A new card means: I read two books. The word for two books is kitābayni, not kitābāni. Which reason fits?"
+          options:
+            - { id: recv, text: "The books receive the reading, so the dual takes its -ayni form.", correct: true, feedback: "Yes. The ending -ayni is used for the accusative and genitive." }
+            - { id: many, text: "There are many books, so the word takes a group ending.", feedback: "The card says two. The dual ending changes with the case, not with the size of a group." }
+            - { id: rel, text: "There is no relative pronoun, so the noun takes the -ayni ending.", feedback: "The ending does not depend on a relative pronoun. It depends on the case of the noun in the sentence." }
+
+recall:
+  - { id: ar-g10.u3.l9.r1, q: "Which relative pronoun goes with two masculine people in the nominative?", a: "Alladhāni." }
+  - { id: ar-g10.u3.l9.r2, q: "Which two endings does a dual noun take?", a: "-āni in the nominative, and -ayni in the accusative and genitive." }
+paper:
+  title: One, two, many
+  text: "Draw three columns: one, two, a group of men or a mixed group. Write the relative pronoun for each, with its meaning, from the word tables. Then copy the two-visitors sentence in Latin letters under the second column and underline the three words ending in -āni: al-zāʾirāni, alladhāni and ḥāḍirāni."

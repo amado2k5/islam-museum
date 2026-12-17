@@ -35,7 +35,9 @@ export const emblem = (size = 36) => `<svg class="emblem" viewBox="0 0 48 48" wi
 
 /**
  * @param {object} ctx  build context: U, A, text, site, target, assets, edition, url()
- * @param {object} p    { path, title, desc, main, crumbs, section, kind, lessonBar, index, jsonld, head }
+ * @param {object} p    { path, title, desc, main, crumbs, section, kind, lessonBar, index, jsonld, head, band }
+ *                      band: "1-2" or "3-5" on a page a child of Grades 1 to 5 works on; the build then sends it
+ *                      the young learners' stylesheet (src/styles/young.css). Other pages carry no such attribute.
  */
 export function shell(ctx, p) {
   const { U, A } = ctx;
@@ -52,7 +54,7 @@ export function shell(ctx, p) {
   const langs = Object.entries(LOCALE_NAMES).filter(([code]) => ctx.locales.includes(code)).map(([code, name]) => `<li><a href="?ui=${code}" lang="${code}" data-ui-choice="${code}" rel="nofollow">${esc(name)}</a></li>`).join("");
 
   return `<!doctype html>
-<html lang="en" dir="ltr" data-kind="${p.kind ?? "page"}" data-target="${ctx.target}">
+<html lang="en" dir="ltr" data-kind="${p.kind ?? "page"}" data-target="${ctx.target}"${p.band ? ` data-band="${p.band}"` : ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

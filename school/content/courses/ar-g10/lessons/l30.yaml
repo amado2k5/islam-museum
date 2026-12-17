@@ -1,0 +1,122 @@
+id: ar-g10.u8.l30
+unit: ar-g10.u8
+number: 30
+slug: matching-arabic-and-english-labels
+title: Two languages, one meaning
+question: "How do the two languages match?"
+outcome:
+  id: ar-g10.u8.o30
+  can: check that the Arabic and English of a label say the same thing
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: bilingual, term: bilingual, plain: "written in two languages" }
+  - { id: word-by-word, term: word-by-word translation, plain: "turning each word into one English word in the same order" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two readers, one card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A visitor reads the Arabic side of a card and her cousin reads the English side. Later they compare. If the two sides say different things, one of them has been misled.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What must the two sides of a bilingual label share?
+        options:
+          - { id: meaning, text: "The same facts and the same meaning.", correct: true, feedback: "Yes. Each reader should learn the same things." }
+          - { id: count, text: "The same number of words.", feedback: "Languages often need different numbers of words for one meaning." }
+          - { id: order, text: "The same order of words.", feedback: "Each language has its own order. Order need not match." }
+        unsure: "Ask what the two cousins should both know after reading."
+        hint: "Ask what a reader takes away from the card."
+
+  - id: read
+    title: Meaning first
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: bilingual
+      - type: gloss
+        term: word-by-word
+      - type: words
+        title: Words for this lesson
+        entries: [s1, s5, misbah, kitab]
+      - type: text
+        text: |
+          Take the lamp card: {w:s1} It means "This is the lamp that lights the hall." The relative clause says which lamp. The English keeps that: "that lights the hall".
+
+          Take the book card: {w:s5} It means "This is the book that I read yesterday." The Arabic verb qaraʾtuhu carries a pointing pronoun, -hu, back to the book. English does not say "it" there. A card that read "the book that I read it yesterday" would copy the Arabic shape and sound wrong.
+
+          To check a pair, read the Arabic meaning, then the English, and ask of each fact: is it on both sides? Is anything added or lost?
+      - type: text
+        text: |
+          The two languages do not build sentences alike. Arabic may join a pointing pronoun to the verb, while English leaves it out. A reader of either side should still come away knowing the same things about the same object.
+      - type: example
+        title: A worked example
+        setup: "A draft English side for the lamp card says \"This is the old lamp that lights the hall.\""
+        moves:
+          - { label: List the Arabic facts, text: "It is a lamp, and it lights the hall." }
+          - { label: Compare, text: "The English adds \"old\", which the Arabic sentence does not say." }
+          - { label: Fix, text: "Drop \"old\": \"This is the lamp that lights the hall.\"" }
+      - type: more
+        title: The pointing pronoun
+        text: "Thatcher's grammar of 1911 is the course's source for the relative clause and the pronoun inside it that points back to the noun."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Match or not
+    minutes: 4
+    blocks:
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: "The Arabic is {w:s5}, \"This is the book that I read yesterday.\" Sort each English side."
+        categories:
+          - { id: match, label: Keeps the meaning }
+          - { id: change, label: Changes the meaning }
+        items:
+          - { id: a, text: "This is the book that I read yesterday.", category: match, feedback: "Every fact is there and nothing is added." }
+          - { id: b, text: "This is the book I read yesterday.", category: match, feedback: "English may drop \"that\" here and keep the same facts." }
+          - { id: c, text: "This is a book that I will read.", category: change, feedback: "\"A\" and \"will read\" change what is said: the book is definite and the reading was yesterday." }
+          - { id: d, text: "This is the new book that I read yesterday.", category: change, feedback: "\"New\" is added. The Arabic does not say it." }
+        hint: "Compare each fact: which book, who read it, when."
+
+  - id: repair
+    title: Not word by word
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Turning each Arabic word into an English one, in the same order, gives stiff or wrong English. Start from the meaning of the whole sentence. Then go back and check that nothing has slipped in or dropped out.
+
+  - id: elsewhere
+    title: The key card
+    minutes: 4
+    blocks:
+      - type: choice
+        id: box
+        evidence: independent
+        prompt: "The Arabic is {w:s3} (The box in which the keys are is old.). Which English side keeps the meaning in natural English?"
+        options:
+          - { id: natural, text: "The box that holds the keys is old.", correct: true, feedback: "Yes. It names the same box, the same keys and the same fact, in natural English." }
+          - { id: literal, text: "The box which in it the keys old.", feedback: "That copies the Arabic word order and is not English." }
+          - { id: changed, text: "The old keys are in a new box.", feedback: "The age moved to the keys, and \"new\" was added." }
+        unsure: "Say the Arabic meaning in your own words first."
+        hint: "Ask which thing is old."
+        retry:
+          prompt: "The Arabic is {w:s14} (The lamp is old.). Which English side keeps the meaning?"
+          options:
+            - { id: same, text: "The lamp is old.", correct: true, feedback: "Yes. It says the same thing about the same lamp." }
+            - { id: any, text: "A lamp was old.", feedback: "The article and the time have both changed." }
+            - { id: add, text: "The old lamp is bright.", feedback: "Brightness is not said in the Arabic." }
+
+recall:
+  - { id: ar-g10.u8.l30.r1, q: "What is the risk of word-by-word translation?", a: "It can give stiff or wrong English, or change the meaning." }
+  - { id: ar-g10.u8.l30.r2, q: "In \"the book that I read\", what does -hu in qaraʾtuhu do in Arabic?", a: "It points back to the book. English does not add \"it\" there." }
+paper:
+  title: A two-column check
+  text: "Draw two columns. Put the facts in the Arabic meaning of the lamp card on the left, and the facts in your own English on the right. Tick each fact that appears on both sides."

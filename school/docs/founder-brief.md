@@ -143,6 +143,10 @@ draft museum records and no historian has checked them.
 
 Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
+Arabic 10 (`ar-g10`, "Who, which and how a word ends") is released the same way. What a teacher of Arabic should look
+at first: the grammar statements, every vowel mark, the transliteration and the letter formulas, which were checked
+against no reference.
+
 Qur'an 10 (`qr-g10`, "Read the questions of surah al-Kahf") is released the same way. It compares al-Tabari and Ibn
 Kathir on four verses. What a scholar should look at first: those restatements and page references, the Arabic glosses
 of single words, and the reading of which questions are rhetorical.

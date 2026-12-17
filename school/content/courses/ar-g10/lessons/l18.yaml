@@ -1,0 +1,124 @@
+id: ar-g10.u5.l18
+unit: ar-g10.u5
+number: 18
+slug: the-door-of-the-museum
+title: The door of the museum
+question: What is an idafa?
+outcome:
+  id: ar-g10.u5.o2
+  can: build a two-noun phrase of possession with the right endings and no extra the
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: idafa, term: idafa, plain: "a construct: two nouns side by side, the second showing whose or of what the first is" }
+  - { id: first-noun, term: first noun, plain: "the first of the pair; it has no al- and no tanwīn" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two signs
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Layla is making a sign for the invented museum. In English she wants: the door of the museum. She knows {w:bab} (a door) and {w:mathaf} (a museum). Her friend says she should put al- in front of both, because the English phrase uses the word the twice.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The course sentence is {w:s17} (The door of the museum is open.) Which word has no al-?"
+        options:
+          - { id: door, text: "bābu, the door", correct: true, feedback: "Yes. The first noun of the pair has no al- in front." }
+          - { id: mus, text: "al-matḥafi, the museum", feedback: "This word has al- in front of it." }
+          - { id: both, text: "Both of them have it.", feedback: "Look closely at the start of each word." }
+        unsure: "Look at the first letters of each word in Latin script."
+        hint: "Look at how each noun begins."
+
+  - id: read
+    title: Two nouns together
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: idafa
+      - type: gloss
+        term: first-noun
+      - type: words
+        title: Words for this lesson
+        entries: [bab, mathaf, maftuh, s17, s29, s30]
+      - type: text
+        text: |
+          An idafa puts two nouns side by side, with no word for of. The second noun shows whose or of what, and it is in the genitive.
+
+          The first noun has no al- and no tanwīn, an n sound written with a doubled vowel mark, not the letter nūn. In a dual or a sound masculine plural it drops the final n instead, as in {w:s30}. The case of the first noun is set by its own job: here the pair is the subject, so bābu is nominative.
+
+          Definiteness passes back from the last noun. {w:s17} begins with the door of the museum, definite although bābu has no al-. In {w:s29} the last noun is indefinite, so the whole phrase is indefinite: a door of a museum.
+
+      - type: example
+        title: A worked example
+        setup: "Read {w:s17} It means: the door of the museum is open."
+        moves:
+          - { label: First noun, text: "bābu: no al-, no tanwīn, and -u because it is the subject." }
+          - { label: Second noun, text: "al-matḥafi: genitive, -i." }
+          - { label: The rest, text: "maftūḥun is the predicate, what is said about the door, nominative." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher describes how two nouns are joined in this way and which ending each takes. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          An idafa can stand wherever a single noun stands: as the subject, as here, or after a preposition. Only the first noun changes its case with the job. The second noun stays genitive, because it is the second noun of the pair.
+
+  - id: try
+    title: Build the sentence
+    minutes: 5
+    blocks:
+      - type: order
+        id: door-order
+        evidence: guided
+        prompt: "Build the sentence: the door of the museum is open. Use the clues: the possessive pair comes first, and the word for open comes last."
+        items:
+          - { id: open, text: "maftūḥun (open)" }
+          - { id: door, text: "bābu (door)" }
+          - { id: museum, text: "al-matḥafi (of the museum)" }
+        orders:
+          - [door, museum, open]
+        why: "The first noun of the pair comes before the second, and the predicate follows."
+        hint: "Ask which noun owns which."
+
+  - id: repair
+    title: One the is enough
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is al-bābu al-matḥafi, with al- on the first noun. In an idafa the first noun never takes it. Drop al- from the first noun and keep the second as it is.
+
+          A second slip is to give the second noun -u because it looks like a name. It is the second noun of a pair, so it takes the genitive.
+
+  - id: elsewhere
+    title: A new label
+    minutes: 4
+    blocks:
+      - type: choice
+        id: key-box
+        evidence: independent
+        prompt: "Which phrase means the key of the box?"
+        options:
+          - { id: right, text: "miftāḥu al-ṣundūqi", correct: true, feedback: "Yes. The first noun has no al- or tanwīn, and the second takes -i." }
+          - { id: the, text: "al-miftāḥu al-ṣundūqi", feedback: "The first noun of a pair does not take al-." }
+          - { id: nun, text: "miftāḥun al-ṣundūqi", feedback: "The first noun of a pair has no tanwīn." }
+        unsure: "Think about what the first noun loses."
+        hint: "Check the start and the end of the first noun."
+        retry:
+          prompt: "Which phrase means the door of the hall?"
+          options:
+            - { id: right, text: "bābu al-qāʿati", correct: true, feedback: "Yes. bābu has no al-, and al-qāʿati takes -i." }
+            - { id: nom, text: "bābu al-qāʿatu", feedback: "The second noun takes the genitive, not -u." }
+            - { id: the, text: "al-bābu al-qāʿati", feedback: "Drop al- from the first noun." }
+
+recall:
+  - { id: ar-g10.u5.l18.r1, q: "What does the first noun of an idafa lose?", a: "The al- in front and the tanwīn at the end; a dual or sound masculine plural drops its final n." }
+  - { id: ar-g10.u5.l18.r2, q: "Which form does the second noun take?", a: "The genitive: -i or -in." }
+paper:
+  title: Cut and check
+  text: "Write the two nouns of the door of the museum on two slips. Put them side by side. Cross out any al- or tanwīn on the first slip and circle the ending on the second."
