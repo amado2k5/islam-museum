@@ -1,0 +1,139 @@
+id: qr-g09.u4.l15
+unit: qr-g09.u4
+number: 15
+slug: many-lords-or-one
+title: Many lords or One?
+question: What question does he put to them about worship?
+outcome:
+  id: qr-g09.u4.o15
+  can: follow the argument of verses 39 and 40 from the question to its conclusion
+minutes: 20
+terms:
+  - { id: worship, term: worship, plain: "giving to God the devotion that is due to God" }
+  - { id: sanction, term: sanction, plain: "permission or proof given by an authority" }
+sources: ["q:12:39", "q:12:40", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A question back
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The two young men asked the Prophet Yusuf about their dreams. Before answering, he puts a question to them.
+
+          A question like this invites the listener to think before being told anything.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A first guess, to check against the verse. What do you expect a question about worship, put by the Prophet Yusuf, to compare?
+        options:
+          - { id: one, text: "Many different lords, or Allah, the One.", correct: true, feedback: "A sound first guess. Check it against the two sides in verse 39." }
+          - { id: dreams, text: "Which of the two dreams is better for the man who saw it.", feedback: "His question is about worship, not the dreams. Read verse 39." }
+          - { id: prison, text: "Life in prison, or life outside it.", feedback: "That could be on their minds, but think about what worship is directed to. Read verse 39." }
+        unsure: "Think about what worship is given to."
+        hint: "Ask what a question about worship would be about."
+
+  - id: read
+    title: Verses 39 and 40
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: worship
+      - type: gloss
+        term: sanction
+      - type: source
+        ref: "q:12:39"
+        teach_heading: The question
+        teach: |
+          He calls them *ya sahibayi*, his fellow-prisoners. Then he asks whether many different lords are better, or Allah, the One, the Almighty. Pickthall writes "divers lords", which means many different ones. The question puts two sides next to each other and leaves the listener to weigh them. No answer from the two men is reported.
+      - type: words
+        title: A word of verse 39
+        entries: [ya-sahibayi]
+      - type: source
+        ref: "q:12:40"
+        teach_heading: What follows
+        teach: |
+          In our words: what they worship besides Him are only names that they and their fathers have given. Allah sent down no proof for them. Decision belongs to Allah alone. He has commanded that none be worshipped but Him. This is the right religion, but most people do not know.
+      - type: text
+        text: |
+          Ibn Kathir explains that such names were made up and passed from one generation to the next without any proof.
+
+          The argument moves in steps. It begins with a question. Then it says what the other objects of worship are: names. Then it says what is missing: any sanction from Allah. Then it says who decides, and what He commanded. It ends by calling this the right religion.
+      - type: example
+        title: A worked example
+        setup: "Follow one step of the argument: why does a name not settle the matter?"
+        moves:
+          - { label: Claim, text: "Verse 40 says these are names \"ye have named, ye and your fathers\"." }
+          - { label: Gap, text: "It then says Allah revealed no sanction for them." }
+          - { label: Point, text: "So giving something a name, even long ago, does not make it worthy of worship." }
+
+  - id: try
+    title: Find the parts
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:12:40"
+        marks:
+          - { words: [16, 17, 18, 19], label: "Decision rests with Allah only." }
+          - { words: [20, 21, 22, 23, 24], label: "He commanded that you worship none but Him." }
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Does each line belong to the question in verse 39 or to what follows in verse 40?
+        categories:
+          - { id: ask, label: "Verse 39: the question" }
+          - { id: after, label: "Verse 40: what follows" }
+        items:
+          - { id: better, text: "Are many different lords better, or the One?", category: ask, feedback: "This is the question itself." }
+          - { id: names, text: "The things worshipped besides Him are only names.", category: after, feedback: "This is said after the question." }
+          - { id: proof, text: "Allah sent no proof for those names.", category: after, feedback: "This gives the reason against them." }
+          - { id: command, text: "Worship none but Him.", category: after, feedback: "This is the command reported in verse 40." }
+        hint: "Ask which lines ask something and which tell something."
+
+  - id: repair
+    title: A question is not a shout
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some readers skip the question and keep only the conclusion. Keep both. The speaker asks first, then gives reasons. Calling them fellow-prisoners, he speaks to people who share his place. The verses do not tell how the men replied or what they felt, so leave that blank.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented speaker says: \"Our family has always used this title, so it must be true.\" Using verse 40's argument, what would you ask?"
+        options:
+          - { id: proof, text: "What proof is there, apart from the name being passed down?", correct: true, feedback: "Yes. The verse sets a handed-down name against the lack of sanction." }
+          - { id: age, text: "How many generations have used it?", feedback: "Verse 40 speaks of names from their fathers, and still says there is no sanction. Age is not the test." }
+          - { id: popular, text: "How many people still use this title today?", feedback: "The verse says most men know not, so numbers do not settle it." }
+        unsure: "What was missing from the names in verse 40?"
+        hint: "Ask what the verse says Allah did not reveal."
+        retry:
+          prompt: "Another: an invented club says a rule is right because its founders named it so. What is the closest question?"
+          options:
+            - { id: proof, text: "What authority supports it besides the naming?", correct: true, feedback: "Yes. A name by itself is not proof." }
+            - { id: fame, text: "Is the founder well known?", feedback: "Fame is not the sanction the verse speaks of." }
+            - { id: sound, text: "Does the name sound respectful?", feedback: "How a name sounds does not show there is authority behind it." }
+
+explore:
+  - title: A commentary note
+    text: |
+      Ibn Kathir explains "the right religion" as the oneness of God, with every act of worship directed to Him alone in sincerity. Read verse 40 again and keep apart what the verse says from how the commentary explains it.
+    source: "w:tafsir-ibn-kathir-abridged"
+
+recall:
+  - { id: qr-g09.u4.l15.r1, q: "What question does the Prophet Yusuf ask in verse 39?", a: "Whether many different lords are better, or Allah, the One, the Almighty." }
+  - { id: qr-g09.u4.l15.r2, q: "What does verse 40 say about the names they worship?", a: "They are names they and their fathers gave, and Allah revealed no sanction for them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a chain of four boxes. Write in them, in your own words and in order: the question, what the names are, who decides, and whom to worship. Put 12:39 or 12:40 under each box.
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

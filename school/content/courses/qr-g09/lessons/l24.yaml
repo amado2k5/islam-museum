@@ -1,0 +1,132 @@
+id: qr-g09.u6.l24
+unit: qr-g09.u6
+number: 24
+slug: the-cup-in-the-bag
+title: The cup in the bag
+question: How does the younger brother come to stay?
+outcome:
+  id: qr-g09.u6.o24
+  can: retell the cup episode in order and say what the eldest brother decides and says
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: penalty, term: penalty, plain: "what happens to someone who is found to have done wrong" }
+  - { id: confer, term: confer, plain: "to talk together, often apart from others" }
+sources: ["q:12:69-72", "q:12:73-76", "q:12:77-79", "q:12:80-82", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A hidden cup
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The brothers are in Egypt again, and this time the younger brother is with them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The father asked for a promise to bring the boy back. First guess, to check as you read: what might test it?"
+        options:
+          - { id: cup, text: "Something that keeps the boy back in Egypt.", correct: true, feedback: "A first guess to check. Watch for a saddlebag and a search." }
+          - { id: road, text: "A robbery on the road home.", feedback: "A fair idea for a journey. Read verse 70 to find where the trouble starts." }
+          - { id: food, text: "A refusal to give them any food.", feedback: "He warned of that earlier. This time verse 70 says he provides them." }
+        unsure: "Guess, then watch the saddlebags."
+        hint: "Think about what the brothers carry."
+
+  - id: read
+    title: The episode in four parts
+    minutes: 10
+    blocks:
+      - type: gloss
+        term: penalty
+      - type: gloss
+        term: confer
+      - type: text
+        text: |
+          Take this episode in four parts. In each, ask what happens and who knows why.
+      - type: source
+        ref: "q:12:69-72"
+        teach: |
+          Yusuf tells his brother who he is and not to grieve. He puts the cup in that brother's saddlebag. A crier calls them thieves, and they are told the king's cup is lost.
+      - type: source
+        ref: "q:12:73-76"
+        teach: |
+          They swear they are not thieves. Asked the penalty, they say the one in whose bag it is found is the penalty. The cup is taken from the brother's bag. The verse then explains: "Thus did We contrive for Joseph." He could not have taken his brother under the king's law unless Allah willed. The Qur'an says this, not the brothers.
+      - type: source
+        ref: "q:12:77-79"
+        teach: |
+          They say a brother of his stole before; he keeps his answer to himself. They ask him to take one of them instead. He refuses.
+      - type: source
+        ref: "q:12:80-82"
+        teach: |
+          They confer apart. The eldest recalls their father's undertaking and will not leave until his father allows it or Allah judges for him.
+      - type: text
+        text: |
+          At the end, the eldest tells the others to go back and report to their father that his son has stolen. They are to say they testify only to what they know and could not guard against the unseen. Their message also invites their father to ask the town where they were and the caravan they travelled with, and says that they speak the truth.
+      - type: text
+        text: |
+          "Thy son hath stolen" is the brothers' account. The reader knows from verse 70 that Yusuf put the cup in the bag. A thing found in a bag does not by itself show who put it there.
+      - type: example
+        title: A worked example
+        setup: "Question: why did the eldest stay? Answer only from verse 80."
+        moves:
+          - { label: Reminder, text: "He speaks of their father's undertaking and of how they failed with Yusuf before." }
+          - { label: Decision, text: "So he will not go until his father gives leave or Allah judges for him." }
+      - type: more
+        title: A commentary point
+        source: w:tafsir-ibn-kathir-abridged
+        text: |
+          The abridged English Ibn Kathir says that keeping the one found with the cup, as a captive, was not the law of the king of Egypt, and that the brothers agreed to it beforehand. Verse 76 says Allah planned this for Yusuf. The commentary also explains that Yusuf had told this brother privately who he was (12:69) and planned with him to keep him in Egypt. It calls the plan of verse 76 a good one, which Allah likes, because it used wisdom to bring benefit.
+
+  - id: try
+    title: Order the episode
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-cup
+        evidence: guided
+        prompt: Put the events in order.
+        items:
+          - { id: tell, text: Yusuf tells his brother who he is. }
+          - { id: put, text: The cup is put in the brother's saddlebag. }
+          - { id: cry, text: A crier calls to the camel riders. }
+          - { id: find, text: The cup is brought out of the brother's bag. }
+          - { id: stay, text: The eldest says he will not leave the land. }
+        orders: [[tell, put, cry, find, stay]]
+        why: "He speaks to his brother, the cup is placed, the call follows, the search finds it, and afterwards the brothers confer."
+        hint: "Start with what happens in private."
+      - type: safety
+        title: If you are accused or frightened
+        text: |
+          This story includes an accusation of theft and a brother kept from going home. If someone accuses you of something you did not do, or you are told to keep a secret that frightens you, tell a trusted adult. If that person cannot help or does not take you seriously, tell another. You do not need proof first. If someone is in immediate danger, call your local emergency number. This lesson gives no method to copy.
+
+  - id: apply
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented report says, \"Nadia's key was found in Sami's coat.\" Sami's friend saw nothing else. What may the friend truthfully report?"
+        options:
+          - { id: a, text: "The key was found in the coat; I saw nothing more.", correct: true, feedback: "Yes. You report what was seen and stop. It does not show who put the key there." }
+          - { id: b, text: "Sami must have taken the key, since it was found inside his own coat.", feedback: "Finding it does not show who put it there." }
+          - { id: c, text: "Sami did not take it, and someone else did.", feedback: "Nothing seen shows that either." }
+        unsure: "What did the friend actually see?"
+        hint: "Separate what was seen from what was guessed."
+        retry:
+          prompt: "Another: a friend heard only that a purse is missing. Which report fits?"
+          options:
+            - { id: a, text: "I heard a purse is missing; I know nothing more.", correct: true, feedback: "Yes. You say what you heard and stop." }
+            - { id: b, text: "Someone who was in the room must have stolen the purse and hidden it.", feedback: "A missing purse does not show a theft." }
+            - { id: c, text: "The purse was simply dropped outside.", feedback: "That is a guess, not something heard." }
+
+recall:
+  - { id: qr-g09.u6.l24.r1, q: "What is put in the younger brother's saddlebag?", a: "The drinking cup, which the verses also call the king's cup." }
+  - { id: qr-g09.u6.l24.r2, q: "What does the eldest brother decide?", a: "He will not leave the land until his father gives leave or Allah judges for him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four boxes for verses 69-72, 73-76, 77-79 and 80-82. In each write one sentence that restates what happens. Mark your sentences as your own restatement.

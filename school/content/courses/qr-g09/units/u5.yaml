@@ -1,0 +1,227 @@
+id: qr-g09.u5
+number: 5
+slug: unit-5
+title: The king's dream
+question: How does knowledge meet responsibility?
+intro: |
+  A king has a dream that the people around him cannot explain. A man remembers the Prophet Yusuf in prison, and Yusuf gives an explanation and a plan. You follow the dream, the remembering, the plan and Yusuf's request to look after the food stores.
+lessons: [qr-g09.u5.l17, qr-g09.u5.l18, qr-g09.u5.l19, qr-g09.u5.l20]
+likely_error: "Adding numbers the verses do not give."
+repair: "Copy only the numbers in the verses: seven, seven, and one year after. Mark any figure you invent as your own example."
+summary_points:
+  - "The king saw seven lean cows eating seven fat ones, and green and dry ears; those he asked said they did not know the interpretation."
+  - "The released man remembered after a long time and asked to be sent, then asked Yusuf to explain the dream."
+  - "Yusuf's answer gives seven years of sowing and storing, seven hard years, and then a year of plentiful crops."
+  - "Yusuf asked to be set over the storehouses and named two qualities: guarding and knowing."
+key_visual: qr-g09-u5-store-plan
+handout:
+  title: From dream to plan
+  task: |
+    Make a table with four rows: verse 43, verse 46, verses 47 to 49, verse 55. For each write what is said and who says it. In a last row, write one thing the verses do not tell you, such as how much grain was stored.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g09.u5.inv
+  title: A store plan with references
+  minutes: 30
+  brief: "Make a store plan for seven plenty years and seven hard years from verses 47 to 49, with a verse number beside each step. Work alone, on paper. Any figures you add are your own example, and you mark them as such. Nothing is collected or marked."
+  steps:
+    - id: read
+      title: Read the three verses
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:12:47-49"
+          teach: |
+            Yusuf speaks of seven years of sowing, with the harvest left in the ear except a little to eat; then seven hard years that use up what was prepared except a little stored; then a year of plentiful crops and pressing.
+        - type: inspect
+          id: parts
+          prompt: Open each card and copy it under its verse number.
+          clues:
+            - { id: first, label: "Verse 47", reveal: "Seven years of sowing as usual. Keep the harvest in the ear, except a little to eat." }
+            - { id: second, label: "Verse 48", reveal: "Seven hard years use up what was prepared, except a little of what was stored." }
+            - { id: third, label: "Verse 49", reveal: "After that, a year of plentiful crops and pressing." }
+    - id: order
+      title: Set the steps in order
+      minutes: 7
+      blocks:
+        - type: order
+          id: plan
+          evidence: guided
+          prompt: Order the steps of the plan.
+          items:
+            - { id: sow, text: "Sow and reap (verse 47)." }
+            - { id: store, text: "Leave the harvest in the ear (verse 47)." }
+            - { id: use, text: "Use the stored food in the hard years (verse 48)." }
+            - { id: after, text: "A year of plentiful crops (verse 49)." }
+          orders: [[sow, store, use, after]]
+          why: "The verses move from the seven years of sowing to the seven hard years and then to the year after."
+          hint: "Follow the verse numbers."
+    - id: draw
+      title: Draw your plan
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: chart
+          prompt: "Draw your plan as a line of boxes with verse numbers. If you give a number of sacks or jars, write \"my example\" beside it. Then write two sentences on what the plan asks people to do and what the verses leave unsaid."
+          model: |
+            Verse 47: seven years, sow, keep most of the harvest in the ear, eat a little. Verse 48: seven hard years, use what was stored, with a little left. Verse 49: a year of good crops and pressing. My example: ten sacks stored each year. The verses give no number of sacks, and they do not say how the food was shared out.
+          criteria:
+            - "Each step has its verse number."
+            - "Any invented figure is marked as my own example."
+            - "It names something the verses leave unsaid."
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate's plan says, \"Store one fifth each year (verse 47).\" What do you say?"
+          options:
+            - { id: mine, text: "Verse 47 gives no fraction and keeps most of the harvest, so one fifth does not fit.", correct: true, feedback: "Yes. All but a little that is eaten stays in the ear. Drop the fifth, or label your own figure that keeps most." }
+            - { id: right, text: "It is fine, since a fifth is a sensible amount to set aside, so verse 47 can be taken to mean it.", feedback: "A sensible figure may still not be in the verse, and verse 47 keeps far more than that." }
+            - { id: remove, text: "Numbers may never appear in a plan, so the line must go.", feedback: "An example figure is allowed if you say it is yours and it keeps most of the harvest, as verse 47 asks." }
+          unsure: "Does verse 47 contain that figure?"
+          hint: "Ask how much verse 47 keeps and how much it leaves to eat."
+          retry:
+            prompt: "Another plan says, \"Seven good years after the drought (verse 49).\" What do you say?"
+            options:
+              - { id: year, text: "Verse 49 speaks of a year, so seven is an addition.", correct: true, feedback: "Yes. Copy the number the verse gives." }
+              - { id: same, text: "It fits, because the earlier stages were both seven years.", feedback: "A pattern is not the same as what the verse says." }
+              - { id: wipe, text: "Verse 49 mentions no good time at all, so delete the step.", feedback: "Verse 49 does speak of plentiful crops." }
+  product: "A store plan on paper with a verse number beside each step and any figures of your own marked."
+  self_check:
+    - "Each step shows its verse number."
+    - "I kept the exceptions: a little eaten and a little left stored."
+    - "I marked my own figures."
+    - "I named something the verses do not say."
+  paper: "Draw the boxes on a sheet and number them by verse. Use a different mark, such as a star, beside anything that is your own example."
+checks:
+  a:
+    id: qr-g09.u5.ca
+    title: Check A
+    items:
+      - id: qr-g09.u5.ca.1
+        goal: qr-g09.u5.o17
+        kind: recall
+        rationale: "Recall of the reply to the king, lesson 17."
+        type: choice
+        prompt: How did those the king asked answer him?
+        options:
+          - { id: jumbled, text: "That the dreams were jumbled and they did not know their meaning.", correct: true, feedback: "Yes. Verse 44 reports this." }
+          - { id: hard, text: "That the dream warned of seven hard years.", feedback: "The warning about hard years comes later, in Yusuf's answer." }
+          - { id: later, text: "That they would think the dreams over carefully and bring the king an answer later.", feedback: "No such promise is reported." }
+        unsure: "Picture the two parts of verse 44."
+        hint: "Recall what they said about the dreams and about their own knowledge."
+      - id: qr-g09.u5.ca.2
+        goal: qr-g09.u5.o18
+        kind: meaning
+        rationale: "Meaning of \"at length\" in the remembering, lesson 18."
+        type: choice
+        prompt: "Pickthall says the released man \"at length remembered\". What does \"at length\" mean here?"
+        options:
+          - { id: time, text: "After a long time.", correct: true, feedback: "Yes. It tells how long the remembering took." }
+          - { id: detail, text: "In great detail.", feedback: "That is another use of the words. Here they tell when he remembered." }
+          - { id: once, text: "Straight away.", feedback: "Verse 42 says Yusuf stayed some years first." }
+        unsure: "Think about what verse 42 says happened meanwhile."
+        hint: "Ask whether the words tell how much or when."
+      - id: qr-g09.u5.ca.3
+        goal: qr-g09.u5.o19
+        kind: source
+        show: "q:12:48"
+        rationale: "Reading the second stage from the verse, lesson 19."
+        type: choice
+        prompt: With verse 48 shown, what happens to the stored food in the hard years?
+        options:
+          - { id: little, text: "Most of it is used up and a little is left.", correct: true, feedback: "Yes. \"Save a little of that which ye have stored.\"" }
+          - { id: all, text: "All of it is used up.", feedback: "The verse makes an exception." }
+          - { id: grow, text: "It grows into new crops during those years.", feedback: "The verse speaks of the years devouring what was prepared." }
+        unsure: "Look for the word \"save\"."
+        hint: "Find the exception at the end of the verse."
+      - id: qr-g09.u5.ca.4
+        goal: qr-g09.u5.o20
+        kind: apply
+        rationale: "Applying the two qualities of lesson 20."
+        type: choice
+        prompt: "An invented note says, \"Like Yusuf in verse 55, the club treasurer must...\" Which ending matches the two qualities he names?"
+        options:
+          - { id: both, text: "guard what is kept and have knowledge for the task.", correct: true, feedback: "Yes. These are guarding and knowing." }
+          - { id: strong, text: "guard what is kept and be known for generosity.", feedback: "Guarding is one of the two. Generosity is not the other word he uses." }
+          - { id: popular, text: "have knowledge and be firm in giving orders.", feedback: "Knowledge is one of the two. Giving orders is not the other." }
+        unsure: "Think of the two marked words in verse 55."
+        hint: "Recall what Pickthall's \"skilled custodian\" holds together."
+      - id: qr-g09.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: adding numbers."
+        type: choice
+        prompt: "An invented class is making a timeline of a story that says \"a long dry spell, then rain\". Which label avoids the error of this unit?"
+        options:
+          - { id: none, text: "\"Dry time (no length given), then rain.\"", correct: true, feedback: "Yes. It says what is given and that no length is stated." }
+          - { id: seven, text: "\"Seven dry years, then rain.\"", feedback: "The seven comes from another story, not from this one." }
+          - { id: guess, text: "\"About three dry years, which is usual, then rain.\"", feedback: "That is a guess written as a fact." }
+        unsure: "What number does this story give?"
+        hint: "Ask where any figure on your label would come from."
+  b:
+    id: qr-g09.u5.cb
+    title: Check B
+    items:
+      - id: qr-g09.u5.cb.1
+        goal: qr-g09.u5.o19
+        kind: recall
+        rationale: "Recall of the first stage, lesson 19."
+        type: choice
+        prompt: In Yusuf's answer, what are the people to do with what they reap?
+        options:
+          - { id: ear, text: "Leave it in the ear, except a little to eat.", correct: true, feedback: "Yes. Verse 47 says this." }
+          - { id: grind, text: "Grind it all and store it as flour.", feedback: "The verse says to leave it in the ear." }
+          - { id: sell, text: "Sell most of it to other lands.", feedback: "Selling is not mentioned." }
+        unsure: "Recall the words about the ear."
+        hint: "Think of the first stage and its exception."
+      - id: qr-g09.u5.cb.2
+        goal: qr-g09.u5.o17
+        kind: meaning
+        rationale: "Meaning of \"kine\" and the direction of the eating, lesson 17."
+        type: choice
+        prompt: "In \"seven fat kine which seven lean were eating\", what is happening?"
+        options:
+          - { id: leaneat, text: "Lean cows are eating fat cows.", correct: true, feedback: "Yes. Kine are cows, and the lean ones do the eating." }
+          - { id: fateat, text: "Fat cows are eating lean cows.", feedback: "The lean ones are the eaters." }
+          - { id: grain, text: "Cows of both sizes are eating grain.", feedback: "The verse says the lean were eating the fat." }
+        unsure: "What does \"which seven lean were eating\" point to?"
+        hint: "Ask which group is doing the eating."
+      - id: qr-g09.u5.cb.3
+        goal: qr-g09.u5.o20
+        kind: source
+        show: "q:12:54"
+        rationale: "Reading the speaker and the standing from the verse, lesson 20."
+        type: choice
+        prompt: With verse 54 shown, what does the king say after talking with Yusuf?
+        options:
+          - { id: trusted, text: "That Yusuf is now established and trusted with them.", correct: true, feedback: "Yes. The verse ends with these two words." }
+          - { id: stores, text: "That Yusuf is now in charge of the storehouses.", feedback: "The storehouses come in Yusuf's request in the next verse." }
+          - { id: free, text: "That Yusuf may now go back to his home.", feedback: "Nothing about going home is in the verse." }
+        unsure: "Read the last words of the verse."
+        hint: "Look at what follows \"he said\"."
+      - id: qr-g09.u5.cb.4
+        goal: qr-g09.u5.o18
+        kind: apply
+        rationale: "Keeping the order of the thread, lesson 18."
+        type: choice
+        prompt: "A summary says, \"The man remembered Yusuf, and so the king then had his dream.\" What is wrong?"
+        options:
+          - { id: order, text: "The dream and the unknown meaning come first, then the remembering.", correct: true, feedback: "Yes. Verses 43 and 44 come before verse 45." }
+          - { id: nothing, text: "Nothing: the man remembers Yusuf first, and the king sees the dream afterwards.", feedback: "Check the verse numbers." }
+          - { id: never, text: "The man never remembers at all.", feedback: "Verse 45 says that he remembered." }
+        unsure: "Which has the lower verse number?"
+        hint: "Compare verses 43 and 45."
+      - id: qr-g09.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: keeping own figures apart from what a text gives."
+        type: choice
+        prompt: "An invented notice says, \"Save some of your water for the dry week.\" You plan to save 4 bottles. How should you write it?"
+        options:
+          - { id: mine, text: "\"The notice says save some; my example is 4 bottles.\"", correct: true, feedback: "Yes. It keeps the notice and your figure apart." }
+          - { id: blend, text: "\"The notice says that everyone must save 4 bottles for the dry week.\"", feedback: "The notice gives no number, so this adds one to it." }
+          - { id: omit, text: "\"The notice says nothing about saving.\"", feedback: "It does ask you to save some." }
+        unsure: "Which part comes from the notice?"
+        hint: "Ask which words are the notice's and which are yours."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
