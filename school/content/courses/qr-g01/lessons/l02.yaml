@@ -1,0 +1,136 @@
+id: qr-g01.u1.l2
+unit: qr-g01.u1
+number: 2
+slug: ears-listen
+title: Paying attention
+question: How do we pay attention?
+outcome:
+  id: qr-g01.u1.o2
+  can: show how I pay attention
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: listen
+    term: listen
+    plain: pay attention to words or sounds
+sources:
+  - q:7:204
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Grandpa begins to read. Rami wants to chat.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. What could Rami do with his story?
+        options:
+          - id: sing-a-loud-song
+            text: Sing a loud song
+            feedback: Then nobody can hear well.
+          - id: save-it-for-a-pause
+            text: Save it for a pause
+            correct: true
+            feedback: Yes. He can tell it soon.
+          - id: tell-it-over-the-reading
+            text: Tell it over the reading
+            feedback: Then the words are hard to hear.
+        unsure: It is okay not to know yet.
+        hint: Grandpa is reading now.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Grandpa reads. Rami pays attention. He keeps his funny story for later. He holds his soft toy. That helps him. If he needed help, he would say so. Safety and the toilet never wait.
+      - type: gloss
+        term: listen
+      - type: source
+        ref: q:7:204
+        teach: When the Qur'an is read, listen and pay attention.
+      - type: example
+        title: Watch how Rami listens
+        setup: Rami has a funny story.
+        moves:
+          - label: Wait
+            text: He saves it for a pause.
+          - label: Attend
+            text: He pays attention to Grandpa.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What helps Rami hear the reading?
+        options:
+          - id: talking-at-the-same-time
+            text: Talking at the same time
+            feedback: Talk covers the words.
+          - id: banging-a-drum
+            text: Banging a drum
+            feedback: A drum is too loud.
+          - id: saving-his-chat-for-later
+            text: Saving his chat for later
+            correct: true
+            feedback: Yes. His story can wait.
+        unsure: Who is speaking now?
+        hint: Think of Grandpa's voice.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya feels unwell during a reading. What now?
+        options:
+          - id: tell-a-grown-up-right-away
+            text: Tell a grown-up right away
+            correct: true
+            feedback: Yes. Help never waits.
+          - id: stay-silent-until-the-end
+            text: Stay silent until the end
+            feedback: No. Tell someone at once.
+          - id: hide-and-say-nothing
+            text: Hide and say nothing
+            feedback: A grown-up wants to help you.
+        unsure: Think of safety first.
+        hint: Is this an urgent need?
+        retry:
+          prompt: Noor has a question about the story. When?
+          options:
+            - id: never-at-all
+              text: Never at all
+              feedback: Questions are welcome at a pause.
+            - id: at-a-pause
+              text: At a pause
+              correct: true
+              feedback: Yes. A pause is a good time.
+            - id: right-over-the-reading
+              text: Right over the reading
+              feedback: The reader may not be heard.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Notice one sound or one thing you see. Tell or point.
+        criteria:
+          - I paid attention in my way.
+          - I know help never waits.
+recall:
+  - id: qr-g01.u1.l2.r1
+    q: When can a story question come?
+    a: At a pause.
+  - id: qr-g01.u1.l2.r2
+    q: What never waits?
+    a: Help with safety or pain.
+paper:
+  title: On paper
+  text: Draw one thing you noticed, if you like.
+band: 1-2
+adult_note: Urgent needs never wait. Questions about pain, safety or the toilet come first.
