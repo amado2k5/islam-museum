@@ -1,0 +1,140 @@
+id: qr-g01.u8.l2
+unit: qr-g01.u8
+number: 30
+slug: hear-a-request
+title: Requests
+question: What is being asked?
+outcome:
+  id: qr-g01.u8.o2
+  can: say what a request asks for
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: request
+    term: request
+    plain: words that ask for something
+sources:
+  - q:1:5
+  - q:1:6
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami hears someone ask for something.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Please help us. What is it?
+        options:
+          - id: a-request
+            text: A request
+            correct: true
+            feedback: Yes. It asks.
+          - id: praise
+            text: Praise
+            feedback: It asks for help.
+          - id: a-number
+            text: A number
+            feedback: It is a request.
+        unsure: It is okay not to know yet.
+        hint: Is something wanted?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A request is words asking for something. Gran says, help us, Allah. That asks for help. She says, guide us. That asks for guidance. Rami hears what is wanted. Then he says it in his way.
+      - type: gloss
+        term: request
+      - type: source
+        ref: q:1:5
+        teach: We worship You alone. We ask You for help.
+      - type: source
+        ref: q:1:6
+        teach: Guide us along the straight path.
+      - type: example
+        title: Watch how Rami hears
+        setup: Gran reads two requests.
+        moves:
+          - label: Help
+            text: The first asks for help.
+          - label: Guide
+            text: The next asks for guidance.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Guide us. What is wanted?
+        options:
+          - id: a-drink
+            text: A drink
+            feedback: It asks for guidance.
+          - id: to-be-guided
+            text: To be guided
+            correct: true
+            feedback: Yes.
+          - id: a-new-toy
+            text: A new toy
+            feedback: It asks for guidance.
+        unsure: Think of the path.
+        hint: Listen to the first word.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: We ask You for help. Who is You?
+        options:
+          - id: a-door
+            text: A door
+            feedback: A door cannot help.
+          - id: a-book-stand
+            text: A book stand
+            feedback: A stand cannot help.
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. We ask Allah.
+        unsure: Who are we speaking to?
+        hint: Think of worship.
+        retry:
+          prompt: Which line is not a request?
+          options:
+            - id: allah-is-merciful
+              text: Allah is Merciful
+              correct: true
+              feedback: Yes. It tells of Him.
+            - id: guide-us
+              text: Guide us
+              feedback: That asks.
+            - id: help-us
+              text: Help us
+              feedback: That asks.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say what one request asks for.
+        criteria:
+          - I heard a request.
+          - I said what is wanted.
+recall:
+  - id: qr-g01.u8.l2.r1
+    q: What is a request?
+    a: Words that ask.
+  - id: qr-g01.u8.l2.r2
+    q: What do we ask to be given?
+    a: Help and guidance.
+paper:
+  title: On paper
+  text: Draw a path or a helper's cup.
+band: 1-2
+adult_note: Mix in praise lines so the child must listen.
