@@ -1,0 +1,139 @@
+id: ih-g01.u2.l1
+unit: ih-g01.u2
+number: 5
+slug: new-and-old
+title: Newer and older
+question: Which one is older?
+outcome:
+  id: ih-g01.u2.o1
+  can: say which of two things is older
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: older
+    term: older
+    plain: made longer ago than another thing
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Gran's book and Sami's new book.
+      - type: figure
+        asset: ih-g01-old-book
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Gran had her book as a child. Which is older?
+        options:
+          - id: gran-s-book
+            text: Gran's book
+            correct: true
+            feedback: Yes. She had it long before Sami's.
+          - id: sami-s-new-book
+            text: Sami's new book
+            feedback: That one was made just now.
+          - id: neither-one
+            text: Neither one
+            feedback: One book was made longer ago.
+        unsure: Which was made first?
+        hint: Who had a book long ago?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran had one book as a child. Sami got a new book today. Gran's book is older. Its pages are worn. Worn pages can be a clue. A new shoe can get marks too. So we also ask.
+      - type: gloss
+        term: older
+      - type: text
+        text: A museum keeps many things to learn from.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Sami finds out
+        setup: Sami has two books.
+        moves:
+          - label: Look
+            text: One book has worn pages.
+          - label: Ask
+            text: Gran says it is older.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What helps Sami know which is older?
+        options:
+          - id: asking-gran
+            text: Asking Gran
+            correct: true
+            feedback: Yes. Gran knows when she got it.
+          - id: its-colour-alone
+            text: Its colour alone
+            feedback: Colour does not tell us the age.
+          - id: its-size-alone
+            text: Its size alone
+            feedback: Big things can be new.
+        unsure: Who can tell the story of it?
+        hint: Who has seen both books?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Dad's toy is from his childhood. Mine is from today.
+        options:
+          - id: dad-s-toy-is-older
+            text: Dad's toy is older
+            correct: true
+            feedback: Yes. It was made longer ago.
+          - id: my-toy-is-older
+            text: My toy is older
+            feedback: Yours is from today.
+          - id: both-are-from-today
+            text: Both are from today
+            feedback: Dad had his as a child.
+        unsure: Which came first?
+        hint: Think of when each was got.
+        retry:
+          prompt: A cup is from today. A pot is Gran's.
+          options:
+            - id: gran-s-pot-is-older
+              text: Gran's pot is older
+              correct: true
+              feedback: Yes, if Gran had it long ago.
+            - id: the-new-cup-is-older
+              text: The new cup is older
+              feedback: The cup is from today.
+            - id: a-cup-is-always-older
+              text: A cup is always older
+              feedback: We need to know each one.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Ask a grown-up which of two things is older.
+        criteria:
+          - I asked a grown-up.
+          - I named the older thing.
+recall:
+  - id: ih-g01.u2.l1.r1
+    q: What does older mean?
+    a: Made longer ago than another thing.
+  - id: ih-g01.u2.l1.r2
+    q: Who can tell us how old?
+    a: Someone who knows its story.
+paper:
+  title: On paper
+  text: Draw an older thing and a newer one.
+band: 1-2
+adult_note: Tell the child how old two real things are.

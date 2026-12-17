@@ -1,0 +1,88 @@
+id: hd-g01.exhibition
+title: My kind reply show
+minutes: 20
+intro: Show one kind reply to a grown-up. Say it, sign it, point, act or draw. One sitting is enough.
+steps:
+  - title: Choose two cards.
+    text: Pick one report card. Pick one story card. A place card is extra.
+  - title: Show a kind reply.
+    text: Act it, say it or draw it.
+  - title: Say why it is kind.
+    text: Tell your reason. Then tell the report in your own words.
+cards:
+  sources:
+    - id: src-word
+      label: Good words
+      ref: h:bukhari-6018
+      prompt: Which good words can we say?
+    - id: src-face
+      label: A cheerful face
+      ref: h:muslim-2626
+      prompt: Is a cheerful face a small good?
+    - id: src-food
+      label: Share and greet
+      ref: h:bukhari-12
+      prompt: What can we give and say?
+    - id: src-wish
+      label: Wish others well
+      ref: h:bukhari-13
+      prompt: What can you wish for a friend?
+  places:
+    - id: place-table
+      label: A table
+      prompt: A place for sharing food.
+      caution: The table is a place. The kind act is sharing.
+    - id: place-door
+      label: A doorway
+      prompt: A place to greet a guest.
+      caution: Greet new people with your trusted grown-up.
+    - id: place-path
+      label: A path
+      prompt: A place where people walk.
+      caution: A trusted grown-up helps move things.
+  cases:
+    - id: case-fall
+      label: A friend trips
+      prompt: A friend trips on a cushion.
+    - id: case-new
+      label: A new child
+      prompt: A new child is here.
+    - id: case-snack
+      label: No snack
+      prompt: A friend has no snack.
+    - id: case-bag
+      label: A light basket
+      prompt: A friend asks for help with a basket.
+example:
+  theme: Kind words
+  source: A report asks us to say good words.
+  place: A doorway at school, with a teacher.
+  case: A new child is here.
+  link: A kind greeting may help the child feel welcome.
+models:
+  - level: clear
+    label: A new child is here. I say peace be with you.
+    comment: It picks a kind reply.
+  - level: strong
+    label: I say peace be with you. It may help the child feel welcome.
+    comment: It adds the reason.
+rubric:
+  - criterion: Reply
+    look: Let us choose one together.
+    clear: I showed a kind reply.
+    strong: My reply fits the story.
+  - criterion: Reason
+    look: Let us think about who it helps.
+    clear: I showed why, with any help.
+    strong: I said how it helps.
+  - criterion: Meaning
+    look: Let us hear the report again.
+    clear: I shared one teaching.
+    strong: I kept its meaning in my words.
+  - criterion: Care
+    look: Let us check together.
+    clear: I know who can help me.
+    strong: I asked when unsure.
+paper: Draw one kind reply, or act it with toys.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }

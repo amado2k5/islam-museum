@@ -1,0 +1,287 @@
+id: ar-g01.u5
+number: 5
+slug: unit-5
+title: "Letters 5: loop za, ayn, ghayn, fa"
+question: Which letter is this?
+intro: We meet loop za and ayn. Then ghayn and fa.
+lessons:
+  - ar-g01.u5.l1
+  - ar-g01.u5.l2
+  - ar-g01.u5.l3
+  - ar-g01.u5.l4
+likely_error: Ayn and ghayn are the same letter.
+repair: Ghayn has one dot above. Ayn has none.
+summary_points:
+  - I can find loop za and ayn.
+  - I can find ghayn and fa.
+  - I check the shape and the dots.
+key_visual: ar-g01-row-u5
+handout:
+  title: My letter row
+  task: Trace the cards from right to left. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u5.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Make two sets of the four letter cards. Mix them. Match pairs by shape and dots.
+        - type: figure
+          asset: ar-g01-row-u5
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it. Then add loop ta and kha. A grown-up says the real names.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u5.ca
+    title: Check A
+    items:
+      - id: ar-g01.u5.ca.1
+        goal: ar-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to loop za. Which card?"
+        type: choice
+        prompt: Point to loop za. Which card?
+        options:
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            correct: true
+            feedback: Yes. That is {w:letter-za-heavy}.
+            picture: ar-g01-letter-za-heavy
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That is loop ta. A loop with a tall stick.
+            picture: ar-g01-letter-ta-heavy
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+        unsure: Look at your letter cards again.
+        hint: Think of a loop and stick. Check the dots.
+      - id: ar-g01.u5.ca.2
+        goal: ar-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            correct: true
+            feedback: Yes. That is {w:letter-ayn}.
+            picture: ar-g01-letter-ayn
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            feedback: That is loop za. A loop, a stick and a dot.
+            picture: ar-g01-letter-za-heavy
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            feedback: That is ghayn. An open curl and bowl, one dot.
+            picture: ar-g01-letter-ghayn
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u5.ca.3
+        goal: ar-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which language does the verse name?"
+        show: q:12:2
+        type: choice
+        prompt: Which language does the verse name?
+        options:
+          - id: arabic
+            text: Arabic
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: english
+            text: English
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: french
+            text: French
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u5.ca.4
+        goal: ar-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina needs fa. Which card?"
+        type: choice
+        prompt: Lina needs fa. Which card?
+        options:
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-fa}.
+            picture: ar-g01-letter-fa
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            feedback: That is ghayn. An open curl and bowl, one dot.
+            picture: ar-g01-letter-ghayn
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            feedback: That is ayn. An open curl and bowl, no dot.
+            picture: ar-g01-letter-ayn
+        unsure: Look at your letter cards again.
+        hint: Think of a flat base. Check the dots.
+      - id: ar-g01.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is ghayn?"
+        type: choice
+        prompt: Look closely. Which card is ghayn?
+        options:
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-ghayn}.
+            picture: ar-g01-letter-ghayn
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            feedback: That is ayn. An open curl and bowl, no dot.
+            picture: ar-g01-letter-ayn
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That is kha. A hook with a dot above.
+            picture: ar-g01-letter-kha
+        unsure: Look at your letter cards again.
+        hint: Think of an open curl. Check the dots.
+  b:
+    id: ar-g01.u5.cb
+    title: Check B
+    items:
+      - id: ar-g01.u5.cb.1
+        goal: ar-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card has one dot above?"
+        type: choice
+        prompt: Which card has one dot above?
+        options:
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            correct: true
+            feedback: Yes. That is {w:letter-za-heavy}.
+            picture: ar-g01-letter-za-heavy
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That is saad. A loop and bowl, no dot.
+            picture: ar-g01-letter-sad
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            feedback: That is ayn. An open curl and bowl, no dot.
+            picture: ar-g01-letter-ayn
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u5.cb.2
+        goal: ar-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card is ayn?"
+        type: choice
+        prompt: Which card is ayn?
+        options:
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            correct: true
+            feedback: Yes. That is {w:letter-ayn}.
+            picture: ar-g01-letter-ayn
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            feedback: That is ghayn. An open curl and bowl, one dot.
+            picture: ar-g01-letter-ghayn
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That is hook ha. A hook with no dot.
+            picture: ar-g01-letter-ha
+        unsure: Look at your letter cards again.
+        hint: Think of an open curl. Check the dots.
+      - id: ar-g01.u5.cb.3
+        goal: ar-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Why is it in Arabic, it says?"
+        show: q:12:2
+        type: choice
+        prompt: Why is it in Arabic, it says?
+        options:
+          - id: so-people-understand
+            text: So people understand
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: so-it-is-short
+            text: So it is short
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: so-it-rhymes
+            text: So it rhymes
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u5.cb.4
+        goal: ar-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card has one dot above?"
+        type: choice
+        prompt: Which card has one dot above?
+        options:
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-fa}.
+            picture: ar-g01-letter-fa
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            feedback: That is ayn. An open curl and bowl, no dot.
+            picture: ar-g01-letter-ayn
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That is loop ta. A loop with a tall stick.
+            picture: ar-g01-letter-ta-heavy
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is ghayn?"
+        type: choice
+        prompt: Look closely. Which card is ghayn?
+        options:
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-ghayn}.
+            picture: ar-g01-letter-ghayn
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
+            picture: ar-g01-letter-fa
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            feedback: That is loop za. A loop, a stick and a dot.
+            picture: ar-g01-letter-za-heavy
+        unsure: Look at your letter cards again.
+        hint: Think of an open curl. Check the dots.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

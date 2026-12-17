@@ -1,0 +1,90 @@
+intro: Four short cards to read with a grown-up first. Nothing is marked.
+cards:
+  - id: ar-g01.bridge.letter
+    title: What is a letter?
+    minutes: 2
+    idea: Letters help us show sounds and make words. This year we learn each letter alone.
+    question:
+      id: letter
+      prompt: What do we make with letters?
+      options:
+        - id: words
+          text: Words
+          feedback: Yes. Letters make words.
+          correct: true
+        - id: pictures
+          text: Only pictures
+          feedback: Pictures show things. Letters make words.
+        - id: numbers
+          text: Only numbers
+          feedback: Numbers are for counting.
+      unsure: Listen to the card again.
+      hint: Think of reading.
+    example: A grown-up points to a letter card.
+    used_in: Units 1 to 7.
+  - id: ar-g01.bridge.dots
+    title: What is a dot?
+    minutes: 2
+    idea: A letter dot is a small separate mark. It can look round or like a diamond. It sits above, below or inside.
+    question:
+      id: dots
+      prompt: Where can a letter dot sit?
+      options:
+        - id: all
+          text: Above, below or inside
+          feedback: Yes. The place matters.
+          correct: true
+        - id: above
+          text: Only above
+          feedback: Some dots sit below or inside.
+        - id: below
+          text: Only below
+          feedback: Some dots sit above or inside.
+      unsure: Listen to the card again.
+      hint: Think of each place.
+    example: A grown-up draws one mark in each place.
+    used_in: Units 1 to 7.
+  - id: ar-g01.bridge.direction
+    title: Which way do we go?
+    minutes: 2
+    idea: Arabic is read from right to left. A grown-up touches the right side first.
+    question:
+      id: direction
+      prompt: Where does Arabic reading start?
+      options:
+        - id: right
+          text: On the right
+          feedback: Yes. On the right.
+          correct: true
+        - id: middle
+          text: In the middle
+          feedback: It starts at one side.
+        - id: left
+          text: On the left
+          feedback: Arabic starts on the other side.
+      unsure: Touch each side of your paper.
+      hint: Follow your grown-up's finger.
+    example: Slide a finger along the arrow on the cards.
+    used_in: Every unit.
+  - id: ar-g01.bridge.greeting
+    title: What is a greeting?
+    minutes: 2
+    idea: A greeting is how we say or show hello. We can speak, wave or sign.
+    question:
+      id: greeting
+      prompt: When do we greet?
+      options:
+        - id: meet
+          text: When we meet
+          feedback: Yes. When we meet.
+          correct: true
+        - id: leave
+          text: Only when we leave
+          feedback: Leaving has goodbye words.
+        - id: night
+          text: Only at night
+          feedback: We greet at many times.
+      unsure: What do you do when friends arrive?
+      hint: Think of a door.
+    example: A grown-up says hello and you wave.
+    used_in: Unit 8.

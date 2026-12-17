@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: حصار نيسابور سنة 1755م بين قوات عثمان الثالث وحامية نيسابور; حصار شيراز سنة 1758م بين قوات مصطفى الثالث وحامية شيراز; حصار الدرعية سنة 1765م بين قوات مصطفى الثالث وحامية الدرعية; حصار عكا سنة 1775م بين قوات عبد الحميد الأول وحامية عكا. Record regions for geographic spread: persia-central-asia, arabia, levant-iraq. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

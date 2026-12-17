@@ -1,0 +1,287 @@
+id: ar-g01.u6
+number: 6
+slug: unit-6
+title: "Letters 6: qaf, kaf, lam, mim"
+question: Which letter is this?
+intro: We meet qaf and kaf. Then lam and mim.
+lessons:
+  - ar-g01.u6.l1
+  - ar-g01.u6.l2
+  - ar-g01.u6.l3
+  - ar-g01.u6.l4
+likely_error: The mark inside kaf is a dot.
+repair: It is part of the letter, not a dot.
+summary_points:
+  - I can find qaf and kaf.
+  - I can find lam and mim.
+  - I check the shape and the dots.
+key_visual: ar-g01-row-u6
+handout:
+  title: My letter row
+  task: Trace the cards from right to left. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u6.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Make two sets of the four letter cards. Mix them. Match pairs by shape and dots.
+        - type: figure
+          asset: ar-g01-row-u6
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it. Then add fa and alif.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u6.ca
+    title: Check A
+    items:
+      - id: ar-g01.u6.ca.1
+        goal: ar-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to qaf. Which card?"
+        type: choice
+        prompt: Point to qaf. Which card?
+        options:
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
+            correct: true
+            feedback: Yes. That is {w:letter-qaf}.
+            picture: ar-g01-letter-qaf
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
+            picture: ar-g01-letter-fa
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That is ta. A flat boat, two dots above.
+            picture: ar-g01-letter-ta
+        unsure: Look at your letter cards again.
+        hint: Think of a deep bowl. Check the dots.
+      - id: ar-g01.u6.ca.2
+        goal: ar-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: a-tall-corner-with-a-mark-insi
+            text: A tall corner with a mark inside
+            correct: true
+            feedback: Yes. That is {w:letter-kaf}.
+            picture: ar-g01-letter-kaf
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
+            feedback: That is qaf. A round head, deep bowl, two dots.
+            picture: ar-g01-letter-qaf
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u6.ca.3
+        goal: ar-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: It names languages and what else?"
+        show: q:30:22
+        type: choice
+        prompt: It names languages and what else?
+        options:
+          - id: colours
+            text: Colours
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: names
+            text: Names
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: ages
+            text: Ages
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u6.ca.4
+        goal: ar-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina needs mim. Which card?"
+        type: choice
+        prompt: Lina needs mim. Which card?
+        options:
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
+            picture: ar-g01-letter-fa
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+        unsure: Look at your letter cards again.
+        hint: Think of a straight tail. Check the dots.
+      - id: ar-g01.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is lam?"
+        type: choice
+        prompt: Look closely. Which card is lam?
+        options:
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            correct: true
+            feedback: Yes. That is {w:letter-lam}.
+            picture: ar-g01-letter-lam
+          - id: a-tall-straight-line
+            text: A tall straight line
+            feedback: That is alif. A tall straight line.
+            picture: ar-g01-letter-alif
+          - id: a-tall-corner-with-a-mark-insi
+            text: A tall corner with a mark inside
+            feedback: That is kaf. A tall corner with a mark inside.
+            picture: ar-g01-letter-kaf
+        unsure: Look at your letter cards again.
+        hint: Think of a deep curl. Check the dots.
+  b:
+    id: ar-g01.u6.cb
+    title: Check B
+    items:
+      - id: ar-g01.u6.cb.1
+        goal: ar-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card has two dots above?"
+        type: choice
+        prompt: Which card has two dots above?
+        options:
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
+            correct: true
+            feedback: Yes. That is {w:letter-qaf}.
+            picture: ar-g01-letter-qaf
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            feedback: That is mim. A round knot, tail straight down.
+            picture: ar-g01-letter-mim
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            feedback: That is lam. A tall line with a deep curl.
+            picture: ar-g01-letter-lam
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u6.cb.2
+        goal: ar-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card is kaf?"
+        type: choice
+        prompt: Which card is kaf?
+        options:
+          - id: a-tall-corner-with-a-mark-insi
+            text: A tall corner with a mark inside
+            correct: true
+            feedback: Yes. That is {w:letter-kaf}.
+            picture: ar-g01-letter-kaf
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            feedback: That is lam. A tall line with a deep curl.
+            picture: ar-g01-letter-lam
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That is dal. A small bent corner.
+            picture: ar-g01-letter-dal
+        unsure: Look at your letter cards again.
+        hint: Think of a tall corner. Check the dots.
+      - id: ar-g01.u6.cb.3
+        goal: ar-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the verse call these?"
+        show: q:30:22
+        type: choice
+        prompt: What does the verse call these?
+        options:
+          - id: signs
+            text: Signs
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: songs
+            text: Songs
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: stories
+            text: Stories
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u6.cb.4
+        goal: ar-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
+            feedback: That is qaf. A round head, deep bowl, two dots.
+            picture: ar-g01-letter-qaf
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
+            picture: ar-g01-letter-fa
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is lam?"
+        type: choice
+        prompt: Look closely. Which card is lam?
+        options:
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            correct: true
+            feedback: Yes. That is {w:letter-lam}.
+            picture: ar-g01-letter-lam
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            feedback: That is mim. A round knot, tail straight down.
+            picture: ar-g01-letter-mim
+        unsure: Look at your letter cards again.
+        hint: Think of a deep curl. Check the dots.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

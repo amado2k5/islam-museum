@@ -1,0 +1,281 @@
+id: hd-g04.u1
+number: 1
+slug: unit-1
+title: What is the Sunnah?
+question: How did Prophet Muhammad teach?
+intro: Prophet Muhammad taught with words and with actions. In this unit you sort what he said from what he did. You learn why Muslims follow his example.
+lessons:
+- hd-g04.u1.l1
+- hd-g04.u1.l2
+- hd-g04.u1.l3
+- hd-g04.u1.l4
+likely_error: Sunnah means any old saying.
+repair: Sunnah is what Prophet Muhammad taught and did. Reports tell us of it. A saying needs a trusted report before we call it Sunnah.
+summary_points:
+- Sunnah is what Prophet Muhammad taught and did.
+- He taught with words and also by what he did.
+- Qur'an 33:21 calls the messenger of Allah a good example.
+- Reports pass the teaching to people who were not there.
+- Reports can also tell what he approved of. We use trusted collections.
+key_visual: hd-g04-u1-said-did
+handout:
+  title: My said and did card
+  task: Draw two columns. Label them "said" and "did". Put two clues from report 631 in each. Add a made-up example at the bottom and label it "my example".
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u1.inv
+  title: The two-column card
+  minutes: 15
+  brief: Make a card with two columns. Sort clues from one report into "said" and "did".
+  steps:
+  - id: find
+    title: Find the clues
+    minutes: 5
+    blocks:
+    - type: story
+      text: This story is made up. A museum helper has a card to sort about report number 631.
+    - type: source
+      ref: h:bukhari-631
+      teach_heading: What it says
+      teach: A report in Sahih al-Bukhari (number 631), narrated by Malik ibn al-Huwayrith, says this. Young men stayed with Prophet Muhammad for twenty days. He was kind to them and sent them home. They were to teach their families. He told them to pray as they had seen him pray.
+      applies: Look for words he said and for things he did.
+  - id: sort
+    title: Sort them
+    minutes: 10
+    blocks:
+    - type: sort
+      id: clues
+      evidence: guided
+      prompt: Put each line in the right column.
+      categories:
+      - id: said
+        label: Said
+      - id: did
+        label: Did
+      items:
+      - id: teach
+        text: Teach your families.
+        category: said
+        feedback: He told them this.
+      - id: pray
+        text: Pray the way you saw him pray.
+        category: said
+        feedback: These are words of teaching, given here in our own words.
+      - id: kind
+        text: He was kind to them.
+        category: did
+        feedback: This is how he treated them.
+      - id: seen
+        text: He prayed where they could see.
+        category: did
+        feedback: Praying is an action they watched.
+      hint: Words can be heard. Actions can be watched.
+  product: A card with two columns, "said" and "did".
+  self_check:
+  - My card has two columns.
+  - Each clue comes from report 631.
+  - My own example says "my example".
+  paper: Draw two columns on paper. Write two clues in each from the report. Add one made-up example and label it "my example".
+checks:
+  a:
+    id: hd-g04.u1.ca
+    title: Check A
+    items:
+    - id: hd-g04.u1.ca.1
+      goal: hd-g04.u1.o1
+      kind: recall
+      rationale: Recall of the meaning of Sunnah, from lesson 1.
+      type: choice
+      prompt: What is the Sunnah?
+      options:
+      - id: a
+        text: What Prophet Muhammad taught and did.
+        correct: true
+        feedback: Yes. It is about his teaching and actions.
+      - id: b
+        text: Any saying that is very old.
+        feedback: Age does not make a saying part of the Sunnah.
+      - id: c
+        text: Only the words he said, not what he did.
+        feedback: The word also covers what he did.
+      unsure: 'Think of the two parts: said and did.'
+      hint: Ask whose words and actions the word is about.
+    - id: hd-g04.u1.ca.2
+      goal: hd-g04.u1.o3
+      kind: meaning
+      rationale: Meaning of a good example, from lesson 3.
+      type: choice
+      prompt: The verse calls the messenger of Allah a good example. What does that help people do?
+      options:
+      - id: a
+        text: See a good way to act and learn from it.
+        correct: true
+        feedback: Yes. A good example shows a way to follow.
+      - id: b
+        text: Copy anything any good person has done.
+        feedback: The verse speaks of one person, the messenger of Allah.
+      - id: c
+        text: Call every old habit good.
+        feedback: The verse points to one person, not to every habit.
+      unsure: What does an example do for a learner?
+      hint: Think of the gardener in a lesson story. What did watching help with?
+    - id: hd-g04.u1.ca.3
+      goal: hd-g04.u1.o2
+      kind: source
+      rationale: Reading a report for learning by watching, from lesson 2.
+      show: h:bukhari-631
+      type: choice
+      prompt: Read the report. How were the young men to pray?
+      options:
+      - id: a
+        text: As they had seen Prophet Muhammad pray.
+        correct: true
+        feedback: Yes. The report says this.
+      - id: b
+        text: In any way they liked best.
+        feedback: The report gives them a model to follow.
+      - id: c
+        text: As their families at home already did.
+        feedback: The report gives what they had seen him do.
+      unsure: Look for what they had seen.
+      hint: Ask what the report says they watched.
+    - id: hd-g04.u1.ca.4
+      goal: hd-g04.u1.o4
+      kind: apply
+      rationale: Using the purpose of reports, from lesson 4.
+      type: choice
+      prompt: A made-up friend was away when a report was explained. What fits report number 67?
+      options:
+      - id: a
+        text: Tell the friend carefully, and say where it comes from.
+        correct: true
+        feedback: Yes. Passing on reaches the person who was away.
+      - id: b
+        text: Keep it to yourself, since the friend missed it.
+        feedback: The report asks people to tell those who were away.
+      - id: c
+        text: Tell it with extra parts to make it exciting.
+        feedback: Extra parts change the message. Say no more than the report.
+      unsure: Who does the report want to reach?
+      hint: Think of those who were away.
+    - id: hd-g04.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the unit error that any old saying is Sunnah.
+      type: choice
+      prompt: A made-up bookmark says, "Sleep early, wake happy." It gives no source. What can you say?
+      options:
+      - id: a
+        text: I cannot call it Sunnah without a report about it.
+        correct: true
+        feedback: Yes. It needs a source first.
+      - id: b
+        text: It is Sunnah, since it gives good advice.
+        feedback: Good advice is not the same as a report about Prophet Muhammad.
+      - id: c
+        text: It is Sunnah, since it is printed.
+        feedback: Printing does not show who taught it.
+      unsure: What would you need to see?
+      hint: Ask what the bookmark does not tell you.
+  b:
+    id: hd-g04.u1.cb
+    title: Check B
+    items:
+    - id: hd-g04.u1.cb.1
+      goal: hd-g04.u1.o2
+      kind: recall
+      rationale: Recall of learning by watching, from lesson 2.
+      type: choice
+      prompt: How could the young men learn to pray?
+      options:
+      - id: a
+        text: By seeing Prophet Muhammad pray and doing the same.
+        correct: true
+        feedback: Yes. They watched and then did it.
+      - id: b
+        text: By guessing on their own at home.
+        feedback: They had seen him pray. They did not need to guess.
+      - id: c
+        text: By hearing about it, without watching.
+        feedback: The report speaks of what they saw him do.
+      unsure: What did they have in front of their eyes?
+      hint: Think about the word "seen" in the lesson.
+    - id: hd-g04.u1.cb.2
+      goal: hd-g04.u1.o1
+      kind: meaning
+      rationale: Meaning of said and did, from lesson 1.
+      type: choice
+      prompt: Speaking is something we do too. Which line is not about words he said?
+      options:
+      - id: a
+        text: The young men saw him pray.
+        correct: true
+        feedback: Yes. This is about an action they watched.
+      - id: b
+        text: He told them to teach their families.
+        feedback: This line is about words he said.
+      - id: c
+        text: He told them to pray as they saw him.
+        feedback: This line gives his words. It mentions seeing, but he said it.
+      unsure: Which line could happen with no words at all?
+      hint: Ask which line tells what people watched.
+    - id: hd-g04.u1.cb.3
+      goal: hd-g04.u1.o3
+      kind: source
+      rationale: Reason from the verse, from lesson 3.
+      show: q:33:21
+      type: choice
+      prompt: Read the verse. "Looketh unto" means "looks to". Which sentence says what is in it?
+      options:
+      - id: a
+        text: The messenger of Allah is a good example.
+        correct: true
+        feedback: Yes. The verse says so.
+      - id: b
+        text: The verse lists each thing he did.
+        feedback: The verse gives no list of his actions.
+      - id: c
+        text: Every old custom is a good example.
+        feedback: The verse speaks of one person, not of old customs.
+      unsure: Read the English under the verse slowly.
+      hint: Ask which sentence you can point to in the verse.
+    - id: hd-g04.u1.cb.4
+      goal: hd-g04.u1.o4
+      kind: apply
+      rationale: Using a report to learn the Sunnah, from lesson 4.
+      type: choice
+      prompt: A made-up student wants to know something Prophet Muhammad taught. Where should she look?
+      options:
+      - id: a
+        text: In a report, such as one kept in Sahih al-Bukhari.
+        correct: true
+        feedback: Yes. Reports tell us about the Sunnah.
+      - id: b
+        text: In the saying that most people around her know.
+        feedback: Being well known does not show where it came from.
+      - id: c
+        text: In a made-up story from a lesson.
+        feedback: A made-up story helps learning. It is not a report.
+      unsure: What carries his teaching to us?
+      hint: Think about the word for passed-on words.
+    - id: hd-g04.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the unit error, with a spoken saying.
+      type: choice
+      prompt: A made-up neighbour says, "Old people always said it, so it is Sunnah." What helps?
+      options:
+      - id: a
+        text: Ask if a report shows Prophet Muhammad taught or did it.
+        correct: true
+        feedback: Yes. That is the right question.
+      - id: b
+        text: Agree, because old people know many things.
+        feedback: They may know much. Age still does not make it Sunnah.
+      - id: c
+        text: Say all old sayings are wrong.
+        feedback: Some old sayings may be good. They are just not shown to be Sunnah.
+      unsure: What does Sunnah point to?
+      hint: Think about who taught or did it.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

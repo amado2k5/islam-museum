@@ -1,0 +1,164 @@
+id: is-g03.u7.l26
+unit: is-g03.u7
+number: 26
+slug: can-a-gift-hurt
+title: Two cups, two kinds of words
+question: Can a gift hurt?
+outcome:
+  id: is-g03.u7.o2
+  can: choose kind words with a gift and avoid words that hurt
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: hurting-words
+  term: hurting words
+  plain: words that make someone feel bad
+sources:
+- q:2:263
+steps:
+- id: open
+  title: Water in a cup
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Sara's cup is full. Ali's cup is empty. Sara shares some of her water with him. Then she says, "You always forget yours!" Ali's face falls.
+  - type: figure
+    asset: is-g03-two-cups
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Ali look sad?
+    options:
+    - id: words
+      text: Sara's words made him feel bad.
+      correct: true
+      feedback: Yes. The water helped, but the words stung.
+    - id: water
+      text: He dislikes water.
+      feedback: The story does not say that. Read what Sara said.
+    - id: cup
+      text: He got only a little water.
+      feedback: The story does not say that. Look at what Sara said.
+    unsure: Read the last three sentences again.
+    hint: Something came with the water.
+- id: read
+  title: Read about kind words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A gift can help and still hurt. This happens when *hurting words* come with it. Hurting words make someone feel bad.
+
+      Reminding someone about your gift can hurt too. Saying "You owe me" can make a gift feel heavy.
+
+      Think of Ali and his cup. The water was a good thing. Sara could give it with kind words. Then Ali might smile. Try to pick words like that.
+  - type: source
+    ref: q:2:263
+    teach_heading: What the verse tells us
+    teach: |-
+      The verse says a kind word with forgiveness is better than charity followed by hurt. Absolute means Allah needs nothing. Clement means gentle.
+    applies: |-
+      Forgiveness means letting go of a wrong. It does not mean putting up with unsafe things.
+
+      A gift never means you must obey or keep a secret. You can say no. Tell a grown-up you trust.
+  - type: gloss
+    term: hurting-words
+  - type: example
+    title: Watch how
+    setup: Zaid lends a ruler to a friend who forgot one.
+    moves:
+    - label: A hurting way
+      text: He says, "Again? You never remember."
+    - label: A kind way
+      text: He says, "Here you go. Use it as long as you need."
+- id: picture
+  title: Which words go with a gift
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The picture shows two ways a gift can arrive. The gift may be the same. The words are not.
+  - type: figure
+    asset: is-g03-u7-gentle-words
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort what each child says while sharing.
+    categories:
+    - id: kind
+      label: Kind words with a gift
+    - id: hurt
+      label: Words that hurt or push
+    items:
+    - id: s1
+      text: '"Take some. I am happy to share."'
+      category: kind
+      feedback: These words make the gift warm.
+    - id: s2
+      text: '"Now you have to do what I say."'
+      category: hurt
+      feedback: This turns a gift into a price. It can feel bad.
+    - id: s3
+      text: '"No problem. Everyone forgets sometimes."'
+      category: kind
+      feedback: These words help the friend feel fine.
+    - id: s4
+      text: '"You never bring anything, do you?"'
+      category: hurt
+      feedback: This blames the friend and can hurt.
+    after: The gift can be the same. The words change how it feels.
+    hint: Ask how the friend would feel after hearing each one.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Noor gives a friend a spare hat. What should she say?
+    options:
+    - id: glad
+      text: '"Here you are. I hope it keeps you warm."'
+      correct: true
+      feedback: Yes. Kind words keep the gift gentle.
+    - id: owe
+      text: '"Remember, you owe me now."'
+      feedback: This asks for something back. The gift may feel heavy.
+    - id: old
+      text: '"You clearly cannot get your own."'
+      feedback: These words can make the friend feel small.
+    unsure: Picture yourself getting the hat. Which words feel good?
+    hint: Look for words with no price and no blame.
+    reason:
+      prompt: Why do kind words matter with a gift?
+      options:
+      - id: gentle
+        text: Hurting words can spoil the good of a gift.
+        correct: true
+        feedback: Yes. A kind word keeps the gift kind.
+      - id: size
+        text: Kind words make the gift bigger in size.
+        feedback: Words do not change the size. They change how the gift feels.
+    retry:
+      prompt: Bilal helps his friend pick up fallen books. Which words fit?
+      options:
+      - id: ok
+        text: '"It happens to me too. Let me help."'
+        correct: true
+        feedback: Yes. These words are kind and calm.
+      - id: clumsy
+        text: '"You are so clumsy. I will do it."'
+        feedback: He helps, but the words can hurt.
+recall:
+- id: is-g03.u7.l26.r1
+  q: Can a gift hurt? How?
+  a: Yes, when hurting words come with it.
+- id: is-g03.u7.l26.r2
+  q: What does the verse call better than charity followed by hurt?
+  a: A kind word with forgiveness.
+paper:
+  title: Gentle words
+  text: |-
+    Draw two cups. Under each, write one kind thing you could say while sharing water.

@@ -1,0 +1,88 @@
+id: qr-g01.exhibition
+title: My listening museum
+minutes: 20
+intro: One thing from each surah and one way you listen. Take one card at a time. Stop when you like. Point, tell, sign or ask a grown-up to write.
+steps:
+  - title: How I listen.
+    text: Choose a case card. Show what helps.
+  - title: Al-Fatihah.
+    text: Choose a source card. Tell one thing it says.
+  - title: Al-Ikhlas.
+    text: Choose the One source. Tell one thing it teaches.
+cards:
+  sources:
+    - id: src-listen
+      label: Listen
+      ref: q:7:204
+      prompt: What does this ask listeners to do?
+    - id: src-praise
+      label: Praise
+      ref: q:1:2
+      prompt: Whom do these words praise?
+    - id: src-path
+      label: Guidance
+      ref: q:1:6
+      prompt: What do these words ask for?
+    - id: src-one
+      label: One
+      ref: q:112:1
+      prompt: What does this teach about Allah?
+  places:
+    - id: place-corner
+      label: A quiet corner
+      prompt: A calm place for listening.
+      caution: Any calm place or time will do.
+    - id: place-shelf
+      label: A clean shelf
+      prompt: A safe place for a copy.
+      caution: Families keep it in different places.
+    - id: place-garden
+      label: A garden
+      prompt: A place to notice creation.
+      caution: Enjoy a garden. Praise Allah who made it.
+  cases:
+    - id: case-radio
+      label: A loud radio
+      prompt: Someone is about to read.
+    - id: case-question
+      label: A story question
+      prompt: You think of one during the reading.
+    - id: case-spill
+      label: A spill
+      prompt: A drink spills near a copy.
+    - id: case-friend
+      label: A friend
+      prompt: A friend asks what you learned.
+example:
+  theme: Listening
+  source: Qur'an 7:204 asks people to listen when it is read.
+  place: A quiet corner at home.
+  case: A radio is playing.
+  link: Asking to turn it down helps everyone hear.
+models:
+  - level: clear
+    label: Al-Fatihah praises Allah and asks for guidance.
+    comment: It names one surah and its themes.
+  - level: strong
+    label: Al-Ikhlas teaches that Allah is One. I pay attention to hear it.
+    comment: It links a surah, a teaching and listening.
+rubric:
+  - criterion: Listening
+    look: We can find what helps together.
+    clear: I listened in my way.
+    strong: I asked for what helps me.
+  - criterion: Theme
+    look: We can hear one line again.
+    clear: I showed or told one theme.
+    strong: I said which surah it is from.
+  - criterion: Telling
+    look: We can tell it together.
+    clear: I shared one idea.
+    strong: I shared an idea from each surah.
+  - criterion: Next step
+    look: We can stop for today.
+    clear: I had a go.
+    strong: I chose what to hear again.
+paper: Talk, point or draw how you listen. A grown-up may write. Never draw Allah.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }

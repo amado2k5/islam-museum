@@ -1,0 +1,147 @@
+id: ih-g01.u5.l4
+unit: ih-g01.u5
+number: 20
+slug: two-places-differ
+title: Two different cards
+question: How are our two cards different?
+outcome:
+  id: ih-g01.u5.o4
+  can: tell one way the cards differ
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: different
+    term: different
+    plain: not the same
+sources:
+  - q:14:37
+  - h:bukhari-3622
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two cards sit side by side.
+      - type: figure
+        asset: ih-g01-two-cards
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Are our two cards the same?
+        options:
+          - id: no-they-are-different
+            text: No, they are different
+            correct: true
+            feedback: Yes. Each shows its own clue.
+          - id: yes-the-same
+            text: Yes, the same
+            feedback: Look at both cards again.
+          - id: both-are-empty
+            text: Both are empty
+            feedback: Both cards have pictures.
+        unsure: What is on each card?
+        hint: Look for trees and hills.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Our Makkah card shows a dry valley. A verse told of no crops there. Our Madinah card shows date palms. A report told of palms there. The cards are different. Each shows one clue.
+      - type: gloss
+        term: different
+      - type: source
+        ref: q:14:37
+        teach: A verse and a report give our clues.
+      - type: example
+        title: Watch how Sami compares
+        setup: Sami has two cards.
+        moves:
+          - label: Makkah
+            text: He sees hills and valley.
+          - label: Madinah
+            text: He sees date palms.
+      - type: more
+        title: For the grown-up
+        text: The report tells of a dream about date palms.
+        source: h:bukhari-3622
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which clue is on our Makkah card?
+        options:
+          - id: hills
+            text: Hills
+            correct: true
+            feedback: Yes. Hills are our Makkah clue.
+            picture: ih-g01-hills
+          - id: palm-gardens
+            text: Palm gardens
+            feedback: That is our Madinah clue.
+            picture: ih-g01-palm-garden
+          - id: snow
+            text: Snow
+            feedback: Neither card has snow.
+            picture: ih-g01-snow-hill
+        unsure: What is high and brown?
+        hint: Think of the valley.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which clue is on our Madinah card?
+        options:
+          - id: date-palms
+            text: Date palms
+            correct: true
+            feedback: Yes. Palms are our Madinah clue.
+            picture: ih-g01-palm
+          - id: a-dry-valley
+            text: A dry valley
+            feedback: That is our Makkah clue.
+            picture: ih-g01-valley
+          - id: a-boat
+            text: A boat
+            feedback: Neither card has a boat.
+            picture: ih-g01-boat
+        unsure: What is tall and green?
+        hint: Look again at the green card.
+        retry:
+          prompt: One cup is big, one small. What differs?
+          options:
+            - id: their-size
+              text: Their size
+              correct: true
+              feedback: Yes. They are not the same size.
+            - id: nothing-at-all
+              text: Nothing at all
+              feedback: Look at big and small again.
+            - id: their-names
+              text: Their names
+              feedback: Both are called cups.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell one thing that is different.
+        criteria:
+          - I named one card.
+          - I told what is different.
+recall:
+  - id: ih-g01.u5.l4.r1
+    q: What is on our Makkah card?
+    a: Hills and a valley.
+  - id: ih-g01.u5.l4.r2
+    q: What is on our Madinah card?
+    a: Date palms.
+paper:
+  title: On paper
+  text: Draw hills on one side, palms on other.
+band: 1-2
+adult_note: Real Madinah has hills too. Compare the cards, not whole cities.

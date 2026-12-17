@@ -1,0 +1,140 @@
+id: qr-g01.u2.l1
+unit: qr-g01.u2
+number: 5
+slug: what-is-a-surah
+title: What is a surah?
+question: What is a surah?
+outcome:
+  id: qr-g01.u2.o1
+  can: say a surah is a chapter of the Qur'an
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: surah
+    term: surah
+    plain: a named chapter of the Qur'an
+sources:
+  - q:1:1-7
+  - q:112:1-4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A copy of the Qur'an has many parts.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. What are its big parts called?
+        options:
+          - id: ayahs
+            text: Ayahs
+            feedback: Ayahs are the small parts.
+          - id: pages
+            text: Pages
+            feedback: Pages are paper. These parts are surahs.
+          - id: surahs
+            text: Surahs
+            correct: true
+            feedback: Yes. They are called surahs.
+        unsure: It is okay not to know yet.
+        hint: It is a new word.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Think of a book with named chapters. The Qur'an has 114 chapters. Each chapter is called a surah. Each surah has a name. We learn two names. They are al-Fatihah and al-Ikhlas. Sami says each name with Gran.
+      - type: gloss
+        term: surah
+      - type: source
+        ref: q:1:1-7
+        teach: This is all of al-Fatihah. It is one surah.
+      - type: source
+        ref: q:112:1-4
+        teach: This is all of al-Ikhlas. It is another surah.
+      - type: example
+        title: Watch how Sami sorts
+        setup: Sami thinks of chapters.
+        moves:
+          - label: Whole
+            text: The whole book is the Qur'an.
+          - label: Part
+            text: One chapter is a surah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What is a surah?
+        options:
+          - id: a-chapter-of-the-qur-an
+            text: A chapter of the Qur'an
+            correct: true
+            feedback: Yes. Each one has a name.
+          - id: one-letter
+            text: One letter
+            feedback: A surah is much bigger.
+          - id: a-book-stand
+            text: A book stand
+            feedback: A stand holds a copy.
+        unsure: What did Sami call one part?
+        hint: Think of chapters in a book.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which two names are surahs we learn?
+        options:
+          - id: shelf-and-stand
+            text: Shelf and stand
+            feedback: Those hold books.
+          - id: al-fatihah-and-al-ikhlas
+            text: Al-Fatihah and al-Ikhlas
+            correct: true
+            feedback: Yes. Both are surahs.
+          - id: lina-and-sami
+            text: Lina and Sami
+            feedback: Those are children in our stories.
+        unsure: Listen for the word al.
+        hint: Gran said the names with Sami.
+        retry:
+          prompt: How many surahs does the Qur'an have?
+          options:
+            - id: two
+              text: Two
+              feedback: We learn two of them.
+            - id: four
+              text: Four
+              feedback: Al-Ikhlas has four verses.
+            - id: "114"
+              text: "114"
+              correct: true
+              feedback: Yes. There are 114 surahs.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say one surah name with a grown-up.
+        criteria:
+          - I said what a surah is.
+          - I said or heard one name.
+recall:
+  - id: qr-g01.u2.l1.r1
+    q: What is a surah?
+    a: A chapter of the Qur'an.
+  - id: qr-g01.u2.l1.r2
+    q: Name one surah.
+    a: Al-Fatihah or al-Ikhlas.
+paper:
+  title: On paper
+  text: Draw a book with coloured parts.
+band: 1-2
+adult_note: You need not read every line aloud today. Show the two surah names.

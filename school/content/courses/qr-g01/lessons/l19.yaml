@@ -1,0 +1,144 @@
+id: qr-g01.u5.l3
+unit: qr-g01.u5
+number: 19
+slug: what-is-it-about
+title: Praise and asking
+question: What is al-Fatihah about?
+outcome:
+  id: qr-g01.u5.o3
+  can: say al-Fatihah praises and asks
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:1
+  - q:1:2
+  - q:1:6
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor lays a praise card and asking card.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. What does al-Fatihah do?
+        options:
+          - id: only-counts-to-seven
+            text: Only counts to seven
+            feedback: Seven is its ayah count.
+          - id: praises-allah-and-asks
+            text: Praises Allah and asks
+            correct: true
+            feedback: Yes. Both.
+          - id: only-tells-of-food
+            text: Only tells of food
+            feedback: It speaks to Allah.
+        unsure: It is okay not to know yet.
+        hint: Think of two cards.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor puts the praise card here. She puts the asking card there. The surah starts in Allah's name. It praises Him. Then it asks Him for guidance. There are other ideas inside too. Noor says both big themes.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:1
+        teach: In Allah's name, the Most Merciful, the Always Merciful.
+      - type: source
+        ref: q:1:2
+        teach: All praise is for Allah, Lord of all worlds.
+      - type: source
+        ref: q:1:6
+        teach: Guide us along the straight path.
+      - type: example
+        title: Watch how Noor tells it
+        setup: Two cards sit on a mat.
+        moves:
+          - label: First
+            text: She says it praises Allah.
+          - label: Next
+            text: She says it asks Allah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which two cards fit al-Fatihah?
+        options:
+          - id: only-the-one-card
+            text: Only the One card
+            feedback: That card fits al-Ikhlas.
+          - id: no-cards-at-all
+            text: No cards at all
+            feedback: Two of our cards fit.
+          - id: praise-and-asking
+            text: Praise and asking
+            correct: true
+            feedback: Yes. Both cards.
+        unsure: How many cards did she lay?
+        hint: Think of Noor's mat.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which line starts al-Fatihah?
+        options:
+          - id: in-allah-s-name
+            text: In Allah's name
+            correct: true
+            feedback: Yes. It begins with His name.
+          - id: guide-us
+            text: Guide us
+            feedback: That comes later.
+          - id: we-worship-you-alone
+            text: We worship You alone
+            feedback: That is in the middle.
+        unsure: A grown-up can read it again.
+        hint: Think of the very start.
+        retry:
+          prompt: Sami says it only praises. What can we add?
+          options:
+            - id: it-is-finished-already
+              text: It is finished already
+              feedback: There is more after praise.
+            - id: it-also-asks
+              text: It also asks
+              correct: true
+              feedback: Yes. It asks too.
+            - id: it-also-plays
+              text: It also plays
+              feedback: No play is in it.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up both themes.
+        criteria:
+          - I named praise.
+          - I named asking.
+recall:
+  - id: qr-g01.u5.l3.r1
+    q: What does al-Fatihah do?
+    a: Praises Allah and asks.
+  - id: qr-g01.u5.l3.r2
+    q: How does it begin?
+    a: In Allah's name.
+paper:
+  title: On paper
+  text: Draw two cards side by side.
+band: 1-2
+adult_note: Two big themes help memory. Say that other meanings are there too.

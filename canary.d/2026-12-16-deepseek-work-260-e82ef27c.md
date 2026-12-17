@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: معركة سلماس سنة 1616م بين الدولة الصفوية والدولة العثمانية; حصار يريفان سنة 1616م بين قوات أحمد الأول وحامية يريفان; حرب مغول الهند والصفويين سنة 1622م بين الدولة الصفوية وسلطنة مغول الهند; معركة سانغرانا سنة 1628م بين أكال سينا وسلطنة مغول الهند. Record regions for geographic spread: persia-central-asia, south-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

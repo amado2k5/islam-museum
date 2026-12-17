@@ -1,0 +1,142 @@
+id: is-g01.u4.l2
+unit: is-g01.u4
+number: 14
+slug: why-people-give
+title: Why people give
+question: Why do some people give?
+outcome:
+  id: is-g01.u4.o2
+  can: give one reason to give
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: need
+    term: need
+    plain: something important we do not have
+sources:
+  - q:76:8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami is hungry and has no snack.
+      - type: figure
+        asset: is-g01-empty-plate
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Sami has no food. What does he need?
+        options:
+          - id: some-bread
+            text: Some bread
+            correct: true
+            feedback: Yes. Food helps a hungry person.
+            picture: is-g01-bread
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket warms. It does not feed.
+            picture: is-g01-blanket
+          - id: a-closed-book
+            text: A closed book
+            feedback: A book does not feed him.
+            picture: is-g01-book
+        unsure: What do we eat?
+        hint: Think of his tummy.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami is hungry. His plate is empty. Lina asks her grown-up. Then she shares some bread. A verse praises people who feed the needy. They do it for love of Allah. Helping can also happen quietly.
+      - type: gloss
+        term: need
+      - type: source
+        ref: q:76:8
+        teach: A verse praises feeding people in need, for Allah.
+      - type: example
+        title: Try it like Lina
+        setup: Lina sees an empty plate.
+        moves:
+          - label: Ask
+            text: She asks her grown-up first.
+          - label: Share
+            text: They put bread on Sami's plate.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can keep someone warm?
+        options:
+          - id: a-blanket
+            text: A blanket
+            correct: true
+            feedback: Yes. A blanket warms people.
+            picture: is-g01-blanket
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow is for resting heads.
+            picture: is-g01-pillow
+        unsure: Which is soft and warm?
+        hint: Think of a cold night.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Why does Hana give a blanket?
+        options:
+          - id: someone-feels-cold
+            text: Someone feels cold
+            correct: true
+            feedback: Yes. It meets a need.
+          - id: they-are-hungry
+            text: They are hungry
+            feedback: Hunger needs food.
+          - id: she-wants-something-back
+            text: She wants something back
+            feedback: A kind gift asks nothing.
+        unsure: Who might need it?
+        hint: What does a blanket do?
+        retry:
+          prompt: Why do some people give, the verse says?
+          options:
+            - id: for-love-of-allah
+              text: For love of Allah
+              correct: true
+              feedback: Yes. The verse praises that.
+            - id: to-make-people-owe-them
+              text: To make people owe them
+              feedback: The verse says for Allah.
+            - id: to-show-off-a-lot
+              text: To show off a lot
+              feedback: The verse says for Allah.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell why a person might need help.
+        criteria:
+          - I said one reason.
+          - I thought of a need.
+recall:
+  - id: is-g01.u4.l2.r1
+    q: Why feed someone?
+    a: They are in need, for Allah.
+  - id: is-g01.u4.l2.r2
+    q: What is need?
+    a: Something important we do not have.
+paper:
+  title: On paper
+  text: Draw a full bowl for a friend.
+band: 1-2
+adult_note: "Praise the idea, not the amount. If asked: an orphan is a child whose parents have died. A prisoner is someone who cannot leave."

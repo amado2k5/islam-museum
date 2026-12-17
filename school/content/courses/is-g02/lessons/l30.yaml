@@ -1,0 +1,183 @@
+id: is-g02.u8.l30
+unit: is-g02.u8
+number: 30
+slug: generous-ramadan
+title: A giving month
+question: How can Ramadan be a giving time?
+outcome:
+  id: is-g02.u8.o2
+  can: retell that Prophet Muhammad gave generously in Ramadan
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-1902-g02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A basket of food is ready. What can we do?
+    options:
+    - id: a
+      text: Share some with others.
+      correct: true
+      feedback: Yes. Sharing is giving.
+    - id: b
+      text: Keep it all hidden.
+      feedback: Sharing is kind.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about what the lesson said.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-story-basket
+  - type: story
+    text: 'Prophet Muhammad was very generous.
+
+
+      He gave even more in Ramadan.
+
+
+      Muslims try to give too.
+
+
+      Lina and her mother fill a basket.
+
+
+      They give it to their neighbour.
+
+
+      The neighbour smiles.
+
+
+      The basket has rice and fruit.
+
+
+      Lina adds a jar of honey.
+
+
+      They walk down the street together.
+
+
+      Her mother knocks gently.
+
+
+      The neighbour opens the door.
+
+
+      "This is for you," says Lina.
+
+
+      It is a small, kind gift.
+
+
+      A grown-up makes the gift safe and ready.
+
+
+      A basket is one way to give.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina gives.
+    moves:
+    - label: Fill
+      text: She fills a basket.
+    - label: Give
+      text: She gives it with her mother.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-1902-g02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did Prophet Muhammad do more in Ramadan?
+    options:
+    - id: a
+      text: Give generously.
+      correct: true
+      feedback: Yes. He gave more.
+    - id: b
+      text: Sleep all day.
+      feedback: The report says he gave.
+    - id: c
+      text: Stay away from all.
+      feedback: The report says he gave.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A neighbour is hungry. What can you do with a grown-up?
+    options:
+    - id: a
+      text: Share some food.
+      correct: true
+      feedback: Yes. That is giving.
+    - id: b
+      text: Say nothing and hide.
+      feedback: Sharing helps.
+    - id: c
+      text: Go alone to a stranger.
+      feedback: Always go with your grown-up.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+    retry:
+      prompt: A toy is yours and you want to give it. What helps?
+      options:
+      - id: a
+        text: Ask a grown-up, then give it.
+        correct: true
+        feedback: Yes. Ask first.
+      - id: b
+        text: Give it away in secret.
+        feedback: Ask first.
+      - id: c
+        text: Break it before giving.
+        feedback: Keep it safe.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name one thing to share.
+  - type: safety
+    title: Stay safe
+    text: Visit a door only with a grown-up.
+  - type: figure
+    asset: is-g02-food-basket
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: is-g02.u8.l30.r1
+  q: Who gave generously?
+  a: Prophet Muhammad.
+- id: is-g02.u8.l30.r2
+  q: What did Lina fill?
+  a: A basket.
+paper:
+  title: A basket
+  text: Draw a basket with three foods.
+adult_note: Make a small gift together. Deliver it together.

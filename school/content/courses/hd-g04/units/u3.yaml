@@ -1,0 +1,326 @@
+id: hd-g04.u3
+number: 3
+slug: unit-3
+title: Words and their places
+question: Which words are the report?
+intro: A report card holds different kinds of words. You will name its parts, spot a summary, tell a report from
+  an example and say things carefully.
+lessons:
+- hd-g04.u3.l9
+- hd-g04.u3.l10
+- hd-g04.u3.l11
+- hd-g04.u3.l12
+likely_error: A lesson's story is part of the report.
+repair: A story in a lesson is made up to help; say so.
+summary_points:
+- A report card shows the collection, number, narrator and meaning.
+- The meaning line is a summary in new words.
+- A made-up example helps you learn. It is not part of the report.
+- 'Start carefully: name the book and the report number.'
+key_visual: hd-g04-u3-card-parts
+handout:
+  title: My report card
+  task: Copy the four lines of a report card. Fill them in for report 6094. Under the card, add an example that
+    starts with "In our story".
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u3.inv
+  title: Label three cards
+  minutes: 15
+  brief: Three cards are mixed up. One is a report card, one is a meaning line and one is an example. Label each
+    one.
+  steps:
+  - id: look
+    title: Read the cards
+    minutes: 5
+    blocks:
+    - type: text
+      text: 'Card one says: "Sahih al-Bukhari, 89, Umar ibn al-Khattab."
+
+
+        Card two says that Umar and a neighbour took turns to bring news.
+
+
+        Card three says: "In our story, Sami reads a card."'
+    - type: sort
+      id: cards
+      evidence: guided
+      prompt: What kind of card is each one?
+      categories:
+      - id: rep
+        label: Reference details
+      - id: mean
+        label: Meaning from the report (our words)
+      - id: ex
+        label: Made-up example
+      items:
+      - id: i1
+        text: Sahih al-Bukhari, 89, Umar ibn al-Khattab.
+        category: rep
+        feedback: This gives the collection, number and narrator.
+      - id: i2
+        text: Umar and a neighbour took turns to bring news.
+        category: mean
+        feedback: This retells the idea in our words.
+      - id: i3
+        text: In our story, Sami reads a card.
+        category: ex
+        feedback: Sami is made up to help you learn.
+      hint: Look for a number, a retold idea and a story start.
+  - id: make
+    title: Make your three cards
+    minutes: 10
+    blocks:
+    - type: choice
+      id: label
+      evidence: independent
+      retry:
+        prompt: Which card names the narrator?
+        options:
+        - id: n
+          text: 'Narrator: Abu Bakrah'
+          correct: true
+          feedback: Yes. It names the person who told it.
+        - id: s
+          text: In our story, Adam waits.
+          feedback: This is made up.
+        - id: m
+          text: Pass on what you hear.
+          feedback: This is a short idea, not a name.
+      prompt: Which card would you label "Made-up example"?
+      options:
+      - id: 'yes'
+        text: In our story, Lina packs a bag.
+        correct: true
+        feedback: Yes. The lesson invented this.
+      - id: rep
+        text: Sahih al-Bukhari, number 67.
+        feedback: This names the book and number. It is not invented.
+      - id: mean
+        text: Prophet Muhammad asked people to pass on his words.
+        feedback: This is a short retelling of report 67.
+      unsure: Which one begins like a story that the lesson invented?
+      hint: Look for the words that start a story.
+    - type: selfcheck
+      id: check
+      prompt: Look at your three paper cards. Tick what is true.
+      criteria:
+      - My report card shows a collection, a number and a narrator.
+      - My meaning card is in short, new words.
+      - My example card starts with "In our story".
+  product: 'Three labelled paper cards: report, meaning and example.'
+  self_check:
+  - I wrote the collection, number and narrator on the report card.
+  - I put a short retelling on the meaning card.
+  - I wrote "In our story" on the example card.
+  paper: Fold one sheet into three strips. Label them Report, Meaning and Example. Write one line on each, using
+    report 89.
+checks:
+  a:
+    id: hd-g04.u3.ca
+    title: Check A
+    items:
+    - id: hd-g04.u3.ca.1
+      goal: hd-g04.u3.o1
+      kind: recall
+      rationale: Recall of the parts of a report card from lesson 9.
+      type: choice
+      prompt: Which four parts are on a report card?
+      options:
+      - id: a
+        text: Collection, number, narrator and meaning
+        correct: true
+        feedback: Yes. Those are the four parts.
+      - id: b
+        text: Title, price, colour and meaning
+        feedback: Price and colour are not part of a report card.
+      - id: c
+        text: Name, age, school and number
+        feedback: Those are about a pupil, not a report.
+      unsure: Think of the lines you sorted.
+      hint: Think about where it is kept, who told it and what it means.
+    - id: hd-g04.u3.ca.2
+      goal: hd-g04.u3.o2
+      kind: meaning
+      rationale: Meaning of summary from lesson 10.
+      type: choice
+      prompt: What is a summary?
+      options:
+      - id: a
+        text: A short retelling in new words
+        correct: true
+        feedback: Yes. That is a summary.
+      - id: b
+        text: The report word for word
+        feedback: Word for word would be the exact words, not a summary.
+      - id: c
+        text: A story made up for fun
+        feedback: A made-up story is an example, not a summary.
+      unsure: Think about the meaning line on a school card.
+      hint: Is it new words, the same words, or an invention?
+    - id: hd-g04.u3.ca.3
+      goal: hd-g04.u3.o3
+      kind: source
+      rationale: Reading report 2079 and naming its idea.
+      show: h:bukhari-2079
+      type: choice
+      prompt: Which idea is in this report?
+      options:
+      - id: a
+        text: Buyers and sellers who are truthful and make things clear have a blessed sale.
+        correct: true
+        feedback: Yes. The report teaches both, truth and making things clear.
+      - id: b
+        text: Every seller must give the first buyer a gift.
+        feedback: The report does not speak of gifts.
+      - id: c
+        text: A seller's true praise brings blessing, even while hiding a fault.
+        feedback: The report also asks them to make things clear, without hiding.
+      unsure: Read the report shown. Which idea do you find in it?
+      hint: Choose only what the report says.
+    - id: hd-g04.u3.ca.4
+      goal: hd-g04.u3.o4
+      kind: apply
+      rationale: Choosing a careful sentence, lesson 12.
+      type: choice
+      prompt: Which sentence is careful about report 67?
+      options:
+      - id: a
+        text: Sahih al-Bukhari, report 67, teaches that Prophet Muhammad asked people to pass on his words.
+        correct: true
+        feedback: Yes. It names the book and number, and adds nothing.
+      - id: b
+        text: Sahih al-Bukhari, report 67, teaches that people must pass on everything they hear.
+        feedback: This adds far more than the report says.
+      - id: c
+        text: I heard that Prophet Muhammad asked people to pass on his words.
+        feedback: This does not tell where it comes from.
+      unsure: Does the sentence name where it comes from?
+      hint: Ask whether you could find it, and whether anything is added.
+    - id: hd-g04.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'A new setting for the likely error: a story is not part of a report.'
+      type: choice
+      prompt: A page tells a story about a girl named Ruba. Then it shows report 89. Is Ruba in the report?
+      options:
+      - id: a
+        text: No. Report 89 does not speak of her.
+        correct: true
+        feedback: Yes. Being beside the report does not put her in it.
+      - id: b
+        text: Yes. She is on the same page.
+        feedback: Being on one page does not make her part of the report.
+      - id: c
+        text: Yes. She is the narrator.
+        feedback: The narrator of report 89 is Umar ibn al-Khattab.
+      unsure: Where did Ruba come from?
+      hint: Ask who put Ruba on the page.
+  b:
+    id: hd-g04.u3.cb
+    title: Check B
+    items:
+    - id: hd-g04.u3.cb.1
+      goal: hd-g04.u3.o1
+      kind: recall
+      rationale: Recall of the number on a card.
+      type: choice
+      prompt: What does the number on a report card help you do?
+      options:
+      - id: a
+        text: Find the report in the collection
+        correct: true
+        feedback: Yes. The number points to it.
+      - id: b
+        text: Count the narrators
+        feedback: The number does not count people.
+      - id: c
+        text: Know who told the report
+        feedback: The narrator line tells that. The number finds the report.
+      unsure: Think about looking up one report.
+      hint: A number points to something.
+    - id: hd-g04.u3.cb.2
+      goal: hd-g04.u3.o2
+      kind: meaning
+      rationale: Summary against the report's exact words.
+      type: choice
+      prompt: Which line is the school summary?
+      options:
+      - id: a
+        text: Our short line about what report 89 tells
+        correct: true
+        feedback: Yes. The school wrote it.
+      - id: b
+        text: The words as the collection keeps them
+        feedback: Those are the report's exact words.
+      - id: c
+        text: The number 89
+        feedback: That is the number, not a summary.
+      unsure: Who wrote each thing?
+      hint: The school writes short retellings.
+    - id: hd-g04.u3.cb.3
+      goal: hd-g04.u3.o3
+      kind: source
+      rationale: 'Report 67: what was asked.'
+      show: h:bukhari-67
+      type: choice
+      prompt: What does this report ask those there to do?
+      options:
+      - id: a
+        text: Pass on what was said to those who were away
+        correct: true
+        feedback: Yes. That is the report.
+      - id: b
+        text: Keep what was said to themselves
+        feedback: The report asks the opposite.
+      - id: c
+        text: Write a long story about it
+        feedback: The report does not ask for a story.
+      unsure: Read the report shown.
+      hint: Think about people who were not there.
+    - id: hd-g04.u3.cb.4
+      goal: hd-g04.u3.o4
+      kind: apply
+      rationale: Sorting report and example, lesson 11.
+      type: sort
+      prompt: Meaning from a report, or made-up example?
+      categories:
+      - id: rep
+        label: Meaning from a report (our words)
+      - id: ex
+        label: Made-up example
+      items:
+      - id: i1
+        text: If buyer and seller hide something and lie, the blessing is lost.
+        category: rep
+        feedback: Report 2079 teaches this.
+      - id: i2
+        text: In our story, Dina sells a kite.
+        category: ex
+        feedback: Dina is invented.
+      - id: i3
+        text: If they are truthful and make things clear, their sale is blessed.
+        category: rep
+        feedback: Report 2079 teaches this.
+      hint: Look for a story start.
+    - id: hd-g04.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error in a new form: who is told.'
+      type: choice
+      prompt: Adam says, "A card has a story, so the story is in the report." What should you say?
+      options:
+      - id: a
+        text: A story made up to help is not part of the report.
+        correct: true
+        feedback: Yes. Say that it is made up.
+      - id: b
+        text: Yes, anything on a card is part of the report.
+        feedback: Cards can hold examples that the lesson made up.
+      - id: c
+        text: A report is only a story that was made up.
+        feedback: A report is not a made-up lesson story.
+      unsure: Can a card hold both a report and a made-up story?
+      hint: Think about the label on an example.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

@@ -1,0 +1,121 @@
+id: is-g03.u1.l1
+unit: is-g03.u1
+number: 1
+slug: what-does-believe-mean
+title: The wind and the leaves
+question: What does it mean to believe something?
+outcome:
+  id: is-g03.u1.o1
+  can: say that believing is trusting something is true, and name one thing Muslims believe
+minutes: 9
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+  - { id: belief, term: belief, plain: "something you trust is true" }
+  - { id: trust, term: trust, plain: "to feel sure you can count on someone or something" }
+sources: ["h:muslim-8-g03"]
+
+steps:
+  - id: open
+    title: A windy morning
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nora sits on a bench under a big leafy tree. The wind blows in the garden. She cannot see the wind. She can see what it does. The leaves shake and turn. Grandma smiles. "Some things we trust, even when we cannot see them," she says.
+      - type: figure
+        asset: is-g03-shade-tree
+        caption: "Nora's bench under a leafy tree."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: In the story, what can Nora see?
+        options:
+          - { id: leaves, text: The leaves moving., correct: true, feedback: "Yes. She sees the leaves move. That is her clue about the wind." }
+          - { id: wind, text: The wind itself., feedback: "Nobody can see the air moving. Nora sees what it does to the leaves." }
+          - { id: night, text: The stars., feedback: "It is morning. Look again at what moves in the garden." }
+        unsure: "Think about a windy day. What moves that you can see?"
+        hint: "The story names something that dances."
+
+  - id: read
+    title: Read about belief
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *belief* is something you trust is true. To *trust* is to feel sure you can count on someone. You trust a chair to hold you.
+
+          A clue can help us know something. Nora's clue is the moving leaves. We may also believe what someone tells us.
+
+          Muslims believe Allah tells the truth. They cannot see Allah in this life. They trust what Allah has told them.
+
+          You can ask questions. If something seems wrong, tell a grown-up you trust.
+      - type: source
+        ref: "h:muslim-8-g03"
+        teach_heading: What the report tells us
+        teach: |
+          This report names six things Muslims believe. You can meet them one at a time. Today, look at the word in the middle.
+      - type: gloss
+        term: belief
+      - type: gloss
+        term: trust
+      - type: example
+        title: Watch how
+        setup: "Sam says, \"Dad will pick me up.\""
+        moves:
+          - { label: What Sam trusts, text: "Dad will come." }
+          - { label: Why Sam trusts, text: "Dad said so, and Dad keeps his word." }
+
+  - id: picture
+    title: Six things on one picture
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Here is a picture with six circles. All six join one word. Each circle is one thing Muslims believe.
+      - type: figure
+        asset: is-g03-six-beliefs
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which of these is one of the six things around Belief?
+        options:
+          - { id: belief, text: Books, correct: true, feedback: "Yes. Books is one of the six circles." }
+          - { id: books, text: Trees, feedback: "Look at the six circles. Trees are not among them." }
+          - { id: angels, text: Shoes, feedback: "Look at the six circles. Shoes are not among them." }
+        unsure: "Read each circle around the middle one."
+        hint: "Look at the circles, not only the middle."
+
+  - id: try
+    title: Try a new one
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Lina's aunt says, "I will bring your book." Lina waits happily. Why?
+        options:
+          - { id: trusts, text: She trusts her aunt., correct: true, feedback: "Yes. Lina trusts her aunt's words, so she can wait calmly." }
+          - { id: sees, text: She can already see the book., feedback: "The book is not here yet. Lina counts on what her aunt said." }
+          - { id: forgot, text: She forgot about the book., feedback: "Lina is waiting for it, so she has not forgotten." }
+        reason:
+          prompt: Why can Lina trust before she sees the book?
+          options:
+            - { id: word, text: She can count on someone she trusts., correct: true, feedback: "Yes. Lina trusts her aunt, and she may still ask questions." }
+            - { id: eyes, text: We only believe what our eyes show us., feedback: "Then Lina could not wait calmly. She does not see the book yet." }
+        unsure: "Think about what Lina is waiting for. Can she see it now?"
+        hint: "What made Lina happy to wait?"
+        retry:
+          prompt: A friend says the class will start at nine. You believe them. Why?
+          options:
+            - { id: rely, text: You count on your friend's word., correct: true, feedback: "Yes. You trust the person who told you." }
+            - { id: clock, text: You have already seen the class start., feedback: "It has not started yet. You trust what you were told." }
+
+recall:
+  - { id: is-g03.u1.l1.r1, q: "What is a belief?", a: "Something you trust is true." }
+  - { id: is-g03.u1.l1.r2, q: "Why do Muslims believe in Allah without seeing Allah?", a: "They trust what Allah has told them." }
+
+paper:
+  title: Draw what you trust
+  text: |
+    Fold a paper in half. On one side draw something you can see. On the other write one thing you trust. Say why in one short sentence.

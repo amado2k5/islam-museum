@@ -1,0 +1,287 @@
+id: ar-g01.u3
+number: 3
+slug: unit-3
+title: "Letters 3: dhal, ra, zay, seen"
+question: Which letter is this?
+intro: We meet dhal and ra. Then zay and seen.
+lessons:
+  - ar-g01.u3.l1
+  - ar-g01.u3.l2
+  - ar-g01.u3.l3
+  - ar-g01.u3.l4
+likely_error: Dhal and zay are the same.
+repair: "Compare the shapes: a corner or a tail."
+summary_points:
+  - I can find dhal and ra.
+  - I can find zay and seen.
+  - I check the shape and the dots.
+key_visual: ar-g01-row-u3
+handout:
+  title: My letter row
+  task: Trace the cards from right to left. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u3.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Make two sets of the four letter cards. Mix them. Match pairs by shape and dots.
+        - type: figure
+          asset: ar-g01-row-u3
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it. Then add dal and hook ha.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u3.ca
+    title: Check A
+    items:
+      - id: ar-g01.u3.ca.1
+        goal: ar-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to dhal. Which card?"
+        type: choice
+        prompt: Point to dhal. Which card?
+        options:
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            correct: true
+            feedback: Yes. That is {w:letter-dhal}.
+            picture: ar-g01-letter-dhal
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That is dal. A small bent corner.
+            picture: ar-g01-letter-dal
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Look at your letter cards again.
+        hint: Think of a small corner. Check the dots.
+      - id: ar-g01.u3.ca.2
+        goal: ar-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            correct: true
+            feedback: Yes. That is {w:letter-ra}.
+            picture: ar-g01-letter-ra
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That is dhal. A bent corner with a dot.
+            picture: ar-g01-letter-dhal
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u3.ca.3
+        goal: ar-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does it say people were taught?"
+        show: q:96:5
+        type: choice
+        prompt: What does it say people were taught?
+        options:
+          - id: things-they-did-not-know
+            text: Things they did not know
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: only-old-things
+            text: Only old things
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: only-one-word
+            text: Only one word
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u3.ca.4
+        goal: ar-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina needs seen. Which card?"
+        type: choice
+        prompt: Lina needs seen. Which card?
+        options:
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            correct: true
+            feedback: Yes. That is {w:letter-sin}.
+            picture: ar-g01-letter-sin
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Look at your letter cards again.
+        hint: Think of bumps and a bowl.
+      - id: ar-g01.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is zay?"
+        type: choice
+        prompt: Look closely. Which card is zay?
+        options:
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            correct: true
+            feedback: Yes. That is {w:letter-zay}.
+            picture: ar-g01-letter-zay
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That is dhal. A bent corner with a dot.
+            picture: ar-g01-letter-dhal
+        unsure: Look at your letter cards again.
+        hint: Think of a little tail. Check the dots.
+  b:
+    id: ar-g01.u3.cb
+    title: Check B
+    items:
+      - id: ar-g01.u3.cb.1
+        goal: ar-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card has one dot above?"
+        type: choice
+        prompt: Which card has one dot above?
+        options:
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            correct: true
+            feedback: Yes. That is {w:letter-dhal}.
+            picture: ar-g01-letter-dhal
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            feedback: That is seen. Little bumps and a bowl, no dots.
+            picture: ar-g01-letter-sin
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u3.cb.2
+        goal: ar-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card is ra?"
+        type: choice
+        prompt: Which card is ra?
+        options:
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            correct: true
+            feedback: Yes. That is {w:letter-ra}.
+            picture: ar-g01-letter-ra
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That is dal. A small bent corner.
+            picture: ar-g01-letter-dal
+        unsure: Look at your letter cards again.
+        hint: Think of a little tail. Check the dots.
+      - id: ar-g01.u3.cb.3
+        goal: ar-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What is this verse about?"
+        show: q:96:5
+        type: choice
+        prompt: What is this verse about?
+        options:
+          - id: learning
+            text: Learning
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: cooking
+            text: Cooking
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: farming
+            text: Farming
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u3.cb.4
+        goal: ar-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            correct: true
+            feedback: Yes. That is {w:letter-sin}.
+            picture: ar-g01-letter-sin
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That is dhal. A bent corner with a dot.
+            picture: ar-g01-letter-dhal
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is zay?"
+        type: choice
+        prompt: Look closely. Which card is zay?
+        options:
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            correct: true
+            feedback: Yes. That is {w:letter-zay}.
+            picture: ar-g01-letter-zay
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That is dal. A small bent corner.
+            picture: ar-g01-letter-dal
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            feedback: That is seen. Little bumps and a bowl, no dots.
+            picture: ar-g01-letter-sin
+        unsure: Look at your letter cards again.
+        hint: Think of a little tail. Check the dots.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

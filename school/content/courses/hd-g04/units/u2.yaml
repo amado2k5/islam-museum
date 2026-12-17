@@ -1,0 +1,284 @@
+id: hd-g04.u2
+number: 2
+slug: unit-2
+title: How a report reaches us
+question: Who told the teaching?
+intro: A report comes to us through people. In this unit you find the narrator, the collection and the number. You see why news is passed on.
+lessons:
+- hd-g04.u2.l5
+- hd-g04.u2.l6
+- hd-g04.u2.l7
+- hd-g04.u2.l8
+likely_error: The narrator wrote the book.
+repair: The narrator told the report. Others passed it on. A collector, such as al-Bukhari, gathered it later.
+summary_points:
+- The narrator is the person who tells the report.
+- A collection is a book of gathered reports, such as Sahih al-Bukhari.
+- A number helps you find a report. Different printings may number differently.
+- Report 67 asks those present to tell those who were away.
+key_visual: hd-g04-u2-two-jobs
+handout:
+  title: My report card
+  task: Draw a card with lines for collection, number, narrator and meaning. Fill it in for Sahih al-Bukhari, number 67. Write the meaning in your own words.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u2.inv
+  title: A report card with blanks
+  minutes: 15
+  brief: 'Fill the blanks on a card for one report: number 89.'
+  steps:
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+    - type: story
+      text: This story is made up. A museum card has four blank lines, waiting for report number 89.
+    - type: source
+      ref: h:bukhari-89
+      teach_heading: What it says
+      teach: A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, says this. Umar and a neighbour from the Ansar took turns to go to Prophet Muhammad. Each brought the other the news of that day.
+      applies: Use this to fill in your card.
+  - id: fill
+    title: Fill the blanks
+    minutes: 10
+    blocks:
+    - type: sort
+      id: blanks
+      evidence: guided
+      prompt: Put each clue in the right blank.
+      categories:
+      - id: coll
+        label: Collection
+      - id: num
+        label: Number
+      - id: narr
+        label: Narrator
+      - id: mean
+        label: Meaning
+      items:
+      - id: a
+        text: Sahih al-Bukhari
+        category: coll
+        feedback: This is the book.
+      - id: b
+        text: '89'
+        category: num
+        feedback: This helps find the report.
+      - id: c
+        text: Umar ibn al-Khattab
+        category: narr
+        feedback: He told it.
+      - id: d
+        text: Two neighbours took turns and shared the news.
+        category: mean
+        feedback: This says the meaning in our own words.
+      hint: 'Ask: is it a book, a count, a teller or what happened?'
+  product: A report card with four lines filled in.
+  self_check:
+  - My card names the collection and the number.
+  - My card names the narrator.
+  - I wrote the meaning in my own words.
+  paper: Draw four lines on a card. Label them collection, number, narrator and meaning. Fill them in for report 89.
+checks:
+  a:
+    id: hd-g04.u2.ca
+    title: Check A
+    items:
+    - id: hd-g04.u2.ca.1
+      goal: hd-g04.u2.o1
+      kind: recall
+      rationale: Recall of what a narrator is, from lesson 5.
+      type: choice
+      prompt: What does a narrator do?
+      options:
+      - id: a
+        text: Tells what was said or done.
+        correct: true
+        feedback: Yes. The narrator is the teller.
+      - id: b
+        text: Gathers many reports into a book.
+        feedback: That is the collector's job.
+      - id: c
+        text: Gives the report its number today.
+        feedback: A number helps find it. Telling is the narrator's job.
+      unsure: Think about who speaks in a report.
+      hint: Ask what the narrator passes on.
+    - id: hd-g04.u2.ca.2
+      goal: hd-g04.u2.o4
+      kind: meaning
+      rationale: Meaning of passing on, from lesson 8.
+      type: choice
+      prompt: Report 67 speaks of the absent. Who are they?
+      options:
+      - id: a
+        text: People who were not there.
+        correct: true
+        feedback: Yes. Absent means not there.
+      - id: b
+        text: People who heard it first.
+        feedback: Those were the people present.
+      - id: c
+        text: People who gathered the book.
+        feedback: The word absent is about being away from the talk.
+      unsure: Say the opposite of "present".
+      hint: Think about who missed the speech.
+    - id: hd-g04.u2.ca.3
+      goal: hd-g04.u2.o2
+      kind: source
+      rationale: Matching labels to a report, from lesson 6.
+      show: h:bukhari-1-g04
+      type: choice
+      prompt: Look at this report. Who is its narrator?
+      options:
+      - id: a
+        text: Umar ibn al-Khattab
+        correct: true
+        feedback: Yes. He is the teller named for it.
+      - id: b
+        text: Sahih al-Bukhari
+        feedback: This is the collection.
+      - id: c
+        text: Number 1
+        feedback: This is the number.
+      unsure: Which choice is a person?
+      hint: Find the line that names who told it.
+    - id: hd-g04.u2.ca.4
+      goal: hd-g04.u2.o3
+      kind: apply
+      rationale: Using the order of turns, from lesson 7.
+      type: choice
+      prompt: 'A made-up story: two friends copy Umar''s turns. Mo goes first. What happens next?'
+      options:
+      - id: a
+        text: Mo brings his friend the news of that day.
+        correct: true
+        feedback: Yes. Then the other friend takes a turn.
+      - id: b
+        text: Mo waits until both friends can go together.
+        feedback: Taking turns means one goes at a time.
+      - id: c
+        text: His friend tells Mo the news, though he stayed home.
+        feedback: Mo went, so Mo brings the news back.
+      unsure: What does Umar do after his visit?
+      hint: Think about what comes back with him.
+    - id: hd-g04.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that the narrator wrote the book.
+      type: choice
+      prompt: A made-up label says, "Abu Bakrah wrote Sahih al-Bukhari." How can you fix it?
+      options:
+      - id: a
+        text: Abu Bakrah narrated a report. Al-Bukhari gathered it into the book later.
+        correct: true
+        feedback: Yes. Two jobs, two people.
+      - id: b
+        text: Abu Bakrah wrote it and al-Bukhari read it aloud.
+        feedback: The book was gathered by al-Bukhari.
+      - id: c
+        text: The label is fine, because narrators are writers.
+        feedback: A narrator tells. That is different from gathering a book.
+      unsure: Which job is telling, and which is gathering?
+      hint: Think of the two jobs picture.
+  b:
+    id: hd-g04.u2.cb
+    title: Check B
+    items:
+    - id: hd-g04.u2.cb.1
+      goal: hd-g04.u2.o2
+      kind: recall
+      rationale: Recall of what a collection is, from lesson 6.
+      type: choice
+      prompt: What is a collection of reports?
+      options:
+      - id: a
+        text: A book where many reports are gathered.
+        correct: true
+        feedback: Yes. Sahih al-Bukhari is one.
+      - id: b
+        text: The person who tells one report.
+        feedback: That is the narrator.
+      - id: c
+        text: The number beside a report.
+        feedback: The number helps find a report in a book.
+      unsure: Think of a shelf.
+      hint: Ask what holds many reports.
+    - id: hd-g04.u2.cb.2
+      goal: hd-g04.u2.o3
+      kind: meaning
+      rationale: Meaning of taking turns, from lesson 7.
+      type: choice
+      prompt: Umar and his neighbour "took turns". What does that mean here?
+      options:
+      - id: a
+        text: One went one day, the other the next day.
+        correct: true
+        feedback: Yes. Each had a day.
+      - id: b
+        text: Both went together every day.
+        feedback: Together every day is not taking turns.
+      - id: c
+        text: Only the neighbour went.
+        feedback: Umar also had his days.
+      unsure: What did each one do on his own day?
+      hint: Turns means one after the other.
+    - id: hd-g04.u2.cb.3
+      goal: hd-g04.u2.o1
+      kind: source
+      rationale: Finding the narrator in a report, from lesson 5.
+      show: h:bukhari-89
+      type: choice
+      prompt: Look at this report. Whose name is the narrator?
+      options:
+      - id: a
+        text: Umar ibn al-Khattab
+        correct: true
+        feedback: Yes. He told what he and his neighbour did.
+      - id: b
+        text: The neighbour from the Ansar
+        feedback: The neighbour is in the story but is not named as narrator.
+      - id: c
+        text: Sahih al-Bukhari
+        feedback: That is the book.
+      unsure: Who is named as telling it?
+      hint: Read the line that says who narrated it.
+    - id: hd-g04.u2.cb.4
+      goal: hd-g04.u2.o4
+      kind: apply
+      rationale: Choosing what a listener should do, from lesson 8.
+      type: choice
+      prompt: A made-up listener hears a teaching. Her brother was away. What should she do?
+      options:
+      - id: a
+        text: Tell him carefully and say where it comes from.
+        correct: true
+        feedback: Yes. That follows report 67.
+      - id: b
+        text: Say nothing, since he missed it.
+        feedback: Report 67 asks people to tell those absent.
+      - id: c
+        text: Tell him a longer version she made up.
+        feedback: Added parts are not the teaching.
+      unsure: What does report 67 ask?
+      hint: Think of the person who was away.
+    - id: hd-g04.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of the narrator and collector jobs to a made-up book.
+      type: choice
+      prompt: A made-up book gathers poems that many people said aloud. Who is like the narrator?
+      options:
+      - id: a
+        text: A person who passed on one poem.
+        correct: true
+        feedback: Yes. They told it, like a narrator.
+      - id: b
+        text: The person who put all the poems in the book.
+        feedback: That is like the collector.
+      - id: c
+        text: The page number of a poem.
+        feedback: A number only helps you find it.
+      unsure: Which person tells, and which person gathers?
+      hint: Look for the teller, not the gatherer.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

@@ -1,0 +1,150 @@
+id: ih-g01.u1.l3
+unit: ih-g01.u1
+number: 3
+slug: first-next-last
+title: First, next, last
+question: What is first, next and last?
+outcome:
+  id: ih-g01.u1.o3
+  can: put three events in order
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: last
+    term: last
+    plain: the one that comes at the end
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina grows a bean. Listen.
+      - type: figure
+        asset: is-g01-plant
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What did Lina do at the start?
+        options:
+          - id: put-a-seed-in-soil
+            text: Put a seed in soil
+            correct: true
+            feedback: Yes. The seed went in first.
+          - id: saw-a-green-plant
+            text: Saw a green plant
+            feedback: The plant came at the end.
+          - id: gave-the-seed-water
+            text: Gave the seed water
+            feedback: Water came after the soil.
+        unsure: What did Lina do first?
+        hint: Where does a bean begin?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: First, Lina puts a seed in soil. Next, she gives it water. Last, a small plant grows. First, next, last. Say the three words. Tell Lina's story in order. The seed went in before the water.
+      - type: gloss
+        term: last
+      - type: text
+        text: Order helps us tell what happened.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Lina orders
+        setup: Lina tells her story.
+        moves:
+          - label: First
+            text: Soil and a seed.
+          - label: Next
+            text: Water on the soil.
+          - label: Last
+            text: A green plant.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What came last in Lina's story?
+        options:
+          - id: the-green-plant
+            text: The green plant
+            correct: true
+            feedback: Yes. The plant came at the end.
+            picture: is-g01-plant
+          - id: the-soil
+            text: The soil
+            feedback: The soil came first.
+            picture: is-g01-sand
+          - id: the-water
+            text: The water
+            feedback: Water came in the middle.
+            picture: is-g01-water-glass
+        unsure: What did she see at the end?
+        hint: Think of the end.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami takes bread, adds cheese, eats. What was first?
+        options:
+          - id: take-bread
+            text: Take bread
+            correct: true
+            feedback: Yes. In Sami's story, bread was first.
+            picture: is-g01-bread
+          - id: eat-it
+            text: Eat it
+            feedback: Eating was last.
+            picture: is-g01-empty-plate
+          - id: add-cheese
+            text: Add cheese
+            feedback: Cheese came in the middle.
+            picture: is-g01-table-food
+        unsure: What did he do first?
+        hint: Say Sami's story again.
+        retry:
+          prompt: Hana takes a cup, fills it, drinks. What was last?
+          options:
+            - id: she-drinks
+              text: She drinks
+              correct: true
+              feedback: Yes. Drinking came at the end.
+              picture: is-g01-water-glass
+            - id: she-takes-a-cup
+              text: She takes a cup
+              feedback: Taking the cup was first.
+              picture: is-g01-cup
+            - id: she-fills-it
+              text: She fills it
+              feedback: Filling came in the middle.
+              picture: is-g01-tap
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell Lina's story with first, next, last.
+        criteria:
+          - I said first, next and last.
+          - I told them in order.
+recall:
+  - id: ih-g01.u1.l3.r1
+    q: What are the three order words?
+    a: First, next and last.
+  - id: ih-g01.u1.l3.r2
+    q: What is last?
+    a: The one at the end.
+paper:
+  title: On paper
+  text: Draw a seed, water and a plant.
+band: 1-2
+adult_note: Let your child point, move cards or speak.

@@ -1,0 +1,145 @@
+id: qr-g01.u5.l2
+unit: qr-g01.u5
+number: 18
+slug: which-part-asks
+title: The asking part
+question: Which lines ask?
+outcome:
+  id: qr-g01.u5.o2
+  can: match asking lines to the asking card
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: request
+    term: request
+    plain: words that ask for something
+sources:
+  - q:1:5
+  - q:1:6
+  - q:1:7
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya holds up the asking card.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. What does this card stand for?
+        options:
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. It stands for asking.
+            picture: qr-g01-card-ask
+          - id: a-toy-shop
+            text: A toy shop
+            feedback: The card is about words.
+          - id: a-road-race
+            text: A road race
+            feedback: The card is about words.
+        unsure: It is okay not to know yet.
+        hint: Look for the arrow.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: After praise, the surah turns to Allah. It says we worship You alone. It asks for help. Then it asks for guidance. To ask is to say what you need. Maya puts down the asking card.
+      - type: gloss
+        term: request
+      - type: source
+        ref: q:1:5
+        teach: We worship You alone. We ask You for help.
+      - type: source
+        ref: q:1:6
+        teach: Guide us along the straight path.
+      - type: source
+        ref: q:1:7
+        teach: This is our plain explanation. The way of those You blessed. Not of those who earn Your anger. Not of those who lose the way.
+      - type: example
+        title: Watch how Maya matches
+        setup: Gran reads the later lines.
+        moves:
+          - label: Hear
+            text: Maya hears a request.
+          - label: Match
+            text: She puts down the asking card.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: "Gran says: help us, Allah. Which card?"
+        options:
+          - id: no-card
+            text: No card
+            feedback: It is a request.
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. That is a request.
+          - id: the-praise-card
+            text: The praise card
+            feedback: These words ask for help.
+        unsure: Listen for help.
+        hint: Is something wanted?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which words ask for something?
+        options:
+          - id: all-praise-is-for-allah
+            text: All praise is for Allah
+            feedback: Those words praise.
+          - id: he-is-merciful
+            text: He is Merciful
+            feedback: Those words tell of Him.
+          - id: please-guide-us
+            text: Please guide us
+            correct: true
+            feedback: Yes. They ask.
+        unsure: Listen for please.
+        hint: Which one wants help?
+        retry:
+          prompt: What comes first in al-Fatihah?
+          options:
+            - id: praising-allah
+              text: Praising Allah
+              correct: true
+              feedback: Yes. Then asking.
+            - id: asking-for-guidance
+              text: Asking for guidance
+              feedback: Praise comes first.
+            - id: asking-for-a-toy
+              text: Asking for a toy
+              feedback: No toy is in it.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put down the praise card, then the asking card.
+        criteria:
+          - I found asking lines.
+          - I put praise first.
+recall:
+  - id: qr-g01.u5.l2.r1
+    q: What do the later lines do?
+    a: They ask.
+  - id: qr-g01.u5.l2.r2
+    q: What do they ask for?
+    a: Help and guidance.
+paper:
+  title: On paper
+  text: Draw a path for guidance.
+band: 1-2
+adult_note: Read gently and the same way each time. This is not a style of recitation.

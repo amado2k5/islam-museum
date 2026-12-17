@@ -1,0 +1,94 @@
+id: hd-g04.exhibition
+title: My report card
+minutes: 30
+intro: This is the last piece of the course. You make one report card about a teaching and your own example. Nobody collects your work.
+steps:
+- title: Choose a report
+  text: Pick one source card. A place or a new case is extra help if you like. About 5 minutes.
+- title: Write the card
+  text: Write the collection, the number, the narrator and the meaning in your own words. About 15 minutes.
+- title: Add your example
+  text: Write or draw one example and label it my example. You may tell it aloud. About 5 minutes.
+- title: Check and keep
+  text: Compare with the two model cards. If a sentence says more than the report, fix it. If not, say why it matches. About 5 minutes.
+cards:
+  sources:
+  - id: src-learn
+    label: Learning by watching
+    ref: h:bukhari-631
+    prompt: What did Prophet Muhammad tell the young men to do?
+  - id: src-truth
+    label: Truth and goodness
+    ref: h:bukhari-6094-g04
+    prompt: What does truthfulness lead to?
+  - id: src-grain
+    label: The wet heap
+    ref: h:muslim-102-g04
+    prompt: Where did he ask why the wet food was not placed?
+  - id: src-dog
+    label: The thirsty dog
+    ref: h:bukhari-2363-g04
+    prompt: What did the man do for the dog?
+  - id: src-tree
+    label: A planted tree
+    ref: h:bukhari-2320
+    prompt: When a Muslim plants, which eaters does the report name?
+  places:
+  - id: pl-stall
+    label: A market stall
+    prompt: A table with bowls of food.
+    caution: The stall is a place. The teaching is about honesty.
+  - id: pl-well
+    label: A well
+    prompt: A well with water.
+    caution: Do not climb or lean into a well.
+  - id: pl-tree
+    label: A young tree
+    prompt: A small tree in a garden.
+    caution: The tree is a thing. Care for it is the point.
+  cases:
+  - id: case-change
+    label: Too much change
+    prompt: A buyer is given too many coins back.
+  - id: case-fault
+    label: A torn page
+    prompt: A pupil lends a book with a torn page.
+  - id: case-bird
+    label: A thirsty bird
+    prompt: A bird is near an empty bowl on a hot day. Ask a grown-up to help.
+  - id: case-plan
+    label: A seed pot
+    prompt: A class plants seeds and must share the care.
+example:
+  theme: Honest at the stall
+  source: 'Sahih Muslim, number 102, narrated by Abu Hurayrah. Prophet Muhammad asked why wet food was not on top, where people could see it.'
+  place: A stall with two bowls.
+  case: A seller shows the dent in a box.
+  link: In both, the buyer can see the fault.
+models:
+- level: clear
+  label: 'Report: Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik. Meaning: a Muslim plants, and a person, bird or animal eats from it. This counts as charity. My made-up example: a Muslim gardener plants mint. A neighbour eats some.'
+  comment: Clear. It names the report and keeps both parts, the planting and the eating.
+- level: strong
+  label: 'Report: Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik. Meaning: a Muslim plants. A person, bird or animal eats from it. This counts as charity. My made-up example, not from the report: a Muslim girl plants a bean. A bird eats from it. It fits because a creature ate from what she planted.'
+  comment: Strong. It keeps the report and the example apart, and says why the example fits.
+rubric:
+- criterion: The report
+  look: My card has no collection or number.
+  clear: My card names the collection and number.
+  strong: I also name the narrator.
+- criterion: The meaning
+  look: I added things the report does not say.
+  clear: I say the meaning simply.
+  strong: I can say where the report stops.
+- criterion: My example
+  look: My example looks like part of the report.
+  clear: I label it my example.
+  strong: I say why it fits.
+- criterion: Checking
+  look: I changed nothing.
+  clear: I fixed a sentence, or checked that each one matches.
+  strong: I can say why.
+paper: Fold a sheet in two. Write the report card on one side. Write your example on the other.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

@@ -296,3 +296,7 @@ in the repository on the AI-review route. ChatGPT reported 377 of 377 pages read
 after the other 52 were sent, 377 of 377. No Arabic teacher has seen it. One museum record needs a correction: the
 page of `person/ibn-battuta-muhammad` converts a date of 756 AH to December 1357, which should be 1355.
 
+
+- Islamic Studies 4 is released on its AI review (16 December 2026). No teacher or scholar has read it and no child has tried it. A scholar should first check the recognised differences on month starts, fasting age, Zakat al-Fitr and Hajj.
+
+- Hadith 4 is released on its AI review (17 December 2026). No teacher or scholar has read it and no child has tried it. A scholar should first check the report restatements and the animal-safety wording.
