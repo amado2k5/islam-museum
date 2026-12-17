@@ -235,6 +235,13 @@ text, shown unchanged. English: Pickthall, 1930, with eight corrections from the
 Kathir were read in Arabic in OpenITI digital texts and are restated, never quoted. No recording exists, and no
 person of any story is pictured.
 
+## Arabic 10 (`ar-g10`), 16 December 2026
+
+The school's own text, Arabic sentences, letters and drawings (CC BY-SA 4.0), written or drawn by AI for this course.
+Qur'an words: the frozen Tanzil text with Pickthall's English of 1930. Grammar restated from Thatcher's 1911 book and
+common rules; nothing is quoted. The letter formulas are common ones written from an AI's knowledge and checked
+against no reference. No recording exists, and no person is pictured.
+
 ## Pictures made with ChatGPT's image tool (Grades 1 to 5), terms read 16 December 2026
 
 **What was read**, by an AI (Claude Sonnet 5.5) in a browser, on 16 December 2026:

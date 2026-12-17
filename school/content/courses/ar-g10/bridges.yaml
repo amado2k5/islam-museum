@@ -1,0 +1,105 @@
+intro: Four short cards for anyone who would like a quick reminder before a lesson or in the middle of
+  one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back
+  to it later. Nothing is marked.
+cards:
+- id: ar-g10.bridge.translit
+  title: Reading the Latin letters
+  minutes: 2
+  idea: 'This course writes each Arabic word in Latin letters beside the script, with its meaning. The
+    Latin letters help you say and follow it; the meaning is given separately.
+
+
+    A line over a, i or u (ā ī ū) means a long vowel. ṣ ḍ ṭ ẓ are heavier sounds, ḥ is a breathy h, and
+    ʿ and ʾ are throat sounds. al- is written as it is spelled, although in speech it can sound different.
+
+    '
+  question:
+    id: translit
+    prompt: What are the Latin letters for?
+    options:
+    - id: say
+      text: To help you say and follow the word.
+      correct: true
+      feedback: Yes. They help a reader who is still learning the script.
+    - id: meaning
+      text: To give the English meaning.
+      feedback: The meaning is given separately.
+    - id: replace
+      text: To take the place of Arabic.
+      feedback: They are a help, not the word itself.
+    unsure: Ask what the Latin letters give that the meaning does not.
+    hint: Think about sound.
+  example: You see an Arabic word, then its sound, then what it means.
+  used_in: Every lesson.
+- id: ar-g10.bridge.noun
+  title: Which noun is meant
+  minutes: 2
+  idea: A *relative clause* describes a noun, as in "the lamp that lights the hall". It tells which one
+    you mean. In English it starts with who, which or that.
+  question:
+    id: noun
+    prompt: Which part of "The visitor who arrived early saw the map" is the relative clause?
+    options:
+    - id: who
+      text: who arrived early
+      correct: true
+      feedback: Yes. It says which visitor.
+    - id: saw
+      text: saw the map
+      feedback: That says what the visitor did.
+    - id: visitor
+      text: The visitor
+      feedback: That is the noun being described.
+    unsure: Which words say which visitor?
+    hint: Look for the word that begins with who.
+  example: '"The box that is on the table" says which box.'
+  used_in: Units 1 to 3 and 8.
+- id: ar-g10.bridge.jobs
+  title: Who does it, what is done to
+  minutes: 2
+  idea: 'In "The visitor read the label", the visitor is the grammatical subject and the label is the
+    object. Arabic calls the subject''s case nominative and the object''s case accusative, and shows them
+    by endings.
+
+    '
+  question:
+    id: jobs
+    prompt: In "The student drew a map", which word is the object?
+    options:
+    - id: map
+      text: a map
+      correct: true
+      feedback: Yes. It is the thing drawn, the object.
+    - id: student
+      text: The student
+      feedback: The student is the subject.
+    - id: drew
+      text: drew
+      feedback: That is the action.
+    unsure: Who does it, and what gets done to?
+    hint: Ask what is drawn.
+  example: '"The worker carried the box": the box receives.'
+  used_in: Units 4 to 6.
+- id: ar-g10.bridge.formal
+  title: Friend or stranger
+  minutes: 2
+  idea: A *formal* letter is for someone you do not know well or want to treat with respect. It opens
+    politely, asks clearly and closes politely.
+  question:
+    id: formal
+    prompt: Which would open a formal letter?
+    options:
+    - id: resp
+      text: Dear respected Director,
+      correct: true
+      feedback: Yes. It is respectful and names the role.
+    - id: hey
+      text: Hey, how's it going?
+      feedback: That is for a friend.
+    - id: now
+      text: Give me the date.
+      feedback: This is a command, not an opening.
+    unsure: Who is reading, and how well do you know them?
+    hint: Think of a first letter to a museum.
+  example: '"Dear respected Director" opens; "Please accept my respect" closes.'
+  used_in: Unit 7.
