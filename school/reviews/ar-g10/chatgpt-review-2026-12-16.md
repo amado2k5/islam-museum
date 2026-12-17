@@ -657,3 +657,217 @@ External sources: I consulted additional references for disputed grammar rules a
 Audio and functionality: No pronunciation recordings were available. I did not test the live school's interactive questions, website behaviour or links.
 
 Conclusion: The course needs substantive revision before publication. The most consequential weaknesses are in the grammatical rules taught to learners, rather than the general choice of Arabic example sentences. All seven high-severity findings should be treated as release blockers.
+
+## Check of the changed text, in the same chat
+
+ar-g10 — Follow-up review
+
+I reviewed the complete 5,554-line change file against my original findings. The revision makes substantial improvements, but the following problems remain or have been introduced.
+
+High severity
+
+Finding ID
+
+Location
+
+Remaining problem and fix
+
+AR10-H01, H02
+
+Unit 4 teaching diagram, repeated in Lessons 13–14
+
+The original diagram still uses the incorrect subject/object terminology and rules based on the presence or absence of [Arabic text]. No replacement diagram appears in the change file. Update the artwork and its accessibility description.
+
+AR10-H03
+
+Lesson 6; Unit 2; podcast
+
+Lesson 5 correctly introduces optional omission of direct-object resumptive pronouns, but Lesson 6 still says that -hu is needed and repeats the universal non-subject rule. The podcast's original compulsory wording is unchanged. Qualify these consistently as the course's preferred practice.
+
+AR10-H05
+
+Unit 3 diagram; vocabulary alladhina
+
+The vocabulary meaning for [Arabic text] remains “a group of people”, and the original diagram has not been replaced. Specify masculine or mixed-gender plural groups.
+
+AR10-H06
+
+Throughout; vocabulary; diagrams; podcast
+
+The new transliteration system is substantially better but remains inconsistent. Lesson 5 spells hādhihi as hadhihi, numerous explanations use -ha instead of -hā, and the Qur'anic vocabulary entry q-ma-965 appears unchanged as ma rather than mā. The syllabus describes the system, but no complete learner-facing key is supplied.
+
+AR10-H07
+
+Unit 6 diagram; checks and parents' guidance
+
+The original diagram still associates -ūna and -āni with subjects rather than the nominative case. Some assessment feedback and the syllabus retain this shortcut. Replace these throughout, including the diagram.
+
+Medium severity — remaining findings
+
+Finding ID
+
+Location
+
+Remaining problem and fix
+
+AR10-H04
+
+Lesson 12 glossary
+
+The revised definition lists “a construct” as a mark of definiteness. An indefinite construct is also possible, as the new example [Arabic text] demonstrates. Specify a construct whose final noun is definite.
+
+AR10-M03
+
+Lessons 3 and 10
+
+The lesson defines [Arabic text] as following the relative pronoun, but Lesson 3 instructs learners to box the clause beginning with alladhī, and Lesson 10 includes alladhīna inside the labelled clause. Apply one convention consistently.
+
+AR10-M08
+
+Lesson 11, offline task
+
+“A group of visitors” remains gender-ambiguous. Specify male, mixed-gender or female visitors.
+
+AR10-M10
+
+Unit 3 handout
+
+The investigation now separates number and definiteness, but the handout still groups “one, two, group, indefinite” as parallel categories. Revise the handout too.
+
+AR10-M15
+
+Lesson 18; syllabus
+
+Tanwin is still described in places as “the written n”. It is an /n/ sound represented here by a doubled vowel mark, not a written [Arabic text].
+
+AR10-M21
+
+Lessons 20 and 31
+
+The revised proofreading method identifies complete phrases but still does not explicitly check adjective agreement. Add a worked example where an adjective's case follows that of its noun.
+
+AR10-M24
+
+Lesson 23; syllabus
+
+The sound feminine plural is given as -ātu and -āti without explaining its nunated forms -ātun and -ātin. Include both patterns.
+
+AR10-M26
+
+Lessons 17 and 31
+
+Pausal pronunciation is now mentioned, but the explanation remains incomplete. Include what normally happens to final -un, -in, -an and tāʾ marbūṭa when pausing.
+
+AR10-M41, M42
+
+Unit 7 summary and repair guidance
+
+The main lessons correctly recognise alternative letter conventions and respectful singular address. However, the unchanged repair guidance still instructs learners to use the polite plural and fixed sequence. Make it explicitly specific to the course's template.
+
+AR10-M45
+
+Lesson 28
+
+Acceptance and refusal sentences have been added, but the worked example still instructs learners to add the closing rather than displaying two complete finished replies. Supply both complete models.
+
+AR10-M47
+
+Unit 7
+
+Open, as acknowledged. The letter formulas remain unchecked against a contemporary reference, including the newly introduced formulas.
+
+AR10-M49
+
+Throughout
+
+Partly fixed, as acknowledged. Most added Arabic-script work is optional copying rather than independent written production.
+
+AR10-M57
+
+Final exhibition models
+
+The clear model now contains four labels, but its invitation omits the required closing. The strong model still describes marked endings rather than showing exactly which endings are marked and identifying their cases. Neither demonstrates the newly required change of object.
+
+AR10-M60
+
+Final exhibition, “Wrong who” card
+
+The positional error is fixed, but the question references kharita, which is the indefinite [Arabic text]. In that form, removing the relative pronoun would be appropriate. Use [Arabic text] and ask learners to replace [Arabic text] with [Arabic text].
+
+AR10-M61
+
+Final exhibition rubric
+
+The new strong criterion is useful, but the rubric still does not adequately assess the grammatical accuracy of the learner's independent modification.
+
+AR10-M62
+
+Assessment questions
+
+Some stronger error-diagnosis questions have been introduced, but several substantially implausible distractors remain, such as “long words do more”. Continue replacing these with credible grammatical alternatives.
+
+AR10-M64
+
+Source register
+
+The syllabus has been improved, but the change file does not show an updated Thatcher source-register entry documenting Grade 10's coverage.
+
+New findings
+
+ID
+
+Severity
+
+Location
+
+Problem and fix
+
+AR10-R2-M01
+
+Medium
+
+Lessons 2 and 6; Unit 2 summary; syllabus
+
+Place-phrase relatives are described as having no returning pronoun. In traditional Arabic analysis, a construction such as [Arabic text] has an understood governing verb or expression containing an implicit link. Say that no explicit additional pronoun is written.
+app.univ-blida2.dz
+
+AR10-R2-M02
+
+Medium
+
+Syllabus, Lesson 11 row; change-file line 5543
+
+The learning outcome for a group of girls or women says “Use allatī”. This must be allātī ([Arabic text]).
+
+AR10-R2-M03
+
+Medium
+
+Lesson 28, refresher ar-g10.u7.l28.r1
+
+The question asks what the line beginning yasurrunā does, with “it invites” as its answer. The newly added acceptance formula also begins yasurrunā. Identify the complete expression yasurrunā an nadʿuwakum in the question.
+
+AR10-R2-L01
+
+Low
+
+Lesson 5
+
+“This course always writes this pointing pronoun” immediately precedes the newly added example s26, which omits it. Say that the course normally requires it in production exercises, except where omission is explicitly illustrated.
+
+Original finding IDs remaining open
+
+High — six: H01, H02, H03, H05, H06, H07.
+
+High finding reduced to a medium residual issue — one: H04.
+
+Medium — 17: M03, M08, M10, M15, M21, M24, M26, M41, M42, M45, M47, M49, M57, M60, M61, M62, M64.
+
+Pending verification: M40. The addition of q:96:5 to Lesson 14's sources may repair the generated source register, but the rebuilt register is not supplied.
+
+The remaining original high and medium findings appear addressed in the supplied changes.
+
+Review limitation: I reviewed the complete change set, not a newly rendered PDF. In particular, the corrected diagram assets, generated source register and rendering of Arabic characters still require verification.
+
+
+Logged as AR10-R2-M01, AR10-R2-M02, AR10-R2-M03 and AR10-R2-L01: the new findings of the follow-up.

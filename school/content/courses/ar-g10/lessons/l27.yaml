@@ -9,7 +9,7 @@ outcome:
   can: close a formal letter with thanks and a respectful ending
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: closing, term: closing, plain: "the last lines of a letter, which thank the reader and take leave" }
   - { id: possessive-pair, term: possessive pair, plain: "two nouns where the second tells whose or what kind, as in \"the door of the museum\"" }
@@ -62,7 +62,7 @@ steps:
         setup: "Sami has asked about the time. He now ends the letter."
         moves:
           - { label: Thank, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)." }
-          - { label: Take leave, text: "wa-tafaḍḍalū biqabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)." }
+          - { label: Take leave, text: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)." }
           - { label: Sign, text: "He writes an invented first name under the closing." }
       - type: more
         title: Where the endings come from
@@ -78,7 +78,7 @@ steps:
         evidence: guided
         prompt: "Put the end of the letter in order: first the question about a time, then the thanks, and last the words of respect."
         items:
-          - { id: respect, text: "wa-tafaḍḍalū biqabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)" }
+          - { id: respect, text: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)" }
           - { id: time, text: "arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi (I hope you will tell me a suitable time)" }
           - { id: thanks, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)" }
         orders:

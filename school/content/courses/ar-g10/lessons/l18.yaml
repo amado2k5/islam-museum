@@ -9,10 +9,10 @@ outcome:
   can: build a two-noun phrase of possession with the right endings and no extra the
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: idafa, term: idafa, plain: "a construct: two nouns side by side, the second showing whose or of what the first is" }
-  - { id: first-noun, term: first noun, plain: "the first of the pair; it has no al- and no tanwin" }
+  - { id: first-noun, term: first noun, plain: "the first of the pair; it has no al- and no tanwīn" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -49,7 +49,7 @@ steps:
         text: |
           An idafa puts two nouns side by side, with no word for of. The second noun shows whose or of what, and it is in the genitive.
 
-          The first noun has no al- and no tanwin, the written n. In a dual or a sound masculine plural it drops the final n instead, as in {w:s30}. The case of the first noun is set by its own job: here the pair is the subject, so bābu is nominative.
+          The first noun has no al- and no tanwīn, an n sound written with a doubled vowel mark, not the letter nūn. In a dual or a sound masculine plural it drops the final n instead, as in {w:s30}. The case of the first noun is set by its own job: here the pair is the subject, so bābu is nominative.
 
           Definiteness passes back from the last noun. {w:s17} begins with the door of the museum, definite although bābu has no al-. In {w:s29} the last noun is indefinite, so the whole phrase is indefinite: a door of a museum.
 
@@ -57,7 +57,7 @@ steps:
         title: A worked example
         setup: "Read {w:s17} It means: the door of the museum is open."
         moves:
-          - { label: First noun, text: "bābu: no al-, no tanwin, and -u because it is the subject." }
+          - { label: First noun, text: "bābu: no al-, no tanwīn, and -u because it is the subject." }
           - { label: Second noun, text: "al-matḥafi: genitive, -i." }
           - { label: The rest, text: "maftūḥun is the predicate, what is said about the door, nominative." }
       - type: more
@@ -104,9 +104,9 @@ steps:
         evidence: independent
         prompt: "Which phrase means the key of the box?"
         options:
-          - { id: right, text: "miftāḥu al-ṣundūqi", correct: true, feedback: "Yes. The first noun has no al- or tanwin, and the second takes -i." }
+          - { id: right, text: "miftāḥu al-ṣundūqi", correct: true, feedback: "Yes. The first noun has no al- or tanwīn, and the second takes -i." }
           - { id: the, text: "al-miftāḥu al-ṣundūqi", feedback: "The first noun of a pair does not take al-." }
-          - { id: nun, text: "miftāḥun al-ṣundūqi", feedback: "The first noun of a pair has no tanwin." }
+          - { id: nun, text: "miftāḥun al-ṣundūqi", feedback: "The first noun of a pair has no tanwīn." }
         unsure: "Think about what the first noun loses."
         hint: "Check the start and the end of the first noun."
         retry:
@@ -117,8 +117,8 @@ steps:
             - { id: the, text: "al-bābu al-qāʿati", feedback: "Drop al- from the first noun." }
 
 recall:
-  - { id: ar-g10.u5.l18.r1, q: "What does the first noun of an idafa lose?", a: "The al- in front and the tanwin at the end; a dual or sound masculine plural drops its final n." }
+  - { id: ar-g10.u5.l18.r1, q: "What does the first noun of an idafa lose?", a: "The al- in front and the tanwīn at the end; a dual or sound masculine plural drops its final n." }
   - { id: ar-g10.u5.l18.r2, q: "Which form does the second noun take?", a: "The genitive: -i or -in." }
 paper:
   title: Cut and check
-  text: "Write the two nouns of the door of the museum on two slips. Put them side by side. Cross out any al- or tanwin on the first slip and circle the ending on the second."
+  text: "Write the two nouns of the door of the museum on two slips. Put them side by side. Cross out any al- or tanwīn on the first slip and circle the ending on the second."

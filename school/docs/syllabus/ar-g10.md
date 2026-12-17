@@ -18,7 +18,7 @@ checked the language.
 **Grammar the course teaches** (after Thatcher, `w:thatcher-arabic-grammar`, lessons 6, 7, 31 and the lesson on the use
 of the cases, and common grammar for the limits stated; restate, never quote; say nothing beyond these):
 - Three cases, by name: **nominative** (subject form), **accusative** and **genitive**. For an ordinary, fully declinable
-  singular noun: -un, -an, -in when it has tanwin (the written n sound), and -u, -a, -i when it is definite with *al-*
+  singular noun: -un, -an, -in when it has tanwīn (an n sound written with a doubled vowel mark), and -u, -a, -i when it is definite with *al-*
   or is the first noun of a construct. Proper names and some nouns follow other patterns, which the course does not teach.
   An indefinite accusative noun is written with an extra alif (zāʾiran), but not after ta marbuta.
 - A nominal sentence: the subject and a single noun or adjective predicate are nominative. A predicate made of a
@@ -31,7 +31,7 @@ of the cases, and common grammar for the limits stated; restate, never quote; sa
 - *kāna* (third person masculine singular; *kānat* feminine) keeps its subject nominative and puts the predicate in the
   accusative. *inna* puts the subject in the accusative and keeps the predicate nominative. They govern whole phrases,
   not only the next word.
-- Sound masculine plural: -ūna nominative, -īna accusative and genitive. Sound feminine plural: -ātu nominative, -āti
+- Sound masculine plural: -ūna nominative, -īna accusative and genitive. Sound feminine plural: -ātu nominative, -āti (-ātun, -ātin with tanwīn)
   accusative and genitive. Dual: -āni nominative, -ayni accusative and genitive.
 - Relative pronouns (ism mawsul), followed by the relative clause (silat al-mawsul): *alladhī* (one masculine),
   *allatī* (one feminine, or a plural of things), *alladhāni* / *alladhayni* (two masculine, nominative / other cases),
@@ -39,7 +39,7 @@ of the cases, and common grammar for the limits stated; restate, never quote; sa
 - A relative pronoun follows a **definite** noun: definite by *al-*, by a following definite noun in a construct, by an
   attached pronoun, or as a proper name. If the noun is indefinite, no relative pronoun is used (s10, s11).
 - The clause may describe or pick out. It contains a pronoun pointing back unless the noun is its grammatical subject
-  and the verb ending shows it (s4) or the clause is a place phrase (e2). Formal Arabic may also leave out an object
+  and the verb ending shows it (s4) or the clause is a place phrase, where no extra pronoun is written (e2). Formal Arabic may also leave out an object
   pronoun that is clear (s26); this course writes it in its own practice.
 - *man* (whoever) and *mā* (what) can stand without a noun before them (s12, s13).
 - In the Latin letters: aa ii uu are written ā ī ū; emphatic and throat sounds have dots or marks (ṣ ḍ ṭ ẓ ḥ ʿ ʾ);
@@ -80,7 +80,7 @@ opened for them, and the course says so.
 | --- | --- | --- | --- |
 | 9 | Two visitors: which word? | Use the dual | s7 |
 | 10 | A group of people: which word? | Use alladhīna | s8; q:2:3 |
-| 11 | A group of girls or women? | Use allatī | s9 |
+| 11 | A group of girls or women? | Use allātī | s9 |
 | 12 | What if the noun is 'a'? | Build without a relative word | s10, s11 |
 
 **Project:** a class list of one, two and many. **Likely error:** using alladhi with an indefinite noun. **Repair:** no 'the', no relative word.

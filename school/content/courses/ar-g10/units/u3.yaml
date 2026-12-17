@@ -17,7 +17,7 @@ key_visual: ar-g10-u3-number-board
 handout:
   title: One, two, many, a
   task: |
-    Draw four boxes and label them: one, two, group, indefinite. In each box copy one sentence from the course in Latin letters: the lamp that lights the hall, the two visitors who drew the map, the visitors who arrived in the morning (or the girl students who wrote the labels), and this is a lamp that a craftsman made. Circle the relative pronoun in each, or write none.
+    Draw four boxes and label them: one, two, group, and "no pronoun (indefinite noun)". The first three sort by number; the last is about whether the noun is definite. In each box copy one sentence from the course in Latin letters: the lamp that lights the hall, the two visitors who drew the map, the visitors who arrived in the morning (or the girl students who wrote the labels), and this is a lamp that a craftsman made. Circle the relative pronoun in each, or write none.
   needs: Paper and a pencil.
 investigation:
   id: ar-g10.u3.inv
@@ -52,7 +52,7 @@ investigation:
           items:
             - { id: ca, text: "Card A", category: one, feedback: "One lamp." }
             - { id: cb, text: "Card B", category: two, feedback: "Two visitors." }
-            - { id: cc, text: "Card C", category: many, feedback: "A group of visitors." }
+            - { id: cc, text: "Card C", category: many, feedback: "A mixed group of visitors." }
             - { id: cd, text: "Card D", category: one, feedback: "One lamp, although indefinite." }
             - { id: ce, text: "Card E", category: many, feedback: "A group of girl students." }
           hint: "Count what the noun names."
@@ -266,4 +266,4 @@ checks:
         unsure: "Is the stall a particular one?"
         hint: "Look at the English word before the noun."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: choose -āni or -ayni for a pair by asking what job it does
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: dual, term: dual, plain: "the form for exactly two of something" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -52,7 +52,7 @@ steps:
         title: A worked example
         setup: "Read {w:s25} It means: I read two books."
         moves:
-          - { label: Doer, text: "I, shown inside qaraʾtu." }
+          - { label: Subject, text: "I, shown inside qaraʾtu." }
           - { label: What is read, text: "Two books, the object." }
           - { label: Ending, text: "kitābayni, with -ayni." }
       - type: text
@@ -123,4 +123,4 @@ recall:
   - { id: ar-g10.u6.l24.r2, q: "Why is it kitābayni in I read two books?", a: "The books are the object of reading, not the subject." }
 paper:
   title: Pairs on paper
-  text: "Copy kitābāni and kitābayni in two columns. Under each, write one English clue of your own that would call for that ending, and say what job the pair does."
+  text: "Copy kitābāni and kitābayni in two columns. Under each, write one English clue of your own that would call for that ending, and say what case the pair is in."

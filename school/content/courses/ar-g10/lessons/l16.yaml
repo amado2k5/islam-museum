@@ -9,7 +9,7 @@ outcome:
   can: "diagnose the grammatical role of each noun in a short sentence"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: job, term: grammatical role, plain: "the part a noun plays, such as subject or object" }
   - { id: form, term: case, plain: "nominative, accusative or genitive, shown here by the ending" }
@@ -30,7 +30,7 @@ steps:
         options:
           - { id: action, text: "Is there a verb, and if so what are its subject and object?", correct: true, feedback: "Yes. The roles come from the sentence, and the ending confirms them." }
           - { id: first, text: "Which word comes first, since the first word is the subject?", feedback: "The order alone does not decide. In the visitor card the verb comes first." }
-          - { id: long, text: "Which word is longest, since long words do more?", feedback: "Length tells nothing about the role." }
+          - { id: long, text: "Which word comes first, since the first word is always the subject?", feedback: "Order alone does not fix the role. Look at the ending and the sentence." }
         unsure: "Think about what helped you tell the visitor from the label."
         hint: "Ask what the sentence is about before you look at endings."
 

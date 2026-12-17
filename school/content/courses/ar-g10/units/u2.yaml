@@ -80,11 +80,11 @@ investigation:
         - type: choice
           id: last
           evidence: independent
-          prompt: "A learner writes a note on the map and leaves -ha off the verb in the map sentence. What should you tell them?"
+          prompt: "A learner writes a note on the map and leaves -hā off the verb in the map sentence. What should you tell them?"
           options:
-            - { id: missing, text: "Add -ha: this course writes it, though formal Arabic may omit a clear one.", correct: true, feedback: "Yes. The map is not the subject, and this course writes the pointing pronoun." }
+            - { id: missing, text: "Add -hā: this course writes it, though formal Arabic may omit a clear one.", correct: true, feedback: "Yes. The map is not the subject, and this course writes the pointing pronoun." }
             - { id: none, text: "Nothing: Arabic never uses a pronoun for an object.", feedback: "It often does, and this course always writes it." }
-            - { id: word, text: "Change allatī to alladhī, because -ha is gone.", feedback: "The relative pronoun follows the map, which is feminine. It does not depend on -ha." }
+            - { id: word, text: "Change allatī to alladhī, because -hā is gone.", feedback: "The relative pronoun follows the map, which is feminine. It does not depend on -hā." }
           unsure: "Ask what inside the clause stands for the map."
           hint: "Ask who drew and what was drawn."
           retry:
@@ -114,7 +114,7 @@ checks:
           - { id: noun, text: "The noun named before the relative pronoun.", correct: true, feedback: "Yes. It keeps a place for that noun inside the clause." }
           - { id: rel, text: "The relative pronoun at the start of the clause.", feedback: "The relative pronoun links the clause; the pronoun stands for a noun." }
           - { id: speaker, text: "The person who is speaking the sentence.", feedback: "The speaker is shown by forms like the -tu in qaraʾtu, not by this." }
-        unsure: "Think of the -ha in the map card."
+        unsure: "Think of the -hā in the map card."
         hint: "Ask what the ending refers to."
       - id: ar-g10.u2.ca.2
         goal: ar-g10.u2.o8
@@ -217,7 +217,7 @@ checks:
         type: choice
         prompt: "In English: the girl student whose mother is a teacher. Which Arabic clause says whose?"
         options:
-          - { id: her, text: "ummuhā muʿallimatun: her mother is a teacher", correct: true, feedback: "Yes. The -ha ties the mother to the girl student." }
+          - { id: her, text: "ummuhā muʿallimatun: her mother is a teacher", correct: true, feedback: "Yes. The -hā ties the mother to the girl student." }
           - { id: bare, text: "muʿallimatun: a teacher", feedback: "Nothing there names a mother or links her to the girl student." }
           - { id: here, text: "hunā: here", feedback: "This says where, not whose." }
         unsure: "Ask which words carry the link."
@@ -238,4 +238,4 @@ checks:
           - { id: d, text: "the student who read", category: no, feedback: "The student is the subject of read." }
         hint: "For each, find the subject of the verb."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

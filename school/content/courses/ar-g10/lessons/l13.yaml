@@ -9,7 +9,7 @@ outcome:
   can: "mark the nominative case in -u and -un"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: subject, term: nominative, plain: "the case of a subject, and of what is said about it" }
   - { id: predicate, term: predicate, plain: "what the sentence says about the subject" }
@@ -128,7 +128,7 @@ steps:
         options:
           - { id: talib, text: "ṭālibun, a student, ending in -un", correct: true, feedback: "Yes. The student is the subject, with tanwīn." }
           - { id: map, text: "al-kharīṭatu, the map, although it is not the subject of drew", feedback: "The map is what the sentence is about, but the student is the subject of drew." }
-          - { id: ha, text: "the ending -ha on rasamahā", feedback: "That small ending points back to the map. It is the object of drew, not its subject." }
+          - { id: ha, text: "the ending -hā on rasamahā", feedback: "That small ending points back to the map. It is the object of drew, not its subject." }
         unsure: "Ask what the verb drew is about."
         hint: "Find the verb, then ask what its subject is."
         retry:

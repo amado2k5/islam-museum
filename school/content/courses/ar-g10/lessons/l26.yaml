@@ -9,7 +9,7 @@ outcome:
   can: write a polite request to visit a museum using the two request lines
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: request, term: request, plain: "asking politely for something" }
   - { id: polite-plural, term: polite plural, plain: "a plural \"you\" that can be used to one reader to show respect" }

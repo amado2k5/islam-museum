@@ -9,7 +9,7 @@ outcome:
   can: check each noun on a label by looking at the word before it and its job
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: check, term: label check, plain: "asking which phrase a noun belongs to, what stands before it and which case its job needs, before you accept its ending" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -46,7 +46,7 @@ steps:
         text: |
           Find the whole phrase a noun belongs to and its job in the sentence. The word just before is a clue, not the whole answer.
 
-          In the first card, bi-jānibi means beside: bi is a preposition joined to jānibi, side, so jānibi is genitive. It is also a first noun, so it has no al- and no tanwin. al-ṣundūqi is the second noun of the pair, genitive too.
+          In the first card, bi-jānibi means beside: bi is a preposition joined to jānibi, side, so jānibi is genitive. It is also a first noun, so it has no al- and no tanwīn. al-ṣundūqi is the second noun of the pair, genitive too.
 
           The last word, bi-al-ʿarabiyyati, means in Arabic, genitive after bi.
 
@@ -66,7 +66,7 @@ steps:
         source: "w:thatcher-arabic-grammar"
       - type: text
         text: |
-          Keep the check in one order. First, find the prepositions and mark the noun after each as genitive. Second, find pairs of nouns and check the first noun for al- and tanwin. Third, find any verb: its grammatical subject is nominative, even in the passive, as in {w:s27}, where the subject receives the action. Its object is accusative. Last, look at what is left: the subject and the predicate.
+          Keep the check in one order. First, find the prepositions and mark the noun after each as genitive. Second, find pairs of nouns and check the first noun for al- and tanwīn. Third, find any verb: its grammatical subject is nominative, even in the passive, as in {w:s27}, where the subject receives the action. Its object is accusative. Last, look at what is left: the subject and the predicate.
 
   - id: try
     title: Name the form
@@ -116,7 +116,7 @@ steps:
           options:
             - { id: drop, text: "Take al- off the first noun.", correct: true, feedback: "Yes. The first noun of a pair has no al-." }
             - { id: end, text: "Give the second noun -u.", feedback: "The second noun already has the right ending, -i." }
-            - { id: add, text: "Add tanwin to the first noun.", feedback: "The first noun of a pair has no tanwin." }
+            - { id: add, text: "Add tanwīn to the first noun.", feedback: "The first noun of a pair has no tanwīn." }
 
 recall:
   - { id: ar-g10.u5.l20.r1, q: "Name two things that can give a noun the genitive.", a: "A preposition before it, or being the second noun of a possessive pair." }

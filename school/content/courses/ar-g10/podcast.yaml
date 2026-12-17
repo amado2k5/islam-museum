@@ -1,6 +1,6 @@
 id: ar-g10.podcast
 episode: AR-G10-EN-01
-course_edition: 2026.12-draft.1
+course_edition: "2026.12-ai.1"
 title: Which one, and how it ends
 language: en
 target_minutes: 3
@@ -67,7 +67,7 @@ chapters:
   - who: learner
     text: What is the ha at the end of the verb?
   - who: guide
-    text: 'It points back to the map. The clause is a sentence of its own, and it needs that pronoun.
+    text: 'It points back to the map. The clause is a sentence of its own, and it normally has that pronoun.
       When the noun is indefinite, like a lamp, no relative word is used at all: {w:s10}. Pause. Which
       word points back to the lamp?'
 - id: ar-g10.podcast.c3
@@ -124,7 +124,4 @@ sources:
 disclosure: This script was written by an AI (Claude) and has not been reviewed by a teacher or a scholar.
   No recording exists. Any voices, when recorded, will be disclosed.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

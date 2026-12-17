@@ -362,3 +362,81 @@ Medium: 14
 Low: 8
 
 Status: Not approved (pre-human draft review complete; requires YAML/RTL cleanup and Arabic teacher/scholar review before publication).
+
+## Check of the changed text, in the same chat (the first file was cut off; the rest was sent separately)
+
+Gemini said
+
+The major revisions—switching to standard case terminology (nominative, accusative, genitive), introducing tanwīn, properly handling passive subjects and prepositional predicates, clarifying allātī vs. allatī and alladhīna (mixed/male groups), and adding the ʾiḍāfa definiteness and dual/plural nūn-drop rules—are all accurately reflected in the diff.
+
+Below are the remaining errors and new inconsistencies introduced in the new (+) lines. (This is a strict pre-review check, not an approval.)
+
+High Severity
+
+Truncated diff / unverified remainder: The diff cuts off mid-file inside units/u6.yaml at line 172 (ar-g10.u6.cb.2 / feedback: Yes. kāna means was.). Any changes after that point—including the rest of u6.yaml, u7.yaml, u8.yaml, and the course vocabulary/sentence files (such as the newly referenced {w:s26}–{w:s30}, {w:l9}, {w:l10}, kanat, alladhayni, allatani, allatayni)—are not in the attached file and could not be checked.
+
+Medium Severity
+
+Missing macrons on tanwīn and alladhī / allatī in new text:
+
+tanwin appears without the macron in l17.yaml, l18.yaml, l19.yaml, l20.yaml, l31.yaml, and u5.yaml, whereas l13.yaml and u4.yaml consistently use tanwīn.
+
+l05.yaml (paper.text) introduces hadhihi instead of hādhihi (compare l29.yaml, which correctly uses hādhihi).
+
+l05.yaml (read and recall) and l08.yaml (read, try, paper) keep -ha without the macron while writing rasamahā, yastaʿmiluhā, and ummuhā with it. Similarly, l20.yaml writes bi- while l27.yaml writes biqabūli (no hyphen) and l20.yaml/l26.yaml write bi-al-ʿarabiyyati / bi-al-mawʿidi (hyphenated).
+
+Inconsistent Arabic transliteration of al- with sun letters vs. course rule: l01.yaml adds the note: "The course writes al- as it is spelled." However, in l25.yaml (recall.r2) the unchanged line still asks about wa-ba'du without ʿ, and l28.yaml (recall.r2) / l29.yaml (read) / l01.yaml (read) still mix plain and diacriticized forms in the same context (e.g., l01.yaml line 52 uses {w:alladhi} next to alladhī in line 54; l22.yaml read uses kāna alongside kana keys; l27.yaml writes biqabūli while the rest of the course uses bi-).
+
+Imprecise wording on tanwīn:
+
+l13.yaml (read): "It is -un when the noun has tanwīn, the n sound, written as a doubled vowel mark rather than the letter nūn. Tanwīn usually goes with indefinite nouns, but it is not a sure sign of them." That is accurate for proper names like Muḥammadun. However, l17.yaml (read), l18.yaml (recall), u4.yaml (summary_points, checks), and u5.yaml (summary_points) revert to treating tanwīn as a clean two-column opposite of definite (definite vs. with tanwīn), which blurs the distinction for a learner who just read that tanwīn is not a sure sign of indefiniteness.
+
+Low Severity
+
+Residual "doer" / "job" / "relative word" terms:
+
+l24.yaml (example.moves): Label still says Doer, while the rest of the lesson was updated to Subject.
+
+l24.yaml (paper.text): Says "what job the pair does" instead of "what case" / "what role".
+
+l31.yaml (read and paper.text): Uses job (name its job, then its ending, write its job and case), which is fine alongside case, though the lesson outcome and l16.yaml shifted to grammatical role.
+
+u1.yaml (example.moves): Redundant parenthetical allatī (allatī). left over from replacing llati (allati).
+
+l01.yaml (read) and u1.yaml (summary_points): Notice that l01.yaml updated term to relative pronoun and relative clause, and u1.yaml updated alladhī to "word 4 of verse 96:1, counting after the opening line", which is accurate. No factual error there.
+
+Gemini said
+
+Below are the remaining errors and inconsistencies found in units/u6.yaml, units/u7.yaml, units/u8.yaml, and vocabulary.yaml. This is a strict pre-review check, not an approval.
+
+Medium Severity
+
+Residual "job" wording instead of "case" / "grammatical role" in u6.yaml and u8.yaml:
+
+u6.yaml (investigation.sheet criteria): "Each reason names inna, kāna or the job of the word." (Wait: the next line says "chosen by the case the job needs", which is fine, though u6.yaml self_check still says "I asked what job the word does" and u6.yaml ar-g10.u6.cb.4 feedback says "-ayni is for the other two jobs" rather than "accusative and genitive".)
+
+u8.yaml (ar-g10.u8.cb.1 feedback): "Its case follows its own job; the second noun is genitive." (Accurate, though mixed with u8.yaml ar-g10.u8.cb.1 options still mentioning "no tanwīn" correctly.)
+
+Outdated "subject form" label left in vocabulary.yaml:
+
+Entry alladhani (line 16) still defines the meaning as "who, which (two masculine, subject form)", while the newly added entries alladhayni, allatani, and allatayni (lines 419–433) all use the updated case terminology ("nominative", "accusative or genitive").
+
+Imprecise alladhīna gloss in vocabulary.yaml:
+
+Entry alladhina (line 21) says "who (a group of people)" without noting that in Standard Arabic it is used for a masculine or mixed group (contrast with allātī right below it, which specifies "a group of women or girls").
+
+Low Severity
+
+Inconsistent punctuation / capitalization / phrasing:
+
+u6.yaml (ar-g10.u6.cb.3 feedback): Writes "al-insāna, man, is who is taught, and mā, that which he knew not, is what is taught" without quotes or italics around the English glosses man and that which he knew not, making the English word man easy to misread at a glance.
+
+u7.yaml (ar-g10.u7.cb.3 options & feedback): Similarly leaves that which unquoted in prose ("that which follows man; allatī follows yesterday", "man is who is taught, not what that which describes"), which creates awkward double-function-word reading ("what that which describes").
+
+vocabulary.yaml (s26–s30 and l9–l12): l12 ("[Arabic text]") transliterates maryamu with a lowercase m instead of Maryamu, unlike the rest of the proper names in the course.
+
+u7.yaml (investigation.entries): Lists l1, l11, l2, l3, l4, l5, l6, l12 with no trailing explanation of the l11 (subject) and l12 (closing) numbering jump, which is fine for internal IDs but slightly opaque for anyone reading the handout.
+
+ar-g10-changes-rest.txt
+
+Logged as G-F01 to G-F05 (the points of the two follow-up answers).

@@ -12,8 +12,8 @@ lessons:
 likely_error: Giving the first noun of an idafa 'the'.
 repair: Drop al- from the first noun.
 summary_points:
-- A noun after fī, ʿalā, ilā or min is genitive; an ordinary singular noun shows -i with al- or -in with tanwin.
-- In a pair of possession the first noun has no al- and no tanwin, the second is genitive, and the last noun decides if the whole is definite.
+- A noun after fī, ʿalā, ilā or min is genitive; an ordinary singular noun shows -i with al- or -in with tanwīn.
+- In a pair of possession the first noun has no al- and no tanwīn, the second is genitive, and the last noun decides if the whole is definite.
 - In a chain of nouns a middle noun is second in one pair and first in the next.
 - Check a label by finding each noun's phrase, what stands before it and which case its job needs.
 key_visual: ar-g10-u5-two-reasons
@@ -97,7 +97,7 @@ investigation:
       model: 'On the table: ʿalā al-ṭāwilati. The door of the museum: bābu al-matḥafi. In the hall: fī al-qāʿati. To the exhibition: ilā al-maʿriḍi. From a box: min ṣundūqin. Each noun after a preposition, and each second noun of a pair, is genitive: -i or -in for these ordinary nouns.'
       criteria:
       - Each noun after a preposition ends in -i or -in.
-      - In each pair the first noun has no al- and no tanwin.
+      - In each pair the first noun has no al- and no tanwīn.
       - Each label has an English line that keeps the meaning.
     - type: choice
       id: fix
@@ -132,7 +132,7 @@ investigation:
   product: Five label cards with an English line under each.
   self_check:
   - Every noun after a preposition ends in -i or -in.
-  - In every pair the first noun has no al- and no tanwin.
+  - In every pair the first noun has no al- and no tanwīn.
   - I can say why each -i is there.
   - My English keeps the meaning, not word for word.
   paper: Cut five slips. Write the English on one side and the label on the other. Shuffle, then check each label from the English side.
@@ -338,7 +338,4 @@ checks:
       unsure: Think of a noun without al-.
       hint: Ask which form follows a preposition.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

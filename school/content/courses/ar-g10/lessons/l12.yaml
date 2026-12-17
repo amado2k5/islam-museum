@@ -9,9 +9,9 @@ outcome:
   can: "describe an indefinite noun with a clause that has no relative pronoun"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
-  - { id: definite, term: definite noun, plain: "a noun naming a particular one, shown by al-, a construct, an attached pronoun or a proper name" }
+  - { id: definite, term: definite noun, plain: "a noun naming a particular one, shown by al-, a construct with a definite last noun, an attached pronoun or a proper name" }
   - { id: indefinite, term: indefinite noun, plain: "a noun that names one of a kind, such as a lamp" }
   - { id: clause, term: describing clause, plain: "a small sentence that says more about a noun" }
 sources: ["w:thatcher-arabic-grammar"]

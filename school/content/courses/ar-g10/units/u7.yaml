@@ -7,7 +7,7 @@ intro: |
   This unit teaches one common template for a formal letter: a line to name the reader, a greeting, lines that ask, and lines that close. Other formal letters are arranged and worded differently. You copy the lines and accept or decline an invitation. The formulas are common modern ones written from an AI's knowledge. No reference was opened for them, and no Arabic teacher has checked them.
 lessons: [ar-g10.u7.l25, ar-g10.u7.l26, ar-g10.u7.l27, ar-g10.u7.l28]
 likely_error: "Writing as if to a friend."
-repair: "Use the polite plural, and use the set lines that name the reader, greet, ask, thank and close with respect."
+repair: "In this course's template, use the polite plural, and use the set lines that name the reader, greet, ask, thank and close with respect."
 summary_points:
   - "One common template opens with a line naming the reader, then a greeting."
   - "Politeness is not the same as grammatical mood. These lines use a plural you; a respectful singular is also possible."
@@ -17,7 +17,7 @@ key_visual: ar-g10-u7-letter-parts
 handout:
   title: The letter frame
   task: |
-    Draw five boxes down a page and label them: name the reader, greet, ask, thank, close. Copy into each the Latin letters and meaning of the right line: {w:l1} al-sayyidu al-mudīru al-muḥtaramu, {w:l2} taḥiyyatan ṭayyibatan wa-baʿdu, the two request lines, and the two closing lines. Sign with an invented first name. Keep it as practice; do not send it.
+    Draw five boxes down a page and label them: name the reader, greet, ask, thank, close. Copy into each the Latin letters and meaning of the right line: {w:l1} {w:l2} the two request lines, and the two closing lines. Sign with an invented first name. Keep it as practice; do not send it.
   needs: Paper, a pencil and the words of the unit.
 investigation:
   id: ar-g10.u7.inv
@@ -118,7 +118,7 @@ checks:
         kind: meaning
         rationale: "Meaning of the time request, from lesson 26."
         type: choice
-        prompt: "What does {w:l4} (arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi) ask the reader to do?"
+        prompt: "What does {w:l4} ask the reader to do?"
         options:
           - { id: time, text: "Tell the writer a suitable time.", correct: true, feedback: "Yes. That is the meaning of the line." }
           - { id: invite, text: "Invite the writer to an exhibition.", feedback: "That is the line about an invitation, which starts differently." }
@@ -174,7 +174,7 @@ checks:
         prompt: "Which line means \"And thank you very much for your time\"?"
         options:
           - { id: l5, text: "wa-shukran jazīlan ʿalā waqtikum", correct: true, feedback: "Yes. Shukran is thanks and waqtikum is your time." }
-          - { id: l6, text: "wa-tafaḍḍalū biqabūli fāʾiqi al-iḥtirāmi", feedback: "That line expresses respect at the very end." }
+          - { id: l6, text: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi", feedback: "That line expresses respect at the very end." }
           - { id: l2, text: "taḥiyyatan ṭayyibatan wa-baʿdu", feedback: "That is the greeting near the top." }
         unsure: "Listen for the word for thanks."
         hint: "Ask which line mentions time."
@@ -183,7 +183,7 @@ checks:
         kind: meaning
         rationale: "Meaning of the greeting line, from lesson 25."
         type: choice
-        prompt: "What does {w:l2} (taḥiyyatan ṭayyibatan wa-baʿdu) do in a letter?"
+        prompt: "What does {w:l2} do in a letter?"
         options:
           - { id: greet, text: "Wishes well, then turns to the matter.", correct: true, feedback: "Yes. It greets and moves on to business." }
           - { id: name, text: "Names the role of the person.", feedback: "That is the address line above it." }
@@ -228,4 +228,4 @@ checks:
         unsure: "Ask what the museum needs to learn from the reply."
         hint: "Ask what is missing besides respect."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

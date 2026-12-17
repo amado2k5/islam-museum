@@ -97,7 +97,7 @@ investigation:
       model: 'A: al-miṣbāḥa, because inna gives the subject the accusative. B: mughlaqan, because kāna gives the predicate the accusative. C: al-muʿallimīna, the object. D: al-muʿallimūna, the grammatical subject. E: kitābayni, the object pair. Check line by line.'
       criteria:
       - Each correction changes only the wrong word.
-      - Each reason names inna, kāna or the job of the word.
+      - Each reason names inna, kāna or the case of the word.
       - The plural and dual endings are chosen by the case the job needs.
     - type: choice
       id: last
@@ -133,7 +133,7 @@ investigation:
   self_check:
   - Each correction changes one word only.
   - For inna and kāna I named the subject and predicate.
-  - For plurals and pairs I asked what job the word does.
+  - For plurals and pairs I asked what case the word needs.
   - I can say each reason without looking at the model.
   paper: Write the five lines on the left of a page. Cross out the wrong word, write the right one above it and add the reason on the right.
 checks:
@@ -212,7 +212,7 @@ checks:
         feedback: Yes. They receive the action.
       - id: ani
         text: ṣundūqāni
-        feedback: -āni is for the subject.
+        feedback: -āni is the nominative ending.
       - id: una
         text: ṣundūqūna
         feedback: -ūna is a plural ending for more than two, used for people.
@@ -231,7 +231,7 @@ checks:
         feedback: Yes. After a preposition the plural takes -īna.
       - id: una
         text: al-muʿallimūna
-        feedback: -ūna is for the subject.
+        feedback: -ūna is the nominative ending.
       - id: ani
         text: al-muʿallimāni
         feedback: That is the form for two, not a group.
@@ -290,7 +290,7 @@ checks:
       - id: man
         text: man
         correct: true
-        feedback: Yes. In Arabic this verb has two objects, both accusative. al-insāna, man, is who is taught, and mā, that which he knew not, is what is taught.
+        feedback: Yes. In Arabic this verb has two objects, both accusative. al-insāna ('man') is who is taught, and mā ('that which he knew not') is what is taught.
       - id: he
         text: The one who teaches.
         feedback: That one does the teaching, so is the subject, not an object.
@@ -312,11 +312,11 @@ checks:
         feedback: Yes. They are the subject.
       - id: ayni
         text: miftāḥayni
-        feedback: -ayni is for the other two jobs.
+        feedback: -ayni is for the accusative and genitive.
       - id: ina
         text: miftāḥīna
         feedback: That is not the ending used for two.
-      unsure: Ask what job the pair has.
+      unsure: Ask what case the pair is in.
       hint: Is it the subject?
     - id: ar-g10.u6.cb.5
       goal: transfer
@@ -338,7 +338,4 @@ checks:
       unsure: Ask what inna does to its subject.
       hint: Find the word that stands before the subject.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

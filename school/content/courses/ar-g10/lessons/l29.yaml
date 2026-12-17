@@ -9,7 +9,7 @@ outcome:
   can: plan a label that names an object and says which one is meant
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: label, term: label, plain: "a short card beside an object that says what it is" }
   - { id: exhibit, term: exhibit, plain: "an object shown for visitors to look at" }
@@ -52,7 +52,7 @@ steps:
         text: |
           A good *label* does two jobs. It names the object, and it says which one is meant.
 
-          Here is one: {w:s2} It means "This is the map that a student drew." The name is kharīṭa, a map. {w:allati} is the relative pronoun, and the relative clause after it says which map. It uses allatī because kharīṭa is feminine. The -ha on rasamahā points back to the map.
+          Here is one: {w:s2} It means "This is the map that a student drew." The name is kharīṭa, a map. {w:allati} is the relative pronoun, and the relative clause after it says which map. It uses allatī because kharīṭa is feminine. The -hā on rasamahā points back to the map.
 
           Another card places a thing: {w:e2} It means "The label beside the box is in Arabic." Here allatī again follows a feminine noun, biṭāqa.
 

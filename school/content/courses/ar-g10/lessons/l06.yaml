@@ -9,7 +9,7 @@ outcome:
   can: "compare {w:s4} and {w:s5} and say why one has a pointing ending and the other does not"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: doer, term: "grammatical subject", plain: "the noun or pronoun a verb is about in its grammar; the verb ending shows it" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -46,11 +46,11 @@ steps:
         text: |
           Card one is {w:s4} The clause is kataba al-risālata, wrote the letter. The man is the *grammatical subject* of the writing. Arabic verbs carry their subject: kataba holds a hidden he, called an implicit subject pronoun, so nothing more is added.
 
-          Card two is {w:s5} The clause is qaraʾtuhu amsi, I read it yesterday. Here -tu, joined to the verb, is I, the subject. The book is the object, what was read, so the ending -hu is needed to stand for it.
+          Card two is {w:s5} The clause is qaraʾtuhu amsi, I read it yesterday. Here -tu, joined to the verb, is I, the subject. The book is the object, what was read, so this course writes -hu for it, though formal Arabic may omit it.
 
           So ask one question of any clause: is the noun before the relative pronoun the grammatical subject of the verb? If it is, the verb shows it. If it is not, a pronoun in the clause stands for it.
 
-          The subject is not always the one who acts. In a passive sentence such as {w:s27} the letter receives the action and is still the subject. A clause that is only a place phrase, as in {w:e2}, needs no pronoun either.
+          The subject is not always the one who acts. In a passive sentence such as {w:s27} the letter receives the action and is still the subject. A clause that is only a place phrase, as in {w:e2}, has no extra pronoun written either.
       - type: example
         title: A worked example
         setup: "Decide for {w:s1} (This is the lamp that lights the hall.)"
@@ -80,7 +80,7 @@ steps:
         items:
           - { id: man, text: "the man, in: the man who wrote the letter", category: doer, feedback: "He wrote, so the verb kataba shows him." }
           - { id: book, text: "the book, in: the book that I read", category: other, feedback: "I read it. The book receives the action, so -hu is added." }
-          - { id: map, text: "the map, in: the map that a student drew", category: other, feedback: "A student drew it, so -ha stands for the map." }
+          - { id: map, text: "the map, in: the map that a student drew", category: other, feedback: "A student drew it, so -hā stands for the map." }
           - { id: lamp, text: "the lamp, in: the lamp that lights the hall", category: doer, feedback: "The lamp is the subject of the lighting, so the verb shows it." }
         hint: "Turn each clause into a plain report and ask what its verb is about."
 

@@ -1,6 +1,6 @@
 id: ar-g10.vocabulary
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 entries:
   - id: alladhi
     ar: "الَّذِي"
@@ -15,12 +15,12 @@ entries:
   - id: alladhani
     ar: "اللَّذَانِ"
     translit: "alladhāni"
-    meaning: "who, which (two masculine, subject form)"
+    meaning: "who, which (two masculine, nominative)"
     verified: "Forms and agreement checked by an AI against G. W. Thatcher, Arabic Grammar of the Written Language (1911), lesson 31, pp. 202-204. No Arabic teacher has checked it."
   - id: alladhina
     ar: "الَّذِينَ"
     translit: "alladhīna"
-    meaning: "who (a group of people)"
+    meaning: "who (a group of men, or a mixed group)"
     verified: "Forms and agreement checked by an AI against G. W. Thatcher, Arabic Grammar of the Written Language (1911), lesson 31, pp. 202-204. No Arabic teacher has checked it."
   - id: allatina
     ar: "اللَّاتِي"
@@ -379,7 +379,7 @@ entries:
     verified: "A common formula of modern formal letters, written from an AI's knowledge; no reference book was opened for the formula and no Arabic teacher has checked it."
   - id: l6
     ar: "وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَامِ."
-    translit: "wa-tafaḍḍalū biqabūli fāʾiqi al-iḥtirāmi."
+    translit: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi."
     meaning: "Please accept my highest respect."
     verified: "A common formula of modern formal letters, written from an AI's knowledge; no reference book was opened for the formula and no Arabic teacher has checked it."
   - id: l7
@@ -413,7 +413,7 @@ entries:
   - id: q-ma-965
     quran: "96:5"
     word: 3
-    translit: "ma"
+    translit: "mā"
     meaning: "that which"
     verified: "Word 3 of verse 96:5 read in the snapshot; transliteration and short meaning are the school's own, not checked by an Arabic teacher."
   - id: alladhayni
@@ -478,6 +478,6 @@ entries:
     verified: "A common formula of modern formal letters, written from an AI's knowledge; no reference book was opened for the formula and no Arabic teacher has checked it."
   - id: l12
     ar: "مَعَ التَّحِيَّةِ، مَرْيَمُ"
-    translit: "maʿa al-taḥiyyati, maryamu"
+    translit: "maʿa al-taḥiyyati, Maryamu"
     meaning: "With greetings, Maryam"
     verified: "A common formula of modern formal letters, written from an AI's knowledge; no reference book was opened for the formula and no Arabic teacher has checked it."

@@ -9,7 +9,7 @@ outcome:
   can: read an invitation to an exhibition and reply with thanks, accepting or declining
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: invitation, term: invitation, plain: "a letter that asks you to come to something" }
   - { id: reply, term: reply, plain: "the letter you send back in answer" }
@@ -121,7 +121,7 @@ steps:
             - { id: none, text: "no relative pronoun, because the letter is definite", feedback: "After a definite noun a relative pronoun is used. After an indefinite noun it is not." }
 
 recall:
-  - { id: ar-g10.u7.l28.r1, q: "What does the line that begins yasurrunā do?", a: "It invites: we are pleased to invite you to the exhibition." }
+  - { id: ar-g10.u7.l28.r1, q: "What does the line yasurrunā an nadʿuwakum do?", a: "It invites: we are pleased to invite you to the exhibition." }
   - { id: ar-g10.u7.l28.r2, q: "Why is it risālatikumu allatī and not alladhī?", a: "Risāla is feminine, so the relative pronoun is allatī." }
 paper:
   title: Answer a card

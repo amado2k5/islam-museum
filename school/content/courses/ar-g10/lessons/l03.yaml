@@ -9,7 +9,7 @@ outcome:
   can: "say which noun a relative clause describes"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: antecedent, term: "antecedent", plain: "the noun or noun phrase before the relative pronoun, which the clause describes" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -124,4 +124,4 @@ recall:
   - { id: ar-g10.u1.l3.r2, q: "What can you do to check which noun a clause describes?", a: "Lift out the clause and see whether the rest of the sentence still matches the meaning." }
 paper:
   title: "Two boxes on paper"
-  text: "Copy the transliteration al-ṣundūqu alladhī fīhi al-mafātīḥu qadīmun. Draw a ring round the noun the clause describes and a box round the clause, from alladhī to al-mafātīḥu. Then write in English what is old."
+  text: "Copy the transliteration al-ṣundūqu alladhī fīhi al-mafātīḥu qadīmun. Draw a ring round the noun the clause describes and a box round the relative pronoun and its clause, from alladhī to al-mafātīḥu. Then write in English what is old."

@@ -9,7 +9,7 @@ outcome:
   can: use fī, ʿalā, ilā and min and give the noun after them the right ending
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: preposition, term: preposition, plain: "a small word such as in, on, to or from that comes before a noun" }
   - { id: third-form, term: genitive, plain: "the case a noun takes after a preposition; for an ordinary singular noun it shows as -i or -in" }
@@ -49,7 +49,7 @@ steps:
         text: |
           The four words are {w:fi} (in), {w:ala} (on), {w:ila} (to) and {w:min} (from). Each is a preposition. A noun after one is in the genitive, one of three cases; the other two are the nominative and the accusative.
 
-          Here is the pattern for an ordinary, fully declinable singular noun: -i when it has al-, and -in when it has tanwin, the written n sound. So a table after ʿalā can be al-ṭāwilati, the table, or ṭāwilatin, a table. Proper names and some nouns follow other patterns, which this course does not teach.
+          Here is the pattern for an ordinary, fully declinable singular noun: -i when it has al-, and -in when it has tanwīn, an n sound written with a doubled vowel mark, not the letter nūn. So a table after ʿalā can be al-ṭāwilati, the table, or ṭāwilatin, a table. Proper names and some nouns follow other patterns, which this course does not teach.
 
           A preposition can also take an attached pronoun instead of a noun, as in fīhi, in it.
 
@@ -98,7 +98,7 @@ steps:
         text: |
           A common slip is to carry over the ending the noun had somewhere else. A list may show a museum as matḥafun, its nominative. After fī it must change: fī al-matḥafi, in the museum.
 
-          To check, find the small word, then read the noun that follows. For an ordinary singular noun with al-, look for -i; with tanwin, look for -in.
+          To check, find the small word, then read the noun that follows. For an ordinary singular noun with al-, look for -i; with tanwīn, look for -in.
 
   - id: elsewhere
     title: A new sign
@@ -117,13 +117,13 @@ steps:
         retry:
           prompt: "A card needs 'from a box', without al-. Which is right?"
           options:
-            - { id: in, text: "min ṣundūqin", correct: true, feedback: "Yes. With tanwin, the genitive is -in." }
+            - { id: in, text: "min ṣundūqin", correct: true, feedback: "Yes. With tanwīn, the genitive is -in." }
             - { id: un, text: "min ṣundūqun", feedback: "-un is the nominative. After min the noun changes." }
             - { id: an, text: "min ṣundūqan", feedback: "-an is the accusative, not the form after a preposition." }
 
 recall:
   - { id: ar-g10.u5.l17.r1, q: "What do fī, ʿalā, ilā and min mean?", a: "In, on, to and from." }
-  - { id: ar-g10.u5.l17.r2, q: "What ending does a noun take after a preposition?", a: "The genitive: for an ordinary singular noun, -i with al- or -in with tanwin." }
+  - { id: ar-g10.u5.l17.r2, q: "What ending does a noun take after a preposition?", a: "The genitive: for an ordinary singular noun, -i with al- or -in with tanwīn." }
 paper:
   title: Four places on paper
   text: "Draw a table, a hall, a box and a museum. Under each, write one phrase with fī, ʿalā, ilā or min, using the course words. Underline the ending you gave the noun and check it against the rule."

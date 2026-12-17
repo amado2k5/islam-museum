@@ -9,7 +9,7 @@ outcome:
   can: read a chain of three nouns and give each one its ending
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: chain, term: chain, plain: "nouns in a row where each pair shows possession" }
   - { id: link, term: link, plain: "the middle noun, which is second in one pair and first in the next" }
@@ -49,14 +49,14 @@ steps:
         text: |
           Read the chain as two pairs. The first pair is key and box. The second pair is box and director. The box sits in both pairs, so it is the link.
 
-          The link does two things. As the second noun of the first pair it takes the genitive, ṣundūqi. As the first noun of the second pair it has no al- and no tanwin.
+          The link does two things. As the second noun of the first pair it takes the genitive, ṣundūqi. As the first noun of the second pair it has no al- and no tanwīn.
       - type: figure
         asset: ar-g10-u5-chain
       - type: example
         title: A worked example
         setup: "Read {w:s18} It means: the key of the director's box is small."
         moves:
-          - { label: First noun, text: "miftāḥu: no al-, no tanwin, -u because the chain is the subject." }
+          - { label: First noun, text: "miftāḥu: no al-, no tanwīn, -u because the chain is the subject." }
           - { label: Link, text: "ṣundūqi: -i as a second noun, and nothing in front as a first noun." }
           - { label: Last noun, text: "al-mudīri: it has al- and takes -i." }
           - { label: The word after, text: "ṣaghīrun says what the key is." }
@@ -92,7 +92,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely slip is to give the middle noun al-, because English says the director's box and a box sounds definite. In the Arabic chain the middle noun is also a first noun, so it has no al- and no tanwin.
+          The likely slip is to give the middle noun al-, because English says the director's box and a box sounds definite. In the Arabic chain the middle noun is also a first noun, so it has no al- and no tanwīn.
 
           Another slip is to read the last noun as the one that is small. The word for small belongs with the key, the first noun of the chain.
 
@@ -119,7 +119,7 @@ steps:
 
 recall:
   - { id: ar-g10.u5.l19.r1, q: "In a chain of three nouns, which one carries al- in this lesson's tag?", a: "Only the last one, the director." }
-  - { id: ar-g10.u5.l19.r2, q: "What two jobs does the middle noun do?", a: "It is the second noun of one pair, taking -i, and the first noun of the next, taking no al- or tanwin." }
+  - { id: ar-g10.u5.l19.r2, q: "What two jobs does the middle noun do?", a: "It is the second noun of one pair, taking -i, and the first noun of the next, taking no al- or tanwīn." }
 paper:
   title: Draw the chain
   text: "Write miftāḥu, ṣundūqi and al-mudīri in three boxes joined by lines. Above each line write whose or of what. Under each box write its ending."

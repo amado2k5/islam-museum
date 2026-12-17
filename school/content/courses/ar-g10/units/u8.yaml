@@ -166,7 +166,7 @@ checks:
         type: choice
         prompt: "What is true of the first noun of a possessive pair?"
         options:
-          - { id: bare, text: "It has no al- and no tanwin.", correct: true, feedback: "Yes, as in bābu al-matḥafi." }
+          - { id: bare, text: "It has no al- and no tanwīn.", correct: true, feedback: "Yes, as in bābu al-matḥafi." }
           - { id: al, text: "It always begins with al-.", feedback: "The first noun of a pair has no al-." }
           - { id: third, text: "It always ends in -i.", feedback: "Its case follows its own job; the second noun is genitive." }
         unsure: "Think of the words for the door of the museum."
@@ -221,4 +221,4 @@ checks:
         unsure: "Say what the sentence tells a visitor, then write it in English."
         hint: "Ask what a visitor should learn."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

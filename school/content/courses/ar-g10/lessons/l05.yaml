@@ -9,7 +9,7 @@ outcome:
   can: "find the pronoun in a relative clause that points back to the noun"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: pronoun, term: "pronoun", plain: "a short word or ending, such as it or her, that stands for a noun" }
   - { id: point-back, term: "pointing back", plain: "referring to the noun named before the relative pronoun" }
@@ -49,13 +49,13 @@ steps:
         text: |
           A relative clause is a sentence of its own. So it often needs something that stands for the noun inside it. That is a *pronoun*, and here it is an ending stuck on to the verb.
 
-          In {w:s2} (This is the map that a student drew.) the verb is rasamahā. The ending -ha stands for the map, and it is the ending for one feminine noun.
+          In {w:s2} (This is the map that a student drew.) the verb is rasamahā. The ending -hā stands for the map, and it is the ending for one feminine noun.
 
           In {w:s5} (This is the book that I read yesterday.) the verb is qaraʾtuhu. The ending -hu stands for the book, one masculine noun.
 
           Read the clause alone: "a student drew it", "I read it yesterday". Each is a full sentence. The relative pronoun then links it to the noun.
 
-          This course always writes this pointing pronoun. Formal Arabic may also leave out an object pronoun that is clear, as in {w:s26}
+          This course normally asks you to write this pointing pronoun. Formal Arabic may also leave out an object pronoun that is clear, as in {w:s26}
       - type: figure
         asset: ar-g10-u2-points-back
       - type: example
@@ -85,7 +85,7 @@ steps:
           - { id: yes, label: "Points back" }
           - { id: no, label: "Does not point back" }
         items:
-          - { id: ha, text: "-ha in rasamahā, in the map card", category: yes, feedback: "It means it, and stands for the map." }
+          - { id: ha, text: "-hā in rasamahā, in the map card", category: yes, feedback: "It means it, and stands for the map." }
           - { id: hu, text: "-hu in qaraʾtuhu, in the book card", category: yes, feedback: "It means it, and stands for the book." }
           - { id: talib, text: "ṭālibun, a student, in the map card", category: no, feedback: "The student is the one who drew, not the thing described." }
           - { id: amsi, text: "amsi, yesterday, in the book card", category: no, feedback: "It says when, and stands for no noun." }
@@ -97,7 +97,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely slip is to leave the pointing pronoun out because English does. "The map that a student drew" has no it in English. In this course the clause in {w:s2} keeps -ha. Formal Arabic may drop a clear object pronoun, so a sentence without one is not always wrong, but write it here.
+          The likely slip is to leave the pointing pronoun out because English does. "The map that a student drew" has no it in English. In this course the clause in {w:s2} keeps -hā. Formal Arabic may drop a clear object pronoun, so a sentence without one is not always wrong, but write it here.
 
           To test a clause, ask what inside it stands for the noun. Sometimes the verb ending already does this, or the clause is only a place phrase, as you will see next.
 
@@ -121,13 +121,13 @@ steps:
         retry:
           prompt: "A card says {w:e1} It means: This is a sand clock that the students use. Which part points back to the sand clock?"
           options:
-            - { id: ha, text: "-ha, the ending on yastaʿmiluhā", correct: true, feedback: "Yes. It stands for the sand clock, a feminine noun." }
+            - { id: ha, text: "-hā, the ending on yastaʿmiluhā", correct: true, feedback: "Yes. It stands for the sand clock, a feminine noun." }
             - { id: students, text: "al-ṭullābu, the students", feedback: "The students do the using. Look for what stands for the clock." }
             - { id: sand, text: "ramliyyatun, the word about sand", feedback: "That word helps name the clock. Look in the part about using." }
 
 recall:
   - { id: ar-g10.u2.l5.r1, q: "What does the pronoun in a relative clause stand for?", a: "The antecedent: the noun or noun phrase before the relative pronoun." }
-  - { id: ar-g10.u2.l5.r2, q: "Which ending points back to a feminine thing in the map card?", a: "The ending -ha in rasamahā." }
+  - { id: ar-g10.u2.l5.r2, q: "Which ending points back to a feminine thing in the map card?", a: "The ending -hā in rasamahā." }
 paper:
   title: "Underline the pointer"
-  text: "Copy the two transliterations: hadhihi hiya al-kharīṭatu allatī rasamahā ṭālibun, and hādhā huwa al-kitābu alladhī qaraʾtuhu amsi. Underline the ending that points back in each, and draw an arrow from it to the noun."
+  text: "Copy the two transliterations: hādhihi hiya al-kharīṭatu allatī rasamahā ṭālibun, and hādhā huwa al-kitābu alladhī qaraʾtuhu amsi. Underline the ending that points back in each, and draw an arrow from it to the noun."

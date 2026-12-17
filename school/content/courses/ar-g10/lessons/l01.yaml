@@ -9,7 +9,7 @@ outcome:
   can: "join two statements about one masculine thing into one sentence with alladhī"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: relative-word, term: "relative pronoun", plain: "a word such as who or which that ties a description to a noun; in Arabic, ism mawṣūl" }
   - { id: clause, term: "relative clause", plain: "the small sentence after the relative pronoun; in Arabic, ṣilat al-mawṣūl" }

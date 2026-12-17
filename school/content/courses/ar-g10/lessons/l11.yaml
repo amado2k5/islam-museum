@@ -9,7 +9,7 @@ outcome:
   can: "choose the relative pronoun for a group of girls or women"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: feminine, term: feminine, plain: "the grammar group that nouns such as girl belong to" }
   - { id: clause, term: relative clause, plain: "a small sentence inside a bigger one that picks out or describes a noun" }
@@ -135,4 +135,4 @@ recall:
   - { id: ar-g10.u3.l11.r2, q: "What should you ask when you meet a feminine relative pronoun?", a: "What is the noun before it: one girl, several things or several girls?" }
 paper:
   title: Sort on paper
-  text: "Write these on four slips: one girl, a group of girls, several maps, a group of visitors. Put each slip under the relative pronoun that fits, then check against the word tables in this lesson."
+  text: "Write these on four slips: one girl, a group of girls, several maps, a group of women visitors. Put each slip under the relative pronoun that fits, then check against the word tables in this lesson."

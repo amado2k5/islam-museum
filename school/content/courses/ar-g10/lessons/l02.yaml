@@ -9,7 +9,7 @@ outcome:
   can: "choose alladhī or allatī by looking at the noun before"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
 terms:
   - { id: masculine, term: "masculine", plain: "the group of nouns that take alladhī when there is one of them" }
   - { id: feminine, term: "feminine", plain: "the group of nouns that take allatī when there is one of them" }
@@ -53,7 +53,7 @@ steps:
 
           Among this course's nouns, the feminine ones end in -atun, such as kharīṭatun. Treat that as a clue for these words only, not as a rule for every Arabic noun.
 
-          Look also at {w:e1} It means: This is a sand clock that the students use. The sand clock is feminine, and the ending -ha at yastaʿmiluhā points back to it. There is no allatī, because it is 'a' sand clock: an indefinite noun takes no relative pronoun.
+          Look also at {w:e1} It means: This is a sand clock that the students use. The sand clock is feminine, and the ending -hā at yastaʿmiluhā points back to it. There is no allatī, because it is 'a' sand clock: an indefinite noun takes no relative pronoun.
       - type: example
         title: A worked example
         setup: "You want to write: the label that is beside the box. Which word comes after 'the label'?"

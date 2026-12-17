@@ -55,8 +55,8 @@ cards:
   cases:
   - id: case-agree
     label: Wrong who
-    prompt: An invented label puts {w:alladhi}, the masculine relative pronoun, after the feminine noun
-      {w:kharita}. What is wrong, and how do you repair it?
+    prompt: An invented label puts {w:alladhi}, the masculine relative pronoun, after al-kharīṭatu, the
+      definite map of {w:s2}. What is wrong, and how do you repair it?
   - id: case-ending
     label: Ending mix-up
     prompt: An invented label puts the subject ending on the thing that receives. How do you repair it?
@@ -75,12 +75,13 @@ example:
 models:
 - level: clear
   label: 'Four labels: {w:s1} {w:s2} {w:s3} {w:s10}, each with its English. Invitation: {w:l1} {w:l7}
-    then an invented signature.'
+    {w:l6}, signed by an invented person.'
   comment: 'Clear: four labels, three with relative clauses and one without a relative word.'
 - level: strong
-  label: The same four labels, one ending circled in each and named (nominative, accusative, genitive),
-    one line saying what each label does not tell, and the invitation {w:l1} {w:l2} {w:l7} {w:l6}.
-  comment: 'Strong: cases are named and the limits are stated.'
+  label: 'Circled: al-miṣbāḥu (nominative), al-qāʿata (accusative), al-ṣundūqi in {w:e2} (genitive). One
+    label changed from the lamp to the box, its pronoun and endings checked. One line says what each label
+    does not tell. Then {w:l1} {w:l2} {w:l7} {w:l6}.'
+  comment: 'Strong: cases are named, one object is changed and checked, and the limits are stated.'
 rubric:
 - criterion: Relative clauses
   look: Fewer than two.
@@ -89,7 +90,7 @@ rubric:
 - criterion: Endings
   look: No ending explained.
   clear: Three different endings marked.
-  strong: I name each case, and I changed a noun and fixed its agreement and ending.
+  strong: I name each case, and I changed an object and checked that its pronoun and endings are right.
 - criterion: Two languages
   look: The English and Arabic differ.
   clear: Both say the same.
@@ -101,7 +102,4 @@ rubric:
 paper: Print this page or copy one card from each list by hand. Put four boxes on a sheet for the labels
   and one for the note.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
