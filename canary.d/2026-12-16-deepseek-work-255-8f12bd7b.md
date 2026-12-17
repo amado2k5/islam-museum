@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: حصار ملقا سنة 1551م بين سلطنة آتشه وحامية ملقا البرتغالية; حصار القطيف سنة 1551م بين قوات سليمان القانوني وحامية القطيف; حصار إيغر سنة 1552م بين قوات سليمان القانوني وحامية إيغر; حصار هرمز سنة 1552م بين القوات العثمانية بقيادة بيري ريس وحامية هرمز البرتغالية. Record regions for geographic spread: southeast-asia, arabia, anatolia-balkans, persia-central-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

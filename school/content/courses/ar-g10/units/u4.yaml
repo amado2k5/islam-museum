@@ -1,0 +1,237 @@
+id: ar-g10.u4
+number: 4
+slug: unit-4
+title: Endings for subject and object
+question: How does an ending show a job?
+intro: |
+  In Arabic the end of a noun often shows its case. In this unit you meet the nominative in -u and -un, the accusative in -a and -an, the genitive after a preposition, and a way to find the role of a noun. The endings are those of ordinary singular nouns. No Arabic teacher has checked the language.
+lessons: [ar-g10.u4.l13, ar-g10.u4.l14, ar-g10.u4.l15, ar-g10.u4.l16]
+likely_error: "Putting -u on the object."
+repair: "Find the verb, then its grammatical subject (nominative) and its object (accusative)."
+summary_points:
+  - "Nominative: -u when definite or first in a construct, -un with tanwīn, for ordinary singular nouns."
+  - "The subject of a verb, even a passive one, and a nominal subject with a single noun or adjective predicate are nominative."
+  - "The object of a verb is accusative: -a when definite, -an with tanwīn."
+  - "After a preposition or second in a construct the noun is genitive: -i or -in."
+key_visual: ar-g10-u4-ending-chart
+handout:
+  title: Endings by case
+  task: |
+    Draw a table with three columns: case, definite, with tanwīn. Add rows for nominative, accusative and genitive. Fill the endings -u, -un, -a, -an, -i and -in. Under each row write one word from a lesson sentence that shows it, or leave the space empty if none does.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u4.inv
+  title: A chart of endings by case
+  minutes: 30
+  brief: "Make a chart that shows which ending goes with which case, readable with no colour, and test it on sentences from the exhibit."
+  steps:
+    - id: sentences
+      title: Read the sentences
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The club wants a chart a visitor can read in black and white. You will collect endings from four sentences.
+        - type: inspect
+          id: table
+          prompt: Open each sentence and read it.
+          clues:
+            - { id: a, label: Sentence A, reveal: "{w:s14} (the lamp is old)" }
+            - { id: b, label: Sentence B, reveal: "{w:s15} (the visitor read the label)" }
+            - { id: c, label: Sentence C, reveal: "{w:s19} (I saw a visitor in the hall)" }
+            - { id: d, label: Sentence D, reveal: "{w:s16} (the worker put the lamp on the table)" }
+    - id: collect
+      title: Collect the endings
+      minutes: 9
+      blocks:
+        - type: sort
+          id: endings
+          evidence: guided
+          prompt: Put each word under its ending.
+          categories:
+            - { id: u, label: "Nominative: -u or -un" }
+            - { id: a, label: "Accusative: -a or -an" }
+            - { id: i, label: "Genitive: -i" }
+          items:
+            - { id: w1, text: "al-miṣbāḥu (sentence A)", category: u, feedback: "Subject of a sentence with no verb." }
+            - { id: w2, text: "al-biṭāqata (sentence B)", category: a, feedback: "The thing read." }
+            - { id: w3, text: "zāʾiran (sentence C)", category: a, feedback: "An indefinite object." }
+            - { id: w4, text: "al-qāʿati (sentence C)", category: i, feedback: "After fī." }
+            - { id: w5, text: "al-ʿāmilu (sentence D)", category: u, feedback: "The subject of put." }
+            - { id: w6, text: "al-ṭāwilati (sentence D)", category: i, feedback: "After ʿalā." }
+          hint: "Read the last letters of each word."
+    - id: chart
+      title: Draw and explain your chart
+      minutes: 13
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One row of the chart, for the accusative."
+          moves:
+            - { label: Role, text: "Object of the verb." }
+            - { label: Definite, text: "-a, as in al-biṭāqata." }
+            - { label: With tanwīn, text: "-an, as in zāʾiran." }
+        - type: teachback
+          id: explain
+          prompt: "Draw your chart with words or shapes, not colour, for nominative, accusative and genitive. Explain it in two sentences and compare with the model. Then copy one noun of each case in Arabic script from its sentence, if you can, and check the final mark."
+          model: "Nominative: -u definite, -un with tanwīn; subject of a verb, and subject and single noun or adjective predicate of a sentence with no verb, as in al-miṣbāḥu qadīmun. Accusative: -a, -an; the object, as in al-biṭāqata and zāʾiran. Genitive: -i, -in; after a preposition, as in al-qāʿati."
+          criteria:
+            - "It shows all three cases without using colour."
+            - "It shows the endings for definite nouns and for tanwīn."
+            - "It names a role for each case."
+        - type: choice
+          id: test
+          evidence: independent
+          prompt: "A classmate's chart row for the accusative shows -u. In the sentence the visitor read the label, which word proves it wrong?"
+          options:
+            - { id: label, text: "al-biṭāqata, because the label is read and ends in -a.", correct: true, feedback: "Yes. It is the object and it ends in -a." }
+            - { id: visitor, text: "al-zāʾiru, because it ends in -u and reads.", feedback: "That word is the subject, so it cannot show the accusative." }
+            - { id: verb, text: "qaraʾa, because it ends in -a.", feedback: "That is a verb, not a noun receiving an action." }
+          unsure: "Which word is the object of read?"
+          hint: "Find the object first, then look at its ending."
+          retry:
+            prompt: "Another row shows -u for the object in the I saw sentence. In sentence C, which word ends in -an?"
+            options:
+              - { id: obj, text: "zāʾiran, the visitor who is seen", correct: true, feedback: "Yes. It is the indefinite object." }
+              - { id: hall, text: "al-qāʿati, the hall", feedback: "That is genitive, after fī." }
+              - { id: verb, text: "raʾaytu, I saw", feedback: "That is the verb, with its subject inside it." }
+  product: "A colour-free chart of the three cases with a short explanation."
+  self_check:
+    - "My chart can be read in black and white."
+    - "It shows endings for definite nouns and for tanwīn."
+    - "Each case has a role beside it."
+    - "My accusative row does not use -u."
+  paper: "Draw the chart on paper with boxes, using a different line for each of the three cases."
+checks:
+  a:
+    id: ar-g10.u4.ca
+    title: Check A
+    items:
+      - id: ar-g10.u4.ca.1
+        goal: ar-g10.u4.o13
+        kind: recall
+        rationale: "Recall of the nominative endings, lesson 13."
+        type: choice
+        prompt: "Which pair are the nominative endings of an ordinary singular noun, definite then with tanwīn?"
+        options:
+          - { id: u, text: "-u then -un", correct: true, feedback: "Yes." }
+          - { id: rev, text: "-un then -u", feedback: "Tanwīn is the n sound, so -un goes with it, not with the definite noun." }
+          - { id: a, text: "-a then -an", feedback: "Those are the accusative endings." }
+        unsure: "Recall the endings in the lamp is old."
+        hint: "Ask which case a subject takes."
+      - id: ar-g10.u4.ca.2
+        goal: ar-g10.u4.o14
+        kind: meaning
+        rationale: "Meaning of the accusative ending, lesson 14."
+        type: choice
+        prompt: "In {w:s15} (the visitor read the label), what does the -a on al-biṭāqata show?"
+        options:
+          - { id: rec, text: "It is the object of the verb.", correct: true, feedback: "Yes. The accusative marks the object here." }
+          - { id: do, text: "It is the subject of the verb.", feedback: "The subject is nominative, with -u." }
+          - { id: desc, text: "It is the second noun of a construct.", feedback: "That noun is genitive, with -i." }
+        unsure: "Ask what was read."
+        hint: "Find the verb and ask what it acts on."
+      - id: ar-g10.u4.ca.3
+        goal: ar-g10.u4.o16
+        kind: source
+        show: "q:96:5"
+        rationale: "The two objects of the verb in 96:5, from lesson 14."
+        type: choice
+        prompt: "The verb for taught in this verse takes two objects. Which are they?"
+        options:
+          - { id: both, text: "man, and that which he knew not", correct: true, feedback: "Yes. One is the person taught, the other what is taught." }
+          - { id: man, text: "man, and the one who teaches him", feedback: "The one who teaches is the subject of the verb, not an object." }
+          - { id: what, text: "that which he knew not, and knowing", feedback: "Knew belongs inside the second object. Who is taught is also an object." }
+        unsure: "Ask who is taught and what is taught."
+        hint: "Ask two questions of the verb: whom, and what."
+      - id: ar-g10.u4.ca.4
+        goal: ar-g10.u4.o15
+        kind: apply
+        rationale: "Choosing the -an ending for a new indefinite object, lesson 15."
+        type: choice
+        prompt: "The word table gives miftāḥun, a key. Which form belongs in: I found a key?"
+        options:
+          - { id: an, text: "miftāḥan", correct: true, feedback: "Yes. An indefinite object takes -an." }
+          - { id: un, text: "miftāḥun", feedback: "That is the nominative. The key is the object." }
+          - { id: a, text: "miftāḥa", feedback: "-a alone goes with a definite object." }
+        unsure: "Is the key the object, and is it particular?"
+        hint: "Ask for the role first, then whether the noun is definite."
+      - id: ar-g10.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: the nominative ending on an object."
+        type: choice
+        prompt: "A card for the made-up exhibit must say the director opened the box. A learner writes al-ṣundūqu for the box. What is wrong?"
+        options:
+          - { id: a, text: "The box is the object, so it should end in -a.", correct: true, feedback: "Yes. A definite object is accusative, in -a." }
+          - { id: i, text: "The box follows the director, so it should end in -i.", feedback: "Order alone does not call for -i. That is for prepositions and constructs." }
+          - { id: ok, text: "Nothing: a definite noun always keeps -u.", feedback: "The ending depends on the role, not on being definite." }
+        unsure: "Ask what was opened."
+        hint: "Find the subject and object before you look at the ending."
+  b:
+    id: ar-g10.u4.cb
+    title: Check B
+    items:
+      - id: ar-g10.u4.cb.1
+        goal: ar-g10.u4.o15
+        kind: recall
+        rationale: "Recall of the indefinite object ending, lesson 15."
+        type: choice
+        prompt: "An indefinite object of an ordinary singular noun ends in which ending?"
+        options:
+          - { id: an, text: "-an", correct: true, feedback: "Yes." }
+          - { id: a, text: "-a", feedback: "That ending is for a definite object." }
+          - { id: in, text: "-in", feedback: "That is the genitive with tanwīn." }
+        unsure: "Think of the visitor in I saw a visitor."
+        hint: "Ask what case an object takes and whether it is definite."
+      - id: ar-g10.u4.cb.2
+        goal: ar-g10.u4.o13
+        kind: meaning
+        rationale: "Meaning of the nominative predicate, lesson 13."
+        type: choice
+        prompt: "In {w:s14} (the lamp is old), why does qadīmun end in -un?"
+        options:
+          - { id: pred, text: "It is the predicate, a single adjective, with tanwīn.", correct: true, feedback: "Yes. A single adjective predicate is nominative." }
+          - { id: obj, text: "It receives an action from the lamp, with tanwīn.", feedback: "There is no verb here." }
+          - { id: after, text: "It follows a word such as fī, with tanwīn.", feedback: "No such word comes before it, and that case would give -in." }
+        unsure: "What does the sentence say about the lamp?"
+        hint: "Ask whether the sentence has a verb."
+      - id: ar-g10.u4.cb.3
+        goal: ar-g10.u4.o16
+        kind: source
+        show: "q:96:4"
+        rationale: "Finding the subject of a verb in a translated verse, the unit's method."
+        type: choice
+        prompt: "The verse speaks of the one who teaches by the pen. What is the role of that one in the teaching?"
+        options:
+          - { id: doer, text: "Subject of the verb.", correct: true, feedback: "Yes. The one described is the subject of teaches." }
+          - { id: rec, text: "Object of the verb.", feedback: "The verse describes the one who teaches, not a learner." }
+          - { id: pen, text: "Noun after a preposition.", feedback: "The pen follows the preposition by; the teacher does not." }
+        unsure: "Read the English: what is the verb about?"
+        hint: "Ask who carries out the teaching."
+      - id: ar-g10.u4.cb.4
+        goal: ar-g10.u4.o14
+        kind: apply
+        rationale: "Error diagnosis: a passive subject mistaken for an object, lesson 14."
+        type: choice
+        prompt: "A learner marks al-risālatu in {w:s27} as the object, because the letter gets written. What should you say?"
+        options:
+          - { id: subj, text: "It is the subject of a passive verb, so it is nominative.", correct: true, feedback: "Yes. It receives the action but is the grammatical subject." }
+          - { id: obj, text: "Right: whatever receives an action is accusative.", feedback: "The ending is -u, the nominative, and the verb is passive." }
+          - { id: gen, text: "It follows a preposition, so it is genitive.", feedback: "No preposition stands before it." }
+        unsure: "Look at the ending of the noun."
+        hint: "Ask what the verb is grammatically about."
+      - id: ar-g10.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new sentence."
+        type: choice
+        prompt: "A made-up sign must say the student carried the map. Which pair of endings fits the student and the map, in that order?"
+        options:
+          - { id: ua, text: "-u and -a", correct: true, feedback: "Yes. The student is the subject, the map the object." }
+          - { id: uu, text: "-u and -u", feedback: "That puts the subject's ending on the map, the likely error." }
+          - { id: au, text: "-a and -u", feedback: "That swaps the subject and the object." }
+        unsure: "Ask which noun the verb is about and which it acts on."
+        hint: "Give a role to each noun before choosing endings."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
