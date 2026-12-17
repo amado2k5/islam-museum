@@ -1,0 +1,48 @@
+/* Pictures beside the words of an option or an item, and pictures made with an AI image tool (decision D43).
+   Linked only from pages that show one. Nothing here moves, and every size follows the reader's text size. */
+.fig-pic .fig-art { max-inline-size: 28rem; }
+.fig-pic .fig-art img { display: block; inline-size: 100%; block-size: auto; }
+.pic-credit { margin-block: 0.3rem 0.6rem; }
+/* The words that say what a picture shows. They take the picture's place when it is not shown. */
+.pic-alt { display: none; border: 1px dashed var(--line-2); border-radius: var(--r); background: var(--card); padding: 0.6rem 0.8rem; margin-block-end: 0.4rem; }
+
+/* A picture beside an option's words. The whole label is the target, and it is never under 48 CSS pixels. */
+.pic { flex: none; inline-size: clamp(4.5rem, 24vw, 7rem); block-size: auto; aspect-ratio: 1; object-fit: contain; border-radius: 8px; background: var(--card); }
+.pic-svg { display: inline-block; overflow: hidden; }
+.pic-svg svg { display: block; inline-size: 100%; block-size: 100%; }
+.fig-art .pic { inline-size: 100%; aspect-ratio: auto; border-radius: 0; }
+.opts-pics { grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr)); align-items: start; }
+.opt-pic { flex-direction: column; align-items: center; text-align: center; min-block-size: 3rem; }
+.opt-pic > input { align-self: flex-start; }
+.opts-pics .opt label { min-block-size: 3rem; }
+/* An option without a picture ("I am not sure yet") takes the whole row, so its words are not squeezed. */
+.opts-pics .opt:not(:has(.opt-pic)) { grid-column: 1 / -1; }
+/* An item to sort: its picture stands above its words, inside the box and not across its border. */
+.sort-item:has(legend > .pic) > legend { float: left; inline-size: 100%; padding: 0; margin-block-end: 0.5rem; }
+.sort-item legend > .pic { display: block; margin-block-end: 0.4rem; }
+.sort-item:has(legend > .pic) > .sort-cats { clear: both; }
+.order-pic { flex-wrap: wrap; }
+.order-pic .order-t { min-inline-size: 6rem; }
+
+/* The print pack: small pictures above or beside the words. */
+.print-pic { margin-block-end: 0.3rem; }
+.print-pic .pic { inline-size: 12rem; aspect-ratio: auto; }
+.boxes .pic { inline-size: 4rem; vertical-align: middle; margin-inline-end: 0.4rem; }
+
+/* "Use less data": on a screen page a WebP picture is not shown, and because it waits until the reader comes
+   near it, it is not fetched either. Its words are shown in its place. A drawing is part of the page already
+   and stays. The print pack is the paper copy: it always carries its pictures. */
+html[data-lowdata]:not([data-kind="print"]) img.pic, html[data-lowdata] .fig-pic .fig-art, html[data-lowdata]:not([data-kind="print"]) .pic-credit { display: none; }
+html[data-lowdata] .pic-alt { display: block; }
+/* Quiet view hides a unit's opening picture. A generated one leaves its words. */
+html[data-quiet] .unit-art.fig-pic { display: block; }
+html[data-quiet] .unit-art.fig-pic .fig-art, html[data-quiet] .unit-art.fig-pic .pic-credit, html[data-quiet] .unit-art.fig-pic .fig-desc { display: none; }
+html[data-quiet] .unit-art.fig-pic .pic-alt { display: block; }
+
+@media (forced-colors: active) { .pic, .pic-alt { border: 1px solid CanvasText; } }
+@media print {
+  .fig-pic .fig-art { max-inline-size: 9cm; border: 0; }
+  .print-pic .pic { inline-size: 6cm; }
+  .boxes .pic, .opt .pic, .sort-item .pic, .order-item .pic { inline-size: 2.4cm; }
+  .fig-pic, .opt, .order-item { break-inside: avoid; }
+}

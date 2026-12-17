@@ -19,6 +19,8 @@ import { arrangeSite } from "./lib/arrange.mjs";
 import { robots, sitemaps, llms, webManifest, podcastFeed } from "./lib/discovery.mjs";
 import { searchIndex, ALIASES } from "./lib/search.mjs";
 import { expandHtml, qualifyTokens, translitText } from "./lib/words.mjs";
+import { limitsOf } from "./lib/grades.mjs";
+import { isRasterName, webpSize } from "./lib/pictures.mjs";
 import { emblem, LOCALE_NAMES, HOST } from "./lib/render/shell.mjs";
 import * as P from "./lib/render/pages.mjs";
 
@@ -58,7 +60,8 @@ export async function buildSite(opts = {}) {
 
   const ui = makeUi(site.i18n);
   // The browser is not sent the messages only a school with several courses shows.
-  const shipped = (flat) => Object.fromEntries(Object.entries(flat).filter(([k]) => (many || !k.startsWith("many.")) && (hasWords || !k.startsWith("vocab."))));
+  // Nor the messages of young learners' pages and of pictures, until a course or a picture needs them.
+  const shipped = (flat) => Object.fromEntries(Object.entries(flat).filter(([k]) => (many || !k.startsWith("many.")) && (hasWords || !k.startsWith("vocab.")) && (hasYoung || !k.startsWith("young.")) && (hasPictures || !k.startsWith("pic."))));
   const routes = makeRoutes(site);
   // Courses are shown by grade number (10 after 9, never after 1), and within a grade in the catalogue's order.
   const gradeNumber = (c) => site.catalog.grades.find((g) => g.id === c.grade)?.number ?? 0;
@@ -71,6 +74,10 @@ export async function buildSite(opts = {}) {
   const many = publicCourses.length > 1;
   // Only a school with a vocabulary or a verse pointed at is sent their messages and styles.
   const hasWords = courses.some((c) => c.vocabulary || JSON.stringify([c.lessonRecords, c.unitRecords]).includes('"type":"verse"'));
+  // The same for a course of Grades 1 to 5 (its pages carry a band and their own stylesheet) and for pictures
+  // beside options or made with an AI image tool (decision D43): a school without them is sent nothing new.
+  const hasYoung = courses.some((c) => limitsOf(site, c).band);
+  const hasPictures = site.assets.assets.some((a) => a?.kind !== "audio" && isRasterName(a?.file)) || courses.some((c) => JSON.stringify([c.lessonRecords, c.unitRecords, c.bridges ?? null, c.exhibition ?? null]).includes('"picture":'));
   const hasAdults = listed.some((c) => c.adults);
   // The edition of the school as a whole (school-wide pages, offline pack, build record): the newest of its courses'.
   const edition = listed.map((c) => c.edition).sort().pop();
@@ -99,7 +106,7 @@ export async function buildSite(opts = {}) {
       lessons: P.allLessons(c).map((l) => ({ id: l.id, n: l.number, t: l.title, q: l.question, u: routes.lesson(c, l), unit: l.unit, o: l.outcome.id, r: l.recall.map((r) => r.id) })),
     })),
   };
-  const svgCache = new Map();
+  const svgCache = new Map(), pictureCache = new Map();
   /** @type {Record<string, any>} */
   const ctx = {
     site, target, ...ui, course: primary, primary, edition, listed, many, hasAdults,
@@ -117,6 +124,26 @@ export async function buildSite(opts = {}) {
       if (/\sstyle=|<style/i.test(svg)) throw new Error(`Picture "${id}" uses inline styles, which the site's content policy blocks. Use presentation attributes and classes`);
       svgCache.set(id, svg); return svg;
     },
+    /**
+     * A WebP picture of the register as the page shows it: its address and its real width and height, or null
+     * when the picture is a drawing (SVG) or is not registered. The file is written once, under assets/art/ and
+     * named by its content, so the host keeps it for a year and the offline pack carries it.
+     */
+    picture(id) {
+      if (pictureCache.has(id)) return pictureCache.get(id);
+      const a = ctx.asset(id);
+      let pic = null;
+      if (a?.file && a.kind !== "audio" && isRasterName(a.file)) {
+        const src = join(root, "assets", "art", a.file);
+        if (!exists(src)) throw new Error(`Picture "${id}" has no file in assets/art/`);
+        const data = readFileSync(src), size = webpSize(data);
+        if (!size) throw new Error(`Picture "${id}" is not a WebP file`);
+        const file = `assets/art/${a.file.replace(/\.webp$/i, "")}.${sha256(data).slice(0, 10)}.webp`;
+        if (!emitted.has(file)) emit(file, data); // two register entries may name one file
+        pic = { src: `/${file}`, width: size.width, height: size.height };
+      }
+      pictureCache.set(id, pic); return pic;
+    },
     pngIcons: [],
     words: vocabularyWords,
     latin: (s) => translitText(s, vocabularyWords),
@@ -130,7 +157,7 @@ export async function buildSite(opts = {}) {
   // 4. Styles and scripts: bundled, minified, named by content hash. Fonts are copied by the same step.
   const client = { locales: offered, reviewed, rtl: [...RTL], names: LOCALE_NAMES, dicts, search, outline: outlineUrl, offline: "/offline/manifest.json", edition, target, work: routes.work(), practice: routes.practice(), help: routes.help() };
   const bundle = await esbuild({
-    absWorkingDir: SCHOOL, entryPoints: { site: "src/styles/site.css", ui: "src/client/ui.js", app: "src/client/app.js", ...(hasWords ? { words: "src/styles/words.css" } : {}) },
+    absWorkingDir: SCHOOL, entryPoints: { site: "src/styles/site.css", ui: "src/client/ui.js", app: "src/client/app.js", ...(hasWords ? { words: "src/styles/words.css" } : {}), ...(hasPictures ? { pictures: "src/styles/pictures.css" } : {}), ...(hasYoung ? { young: "src/styles/young.css" } : {}) },
     outdir: join(out, "assets"), bundle: true, minify: true, format: "iife", target: ["es2020", "chrome100", "firefox100", "safari15"],
     entryNames: "[name].[hash]", assetNames: "fonts/[name].[hash]", loader: { ".woff2": "file" }, metafile: true, legalComments: "none", logLevel: "silent", charset: "utf8",
     define: { __SCHOOL__: JSON.stringify(client), __EN__: JSON.stringify(en), __MANY__: String(many) },
@@ -141,7 +168,7 @@ export async function buildSite(opts = {}) {
     emitted.set(rel, true);
     if (meta.entryPoint) built[meta.entryPoint.split("/").pop()] = `/${rel}`;
   }
-  ctx.assets = { css: built["site.css"], wordsCss: built["words.css"], ui: built["ui.js"], app: built["app.js"] };
+  ctx.assets = { css: built["site.css"], wordsCss: built["words.css"], picturesCss: built["pictures.css"], youngCss: built["young.css"], ui: built["ui.js"], app: built["app.js"] };
   await esbuild({ absWorkingDir: SCHOOL, entryPoints: ["src/client/sw.js"], outfile: join(out, "sw.js"), bundle: true, minify: true, format: "iife", target: ["es2020"], legalComments: "none", logLevel: "silent", define: { __SCHOOL__: JSON.stringify({ offline: client.offline }) } });
   emitted.set("sw.js", true);
 
@@ -168,8 +195,14 @@ export async function buildSite(opts = {}) {
     const file = pg.file ?? `${pg.path.replace(/^\//, "")}index.html`;
     let html = expandHtml(pg.html, ctx, { latin });
     if (html.includes("{w:")) untold.push(`${pg.path} still holds a vocabulary token`);
-    // The words' own styles go only to the pages that show them.
-    if (ctx.assets.wordsCss && /class="(?:w-ar|qw)\b/.test(html)) html = html.replace(`<link rel="stylesheet" href="${ctx.assets.css}">`, (link) => `${link}\n<link rel="stylesheet" href="${ctx.assets.wordsCss}">`);
+    // The words' own styles go only to the pages that show them. So do the styles of pictures (a picture beside
+    // an option, a generated picture) and, last, those of a page a child of Grades 1 to 5 works on.
+    const sheets = [
+      ctx.assets.wordsCss && /class="(?:w-ar|qw)\b/.test(html) && ctx.assets.wordsCss,
+      ctx.assets.picturesCss && /class="pic[ "]/.test(html) && ctx.assets.picturesCss,
+      ctx.assets.youngCss && /^<!doctype html>\n<html [^>]*\sdata-band="/.test(html) && ctx.assets.youngCss,
+    ].filter(Boolean);
+    if (sheets.length) html = html.replace(`<link rel="stylesheet" href="${ctx.assets.css}">`, (link) => [link, ...sheets.map((href) => `<link rel="stylesheet" href="${href}">`)].join("\n"));
     emit(file, html); pages.push({ path: pg.path, file, updated, index }); ctx._n = 0;
   };
   const newest = (...dates) => dates.flat().filter(Boolean).sort().pop();
@@ -252,7 +285,7 @@ export async function buildSite(opts = {}) {
   // 8. The offline pack: every page and asset with its size and SHA-256, verified by the browser
   //    before a file replaces a working copy.
   const files = [...emitted.keys()].sort();
-  const offlineFiles = files.filter((f) => /\.html$|^assets\/[^/]+\.(css|js|json)$|^favicon\.svg$|^site\.webmanifest$|^icons\//.test(f) && f !== "index.html" || /^assets\/fonts\//.test(f))
+  const offlineFiles = files.filter((f) => /\.html$|^assets\/[^/]+\.(css|js|json)$|^favicon\.svg$|^site\.webmanifest$|^icons\//.test(f) && f !== "index.html" || /^assets\/(?:fonts|art)\//.test(f))
     .map((f) => { const data = readFileSync(join(out, f)); return { path: `/${f.replace(/index\.html$/, "")}`, bytes: data.length, sha256: sha256(data), group: /nastaliq/.test(f) ? "ui-ur" : /noto-naskh/.test(f) && !hasWords ? "ui-ar" : /i18n\.(\w+)\./.test(f) ? `ui-${f.match(/i18n\.(\w+)\./)[1]}` : "core" }; });
   const packDigest = sha256(stableJson(offlineFiles));
   emit("offline/manifest.json", JSON.stringify({ format: "im.school.offline/1", edition, language: "en", digest: packDigest, audio: "not-included", bytes: offlineFiles.filter((f) => f.group === "core").reduce((n, f) => n + f.bytes, 0), files: offlineFiles }));

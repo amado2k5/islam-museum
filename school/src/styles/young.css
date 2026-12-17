@@ -1,0 +1,41 @@
+/* Pages a child of Grades 1 to 5 works on (decision D43): larger type, shorter lines, bigger and wider-spaced
+   buttons, and "Listen" made plain to see. The build links this sheet only from a page whose <html> carries
+   data-band, so no other page is sent it. Sizes are in rem and em, so the reader's own text size, the three
+   sizes in Settings and browser zoom all still apply. Nothing here moves.
+   Grades 1 and 2 */
+html[data-band="1-2"] { --size: 1.35rem; --lh: 1.7; --measure: 32rem; --tap: 3.25rem; }
+html[data-band="1-2"][data-size="b"] { --size: 1.55rem; }
+html[data-band="1-2"][data-size="c"] { --size: 1.75rem; }
+/* Grades 3 to 5: the same, milder. 3rem is 48 CSS pixels at the browser's usual text size. */
+html[data-band="3-5"] { --size: 1.2rem; --lh: 1.65; --measure: 38rem; --tap: 3rem; }
+html[data-band="3-5"][data-size="b"] { --size: 1.4rem; }
+html[data-band="3-5"][data-size="c"] { --size: 1.6rem; }
+html[data-band][data-spacing] { --lh: 1.95; }
+
+html[data-band] .btn { padding: 0.65rem 1.3rem; }
+html[data-band] input[type="radio"], html[data-band] input[type="checkbox"] { inline-size: 1.5rem; block-size: 1.5rem; }
+html[data-band] .opts, html[data-band] .sort-cats, html[data-band] .order-list, html[data-band] .criteria { gap: 0.75rem; }
+html[data-band] .opt label, html[data-band] .sort-cats label, html[data-band] .criteria label, html[data-band] .pick-card { padding: 0.8rem 1rem; gap: 0.8rem; }
+html[data-band] .order-btns { gap: 0.6rem; }
+html[data-band] .act-q { font-size: 1.3rem; }
+html[data-band="1-2"] .act-q, html[data-band="1-2"] .lesson-q { font-size: 1.45rem; }
+html[data-band="1-2"] .opt .pic, html[data-band="1-2"] .sort-item .pic, html[data-band="1-2"] .order-item .pic { inline-size: clamp(5.5rem, 32vw, 9rem); }
+
+/* "Listen". In Grades 1 and 2 it is the first control of the bar, in the page's own order, so it is first for
+   a keyboard and a screen reader as well. In every young band it is marked, and larger where there is room. */
+html[data-band] .lb[data-lb="listen"] { background: var(--gold-tint); box-shadow: inset 0 0 0 2px var(--gold); }
+html[data-band] .lb[data-lb="listen"][aria-pressed="true"] { background: var(--teal-tint); box-shadow: inset 0 0 0 3px var(--teal); }
+@media (min-width: 30rem) {
+  html[data-band="1-2"] .lb[data-lb="listen"] { flex-direction: row; gap: 0.4rem; padding-inline: 1rem; font-size: 1rem; }
+}
+
+/* The line for the adult beside the child: apart from the child's text, and closed until the adult opens it. */
+.adult-note { border: 1px dashed var(--line-2); border-radius: var(--r); background: var(--paper); margin-block: 0.6rem; font-size: 0.85em; color: var(--ink-2); }
+.adult-note > summary { font-weight: 600; }
+
+@media (forced-colors: active) { html[data-band] .lb[data-lb="listen"] { border: 2px solid Highlight; } }
+@media print {
+  html[data-band="1-2"], html[data-band="1-2"][data-size] { --size: 14pt; }
+  html[data-band="3-5"], html[data-band="3-5"][data-size] { --size: 12pt; }
+  .adult-note { border: 0; }
+}

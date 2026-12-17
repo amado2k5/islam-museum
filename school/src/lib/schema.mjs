@@ -2,7 +2,10 @@
 // `checkSite`, so what is checked is what is published. Every problem names the record and
 // the field. An unknown block type, an unknown field or a question without feedback is an
 // error: nothing is skipped quietly.
+import { join } from "node:path";
 import { expandVerses, words } from "./util.mjs";
+import { ADULT_NOTE_MAX, gradeNumberOf, limitsOf, longSentences } from "./grades.mjs";
+import { GENERATED_KIND, PROMPT_ENDING, generatedPictureProblems, isRasterName, rasterFileProblems } from "./pictures.mjs";
 import { TOKEN, arabicProblems, verseRunIn, vocabularyOf, wordCount } from "./words.mjs";
 import { AI_REVIEWERS, releaseBasis, releasedBlockProblems, reviewLogProblems, reviewedRecords } from "./release.mjs";
 
@@ -64,6 +67,16 @@ export function checkSite(site, opts = {}) {
     try { return verseRunIn(text_); } catch (e) { E(where, `cannot be compared with the Qur'an text (${e instanceof Error ? e.message : e})`); return null; }
   }
 
+  // ---- reading rules by grade (src/lib/grades.mjs) ------------------------------------------
+  // `young` is set while a course of Grades 1 to 5 is read: the longest sentence its children may be given.
+  // `reading` is `young` while a text the child reads or hears is checked, and null for anything else.
+  let young = null, reading = null;
+  const asChild = (fn) => { const was = reading; reading = young; try { return fn(); } finally { reading = was; } };
+  /** A field written for the adult beside the child, or for the record's own keeping: never held to a child's sentence length. */
+  const forAdult = (rule) => ({ ...rule, check: (v, w) => { const was = reading; reading = null; try { rule.check(v, w); } finally { reading = was; } } });
+  /** A field of a record that is otherwise for adults, which the child reads or hears. */
+  const forChild = (rule) => ({ ...rule, check: (v, w) => asChild(() => rule.check(v, w)) });
+
   // ---- text rules -------------------------------------------------------------------------
   function text(value, where, { required = true, max = 1200 } = {}) {
     if (value === undefined || value === null || value === "") { if (required) E(where, "is missing"); return; }
@@ -76,6 +89,7 @@ export function checkSite(site, opts = {}) {
     if (URLISH.test(value)) E(where, "contains a web address. Link a source record instead");
     if (/\\["'nt]/.test(value)) E(where, "contains a backslash escape that was not read as one. Put the whole value in double quotes");
     if (BARE_PROPHET.test(value)) E(where, "says \"the Prophet\" without a name. Write \"Prophet Muhammad\" (or the prophet meant) in full");
+    if (reading) for (const s of longSentences(value, reading.max)) E(where, `has a sentence of ${s.words} words; in Grade ${reading.grade} a sentence the child reads or hears has ${reading.max} words at most. Split it: "${s.text}"`);
     tokens(value, where);
   }
   function shape(obj, where, fields) {
@@ -115,7 +129,9 @@ export function checkSite(site, opts = {}) {
   }
 
   // ---- blocks -----------------------------------------------------------------------------
-  const optionRule = (o, w) => shape(o, w, { id: { check: (v, ww) => { if (!SLUG.test(String(v))) E(ww, "must be a short id"); } }, text: T({ max: 320 }), correct: opt({ check: (v, ww) => { if (v !== true) E(ww, "is either true or left out"); } }), feedback: T({ max: 420 }) });
+  // An option or an item may carry a registered picture beside its words. The words stay: they are its name.
+  const picture = opt({ check: (v, w) => { const a = assetIds.get(v); if (!a) E(w, `"${v}" is not in assets/register.yaml`); else if (a.status !== "original" || !a.file) E(w, `"${v}" has no finished picture file (status "${a.status}")`); } });
+  const optionRule = (o, w) => shape(o, w, { id: { check: (v, ww) => { if (!SLUG.test(String(v))) E(ww, "must be a short id"); } }, text: T({ max: 320 }), picture, correct: opt({ check: (v, ww) => { if (v !== true) E(ww, "is either true or left out"); } }), feedback: T({ max: 420 }) });
   function options(v, w, { min = 2, max = 5, multipleOk = false } = {}) {
     list(optionRule, { min, max }).check(v, w);
     if (!Array.isArray(v)) return;
@@ -143,7 +159,7 @@ export function checkSite(site, opts = {}) {
       type: {}, id: { check: (v, w) => { if (!SLUG.test(String(v))) E(w, "must be a short id"); } },
       evidence: inner ? opt(oneOf(EVIDENCE)) : oneOf(EVIDENCE), prompt: T({ max: 320 }),
       categories: list((c, w) => shape(c, w, { id: {}, label: T({ max: 60 }) }), { min: 2, max: 4 }),
-      items: list((it, w) => shape(it, w, { id: {}, text: T({ max: 260 }), category: {}, also: opt({}), feedback: T({ max: 320 }) }), { min: 3, max: 8 }),
+      items: list((it, w) => shape(it, w, { id: {}, text: T({ max: 260 }), picture, category: {}, also: opt({}), feedback: T({ max: 320 }) }), { min: 3, max: 8 }),
       // A hint is required: the Help page promises one for every question.
       after: opt(T({ max: 320 })), hint: T({ max: 240 }), unsure: opt(T({ max: 320 })),
     };
@@ -152,7 +168,7 @@ export function checkSite(site, opts = {}) {
     return {
       type: {}, id: { check: (v, w) => { if (!SLUG.test(String(v))) E(w, "must be a short id"); } },
       evidence: inner ? opt(oneOf(EVIDENCE)) : oneOf(EVIDENCE), prompt: T({ max: 320 }),
-      items: list((it, w) => shape(it, w, { id: {}, text: T({ max: 220 }) }), { min: 3, max: 7 }),
+      items: list((it, w) => shape(it, w, { id: {}, text: T({ max: 220 }), picture }), { min: 3, max: 7 }),
       orders: list((o, w) => { if (!Array.isArray(o)) E(w, "must be a list of item ids"); }, { min: 1, max: 6 }),
       why: T({ max: 420 }), hint: T({ max: 240 }), unsure: opt(T({ max: 320 })),
     };
@@ -276,29 +292,32 @@ export function checkSite(site, opts = {}) {
   }
   // "released" is the state of a course released on its AI review (decision D20). The four fields after the note
   // belong to it; the end of this function checks them against the course's review log.
-  const review = { check: (v, w) => shape(v, w, { status: oneOf(["draft", "in-review", "released", "approved", "withdrawn"]), authored_by: T({ max: 160 }), human_review: {}, note: opt(T({ max: 400 })),
-    ai_review: opt({ check: (a, ww) => shape(a, ww, { by: {}, date: {} }) }), revised_by: opt(T({ max: 160 })), released: opt({}), log: opt(T({ max: 160 })) }) };
+  const review = forAdult({ check: (v, w) => shape(v, w, { status: oneOf(["draft", "in-review", "released", "approved", "withdrawn"]), authored_by: T({ max: 160 }), human_review: {}, note: opt(T({ max: 400 })),
+    ai_review: opt({ check: (a, ww) => shape(a, ww, { by: {}, date: {} }) }), revised_by: opt(T({ max: 160 })), released: opt({}), log: opt(T({ max: 160 })) }) });
 
   // ---- lesson -----------------------------------------------------------------------------
   function lesson(l, course, unitIds) {
     const where = l.file ?? `lesson ${l.id}`;
     claimId(l.id, where);
     const ctx = newCtx(l.terms ?? []);
+    const lim = limitsOf(site, course);
     cited = ctx.usedSources;
-    shape(l, where, {
+    asChild(() => shape(l, where, {
       id: {}, unit: { check: (v, w) => { if (!unitIds.has(v)) soft(w, `unit "${v}" does not exist in this course`); } },
       number: num(1, 400), slug: { check: (v, w) => { if (!SLUG.test(String(v)) || RESERVED_SLUGS.test(String(v))) E(w, "must be a lower-case slug that is not a reserved page name"); } },
       title: T({ max: 80 }), question: { check: (v, w) => { text(v, w, { max: 120 }); if (typeof v === "string" && !v.trim().endsWith("?")) E(w, "is the lesson's one question and must end with a question mark"); } },
       outcome: { check: (v, w) => { shape(v, w, { id: {}, can: T({ max: 200 }) }); if (v?.id) claimId(v.id, w); } },
-      minutes: num(3, 30), updated: { check: (v, w) => { if (!DATE.test(String(v))) E(w, "must be a date, YYYY-MM-DD"); } }, review,
-      terms: list((t, w) => shape(t, w, { id: {}, term: T({ max: 40 }), plain: T({ max: 160 }) }), { min: 0, max: 3 }),
+      minutes: num(lim.minutes[0], lim.minutes[1]), updated: { check: (v, w) => { if (!DATE.test(String(v))) E(w, "must be a date, YYYY-MM-DD"); } }, review,
+      terms: list((t, w) => shape(t, w, { id: {}, term: T({ max: 40 }), plain: T({ max: 160 }) }), { min: 0, max: lim.terms }),
       sources: list(sourceRef, { min: 1, max: 6 }),
       steps: { check: (v, w) => steps(v, w, ctx, { min: 3, max: 7 }) },
       recall: list((r, w) => { shape(r, w, { id: {}, q: T({ max: 240 }), a: T({ max: 420 }) }); if (r?.id) claimId(r.id, w); }, { min: 2, max: 2 }),
       explore: opt(list((x, w) => shape(x, w, { title: T({ max: 80 }), text: T({ max: 900 }), source: opt({ check: sourceRef }), answer: opt(T({ max: 600 })) }), { min: 1, max: 3 })),
       paper: { check: (v, w) => shape(v, w, { title: T({ max: 80 }), text: T({ max: 900 }) }) },
       band: opt(oneOf(["1-2", "3-5", "6-8", "9-12"])),
-    });
+      // One short line for the adult beside the child. It is not the child's text, so no sentence rule.
+      adult_note: opt(forAdult({ check: (v, w) => { text(v, w, { max: ADULT_NOTE_MAX }); if (!lim.band) E(w, "is for a lesson of Grades 1 to 5: older learners read their lessons themselves"); } })),
+    }));
     if (typeof l.id === "string" && typeof l.unit === "string" && !l.id.startsWith(`${l.unit}.l`)) E(where, `id "${l.id}" must begin with its unit id "${l.unit}.l"`);
     (l.recall ?? []).forEach((r, i) => { if (r?.id !== `${l.id}.r${i + 1}`) E(`${where}.recall[${i}].id`, `must be "${l.id}.r${i + 1}"`); });
     for (const kind of EVIDENCE) if (!ctx.activities.some((a) => a.evidence === kind)) E(where, `has no "${kind}" activity. Every lesson needs one prediction, one guided try and one independent task`);
@@ -306,8 +325,9 @@ export function checkSite(site, opts = {}) {
     if (!ctx.hasExample) E(where, "has no worked example (an \"example\" block)");
     for (const s of l.sources ?? []) if (typeof s === "string" && !ctx.usedSources.has(s) && !(l.explore ?? []).some((x) => x?.source === s) && !JSON.stringify(l.steps ?? []).includes(JSON.stringify(s))) W(where, `lists source ${s} but never shows it`);
     for (const s of ctx.usedSources) if (!(l.sources ?? []).includes(s) && !(l.sources ?? []).some((x) => typeof x === "string" && x.startsWith("q:") && typeof s === "string" && s.startsWith("q:") && covers(x, s))) E(where, `shows ${s} but does not list it under sources`);
-    if (ctx.core < 150 || ctx.core > 520) E(where, `core reading is ${ctx.core} words (hard limits 150 to 520; the target is 250 to 400)`);
-    else if (ctx.core < 250 || ctx.core > 400) W(where, `core reading is ${ctx.core} words (target 250 to 400)`);
+    const [low, high] = lim.core, [least, most] = lim.coreHard;
+    if (ctx.core < least || ctx.core > most) E(where, `core reading is ${ctx.core} words (hard limits ${least} to ${most}; the target is ${low} to ${high})`);
+    else if (ctx.core < low || ctx.core > high) W(where, `core reading is ${ctx.core} words (target ${low} to ${high})`);
     Object.defineProperty(l, "coreWords", { value: ctx.core, enumerable: false, configurable: true, writable: true });
     stats.lessons++; stats.recall += (l.recall ?? []).length;
     cited = null;
@@ -319,6 +339,7 @@ export function checkSite(site, opts = {}) {
     const where = u.file ?? `unit ${u.id}`;
     claimId(u.id, where);
     const ctxInv = newCtx();
+    const lim = limitsOf(site, course);
     const outcomeIds = (u.lessons ?? []).map((id) => lessonsById.get(id)?.outcome?.id).filter(Boolean);
     const checkForm = (form, w) => {
       shape(form, w, { id: {}, title: T({ max: 80 }), items: list(() => {}, { min: 5, max: 5 }) });
@@ -344,7 +365,7 @@ export function checkSite(site, opts = {}) {
       if (kinds.slice().sort().join(",") !== "apply,apply,meaning,recall,source") E(w, `needs one recall, one meaning, one source and two apply items (found ${kinds.join(", ")})`);
       if (!partial && [...new Set(goals)].length !== 5) E(w, "must cover each of the four lesson goals once and one transfer task");
     };
-    shape(u, where, {
+    asChild(() => shape(u, where, {
       id: {}, number: num(1, 40), slug: { check: (v, w) => { if (v !== `unit-${u.number}`) E(w, `must be "unit-${u.number}"`); } },
       title: T({ max: 80 }), question: T({ max: 120 }), intro: T({ max: 600 }),
       lessons: list((id, w) => { if (!lessonsById.has(id)) soft(w, `lesson "${id}" has not been written`); }, { min: 4, max: 4 }),
@@ -353,13 +374,13 @@ export function checkSite(site, opts = {}) {
       key_visual: { check: (v, w) => { if (!assetIds.has(v)) soft(w, `"${v}" is not in assets/register.yaml`); } },
       handout: { check: (v, w) => shape(v, w, { title: T({ max: 80 }), task: T({ max: 900 }), needs: opt(T({ max: 200 })) }) },
       investigation: { check: (v, w) => {
-        shape(v, w, { id: {}, title: T({ max: 100 }), minutes: num(10, 30), brief: T({ max: 600 }), steps: { check: (vv, ww) => steps(vv, ww, ctxInv, { min: 2, max: 5 }) }, product: T({ max: 320 }), self_check: list((c, ww) => text(c, ww, { max: 200 }), { min: 3, max: 5 }), paper: T({ max: 600 }) });
+        shape(v, w, { id: {}, title: T({ max: 100 }), minutes: num(lim.investigation[0], lim.investigation[1]), brief: T({ max: 600 }), steps: { check: (vv, ww) => steps(vv, ww, ctxInv, { min: 2, max: 5 }) }, product: T({ max: 320 }), self_check: list((c, ww) => text(c, ww, { max: 200 }), { min: 3, max: 5 }), paper: T({ max: 600 }) });
         if (v?.id) claimId(v.id, w);
         stats.investigations++;
       } },
       checks: { check: (v, w) => { shape(v, w, { a: { check: checkForm }, b: { check: checkForm } }); } },
       updated: { check: (v, w) => { if (!DATE.test(String(v))) E(w, "must be a date, YYYY-MM-DD"); } }, review,
-    });
+    }));
     stats.units++;
   }
 
@@ -374,6 +395,8 @@ export function checkSite(site, opts = {}) {
     if (courseAddresses.has(address)) E(`${where}.slug`, `"${c.slug}" in ${c.grade} is already the address of ${courseAddresses.get(address)}`); else courseAddresses.set(address, c.id);
     const unitIds = new Set(c.unitRecords.map((u) => u.id));
     const lessonsById = new Map(c.lessonRecords.map((l) => [l.id, l]));
+    const lim = limitsOf(site, c);
+    young = lim.sentence ? { max: lim.sentence, grade: gradeNumberOf(site, c) } : null;
     shape(c, where, {
       id: {}, grade: { check: (v, w) => { if (!gradeIds.has(v)) E(w, `"${v}" is not a grade in content/catalog.yaml`); } },
       grades: opt({}), subject: { check: (v, w) => { if (!subjectIds.has(v)) E(w, `"${v}" is not a subject in content/catalog.yaml`); } },
@@ -409,12 +432,13 @@ export function checkSite(site, opts = {}) {
       vocab = c.vocabulary === undefined ? null : vocabularyOf(c);
       if (c.unitRecords.length !== 8) soft(where, `has ${c.unitRecords.length} units written (the course is eight)`);
       if (c.lessonRecords.length !== 32) soft(where, `has ${c.lessonRecords.length} lessons written (the course is thirty-two)`);
-      if (!c.bridges) soft(where, "has no bridges.yaml (four refresher cards)"); else bridges(c.bridges);
-      if (!c.exhibition) soft(where, "has no exhibition.yaml"); else exhibition(c.exhibition);
+      if (!c.bridges) soft(where, "has no bridges.yaml (four refresher cards)"); else asChild(() => bridges(c.bridges));
+      if (!c.exhibition) soft(where, "has no exhibition.yaml"); else asChild(() => exhibition(c.exhibition, lim));
       if (!c.podcast) soft(where, "has no podcast.yaml"); else podcast(c.podcast, c, lessonsById);
       vocab = null;
       if (!c.adults) soft(where, "has no adults.yaml (facilitator guide)"); else adults(c.adults);
     }
+    young = null;
     stats.courses++;
   }
 
@@ -429,7 +453,7 @@ export function checkSite(site, opts = {}) {
         ar: opt({ check: (s, ww) => {
           if (typeof s !== "string" || !s.trim()) return E(ww, "must be text");
           if (s.length > 160) E(ww, `is ${s.length} characters long (limit 160): entries are words and short sentences`);
-          for (const problem of arabicProblems(s)) E(ww, problem);
+          for (const problem of arabicProblems(s, { letter: e.letter === true })) E(ww, problem);
           const ref = runOf(s, ww);
           if (ref) E(ww, `repeats three words in a row of Qur'an ${ref}. Qur'an text is never typed: point at the words of the verse with quran and word`);
         } }),
@@ -439,6 +463,8 @@ export function checkSite(site, opts = {}) {
           const count = verse ? wordCount(verse, site.quran) : 0;
           if (!Number.isInteger(n) || n < 1 || (count && n > count)) E(ww, `word ${n} is not in that verse, which has words 1 to ${count}`);
         } }),
+        // One letter of the alphabet, shown alone or in a joined shape; `translit` then holds the letter's name.
+        letter: opt({ check: (b, ww) => { if (b !== true) E(ww, "is either true or left out"); else if (ofVerse) E(ww, "a letter entry is typed (ar), never a word of a verse"); } }),
         translit: latin({ max: 160 }), meaning: T({ max: 200 }), note: opt(T({ max: 320 })), verified: T({ max: 420 }),
       });
       if (ofVerse ? e.ar !== undefined || e.quran === undefined || e.word === undefined : e?.ar === undefined) E(w, "has either ar (typed Arabic) or both quran and word (a word of a verse), never a mix");
@@ -458,10 +484,10 @@ export function checkSite(site, opts = {}) {
       stats.bridges++;
     }, { min: 4, max: 4 }) });
   }
-  function exhibition(x) {
+  function exhibition(x, lim) {
     const where = x.file;
     shape(x, where, {
-      id: {}, title: T({ max: 100 }), minutes: num(20, 90), intro: T({ max: 900 }),
+      id: {}, title: T({ max: 100 }), minutes: num(lim.exhibition[0], lim.exhibition[1]), intro: T({ max: 900 }),
       steps: list((s, w) => shape(s, w, { title: T({ max: 80 }), text: T({ max: 600 }) }), { min: 3, max: 6 }),
       cards: { check: (v, w) => shape(v, w, { sources: list((cd, ww) => shape(cd, ww, { id: {}, label: T({ max: 100 }), ref: { check: sourceRef }, prompt: T({ max: 240 }) }), { min: 4, max: 12 }), places: list((cd, ww) => shape(cd, ww, { id: {}, label: T({ max: 100 }), prompt: T({ max: 240 }), caution: T({ max: 240 }) }), { min: 3, max: 10 }), cases: list((cd, ww) => shape(cd, ww, { id: {}, label: T({ max: 100 }), prompt: T({ max: 320 }) }), { min: 4, max: 12 }) }) },
       example: { check: (v, w) => shape(v, w, { theme: T({ max: 160 }), source: T({ max: 320 }), place: T({ max: 320 }), case: T({ max: 320 }), link: T({ max: 320 }) }) },
@@ -477,11 +503,11 @@ export function checkSite(site, opts = {}) {
     shape(p, where, {
       id: {}, episode: { check: (v, w) => { if (!/^[A-Z]{2}-G\d{2}-[A-Z]{2}-\d{2}$/.test(String(v))) E(w, 'must look like "IS-G06-EN-01"'); } },
       course_edition: { check: (v, w) => { if (v !== c.edition) E(w, `is "${v}" but the course edition is "${c.edition}": the episode must be checked again whenever the course changes`); } },
-      title: T({ max: 120 }), language: oneOf(["en"]), target_minutes: num(3, 25), question: T({ max: 160 }), summary: T({ max: 600 }),
-      key_ideas: list((x, w) => text(x, w, { max: 240 }), { min: 3, max: 3 }), pause_questions: list((x, w) => text(x, w, { max: 200 }), { min: 2, max: 2 }), rights: T({ max: 700 }),
+      title: forChild(T({ max: 120 })), language: oneOf(["en"]), target_minutes: num(3, 25), question: forChild(T({ max: 160 })), summary: T({ max: 600 }),
+      key_ideas: forChild(list((x, w) => text(x, w, { max: 240 }), { min: 3, max: 3 })), pause_questions: forChild(list((x, w) => text(x, w, { max: 200 }), { min: 2, max: 2 })), rights: T({ max: 700 }),
       voices: list((v, w) => shape(v, w, { id: {}, role: T({ max: 120 }) }), { min: 2, max: 3 }),
       audio: { check: (v, w) => shape(v, w, { status: oneOf(["not-recorded", "recorded", "approved"]), file: opt({ check: (f, w2) => { if (!/^[a-z0-9][a-z0-9.-]*\.(mp3|m4a)$/.test(String(f))) E(w2, "must be a lower-case .mp3 or .m4a file name in school/media/"); } }), bytes: opt({}), seconds: opt({}), sha256: opt({}), published: opt({ check: (d, w2) => { if (!DATE.test(String(d))) E(w2, "must be a date"); } }), performers: opt(T({ max: 400 })) }) },
-      chapters: list((ch, w) => shape(ch, w, { id: {}, start: { check: (v, w2) => { if (Number.isNaN(secs(v))) E(w2, 'must be a time such as "1:30"'); } }, title: T({ max: 100 }), action: T({ max: 200 }), lessons: opt(list((id, w2) => { if (!lessonsById.has(id)) soft(w2, `"${id}" is not a lesson of this course`); }, { min: 1, max: 4 })), lines: list((ln, ww) => { shape(ln, ww, { who: {}, text: opt(T({ max: 700 })), quote: opt({ check: (v, w3) => { sourceRef(v, w3); if (!String(v).startsWith("q:")) E(w3, "only a Qur'an reference can be quoted exactly; paraphrase a report in the line's text"); } }) }); if (ln && !ln.text && !ln.quote) E(ww, "needs text or a quote"); if (ln && !(p.voices ?? []).some((v) => v.id === ln.who)) E(`${ww}.who`, `"${ln.who}" is not one of the episode's voices`); }, { min: 1, max: 30 }) }), { min: 3, max: 12 }),
+      chapters: list((ch, w) => shape(ch, w, { id: {}, start: { check: (v, w2) => { if (Number.isNaN(secs(v))) E(w2, 'must be a time such as "1:30"'); } }, title: forChild(T({ max: 100 })), action: T({ max: 200 }), lessons: opt(list((id, w2) => { if (!lessonsById.has(id)) soft(w2, `"${id}" is not a lesson of this course`); }, { min: 1, max: 4 })), lines: list((ln, ww) => { shape(ln, ww, { who: {}, text: opt(forChild(T({ max: 700 }))), quote: opt({ check: (v, w3) => { sourceRef(v, w3); if (!String(v).startsWith("q:")) E(w3, "only a Qur'an reference can be quoted exactly; paraphrase a report in the line's text"); } }) }); if (ln && !ln.text && !ln.quote) E(ww, "needs text or a quote"); if (ln && !(p.voices ?? []).some((v) => v.id === ln.who)) E(`${ww}.who`, `"${ln.who}" is not one of the episode's voices`); }, { min: 1, max: 30 }) }), { min: 3, max: 12 }),
       pronunciation: list((pr, w) => shape(pr, w, { term: T({ max: 60 }), say: T({ max: 80 }) }), { min: 0, max: 40 }),
       prohibited: list((x, w) => text(x, w, { max: 240 }), { min: 1, max: 12 }),
       sources: list(sourceRef, { min: 1, max: 16 }), disclosure: T({ max: 400 }),
@@ -522,9 +548,27 @@ export function checkSite(site, opts = {}) {
       title: T({ max: 100 }), concept: T({ max: 320 }), alt_before: opt(T({ max: 420 })), alt_after: opt(T({ max: 600 })), text_equivalent: opt(list((t, ww) => text(t, ww, { max: 320 }), { min: 1, max: 10 })),
       caption: opt(T({ max: 240 })), misconception: opt(T({ max: 240 })), rights: T({ max: 320 }), provenance: T({ max: 320 }), reviewer: T({ max: 160 }), needs_human: opt(T({ max: 320 })), used_in: opt({}), link: opt({}),
       note: opt({ check: (v, ww) => shape(v, ww, { heading: T({ max: 60 }), text: T({ max: 320 }), signed: T({ max: 120 }) }) }),
+      // A picture made with an AI image tool: which tool, when, the exact prompt, and who looked at the result.
+      generated: opt({ check: (v, ww) => shape(v, ww, { tool: T({ max: 80 }), date: { check: (d, w2) => { if (!DATE.test(String(d))) E(w2, "must be a date, YYYY-MM-DD"); } }, prompt: T({ max: 1500 }), checked_by: T({ max: 160 }) }) }),
     });
     if (a?.status === "original" && !a.file) E(w, "an original asset needs its file");
-    if (["illustration", "diagram", "map", "photo"].includes(a?.kind) && a?.status === "original" && (!a.alt_before || !a.text_equivalent)) E(w, "a picture needs alt_before and a text_equivalent that gives the same clues");
+    const pictureKind = ["illustration", "diagram", "map", "photo"].includes(a?.kind) && a?.status === "original";
+    if (pictureKind && (!a.alt_before || !a.text_equivalent)) E(w, "a picture needs alt_before and a text_equivalent that gives the same clues");
+    // A picture file is an SVG drawing or a WebP file; a WebP file is a generated picture and says how it was made.
+    const raster = a?.kind !== "audio" && isRasterName(a?.file);
+    if (raster) {
+      if (!/^[a-z0-9][a-z0-9.-]*\.webp$/.test(a.file)) E(`${w}.file`, `"${a.file}" is not a WebP file name: a picture is an SVG drawing or a WebP file (lower-case letters, digits, dots and hyphens, ending in .webp)`);
+      else for (const problem of rasterFileProblems(join(site.root ?? "", "assets", "art", a.file), a.file)) E(w, problem);
+      if (!a.generated) E(w, "a WebP picture needs its generated record (tool, date, prompt, checked_by): the only raster pictures the school shows are made with an AI image tool and say so");
+    }
+    if (a?.generated) {
+      if (!raster) E(`${w}.generated`, "is for a WebP picture made with an AI image tool. A drawing the course made itself is an SVG file and says so under provenance");
+      if (a.kind !== GENERATED_KIND) E(`${w}.kind`, `a generated picture is an "${GENERATED_KIND}": a diagram, a map or anything a child must read exactly is an SVG drawing`);
+      if (a.status !== "original") E(`${w}.status`, "a generated picture is registered once its file is in assets/art/ (status: original)");
+      if (!pictureKind && (!a.alt_before || !a.text_equivalent)) E(w, "a generated picture needs alt_before and a text_equivalent that gives the same clues");
+      if (typeof a.generated.prompt === "string" && !a.generated.prompt.trim().endsWith(PROMPT_ENDING)) E(`${w}.generated.prompt`, `must end with the sentences every prompt ends with, word for word: "${PROMPT_ENDING}"`);
+      for (const problem of generatedPictureProblems([a.title, a.concept, a.alt_before, a.alt_after, a.caption, ...(Array.isArray(a.text_equivalent) ? a.text_equivalent : [])])) E(w, problem);
+    }
   }
   for (const [i, r] of (site.hadith.reports ?? []).entries()) {
     const w = `sources/hadith.yaml reports[${i}] (${r?.id})`;
