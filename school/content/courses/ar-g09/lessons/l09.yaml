@@ -1,0 +1,147 @@
+id: ar-g09.u3.l9
+unit: ar-g09.u3
+number: 9
+slug: turned-back-on-the-doer
+title: "The action comes back"
+question: "How does ta- turn form II back on the doer (form V)?"
+outcome:
+  id: ar-g09.u3.o9
+  can: "recognise a form V verb and say how it usually turns a form II action back on the doer"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: root, term: root, plain: "the three letters that a family of words is built on" }
+  - { id: form, term: form, plain: "a pattern that builds one kind of verb from a root" }
+  - { id: reflexive, term: reflexive, plain: "the action comes back to the one who does it" }
+sources: ["w:thatcher-arabic-grammar", "q:12:67"]
+
+steps:
+  - id: open
+    title: Teacher and learner
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented craft club, a teacher shows a class how to draw letters. A week later, Salma shows a friend what she can now do on her own. The two club notes use verbs from one root. One verb has something extra at the front.
+      - type: words
+        title: Two verbs from one root
+        entries: [allama, taallama]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Look at {w:allama} and {w:taallama}. Make a guess: what might the extra ta- change?"
+        options:
+          - { id: back, text: "The action may now come back to the person doing it.", correct: true, feedback: "That is the usual idea here. You will test it below." }
+          - { id: time, text: "The action may now be moved from the past to the future.", feedback: "Both words tell of the past. Compare their meanings instead." }
+          - { id: many, text: "The action may now be done by many people, not by one.", feedback: "Both words are about one man. The number has not changed." }
+        unsure: "Compare the two English meanings. Who gains something in each?"
+        hint: "Compare who does the action with who receives it."
+
+  - id: read
+    title: Teaching turned into learning
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Arabic builds verbs from a **root** of three letters. The root ʿ-l-m is about knowing. A **form** is a pattern that adds to the root and changes the meaning.
+
+          Form II doubles the middle letter. It often means making someone do or become something. So {w:allama} means he taught: he made someone know.
+
+          The simple verb, {w:kataba} for example, is called form I. It has only its three root letters.
+
+          Form V puts ta- in front of form II. Its pattern is tafaʿʿala. It is usually the **reflexive** of form II. So {w:taallama} is, in a way, to teach oneself: he learned.
+      - type: gloss
+        term: root
+      - type: gloss
+        term: form
+      - type: gloss
+        term: reflexive
+      - type: figure
+        asset: ar-g09-u3-two-pairs
+      - type: words
+        title: Form V verbs to know
+        entries: [taallama, takallama, tasallama, tadhakkara, taqaddama, tafarraqa]
+      - type: example
+        title: A worked example
+        setup: "A note reads {w:u3-s-taallama}"
+        moves:
+          - { label: Look at the front, text: "The verb begins ta-, before the first root letter." }
+          - { label: Look at the middle, text: "The l of ʿ-l-m is written twice. So this is ta- added to the form II shape." }
+          - { label: Read the meaning, text: "Salma learned. She is the doer, and she is the one who gains the knowledge." }
+      - type: text
+        text: |
+          English will not always show the reflexive idea. {w:tasallama} is he received, and {w:tadhakkara} is he remembered. Learn each meaning with its verb.
+      - type: words
+        title: A form V word in a verse
+        entries: [q-tawakkaltu]
+      - type: more
+        title: Other uses of form V
+        text: "Thatcher's grammar also gives form V verbs made from nouns, and verbs meaning to think or present oneself as something."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort by shape
+    minutes: 4
+    blocks:
+      - type: sort
+        id: shapes
+        evidence: guided
+        prompt: "Is the verb form II or form V? Look at the very front of each word."
+        categories:
+          - { id: two, label: Form II }
+          - { id: five, label: Form V }
+        items:
+          - { id: a, text: "{w:kassara}", category: two, feedback: "A doubled middle letter and no ta- in front." }
+          - { id: b, text: "{w:takallama}", category: five, feedback: "ta- in front and a doubled l." }
+          - { id: c, text: "{w:rattaba}", category: two, feedback: "A doubled t in the middle, with nothing added in front." }
+          - { id: d, text: "{w:taqaddama}", category: five, feedback: "ta- in front and a doubled d." }
+          - { id: e, text: "{w:darrasa}", category: two, feedback: "A doubled r, and the word starts with its first root letter." }
+          - { id: f, text: "{w:tadhakkara}", category: five, feedback: "ta- in front and a doubled k." }
+        hint: "Check whether anything stands before the first root letter."
+
+  - id: repair
+    title: Do not mix teach and learn
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to see the root ʿ-l-m and read every verb from it as the same thing. Look at the whole shape. {w:allama} passes knowledge to someone else. {w:taallama} takes it in. If the doer is teaching someone else, you want form II, without ta-.
+
+          When you meet a new ta- verb, look first, then check its meaning in a dictionary.
+
+  - id: transfer
+    title: A new note
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A club note reads {w:u3-s-tadhakkara} What shows that the verb is form V?"
+        options:
+          - { id: both, text: "It has ta- in front and its middle root letter is doubled.", correct: true, feedback: "Yes. Both signs together give the pattern tafaʿʿala." }
+          - { id: past, text: "It tells of the past and it stands first in the sentence.", feedback: "Verbs of other forms can do both. Look inside the word." }
+          - { id: name, text: "It is followed by a name and then by the thing concerned.", feedback: "Word order does not mark the form. Look inside the word." }
+        reason:
+          prompt: "Why is a doubled middle letter not enough on its own?"
+          options:
+            - { id: two, text: "Form II has it too, so the ta- is needed to tell them apart.", correct: true, feedback: "Yes. ta- is what form V adds to the form II shape." }
+            - { id: all, text: "Every verb has it, so it tells you nothing about any form.", feedback: "Many verbs have a single middle letter, such as kataba." }
+            - { id: one, text: "Form I has it too, so only the meaning can tell them apart.", feedback: "Form I, such as kataba, does not double the middle letter." }
+        unsure: "Which parts of the word are not root letters?"
+        hint: "Compare the word with its three root letters."
+        retry:
+          prompt: "Another one. Which of these verbs has the form V shape?"
+          options:
+            - { id: five, text: "{w:tafarraqa}", correct: true, feedback: "Yes. ta- in front and a doubled r." }
+            - { id: two, text: "{w:fattasha}", feedback: "It has a doubled t but no ta- in front." }
+            - { id: three, text: "{w:shaahada}", feedback: "It has a long ā and no doubling. That is form III." }
+
+recall:
+  - { id: ar-g09.u3.l9.r1, q: "What two signs show a form V verb in the past?", a: "ta- in front and a doubled middle root letter: the pattern tafaʿʿala." }
+  - { id: ar-g09.u3.l9.r2, q: "How does {w:taallama} relate to {w:allama}?", a: "allama is he taught (form II). taʿallama turns it back on the doer: he learned (form V)." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns, II and V. Write {w:allama} under II. Under V, write {w:taallama}. Circle the part that only the form V word has. Then write one line in English saying who gains something in each. Compare with the diagram's two boxes if you have it.

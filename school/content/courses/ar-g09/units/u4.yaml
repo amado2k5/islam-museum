@@ -1,0 +1,238 @@
+id: ar-g09.u4
+number: 4
+slug: unit-4
+title: Longer shapes
+question: "What shapes do longer verbs take?"
+intro: |
+  A broken cup, a hidden letter, a welcome desk and a card with no number. In this unit you meet three longer verb shapes, forms VII, VIII and X, and practise finding the root inside them.
+lessons: [ar-g09.u4.l13, ar-g09.u4.l14, ar-g09.u4.l15, ar-g09.u4.l16]
+likely_error: "Taking the added t of VIII for a part of the root."
+repair: "Set aside the t that comes after the first root letter, then check that three root letters remain. Look the verb up when the letters leave doubt."
+summary_points:
+  - "Form VII adds n before the root and generally has a passive sense."
+  - "Form VIII puts a t after the first root letter and is usually the reflexive of form I."
+  - "Form X adds s and t before the root and often means asking, considering or causing."
+  - "To name a form, find the added letters, check that three root letters remain, and look the verb up."
+key_visual: ar-g09-u4-long-shapes
+handout:
+  title: Three long shapes
+  task: |
+    Draw three rows labelled VII, VIII and X. In each row write one verb: {w:inkasara}, {w:ijtamaa}, {w:istaqbala}. Circle the added letters and underline the three root letters. Beside each row write one usual meaning of the form.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u4.inv
+  title: The verb catalogue
+  minutes: 30
+  brief: "A made-up reading room wants catalogue cards for long verbs. Make a card for six of them. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: seven
+      title: Cards for form VII
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Form VII adds n before the root and generally has a passive sense: something happens to the subject.
+        - type: teachback
+          id: card-seven
+          prompt: "Make two cards, for {w:inkasara} and {w:insarafa}. On each write the Latin spelling, the added letters, the root and the English."
+          model: |
+            {w:inkasara}: added in-; root k, s, r; it broke.
+            {w:insarafa}: added in-; root ṣ, r, f; he left.
+          criteria:
+            - "Each card names the added in-."
+            - "Each card has three root letters."
+            - "The English matches the word list."
+    - id: eight
+      title: Cards for form VIII
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Form VIII puts a t after the first root letter. Do not count that t as part of the root.
+        - type: teachback
+          id: card-eight
+          prompt: "Make two cards, for {w:iqtaraba} and {w:intazara}. Circle the t and write the root."
+          model: |
+            {w:iqtaraba}: t after q; root q, r, b; he came near.
+            {w:intazara}: t after n; root n, ẓ, r; he waited for.
+          criteria:
+            - "The t is circled on both cards."
+            - "The t is not in either root."
+            - "The n stays in the root of the second verb."
+    - id: ten
+      title: Cards for form X
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Form X adds s and t before the root. It often means asking, considering something so, or causing.
+        - type: teachback
+          id: card-ten
+          prompt: "Make two cards, for {w:istafhama} and {w:istahsana}. Write the root and the sense each shows."
+          model: |
+            {w:istafhama}: root f, h, m; asking, in order to understand.
+            {w:istahsana}: root ḥ, s, n; considering something good.
+          criteria:
+            - "Both cards take away sta."
+            - "Each card names one sense."
+            - "The two senses differ."
+    - id: check
+      title: Check and use
+      minutes: 7
+      blocks:
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A reader files {w:istamaa} under form X because it starts ist-. What do you say?"
+          options:
+            - { id: eight, text: "It is form VIII: the s is a root letter.", correct: true, feedback: "Yes. Taking sta away would leave only two letters." }
+            - { id: ten, text: "Agreed: that start always means form X.", feedback: "Count what remains if sta is removed." }
+            - { id: seven, text: "It is form VII: it has a hidden n.", feedback: "There is no n in this verb." }
+          unsure: "How many letters stay if you take away sta?"
+          hint: "Test the reader's idea by counting."
+          retry:
+            prompt: "A reader files {w:istamala} under form VIII. What do you say?"
+            options:
+              - { id: ten, text: "It is form X: sta is added before the root.", correct: true, feedback: "Yes. ʿ, m and l remain." }
+              - { id: eight, text: "Agreed: its t is the form VIII letter.", feedback: "The s here is not a root letter." }
+              - { id: two, text: "It is form II: its middle letter is doubled.", feedback: "No letter is doubled." }
+  product: "A catalogue of six cards, each with a verb, its added letters, its root and its meaning."
+  self_check:
+    - "Every card has three root letters."
+    - "No card puts the form VIII t inside the root."
+    - "Each form X card names a sense that fits the English."
+    - "I compared my cards with the models."
+  paper: "Use six slips of paper, one per verb. Sort them into three piles for forms VII, VIII and X, then turn them over and test yourself."
+checks:
+  a:
+    id: ar-g09.u4.ca
+    title: Check A
+    items:
+      - id: ar-g09.u4.ca.1
+        goal: ar-g09.u4.o13
+        kind: recall
+        rationale: "Recall of what form VII adds, from lesson 13."
+        type: choice
+        prompt: "Which letter does form VII add, and where?"
+        options:
+          - { id: n, text: "An n before the first root letter.", correct: true, feedback: "Yes. The pattern is infaʿala." }
+          - { id: t, text: "A t after the first root letter.", feedback: "That is the mark of form VIII." }
+          - { id: st, text: "An s and t before the root letters.", feedback: "That is the mark of form X." }
+        unsure: "Say the pattern of form VII to yourself."
+        hint: "Recall its pattern."
+      - id: ar-g09.u4.ca.2
+        goal: ar-g09.u4.o14
+        kind: meaning
+        rationale: "Meaning of a form VIII verb and its root, from lesson 14."
+        type: choice
+        prompt: "{w:u4-s-ijtamaa} Which root is the verb built on?"
+        options:
+          - { id: jm, text: "j, m and ʿ.", correct: true, feedback: "Yes. The t after j is added." }
+          - { id: jt, text: "j, t and m.", feedback: "The t belongs to the pattern, and ʿ was left out." }
+          - { id: tm, text: "t, m and ʿ.", feedback: "j is the first root letter." }
+        unsure: "Which letter does form VIII add?"
+        hint: "Set aside the pattern letter."
+      - id: ar-g09.u4.ca.3
+        goal: ar-g09.u4.o15
+        kind: source
+        show: "q:12:98"
+        rationale: "Uses a form X sense with a word shown in its verse, from lesson 15. It asks about the word only."
+        type: choice
+        prompt: "In the English, \"I shall ask forgiveness\" is one Arabic verb of form X. Which usual form X sense does this English show?"
+        options:
+          - { id: ask, text: "Asking for something.", correct: true, feedback: "Yes. The English says ask." }
+          - { id: think, text: "Considering something so.", feedback: "Nothing is judged here; something is requested." }
+          - { id: out, text: "Taking something out.", feedback: "Nothing is taken out in these words." }
+        unsure: "What is the speaker doing with forgiveness?"
+        hint: "Read the English verb."
+      - id: ar-g09.u4.ca.4
+        goal: ar-g09.u4.o16
+        kind: apply
+        rationale: "Naming a form from added letters, from lesson 16."
+        type: choice
+        prompt: "You meet {w:istakhdama} on a sign. Which form is it?"
+        options:
+          - { id: ten, text: "Form X.", correct: true, feedback: "Yes. s and t come before the root kh, d, m." }
+          - { id: eight, text: "Form VIII.", feedback: "There the t follows the first root letter; here s and t precede kh." }
+          - { id: seven, text: "Form VII.", feedback: "There is no added n." }
+        unsure: "Which letters come before kh?"
+        hint: "Find the root first."
+      - id: ar-g09.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: counting the form VIII t as a root letter."
+        type: choice
+        prompt: "A pupil gives the root of {w:intazara-pres} as t, ẓ and r. What is wrong?"
+        options:
+          - { id: t, text: "The t is added, so the root is n, ẓ and r.", correct: true, feedback: "Yes. After ya- comes the root letter n, then the added t." }
+          - { id: q, text: "The r is added, so the root is n, t and ẓ.", feedback: "The pattern adds a t, not an r." }
+          - { id: ok, text: "Nothing is wrong; the n is the added letter.", feedback: "The n is a root letter here, and the t is the added one." }
+        unsure: "Which letter does the pattern add?"
+        hint: "Set aside the person prefix first."
+  b:
+    id: ar-g09.u4.cb
+    title: Check B
+    items:
+      - id: ar-g09.u4.cb.1
+        goal: ar-g09.u4.o15
+        kind: recall
+        rationale: "Recall of the form X pattern, from lesson 15."
+        type: choice
+        prompt: "Which pattern is form X?"
+        options:
+          - { id: ten, text: "istafʿala", correct: true, feedback: "Yes. s and t come before the root." }
+          - { id: eight, text: "iftaʿala", feedback: "That is form VIII, with t after the first root letter." }
+          - { id: seven, text: "infaʿala", feedback: "That is form VII, with n." }
+        unsure: "Which pattern begins with s and t before the root?"
+        hint: "Think of the letters that this form adds."
+      - id: ar-g09.u4.cb.2
+        goal: ar-g09.u4.o13
+        kind: meaning
+        rationale: "Meaning of a form VII sentence, from lesson 13."
+        type: choice
+        prompt: "What does {w:u4-s-insarafa} mean?"
+        options:
+          - { id: left, text: "The visitors left in the evening.", correct: true, feedback: "Yes. It matches every word." }
+          - { id: sent, text: "Someone sent the visitors away at night.", feedback: "This adds a sender, and the time is evening." }
+          - { id: came, text: "The visitors arrived in the evening.", feedback: "The verb means went away." }
+        unsure: "Look up the verb in the list."
+        hint: "Check who is the subject and what they did."
+      - id: ar-g09.u4.cb.3
+        goal: ar-g09.u4.o14
+        kind: source
+        show: "q:12:17"
+        rationale: "Links a form VIII word shown in its verse to a usual meaning, from lesson 14. It asks about the word only."
+        type: choice
+        prompt: "In the English, \"racing one with another\" stands for a form VIII verb. Which usual sense of form VIII does it show?"
+        options:
+          - { id: each, text: "Doing it with one another.", correct: true, feedback: "Yes. The English says one with another." }
+          - { id: ask, text: "Asking for something to be done.", feedback: "The English has no request here." }
+          - { id: passive, text: "Having something done to them.", feedback: "The speakers are doing the racing." }
+        unsure: "Who races whom?"
+        hint: "Read the words that follow racing."
+      - id: ar-g09.u4.cb.4
+        goal: ar-g09.u4.o16
+        kind: apply
+        rationale: "Naming a form where the front could mislead, from lesson 16."
+        type: choice
+        prompt: "Which form is {w:intazara}"
+        options:
+          - { id: eight, text: "Form VIII.", correct: true, feedback: "Yes. The n is a root letter and the t after it is added." }
+          - { id: seven, text: "Form VII.", feedback: "The in- at the front is not the form VII n here: the t is the added letter." }
+          - { id: ten, text: "Form X.", feedback: "Form X adds s and t before the root." }
+        unsure: "Which letter is added: the n or the t?"
+        hint: "Use what you know about the word's root."
+      - id: ar-g09.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a present form."
+        type: choice
+        prompt: "A pupil says the root of {w:ijtamaa-pres} is j, t and m. Which correction fits?"
+        options:
+          - { id: jmq, text: "The t is added: the root is j, m and ʿ.", correct: true, feedback: "Yes. The t follows the first root letter j." }
+          - { id: tmq, text: "The j is added: the root is t, m and ʿ.", feedback: "j is a root letter here; t is the added one." }
+          - { id: yjm, text: "The y is a root letter: it is y, j and m.", feedback: "ya- shows the person and is not part of the root." }
+        unsure: "Which single letter does form VIII add?"
+        hint: "A root here has three letters."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

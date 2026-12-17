@@ -1,0 +1,156 @@
+id: ar-g09.u8.l32
+unit: ar-g09.u8
+number: 32
+slug: your-own-short-summary
+title: "Your own short summary"
+question: "Can you write a summary of a short account?"
+outcome:
+  id: ar-g09.u8.o32
+  can: write a short Arabic summary of a short account, with a plain English version, and check it against the account
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: draft, term: draft, plain: "a first try that you can still change" }
+  - { id: viewpoint, term: viewpoint, plain: "who is telling: the person who did it, or someone talking about them" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A letter to shorten
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented writer sends Karim a short letter about a visit. You must tell a friend what the letter says in one Arabic sentence.
+      - type: words
+        title: The letter
+        entries: [u8-l-1, u8-l-2, u8-l-3, u8-l-4]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which two things from the letter would you most want your friend to hear?"
+        options:
+          - { id: core, text: "The visit to the grandfather, and learning to plant mint.", correct: true, feedback: "Yes. These say where the writer was and what came of it." }
+          - { id: ends, text: "The greeting to Karim, and the day of the week.", feedback: "Both are in the letter, but they say little about the visit." }
+          - { id: small, text: "The mornings in the garden, and coming home.", feedback: "These happened, but a friend would still not know whom the writer visited." }
+        unsure: "What is the letter mainly about?"
+        hint: "Ask what you would miss most if it were gone."
+
+  - id: read
+    title: From many lines to one
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Work in four moves. **Mark** the main events. **Drop** small details. **Join** what is left. **Check** it against the account. Your first **draft** need not be perfect.
+      - type: gloss
+        term: draft
+      - type: gloss
+        term: viewpoint
+      - type: text
+        text: |
+          The letter says "I visited". A summary is told by someone else, so it says "the writer visited". This change of viewpoint changes the form of the words.
+
+          The letter also says the grandfather taught the writer. The summary says the writer learned from him, using a verb of form V with the added ta-. Form V usually turns form II back on the doer: "teach oneself", that is, learn.
+      - type: example
+        title: A worked example
+        setup: "Shorten the four lines of the letter."
+        moves:
+          - { label: Mark, text: "The visit and the lesson about mint." }
+          - { label: Drop, text: "The daily help and the return home on Friday." }
+          - { label: Join, text: "{w:u8-l-sum}" }
+          - { label: Check, text: "Both events are in the letter, in order, and done by the right person." }
+      - type: more
+        title: Where the grammar comes from
+        text: "The meaning of form V follows Thatcher's grammar of 1911, restated. It is a usual meaning, not one that every form V verb has."
+        source: "w:thatcher-arabic-grammar"
+
+      - type: text
+        text: |
+          A good summary is shorter than the account and still true to it. It does not need every name of a day or every small job. It does need the things a friend would ask about: what happened, to whom, and in what order.
+
+          If your draft feels long, look for a detail to drop before you look for words to squeeze. If it feels empty, go back to the events you marked.
+  - id: try
+    title: Put the moves in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: moves
+        evidence: guided
+        prompt: "Put the four moves of a summary in order."
+        items:
+          - { id: check, text: "Compare the new text with the account." }
+          - { id: drop, text: "Leave out the small details." }
+          - { id: mark, text: "Mark the main events." }
+          - { id: join, text: "Join the events you kept." }
+        orders:
+          - [mark, drop, join, check]
+        why: "You need to know the main events before you can tell what is small, and there is nothing to check until the text is joined."
+        hint: "Which move can only be done when the new text exists?"
+
+  - id: write
+    title: Your own summary
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Now shorten the library day yourself. Copy the Arabic sentences you choose from this list. Choose four or five and keep the order. The course cannot check your writing, so compare it with the model.
+      - type: words
+        title: Sentences to choose from
+        entries: [u8-a-1, u8-s-1, u8-s-2, u8-s-3, u8-a-8]
+      - type: teachback
+        id: own
+        prompt: "Write a summary of the library day in four or five Arabic sentences, with a plain English line under each."
+        model: |
+          {w:u8-a-1}
+
+          {w:u8-s-1}
+
+          {w:u8-s-2}
+
+          {w:u8-s-3}
+
+          {w:u8-a-8}
+        criteria:
+          - "The events are in the same order as in the account."
+          - "No line says something the account does not say."
+          - "Each Arabic line has a plain English line that matches it."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Invented account: Sami went to the pond. It was windy. He counted five ducks. Then he drew one. He went home.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which is the best short summary of the account about Sami?"
+        options:
+          - { id: good, text: "At the pond Sami counted ducks, then drew one.", correct: true, feedback: "Yes. It keeps the main events in order and adds nothing." }
+          - { id: add, text: "At the pond Sami counted ducks, then fed one.", feedback: "Feeding is not in the account." }
+          - { id: order, text: "At the pond Sami drew a duck, then counted five.", feedback: "He counted before he drew." }
+        unsure: "Test each line with the three checks."
+        hint: "Look for something new or something swapped."
+        retry:
+          prompt: "Another one. Account: Dina opened the shop. A radio was playing. She sold two hats. Then she closed the shop. Which summary is best?"
+          options:
+            - { id: good, text: "Dina opened the shop, sold two hats and closed it.", correct: true, feedback: "Yes. The radio is a detail; the rest stays in order." }
+            - { id: radio, text: "Dina opened the shop while a radio was playing.", feedback: "It keeps a detail and loses the sale and the closing." }
+            - { id: add, text: "Dina opened the shop, mended two hats and closed it.", feedback: "Mending is not in the account." }
+
+recall:
+  - { id: ar-g09.u8.l32.r1, q: "What are the four moves for writing a summary?", a: "Mark the main events, drop small details, join what is left, and check it against the account." }
+  - { id: ar-g09.u8.l32.r2, q: "Why may a summary of a letter say the writer where the letter says I?", a: "Because someone else is now telling what the writer did." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent four English sentences about a made-up visit. Underline the main events. Write a one-sentence summary underneath. Draw a line from each part of your summary to the sentence it came from.
+
+explore:
+  - title: One sentence for the library day
+    text: "Say in one English sentence what happened on the library day. Then name what you had to leave out."
+    answer: "For example: the students tidied the library and a found map was put on the wall. This leaves out, among other things, the meeting time, the juice and the leaving."

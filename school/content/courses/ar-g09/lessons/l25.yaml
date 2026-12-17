@@ -1,0 +1,143 @@
+id: ar-g09.u7.l25
+unit: ar-g09.u7
+number: 25
+slug: opening-a-letter
+title: Opening a letter
+question: How do I open a letter?
+outcome:
+  id: ar-g09.u7.o25
+  can: open a friendly or formal letter with forms that fit the reader
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: opening, term: opening, plain: "the first lines of a letter, which name the reader and greet them" }
+  - { id: formal, term: formal letter, plain: "a polite letter to an office or to someone you do not know well" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two blank pages
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim, a made-up pupil, has two letters to write. One goes to his friend Samir. The other goes to the director of a made-up library. Karim stares at two blank pages and wonders what to put at the top of each.
+      - type: choice
+        id: predict-first
+        evidence: predict
+        prompt: "What should the very first line of a letter usually do?"
+        options:
+          - { id: name, text: "Name the person who is meant to read it.", correct: true, feedback: "Yes. The reader sees at once that the letter is for them." }
+          - { id: news, text: "Tell the most exciting piece of news.", feedback: "News comes later. A reader first needs to know the letter is theirs." }
+          - { id: bye, text: "Say goodbye and give the writer's name.", feedback: "Those belong at the end of a letter. Think about the top of the page." }
+        unsure: "Think about what you look for first when a note is left on a shared table."
+        hint: "Ask what a reader needs before anything else."
+
+  - id: read
+    title: Choose the form for the reader
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: opening
+      - type: words
+        title: Friendly openings
+        entries: [u7-aziz-m, u7-aziza-f, u7-aziza-many, salam, u8-wa-alaykum, marhaban]
+      - type: words
+        title: Asking how the reader is
+        entries: [u7-kayfa-m, u7-kayfa-f, u7-kayfa-p]
+      - type: text
+        text: |
+          Before you write, ask who will read. A boy or man is addressed with ʿazīzī, "my dear". A girl or woman is addressed with ʿazīzatī. For a group of friends, the phrase in the table means "my dear friends".
+
+          The question "How are you?" changes too. It ends in -ka for one boy or man, -ki for one girl or woman, and -kum for a group. In this course, the name after "my dear" ends in -u, without an n.
+
+          A greeting such as as-salāmu ʿalaykum can follow the name. The answer to it is wa-ʿalaykumu s-salām. You can also say marḥaban, a friendly word of welcome.
+      - type: gloss
+        term: formal
+      - type: words
+        title: A formal opening
+        entries: [u7-sayyid-mudir, u7-tahiyya]
+      - type: text
+        text: |
+          A formal letter begins with the reader's title, not a first name. Then a polite phrase sends good greetings and says, in effect, "now to my subject".
+      - type: more
+        title: About these forms
+        text: "Arabic marks whether you speak to a man, a woman or a group. The openings here are model phrases written for this course. Thatcher's grammar, restated in this course, is its reference for how Arabic forms are built."
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "A girl wants to open a friendly letter to her friend Huda."
+        moves:
+          - { label: Name the reader, text: "Huda is one girl, so write {w:u7-aziza-f}." }
+          - { label: Greet, text: "Add {w:salam}" }
+          - { label: Ask, text: "Use the ending for one girl: {w:u7-kayfa-f}" }
+
+  - id: try
+    title: Who is each line for?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-openings
+        evidence: guided
+        prompt: "Sort each line by the reader it speaks to."
+        categories:
+          - { id: man, label: "One boy or man" }
+          - { id: woman, label: "One girl or woman" }
+          - { id: group, label: "A group" }
+        items:
+          - { id: a, text: "{w:u7-kayfa-p}", category: group, feedback: "The ending -kum speaks to a group." }
+          - { id: b, text: "{w:u7-aziz-m}", category: man, feedback: "ʿazīzī with the name Samir speaks to one boy." }
+          - { id: c, text: "{w:u7-kayfa-f}", category: woman, feedback: "The ending -ki speaks to one girl or woman." }
+          - { id: d, text: "{w:u7-aziza-many}", category: group, feedback: "It names friends, more than one." }
+          - { id: e, text: "{w:u7-kayfa-m}", category: man, feedback: "The ending -ka speaks to one boy or man." }
+          - { id: f, text: "{w:u7-aziza-f}", category: woman, feedback: "ʿazīzatī speaks to a girl or woman, here Huda." }
+        hint: "Look at the last sounds of the Latin spelling, and at the name."
+
+  - id: repair
+    title: One reader, one set of forms
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A writer starts with {w:u7-aziz-m} and then asks {w:u7-kayfa-f} The first line speaks to a boy, but the question speaks to a girl. Readers notice the mix.
+
+          Fix it by deciding on the reader once. Then check every word that speaks to the reader: the word for "dear", and the ending on "how are you". Samir needs the form that ends in -ka.
+
+          This course cannot check your own Arabic. Compare each line you write with the models in the tables.
+
+  - id: transfer
+    title: A new reader
+    minutes: 3
+    blocks:
+      - type: choice
+        id: open-huda
+        evidence: independent
+        prompt: "Nour, a made-up pupil, writes to her friend Huda. Which pair of lines opens the letter well?"
+        options:
+          - { id: ok, text: "{w:u7-aziza-f} then {w:u7-kayfa-f}", correct: true, feedback: "Yes. Both lines speak to one girl." }
+          - { id: boy, text: "{w:u7-aziz-m} then {w:u7-kayfa-m}", feedback: "Both lines match each other, but they speak to a boy called Samir." }
+          - { id: mixed, text: "{w:u7-aziza-f} then {w:u7-kayfa-m}", feedback: "The first line is for Huda, but the question ends as if for a boy." }
+        reason:
+          prompt: Why does your pair fit?
+          options:
+            - { id: both, text: "Both lines use forms for one girl.", correct: true, feedback: "Yes. The reader decides each form." }
+            - { id: writer, text: "Both lines follow who is writing.", feedback: "The opening speaks to the reader, so the reader decides the form." }
+            - { id: any, text: "Any greeting suits any reader.", feedback: "The endings differ. Look at -ka, -ki and -kum again." }
+        unsure: "Say who Huda is, then look for the forms that speak to one girl."
+        hint: "Check both lines, not only the first."
+        retry:
+          prompt: "Another one. A writer sends one letter to several friends. Which pair opens it well?"
+          options:
+            - { id: ok, text: "{w:u7-aziza-many} then {w:u7-kayfa-p}", correct: true, feedback: "Yes. Both lines speak to a group." }
+            - { id: one, text: "{w:u7-aziza-f} then {w:u7-kayfa-p}", feedback: "The question fits a group, but the first line names one girl." }
+            - { id: man, text: "{w:u7-aziza-many} then {w:u7-kayfa-m}", feedback: "The first line fits a group, but the question speaks to one man." }
+
+recall:
+  - { id: ar-g09.u7.l25.r1, q: "Which endings on 'how are you' speak to a man, a girl and a group?", a: "-ka for a boy or man, -ki for a girl or woman, -kum for a group." }
+  - { id: ar-g09.u7.l25.r2, q: "What does a formal letter name at the top instead of a first name?", a: "The reader's title, such as {w:u7-sayyid-mudir}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards headed boy or man, girl or woman, and group. Under each, copy the matching line for "dear" and the matching "How are you?" from the tables. Say which ending changes. Compare your copy with the model, because nothing here can check your handwriting.

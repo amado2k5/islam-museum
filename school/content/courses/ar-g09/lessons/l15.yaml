@@ -1,0 +1,157 @@
+id: ar-g09.u4.l15
+unit: ar-g09.u4
+number: 15
+slug: the-welcome-desk
+title: "The welcome desk"
+question: "What does asta- often add (form X)?"
+outcome:
+  id: ar-g09.u4.o15
+  can: recognise a form X verb and choose among its usual meanings of asking, considering and causing
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: request, term: asking meaning, plain: "a verb sense of asking for something" }
+  - { id: consider, term: considering meaning, plain: "a verb sense of thinking something is so" }
+sources: ["w:thatcher-arabic-grammar", "q:12:98", "q:12:76"]
+
+steps:
+  - id: open
+    title: Words at the desk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Adam and Layla are made-up helpers at a museum welcome desk. Their cards have longer verbs that all begin alike. One says the director received the visitors, another says someone liked a drawing. Adam wonders whether the shared beginning means the same thing on every card.
+      - type: words
+        title: Two cards
+        entries: [istaqbala, istahsana]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you think the shared beginning ist- does?"
+        options:
+          - { id: several, text: "It marks a pattern with more than one usual meaning.", correct: true, feedback: "Yes. The pattern has several usual senses, so read each word." }
+          - { id: one, text: "It adds the very same meaning to every one of its verbs.", feedback: "Compare the two English meanings. They do not share one added idea." }
+          - { id: none, text: "It changes the sound of a verb but never its meaning.", feedback: "A derived pattern adds letters and changes the meaning." }
+        unsure: "Compare what the two verbs mean in English."
+        hint: "Ask whether the two meanings have the same added idea."
+
+  - id: read
+    title: Three usual senses
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Form X has the pattern istafʿala: a short vowel, then **s** and **t**, then the three root letters. It is the reflexive of form IV, and it often has one of these senses.
+
+          It can have an **asking meaning**: asking for something. {w:istafhama} is to ask in order to understand.
+
+          It can have a **considering meaning**: thinking something is so. {w:istahsana} is to think something good.
+      - type: gloss
+        term: request
+      - type: gloss
+        term: consider
+      - type: text
+        text: |
+          It is also often causative, about making something happen. And some form X verbs are best learned one by one, such as {w:istaqbala}. A dictionary shows the real meaning, so check there when a sense does not fit.
+      - type: words
+        title: More form X verbs
+        entries: [istamala, istakhdama, istakhraja, istaqbala-pres, istamala-pres]
+      - type: example
+        title: A worked example
+        setup: "You meet a form X verb and want the root and the sense."
+        moves:
+          - { label: Read it, text: "{w:u4-s-istahsana}" }
+          - { label: Take away sta, text: "What stays of the verb is ḥ, s and n, its root." }
+          - { label: Try a sense, text: "The teacher thought something was good: the considering sense." }
+          - { label: Check the English, text: "The teacher liked the drawing. It fits." }
+      - type: more
+        title: The present
+        text: "In the present the pattern is yastafʿilu. The starting vowel drops out, and s and t stay. The course cannot check your pronunciation."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Two Qur'anic words
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Two form X words from the Qur'an are shown inside their whole verses. Read only each word and its plain sense. One means "I shall ask forgiveness". The other means "he brought it out". In the first, the a- at the front means "I".
+      - type: words
+        title: Words in their verses
+        entries: [q-astaghfiru, q-istakhrajaha]
+      - type: sort
+        id: senses
+        evidence: guided
+        prompt: "Sort these by the sense each shows."
+        categories:
+          - { id: ask, label: Asking }
+          - { id: think, label: Considering }
+          - { id: other, label: Another sense }
+        items:
+          - { id: a, text: "The word meaning I shall ask forgiveness.", category: ask, feedback: "It asks for something: forgiveness." }
+          - { id: b, text: "{w:istahsana}", category: think, feedback: "He thought something was good." }
+          - { id: c, text: "{w:istafhama}", category: ask, feedback: "He asked in order to understand." }
+          - { id: d, text: "{w:istakhraja}", category: other, feedback: "He took something out: making it come out, not asking or judging." }
+          - { id: e, text: "{w:istaqbala}", category: other, feedback: "He received or welcomed. Learn this one by its own meaning." }
+        hint: "Ask whether the doer is requesting something, judging it, or doing something else."
+
+  - id: repair
+    title: Not always asking
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Adam learned the asking sense first and reads every form X verb as "asked for". That gives strange English. The pattern only suggests a sense; the root and the sentence settle it.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which English fits {w:u4-s-istaqbala}"
+        options:
+          - { id: welcome, text: "The director welcomed the visitors.", correct: true, feedback: "Yes. It matches the verb and each noun." }
+          - { id: ask, text: "The director asked for some visitors.", feedback: "This forces the asking sense on a verb that does not have it." }
+          - { id: think, text: "The director admired his visitors.", feedback: "This forces the considering sense onto it." }
+        unsure: "What does the course list as the meaning of this verb?"
+        hint: "Check the word list rather than the pattern alone."
+
+  - id: transfer
+    title: A new card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up card must say that a helper asked a question so as to understand the rules. Which verb?"
+        options:
+          - { id: fhm, text: "{w:istafhama}", correct: true, feedback: "Yes. It is the form X verb for asking in order to understand." }
+          - { id: hsn, text: "{w:istahsana}", feedback: "This means he liked or thought something good." }
+          - { id: aml, text: "{w:istamala}", feedback: "This means he used something." }
+        reason:
+          prompt: "Why does it fit?"
+          options:
+            - { id: ask, text: "It has the form X asking sense for understanding.", correct: true, feedback: "Yes. Pattern and listed meaning agree here." }
+            - { id: every, text: "Every verb beginning ist- means to ask something.", feedback: "Other form X verbs show that is not so." }
+            - { id: long, text: "It is the longest verb, so it asks most politely.", feedback: "Length does not add politeness." }
+        unsure: "Which verb's meaning contains asking and understanding?"
+        hint: "Read the meanings in the word list."
+        retry:
+          prompt: "A card must say that a helper took an old coin out of a box. Which verb?"
+          options:
+            - { id: khrj, text: "{w:istakhraja}", correct: true, feedback: "Yes. It means he took out or extracted." }
+            - { id: khdm, text: "{w:istakhdama}", feedback: "This means he used or took into service." }
+            - { id: qbl, text: "{w:istaqbala}", feedback: "This means he received or welcomed." }
+
+recall:
+  - { id: ar-g09.u4.l15.r1, q: "What letters does form X add before the root?", a: "s and t, with a short vowel before them. The pattern is istafʿala." }
+  - { id: ar-g09.u4.l15.r2, q: "Name two usual senses of form X.", a: "Asking for something, and considering something so. It is also often causative." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns headed asking, considering and another sense. Write the Latin spellings of {w:istafhama}, {w:istahsana}, {w:istaqbala} and {w:istakhraja} under a column each. Underline the three root letters. Check with the meanings in the lesson.
+
+explore:
+  - title: Use
+    text: "Read {w:u4-s-istamala} Which part of the verb shows that it is in the present?"
+    answer: "The ta- at the front, followed by s and t. The pattern's short i on the second root letter is there too."

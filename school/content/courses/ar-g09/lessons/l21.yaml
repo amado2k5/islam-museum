@@ -1,0 +1,157 @@
+id: ar-g09.u6.l21
+unit: ar-g09.u6
+number: 21
+slug: a-headline-and-a-first-sentence
+title: "The top of the page"
+question: "What makes a headline and a first sentence?"
+outcome:
+  id: ar-g09.u6.o21
+  can: tell a headline from a first sentence and say what each one gives
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: headline, term: headline, plain: "a very short title that names the news" }
+  - { id: first, term: first sentence, plain: "the opening sentence, which says who did what" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two lines on a board
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Huda and Karim are two made-up pupils who run a school news board. A small card arrives with two Arabic lines about An-Nur School, which is also made up. One line is very short. The other is longer. Huda must decide which line goes at the top in big letters.
+      - type: words
+        title: The two lines
+        entries: [u6-a-head, u6-a-1]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before you read on: which line would you put at the top in big letters?"
+        options:
+          - { id: short, text: "The short line, which only names the thing.", correct: true, feedback: "Yes. A short title that names the news is what goes on top." }
+          - { id: long, text: "The long line, which tells the whole event.", feedback: "That line tells more. It reads as the start of the story, not as its title." }
+          - { id: either, text: "Either line, since both speak of one garden.", feedback: "They share a topic, but they do different jobs. Compare their length and what they say." }
+        unsure: "Read both meanings. Which one could fit in large letters and still be clear?"
+        hint: "Think about the job of the top line on a page."
+
+  - id: read
+    title: Two jobs
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          A news item is called {w:u6-khabar} in Arabic. Its title is {w:u6-unwan}. The **headline** names the news in a few words. It does not try to tell everything.
+
+          The **first sentence** starts the story. It usually answers the two most useful questions: who did something, and what did they do? It may also say when.
+      - type: gloss
+        term: headline
+      - type: gloss
+        term: first
+      - type: figure
+        asset: ar-g09-u6-news-grid
+      - type: example
+        title: A worked example
+        setup: "Take the two lines about An-Nur School and read them for what each one gives."
+        moves:
+          - { label: Headline, text: "It means: A new garden at the school. It names a thing and a place. There is no action word." }
+          - { label: First sentence, text: "The line is {w:u6-a-1}. It says that An-Nur School opened a garden." }
+          - { label: New information, text: "The sentence adds an actor, an action and a time: yesterday." }
+          - { label: Check, text: "Neither line says how big the garden is or what grows in it, so you do not say it." }
+      - type: text
+        text: |
+          A headline does not have to avoid verbs. One made-up headline says that a small cat returns to her home, and it has a verb. What makes a headline is its short, naming job.
+
+          The first sentence also has its own words for the time. In these items you will meet {w:amsi} and {w:al-yawm}. The course cannot check your reading aloud, so compare with the spelling in Latin letters.
+
+          Read the two lines twice. On the first reading, ask what the news is about. On the second, ask what happened. If you can answer only the first question, you are probably looking at the headline. If you can answer both, you have reached the story.
+
+      - type: more
+        title: Where this comes from
+        text: "The course draws its grammar from Thatcher's Arabic grammar, a book from 1911. How headlines and first sentences work here is the course's own description of its made-up items, not a rule from that book."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which job?
+    minutes: 4
+    blocks:
+      - type: words
+        title: A second card
+        entries: [u6-b-head, u6-b-1]
+      - type: sort
+        id: sort-jobs
+        evidence: guided
+        prompt: "Sort these pieces: which belong to the headline and which to the first sentence of the museum news?"
+        categories:
+          - { id: head, label: Headline }
+          - { id: sentence, label: First sentence }
+        items:
+          - { id: a, text: "A visit to the museum", category: head, feedback: "This is the headline: it names the news in a few words." }
+          - { id: b, text: "The ninth-grade students did the visiting", category: sentence, feedback: "Who did it is told in the first sentence." }
+          - { id: c, text: "It happened this morning", category: sentence, feedback: "The time is in the first sentence, not in the headline." }
+          - { id: d, text: "It was the city museum", category: sentence, feedback: "The headline says only the museum. The sentence says which one." }
+        hint: "Compare each piece with the words of the two lines."
+
+  - id: repair
+    title: A headline that says too much
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Karim writes under the headline: the most beautiful garden in the city. The item never says that. A headline or first sentence may only give what the news gives. Praise and guesses are his, not the news.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which change keeps Karim's board faithful to the item?"
+        options:
+          - { id: plain, text: "Write: a new garden at the school.", correct: true, feedback: "Yes. It says only what the item says." }
+          - { id: praise, text: "Write: a lovely garden for everyone.", feedback: "Lovely is Karim's opinion, and the first two lines do not mention everyone." }
+          - { id: size, text: "Write: a large garden with many trees.", feedback: "The two lines give no size and no number of trees." }
+        unsure: "Look for any word that the two Arabic lines do not contain."
+        hint: "Test each choice word by word against the lines."
+
+  - id: transfer
+    title: The lost cat
+    minutes: 4
+    blocks:
+      - type: words
+        title: A new item
+        entries: [u6-c-head, u6-c-1]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "The headline is about a small cat going home. What does the first sentence add that the headline does not say?"
+        options:
+          - { id: add, text: "It names Salma and says the cat went out on Sunday.", correct: true, feedback: "Yes. Both the owner and the day are new, and the action is leaving." }
+          - { id: found, text: "It says that someone found the cat on Sunday night.", feedback: "Nobody is found in this sentence. It tells only that the cat went out." }
+          - { id: same, text: "It says again that the cat has returned to her home.", feedback: "The sentence tells the start of the story, going out, not coming back." }
+        reason:
+          prompt: "Why is this a first sentence and not a headline?"
+          options:
+            - { id: who, text: "It tells who did what, and when it happened.", correct: true, feedback: "Yes. That is the job of the opening sentence." }
+            - { id: cat, text: "It talks about a cat, which headlines never do.", feedback: "The headline here is about a cat too." }
+            - { id: verb, text: "It has a verb, and headlines can never have one.", feedback: "The headline of this item has a verb." }
+        unsure: "List what each line says, then cross out what they share."
+        hint: "Look for a name and a day."
+        retry:
+          prompt: "Now the museum: the headline says a visit to the museum. What does the first sentence add?"
+          options:
+            - { id: add, text: "Who visited, which museum it was, and when.", correct: true, feedback: "Yes. The students, the city museum and this morning are all new." }
+            - { id: see, text: "What the visitors saw inside, and who helped.", feedback: "Those come in later sentences, not in the first." }
+            - { id: like, text: "How much the visitors enjoyed their long day.", feedback: "The sentence gives no feeling and no length of time." }
+
+recall:
+  - { id: ar-g09.u6.l21.r1, q: "What is the job of a headline, and what is the job of the first sentence?", a: "A headline names the news in a few words. The first sentence usually says who did what, and may say when." }
+  - { id: ar-g09.u6.l21.r2, q: "May a headline include a verb?", a: "Yes. A headline is short and names the news; some have a verb and some do not." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the two lines about the garden in Latin letters from this page. Write H beside the headline and S beside the first sentence. Under each, list in English only what that line says.
+
+explore:
+  - title: Write your own top line
+    text: "Read the lost-cat lines again. In English, write a headline of five words or fewer that adds nothing."
+    answer: "For example: A small cat goes home. Check that every word is in the Arabic headline or plainly follows from it."

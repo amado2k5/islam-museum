@@ -1,0 +1,137 @@
+id: ar-g09.u7.l28
+unit: ar-g09.u7
+number: 28
+slug: closing-a-letter
+title: Closing a letter
+question: How do I close a letter, formally and informally?
+outcome:
+  id: ar-g09.u7.o28
+  can: close a friendly or formal letter with a matching farewell and name
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: closing, term: closing, plain: "the last lines of a letter, which say farewell or thanks" }
+  - { id: signoff, term: sign-off, plain: "the final line that gives the writer's name" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The last lines
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salim, a made-up pupil, has finished his news and his question to the director of a library. He almost signs off as "your friend", then stops and thinks.
+      - type: choice
+        id: predict-close
+        evidence: predict
+        prompt: "Why might Salim stop before signing 'your friend'?"
+        options:
+          - { id: formal, text: "The reader is a director, so a formal close fits.", correct: true, feedback: "Yes. A formal letter closes in a more respectful way." }
+          - { id: short, text: "The words 'your friend' are too short to end a letter.", feedback: "Length is not the problem. Think about who is reading." }
+          - { id: never, text: "A letter should never give the writer's name.", feedback: "A letter usually ends with a name. The question is which words go with it." }
+        unsure: "Think how you would speak to an office, and how to a friend."
+        hint: "Who will read the letter?"
+
+  - id: read
+    title: Friendly and formal endings
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: closing
+      - type: words
+        title: Friendly closings
+        entries: [u7-ila-liqa, u7-maa-tahiyyati, u7-sadiquka, u7-sadiqatuki]
+      - type: text
+        text: |
+          A friendly letter may end with "until we meet" or "with best greetings". The second also suits a formal letter. After the farewell comes the sign-off, which says who is writing.
+
+          Look at the two sign-offs. The word for "friend" matches the writer: ṣadīq for Karim, ṣadīqa for Salma. The ending matches the reader: -ka for a boy and -ki for a girl. So each line in the table is for one pair of people. Do not reuse a sign-off for another pair without checking both parts.
+      - type: gloss
+        term: signoff
+      - type: words
+        title: Formal closings
+        entries: [shukran, u7-shukran-formal, u7-ihtiram, u7-mukhlis]
+      - type: text
+        text: |
+          Salim's formal letter thanks the reader with the plural "you", which shows respect. It then asks them to accept his highest respect. Then it ends with "Yours sincerely" and the name. A woman writes al-mukhliṣatu in place of al-mukhliṣu. The word shukran alone is a short, friendly "thank you".
+      - type: more
+        title: About these endings
+        text: "Letter closings are model phrases written for this course. Thatcher's grammar, restated in this course, is its reference for how Arabic forms are built. No Arabic teacher has checked these lines."
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "Salim closes his letter to the director."
+        moves:
+          - { label: Thank, text: "{w:u7-shukran-formal}" }
+          - { label: Show respect, text: "{w:u7-ihtiram}" }
+          - { label: Sign, text: "{w:u7-mukhlis}" }
+
+  - id: try
+    title: Which kind of letter?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-closings
+        evidence: guided
+        prompt: "Sort each closing line by the letter it suits."
+        categories:
+          - { id: friend, label: "A letter to a friend" }
+          - { id: formal, label: "A formal letter" }
+          - { id: both, label: "Either kind" }
+        items:
+          - { id: boy, text: "{w:u7-sadiquka}", category: friend, feedback: "It signs as a friend." }
+          - { id: respect, text: "{w:u7-ihtiram}", category: formal, feedback: "It asks the reader to accept the highest respect." }
+          - { id: greet, text: "{w:u7-maa-tahiyyati}", category: both, feedback: "Best greetings suits friends and formal letters." }
+          - { id: girl, text: "{w:u7-sadiqatuki}", category: friend, feedback: "It signs as a friend, from a girl to a girl." }
+          - { id: sincere, text: "{w:u7-mukhlis}", category: formal, feedback: "Yours sincerely is a formal sign-off." }
+        hint: "Which lines call the writer a friend?"
+
+  - id: repair
+    title: Writer and reader
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A pupil signs a letter from Salma to Huda as {w:u7-sadiquka}. Both parts are wrong: the word for "friend" is the one for a boy writer, and the ending speaks to a boy reader.
+
+          Check in two steps. First, who writes? That decides the word for friend. Second, who reads? That decides the ending. Salma and Huda need {w:u7-sadiqatuki}.
+
+          The course has no model for every pair of writer and reader. Use only the lines it gives, and compare yours with them, because it cannot check your own Arabic.
+
+  - id: transfer
+    title: End a new letter
+    minutes: 3
+    blocks:
+      - type: choice
+        id: close-director
+        evidence: independent
+        prompt: "A made-up man writes to a director to ask for a book. Which ending suits the letter?"
+        options:
+          - { id: formal, text: "{w:u7-ihtiram} then {w:u7-mukhlis}", correct: true, feedback: "Yes. Highest respect, then a formal sign-off." }
+          - { id: boy, text: "{w:u7-ila-liqa} then {w:u7-sadiquka}", feedback: "This signs off as a friend. A director is addressed formally." }
+          - { id: girl, text: "{w:u7-maa-tahiyyati} then {w:u7-sadiqatuki}", feedback: "Best greetings can be formal, but this sign-off is from a girl to a girl friend." }
+        reason:
+          prompt: Why does that ending fit?
+          options:
+            - { id: fit, text: "Both lines are formal and fit a director.", correct: true, feedback: "Yes. The kind of reader decides the tone." }
+            - { id: long, text: "It is the longest way to end any letter.", feedback: "Length does not decide it. Look at who reads." }
+            - { id: any, text: "Any ending with a name would do as well.", feedback: "A friend's sign-off would sound wrong to a director." }
+        unsure: "Is the director a friend of the writer or an office he writes to?"
+        hint: "Decide formal or friendly first."
+        retry:
+          prompt: "Another one. Salma ends a letter to her friend Huda. Which ending fits?"
+          options:
+            - { id: ok, text: "{w:u7-maa-tahiyyati} then {w:u7-sadiqatuki}", correct: true, feedback: "Yes. A warm close and a sign-off from a girl to a girl." }
+            - { id: male, text: "{w:u7-maa-tahiyyati} then {w:u7-sadiquka}", feedback: "This sign-off is from a boy to a boy." }
+            - { id: office, text: "{w:u7-ihtiram} then {w:u7-mukhlis}", feedback: "This is a formal ending signed by Salim." }
+
+recall:
+  - { id: ar-g09.u7.l28.r1, q: "In a friendly sign-off, what does the word for 'friend' match, and what does the ending match?", a: "The word matches the writer. The ending matches the reader." }
+  - { id: ar-g09.u7.l28.r2, q: "Which sign-off closes a formal letter from Salim?", a: "{w:u7-mukhlis}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed friend and formal. Copy two closing lines into each from the tables. Under each, write who wrote it and who reads it. Compare your copy with the model, because nothing here can check your writing.

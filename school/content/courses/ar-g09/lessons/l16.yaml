@@ -1,0 +1,160 @@
+id: ar-g09.u4.l16
+unit: ar-g09.u4
+number: 16
+slug: name-that-shape
+title: "Name that shape"
+question: "Can you name the form of a verb you meet?"
+outcome:
+  id: ar-g09.u4.o16
+  can: name the form of a verb you meet by finding its added letters and checking that the root remains
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pattern, term: pattern, plain: "the shape of a verb: its root letters with vowels and added letters" }
+  - { id: person, term: person prefix, plain: "the front letters of a present verb that show who acts" }
+sources: ["w:thatcher-arabic-grammar", "q:12:6"]
+
+steps:
+  - id: open
+    title: A card with no number
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor and Karim are made-up pupils sorting verb cards into numbered boxes. One card has lost its number. It begins with ist-, and Noor puts it straight in the box for form X. Karim is not sure, because he has seen that the first letters can fool a reader.
+      - type: words
+        title: The card
+        entries: [istamaa]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should they check before they choose a box?"
+        options:
+          - { id: root, text: "Whether three root letters remain after the added ones.", correct: true, feedback: "Yes. That is the test that separates similar fronts." }
+          - { id: front, text: "Only the first few letters, which name the form.", feedback: "Two different forms can start with the same sounds." }
+          - { id: long, text: "How long the word is compared with the others.", feedback: "Forms VIII and X can be equally long." }
+        unsure: "What do all these patterns add to?"
+        hint: "Think about what every form is built on."
+
+  - id: read
+    title: Four steps
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A **pattern** is the shape that holds the root. Each derived form adds one or more letters to the three root letters, and that changes the meaning. To name a form, work in order.
+
+          First, if the verb is in the present, set aside the **person prefix**, such as ya-. Second, look for added letters. Third, check that three root letters remain. Fourth, look the verb up.
+      - type: gloss
+        term: pattern
+      - type: gloss
+        term: person
+      - type: compare
+        title: What each form adds
+        columns: ["Form and pattern", "What to look for"]
+        rows:
+          - { label: Doubling, cells: ["II faʿʿala", "The middle root letter is doubled."] }
+          - { label: Long or hamza, cells: ["III fāʿala, IV afʿala", "A long a after the first root letter, or a hamza before it."] }
+          - { label: With ta-, cells: ["V tafaʿʿala, VI tafāʿala", "ta- in front of form II or III shapes."] }
+          - { label: With n, cells: ["VII infaʿala", "n before the first root letter."] }
+          - { label: With t or st, cells: ["VIII iftaʿala, X istafʿala", "t after the first root letter, or s and t before it."] }
+      - type: figure
+        asset: ar-g09-u4-long-shapes
+      - type: text
+        text: |
+          This method is a working guide, not a proof. Take care with roots that have a weak or doubled letter, because a letter may be hard to see. One root seldom has all the forms, and only a dictionary shows which ones it really has.
+      - type: example
+        title: A worked example
+        setup: "You meet {w:istamaa} and want its form."
+        moves:
+          - { label: Try form X, text: "Take away sta. Only m and ʿ remain: two letters." }
+          - { label: Try form VIII, text: "Take away the t after s. Now s, m and ʿ remain." }
+          - { label: Decide, text: "Three letters remain, so it is form VIII. The s only looked like part of the form X start." }
+      - type: more
+        title: Where this comes from
+        text: "The patterns follow Thatcher's grammar, a book from 1911. The four steps are a method worked out from those patterns, not a sentence of the book."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the cards
+    minutes: 4
+    blocks:
+      - type: sort
+        id: boxes
+        evidence: guided
+        prompt: "Which box does each card belong in?"
+        categories:
+          - { id: seven, label: Form VII }
+          - { id: eight, label: Form VIII }
+          - { id: ten, label: Form X }
+        items:
+          - { id: a, text: "{w:inkashafa}", category: seven, feedback: "n before the root k, sh, f." }
+          - { id: b, text: "{w:iktashafa}", category: eight, feedback: "t after the first root letter k." }
+          - { id: c, text: "{w:istakhdama}", category: ten, feedback: "s and t before the root kh, d, m." }
+          - { id: d, text: "{w:intazara}", category: eight, feedback: "The n is a root letter; the t after it is added." }
+          - { id: e, text: "{w:insarafa}", category: seven, feedback: "n before the root ṣ, r, f." }
+          - { id: f, text: "{w:istamala}", category: ten, feedback: "Take away sta: ʿ, m and l remain." }
+        hint: "Count what remains after you remove the added letters."
+
+  - id: repair
+    title: Fronts that fool
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Noor names a form from the first sounds alone, and the first sounds are not enough. Look for what is added anywhere in the word, at the start or inside it. Here are two Qur'anic words from one verse, shown whole. Read only each word and its plain sense. One has an added t after j, so it is form VIII, though it has a weak last letter. The other has a doubled middle letter, so it is form II.
+      - type: words
+        title: Two words in one verse
+        entries: [q-yajtabika, q-yuallimuka]
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What shows that the word meaning and teaches you is form II?"
+        options:
+          - { id: double, text: "Its middle root letter is written and said twice.", correct: true, feedback: "Yes. The doubled middle letter is the mark of form II." }
+          - { id: yu, text: "Its front has yu, which only form II verbs use.", feedback: "Forms II, III and IV all take u in the present." }
+          - { id: ka, text: "Its ending ka shows that the form is II.", feedback: "That ending means you. It can follow many forms." }
+        unsure: "Compare the middle of the word with the patterns in the table."
+        hint: "Look for what the pattern adds to the root."
+
+  - id: transfer
+    title: Two new sentences
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In {w:u4-s-mix1} which form is the verb?"
+        options:
+          - { id: eight, text: "Form VIII.", correct: true, feedback: "Yes. A t follows the first root letter q." }
+          - { id: seven, text: "Form VII.", feedback: "There is no added n before the root." }
+          - { id: ten, text: "Form X.", feedback: "Form X needs s and t before the root." }
+        reason:
+          prompt: "Which letters show it?"
+          options:
+            - { id: t, text: "An added t after q, leaving q, r and b.", correct: true, feedback: "Yes. Three root letters remain." }
+            - { id: q, text: "An added q before t, leaving t, r and b.", feedback: "q is the first root letter here; t is the added one." }
+            - { id: ib, text: "The last letter b, which marks this form.", feedback: "b is a root letter." }
+        unsure: "Which letter is added, and where is it?"
+        hint: "Run the four steps."
+        retry:
+          prompt: "In {w:u4-s-mix2} which form is the verb?"
+          options:
+            - { id: eight, text: "Form VIII.", correct: true, feedback: "Yes. A t follows the first root letter k." }
+            - { id: seven, text: "Form VII.", feedback: "There is no added n before k." }
+            - { id: five, text: "Form V.", feedback: "Form V has ta- in front and a doubled middle letter." }
+
+recall:
+  - { id: ar-g09.u4.l16.r1, q: "What are the steps for naming a form?", a: "Set aside any person prefix, look for added letters, check that three root letters remain, then look the verb up." }
+  - { id: ar-g09.u4.l16.r2, q: "Why is a verb that starts ist- not always form X?", a: "The s can be the first root letter with an added t after it, as in form VIII." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write {w:inkasara}, {w:ijtamaa} and {w:istaqbala} on three slips. On the back of each write the form and the root. Shuffle and test yourself. Check the answers against this lesson.
+
+explore:
+  - title: Present forms
+    text: "Look at {w:intazara-pres}. Set aside the front that shows the person. Which form is it?"
+    answer: "Form VIII: after ya- there is the root n, then the added t, then ẓ and r."

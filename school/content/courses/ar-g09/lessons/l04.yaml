@@ -1,0 +1,155 @@
+id: ar-g09.u1.l4
+unit: ar-g09.u1
+number: 4
+slug: find-the-root
+title: "Find the root"
+question: "How do you find the root of a new verb?"
+outcome:
+  id: ar-g09.u1.o4
+  can: find a likely root of a new verb by taking away the letters its pattern adds
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pattern, term: pattern, plain: "the shape of letters and vowels that a form puts around a root" }
+  - { id: method, term: working method, plain: "a way of working that helps, but that you still check" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: An unknown card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented museum desk, Salma finds a card with a verb she has never seen. No meaning is written on it. She wants to look it up, but her word list is arranged by root. So her first job is to work out which three letters the word is built on, and which letters were added.
+      - type: words
+        title: Cards to try
+        entries: [fattasha, fattasha-pres, darrasa, rattaba, nazzafa]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should Salma do first with {w:darrasa}?"
+        options:
+          - { id: added, text: "Spot the letters that the shape has added.", correct: true, feedback: "Yes. Once they are set aside, the root can be read." }
+          - { id: guess, text: "Guess the meaning from its first sound.", feedback: "One sound tells nothing sure about meaning." }
+          - { id: end, text: "Take the last three letters as the root.", feedback: "Endings and added letters can sit anywhere. Look at the shape." }
+        unsure: "Is any letter written twice here?"
+        hint: "Look at the shape before you look for meaning."
+
+  - id: read
+    title: Take away what was added
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Each form puts a **pattern** around the root. To find the root, take away the added letters and see which three remain. Added letters can be a doubling, a long ā, an opening alif or hamza, ta-, n, t or sta.
+
+          This is a **working method** worked out from the patterns. It is not a promise. Roots with weak or doubled letters can trick you, so check your answer in a dictionary.
+      - type: gloss
+        term: pattern
+      - type: gloss
+        term: method
+      - type: text
+        text: |
+          Two cautions help. A letter such as n or t is not always added: it can be part of the root. And some Arabic letters take two Latin letters, such as sh, so count the Arabic sounds, not the Latin ones.
+      - type: example
+        title: A worked example
+        setup: "Find the root of {w:fattasha}."
+        moves:
+          - { label: Find the doubling, text: "The t is written twice, so one t is the added copy." }
+          - { label: Keep what remains, text: "f, t and sh. The sh is one Arabic letter." }
+          - { label: Say the root, text: "f-t-sh. The verb is form II, he searched." }
+      - type: words
+        title: Sentences
+        entries: [u1-s-fattasha, u1-s-rattaba]
+      - type: more
+        title: Where this comes from
+        text: "The patterns come from Thatcher's Arabic grammar of 1911. The steps for finding a root were worked out from those patterns, not quoted from the book."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put the steps in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps-order
+        evidence: guided
+        prompt: "Put the steps for finding the root of a new verb in order."
+        items:
+          - { id: look, text: "Look at the whole word and its vowels." }
+          - { id: spot, text: "Spot the letters that the pattern adds." }
+          - { id: keep, text: "Keep the three letters that remain." }
+          - { id: check, text: "Check the root in a dictionary." }
+        orders: [[look, spot, keep, check]]
+        why: "You see the word first, then set aside additions, then keep the root, then check it."
+        hint: "Checking comes after you have something to check."
+      - type: choice
+        id: ratt
+        evidence: guided
+        prompt: "{w:rattaba} has a t. Which root fits?"
+        options:
+          - { id: rtb, text: "r-t-b, with one t of the pair added.", correct: true, feedback: "Yes. One t belongs to the root and the doubling adds the other." }
+          - { id: rb, text: "r-b, with both of the t letters added.", feedback: "Only the copy is added, so one t stays." }
+          - { id: rtt, text: "r-t-t, with the b as an added letter.", feedback: "b is not among the added letters here." }
+        unsure: "Which letter is doubled?"
+        hint: "A doubling adds one copy, not two."
+
+  - id: repair
+    title: Not every n is added
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Samir sees the n in {w:nazzafa} and removes it, because n is on the list of added letters. He is left with two letters. The list shows letters that a pattern may add, not letters that are always added. In this verb the n is the first root letter and the doubled ẓ marks form II.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What is the root of {w:nazzafa}?"
+        options:
+          - { id: nzf, text: "n-ẓ-f, with the n kept in the root.", correct: true, feedback: "Yes. Only the doubling is added." }
+          - { id: zf, text: "ẓ-f, with the n taken away as added.", feedback: "That leaves two letters. A root here has three." }
+          - { id: nzz, text: "n-ẓ-ẓ, with the f taken as added.", feedback: "f is not an added letter in this pattern." }
+        unsure: "Count the letters you have left."
+        hint: "A root in this course has three letters."
+
+  - id: transfer
+    title: A shape you have not studied
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card shows {w:kaataba}. Which root do you look up?"
+        options:
+          - { id: ktb, text: "k-t-b, after removing the long ā.", correct: true, feedback: "Yes. The long ā is added after the first root letter." }
+          - { id: kab, text: "k-ā-b, keeping the long ā as a letter.", feedback: "The long ā is on the list of added letters." }
+          - { id: atb, text: "t-b, after removing k and the long ā.", feedback: "k is a root letter here, and three letters should remain." }
+        reason:
+          prompt: How do you know which letters to keep?
+          options:
+            - { id: method, text: "Remove pattern letters, keep three, then check.", correct: true, feedback: "Yes. It is a working method, so you still check." }
+            - { id: first, text: "Keep the first three sounds that you read aloud.", feedback: "Added letters may come among the first sounds." }
+            - { id: every, text: "Remove every letter that appears on the list.", feedback: "A listed letter can also be a root letter." }
+        unsure: "Which letter is long in this word?"
+        hint: "Recall what kinds of letters a pattern may add."
+        retry:
+          prompt: "A card shows {w:taallama}. Which root do you look up?"
+          options:
+            - { id: alm, text: "ʿ-l-m, after removing ta- and the doubling.", correct: true, feedback: "Yes. The ta- and one l are added." }
+            - { id: tal, text: "t-ʿ-l, after removing the m and one l.", feedback: "The ta- is the added part, and m belongs to the root." }
+            - { id: talm, text: "t-l-m, after removing the ʿ and one l.", feedback: "ʿ is a root letter. The ta- is what was added." }
+
+recall:
+  - { id: ar-g09.u1.l4.r1, q: "What is the working method for finding a root?", a: "Take away the letters the pattern adds, keep the three that remain, and check in a dictionary." }
+  - { id: ar-g09.u1.l4.r2, q: "Why is it wrong to remove every n or t?", a: "They can also be root letters, as the n is in {w:nazzafa}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:darrasa}, {w:rattaba}, {w:fattasha} and {w:nazzafa} in Latin letters. Cross out the added copy of the doubled letter, and write the root of each as three letters with hyphens.
+
+explore:
+  - title: Check two sentences
+    text: "Find the verbs in {w:u1-s-fattasha} and {w:u1-s-rattaba} and give the root of each."
+    answer: "fattasha has the root f-t-sh and rattaba has the root r-t-b. Both are form II."

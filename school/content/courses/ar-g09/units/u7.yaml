@@ -1,0 +1,241 @@
+id: ar-g09.u7
+number: 7
+slug: unit-7
+title: Letters
+question: How does a letter open, explain and close?
+intro: |
+  You write to a friend and to an office. In this unit you open a letter, tell news, ask and answer a question, and close in a way that fits the reader.
+lessons: [ar-g09.u7.l25, ar-g09.u7.l26, ar-g09.u7.l27, ar-g09.u7.l28]
+likely_error: "Mixing the forms for a man, a woman and a group."
+repair: "Decide who will read before you write. Then check the word for 'dear', the ending on the question and the sign-off, all against that one reader."
+summary_points:
+  - "A letter opens by naming the reader, then greets and may ask how they are."
+  - "The endings -ka, -ki and -kum speak to a boy or man, a girl or woman, and a group."
+  - "News in the body often uses verbs ending in -tu, meaning I. A yes-or-no question starts with hal."
+  - "A formal letter uses titles and respectful plurals, and closes with 'Yours sincerely' and a name."
+key_visual: ar-g09-u7-letter-parts
+handout:
+  title: Plan a letter
+  task: |
+    Plan a letter from an invented writer to an invented friend. Mark four parts: opening, news, question, closing. Copy one model line into each part, and write its English. Check that every form that speaks to the reader matches that reader. Compare your writing with the models.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u7.inv
+  title: A letter from parts
+  minutes: 30
+  brief: "Build a friendly letter from the course's model lines, then test it for mixed forms. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: openings
+      title: Choose the reader
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            You are writing for an invented pupil, Salma, to her invented friend Huda. Every line must speak to one girl.
+        - type: sort
+          id: huda-lines
+          evidence: guided
+          prompt: "Which lines can go into Salma's letter to Huda?"
+          categories:
+            - { id: yes, label: "Fits Huda" }
+            - { id: no, label: "Fits someone else" }
+          items:
+            - { id: a, text: "{w:u7-aziza-f}", category: yes, feedback: "It names Huda with the word for a girl." }
+            - { id: b, text: "{w:u7-kayfa-m}", category: no, feedback: "The ending -ka speaks to a boy or man." }
+            - { id: c, text: "{w:u7-kayfa-f}", category: yes, feedback: "The ending -ki speaks to a girl." }
+            - { id: d, text: "{w:u7-aziz-m}", category: no, feedback: "It names Samir, a boy." }
+            - { id: e, text: "{w:salam}", category: yes, feedback: "This greeting can open a letter to Huda." }
+            - { id: f, text: "{w:u7-kayfa-p}", category: no, feedback: "The ending -kum speaks to a group." }
+          hint: "Check the ending first, then the name."
+    - id: middle
+      title: Choose the news
+      minutes: 7
+      blocks:
+        - type: words
+          title: Lines you can use
+          entries: [u7-l2-1, u7-l2-2, u7-l1-2]
+        - type: choice
+          id: pick-news
+          evidence: guided
+          prompt: "Salma's news is a family trip. Which line should open her news?"
+          options:
+            - { id: trip, text: "{w:u7-l2-1}", correct: true, feedback: "Yes. It says she travelled with her family." }
+            - { id: place, text: "{w:u7-l2-2}", feedback: "This describes a garden 'there'. A reader needs the trip first." }
+            - { id: maps, text: "{w:u7-l1-2}", feedback: "This is news about learning to draw maps, not a family trip." }
+          unsure: "Which line says that someone went somewhere?"
+          hint: "Look for the verb that means travel."
+    - id: order
+      title: Put the letter together
+      minutes: 7
+      blocks:
+        - type: figure
+          asset: ar-g09-u7-letter-parts
+        - type: words
+          title: A question and a closing
+          entries: [u7-l2-3, u7-maa-tahiyyati, u7-sadiqatuki]
+        - type: order
+          id: whole-letter
+          evidence: independent
+          prompt: "Put Salma's letter in the usual order of the four parts."
+          items:
+            - { id: open, text: "{w:u7-aziza-f}" }
+            - { id: news, text: "{w:u7-l2-1}" }
+            - { id: ask, text: "{w:u7-l2-3}" }
+            - { id: sign, text: "{w:u7-sadiqatuki}" }
+          orders:
+            - [open, news, ask, sign]
+          why: "The reader is named first, the news and question fill the middle, and the sign-off ends the letter."
+          hint: "Start with the line that names Huda."
+    - id: write
+      title: Write and check
+      minutes: 8
+      blocks:
+        - type: teachback
+          id: explain-letter
+          prompt: "Copy your letter on paper. Then write in English how you know every line speaks to Huda."
+          model: |
+            The first line uses the word for a girl with Huda's name. The question about the museum uses a verb that speaks to a girl. The sign-off ends in -ki, which speaks to the reader as a girl.
+          criteria:
+            - "It points to the opening word and the name."
+            - "It points to at least one ending."
+            - "It says who writes and who reads."
+  product: "A letter of six or seven model lines to Huda, with its plain English under each line and a note on the forms."
+  self_check:
+    - "Every form that speaks to the reader is for one girl."
+    - "My lines run opening, news, question, closing."
+    - "I added no news that my lines do not say."
+    - "I compared each copied line with the model."
+  paper: "Write the model lines on slips of paper. Sort out the ones for Huda, lay them in order, then copy the letter. Nothing here can check your writing, so compare it with the tables."
+checks:
+  a:
+    id: ar-g09.u7.ca
+    title: Check A
+    items:
+      - id: ar-g09.u7.ca.1
+        goal: ar-g09.u7.o28
+        kind: recall
+        rationale: "Recall of a friendly closing from lesson 28."
+        type: choice
+        prompt: "Which line means 'until we meet'?"
+        options:
+          - { id: liqa, text: "{w:u7-ila-liqa}", correct: true, feedback: "Yes. It is a friendly goodbye." }
+          - { id: greet, text: "{w:u7-maa-tahiyyati}", feedback: "This means with best greetings." }
+          - { id: thanks, text: "{w:shukran}", feedback: "This means thank you." }
+        unsure: "Think about which line points to a later meeting."
+        hint: "Which closing is about seeing each other again?"
+      - id: ar-g09.u7.ca.2
+        goal: ar-g09.u7.o26
+        kind: meaning
+        rationale: "Meaning of a news line from lesson 26."
+        type: choice
+        prompt: "What does {w:u7-l1-2} tell the reader?"
+        options:
+          - { id: ok, text: "This week the writer learned to draw maps.", correct: true, feedback: "Yes. The verb ends in -tu, so it is the writer's news." }
+          - { id: reader, text: "This week the reader learned to draw maps.", feedback: "The ending -tu shows the writer, not the reader." }
+          - { id: found, text: "This week the writer found an old book of maps.", feedback: "The line says learned to draw, not found a book." }
+        unsure: "Find who did the action, then what was done."
+        hint: "Look at the ending of the verb."
+      - id: ar-g09.u7.ca.3
+        goal: ar-g09.u7.o25
+        kind: source
+        show: "q:24:27"
+        rationale: "Reads the English of a verse about greeting before entering, after lesson 25."
+        type: choice
+        prompt: "Read the English of this verse. Which statement keeps to what it says about greeting?"
+        options:
+          - { id: enter, text: "Before entering another's house, invoke peace on its people.", correct: true, feedback: "Yes. The English speaks of announcing and invoking peace before entering." }
+          - { id: leave, text: "When leaving another's house, invoke peace on its people.", feedback: "The English speaks of entering, not leaving." }
+          - { id: letter, text: "Before writing to another house, invoke peace on its people.", feedback: "Nothing in the English is about writing a letter." }
+        unsure: "Find the words that say when the peace is given."
+        hint: "Compare each statement with the words about houses."
+      - id: ar-g09.u7.ca.4
+        goal: ar-g09.u7.o27
+        kind: apply
+        rationale: "Matching an answer to a question, from lesson 27."
+        type: choice
+        prompt: "A friend wrote {w:u7-l1-3} You agree. Which reply answers it?"
+        options:
+          - { id: yes, text: "{w:u7-l1-ans}", correct: true, feedback: "Yes. It says yes and that the picture will be sent." }
+          - { id: ask, text: "{w:u7-l3-3}", feedback: "This is another question, about borrowing something." }
+          - { id: news, text: "{w:u7-l1-2}", feedback: "This gives other news and leaves the question unanswered." }
+        unsure: "Which line begins with a word for yes?"
+        hint: "An answer should deal with the picture."
+      - id: ar-g09.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error of mixing forms, for a group."
+        type: choice
+        prompt: "A writer sends one letter to the whole of an invented club. Which pair of opening lines fits?"
+        options:
+          - { id: group, text: "{w:u7-aziza-many} then {w:u7-kayfa-p}", correct: true, feedback: "Yes. Both lines speak to a group." }
+          - { id: mix, text: "{w:u7-aziza-many} then {w:u7-kayfa-m}", feedback: "The question ends for one man, not a group." }
+          - { id: one, text: "{w:u7-aziza-f} then {w:u7-kayfa-f}", feedback: "Both lines speak to one girl." }
+        unsure: "Count the readers, then check each line."
+        hint: "Both lines must fit more than one reader."
+  b:
+    id: ar-g09.u7.cb
+    title: Check B
+    items:
+      - id: ar-g09.u7.cb.1
+        goal: ar-g09.u7.o27
+        kind: recall
+        rationale: "Recall of the question opener from lesson 27."
+        type: choice
+        prompt: "Which word starts a yes-or-no question?"
+        options:
+          - { id: hal, text: "{w:u7-hal}", correct: true, feedback: "Yes. hal starts a yes-or-no question." }
+          - { id: naam, text: "{w:naam}", feedback: "This means yes. It begins an answer." }
+          - { id: thanks, text: "{w:shukran}", feedback: "This means thank you." }
+        unsure: "Think of the first word of Karim's question."
+        hint: "Which word comes before the question, not the answer?"
+      - id: ar-g09.u7.cb.2
+        goal: ar-g09.u7.o28
+        kind: meaning
+        rationale: "Meaning of a sign-off from lesson 28."
+        type: choice
+        prompt: "What does {w:u7-sadiqatuki} show about the writer and the reader?"
+        options:
+          - { id: gg, text: "A girl is writing to a girl friend.", correct: true, feedback: "Yes. The friend word is for a girl, and -ki speaks to a girl." }
+          - { id: bg, text: "A boy is writing to a girl friend.", feedback: "The friend word here is the one for a girl writer." }
+          - { id: gb, text: "A girl is writing to a boy friend.", feedback: "The ending -ki speaks to a girl reader." }
+        unsure: "Look at the word for friend, then at its ending."
+        hint: "Two clues: one for the writer, one for the reader."
+      - id: ar-g09.u7.cb.3
+        goal: ar-g09.u7.o25
+        kind: source
+        show: "q:24:27"
+        rationale: "Reads whom the English addresses, after lesson 25."
+        type: choice
+        prompt: "Read the English of this verse. To whom is the greeting of peace to be offered?"
+        options:
+          - { id: folk, text: "To the people of the house being entered.", correct: true, feedback: "Yes. The English says peace upon the folk thereof." }
+          - { id: own, text: "To the people of the visitor's own home.", feedback: "The English speaks of houses other than your own." }
+          - { id: road, text: "To the people met on the road to a house.", feedback: "The English does not mention people on a road." }
+        unsure: "Find the words that come after 'peace upon'."
+        hint: "Which house is the verse about?"
+      - id: ar-g09.u7.cb.4
+        goal: ar-g09.u7.o26
+        kind: apply
+        rationale: "Choosing a news line for a formal letter, from lesson 26."
+        type: choice
+        prompt: "An invented boy writes to a library director for the first time. Which line says who he is?"
+        options:
+          - { id: who, text: "{w:u7-l3-1}", correct: true, feedback: "Yes. It says he is a student in the ninth grade." }
+          - { id: found, text: "{w:u7-l3-2}", feedback: "This says what he found, not who he is." }
+          - { id: trip, text: "{w:u7-l2-1}", feedback: "This is family trip news for a friend." }
+        unsure: "Which line begins with 'I am'?"
+        hint: "Look for the line about the writer himself."
+      - id: ar-g09.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error of mixing forms, in a new letter."
+        type: choice
+        prompt: "A letter to Samir starts {w:u7-aziz-m} Which question keeps to the same reader?"
+        options:
+          - { id: man, text: "{w:u7-kayfa-m}", correct: true, feedback: "Yes. The ending -ka speaks to one boy or man." }
+          - { id: woman, text: "{w:u7-kayfa-f}", feedback: "The ending -ki speaks to a girl or woman." }
+          - { id: group, text: "{w:u7-kayfa-p}", feedback: "The ending -kum speaks to a group." }
+        unsure: "How many readers, and which form of address did the opening use?"
+        hint: "Match the ending to Samir."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

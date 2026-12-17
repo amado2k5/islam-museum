@@ -1,0 +1,155 @@
+id: ar-g09.u1.l2
+unit: ar-g09.u1
+number: 2
+slug: the-doubled-middle-letter
+title: "The doubled middle letter"
+question: "What does doubling the middle letter do (form II)?"
+outcome:
+  id: ar-g09.u1.o2
+  can: recognise form II by its doubled middle root letter and say what it often does to the meaning
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: form-ii, term: form II, plain: "a verb shape that doubles the middle letter of the root" }
+  - { id: double, term: doubled letter, plain: "one letter sounded twice as long, written here as two letters" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A cup and a glass
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two made-up pupils, Samir and Salma, read two sentences in an invented storybook. In one, a boy breaks a cup. In the other, a boy smashes glass into pieces. Both verbs seem to use the same three letters, k, s and r, yet one has an extra s. Salma wonders what the extra letter is doing.
+      - type: words
+        title: The two verbs
+        entries: [kasara, kassara]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess the doubled s adds?"
+        options:
+          - { id: strong, text: "A stronger sense of the breaking.", correct: true, feedback: "Yes. In this pair the second verb means smashing into pieces." }
+          - { id: past, text: "A sign that it happened in the past.", feedback: "Both verbs are past already, so the doubling is not for time." }
+          - { id: female, text: "A sign that a girl did the breaking.", feedback: "Both sentences speak of a boy." }
+        unsure: "Compare the two meanings on the word cards. What grew?"
+        hint: "Read both meanings, then look at what differs."
+
+  - id: read
+    title: Form II
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          **Form II** takes the three root letters and doubles the middle one. In Latin letters you see it twice: kas-sa-ra. Its pattern is written faʿʿala, using f, ʿ and l to stand for the three root letters.
+      - type: gloss
+        term: form-ii
+      - type: gloss
+        term: double
+      - type: figure
+        asset: ar-g09-u1-root-split
+      - type: text
+        text: |
+          The new shape usually changes the meaning. Two common ways come first. It may **strengthen** the action, as with break and smash. Or it may make someone **do or become** something: {w:alima} is he came to know, and {w:allama} is he taught, which means he made someone come to know.
+      - type: words
+        title: Present forms
+        entries: [kasara-pres, kassara-pres, allama-pres]
+      - type: text
+        text: |
+          In the present, form II takes u in the front part, as in yu-, and i on the second root letter. Form I takes a in the front, as in ya-. So you can often tell the two apart even before you reach the doubling.
+      - type: example
+        title: A worked example
+        setup: "You see {w:allama-pres} and want to name its form."
+        moves:
+          - { label: Check the front, text: "It starts with yu-, not ya-." }
+          - { label: Check the middle, text: "The l is written twice, so it is doubled." }
+          - { label: Name it, text: "It is form II, meaning he teaches." }
+      - type: words
+        title: Sentences
+        entries: [u1-s-kasara, u1-s-kassara, u1-s-allama]
+      - type: more
+        title: Where this comes from
+        text: "The pattern of form II, its usual meanings and its present vowels follow Thatcher's Arabic grammar of 1911, restated."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Form I or form II?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-forms
+        evidence: guided
+        prompt: "Sort each verb by its form."
+        categories:
+          - { id: one, label: Form I }
+          - { id: two, label: Form II }
+        items:
+          - { id: a, text: "{w:kassara}", category: two, feedback: "The middle s is doubled." }
+          - { id: b, text: "{w:alima}", category: one, feedback: "No letter is doubled." }
+          - { id: c, text: "{w:kasara-pres}", category: one, feedback: "ya- in front and a single s." }
+          - { id: d, text: "{w:allama}", category: two, feedback: "The middle l is doubled." }
+          - { id: e, text: "{w:kassara-pres}", category: two, feedback: "yu- in front and a doubled s." }
+          - { id: f, text: "{w:kasara}", category: one, feedback: "Three single root letters." }
+        after: "A doubled middle letter is the mark to look for. The front vowel of the present helps too."
+        hint: "Look at the middle of each word."
+
+  - id: repair
+    title: Not just louder
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Salma now says, "Form II always means doing it harder." That is only one of its usual uses. With alima and allama, nothing is done harder: the meaning moves from knowing to making someone know. Say "usually" or "often" about a pattern, and check the word itself.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What does {w:allama} show about form II?"
+        options:
+          - { id: cause, text: "It can make someone do or become something.", correct: true, feedback: "Yes. Teaching makes another person come to know." }
+          - { id: louder, text: "It always means the same action done harder.", feedback: "Teaching is not knowing done harder." }
+          - { id: same, text: "It keeps the form I meaning with no change.", feedback: "Knowing and teaching differ clearly." }
+        unsure: "Who comes to know when someone teaches?"
+        hint: "Compare what the subject does in each verb."
+
+  - id: transfer
+    title: A new shape
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A note has {w:fattasha}. You have not met it. What can you say from its shape alone?"
+        options:
+          - { id: shape, text: "It is likely form II, with a doubled t.", correct: true, feedback: "Yes. The shape points to form II. The exact meaning needs a dictionary." }
+          - { id: mean, text: "It surely means the action done harder.", feedback: "Shape gives a clue, not a sure meaning." }
+          - { id: first, text: "It is form I, since it starts with f.", feedback: "The first letter does not tell the form. Look at the middle." }
+        reason:
+          prompt: Why is that the careful answer?
+          options:
+            - { id: clue, text: "The doubling marks form II, but meaning varies.", correct: true, feedback: "Yes. You read the shape and then check the meaning." }
+            - { id: rule, text: "Every form II verb has a single fixed meaning.", feedback: "Its usual meanings differ from verb to verb." }
+            - { id: front, text: "The first letter always shows which form it is.", feedback: "The f here is a root letter." }
+        unsure: "Which letter is written twice?"
+        hint: "Decide what the shape shows and what it leaves open."
+        retry:
+          prompt: "Another note has {w:darrasa}. What can you say from its shape alone?"
+          options:
+            - { id: shape, text: "It is likely form II, with a doubled r.", correct: true, feedback: "Yes. The doubled middle letter points to form II." }
+            - { id: mean, text: "It surely means the action done harder.", feedback: "The shape cannot promise one meaning." }
+            - { id: first, text: "It is form I, since it starts with d.", feedback: "The first letter does not mark the form." }
+
+recall:
+  - { id: ar-g09.u1.l2.r1, q: "What is the mark of form II?", a: "The middle root letter is doubled, as in {w:kassara}." }
+  - { id: ar-g09.u1.l2.r2, q: "Name two usual effects of form II.", a: "It often strengthens the action, or makes someone do or become something." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed I and II. Put {w:kasara}, {w:kassara}, {w:alima} and {w:allama} in them. Underline the doubled letter in each form II word and write its meaning beside it.
+
+explore:
+  - title: Read three sentences
+    text: "In {w:u1-s-allama} find the verb and name the two things it acts on."
+    answer: "The verb is ʿallama, form II. The two objects are the boy and reading: the teacher taught the boy reading."

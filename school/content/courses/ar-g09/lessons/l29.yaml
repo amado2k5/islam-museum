@@ -1,0 +1,140 @@
+id: ar-g09.u8.l29
+unit: ar-g09.u8
+number: 29
+slug: keeping-the-main-events
+title: "Keeping the main events"
+question: "Which sentences carry the main events?"
+outcome:
+  id: ar-g09.u8.o29
+  can: pick the sentences of a short account that carry the main events and set aside small details
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: summary, term: summary, plain: "a short version of an account that keeps the main points" }
+  - { id: event, term: event, plain: "something that happens in the account" }
+  - { id: detail, term: detail, plain: "a small extra that the reader can do without" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A long notice
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up school held a library day. A pupil wrote eight Arabic sentences about it. The noticeboard has room for only five. Someone has to choose what stays and what goes, without changing what happened.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which of these could most easily be left out of a short notice about the day?"
+        options:
+          - { id: weather, text: "That the weather was lovely.", correct: true, feedback: "Yes. Nothing else in the account depends on it." }
+          - { id: map, text: "That Huda found a map.", feedback: "The map comes back later in the account, so the reader needs it." }
+          - { id: meet, text: "That the students met.", feedback: "This is how the day begins. Without it a reader does not know who was there." }
+        unsure: "Cover one sentence at a time. Which one can go without leaving a gap?"
+        hint: "Ask which piece nothing else leans on."
+
+  - id: read
+    title: Read the account
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Here the account is called the whole story, and the {w:u8-mulakhkhas} is the short one. Each thing that happens is a {w:u8-hadath}. Read all eight sentences first. Do not cut anything on the first reading.
+      - type: words
+        title: The library day
+        entries: [u8-a-1, u8-a-2, u8-a-3, u8-a-4, u8-a-5, u8-a-6, u8-a-7, u8-a-8]
+      - type: gloss
+        term: summary
+      - type: gloss
+        term: event
+      - type: gloss
+        term: detail
+      - type: text
+        text: |
+          A working method is to ask two things about each sentence. Does something **happen** here, or does it only describe? If it is cut, will the reader still follow what happens next?
+
+          The sentence about the weather only describes. The sentence about finding the map is an event, and the later sentence about the wall depends on it. This method is a guide, not a law: two careful readers may differ about a small step, such as whether to keep that Huda told the teacher.
+      - type: figure
+        asset: ar-g09-u8-shrink
+      - type: example
+        title: A worked example
+        setup: "Test one sentence: {w:u8-a-2}"
+        moves:
+          - { label: Ask what happens, text: "Nothing happens. The sentence describes the weather." }
+          - { label: Cut it and reread, text: "The books, the tables and the map still make sense." }
+          - { label: Decide, text: "It is a detail, so the short version can drop it." }
+      - type: more
+        title: Where the grammar comes from
+        text: "The connecting words in these sentences follow Thatcher's grammar of 1911, restated by this course. The method for choosing sentences is the course's own advice, not a rule of Arabic."
+        source: "w:thatcher-arabic-grammar"
+
+      - type: text
+        text: |
+          Keep the events in the order of the account. A summary is not a list of favourite moments. If the map is found after the tables are cleaned, it stays after them in the short version too.
+
+          Some details are pleasant to read, such as the good weather or the juice at the end. Pleasant does not mean needed. Ask what a person who was not there must know.
+  - id: try
+    title: Sort the sentences
+    minutes: 5
+    blocks:
+      - type: sort
+        id: keep-drop
+        evidence: guided
+        prompt: "Which sentences carry a main event, and which only add a detail?"
+        categories:
+          - { id: main, label: Carries a main event }
+          - { id: extra, label: Only adds a detail }
+        items:
+          - { id: a, text: "{w:u8-a-1}", category: main, feedback: "The day starts here: the students gather." }
+          - { id: b, text: "{w:u8-a-2}", category: extra, feedback: "It describes the weather and nothing follows from it." }
+          - { id: c, text: "{w:u8-a-5}", category: main, feedback: "Finding the map leads to what comes next." }
+          - { id: d, text: "{w:u8-a-7}", category: main, feedback: "It tells what became of the map." }
+        hint: "For each one, imagine it is gone and read the rest."
+
+  - id: repair
+    title: Cutting too much
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A shorter text is not always a better one. If you drop the finding of the map but keep {w:u8-a-7}, the reader meets a map that came from nowhere. Keep the event that a later sentence needs. Do not fill a gap by adding something new: go back to the account and take the event from there.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: words
+        title: News of an open day
+        entries: [u8-b-1, u8-b-3, u8-b-5]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A notice about this open day has room for two of these three sentences. Which one should go?"
+        options:
+          - { id: home, text: "{w:u8-b-5}", correct: true, feedback: "Yes. Going home in the evening adds little about the open day itself." }
+          - { id: held, text: "{w:u8-b-1}", feedback: "This says what the event was. Without it the reader does not know the subject." }
+          - { id: saw, text: "{w:u8-b-3}", feedback: "This says what visitors did at the event, which is the heart of the news." }
+        unsure: "Which sentence could a reader guess, or do without?"
+        hint: "Ask which one says least about the subject of the news."
+        retry:
+          prompt: "Another one, in English. An invented report: The club planted six trees. The sky was grey. The trees were watered. Which sentence should go first?"
+          options:
+            - { id: sky, text: "The sky was grey.", correct: true, feedback: "Yes. It describes, and nothing depends on it." }
+            - { id: plant, text: "The club planted six trees.", feedback: "This is the main event of the report." }
+            - { id: water, text: "The trees were watered.", feedback: "This is something that was done to the trees. The sky sentence gives less." }
+
+recall:
+  - { id: ar-g09.u8.l29.r1, q: "What two things can you ask to find a main event?", a: "Does something happen here, and will the reader still follow the rest if it is cut?" }
+  - { id: ar-g09.u8.l29.r2, q: "What is the Arabic word in this course for an event?", a: "{w:u8-hadath}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Number eight lines from 1 to 8 and write a few English words for each sentence of the library day. Tick the main events and cross out the details. Cover the crossed lines and read what is left. Does it still make sense?
+
+explore:
+  - title: One more cut
+    text: "Suppose the notice has room for only four sentences about the library day. Which events would you keep? Write their numbers and one reason."
+    answer: "One fair choice is sentences 1, 3, 5 and 7: the meeting, the books, the map and the wall. Others can be defended if the order stays and nothing is added."

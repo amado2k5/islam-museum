@@ -1,0 +1,67 @@
+id: ar-g09.exhibition
+title: A short account in fewer sentences
+minutes: 60
+intro: |
+  This is the last piece of the course. You read an invented account of a school library day and write your own summary of it in four to six Arabic sentences from this course, with a plain English summary.
+
+  Nobody collects your work and there is nothing to upload. The course cannot check your Arabic, so you check it yourself against the account and two models.
+steps:
+  - title: Read the account. About 10 minutes.
+    text: "{w:u8-a-1} Students met in the library on Thursday morning. {w:u8-a-2} The weather was lovely. {w:u8-a-3} They put the old books in order. {w:u8-a-4} Then they cleaned the tables. {w:u8-a-5} Hudā found an old map among the books. {w:u8-a-6} So she told the teacher. {w:u8-a-7} The teacher put the map on the wall. {w:u8-a-8} In the end they drank juice and left."
+  - title: Choose the main events.
+    text: "Number the events in order. Mark each one as needed or as a detail you can drop. About 10 minutes."
+  - title: Write your summary.
+    text: "Write four to six Arabic sentences from the course's words. Join them where a small word helps. Try this before looking back at unit 8. About 20 minutes."
+  - title: Say it in English.
+    text: "Write a plain English summary of your Arabic, adding nothing. About 5 minutes."
+  - title: Check and revise.
+    text: "Compare each sentence with the account: is it there, and in the same order? Then read the models and the checklist and improve one line. About 15 minutes."
+cards:
+  sources:
+    - { id: src-order, label: "Order of events", ref: "w:thatcher-arabic-grammar", prompt: "Where will {w:wa} or {w:thumma} join two events?" }
+    - { id: src-result, label: "What follows", ref: "w:thatcher-arabic-grammar", prompt: "Where could {w:fa} show that one event led on to the next?" }
+    - { id: src-time, label: "When it happened", ref: "w:thatcher-arabic-grammar", prompt: "Which time words from the account does your reader need?" }
+    - { id: src-forms, label: "Verb families", ref: "w:thatcher-arabic-grammar", prompt: "Which verb in your summary has added letters, and which form is it?" }
+  places:
+    - { id: place-library, label: "The library", prompt: "What did the students do there?", caution: "Say only what the account says." }
+    - { id: place-map, label: "The old map", prompt: "Who found it, and what happened to it next?", caution: "Keep these events in order." }
+    - { id: place-books, label: "The old books", prompt: "Does your summary need the books?", caution: "They are not new books." }
+    - { id: place-tables, label: "The tables", prompt: "Can one sentence hold the tables and the books?", caution: "Do not drop an action by accident." }
+  cases:
+    - { id: case-weather, label: "A small detail", prompt: "Should the weather stay in your summary? Say why." }
+    - { id: case-order, label: "A changed order", prompt: "A draft says Hudā found the map before the students gathered. What do you change?" }
+    - { id: case-added, label: "An added event", prompt: "A draft says the teacher sold the map. How do you check this?" }
+    - { id: case-long, label: "Still too long", prompt: "You have seven sentences. Which two will you join or drop?" }
+example:
+  theme: "What must a reader know to follow the library day?"
+  source: "A joining word for order, so that two tasks can share one sentence."
+  place: "The library, where the students put the books in order and cleaned."
+  case: "The weather is a detail, so it can be dropped."
+  link: "Each sentence in the summary points back to a sentence of the account."
+models:
+  - level: clear
+    label: "{w:u8-a-1} / {w:u8-a-3} / {w:u8-a-4} / {w:u8-a-5} / {w:u8-a-7}"
+    comment: "Clear. Five sentences copied from the account, in order and with nothing added. To make it strong, join the two tasks into one sentence and keep the link between finding the map and putting it up."
+  - level: strong
+    label: "{w:u8-a-1} / {w:u8-s-1} / {w:u8-s-2} / {w:u8-s-3}"
+    comment: "Strong. Four sentences: who gathered and when, the two tasks joined in one, the find, and what followed. The weather and the juice are dropped. English: The students met in the library on Thursday morning and tidied and cleaned it. Then Hudā found an old map, so the teacher put it on the wall."
+rubric:
+  - criterion: Main events
+    look: "A main event is missing."
+    clear: "The gathering, the work and the map are there."
+    strong: "Only main events are there, within four to six sentences."
+  - criterion: Order and truth
+    look: "Events are moved or added."
+    clear: "The order matches the account."
+    strong: "I can point to the source of every sentence."
+  - criterion: Joining words
+    look: "No joining word."
+    clear: "One joining word fits its place."
+    strong: "Joining words show both order and what followed."
+  - criterion: Honesty
+    look: "I present it as certainly correct."
+    clear: "I know my Arabic has not been checked."
+    strong: "I mark the sentence I am least sure of."
+paper: "Copy the account, number its events, cross out the details, then write your summary in Arabic or in Latin letters, with the English underneath."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

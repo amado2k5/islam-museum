@@ -1,0 +1,157 @@
+id: ar-g09.u4.l13
+unit: ar-g09.u4
+number: 13
+slug: the-cup-that-broke
+title: "The cup that broke"
+question: "What does the added n- show (form VII)?"
+outcome:
+  id: ar-g09.u4.o13
+  can: recognise a form VII verb and say what its added n usually does to the meaning
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: root, term: root, plain: "the three letters that a family of words shares" }
+  - { id: form, term: form, plain: "a numbered verb pattern, such as form I or form VII" }
+  - { id: passive, term: passive sense, plain: "a meaning where something happens to the subject" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two cups, two verbs
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mona and Tariq are two made-up pupils. A cup lies in pieces on a classroom floor. Mona wants to say that Tariq broke it. Tariq says nobody broke it on purpose, and he only wants to report that it broke. They have two Arabic verbs on their page. The two look alike, but they do not say the same thing.
+      - type: words
+        title: The two verbs
+        entries: [kasara, inkasara]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Compare the two Latin spellings. What do you think the longer verb does?"
+        options:
+          - { id: happen, text: "It reports what happened to the thing itself.", correct: true, feedback: "Yes. Its meaning is that something broke, with nobody named as the breaker." }
+          - { id: harder, text: "It says that someone broke the thing very hard.", feedback: "Making an action stronger is usually the job of doubling the middle letter. Look at what was added here." }
+          - { id: ask, text: "It says that someone asked for it to be broken.", feedback: "Nothing in this pair shows a request. Read the two English meanings again." }
+        unsure: "Read the meaning beside each verb. Who does the action in each?"
+        hint: "Check whether each meaning names a doer."
+
+  - id: read
+    title: The added n
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Many Arabic verbs grow from a **root** of three letters. The simple verb is form I. Longer verbs add letters to the root, and each pattern has a number, called its **form**.
+
+          Form VII adds **n** before the first root letter, with a short vowel in front to help you start. Its pattern is infaʿala. The letters f, ʿ and l stand for the three root letters.
+      - type: text
+        text: |
+          Form VII began as a meaning that turns back on the subject. It generally has a **passive sense**: something happens to the subject, and no doer is named. {w:kasara} is what a person does to a cup. {w:inkasara} is what happens to the cup.
+      - type: gloss
+        term: root
+      - type: gloss
+        term: form
+      - type: gloss
+        term: passive
+      - type: words
+        title: More form VII verbs
+        entries: [inkashafa, insarafa, inbasata, inkasara-pres]
+      - type: text
+        text: |
+          Not every form VII meaning sounds passive in English. {w:insarafa} is simply "he left". So treat the passive sense as usual, not certain.
+
+          In the present, form VII is yanfaʿilu. The starting vowel drops out, and the n stays. The grammar also says form VII is not made from roots that begin with hamza, w, y, r, l or n.
+      - type: example
+        title: A worked example
+        setup: "You meet a new sentence about a cup and want to know what the verb tells you."
+        moves:
+          - { label: Read it, text: "{w:u4-s-inkasara}" }
+          - { label: Find the added letters, text: "The verb begins with in-. That n is added." }
+          - { label: Take them away, text: "What is left is k, s and r, the root of breaking." }
+          - { label: Say the sense, text: "The cup is the subject. It broke, and no doer is named." }
+      - type: more
+        title: Where this comes from
+        text: "The pattern and its usual meaning follow Thatcher's grammar, a book from 1911, restated here. The course cannot check how you say these words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which form?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: doer
+        evidence: guided
+        prompt: "Sort each item. Is it a form VII verb or sentence, or a form I verb?"
+        categories:
+          - { id: seven, label: Form VII }
+          - { id: one, label: Form I }
+        items:
+          - { id: a, text: "{w:inkashafa}", category: seven, feedback: "The added in- comes before the root: it was uncovered." }
+          - { id: b, text: "{w:kataba}", category: one, feedback: "Only three root letters and their vowels: this is the simple verb." }
+          - { id: c, text: "{w:u4-s-insarafa}", category: seven, feedback: "The verb begins with the added in-, even though the English is simply left." }
+          - { id: d, text: "{w:kasara}", category: one, feedback: "Nothing is added. Someone does the breaking." }
+          - { id: e, text: "{w:inbasata}", category: seven, feedback: "The in- is added before the root: form VII." }
+          - { id: f, text: "{w:jalasa}", category: one, feedback: "Three root letters with nothing added: form I." }
+        hint: "Look for letters in front of the three root letters."
+
+  - id: repair
+    title: Who broke it?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Tariq reads {w:u4-s-inkasara} and says it means "He broke the cup." It does not. The cup is the subject, and the sentence names nobody who did it. To say that a person broke something, form I is the one that fits.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which English sentence keeps the meaning of {w:u4-s-inkasara}"
+        options:
+          - { id: broke, text: "The cup broke.", correct: true, feedback: "Yes. The cup is the subject and no breaker is added." }
+          - { id: he, text: "He broke the cup.", feedback: "This adds a person who is not in the Arabic sentence." }
+          - { id: they, text: "They broke a cup.", feedback: "This adds people who are not in the Arabic sentence." }
+        unsure: "Which words in the Arabic sentence name a person?"
+        hint: "Count the words in the Arabic and match each one."
+
+  - id: transfer
+    title: At the lost property desk
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up museum guard reports that a secret box lid became uncovered. Nobody is named. Which verb fits?"
+        options:
+          - { id: seven, text: "{w:inkashafa}", correct: true, feedback: "Yes. It reports what happened to the thing, with no doer." }
+          - { id: broke, text: "{w:inkasara}", feedback: "This has the right shape, but it means it broke. The lid was uncovered." }
+          - { id: doer, text: "{w:kasara}", feedback: "This means he broke. It names a breaker, and here nobody is named." }
+        reason:
+          prompt: "Why does it fit?"
+          options:
+            - { id: n, text: "Its added n gives a sense of something happening.", correct: true, feedback: "Yes. The form VII shape usually carries that sense." }
+            - { id: t, text: "Its added t shows that someone did it to it.", feedback: "That verb has no added t. Check the letters before the root." }
+            - { id: long, text: "Its length shows the action was very strong.", feedback: "Length alone says nothing about strength." }
+        unsure: "Which choice reports the right action and names no doer?"
+        hint: "Match the action first, then check the front."
+        retry:
+          prompt: "A made-up guide reports that the visitors went away. Which verb fits?"
+          options:
+            - { id: left, text: "{w:insarafa}", correct: true, feedback: "Yes. It is form VII and means went away." }
+            - { id: broke, text: "{w:inkasara}", feedback: "Same shape, but it means it broke." }
+            - { id: pleased, text: "{w:inbasata}", feedback: "Same shape, but it means he was pleased." }
+
+recall:
+  - { id: ar-g09.u4.l13.r1, q: "What letters does form VII add, and where?", a: "An n before the first root letter, with a short vowel in front of it. The pattern is infaʿala." }
+  - { id: ar-g09.u4.l13.r2, q: "What meaning does form VII generally have?", a: "A passive sense: something happens to the subject and no doer is named. It is usual, not certain." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:kasara} and {w:inkasara} one under the other. Circle the added letters in the longer verb. Write the English for each. Then write one sentence saying which of the two names a doer, and compare it with the meanings shown above.
+
+explore:
+  - title: The present
+    text: "Compare {w:inkasara} with {w:inkasara-pres}. Which added letter stays, and what comes in front of it?"
+    answer: "The n stays. In the present ya- comes in front, and the starting vowel of the past drops out."

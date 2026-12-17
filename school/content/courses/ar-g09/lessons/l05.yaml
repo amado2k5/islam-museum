@@ -1,0 +1,146 @@
+id: ar-g09.u2.l5
+unit: ar-g09.u2
+number: 5
+slug: writing-to-someone
+title: Writing to someone
+question: What does a long alif after the first letter add (form III)?
+outcome:
+  id: ar-g09.u2.o5
+  can: recognise a form III verb and say what the shape usually adds
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: form-three, term: form III, plain: "a verb shape with a long a after the first root letter" }
+  - { id: direct-object, term: direct object, plain: "the person or thing a verb acts on, named with no small word such as to in front" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A friend far away
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up town, Salim has a friend who has moved away. Salim wants to say that he wrote to this friend. He does not only mean that he wrote something on paper.
+      - type: words
+        title: A verb you may know
+        entries: [kataba]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before reading. Which could be the verb for: he wrote to someone?"
+        options:
+          - { id: long, text: "{w:kaataba}", correct: true, feedback: "Yes. It has the same three root letters and a long a after the first one." }
+          - { id: same, text: "{w:kataba}", feedback: "This is the simple verb, he wrote. Look for a shape that can point to another person." }
+          - { id: double, text: "{w:kassara}", feedback: "This has a different root, and its doubled middle letter is another shape." }
+        unsure: "Which words keep the letters k, t and b?"
+        hint: "Keep the three root letters and look for something added."
+
+  - id: read
+    title: The long a
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: form-three
+      - type: gloss
+        term: direct-object
+      - type: text
+        text: |
+          The simple verb, form I, has three root letters. **Form III** adds a long a, written with the letter alif, after the first root letter. Grammar books write the pattern **fāʿala**, using f, ʿ and l as stand-ins for any three root letters.
+
+          Form III usually does one of two things. It can turn the action towards a person, as in writing to someone. It can show an attempt involving someone, as in competing.
+      - type: words
+        title: Form I beside form III
+        entries: [kataba, kaataba, sabaqa, saabaqa]
+      - type: text
+        text: |
+          The person is usually the **direct object**. English says *wrote to his friend*, but Arabic needs no word for *to* here. The verb carries it. In the two sentences below, the friend and Samir come with no small word in front of them.
+      - type: words
+        title: Two sentences
+        entries: [u2-s-kaataba, u2-s-saabaqa]
+      - type: text
+        text: |
+          In the present, a form III verb takes **u** on its beginning and **i** on the second root letter. The pattern is **yufāʿilu**.
+      - type: words
+        title: Present forms
+        entries: [kaataba-pres, saaada-pres, saafara-pres]
+      - type: example
+        title: A worked example
+        setup: "You meet the verb kātaba and want to understand it."
+        moves:
+          - { label: Find the root, text: "Take away the long a. The letters k, t and b remain." }
+          - { label: Name the shape, text: "A long a after the first root letter is form III." }
+          - { label: Try the usual meaning, text: "Writing turned towards a person: he wrote to someone." }
+          - { label: Check, text: "A dictionary or a word list confirms the meaning." }
+      - type: more
+        title: Where this comes from
+        text: "The shape and its usual meanings follow Thatcher's Arabic grammar of 1911, restated here."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Simple or form III?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: shapes
+        evidence: guided
+        prompt: "Sort each verb by its shape. Listen for a long a after the first root letter."
+        categories:
+          - { id: one, label: "Simple verb (form I)" }
+          - { id: three, label: Form III }
+        items:
+          - { id: a, text: "{w:sabaqa}", category: one, feedback: "The vowel after the s is short." }
+          - { id: b, text: "{w:saaada}", category: three, feedback: "A long a follows the first root letter, s." }
+          - { id: c, text: "{w:jalasa}", category: one, feedback: "Three root letters with short vowels only." }
+          - { id: d, text: "{w:shaahada}", category: three, feedback: "A long a follows sh, which is one letter in Arabic." }
+          - { id: e, text: "{w:kataba}", category: one, feedback: "There is no long vowel after the k." }
+        after: "The mark over the a in the transliteration shows a long vowel."
+        hint: "Look at the vowel right after the first root letter."
+
+  - id: repair
+    title: Usual is not always
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A shape tells you what is likely, not what is certain. {w:saafara} has the form III shape, but it means *he travelled*. No friend or rival is named by the verb. So read the shape first, then check the meaning.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Karim and Samir are running to the library door. Each is trying to get there first, and neither has arrived yet.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb fits what Karim did with Samir?"
+        options:
+          - { id: race, text: "{w:saabaqa}", correct: true, feedback: "Yes. It shows an attempt against another person: he raced against him." }
+          - { id: ahead, text: "{w:sabaqa}", feedback: "This says he went ahead of someone. In the story, neither has got ahead for certain." }
+          - { id: help, text: "{w:saaada}", feedback: "This means he helped. The two are competing, not helping." }
+        reason:
+          prompt: "Why does the form III verb fit here?"
+          options:
+            - { id: try, text: "It can show an attempt made against someone.", correct: true, feedback: "Yes. That is one of its two usual uses." }
+            - { id: past, text: "It is the only shape for an action in the past.", feedback: "Form I verbs tell about the past too." }
+            - { id: place, text: "It can show the place where an action happens.", feedback: "The shape says nothing about the library." }
+        unsure: "Has anyone won, or are they still competing?"
+        hint: "Compare what each verb says has happened."
+        retry:
+          prompt: "Another one. These days Salim writes letters to his friend. Which verb says this?"
+          options:
+            - { id: three, text: "{w:kaataba-pres}", correct: true, feedback: "Yes. It is the present of form III: he writes to someone." }
+            - { id: one, text: "{w:write-he}", feedback: "This says he writes. It does not itself turn the action towards a person." }
+            - { id: past, text: "{w:kaataba}", feedback: "This has the right shape, but it tells about the past." }
+
+recall:
+  - { id: ar-g09.u2.l5.r1, q: "What is added to make a form III verb?", a: "A long a, written with alif, after the first root letter." }
+  - { id: ar-g09.u2.l5.r2, q: "Name the two usual uses of form III.", a: "Turning the action towards a person, and showing an attempt involving someone. These are usual meanings, not certain ones." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:kataba} and {w:kaataba} one under the other. Circle the added letter. Do the same with {w:sabaqa} and {w:saabaqa}. Write each meaning beside it in English. The course cannot check your writing, so compare it with the models.

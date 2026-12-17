@@ -1,0 +1,153 @@
+id: ar-g09.u6.l24
+unit: ar-g09.u6
+number: 24
+slug: what-happened-what-was-said
+title: "Happened, or said?"
+question: "How do I separate what happened from what someone said?"
+outcome:
+  id: ar-g09.u6.o24
+  can: separate what happened from what someone said, and keep an opinion marked as the speaker's
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: said, term: reported words, plain: "words or ideas that the news says a person spoke" }
+  - { id: opinion, term: opinion, plain: "what a person thinks, which others may not share" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The best thing in the room
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Layla and Yusuf, two made-up pupils, edit the school news board. Yusuf wants the big headline to say: the big map is the best thing in the museum. Layla asks who says so. This is the last line of the item.
+      - type: words
+        title: The line
+        entries: [u6-b-4]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before you read on: how should the board treat that line?"
+        options:
+          - { id: huda, text: "As Huda's view, with her name beside it.", correct: true, feedback: "Yes. It is what Huda said, so it stays hers." }
+          - { id: fact, text: "As a fact that the whole class agreed on.", feedback: "Only Huda is quoted. Nothing says what the class thinks." }
+          - { id: drop, text: "As a wrong claim that must be crossed out.", feedback: "It can stay, because the item reports that she said it." }
+        unsure: "Whose words are these?"
+        hint: "Find the verb that means said and ask who it belongs to."
+
+  - id: read
+    title: Two kinds of sentence
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Some sentences tell what happened: a garden was opened, or a guide welcomed visitors. Other sentences tell what someone **said**. The signal is a verb such as {w:qaala} or {w:qaalat}.
+
+          Reporting that someone said a thing does not prove the thing. When the words are an **opinion**, keep the speaker's name with them.
+
+          In English you can report in two ways. You can give the exact words inside quotation marks, or you can say that the person said something. Either way, the reader must see who spoke. Do not change a small word such as very or all, because it can change the strength of what was said.
+
+          Two small words often follow. In these items, {w:inna} comes after *said*. {w:anna} means *that* and stands before a sentence that starts with a noun, as after a verb for told. When a noun follows either word, it ends in -a. Not every report uses either word.
+      - type: gloss
+        term: said
+      - type: gloss
+        term: opinion
+      - type: words
+        title: Reported words
+        entries: [u6-a-3, u6-c-4, u6-s-anna]
+      - type: example
+        title: A worked example
+        setup: "Look at the sentence about Salma and her cat."
+        moves:
+          - { label: Signal, text: "The verb means she said. So what follows is what Salma reported." }
+          - { label: Content, text: "Salma said that she was very happy." }
+          - { label: Keep it hers, text: "Write: Salma said she was happy. It is her own report." }
+          - { label: Do not add, text: "The sentence does not say why, or how long she searched." }
+
+      - type: more
+        title: Where this comes from
+        text: "The use of anna before a sentence that starts with a noun follows Thatcher's Arabic grammar, a book from 1911. The use of inna after said comes from the course's own sentence notes."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the report
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-said
+        evidence: guided
+        prompt: "Does each line tell what happened, or what someone said?"
+        categories:
+          - { id: happened, label: What happened }
+          - { id: spoken, label: What someone said }
+        items:
+          - { id: a, text: "An-Nur School opened a new garden.", category: happened, feedback: "This reports an action." }
+          - { id: b, text: "The head teacher said the garden is for everyone.", category: spoken, feedback: "It begins with the head teacher's words." }
+          - { id: c, text: "Karim found the cat behind the library.", category: happened, feedback: "This reports an action." }
+          - { id: d, text: "Salma said she was very happy.", category: spoken, feedback: "The verb said signals her own report." }
+          - { id: e, text: "The students saw old vessels and maps.", category: happened, feedback: "This reports what the students did." }
+        hint: "Look for a word about saying."
+
+  - id: repair
+    title: The writer's own feelings
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Yusuf adds: everyone loved the garden. Nobody in the item says that. It is his guess. Keep out your own feelings and guesses, and do not turn one person's words into everyone's.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which line reports the head teacher faithfully?"
+        options:
+          - { id: ok, text: "The head teacher said the garden is for everyone.", correct: true, feedback: "Yes. Speaker and words are both kept." }
+          - { id: love, text: "The head teacher said that everyone loves the garden.", feedback: "He spoke of who it is for, not who loves it." }
+          - { id: bare, text: "Everyone agrees that the garden is for everyone.", feedback: "The speaker is gone and an agreement has been invented." }
+        unsure: "Check who spoke and what exactly was said."
+        hint: "Keep both the speaker and the words."
+
+  - id: transfer
+    title: A fresh report
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A made-up note from a club reads: Noor said, "The new books are the most interesting." You write the report for the board.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which report should go on the board?"
+        options:
+          - { id: noor, text: "Noor said the new books are the most interesting.", correct: true, feedback: "Yes. The view is reported and stays Noor's." }
+          - { id: fact, text: "The new books are the most interesting ones here.", feedback: "Without Noor's name her view looks like a fact." }
+          - { id: all, text: "Readers say the new books are the most interesting.", feedback: "Only Noor spoke. Other readers are not in the note." }
+        reason:
+          prompt: "Why is that report fair?"
+          options:
+            - { id: owner, text: "It keeps the view with the person who gave it.", correct: true, feedback: "Yes. The reader can see it is one person's opinion." }
+            - { id: proven, text: "It proves that the new books are the best ones.", feedback: "Reporting a view does not prove it." }
+            - { id: short, text: "It is the shortest of the choices on the list.", feedback: "Length does not make a report fair." }
+        unsure: "Whose opinion is in the note?"
+        hint: "Ask whether a reader can tell who thinks it."
+        retry:
+          prompt: "A second note: the librarian said, \"The room is too noisy.\" Which report is fair?"
+          options:
+            - { id: ok, text: "The librarian said the room is too noisy.", correct: true, feedback: "Yes. It names the speaker." }
+            - { id: bare, text: "The room in the school is far too noisy.", feedback: "The opinion has lost its speaker, and far too is added." }
+            - { id: all, text: "Many people said the room is too noisy.", feedback: "Only the librarian spoke." }
+
+recall:
+  - { id: ar-g09.u6.l24.r1, q: "Which verbs signal that someone's words follow?", a: "{w:qaala} and {w:qaalat}" }
+  - { id: ar-g09.u6.l24.r2, q: "How do you report an opinion fairly?", a: "Name who said it and add nothing of your own." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two columns, Happened and Said. Place each sentence of the garden item in one column, in English. Beside every line under Said, write who spoke.
+
+explore:
+  - title: Spot the added word
+    text: "Write one faithful report of Huda's line, then one with an added word of your own. Circle the added word."
+    answer: "Faithful: Huda said the best thing is the big map. An added word could be 'everyone' or 'clearly'."

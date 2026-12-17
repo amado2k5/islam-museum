@@ -1,0 +1,90 @@
+intro: "Four short cards for a quick reminder, or a first look if you are new to Arabic here. Each takes about two minutes and asks one question. Skip any you like. Nothing is marked."
+cards:
+  - id: ar-g09.bridge.letters
+    title: "Reading with help"
+    minutes: 2
+    idea: "Arabic is written from **right to left**. The Latin letters beside each word are a guide to its sound. A line over a, i or u makes the sound long. A dot under a letter marks a heavier sound."
+    question:
+      id: letters
+      prompt: "What does a line over a vowel, as in kitābun, tell you?"
+      options:
+        - id: long
+          text: "The vowel sound is long."
+          correct: true
+          feedback: "Yes. Hold that vowel longer."
+        - id: heavy
+          text: "The vowel sound is heavy."
+          feedback: "A dot under a letter marks a heavier sound, not a line."
+        - id: silent
+          text: "The vowel is not said."
+          feedback: "It is said, and held longer."
+      unsure: "Look back at the three marks described above."
+      hint: "The mark is about how long you hold a sound."
+    example: "{w:kitab} means a book."
+    used_in: "Every unit."
+  - id: ar-g09.bridge.past
+    title: "Past verbs"
+    minutes: 2
+    idea: "A past verb tells what happened. The plain form with he often ends in **-a**. With she, a past verb often ends in **-at**."
+    question:
+      id: past
+      prompt: "A past verb ends in -at. Who does it usually speak about?"
+      options:
+        - id: she
+          text: "A she."
+          correct: true
+          feedback: "Yes. The ending -at usually marks she in the past."
+        - id: he
+          text: "A he."
+          feedback: "With he, the past verb often ends in -a."
+        - id: we
+          text: "A we."
+          feedback: "We has its own ending, not -at."
+      unsure: "Compare the verb for Salma in the example with the verb for a boy."
+      hint: "Look at the end of the first word in the example."
+    example: "{w:kataba} means he wrote. With she: {w:u2-s-ajlasa} This means: Salma sat her sister on the chair."
+    used_in: "All units."
+  - id: ar-g09.bridge.present
+    title: "Present verbs"
+    minutes: 2
+    idea: "A present verb shows who acts at its **front**. A ya- front usually means he. A ta- front can mean she, or you said to one boy."
+    question:
+      id: present
+      prompt: "Which part of a present verb shows he in yaktubu?"
+      options:
+        - id: front
+          text: "The ya- at the front."
+          correct: true
+          feedback: "Yes. ya- usually marks he."
+        - id: middle
+          text: "The t in the middle."
+          feedback: "The t belongs to the root k, t, b."
+        - id: end
+          text: "The b near the end."
+          feedback: "The b is also a root letter."
+      unsure: "Compare kataba with yaktubu and see what is new."
+      hint: "Find the letters that are not in the root k, t, b."
+    example: "{w:write-he} means he writes. With she: {w:u3-s-taallam-f} This means: Huda is learning Arabic."
+    used_in: "Units 1 to 4 and unit 7."
+  - id: ar-g09.bridge.prepositions
+    title: "Small words for where and to whom"
+    minutes: 2
+    idea: "Some small words stand before a noun. **fī** means in, **ilā** means to, and **min** means from. You will meet them inside sentences."
+    question:
+      id: prepositions
+      prompt: "In the example sentence, what does ilā tell you?"
+      options:
+        - id: to
+          text: "Where the letter was sent to."
+          correct: true
+          feedback: "Yes. ilā means to: the letter went to his friend."
+        - id: from
+          text: "Where the letter came from."
+          feedback: "That would use min, from."
+        - id: in
+          text: "What was inside the letter."
+          feedback: "The word for in is fī."
+      unsure: "Find ilā in the Latin letters and read the English."
+      hint: "Which person does the letter move towards?"
+    example: "{w:u2-s-arsala} This means: Salim sent a letter to his friend."
+    used_in: "Units 2 to 8."

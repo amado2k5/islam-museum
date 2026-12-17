@@ -1,0 +1,147 @@
+id: ar-g09.u8.l31
+unit: ar-g09.u8
+number: 31
+slug: checking-against-the-account
+title: "Checking against the account"
+question: "How do you check a summary against the account?"
+outcome:
+  id: ar-g09.u8.o31
+  can: check each line of a summary against the account for added events, wrong order and wrong people
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: check, term: check, plain: "to compare your text with the account, line by line" }
+  - { id: order, term: order, plain: "which thing comes first, next and last" }
+  - { id: added, term: added event, plain: "something in the summary that the account never says" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A draft goes wrong
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil in a made-up school writes a short summary of the library day. One line says that the teacher sold the map. The line reads well and sounds possible.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "How can you tell whether the line belongs in the summary?"
+        options:
+          - { id: find, text: "Look for that event in the account itself.", correct: true, feedback: "Yes. Only the account says what happened in it." }
+          - { id: likely, text: "Ask whether a teacher might well do that.", feedback: "Something can be possible and still not be in the account." }
+          - { id: smooth, text: "Read it aloud and hear whether it flows.", feedback: "A smooth sentence can still be untrue to the account." }
+        unsure: "What is a summary a short version of?"
+        hint: "Ask where the facts of a summary come from."
+
+  - id: read
+    title: Three checks
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Call a line {w:u8-sahih} when it is true to the account, and a fault {w:u8-khata}. Then **check** every line with three questions.
+      - type: words
+        title: Two words for checking
+        entries: [u8-sahih, u8-khata]
+      - type: gloss
+        term: check
+      - type: text
+        text: |
+          **One:** can you point to this event in the account? If not, it is added. **Two:** do the events come in the same order? **Three:** is each action done by the same person or people?
+
+          Connectors matter here. **thumma** means "then", so it states an order. A line can name two real events and still be wrong because it puts them the other way round.
+      - type: gloss
+        term: order
+      - type: gloss
+        term: added
+      - type: words
+        title: Two faulty lines
+        entries: [u8-wrong-order, u8-wrong-add]
+      - type: example
+        title: A worked example
+        setup: "Check this line: {w:u8-wrong-order}"
+        moves:
+          - { label: Find, text: "Both events are in the account: the map and the meeting." }
+          - { label: Compare order, text: "In the account the students gather first. The map is found later." }
+          - { label: Repair, text: "Put the meeting first, then the map." }
+      - type: more
+        title: Where the grammar comes from
+        text: "The meaning of thumma follows Thatcher's grammar of 1911. The three questions are this course's own advice."
+        source: "w:thatcher-arabic-grammar"
+
+      - type: text
+        text: |
+          Do the checks one at a time, not all at once. A line can pass the first question and fail the second. Another can name the right events and give one of them to the wrong person.
+
+          Something that could well have happened is still added if the account does not say it. A teacher might sell a map in some other story, but not in this one unless the sentence is there.
+
+          Also look for what is missing. A short summary leaves things out on purpose, yet it must not leave out the event that the rest depends on.
+  - id: try
+    title: Sort the lines
+    minutes: 5
+    blocks:
+      - type: words
+        title: The account
+        entries: [u8-a-1, u8-a-3, u8-a-4, u8-a-5, u8-a-6, u8-a-7]
+      - type: sort
+        id: sort-lines
+        evidence: guided
+        prompt: "Check each line against the account of the library day."
+        categories:
+          - { id: ok, label: True to the account }
+          - { id: order, label: Wrong order }
+          - { id: add, label: Something added }
+        items:
+          - { id: a, text: "{w:u8-s-2}", category: ok, feedback: "Huda found an old map, after the cleaning. The order holds." }
+          - { id: b, text: "{w:u8-wrong-add}", category: add, feedback: "No sentence of the account says the map was sold." }
+          - { id: c, text: "{w:u8-wrong-order}", category: order, feedback: "The meeting came before the finding." }
+          - { id: d, text: "{w:u8-s-3}", category: ok, feedback: "The teacher put the map on the wall, as the account says." }
+        hint: "Point at a sentence of the account for every part of a line."
+
+  - id: repair
+    title: Repair, do not guess
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          When a line fails, go back to the account. Do not repair it from memory. Take out an added event, or swap two events back into order. Then run all three questions again, because a repair can bring in a new fault.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: words
+        title: News of an open day
+        entries: [u8-b-1, u8-b-2, u8-b-3, u8-b-4, u8-b-5]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line about the open day passes all three checks?"
+        options:
+          - { id: ok, text: "Families saw the drawings and heard a story.", correct: true, feedback: "Yes. Every part is in the news, in the same order." }
+          - { id: add, text: "Families saw the drawings and bought some.", feedback: "Nothing in the news says that anything was bought." }
+          - { id: order, text: "Families went home and then heard a story.", feedback: "In the news they hear the story before they go home." }
+        unsure: "Find each action of a line in the five sentences."
+        hint: "Point to the sentence behind every action."
+        retry:
+          prompt: "Another one, in English. Account: Omar fed the fish. Then Lina cleaned the tank. Which line is true to it?"
+          options:
+            - { id: ok, text: "Omar fed the fish, and later Lina cleaned the tank.", correct: true, feedback: "Yes. Same people, same order, nothing added." }
+            - { id: who, text: "Lina fed the fish, and later Omar cleaned the tank.", feedback: "The people have changed places." }
+            - { id: order, text: "Lina cleaned the tank, and later Omar fed the fish.", feedback: "The two events are in the wrong order." }
+
+recall:
+  - { id: ar-g09.u8.l31.r1, q: "What three questions check a line of a summary?", a: "Is the event in the account, is the order the same, and is it done by the same person or people?" }
+  - { id: ar-g09.u8.l31.r2, q: "Which course words mean correct and a mistake?", a: "{w:u8-sahih} means correct; {w:u8-khata} means a mistake." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three English lines about the library day: one true, one in the wrong order and one with something added. Cover your notes, wait a minute, then check each line with the three questions.
+
+explore:
+  - title: A hidden addition
+    text: "A line says the students found the map together. The account says {w:u8-a-5} Is the line true to it? Say why."
+    answer: "No. The account says that Huda found it. The line changes who did the action."
