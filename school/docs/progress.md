@@ -217,3 +217,7 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 ## Grade 4, 16 December 2026
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
+
+## Grade 4, hd-g04 drafted, 16 December 2026
+
+- All 32 lessons, 8 units and course records written (Claude Sonnet 5.5, with helper agents). Checker with the catalogue temporarily listing it: no errors. 27 pictures for is-g04 made and looked at; waiting for the young-grades engine to add them.

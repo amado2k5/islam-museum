@@ -1,0 +1,171 @@
+id: hd-g04.u8.l29
+unit: hd-g04.u8
+number: 29
+slug: report-or-added
+title: Report or added
+question: Which part is from the report?
+outcome:
+  id: hd-g04.u8.o1
+  can: tell words from a report apart from an added example
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: report
+  term: report
+  plain: a telling of something Prophet Muhammad said or did
+- id: example
+  term: example
+  plain: a made-up or real case that helps explain an idea
+- id: narrator
+  term: narrator
+  plain: the person who told the report
+sources:
+- h:bukhari-2363-g04
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Dina tells her brother about kindness to animals. She says a report speaks of a dog. Then she adds that her cat likes cold water.
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: Which part is from the report?
+    options:
+    - id: dog
+      text: The part about a thirsty dog.
+      correct: true
+      feedback: Let us read the report and check.
+    - id: cat
+      text: The part about her cat and cold water.
+      feedback: That is Dina's own story. Read the report to check.
+    - id: both
+      text: Both parts, because Dina said them together.
+      feedback: Words said together can come from different places.
+    unsure: Ask which part you could look up.
+    hint: Which part names something from a book of reports?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2363-g04
+    teach: A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man. He gave water to a thirsty dog and was forgiven. People asked about reward in caring for animals. Prophet Muhammad said there is reward for every living creature.
+    applies: This lesson helps you keep the report's ideas apart from added stories.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: example
+  - type: text
+    text: |-
+      A report has its own ideas. A person may add a name, a colour or a day. Those extras may be fun, but they are not from the report.
+
+      You can still use extras. Just say they are yours. A careful speaker says, this part is from the report. Then they say, this part is my example. The listener can tell them apart.
+  - type: figure
+    asset: hd-g04-u8-two-cards
+    caption: A teaching diagram. The two cards are not the same.
+  - type: example
+    title: A worked example
+    setup: 'Someone says: A man gave water to a dog. My cat drinks from a blue bowl.'
+    moves:
+    - label: Check the first
+      text: The report tells of a man giving water to a dog.
+    - label: Check the second
+      text: The report says nothing about a blue bowl.
+    - label: Label it
+      text: 'Say: That part is my example.'
+- id: try
+  title: Sort the sentences
+  minutes: 2
+  blocks:
+  - type: sort
+    id: parts
+    evidence: guided
+    prompt: Is each sentence from the report, or added?
+    categories:
+    - id: report
+      label: From the report
+    - id: added
+      label: Added by someone
+    items:
+    - id: water
+      text: A thirsty man gave water to a thirsty dog.
+      category: report
+      feedback: The report tells of this.
+    - id: reward
+      text: There is reward for every living creature.
+      category: report
+      feedback: Prophet Muhammad said this, in the report.
+    - id: name
+      text: The dog was called Scruff.
+      category: added
+      feedback: The report gives no name for the dog.
+    - id: cat
+      text: My neighbour's cat likes to nap in the sun.
+      category: added
+      feedback: This is someone's own story.
+    hint: 'Ask of each: does the report say this?'
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: retell
+    evidence: independent
+    prompt: 'A made-up retelling: A man gave water to a dog. It was a sunny Tuesday. What is added?'
+    options:
+    - id: day
+      text: The sunny Tuesday.
+      correct: true
+      feedback: Yes. The report names no day.
+    - id: water
+      text: The man giving water to the dog.
+      feedback: The report tells of this.
+    - id: none
+      text: Nothing is added.
+      feedback: Look for a detail the report does not give.
+    unsure: Look for a detail the report does not give.
+    hint: Did the report name a day?
+    reason:
+      prompt: Why is it added?
+      options:
+      - id: notsaid
+        text: The report does not say it.
+        correct: true
+        feedback: Right. A detail not said is not part of the report.
+      - id: short
+        text: It is shorter than the other part.
+        feedback: Length does not show where words come from.
+      - id: boring
+        text: It is not interesting.
+        feedback: How interesting it is does not matter here.
+    retry:
+      prompt: 'A made-up retelling: People asked about animals. The man wore a red hat. What is added?'
+      options:
+      - id: hat
+        text: The red hat.
+        correct: true
+        feedback: Yes. The report names no hat.
+      - id: ask
+        text: People asking about animals.
+        feedback: The report tells of people asking.
+      - id: none
+        text: Nothing is added.
+        feedback: The report does not speak of any hat.
+recall:
+- id: hd-g04.u8.l29.r1
+  q: Name one thing the report says about living creatures.
+  a: There is reward for every living creature.
+- id: hd-g04.u8.l29.r2
+  q: How can you mark your own story?
+  a: 'Say: This is my example.'
+paper:
+  title: Two cards
+  text: Cut or fold a paper into two cards. Write Report on one and Example on the other. Write one sentence on each.

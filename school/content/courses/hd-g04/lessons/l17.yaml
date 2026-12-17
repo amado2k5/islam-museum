@@ -1,0 +1,160 @@
+id: hd-g04.u5.l17
+unit: hd-g04.u5
+number: 17
+slug: the-wet-heap
+title: The wet heap
+question: What did Prophet Muhammad see in the heap of food?
+outcome:
+  id: hd-g04.u5.o1
+  can: say why the wet part of the food should be on top, where buyers can see it
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: seller
+  term: seller
+  plain: a person who sells something
+- id: buyer
+  term: buyer
+  plain: a person who buys something
+- id: cheat
+  term: cheat
+  plain: to trick someone so that they lose out
+sources:
+- h:muslim-102
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend market stall has a big basket of seeds. The top looks dry and clean. Lower down, some seeds are damp. A buyer can only see the top.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might be fair for the stall to do?
+    options:
+    - id: show
+      text: Let the buyer see the damp seeds.
+      correct: true
+      feedback: Keep this idea in mind. The report will help you test it.
+    - id: cover
+      text: Keep the damp seeds under the dry ones.
+      feedback: Then the buyer cannot know what is there. Think about what the buyer needs.
+    - id: quiet
+      text: Sell quickly, before the buyer looks closely.
+      feedback: A quick sale still leaves the buyer not knowing. Look again.
+    unsure: Imagine you are the buyer. What would you want to know?
+    hint: Think about what the buyer can see.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:muslim-102
+    teach_heading: What it says
+    teach: A report in Sahih Muslim (number 102) is narrated by Abu Hurayrah. It tells of a heap of food. Prophet Muhammad put his hand into it and found it wet underneath. The seller said rain had reached it.
+    applies: Prophet Muhammad asked why the wet part was not on top, where people could see it. He said that cheating is not his way.
+  - type: gloss
+    term: seller
+  - type: gloss
+    term: buyer
+  - type: gloss
+    term: cheat
+  - type: figure
+    asset: hd-g04-u5-heap
+  - type: text
+    text: The rain was not the seller's trick. The problem was where the wet part lay. Hidden underneath, it could fool a buyer. On top, a buyer could see it and decide.
+  - type: example
+    title: A worked example
+    setup: A pretend seller has bread from yesterday next to fresh bread.
+    moves:
+    - label: Notice
+      text: The older bread looks the same from far away.
+    - label: Show
+      text: 'The seller puts a clear card beside it: baked yesterday.'
+    - label: Why
+      text: Now the buyer knows, and can choose.
+- id: try
+  title: Reason card
+  minutes: 3
+  blocks:
+  - type: text
+    text: Cheating can happen without any false words. A heap can look fine while the wet part stays out of sight. Showing it lets the other person choose. Before a sale, ask what the buyer can see and what is hidden.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Why should the wet part be on top? Pick the best reason card.
+    options:
+    - id: see
+      text: So that people can see it before they choose.
+      correct: true
+      feedback: 'Yes. The report gives this aim: people should be able to see it.'
+    - id: dry
+      text: So that the sun can dry it before evening comes.
+      feedback: Drying may happen, but the report speaks about people seeing it.
+    - id: more
+      text: So that the heap looks bigger to people walking past.
+      feedback: The report says nothing about looking bigger. Read what people should be able to do.
+    unsure: Find the words about people in the source note.
+    hint: Ask who needs to know about the wet part.
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: box
+    evidence: independent
+    prompt: A pretend seller has a box of crayons. Some at the bottom are broken. What fits the report?
+    options:
+    - id: tell
+      text: Show the broken ones and say they are broken.
+      correct: true
+      feedback: Yes. The buyer can now see and decide.
+    - id: top
+      text: Put only whole crayons on top and say nothing.
+      feedback: This hides the broken ones, like wet food under dry food.
+    - id: never
+      text: Tell the buyer all crayons break some day.
+      feedback: That is not telling the buyer about these broken crayons.
+    unsure: What can the buyer see now? What is hidden?
+    hint: Compare the box with the heap.
+    reason:
+      prompt: Why is that fair?
+      options:
+      - id: know
+        text: The buyer learns what is really in the box.
+        correct: true
+        feedback: Yes. Knowing lets the buyer choose.
+      - id: price
+        text: The seller can then ask for a higher price.
+        feedback: The report is about not tricking people, not about getting more.
+      - id: tidy
+        text: The box will look neat on the table.
+        feedback: Looking neat is not the point. Think about what the buyer knows.
+    retry:
+      prompt: A pretend stall has a bag of nuts. A few old ones sit under fresh ones. What should happen?
+      options:
+      - id: open
+        text: The old ones are shown, and the seller says they are old.
+        correct: true
+        feedback: Yes. Nothing is hidden from the buyer.
+      - id: under
+        text: The old ones stay under the fresh ones.
+        feedback: Then the buyer cannot see them. Think of the heap.
+      - id: shake
+        text: The bag is shaken so nobody can tell.
+        feedback: Mixing them up still leaves the buyer not knowing.
+recall:
+- id: hd-g04.u5.l17.r1
+  q: What did Prophet Muhammad find under the top of the food?
+  a: He found that it was wet underneath.
+- id: hd-g04.u5.l17.r2
+  q: Where did he ask why the wet part was not placed?
+  a: On top, where people could see it.
+paper:
+  title: Draw the heap
+  text: Draw a heap of food in two ways. In one, hide the wet part. In the other, put it on top. Circle the fair one and write one reason.

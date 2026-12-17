@@ -1,0 +1,170 @@
+id: hd-g04.u5.l18
+unit: hd-g04.u5
+number: 18
+slug: say-the-fault
+title: Say the fault
+question: What should a seller say about a fault?
+outcome:
+  id: hd-g04.u5.o2
+  can: choose clear, true words for a seller who knows about a fault
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: fault
+  term: fault
+  plain: something wrong or broken in a thing
+- id: clear
+  term: make clear
+  plain: to show or say something so others understand it
+- id: blessing
+  term: blessing
+  plain: good that Allah puts into something
+sources:
+- h:bukhari-2079
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend seller has a clay pot with a small crack at the back. A buyer is looking at the front. The buyer says, "What a nice pot!"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the seller say?
+    options:
+    - id: crack
+      text: There is a small crack at the back. Please look.
+      correct: true
+      feedback: Keep this idea in mind. The report will help you test it.
+    - id: nice
+      text: Yes, it is a very nice pot.
+      feedback: The pot may be nice. The buyer still does not know about the crack.
+    - id: wait
+      text: Nothing. The buyer can find the crack later.
+      feedback: Finding it later is too late to choose well. Think again.
+    unsure: What would a buyer want to know before paying?
+    hint: Think about what the buyer cannot see.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-2079
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It is about a buyer and a seller. While they have not parted, each may still cancel. If they are truthful and make things clear, their sale is blessed.
+    applies: If they hide something and lie, the blessing of the sale is lost. So in this lesson the seller says the fault.
+  - type: gloss
+    term: fault
+  - type: gloss
+    term: clear
+  - type: gloss
+    term: blessing
+  - type: figure
+    asset: hd-g04-u5-fault-tag
+  - type: text
+    text: The report asks for two things together. One is telling the truth. The other is making things clear. A seller who stays silent about a known fault is not making things clear.
+  - type: example
+    title: A worked example
+    setup: A pretend seller has a bag with a stuck zip.
+    moves:
+    - label: Know
+      text: The seller has seen that the zip sticks.
+    - label: Say
+      text: The seller says, The zip sticks near the end.
+    - label: Let choose
+      text: The buyer tries it and then decides.
+- id: try
+  title: Sort the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: A fault does not always show from the front. It may be at the back, inside or under something. A careful seller thinks about what the buyer cannot see yet. Then the seller says it in plain words.
+  - type: sort
+    id: words
+    evidence: guided
+    prompt: Which words make things clear, and which hide something?
+    categories:
+    - id: clear
+      label: Makes it clear
+    - id: hide
+      label: Hides something
+    items:
+    - id: i1
+      text: This ball loses air after a day.
+      category: clear
+      feedback: It names the fault, so the buyer knows.
+    - id: i2
+      text: It is the best ball you will ever find!
+      category: hide
+      feedback: Big praise says nothing about a fault.
+    - id: i3
+      text: One page of this book is torn.
+      category: clear
+      feedback: It tells the buyer exactly what is wrong.
+    - id: i4
+      text: Buy now, you can look at it at home.
+      category: hide
+      feedback: This pushes the buyer past looking.
+    hint: 'Ask: does the buyer learn what is wrong?'
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: bike
+    evidence: independent
+    prompt: A pretend seller knows a toy bike has a loose wheel. What should the seller say?
+    options:
+    - id: wheel
+      text: One wheel is loose. Look here before you choose.
+      correct: true
+      feedback: Yes. It is true, and it shows the fault.
+    - id: colour
+      text: Look at this bright red paint!
+      feedback: The paint may be true, but the loose wheel stays hidden.
+    - id: fine
+      text: It works well for me.
+      feedback: That does not tell the buyer about the wheel.
+    unsure: Which words let the buyer find the problem?
+    hint: Look for the words that name what is wrong.
+    reason:
+      prompt: Why choose those words?
+      options:
+      - id: truth
+        text: They are truthful and make things clear.
+        correct: true
+        feedback: Yes. The report names both.
+      - id: sell
+        text: They will make the buyer pay faster.
+        feedback: The report speaks of truth and clearness, not speed.
+      - id: kind
+        text: They sound cheerful and friendly.
+        feedback: Cheerful words can still hide something.
+    retry:
+      prompt: A pretend seller knows a jar lid does not close tightly. What fits?
+      options:
+      - id: lid
+        text: The lid does not close tightly. Try it first.
+        correct: true
+        feedback: Yes. The buyer now knows the fault.
+      - id: glass
+        text: The glass is very shiny.
+        feedback: This praises the jar and leaves out the lid.
+      - id: hush
+        text: I will not mention it unless I am asked.
+        feedback: The buyer may never think to ask. Make it clear.
+recall:
+- id: hd-g04.u5.l18.r1
+  q: What two things does the report ask of buyer and seller?
+  a: To be truthful and to make things clear.
+- id: hd-g04.u5.l18.r2
+  q: What happens to the blessing if they hide something and lie?
+  a: The blessing of the sale is lost.
+paper:
+  title: A fault tag
+  text: Draw something you might sell in a pretend shop. Give it one small fault. Draw a tag and write the fault clearly on it.

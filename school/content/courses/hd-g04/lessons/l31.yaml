@@ -1,0 +1,172 @@
+id: hd-g04.u8.l31
+unit: hd-g04.u8
+number: 31
+slug: is-it-said
+title: Is it said?
+question: Is this claim in the report?
+outcome:
+  id: hd-g04.u8.o3
+  can: say whether a claim is in the report or not said
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: claim
+  term: claim
+  plain: a sentence that says something is so
+- id: truthful
+  term: truthful
+  plain: someone who tells the truth
+- id: notsaid
+  term: not said
+  plain: the report does not tell us this
+sources:
+- h:bukhari-6094
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Rami reads a report about truth. Then a friend says: Truth always makes you popular. Rami is not sure.'
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: How can Rami find out?
+    options:
+    - id: check
+      text: Read the report and see if it says this.
+      correct: true
+      feedback: Yes. Check the report itself.
+    - id: vote
+      text: Ask who likes the friend most.
+      feedback: Liking someone does not show what a report says.
+    - id: feel
+      text: Decide by how the sentence sounds.
+      feedback: A sentence can sound good and still not be in the report.
+    unsure: Where would you look for a report's words?
+    hint: What can you check, not just feel?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-6094
+    teach: A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says this. Truthfulness leads to goodness, and goodness leads to Paradise. A person who keeps telling the truth becomes truthful.
+    applies: We check claims against these two sentences. Not said does not mean false.
+  - type: gloss
+    term: claim
+  - type: gloss
+    term: truthful
+  - type: gloss
+    term: notsaid
+  - type: text
+    text: |-
+      To check a claim, read the report slowly. Look for the same idea, not just the same word. If you find the idea, answer yes. If you do not, answer not said.
+
+      A claim may sound nice and still be not said. Not said means this report is quiet about it. Another source might speak of it, or might not. So do not add it to this report. You can say, I do not see that here. That is a careful and honest answer.
+  - type: figure
+    asset: hd-g04-u8-check-claim
+    caption: A teaching diagram for checking a claim.
+  - type: example
+    title: A worked example
+    setup: 'Claim: Telling the truth leads to goodness.'
+    moves:
+    - label: Read
+      text: Look for the same idea in the report.
+    - label: Match
+      text: The report says truthfulness leads to goodness.
+    - label: Answer
+      text: Yes, the report says it.
+- id: try
+  title: Yes or not said
+  minutes: 2
+  blocks:
+  - type: sort
+    id: three
+    evidence: guided
+    prompt: Is each claim in the report?
+    categories:
+    - id: 'yes'
+      label: Yes, the report says it
+    - id: not
+      label: Not said
+    items:
+    - id: good
+      text: Truthfulness leads to goodness.
+      category: 'yes'
+      feedback: The report says this.
+    - id: become
+      text: A person who keeps telling the truth becomes truthful.
+      category: 'yes'
+      feedback: The report says this.
+    - id: friends
+      text: A truthful person has many friends.
+      category: not
+      feedback: The report does not speak of friends.
+    - id: fast
+      text: Truth always makes work finish faster.
+      category: not
+      feedback: The report does not speak of work.
+    hint: Find each idea in the report's two sentences. What is missing?
+    after: Not said only means this report does not tell us.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: claimtwo
+    evidence: independent
+    prompt: 'A made-up story: Sana says the report says truthful people always win games. What is right?'
+    options:
+    - id: not
+      text: Not said. The report does not speak of games.
+      correct: true
+      feedback: Yes. That claim goes beyond the report.
+    - id: 'yes'
+      text: Yes, because truth leads to goodness.
+      feedback: Goodness is not the same as winning a game.
+    - id: 'false'
+      text: The report says truthful people lose games.
+      feedback: The report does not speak of games at all.
+    unsure: Which words in the report speak of games?
+    hint: Look for games in the report.
+    reason:
+      prompt: Why is it not said?
+      options:
+      - id: nogame
+        text: The report never mentions games or winning.
+        correct: true
+        feedback: Right. It speaks of goodness, Paradise and becoming truthful.
+      - id: bad
+        text: Winning is a bad thing.
+        feedback: The report does not say that either.
+      - id: short
+        text: The report is too short to matter.
+        feedback: A short report can still be read carefully.
+    retry:
+      prompt: 'A made-up story: Ben says the report says goodness leads to Paradise. What is right?'
+      options:
+      - id: 'yes'
+        text: Yes, the report says it.
+        correct: true
+        feedback: Yes. That is one of its links.
+      - id: not
+        text: Not said.
+        feedback: Look at the second link in the report.
+      - id: guess
+        text: Nobody can tell.
+        feedback: You can check the report's words.
+recall:
+- id: hd-g04.u8.l31.r1
+  q: Does this report say truthful people have many friends?
+  a: No. It is not said.
+- id: hd-g04.u8.l31.r2
+  q: Who becomes truthful, in the report?
+  a: A person who keeps telling the truth.
+paper:
+  title: Three claim cards
+  text: Write three claims on paper. Mark each Yes or Not said. Write one reason beside each.

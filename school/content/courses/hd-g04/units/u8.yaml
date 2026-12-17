@@ -1,0 +1,294 @@
+id: hd-g04.u8
+number: 8
+slug: unit-8
+title: Report or example
+question: Can I tell what a report says from what I add?
+intro: A report has its own words and meaning. You may add examples to help. In this unit you keep them apart and label your own.
+lessons:
+- hd-g04.u8.l29
+- hd-g04.u8.l30
+- hd-g04.u8.l31
+- hd-g04.u8.l32
+likely_error: Thinking that my example is what Prophet Muhammad said.
+repair: Say my example before your own story.
+summary_points:
+- A report has its own meaning. Added stories are not part of it.
+- Put the words My example before your own story.
+- Check a claim against the report. Some claims are not said.
+- A report card names the source, narrator, meaning and your example.
+key_visual: hd-g04-u8-report-card
+handout:
+  title: Final report card
+  task: Choose one report from this unit. Write its number, narrator and meaning. Then write My example and your own short story.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u8.inv
+  title: My final report card
+  minutes: 15
+  brief: Make one report card that keeps the report apart from your own example.
+  steps:
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+    - type: source
+      ref: h:bukhari-89
+      teach: A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, tells of turns. He and a neighbour went to Prophet Muhammad, one day each. Each brought the other the news.
+      applies: Use this report for your card, or another one from this unit.
+  - id: sort
+    title: Keep them apart
+    minutes: 10
+    blocks:
+    - type: sort
+      id: apart
+      evidence: guided
+      prompt: Which lines are from the report?
+      categories:
+      - id: report
+        label: From the report
+      - id: mine
+        label: My example
+      items:
+      - id: turns
+        text: The two took turns, one day each.
+        category: report
+        feedback: The report says this.
+      - id: news
+        text: Each brought the other the news of that day.
+        category: report
+        feedback: The report says this.
+      - id: notes
+        text: My friend and I share class notes.
+        category: mine
+        feedback: This is someone's own case.
+      - id: garden
+        text: My cousin and I water a garden in turns.
+        category: mine
+        feedback: This is someone's own case.
+      hint: Which lines could you find in the report?
+  product: A report card with a source, narrator, meaning and labelled example.
+  self_check:
+  - My card names the collection and number.
+  - It names the narrator.
+  - It tells the meaning in my own words.
+  - My own story starts with My example.
+  paper: Draw a card with four lines. Fill each line. Read it aloud or in your head.
+checks:
+  a:
+    id: hd-g04.u8.ca
+    title: Check A
+    items:
+    - id: hd-g04.u8.ca.1
+      goal: hd-g04.u8.o1
+      kind: recall
+      rationale: Recall of the reward line in report 2363, lesson 29.
+      type: choice
+      prompt: In report 2363, Prophet Muhammad said there is reward for whom?
+      options:
+      - id: every
+        text: Every living creature.
+        correct: true
+        feedback: Yes. The report says this.
+      - id: dogs
+        text: Dogs only.
+        feedback: The answer is wider than dogs.
+      - id: people
+        text: People only.
+        feedback: The answer speaks of creatures, not only people.
+      unsure: Think about the question the people asked.
+      hint: Did the answer name one animal or many?
+    - id: hd-g04.u8.ca.2
+      goal: hd-g04.u8.o2
+      kind: meaning
+      rationale: What the label My example means, lesson 30.
+      type: choice
+      prompt: What does the label My example tell a listener?
+      options:
+      - id: mine
+        text: This story is mine, not from the report.
+        correct: true
+        feedback: Yes. It marks what you add.
+      - id: 'true'
+        text: This story surely happened.
+        feedback: A label does not show that a story happened.
+      - id: report
+        text: This story is in the report.
+        feedback: It is the opposite. It marks what is not in the report.
+      unsure: Who made the story?
+      hint: Does the label point to you or the report?
+    - id: hd-g04.u8.ca.3
+      goal: hd-g04.u8.o3
+      kind: source
+      rationale: Source check of claims against report 6094, lesson 31.
+      show: h:bukhari-6094
+      type: choice
+      prompt: Which claim is in this report?
+      options:
+      - id: good
+        text: Truthfulness leads to goodness.
+        correct: true
+        feedback: Yes. The report says this.
+      - id: rich
+        text: Truthfulness makes a person rich.
+        feedback: The report does not speak of riches.
+      - id: loud
+        text: A truthful person speaks loudly.
+        feedback: The report does not speak of how loud someone talks.
+      unsure: Read the shown report slowly.
+      hint: Can you find the words in the report?
+    - id: hd-g04.u8.ca.4
+      goal: hd-g04.u8.o4
+      kind: apply
+      rationale: Presenting a card, lesson 32.
+      type: sort
+      prompt: Sort each line of a made-up card.
+      categories:
+      - id: report
+        label: From the report
+      - id: mine
+        label: My example
+      items:
+      - id: n
+        text: Umar told of taking turns with a neighbour.
+        category: report
+        feedback: This is from report 89.
+      - id: e
+        text: I swap turns with a friend to tidy a shelf.
+        category: mine
+        feedback: The report says nothing about a shelf.
+      - id: o
+        text: Each brought the other the news of the day.
+        category: report
+        feedback: The report says this.
+      hint: 'Ask of each line: would I find it in the report?'
+    - id: hd-g04.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that my example is what Prophet Muhammad said.
+      type: choice
+      prompt: 'A made-up story: Tariq tells his own tale about sharing crayons. A friend says Prophet Muhammad said it. What should Tariq answer?'
+      options:
+      - id: mine
+        text: That is my example. It is not from a report.
+        correct: true
+        feedback: Yes. He keeps his words apart from the report.
+      - id: 'yes'
+        text: Yes, it is a report, because it is about sharing.
+        feedback: Being about a good thing does not make it a report.
+      - id: maybe
+        text: Maybe it is, so tell others.
+        feedback: Tariq knows he made it up.
+      unsure: Who made the crayon story?
+      hint: Where did the words come from?
+  b:
+    id: hd-g04.u8.cb
+    title: Check B
+    items:
+    - id: hd-g04.u8.cb.1
+      goal: hd-g04.u8.o1
+      kind: recall
+      rationale: Recall of who narrated report 89.
+      type: choice
+      prompt: Who narrated report 89, about two neighbours taking turns?
+      options:
+      - id: umar
+        text: Umar ibn al-Khattab.
+        correct: true
+        feedback: Yes.
+      - id: anas
+        text: Anas ibn Malik.
+        feedback: Anas narrated the planting report.
+      - id: abu
+        text: Abu Hurayrah.
+        feedback: Abu Hurayrah narrated the report about the thirsty dog.
+      unsure: Think of the card with four lines.
+      hint: Whose name opened the narrator line?
+    - id: hd-g04.u8.cb.2
+      goal: hd-g04.u8.o2
+      kind: meaning
+      rationale: Meaning of not said, lesson 31.
+      type: choice
+      prompt: A claim is marked Not said. What does that mean?
+      options:
+      - id: silent
+        text: This report does not tell us that.
+        correct: true
+        feedback: Yes. It does not show the claim is true or false.
+      - id: 'false'
+        text: The claim is surely false.
+        feedback: Not said does not mean false.
+      - id: 'true'
+        text: The claim is surely true.
+        feedback: A report that is silent cannot show this.
+      unsure: Is silence the same as no?
+      hint: What can a silent report prove?
+    - id: hd-g04.u8.cb.3
+      goal: hd-g04.u8.o3
+      kind: source
+      rationale: Source reading of report 2320.
+      show: h:bukhari-2320
+      type: choice
+      prompt: Which sentence matches this report?
+      options:
+      - id: match
+        text: Eating from a Muslim's plant counts as charity for the planter.
+        correct: true
+        feedback: Yes. That is the report's meaning.
+      - id: fig
+        text: Only fig trees count as charity.
+        feedback: The report does not name fig trees.
+      - id: sell
+        text: Selling fruit is charity.
+        feedback: The report speaks of eating, not selling.
+      unsure: Read the shown report slowly.
+      hint: Which words are really there?
+    - id: hd-g04.u8.cb.4
+      goal: hd-g04.u8.o4
+      kind: apply
+      rationale: Ordering a talk about a report card, lesson 32.
+      type: order
+      prompt: A made-up card about report 89. The source opens and your example ends. Put them in order.
+      items:
+      - id: source
+        text: Sahih al-Bukhari, number 89.
+      - id: who
+        text: Narrated by Umar ibn al-Khattab.
+      - id: mean
+        text: The two took turns and shared the news.
+      - id: mine
+        text: 'My example: I swap turns watering a pot.'
+      orders:
+      - - source
+        - who
+        - mean
+        - mine
+      - - source
+        - mean
+        - who
+        - mine
+      why: The source opens and your own example comes last.
+      hint: Which line is yours, and where does it go?
+    - id: hd-g04.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: an added detail in a new retelling.'
+      type: choice
+      prompt: 'A made-up story: a pupil says a man with a blue cup helped a dog. Which part is added?'
+      options:
+      - id: cup
+        text: The blue cup.
+        correct: true
+        feedback: Yes. The report does not mention a blue cup.
+      - id: dog
+        text: The dog.
+        feedback: The report speaks of a thirsty dog.
+      - id: man
+        text: The man.
+        feedback: The report speaks of a man.
+      unsure: Which detail would you not find in the report?
+      hint: Did the report name a cup?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

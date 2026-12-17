@@ -1,0 +1,132 @@
+id: hd-g04.u4.l14
+unit: hd-g04.u4
+number: 14
+slug: kind-and-true
+title: "Kind and true"
+question: "Why is honesty hard sometimes?"
+outcome:
+  id: hd-g04.u4.o2
+  can: "choose words that are both kind and true"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: kind, term: "kind words", plain: "words that care about how someone feels" }
+  - { id: company, term: "the truthful", plain: "people who tell what is true" }
+sources: ["q:9:119"]
+
+steps:
+  - id: open
+    title: A friend's drawing
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In our story, Maya shows Noor a drawing. Noor likes the colours. She is not sure what the big shape is.
+
+          Maya asks, "Is it perfect?" Noor wants to be kind.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What makes it hard for Noor to answer?"
+        options:
+          - { id: both, text: "She wants to be kind and also tell the truth.", correct: true, feedback: "Yes. She cares about Maya and also about what is true." }
+          - { id: eyes, text: "She cannot see the drawing.", feedback: "Noor can see it. She likes the colours." }
+          - { id: words, text: "She does not know any words.", feedback: "Noor has words. She is choosing which ones to use." }
+        unsure: "Noor likes one thing and is unsure about another. What does she want to do?"
+        hint: "Noor has two wishes at once."
+
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:9:119"
+        teach: |
+          This verse speaks to believers. It tells them to be careful of their duty to Allah. It also tells them to be with the truthful.
+        applies: |
+          We use one idea: stand with truth. Noor can be truthful and kind at the same time.
+      - type: gloss
+        term: company
+      - type: gloss
+        term: kind
+      - type: figure
+        asset: hd-g04-u4-two-circles
+        caption: "Look for the words that are both kind and true."
+      - type: example
+        title: A worked example
+        setup: "Noor wants words that are both kind and true."
+        moves:
+          - { label: Find true, text: "She likes the colours. That is true." }
+          - { label: Find unsure, text: "She does not know what the big shape is." }
+          - { label: Say both, text: "I like your colours. What is this shape?" }
+      - type: text
+        text: |
+          Kind words and true words can live together. You do not need to pick only one. You can choose what to say first.
+
+          Start with something you really like. Then ask about the part you do not understand. A question is honest, because you truly want to know.
+
+          Sometimes you do not know what to say. You can pause and think. It is fine to take a moment.
+
+          Noor wants Maya to feel cared for. She also wants her words to be true.
+
+  - id: try
+    title: Sort the answers
+    minutes: 3
+    blocks:
+      - type: sort
+        id: answers
+        evidence: guided
+        prompt: "Which answers are kind and true?"
+        categories:
+          - { id: yes, label: "Kind and true" }
+          - { id: no, label: "Not both" }
+        items:
+          - { id: a, text: "I like the colours. Tell me about this shape.", category: yes, feedback: "It is true and it is gentle." }
+          - { id: b, text: "It is the best drawing in the world!", category: no, feedback: "It sounds kind, but Noor does not know this is true." }
+          - { id: c, text: "That shape is silly.", category: no, feedback: "This is not kind. A gentle question works better." }
+          - { id: d, text: "I am not sure what this is. Can you tell me?", category: yes, feedback: "This is honest and friendly." }
+        hint: "Check two things: is it true, and would it feel gentle?"
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why is asking about the shape a good choice?"
+        options:
+          - { id: both, text: "It stays honest and lets Maya explain.", correct: true, feedback: "Yes. Noor does not pretend, and she shows care." }
+          - { id: hide, text: "It lets Noor hide that she likes nothing.", feedback: "Noor does like the colours. She is not hiding that." }
+          - { id: win, text: "It shows Noor knows more about art.", feedback: "A question like this is not a contest. It asks to learn." }
+        unsure: "What can Noor not know yet? How can she find out?"
+        hint: "Noor does not need to guess. She can ask."
+
+  - id: new
+    title: At the class table
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar tasted a friend's cake at the class table. He likes the fruit but finds it very sweet. She asks what he thinks.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which answer is kind and true?"
+        options:
+          - { id: good, text: "I like the fruit. It is very sweet for me.", correct: true, feedback: "Yes. Both parts are true, and it is said gently." }
+          - { id: flat, text: "It is perfect! I love how sweet it is!", feedback: "It sounds kind, but Omar finds it very sweet." }
+          - { id: rude, text: "Nobody could eat that.", feedback: "It is not kind, and it says more than Omar knows." }
+        unsure: "What is true for Omar? Which answer says it gently?"
+        hint: "Pick the one that keeps both the liking and the truth."
+        retry:
+          prompt: "A friend asks about a song she made. Lina likes the tune but missed some words. What should she say?"
+          options:
+            - { id: good, text: "I like the tune. Could you say the words again?", correct: true, feedback: "Yes. It is true and kind." }
+            - { id: fake, text: "I heard every word. It was great!", feedback: "Lina missed some words, so this is not true." }
+            - { id: cold, text: "Your words are too hard to follow.", feedback: "This is not gentle. A kind question works better." }
+
+recall:
+  - { id: hd-g04.u4.l14.r1, q: "What does verse 9:119 tell believers about the truthful?", a: "To be with them." }
+  - { id: hd-g04.u4.l14.r2, q: "Can words be both kind and true? Give one way.", a: "Yes. Say what you like, then ask about what you are not sure of." }
+
+paper:
+  title: "Two columns"
+  text: |
+    Draw two columns. Head one Kind and one True. Write one sentence from the lesson that fits under both.

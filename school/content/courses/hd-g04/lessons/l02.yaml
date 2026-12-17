@@ -1,0 +1,158 @@
+id: hd-g04.u1.l2
+unit: hd-g04.u1
+number: 2
+slug: learn-by-watching
+title: Learn by watching
+question: How can we learn by watching?
+outcome:
+  id: hd-g04.u1.o2
+  can: explain how the young men could learn prayer by watching Prophet Muhammad
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: report
+  term: report
+  plain: words passed on to tell what Prophet Muhammad said or did
+- id: copy
+  term: copy
+  plain: to do something the way you saw it done
+sources:
+- h:bukhari-631
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: This story is made up. Lina wants to fold a paper boat. Her aunt has only one minute to help.
+  - type: text
+    text: Her aunt holds up the paper. Lina pulls her chair closer, so she can see every fold.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help Lina learn the folds best?
+    options:
+    - id: watch
+      text: Watching her aunt fold one, then trying.
+      correct: true
+      feedback: Yes. Seeing each step helps you do it. Keep this in mind.
+    - id: name
+      text: Hearing only the name of the boat.
+      feedback: A name does not show the folds. Lina needs to see the steps.
+    - id: wait
+      text: Looking at a finished boat from far away.
+      feedback: A finished boat hides the steps. Think about what Lina needs to see.
+    unsure: Think about a time you learn a new fold or knot.
+    hint: Which choice shows the steps as they happen?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-631
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 631), narrated by Malik ibn al-Huwayrith, says this. Young men stayed with Prophet Muhammad for twenty days. He was kind to them. He sent them home to teach their families. He told them to pray as they had seen him pray.
+    applies: They could learn by watching him. The report does not describe each movement of the prayer.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: copy
+  - type: figure
+    asset: hd-g04-u1-watch-steps
+    caption: A teaching picture of the three steps.
+  - type: text
+    text: The young men saw the prayer. Then they were to do it the same way. They were also to teach at home. So the learning could travel on.
+  - type: example
+    title: A made-up example
+    setup: This story is made up. A child wants to lay a table.
+    moves:
+    - label: Watch
+      text: She sees her uncle put down a plate, then a cup.
+    - label: Copy
+      text: She does the same with the next place.
+    - label: Share
+      text: Later she shows the way to someone else.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: Think about the young men. They had spent twenty days with Prophet Muhammad. Then they were to go home. At home, others had not seen what they saw. So watching carefully mattered, and teaching carefully mattered too.
+  - type: order
+    id: path
+    evidence: guided
+    prompt: Put the learning in order, as the report gives it.
+    items:
+    - id: stay
+      text: The young men stay with Prophet Muhammad and see him pray.
+    - id: home
+      text: They go home to their families.
+    - id: teach
+      text: They teach their families at home.
+    orders:
+    - - stay
+      - home
+      - teach
+    why: First they were with him and saw him pray. Then they went home. At home they could teach.
+    hint: Where must they be before they can teach their families?
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A made-up story: Omar learns a clapping game from a friend. How is this like the young men?'
+    options:
+    - id: see
+      text: He watches first, then does it the same way.
+      correct: true
+      feedback: Yes. He sees it and then copies it.
+    - id: guess
+      text: He makes up his own claps without looking.
+      feedback: Then he is not copying what he saw. Think about the young men.
+    - id: stop
+      text: He only hears about the game and never tries.
+      feedback: The young men were told to do what they saw. Hearing alone is not doing it.
+    unsure: What did the young men see, and what were they told to do next?
+    hint: 'Look for two steps: seeing, then doing.'
+    reason:
+      prompt: Why is this choice like the report?
+      options:
+      - id: copy
+        text: He does what he has seen.
+        correct: true
+        feedback: Yes. That matches "pray as you saw him pray" in our own words.
+      - id: fun
+        text: Games are fun.
+        feedback: Fun may be true, but the report is about learning by seeing.
+      - id: fast
+        text: He learns in one minute.
+        feedback: The report does not say anyone learned quickly.
+    retry:
+      prompt: 'Another made-up story: Hana learns to water a plant by watching Grandpa. Which is like the report?'
+      options:
+      - id: same
+        text: She waters the way Grandpa did.
+        correct: true
+        feedback: Yes. She copies what she saw.
+      - id: other
+        text: She pours a whole bucket, because it is quicker.
+        feedback: That is not what she saw. Copying means doing it the same way.
+      - id: tell
+        text: She tells a story about plants instead.
+        feedback: Telling a story is not doing what she saw.
+recall:
+- id: hd-g04.u1.l2.r1
+  q: How could the young men learn to pray?
+  a: By seeing Prophet Muhammad pray and praying the same way.
+- id: hd-g04.u1.l2.r2
+  q: Where were they to teach?
+  a: At home, to their families.
+paper:
+  title: Three steps strip
+  text: Draw a strip of three boxes. Label them "watch", "copy" and "teach". Draw one small object in each box, such as a paper boat.

@@ -1,0 +1,158 @@
+id: hd-g04.u6.l22
+unit: hd-g04.u6
+number: 22
+slug: why-he-helped
+title: Why he helped
+question: Why did the man act?
+outcome:
+  id: hd-g04.u6.o2
+  can: give two linked reasons for what the man did
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: reason
+  term: reason
+  plain: why someone does something
+- id: linked
+  term: linked
+  plain: joined, so that one leads to the other
+sources:
+- h:bukhari-2363-g04
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor has just had a drink on a hot day. Then she sees a plant drooping in dry soil.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Noor think of the plant?
+    options:
+    - id: know
+      text: She knows how good a drink is when you are dry.
+      correct: true
+      feedback: Keep this idea in mind. The report has something like it.
+    - id: colour
+      text: The pot is her favourite colour.
+      feedback: A colour does not tell her the plant is dry.
+    - id: noise
+      text: The plant made a loud noise.
+      feedback: Plants do not call out. What had Noor just felt?
+    unsure: What had Noor just needed herself?
+    hint: Link her drink with what she sees.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-2363-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2363) is narrated by Abu Hurayrah. It says a thirsty man drank from a well. Then he saw a thirsty dog and saw that it needed water as he had.
+    applies: He brought water to it, and Allah forgave him. We look for the two reasons that join up.
+  - type: gloss
+    term: reason
+  - type: gloss
+    term: linked
+  - type: figure
+    asset: hd-g04-u6-two-reasons
+  - type: text
+    text: The first reason is that the man knew what thirst was like. The second is that the dog was thirsty too. Put together, they lead to the act of giving water.
+  - type: example
+    title: A worked example
+    setup: Zed sees a friend drop a heavy stack of books.
+    moves:
+    - label: First
+      text: Zed knows heavy things are hard to hold.
+    - label: Second
+      text: His friend is struggling now.
+    - label: Act
+      text: So Zed offers to help.
+  - type: safety
+    title: Stay safe
+    text: Ask a grown-up before you go near, feed or touch any animal. Stay away from wells and deep water.
+- id: try
+  title: Reason card
+  minutes: 3
+  blocks:
+  - type: text
+    text: One reason is about the man himself. The other is about the dog. Remembering how thirst feels can help someone notice it in another. Noticing is where caring begins. After noticing comes doing.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Which reason card gives both reasons?
+    options:
+    - id: both
+      text: He knew thirst, and he saw the dog had it too.
+      correct: true
+      feedback: Yes. The two parts are linked.
+    - id: one
+      text: He had a well near him.
+      feedback: A well gave the water, but it does not tell why he cared.
+    - id: other
+      text: He wanted people to praise him.
+      feedback: The report does not say this.
+    unsure: Which card speaks about the man and about the dog?
+    hint: Look for two parts that join.
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: seed
+    evidence: independent
+    prompt: Ali once felt cold without a coat. He sees a younger child shivering. Which act follows?
+    options:
+    - id: tell
+      text: He asks a grown-up to help the child get warm.
+      correct: true
+      feedback: Yes. It uses both reasons and keeps everyone safe.
+    - id: watch
+      text: He watches the child and does nothing.
+      feedback: He knows the need. Doing nothing leaves it unmet.
+    - id: joke
+      text: He makes a joke about the shivering.
+      feedback: A joke does not help the child get warm.
+    unsure: What does Ali know, and what does he see?
+    hint: Join the two and look for a helping act.
+    reason:
+      prompt: Which two reasons link here?
+      options:
+      - id: two
+        text: Ali knows cold, and the child is cold now.
+        correct: true
+        feedback: Yes. One part joins the other.
+      - id: coat
+        text: Ali has a coat, and coats are warm.
+        feedback: This leaves out what the child needs.
+      - id: day
+        text: It is a winter day, and days are short.
+        feedback: Short days do not give a reason to help the child.
+    retry:
+      prompt: Maya knows how it feels to be hungry. Her friend says, "I am hungry." What fits?
+      options:
+      - id: adult
+        text: Maya tells a grown-up her friend is hungry.
+        correct: true
+        feedback: Yes. She uses what she knows, and gets help.
+      - id: away
+        text: Maya walks away to eat alone.
+        feedback: The friend's need is still there.
+      - id: guess
+        text: Maya says her friend cannot be hungry.
+        feedback: The friend said so. Listen to the friend.
+recall:
+- id: hd-g04.u6.l22.r1
+  q: What did the man know from his own thirst?
+  a: He knew what it was like to need a drink.
+- id: hd-g04.u6.l22.r2
+  q: What did he see in the dog?
+  a: The dog was thirsty as he had been.
+paper:
+  title: Two-card link
+  text: Draw two cards on paper. Write what the man felt on one and what he saw on the other. Draw an arrow to what he did.

@@ -1,0 +1,156 @@
+id: hd-g04.u2.l5
+unit: hd-g04.u2
+number: 5
+slug: who-told-it
+title: Who told it?
+question: Who is the narrator?
+outcome:
+  id: hd-g04.u2.o1
+  can: point to the narrator's name in a report card
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the person who tells what was said or done
+- id: report
+  term: report
+  plain: words passed on to tell what Prophet Muhammad said or did
+sources:
+- h:bukhari-89
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: This story is made up. A card at the museum has three names and numbers. Rami asks, "Who told this?"
+  - type: text
+    text: Rami points at the card. He wants to know which line names the teller. The other lines name a book and a number.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: A report has a narrator and words. What do you think the narrator does?
+    options:
+    - id: tell
+      text: Tells what was said or done.
+      correct: true
+      feedback: Yes. The narrator is the teller. Now find the teller on a card.
+    - id: write
+      text: Writes the whole book long after.
+      feedback: Gathering a book is a different job. Keep this in mind.
+    - id: read
+      text: Reads the card in the museum today.
+      feedback: A visitor can read the card, but is not the narrator.
+    unsure: Think of someone telling what they know.
+    hint: The word starts like "narrate". What does a teller do?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-89
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, says this. Umar and a neighbour from the Ansar took turns to visit Prophet Muhammad. Each went one day. Each brought the other the news of that day.
+    applies: Here Umar ibn al-Khattab is the narrator. He tells what he and his neighbour did.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: narrator
+  - type: figure
+    asset: hd-g04-u2-report-card
+    caption: A teaching card. It is not a page from a real book.
+  - type: example
+    title: A made-up example
+    setup: This story is made up. Read the card.
+    moves:
+    - label: Find the word
+      text: Look for the line marked "Narrator".
+    - label: Read the name
+      text: The card says Umar.
+    - label: Say it
+      text: Umar told this report.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: A card helps you sort the parts of a report. One line names the collection. One line gives the number. One line names the narrator. The meaning can be written in your own words. Then you know what was told, and who told it. Read the labels before you choose a name. A label tells you what each line is for.
+  - type: choice
+    id: point
+    evidence: guided
+    prompt: On the report card, which line gives the narrator?
+    options:
+    - id: umar
+      text: 'Narrator: Umar'
+      correct: true
+      feedback: Yes. This line names who told it.
+    - id: coll
+      text: 'Collection: Sahih al-Bukhari'
+      feedback: This names the book where the report is found.
+    - id: num
+      text: 'Number: 89'
+      feedback: This helps you find the report in the book.
+    unsure: Which line names a person who told something?
+    hint: Look for the word "Narrator" on the card.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A new card says: Collection: Sahih al-Bukhari. Number: 67. Narrator: Abu Bakrah. Who told it?'
+    options:
+    - id: abu
+      text: Abu Bakrah
+      correct: true
+      feedback: Yes. He is the narrator on this card.
+    - id: buk
+      text: Sahih al-Bukhari
+      feedback: This is the name of the book, not the teller.
+    - id: num
+      text: Number 67
+      feedback: A number is not a person.
+    unsure: Which part of the card names a teller?
+    hint: Read the words before each name.
+    reason:
+      prompt: How do you know?
+      options:
+      - id: label
+        text: It comes after the word "Narrator".
+        correct: true
+        feedback: Yes. The label shows the teller.
+      - id: long
+        text: It is the longest name on the card.
+        feedback: Length does not show who told it.
+      - id: first
+        text: It is written first.
+        feedback: The order on a card can change. Read the label.
+    retry:
+      prompt: 'A made-up practice card says: Narrator: Malik ibn al-Huwayrith. Number: 631. Collection: Sahih al-Bukhari. Who is the narrator?'
+      options:
+      - id: malik
+        text: Malik ibn al-Huwayrith
+        correct: true
+        feedback: Yes. His name follows the word "Narrator".
+      - id: buk
+        text: Sahih al-Bukhari
+        feedback: That is the collection.
+      - id: num
+        text: Number 631
+        feedback: That is the number of the report.
+recall:
+- id: hd-g04.u2.l5.r1
+  q: What is a narrator?
+  a: The person who tells what was said or done.
+- id: hd-g04.u2.l5.r2
+  q: Who is the narrator of report number 89?
+  a: Umar ibn al-Khattab.
+paper:
+  title: My narrator card
+  text: 'Draw a card with three lines: "Collection", "Number" and "Narrator". Copy the lines for report 89. Circle the narrator''s name.'

@@ -1,0 +1,159 @@
+id: hd-g04.u2.l7
+unit: hd-g04.u2
+number: 7
+slug: neighbours-share-news
+title: Sharing the news
+question: How did two neighbours share news?
+outcome:
+  id: hd-g04.u2.o3
+  can: put in order how Umar and his neighbour took turns
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: ansar
+  term: Ansar
+  plain: a name for people of Madinah who helped Prophet Muhammad
+- id: turns
+  term: take turns
+  plain: to go one after the other
+sources:
+- h:bukhari-89
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: This story is made up. Two children share a plant. They cannot both water it each day.
+  - type: text
+    text: They draw two names on a card. They agree that each one will tell the other what they saw.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could they do so that both learn how it grows?
+    options:
+    - id: turn
+      text: Take turns, and tell each other what they saw.
+      correct: true
+      feedback: Yes. Turns and telling help both. Keep this in mind.
+    - id: one
+      text: One waters it and tells nothing.
+      feedback: The other child would miss the news.
+    - id: guess
+      text: Both stay away and guess.
+      feedback: Guessing does not tell them what happened.
+    unsure: How could each child hear about the other day?
+    hint: Think about who can watch, and who can tell.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-89
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, says this. Umar and a neighbour from the Ansar took turns to go to Prophet Muhammad. One went one day, the other the next. Each brought back the news of that day.
+    applies: They did not both go each day. Telling each other helped them hear what they missed.
+  - type: gloss
+    term: ansar
+  - type: gloss
+    term: turns
+  - type: figure
+    asset: hd-g04-u2-turns
+    caption: A teaching picture. The day numbers are only for showing turns.
+  - type: example
+    title: A made-up example
+    setup: This story is made up. Two sisters share a job of feeding fish.
+    moves:
+    - label: Day one
+      text: The first sister feeds the fish and watches.
+    - label: Tell
+      text: She tells what she saw.
+    - label: Day two
+      text: The other sister takes her turn and tells back.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: Umar and his neighbour did not only go and come back. Each one carried the day's news to the other. So a day away was not a day lost. The other person still heard what happened. Turn-taking works when both people go and both people tell. That helps when one person cannot go every day.
+  - type: order
+    id: turn-order
+    evidence: guided
+    prompt: Put two days in order. Umar goes on day one.
+    items:
+    - id: u-go
+      text: 'Day one: Umar goes to Prophet Muhammad.'
+    - id: u-tell
+      text: Umar brings his neighbour the news of day one.
+    - id: n-go
+      text: 'Day two: the neighbour goes.'
+    - id: n-tell
+      text: The neighbour brings Umar the news of day two.
+    orders:
+    - - u-go
+      - u-tell
+      - n-go
+      - n-tell
+    why: Each goes on their own day and then tells the other.
+    hint: Each person must go before they can bring news back.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A made-up story: Dana and Leo take turns at a school garden. Which matches the report?'
+    options:
+    - id: tell
+      text: Dana goes, then tells Leo. Next day Leo goes and tells Dana.
+      correct: true
+      feedback: Yes. Each takes a turn and shares the news.
+    - id: both
+      text: Both go every day and tell no one.
+      feedback: That is not taking turns.
+    - id: one
+      text: Only Dana ever goes, and Leo never hears.
+      feedback: Then Leo gets no turn and no news.
+    unsure: Look for both turns and both tellings.
+    hint: Think about what happens on the second day.
+    reason:
+      prompt: Why does it match?
+      options:
+      - id: share
+        text: Each one goes on a turn and brings the other the news.
+        correct: true
+        feedback: Yes. That is what Umar and his neighbour did.
+      - id: garden
+        text: It is about a garden.
+        feedback: The report is not about a garden.
+      - id: two
+        text: There are two children.
+        feedback: Two people alone does not make it the same.
+    retry:
+      prompt: 'Another made-up story: Sara and Yan share news of a library talk. Which matches?'
+      options:
+      - id: turn
+        text: Sara goes this week and tells Yan. Next week Yan goes and tells Sara.
+        correct: true
+        feedback: Yes. There are turns and telling.
+      - id: miss
+        text: Sara goes, but keeps the news secret.
+        feedback: The news must be brought to the other.
+      - id: wait
+        text: Neither goes until both are free.
+        feedback: That is not taking turns.
+recall:
+- id: hd-g04.u2.l7.r1
+  q: What did Umar and his neighbour take turns doing?
+  a: Going to Prophet Muhammad, one day each.
+- id: hd-g04.u2.l7.r2
+  q: What did each one bring the other?
+  a: The news of that day.
+paper:
+  title: Turn calendar
+  text: Draw four boxes for four days. Write "Umar" or "neighbour" in each, one after the other. Draw an arrow to show news being shared.

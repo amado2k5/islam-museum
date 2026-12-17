@@ -1,0 +1,78 @@
+intro: Four short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
+cards:
+- id: hd-g04.bridge.report
+  title: What a report is
+  minutes: 2
+  idea: A *report* tells what Prophet Muhammad said or did. Someone who saw or heard it passed it on.
+  question:
+    id: report
+    prompt: What does a report tell?
+    options:
+    - id: a
+      text: What Prophet Muhammad said or did.
+      correct: true
+      feedback: Yes. That is what a report is for.
+    - id: b
+      text: A story anyone made up.
+      feedback: A made-up story is not a report. It did not come from someone who saw or heard.
+    unsure: Think about who passed it on.
+    hint: It is about something that happened or was said.
+  example: A report can tell that a man gave water to a dog.
+  used_in: Units 1 to 8.
+- id: hd-g04.bridge.narrator
+  title: Who is the narrator?
+  minutes: 2
+  idea: The *narrator* is the person who told the report.
+  question:
+    id: narrator
+    prompt: What is a narrator?
+    options:
+    - id: a
+      text: The person who told the report.
+      correct: true
+      feedback: Yes. The narrator passed it on.
+    - id: b
+      text: The person who drew the picture.
+      feedback: A drawing is not how a report is passed on.
+    unsure: To narrate means to tell.
+    hint: Look at the word narrate.
+  example: Aishah is a narrator of some reports.
+  used_in: Units 2, 3 and 8.
+- id: hd-g04.bridge.collection
+  title: What is a collection?
+  minutes: 2
+  idea: A *collection* is a book where reports are gathered. Each report has a number.
+  question:
+    id: collection
+    prompt: What helps you find a report again?
+    options:
+    - id: a
+      text: The collection and its number.
+      correct: true
+      feedback: Yes. They work like an address.
+    - id: b
+      text: The colour of the book.
+      feedback: Colours change. A name and a number stay.
+    unsure: Think of a street and a house number.
+    hint: You need two things, a book and a number.
+  example: Sahih al-Bukhari, number 89.
+  used_in: Units 2 and 3.
+- id: hd-g04.bridge.honest
+  title: Telling the truth
+  minutes: 2
+  idea: To be *honest* is to say what is true and not hide what matters.
+  question:
+    id: honest
+    prompt: Which is honest?
+    options:
+    - id: a
+      text: Saying the cup broke when you dropped it.
+      correct: true
+      feedback: Yes. That tells what happened.
+    - id: b
+      text: Saying the wind broke it, when you dropped it.
+      feedback: That hides what happened. Think about what you saw yourself do.
+    unsure: Which sentence matches what happened?
+    hint: Honest words match what really happened.
+  example: A seller tells a buyer that a box has a dent.
+  used_in: Units 4 and 5.

@@ -1,0 +1,172 @@
+id: hd-g04.u6.l23
+unit: hd-g04.u6
+number: 23
+slug: the-question
+title: The people's question
+question: What did the people ask?
+outcome:
+  id: hd-g04.u6.o3
+  can: say what the people asked and what answer Prophet Muhammad gave
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: reward
+  term: reward
+  plain: good that Allah gives for a good deed
+- id: creature
+  term: living creature
+  plain: any being that is alive and can feel a need, like an animal
+- id: answer
+  term: answer
+  plain: what is said back to a question
+sources:
+- h:bukhari-2363-g04
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil hears the story of the man and the thirsty dog. She puts up her hand and wants to know more about animals.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might people want to ask after hearing it?
+    options:
+    - id: reward
+      text: Is there reward for caring for animals too?
+      correct: true
+      feedback: Keep this question in mind. The report has one like it.
+    - id: shoe
+      text: What colour was the well?
+      feedback: The story does not turn on colour. Think about animals.
+    - id: price
+      text: How much did the water cost?
+      feedback: Nothing in the story is about cost.
+    unsure: What was the story about?
+    hint: The story was about helping an animal.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-2363-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2363) is narrated by Abu Hurayrah. It tells of a man who gave water to a thirsty dog. People then asked whether there is reward in caring for animals.
+    applies: Prophet Muhammad said there is reward for every living creature.
+  - type: gloss
+    term: reward
+  - type: gloss
+    term: creature
+  - type: gloss
+    term: answer
+  - type: figure
+    asset: hd-g04-u6-question-answer
+  - type: text
+    text: The people asked about animals. The answer was wider than one dog. It speaks of every living creature. A careful teller keeps to that and adds nothing more.
+  - type: example
+    title: A worked example
+    setup: Here is how to report a question and an answer.
+    moves:
+    - label: Who asked
+      text: The people asked.
+    - label: The question
+      text: Is there reward in caring for animals?
+    - label: The answer
+      text: There is reward for every living creature.
+- id: try
+  title: Question or answer
+  minutes: 3
+  blocks:
+  - type: text
+    text: A question can help us learn more than the story alone. Listen for who asks and who answers. Then keep the answer as it is given. The words every living creature reach further than one dog. They speak of birds, cats and other creatures too. A good report card shows both the question and the answer.
+  - type: sort
+    id: qa
+    evidence: guided
+    prompt: Sort each sentence.
+    categories:
+    - id: q
+      label: The people asked
+    - id: a
+      label: The answer
+    - id: 'no'
+      label: Not said in the report
+    items:
+    - id: i1
+      text: Is there reward in caring for animals?
+      category: q
+      feedback: This is the question.
+    - id: i2
+      text: There is reward for every living creature.
+      category: a
+      feedback: This is what Prophet Muhammad said.
+    - id: i3
+      text: Only dogs count.
+      category: 'no'
+      feedback: The answer speaks of every living creature.
+    - id: i4
+      text: Everyone must keep a pet.
+      category: 'no'
+      feedback: The report says nothing about keeping pets.
+    hint: 'Ask: was it asked, answered, or neither?'
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: bird
+    evidence: independent
+    prompt: A child asks, "Does care for a bird count too?" What can you say from the report?
+    options:
+    - id: every
+      text: It says there is reward for every living creature.
+      correct: true
+      feedback: Yes. You keep to the report's answer.
+    - id: dog
+      text: No, it speaks only about dogs.
+      feedback: The answer is wider than dogs.
+    - id: big
+      text: Only large animals count, such as camels.
+      feedback: The report says nothing about size.
+    unsure: Which words in the answer are about how many creatures?
+    hint: Look for the word every.
+    reason:
+      prompt: Why does that fit?
+      options:
+      - id: wide
+        text: The answer speaks of every living creature, and a bird is alive.
+        correct: true
+        feedback: Yes.
+      - id: song
+        text: Birds sing nicely.
+        feedback: Singing is not part of the report.
+      - id: near
+        text: Birds are often near windows.
+        feedback: Where birds are does not show what the report says.
+    retry:
+      prompt: A child asks, "What did the people ask?" What do you say?
+      options:
+      - id: ask
+        text: They asked if there is reward in caring for animals.
+        correct: true
+        feedback: Yes. That is the question.
+      - id: name
+        text: They asked for the man's name.
+        feedback: The report does not say this.
+      - id: where
+        text: They asked where the well was.
+        feedback: The report does not say this.
+recall:
+- id: hd-g04.u6.l23.r1
+  q: What did the people ask?
+  a: Whether there is reward in caring for animals.
+- id: hd-g04.u6.l23.r2
+  q: What did Prophet Muhammad say?
+  a: That there is reward for every living creature.
+paper:
+  title: Question and answer card
+  text: Fold a sheet in half. Write the people's question on one side and the answer on the other.

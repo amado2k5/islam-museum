@@ -1,0 +1,170 @@
+id: hd-g04.u6.l21
+unit: hd-g04.u6
+number: 21
+slug: the-well
+title: The man and the well
+question: What happened at the well?
+outcome:
+  id: hd-g04.u6.o1
+  can: put the events of the report about the thirsty dog in order
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: well
+  term: well
+  plain: a deep hole in the ground that holds water
+- id: thirsty
+  term: thirsty
+  plain: needing a drink
+- id: forgive
+  term: forgive
+  plain: to let go of a wrong someone has done
+sources:
+- h:bukhari-2363-g04
+- h:muslim-2244
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: It is a warm day. A dog is panting beside an empty bowl. A grown-up fills the bowl with cool water.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might a kind act for a thirsty animal be?
+    options:
+    - id: water
+      text: Helping it get water.
+      correct: true
+      feedback: Keep this idea in mind. The report tells of water too.
+    - id: race
+      text: Making it run a race.
+      feedback: Running would not help with thirst.
+    - id: toy
+      text: Giving it a toy to play with.
+      feedback: A toy may be fun, but it is not a drink.
+    unsure: What does a thirsty animal need?
+    hint: Think about the word thirsty.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-2363-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2363) is narrated by Abu Hurayrah. It tells of a thirsty man. He drank water from a well. Then he saw a thirsty dog. He brought it water, and Allah forgave him.
+    applies: We follow what the man did, in order.
+  - type: source
+    ref: h:muslim-2244
+    teach_heading: What it says
+    teach: A report in Sahih Muslim (number 2244) is narrated by Abu Hurayrah. It tells of a traveller who gave water to a thirsty dog. Allah valued the deed.
+    applies: Both books carry the report about water for a thirsty dog.
+  - type: gloss
+    term: well
+  - type: gloss
+    term: thirsty
+  - type: gloss
+    term: forgive
+  - type: figure
+    asset: hd-g04-u6-well
+  - type: safety
+    title: Stay safe
+    text: Ask a grown-up before you go near, feed or touch any animal. Stay away from wells and deep water.
+- id: try
+  title: Order the story
+  minutes: 3
+  blocks:
+  - type: text
+    text: Each part of the story leads to the next. The man is thirsty, so he drinks. Then he meets a dog that is thirsty too. He brings it water. A good retelling keeps these parts and leaves out guesses.
+  - type: order
+    id: story
+    evidence: guided
+    prompt: Put the story in order.
+    items:
+    - id: thirst
+      text: The man felt thirsty.
+    - id: drink
+      text: He drank water from a well.
+    - id: dog
+      text: He saw a dog that was thirsty.
+    - id: give
+      text: He brought water to the dog.
+    orders:
+    - - thirst
+      - drink
+      - dog
+      - give
+    why: First he was thirsty, so he drank. After that he saw the dog and brought water to it.
+    hint: 'Which happens first: feeling thirsty or drinking?'
+  - type: example
+    title: A worked example
+    setup: Here is how to tell a story in order.
+    moves:
+    - label: First
+      text: Say what the person needed.
+    - label: Next
+      text: Say what the person saw.
+    - label: Last
+      text: Say what the person did.
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: tell
+    evidence: independent
+    prompt: Which retelling keeps to the report?
+    options:
+    - id: keep
+      text: A thirsty man drank, saw a thirsty dog and gave it water.
+      correct: true
+      feedback: Yes. It keeps to what the report says.
+    - id: name
+      text: A man named Bilal saw his own dog and fed it bread.
+      feedback: The report gives no name, no owner and no bread.
+    - id: back
+      text: A man gave a dog water before he felt thirsty at all.
+      feedback: In the report, the man was thirsty first.
+    unsure: Check each part against your story order.
+    hint: Watch for things added or turned round.
+    reason:
+      prompt: How do you know?
+      options:
+      - id: same
+        text: It has the same events in the same order.
+        correct: true
+        feedback: Yes.
+      - id: long
+        text: It is the longest one.
+        feedback: Length does not show that a story keeps to the report.
+      - id: like
+        text: I like how it sounds.
+        feedback: Liking a sentence does not show it matches.
+    retry:
+      prompt: Which sentence is something the report says?
+      options:
+      - id: gave
+        text: The man gave water to a thirsty dog.
+        correct: true
+        feedback: Yes. That is in the report.
+      - id: brown
+        text: The dog had brown fur.
+        feedback: The report does not tell the colour.
+      - id: home
+        text: The man took the dog home to live with him.
+        feedback: The report does not say this.
+recall:
+- id: hd-g04.u6.l21.r1
+  q: Why did the man go to the well first?
+  a: He was thirsty and drank water from it.
+- id: hd-g04.u6.l21.r2
+  q: What did the man give the dog?
+  a: Water.
+paper:
+  title: Story strip
+  text: Fold a sheet into four boxes. Draw a well, a drink of water, a bowl and water in the bowl. Number the boxes in order.

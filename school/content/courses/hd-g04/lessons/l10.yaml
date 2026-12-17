@@ -1,0 +1,132 @@
+id: hd-g04.u3.l10
+unit: hd-g04.u3
+number: 10
+slug: the-schools-summary
+title: "Whose words are these?"
+question: "What did the school write?"
+outcome:
+  id: hd-g04.u3.o2
+  can: "tell the school's summary apart from the report's own words"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: summary, term: "summary", plain: "a short retelling in your own words" }
+  - { id: own, term: "own words of a report", plain: "the words as the collection keeps them" }
+sources: ["h:bukhari-89"]
+
+steps:
+  - id: open
+    title: A line on the card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In our story, Sami reads the meaning line on a card. He says, "These must be the exact words of the report!"
+
+          His friend Lina is not so sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Who do you think wrote the short meaning line on a school card?"
+        options:
+          - { id: school, text: "The school, in its own words", correct: true, feedback: "Yes. The school writes a short retelling." }
+          - { id: narr, text: "The narrator, by hand, on this card", feedback: "The narrator told the report long ago. The card is new." }
+          - { id: none, text: "Nobody wrote it", feedback: "Every line on a card was written by someone. Think about who made the card." }
+        unsure: "Think about who made the card you are reading."
+        hint: "A school card is made for pupils. Who makes it?"
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-89"
+        teach: |
+          A report in Sahih al-Bukhari (number 89) is narrated by Umar ibn al-Khattab. It tells that Umar and a neighbour from the Ansar took turns. Each day, one of them went to Prophet Muhammad. Then he brought the other the news of that day. The report goes on to another matter.
+        applies: |
+          This retelling is our summary. It is not the report's own words.
+      - type: gloss
+        term: summary
+      - type: gloss
+        term: own
+      - type: figure
+        asset: hd-g04-u3-two-layers
+        caption: "The report is in the book. The summary is on our card."
+      - type: example
+        title: A worked example
+        setup: "Lina checks the card for this report."
+        moves:
+          - { label: Ask, text: "Who wrote the meaning line? The school did." }
+          - { label: Say, text: "It is a summary of the report." }
+          - { label: Find, text: "The report's own words are in Sahih al-Bukhari, number 89." }
+      - type: text
+        text: |
+          A summary keeps the idea and uses new words. It is shorter than the whole report. It can be easier to read.
+
+          But it is not the same as the report itself. So a careful reader says, this is a summary. A reader who wants the words looks in the collection.
+
+          The number helps with that. A school card shows the collection, the number and the narrator. With these, a grown-up can help you find the report.
+
+          Lina keeps both in mind. The card helps her understand. The book keeps the report.
+
+  - id: try
+    title: Sort what is what
+    minutes: 3
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: "Which lines are from the report's story, and which are added by our lesson?"
+        categories:
+          - { id: rep, label: "Told by the report" }
+          - { id: add, label: "Added by the lesson" }
+        items:
+          - { id: a, text: "Umar and a neighbour took turns.", category: rep, feedback: "The report tells this." }
+          - { id: b, text: "Taking turns is a handy idea for a class news board.", category: add, feedback: "This is our lesson's idea. The report does not say it." }
+          - { id: c, text: "Each brought the other the news of the day.", category: rep, feedback: "The report tells this." }
+          - { id: d, text: "In our story, Lina checks a card.", category: add, feedback: "Lina is made up to help you learn." }
+        hint: "Ask: would I find this in the report, or did the lesson add it?"
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why does the card say the meaning line is a summary?"
+        options:
+          - { id: clear, text: "So nobody thinks our words are the report's own words.", correct: true, feedback: "Yes. Being clear keeps two things apart." }
+          - { id: long, text: "So the card looks longer and more important.", feedback: "A summary is short. It is there to be clear, not to look bigger." }
+          - { id: hide, text: "So the report is hidden from readers.", feedback: "The card shows the collection and number, so readers can find it." }
+        unsure: "Think about Sami. What mistake did he nearly make?"
+        hint: "Who should not be mixed up with whom?"
+
+  - id: new
+    title: Try a new card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina shows a different card. Its meaning line says that Prophet Muhammad asked people to pass on what he said.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What is the fair thing to say about this line?"
+        options:
+          - { id: sum, text: "It is a summary. The report's own words are in the book.", correct: true, feedback: "Yes. It retells the idea and does not claim to be the words." }
+          - { id: exact, text: "It is the exact words of the report, as it is short.", feedback: "Short does not mean exact. A school writes short retellings." }
+          - { id: made, text: "It is a made-up story, so we can ignore it.", feedback: "A summary is not made up. It tells the report's idea in new words." }
+        unsure: "Think about who wrote the line, and where the report is kept."
+        hint: "A card line retells. Where are the words kept?"
+        retry:
+          prompt: "A card about report 6094 has this line: truthfulness leads to goodness. What is this line?"
+          options:
+            - { id: sum, text: "Our summary of the report.", correct: true, feedback: "Yes. It tells the idea in short, new words." }
+            - { id: num, text: "The number of the report.", feedback: "The number is 6094. This line is an idea." }
+            - { id: book, text: "The name of the collection.", feedback: "The collection is Sahih al-Bukhari." }
+
+recall:
+  - { id: hd-g04.u3.l10.r1, q: "What is a summary?", a: "A short retelling in your own words." }
+  - { id: hd-g04.u3.l10.r2, q: "Where are a report's own words kept?", a: "In the collection, the book where it was gathered." }
+
+paper:
+  title: "Two boxes"
+  text: |
+    Draw two boxes. Label one Report and one Summary. In the Report box, write Sahih al-Bukhari, 89. In the Summary box, write one short line about taking turns.

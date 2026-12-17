@@ -1,0 +1,175 @@
+id: hd-g04.u7.l25
+unit: hd-g04.u7
+number: 25
+slug: what-planting-gives
+title: What planting gives
+question: What does planting give?
+outcome:
+  id: hd-g04.u7.o1
+  can: name who can eat from something a Muslim plants
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: charity
+  term: charity
+  plain: a kind gift that helps others
+- id: plant
+  term: plant
+  plain: to put a seed or young plant in soil so it can grow
+- id: crop
+  term: crop
+  plain: plants grown for food, such as wheat or beans
+sources:
+- h:bukhari-2320
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami and his aunt plant a small fruit tree behind their building. Sami asks a question. The fruit will take a long time to grow. Who will eat it?
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: What do you think? Who can eat from a tree someone plants?
+    options:
+    - id: many
+      text: A bird, a person or an animal.
+      correct: true
+      feedback: You are ready to check this against the report.
+    - id: only
+      text: Only the person who planted it.
+      feedback: Fruit hangs where others can reach it. Read the report to find out.
+    - id: none
+      text: Nobody, until the planter allows it.
+      feedback: The report you will read speaks of others eating. Look for who they are.
+    unsure: Think about who passes by a tree. Then read the report.
+    hint: Who might come near a tree with fruit on it?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2320
+    teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says this. A Muslim plants a tree or sows a crop. A bird, a person or an animal eats from it. It counts as charity for the one who planted.
+    applies: We use this to name who can eat. It does not tell us which tree to plant.
+  - type: gloss
+    term: charity
+  - type: gloss
+    term: plant
+  - type: gloss
+    term: crop
+  - type: text
+    text: |-
+      Look at the report again. It names three eaters: a bird, a person and an animal. The planter may never see them eat. The report still counts it as charity for the planter.
+
+      A plant can be small, like one bean stem. A crop can be a whole field. The report speaks of both a tree and a crop. So a tree is not the only planting that counts.
+  - type: figure
+    asset: hd-g04-u7-who-eats
+    caption: A teaching diagram of the report's three eaters.
+  - type: example
+    title: A worked example
+    setup: 'A made-up story: Lina plants beans in a garden.'
+    moves:
+    - label: Find the eater
+      text: A sparrow eats a bean.
+    - label: Match the report
+      text: The report names birds among those who eat.
+    - label: Say it
+      text: The report says it counts as charity for the planter.
+- id: try
+  title: Sort the eaters
+  minutes: 2
+  blocks:
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Which of these does the report name as eating from the plant?
+    categories:
+    - id: named
+      label: Named in the report
+    - id: other
+      label: Not named in the report
+    items:
+    - id: bird
+      text: A bird
+      category: named
+      feedback: The report names a bird.
+    - id: person
+      text: A person
+      category: named
+      feedback: The report names a person.
+    - id: animal
+      text: An animal
+      category: named
+      feedback: The report names an animal.
+    - id: shop
+      text: A shop
+      category: other
+      feedback: A shop is a place. It does not eat from a tree.
+    - id: cloud
+      text: A cloud
+      category: other
+      feedback: The report does not speak of clouds eating.
+    hint: Read the report again. Who is said to eat?
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: garden
+    evidence: independent
+    prompt: 'A made-up story: Omar, a Muslim, sows wheat. A goat eats some. Which fits the report?'
+    options:
+    - id: charity
+      text: What the goat ate counts as charity for Omar.
+      correct: true
+      feedback: Yes. A goat is an animal, and Omar planted the wheat.
+    - id: waste
+      text: What the goat ate is simply lost.
+      feedback: The report says an animal eating from a crop counts as charity.
+    - id: goat
+      text: The goat has given charity to Omar.
+      feedback: The report says it counts for the one who planted, not the one who ate.
+    unsure: Ask two things. Who planted? Who ate?
+    hint: Look for the words about the one who planted.
+    reason:
+      prompt: Why does it count for Omar?
+      options:
+      - id: planted
+        text: He planted the crop, and an animal ate from it.
+        correct: true
+        feedback: Right. Those are the two parts of the report.
+      - id: fed
+        text: He carried the food to the goat himself.
+        feedback: The report does not ask the planter to hand the food over.
+      - id: asked
+        text: The goat came near him and asked for food.
+        feedback: The report says nothing about asking.
+    retry:
+      prompt: 'A made-up story: Noura plants a date palm. A bird eats a date. What does the report say?'
+      options:
+      - id: 'yes'
+        text: It counts as charity for Noura.
+        correct: true
+        feedback: Yes. A bird is one of the eaters named.
+      - id: 'no'
+        text: It only counts if a person eats it.
+        feedback: The report names birds and animals too.
+      - id: bird
+        text: The bird gets the charity.
+        feedback: The charity counts for the planter.
+recall:
+- id: hd-g04.u7.l25.r1
+  q: Who can eat from a planted tree, in the report?
+  a: A bird, a person or an animal.
+- id: hd-g04.u7.l25.r2
+  q: Who does it count as charity for?
+  a: For the Muslim who planted.
+paper:
+  title: Draw the eaters
+  text: 'Draw a tree with fruit. Draw a bird and an animal near it. Write one word under each. Then write: charity for the planter.'

@@ -1,0 +1,173 @@
+id: hd-g04.u1.l1
+unit: hd-g04.u1
+number: 1
+slug: said-and-did
+title: Said and did
+question: What is the Sunnah?
+outcome:
+  id: hd-g04.u1.o1
+  can: tell something Prophet Muhammad said from something he did
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: sunnah
+  term: Sunnah
+  plain: what Prophet Muhammad taught and did
+- id: report
+  term: report
+  plain: words passed on to tell what Prophet Muhammad said or did
+sources:
+- h:bukhari-631
+- q:33:21
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Sami sees a card on a classroom wall. It says, "Sunnah." Sami thinks it means any old saying.
+
+      His teacher smiles and says, "Let us look for clues."
+  - type: text
+    text: Sami wants to know more before he decides. He picks up a pencil. He will sort what he finds into two piles.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think the word Sunnah is about?
+    options:
+    - id: his
+      text: What Prophet Muhammad taught and did.
+      correct: true
+      feedback: Yes. You will find this in the lesson. It is about one person, Prophet Muhammad.
+    - id: any
+      text: Any saying that people have repeated for years.
+      feedback: Many sayings are old. Being old does not make a saying part of the Sunnah.
+    - id: book
+      text: The name of one big book.
+      feedback: Books can hold reports about the Sunnah. The word means something else.
+    unsure: That is fine. Keep the question in your mind as you read.
+    hint: Think about whose words and actions the card could mean.
+- id: read
+  title: Read the clues
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-631
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 631), narrated by Malik ibn al-Huwayrith, says this. Some young men stayed with Prophet Muhammad for twenty days. He was kind to them. He sent them home to teach their families. He told them to pray as they had seen him pray.
+    applies: This report shows words he said and things he did. It does not tell us everything about him.
+  - type: gloss
+    term: report
+  - type: source
+    ref: q:33:21
+    teach_heading: What it says
+    teach: This verse says the messenger of Allah is a good example. It is for someone who looks to Allah and the Last Day. That person also remembers Allah much.
+    applies: This verse tells us why his example matters. It does not list each thing he did.
+  - type: gloss
+    term: sunnah
+  - type: figure
+    asset: hd-g04-u1-said-did
+    caption: 'A teaching picture: two kinds of clue.'
+  - type: example
+    title: A made-up example
+    setup: This story is made up. A coach says, "Tie your laces." Then the coach ties her own.
+    moves:
+    - label: Said
+      text: The coach spoke the words, "Tie your laces."
+    - label: Did
+      text: The coach tied her own laces.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: Clues can be of two kinds. Some are words someone spoke. Others are things someone did. A report can hold both. Sami reads each line and asks which kind it is. He does not add a line of his own.
+  - type: sort
+    id: sorting
+    evidence: guided
+    prompt: Look at the report. Is each line about words or about an action?
+    categories:
+    - id: said
+      label: Something he said
+    - id: did
+      label: Something he did
+    items:
+    - id: pray
+      text: Pray the way you saw him pray.
+      category: said
+      feedback: These are words he told the young men. He asked them to copy what they saw.
+    - id: teach
+      text: Go and teach your families.
+      category: said
+      feedback: He told them this as he sent them home.
+    - id: kind
+      text: He was kind to the young men.
+      category: did
+      feedback: Being kind is something he did with them.
+    - id: seen
+      text: He prayed, and the young men saw him.
+      category: did
+      feedback: Praying is an action. The young men could watch it.
+    hint: 'Ask of each line: could you hear it as words, or watch it happen?'
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A made-up story: a gardener shows a child how to water. What is the "did" part?'
+    options:
+    - id: pour
+      text: The gardener pours water slowly on the soil.
+      correct: true
+      feedback: Yes. Pouring is an action you can watch.
+    - id: say
+      text: The gardener says, "Water the roots."
+      feedback: These are spoken words. They belong with "said".
+    - id: think
+      text: The child thinks watering is fun.
+      feedback: That is a thought. The question asks what the gardener did.
+    unsure: Picture the garden. What could you watch without any sound?
+    hint: Turn off the sound in your mind. What is still happening?
+    reason:
+      prompt: Why is it a "did" part?
+      options:
+      - id: watch
+        text: You can watch it happen.
+        correct: true
+        feedback: Yes. An action can be seen.
+      - id: words
+        text: It is something the gardener says.
+        feedback: Spoken words belong with "said", not "did".
+      - id: old
+        text: It is an old habit.
+        feedback: We do not know how old it is. Age does not make something an action.
+    retry:
+      prompt: 'A new made-up story: a baker says, "Wash your hands," and then kneads the dough. What did the baker do?'
+      options:
+      - id: knead
+        text: Kneaded the dough.
+        correct: true
+        feedback: Yes. Kneading is an action you can watch.
+      - id: wash
+        text: Said, "Wash your hands."
+        feedback: These are words the baker said. The question asks for an action.
+      - id: bread
+        text: Liked warm bread.
+        feedback: The story does not say what the baker liked.
+recall:
+- id: hd-g04.u1.l1.r1
+  q: What does Sunnah mean?
+  a: What Prophet Muhammad taught and did.
+- id: hd-g04.u1.l1.r2
+  q: In the report, what did he tell the young men about prayer?
+  a: To pray as they had seen him pray.
+paper:
+  title: Said and did card
+  text: Fold a sheet in half. Write "said" on one side and "did" on the other. Under each, write or draw one clue from the report. Add a made-up example of your own. Label it "my example".

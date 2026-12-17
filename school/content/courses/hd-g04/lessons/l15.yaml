@@ -1,0 +1,132 @@
+id: hd-g04.u4.l15
+unit: hd-g04.u4
+number: 15
+slug: standing-for-truth
+title: "Fair even about yourself"
+question: "Can I stand for truth even when it is hard for me?"
+outcome:
+  id: hd-g04.u4.o3
+  can: "give a small case of being fair and truthful even about yourself"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: justice, term: "justice", plain: "being fair to everyone" }
+  - { id: witness, term: "witness", plain: "someone who tells what they know to be true" }
+sources: ["q:4:135"]
+
+steps:
+  - id: open
+    title: The chalk line
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In our story, a ball game has a chalk line. Ben's ball lands just outside it. Nobody else saw it.
+
+          Ben wants to win.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What is hard for Ben here?"
+        options:
+          - { id: self, text: "The truth does not help his side.", correct: true, feedback: "Yes. Telling the truth may cost him a point." }
+          - { id: rule, text: "He does not know where the line is.", feedback: "Ben saw where the ball landed. That is not his trouble." }
+          - { id: seen, text: "Everyone saw the ball.", feedback: "Nobody else saw it. Only Ben knows." }
+        unsure: "Think about what Ben wants, and what is true."
+        hint: "What would Ben like to be true?"
+
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          This verse speaks to believers. It tells them to stand firm for justice as witnesses for Allah. This holds even against themselves, their parents or relatives. It holds whether a person is rich or poor. It tells them not to follow their own wishes away from fairness.
+        applies: |
+          We take a small case. A game has a rule. Ben can be fair when fairness costs him.
+      - type: gloss
+        term: justice
+      - type: gloss
+        term: witness
+      - type: figure
+        asset: hd-g04-u4-line
+        caption: "The same line counts for everyone."
+      - type: example
+        title: A worked example
+        setup: "Ben's ball lands outside the line."
+        moves:
+          - { label: Notice, text: "He would like the point." }
+          - { label: Check, text: "What did he really see? It was outside." }
+          - { label: Say, text: "My ball was out." }
+      - type: text
+        text: |
+          Fairness can be easy when it helps you. It is harder when it costs you a point. That is when this verse gives a clear idea.
+
+          A witness tells what really happened. Ben saw where the ball fell. So Ben is a witness.
+
+          Being fair does not mean being unkind to yourself. Ben can say, my ball was out, and keep playing.
+
+          The same rule counts for his friends too. If their ball lands inside, he says so. That is justice, even when he hoped for another result.
+
+  - id: try
+    title: Fair or not yet
+    minutes: 3
+    blocks:
+      - type: sort
+        id: fair
+        evidence: guided
+        prompt: "Which of these are fair and truthful?"
+        categories:
+          - { id: yes, label: "Fair and truthful" }
+          - { id: not, label: "Not yet" }
+        items:
+          - { id: a, text: "I stepped over the line, so my turn does not count.", category: yes, feedback: "This tells the truth about your own move." }
+          - { id: b, text: "My friend's ball was in, though I saw it go out.", category: not, feedback: "Liking a friend does not change what was seen." }
+          - { id: c, text: "The rule is for the others, not for me.", category: not, feedback: "Fairness uses the same rule for everyone." }
+          - { id: d, text: "I saw the other team's ball land inside.", category: yes, feedback: "This is true even if it helps the other side." }
+        hint: "Ask: did the words match what was really seen?"
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Which reason comes from the verse?"
+        options:
+          - { id: own, text: "Stand for justice even when it goes against yourself.", correct: true, feedback: "Yes. The verse speaks of this." }
+          - { id: win, text: "Winning matters more than what is true.", feedback: "The verse says to stand firm for justice, not for winning." }
+          - { id: some, text: "Be fair only with people you do not like.", feedback: "The verse includes yourself and your own relatives." }
+        unsure: "The verse names people that fairness still covers. Who is first?"
+        hint: "Think about the words 'even against'."
+
+  - id: new
+    title: A new case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a class stall, Lila finds that she gave herself two turns. Her friend had only one.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What fits the verse best?"
+        options:
+          - { id: say, text: "Say, 'I took an extra turn,' and give the friend one.", correct: true, feedback: "Yes. It is truthful about herself and fair to her friend." }
+          - { id: quiet, text: "Stay quiet, because her friend did not notice.", feedback: "Nobody noticing does not make it fair." }
+          - { id: blame, text: "Say the friend counted the turns wrong.", feedback: "That moves the truth away from Lila's own extra turn." }
+        unsure: "Whose extra turn was it? What would make things fair?"
+        hint: "Fairness covers your own side too."
+        retry:
+          prompt: "Sam sees that his team got a point that was not earned. What fits best?"
+          options:
+            - { id: say, text: "Say that his team's point should not count.", correct: true, feedback: "Yes. He stands for what is fair, though it is his own team." }
+            - { id: keep, text: "Keep the point, since it is his team's.", feedback: "Being on your own team does not change what is fair." }
+            - { id: other, text: "Take a point from the other team instead.", feedback: "That would not be fair to the other team." }
+
+recall:
+  - { id: hd-g04.u4.l15.r1, q: "Who does verse 4:135 say justice still covers?", a: "Even yourself, your parents and your relatives, rich or poor." }
+  - { id: hd-g04.u4.l15.r2, q: "What is a witness?", a: "Someone who tells what they know to be true." }
+
+paper:
+  title: "Draw the line"
+  text: |
+    Draw a line with a ball just outside it. Write what an honest player could say. Under it, write Fair.

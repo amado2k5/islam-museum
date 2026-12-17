@@ -1,0 +1,131 @@
+id: hd-g04.u3.l11
+unit: hd-g04.u3
+number: 11
+slug: report-or-example
+title: "Report or made-up?"
+question: "What is an example in a lesson?"
+outcome:
+  id: hd-g04.u3.o3
+  can: "tell a report apart from a made-up example"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: example, term: "made-up example", plain: "a story invented to help you understand" }
+  - { id: blessed, term: "blessed", plain: "given extra good by Allah" }
+sources: ["h:bukhari-2079"]
+
+steps:
+  - id: open
+    title: A story at a stall
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In our made-up story, Yara sells a toy car at a class fair. She says, "One wheel is loose."
+
+          Her friend asks, "Is Yara in the report?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you think? Is Yara in the report?"
+        options:
+          - { id: "no", text: "No. She is made up to help us.", correct: true, feedback: "Yes. The lesson invented her. She is not in the report." }
+          - { id: "yes", text: "Yes. She is in a story about selling.", feedback: "Her story is about selling, but the lesson made her up." }
+          - { id: narr, text: "Yes. She is the narrator.", feedback: "The narrator told the report. Yara did not." }
+        unsure: "Look at how the story begins. Which words tell you something?"
+        hint: "The first words of the story give a clue."
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-2079"
+        teach: |
+          A report in Sahih al-Bukhari (number 2079), narrated by Hakim ibn Hizam, is about buying and selling. While buyer and seller have not parted, they may cancel. If they are truthful and make things clear, their sale is blessed. If they hide something and lie, the blessing is lost.
+        applies: |
+          The report speaks of a buyer and a seller. It does not speak of Yara.
+      - type: gloss
+        term: blessed
+      - type: gloss
+        term: example
+      - type: figure
+        asset: hd-g04-u3-report-example
+        caption: "Two kinds of card. Read the label first."
+      - type: example
+        title: A worked example
+        setup: "Here is how to label two cards."
+        moves:
+          - { label: Report card, text: "A truthful buyer and seller are blessed in their sale." }
+          - { label: Example card, text: "In our story, Yara says a wheel is loose." }
+      - type: text
+        text: |
+          Lessons often use stories. A story can show what an idea looks like in daily life. It can help you remember.
+
+          Yet a story in a lesson is made up. The report did not tell it. So we name it first, with words like, in our story.
+
+          A report is different. It has a collection, a number and a narrator. You can look it up.
+
+          When you read a page, ask two things. Who made these words? Can I find them in a collection?
+
+  - id: try
+    title: Sort the cards
+    minutes: 3
+    blocks:
+      - type: sort
+        id: cards
+        evidence: guided
+        prompt: "Report or made-up example?"
+        categories:
+          - { id: rep, label: "Report" }
+          - { id: ex, label: "Made-up example" }
+        items:
+          - { id: a, text: "If buyer and seller are truthful, their sale is blessed.", category: rep, feedback: "Report 2079 says this." }
+          - { id: b, text: "In our story, Yara sells a toy car.", category: ex, feedback: "The lesson made up Yara." }
+          - { id: c, text: "Buyer and seller may cancel while they have not parted.", category: rep, feedback: "Report 2079 says this." }
+          - { id: d, text: "In our story, Omar asks about the price of a pencil.", category: ex, feedback: "Omar is invented for practice." }
+        hint: "Look for the words that start a made-up story."
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why is it fair to say 'in our story' first?"
+        options:
+          - { id: mix, text: "So nobody takes our story for part of the report.", correct: true, feedback: "Yes. The label keeps the two apart." }
+          - { id: fun, text: "So the story sounds more exciting.", feedback: "It is not for excitement. It tells the reader what kind of words come next." }
+          - { id: end, text: "So the story can end more quickly.", feedback: "The label does not change the length. It changes what the reader thinks." }
+        unsure: "Think about someone who hears the story later. What could they mix up?"
+        hint: "A label tells the reader something before the story starts."
+
+  - id: new
+    title: A new card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A card says: "Lina's stall sells lemon juice. She tells buyers it is not very cold."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What label fits this card?"
+        options:
+          - { id: ex, text: "Made-up example", correct: true, feedback: "Yes. Report 2079 does not speak of Lina or lemon juice." }
+          - { id: rep, text: "Report", feedback: "It fits the idea of being clear. Yet the report never mentions Lina or juice." }
+          - { id: narr, text: "Narrator", feedback: "A narrator is a person who tells a report. This is a whole card about a stall." }
+        unsure: "Is Lina or her juice in report 2079?"
+        hint: "Compare the card with what the report speaks about."
+        retry:
+          prompt: "A card names report 2079. It says truthful buyers and sellers are blessed. What label fits?"
+          options:
+            - { id: rep, text: "Report", correct: true, feedback: "Yes. This is what report 2079 says, in our words." }
+            - { id: ex, text: "Made-up example", feedback: "This one is not invented. Report 2079 says it." }
+            - { id: num, text: "Number", feedback: "2079 is the number. The card's idea is from the report." }
+
+recall:
+  - { id: hd-g04.u3.l11.r1, q: "What is a made-up example?", a: "A story invented to help you understand. It is not part of the report." }
+  - { id: hd-g04.u3.l11.r2, q: "What does report 2079 say about a truthful sale?", a: "It is blessed." }
+
+paper:
+  title: "Label two cards"
+  text: |
+    Draw two cards. Write one idea from report 2079 on the first. Make up a tiny stall story for the second. Write Report or Example on top of each.

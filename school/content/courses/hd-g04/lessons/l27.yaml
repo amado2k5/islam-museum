@@ -1,0 +1,179 @@
+id: hd-g04.u7.l27
+unit: hd-g04.u7
+number: 27
+slug: care-near-us
+title: Care near us
+question: How can we care for living things near us?
+outcome:
+  id: hd-g04.u7.o3
+  can: sort kind and unkind acts towards living things
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: living
+  term: living thing
+  plain: a plant or an animal that is alive
+- id: kind
+  term: kind act
+  plain: something done to help or care
+- id: creature
+  term: creature
+  plain: a living animal
+sources:
+- h:bukhari-2363-g04
+- h:bukhari-2320
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: On a warm day, Zaid sees a pot of dry herbs. A cat rests in the shade nearby. Zaid wants to be kind.
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: What would be a kind first step?
+    options:
+    - id: tell
+      text: Ask an adult to help water the herbs.
+      correct: true
+      feedback: Good. Care can start with asking.
+    - id: pull
+      text: Pull off leaves to see if they are dry.
+      feedback: That hurts the plant. Look for a gentle step.
+    - id: chase
+      text: Chase the cat out of the shade.
+      feedback: The cat is resting in a cool spot. Let it be.
+    unsure: Which step helps and does no harm?
+    hint: Think of what a dry plant needs.
+- id: read
+  title: Read the reports
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2363-g04
+    teach: A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man. He gave water to a thirsty dog and was forgiven. People asked about reward in caring for animals. Prophet Muhammad said there is reward for every living creature.
+    applies: We learn that care for animals matters. It does not say to touch any animal you meet.
+  - type: source
+    ref: h:bukhari-2320
+    teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, is about planting. When a bird, a person or an animal eats from it, it counts as charity.
+    applies: This shows that a plant can help others.
+  - type: gloss
+    term: creature
+  - type: gloss
+    term: living
+  - type: gloss
+    term: kind
+  - type: text
+    text: |-
+      Care can be small. You can water, make space, or call an adult. An unkind act hurts or upsets a living thing for no good reason.
+
+      Some animals need quiet. Some plants are easy to break. When you are not sure, stop and ask first.
+  - type: figure
+    asset: hd-g04-u7-kind-unkind
+    caption: A teaching diagram with made-up examples.
+  - type: example
+    title: A worked example
+    setup: Is it kind to pour water into a dry pot?
+    moves:
+    - label: Ask
+      text: Is the thing alive? Yes, it is a plant.
+    - label: Ask again
+      text: Does this help it or harm it? Water helps.
+    - label: Name it
+      text: This is a kind act.
+  - type: safety
+    title: Stay safe
+    text: Do not touch an animal you do not know. Ask an adult first. Give it space.
+- id: try
+  title: Sort the acts
+  minutes: 2
+  blocks:
+  - type: sort
+    id: acts
+    evidence: guided
+    prompt: Is each act kind or unkind?
+    categories:
+    - id: kind
+      label: Kind
+    - id: unkind
+      label: Unkind
+    items:
+    - id: water
+      text: Watering a dry plant with an adult
+      category: kind
+      feedback: This helps a living thing.
+    - id: bowl
+      text: Asking an adult to set out water for birds
+      category: kind
+      feedback: This helps thirsty creatures safely.
+    - id: pull
+      text: Pulling leaves off for fun
+      category: unkind
+      feedback: This harms the plant for no good.
+    - id: shout
+      text: Shouting at a resting cat to make it run
+      category: unkind
+      feedback: This upsets a creature that was resting.
+    hint: 'Ask of each act: does it help or harm a living thing?'
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: path
+    evidence: independent
+    prompt: 'A made-up story: Ruba sees a young tree with a broken stake. What should she do?'
+    options:
+    - id: tell
+      text: Tell an adult, so the tree can be supported.
+      correct: true
+      feedback: Yes. This helps the tree and keeps Ruba safe.
+    - id: kick
+      text: Kick the stake away to tidy the path.
+      feedback: The young tree may need that support. Kicking could harm it.
+    - id: ignore
+      text: Snap a branch to check it is still alive.
+      feedback: Snapping a branch harms the tree.
+    unsure: Think of what helps the tree without hurting it.
+    hint: Who can help Ruba mend a stake?
+    reason:
+      prompt: Why is that the best choice?
+      options:
+      - id: care
+        text: It helps a living thing and uses safe help.
+        correct: true
+        feedback: Right. Care and safety go together.
+      - id: show
+        text: It shows everyone that Ruba knows trees.
+        feedback: Showing off is not the point of kindness.
+      - id: fast
+        text: It is the fastest thing to do.
+        feedback: Fast is not always kind or safe.
+    retry:
+      prompt: 'A made-up story: Ali finds a dry flower box at the library. What helps most?'
+      options:
+      - id: ask
+        text: Ask the librarian if the flowers can be watered.
+        correct: true
+        feedback: Yes. This helps the flowers and respects the place.
+      - id: pick
+        text: Pick the dry flowers to take home.
+        feedback: Picking them does not help them live.
+      - id: shake
+        text: Shake the box to loosen the soil.
+        feedback: Shaking could break the roots.
+recall:
+- id: hd-g04.u7.l27.r1
+  q: What did Prophet Muhammad say about reward and living creatures?
+  a: There is reward for every living creature.
+- id: hd-g04.u7.l27.r2
+  q: Name one kind act towards a plant.
+  a: Watering it when it is dry, with an adult.
+paper:
+  title: Kind and unkind
+  text: Fold a paper into two columns. Label them Kind and Unkind. Write or draw two acts in each.

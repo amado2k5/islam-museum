@@ -1,0 +1,131 @@
+id: hd-g04.u3.l12
+unit: hd-g04.u3
+number: 12
+slug: saying-it-carefully
+title: "Say it carefully"
+question: "How do I say it carefully?"
+outcome:
+  id: hd-g04.u3.o4
+  can: "choose a careful sentence that begins with what a report says"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: careful, term: "careful sentence", plain: "a sentence that says only what you know" }
+  - { id: passon, term: "pass on", plain: "tell something to someone who was not there" }
+sources: ["h:bukhari-67"]
+
+steps:
+  - id: open
+    title: Telling a friend
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In our story, Adam was away when the class read a report. Mona wants to tell him about it.
+
+          She wonders how to begin.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which way of starting do you think is most careful?"
+        options:
+          - { id: rep, text: "A report says...", correct: true, feedback: "Yes. It shows where the idea comes from." }
+          - { id: me, text: "Everyone knows that...", feedback: "This hides where the idea comes from. Adam cannot check it." }
+          - { id: all, text: "I am sure every book says...", feedback: "This claims far more than one report can show." }
+        unsure: "Which start helps Adam know where the idea comes from?"
+        hint: "Think about what Adam needs to check it."
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-67"
+        teach: |
+          A report in Sahih al-Bukhari (number 67), narrated by Abu Bakrah, tells of a speech. Prophet Muhammad asked those there to pass on what he said to those who were away. One who was away may understand it better than one who heard it.
+        applies: |
+          Mona can pass on a teaching to Adam. She can say it comes from a report.
+      - type: gloss
+        term: passon
+      - type: gloss
+        term: careful
+      - type: figure
+        asset: hd-g04-u3-pass-on
+        caption: "A teaching travels on. Say where it came from."
+      - type: example
+        title: A worked example
+        setup: "Mona tells Adam about report 67."
+        moves:
+          - { label: Start, text: "A report in Sahih al-Bukhari says..." }
+          - { label: Idea, text: "...Prophet Muhammad asked people to pass on what he said." }
+          - { label: Stop, text: "I will not add things the report does not say." }
+      - type: text
+        text: |
+          A careful sentence has two jobs. First, it says where the idea comes from. Second, it says only what is there.
+
+          You might want to add an extra detail. It can sound exciting. But an extra detail is not in the report, so leave it out.
+
+          If you do not know something, you can say so. Saying, I do not know, is honest and careful.
+
+          Passing on a teaching is a kind thing to do. Doing it carefully helps your friend understand it well.
+
+  - id: try
+    title: Build the sentence
+    minutes: 3
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put Mona's careful message in order."
+        items:
+          - { id: s, text: "A report in Sahih al-Bukhari says" }
+          - { id: m, text: "that Prophet Muhammad asked those there" }
+          - { id: e, text: "to pass on what he said." }
+        orders:
+          - [s, m, e]
+        why: "The sentence starts by naming the report. Then it names who asked. Then it tells what was asked."
+        hint: "A careful sentence begins by naming where it comes from."
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why does Mona begin with 'A report in Sahih al-Bukhari says'?"
+        options:
+          - { id: check, text: "So Adam knows where it comes from and can look.", correct: true, feedback: "Yes. Naming the source lets someone check." }
+          - { id: win, text: "So Adam cannot ask any questions.", feedback: "A careful start welcomes questions. It gives a place to look." }
+          - { id: long, text: "So her message takes longer to say.", feedback: "Length is not the point. The start tells where the idea comes from." }
+        unsure: "If Adam asks, 'Where did you hear that?', what would help?"
+        hint: "Think about checking."
+
+  - id: new
+    title: A new friend
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zain was not there when the class read report 6094. Nora wants to tell him.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which sentence is the most careful?"
+        options:
+          - { id: good, text: "A report in Sahih al-Bukhari says truthfulness leads to goodness.", correct: true, feedback: "Yes. It names the source and says no more than the report." }
+          - { id: more, text: "A report says truthful people never make any mistakes.", feedback: "It begins well, but the report does not say this." }
+          - { id: none, text: "Truthful people always get good marks, as everyone says.", feedback: "The report says nothing about marks, and it is not named." }
+        unsure: "Ask two things: is the source named, and is anything added?"
+        hint: "The careful one names the source and adds nothing."
+        retry:
+          prompt: "Nora now tells Zain about report 89. Which is the most careful?"
+          options:
+            - { id: good, text: "A report says Umar and a neighbour took turns and shared news.", correct: true, feedback: "Yes. It says where it comes from and only what it tells." }
+            - { id: add, text: "A report says Umar and a neighbour shared news every hour.", feedback: "The report tells of one day each, not every hour." }
+            - { id: sure, text: "I am sure everyone took turns like this.", feedback: "The report speaks of Umar and his neighbour, not everyone." }
+
+recall:
+  - { id: hd-g04.u3.l12.r1, q: "How can a careful sentence begin?", a: "By naming its source, such as: A report says." }
+  - { id: hd-g04.u3.l12.r2, q: "What did Prophet Muhammad ask in report 67?", a: "That those there pass on what he said to those who were away." }
+
+paper:
+  title: "Write one careful line"
+  text: |
+    Write: A report in Sahih al-Bukhari says. Finish it with one idea from report 67. Read it out. Check that you added nothing.
