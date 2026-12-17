@@ -1,0 +1,167 @@
+id: ih-g03.u4.l14
+unit: ih-g03.u4
+number: 14
+slug: what-the-mosque-was-made-of
+title: Mud and palm
+question: What was the mosque made of?
+outcome:
+  id: ih-g03.u4.o2
+  can: name mud bricks, palm trunks and palm leaves as parts of Prophet Muhammad's mosque
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: mud-brick
+  term: mud brick
+  plain: a block of mud that dries hard
+- id: pillar
+  term: pillar
+  plain: a tall post that holds up a roof
+sources:
+- h:bukhari-446-g03
+- w:museum-records
+steps:
+- id: open
+  title: Wet mud
+  minutes: 2
+  blocks:
+  - type: story
+    text: In class, Jamal and his teacher press wet mud into a wooden mould. A mould is a shape for making things. A block is left to dry. "People long ago built with blocks like this," she says.
+  - type: figure
+    asset: ih-g03-mud-bricks
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think Prophet Muhammad's mosque was made from?
+    options:
+    - id: a
+      text: Simple things like mud and palm
+      correct: true
+      feedback: Yes. A report names mud bricks and palm.
+    - id: b
+      text: Big cut stones and glass
+      feedback: That is a good guess for some buildings. Read on to check.
+    - id: c
+      text: Wooden boards and nails
+      feedback: Some houses use these. Read on to check.
+    unsure: What could people find nearby?
+    hint: What was Jamal making?
+- id: read
+  title: Read about the parts
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *mud brick* is a block of mud that dries hard. Madinah had palm trees.
+
+
+      This is how Prophet Muhammad''s mosque was in his lifetime. The walls were mud brick. The roof was palm leaves. The pillars were palm trunks. A *pillar* is a tall post that holds up a roof.
+
+
+      The mosque was simple. Mud and palm were things people had nearby.'
+  - type: source
+    ref: h:bukhari-446-g03
+    teach_heading: What the report tells us
+    teach: Abdullah ibn Umar told this report. In the time of Prophet Muhammad, mud bricks made the mosque. Palm leaves and trunks did too.
+    applies: It was not like many big mosques today.
+  - type: more
+    title: From the museum's record of the mosque
+    text: It says the floor was laid with sand and small stones. The mosque had three doors.
+    source: w:museum-records
+  - type: gloss
+    term: mud-brick
+  - type: gloss
+    term: pillar
+  - type: example
+    title: Watch how
+    setup: Ed builds a model hut.
+    moves:
+    - label: Walls
+      text: He stacks little clay blocks.
+    - label: Posts
+      text: He stands sticks up straight.
+    - label: Roof
+      text: He lays leaves on top.
+- id: picture
+  title: Match the parts
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture is a made-up model. It shows where each part goes.
+  - type: figure
+    asset: ih-g03-u4-parts
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which part of the building is it?
+    categories:
+    - id: wall
+      label: Walls
+    - id: roof
+      label: Roof
+    - id: post
+      label: Pillars
+    items:
+    - id: ia
+      text: Mud bricks
+      category: wall
+      feedback: Yes. They made the walls.
+    - id: ib
+      text: Palm leaves
+      category: roof
+      feedback: The leaves covered the top.
+    - id: ic
+      text: Palm trunks
+      category: post
+      feedback: The trunks stood up as pillars.
+    hint: Which part stands, which covers and which makes the sides?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which list fits Prophet Muhammad's mosque in his lifetime?
+    options:
+    - id: a
+      text: Mud bricks, palm trunks and palm leaves
+      correct: true
+      feedback: Yes. These match the report.
+    - id: b
+      text: Cut stones, lime and teak wood
+      feedback: These are not in the report about his lifetime.
+    - id: c
+      text: Mud bricks, wooden boards and glass
+      feedback: Mud bricks fit. The report names no boards or glass.
+    unsure: Think of walls, pillars and roof.
+    hint: Which list uses palm trees?
+    reason:
+      prompt: Where did you learn this?
+      options:
+      - id: a
+        text: A report told what it was made of.
+        correct: true
+        feedback: Yes. The report names the parts.
+      - id: b
+        text: Many big mosques today look like that.
+        feedback: A mosque today can look very different.
+    retry:
+      prompt: Which is used as a pillar?
+      options:
+      - id: a
+        text: A palm trunk
+        correct: true
+        feedback: Yes. A trunk is tall and strong.
+      - id: b
+        text: A palm leaf
+        feedback: A leaf is too thin to hold up a roof.
+recall:
+- id: ih-g03.u4.l14.r1
+  q: What were the walls made of?
+  a: Mud bricks.
+- id: ih-g03.u4.l14.r2
+  q: What held up the roof?
+  a: Palm trunks.
+paper:
+  title: A simple building
+  text: Draw a wall of mud bricks. Add two palm trunks and a leaf roof. Label each part.

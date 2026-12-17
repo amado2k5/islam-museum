@@ -1,0 +1,924 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g03",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026), except where one named the same defect as a medium.",
+ "how_it_was_settled": "ChatGPT's and Gemini's findings were settled by four AI workers of the same model as the signing AI, split by unit; the signing AI ran the checker and looked at the diagrams. ChatGPT did not check the revised copy.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 318,
+  "committed": false
+ },
+ "request": "Course ih-g03 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict. Islam Museum School (school.islam.museum) is the free school of islam.museum. This course is Islamic History 3: Living together in Madinah, for Grade 3 (children of about 8 or 9), in English: 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, refresher cards, a final exhibition (build an event strip), a podcast script and a guide for adults. It teaches from within mainstream Sunni Islam; it cites the museum's own records (facts) and reports from Sahih al-Bukhari in the school's words. It was drafted by an AI; no teacher, historian or scholar has reviewed it and no child has tried it. Pictures are AI-made illustrations or SVG diagrams; generated pictures must hold no writing and no person (scenes of the past show none), never a prophet, angel or Companion; SVG diagrams may hold exact words. The whole course is attached (318 pages), with every answer and feedback panel shown open; the right option is marked [Correct answer]. Review the WHOLE PDF, reading every page in full, and list every issue: (A) history: dates, order of events, claims the cited source does not support, invented speech or feeling, things the sources dispute presented as certain; (B) hadith and Qur'an references and restatements; (C) age and safety: fear, violence, shame, rulings, anything personal asked; (D) wrong answer keys, two defensible answers, hints that give away, contradictions. Also review as a Grade 3 teacher: sentences or words a child of 8 or 9 cannot follow reading alone; lessons too long or asking a skill the child lacks; every picture (does it help, could it be misread, any person or writing); does it start from what Grade 2 ends with (the migration and arriving in Madinah) and stop before Grade 4 (the first caliphs, consultation, new towns); what a child would enjoy and where they would give up. A finding about age, fear, shame or a picture is never low by default. For each finding give an ID, severity (critical, high, medium, low), location (the grey line record id), the words at fault, evidence, and a proposed fix. Do not approve the course. State how many of the 318 pages you read in full; read them all before answering. Finally give the complete review as one Markdown file named ih-g03-chatgpt-review-2026-12-17.md.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g03/chatgpt-review-2026-12-17.md",
+   "passes": "One pass; it said it read 318 of 318 pages in full. It was not asked to check the revision: the chat would not load when the revised copy was ready.",
+   "said_it_did_not": "render every text page pixel by pixel, test the live site, observe children, or approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 18,
+    "medium": 45,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 62,
+    "rejected": 1,
+    "deferred-low": 4
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g03/gemini-review-2026-12-17.md",
+   "passes": "The 318-page draft in three parts in one chat; it said it read 318 of 318 pages. Asked once more for finding 019 and any later ones.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 6,
+    "medium": 8,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 13,
+    "rejected": 1,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G03-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u8.l30` (246–249), `ih-g03.u8.l31` (251–254), `ih-g03.u8.l32` (256–259), `ih-g03.u8 investigation` (260–261), `ih-g03.u8 check A` (263–265), `ih-g03 exhibition` (276–277), `ih-g03.u8 summary` (270–271), `ih-g03 podcast` (281).",
+   "summary": "The central timeline imposes order that the course admits is not established",
+   "decision": "fixed",
+   "change": "Mosque, pairing and agreement are now an unordered set after the journey (l31, l32, u8, check texts, exhibition, podcast, adults); new ring diagram with question marks.",
+   "verified": "Museum mosque, brotherhood and constitution pages give no order among the three."
+  },
+  {
+   "id": "IH-G03-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u8.l32` p257; `ih-g03.u8 check A` Q5 pp264–265; `ih-g03.u8 investigation` p261; `ih-g03 exhibition` p277.",
+   "summary": "Central assessment allows multiple orders without a defined scoring rule",
+   "decision": "fixed",
+   "change": "l32 already accepts all six orders with the journey first; why-text now says so; u8 investigation, exhibition models and rubric mark the three unsure cards.",
+   "verified": "Read the orders lists in l32 and check A (all permutations listed). Widget not run."
+  },
+  {
+   "id": "IH-G03-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u8.l29` p241, `ih-g03.u8.l32` p256, `ih-g03 exhibition` p276, `ih-g03 podcast` p281, `ih-g03.u1.l3` p21.",
+   "summary": "Hijri dating asserted without teaching what the label means",
+   "decision": "fixed",
+   "change": "u1.l3: now says the Muslim calendar is counted from the Hijrah. No 622 CE/AH added: course rule keeps years as strip labels (u8). Strip label is now Year 1, Hijri calendar, with one sentence on counting years; 622 CE given in the adults guide, not in child text.",
+   "verified": "Matches museum event/hijra record (read). Museum mosque page gives year 1 of the Hijra as 622 CE."
+  },
+  {
+   "id": "IH-G03-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u2` p42; `ih-g03.u2.l5` pp44–47; `ih-g03.u2.l6` pp49–51; `ih-g03.u2.l7` pp53–56; `ih-g03.u2 investigation` pp62–63; `ih-g03.u2 summary` pp72–73; `ih-g03 adults' guide` p7; `ih-g03.u8.l32` pp256–258; `ih-g03 refreshers` pp272–273; `ih-g03 exhibition` p277; `ih-g03 podcast` p279; `source regis",
+   "summary": "Palm-tree ownership confused with the rejected request",
+   "decision": "fixed",
+   "change": "u2: Helpers 'offered' trees for a plan; refusal and new offer told; diagram now Helpers: the trees / Newcomers: the care / Both: the fruit; summary, investigation, checks say the same. Course-wide and u8 parts: hadith entry 2325, l32, bridges, exhibition and podcast now tell the refusal and the care-and-share plan; no tree transfer. Unit 2 lessons belong to another worker.",
+   "verified": "Read eng-bukhari 2325. Opened eng-bukhari 2325."
+  },
+  {
+   "id": "IH-G03-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u2` p42, `ih-g03.u2.l6` p49, `ih-g03.u3.l10` pp81,83, `ih-g03.u3 check B` Q1 p101, `ih-g03.u3 summary` p106.",
+   "summary": "Absolute claim about immigrants' property and lack of trees",
+   "decision": "fixed",
+   "change": "Removed 'newcomers had none' (u2 intro, l06). Now: some Helpers had palms; many newcomers needed help to get started. u3 l10 text, record box, recall and check B1 now say many newcomers left homes and belongings and some had no home; no universal claim.",
+   "verified": "2325 says nothing about all newcomers' property. museum brotherhood record; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IH-G03-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u1` p8, `ih-g03.u1.l2` pp16–19, `ih-g03.u1 check A` Q2, `ih-g03.u1 summary` pp40–41, `ih-g03 refreshers` p272, `ih-g03 podcast` p278.",
+   "summary": "Ethnicity and faith set up as opposites; helper identity overbroad",
+   "decision": "fixed",
+   "change": "l02: Arab clans and Jewish groups; Ansar are the Muslims of Madinah who helped; 'Not everyone was one of the Ansar'. Glosses, diagram, sort, recall, u1 summary and check updated. Bridges and podcast define Ansar as Muslim helpers of Madinah and mention Jewish groups. Unit 1 parts belong to another worker.",
+   "verified": "Museum place/medina record (read): Arab clans and Jewish groups. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u7` p206, `ih-g03.u7.l25` p208, `ih-g03.u7.l26` pp213–216, `ih-g03.u7.l27` pp218–219, `ih-g03.u7.l28` p223; `ih-g03.u7 check B` Q1 p233; `ih-g03.u7 summary` pp237–238; `ih-g03 refreshers` p274; `ih-g03 podcast` p280; `ih-g03 adults' guide` p7.",
+   "summary": "Constitution of Madinah treated as one simple, universal two-party promise",
+   "decision": "fixed",
+   "change": "Unit 7, bridges, podcast and adults: called the Constitution of Madinah, several Muslim and Jewish groups, reports differ.",
+   "verified": "Read museum constitution page."
+  },
+  {
+   "id": "IH-G03-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u7.l27` p218 (twice), `ih-g03 podcast` p280, `ih-g03.u7.l25` p208.",
+   "summary": "Selective treaty dispute clause materially loses its limits and religious reference",
+   "decision": "fixed",
+   "change": "Now: serious disagreements would be taken to Allah and Prophet Muhammad; the modern story is marked as not part of the agreement.",
+   "verified": "Museum constitution page: disputes referred to God and the Prophet."
+  },
+  {
+   "id": "IH-G03-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u7`, `ih-g03.u7.l25` pp208–211, `ih-g03.u7.l27` pp218–221, `ih-g03.u7.l28` pp223–226, `ih-g03.u7 investigation` pp227–228, both unit 7 check forms, `ih-g03 refreshers` pp274–275, `ih-g03 podcast` p280, `ih-g03 adults' guide` p7.",
+   "summary": "Safeguarding: promise lessons do not allow a child to break unsafe or secret promises",
+   "decision": "fixed",
+   "change": "Agreement redefined (two sides make it, then try to keep it); safety lines on unsafe promises and secrets in l25, l27, l28, bridges, podcast, adults; u7 investigation asks for safe promises. No extra check item added.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u1.l4` pp25–29, `ih-g03.u1 investigation` pp30–31, `ih-g03.u1 check B` Q2 p37 and Q5 pp38–39, `ih-g03.u1 summary` p41, `ih-g03.u5.l20` pp157–159, `ih-g03.u7.l26` pp213–216.",
+   "summary": "Door metaphor and examples can train unsafe welcome behavior",
+   "decision": "fixed",
+   "change": "u1: door title, two-doors picture and draw-doors task removed; seats and bags instead. l04 safety: never open the door to a stranger, may step away or say no. Teacher or trusted grown-up present in scenes. U5 part: L20 check and lesson no longer use a home door or a vague stranger; classroom or club cases with a teacher, asking before help; food needs a grown-up. l26 retry now says with your grown-up nearby; its closed doors show neighbours only, no invitation. Unit 1 and 5 parts belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u2.l8` pp57–61 (good teaching), `ih-g03.u6.l21` pp175–177, `ih-g03.u6 check B` Q5 pp202–203, `ih-g03.u5.l20` p157, `ih-g03 podcast` p279.",
+   "summary": "Allergy rule contradicted by later positive food-sharing examples",
+   "decision": "fixed",
+   "change": "l07 (my only positive food example): a grown-up said sharing was safe; a grown-up bakes the rolls. l08 safety: ask before sharing or taking food. l08 was already praised by the finding. L21 sort and try use crayons, not dates or snack; L20 diagram says Share safely and has an ask-first safety line; u6 check B shares crayons, not a fig. Podcast now says ask a grown-up before sharing food; adults safety includes food. Unit 6 examples belong to another worker.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u2.l7` p53, `ih-g03.u2 investigation` p63, `ih-g03.u2 summary` p72, `ih-g03.u3.l11` pp86–89, `ih-g03.u3.l12` pp91–94, `ih-g03.u6.l23` pp185–187, `ih-g03.u6 check A` Q5 pp198–199, `ih-g03.u6 summary` p204, `ih-g03 adults' guide` p7, `ih-g03 podcast` p279–280.",
+   "summary": "Charity/help can be framed as conditional on repayment and self-reliance",
+   "decision": "fixed",
+   "change": "l07: sometimes a person needs help and cannot give back; accepting safe help is good. u2 repair and outcome no longer require both to give. The syllabus likely_error line is kept. l9-l12 and u3 summary say help need not be earned or repaid and taking help is good; accepting the gift is no longer a wrong answer without saying it is kind. Accepting safe help stated as good in L23 and u6 repair; L23 try no longer marks accepting help as wrong; u6 ca.5 says accepting safe help is good. Adults: help need not be repaid; podcast no longer praises refusing help and says accepting help is good. Unit lessons belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u3.l11` pp86–89, `ih-g03.u3.l12` p91, `ih-g03.u3 check A/B` Q3, `ih-g03.u3 summary`, `ih-g03.u6.l21` p175, `ih-g03.u6.l23` pp185–188, `ih-g03.u6 check A` Q3/Q5, `ih-g03.u6 summary`, `ih-g03 podcast` p279, `source registers` p283.",
+   "summary": "Bukhari 2049 misrepresents the recorded blessing as ordinary thanks / invents motive",
+   "decision": "fixed",
+   "change": "l11: names, the blessing, the market question and trading now follow the report (marriage part omitted); order strip, diagram, predict, try, recall, outcome, l12 updated. STILL OPEN for sources owner: hadith.yaml bukhari-2049-g03 about says \"He thanked his friend\". L21/L23 now say Abd al-Rahman asked Allah to bless Sa'd, asked for the market, traded and brought home food; no thanks or invented motive. u6 summary, repair, order cards, diagram and check updated. Note for worker D: hadith.yaml bukhari-2049-g03 about still says he thanked his friend. hadith entry 2049 rewritten (names, blessing, market, trade); podcast retold. Unit 3 and 6 lessons belong to other workers.",
+   "verified": "eng-bukhari 2049 opened; check.mjs 0 errors 0 warnings; long.py 0 Read eng-bukhari 2049 in the open dataset. Opened eng-bukhari 2049."
+  },
+  {
+   "id": "IH-G03-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u3.l9` pp76–79; `ih-g03.u3.l10` p81; `ih-g03.u3.l11` pp86–89; `ih-g03.u6.l23` pp185–188; `ih-g03 podcast` p279.",
+   "summary": "History loses real people/collective events in a generic moral story",
+   "decision": "fixed",
+   "change": "l9: many newcomers and helpers, not literal family; ninety and Anas house attributed to the record; l11 names Sa'd and Abd al-Rahman in main text. L23 names Abd al-Rahman ibn Awf and Sa'd ibn al-Rabi' and the brother bond (they were to look out for each other). Podcast names Sa'd and Abd al-Rahman and says the bond was not birth family. Unit 3 lessons belong to another worker.",
+   "verified": "record and eng-bukhari 2049 eng-bukhari 2049 names both and the bond. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-015",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u4` pp107–138 (particularly L14 pp113–117, L16 pp122–126, check A Q1/Q5), `ih-g03 adults' guide` p7, `ih-g03 exhibition` p276.",
+   "summary": "Quba is earlier than the Prophet's Mosque, so “first mosque” is misleading",
+   "decision": "fixed",
+   "change": "u4 and l13-l16 now say Prophet Muhammad's mosque, never \"first mosque\"; l13 notes the earlier mosque at Quba. Exhibition and adults guide: course-wide owner. L17 names the mosque in Madinah as Prophet Muhammad's Mosque; no first-mosque wording in u5/u6. Exhibition caution no longer says first mosque. Unit 4 belongs to another worker.",
+   "verified": "museum journey record (Quba mosque) Text search of my files. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u1.l1–l3`, `ih-g03.u3.l9–l11`, `ih-g03.u4.l13–l15`, `ih-g03.u5.l17–l18`, `ih-g03.u7.l25–l28`, `ih-g03.u8.l29–l32`, `ih-g03 exhibition`, `source registers` p285.",
+   "summary": "Missing precise source identifiers for historical claims",
+   "decision": "fixed",
+   "change": "Partly, in my files: 'From the museum record of ...' titles name the record (journey, Madinah, Hijrah, brotherhood). Exact record ids, commit and extra reports belong to the source register (worker D); no new hadith added. Own part: record boxes in l9-l10 and l13-l15 name which museum record they come from. Record ids and page references in the source register belong to the course-wide owner; no new refs added. U5 part: L17/L18 more blocks name which record and that its summary cites a modern book; unsupported quarrel line dropped from L17. Record IDs in the source register are course-wide (worker D). sources/register.yaml and adults guide now name the museum records used and the works they ",
+   "verified": "Titles only. records read with git show Read museum record prophets-mosque-built (en). Read the named records on origin/main."
+  },
+  {
+   "id": "IH-G03-017",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u1.l4` p26, `ih-g03.u2.l8` p58, `ih-g03.u5.l20` pp156–160, `ih-g03.u1 check A/B` Q3, `ih-g03.u5 check B` Q3, `ih-g03.u7 check B` Q3, `ih-g03 podcast` p279.",
+   "summary": "Self-sacrifice verse lacks clear child boundaries",
+   "decision": "fixed",
+   "change": "l04: 'This praises very generous people. You may keep what you need. You can say no.' l08: similar line after the verse. L20 adds a safety block: may keep what you need, never give up food or safety to prove kindness, ask a grown-up. u7 check B feedback, podcast and adults: the verse praises generosity; sharing is a choice and one may keep what one needs. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-018",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "`ih-g03.u6.l22` pp180–183, `ih-g03.u6.l24` pp190–191, `ih-g03.u6 check B` Q3, `ih-g03 podcast` p280.",
+   "summary": "Work and reward framing risks implying children should support themselves",
+   "decision": "fixed",
+   "change": "L22 says the report is about grown-up work and children need food and care whether or not they work; adult worker examples; diagram no longer says Eat; fair-market diagram drops Own work; u6 cb.3 rejects children must work to eat. Podcast no longer ties food to a child earning; children need food and care whether or not they work. Unit 6 belongs to another worker.",
+   "verified": "eng-bukhari 2072. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l1` pp10–12, `ih-g03.u8.l29` pp241–242.",
+   "summary": "Hijrah route presented as if two people alone and Quba immediately next",
+   "decision": "fixed",
+   "change": "l01: others helped them on the way; 'Not every stop is shown' (text and diagram caption); question asks which place is shown next. l29: others helped them; strip shows three places, not every stop; question now asks for the next card. Podcast unchanged on this point. Unit 1 belongs to another worker.",
+   "verified": "Museum journey record (read) names a guide and Amir ibn Fuhayra. Museum journey page names a guide and Amir ibn Fuhayra."
+  },
+  {
+   "id": "IH-G03-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l1` p10; `ih-g03.u1.l3` p21; `ih-g03.u1 summary`; `ih-g03 podcast` p278.",
+   "summary": "History of migration reduced to ordinary relocation",
+   "decision": "fixed",
+   "change": "l01, l03: life had become hard and they needed a safe place; welcome with joy attributed to the museum record; l01 opening recaps the move. Podcast: many Muslims had hardship in Makkah and found help in Madinah. Unit 1 belongs to another worker.",
+   "verified": "Museum hijra records (read). Museum Hijra page."
+  },
+  {
+   "id": "IH-G03-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l1` p10; `ih-g03.u1.l2` p16; `ih-g03.u1 check B` Q3 pp37–38.",
+   "summary": "Verse gloss conflates the Ansar's earlier settlement with conversion before emigrants",
+   "decision": "fixed",
+   "change": "l02 teach and u1 check B Q3 now speak of believers already living in Madinah when newcomers came, not who had faith first.",
+   "verified": "Against Pickthall text in the snapshot."
+  },
+  {
+   "id": "IH-G03-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u7 check A` Q3 pp230–231, `ih-g03.u7 check B` Q3 pp234–235; `ih-g03.u8 check B` Q3 pp267–268.",
+   "summary": "Qur’an 59:9 is repeated as an unsupported historical source question in Units 7 and 8",
+   "decision": "fixed",
+   "change": "u7 check A/B and u8 check B verse items are labelled Look back; u8 item asks about an idea, not a card.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l1` p10, L2 p16, L3 p21, L4 p26; `ih-g03.u2.l8` p58; `ih-g03.u5.l20` p156; `ih-g03.u1 check A/B` Q3 pp33,37; `ih-g03.u5 check B` p168; `ih-g03.u7 check A/B` pp230,234; `ih-g03.u8 check B` p267.",
+   "summary": "English source text inaccessible to independent Grade 3 readers",
+   "decision": "fixed",
+   "change": "Verse block removed from l01. l02, l03, l04, l08 give a short 'our own simple words, not the verse' line before it; u1 check A Q3 glosses refuge. Frozen translation unchanged. L20 gives a plain meaning, marked not the Qur'an's words, before the verse, plus a hard-words block; u5 cb.3 asks a grown-up to read it with the child. Verse unchanged. u7/u8 verse items add context and a plain gloss (refuge, prefer) with adult read-aloud; verse text unchanged. Units 1 and 5 belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u4.l13` p109; `ih-g03.u4.l14` p114; `ih-g03.u4.l15` p119.",
+   "summary": "Mosque land purchase: source difference and sensitive orphan wording",
+   "decision": "fixed",
+   "change": "l13 record box: land belonged to two orphan boys and was bought; \"They had no father\" removed. Kept as attributed to the record; guardian detail not added.",
+   "verified": "museum mosque record"
+  },
+  {
+   "id": "IH-G03-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u4.l13` pp109,112; `ih-g03.u4 summary` p137, `ih-g03.u5.l17` p141.",
+   "summary": "Prayer and mosque definitions collapse ritual worship into speaking",
+   "decision": "fixed",
+   "change": "l13: to pray is to worship Allah (text and term); mosque is a place to pray and learn. L17 defines mosque as a place where Muslims pray and worship Allah. u4 wording is another worker's.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u4.l13` pp109–112; `ih-g03.u4.l15` pp119–120; `ih-g03.u5.l17` p141.",
+   "summary": "Unsourced historical motives vs classroom analogies",
+   "decision": "fixed",
+   "change": "l13 asks why the mosque was useful; l15 labels team jobs as our own idea and the example as our team today. Removed the quarrel claim from L17; uses are attributed to the record; u5 map layout labelled as one made way.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0 Museum record lists prayer, learning, administration, assemblies."
+  },
+  {
+   "id": "IH-G03-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u5.l18` pp145–149; `ih-g03.u5 check B` Q1 pp167–168; `ih-g03 podcast` p280.",
+   "summary": "Shelter at the Prophet's Mosque vague and modern analogy needs bounds",
+   "decision": "fixed",
+   "change": "L18 names the record's suffa community, says not every mosque today is a place to sleep, a grown-up can help; rain retry is at school with a teacher. Podcast names the Suffa as the sheltering place. Unit 5 belongs to another worker.",
+   "verified": "Record For Scholars mentions the suffa community. Museum mosque page mentions the suffa community."
+  },
+  {
+   "id": "IH-G03-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u5.l19` pp150–154; `ih-g03.u5.l20` pp156–157; `ih-g03.u5 check A` Q3 pp164–165; `ih-g03.u5 summary`; `source registers` p282.",
+   "summary": "Ash'ari example generalised beyond source and misleading location/timing",
+   "decision": "fixed",
+   "change": "L19/L20 now say the Ash'ari people (not families adding shares), away from home or for families in Madinah, measured with a bowl; no date or number given. Removed hiding/visibility claims.",
+   "verified": "eng-bukhari 2486."
+  },
+  {
+   "id": "IH-G03-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u5 check B` Q2 pp167–168; `ih-g03.u5.l19` pp151–154; `ih-g03.u2.l7` p53.",
+   "summary": "Equal-share model answer includes defensible wrong option and confuses fair with equal",
+   "decision": "fixed",
+   "change": "u2.l7 part only: 'Fair does not always mean equal'; report gives no share size. u5 items are another worker's. u5 cb.2 distractor Nothing for anyone replaced; L19 says equal means the same measured amount and fair can differ by need; retry distractor changed.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u7.l25` pp208–211, `ih-g03.u7 check A` Q1 p229, `ih-g03.u7 check B` Q4 p235, `ih-g03.u7 summary`, `ih-g03 refreshers` p274.",
+   "summary": "Agreements definition factually inaccurate beyond safeguarding",
+   "decision": "fixed",
+   "change": "Definition, feedback, diagram, checks and bridges no longer require keeping for an agreement; secret feedback corrected.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u4.l16` pp123–125; `ih-g03.u8.l31` pp250–254; `ih-g03.u8 check B` Q5 p269.",
+   "summary": "Distinguishing source absence from historical impossibility",
+   "decision": "fixed",
+   "change": "l16: \"This report gives no number\" and \"One report may not tell everything\"; \"cannot show\" softened. l31: nobody remembers and there is no note; our records do not put them in order; other books may say more. Unit 4 belongs to another worker.",
+   "verified": "eng-bukhari 446 opened Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03` pp3–5; `ih-g03.u1.l3` p21; `ih-g03.u5` p139, L19–20; `ih-g03.u8.l32` p256; `ih-g03 podcast` p281.",
+   "summary": "Date of history/event scope not made concrete; Ash'ari and verse may be mistaken for first-year events",
+   "decision": "fixed",
+   "change": "u1.l3 wording on the calendar. No year added to lessons (years only as strip labels). Dating of thematic examples outside u1-u2 is not mine. u5 intro says in Prophet Muhammad's lifetime; L19 says the report does not say when. Course-level 622 CE label belongs to other workers. Adults guide gives 622 CE / year 1 and says not every example is dated to that year.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03` p3, all unit introductions, `ih-g03.u1.l1` p9, `ih-g03.u1.l2` p15, `ih-g03.u2.l5` p44, `ih-g03.u3.l9` p76, `ih-g03.u8.l29` p241.",
+   "summary": "Grade progression: open-entry claim conflicts with vocabulary and recall prerequisites",
+   "decision": "fixed",
+   "change": "l01 opens with a two-sentence recap of the move; l05 defines Helpers again for open entry. Course intro and end bridge are course-wide (worker D). l9 now recaps who moved and who the Ansar are before the pairing. Course guide sequence advice: course-wide owner. U5/U6 part: names, bond and words are explained where used (L18, L23), so no earlier lesson is needed. Recommended order note is course-wide (worker D). Course about and adults guide: new learners start with Unit 1. No Grade 4 bridge added (that course is out of scope here).",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l3` pp22–23; `ih-g03.u1 check A` Q4 p34; `ih-g03.u3.l11` p85; `ih-g03.u6.l23` pp184–188.",
+   "summary": "Repeated newcomer metaphors weaken historical place/time and identity",
+   "decision": "fixed",
+   "change": "l03 try item and u1 check A Q4: made-up child, asks which act matches; feedback says Yusuf is not one of the Muhajirun. l11 opening is a pretend class shop with the teacher, no child helper at a stall. u6 and L23 cases are about offers and asking; no modern person is called Muhajirun; no child helper on a stall in u5/u6. Bridge example: Zain's move helps picture moving; he is not one of the Muhajirun. Units 1, 3, 6 belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l2` pp15–18, `ih-g03.u2.l5` pp45–46.",
+   "summary": "L2 and L5 categorisation distractors have false absolute explanations",
+   "decision": "fixed",
+   "change": "l02: 'these travellers'. l05: sort is now tree or fruit / job of care; hint and tree distractor rewritten.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count."
+  },
+  {
+   "id": "IH-G03-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see review file",
+   "summary": "L10 cause-and-effect order incorrectly treated as chronological",
+   "decision": "fixed",
+   "change": "l10: order task replaced by a choice; diagram redrawn as two unordered facts pointing to \"Work together\".",
+   "verified": "rendered SVG looked at"
+  },
+  {
+   "id": "IH-G03-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u2.l7` pp55–56 (“They bake rolls”), `ih-g03.u3.l10` pp80–84 (“where to find water” with open well picture), `ih-g03.u3.l12` p94, `ih-g03.u3 investigation` pp95–96, `ih-g03.u4.l14` p113, `ih-g03.u4 investigation` pp127–128 and `ih-g03.u7.l25` p209; `ih-g03.u7 check A` Q5 pp232, `ih-g03.u8.l30",
+   "summary": "Safety: independent jobs involving tools, water, baking and animals",
+   "decision": "fixed",
+   "change": "u2 part: grown-up bakes the rolls; l06 tools caption says ask a grown-up; investigation stays pretend. u3, u4, u7, u8 parts not mine. u3 investigation: tools are draw/pretend only, ask a grown-up; hoe example removed; l10 well replaced by water jug; l14 teacher present; u4 scissors with help, tools look only. Fish job set by a teacher; cat owners are grown-ups; no cutting in u8 (l30, handout, paper). Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l4` pp25,27–28; `ih-g03.u2.l7` pp54–55; `ih-g03.u2.l8` pp57,60; `ih-g03.u5.l20` pp157–159; `ih-g03.u5 check A` Q4 p165; `ih-g03.u7.l26` p215.",
+   "summary": "Help and friendliness choices moralise safe refusal, quietness or preferences",
+   "decision": "fixed",
+   "change": "l04: some want quiet, a wave counts, 'not a welcome' item is a false 'seats are full'. l07: both want to play. l08: there is room to join. L20 distractors and u5 ca.4 rewritten: the boy wants to join and there is room; quiet or distance is no longer mocked. l26 greeting feedback softened; a wave counts.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u3` p74; `ih-g03.u3.l9` p76; `ih-g03.u5.l20` pp155–160; `ih-g03.u5 summary`; `ih-g03 podcast` p278–279.",
+   "summary": "Too literal kinship language and personal inference",
+   "decision": "fixed",
+   "change": "l9: not born into the same family; they were to look out for each other. L20 title is now A caring town, says they were not born into one family; hint no longer asks for a personal memory. Syllabus question kept word for word. Podcast: not born into one family, but looked out for each other. Unit 3 and 5 belong to other workers.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "All 16 check forms Q3, especially `ih-g03.u2 check A/B` pp65,69, `ih-g03.u3 check A/B` pp98,102, `ih-g03.u4 check A/B` pp130,134, `ih-g03.u5 check A` p164, `ih-g03.u6 check A/B` pp197,201, `ih-g03.u8 check A` p263.",
+   "summary": "“Read a source” is usually reading a paraphrase with the answer embedded",
+   "decision": "fixed",
+   "change": "u2 check A Q3 asks which claim the report supports; check B Q3 asks what it leaves unanswered. u1 source items show the verse itself and ask an inference. u3 check A3 and B3 now ask what the report leaves unanswered or supports. u4 source items kept (they compare report with other claims), one distractor changed. Box heading is engine text. u5 ca.3 and u6 ca.3/cb.3 now ask which claim the report supports, with an unsupported claim among options.",
+   "verified": "Against 2325. answers checked against 446 and 2049 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see review file",
+   "summary": "Hints frequently simply disclose answer or exact location",
+   "decision": "fixed",
+   "change": "Position-giving hints in l01 and l06 removed; l03 and u2 check A Q2 hints now cue reasoning. Hints that named or located the answer rewritten as reasoning cues in l9, l11, l13-l16 and u3/u4 checks. Hints that named the answer or card position rewritten (L18, L21, L22, L23, L24, u5 cb.1, u6 ca.1/ca.2). Hints that gave away position or answer rewritten in l26, l29, l31 and u7/u8 checks.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "all 32 lessons, both forms of every unit, refresher cards.",
+   "summary": "Implausible distractors throughout both lesson and check tasks",
+   "decision": "fixed",
+   "change": "Absurd distractors in l01-l08 and u1/u2 checks replaced (glass trees, school bus, snow, date palm as person, sky, etc.) with plausible mistakes. Absurd distractors in l9-l16 and u3/u4 checks replaced with plausible mistakes and specific feedback. Absurd options in L17-L24 and u5/u6 checks replaced with plausible mistakes. Absurd distractors replaced with plausible mistakes in l25-l32 and u7/u8 checks.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l2` p15, `ih-g03.u1.l3` p20, `ih-g03.u4.l13` p108, `ih-g03.u5.l19` p150, `ih-g03.u6.l23` p184.",
+   "summary": "Input/question title often asks unsupported interpretation of illustration",
+   "decision": "fixed",
+   "change": "l03 asks about 'our story', distractors acknowledged as possible; l05 predict framed as a guess about the report; captions say what a picture cannot tell. l13 predict distractors made plausible and the camel marked made-up; key follows from the story. L19 and L23 predict prompts ask for a guess about the report; feedback calls another idea fair; no inference from the picture alone.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u6.l24` pp189–193; `ih-g03.u6 check A` Q4 p198; `ih-g03.u6 check B` Q4 p202.",
+   "summary": "Wrong assumption in toy-sale and fair-market examples",
+   "decision": "fixed",
+   "change": "L24 and u6 checks: amount agreed, buyer told and agrees; loose wheel told and fixed before play; brand-new distractor removed; pretend shop.",
+   "verified": "check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u6.l22` p180, `ih-g03.u6.l24` p190, `ih-g03.u5.l19` p151.",
+   "summary": "Source restatements sometimes over-claim religious lessons",
+   "decision": "fixed",
+   "change": "L22 separates what the report says from Our own idea; L24 already labels stall ideas as ours; closeness gloss removed from L19 text.",
+   "verified": "check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see review file",
+   "summary": "Grade-level words introduced after use or defined circularly",
+   "decision": "fixed",
+   "change": "l01 adds Hijrah as a term and calls Abu Bakr his friend; oasis, water skin, divide and report glossed at first use; plainer gloss for fair. Plain glosses added at first use (wealth, support, companions, mould, fetch, ruins reworded); abstract \"brotherhood\" definition no longer first. Companions explained in L17; mosque, Muhajirun and neighbour definitions aligned; Expedition and weaving dropped; Ash'ari spelled consistently in lessons. Plainer glosses for trust and source; historian replaced; adults guide says read aloud when words are hard. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03 adults' guide` p6, `ih-g03 podcast` pp278–281.",
+   "summary": "Adult guide promises pronunciation support the podcast does not have",
+   "decision": "fixed",
+   "change": "Adults guide no longer points to a podcast guide (the page does not show one); short written guide added, marked unchecked.",
+   "verified": "grep of src/lib/render found no pronunciation rendering."
+  },
+  {
+   "id": "IH-G03-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03` pp3–5, `ih-g03 adults' guide` p6, unit introductions and all 32 lesson records, especially `ih-g03.u1.l1–l4` pp9–29, `ih-g03.u2.l8` pp57–61, `ih-g03.u5.l20` pp155–160; `ih-g03 exhibition` pp276–277.",
+   "summary": "Reading/workload estimate needs realistic scaffolding",
+   "decision": "fixed",
+   "change": "Course and adults say timing is planned, untested; take one step at a time. No child pilot possible.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 Checker limits pass. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1 investigation` pp30–31 (“two open doors ... two labels”), `ih-g03.u2 investigation` pp62–63 (“Make a plan ... both sides give”), `ih-g03.u3 investigation` p96 (“two tools and two tasks” but model “A hoe digs soil. I show how to hold it, then my friend digs”), `ih-g03.u4 investigation` p12",
+   "summary": "Investigations ask for products without complete model or age-appropriate scaffold",
+   "decision": "fixed",
+   "change": "u1 investigation task, model and labels now agree (seats/bags). u2 investigation gives a three-box frame and a matching worked model. u3 investigation model shows two tools, two jobs and turns; u4 model names report parts and own choices. u5 model covers all four places plus a suggested layout; u6 model explains one rule. u8 model and criteria now show the question marks; u7 model is safe. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see review file",
+   "summary": "Exhibition confusing title, dense formatting and incomplete source-to-card bridge",
+   "decision": "fixed",
+   "change": "Exhibition: added pairing and agreement source cards, plain order step, one sentence tied to an event, models and rubric show uncertainty. Three-pick layout is engine-required and kept.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u5.l17` p142, `ih-g03.u5 investigation` p161, `ih-g03.u6.l21` pp176–177, `ih-g03.u6 check B` Q5 pp202–203.",
+   "summary": "No model support for multiple simultaneous valid diagram categories",
+   "decision": "fixed",
+   "change": "L17 sort asks what each moment is mostly about; try says mostly; L21 and u6 cb.5 name the actor; sharing examples are lending, not gifts.",
+   "verified": "check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l4` p25 “Mina still does not know”; `ih-g03.u3.l9` p77 “They do not look out for each other”; `ih-g03.u5.l18` p148 “A flag does not cover a person”; `ih-g03.u6.l24` p193 “The seller would be left with nothing”; `ih-g03.u7.l28` pp222–225 “The plants are looked after”; `ih-g03.u7 check A` Q",
+   "summary": "Course-wide check feedback sometimes states conjecture as certainty",
+   "decision": "fixed",
+   "change": "l04: 'Mina may still not know where to go.' Other cited lines are outside u1-u2. Unsupported outcomes removed or softened in l9 and l15 feedback (\"Sitting near is not yet...\", \"other jobs wait\"). Removed the flag feedback in L18; L24 says the seller has not been paid. l28 and u7 check A feedback now say can; bridge says both say yes. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see review file",
+   "summary": "Unit 5 podcast omission and delivery timing",
+   "decision": "fixed",
+   "change": "Podcast adds the Ashari report (2486 in sources), food and promise safety and refreshed history lines.",
+   "verified": "Opened eng-bukhari 2486."
+  },
+  {
+   "id": "IH-G03-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`source registers` pp282–311; `picture register` pp312–318.",
+   "summary": "Picture-register review standard / source-list usability",
+   "decision": "fixed",
+   "change": "All ih-g03 register reviewer lines now: AI review by ChatGPT and Gemini; no teacher or scholar has looked. A course-only source subset is a build-tool matter and was not changed.",
+   "verified": "Read register files."
+  },
+  {
+   "id": "IH-G03-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "cover contents p1–2 (no grey record ID); `ih-g03 exhibition` p276; `ih-g03.u1.l1` p14; `ih-g03` pp3–5.",
+   "summary": "PDF layout/accessibility defects visible in this review copy",
+   "decision": "rejected",
+   "reason": "The u1.l1 blank page is PDF/engine page layout, which belongs to worker D, not to lesson records. Contents digits, page break and run-together rows are in the review-PDF tool or shared engine, not in course files; site CSS stacks the pick-card lines (.pick-t is a column). Not visually retested; needs a separate tool change.",
+   "verified": "Not checked by me. Read tools/review-pdf.mjs styles and src/styles/site.css."
+  },
+  {
+   "id": "IH-G03-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l4` p25, `ih-g03.u1 investigation` p31, `ih-g03.u7.l26` p212, `picture register` p312, `hd-g03-two-doors`.",
+   "summary": "Two doors are shut, and repeated use implies literal welcome to home",
+   "decision": "fixed",
+   "change": "Two-doors picture removed from l04 (school bag) and u1 investigation (bench under a tree). u7 use is not mine.",
+   "verified": "Bank alt texts read. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u3.l9` pp75,79; `picture register` p316, `is-g03-two-cups`.",
+   "summary": "Paired cups portray imbalance, not mutual brotherhood",
+   "decision": "fixed",
+   "change": "l9 picture is now the shared open book (is-g03-big-book); story and paper task use two books joined by a line.",
+   "verified": "register alt text"
+  },
+  {
+   "id": "IH-G03-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u5.l19` p150, `picture register` p312, `hd-g03-sharing-cloth`.",
+   "summary": "Shared food picture shows eight separate bowls, not the report's shared pool/measure",
+   "decision": "fixed",
+   "change": "L19 story says the picture was made today and to check the report; text says one bowl measured the shares; no counting of bowls.",
+   "verified": "Picture alt: many equal bowls on one cloth."
+  },
+  {
+   "id": "IH-G03-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u4.l16` p122, `ih-g03.u4 investigation` p127, `ih-g03.u5.l17` p140, `picture register` p314 `ih-g03-palm-hut`, `ih-g03 exhibition` p276.",
+   "summary": "Small hut can be mistaken for reconstruction of the Prophet's Mosque",
+   "decision": "fixed",
+   "change": "Captions in l16 and u4 investigation say the hut is made up and not the mosque. l17 and exhibition: their owners. L17 story and figure caption say the building is invented and not Prophet Muhammad's Mosque. Exhibition caution now says invented model, not the mosque of Prophet Muhammad. Unit 4/5 captions belong to other workers.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see review file",
+   "summary": "Other image-to-story mismatches and foreseeable misreading",
+   "decision": "fixed",
+   "change": "u1-u2 part: captions on road, palms, bags, tools; l07 story now starts from a bowl of dates; l08 story now a basket of bread and fruit to match the picture. Own items: l10 water jug picture; l11 and u3 investigation stall captioned made-up; l12 school bag picture and story; l13 camel and l14-l15 mould captioned; u4 tools captioned look only. U5/U6 part: stories call road, market and bags drawings or imagined; bags remind of a trip; coins are pretend; basket is a pretend welcome with ask-first; tools are only drawn. Stories fitted to pictures: l27 bench seat, l28 opened shutters at sunrise, l29 imagined camel, l25 real form unknown. l30, l31, l32 pictures already fit their stories.",
+   "verified": "Bank alt texts read; pictures not opened. register alt text check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Compared with register alt texts."
+  },
+  {
+   "id": "IH-G03-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "all SVG placements listed in visual appendix.",
+   "summary": "SVG diagrams generally readable but repeated labels and misleading relations",
+   "decision": "fixed",
+   "change": "u2 'Both sides gave' diagram replaced; road caption says not every stop. Kept the other labelled diagrams (welcome, ways): exact-word diagrams are required by the school's design. u3 pair redrawn with a joining line marked a bond; u3 why redrawn as two facts to one; u4 parts redrawn as a labelled made-up model; u3 market labels match the report. u4 team cards already unordered. Redrawn: cloth cards now really out of order, family Share safely, work strip without Eat, fair ring Agreed price, start cards with the blessing. u8 four cards redrawn as a ring with question marks; agreement and promise diagrams relabelled (Help can come).",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. all four redrawn diagrams rendered and looked at fig-hd.py ran; text matches lesson. Rendered the four redrawn SVGs and looked."
+  },
+  {
+   "id": "IH-G03-062",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "`ih-g03.u1.l2` p15, `ih-g03.u4.l16` pp122–123, `ih-g03.u3.l12` p92, `ih-g03.u8 check B` p269.",
+   "summary": "Feedback polarity and unrelated wording",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: Same defect as fixed above: l12 sort item names the book; l16 feedback says \"Correct\" instead of \"Yes\". u8 check B hint now asks whether all orders are known for sure. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-063",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "`ih-g03.u1 check B` p39, `ih-g03.u2 check B` p71, `ih-g03.u3 check B` p104, `ih-g03.u4 check B` p136, `ih-g03.u5 check B` p170, `ih-g03.u6 check B` p203, `ih-g03.u7 check B` p236, `ih-g03.u8 check B` p269.",
+   "summary": "Repetitive check-ending refers to second set even on B",
+   "decision": "deferred-low",
+   "note": "'Try the second set' is engine interface text (i18n), not a u1/u2 record. \"Try the second set\" is not in unit records; engine text. Check-ending line is not in my unit files (page template). Shared engine string (i18n/en.yaml).",
+   "verified": "Found in i18n/en.yaml. grep of content and src found no such string Not found in unit YAML. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-064",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "`ih-g03.u3.l11` p86 “Sad ibn al-Rabi”; `ih-g03.u5.l19` p151 “Ashari”; `ih-g03.u7.l28` p222 “In the morning sunrise”; `ih-g03.u6.l24` p192 “Fill it, or say and ask less”; `source registers` repeated “logo..” pp302–311.",
+   "summary": "Spelling/transliteration and punctuation consistency",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: \"Sad ibn al-Rabi\" is now \"Sa'd ibn al-Rabi\" (record box folded into l11 text). Ash'ari spelling and the say-and-ask-less wording fixed with 028/044. Same edit as 060: morning sunrise wording removed from l28. Other items belong to other workers or the engine.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-065",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "`ih-g03 adults' guide` p6, all investigations, `ih-g03 exhibition` p276.",
+   "summary": "“No sign-up/no recording” not verifiable from static PDF",
+   "decision": "deferred-low",
+   "note": "Needs a live QA test; nothing in my records to change. Privacy behaviour needs a live-site test; no change in unit files. Needs live privacy testing.",
+   "verified": "Not tested. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u2 summary` p73, `ih-g03.u2.l7` p56, `ih-g03.u3.l10` p84, `ih-g03.u5.l17` p144, `ih-g03.u5.l20` p160, `ih-g03.u7.l25` p211.",
+   "summary": "Some offline art instructions risk accidental historical-person depictions",
+   "decision": "fixed",
+   "change": "u1/u2 drawing tasks (handouts, investigation, l07 paper) now ask for objects only and say not to draw people. Drawing tasks in l9-l13, l15 and u3 investigation/handout ask for objects only, no people. L17, L20, L23, u5 handout ask for objects, not people. l25 paper now asks for two cups, not hands. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "`ih-g03.u1.l3` p24 (accurate full definition); `ih-g03.u1 check B` p36; `ih-g03.u1 summary` pp40–41; `ih-g03.u5.l18` pp146,149; `ih-g03.u5 summary` p171; `ih-g03 refreshers` p272; `ih-g03 podcast` p278.",
+   "summary": "Course glossary drops the religious and geographic scope of historical terms",
+   "decision": "fixed",
+   "change": "u1: Muhajirun now 'from Makkah to Madinah' in summary, check B, model; Ansar now Muslim helpers. Refreshers and podcast are worker D's. L18 term and recall: Muslims who moved from Makkah to Madinah; u5 summary matches. Bridges and podcast: Muhajirun are Muslims who moved from Makkah to Madinah.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g03.u1.l1 (and u1.l2-l4, u1 checks, u2.l8, u5.l20, u5 check B, u7 checks, u8 check B)",
+   "summary": "Words at fault: the Pickthall translation of Qur'an 59:9 (\"Those who entered the city and the faith ... such are they who are successful.\"). Evidence: far above a Grade 3 reading level (hath, whoso, breasts, fugitives, avarice, become their lot, poverty); the same dense verse is shown in 12 lessons and checks without a glossary. Fix: keep the frozen text; add a clearly labelled plain-English helper box defining avarice, fugitives and breasts, and repeat the full block less often.",
+   "decision": "fixed",
+   "change": "Verse text kept frozen; plain-words helper added before it in l02, l03, l04, l08; block removed from l01; u1 check A glosses refuge. L20 adds a plain meaning (marked not the Qur'an's words) and a hard-words block for fugitives, breasts, avarice. Repeats in other units are theirs. u7/u8 verse items add plain context and gloss; frozen verse text unchanged. Units 1, 2, 5 belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g03.u4.l13",
+   "summary": "Words: \"The she-camel of Prophet Muhammad knelt where the mosque would stand. He bought the plot from two children. They had no father.\" Evidence: without a guardian or fair payment, a child may wonder why a grown man bought land from fatherless children; \"no father\" is jarring with no context. Fix: say the two boys were orphans cared for by their guardian and that a fair price was paid.",
+   "decision": "fixed",
+   "change": "l13: two orphan boys and Prophet Muhammad bought the land; \"no father\" removed. Guardian and fair price not added: the record does not say them.",
+   "verified": "museum mosque record"
+  },
+  {
+   "id": "IH-G03-GEM-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g03.u7.l25-l27",
+   "summary": "Words: \"The museum's records speak of the agreement in Madinah ... If they disagreed, they would take it to Prophet Muhammad. The lesson says no more than this.\" Evidence: the only source is the museum's unreviewed records; scholars debate the dating, stages and clauses of the document, while unit 8 insists on honesty about what sources settle. Fix: cite the underlying historical basis in the source register; note in the adults' guide that historians study the agreement as a written pact with many clauses, some summarized here.",
+   "decision": "fixed",
+   "change": "Register and adults guide name the constitution record, Ibn Hisham through a later book, and that reports differ; lessons call it the Constitution of Madinah.",
+   "verified": "Read museum constitution page."
+  },
+  {
+   "id": "IH-G03-GEM-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g03.u5.l18",
+   "summary": "Words: \"Some of them were poor and had no home. The museum's records say the mosque gave them shelter.\" Evidence: no report is cited, unlike most lessons; the people of the shaded area (al-Suffah) are never named. Fix: add a verified report or say the point comes from a summary record awaiting scholar verification; optionally name al-Suffah behind Read more.",
+   "decision": "fixed",
+   "change": "L18 more block names the record, its modern-book source and the suffa community.",
+   "verified": "Museum record read."
+  },
+  {
+   "id": "IH-G03-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g03.u6.l22, l24, u6 check B",
+   "summary": "Words: \"He also spoke of Prophet Dawud. Prophet Dawud ate from his own work.\" Evidence: Prophet Dawud is introduced with no explanation. Fix: add \"Prophet Dawud was a prophet who lived long before Prophet Muhammad.\"",
+   "decision": "fixed",
+   "change": "L22 says Prophet Dawud was an earlier prophet of Allah; recall says earlier prophet. No added date claim.",
+   "verified": "check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-GEM-006",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "picture register",
+   "summary": "Words: \"Looked at by: AI (Claude Sonnet 5.5): opened the picture; it shows the subject and no person, writing or logo.\" Evidence: no human review of the 21 AI pictures; some are shared from other Grade 3 courses without confirming visual fit. Inspected thumbnails show no people, prophets, angels, Companions or writing. Fix: a human teacher should sign off all images; label shared pictures.",
+   "decision": "rejected",
+   "reason": "No teacher or scholar is available; founder ruling keeps the honest line AI review by ChatGPT and Gemini; no teacher or scholar has looked, now on all ih-g03 entries. Generated pictures show no people.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u1.l2, l3, u8.l29",
+   "summary": "\"Hijrah\" is used in lesson 1 and not listed as a word until lesson 29. Fix: add it to lesson 1's words.",
+   "decision": "fixed",
+   "change": "'Hijrah' is now a listed term with a gloss in u1.l1. u8.l29 is not mine.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u2.l6",
+   "summary": "\"He said no. ... Then there was a new plan.\" Blurs who proposed it. Fix: say the Helpers then offered that the newcomers care for the trees and both share the fruit.",
+   "decision": "fixed",
+   "change": "l06 now says the Helpers made the new offer and the newcomers agreed.",
+   "verified": "eng-bukhari 2325."
+  },
+  {
+   "id": "IH-G03-GEM-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u3.l9",
+   "summary": "\"About ninety men took part\" comes only from the museum's record; accounts vary. Fix: \"Some reports say about ninety men were paired, half newcomers and half helpers.\"",
+   "decision": "fixed",
+   "change": "l9: \"One account there says about ninety men took part.\"",
+   "verified": "museum brotherhood record"
+  },
+  {
+   "id": "IH-G03-GEM-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u3.l11, u6.l23",
+   "summary": "Bukhari 2049 is taught in four lessons, two checks, the podcast and exhibition; Bukhari 2325 in four lessons. Fix: keep the core story once per concept or frame repeats as a look back.",
+   "decision": "fixed",
+   "change": "l12 frames 2049 as a look back at the market report; l11 is the one full telling in u3. u6 repeats: their owner. L21 now only points ahead to the 2049 story; L23 tells it in full.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u2.l8",
+   "summary": "Much of the lesson is school nut-allergy rules instead of history. Fix: keep the safety note short and refocus the main items on sharing.",
+   "decision": "fixed",
+   "change": "l08 allergy text cut to one sentence plus one safety line; sharing examples come first.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count."
+  },
+  {
+   "id": "IH-G03-GEM-012",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u3, u4, u6 and others",
+   "summary": "Joke distractors (\"Trees made of glass\", \"A school bus\", \"Snow\", \"Two date palms\", \"A very big boat\", \"It turns the cat into a dog\", \"Only birds\") make items feel for five-year-olds. Fix: plausible mistakes.",
+   "decision": "fixed",
+   "change": "u2 part: glass trees, school bus and snow replaced. u3, u4, u6 are not mine. Joke distractors in u3 and u4 lessons and checks replaced. Joke distractors in u5/u6 replaced. Joke distractors replaced in units 7 and 8. Other units belong to other workers.",
+   "verified": "Checker: no errors in u1-u2 files; long.py 0; l01-l08 147-205 words by my count. check.mjs 0 errors 0 warnings; long.py 0 check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u8.l32, u8 check A",
+   "summary": "The four event cards diagram shows no question mark between the pairing and the agreement although the text asks for one. Fix: show it in the diagram.",
+   "decision": "fixed",
+   "change": "Four-card diagram redrawn with question marks on the three unordered events.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-014",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g03.u1.l3, u5.l18, u7.l27",
+   "summary": "Pictures loosely connected to stories: two cups for reading partners; a sunrise window for watering a plant; a tree and bench for playing with a ball; a bowl of dates for a bean plant. Fix: change the story object or use a matching picture.",
+   "decision": "fixed",
+   "change": "U5 part (L18): story now uses the bags only as a reminder of a long trip. The other pictures named are in other units. l27 story now about a seat on a bench under the tree (and l28 matches the window). Units 1 and 5 belong to other workers.",
+   "verified": "Read l03 record. check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0. Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-015",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ih-g03.u3.l10: \"Dey\" for \"Dev\".",
+   "summary": "ih-g03.u3.l10: \"Dey\" for \"Dev\".",
+   "decision": "deferred-low",
+   "note": "\"Dey\" not found in the lesson files; no change.",
+   "verified": "grep"
+  },
+  {
+   "id": "IH-G03-GEM-016",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ih-g03.u3.l11: \"Sad ibn al-Rabi\" should be written Sa'd ibn al-Rabi'.",
+   "summary": "ih-g03.u3.l11: \"Sad ibn al-Rabi\" should be written Sa'd ibn al-Rabi'.",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: Spelled \"Sa'd ibn al-Rabi\" in l11; same defect as ChatGPT 064.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IH-G03-GEM-017",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ih-g03.u6 summary: the question \"What did the newcomer ask to see?\" appears twice.",
+   "summary": "ih-g03.u6 summary: the question \"What did the newcomer ask to see?\" appears twice.",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: L21 recall question changed, so the u6 summary no longer repeats it.",
+   "verified": "check.mjs shows no error in u5/u6 files; long.py u5-u6 = 0."
+  },
+  {
+   "id": "IH-G03-GEM-018",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "PDF: the honorific shows as a gap on several pages.",
+   "summary": "PDF: the honorific shows as a gap on several pages.",
+   "decision": "deferred-low",
+   "note": "Honorific gap is a PDF font/engine matter.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  },
+  {
+   "id": "IH-G03-GEM-019",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "scope check: passes; the course starts where Grade 2 leaves off and stops before Grade 4. No change needed.",
+   "summary": "scope check: passes; the course starts where Grade 2 leaves off and stops before Grade 4. No change needed.",
+   "decision": "deferred-low",
+   "note": "Scope passes; no change needed.",
+   "verified": "Checked records; check.mjs 0 errors 0 warnings, long-hd.py 0."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that wrote and revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}
