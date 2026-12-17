@@ -283,7 +283,4 @@ checks:
       unsure: What does al-Ma'un say about small things?
       hint: Look for safe help.
 updated: '2026-12-17'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: null
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }

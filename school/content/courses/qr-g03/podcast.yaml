@@ -190,7 +190,4 @@ sources:
 - q:107:1-7
 disclosure: An AI wrote this script. No teacher or scholar has checked it. Nothing is recorded. If a recording is made, this page will say who made it.
 updated: '2026-12-17'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: null
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
