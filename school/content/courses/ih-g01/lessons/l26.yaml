@@ -1,0 +1,147 @@
+id: ih-g01.u7.l2
+unit: ih-g01.u7
+number: 26
+slug: sharing-food-and-homes
+title: Sharing
+question: What did the helpers share?
+outcome:
+  id: ih-g01.u7.o2
+  can: say they shared the date harvest
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: share
+    term: share
+    plain: to give part to others
+sources:
+  - h:bukhari-2325
+  - q:59:9
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Dates and bread sit on a tray.
+      - type: figure
+        asset: ih-g01-tray
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is on the tray?
+        options:
+          - id: food-to-share
+            text: Food to share
+            correct: true
+            feedback: Yes. Bread and dates.
+            picture: ih-g01-tray
+          - id: cups-of-water
+            text: Cups of water
+            feedback: The tray has food on it.
+            picture: is-g01-water-glass
+          - id: toys-to-play-with
+            text: Toys to play with
+            feedback: The tray has food on it.
+            picture: is-g01-toys
+        unsure: What might a guest eat?
+        hint: Can we eat it?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The helpers had date palms. The newcomers had left their homes. They made a plan. The newcomers would tend the palms. Then both would share the harvest. Sharing gives others a part. Ask a grown-up before sharing food. You may keep what you need.
+      - type: gloss
+        term: share
+      - type: source
+        ref: h:bukhari-2325
+        teach: A report tells of a plan about palms.
+      - type: example
+        title: Watch how Rami shares
+        setup: Rami has two toy dates.
+        moves:
+          - label: Give
+            text: He offers one.
+          - label: Keep
+            text: He keeps one.
+      - type: more
+        title: For the grown-up
+        text: The verse praises the helpers in Madinah.
+        source: q:59:9
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What did they share?
+        options:
+          - id: the-date-harvest
+            text: The date harvest
+            correct: true
+            feedback: Yes. They shared the harvest.
+            picture: is-g01-dates
+          - id: camels
+            text: Camels
+            feedback: The story tells of fruit.
+            picture: ih-g01-camel
+          - id: coats
+            text: Coats
+            feedback: The story tells of fruit.
+            picture: is-g01-coat
+        unsure: What grows on palms?
+        hint: Think of the trees.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which shows sharing?
+        options:
+          - id: giving-part-to-others
+            text: Giving part to others
+            correct: true
+            feedback: Yes. That is sharing.
+          - id: hiding-all-of-it
+            text: Hiding all of it
+            feedback: Hiding it all is not sharing.
+          - id: dropping-it
+            text: Dropping it
+            feedback: Dropping is not sharing.
+        unsure: Think of Rami.
+        hint: Who else gets some?
+        retry:
+          prompt: Ali has two crayons. His friend has none.
+          options:
+            - id: offer-one-crayon
+              text: Offer one crayon
+              correct: true
+              feedback: Yes. That is one kind way.
+            - id: break-both
+              text: Break both
+              feedback: Then no one can draw.
+            - id: laugh-at-him
+              text: Laugh at him
+              feedback: That could hurt him.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Act out sharing with pretend food.
+        criteria:
+          - I offered a part.
+          - I said here you are.
+recall:
+  - id: ih-g01.u7.l2.r1
+    q: What did the helpers share?
+    a: The harvest from their palms.
+  - id: ih-g01.u7.l2.r2
+    q: What is share?
+    a: To give part to others.
+paper:
+  title: On paper
+  text: Draw a tray with dates.
+band: 1-2
+adult_note: Use pretend food. Children may keep things they need.
