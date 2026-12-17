@@ -110,6 +110,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D42. Arabic 12 builds sustained reading from the existing word tables (16 December 2026).** A vocabulary sentence is limited to 160 characters (D28), so the course writes passages as six to eight sentences and shows them together in a `words` block. No engine rule was changed. The Arabic was written by an AI and no teacher of Arabic has checked it; the AI reviewers' text extraction of Arabic proved unreliable, so their spelling claims were tested against the source files and rendered pages.
 
+**D43. ChatGPT's image tool is used for the pictures of Grades 1 to 5 on the terms recorded in `docs/rights.md` (16 December 2026).** OpenAI's terms and usage policies were read on that day and recorded, as D32 requires, with what they say and what is only assumed. One record serves all five grades.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.
