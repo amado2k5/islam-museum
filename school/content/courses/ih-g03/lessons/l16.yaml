@@ -28,26 +28,27 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Elif looks at a picture of a mud-brick building. "Is this a photo of the first mosque?" she asks. Her dad says, "Let us think carefully."
+    text: Elif looks at a picture of a mud-brick building. "Is this a photo of that old mosque?" she asks. Her dad says, "Let us think carefully."
   - type: figure
     asset: ih-g03-palm-hut
+    caption: A made-up hut to show bricks and palm. It is not Prophet Muhammad's mosque.
   - type: choice
     id: predict
     evidence: predict
-    prompt: Is this picture a photograph of that mosque?
+    prompt: Is this picture a photograph of Prophet Muhammad's mosque?
     options:
     - id: a
       text: No, it is a drawing made to help us imagine.
       correct: true
-      feedback: Yes. It was made now, not then.
+      feedback: Correct. It was made now.
     - id: b
       text: Yes, it was taken long ago.
       feedback: Cameras did not exist then.
     - id: c
       text: Yes, it shows every brick.
       feedback: A drawing cannot know every brick.
-    unsure: Think about cameras long ago.
-    hint: Who could have taken a photo then?
+    unsure: When were cameras first used?
+    hint: Did people long ago have cameras?
 - id: read
   title: Read about pictures
   minutes: 3
@@ -56,15 +57,15 @@ steps:
     text: 'A *photograph* is a picture taken with a camera. There were no cameras in the time of Prophet Muhammad. So nobody has a photo of that mosque.
 
 
-      Our picture is a *drawing*. A computer made it. It shows no real place. It can help you imagine mud bricks and palm leaves. It cannot show the true size or shape.
+      Our picture is a *drawing*. A computer made it. It shows no real place. It can help you imagine mud bricks and palm leaves. It does not show the true size or shape.
 
 
-      Some things we know from words. Some things we only imagine. A careful learner keeps them apart. We can say which part comes from the report. We can say which part is our own idea.'
+      Some things we know from words. Some things we only imagine. A careful learner keeps them apart. One report may not tell everything.'
   - type: source
     ref: h:bukhari-446-g03
     teach_heading: What the report tells us
     teach: Abdullah ibn Umar told this report. It names mud bricks, palm leaves and palm trunks.
-    applies: The words come from the report. The picture is our drawing of them.
+    applies: The words come from the report. Our hut picture is only made up.
   - type: gloss
     term: drawing
   - type: gloss
@@ -88,7 +89,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Do we know this from the report, or not?
+    prompt: Does this report tell us this, or not?
     categories:
     - id: know
       label: From the report
@@ -118,15 +119,15 @@ steps:
     prompt: A drawing shows five pillars. What can you say?
     options:
     - id: a
-      text: The artist chose five. We do not know the number.
+      text: The artist chose five. This report gives no number.
       correct: true
-      feedback: Yes. The report gives no number.
+      feedback: Yes. The drawing is not proof.
     - id: b
       text: There were surely five pillars.
       feedback: A drawing cannot prove a number.
     - id: c
-      text: There were no pillars at all.
-      feedback: The report says palm trunk pillars.
+      text: The report says there were five.
+      feedback: The report gives no number.
     unsure: Does the report give a number?
     hint: Think of what the words do and do not say.
     reason:
@@ -137,15 +138,15 @@ steps:
         correct: true
         feedback: Yes. The drawing is not proof.
       - id: b
-        text: Drawings are always wrong.
+        text: A drawing can never show anything true.
         feedback: A drawing can help with some things.
     retry:
       prompt: A drawing shows a blue door. What can you say?
       options:
       - id: a
-        text: The colour was chosen by the artist.
+        text: The artist chose the colour.
         correct: true
-        feedback: Yes. No source here gives a colour.
+        feedback: Yes. This report gives no colour.
       - id: b
         text: The door was surely blue.
         feedback: A drawing cannot prove this.

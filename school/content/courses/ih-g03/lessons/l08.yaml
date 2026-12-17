@@ -28,7 +28,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Femi has a box of orange slices. A new girl has no snack today. Femi wants to share. First he stops to think.
+    text: Femi packed a basket with bread and fruit. A new girl has no snack today. Femi wants to share. First he stops to think.
   - type: figure
     asset: is-g03-food-basket
   - type: choice
@@ -41,10 +41,10 @@ steps:
       correct: true
       feedback: Yes. Some foods can make some children ill.
     - id: b
-      text: Push a slice into her hand
+      text: Put some fruit into her hand
       feedback: She may not be able to eat it.
     - id: c
-      text: Hide the box in his bag
+      text: Keep the basket in his bag
       feedback: Then there is nothing to share.
     unsure: Think about foods that can hurt some people.
     hint: Someone he trusts can help him check.
@@ -56,22 +56,24 @@ steps:
     text: 'To *share* is to let another have part of something. You can share things. You can share time and help too.
 
 
-      You can show a game. You can lend a pencil. You can help carry books. Food needs extra care. Some children have an *allergy*. That means a food can make them ill. So ask a grown-up first.
+      You can show a game. You can lend a pencil. You can help carry books. You can give a kind answer. You can wait while someone finishes.
 
 
-      Some gifts are not things at all. You can give a kind answer. You can wait while someone finishes.'
+      Food needs care, because some children have an *allergy*.'
+  - type: text
+    text: 'The next verse uses old English. These are our own simple words, not the verse. It praises Muslims in Madinah who shared, even with little.'
   - type: source
     ref: q:59:9
     teach_heading: What the verse tells us
     teach: The verse speaks of people in Madinah who put others before themselves. They did this even when they had little.
-    applies: Sharing can start with something small. Kind help counts too.
+    applies: Small kind help counts too. You may keep what you need. You can say no.
   - type: gloss
     term: share
   - type: gloss
     term: allergy
   - type: safety
     title: Stay safe
-    text: Ask a grown-up you trust before you share food. Keep your own safety things with you.
+    text: Ask a grown-up you trust before you share or take food.
   - type: example
     title: Watch how
     setup: Priya has two pencils. Dan has none.
@@ -118,18 +120,18 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Jin is new and wants to join a game. Which is a kind way to share?
+    prompt: Jin is new and wants to join a game. There is room. What shares it?
     options:
     - id: a
       text: Make room and explain the rules.
       correct: true
       feedback: Yes. You share the game and your knowledge.
     - id: b
-      text: Give Jin an unknown sweet.
+      text: Give Jin a snack without asking first.
       feedback: Food needs a grown-up to check first.
     - id: c
-      text: Play on and say nothing.
-      feedback: Jin still does not know how to join.
+      text: Say the game is full.
+      feedback: There is room, so Jin can join.
     unsure: What does Jin need to join?
     hint: Think of sharing space and help.
     reason:
@@ -140,8 +142,8 @@ steps:
         correct: true
         feedback: Yes. Jin gets a place and the rules.
       - id: b
-        text: It means Jin must never ask again.
-        feedback: Jin may still ask questions.
+        text: It means Jin has to play every day.
+        feedback: Jin may choose when to play.
     retry:
       prompt: A classmate has no glue. What can you do safely?
       options:

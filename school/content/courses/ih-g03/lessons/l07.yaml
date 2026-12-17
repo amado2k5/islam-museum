@@ -6,7 +6,7 @@ title: Work and fruit
 question: How did both groups share the dates?
 outcome:
   id: ih-g03.u2.o3
-  can: choose a fair plan in which both sides give something
+  can: choose a fair plan in which each side has a part
 minutes: 9
 updated: '2026-12-16'
 review:
@@ -16,7 +16,7 @@ review:
 terms:
 - id: fair
   term: fair
-  plain: good and right for everyone in it
+  plain: right for each person in it
 - id: care-for
   term: care for
   plain: to look after someone or something
@@ -24,11 +24,11 @@ sources:
 - h:bukhari-2325-g03
 steps:
 - id: open
-  title: A bean plant
+  title: A bowl of dates
   minutes: 2
   blocks:
   - type: story
-    text: Aya and Tom have a bean plant. Aya brought the seed and the pot. Tom will water it each day. "Who gets the beans?" Tom asks.
+    text: Aya brought a bowl of dates to share. A grown-up said it was safe. Tom washed the cups and set the table. "Who gets dates?" Tom asks.
   - type: figure
     asset: is-g03-dates-bowl
   - type: choice
@@ -37,34 +37,34 @@ steps:
     prompt: What seems fair for Aya and Tom?
     options:
     - id: a
-      text: They both get some beans.
+      text: They both get some dates.
       correct: true
-      feedback: Yes. Each of them gave something.
+      feedback: Yes. Each of them did something.
     - id: b
-      text: Only Aya gets beans.
-      feedback: Tom gave work each day.
+      text: Only Aya gets dates.
+      feedback: Tom helped to get the table ready.
     - id: c
-      text: Only Tom gets beans.
-      feedback: Aya gave the seed and pot.
-    unsure: What did each child give?
-    hint: Both children helped the plant.
+      text: Only Tom gets dates.
+      feedback: Aya brought the dates.
+    unsure: What did each child do?
+    hint: Both children helped with the snack.
 - id: read
   title: Read about the work
   minutes: 3
   blocks:
   - type: text
-    text: 'In Madinah, each side gave something. The Helpers had the palm trees. The newcomers gave their work. They would *care for* the trees.
+    text: 'In Madinah, each group had a part in this plan. The Helpers offered their trees. The newcomers would *care for* them.
 
 
-      Trees need water and care. Then dates can grow well. Both groups would share the fruit. It was not one side giving and one side only taking. A *fair* plan is good and right for all in it.
+      Trees need water and care. Then dates can grow well. Both groups would share the fruit. A *fair* plan is right for each person in it.
 
 
-      Sharing can mean giving things. It can also mean giving time and work. Each gift can matter. Each gift helped the plan.'
+      People can share in other ways too. Sometimes a person needs help and cannot give back. That is fine. Accepting safe help is good.'
   - type: source
     ref: h:bukhari-2325-g03
     teach_heading: What the report tells us
-    teach: Abu Hurayrah told this report. The Helpers shared their trees. The newcomers would do the work. Both would share the fruit.
-    applies: The report does not say how many dates each person got.
+    teach: Abu Hurayrah told this report. The Helpers offered their trees for a plan. The newcomers would do the work. Both would share the fruit.
+    applies: The report does not say how many dates each got. Fair does not always mean equal.
   - type: gloss
     term: fair
   - type: gloss
@@ -80,30 +80,30 @@ steps:
     - label: Both enjoy
       text: They fly the planes together.
 - id: picture
-  title: Who gave what?
+  title: Who did what?
   minutes: 2
   blocks:
   - type: text
-    text: This picture shows what each side gave. Then see what both got.
+    text: These cards show the part of each group in the plan.
   - type: figure
     asset: ih-g03-u2-both
   - type: choice
     id: guided
     evidence: guided
-    prompt: What did the newcomers give?
+    prompt: What part did the newcomers have in the plan?
     options:
     - id: a
-      text: Their work on the trees
+      text: Caring for the trees
       correct: true
       feedback: Yes. They would care for the trees.
     - id: b
-      text: The palm trees
+      text: Offering their palm trees
       feedback: The Helpers had the trees.
     - id: c
-      text: Nothing at all
-      feedback: The newcomers gave work.
+      text: Buying all the fruit
+      feedback: The report does not speak of buying fruit.
     unsure: Look at the card about the newcomers.
-    hint: It is something you do.
+    hint: It is something you do with trees.
 - id: try
   title: Try a new one
   minutes: 2
@@ -111,7 +111,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Kai has a ball. Jo knows a good game. Which plan is fair?
+    prompt: Kai has a ball. Jo knows a game. Both want to play. Which plan is fair?
     options:
     - id: a
       text: Kai lends the ball, Jo teaches, both play.
@@ -133,10 +133,10 @@ steps:
         correct: true
         feedback: Yes. It works for each of them.
       - id: b
-        text: The bigger child chooses.
-        feedback: Size does not make a plan fair.
+        text: Kai owns the ball, so Kai decides all.
+        feedback: That leaves no say for Jo, who teaches the game.
     retry:
-      prompt: Lulu has flour. Bo can mix. They bake rolls. What is fair?
+      prompt: Lulu has flour. Bo can mix. A grown-up bakes their rolls. What is fair?
       options:
       - id: a
         text: Both eat some rolls.
@@ -147,11 +147,11 @@ steps:
         feedback: Bo helped too.
 recall:
 - id: ih-g03.u2.l7.r1
-  q: What did the Helpers give?
-  a: Their palm trees to share.
+  q: What did the Helpers offer?
+  a: Their palm trees, for a plan to share the fruit.
 - id: ih-g03.u2.l7.r2
-  q: What did the newcomers give?
-  a: Their work caring for the trees.
+  q: What was the newcomers' part?
+  a: Caring for the trees.
 paper:
-  title: Both give
-  text: Draw two hands, one with a seed and one with a watering can. Write one sentence about sharing.
+  title: Both help
+  text: Draw a palm tree and a watering can. Do not draw people. Write one sentence about sharing.

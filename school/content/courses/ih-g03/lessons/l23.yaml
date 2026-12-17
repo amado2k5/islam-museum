@@ -8,7 +8,7 @@ outcome:
   id: ih-g03.u6.o3
   can: order the steps of a newcomer asking for the market
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -28,24 +28,24 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Layla looks at a sandy road between hills. "Someone new may come along it," she says. "What would a newcomer do first?" Her teacher says, "There is a report about one. Let us hear it." Layla thinks about being new somewhere.
+    text: Layla looks at a drawing of an imagined sandy road. "Someone new may come along a road," she says. "What would a newcomer do first?" Her teacher says, "There is a report about one. Let us hear it."
   - type: figure
     asset: ih-g03-road
   - type: choice
     id: predict
     evidence: predict
-    prompt: What might a newcomer ask for?
+    prompt: In this report, what do you think the newcomer will ask?
     options:
     - id: market
       text: To be shown where to trade
       correct: true
       feedback: Good guess. Now read and check it.
     - id: hide
-      text: A place to hide from everyone
-      feedback: A newcomer may want to join the town.
+      text: To be shown where to rest
+      feedback: That is a fair guess. This report names another place.
     - id: nothing
-      text: Nothing at all, ever
-      feedback: The report tells of something he asked.
+      text: To be given a bigger present
+      feedback: Read what this report says he asked.
     unsure: Think about the first days somewhere new.
     hint: A new person may want to find out where things happen.
 - id: read
@@ -54,15 +54,13 @@ steps:
   blocks:
   - type: text
     text: |-
-      A *newcomer* is someone who has just arrived. In this report, a newcomer had a friend. The friend made an *offer*. He offered half of what he owned.
+      A *newcomer* is someone who has just arrived. The newcomer here was Abd al-Rahman ibn Awf. Prophet Muhammad made him a brother to Sa'd ibn al-Rabi'. They were to look out for each other.
 
-      The newcomer thanked his friend. He did not take the half. He asked to be shown the market instead.
+      Sa'd made an *offer*. He offered half of what he owned. Abd al-Rahman asked Allah to bless Sa'd, his family and belongings.
 
-      A market is where people trade. So asking for it was a way to make a start.
+      Then he asked where the market was. He traded there and brought home food.
 
-      Being new can feel strange. Asking a question is a good way to begin.
-
-      The newcomer did not take what his friend offered. He still said thank you. Both kindness and effort fit together.
+      This was his choice. It is also good to accept safe help when you need it.
   - type: gloss
     term: newcomer
   - type: gloss
@@ -70,10 +68,10 @@ steps:
   - type: source
     ref: h:bukhari-2049-g03
     teach_heading: What the report tells us
-    teach: A friend offered a newcomer half of what he owned. The newcomer thanked him. He asked to be shown the market instead.
+    teach: Sa'd offered half of what he owned. Abd al-Rahman asked Allah to bless him. Then he asked for the market. He traded and brought home food.
   - type: example
     title: Watch how
-    setup: A friend offers to do all of Ali's puzzle.
+    setup: A friend offers to do all of Ali's puzzle. Ali wants to try it.
     moves:
     - label: Ali says
       text: Thank you.
@@ -93,21 +91,21 @@ steps:
     prompt: Put the steps in order.
     items:
     - id: offer
-      text: A friend offers half.
+      text: Sa'd offers half.
     - id: ask
-      text: He asks to see the market.
+      text: Abd al-Rahman asks for the market.
     - id: new
-      text: A newcomer is in town.
+      text: Abd al-Rahman is new in Madinah.
     - id: thank
-      text: The newcomer says thank you.
+      text: He asks Allah to bless Sa'd.
     orders:
     - - new
       - offer
       - thank
       - ask
-    why: He arrives. His friend offers. He thanks his friend. Then he asks for the market.
-    hint: Start with him being new. The thank you answers the offer.
-    unsure: Which step must happen before he can say thank you?
+    why: He arrives. Sa'd makes an offer. He asks a blessing for Sa'd. Then he asks for the market.
+    hint: Think about which steps answer someone else.
+    unsure: Which step must happen before he can reply?
 - id: try
   title: Try a new one
   minutes: 2
@@ -115,30 +113,30 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A friend offers to carry all of Omar's new things. Omar wants to learn. What fits the report?
+    prompt: A friend offers to carry all Omar's things. Omar can carry some and wants to. What fits the report?
     options:
     - id: ask
-      text: Say thank you, and ask to be shown how
+      text: Say thank you, and ask where they go
       correct: true
-      feedback: Yes. He is thankful and still wants to try.
+      feedback: Yes. He is kind and asks what he needs.
     - id: grab
       text: Say nothing and walk away
       feedback: The newcomer in the report said thank you.
     - id: all
-      text: Let the friend do everything
-      feedback: That leaves no chance to learn.
-    unsure: What did the newcomer say and ask?
-    hint: He was thankful, and he asked about a place.
+      text: Say that help is always bad
+      feedback: Help can be very good.
+    unsure: What did Abd al-Rahman say and ask?
+    hint: He spoke kindly, and he asked about a place.
     reason:
       prompt: Why does it fit?
       options:
       - id: both
-        text: He is thankful and wants to learn.
+        text: It is kind, and he can try.
         correct: true
         feedback: Yes. Both happen in this choice.
       - id: rude
         text: He thinks help is bad.
-        feedback: The newcomer thanked his friend. Help is not bad.
+        feedback: Help is not bad. Sa'd's offer was generous.
     retry:
       prompt: A neighbour offers Nora a finished drawing. She wants to draw. What fits?
       options:
@@ -150,15 +148,15 @@ steps:
         text: Tear up the drawing
         feedback: That would be unkind to the neighbour.
       - id: copy
-        text: Say the drawing is hers
-        feedback: That would not be honest.
+        text: Take it and say she drew it
+        feedback: That would not be true.
 recall:
 - id: ih-g03.u6.l23.r1
-  q: What did the friend offer?
+  q: What did Sa'd offer?
   a: Half of what he owned.
 - id: ih-g03.u6.l23.r2
-  q: What did the newcomer ask to see?
+  q: What did Abd al-Rahman ask to be shown?
   a: The market.
 paper:
   title: Four boxes
-  text: Fold paper into four boxes. Draw each step with simple shapes and things. Number the boxes from one to four.
+  text: Fold paper into four boxes. Show each step with simple shapes and things, not people. Number the boxes from one to four.

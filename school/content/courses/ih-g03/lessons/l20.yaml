@@ -2,13 +2,13 @@ id: ih-g03.u5.l20
 unit: ih-g03.u5
 number: 20
 slug: a-town-like-a-family
-title: Like one family
+title: A caring town
 question: What helps a town feel like one family?
 outcome:
   id: ih-g03.u5.o4
   can: choose a kind act and say why it helps a town
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -19,7 +19,7 @@ terms:
   plain: a safe place for someone who needs one
 - id: neighbour
   term: neighbour
-  plain: someone who lives or sits near you
+  plain: someone who lives near you
 sources:
 - q:59:9
 - h:bukhari-2486-g03
@@ -29,7 +29,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Maya and her class read about a new town. She sees a basket with bread and fruit. "That looks like a welcome," she says. Her teacher asks, "What else helps a town feel close?" The class talks it over.
+    text: Maya's class is planning a pretend welcome. She sees a picture of a basket with bread and fruit. "Food could be one way," her teacher says. "We always ask a grown-up first." The class talks about other ways.
   - type: figure
     asset: is-g03-food-basket
   - type: choice
@@ -42,12 +42,12 @@ steps:
       correct: true
       feedback: Good guess. Now read and check it.
     - id: walls
-      text: People staying far apart
-      feedback: Staying apart makes it hard to know each other.
+      text: People only looking after themselves
+      feedback: Then others may be left without help. Read on.
     - id: keep
       text: Each person keeping all they have
       feedback: Then nobody shares. Read on.
-    unsure: Think of a time people were kind.
+    unsure: Think about the class in the story.
     hint: A close town is about how people treat each other.
 - id: read
   title: Read the verse and report
@@ -55,27 +55,29 @@ steps:
   blocks:
   - type: text
     text: |-
-      A verse praises people who loved those who came to them for *refuge*. They even put the newcomers before themselves. They did this even when they had little.
+      A verse praises people who loved those who came to them for *refuge*. A report tells of the Ash'ari people, who shared food on one cloth.
 
-      A report tells of families who shared food on one cloth. Prophet Muhammad praised them.
-
-      Both show care. A *neighbour* can share, welcome, listen and help. Small acts can make a town feel like one family.
-
-      Think of a town where people notice one another. A new person arrives and someone says hello. Someone else shows the way. That is care.
-
-      You do not need a lot to be kind. You can give a little time.
+      Both show care. A *neighbour* can share, welcome, listen and help. These people were not all born into one family. Here, family means they look out for each other.
   - type: gloss
     term: refuge
   - type: gloss
     term: neighbour
+  - type: text
+    text: Here is the meaning in our words. These are not the words of the Qur'an. The verse praises believers who already lived in Madinah. They loved the newcomers. They did not envy what the newcomers were given. They put newcomers first, even when they had little.
   - type: source
     ref: q:59:9
     teach_heading: What the verse tells us
-    teach: These words praise people who loved the newcomers. They put the newcomers first, even when they had little.
+    teach: The verse praises people who gave with love. A grown-up can read the English words with you.
   - type: source
     ref: h:bukhari-2486-g03
     teach_heading: What the report tells us
-    teach: Some families shared food when it ran short. They measured it out equally. Prophet Muhammad praised them.
+    teach: The Ash'ari people shared food when it ran short. They measured it equally. Prophet Muhammad praised them.
+  - type: more
+    title: Hard words in the English
+    text: Fugitives means people who had to leave their homes. Breasts here means hearts. Avarice means wanting to keep everything for yourself.
+  - type: safety
+    title: Keep yourself safe
+    text: The verse praises generous people. You may keep what you need. Never give up food or safety to prove you are kind. Ask a grown-up before you share food.
   - type: example
     title: Watch how
     setup: A new child moves in next door.
@@ -102,11 +104,11 @@ steps:
       correct: true
       feedback: Yes. Listening is one of the kind acts.
     - id: laugh
-      text: Laughing at how someone talks
-      feedback: That can make a person feel left out.
+      text: Talking over a neighbour
+      feedback: Then the neighbour is not heard.
     - id: shut
-      text: Keeping a game to yourself
-      feedback: That leaves others out.
+      text: Taking a neighbour's things without asking
+      feedback: That does not care for the neighbour.
     unsure: Read the small circles.
     hint: Look for an act that makes someone feel welcome.
 - id: try
@@ -116,20 +118,20 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A new girl joins a club. What is the kind choice?
+    prompt: A new girl at club looks for the glue. You know where it is. What is a kind choice?
     options:
     - id: show
-      text: Show her where the things are
+      text: Show her where the glue is
       correct: true
-      feedback: Yes. That helps her feel at home.
+      feedback: Yes. That helps her join in.
     - id: wait
-      text: Wait until she works it out alone
-      feedback: She may feel lost and left out.
+      text: Point to the wrong shelf
+      feedback: That sends her the wrong way.
     - id: tell
-      text: Tell her the club is full
-      feedback: That pushes her away.
+      text: Use the glue and say nothing
+      feedback: She still cannot find it.
     unsure: Picture her first day.
-    hint: Which act helps her join in?
+    hint: Which act helps her find what she needs?
     reason:
       prompt: Why does it help?
       options:
@@ -138,21 +140,21 @@ steps:
         correct: true
         feedback: Yes. A small kind act can do that.
       - id: win
-        text: It helps someone win a prize.
-        feedback: Kindness is not about a prize.
+        text: It means you must do all her work.
+        feedback: Showing her is not doing her work.
     retry:
-      prompt: A neighbour drops some books. What is the kind choice?
+      prompt: A classmate drops some books. Your teacher is there. What is a kind choice?
       options:
       - id: pick
-        text: Help pick them up
+        text: Ask if you can help pick them up
         correct: true
-        feedback: Yes. A helping hand shows care.
+        feedback: Yes. You offer help and let them choose.
       - id: walk
-        text: Walk past quickly
-        feedback: The neighbour is left to manage alone.
+        text: Step over the books
+        feedback: That could make someone trip.
       - id: count
-        text: Count how many fell
-        feedback: Counting does not help the neighbour.
+        text: Tell them to be more careful
+        feedback: That does not help gather the books.
 recall:
 - id: ih-g03.u5.l20.r1
   q: Whom does the verse praise?
@@ -162,4 +164,4 @@ recall:
   a: Sharing, welcoming, listening or helping.
 paper:
   title: My kind act
-  text: Draw a small town with two houses. Draw one kind act between them. Write one sentence that says why it helps.
+  text: Draw a small town with two houses. Between them, draw a thing that shows kindness. Do not draw people. Write one sentence that says why it helps.

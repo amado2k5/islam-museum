@@ -32,6 +32,7 @@ steps:
     text: Two friends find one garden patch at school. One wants to cut it in half. The other has a new idea. "What if we look after it together?" she says.
   - type: figure
     asset: ih-g03-tools
+    caption: Tools in a story. Ask a grown-up before using real tools.
   - type: choice
     id: predict
     evidence: predict
@@ -54,21 +55,21 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'The Helpers had palm trees. The newcomers had none. The Helpers asked Prophet Muhammad about this. They asked him to divide the trees between both groups. He said no.
+    text: 'Some Helpers had palm trees. Many newcomers needed help to get started. The Helpers asked Prophet Muhammad to divide, or split, the trees. He said no.
 
 
-      Then there was a new *plan*. The newcomers would care for the trees. Both groups would share the fruit. Both sides agreed. To *offer* is to say you are ready to give or do something.
+      Then the Helpers made a new offer, or *plan*. The newcomers would care for the trees. Both groups would share the fruit. The newcomers agreed. To *offer* is to say you are ready to give something.
 
 
-      A plan can change when people talk. Here, the first idea did not happen. The new idea gave work to one group. It gave fruit to both groups.'
+      A plan can change when people talk. Here, the first idea did not happen. The new idea had work for one group. It had fruit for both groups.'
   - type: more
-    title: From the museum records
+    title: From the museum record of the brotherhood
     text: The record says the Helpers asked to have the palms divided. After the answer, they spoke of work and shared fruit.
     source: w:museum-records
   - type: source
     ref: h:bukhari-2325-g03
     teach_heading: What the report tells us
-    teach: The report tells the plan. The newcomers would care for the trees. Both would share the fruit.
+    teach: Abu Hurayrah told this report. The Helpers then offered a plan. The newcomers would care for the trees. Both would share the fruit.
   - type: gloss
     term: offer
   - type: gloss
@@ -99,13 +100,13 @@ steps:
       correct: true
       feedback: Yes. Then a new plan followed.
     - id: b
-      text: The dates were all eaten.
-      feedback: Nothing says that happened.
+      text: The trees were split in half.
+      feedback: The answer to that request was no.
     - id: c
-      text: The trees were cut down.
-      feedback: No. The trees stayed, and people cared for them.
-    unsure: Look at the second card.
-    hint: Find card number two.
+      text: The newcomers bought the trees.
+      feedback: The report does not speak of buying.
+    unsure: Think about what comes after someone asks.
+    hint: Follow the arrow from the first card.
 - id: try
   title: Try a new one
   minutes: 2

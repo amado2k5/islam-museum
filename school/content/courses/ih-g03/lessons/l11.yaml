@@ -6,7 +6,7 @@ title: Show me the market
 question: What did one newcomer ask to see?
 outcome:
   id: ih-g03.u3.o3
-  can: retell that a newcomer thanked his friend and asked to see the market
+  can: retell that a newcomer blessed his friend and asked where the market was
 minutes: 9
 updated: '2026-12-16'
 review:
@@ -22,31 +22,31 @@ terms:
   plain: the money and things a person has
 sources:
 - h:bukhari-2049-g03
-- w:museum-records
 steps:
 - id: open
   title: A kind offer
   minutes: 2
   blocks:
   - type: story
-    text: Mei has a new friend at the fair. He offers her half his coins. Mei thanks him. Then she asks, "Where is the stall that needs a helper?"
+    text: The class plays a pretend shop with their teacher. Jon offers Mei half his play coins. Mei says thank you. Then she asks, "Where is the pretend shop?"
   - type: figure
     asset: ih-g03-market
+    caption: A made-up market stall. It is not the real market in Madinah.
   - type: choice
     id: predict
     evidence: predict
-    prompt: What might Mei want to do?
+    prompt: What might Mei want to do in the game?
     options:
     - id: a
-      text: Try to help and learn for herself
+      text: Go to the shop and try trading
       correct: true
-      feedback: Yes. She asks where she can help.
+      feedback: Yes. She asks where the shop is.
     - id: b
-      text: Take all the coins and leave
-      feedback: She thanked her friend and asked a question.
+      text: Keep the coins in her pocket
+      feedback: Keeping them is fine. But she asked about the shop.
     - id: c
-      text: Sleep by the stall
-      feedback: Her question shows she wants to learn.
+      text: Give all the coins back and stop
+      feedback: Her question shows the game goes on for her.
     unsure: Listen to the question Mei asked.
     hint: She asked where a helper is needed.
 - id: read
@@ -54,22 +54,21 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *market* is a place where people buy and sell. One newcomer in Madinah had a kind friend. The friend offered him half of his *wealth*. Wealth means money and things.
+    text: 'A *market* is a place where people buy and sell. Sa''d ibn al-Rabi was a helper in Madinah. Abd al-Rahman ibn Awf was a newcomer. Prophet Muhammad made them brothers.
 
 
-      The newcomer thanked his friend. Then he did not take the half. He asked to be shown the market instead.
+      Sa''d offered him half of his *wealth*. Wealth means money and things. This was very generous.
 
 
-      A kind offer can be answered with thanks. A person can thank and still ask to try. The friend''s offer was very generous. The newcomer''s answer was polite. He asked for a place to start. Then he could learn there.'
+      Abd al-Rahman asked Allah to bless Sa''d, his family and his wealth. Then he asked where the market was. He went there, traded and brought back food.
+
+
+      This was his choice. It is also good to accept help.'
   - type: source
     ref: h:bukhari-2049-g03
     teach_heading: What the report tells us
-    teach: Anas ibn Malik told this report. The newcomer thanked his friend and asked for the market.
-    applies: He accepted the kindness with thanks. He also chose to try something himself.
-  - type: more
-    title: From the museum records
-    text: The record names the newcomer Abd al-Rahman ibn Awf. His friend was Sad ibn al-Rabi.
-    source: w:museum-records
+    teach: Anas ibn Malik told this report. The newcomer was offered half. He asked where the market was.
+    applies: He answered kindly. He chose to trade for himself.
   - type: gloss
     term: market
   - type: gloss
@@ -78,8 +77,8 @@ steps:
     title: Watch how
     setup: Jo offers Kim half her beads.
     moves:
-    - label: Thanks
-      text: Kim says thank you.
+    - label: Kind words
+      text: Kim wishes Jo well and thanks her.
     - label: Ask
       text: Kim asks to learn how to make beads.
 - id: picture
@@ -87,7 +86,7 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: This strip retells the story in order.
+    text: This strip shows three steps from the report, in order.
   - type: figure
     asset: ih-g03-u3-market
   - type: order
@@ -98,15 +97,15 @@ steps:
     - id: sa
       text: A friend offers half his wealth.
     - id: sb
-      text: The newcomer thanks him.
+      text: The newcomer asks Allah to bless him.
     - id: sc
-      text: The newcomer asks to see the market.
+      text: The newcomer asks where the market is.
     orders:
     - - sa
       - sb
       - sc
-    why: The offer comes first. Then thanks. Then the question.
-    hint: Who speaks about giving first?
+    why: First the offer. Then the blessing. Then the question.
+    hint: What did the newcomer hear before he answered?
 - id: try
   title: Try a new one
   minutes: 2
@@ -114,47 +113,47 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Ali says, "Have half my seeds." Which is like the newcomer?
+    prompt: Ali says, "Have half my seeds." Which is most like the newcomer?
     options:
     - id: a
-      text: '"Thank you. Can you show me how to plant?"'
+      text: '"Bless you. Where can I get seeds?"'
       correct: true
-      feedback: Yes. Thanks, then asking to try.
+      feedback: Yes. Kind words, then asking where to go.
     - id: b
-      text: '"I will take them all."'
-      feedback: The newcomer did not take all.
+      text: '"Thank you. I will take the half."'
+      feedback: That is fine to say. The newcomer chose the market.
     - id: c
-      text: '"I never want to talk."'
-      feedback: The newcomer thanked his friend.
-    unsure: What did the newcomer do after thanking?
-    hint: He asked to see a place where he could try.
+      text: '"Please plant them all for me."'
+      feedback: The newcomer went to trade himself.
+    unsure: What did the newcomer say and ask?
+    hint: He said kind words. What did he ask next?
     reason:
       prompt: Why is that like him?
       options:
       - id: a
-        text: It thanks the friend and asks to learn.
+        text: It has kind words and asks where to go.
         correct: true
-        feedback: Yes. Both parts match the story.
+        feedback: Yes. Both parts match the report.
       - id: b
-        text: It talks about seeds, so it matches.
-        feedback: The subject can change. The thanks and asking matter.
+        text: It is also about sharing something.
+        feedback: Sharing matches the offer. Look at his answer.
     retry:
-      prompt: A friend offers Ana half her shells. What matches?
+      prompt: A friend offers Ana half her shells. Which is like the newcomer?
       options:
       - id: a
-        text: Thank her and ask to learn to find some.
+        text: Wish her well and ask where to find some.
         correct: true
-        feedback: Yes. Thanks and a wish to try.
+        feedback: Yes. Kind words and a wish to try.
       - id: b
-        text: Grab them and walk off.
-        feedback: That gives no thanks.
+        text: Thank her and take the half.
+        feedback: That is kind too. But he asked for the market.
 recall:
 - id: ih-g03.u3.l11.r1
   q: What did the friend offer the newcomer?
   a: Half of his wealth.
 - id: ih-g03.u3.l11.r2
-  q: What did the newcomer ask to see?
-  a: The market.
+  q: What did the newcomer ask about?
+  a: Where the market was.
 paper:
   title: My market retelling
-  text: Draw a market stall. Retell the story in two sentences. Use the word thank.
+  text: Draw a market stall. Retell the report in two sentences. Use the word market.

@@ -13,19 +13,19 @@ likely_error: Thinking all the people in Madinah were newcomers.
 repair: Some lived there already. Some had just arrived.
 summary_points:
 - The travellers went from Makkah to Madinah.
-- The Ansar were helpers who lived in Madinah.
-- The Muhajirun were Muslims who moved from Makkah.
+- The Ansar were Muslims of Madinah who helped the newcomers.
+- The Muhajirun were Muslims who moved from Makkah to Madinah.
 - A kind welcome helps a newcomer.
 key_visual: ih-g03-u1-town
 handout:
-  title: Two open doors
-  task: Draw two open doors. Draw bags beside them. Under one door write Ansar. Under the other write Muhajirun. Say what each word means.
+  title: Seats and bags
+  task: Draw two empty seats and some bags. Do not draw people. Write Ansar by the seats. Write Muhajirun by the bags. Say what each word means.
   needs: Paper and a pencil.
 investigation:
   id: ih-g03.u1.inv
-  title: Two doors for travellers
+  title: A welcome for travellers
   minutes: 15
-  brief: Draw two doors open to travellers with their bags. Then say who welcomes and who arrives.
+  brief: Draw two empty seats and some travel bags. Then say who welcomes and who arrives.
   steps:
   - id: sort
     title: Who is who?
@@ -65,22 +65,23 @@ investigation:
     minutes: 9
     blocks:
     - type: figure
-      asset: hd-g03-two-doors
+      asset: is-g03-shade-tree
+      caption: A place to sit. It is not a picture of old Madinah.
     - type: teachback
       id: tell
-      prompt: Draw your two open doors and bags. Then say who is welcoming whom.
-      model: The Ansar lived in Madinah. They welcomed the Muhajirun, who moved from Makkah.
+      prompt: Draw two seats and some bags, but no people. Then say who welcomed whom.
+      model: The Ansar were Muslims of Madinah. They welcomed the Muhajirun, who moved from Makkah to Madinah.
       criteria:
-      - I drew two open doors and bags.
+      - I drew two seats and some bags.
       - I named the Ansar as helpers.
       - I named the Muhajirun as those who moved.
-  product: A drawing of two open doors and bags, with two labels.
+  product: A drawing of two seats and some bags, with two labels.
   self_check:
-  - My drawing has two open doors.
+  - My drawing has two seats.
   - My drawing has travel bags.
   - I can say who the Ansar were.
   - I can say who the Muhajirun were.
-  paper: Draw two doors and some bags. Write Ansar by the doors. Write Muhajirun by the bags.
+  paper: Draw two seats and some bags, but no people. Write Ansar by the seats. Write Muhajirun by the bags.
 checks:
   a:
     id: ih-g03.u1.ca
@@ -101,8 +102,8 @@ checks:
         text: Madinah, then Makkah
         feedback: That goes the other way.
       - id: c
-        text: Madinah, then Madinah
-        feedback: A journey here goes between two cities.
+        text: Quba, then Makkah
+        feedback: Quba is near Madinah. The travellers did not start there.
       unsure: Which city did they leave?
       hint: Start where they began.
     - id: ih-g03.u1.ca.2
@@ -113,7 +114,7 @@ checks:
       prompt: What does Ansar mean here?
       options:
       - id: a
-        text: The helpers in Madinah
+        text: The Muslim helpers in Madinah
         correct: true
         feedback: Yes. They helped the newcomers.
       - id: b
@@ -130,7 +131,7 @@ checks:
       rationale: Using verse 59:9.
       show: q:59:9
       type: choice
-      prompt: What does this verse say the people in the city did?
+      prompt: Refuge means a safe place. What did the people already in the city do?
       options:
       - id: a
         text: They loved those who came to them.
@@ -149,18 +150,18 @@ checks:
       kind: apply
       rationale: Who moved.
       type: choice
-      prompt: Lina moved to a new town. Who is she like?
+      prompt: Lina is made up. She moved to a new town. What did the Muhajirun also do?
       options:
       - id: a
-        text: One of the Muhajirun
+        text: They moved to a new place.
         correct: true
-        feedback: Yes. They moved too.
+        feedback: Yes. The Muhajirun moved from Makkah to Madinah.
       - id: b
-        text: One of the Ansar
-        feedback: The Ansar were already there.
+        text: They were in Madinah first.
+        feedback: That tells about the Ansar.
       - id: c
-        text: A date palm
-        feedback: A palm is a tree, not a person.
+        text: They stayed in Makkah.
+        feedback: The word Muhajirun means those who moved.
       unsure: Did Lina move or stay?
       hint: Think of those who moved.
     - id: ih-g03.u1.ca.5
@@ -194,15 +195,15 @@ checks:
       prompt: Who were the Muhajirun?
       options:
       - id: a
-        text: Muslims who moved from Makkah
+        text: Muslims who moved from Makkah to Madinah
         correct: true
         feedback: Yes. Their name means those who moved.
       - id: b
         text: People who always lived in Madinah
         feedback: Those people did not make the move.
       - id: c
-        text: Trees in the oasis
-        feedback: The word names people.
+        text: People who stayed in Makkah
+        feedback: The word Muhajirun is for people who moved.
       unsure: The word is about moving.
       hint: Think of the bags.
     - id: ih-g03.u1.cb.2
@@ -217,12 +218,12 @@ checks:
         correct: true
         feedback: Yes. It helps a newcomer.
       - id: b
-        text: A long road
-        feedback: A road is for travelling.
+        text: A goodbye when someone leaves
+        feedback: A welcome is for someone who arrives.
       - id: c
         text: A way to keep people out
-        feedback: A welcome lets people in.
-      unsure: Think of an open door.
+        feedback: A welcome helps people feel included.
+      unsure: Think of a friendly hello.
       hint: It is for someone who arrives.
     - id: ih-g03.u1.cb.3
       goal: ih-g03.u1.o2
@@ -230,18 +231,18 @@ checks:
       rationale: Verse speaks of people there first.
       show: q:59:9
       type: choice
-      prompt: Who were already in the city, in this verse?
+      prompt: Which believers does this verse say were already in the city?
       options:
       - id: a
-        text: People who had faith before the others came
+        text: Those living there when the newcomers came
         correct: true
-        feedback: Yes. They were there first.
+        feedback: Yes. They were there before the newcomers arrived.
       - id: b
-        text: Only people still on the road
-        feedback: Those on the road had not arrived yet.
+        text: Those who had just arrived for safety
+        feedback: Those are the newcomers in the verse.
       - id: c
-        text: Nobody at all
-        feedback: The verse speaks of people in the city.
+        text: Those still living in Makkah
+        feedback: The verse speaks of people in the city they came to.
       unsure: Read the start of the verse.
       hint: Who was there before?
     - id: ih-g03.u1.cb.4
@@ -268,7 +269,7 @@ checks:
       kind: apply
       rationale: Welcome in a new place.
       type: choice
-      prompt: A new child does not know where lunch is. What helps?
+      prompt: A new classmate asks where lunch is. The teacher says you may help. What helps?
       options:
       - id: a
         text: Walk there together and show the way.

@@ -28,7 +28,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Yara finds a drawing of a resting camel. It makes her think of a journey. She lays out three cards in a row. Each card tells one moment of a journey. "Which side do I start from?" she asks. Her teacher says, "In English we read from left to right." Each card has a short label.
+    text: Yara finds a drawing of a resting camel. It is an imagined camel, but it makes her think of a journey. She lays out three cards in a row. Each card tells one moment of a journey. "Which side do I start from?" she asks. Her teacher says, "In English we read from left to right." Each card has a short label.
   - type: figure
     asset: ih-g03-camel
   - type: choice
@@ -56,9 +56,9 @@ steps:
     text: |-
       An *event strip* shows things in the order they happened. Read it from left to right.
 
-      The move from Makkah to Madinah is called the *Hijrah*. Prophet Muhammad travelled with Abu Bakr. They left a cave. Later they reached Quba. Then they went into Madinah.
+      The move from Makkah to Madinah is called the *Hijrah*. Prophet Muhammad travelled with Abu Bakr and others who helped. They left a cave. Later they reached Quba. Then they went into Madinah.
 
-      Our strip has the label Year 1 after the Hijrah.
+      Muslims count their calendar years from the Hijrah. Our strip has the label Year 1, Hijri calendar. It shows three places, not every stop.
 
       Each card is one moment. The first card comes first in time. The last card comes last.
 
@@ -90,18 +90,18 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: What happened just after they left the cave?
+    prompt: Which card comes just after the cave card?
     options:
     - id: quba
-      text: They reached Quba.
+      text: Reach Quba
       correct: true
       feedback: Yes. It is the next card.
     - id: madinah
-      text: They went into Madinah.
+      text: Enter Madinah
       feedback: That card comes later. Look at the next arrow.
     - id: makkah
-      text: They built a house in Makkah.
-      feedback: No card says that.
+      text: Leave the cave again
+      feedback: That card comes first, not next.
     unsure: Put your finger on the first card.
     hint: Follow the arrow from the first card.
 - id: try
@@ -124,7 +124,7 @@ steps:
       text: Sprout
       feedback: The sprout is in the middle.
     unsure: Read from left to right.
-    hint: Last means furthest to the right.
+    hint: Which end do you read last?
     reason:
       prompt: Why is it last?
       options:
@@ -133,8 +133,8 @@ steps:
         correct: true
         feedback: Yes. The order shows what happened.
       - id: pretty
-        text: Flowers are pretty.
-        feedback: Being pretty does not set the order.
+        text: It is the nicest card.
+        feedback: Liking a card does not set the order.
     retry:
       prompt: 'A strip shows: pack, travel, arrive. Which comes first?'
       options:

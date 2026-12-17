@@ -8,7 +8,7 @@ outcome:
   id: ih-g03.u6.o4
   can: choose a fair choice at a stall and say why
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -28,24 +28,24 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Hana counts three coins on a cloth. She wants a small bag of dates. "What if the bag is not full?" she asks. Her dad says, "A fair market is a good thing to think about." She looks at the coins again.
+    text: Hana is playing shop with three pretend coins. She wants a small bag of dates. "What if the bag is not full?" she asks. Her dad says, "Let us think about a fair shop."
   - type: figure
     asset: is-g03-coins
   - type: choice
     id: predict
     evidence: predict
-    prompt: What should Hana get for the right price?
+    prompt: What should Hana get for the agreed price?
     options:
     - id: full
-      text: The full bag she paid for
+      text: The amount she and the seller agreed on
       correct: true
       feedback: Good guess. Now read and check it.
     - id: half
-      text: Half a bag, without being told
-      feedback: Then she would not get what she paid for.
+      text: Less than agreed, without being told
+      feedback: Then she would not get what was agreed.
     - id: none
-      text: Nothing at all
-      feedback: She paid, so she should get the dates.
+      text: Any amount the seller likes
+      feedback: Then what they agreed is not kept.
     unsure: Think about what she gives.
     hint: She gives coins for a bag.
 - id: read
@@ -62,7 +62,7 @@ steps:
 
       Think about a stall with a small scale. The buyer wants the amount that was agreed. The seller wants the right price.
 
-      When both are honest, both can feel safe. These ideas are our own. They help us practise.
+      When both are honest, trust can grow. These ideas are our own. They help us practise.
   - type: gloss
     term: fair
   - type: gloss
@@ -100,10 +100,10 @@ steps:
       text: Full amount
       feedback: This is about telling, not about how much.
     - id: own
-      text: Own work
-      feedback: This is about telling the truth, not who made it.
+      text: Agreed price
+      feedback: This is about telling, not about paying.
     unsure: What did the seller do with words?
-    hint: The seller told something true.
+    hint: Think about what the seller did.
 - id: try
   title: Try a new one
   minutes: 2
@@ -111,12 +111,12 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Karim sells six cups of juice. One cup is only half full. What is fair?
+    prompt: Karim sells pretend juice. A buyer agreed to pay for a full cup. It is half full. What is fair?
     options:
     - id: fill
-      text: Fill it, or say and ask less
+      text: Fill it, or tell the buyer and agree again
       correct: true
-      feedback: Yes. The buyer gets the truth.
+      feedback: Yes. The buyer knows and can choose.
     - id: hide
       text: Hide it behind the others
       feedback: Hiding it would trick the buyer.
@@ -124,19 +124,19 @@ steps:
       text: Sell it as full
       feedback: That is not true and not fair.
     unsure: What should the buyer know?
-    hint: Think about honest words and the right amount.
+    hint: Think about what was agreed.
     reason:
       prompt: Why is that fair?
       options:
       - id: truth
-        text: The buyer knows the truth and gets a fair share.
+        text: The buyer knows the truth and can choose.
         correct: true
         feedback: Yes. No one is tricked.
       - id: fast
         text: It makes the sale quicker.
         feedback: Being quick does not make it fair.
     retry:
-      prompt: A buyer agreed to pay two coins. What is fair?
+      prompt: A buyer agreed to pay two coins for a pear. She takes it. What is fair?
       options:
       - id: two
         text: Pay the two coins
@@ -147,7 +147,7 @@ steps:
         feedback: That breaks the deal.
       - id: later
         text: Walk away without paying
-        feedback: The seller would be left with nothing.
+        feedback: The seller has not been paid.
 recall:
 - id: ih-g03.u6.l24.r1
   q: What is a price?

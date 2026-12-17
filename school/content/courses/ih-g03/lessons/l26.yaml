@@ -6,7 +6,7 @@ title: Neighbours agree
 question: Who was in the town's agreement?
 outcome:
   id: ih-g03.u7.o2
-  can: name Muslims and Jewish neighbours as the groups in the agreement
+  can: name Muslims and Jewish groups as parts of the agreement
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -44,8 +44,8 @@ steps:
       text: Yes, all had one faith.
       feedback: Read on. The story of the town is richer than that.
     - id: none
-      text: Nobody had any faith.
-      feedback: People in the town did have faiths. Read on.
+      text: No, so they could not make promises.
+      feedback: Read on. Different neighbours did make promises.
     unsure: Think about neighbours you read about.
     hint: Neighbours need not be the same.
 - id: read
@@ -56,20 +56,20 @@ steps:
     text: |-
       A *faith* is what a person believes and follows. In Madinah there were Muslims. There were also *Jewish neighbours*. They had their own faith.
 
-      An agreement was made among them. They would live together and help each other.
+      An agreement was made among them. It is often called the Constitution of Madinah. There were several Muslim and Jewish groups in it. They would live together and help each other.
 
       So people of different faiths could make promises to each other.
 
-      The two groups did not have to be the same. They could still live side by side.
+      They did not have to be the same. They could still live side by side.
 
-      A good neighbour can greet you, share with you and help you. These things do not need the same faith. You can be a kind neighbour too. A smile and a hello are a good start.
+      A good neighbour can greet you, share with you and help you. These things do not need the same faith. You can be a kind neighbour too. A wave or a smile can be a good start.
   - type: gloss
     term: jewish
   - type: gloss
     term: faith
   - type: more
     title: What the museum's records say
-    text: The agreement in Madinah was among Muslims and Jewish neighbours. They kept their own faiths and promised to help each other.
+    text: Muslims and Jewish groups were in the agreement. They kept their own faiths and promised to help each other. Reports differ about some details.
     source: w:museum-records
   - type: example
     title: Watch how
@@ -80,22 +80,22 @@ steps:
     - label: Better sentence
       text: Different neighbours can help each other.
 - id: picture
-  title: The two groups
+  title: Who was in it
   minutes: 3
   blocks:
   - type: text
-    text: The cards name the two groups in the agreement.
+    text: The cards name two kinds of neighbours in the agreement.
   - type: figure
     asset: ih-g03-u7-who
   - type: choice
     id: guided
     evidence: guided
-    prompt: Which two groups were in the agreement?
+    prompt: Which neighbours were in the agreement?
     options:
     - id: both
       text: Muslims and Jewish neighbours
       correct: true
-      feedback: Yes. These two groups agreed.
+      feedback: Yes. Muslims and Jewish groups agreed.
     - id: one
       text: Only Muslims
       feedback: Another group was in it too. Look at the cards.
@@ -103,7 +103,7 @@ steps:
       text: Only visitors from a far land
       feedback: The agreement was among neighbours in the town.
     unsure: Read both cards.
-    hint: There are two cards for a reason.
+    hint: Think about neighbours with different faiths.
 - id: try
   title: Try a new one
   minutes: 2
@@ -139,19 +139,19 @@ steps:
       prompt: A new neighbour has a different faith. What fits the lesson?
       options:
       - id: help
-        text: Offer help and be kind
+        text: Be kind, with your grown-up nearby
         correct: true
         feedback: Yes. Good neighbours can help each other.
       - id: ignore
         text: Never say hello
-        feedback: That would not help you live together.
+        feedback: A wave or a smile is one friendly way to begin.
       - id: change
         text: Ask them to change first
         feedback: A kind neighbour does not ask that.
 recall:
 - id: ih-g03.u7.l26.r1
-  q: Which two groups made the agreement?
-  a: Muslims and Jewish neighbours.
+  q: Who was in the agreement?
+  a: Muslims and Jewish groups, their neighbours.
 - id: ih-g03.u7.l26.r2
   q: What is a faith?
   a: What a person believes and follows.

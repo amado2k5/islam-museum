@@ -28,24 +28,24 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Nabil is learning to tie a parcel. His aunt could tie it for him. She holds one end instead. "Now you try," she says.
+    text: Nabil is learning to pack his school bag. His aunt could pack it for him. She holds it open instead. "Now you try," she says.
   - type: figure
-    asset: is-g03-letters-parcel
+    asset: is-g03-school-bag
   - type: choice
     id: predict
     evidence: predict
-    prompt: Why does his aunt hold one end?
+    prompt: Why does his aunt hold the bag open?
     options:
     - id: a
       text: So Nabil can try with some help
       correct: true
       feedback: Yes. She helps but lets him try.
     - id: b
-      text: So the parcel stays untied
-      feedback: She wants it to be tied.
-    - id: c
-      text: So she can do every step
+      text: So she can pack it herself
       feedback: She says it is his turn.
+    - id: c
+      text: So the bag stays empty
+      feedback: She wants him to pack it.
     unsure: Listen to what she says.
     hint: She wants Nabil to do something.
 - id: read
@@ -56,15 +56,15 @@ steps:
     text: 'Good help can let a person *try*. To try is to have a go yourself. A friend can *guide* you. To guide is to show the way.
 
 
-      Think of the newcomer in the report. His friend offered him a big share. The newcomer thanked him. He asked to see the market. Then his friend could help by showing him the way.
+      Look back at the market report. The newcomer asked where the market was. Someone could help by pointing the way.
 
 
-      Help can be a word, a sign or a hand. The best help fits the need. It leaves a turn for the other person. Then both can feel glad about the job.'
+      Sometimes a person wants to try. Sometimes a person needs you to do it. Both kinds of help are good. Taking help is never a bad thing.'
   - type: source
     ref: h:bukhari-2049-g03
     teach_heading: What the report tells us
-    teach: This report tells of a kind offer and a request. The newcomer asked to be shown the market.
-    applies: Asking for directions is a way of getting help. It leaves room to try.
+    teach: This report tells of a generous offer. The newcomer asked where the market was.
+    applies: Asking the way is one kind of getting help.
   - type: gloss
     term: try
   - type: gloss
@@ -100,9 +100,9 @@ steps:
       category: try
       feedback: Yes. Then they paint.
     - id: ib
-      text: Pointing to the right shelf
+      text: Pointing to the shelf with their book
       category: try
-      feedback: They still get the book themselves.
+      feedback: Yes. They still pick up the book.
     - id: ic
       text: Writing their whole story
       category: all
@@ -115,19 +115,19 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Sia cannot zip her bag. Which help lets her try?
+    prompt: Sia wants to learn to button her coat. Which help lets her try?
     options:
     - id: a
-      text: Show her where to hold, then wait.
+      text: Show her one button, then wait.
       correct: true
       feedback: Yes. She gets a turn with a hint.
     - id: b
-      text: Zip it up and walk away.
-      feedback: Sia has no turn.
+      text: Button the whole coat for her.
+      feedback: That helps, but she wanted to learn.
     - id: c
-      text: Laugh at the bag.
-      feedback: That gives no help.
-    unsure: Who should pull the zip?
+      text: Tell her to hurry up.
+      feedback: That does not show her how.
+    unsure: Who should do the next button?
     hint: Good help leaves a turn.
     reason:
       prompt: Why is that good help?
@@ -138,17 +138,17 @@ steps:
         feedback: Yes. A turn helps her learn.
       - id: b
         text: It is the fastest way.
-        feedback: Fast help may give no turn.
+        feedback: Fast help may leave no turn.
     retry:
-      prompt: Ravi cannot find the red blocks. What helps him try?
+      prompt: Ravi wants to find the red blocks himself. What helps?
       options:
       - id: a
         text: Say which box, and let him look.
         correct: true
         feedback: Yes. He still does the finding.
       - id: b
-        text: Build his tower for him.
-        feedback: He gets no turn.
+        text: Bring the blocks to him.
+        feedback: That is kind, but he wanted to look.
 recall:
 - id: ih-g03.u3.l12.r1
   q: What does it mean to guide?
@@ -158,4 +158,4 @@ recall:
   a: Show how, then let them have a go.
 paper:
   title: My helping plan
-  text: Draw two tools. Write how you could show a friend to use one. Then leave room for their turn.
+  text: Draw two school things. Do not draw people. Write how you could show a friend to use one.

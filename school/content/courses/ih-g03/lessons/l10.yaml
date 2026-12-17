@@ -19,7 +19,7 @@ terms:
   plain: a person who lives near you
 - id: support
   term: support
-  plain: help that holds a person up
+  plain: help for a person in need
 sources:
 - w:museum-records
 steps:
@@ -28,9 +28,9 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Ines is new in town. She does not know where to find water at the club. A neighbour child, Oto, knows the way. The leader puts them in a pair.
+    text: Ines is new at a club. She does not know where the water jug is. Oto has been coming for a year. The leader puts them in a pair.
   - type: figure
-    asset: ih-g03-well
+    asset: is-g03-water-jug
   - type: choice
     id: predict
     evidence: predict
@@ -41,28 +41,28 @@ steps:
       correct: true
       feedback: Yes. Someone who knows can show the way.
     - id: b
-      text: He has never been there either.
-      feedback: Then he could not show the way.
+      text: He is new at the club too.
+      feedback: Oto has been coming for a year.
     - id: c
-      text: He likes to walk alone.
-      feedback: A partner helps and walks together.
+      text: He can drink all the water.
+      feedback: A partner helps Ines find it.
     unsure: What does Oto know that Ines does not?
-    hint: He has been there before.
+    hint: How long has Oto been coming?
 - id: read
   title: Read the reason
   minutes: 3
   blocks:
   - type: text
-    text: 'The newcomers had left Makkah. They came with no houses and little property. They needed *support*. Support is help that holds a person up.
+    text: 'Many newcomers had left their homes and things behind. Some had no home of their own in Madinah. They needed *support*. Support is help for a person in need.
 
 
-      A *neighbour* lives near you. The Ansar lived in Madinah already. They knew the town. So a newcomer paired with a helper had someone near. The helper gave from his wealth and home.
+      A *neighbour* lives near you. The Ansar already lived in Madinah. They knew the town. So a newcomer paired with a helper had someone near.
 
 
-      A helper does not have to do all the work. Being near and knowing the way can help.'
+      Being near and knowing the way can help. Taking help is good. Nobody has to earn it first.'
   - type: more
-    title: From the museum records
-    text: When the newcomers came, they had no houses or property. So each was made a brother to one of the helpers.
+    title: From the museum's record of the brotherhood
+    text: It says the newcomers came without houses or property. So each was made a brother to one of the helpers.
     source: w:museum-records
   - type: example
     title: Watch how
@@ -75,32 +75,32 @@ steps:
     - label: The help
       text: Bo shows her the towels.
   - type: text
-    text: A pair can help in small ways. One can show a door. One can share a snack, once a grown-up says yes. Small help can matter on a first day.
+    text: A pair can help in small ways. One can show a door. One can sit beside the other. Small help can matter on a first day.
 - id: picture
-  title: Order the reason
+  title: Join the two facts
   minutes: 2
   blocks:
   - type: text
-    text: This strip shows why the pair helped. Read it left to right.
+    text: This picture shows two facts. Together they tell why a pair can help.
   - type: figure
     asset: ih-g03-u3-why
-  - type: order
+  - type: choice
     id: guided
     evidence: guided
-    prompt: Put the reason in order.
-    items:
-    - id: sa
-      text: A newcomer has a need.
-    - id: sb
-      text: A neighbour knows the town.
-    - id: sc
-      text: The pair works together.
-    orders:
-    - - sa
-      - sb
-      - sc
-    why: First there is a need. Then someone who can help. Then they work together.
-    hint: What comes first, the need or the help?
+    prompt: Which fact tells why the neighbour can help?
+    options:
+    - id: a
+      text: The neighbour knows the town
+      correct: true
+      feedback: Yes. Knowing the town helps the newcomer.
+    - id: b
+      text: The newcomer has a need
+      feedback: This tells why help is wanted.
+    - id: c
+      text: The pair works together
+      feedback: This is what can happen next.
+    unsure: Read the two cards on the left.
+    hint: Which card is about the one who can help?
 - id: try
   title: Try a new one
   minutes: 2
@@ -108,20 +108,20 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Dev is new at the library. Who is the best partner?
+    prompt: Dev is new at the library. Who could help him find books?
     options:
     - id: a
       text: A child who knows where books are
       correct: true
       feedback: Yes. That child can help Dev find things.
     - id: b
-      text: A child who is also new
-      feedback: That child may not know the way.
+      text: A child who came for the first time
+      feedback: That child may not know the way yet.
     - id: c
-      text: A closed door
-      feedback: A door cannot help Dev.
+      text: A child who likes the same books
+      feedback: Liking books does not show where they are.
     unsure: What does Dev need to learn?
-    hint: Choose someone who knows the place.
+    hint: Which child has learned where things are?
     reason:
       prompt: Why is that child a good partner?
       options:
@@ -130,8 +130,8 @@ steps:
         correct: true
         feedback: Yes. Knowing helps them support Dev.
       - id: b
-        text: They are very tall.
-        feedback: Height does not teach Dev the way.
+        text: They are older than Dev.
+        feedback: Being older does not tell us they know the library.
     retry:
       prompt: Zoe is new at art club. Why pair her with Lee?
       options:
@@ -144,11 +144,11 @@ steps:
         feedback: Zoe should get to try too.
 recall:
 - id: ih-g03.u3.l10.r1
-  q: What did the newcomers lack when they arrived?
-  a: Houses and property.
+  q: What did many newcomers leave behind?
+  a: Their homes and things.
 - id: ih-g03.u3.l10.r2
   q: Why could a helper support them?
   a: The helper already lived in Madinah.
 paper:
   title: Why pairs help
-  text: Draw a new child and a partner's path to a water jug. Write one reason the pair helps.
+  text: Draw a water jug and a path to it. Do not draw people. Write one reason a pair helps.

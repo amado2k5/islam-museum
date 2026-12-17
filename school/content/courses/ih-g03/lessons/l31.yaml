@@ -19,7 +19,7 @@ terms:
   plain: a pairing of two people as brothers
 - id: source
   term: source
-  plain: where we find out what happened
+  plain: something we use to learn about the past
 sources:
 - w:museum-records
 steps:
@@ -28,7 +28,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Reem sees a picture of two garden paths. She walked both on a trip. "Which did we walk first?" she asks. Nobody wrote it down. Her dad says, "Then we say we are not sure." Reem looks at the picture again.
+    text: Reem sees a picture of two garden paths. She walked both on a trip. "Which did we walk first?" she asks. Nobody remembers, and there is no note. Her dad says, "Then we say we are not sure."
   - type: figure
     asset: is-g03-garden-paths
   - type: choice
@@ -47,20 +47,20 @@ steps:
       text: I will make up an order.
       feedback: A made-up order may be wrong.
     unsure: Think about what she knows.
-    hint: Nobody wrote the order down.
+    hint: What does Reem have to go on?
 - id: read
   title: Read about two events
   minutes: 3
   blocks:
   - type: text
     text: |-
-      A *source* is where we find out what happened. In Madinah, newcomers and helpers were paired. This was a *brotherhood bond*. An agreement was also made with neighbours.
+      A *source* is something we use to learn about the past. In Madinah, newcomers and helpers were paired. This was a *brotherhood bond*. An agreement was also made with neighbours.
 
-      Both came after the Hijrah. But our records do not settle which came first.
+      The mosque was built in Madinah too. All three came after the Hijrah. Our records do not put all three in order.
 
-      So we say, "We are not sure which came first." That is an honest answer.
+      So we say, "We are not sure which came first." That is an honest answer. Other books may say more.
 
-      It is fine not to know something. A good historian says so. A guess can sound certain and still be wrong.
+      It is fine not to know something. A careful reader says so. A guess can sound certain and still be wrong.
 
       On a strip, you can place a question mark between two cards. It shows your doubt clearly. We do not fill a gap with a guess. We can say what we know.
   - type: gloss
@@ -103,7 +103,7 @@ steps:
       text: The agreement surely came first.
       feedback: Our records do not say that either.
     unsure: Look for an arrow. Is there one?
-    hint: There is no arrow between the cards.
+    hint: Ask what our records tell us about these two.
 - id: try
   title: Try a new one
   minutes: 2
@@ -133,8 +133,8 @@ steps:
         correct: true
         feedback: Yes. So we do not guess.
       - id: bore
-        text: Order never matters.
-        feedback: Order can matter. We just cannot tell here.
+        text: We can tell by looking.
+        feedback: Looking at drawings does not show when they were made.
     retry:
       prompt: A note says the seed was planted, then watered. What do you say?
       options:

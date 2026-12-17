@@ -29,24 +29,25 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Ida sees two cloth bags by a wall. A water skin rests beside them. "Someone is moving," she says. Her aunt nods. "What might a person miss after moving?"
+    text: Ida sees two cloth bags by a wall. A water skin, a bag for water, rests beside them. In this story, someone is moving. Her aunt asks, "What might a person need after moving?"
   - type: figure
     asset: ih-g03-bags
+    caption: Travel bags. The picture cannot tell us who moved.
   - type: choice
     id: predict
     evidence: predict
-    prompt: What do these bags make you think of?
+    prompt: In this story, why might the bags be by the wall?
     options:
     - id: a
       text: Someone going to a new place
       correct: true
-      feedback: Yes. Bags can be a sign of moving.
+      feedback: Yes. In this story, someone is moving.
     - id: b
-      text: Someone baking bread
-      feedback: The bags and water skin are for carrying things.
+      text: Someone going to buy bread
+      feedback: A bag can hold bread. In this story, someone is moving.
     - id: c
-      text: Someone painting a wall
-      feedback: The wall is only where the bags rest.
+      text: Someone going on a picnic
+      feedback: Bags can go on a picnic. In this story, someone is moving.
     unsure: Think about when people pack bags.
     hint: What do you do with a bag on a long road?
 - id: read
@@ -54,21 +55,23 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'Some Muslims lived in Makkah. They left and moved to Madinah. They are called the *Muhajirun*. The word means those who moved.
+    text: 'Some Muslims lived in Makkah. Life there had become hard for them. They needed a safe place, so they moved to Madinah. They are called the *Muhajirun*. The word means those who moved.
 
 
       They went in small groups. Prophet Muhammad and Abu Bakr came later. In Madinah they were *newcomers*. They had left their city behind. Many needed a place to stay.
 
 
-      Moving means going from one home place to another. A person may walk, or ride on an animal. The Muhajirun made a long move. Then they had to start again. They needed places to stay. They needed help to learn the town. The Ansar could help with that. Moving can take many days.'
+      Moving means going from one home place to another. Then the Muhajirun had to start again. The Ansar could help them.'
   - type: more
-    title: From the museum records
-    text: The Hijrah is the move from Makkah to Madinah. Muslims count their calendar years from it.
+    title: From the museum record of the Hijrah
+    text: The Hijrah is the move from Makkah to Madinah. The Muslim calendar is counted from it.
     source: w:museum-records
+  - type: text
+    text: 'The next verse uses old English. These are our own simple words, not the verse. Muslims already in Madinah loved those who came for safety.'
   - type: source
     ref: q:59:9
     teach_heading: What the verse tells us
-    teach: The verse also speaks about people who moved for safety. Those already in the city loved them.
+    teach: The verse also speaks about people who moved for safety. Those already living in the city loved them.
   - type: gloss
     term: muhajirun
   - type: gloss
@@ -113,12 +116,12 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which person is like one of the Muhajirun?
+    prompt: These children are made up. Which one does what the Muhajirun did, moving?
     options:
     - id: a
       text: Yusuf moved to a new town.
       correct: true
-      feedback: Yes. He is a newcomer who moved.
+      feedback: Yes. Yusuf moved. He is not one of the Muhajirun.
     - id: b
       text: Sara has always lived on one street.
       feedback: She did not move anywhere.
@@ -126,7 +129,7 @@ steps:
       text: Adam waits to greet a new pupil.
       feedback: Adam is welcoming. He did not move.
     unsure: The word means those who moved.
-    hint: Look for someone who went somewhere new.
+    hint: Think about what the word Muhajirun means.
     reason:
       prompt: Why did you choose that person?
       options:

@@ -3,29 +3,29 @@ number: 4
 slug: unit-4
 title: Building a place of prayer
 question: What did the people build together?
-intro: The people built a simple mosque together. It used mud bricks and palm. Learn what a drawing can and cannot show.
+intro: The people built Prophet Muhammad's mosque together. It used mud bricks and palm. Learn what a drawing can and cannot show.
 lessons:
 - ih-g03.u4.l13
 - ih-g03.u4.l14
 - ih-g03.u4.l15
 - ih-g03.u4.l16
-likely_error: Thinking the first mosque looked like big mosques today.
+likely_error: Thinking Prophet Muhammad's mosque then looked like big mosques today.
 repair: 'It was simple: bricks, palm trunks and leaves.'
 summary_points:
 - They built a mosque for prayer and learning.
 - It was made of mud bricks, palm trunks and palm leaves.
-- The people worked as a team.
+- People worked on it together.
 - A drawing is not a photograph.
 key_visual: ih-g03-u4-parts
 handout:
   title: A mud-brick wall
-  task: Draw or make a paper wall of mud bricks. Add a palm trunk and some leaves. Label what you know from the report.
-  needs: Paper, pencil and scissors if a grown-up helps.
+  task: Draw a wall of mud bricks. Add a palm trunk and leaves. Label parts from the report.
+  needs: Paper and a pencil.
 investigation:
   id: ih-g03.u4.inv
   title: Make a mud-brick wall
   minutes: 15
-  brief: Make a paper model or drawing of a mud-brick wall with palm parts.
+  brief: Draw a made-up model of a mud-brick wall with palm parts.
   steps:
   - id: order
     title: Plan the work
@@ -33,13 +33,14 @@ investigation:
     blocks:
     - type: figure
       asset: ih-g03-tools
+      caption: These tools are to look at only.
     - type: order
       id: jobs
       evidence: guided
       prompt: Put the model jobs in order.
       items:
       - id: sa
-        text: Draw or cut the bricks.
+        text: Draw or cut the bricks. Ask for help with scissors.
       - id: sb
         text: Build the wall with the bricks.
       - id: sc
@@ -56,15 +57,16 @@ investigation:
     blocks:
     - type: figure
       asset: ih-g03-palm-hut
+      caption: A made-up hut. It is not Prophet Muhammad's mosque.
     - type: teachback
       id: tell
-      prompt: Make your wall. Then say which parts the report names.
-      model: The report names mud bricks, palm trunks and palm leaves. I chose the colours myself.
+      prompt: Draw your wall. Say which parts the report names. Say one thing you chose.
+      model: My wall has mud bricks, a palm trunk and palm leaves. The report names these. I chose the colours and the size.
       criteria:
       - I made a wall of bricks.
       - I named the parts from the report.
       - I named one thing I chose.
-  product: A paper model or drawing of a wall with labels.
+  product: A drawing or paper model of a wall with labels.
   self_check:
   - My wall has bricks.
   - I labelled the palm trunk and leaves.
@@ -81,20 +83,20 @@ checks:
       kind: recall
       rationale: The materials.
       type: choice
-      prompt: Which was part of the first mosque?
+      prompt: Which was part of Prophet Muhammad's mosque in his lifetime?
       options:
       - id: a
         text: Mud bricks
         correct: true
         feedback: Yes. The walls were mud brick.
       - id: b
-        text: Glass windows
-        feedback: The report names no glass.
+        text: Walls of cut stone
+        feedback: The report about his lifetime names mud brick.
       - id: c
-        text: A metal roof
-        feedback: The roof was palm leaves.
+        text: A roof of teak wood
+        feedback: The roof was palm leaves then.
       unsure: Think of wet mud.
-      hint: It was made from mud.
+      hint: What could people make from mud?
     - id: ih-g03.u4.ca.2
       goal: ih-g03.u4.o3
       kind: meaning
@@ -107,13 +109,13 @@ checks:
         correct: true
         feedback: Yes. That is a team.
       - id: b
-        text: One person working alone
-        feedback: A team has more than one.
+        text: People each making their own thing
+        feedback: A team works on one thing together.
       - id: c
-        text: A pile of bricks
-        feedback: Bricks are not a group of people.
+        text: One person giving all the orders
+        feedback: A team is the whole group working.
       unsure: Think of the children with blocks.
-      hint: It has several members.
+      hint: How many people, and how many things?
     - id: ih-g03.u4.ca.3
       goal: ih-g03.u4.o4
       kind: source
@@ -130,10 +132,10 @@ checks:
         text: The exact size of each wall
         feedback: The report gives no size.
       - id: c
-        text: The colour of the camel
-        feedback: It does not speak of a camel.
+        text: How many doors it had
+        feedback: This report does not count the doors.
       unsure: What does the report talk about?
-      hint: Think of bricks and palm.
+      hint: What does the report name?
     - id: ih-g03.u4.ca.4
       goal: ih-g03.u4.o1
       kind: apply
@@ -146,19 +148,19 @@ checks:
         correct: true
         feedback: Yes. That helps them gather.
       - id: b
-        text: No place at all
-        feedback: Then they may not meet.
+        text: Each one learning at home alone
+        feedback: That does not bring the group together.
       - id: c
-        text: A closed, locked box
-        feedback: A box is not a meeting place.
+        text: A new place each time, told to nobody
+        feedback: People may not find it.
       unsure: Think of why the mosque was built.
-      hint: Where can they sit together?
+      hint: Where would they all go?
     - id: ih-g03.u4.ca.5
       goal: transfer
       kind: apply
       rationale: Simple, not modern.
       type: choice
-      prompt: Someone draws the first mosque with tall glass towers. What can you say?
+      prompt: Someone draws Prophet Muhammad's mosque of his time with tall glass towers. What can you say?
       options:
       - id: a
         text: The report speaks of simple mud bricks and palm.
@@ -168,8 +170,8 @@ checks:
         text: The drawing is a photograph.
         feedback: Nobody took a photograph then.
       - id: c
-        text: The report says it had glass towers.
-        feedback: It names mud brick and palm only.
+        text: The report says it had stone towers.
+        feedback: It names mud brick and palm.
       unsure: Compare the drawing with the report.
       hint: What did the report name?
   b:
@@ -188,13 +190,13 @@ checks:
         correct: true
         feedback: Yes. It was for both.
       - id: b
-        text: Only store boats
+        text: Only buy and sell
         feedback: The record speaks of prayer and learning.
       - id: c
-        text: Stay far apart
-        feedback: It brought people together.
+        text: Keep their animals
+        feedback: The record does not say this.
       unsure: Think of gathering.
-      hint: It is a place of prayer.
+      hint: What do people do in a mosque?
     - id: ih-g03.u4.cb.2
       goal: ih-g03.u4.o2
       kind: meaning
@@ -207,13 +209,13 @@ checks:
         correct: true
         feedback: Yes. Palm trunks did this.
       - id: b
-        text: A floor of sand
-        feedback: Sand is for the floor.
+        text: A flat roof over a room
+        feedback: A pillar holds the roof up.
       - id: c
-        text: A small cup
-        feedback: A cup does not hold a roof.
+        text: A block used for a wall
+        feedback: That is a brick.
       unsure: Think of the palm trunks.
-      hint: It stands up tall.
+      hint: What did the palm trunks do?
     - id: ih-g03.u4.cb.3
       goal: ih-g03.u4.o4
       kind: source
@@ -261,7 +263,7 @@ checks:
       prompt: A book shows a drawn castle from long ago. What is true?
       options:
       - id: a
-        text: An artist imagined how it looked.
+        text: Someone imagined how parts of it looked.
         correct: true
         feedback: Yes. A drawing can help us imagine.
       - id: b

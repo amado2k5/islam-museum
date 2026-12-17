@@ -12,8 +12,8 @@ lessons:
 likely_error: Thinking everyone in Madinah had the same faith.
 repair: Neighbours of different faiths made promises to each other.
 summary_points:
-- An agreement is a promise both sides keep.
-- Muslims and Jewish neighbours were in the agreement.
+- An agreement is a promise two sides make together.
+- Muslim and Jewish groups were in the agreement.
 - They agreed to help each other.
 - A kept promise can grow trust.
 key_visual: ih-g03-u7-agreement
@@ -25,7 +25,7 @@ investigation:
   id: ih-g03.u7.inv
   title: A team agreement
   minutes: 15
-  brief: Write a three-line agreement for a made-up team.
+  brief: Write a safe three-line agreement for a made-up team.
   steps:
   - id: sort
     title: Choose the lines
@@ -52,7 +52,7 @@ investigation:
         category: 'yes'
         feedback: This is a shared promise.
       - id: talk
-        text: We will talk when we disagree.
+        text: We will talk calmly when we disagree.
         category: 'yes'
         feedback: This helps settle problems.
       - id: like
@@ -74,7 +74,7 @@ investigation:
     - type: teachback
       id: tell
       prompt: Write three promises for a made-up team. Read them to someone or to yourself.
-      model: We will take turns. We will help each other. We will talk when we disagree.
+      model: We will take turns. We will help each other when it is safe. We will talk calmly when we disagree.
       criteria:
       - There are three lines.
       - Each line is a promise.
@@ -99,17 +99,17 @@ checks:
       prompt: What is an agreement?
       options:
       - id: both
-        text: A promise both sides keep
+        text: A promise two sides make together
         correct: true
         feedback: Yes. That is an agreement.
       - id: toy
-        text: A toy for two
-        feedback: An agreement is not a toy.
+        text: A wish two friends have
+        feedback: A wish is not a promise.
       - id: one
         text: A rule only one person knows
         feedback: Both sides need to know it.
       unsure: Think of two sides.
-      hint: Who keeps the promise?
+      hint: Who makes the promise?
     - id: ih-g03.u7.ca.2
       goal: ih-g03.u7.o2
       kind: meaning
@@ -122,11 +122,11 @@ checks:
         correct: true
         feedback: Yes. That is a faith.
       - id: house
-        text: The house a person lives in
-        feedback: A house is a building.
+        text: The town a person lives in
+        feedback: A town is a place.
       - id: coat
-        text: A coat a person wears
-        feedback: A coat is clothing.
+        text: The work a person does
+        feedback: Work is a job, not a belief.
       unsure: Think of the two groups.
       hint: It is about belief.
     - id: ih-g03.u7.ca.3
@@ -135,7 +135,7 @@ checks:
       rationale: Caring for newcomers from the verse.
       show: q:59:9
       type: choice
-      prompt: Which idea is in this verse?
+      prompt: Look back. This verse is about helpers and newcomers. Which idea is in it?
       options:
       - id: love
         text: Loving people who came for refuge
@@ -147,8 +147,8 @@ checks:
       - id: far
         text: Staying away from new people
         feedback: The verse speaks of love for them.
-      unsure: Read the English words.
-      hint: Look for love.
+      unsure: A grown-up can read it with you. Refuge means a safe place.
+      hint: How do they feel about the newcomers?
     - id: ih-g03.u7.ca.4
       goal: ih-g03.u7.o3
       kind: apply
@@ -159,10 +159,10 @@ checks:
       - id: talk
         text: Listen and find a fair way
         correct: true
-        feedback: Yes. That ends the problem.
+        feedback: Yes. That can help end the problem.
       - id: run
-        text: Run away with the ball
-        feedback: The problem stays.
+        text: Let one friend always choose
+        feedback: The other friend gets no say.
       - id: shout
         text: Shout louder
         feedback: Shouting does not settle it.
@@ -173,15 +173,15 @@ checks:
       kind: apply
       rationale: Why promises help, from lesson 28.
       type: choice
-      prompt: Neighbours promise to feed each other's cat. Why is this useful?
+      prompt: Two grown-up neighbours promise to feed each other's cat. Why is this useful?
       options:
       - id: rely
         text: Each can rely on help when away.
         correct: true
-        feedback: Yes. The cat gets fed.
+        feedback: Yes. The cat can be fed.
       - id: dog
-        text: It turns the cat into a dog.
-        feedback: A promise cannot do that.
+        text: Only one neighbour has to help.
+        feedback: Each neighbour helps the other.
       - id: none
         text: Now nobody needs to feed it.
         feedback: Someone still feeds the cat.
@@ -199,7 +199,7 @@ checks:
       prompt: Who was in the agreement in Madinah?
       options:
       - id: both
-        text: Muslims and Jewish neighbours
+        text: Muslim and Jewish groups
         correct: true
         feedback: Yes. Both were in it.
       - id: mus
@@ -209,7 +209,7 @@ checks:
         text: Nobody at all
         feedback: People did agree.
       unsure: Think of the two cards.
-      hint: There were two groups.
+      hint: Think about neighbours with different faiths.
     - id: ih-g03.u7.cb.2
       goal: ih-g03.u7.o3
       kind: meaning
@@ -235,39 +235,39 @@ checks:
       rationale: Newcomers from the verse.
       show: q:59:9
       type: choice
-      prompt: What did the people in this verse do for newcomers?
+      prompt: Look back. What did the helpers in this verse do for newcomers?
       options:
       - id: first
         text: Put them before themselves
         correct: true
-        feedback: Yes. Even when they had little.
+        feedback: Yes. It praises generous people. You may still keep what you need.
       - id: send
         text: Sent them away
         feedback: The verse praises love for them.
       - id: pay
         text: Charged them money
         feedback: The verse does not say that.
-      unsure: Read the English words.
-      hint: Look for preferring others.
+      unsure: A grown-up can read it with you. Prefer means to put first.
+      hint: Look for the word prefer.
     - id: ih-g03.u7.cb.4
       goal: ih-g03.u7.o1
       kind: apply
       rationale: An agreement in a new case.
       type: choice
-      prompt: Two groups promise to share a yard on different days. Both do. What is this?
+      prompt: Two groups promise each other to share a yard on different days. What is this?
       options:
       - id: agree
         text: An agreement
         correct: true
-        feedback: Yes. Both sides keep a promise.
+        feedback: Yes. Both sides made a promise.
       - id: accident
         text: An accident
         feedback: They planned it.
       - id: secret
         text: A secret
-        feedback: Both groups know it.
+        feedback: They are planning who uses a yard, not hiding it.
       unsure: Count the sides.
-      hint: Did both keep their word?
+      hint: Did both sides say yes?
     - id: ih-g03.u7.cb.5
       goal: ih-g03.u7.o4
       kind: apply
@@ -280,11 +280,11 @@ checks:
         correct: true
         feedback: Yes. People can rely on her.
       - id: grass
-        text: Grass
-        feedback: A promise does not grow grass.
+        text: Secrets
+        feedback: Keeping a promise does not mean keeping secrets.
       - id: rain
-        text: Rain
-        feedback: A promise does not make rain.
+        text: Worry
+        feedback: A kept promise can help people worry less.
       unsure: Think of the circle picture.
       hint: It is about relying on someone.
 updated: '2026-12-16'

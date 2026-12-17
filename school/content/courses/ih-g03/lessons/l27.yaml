@@ -24,11 +24,11 @@ sources:
 - w:museum-records
 steps:
 - id: open
-  title: One ball, two ideas
+  title: One seat, two ideas
   minutes: 2
   blocks:
   - type: story
-    text: Jad and Rima sit under a big tree. They want the same ball. Jad wants to play catch. Rima wants to kick it. "We do not agree," says Rima. Their friend says, "Let us settle it fairly." Jad stops and thinks for a moment.
+    text: Jad and Rima see a bench under a big tree. Both want the one shady end. Jad wants to read there. Rima wants to draw there. "We do not agree," says Rima. Their friend says, "Let us settle it fairly."
   - type: figure
     asset: is-g03-shade-tree
   - type: choice
@@ -41,8 +41,8 @@ steps:
       correct: true
       feedback: Good guess. Now read and check it.
     - id: grab
-      text: Grab the ball and run
-      feedback: That would leave the other child upset.
+      text: Let the faster child always have it
+      feedback: That would not be fair to the other child.
     - id: quit
       text: Stop being friends for good
       feedback: There are kinder ways. Read on.
@@ -56,20 +56,18 @@ steps:
     text: |-
       A *disagreement* is when people do not think the same. To *settle* it means to find a way to end the problem.
 
-      The museum's records speak of the agreement in Madinah. The neighbours would help each other. If they disagreed, they would take it to Prophet Muhammad.
+      The museum's records speak of the agreement in Madinah. The neighbours would help each other. Serious disagreements would be taken to Allah and Prophet Muhammad.
 
-      The lesson says no more than this.
+      This is only a short part of it. Our bench story is not part of that old agreement.
 
-      Problems happen, even between good friends. What matters is how they are solved.
-
-      First, each person can say what they want. Next, they can listen. Then they can look for a fair way. Talking calmly gives each person a turn. A grown-up you trust can help too.
+      Problems happen, even between good friends.       First, each person can say what they want. Next, they can listen. Then they can look for a fair way. Talking calmly gives each person a turn. A grown-up you trust can help too. If someone hurts you, do not settle it alone.
   - type: gloss
     term: disagreement
   - type: gloss
     term: settle
   - type: more
     title: What the museum's records say
-    text: The agreement said the neighbours would help each other. They would take their disagreements to Prophet Muhammad.
+    text: The neighbours would help each other. Serious disagreements would be taken to Allah and Prophet Muhammad.
     source: w:museum-records
   - type: example
     title: Watch how
@@ -118,11 +116,11 @@ steps:
       correct: true
       feedback: Yes. That helps end the problem.
     - id: rip
-      text: Rip the poster
-      feedback: That ends the work, not the problem.
+      text: Let the older child always choose
+      feedback: The other child gets no say.
     - id: hide
-      text: One hides the other's crayons
-      feedback: Hiding things makes the problem bigger.
+      text: Stop talking about the poster
+      feedback: The disagreement is still there.
     unsure: What does settle mean?
     hint: Settle means finding a way to end it.
     reason:
@@ -146,8 +144,8 @@ steps:
         text: Shout until one gives up
         feedback: Shouting does not settle it fairly.
       - id: leave
-        text: Leave the book in the rain
-        feedback: That hurts the book and helps nobody.
+        text: The first one to grab it chooses
+        feedback: The other friend gets no say.
 recall:
 - id: ih-g03.u7.l27.r1
   q: What did the neighbours promise?

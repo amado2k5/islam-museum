@@ -20,8 +20,10 @@ terms:
 - id: madinah
   term: Madinah
   plain: the city where the travellers arrived
+- id: hijrah
+  term: Hijrah
+  plain: the move from Makkah to Madinah
 sources:
-- q:59:9
 - w:museum-records
 steps:
 - id: open
@@ -29,13 +31,14 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Sami has a picture of a sandy road. He puts one finger at the start. "I know this story," he says. He thinks back to the early Muslims. They left one city and went to another.
+    text: Sami has a picture of a sandy road. His teacher reminds him of an old story. Early Muslims lived in the city of Makkah. Later they moved to the city of Madinah.
   - type: figure
     asset: ih-g03-road
+    caption: An imagined road. It does not show a real place.
   - type: choice
     id: predict
     evidence: predict
-    prompt: Think back. Which city did the travellers leave?
+    prompt: Think back. Which city did the travellers leave behind?
     options:
     - id: a
       text: Makkah
@@ -54,26 +57,26 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *journey* is going from one place to another. Prophet Muhammad made a journey with Abu Bakr. They left Makkah. They travelled to *Madinah*.
+    text: 'A *journey* is going from one place to another. Life in Makkah had become hard for the Muslims. They needed a safe place.
 
 
-      This journey is called the Hijrah. The road was long. Many Muslims had already moved before them. In Madinah, people welcomed Prophet Muhammad with joy.
+      Prophet Muhammad made a journey with his friend Abu Bakr. Others helped them on the way. They left Makkah and travelled to *Madinah*.
 
 
-      A road has a start and an end. The start is where you leave. The end is where you arrive. On this road, Makkah is first. Madinah is last.'
+      This move is called the *Hijrah*. Many Muslims had already moved before them.
+
+
+      A road has a start and an end. The start is where you leave. The end is where you arrive.'
   - type: more
-    title: From the museum records
-    text: The two travellers stopped at Quba, near Madinah. Then Prophet Muhammad went on into the city.
+    title: From the museum record of the journey
+    text: The travellers stopped at Quba, near Madinah. Later they went into the city. People there welcomed Prophet Muhammad with joy.
     source: w:museum-records
-  - type: source
-    ref: q:59:9
-    teach_heading: What the verse tells us
-    teach: This verse speaks about people in a city who had faith first. They love the people who come to them.
-    applies: So the road did not end at an empty place. People were there.
   - type: gloss
     term: journey
   - type: gloss
     term: madinah
+  - type: gloss
+    term: hijrah
   - type: example
     title: Watch how
     setup: Huda walks from the library to the park.
@@ -87,13 +90,13 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: This road has three places in order. Start on the left.
+    text: These cards show three places we remember, in order. Not every stop is shown.
   - type: figure
     asset: ih-g03-u1-road
   - type: choice
     id: guided
     evidence: guided
-    prompt: Which place comes just after Makkah on this road?
+    prompt: Which place is shown next after Makkah on these cards?
     options:
     - id: a
       text: Quba
@@ -101,12 +104,12 @@ steps:
       feedback: Yes. Quba comes next, near Madinah.
     - id: b
       text: Madinah
-      feedback: Madinah is the last card. Look at card two.
+      feedback: Madinah is the last card. Look just after the first card.
     - id: c
       text: Makkah
-      feedback: Makkah is the start. Look one card to the right.
-    unsure: Put your finger on card one. Move it one step.
-    hint: Look at the card with the number two.
+      feedback: Makkah is the start. Look for the next card.
+    unsure: Put your finger on the first card. Follow the arrow.
+    hint: Read the cards from left to right.
 - id: try
   title: Try a new one
   minutes: 2
@@ -136,8 +139,8 @@ steps:
         correct: true
         feedback: Yes. A journey starts where you leave from.
       - id: b
-        text: It has the shortest name.
-        feedback: Names do not set the order of a road.
+        text: That is where they arrived.
+        feedback: The place where you arrive goes at the end.
     retry:
       prompt: Omar draws a walk from his class to the hall. What goes first?
       options:

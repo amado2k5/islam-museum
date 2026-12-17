@@ -6,7 +6,7 @@ title: People of the oasis
 question: Who was already living in Madinah?
 outcome:
   id: ih-g03.u1.o2
-  can: say that people already lived in Madinah, and that the Ansar were helpers there
+  can: say that people already lived in Madinah, and that the Ansar were Muslim helpers there
 minutes: 9
 updated: '2026-12-16'
 review:
@@ -16,7 +16,7 @@ review:
 terms:
 - id: ansar
   term: Ansar
-  plain: the helpers who lived in Madinah
+  plain: the Muslims of Madinah who helped the newcomers
 - id: oasis
   term: oasis
   plain: a place with water and plants in dry land
@@ -32,21 +32,22 @@ steps:
     text: Rami looks at a picture of date palms. Water runs beside them. "People could live here," says his uncle. "Was the town empty when the travellers came?" Rami wonders.
   - type: figure
     asset: ih-g03-palms
+    caption: An imagined palm garden. It does not show old Madinah.
   - type: choice
     id: predict
     evidence: predict
-    prompt: What do you think? Was Madinah empty before the travellers came?
+    prompt: Was Madinah empty before these travellers came from Makkah?
     options:
     - id: a
       text: No, people already lived there.
       correct: true
-      feedback: Yes. People lived there already.
+      feedback: Correct. People lived there before the travellers came.
     - id: b
       text: Yes, nobody lived there.
       feedback: The verse you will read speaks of people who were there first.
     - id: c
       text: Only the travellers lived there.
-      feedback: Some people were there before any travellers came.
+      feedback: Some people were there before these travellers came.
     unsure: Think about who could welcome the travellers.
     hint: A welcome needs someone to give it.
 - id: read
@@ -54,21 +55,23 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'Madinah was an *oasis*. It had date palms and fields. People lived there already. There were Arab families. There were Jewish families too.
+    text: 'Madinah was an *oasis*, with water and plants in dry land. It had date palms and fields. People lived there already. There were Arab clans, which are large family groups. There were Jewish groups too.
 
 
-      Many of the Arab families became Muslims. They helped the people who moved from Makkah. They are called the *Ansar*. The word means helpers.
+      The Muslims of Madinah helped the people who moved from Makkah. They are called the *Ansar*. The word means helpers. Not everyone in the town was one of the Ansar.
 
 
-      Think of the town as a busy place. Some people grew dates. Some lived near the wells. Then newcomers came from Makkah. The town did not start with them. It already had homes, fields and neighbours. The newcomers joined a town with people in it.'
+      Think of the town as a busy place. It already had homes, fields and neighbours. Then newcomers came from Makkah. They joined a town with people in it.'
   - type: more
-    title: From the museum records
-    text: Before the Hijrah, the city was often called Yathrib. It had many wells and springs.
+    title: From the museum record of Madinah
+    text: Before the move from Makkah, the city was often called Yathrib. It had many wells and springs.
     source: w:museum-records
+  - type: text
+    text: 'The next verse uses old English. These are our own simple words, not the verse. It praises Muslims who already lived in Madinah. They loved those who moved there.'
   - type: source
     ref: q:59:9
     teach_heading: What the verse tells us
-    teach: The verse speaks about people who were in the city first. They had faith before the others came. They loved the newcomers.
+    teach: The verse praises believers already living in Madinah when the newcomers came. They loved the newcomers.
   - type: gloss
     term: ansar
   - type: gloss
@@ -104,7 +107,7 @@ steps:
       category: there
       feedback: Yes. The Ansar lived in Madinah already.
     - id: ib
-      text: Jewish families
+      text: Jewish groups
       category: there
       feedback: They lived in Madinah already.
     - id: ic
@@ -122,7 +125,7 @@ steps:
     prompt: Tala says, "Everyone in Madinah had just arrived." What is true?
     options:
     - id: a
-      text: Some lived there already.
+      text: Some people lived there already.
       correct: true
       feedback: Yes. Some were there, and some had just come.
     - id: b
@@ -141,8 +144,8 @@ steps:
         correct: true
         feedback: Yes. It speaks of people in the city first.
       - id: b
-        text: Tala said it loudly.
-        feedback: A loud voice does not show what happened.
+        text: The verse speaks only of people who moved.
+        feedback: The verse also speaks of people who were already there.
     retry:
       prompt: A new pupil joins a class. Were all the pupils new today?
       options:
@@ -156,9 +159,9 @@ steps:
 recall:
 - id: ih-g03.u1.l2.r1
   q: Who were the Ansar?
-  a: The helpers who lived in Madinah.
+  a: The Muslims of Madinah who helped the newcomers.
 - id: ih-g03.u1.l2.r2
-  q: Was Madinah empty before the Hijrah?
+  q: Was Madinah empty before the travellers came from Makkah?
   a: No. People already lived there.
 paper:
   title: Helpers in a town

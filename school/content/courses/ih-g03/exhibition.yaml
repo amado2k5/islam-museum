@@ -4,18 +4,18 @@ minutes: 35
 intro: |-
   This is the last piece of the course. You make an event strip with four cards. You add labels and one sentence about cooperation.
 
-  The page says "three things". There you pick a source, a place and a case. They help you plan your strip.
+  The page says "three things". Pick a source, a place and a case. They help you with your strip.
 
   Nothing is typed or sent. Nobody has to mark it.
 steps:
 - title: Pick your first three things.
-  text: Pick one source, one place and one case below. A grown-up you trust can read with you. About 5 minutes.
+  text: Pick one source, one place and one case below. A grown-up you trust can read with you if you like. About 5 minutes.
 - title: Draw four cards.
   text: Draw the journey, the mosque, the pairing and the agreement. Use simple shapes and no people. About 12 minutes.
 - title: Put them in order.
-  text: Put the journey first. Put the mosque next, since it was built soon after. Put a question mark between the last two. About 6 minutes.
+  text: Put the journey first. The other three have no sure order. Put a question mark on each of them. About 6 minutes.
 - title: Add labels and one sentence.
-  text: Label each card. Write Year 1 after the Hijrah on your strip. Write one sentence about cooperation. About 8 minutes.
+  text: Label each card. Write Year 1, Hijri calendar, on your strip. Write one sentence about one event and who worked together. About 8 minutes.
 - title: Check and keep.
   text: Check each card against its source. Change one sentence to make it clearer. Keep your strip somewhere safe. About 4 minutes.
 cards:
@@ -32,6 +32,14 @@ cards:
     label: Sharing palm trees
     ref: h:bukhari-2325-g03
     prompt: Who would care for the trees? Who would share the fruit?
+  - id: src-pairing
+    label: Pairs of brothers
+    ref: w:museum-records
+    prompt: Who was paired with whom?
+  - id: src-agreement
+    label: The agreement
+    ref: w:museum-records
+    prompt: Which neighbours were in it?
   - id: src-market
     label: Asking for the market
     ref: h:bukhari-2049-g03
@@ -48,7 +56,7 @@ cards:
   - id: place-mosque
     label: A simple building
     prompt: A mud-brick building with a leaf roof.
-    caution: The drawing is not a photograph of the first mosque.
+    caution: This is an invented model. It is not the mosque of Prophet Muhammad.
   - id: place-palms
     label: Date palms
     prompt: Palm trees beside water.
@@ -72,22 +80,22 @@ cards:
     prompt: Two drawings have no dates. Nobody recalls which came first.
 example:
   theme: How did people work together?
-  source: The palm report. One group offered trees. The other would care for them.
+  source: The palm report. The Helpers had trees. The newcomers would care for them.
   place: Date palms. The drawing helps me think about trees and fruit.
   case: Four children share one box of paints. Each one takes a turn.
   link: Both show people with a part to play. My paint case is my own idea.
 models:
 - level: clear
-  label: 'Cards: journey, mosque, pairing, agreement. Sentence: People worked together to build the mosque.'
-  comment: Clear. There are four cards and one sentence about cooperation. The journey is first.
+  label: 'Cards: journey first, then mosque?, pairing?, agreement?. Sentence: People worked together to build the mosque.'
+  comment: Clear. There are four cards and one sentence about cooperation. The unsure cards are marked.
 - level: strong
-  label: 'Cards: journey, mosque, pairing and agreement, with a question mark. Sentence: One group gave trees, and the other cared for them.'
-  comment: Strong. It shows where the order is not sure. The sentence says what each group did.
+  label: 'Cards: journey, mosque?, pairing?, agreement?, each labelled. Sentence: Newcomers would care for palm trees, and both share fruit.'
+  comment: Strong. It shows where the order is not sure. The sentence says what each group would do.
 rubric:
 - criterion: The order
   look: The journey is not first.
   clear: The journey is first.
-  strong: I also mark the pair I am not sure about.
+  strong: I also mark the three cards whose order is not sure.
 - criterion: The labels
   look: A card has no name.
   clear: Each card has a short label.
@@ -100,7 +108,7 @@ rubric:
   look: My strip claims every order is sure.
   clear: I kept to what the lessons say.
   strong: I can say which parts are my own ideas.
-paper: Fold one long strip into four boxes. Write Journey, Mosque, Pairing and Agreement. Draw one simple thing in each box. Put a question mark between the last two. Write one sentence about cooperation below.
+paper: Draw four boxes in a row. Write Journey, Mosque, Pairing and Agreement. Draw one simple thing in each, with no people. Put a question mark in the last three. Write one sentence about cooperation below.
 updated: '2026-12-16'
 review:
   status: draft

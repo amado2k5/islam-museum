@@ -57,9 +57,9 @@ steps:
     text: |-
       A *label* is a short name on a card. *Cooperation* means working together.
 
-      The journey came first. The mosque, the pairing and the agreement came after it. The mosque was built soon after arriving.
+      The journey came first. The mosque, the pairing and the agreement came after it.
 
-      Our records do not settle the order of the other two. You can put a question mark between them. Label your strip Year 1 after the Hijrah.
+      Our records do not put these three in order. Put a question mark on each one. Label your strip Year 1, Hijri calendar.
 
       A strip is like a short story in pictures. Each card shows one moment. Labels help a reader understand it.
 
@@ -70,12 +70,12 @@ steps:
     term: cooperation
   - type: more
     title: What the museum's records say
-    text: The journey came first. The mosque was built soon after arriving. The records do not order the other two.
+    text: The journey came first. The mosque was built after arriving. Our records do not put the other events in order.
     source: w:museum-records
   - type: source
     ref: h:bukhari-2325-g03
     teach_heading: What the report tells us
-    teach: The Ansar offered to share their palm trees. The newcomers would care for them. Both would share the fruit.
+    teach: The Ansar asked to divide their palm trees. Prophet Muhammad said no. Then the newcomers would care for the trees. Both would share the fruit.
   - type: example
     title: Watch how
     setup: Kai writes a sentence about cooperation.
@@ -83,7 +83,7 @@ steps:
     - label: Card
       text: The palm trees.
     - label: Sentence
-      text: One group gave trees and the other gave care.
+      text: The Helpers had the trees, and the newcomers would care for them.
 - id: picture
   title: Order the four cards
   minutes: 3
@@ -130,7 +130,7 @@ steps:
       - pact
       - pair
       - mosque
-    why: The journey is first. The others came after it, and we show doubt honestly.
+    why: The journey is first. Any order of the other three is accepted. We are not sure about their order.
     hint: Which one brought people to the town?
     unsure: Which card happened before people lived in Madinah?
 - id: try
@@ -143,9 +143,9 @@ steps:
     prompt: Which sentence about cooperation fits the palm report?
     options:
     - id: both
-      text: One group shared trees and the other cared for them.
+      text: Newcomers would care for the trees, and both share fruit.
       correct: true
-      feedback: Yes. Both gave something.
+      feedback: Yes. Both groups had a part.
     - id: one
       text: Only one group gave, and the other only took.
       feedback: The newcomers would care for the trees.
@@ -162,8 +162,8 @@ steps:
         correct: true
         feedback: Yes. That is working together.
       - id: trees
-        text: Palm trees are tall.
-        feedback: How tall a tree is does not show teamwork.
+        text: Both groups like dates.
+        feedback: Liking the same food is not working together.
     retry:
       prompt: Two children make one poster. One draws and one writes. What is it?
       options:
@@ -186,4 +186,4 @@ recall:
   a: Working together.
 paper:
   title: My event strip
-  text: Draw four cards in a row. Put the journey first. Write a label under each. Add one sentence about cooperation.
+  text: Draw four cards in a row. Put the journey first. Put a question mark on the other three. Add labels and one sentence about cooperation.

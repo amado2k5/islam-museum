@@ -8,7 +8,7 @@ outcome:
   id: ih-g03.u6.o1
   can: sort buying, selling and sharing at a market
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -28,7 +28,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Yusuf looks at a market stall. There are baskets of dates and grain. There is cloth too. A small scale sits nearby. "What do people do here?" he asks. His mum says, "Watch and find the words." He sees no people in the picture.
+    text: Yusuf looks at a drawing of an imagined market stall. There are baskets of dates and grain. There is cloth too. A small scale sits nearby. "What do people do here?" he asks. His mum says, "Watch and find the words."
   - type: figure
     asset: ih-g03-market
   - type: choice
@@ -41,11 +41,11 @@ steps:
       correct: true
       feedback: Good guess. Now read and check it.
     - id: sleep
-      text: Sleep all day
-      feedback: A stall with a scale is for something busier.
+      text: Only keep their own things there
+      feedback: A stall with a scale is for passing things on.
     - id: pray
-      text: Only pray
-      feedback: People pray in many places. A market has another main job.
+      text: Only give things away
+      feedback: Gifts can happen. A market has another main job.
     unsure: Look at the baskets and the scale.
     hint: A scale helps measure what is passed on.
 - id: read
@@ -54,15 +54,13 @@ steps:
   blocks:
   - type: text
     text: |-
-      A *market* is a place where people buy and sell. When people buy and sell, they *trade*. A buyer gets a thing. A seller gives it and gets something back.
+      A *market* is a place where people buy and sell. When people buy and sell, they *trade*. A buyer pays and gets a thing. A seller gives the thing and gets payment.
 
-      People can also share at a market. Sharing means giving a part, without asking for a price.
+      People can also share at a market. Here, sharing means letting someone use or have something free.
 
-      A report tells of a newcomer in Madinah. He asked a friend to show him the market.
+      A report tells of a newcomer in Madinah. He asked to be shown the market. You will read his story in lesson 23.
 
-      Markets are busy places. People look, ask and choose. A scale can help them measure what they buy.
-
-      The drawing shows a stall. It is not a photo of an old market.
+      A scale can help people measure what they buy. The drawing is not a picture from long ago.
   - type: gloss
     term: market
   - type: gloss
@@ -70,7 +68,7 @@ steps:
   - type: source
     ref: h:bukhari-2049-g03
     teach_heading: What the report tells us
-    teach: A friend offered a newcomer half of what he owned. The newcomer thanked him. He asked to be shown the market instead.
+    teach: A friend offered a newcomer half of what he owned. The newcomer asked Allah to bless him. Then he asked where the market was.
   - type: example
     title: Watch how
     setup: A girl gives coins and gets a loaf of bread.
@@ -90,7 +88,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Sort each moment.
+    prompt: What is the first person in each moment doing?
     categories:
     - id: buy
       label: Buying
@@ -104,13 +102,13 @@ steps:
       category: buy
       feedback: She pays to get the dates.
     - id: seller
-      text: A man hands over cloth for coins.
+      text: A man gives cloth and gets coins.
       category: sell
-      feedback: He gives goods and receives coins.
+      feedback: He gives goods and gets coins.
     - id: gift
-      text: A girl gives a friend some dates for free.
+      text: A girl lends her friend two crayons.
       category: share
-      feedback: Nobody pays. It is sharing.
+      feedback: Nobody pays. She is sharing.
     hint: Ask who pays and who gets.
     unsure: Is there a price, or is it free?
 - id: try
@@ -120,12 +118,12 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Sami gives half his snack to Ben for free. What is this?
+    prompt: Sami lets Ben use half of his crayons for free. What is this?
     options:
     - id: share
       text: Sharing
       correct: true
-      feedback: Yes. He gives part without a price.
+      feedback: Yes. He shares and asks no price.
     - id: buy
       text: Buying
       feedback: Sami does not pay for anything.
@@ -133,12 +131,12 @@ steps:
       text: Selling
       feedback: Sami asks for nothing back.
     unsure: Does anyone pay?
-    hint: Look for the word free.
+    hint: Think about whether anyone pays.
     reason:
       prompt: Why is it sharing?
       options:
       - id: free
-        text: He gives part and asks no price.
+        text: He shares and asks no price.
         correct: true
         feedback: Yes. That is sharing.
       - id: coins
@@ -162,8 +160,8 @@ recall:
   q: What is a market?
   a: A place to buy and sell.
 - id: ih-g03.u6.l21.r2
-  q: What did the newcomer ask to see?
-  a: The market.
+  q: What word means to buy and sell?
+  a: Trade.
 paper:
   title: My stall
-  text: Draw a stall with three things on it. Write buy next to one arrow. Write sell next to another. Say which you like drawing best.
+  text: Draw a stall with three things on it. Write buy next to one arrow. Write sell next to another. Say which thing you like drawing best.

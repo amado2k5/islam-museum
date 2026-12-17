@@ -3,7 +3,7 @@ number: 5
 slug: unit-5
 title: Life around the mosque
 question: What happened in the community?
-intro: The mosque was a busy place. In this unit you look at what people did there. You also read about sharing food and kind acts.
+intro: The mosque was a busy place in Prophet Muhammad's lifetime. In this unit you look at what people did there. You also read about sharing food and kind acts.
 lessons:
 - ih-g03.u5.l17
 - ih-g03.u5.l18
@@ -13,19 +13,19 @@ likely_error: Thinking the mosque was only for prayer.
 repair: It was also a place to meet and learn.
 summary_points:
 - People prayed, learned and met at the mosque.
-- Some newcomers with no home found shelter there.
-- Some families shared food equally on one cloth.
+- Some Muslims who moved from Makkah had no home and sheltered there.
+- The Ash'ari people shared food equally on one cloth.
 - Kind acts help a town feel close.
 key_visual: ih-g03-u5-uses
 handout:
   title: A picture map
-  task: Draw a mosque, homes, a palm garden and a market. Join them with paths. Say one thing that happens in each place.
+  task: Draw a mosque, homes, a palm garden and a market. Join them with paths. Say one thing about each place. Do not draw people.
   needs: Paper and a pencil.
 investigation:
   id: ih-g03.u5.inv
   title: Map the town
   minutes: 15
-  brief: Draw a picture map of a small town. Show a mosque, homes, a garden and a market.
+  brief: Draw a picture map of an imagined small town. Show a mosque, homes, a garden and a market.
   steps:
   - id: sort
     title: Choose what goes on the map
@@ -71,13 +71,15 @@ investigation:
     blocks:
     - type: figure
       asset: ih-g03-u5-uses
+    - type: text
+      text: Here is one way. Put the mosque in the middle and homes on the left. Put the garden on the right and the market below.
     - type: teachback
       id: tell
-      prompt: Draw your map. Then tell someone about two places. You can also say it to yourself.
-      model: My mosque is in the middle. People pray and learn there. My market is near the homes.
+      prompt: Draw your map. Then tell someone about each place. You can also say it to yourself.
+      model: People pray and learn at my mosque. People rest in the homes. Palms grow in the garden. People buy and sell at the market.
       criteria:
       - The map shows a mosque, homes, a palm garden and a market.
-      - I told about two places.
+      - I told one thing about each place.
       - No people are drawn.
   product: A picture map of a small town. It shows a mosque, homes, a garden and a market.
   self_check:
@@ -103,11 +105,11 @@ checks:
         correct: true
         feedback: Yes. The record names all three kinds.
       - id: sleep
-        text: Only sleep
-        feedback: It did more than that.
+        text: Only pray
+        feedback: They prayed, and they did more too.
       - id: sell
-        text: Only sell food
-        feedback: The record does not say that.
+        text: Pray and sell food
+        feedback: The record does not name selling.
       unsure: Think of the three cards.
       hint: There was more than one use.
     - id: ih-g03.u5.ca.2
@@ -122,11 +124,11 @@ checks:
         correct: true
         feedback: Yes. That is shelter.
       - id: food
-        text: A kind of food
-        feedback: Food is not a shelter.
+        text: A way to share food
+        feedback: That is about food, not a place to stay.
       - id: game
-        text: A kind of game
-        feedback: A game is not a place to stay.
+        text: A long journey
+        feedback: A journey is travel. It is not a place to stay.
       unsure: Think of rain and a roof.
       hint: It helps a person stay safe.
     - id: ih-g03.u5.ca.3
@@ -135,37 +137,37 @@ checks:
       rationale: The report from lesson 19.
       show: h:bukhari-2486-g03
       type: choice
-      prompt: What did the families do when food ran short?
+      prompt: Which claim can this report support?
       options:
       - id: cloth
-        text: Put it on one cloth and shared it equally
+        text: They put food on one cloth and shared equally.
         correct: true
-        feedback: Yes. That is in the report.
+        feedback: Yes. The report says this.
       - id: hide
-        text: Each hid their own food
+        text: Each person kept a separate pile.
         feedback: The report says they put it together.
       - id: waste
-        text: Threw the food away
-        feedback: They shared it, not threw it away.
+        text: We know the year this happened.
+        feedback: The report does not give a year.
       unsure: Read the report again.
-      hint: Look for one cloth.
+      hint: Check each claim against the report.
     - id: ih-g03.u5.ca.4
       goal: ih-g03.u5.o4
       kind: apply
       rationale: Kind acts from lesson 20.
       type: choice
-      prompt: A new boy stands alone at break. What is kind?
+      prompt: A new boy stands alone at break. He wants to play, and there is room. What is kind?
       options:
       - id: ask
         text: Ask him to join the game
         correct: true
         feedback: Yes. That helps him belong.
       - id: stare
-        text: Stare at him
-        feedback: Staring does not help him.
+        text: Wait for him to push in
+        feedback: He may not know that he can join.
       - id: close
-        text: Tell him the game is full
-        feedback: That leaves him alone.
+        text: Ask him to watch from far away
+        feedback: He wants to play, and there is room.
       unsure: Think of the circle of kind acts.
       hint: What helps him feel welcome?
     - id: ih-g03.u5.ca.5
@@ -180,11 +182,11 @@ checks:
         correct: true
         feedback: Yes. The record says so.
       - id: less
-        text: Nothing was ever done there.
-        feedback: People prayed and more there.
+        text: It was only a place to sleep.
+        feedback: It gave shelter, and people prayed and learned there too.
       - id: shop
-        text: It was only a market.
-        feedback: The record does not say it was a market.
+        text: It was only for meetings.
+        feedback: It was for prayer and learning too.
       unsure: Think of the three cards.
       hint: Name other uses.
   b:
@@ -203,13 +205,13 @@ checks:
         correct: true
         feedback: Yes. The record says so.
       - id: birds
-        text: Only birds
-        feedback: The record speaks of people.
+        text: Every newcomer
+        feedback: The record speaks of poor people with no homes.
       - id: rich
-        text: Only rich traders
-        feedback: It speaks of poor people with no homes.
+        text: Visitors who had big houses
+        feedback: It speaks of people with no homes.
       unsure: Think of the bags by the wall.
-      hint: They had moved and had no home.
+      hint: Think about who needed a place to stay.
     - id: ih-g03.u5.cb.2
       goal: ih-g03.u5.o3
       kind: meaning
@@ -225,8 +227,8 @@ checks:
         text: The most for one person
         feedback: That is not the same for all.
       - id: none
-        text: Nothing for anyone
-        feedback: Equal is about how shares compare.
+        text: A different amount for each
+        feedback: Then the shares are not the same.
       unsure: Think of sharing dates.
       hint: Compare the amounts.
     - id: ih-g03.u5.cb.3
@@ -235,7 +237,7 @@ checks:
       rationale: The verse from lesson 20.
       show: q:59:9
       type: choice
-      prompt: Whom does this verse praise?
+      prompt: Ask a grown-up to read the verse with you. Whom does it praise?
       options:
       - id: love
         text: People who loved and helped the newcomers
@@ -247,7 +249,7 @@ checks:
       - id: leave
         text: People who sent newcomers away
         feedback: The verse speaks of love for them.
-      unsure: Read the English words.
+      unsure: Who does the verse say they loved?
       hint: Look for love and newcomers.
     - id: ih-g03.u5.cb.4
       goal: ih-g03.u5.o1
@@ -264,8 +266,8 @@ checks:
         text: Selling
         feedback: Nothing is sold.
       - id: cook
-        text: Cooking
-        feedback: They are learning a word.
+        text: Prayer
+        feedback: They may pray too. Here they learn a word.
       unsure: Think of the three uses.
       hint: What are they doing with the word?
     - id: ih-g03.u5.cb.5
@@ -287,7 +289,7 @@ checks:
         feedback: Then nobody can paint.
       unsure: Think of one cloth.
       hint: Who should get to use them?
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

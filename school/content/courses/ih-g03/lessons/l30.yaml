@@ -44,8 +44,8 @@ steps:
       text: Leave it forever
       feedback: Then they could not build in it.
     - id: sleep
-      text: Sleep on a far road
-      feedback: Sleeping far away does not build anything.
+      text: Start building before they get there
+      feedback: They cannot build in a place they have not reached.
     unsure: Think about where the building will be.
     hint: You cannot build in a town you have not reached.
 - id: read
@@ -133,8 +133,8 @@ steps:
         correct: true
         feedback: Yes. That sets the order.
       - id: small
-        text: Seeds are small.
-        feedback: Size does not set the order.
+        text: Planting matters more.
+        feedback: How much something matters does not set the order.
     retry:
       prompt: Ali gets to the library, then picks a book. Which is after?
       options:
@@ -157,4 +157,4 @@ recall:
   a: Later than something else.
 paper:
   title: Two card strip
-  text: Cut two paper cards. Write Arrive on one and Build on the other. Put them in order with an arrow.
+  text: Draw two cards. Write Arrive on one and Build on the other. Draw an arrow between them.

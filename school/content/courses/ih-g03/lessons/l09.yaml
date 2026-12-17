@@ -28,9 +28,9 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: At school, the teacher makes reading partners. Each new pupil gets one. "You will look out for each other," she says. Yara smiles at her partner.
+    text: At school, the teacher makes reading partners. Each new pupil gets one. "You will look out for each other," she says. The two partners share one big book.
   - type: figure
-    asset: is-g03-two-cups
+    asset: is-g03-big-book
   - type: choice
     id: predict
     evidence: predict
@@ -41,11 +41,11 @@ steps:
       correct: true
       feedback: Yes. A partner can help a newcomer.
     - id: b
-      text: So new pupils sit alone
-      feedback: Partners mean nobody has to be alone.
+      text: So each new pupil reads alone
+      feedback: A partner reads alongside the new pupil.
     - id: c
-      text: So nobody has to speak
-      feedback: Partners can talk and help.
+      text: So the old pupil does all the work
+      feedback: Partners look out for each other.
     unsure: Think about a child on a first day.
     hint: A partner is someone beside you.
 - id: read
@@ -53,16 +53,16 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'In Madinah, Prophet Muhammad made a *bond* between people. A bond is a strong tie. He paired the newcomers with the Ansar. Each pair was called brothers. This was a *brotherhood*.
+    text: 'Many Muslims moved from Makkah to Madinah. Muslims in Madinah helped them. These helpers are called the Ansar.
 
 
-      The pairs were to help and comfort each other. A helper shared from his wealth and home. It was more than a kind word.
+      Prophet Muhammad made bonds of *brotherhood* between many newcomers and helpers. A *bond* is a strong tie. They were not born into the same family. They were to look out for each other.
 
 
-      The word brother shows a close tie. It means more than meeting once. The two people were meant to care for each other. Such a tie asks for patience and kindness.'
+      A helper shared from his wealth and home. Wealth means money and things. Being given help like this was good.'
   - type: more
-    title: From the museum records
-    text: The pairing was made in the house of Anas ibn Malik. About ninety men took part. Half were newcomers and half were helpers.
+    title: From the museum's record of the brotherhood
+    text: One account there says about ninety men took part. Half were newcomers and half were helpers. It says they met in the house of Anas ibn Malik.
     source: w:museum-records
   - type: example
     title: Watch how
@@ -73,32 +73,32 @@ steps:
     - label: What it means
       text: Ravi helps Kofi, and Kofi helps back.
   - type: text
-    text: A tie like this can grow over time. People learn each other's needs. Then they can help in a fitting way. A new friend does not have to know everything.
+    text: A tie like this can grow over time. People learn what each other needs. Then they can help in a fitting way.
 - id: picture
   title: Look at the pair
   minutes: 2
   blocks:
   - type: text
-    text: This picture shows one pair and the tie between them.
+    text: This picture shows a newcomer and a helper. The line between them is the bond.
   - type: figure
     asset: ih-g03-u3-pair
   - type: choice
     id: guided
     evidence: guided
-    prompt: Who was paired with a newcomer?
+    prompt: Who was joined to a newcomer?
     options:
     - id: a
       text: One of the Ansar
       correct: true
       feedback: Yes. A helper and a newcomer made a pair.
     - id: b
-      text: A date palm
-      feedback: A palm is a tree.
+      text: A traveller passing through
+      feedback: The pairs were with helpers who lived in Madinah.
     - id: c
-      text: Nobody
-      feedback: Newcomers were given brothers.
-    unsure: Look at the two cards beside the bond.
-    hint: Which group already lived there?
+      text: A trader from far away
+      feedback: The helpers lived in Madinah.
+    unsure: Read the two ends of the line.
+    hint: Who could help because they already lived there?
 - id: try
   title: Try a new one
   minutes: 2
@@ -113,13 +113,13 @@ steps:
       correct: true
       feedback: Yes. A bond lasts and both care.
     - id: b
-      text: Two children pass in a hallway.
-      feedback: They do not look out for each other.
+      text: Two children say hello once.
+      feedback: A hello is kind. A bond goes on longer.
     - id: c
-      text: A child watches from far away.
-      feedback: Watching is not a tie.
+      text: Two children sit near each other.
+      feedback: Sitting near is not yet looking out for each other.
     unsure: A bond is strong and both care.
-    hint: Look for care that lasts.
+    hint: Which one goes on for a long time?
     reason:
       prompt: Why is that like a bond?
       options:
@@ -128,8 +128,8 @@ steps:
         correct: true
         feedback: Yes. That makes a tie.
       - id: b
-        text: They wear the same colour.
-        feedback: Colour does not make a tie.
+        text: They sit at the same table.
+        feedback: Sharing a table is not the same as caring.
     retry:
       prompt: Which shows a strong tie?
       options:
@@ -138,8 +138,8 @@ steps:
         correct: true
         feedback: Yes. That is a caring tie.
       - id: b
-        text: Friends who never speak again
-        feedback: That tie is not kept up.
+        text: Friends who only play when they win
+        feedback: A strong tie also holds on hard days.
 recall:
 - id: ih-g03.u3.l9.r1
   q: What is a bond?
@@ -148,5 +148,5 @@ recall:
   q: Who was paired with the newcomers?
   a: The Ansar, the helpers.
 paper:
-  title: A pair of names
-  text: Draw two cups side by side. Write Ansar on one and Muhajirun on the other. Say what joins them.
+  title: A picture of a bond
+  text: Draw two books side by side. Join them with a line. Write Ansar by one and Muhajirun by the other.
