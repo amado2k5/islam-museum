@@ -1,0 +1,138 @@
+id: qr-g05.u7.l26
+unit: qr-g05.u7
+number: 26
+slug: care-and-effort
+title: Care and effort
+question: Which actions appear in each?
+outcome:
+  id: qr-g05.u7.o26
+  can: sort the actions in the two passages into care and effort
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: action, term: action, plain: "something a person does" }
+  - { id: effort, term: effort, plain: "trying hard at something good" }
+sources: ["q:93:9-11", "q:94:7-8", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Two kinds of doing
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia carries a bowl of soup to the table. Later she sweeps the floor. One job cares for someone. The other takes steady work.
+      - type: figure
+        asset: qr-g05-pic-bowl-and-broom
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these is mostly an act of care?
+        options:
+          - { id: soup, text: "Bringing soup to someone who is tired.", correct: true, feedback: "Yes. It looks after another person." }
+          - { id: sweep, text: "Practising a hard drawing again and again.", feedback: "That is mostly effort. Care looks after someone." }
+          - { id: sit, text: "Waiting for a lesson to end.", feedback: "Waiting is not yet an action for someone." }
+        unsure: Ask who is helped by each one.
+        hint: Care is about how you treat a person.
+
+  - id: read
+    title: Read the actions
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: action
+      - type: source
+        ref: "q:93:9-11"
+        teach: |
+          Allah speaks to Prophet Muhammad. Do not treat an orphan harshly. Do not drive away someone who asks. Speak of the kindness of your Lord.
+      - type: gloss
+        term: effort
+      - type: source
+        ref: "q:94:7-8"
+        teach: |
+          Again the words are to him. When one task is done, give effort to the next good thing. Turn to your Lord and try to please Him.
+      - type: text
+        text: |
+          The first passage mostly tells of care and thanks. The second mostly tells of effort. Each surah speaks of *action*, in its own way.
+
+          Readers take the care as something to do too. One early teacher, Qatadah, is reported to say this: be to an orphan like a merciful father.
+      - type: figure
+        asset: qr-g05-u7-care-effort
+      - type: safety
+        title: Stay safe
+        text: |
+          Being gentle never means going to a stranger alone or giving money on your own. Ask a grown-up you trust to help.
+      - type: example
+        title: A worked example
+        setup: "Yusuf sorts one action."
+        moves:
+          - { label: Action, text: "Do not drive away someone who asks." }
+          - { label: Ask, text: "Is this mainly about a person, or about work?" }
+          - { label: Sort, text: "It is about how you treat a person, so it is care." }
+      - type: more
+        title: Who is the one who asks?
+        text: "Ibn Kathir reads it as someone asking to learn, and also reports other views about the poor. Ma'arif al-Qur'an includes both."
+        source: "w:maarif-al-quran"
+      - type: more
+        title: About the orphan
+        text: "Ibn Kathir explains the orphan verse as being kind and gentle, and reports Qatadah's words about a merciful father."
+        source: "w:tafsir-ibn-kathir-abridged"
+
+  - id: try
+    title: Sort care and effort
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-actions
+        evidence: guided
+        prompt: Put each action in care and thanks, or effort. Use the diagram.
+        categories:
+          - { id: care, label: Care and thanks }
+          - { id: effort, label: Effort }
+        items:
+          - { id: i1, text: "Do not treat the orphan harshly.", category: care, feedback: "This is about how you treat a person, in 93:9." }
+          - { id: i2, text: "When one task is done, keep working.", category: effort, feedback: "This is in 94:7." }
+          - { id: i3, text: "Do not drive away the one who asks.", category: care, feedback: "This is in 93:10." }
+          - { id: i4, text: "Try to please your Lord.", category: effort, feedback: "This is in 94:8, and it asks for effort." }
+        hint: Ask whether the line is about a person or about working.
+      - type: choice
+        id: thanks
+        evidence: guided
+        prompt: "What does verse 93:11 ask?"
+        options:
+          - { id: speak, text: "To speak of the kindness of your Lord.", correct: true, feedback: "Yes. It is a way of giving thanks." }
+          - { id: quiet, text: "To keep every good thing secret.", feedback: "The verse asks for speaking of it." }
+          - { id: boast, text: "To show off your own cleverness.", feedback: "The kindness spoken of is the Lord's, not one's own." }
+        unsure: Look at the last verse of al-Duha again.
+        hint: It has to do with talking.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: new-job
+        evidence: independent
+        prompt: "After tidying the shelf, Omar starts his reading. A newcomer asks where the pens are. What shows care?"
+        options:
+          - { id: help, text: "Omar points kindly to the pens.", correct: true, feedback: "Yes. He answers someone who asks, gently." }
+          - { id: ignore, text: "Omar turns away to keep reading.", feedback: "That leaves the one who asked without an answer." }
+          - { id: only, text: "Omar says tidying was enough for today.", feedback: "Tidying was effort. The newcomer still needs a kind answer." }
+        unsure: Who is asking for something here?
+        hint: Think about the person who asks.
+        retry:
+          prompt: "A new one. After washing cups, Hana has a hard page to practise. Which shows effort?"
+          options:
+            - { id: again, text: "She tries the page again with care.", correct: true, feedback: "Yes. She moves on to the next good thing and tries." }
+            - { id: stop, text: "She closes the book when it gets hard.", feedback: "Stopping is sometimes fine for rest, but it is not the effort here." }
+            - { id: cups, text: "She talks about the cups.", feedback: "Talking about the last job is not the next effort." }
+
+recall:
+  - { id: qr-g05.u7.l26.r1, q: "Which verses tell of care for an orphan and someone who asks?", a: "Verses 93:9 and 93:10." }
+  - { id: qr-g05.u7.l26.r2, q: "What does 94:7 ask?", a: "When one task is done, give effort to the next good thing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two piles from scraps of paper. Label one Care and one Effort. Write one action from the verses on each scrap and place it.

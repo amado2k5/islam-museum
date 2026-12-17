@@ -1,0 +1,123 @@
+id: qr-g05.u4.l16
+unit: qr-g05.u4
+number: 16
+slug: telling-of-kindness
+title: "Tell of kindness"
+question: "What is to be told of?"
+outcome:
+  id: qr-g05.u4.o16
+  can: say what verse 93:11 asks to be told of and give one gift to be thankful for
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: bounty, term: bounty, plain: "a generous gift or kindness" }
+  - { id: discourse, term: discourse, plain: "talk" }
+sources: ["q:93:11", "w:tafsir-ibn-kathir-abridged"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          After rain, Idris looks at the garden. The leaves shine and the air smells fresh. He wants to tell someone about it.
+      - type: figure
+        asset: qr-g05-pic-rain-garden
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The last verse of al-Duha asks for some talk. What might it be about?"
+        options:
+          - { id: kind, text: "The kindness of Allah.", correct: true, feedback: "Yes. Now read the verse." }
+          - { id: mine, text: "How much better I am than others.", feedback: "The verses remember gifts. They do not ask for boasting." }
+          - { id: none, text: "Nothing at all.", feedback: "The verse speaks of talk." }
+        unsure: "Think about the gifts in verses 6 to 8."
+        hint: "Think about how gifts were remembered."
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:93:11"
+        marks:
+          - { words: [3], label: "The word for your Lord." }
+      - type: source
+        ref: "q:93:11"
+        teach_heading: What this verse says
+        teach: |
+          The verse tells Prophet Muhammad to speak of the *bounty* of his Lord. Bounty means kindness and gifts.
+        applies: |
+          Ibn Kathir explains it as telling of Allah's favours, as a way of giving thanks. Many Muslims speak of good things with thanks too.
+      - type: gloss
+        term: bounty
+      - type: gloss
+        term: discourse
+      - type: text
+        text: |
+          Thankful talk is not the same as boasting. Thankful talk points to the gift and the giver. Boasting points to how great I am.
+      - type: figure
+        asset: qr-g05-u4-thanks-or-boast
+      - type: example
+        title: A worked example
+        setup: "Hana sees the sunrise and wants to share it."
+        moves:
+          - { label: Name the gift, text: "The morning light." }
+          - { label: Give thanks, text: "She thanks Allah for it." }
+          - { label: Share gently, text: "She says it without saying others have less." }
+  - id: try
+    title: Thanks or boasting
+    minutes: 2
+    blocks:
+      - type: sort
+        id: talk
+        evidence: guided
+        prompt: "Is each sentence thankful talk or boasting?"
+        categories:
+          - { id: thanks, label: "Thankful talk" }
+          - { id: boast, label: "Boasting" }
+        items:
+          - { id: a, text: "I am thankful to Allah for clean water.", category: thanks, feedback: "It points to the gift and gives thanks." }
+          - { id: b, text: "My drawing is the best, so yours is poor.", category: boast, feedback: "It lifts one person by putting another down." }
+          - { id: c, text: "What a kind gift this shade is on a hot day.", category: thanks, feedback: "It notices a good thing." }
+          - { id: d, text: "Only I deserve good things.", category: boast, feedback: "This points to me, not to the giver." }
+        hint: "Ask who the sentence praises."
+  - id: use
+    title: Try it yourself
+    minutes: 2
+    blocks:
+      - type: choice
+        id: gift
+        evidence: independent
+        prompt: "A class talks about good things. Which sentence fits verse 11?"
+        options:
+          - { id: thanks, text: "I thank Allah for the rain that helps plants grow.", correct: true, feedback: "Yes. It tells of a gift with thanks." }
+          - { id: boast, text: "I have more than you, so listen to me.", feedback: "That is boasting." }
+          - { id: hide, text: "Good things must never be spoken of.", feedback: "The verse asks for talk about the Lord's kindness." }
+        unsure: "Look for a gift and thanks."
+        hint: "Which sentence gives thanks?"
+        reason:
+          prompt: "Why is that your answer?"
+          options:
+            - { id: fits, text: "It speaks of a gift and thanks the giver.", correct: true, feedback: "Yes. That is thankful talk." }
+            - { id: loud, text: "It gets the most attention.", feedback: "Attention is not the point." }
+            - { id: long, text: "It has the most words.", feedback: "A long sentence can still boast." }
+        retry:
+          prompt: "A poster for the garden is being made. Which line fits thankful talk?"
+          options:
+            - { id: shade, text: "We are thankful for trees that give shade.", correct: true, feedback: "Yes. It names a gift with thanks." }
+            - { id: ours, text: "Our trees beat everyone else's trees.", feedback: "Comparing to win is boasting." }
+            - { id: sign, text: "Keep out of our garden.", feedback: "This tells of no gift." }
+      - type: selfcheck
+        id: note
+        prompt: "In your head or on paper, choose one gift that many people can enjoy, such as rain."
+        criteria:
+          - "It is a gift anyone might enjoy."
+          - "My words give thanks, not boasting."
+recall:
+  - { id: qr-g05.u4.l16.r1, q: "What does verse 93:11 ask to be told of?", a: "The bounty, or kindness, of your Lord." }
+  - { id: qr-g05.u4.l16.r2, q: "How is thankful talk different from boasting?", a: "Thankful talk points to the gift and the giver. Boasting points to me." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a gift you might be thankful for, such as rain or shade. Under it, write one thankful sentence.

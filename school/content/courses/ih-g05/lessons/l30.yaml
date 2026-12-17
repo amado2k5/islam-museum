@@ -1,0 +1,190 @@
+id: ih-g05.u8.l30
+unit: ih-g05.u8
+number: 30
+slug: what-goes-on-a-stop-card
+title: What goes on a stop card
+question: What belongs on each stop card?
+outcome:
+  id: ih-g05.u8.o30
+  can: make stop cards that say the place, what happened and how sure we are
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: record
+  term: record
+  plain: a page of facts the museum keeps, with where they come from
+- id: century
+  term: century
+  plain: a stretch of one hundred years
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A crowded card
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Layla's card for the Latin stop says, "Latin book. Very important. Great place."
+
+      Her friend asks, "Where was it? What happened? How do you know?"
+
+      Layla reads her card again. It does not answer any of those questions. She decides to start over with a new plan.
+  - type: figure
+    asset: ih-g05-pic-four-cards
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should be on a good stop card?
+    options:
+    - id: three
+      text: The place, what happened, and how sure we are.
+      correct: true
+      feedback: Yes. These three help a reader check the card.
+    - id: praise
+      text: Words that say how great the book is.
+      feedback: Praise does not tell the reader what happened.
+    - id: long
+      text: As many words as will fit.
+      feedback: A long card can hide what is not known.
+    unsure: What would a reader want to ask?
+    hint: Her friend's questions give you a clue.
+- id: read
+  title: Read the three lines
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: record
+  - type: text
+    text: |-
+      Each card has three lines. Line one is the place. Line two is what happened. Line three is how sure we are.
+
+      We can use short words for how sure. A record gives a date. A report says. We do not know.
+
+      Use "a record gives a date" when a record names a year or a stretch of time. Use "a report says" when one writer tells it. Use "we do not know" when nothing says.
+  - type: figure
+    asset: ih-g05-u8-stop-card
+  - type: gloss
+    term: century
+  - type: text
+    text: |-
+      For the Latin stop, the place line says "not known". The second line says Robert of Chester translated the book into Latin. The third says a record gives the 12th *century*.
+
+      The place line can be empty of a town and still be honest. A reader can then see the gap and ask about it.
+  - type: example
+    title: A worked example
+    setup: Make the card for London.
+    moves:
+    - label: Place
+      text: London.
+    - label: Happened
+      text: The Arabic text was printed with an English translation by Frederick Rosen.
+    - label: How sure
+      text: 'A record gives the date: 1831.'
+  - type: more
+    title: Where this comes from
+    text: The museum's records of the book give each stop.
+    source: w:museum-records
+- id: try
+  title: Fill the line
+  minutes: 2
+  blocks:
+  - type: sort
+    id: lines
+    evidence: guided
+    prompt: Which line of the card does each sentence belong on?
+    categories:
+    - id: place
+      label: Place
+    - id: happened
+      label: What happened
+    - id: sure
+      label: How sure
+    items:
+    - id: i1
+      text: Cairo
+      category: place
+      feedback: A city name goes on the place line.
+    - id: i2
+      text: A new Arabic edition was made.
+      category: happened
+      feedback: This tells what took place.
+    - id: i3
+      text: 'A record gives the date: 1939.'
+      category: sure
+      feedback: This says how we know.
+    - id: i4
+      text: Place not known.
+      category: place
+      feedback: An empty place still gets a line.
+    hint: 'Ask: is it where, what, or how we know?'
+- id: new
+  title: The hard card
+  minutes: 2
+  blocks:
+  - type: story
+    text: Omar is making a card for the Latin translation. He wants to write a town name so the card is not empty.
+  - type: choice
+    id: latin
+    evidence: independent
+    prompt: What should Omar write for the place?
+    options:
+    - id: unknown
+      text: Place not known.
+      correct: true
+      feedback: Yes. The record does not say where it was translated.
+    - id: rome
+      text: Rome.
+      feedback: That is a guess. The record names no place.
+    - id: london
+      text: London.
+      feedback: London belongs to a different stop, in 1831.
+    unsure: Does a record name a town for the Latin translation?
+    hint: Look at the place line on the worked example and the text.
+    reason:
+      prompt: Why is this a good answer?
+      options:
+      - id: 'true'
+        text: It tells the reader the truth about what is missing.
+        correct: true
+        feedback: Right. A gap is also something to report.
+      - id: neat
+        text: Short words look tidy on a card.
+        feedback: Tidiness is not the reason.
+      - id: skip
+        text: It lets him skip the card.
+        feedback: The card still stays, with its other lines.
+    retry:
+      prompt: Omar's card for Baghdad says "written in 820 for sure". What should the third line say?
+      options:
+      - id: reign
+        text: A record gives al-Mamun's reign, 813 to 833. The year is not given.
+        correct: true
+        feedback: Yes. Say the stretch of time the record gives.
+      - id: 'yes'
+        text: Keep 820, because it is in the middle of the reign.
+        feedback: A middle number is still a guess.
+      - id: blank
+        text: Leave the third line empty.
+        feedback: Readers need to know how sure we are.
+  - type: selfcheck
+    id: cards
+    prompt: On paper, make three stop cards with three lines each.
+    criteria:
+    - Each card has a place or says it is not known.
+    - Each card says what happened.
+    - Each card says how sure we are.
+recall:
+- id: ih-g05.u8.l30.r1
+  q: What are the three lines of a stop card?
+  a: Place, what happened, and how sure we are.
+- id: ih-g05.u8.l30.r2
+  q: What goes on the place line for the Latin translation?
+  a: Place not known.
+paper:
+  title: Without a screen
+  text: 'Cut three cards. On each write three lines: Place, Happened, How sure. Fill them for Baghdad, the Latin translation and London.'

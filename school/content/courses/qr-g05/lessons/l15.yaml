@@ -1,0 +1,111 @@
+id: qr-g05.u4.l15
+unit: qr-g05.u4
+number: 15
+slug: someone-who-asks
+title: "Someone who asks"
+question: "What is said about someone who asks?"
+outcome:
+  id: qr-g05.u4.o15
+  can: restate verse 93:10 and choose a gentle answer
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: beggar, term: beggar, plain: "here it means a person who asks, for help or to learn" }
+sources: ["q:93:10", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia is busy tidying. Her little cousin keeps asking how to fold a paper boat. Nadia can snap at him, or she can answer gently.
+      - type: figure
+        asset: qr-g05-pic-open-door
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verse 10 speaks of someone who asks. What might it say?"
+        options:
+          - { id: gentle, text: "Do not push them away.", correct: true, feedback: "Yes. Now read the verse." }
+          - { id: silent, text: "Never answer anyone.", feedback: "The verse speaks against driving away, not for silence." }
+          - { id: paper, text: "Fold paper boats.", feedback: "That is Nadia's story. The verse speaks about how to treat a person who asks." }
+        unsure: "Think about how you like to be answered."
+        hint: "Think about a kind way to meet a question."
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:93:10"
+        marks:
+          - { words: [2], label: "The word for one who asks." }
+      - type: source
+        ref: "q:93:10"
+        teach_heading: What this verse says
+        teach: |
+          The verse tells Prophet Muhammad not to drive away the one who asks. The English meaning uses the word *beggar*.
+        applies: |
+          Commentators explain who is meant in different ways. Some say a person who asks to learn. Some say a person in need. Ma'arif al-Qur'an includes both.
+      - type: gloss
+        term: beggar
+      - type: text
+        text: |
+          So a child can say: someone who asks for help or asks a question. Many Muslims take this gentleness as something to do too. Ibn Kathir reports an early scholar, Qatadah. He taught that the poor are answered with mercy and gentleness.
+      - type: figure
+        asset: qr-g05-u4-two-askers
+      - type: example
+        title: A worked example
+        setup: "A friend asks for help with a puzzle at a busy moment."
+        moves:
+          - { label: Stay calm, text: "No shouting and no pushing away." }
+          - { label: Answer, text: "Help, or say kindly when you can help." }
+      - type: safety
+        title: Stay safe
+        text: "Never go up to a stranger or give money to one on your own. If a stranger asks you for something, go to a grown-up you trust."
+  - id: try
+    title: Which answer?
+    minutes: 2
+    blocks:
+      - type: case
+        id: paper-boat
+        evidence: guided
+        prompt: "Your cousin asks how to fold a boat while you are busy. Choose what you say."
+        branches:
+          - { id: now, label: "Show him one fold now.", outcome: "That is gentle. A short answer can still help." }
+          - { id: later, label: "Say kindly that you will help after you finish.", outcome: "That is gentle too. Then keep your word." }
+          - { id: snap, label: "Tell him to go away.", outcome: "That drives him away. Try a calm answer instead." }
+  - id: use
+    title: Try it yourself
+    minutes: 2
+    blocks:
+      - type: choice
+        id: reply
+        evidence: independent
+        prompt: "A classmate asks the same question a second time. Which answer fits the verse?"
+        options:
+          - { id: again, text: "Explain it again in a calm voice.", correct: true, feedback: "Yes. It does not push the person away." }
+          - { id: sigh, text: "Sigh loudly and say: not again.", feedback: "That can make the person feel unwelcome." }
+          - { id: turn, text: "Turn your back and say nothing.", feedback: "That leaves the person shut out." }
+        unsure: "Ask how each answer would feel."
+        hint: "Which answer keeps the door open?"
+        reason:
+          prompt: "Why did you choose it?"
+          options:
+            - { id: welcome, text: "It does not drive the person away.", correct: true, feedback: "Yes. That matches the verse." }
+            - { id: clever, text: "It shows I know the answer.", feedback: "Showing off is not the point." }
+            - { id: over, text: "It ends the talk fastest.", feedback: "A fast ending can still push someone away." }
+        retry:
+          prompt: "A child asks to borrow a crayon you are using. Which reply fits?"
+          options:
+            - { id: soon, text: "Say kindly: you can have it when I finish.", correct: true, feedback: "Yes. It is calm and clear." }
+            - { id: grab, text: "Pull the box away and shout.", feedback: "Shouting drives the child away." }
+            - { id: mock, text: "Laugh at the child for asking.", feedback: "Mocking a question is not gentle." }
+recall:
+  - { id: qr-g05.u4.l15.r1, q: "What does verse 93:10 say about the one who asks?", a: "Do not drive that person away." }
+  - { id: qr-g05.u4.l15.r2, q: "Name two kinds of asking that commentators mention.", a: "Asking for help when in need, and asking to learn." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two speech bubbles. In one, write a gentle answer to a question. In the other, write a gentle answer to a request for help.

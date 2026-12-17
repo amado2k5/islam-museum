@@ -1,0 +1,56 @@
+id: ih-g05.exhibition
+title: One book, three stops
+minutes: 40
+intro: |
+  This is your last task. You trace al-Khwarizmi's algebra book. You choose three stops, give each one a sentence and a date, and say one thing your sketch cannot show.
+
+  You work on paper. Nobody collects it. You can ask a grown-up you trust to read it with you.
+steps:
+  - title: Choose your three stops.
+    text: "Look at the source cards. Start in Baghdad, where the book was written. Then pick two later stops. About 5 minutes."
+  - title: Make three stop cards.
+    text: "On each card write the place, what happened and how sure you are. If a place is not known, say so. About 10 minutes."
+  - title: Draw the route sketch.
+    text: "Draw one box for each stop, with arrows in time order. Write not to scale. Add a key for any dashed box. About 10 minutes."
+  - title: Name one limit.
+    text: "Write one thing your sketch cannot show. For example, the road between stops. About 5 minutes."
+  - title: Explain and improve.
+    text: "Say your route aloud. Read the two model answers. Change one sentence in yours. About 10 minutes."
+cards:
+  sources:
+    - { id: src-baghdad, label: "Baghdad, 813 to 833", ref: "w:museum-records", prompt: "Al-Khwarizmi wrote the book in Arabic, in al-Mamun's reign. Which year? We do not know." }
+    - { id: src-latin, label: "Latin, 12th century", ref: "w:museum-records", prompt: "Robert of Chester translated it into Latin. Where? We do not know." }
+    - { id: src-london, label: "London, 1831", ref: "w:museum-records", prompt: "The Arabic text was printed with an English translation by Frederick Rosen." }
+    - { id: src-cairo, label: "Cairo, 1939", ref: "w:museum-records", prompt: "A new Arabic edition of the book was made." }
+  places:
+    - { id: place-card, label: "A stop card", prompt: "A small card with three lines to fill.", caution: "A card only holds what you write. Check it against the record." }
+    - { id: place-key, label: "A sketch key", prompt: "A little box that says what each mark means.", caution: "A key explains marks. It does not add new facts." }
+    - { id: place-shelf, label: "A library shelf", prompt: "A shelf where books are kept.", caution: "A shelf shows where a book rests, not where it has travelled." }
+    - { id: place-page, label: "A blank page", prompt: "A clean page ready for your sketch.", caution: "A sketch is not to scale. It does not show a road." }
+  cases:
+    - { id: case-road, label: "The road question", prompt: "A friend asks which road the book took to London. What can you say?" }
+    - { id: case-place, label: "The missing place", prompt: "A friend wants a town name for the Latin stop. Your cards have none." }
+    - { id: case-carrier, label: "The carrier", prompt: "Someone says a sailor carried the book. No card says who carried it." }
+    - { id: case-year, label: "The exact year", prompt: "A classmate asks for the exact year the book was written." }
+    - { id: case-second, label: "Another route", prompt: "You make a paper route from China to Samarkand to Baghdad. What must your sketch admit?" }
+example:
+  theme: "How can a sketch show what we know and what we do not?"
+  source: "The museum's records: Al-Khwarizmi wrote his algebra book in Arabic in Baghdad, between 813 and 833."
+  place: "A sketch key. Label: a dashed box means the place is not known."
+  case: "The missing place. Label: I would say the record gives the 12th century, not a town."
+  link: "The record gives the time. The key marks the gap. The answer stays honest."
+models:
+  - level: clear
+    label: "Baghdad, 813 to 833: the book was written in Arabic. Latin, 12th century: it was translated. London, 1831: it was printed. My sketch cannot show the road."
+    comment: "A clear answer with three stops, times and one limit."
+  - level: strong
+    label: "Baghdad, between 813 and 833: al-Khwarizmi wrote the book in Arabic. A record gives the reign, not the year. Then Robert of Chester translated it into Latin in the 12th century, in a place we do not know. In London in 1831, the Arabic text was printed with an English translation. My sketch shows the order, not the road or who carried the book."
+    comment: "Each stop has a sentence and a sure-ness. It says clearly what is not known."
+rubric:
+  - { criterion: "Three stops", look: "Are there three stops in time order?", clear: "Three stops.", strong: "Each starts from a record and is in order." }
+  - { criterion: "Dates", look: "Does each stop have a date or estimate?", clear: "A date or time for each.", strong: "Says when it is a reign or century, not one year." }
+  - { criterion: "Sentences", look: "Does each stop say what happened?", clear: "One sentence each.", strong: "Adds nothing that no record says." }
+  - { criterion: "Limit", look: "Is there one thing the sketch cannot show?", clear: "Names a limit.", strong: "Explains why it cannot be shown." }
+paper: "Put three slips of paper in time order. Join them with a drawn arrow. Write your limit underneath."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

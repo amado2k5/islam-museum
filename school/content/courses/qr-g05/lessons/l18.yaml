@@ -1,0 +1,129 @@
+id: qr-g05.u5.l18
+unit: qr-g05.u5
+number: 18
+slug: the-load-taken-off
+title: A load taken off
+question: What was lifted?
+outcome:
+  id: qr-g05.u5.o18
+  can: restate verses 2 and 3 of al-Sharh as one thought about a heavy load taken away
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: burden, term: burden, plain: "a heavy load that someone has to carry" }
+  - { id: thought, term: thought, plain: "one whole idea, which can take more than one verse" }
+sources: ["q:94:2-3", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: A heavy bag
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: qr-g05-pic-heavy-sack
+      - type: story
+        text: |
+          Yusuf carries a sack of soil across the garden. His back aches. A neighbour takes it from him and sets it down.
+
+          Yusuf stands up straight again.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What might it feel like when a heavy load is taken off?"
+        options:
+          - { id: light, text: "Lighter, with more room to stand up.", correct: true, feedback: "Yes. Keep that picture in mind as you read." }
+          - { id: same, text: "Just the same as before.", feedback: "Think about your back after you put down a heavy bag." }
+          - { id: more, text: "Heavier, because your arms are empty.", feedback: "Empty arms do not add weight. Think again." }
+        unsure: "Picture putting down a full basket. What changes?"
+        hint: "Think about what your back does when the weight is gone."
+
+  - id: read
+    title: Verses 2 and 3
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:94:2-3"
+        teach: |
+          These verses speak to Prophet Muhammad. Verse 2 says that Allah eased him of a burden. Verse 3 tells how heavy it was: it weighed down his back. The words "thee" and "thy" are old English for "you" and "your".
+      - type: gloss
+        term: burden
+      - type: gloss
+        term: thought
+      - type: text
+        text: |
+          Verse 2 does not stop the idea. Verse 3 carries on and describes the load. Together they make one *thought*. A verse end is not always the end of a thought.
+
+          The picture of a bent back shows that the load was very heavy. Commentators explain what the load was in different ways. This lesson simply calls it a heavy load.
+      - type: figure
+        asset: qr-g05-u5-load-two-verses
+      - type: example
+        title: A worked example
+        setup: "You restate the two verses together."
+        moves:
+          - { label: Verse 2, text: "Allah took a burden off Prophet Muhammad." }
+          - { label: Verse 3, text: "It was a burden that had weighed heavily on his back." }
+          - { label: Together, text: "Allah lifted a heavy load from him." }
+      - type: more
+        title: Why the explanations differ
+        text: "The commentaries of Ibn Kathir and Ma'arif al-Qur'an, in English, link the load to different things. The verses themselves do not name it."
+        source: "w:maarif-al-quran"
+      - type: more
+        title: One commentator's link
+        text: "Ibn Kathir links verse 2 with verse 2 of surah 48, which speaks of forgiveness."
+        source: "w:tafsir-ibn-kathir-abridged"
+
+  - id: try
+    title: Put the ideas in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: order-load
+        evidence: guided
+        prompt: Put these in the order the verses tell them.
+        items:
+          - { id: a, text: "A burden is taken off Prophet Muhammad." }
+          - { id: b, text: "The burden had weighed on his back." }
+          - { id: c, text: "So the two verses say a heavy load was lifted." }
+        orders:
+          - [a, b, c]
+        why: "Verse 2 speaks of the burden taken off. Verse 3 describes it. The last sentence joins them."
+        hint: "Start with what happened, then what the load was like."
+      - type: figure
+        asset: qr-g05-pic-heavy-sack
+        caption: "A garden sack, to think about weight. It is not the burden in the verses."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil reads verse 2 alone and says, "This is a whole idea by itself." What should you tell the pupil?
+        options:
+          - { id: join, text: "Read on to verse 3, which describes the load.", correct: true, feedback: "Yes. The two verses share one thought." }
+          - { id: stop, text: "Every verse end finishes an idea.", feedback: "Verse 3 begins with \"which\", so it leans on verse 2." }
+          - { id: guess, text: "Guess what the load was, then stop.", feedback: "The verses do not name the load, so a guess adds something." }
+        reason:
+          prompt: How can you tell verse 3 belongs with verse 2?
+          options:
+            - { id: which, text: "It begins with \"which\", pointing back to the burden.", correct: true, feedback: "Yes. \"Which\" reaches back to the word before." }
+            - { id: short, text: "It is short, so it cannot stand alone.", feedback: "Short verses can stand alone. Look at its first word." }
+        unsure: "Look at the first word of verse 3 in the English."
+        hint: "Find a word that points back to something."
+        retry:
+          prompt: "A note says, \"Thank you for the box.\" The next line says, \"which you left by the door.\" What should you do?"
+          options:
+            - { id: both, text: "Read both lines together.", correct: true, feedback: "Yes. \"Which\" points back to the box." }
+            - { id: first, text: "Read only the first line, then stop.", feedback: "You would miss where the box was left." }
+            - { id: swap, text: "Read the second line first, alone.", feedback: "Alone, you would not know what \"which\" means." }
+
+recall:
+  - { id: qr-g05.u5.l18.r1, q: "What do verses 2 and 3 of al-Sharh tell Prophet Muhammad?", a: "Allah lifted from him a heavy burden that had weighed on his back." }
+  - { id: qr-g05.u5.l18.r2, q: "Why read verses 2 and 3 together?", a: "Verse 3 describes the burden named in verse 2, so they make one thought." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards. On one, draw a bag on a back. On the other, draw the bag set down on the ground. Say verses 2 and 3 in your own words while you turn the cards.

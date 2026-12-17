@@ -1,0 +1,199 @@
+id: ih-g05.u4.l16
+unit: ih-g05.u4
+number: 16
+slug: what-they-studied
+title: What they studied
+question: What did people in Baghdad study?
+outcome:
+  id: ih-g05.u4.o16
+  can: name subjects that the record says people in Baghdad studied or translated
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: translate
+  term: translate
+  plain: put words from one language into another
+- id: astronomy
+  term: astronomy
+  plain: the study of the sun, moon and stars
+- id: algebra
+  term: algebra
+  plain: a part of mathematics that finds unknown numbers
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Rana sets out her things: a notebook, counting beads and a book about plants.
+
+
+      She wonders, "What did learners in Baghdad study?"
+
+
+      Rana likes numbers and stars. Her brother likes plants. They want to know whether learners long ago had choices too.'
+  - type: figure
+    asset: ih-g05-pic-study-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which might a big city study?
+    options:
+    - id: many
+      text: Many subjects, not only one
+      correct: true
+      feedback: Good thinking. Now see which ones are recorded.
+    - id: one
+      text: Only one subject for everyone
+      feedback: People have many kinds of questions.
+    - id: none
+      text: Nothing, because cities only trade
+      feedback: Cities had markets, and learning too.
+    unsure: Think of the questions people ask.
+    hint: Think of health, stars and numbers.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: In Baghdad there was a library called the House of Wisdom. There, people *translated* medicine books from Byzantine lands and books of wisdom from Persian.
+  - type: gloss
+    term: translate
+  - type: text
+    text: Baghdad was also a home of two schools of law, the Hanafi and the Hanbali. An Indian book of *astronomy* reached the court about 770.
+  - type: gloss
+    term: astronomy
+  - type: text
+    text: Under Caliph al-Mamun, who ruled from 813 to 833, al-Khwarizmi wrote a book of *algebra*. He also wrote about reckoning with Indian numerals, about 820.
+  - type: gloss
+    term: algebra
+  - type: figure
+    asset: ih-g05-u4-study-cards
+  - type: more
+    title: Where books met people
+    text: Bookshops were sometimes places to meet and talk about writing. Later there were public libraries.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: 'A card says: "An Indian book about the stars."'
+    moves:
+    - label: Find the word
+      text: Stars point to astronomy.
+    - label: Check the date
+      text: The record says about 770.
+    - label: Say it
+      text: An Indian astronomy book reached the court.
+  - type: text
+    text: 'Learning can have many branches. Medicine is about health. Astronomy is about the sun, moon and stars. Mathematics works with numbers.
+
+
+      Law is about rules for how to act. Books of wisdom give advice for living well.'
+  - type: sort
+    id: subj
+    evidence: guided
+    prompt: Sort each clue into a subject.
+    categories:
+    - id: num
+      label: Numbers
+    - id: sky
+      label: Stars
+    - id: health
+      label: Health
+    items:
+    - id: i1
+      text: Algebra
+      category: num
+      feedback: Algebra is part of mathematics.
+    - id: i2
+      text: Indian numerals
+      category: num
+      feedback: These are used for reckoning.
+    - id: i3
+      text: An astronomy book
+      category: sky
+      feedback: Astronomy is about the sky.
+    - id: i4
+      text: Medicine books
+      category: health
+      feedback: Medicine is about health.
+    hint: Ask what each word is about.
+  - type: text
+    text: 'Here is a careful point. The list shows what the records name. It does not show everything people learned.
+
+
+      A good card says where its clue comes from. Then a reader can check it.'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Karim makes a card: "A book of algebra was written in al-Mamun''s time."'
+  - type: choice
+    id: author
+    evidence: independent
+    prompt: Who wrote it?
+    options:
+    - id: khw
+      text: al-Khwarizmi
+      correct: true
+      feedback: Yes. He wrote his book of algebra under al-Mamun.
+    - id: man
+      text: al-Mansur
+      feedback: Al-Mansur founded the city. The algebra book has a different author.
+    - id: abbas
+      text: al-Abbas
+      feedback: The Abbasid name comes from him. He is not the author.
+    unsure: Look for a name beside algebra.
+    hint: One name in the lesson starts with al-Kh.
+    reason:
+      prompt: What kind of subject is algebra?
+      options:
+      - id: math
+        text: A part of mathematics
+        correct: true
+        feedback: Yes. It finds unknown numbers.
+      - id: law
+        text: A school of law
+        feedback: The law schools were Hanafi and Hanbali.
+      - id: star
+        text: The study of stars
+        feedback: That is astronomy.
+    retry:
+      prompt: 'A card says: "Books were translated from Persian." What kind were they?'
+      options:
+      - id: wis
+        text: Books of wisdom
+        correct: true
+        feedback: Yes. The record names books of wisdom.
+      - id: alg
+        text: Only algebra books
+        feedback: Algebra was written by al-Khwarizmi. Keep to the record.
+      - id: map
+        text: Books of road maps
+        feedback: The lesson does not say that.
+  - type: selfcheck
+    id: list
+    prompt: Make a list of three subjects. Mark one you would like to read about.
+    criteria:
+    - Each subject is from the lesson.
+    - I wrote no more than the record tells.
+recall:
+- id: ih-g05.u4.l16.r1
+  q: Name two subjects studied in Baghdad.
+  a: For example, medicine and astronomy.
+- id: ih-g05.u4.l16.r2
+  q: Who wrote a book of algebra under al-Mamun?
+  a: Al-Khwarizmi.
+paper:
+  title: Without a screen
+  text: 'Make five small cards: medicine, wisdom, law, astronomy, mathematics. Draw a small sign on each. Sort them into any groups and say why.'

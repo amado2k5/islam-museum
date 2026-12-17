@@ -1,0 +1,360 @@
+id: ih-g05.u4
+number: 4
+slug: unit-4
+title: The Abbasid time
+question: Who led in the Abbasid time, and from where?
+intro: In this unit you meet the Abbasid period. You find who founded Baghdad and why the place by the river was chosen. Then you see what people studied there.
+lessons:
+- ih-g05.u4.l13
+- ih-g05.u4.l14
+- ih-g05.u4.l15
+- ih-g05.u4.l16
+likely_error: Thinking the Umayyad and Abbasid periods happened together.
+repair: One came after the other. The Umayyad period ended in 750 CE and the Abbasid period began then.
+summary_points:
+- The Abbasid period came after the Umayyad period, from 750 to 1258 CE.
+- Caliph al-Mansur founded Baghdad. Work began in 762 CE.
+- Records give reasons for the river site, such as fertile land and caravan routes.
+- People in Baghdad studied medicine, law, astronomy, mathematics and books of wisdom.
+key_visual: ih-g05-u4-two-cards
+handout:
+  title: Two period cards
+  task: Make two cards. On one write Umayyad and on the other write Abbasid. On each card write the years and the centre. Then put them in order.
+  needs: Two pieces of card and a pencil.
+investigation:
+  id: ih-g05.u4.inv
+  title: Two cards in a row
+  minutes: 20
+  brief: Two cards have been mixed up. Sort the clues, put the periods in order, and make two clear cards.
+  steps:
+  - id: read
+    title: Read the clues
+    minutes: 5
+    blocks:
+    - type: story
+      text: A box holds clues about two periods. Read them before you make your cards.
+    - type: figure
+      asset: ih-g05-u4-two-cards
+    - type: inspect
+      id: clues
+      prompt: Open each clue.
+      clues:
+      - id: um
+        label: Clue A
+        reveal: The Umayyad period ran from 661 to 750 CE. Its capital was Damascus, in Syria.
+      - id: ab
+        label: Clue B
+        reveal: The Abbasid period ran from 750 to 1258 CE. The centre was in Iraq.
+      - id: bag
+        label: Clue C
+        reveal: Caliph al-Mansur founded Baghdad. Work began in 762 CE.
+  - id: sort
+    title: Sort the clues
+    minutes: 5
+    blocks:
+    - type: sort
+      id: sort
+      evidence: guided
+      prompt: Which card does each clue belong on?
+      categories:
+      - id: um
+        label: Umayyad card
+      - id: ab
+        label: Abbasid card
+      items:
+      - id: i1
+        text: Damascus
+        category: um
+        feedback: It was the Umayyad capital.
+      - id: i2
+        text: Iraq
+        category: ab
+        feedback: The Abbasid centre was there.
+      - id: i3
+        text: Baghdad founded
+        category: ab
+        feedback: 762 is in the Abbasid years.
+      - id: i4
+        text: Ends in 750 CE
+        category: um
+        feedback: The Umayyad period ends then.
+      - id: i5
+        text: Starts in 750 CE
+        category: ab
+        feedback: The Abbasid period starts then.
+      hint: Look at the years first.
+  - id: make
+    title: Make your cards
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A card for another time.
+      moves:
+      - label: Name
+        text: Rightly guided caliphs.
+      - label: Years
+        text: 632 to 661 CE.
+      - label: Order
+        text: It comes before the Umayyad card.
+    - type: teachback
+      id: tell
+      prompt: Make your two cards. Then say which comes first and why.
+      model: The Umayyad card comes first, because its period ends in 750 CE. Then the Abbasid period begins.
+      criteria:
+      - It names both periods.
+      - It gives the order.
+      - It uses a year.
+    - type: choice
+      id: claim
+      evidence: independent
+      prompt: A friend says, "Umayyads and Abbasids led at the same time." What do you say?
+      options:
+      - id: row
+        text: No. The Abbasid period began when the Umayyad period ended.
+        correct: true
+        feedback: Yes. One came after the other.
+      - id: same
+        text: Yes. Both had caliphs, so they were together.
+        feedback: Having caliphs does not put them at the same time.
+      - id: swap
+        text: No. The Abbasid period came first.
+        feedback: 750 ends the Umayyad period and starts the Abbasid one.
+      unsure: Look at the years on your cards.
+      hint: Compare the end of one with the start of the other.
+      retry:
+        prompt: Another friend says, "Baghdad was founded in the Umayyad time." What is right?
+        options:
+        - id: later
+          text: No. Work began in 762, in the Abbasid time.
+          correct: true
+          feedback: Yes. 762 is after 750.
+        - id: 'yes'
+          text: Yes. 762 is in the Umayyad time.
+          feedback: The Umayyad period ended in 750.
+        - id: before
+          text: No. It was before the Umayyad time.
+          feedback: 762 is later, not earlier.
+  product: Two cards placed in order, with years and centres.
+  self_check:
+  - My Umayyad card comes first.
+  - Each card has its years.
+  - Each card has a centre.
+  - I can say why they are in that order.
+  paper: Cut two cards. Write the name, years and centre on each. Place them on a line drawn on paper.
+checks:
+  a:
+    id: ih-g05.u4.ca
+    title: Check A
+    items:
+    - id: ih-g05.u4.ca.1
+      goal: ih-g05.u4.o13
+      kind: recall
+      rationale: Recall of the Abbasid years, lesson 13.
+      type: choice
+      prompt: When did the Abbasid period begin?
+      options:
+      - id: '750'
+        text: In 750 CE
+        correct: true
+        feedback: Yes. It began as the Umayyad period ended.
+      - id: '661'
+        text: In 661 CE
+        feedback: That is when the Umayyad period began.
+      - id: '1258'
+        text: In 1258 CE
+        feedback: That is when the Abbasid period ended.
+      unsure: Think of the strip with two parts.
+      hint: It is where one period ends.
+    - id: ih-g05.u4.ca.2
+      goal: ih-g05.u4.o14
+      kind: meaning
+      rationale: Meaning of founder, lesson 14.
+      type: choice
+      prompt: '"Al-Mansur was the founder of Baghdad." What does founder mean?'
+      options:
+      - id: begin
+        text: The person who began it
+        correct: true
+        feedback: Yes. A founder begins something.
+      - id: visit
+        text: A person who visited it once
+        feedback: A visitor does not begin a city.
+      - id: river
+        text: The river that runs through it
+        feedback: A founder is a person.
+      unsure: What did al-Mansur do to the city?
+      hint: Think of the word begin.
+    - id: ih-g05.u4.ca.3
+      goal: ih-g05.u4.o15
+      kind: source
+      show: q:17:36
+      rationale: Using a verse to judge a reason, lesson 15.
+      type: choice
+      prompt: Read the verse shown. A child is asked why Baghdad was chosen. Which answer fits?
+      options:
+      - id: rec
+        text: Give a reason from the records, such as fertile land.
+        correct: true
+        feedback: Yes. It is something you have knowledge of.
+      - id: guess
+        text: Invent a reason that sounds good.
+        feedback: That follows something you do not know.
+      - id: loud
+        text: Repeat the loudest voice in class.
+        feedback: A loud voice is not knowledge.
+      unsure: What does the verse say about knowing?
+      hint: Read its first sentence.
+    - id: ih-g05.u4.ca.4
+      goal: ih-g05.u4.o16
+      kind: apply
+      rationale: Sorting what was studied, lesson 16.
+      type: sort
+      prompt: Which are recorded as studied or translated in Baghdad?
+      categories:
+      - id: 'yes'
+        label: Recorded
+      - id: 'no'
+        label: Not in the lesson
+      items:
+      - id: i1
+        text: Medicine books
+        category: 'yes'
+        feedback: They were translated there.
+      - id: i2
+        text: Algebra
+        category: 'yes'
+        feedback: Al-Khwarizmi wrote on it.
+      - id: i3
+        text: Astronomy
+        category: 'yes'
+        feedback: An Indian book reached the court.
+      - id: i4
+        text: Flying machines
+        category: 'no'
+        feedback: No record in the lesson says this.
+      hint: Look back at the five cards.
+    - id: ih-g05.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the likely error.
+      type: choice
+      prompt: A card says one king reigned from 1 to 10 and the next from 10 to 20. Which is right?
+      options:
+      - id: after
+        text: The second came after the first.
+        correct: true
+        feedback: Yes. The first ends where the second starts.
+      - id: both
+        text: Both reigned together all the time.
+        feedback: Their years do not overlap, apart from where they meet.
+      - id: first
+        text: The second came before the first.
+        feedback: 10 to 20 is later than 1 to 10.
+      unsure: Put the years on a line.
+      hint: Compare the end and the start.
+  b:
+    id: ih-g05.u4.cb
+    title: Check B
+    items:
+    - id: ih-g05.u4.cb.1
+      goal: ih-g05.u4.o13
+      kind: recall
+      rationale: Recall of order, lesson 13.
+      type: order
+      prompt: Put these periods in order.
+      items:
+      - id: four
+        text: The first four caliphs
+      - id: um
+        text: The Umayyad period
+      - id: ab
+        text: The Abbasid period
+      orders:
+      - - four
+        - um
+        - ab
+      why: The first four caliphs led first. The Umayyad period followed, then the Abbasid period.
+      hint: Start with the earliest.
+    - id: ih-g05.u4.cb.2
+      goal: ih-g05.u4.o14
+      kind: meaning
+      rationale: The city's official name, lesson 14.
+      type: choice
+      prompt: Baghdad's official name was Madinat al-Salam. What does it mean?
+      options:
+      - id: peace
+        text: City of Peace
+        correct: true
+        feedback: Yes. That is its meaning.
+      - id: river
+        text: City on the River
+        feedback: The name is not about the river.
+      - id: round
+        text: Round City
+        feedback: People call its plan the Round City, but the name means something else.
+      unsure: Think of the word after City of.
+      hint: It is a calm word.
+    - id: ih-g05.u4.cb.3
+      goal: ih-g05.u4.o15
+      kind: source
+      show: q:17:36
+      rationale: Using a verse to judge a claim, lesson 15.
+      type: choice
+      prompt: Read the verse shown. A classmate says, "Baghdad was chosen because it had the bluest sky." What is a good reply?
+      options:
+      - id: ask
+        text: '"Do we have any record of that?"'
+        correct: true
+        feedback: Yes. Ask before you accept it.
+      - id: 'yes'
+        text: '"Yes, I think so too."'
+        feedback: Agreeing does not give you knowledge.
+      - id: tell
+        text: '"I will tell everyone it is true."'
+        feedback: Passing on an unchecked idea follows what you do not know.
+      unsure: Do you know if it is true?
+      hint: The verse is about knowledge.
+    - id: ih-g05.u4.cb.4
+      goal: ih-g05.u4.o16
+      kind: apply
+      rationale: Matching a clue with a subject, lesson 16.
+      type: choice
+      prompt: 'A card says: "A book about the sun, moon and stars." Which subject is it?'
+      options:
+      - id: astro
+        text: Astronomy
+        correct: true
+        feedback: Yes. Astronomy studies the sky.
+      - id: alg
+        text: Algebra
+        feedback: Algebra is part of mathematics.
+      - id: law
+        text: Law
+        feedback: Law is about rules.
+      unsure: Think about what is in the sky.
+      hint: The word begins with astro.
+    - id: ih-g05.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the likely error.
+      type: choice
+      prompt: 'Two clubs met: one from 3 to 4 o''clock and one from 4 to 5. Which is right?'
+      options:
+      - id: next
+        text: One club met after the other.
+        correct: true
+        feedback: Yes. The first ended as the second began.
+      - id: same
+        text: Both clubs met for the same hour.
+        feedback: The hours are different.
+      - id: late
+        text: The second club met first.
+        feedback: 4 to 5 is later than 3 to 4.
+      unsure: Look at the times.
+      hint: One ends when the other starts.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

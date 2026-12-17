@@ -1,0 +1,136 @@
+id: ih-g05.u1.l4
+unit: ih-g05.u1
+number: 4
+slug: after-the-first-four-caliphs
+title: What came next
+question: What happened after the first four caliphs?
+outcome:
+  id: ih-g05.u1.o4
+  can: say that the Umayyad time came after the first four caliphs, with its capital at Damascus
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caliph, term: caliph, plain: "a leader of the Muslim community after Prophet Muhammad" }
+  - { id: capital, term: capital, plain: "the city where a ruler's government is based" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: After the four
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Layla knows the names Abu Bakr, Umar, Uthman and Ali. Her cousin asks, "What came after them?"
+
+          Layla draws an empty box after the four names.
+      - type: figure
+        asset: ih-g05-pic-stepping-path
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think goes in the box?
+        options:
+          - { id: umayyad, text: "The time of the Umayyad family.", correct: true, feedback: "Yes. That family's time followed." }
+          - { id: abbasid, text: "The time of the Abbasid family.", feedback: "The Abbasid time came later, after the Umayyad time." }
+          - { id: none, text: "No one, because history stopped there.", feedback: "History went on. A new time followed." }
+        unsure: "Which family name do you hear after the first four caliphs?"
+        hint: "The next time is named after a family."
+  - id: read
+    title: Four caliphs, then a family
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *caliph* is a leader of the Muslim community after Prophet Muhammad. The first four caliphs led from 632 to 661 CE. They were Abu Bakr, Umar, Uthman and Ali. Muslims call them the rightly guided caliphs.
+
+          After them came the time of the Umayyad family. It ran from 41 to 132 AH, which is 661 to 750 CE. Its first caliph was Muawiya. He led from 661 to 680.
+
+          The Umayyad time was centred in Syria. Its *capital* was the city of Damascus.
+
+          A name like "Umayyad" tells which family led. It helps you place a date. If a card says 700 CE, that year falls in the Umayyad time. So you can ask who led then, and where.
+      - type: gloss
+        term: caliph
+      - type: gloss
+        term: capital
+      - type: figure
+        asset: ih-g05-u1-two-times
+      - type: text
+        text: |
+          Think of the line in two parts. The first part has four leaders. The second part has a family that led for a longer time. Count the years to see which part is longer.
+
+          The dates of the first four come from one source, so keep them as the museum records them.
+      - type: example
+        title: A worked example
+        setup: "Which time is longer: 632 to 661, or 661 to 750?"
+        moves:
+          - { label: First time, text: "661 take away 632 is 29 years." }
+          - { label: Second time, text: "750 take away 661 is 89 years." }
+          - { label: Compare, text: "The Umayyad time was much longer." }
+      - type: more
+        title: Two ways of writing the years
+        source: "w:museum-records"
+        text: |
+          The same Umayyad years are 41 to 132 AH. That is the Hijri count. Both counts name the same time.
+  - id: try
+    title: Put it in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: order-times
+        evidence: guided
+        prompt: Put these in time order, earliest first.
+        items:
+          - { id: four, text: "The first four caliphs lead." }
+          - { id: muawiya, text: "Muawiya becomes the first Umayyad caliph." }
+          - { id: end, text: "The Umayyad time ends, in 750 CE." }
+        orders:
+          - [four, muawiya, end]
+        why: "The four caliphs led from 632 to 661. Muawiya's time began in 661. The Umayyad time ended in 750."
+        hint: "Start with the smallest year."
+      - type: choice
+        id: where
+        evidence: guided
+        prompt: Which sentence matches the lesson?
+        options:
+          - { id: dam, text: "The Umayyad capital was Damascus, in Syria.", correct: true, feedback: "Yes. Syria was the centre, and Damascus was the capital." }
+          - { id: bag, text: "The Umayyad capital was Baghdad.", feedback: "Baghdad was built later, from 762 CE." }
+          - { id: none, text: "The Umayyad time had no capital.", feedback: "The records say it had one." }
+        unsure: "Look back at the city named in the lesson."
+        hint: "The capital is in Syria."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A friend writes a timeline card: "After the four caliphs came the Umayyads. Their first caliph was Umar II."
+      - type: choice
+        id: fix
+        evidence: independent
+        prompt: What should you change?
+        options:
+          - { id: first, text: "Write Muawiya as the first Umayyad caliph.", correct: true, feedback: "Yes. Muawiya was the first. Umar II led later, 717 to 720." }
+          - { id: family, text: "Change the Umayyads to the Abbasids.", feedback: "The Umayyads are right. The Abbasids came later." }
+          - { id: nothing, text: "Change nothing on the card.", feedback: "One name on the card is not right. Check the first caliph." }
+        reason:
+          prompt: Why is your change right?
+          options:
+            - { id: record, text: "The record names Muawiya as the first, from 661.", correct: true, feedback: "Yes. It gives the name and the years." }
+            - { id: two, text: "A name with II must always be first.", feedback: "The II means a second person with that name." }
+            - { id: long, text: "Muawiya is the longest name.", feedback: "Name length tells us nothing about order." }
+        unsure: "Which name is given with the year 661?"
+        hint: "Find the ruler whose years start at 661."
+        retry:
+          prompt: "Another one. A card says the first four caliphs led after the Umayyads. What is right?"
+          options:
+            - { id: before, text: "The four came before the Umayyad time.", correct: true, feedback: "Yes. Their years end in 661, when the Umayyad time begins." }
+            - { id: same, text: "Both happened at the same years.", feedback: "Their years do not overlap. One follows the other." }
+            - { id: after, text: "The card is right as it is.", feedback: "Compare the years. 632 to 661 comes first." }
+recall:
+  - { id: ih-g05.u1.l4.r1, q: "What time followed the first four caliphs?", a: "The Umayyad time, from 661 to 750 CE." }
+  - { id: ih-g05.u1.l4.r2, q: "What was the Umayyad capital?", a: "Damascus, in Syria." }
+paper:
+  title: A two-part strip
+  text: |
+    Cut a long strip of paper. Draw a line across the middle. In the first part, write the four names and 632 to 661. In the second part, write Umayyad, Damascus and 661 to 750. Colour the longer part more darkly. The longer part is the second.

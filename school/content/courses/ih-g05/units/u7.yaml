@@ -1,0 +1,324 @@
+id: ih-g05.u7
+number: 7
+slug: unit-7
+title: A book that travelled
+question: How can a story book travel?
+intro: A story book can move from one language to another. In this unit you follow Kalila and Dimna. You also learn what a sketch of its journey can and cannot show.
+lessons:
+- ih-g05.u7.l25
+- ih-g05.u7.l26
+- ih-g05.u7.l27
+- ih-g05.u7.l28
+likely_error: Drawing a single exact road for the book.
+repair: A route on a sketch is a simplification. Show the order of stages, and say what is not known.
+summary_points:
+- Kalila and Dimna is a book of animal tales, told by two jackals.
+- Its stories began in India, though old writers disagreed about who made it.
+- It reached Arabic from a Persian book, translated by Ibn al-Muqaffa.
+- Copies and versions differed, such as in the number of chapters.
+- A route sketch can show stages, but not the road, the carriers or exact years.
+key_visual: ih-g05-u7-route-sketch
+handout:
+  title: My language chain
+  task: Draw four boxes in a column. Write one stage of Kalila and Dimna in each. Join them with arrows. Under the chain, write one thing that is not known.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g05.u7.inv
+  title: Make a language chain
+  minutes: 20
+  brief: Build a paper chain that shows how the stories passed from one language to another.
+  steps:
+  - id: cards
+    title: Read the stage cards
+    minutes: 5
+    blocks:
+    - type: story
+      text: Four cards lie face up. Each one names a stage of the journey.
+    - type: inspect
+      id: stages
+      prompt: Open each card and read it.
+      clues:
+      - id: india
+        label: Card A
+        reveal: Stories from India. This is most likely, but old writers disagreed.
+      - id: pahlavi
+        label: Card B
+        reveal: A book in Pahlavi, an older form of Persian.
+      - id: arabic
+        label: Card C
+        reveal: An Arabic translation by Ibn al-Muqaffa.
+      - id: later
+        label: Card D
+        reveal: Arabic verse versions and shortened collections.
+  - id: order
+    title: Order the cards
+    minutes: 5
+    blocks:
+    - type: order
+      id: order
+      evidence: guided
+      prompt: Put the cards in order from first to last.
+      items:
+      - id: a
+        text: Stories from India
+      - id: b
+        text: The Pahlavi book
+      - id: c
+        text: The Arabic translation
+      - id: d
+        text: Later Arabic versions
+      orders:
+      - - a
+        - b
+        - c
+        - d
+      why: The stories came first, then Pahlavi, then Arabic, then the later versions.
+      hint: The later versions come from the Arabic book.
+  - id: make
+    title: Make and mark the chain
+    minutes: 10
+    blocks:
+    - type: text
+      text: Copy the four cards onto paper. Join them with arrows. A chain shows order. It does not show a road.
+    - type: choice
+      id: mark
+      evidence: independent
+      prompt: Where should a note saying "not known" go?
+      options:
+      - id: carrier
+        text: Beside the arrow from India to Persia, for who carried the stories.
+        correct: true
+        feedback: Yes. The record names no one who carried them.
+      - id: title
+        text: Beside the title, because the book has no name.
+        feedback: 'The book has a name: Kalila and Dimna.'
+      - id: none
+        text: Nowhere, because a chain must look complete.
+        feedback: A chain can show its gaps.
+      unsure: Which part of the journey has no name in the record?
+      hint: Think about the people who took the stories along.
+      retry:
+        prompt: Where else could you write "not known"?
+        options:
+        - id: where
+          text: By the Arabic card, for where it was translated.
+          correct: true
+          feedback: Yes. The record does not say where.
+        - id: who
+          text: By the Arabic card, for who translated it.
+          feedback: The record names Ibn al-Muqaffa.
+        - id: lang
+          text: By card B, for its language.
+          feedback: The language is given as Pahlavi.
+  product: A paper chain of four stages with one note about what is not known.
+  self_check:
+  - My cards are in order.
+  - My arrows go from first to last.
+  - I marked one thing that is not known.
+  paper: Write the four stages on four slips of paper. Lay them in order. Add arrows, and write one gap on a fifth slip.
+checks:
+  a:
+    id: ih-g05.u7.ca
+    title: Check A
+    items:
+    - id: ih-g05.u7.ca.1
+      goal: ih-g05.u7.o25
+      kind: recall
+      rationale: Recall of who translated the book, from lesson 25.
+      type: choice
+      prompt: Who translated Kalila and Dimna into Arabic?
+      options:
+      - id: ibn
+        text: Ibn al-Muqaffa
+        correct: true
+        feedback: Yes. He translated it from a Persian book.
+      - id: nadim
+        text: Ibn al-Nadim
+        feedback: He is the writer who reported what people said about the book.
+      - id: barz
+        text: Barzawayh
+        feedback: Some named him as a maker, not the Arabic translator.
+      unsure: Think of the writer born in Fars.
+      hint: He worked as a secretary in government offices.
+    - id: ih-g05.u7.ca.2
+      goal: ih-g05.u7.o27
+      kind: meaning
+      rationale: Meaning of an extract, from lesson 27.
+      type: choice
+      prompt: What is an extract?
+      options:
+      - id: part
+        text: A part taken out of a longer work.
+        correct: true
+        feedback: Yes. Writers made extracts from the book.
+      - id: chapter
+        text: A new chapter added to the end.
+        feedback: That makes a work longer. An extract takes a part out.
+      - id: tr
+        text: A change from one language to another.
+        feedback: That is translating.
+      unsure: Think of choosing some parts.
+      hint: The word tells you something is taken out.
+    - id: ih-g05.u7.ca.3
+      goal: ih-g05.u7.o28
+      kind: source
+      show: q:96:3-5
+      rationale: Reading a verse about teaching with the pen, shown with the question.
+      type: choice
+      prompt: What do these verses say the Lord teaches by?
+      options:
+      - id: pen
+        text: By the pen.
+        correct: true
+        feedback: Yes. The verses say this.
+      - id: map
+        text: By a map.
+        feedback: The verses shown do not mention a map.
+      - id: door
+        text: By a door.
+        feedback: The verses shown do not mention a door.
+      unsure: Read the last lines of the passage.
+      hint: Look for something used to write.
+    - id: ih-g05.u7.ca.4
+      goal: ih-g05.u7.o26
+      kind: apply
+      rationale: Ordering stages in a new setting, from lesson 26.
+      type: order
+      prompt: A tale began in one land, then went into a second language, then into a third. Order the sentences.
+      items:
+      - id: one
+        text: The tale is told where it began.
+      - id: two
+        text: It is put into a second language.
+      - id: three
+        text: It is put from the second language into a third.
+      orders:
+      - - one
+        - two
+        - three
+      why: Each step needs the one before it.
+      hint: Start where the tale was first told.
+    - id: ih-g05.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: a sketch is not an exact road.'
+      type: choice
+      prompt: A sketch shows an arrow from one city to another. No road is recorded. What does the arrow mean?
+      options:
+      - id: order
+        text: Something moved from one stage to the next, by an unknown road.
+        correct: true
+        feedback: Yes. It shows direction, not a road.
+      - id: road
+        text: The travellers walked exactly along that line.
+        feedback: No road is recorded.
+      - id: short
+        text: That was the shortest way.
+        feedback: A sketch does not measure ways.
+      unsure: Ask what the sketch was given.
+      hint: No road was recorded.
+  b:
+    id: ih-g05.u7.cb
+    title: Check B
+    items:
+    - id: ih-g05.u7.cb.1
+      goal: ih-g05.u7.o26
+      kind: recall
+      rationale: Recall of the Pahlavi stage, from lesson 26.
+      type: choice
+      prompt: Which language did the Arabic book come from?
+      options:
+      - id: pah
+        text: Pahlavi, an older Persian.
+        correct: true
+        feedback: Yes. The Arabic book was translated from it.
+      - id: lat
+        text: Latin.
+        feedback: No Latin step is recorded for this book here.
+      - id: tur
+        text: Turkish.
+        feedback: No Turkish step is recorded here.
+      unsure: Think of the box just before Arabic.
+      hint: It is an older form of Persian.
+    - id: ih-g05.u7.cb.2
+      goal: ih-g05.u7.o28
+      kind: meaning
+      rationale: Meaning of a key on a sketch, from lesson 28.
+      type: choice
+      prompt: What does a key on a sketch tell you?
+      options:
+      - id: marks
+        text: What each mark means.
+        correct: true
+        feedback: Yes. Read the key first.
+      - id: lock
+        text: How to lock the paper away.
+        feedback: On a map, a key is not for locks.
+      - id: who
+        text: Who carried the book.
+        feedback: That is not what a key is for.
+      unsure: Think of dashed and solid lines.
+      hint: Marks need explaining.
+    - id: ih-g05.u7.cb.3
+      goal: ih-g05.u7.o25
+      kind: source
+      show: q:96:3-5
+      rationale: Reading a verse about reading and teaching, shown with the question.
+      type: choice
+      prompt: Which of these does this passage say that the Lord teaches?
+      options:
+      - id: man
+        text: Man that which he knew not.
+        correct: true
+        feedback: Yes. The verses say the Lord teaches man what he did not know.
+      - id: jackal
+        text: Jackals to tell stories.
+        feedback: The verses shown do not mention jackals.
+      - id: city
+        text: Men to build a city.
+        feedback: The verses shown do not mention cities.
+      unsure: Read the last line.
+      hint: Look for who is taught.
+    - id: ih-g05.u7.cb.4
+      goal: ih-g05.u7.o27
+      kind: apply
+      rationale: Spotting a change in a new setting, from lesson 27.
+      type: choice
+      prompt: A club prints one song book with 10 songs. A later copy has 12. What can you say?
+      options:
+      - id: diff
+        text: The two copies have a different number of parts.
+        correct: true
+        feedback: Yes. You can say that much.
+      - id: tr
+        text: Translating caused the two new songs.
+        feedback: Nothing says that a language changed.
+      - id: bad
+        text: The later copy is wrong.
+        feedback: A difference does not show that a copy is wrong.
+      unsure: Say only what you can see.
+      hint: Count the songs in each copy.
+    - id: ih-g05.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the likely error, with a new example.
+      type: choice
+      prompt: A friend draws a bright, straight road for a book journey. No record gives a road. What would you change?
+      options:
+      - id: plain
+        text: Use a plain arrow and say it shows order, not a road.
+        correct: true
+        feedback: Yes. That is honest about the sketch.
+      - id: wide
+        text: Make the road wider.
+        feedback: That makes a guess look surer.
+      - id: town
+        text: Add towns along the road.
+        feedback: No record gives those towns.
+      unsure: What has the record given?
+      hint: A road was never given.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

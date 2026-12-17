@@ -1,0 +1,312 @@
+id: ih-g05.u5
+number: 5
+slug: unit-5
+title: Paper
+question: How did paper help people keep knowledge?
+intro: 'People wrote on many things before paper reached them. In this unit you compare materials and meet an old story about Samarkand. You follow a simple sketch to Baghdad. You also ask why a cheaper page helped.
+
+  '
+lessons:
+- ih-g05.u5.l17
+- ih-g05.u5.l18
+- ih-g05.u5.l19
+- ih-g05.u5.l20
+likely_error: Thinking paper was always there.
+repair: Paper came from the east over time.
+summary_points:
+- Before paper reached them, people wrote on materials such as papyrus, parchment, clay, stone and metal.
+- Paper was made in China first. Samarkand, in Central Asia, became famous for its paper.
+- One account dates a proposed paper workshop in Baghdad to 794 to 795. Others agree only that paper was made there by the late 700s.
+- Paper was cheaper than papyrus and parchment. Books could still cost a lot.
+key_visual: ih-g05-u5-paper-route
+handout:
+  title: A paper's journey
+  task: 'Draw three boxes: China, Samarkand and Baghdad. Join them with arrows. Under each box write one thing the unit told you about that place. Then write one sentence that begins, "This sketch cannot show...".
+
+    '
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g05.u5.inv
+  title: Make a paper sample comparison
+  minutes: 20
+  brief: A display table needs cards that compare writing materials. You will compare what each is made from, then look at two real paper scraps.
+  steps:
+  - id: materials
+    title: Sort the materials
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'A display table has three cards: papyrus, parchment and paper. Sort each clue onto a card.'
+    - type: sort
+      id: cards
+      evidence: guided
+      prompt: Which card gets each clue?
+      categories:
+      - id: papyrus
+        label: Papyrus
+      - id: parchment
+        label: Parchment
+      - id: paper
+        label: Paper
+      items:
+      - id: s1
+        text: Made from a plant in Egypt, with strips laid across.
+        category: papyrus
+        feedback: These are papyrus clues.
+      - id: s2
+        text: Made from animal skin.
+        category: parchment
+        feedback: Skin makes parchment.
+      - id: s3
+        text: Fibres mixed in water and lifted on a screen.
+        category: paper
+        feedback: This is paper.
+      hint: Think of plant, skin and water.
+  - id: story
+    title: Add an honest card
+    minutes: 7
+    blocks:
+    - type: text
+      text: One more card is about Samarkand. It must say what a record tells and what a story tells.
+    - type: choice
+      id: card
+      evidence: guided
+      prompt: Which card is fair?
+      options:
+      - id: fair
+        text: Samarkand was famous for paper. An old story tells who taught it there.
+        correct: true
+        feedback: Yes. Fame is in the records; the teaching is a story.
+      - id: sure
+        text: Chinese craftsmen surely taught the paper makers of Samarkand.
+        feedback: One historian doubts this story.
+      - id: first
+        text: Samarkand invented paper.
+        feedback: Paper was made in China first.
+      unsure: Choose the card that shows how sure it is.
+      hint: Look for the words old story.
+  - id: compare
+    title: Compare two scraps
+    minutes: 5
+    blocks:
+    - type: text
+      text: Find two scraps of used paper, such as a plain sheet and a piece of card. Hold each one up to a window. Feel each one. Write one way they are alike and one way they differ.
+    - type: selfcheck
+      id: scraps
+      prompt: Check your comparison card.
+      criteria:
+      - I wrote one way the two scraps are alike.
+      - I wrote one way they differ.
+      - I did not claim they are old.
+  product: Four display cards and a short comparison of two paper scraps.
+  self_check:
+  - Each material card says what it is made from.
+  - My Samarkand card says which part is a story.
+  - My comparison has one likeness and one difference.
+  paper: 'Cut a sheet into four cards. Write one on each: papyrus, parchment, paper and Samarkand. Add what you know under each. Then compare two scraps of paper on the back.'
+checks:
+  a:
+    id: ih-g05.u5.ca
+    title: Check A
+    items:
+    - id: ih-g05.u5.ca.1
+      goal: ih-g05.u5.o17
+      kind: recall
+      rationale: Recall of the three materials from lesson 17.
+      type: choice
+      prompt: Which material was made from animal skin?
+      options:
+      - id: parch
+        text: Parchment.
+        correct: true
+        feedback: Yes. Parchment is made from skin.
+      - id: papy
+        text: Papyrus.
+        feedback: Papyrus was made from a plant.
+      - id: paper
+        text: Paper.
+        feedback: Paper is made from fibres mixed in water.
+      unsure: Think of the three cards you made.
+      hint: One of the three does not come from a plant or cloth.
+    - id: ih-g05.u5.ca.2
+      goal: ih-g05.u5.o18
+      kind: meaning
+      rationale: Meaning of "an old story" from lesson 18.
+      type: choice
+      prompt: What does it mean to say "an old story tells" how paper reached Samarkand?
+      options:
+      - id: notsure
+        text: It is an account that may not be certain.
+        correct: true
+        feedback: Yes. We pass it on as a story, not as a sure fact.
+      - id: sure
+        text: It is certain, because it is old.
+        feedback: Being old does not make it certain.
+      - id: 'false'
+        text: It is certainly false in every part.
+        feedback: We cannot say that either. One historian doubts it.
+      unsure: Ask how sure the words sound.
+      hint: Do these words promise that it happened?
+    - id: ih-g05.u5.ca.3
+      goal: ih-g05.u5.o20
+      kind: source
+      rationale: 'Source reading: a verse about the pen, shown with the question, linked to writing from lesson 20.'
+      show: q:96:4
+      type: choice
+      prompt: The verse shown speaks about teaching. By what does it say the Lord teaches?
+      options:
+      - id: pen
+        text: By the pen.
+        correct: true
+        feedback: Yes. The verse names the pen.
+      - id: paper
+        text: By paper.
+        feedback: The verse does not name paper.
+      - id: coin
+        text: By a coin.
+        feedback: The verse does not speak of coins.
+      unsure: Read the short English line again.
+      hint: Find the word after "by".
+    - id: ih-g05.u5.ca.4
+      goal: ih-g05.u5.o19
+      kind: apply
+      rationale: Using the route sketch from lesson 19.
+      type: choice
+      prompt: A sketch shows China, then Samarkand, then Baghdad, with arrows. What does it show?
+      options:
+      - id: dir
+        text: A simple direction in which paper-making moved.
+        correct: true
+        feedback: Yes. That is all the sketch claims.
+      - id: road
+        text: The exact road and every stop.
+        feedback: No record here gives the road.
+      - id: names
+        text: Who carried the paper and when.
+        feedback: The sketch names no travellers.
+      unsure: Think about what arrows can show.
+      hint: Is there any name of a traveller on it?
+    - id: ih-g05.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer aimed at the unit''s likely error: paper has a beginning and travelled.'
+      type: choice
+      prompt: A comic shows children using paper in a place long before paper reached it. What is wrong?
+      options:
+      - id: early
+        text: Paper had not arrived there yet; it came from the east over time.
+        correct: true
+        feedback: Yes. Paper was made in China first and moved over time.
+      - id: never
+        text: Nobody anywhere has ever made paper by hand.
+        feedback: Paper was made by mixing fibres in water.
+      - id: none
+        text: Nothing is wrong, because paper was always everywhere.
+        feedback: Paper has a beginning. It was not always everywhere.
+      unsure: Think about where paper started.
+      hint: Did paper start everywhere at once?
+  b:
+    id: ih-g05.u5.cb
+    title: Check B
+    items:
+    - id: ih-g05.u5.cb.1
+      goal: transfer
+      kind: recall
+      rationale: Recall of where paper began, against the unit's likely error.
+      type: choice
+      prompt: Where was paper made first?
+      options:
+      - id: china
+        text: China.
+        correct: true
+        feedback: Yes. Paper was made in China long before Islam.
+      - id: sam
+        text: Samarkand.
+        feedback: Samarkand became famous for paper, but it was not first.
+      - id: bag
+        text: Baghdad.
+        feedback: Baghdad made paper later.
+      unsure: Start at the far east of the sketch.
+      hint: Which place is first in the sketch?
+    - id: ih-g05.u5.cb.2
+      goal: ih-g05.u5.o19
+      kind: meaning
+      rationale: Meaning of "sketch" from lesson 19.
+      type: choice
+      prompt: What is a sketch in this unit?
+      options:
+      - id: simple
+        text: A simple drawing that leaves out details.
+        correct: true
+        feedback: Yes. It shows a direction, not everything.
+      - id: survey
+        text: An exact survey of every road.
+        feedback: A sketch is not an exact survey.
+      - id: photo
+        text: A photograph of an old place.
+        feedback: A sketch is drawn by hand and simplified.
+      unsure: Think about the three boxes.
+      hint: Do three boxes show every detail?
+    - id: ih-g05.u5.cb.3
+      goal: ih-g05.u5.o18
+      kind: source
+      rationale: 'Source reading: not claiming what you do not know, linked to lesson 18.'
+      show: q:17:36
+      type: choice
+      prompt: The verse shown tells a person not to follow something. What?
+      options:
+      - id: know
+        text: What they have no knowledge of.
+        correct: true
+        feedback: Yes. The verse begins with this.
+      - id: old
+        text: Anything that is old.
+        feedback: The verse is about knowledge, not age.
+      - id: write
+        text: Anything that is written.
+        feedback: The verse does not say this.
+      unsure: Read the first sentence of the English again.
+      hint: Look for the word knowledge.
+    - id: ih-g05.u5.cb.4
+      goal: ih-g05.u5.o17
+      kind: apply
+      rationale: Telling materials apart in a new setting.
+      type: choice
+      prompt: A label says a sheet was made of plant strips laid across each other. Which is it?
+      options:
+      - id: papy
+        text: Papyrus.
+        correct: true
+        feedback: Yes. Crossed strips make papyrus.
+      - id: parch
+        text: Parchment.
+        feedback: Parchment is made from skin.
+      - id: paper
+        text: Paper.
+        feedback: Paper is made from fibres mixed in water, not strips laid across.
+      unsure: Which material used strips?
+      hint: Think about the plant made into sheets in Egypt.
+    - id: ih-g05.u5.cb.5
+      goal: ih-g05.u5.o20
+      kind: apply
+      rationale: Honest reasoning about price, from lesson 20.
+      type: choice
+      prompt: A child says, "Paper books cost almost nothing." What is fair to say?
+      options:
+      - id: lot
+        text: Some books could still cost a lot, though paper was cheaper.
+        correct: true
+        feedback: Yes. One estimate gives about a gold dinar for a better book.
+      - id: agree
+        text: Yes, all of them were nearly free.
+        feedback: The records do not say that.
+      - id: dear
+        text: No, paper made books cost more.
+        feedback: Paper was cheaper than parchment.
+      unsure: 'Remember that there are two ideas: cheaper and still costly.'
+      hint: Cheaper is not the same as free.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

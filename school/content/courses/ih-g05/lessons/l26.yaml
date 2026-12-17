@@ -1,0 +1,182 @@
+id: ih-g05.u7.l26
+unit: ih-g05.u7
+number: 26
+slug: which-languages-did-it-pass-through
+title: One book, many stages
+question: Which languages did it pass through?
+outcome:
+  id: ih-g05.u7.o26
+  can: put the stages of Kalila and Dimna in order and say which part is not sure
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: stage
+  term: stage
+  plain: one step on the way from start to finish
+- id: pahlavi
+  term: Pahlavi
+  plain: an older form of the Persian language
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Three books
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Sami puts three books in a row on the table. "Pretend these are the same stories," he says.
+
+      "One book is older. One is in Persian. One is in Arabic. Which came first?"
+  - type: figure
+    asset: ih-g05-pic-three-books
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How do you think the stories got into Arabic?
+    options:
+    - id: via
+      text: By way of a Persian book.
+      correct: true
+      feedback: Yes. The Arabic book came from a Persian book written in Pahlavi.
+    - id: straight
+      text: Straight from India, with no other language in between.
+      feedback: 'There was a step in between: a book in Pahlavi.'
+    - id: arab
+      text: They were Arabic stories from the very start.
+      feedback: The record says the stories began in India.
+    unsure: Think about whether a book might change language more than once.
+    hint: Sami named a Persian book. Where might it sit in the row?
+- id: read
+  title: Read the chain
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: stage
+  - type: text
+    text: |-
+      The record lets us list four *stages*.
+
+      First, there were stories from India. This is most likely, but old writers disagreed. The record does not name the Indian language.
+  - type: gloss
+    term: pahlavi
+  - type: text
+    text: |-
+      Second, there was a book in *Pahlavi*, a form of Persian. Third, Ibn al-Muqaffa put it into Arabic.
+
+      Fourth, later writers made Arabic verse versions and shortened collections. A verse version tells a story in lines of poetry. A shortened collection keeps only some of the material.
+  - type: figure
+    asset: ih-g05-u7-stages
+  - type: text
+    text: |-
+      Some things are not known from the record. It does not say who took the stories from India to Persia. It does not say when they were put into Pahlavi. It does not say where the Arabic translation was made.
+
+      These gaps are not mistakes. A careful reader can say, "We do not know," and still follow the order of the stages.
+  - type: example
+    title: A worked example
+    setup: Which came first, the Pahlavi book or the Arabic book?
+    moves:
+    - label: Look
+      text: Find both boxes on the chain.
+    - label: Read
+      text: The arrow goes from Pahlavi to Arabic.
+    - label: Say
+      text: The Pahlavi book came first. The Arabic book was translated from it.
+  - type: more
+    title: Where this comes from
+    text: The museum's record of the book gives these stages. It names no date for the Pahlavi step, so the chain gives none.
+    source: w:museum-records
+- id: try
+  title: Put them in order
+  minutes: 2
+  blocks:
+  - type: order
+    id: chain
+    evidence: guided
+    prompt: Put the four stages in order, from first to last.
+    items:
+    - id: india
+      text: Stories from India
+    - id: pahlavi
+      text: A Pahlavi book
+    - id: arabic
+      text: An Arabic translation by Ibn al-Muqaffa
+    - id: later
+      text: Arabic verse versions and shortened collections
+    orders:
+    - - india
+      - pahlavi
+      - arabic
+      - later
+    why: The stories began first. Then came Pahlavi, then Arabic, then the later Arabic versions.
+    hint: Follow the arrows on the chain from the top.
+- id: new
+  title: Sure or not sure
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Hana copies the chain. Next to one arrow she writes a guess: "A trader carried it to Persia."'
+  - type: choice
+    id: guess
+    evidence: independent
+    prompt: What should Hana do with her guess?
+    options:
+    - id: mark
+      text: Cross it out, and write "who carried it is not known".
+      correct: true
+      feedback: Yes. The record does not say who carried the stories.
+    - id: keep
+      text: Keep it, because traders often carried things.
+      feedback: It may sound likely, but the record does not say it.
+    - id: king
+      text: Change it to "A king carried it to Persia."
+      feedback: That is another guess. The record names no carrier.
+    unsure: Ask whether the record names anyone for that step.
+    hint: Look at the list of things that are not known.
+    reason:
+      prompt: Why is that the careful choice?
+      options:
+      - id: rec
+        text: The record does not say who carried the stories.
+        correct: true
+        feedback: Right. We leave a gap rather than fill it with a guess.
+      - id: short
+        text: A shorter chain looks neater.
+        feedback: Neatness is not the reason. The reason is what the record says.
+      - id: never
+        text: Nobody could ever have carried stories.
+        feedback: Somebody must have passed them on. We just do not know who.
+    retry:
+      prompt: Hana writes by the Arabic box, "Made in Baghdad." What should she do?
+      options:
+      - id: gap
+        text: Write "place not known" instead.
+        correct: true
+        feedback: Yes. The record does not say where it was translated.
+      - id: keep
+        text: Keep Baghdad, because it was a big city.
+        feedback: A big city is not proof. The record names no place.
+      - id: other
+        text: Write "Made in Damascus".
+        feedback: That is another guess with no support.
+  - type: selfcheck
+    id: chain-card
+    prompt: On paper, draw four boxes joined by arrows. Write one stage in each.
+    criteria:
+    - My stages are in order.
+    - My first box says India, most likely.
+    - I did not name anyone who carried it.
+recall:
+- id: ih-g05.u7.l26.r1
+  q: Name the three main stages before the later Arabic versions.
+  a: Stories from India, then a Pahlavi book, then an Arabic translation.
+- id: ih-g05.u7.l26.r2
+  q: Name one thing the record does not say about the journey.
+  a: Who carried the stories to Persia. Also not said is when they became Pahlavi, or where they became Arabic.
+paper:
+  title: Without a screen
+  text: Cut a strip of paper into four cards. Write one stage on each. Mix them, then lay them in order with arrows between.

@@ -1,0 +1,134 @@
+id: qr-g05.u7.l28
+unit: qr-g05.u7
+number: 28
+slug: what-is-a-theme
+title: More than one word
+question: What is a theme?
+outcome:
+  id: qr-g05.u7.o28
+  can: name a theme and give one verse that shows it
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: theme, term: theme, plain: "a big idea that runs through more than one place" }
+sources: ["q:93:6", "q:93:9", "q:94:5-6"]
+
+steps:
+  - id: open
+    title: Three baskets
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Karim sorts things from a walk into baskets. The leaves differ in shape and colour. Still, they all belong together. One idea holds them.
+      - type: figure
+        asset: qr-g05-pic-sorted-baskets
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why do the leaves go in one basket?
+        options:
+          - { id: idea, text: "They share one idea, even if they differ.", correct: true, feedback: "Yes. Leaf is the idea that holds them." }
+          - { id: same, text: "Every leaf looks exactly the same.", feedback: "They differ. Something else joins them." }
+          - { id: first, text: "They were picked up first.", feedback: "Order of picking does not make a group." }
+        unsure: What can you call all of them at once?
+        hint: Think of one word that fits every leaf.
+
+  - id: read
+    title: From a word to an idea
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: theme
+      - type: text
+        text: |
+          A *theme* is bigger than a word. Two verses can share a theme without sharing every word. Two verses can also share a word and speak of different things.
+      - type: source
+        ref: "q:93:6"
+        teach: |
+          Allah reminds Prophet Muhammad that he was an orphan and was given shelter.
+      - type: source
+        ref: "q:93:9"
+        teach: |
+          Allah tells him not to treat an orphan harshly. Readers take the care as something to do too.
+      - type: text
+        text: |
+          Both verses use the word orphan. But what joins them is bigger: care. One verse remembers care that was given. The other asks for care to be given.
+      - type: source
+        ref: "q:94:5-6"
+        teach: |
+          With hardship comes ease. The idea is said twice. It gives no date for when ease is felt.
+      - type: figure
+        asset: qr-g05-u7-theme-check
+      - type: example
+        title: A worked example
+        setup: "Sara names a theme."
+        moves:
+          - { label: Theme, text: "Care." }
+          - { label: Verse, text: "93:9, about not treating an orphan harshly." }
+          - { label: Check, text: "The verse really speaks about care, not only the word orphan." }
+
+  - id: try
+    title: Match theme and verse
+    minutes: 3
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which theme does each verse show?
+        categories:
+          - { id: care, label: Care }
+          - { id: ease, label: Ease with hardship }
+        items:
+          - { id: i1, text: "93:6, shelter for an orphan.", category: care, feedback: "Shelter is care given." }
+          - { id: i2, text: "94:5, with hardship comes ease.", category: ease, feedback: "This verse names both." }
+          - { id: i3, text: "93:9, do not treat an orphan harshly.", category: care, feedback: "This asks for care." }
+          - { id: i4, text: "94:6, ease with hardship, said again.", category: ease, feedback: "The idea returns in this verse." }
+        hint: Ask what each verse is mainly about.
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why is one shared word not enough to make a theme?"
+        options:
+          - { id: mean, text: "The word could be used about different things.", correct: true, feedback: "Yes. Check the meaning of each verse." }
+          - { id: long, text: "Themes need long words.", feedback: "Length of a word has nothing to do with it." }
+          - { id: never, text: "Words never help at all.", feedback: "Words are useful clues. Then you check the meaning." }
+        unsure: Think of two verses that share a word.
+        hint: Think about meaning.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: theme-new
+        evidence: independent
+        prompt: "A poem shares a blanket. A second poem shares bread. Which theme joins them?"
+        options:
+          - { id: share, text: "Sharing with others.", correct: true, feedback: "Yes. The things differ, and the idea is the same." }
+          - { id: blanket, text: "Blankets.", feedback: "Only one poem has a blanket." }
+          - { id: food, text: "Cooking food.", feedback: "Neither poem needs to be about cooking." }
+        reason:
+          prompt: Why does your theme fit?
+          options:
+            - { id: both, text: "Both poems show it, in different ways.", correct: true, feedback: "Yes. A theme runs through more than one place." }
+            - { id: short, text: "It is a short word.", feedback: "Shortness does not make a theme." }
+            - { id: one, text: "One poem has the word.", feedback: "Both poems need to show it." }
+        unsure: What happens in both poems?
+        hint: Look for what the two have in common.
+        retry:
+          prompt: "A new pair. One story shows a child waiting for a slow friend. Another shows a neighbour holding a door. Which theme fits?"
+          options:
+            - { id: kind, text: "Kindness to others.", correct: true, feedback: "Yes. Both actions show it." }
+            - { id: door, text: "Doors.", feedback: "Only one story has a door." }
+            - { id: fast, text: "Being fast.", feedback: "One story is about waiting." }
+
+recall:
+  - { id: qr-g05.u7.l28.r1, q: "What is a theme?", a: "A big idea that runs through more than one place." }
+  - { id: qr-g05.u7.l28.r2, q: "Name a theme and one verse for it.", a: "Care, shown in 93:9. Or ease with hardship, shown in 94:5." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one theme at the top of a card. Under it, write one reference. Add one line that says what the verse says about your theme.

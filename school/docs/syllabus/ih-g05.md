@@ -59,8 +59,8 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 | --- | --- | --- | --- |
 | 9 | What makes a town into a city? | Sort what a city needs | museum records |
 | 10 | How did new towns grow into big cities? | Restate one Grade 4 idea, then follow one town growing | museum records |
-| 11 | How does water reach a city? | Follow water from river to house | museum records |
-| 12 | What happens in a market? | Say how goods and news meet | museum records |
+| 11 | How did water get to Baghdad and other cities? | Follow water as far as the city | museum records |
+| 12 | Who and what met in a market? | Say who and what a market brought together | museum records |
 
 **Investigation:** draw an imagined city picture map with a key. **Check:** A and B, five items each.
 **Likely error:** drawing one real city from imagination.
@@ -90,7 +90,7 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 | 17 | What did people write on before paper? | Compare papyrus, parchment and paper | museum records |
 | 18 | How did paper-making reach Samarkand? | Say what the record says | museum records (paper mill) |
 | 19 | How did paper reach Baghdad? | Follow a route on a sketch | museum records |
-| 20 | Why did cheap writing matter? | Give a reason for more books | museum records |
+| 20 | Why did paper matter for books? | Give a reason for more books | museum records |
 
 **Investigation:** make a paper sample comparison. **Check:** A and B, five items each.
 **Likely error:** thinking paper was always there.
@@ -105,7 +105,7 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 | 21 | What is a translator? | Say what translating does | museum records |
 | 22 | What was the House of Wisdom? | Say what the source says and what is unclear | museum records (Bayt al-Hikma) |
 | 23 | What did a copyist do? | Order a copy being made | museum records |
-| 24 | How did readers use a library? | Choose good care for a book | museum records |
+| 24 | How did a library keeper look after books? | Choose good care, from a later Ottoman record | museum records |
 
 **Investigation:** plan a tiny library shelf. **Check:** A and B, five items each.
 **Likely error:** saying we know exactly where the House of Wisdom stood.
@@ -119,7 +119,7 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 | --- | --- | --- | --- |
 | 25 | What is Kalila and Dimna? | Say it began as stories and was translated | museum records |
 | 26 | Which languages did it pass through? | Order the stages | museum records |
-| 27 | How does a book change when it is translated? | Give an example | museum records |
+| 27 | How can a book change as it is passed on? | Give an example | museum records |
 | 28 | What can a route map show, and not show? | Read a sketch's key | museum records |
 
 **Investigation:** make a language chain. **Check:** A and B, five items each.
@@ -132,7 +132,7 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 29 | How do you choose a route to trace? | Pick a book and three stops | museum records |
+| 29 | How do you choose a route to trace? | Follow al-Khwarizmi's algebra book; pick three stops | museum records |
 | 30 | What belongs on each stop card? | Place, what happened, how sure | museum records |
 | 31 | How do you draw the route? | Draw a sketch with a key | museum records |
 | 32 | Can you explain your book's journey? | Present it with a limit | museum records |
@@ -144,3 +144,5 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 ## Final exhibition
 
 Trace one book route on a drawn sketch: three stops, a sentence for each, a date or an estimate, and one thing the sketch cannot show.
+
+**Changed after reading the records (16 December 2026):** four questions were narrowed to what the records can answer, and the traced route is al-Khwarizmi's algebra book, whose stops the records date (Baghdad, a Latin translation in the 12th century, London 1831, Cairo 1939). Kalila and Dimna stays in Unit 7 as an example of translation only.

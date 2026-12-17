@@ -1,0 +1,127 @@
+id: qr-g05.u4.l14
+unit: qr-g05.u4
+number: 14
+slug: care-for-an-orphan
+title: "Gentle with an orphan"
+question: "What is said about an orphan?"
+outcome:
+  id: qr-g05.u4.o14
+  can: restate verse 93:9 and choose a kind action that fits it
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: orphan, term: orphan, plain: "a child who has lost a parent" }
+  - { id: oppress, term: oppress, plain: "to treat someone harshly or unfairly" }
+sources: ["q:93:6", "q:93:9", "w:tafsir-ibn-kathir-abridged"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new child joins a club. The others have their seats already. Bilal pulls a chair to the table and makes room.
+      - type: figure
+        asset: qr-g05-pic-set-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verse 6 remembers an orphan who was protected. What might verse 9 ask?"
+        options:
+          - { id: gentle, text: "Not to treat an orphan harshly.", correct: true, feedback: "Yes. Now read the verse." }
+          - { id: count, text: "To count the chairs.", feedback: "The story has chairs. The verse speaks of how a person is treated." }
+          - { id: away, text: "To keep away from orphans.", feedback: "Protection means care, not keeping away." }
+        unsure: "Think about what shelter means."
+        hint: "Think about how shelter was given in verse 6."
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:93:9"
+        marks:
+          - { words: [2], label: "The word for the orphan." }
+      - type: source
+        ref: "q:93:9"
+        teach_heading: What this verse says
+        teach: |
+          The verse tells Prophet Muhammad not to *oppress* the orphan. It follows the gifts, where Allah gave him shelter when he was an orphan.
+        applies: |
+          Many Muslims take this care as something to do too. Ibn Kathir reports Qatadah, an early scholar. He taught: be to an orphan like a merciful father.
+      - type: gloss
+        term: orphan
+      - type: gloss
+        term: oppress
+      - type: source
+        ref: "q:93:6"
+        teach_heading: The thread back
+        teach: "Verse 6 says he was an orphan and was protected. Verse 9 then asks him to care for the orphan."
+      - type: figure
+        asset: qr-g05-u4-gentle-or-harsh
+      - type: example
+        title: A worked example
+        setup: "A classmate drops her books, and others laugh."
+        moves:
+          - { label: Notice, text: "Laughing at her would be harsh." }
+          - { label: Choose, text: "Helping to pick up the books is kind." }
+          - { label: Connect, text: "Kindness like this fits the care the verse asks for." }
+      - type: safety
+        title: If something is wrong
+        text: "If any child is treated harshly, or you feel unsafe, tell a grown-up you trust. You do not need to be sure first."
+  - id: try
+    title: Gentle or harsh
+    minutes: 2
+    blocks:
+      - type: sort
+        id: ways
+        evidence: guided
+        prompt: "Sort these actions toward a child who has lost a parent."
+        categories:
+          - { id: gentle, label: "Gentle" }
+          - { id: harsh, label: "Harsh" }
+        items:
+          - { id: a, text: "Making room for them in a game.", category: gentle, feedback: "This welcomes them." }
+          - { id: b, text: "Taking their pencil and saying they cannot complain.", category: harsh, feedback: "This treats them unfairly." }
+          - { id: c, text: "Speaking to them in a calm voice.", category: gentle, feedback: "A calm voice shows care." }
+          - { id: d, text: "Making fun of their old bag.", category: harsh, feedback: "Mocking them hurts." }
+        hint: "Ask how the action would feel to the child."
+  - id: use
+    title: Try it yourself
+    minutes: 2
+    blocks:
+      - type: choice
+        id: kind
+        evidence: independent
+        prompt: "A team is picking partners. One child has no one. Which action fits the verse's care?"
+        options:
+          - { id: invite, text: "Ask the child to join, kindly and without fuss.", correct: true, feedback: "Yes. It is gentle and does not single the child out." }
+          - { id: announce, text: "Tell everyone loudly that the child has no one.", feedback: "That can shame the child." }
+          - { id: ignore, text: "Look away and hope the child will leave.", feedback: "Looking away gives no care." }
+        unsure: "Ask which action you would be glad to receive."
+        hint: "Think about gentle words and actions."
+        reason:
+          prompt: "Why did you choose it?"
+          options:
+            - { id: care, text: "It treats the child with care, not harshly.", correct: true, feedback: "Yes. That is what the verse asks." }
+            - { id: watch, text: "Others will see how kind I am.", feedback: "The care is for the child, not for praise." }
+            - { id: quick, text: "It takes the least time.", feedback: "Speed does not show care." }
+        retry:
+          prompt: "A child's lunch box is different. Which action fits?"
+          options:
+            - { id: respect, text: "Speak kindly, or say nothing unkind.", correct: true, feedback: "Yes. Gentleness respects the child." }
+            - { id: joke, text: "Make a joke about the box.", feedback: "A joke like this can hurt." }
+            - { id: take, text: "Take the box to look at it.", feedback: "Taking it without asking is not fair." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, make a card with one kind action for a child in a made-up story."
+        criteria:
+          - "The action is gentle."
+          - "The card names no real person."
+recall:
+  - { id: qr-g05.u4.l14.r1, q: "What does verse 93:9 ask about the orphan?", a: "Not to oppress, or treat harshly, the orphan." }
+  - { id: qr-g05.u4.l14.r2, q: "Who is verse 93:9 spoken to?", a: "Prophet Muhammad. Many Muslims take the care as something to do too." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed gentle and harsh. Write two made-up actions in each. Circle the gentle one you like best.

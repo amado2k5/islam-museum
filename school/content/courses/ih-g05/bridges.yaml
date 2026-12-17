@@ -1,0 +1,70 @@
+intro: "Four short cards for a quick reminder before a lesson. Each takes about two minutes. Nothing is marked."
+cards:
+  - id: ih-g05.bridge.century
+    title: Reading a century
+    minutes: 2
+    idea: |
+      A *century* is one hundred years. The 7th century is years 601 to 700. The 8th century is years 701 to 800.
+    question:
+      id: century
+      prompt: "Which century is the year 762?"
+      options:
+        - { id: right, text: "The 8th century.", correct: true, feedback: "Yes. It falls between 701 and 800." }
+        - { id: seven, text: "The 7th century.", feedback: "The 7th century ends at the year 700." }
+        - { id: nine, text: "The 9th century.", feedback: "The 9th century starts at the year 801." }
+      unsure: "Think of the years 701 to 800."
+      hint: "Find which block of one hundred years holds 762."
+    example: |
+      661 is between 601 and 700. So it is in the 7th century.
+    used_in: "Unit 1 and later dates."
+  - id: ih-g05.bridge.two-counts
+    title: Two year counts
+    minutes: 2
+    idea: |
+      The Hijri count starts from the Hijrah, when Prophet Muhammad moved from Makkah to Madinah. A Hijri year is marked *AH*. The everyday count is marked *CE*.
+    question:
+      id: two-counts
+      prompt: "A card says 145 AH, 762 CE. What does it show?"
+      options:
+        - { id: right, text: "One time, counted in two ways.", correct: true, feedback: "Yes. The two numbers name the same time." }
+        - { id: two, text: "Two different events.", feedback: "The card gives one event two year numbers." }
+        - { id: error, text: "One number that must be wrong.", feedback: "Both counts can be right, because they start in different places." }
+      unsure: "Look at the small letters after each number."
+      hint: "Each count starts from a different point."
+    example: |
+      72 AH and 691 or 692 CE name the same time.
+    used_in: "Units 1, 2 and 4."
+  - id: ih-g05.bridge.four-caliphs
+    title: The first four caliphs
+    minutes: 2
+    idea: |
+      A *caliph* is a leader of the Muslim community after Prophet Muhammad. The first four were Abu Bakr, Umar, Uthman and Ali. They led from 632 to 661 CE.
+    question:
+      id: four
+      prompt: "Which time came after the first four caliphs?"
+      options:
+        - { id: right, text: "The Umayyad time.", correct: true, feedback: "Yes. It ran from 661 to 750 CE." }
+        - { id: abbasid, text: "The Abbasid time.", feedback: "The Abbasid time came later, from 750 CE." }
+        - { id: ottoman, text: "The Ottoman time.", feedback: "The Ottomans came many centuries later." }
+      unsure: "Think of the family centred at Damascus."
+      hint: "Its capital was Damascus."
+    example: |
+      Four caliphs led first. Then came the Umayyad family.
+    used_in: "Units 1, 2 and 4."
+  - id: ih-g05.bridge.new-towns
+    title: Why new towns were built
+    minutes: 2
+    idea: |
+      In Caliph Umar's time, new towns were built. Umar wanted the newcomers from Arabia to stay together. He wanted them joined to Arabia by land.
+    question:
+      id: towns
+      prompt: "Why were towns such as Kufa built?"
+      options:
+        - { id: right, text: "So the newcomers could stay together, joined to Arabia by land.", correct: true, feedback: "Yes. That is the reason the record gives." }
+        - { id: paper, text: "So that people could make paper there.", feedback: "Paper is a later part of the story." }
+        - { id: sea, text: "So every town could be far out at sea.", feedback: "Kufa was near a branch of the Euphrates river." }
+      unsure: "Think about what Umar wanted for the newcomers."
+      hint: "It is about staying together and a way back by land."
+    example: |
+      Kufa was founded in 17 AH, or 638 CE.
+    used_in: "Unit 3."
