@@ -1,0 +1,148 @@
+id: hd-g01.u2.l4
+unit: hd-g01.u2
+number: 8
+slug: a-kind-face
+title: A kind face
+question: How can we show a kind face?
+outcome:
+  id: hd-g01.u2.o4
+  can: act out a kind face
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: kind
+    term: kind
+    plain: gentle and helpful to others
+sources:
+  - h:muslim-2626
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya hears a friend knock at the door.
+      - type: figure
+        asset: is-g01-closed-door
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How can Maya welcome them?
+        options:
+          - id: with-kind-words
+            text: With kind words
+            correct: true
+            feedback: Yes. Kind words welcome.
+            picture: is-g01-sun
+          - id: shut-the-door
+            text: Shut the door
+            feedback: Then her friend stays outside.
+            picture: is-g01-closed-door
+          - id: with-a-shout
+            text: With a shout
+            feedback: Gentle is friendlier.
+            picture: is-g01-drum
+        unsure: How do you show welcome?
+        hint: Think of being glad.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Maya opens the door with her grown-up. She shows a kind face. She says: come in. Her friend feels welcome. You can act this out. Use a toy as your friend. Smile, wave or speak softly."
+      - type: gloss
+        term: kind
+      - type: source
+        ref: h:muslim-2626
+        teach: A report says Prophet Muhammad taught this. Meet others with a cheerful face.
+      - type: example
+        title: Act it out
+        setup: A toy is the new guest.
+        moves:
+          - label: Face
+            text: Show a warm, gentle face.
+          - label: Say
+            text: "Say: come and sit."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which action welcomes a guest?
+        options:
+          - id: wave-and-say-hello
+            text: Wave and say hello
+            correct: true
+            feedback: Yes. That welcomes them.
+            picture: is-g01-sun
+          - id: walk-away
+            text: Walk away
+            feedback: The guest is left alone.
+            picture: is-g01-shoes
+          - id: keep-playing
+            text: Keep playing
+            feedback: The guest is still waiting.
+            picture: is-g01-toys
+        unsure: What did Maya say?
+        hint: Picture a friend arriving.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What can you say to a guest?
+        options:
+          - id: come-and-sit
+            text: Come and sit
+            correct: true
+            feedback: Yes. A kind invitation.
+            picture: is-g01-speech-bubble
+          - id: go-away
+            text: Go away
+            feedback: That does not welcome.
+            picture: is-g01-closed-door
+          - id: say-nothing
+            text: Say nothing
+            feedback: A warm word is better.
+            picture: is-g01-pillow
+        unsure: What did Maya say?
+        hint: You want them to feel welcome.
+        retry:
+          prompt: You cannot smile today. What helps?
+          options:
+            - id: a-kind-wave
+              text: A kind wave
+              correct: true
+              feedback: Yes. A wave is kind too.
+              picture: is-g01-heart-card
+            - id: look-away
+              text: Look away
+              feedback: A wave is kinder.
+              picture: is-g01-shoes
+            - id: a-shut-door
+              text: A shut door
+              feedback: A wave is kinder.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Act a welcome with a toy.
+        criteria:
+          - I showed a kind welcome.
+          - I used my own way.
+recall:
+  - id: hd-g01.u2.l4.r1
+    q: Name a kind welcome.
+    a: A smile or a wave.
+  - id: hd-g01.u2.l4.r2
+    q: What is kind?
+    a: Gentle and helpful.
+paper:
+  title: On paper
+  text: Wave to a toy. Or say hello.
+band: 1-2
+adult_note: Play along. Signs, pointing and words all count. A greeting need not include a smile.

@@ -9,10 +9,7 @@ outcome:
   can: name Sahih al-Bukhari as a book where reports are written
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: book
   term: Sahih al-Bukhari
@@ -56,24 +53,24 @@ steps:
     text: 'To *gather* means to bring things together. A man named al-Bukhari gathered many reports. His book is called *Sahih al-Bukhari*.
 
 
-      When we know the book, we can find the report. That helps us check it. A grown-up you trust can help you look.
+      When we know the book and number, we can find the report. A grown-up you trust can help you look.
 
 
-      Report 13 in that book is about wanting good for others. The book name helps us find it again. It is like a label on a shelf.'
+      Report 13 in that book is about wanting good for a fellow Muslim. The book and number are like a label on a shelf. They do not show that a saying is sound. Scholars study that.'
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: A report in the book
-    teach: Anas ibn Malik told this report. It is written in Sahih al-Bukhari, in the part about faith. It teaches wanting good things for others.
+    teach: Anas ibn Malik told this report. It is written in Sahih al-Bukhari, in the part about faith. It teaches wanting for your brother what you want yourself.
   - type: gloss
     term: book
   - type: gloss
     term: gather
   - type: example
     title: Watch how
-    setup: A card says, "Where is it written? Sahih al-Bukhari."
+    setup: A card says, "Sahih al-Bukhari, report 13."
     moves:
     - label: Find the book name
-      text: Sahih al-Bukhari.
+      text: Sahih al-Bukhari, report 13.
     - label: Say what it tells
       text: Where the report can be found.
 - id: picture
@@ -81,25 +78,25 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: This picture shows three things a good report card can hold.
+    text: This picture shows three things on our report cards. The meaning is in our words.
   - type: figure
     asset: hd-g03-u2-book-strip
   - type: choice
     id: guided
     evidence: guided
-    prompt: Which card tells where the report is written?
+    prompt: Which card tells where to find the report?
     options:
     - id: w
-      text: Where it is written
+      text: Book and number
       correct: true
-      feedback: Yes. It holds the book name.
+      feedback: Yes. It holds the book and its number.
     - id: t
       text: Who told it
       feedback: This card holds the narrator.
     - id: m
-      text: What it teaches
+      text: Our short meaning
       feedback: This card holds the teaching.
-    unsure: Look for the word written.
+    unsure: Look for the word book.
     hint: You are looking for the place.
 - id: try
   title: Try a new one
@@ -126,19 +123,19 @@ steps:
       prompt: Why does a book name help?
       options:
       - id: find
-        text: We can find the report and check it.
+        text: We can find the report and look at it.
         correct: true
-        feedback: Yes. A place to find it helps.
+        feedback: Yes. A place to look helps.
       - id: pretty
         text: It makes the card pretty.
         feedback: Its job is to help us find the report.
     retry:
-      prompt: A card says, "Jabir told it. It is in Sahih al-Bukhari." Which part is the place?
+      prompt: A card says, "Jabir told it. Sahih al-Bukhari, report 6021." Where is it?
       options:
       - id: s
-        text: Sahih al-Bukhari
+        text: Sahih al-Bukhari, report 6021
         correct: true
-        feedback: Yes. That is the book.
+        feedback: Yes. That is the book and number.
       - id: j
         text: Jabir
         feedback: Jabir told it.
@@ -151,7 +148,7 @@ recall:
   a: A man named al-Bukhari.
 - id: hd-g03.u2.l7.r2
   q: Why is it good to know the book?
-  a: We can find the report and check it.
+  a: We can find the report and look at it.
 paper:
   title: My report card
-  text: Draw a book. Write Sahih al-Bukhari on the cover. Write who told report 13.
+  text: Draw a book. Write Sahih al-Bukhari on the cover. Write the number 13 and who told it.

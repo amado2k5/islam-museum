@@ -1,0 +1,257 @@
+id: is-g01.u7
+number: 7
+slug: unit-7
+title: Kind words
+question: What makes words kind?
+intro: Kind words help at home. We try them.
+lessons:
+  - is-g01.u7.l1
+  - is-g01.u7.l2
+  - is-g01.u7.l3
+  - is-g01.u7.l4
+likely_error: Kind words are only for big days.
+repair: Kind words fit every ordinary day.
+summary_points:
+  - Kind words can be gentle and honest.
+  - Sorry helps after an accident.
+  - We can ask and take turns.
+key_visual: is-g01-speech-bubble
+handout:
+  title: My kind words
+  task: Show one kind thing to say.
+  needs: Cards, or just talking.
+investigation:
+  id: is-g01.u7.inv
+  title: Kind words play
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Choose a toy or a plain sock. Let it say one kind word.
+        - type: figure
+          asset: is-g01-speech-bubble
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Play a greeting with a grown-up.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u7.ca
+    title: Check A
+    items:
+      - id: is-g01.u7.ca.1
+        goal: is-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which words are kind?"
+        type: choice
+        prompt: Which words are kind?
+        options:
+          - id: thank-you-for-showing-me
+            text: Thank you for showing me
+            correct: true
+            feedback: Yes. Kind and true.
+          - id: your-card-is-silly
+            text: Your card is silly
+            feedback: That can hurt.
+          - id: give-me-yours-now
+            text: Give me yours now
+            feedback: Asking is kinder.
+        unsure: Think of Hana.
+        hint: Which shows respect?
+      - id: is-g01.u7.ca.2
+        goal: is-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does gentle mean?"
+        type: choice
+        prompt: What does gentle mean?
+        options:
+          - id: with-care
+            text: With care
+            correct: true
+            feedback: Yes. Soft and careful.
+          - id: in-a-hurry
+            text: In a hurry
+            feedback: Hurry can be rough.
+          - id: very-fast-and-rough
+            text: Very fast and rough
+            feedback: Rough is not gentle.
+        unsure: How did Noor move?
+        hint: Think of the cat.
+      - id: is-g01.u7.ca.3
+        goal: is-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which does the report count as charity?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: Which does the report count as charity?
+        options:
+          - id: being-fair-between-two-people
+            text: Being fair between two people
+            correct: true
+            feedback: Yes. Fairness counts.
+          - id: keeping-the-ball-all-day
+            text: Keeping the ball all day
+            feedback: That is not fair.
+          - id: choosing-only-your-own-side
+            text: Choosing only your own side
+            feedback: Fair thinks of both.
+        unsure: Hear the line again.
+        hint: Think of two children and one ball.
+      - id: is-g01.u7.ca.4
+        goal: is-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: You knock a friend's bag over."
+        type: choice
+        prompt: You knock a friend's bag over.
+        options:
+          - id: say-sorry-and-help
+            text: Say sorry and help
+            correct: true
+            feedback: Yes. Check, then help.
+          - id: say-they-left-it-there
+            text: Say they left it there
+            feedback: Honest words are kinder.
+          - id: wait-and-say-nothing
+            text: Wait and say nothing
+            feedback: Speaking up helps.
+        unsure: What did Rami do?
+        hint: Who can help?
+      - id: is-g01.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: It is an ordinary day. Can we be kind?"
+        type: choice
+        prompt: It is an ordinary day. Can we be kind?
+        options:
+          - id: yes-any-day
+            text: Yes, any day
+            correct: true
+            feedback: Yes. Every day.
+          - id: only-at-a-party
+            text: Only at a party
+            feedback: Any day is good.
+          - id: only-when-asked
+            text: Only when asked
+            feedback: We can start it ourselves.
+        unsure: When is kindness?
+        hint: Is a party needed?
+  b:
+    id: is-g01.u7.cb
+    title: Check B
+    items:
+      - id: is-g01.u7.cb.1
+        goal: is-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is a fair way with one shared ball?"
+        type: choice
+        prompt: What is a fair way with one shared ball?
+        options:
+          - id: ask-and-take-turns
+            text: Ask and take turns
+            correct: true
+            feedback: Yes. Both get a go.
+          - id: one-keeps-it-all-day
+            text: One keeps it all day
+            feedback: Turns are fairer.
+          - id: hide-it-from-both
+            text: Hide it from both
+            feedback: Then none play.
+        unsure: What did Lina do?
+        hint: Two children, one ball.
+      - id: is-g01.u7.cb.2
+        goal: is-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: When can we say sorry?"
+        type: choice
+        prompt: When can we say sorry?
+        options:
+          - id: after-we-accidentally-hurt-som
+            text: After we accidentally hurt someone
+            correct: true
+            feedback: Yes. Or damage things.
+          - id: only-if-a-grown-up-sees
+            text: Only if a grown-up sees
+            feedback: Sorry is good any time.
+          - id: only-when-we-meant-it
+            text: Only when we meant it
+            feedback: Accidents can need sorry too.
+        unsure: When did Rami say it?
+        hint: Think of the tower.
+      - id: is-g01.u7.cb.3
+        goal: is-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which does the report count as charity too?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: Which does the report count as charity too?
+        options:
+          - id: a-good-word
+            text: A good word
+            correct: true
+            feedback: Yes. A good word counts.
+          - id: a-rude-joke
+            text: A rude joke
+            feedback: That can hurt.
+          - id: a-loud-shout
+            text: A loud shout
+            feedback: It names a good word.
+        unsure: Hear the line again.
+        hint: Think of speaking.
+      - id: is-g01.u7.cb.4
+        goal: is-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A baby is asleep. How do we walk?"
+        type: choice
+        prompt: A baby is asleep. How do we walk?
+        options:
+          - id: softly-and-slowly
+            text: Softly and slowly
+            correct: true
+            feedback: Yes. Quiet helps.
+          - id: running-to-look
+            text: Running to look
+            feedback: Running can wake them.
+          - id: calling-out-loudly
+            text: Calling out loudly
+            feedback: A loud voice wakes.
+        unsure: Think of the cat.
+        hint: Loud or soft?
+      - id: is-g01.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Your friend says no to lending a toy."
+        type: choice
+        prompt: Your friend says no to lending a toy.
+        options:
+          - id: say-all-right
+            text: Say all right
+            correct: true
+            feedback: Yes. It is theirs.
+          - id: take-it-anyway
+            text: Take it anyway
+            feedback: It is theirs.
+          - id: say-you-will-never-play
+            text: Say you will never play
+            feedback: A no is allowed.
+        unsure: Is a no allowed?
+        hint: Whose toy is it?
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

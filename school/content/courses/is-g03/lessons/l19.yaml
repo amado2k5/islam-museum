@@ -9,10 +9,7 @@ outcome:
   can: choose a kind request and say that asking Allah is welcome
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: ask
   term: ask
@@ -20,6 +17,9 @@ terms:
 - id: request
   term: request
   plain: the thing a person asks for
+- id: dua
+  term: du'a
+  plain: asking Allah for something
 sources:
 - q:2:186
 steps:
@@ -57,7 +57,8 @@ steps:
     text: 'To *ask* is to say what you hope for. What you ask for is your *request*.
 
 
-      Muslims may ask Allah for good things. They can ask for help to learn. They can ask for good for someone else.
+      Muslims may ask Allah for good things. This asking is called *du''a*. It is not the same as *salah*, the
+      regular prayer. They can ask for help to learn. They can ask for good for someone else.
 
 
       They can ask for help to be patient or gentle. A person does not need grand words. A short, honest request
@@ -67,10 +68,18 @@ steps:
     teach_heading: What the verse tells us
     teach: Allah says He is near. He answers the one who calls on Him.
     applies: So a Muslim can ask Allah, for big things and small things.
+  - type: text
+    text: 'You can ask Allah. The answer may not be the thing or time you hoped for.
+
+
+      If something sad happens, it does not mean you are bad. It does not mean Allah did not hear you. Talk to
+      a grown-up you trust.'
   - type: gloss
     term: ask
   - type: gloss
     term: request
+  - type: gloss
+    term: dua
   - type: example
     title: Watch how
     setup: Omar finds spelling hard today.
@@ -93,15 +102,15 @@ steps:
     prompt: Which example is a request for someone else?
     options:
     - id: friend
-      text: Good for a friend
+      text: Help my friend
       correct: true
       feedback: Yes. This request is for a friend.
     - id: learn
-      text: Help to learn
+      text: Help me learn
       feedback: This one can be for the person asking. Find the word friend.
     - id: kind
-      text: Help to be kind
-      feedback: This one helps the person asking to act well. Find the word friend.
+      text: Help me speak kindly
+      feedback: This one helps the person asking to speak well. Find the word friend.
     unsure: Which circle names another person?
     hint: Look for the word friend.
 - id: try

@@ -9,19 +9,16 @@ outcome:
   can: choose a good word that helps in a real situation
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: charity
   term: charity
-  plain: a good gift or good deed for others
+  plain: giving to help, or doing good
 - id: report
   term: report
   plain: words passed on about what was said or done
 sources:
-- h:bukhari-2989-g03
+- h:bukhari-2989-g03-hd
 steps:
 - id: open
   title: A bell at playtime
@@ -53,15 +50,15 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: '*Charity* is a good gift or good deed for others. It can be a word. A *report* tells of small good acts. Abu Hurayrah told it. It says what Prophet Muhammad taught.
+    text: '*Charity* is giving to help, or doing good. A kind word can be charity. A *report* tells of small good acts. Abu Hurayrah told it. It says what Prophet Muhammad taught.
 
 
       Good words can be short. "Well done" is short. "Are you all right?" is short too. Say them at the right time, and mean them.'
   - type: source
-    ref: h:bukhari-2989-g03
+    ref: h:bukhari-2989-g03-hd
     teach_heading: Small good acts
-    teach: Prophet Muhammad taught that small good acts are charity. A good word is one. Helping a person with their load is another.
-    applies: So a good word counts. It costs no money.
+    teach: Prophet Muhammad taught that small good acts are charity. A good word is one. Helping a person with their load is another. These are two examples from a longer report.
+    applies: So many good deeds count as charity, even without money.
   - type: gloss
     term: charity
   - type: gloss
@@ -132,12 +129,12 @@ steps:
       prompt: Why is it charity?
       options:
       - id: good
-        text: It is a small good act for another person.
+        text: It is a good word, and the report counts it.
         correct: true
         feedback: Yes. A good word counts.
       - id: coin
         text: It gives the reader some money.
-        feedback: No money is given. The good word is the gift.
+        feedback: No money is given. The good word counts.
     unsure: What would help the reader keep going?
     hint: Choose words that give courage.
     retry:

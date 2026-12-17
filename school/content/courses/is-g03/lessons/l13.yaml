@@ -9,14 +9,14 @@ outcome:
   can: choose ways to remember and say why remembering matters
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: remember
   term: remember
-  plain: to bring someone or something back to mind
+  plain: to think about someone or something again
+- id: salah
+  term: salah
+  plain: the regular worship Muslims perform
 sources:
 - q:20:14
 steps:
@@ -52,18 +52,20 @@ steps:
   blocks:
   - type: text
     text: |
-      To *remember* is to bring someone back to mind. People often remember those they love. They may look at a note or say a kind word.
+      To *remember* a friend is to think about them again. A note can help.
 
-      Muslims want to remember Allah. They do not see Allah. So they make time to think of Allah. Prayer is one way they do this.
+      Remembering Allah is worship. It does not mean picturing Allah. It does not mean Allah was away.
 
-      Remembering takes a little care. A busy day can make us forget. So a person may stop and think. That small pause can help.
+      *Salah* is one of the five pillars of Islam. It is worship at appointed times. Du'a means asking Allah. Dhikr means remembering Allah, at any time.
   - type: source
     ref: q:20:14
     teach_heading: What the verse says
     teach: |
-      In this verse, Allah says to pray to remember Allah. The English words call prayer "worship" here.
+      The verse says to serve Allah and pray to remember Allah. The English says "worship" for prayer.
   - type: gloss
     term: remember
+  - type: gloss
+    term: salah
   - type: example
     title: Watch how
     setup: Jon wants to remember a kind teacher who left.
@@ -73,14 +75,14 @@ steps:
     - label: Use it
       text: He reads it now and then.
     - label: Say why
-      text: It brings her back to mind.
+      text: It helps him think about her again.
 - id: picture
   title: Ways to remember
   minutes: 2
   blocks:
   - type: text
     text: |
-      The picture shows three ways to remember a friend. Think about what brings her to mind.
+      The picture shows three ways to remember a friend. Think about what helps you think of her.
   - type: figure
     asset: is-g03-u4-remember
   - type: sort
@@ -96,7 +98,7 @@ steps:
     - id: s1
       text: She reads a note from her friend.
       category: 'yes'
-      feedback: The note brings her friend to mind.
+      feedback: The note helps Sara think of her friend.
     - id: s2
       text: She draws their old game.
       category: 'yes'
@@ -108,9 +110,9 @@ steps:
     - id: s4
       text: She hides the note and forgets it.
       category: 'no'
-      feedback: A forgotten note cannot bring her to mind.
+      feedback: A forgotten note cannot help Sara remember.
     after: Remembering often needs a small act.
-    hint: Ask if it brings the friend to mind.
+    hint: Ask if it helps Sara think of her friend.
     unsure: Would this make Sara think of her friend?
 - id: try
   title: Try a new one
@@ -119,28 +121,28 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Leo wants to remember his friend's birthday. What helps most?
+    prompt: Leo wants to remember to return a library book. What helps most?
     options:
     - id: mark
-      text: He marks the day on a calendar.
+      text: He puts the book beside his school bag.
       correct: true
-      feedback: Yes. The mark reminds him when it comes.
+      feedback: Yes. He will see it when he gets ready.
     - id: hope
       text: He hopes it comes into his head.
-      feedback: Hoping may not work. A mark gives him a clue.
+      feedback: Hoping may not work. Seeing the book gives a clue.
     - id: run
-      text: He runs around the garden.
-      feedback: Running is fun, but it does not point to the day.
+      text: He puts the book under his bed.
+      feedback: He may not see it there.
     reason:
       prompt: Why does that help?
       options:
       - id: again
-        text: He will see it and think of his friend.
+        text: He will see it and think of library day.
         correct: true
-        feedback: Yes. Seeing it brings the day back.
+        feedback: Yes. Seeing it helps him remember.
       - id: pretty
-        text: A calendar is pretty.
-        feedback: A pretty thing helps only if it reminds him.
+        text: A school bag is big.
+        feedback: The size does not matter. Seeing the book helps.
     unsure: Which act gives Leo a clue later?
     hint: Think about seeing something again.
     retry:
@@ -156,10 +158,10 @@ steps:
 recall:
 - id: is-g03.u4.l13.r1
   q: What does it mean to remember?
-  a: To bring someone or something back to mind.
+  a: To think about someone or something again.
 - id: is-g03.u4.l13.r2
-  q: How do Muslims remember Allah?
-  a: One way is by praying.
+  q: What is salah?
+  a: The regular worship Muslims perform.
 paper:
   title: A memory card
   text: |

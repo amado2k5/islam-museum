@@ -6,17 +6,14 @@ title: Under the shade tree
 question: Who were the Companions?
 outcome:
   id: hd-g03.u2.o2
-  can: say that Companions met Prophet Muhammad and believed him
+  can: say that Companions met him, believed in him and stayed Muslim
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: companion
   term: Companion
-  plain: a person who met Prophet Muhammad and believed him
+  plain: a person who met Prophet Muhammad, believed in him and stayed Muslim
 - id: believe
   term: believe
   plain: to trust that something is true
@@ -28,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Grandpa sits on a bench under a leafy tree. Hala sits beside him. "Who told the first reports?" she asks. "People who met Prophet Muhammad and believed him," Grandpa says. "We call them Companions." Hala repeats the word slowly. "So they met him themselves?" Grandpa smiles. "Yes, they did."
+    text: Grandpa sits on a bench under a leafy tree. Hala sits beside him. "Who told the first reports?" she asks. "People who met Prophet Muhammad and believed in him," Grandpa says. "They stayed Muslims." "We call them Companions." Hala repeats the word slowly. "So they met him themselves?" Grandpa smiles. "Yes, they did."
   - type: figure
     asset: is-g03-shade-tree
   - type: choice
@@ -37,9 +34,9 @@ steps:
     prompt: What did Grandpa say Companions did?
     options:
     - id: met
-      text: Met Prophet Muhammad and believed him
+      text: Met him, believed in him and stayed Muslim
       correct: true
-      feedback: Yes. Both parts matter.
+      feedback: Yes. All three parts matter.
     - id: read
       text: Read about him long after
       feedback: Companions met him. They did not just read.
@@ -47,23 +44,23 @@ steps:
       text: Built many houses
       feedback: That was not what Grandpa said.
     unsure: Think about what Grandpa said after Hala asked.
-    hint: There are two parts to what they did.
+    hint: Listen to what Grandpa said twice.
 - id: read
   title: Read and find
   minutes: 3
   blocks:
   - type: text
-    text: 'A *Companion* is someone who met Prophet Muhammad and believed him. To *believe* means to trust that something is true.
+    text: 'A *Companion* met Prophet Muhammad, believed in him and stayed Muslim. To *believe* means to trust that something is true.
 
 
       Many reports come to us through Companions. A report often names the one who told it. When you see that name, you can ask who it was.
 
 
-      A Companion could listen to Prophet Muhammad. Later, that person could tell others what was taught. Their names help us see who told a report.'
+      A Companion could listen to Prophet Muhammad. Later, that person could tell others what was taught. Their names help us see who told a report. Not every narrator was a Companion.'
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: A Companion who told it
-    teach: Umar ibn al-Khattab was a Companion. He told this report. It teaches that actions go by their intentions.
+    teach: Umar ibn al-Khattab was a Companion. He told this report. It teaches that actions go by their intentions. An intention is why you mean to do something.
   - type: gloss
     term: companion
   - type: gloss
@@ -95,22 +92,22 @@ steps:
       label: Not a Companion
     items:
     - id: u
-      text: Umar, who met him and believed
+      text: Umar, who met him, believed and stayed Muslim
       category: y
-      feedback: Umar met him and believed.
+      feedback: Umar met him, believed and stayed Muslim.
     - id: l
       text: A boy who reads about him today
       category: n
       feedback: He did not meet him.
     - id: a
-      text: A woman who met him and believed
+      text: A woman who met him, believed and stayed Muslim
       category: y
-      feedback: Both parts are there.
+      feedback: She met him, believed and stayed Muslim.
     - id: t
       text: A teacher who lives today
       category: n
       feedback: People today did not meet him.
-    hint: Ask if they met him and believed.
+    hint: Ask if they met him and believed in him.
 - id: try
   title: Try a new one
   minutes: 2
@@ -121,22 +118,22 @@ steps:
     prompt: Which person was a Companion?
     options:
     - id: m
-      text: One who met Prophet Muhammad and believed him
+      text: One who met him, believed and stayed Muslim
       correct: true
-      feedback: Yes. Both parts are there.
+      feedback: Yes. That person met him, believed and stayed Muslim.
     - id: b
       text: One who reads a book today
       feedback: Reading is good. It does not make a Companion.
     - id: k
       text: Anyone who is kind
       feedback: Kindness is good. The word means something else.
-    unsure: Check for the two parts.
+    unsure: Check what Grandpa said.
     hint: Did the person meet him?
     reason:
       prompt: Why is that person a Companion?
       options:
       - id: both
-        text: That person met him and believed.
+        text: That person met him, believed and stayed Muslim.
         correct: true
         feedback: Yes. That is what the word means.
       - id: old
@@ -146,7 +143,7 @@ steps:
       prompt: Which sentence is about a Companion?
       options:
       - id: s
-        text: She met Prophet Muhammad and believed him.
+        text: She met him, believed in him and stayed Muslim.
         correct: true
         feedback: Yes. That is a Companion.
       - id: t
@@ -158,10 +155,10 @@ steps:
 recall:
 - id: hd-g03.u2.l6.r1
   q: Who was a Companion?
-  a: A person who met Prophet Muhammad and believed him.
+  a: A person who met Prophet Muhammad, believed in him and stayed Muslim.
 - id: hd-g03.u2.l6.r2
   q: Name one Companion who told a report.
   a: Umar ibn al-Khattab.
 paper:
   title: Companion card
-  text: Write the word Companion at the top. Under it, write two things a Companion did.
+  text: Write the word Companion at the top. Under it, write two things about a Companion.

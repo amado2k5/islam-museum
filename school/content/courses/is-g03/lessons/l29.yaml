@@ -9,10 +9,7 @@ outcome:
   can: give one reason why prayer matters, using a verse
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: reason
   term: reason
@@ -55,7 +52,9 @@ steps:
     text: |-
       Muslims pray for reasons. A *reason* is what you say after "because".
 
-      One reason is remembering Allah. Another is thanking Allah. Muslims also ask Allah for help in prayer.
+      Prayer is worship of Allah. One reason is remembering Him. Another is thanking Him. Muslims also ask Allah for help in prayer.
+
+      These reasons go together. Thanking Allah is remembering Him too. A person can also ask Allah outside prayer.
 
       Think of the quiet corner. Grandma sits calmly there. A calm place can help a person remember.
 
@@ -92,7 +91,7 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: A Muslim prays and says thank you to Allah. Which circle fits?
+    prompt: Which circle is the one about saying thank you?
     options:
     - id: thank
       text: To thank Allah
@@ -103,9 +102,9 @@ steps:
       feedback: Asking means wanting something. Here the words are thanks.
     - id: remember
       text: To remember Allah
-      feedback: Prayer does help remember. The words here are about thanks.
-    unsure: Which circle uses a word like thank you?
-    hint: Match the word the person said.
+      feedback: Thanking is remembering too. But one circle names thanks.
+    unsure: What do we do when someone is kind to us?
+    hint: Think about what "thank you" does.
 - id: try
   title: Try a new one
   minutes: 3
@@ -120,13 +119,13 @@ steps:
       correct: true
       feedback: Yes. The verse joins prayer and remembering.
     - id: win
-      text: Because it helps you win games.
-      feedback: Neither verse says that. Look for a word about Allah.
+      text: Because Muslims want other people to watch.
+      feedback: Neither verse says that. Think about who prayer is for.
     - id: quiet
       text: Because rooms must stay silent.
       feedback: A calm room can help, but the verse gives another reason.
     unsure: What did the first verse ask people to do in prayer?
-    hint: Think of the word "remember".
+    hint: Think about who the prayer is for.
     reason:
       prompt: Why is a verse a good support for a reason?
       options:
@@ -145,8 +144,8 @@ steps:
         correct: true
         feedback: Yes. The verse says to give thanks to Him.
       - id: sleep
-        text: Because it makes a child sleepy.
-        feedback: The verse says nothing about sleep.
+        text: Because it makes other people praise them.
+        feedback: The verse says nothing about praise from people.
 recall:
 - id: is-g03.u8.l29.r1
   q: Give one reason why prayer matters.

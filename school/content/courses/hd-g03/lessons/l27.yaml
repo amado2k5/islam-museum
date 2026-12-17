@@ -9,10 +9,7 @@ outcome:
   can: choose kind acts for a guest or a neighbour
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: neighbour
   term: neighbour
@@ -56,12 +53,12 @@ steps:
     text: 'A *neighbour* is a person who lives near you. A *guest* is a person who comes to visit. Abu Shurayh al-Adawi told a report. It tells what Prophet Muhammad taught.
 
 
-      Kindness has many forms. It can be a greeting at the door. It can be a quiet voice near a resting person. A grown-up can help you choose. Think who is near you today.'
+      Kindness has many forms. You may have practised greetings and neighbour care before. Kindness can be a greeting or a quiet voice. Greet only a visitor you know, with a grown-up near. You may step away if you feel unsure. Never open the door by yourself. If someone is hurt or frightens you, tell a grown-up.'
   - type: source
     ref: h:bukhari-6019-g03
     teach_heading: Kind to both
-    teach: Prophet Muhammad taught that a believer is kind to a neighbour and to a guest.
-    applies: Kindness can be small. A warm hello or a shared plate can be kind.
+    teach: This is part of a report. Prophet Muhammad taught about people who believe in Allah and the Last Day. They should honour their neighbours and guests. To honour means to show respect and care.
+    applies: Kindness can be small. A warm hello or a kind card can help.
   - type: gloss
     term: neighbour
   - type: gloss
@@ -71,9 +68,9 @@ steps:
     setup: Noor thinks what she can do.
     moves:
     - label: For the guest
-      text: She brings her cousin a cup of water.
+      text: She offers her cousin a seat.
     - label: For the neighbour
-      text: With a grown-up, she takes Mrs Karim a few dates.
+      text: With a grown-up, she gives Mrs Karim a kind card.
 - id: picture
   title: Kind acts
   minutes: 2
@@ -101,13 +98,13 @@ steps:
       category: unkind
       feedback: Noise can upset a neighbour.
     - id: hello
-      text: Greet your neighbour
+      text: Wave to your neighbour beside your grown-up
       category: kind
-      feedback: A greeting is friendly.
-    - id: hide
-      text: Hide from your guest all day
+      feedback: A wave is friendly. Your grown-up is with you.
+    - id: rude
+      text: Say unkind words about your guest
       category: unkind
-      feedback: Your guest may feel unwelcome.
+      feedback: Unkind words do not show respect.
     hint: 'Ask: would this make them feel cared for?'
 - id: try
   title: Try a new one
@@ -116,15 +113,15 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A guest arrives while you are playing. What is a kind act?
+    prompt: A cousin you know visits. Your grown-up is with you. What is kind?
     options:
     - id: greet
-      text: Stop, greet them and offer a seat.
+      text: Say hello and offer a seat.
       correct: true
       feedback: Yes. It helps them feel welcome.
     - id: ignore
-      text: Keep playing and say nothing.
-      feedback: A guest may feel unnoticed.
+      text: Make fun of your cousin's bag.
+      feedback: That may upset your cousin.
     - id: toys
       text: Ask them what they brought you.
       feedback: That is about what you get, not about kindness.
@@ -141,10 +138,10 @@ steps:
     unsure: What helps a visitor feel welcome?
     hint: Start with a greeting.
     retry:
-      prompt: Your neighbour is resting. What is kind?
+      prompt: Your neighbour is resting. You play at home. What is kind?
       options:
       - id: quiet
-        text: Play quietly near their door.
+        text: Play quietly in your own home.
         correct: true
         feedback: Yes. It lets them rest.
       - id: drum
@@ -152,11 +149,11 @@ steps:
         feedback: That may wake them.
 recall:
 - id: hd-g03.u7.l27.r1
-  q: Who does the report say a believer is kind to?
-  a: A neighbour and a guest.
+  q: Who does the report say a believer should honour?
+  a: Neighbours and guests.
 - id: hd-g03.u7.l27.r2
   q: Name one kind act.
-  a: Greet them or offer a seat.
+  a: Offer a seat or play quietly.
 paper:
   title: Two kind acts
-  text: Draw one kind act for a neighbour. Draw one for a guest. Ask a grown-up which you can try.
+  text: Write or draw one thing for a neighbour, such as a card. Do the same for a guest, such as a chair. You do not need to draw people.

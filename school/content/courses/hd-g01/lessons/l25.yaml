@@ -1,0 +1,148 @@
+id: hd-g01.u7.l1
+unit: hd-g01.u7
+number: 25
+slug: what-i-like
+title: What I like
+question: What do I like?
+outcome:
+  id: hd-g01.u7.o1
+  can: think of good to wish a friend
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: like
+    term: like
+    plain: enjoy something
+sources:
+  - h:bukhari-13
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina likes red apples.
+      - type: figure
+        asset: is-g01-apple
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina do for a friend?
+        options:
+          - id: offer-one-apple
+            text: Offer one apple
+            correct: true
+            feedback: Yes. She shares what she likes.
+            picture: is-g01-apple
+          - id: eat-them-all
+            text: Eat them all
+            feedback: Her friend could have one.
+            picture: is-g01-empty-plate
+          - id: hide-the-apples
+            text: Hide the apples
+            feedback: She can share.
+            picture: is-g01-closed-door
+        unsure: What would she give?
+        hint: Think of what she likes.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina likes apples. She likes a soft cushion. She likes a kind word. These feel good to her. Her friend may like them too. She may offer an apple. First check allergies and food rules. Her friend may say no. She can say a kind word. Sharing takes practice. Hard today? Try again tomorrow. Sharing can feel hard. You have not lost faith.
+      - type: gloss
+        term: like
+      - type: source
+        ref: h:bukhari-13
+        teach: A report says Prophet Muhammad taught this. Want good for others, as yourself.
+      - type: example
+        title: Hear how Lina thinks
+        setup: She likes something good.
+        moves:
+          - label: Think
+            text: What do I like?
+          - label: Give
+            text: Could my friend like it?
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does Lina like?
+        options:
+          - id: apples
+            text: Apples
+            correct: true
+            feedback: Yes. She likes apples.
+            picture: is-g01-apple
+          - id: bread
+            text: Bread
+            feedback: The story said apples.
+            picture: is-g01-bread
+          - id: dates
+            text: Dates
+            feedback: The story said apples.
+            picture: is-g01-dates
+        unsure: What fruit was it?
+        hint: Think of the story.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami likes stories. What can he do?
+        options:
+          - id: share-a-story
+            text: Share a story
+            correct: true
+            feedback: Yes. Others may enjoy it.
+            picture: is-g01-book
+          - id: lock-the-book
+            text: Lock the book
+            feedback: Sharing is kind.
+            picture: is-g01-closed-door
+          - id: tear-the-pages
+            text: Tear the pages
+            feedback: We care for books.
+            picture: is-g01-broken-cup
+        unsure: How could a friend enjoy it?
+        hint: What does he enjoy?
+        retry:
+          prompt: Rami likes a warm blanket. A friend is cold?
+          options:
+            - id: offer-a-spare-blanket
+              text: Offer a spare blanket
+              correct: true
+              feedback: Yes. The same good.
+              picture: is-g01-blanket
+            - id: hide-the-blanket
+              text: Hide the blanket
+              feedback: Share the good.
+              picture: is-g01-closed-door
+            - id: offer-a-book
+              text: Offer a book
+              feedback: A book is not warm.
+              picture: is-g01-book
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one good thing you like.
+        criteria:
+          - I named a thing I like.
+          - I thought of a friend.
+recall:
+  - id: hd-g01.u7.l1.r1
+    q: What do we wish for others?
+    a: The good we like.
+  - id: hd-g01.u7.l1.r2
+    q: What is like?
+    a: Enjoy something.
+paper:
+  title: On paper
+  text: Draw a thing you like. Or tell it.
+band: 1-2
+adult_note: The report links true faith with wishing others good. It speaks of growing to full faith. Finding sharing hard does not mean a child lost faith. Never judge a child's faith. Sharing takes practice. Nothing must be given away.

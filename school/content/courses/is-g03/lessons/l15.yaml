@@ -6,20 +6,17 @@ title: A calm corner
 question: What can help a person remember?
 outcome:
   id: is-g03.u4.o3
-  can: sort helpers such as a calm place and a set time
+  can: sort helpers such as a calm place and a chosen time
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: calm
   term: calm
   plain: quiet and not rushed
 - id: set-time
-  term: set time
-  plain: a time chosen before
+  term: chosen time
+  plain: a time you pick for a quiet pause
 sources:
 - q:20:14
 steps:
@@ -55,24 +52,24 @@ steps:
   blocks:
   - type: text
     text: |
-      Muslims pray to remember Allah. A few things may help a person pay attention. A *calm* place has less noise. A *set time* is chosen before, like after breakfast.
+      Salah has appointed times. A person may also remember Allah at any time. For that, they may pick a *chosen time*, like after breakfast.
 
-      These are helpers. They do not have to be big or cost money. A quiet step by a window can be enough. One child may like a corner. Another may like a time of day. Each person can find what helps. If one way does not work, try another. A grown-up you trust can help you choose one.
+      A *calm* place has less noise. A quiet step by a window can be enough. People need different helps. Finding it hard to sit still is not bad. A grown-up you trust can help you try a way.
   - type: source
     ref: q:20:14
     teach_heading: What the verse says
     teach: |
-      The verse says to pray to remember Allah. A helper can make remembering easier.
+      The verse says to pray to remember Allah. A helper can make thinking easier.
   - type: gloss
     term: calm
   - type: gloss
     term: set-time
   - type: example
     title: Watch how
-    setup: Rami keeps forgetting to think about Allah.
+    setup: Rami wants an extra quiet moment to think about Allah.
     moves:
     - label: Pick a time
-      text: He chooses after breakfast.
+      text: He chooses after breakfast, apart from salah.
     - label: Pick a place
       text: He sits by the window.
     - label: See the help
@@ -83,7 +80,7 @@ steps:
   blocks:
   - type: text
     text: |
-      The picture shows helpers. Some are places. Some are times.
+      The picture shows two kinds of helper: a place and a time.
   - type: figure
     asset: is-g03-u4-helps
   - type: sort
@@ -122,7 +119,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Ana wants to remember Allah at a set time. Which choice is a set time?
+    prompt: Ana wants an extra quiet pause. Which is a chosen time?
     options:
     - id: meal
       text: Every day after lunch.
@@ -130,7 +127,7 @@ steps:
       feedback: Yes. She chooses when, before it comes.
     - id: later
       text: Sometime, maybe.
-      feedback: That does not say when. A set time is chosen.
+      feedback: That does not say when. Ana has not picked a time.
     - id: corner
       text: In the quiet corner.
       feedback: That is a place, not a time.
@@ -145,7 +142,7 @@ steps:
         text: It makes the radio quieter.
         feedback: A time does not change the noise.
     unsure: Which one tells you when?
-    hint: A set time answers the question when.
+    hint: A chosen time answers the question when.
     retry:
       prompt: Ben wants a calm place. Which one fits?
       options:
@@ -161,9 +158,9 @@ recall:
   q: What is a calm place?
   a: A quiet place without a rush.
 - id: is-g03.u4.l15.r2
-  q: What is a set time?
-  a: A time chosen before.
+  q: When can a person remember Allah?
+  a: At any time.
 paper:
   title: My helper plan
   text: |
-    Make a plan for a pretend child. Draw one calm place. Write one set time.
+    Plan a quiet pause for a pretend child. Draw a place. Write a time.

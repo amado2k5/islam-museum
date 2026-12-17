@@ -4,14 +4,14 @@ cards:
     title: Belief and trust
     minutes: 2
     idea: |
-      To *trust* is to rely on someone or something. You trust a chair to hold you.
+      To *trust* is to feel sure you can count on someone. You trust a chair to hold you.
 
-      A *belief* is something you trust is true. Muslims believe in Allah. They do not see Allah. They trust what He has told them.
+      A *belief* is something you trust is true. Muslims believe in Allah. They do not see Allah in this life. They trust what He has told them.
     question:
       id: trust
       prompt: What does it mean to trust?
       options:
-        - { id: rely, text: To rely on someone or something., correct: true, feedback: "Yes. Trusting means you rely on it." }
+        - { id: rely, text: To feel sure you can count on someone., correct: true, feedback: "Yes. Trusting means you can count on them." }
         - { id: see, text: To see something with your eyes., feedback: "Seeing is one thing. Trusting means relying on someone or something." }
         - { id: guess, text: To make a quick guess., feedback: "A guess can change fast. Trust is about relying." }
       unsure: "Think about sitting on a chair. What do you expect it to do?"
@@ -42,9 +42,9 @@ cards:
     title: Clean and ready to pray
     minutes: 2
     idea: |
-      Before prayer, Muslims get ready. They often wash in a set way. This washing is called *wudu*.
+      Muslims get ready for prayer. When needed, they wash in a set way first. This washing is called *wudu*.
 
-      A verse of the Qur'an speaks about washing before prayer. A teacher or family can show how.
+      Qur'an 5:6 speaks about washing for prayer. A grown-up you trust can show how.
     question:
       id: ready
       prompt: What is wudu?
@@ -63,7 +63,7 @@ cards:
     idea: |
       *Ramadan* is a month in the Muslim year. In it, many Muslims fast. To *fast* is to go without food and drink for a time.
 
-      In Ramadan, the fast is in the daytime. Not everyone has to fast. A grown-up you trust can tell you more.
+      The fast is from dawn until sunset. Qur'an 2:183 speaks about fasting. Some people do not fast. A grown-up you trust can answer questions. This card does not ask you to fast.
     question:
       id: month
       prompt: What is Ramadan?

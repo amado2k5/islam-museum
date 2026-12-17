@@ -1,0 +1,90 @@
+intro: Four short cards to read with a grown-up. You can read them again any time. Nothing is marked.
+cards:
+  - id: is-g01.bridge.allah
+    title: Who is Allah?
+    minutes: 2
+    idea: Muslims believe in Allah, the One God who made everything. Only Allah is worshipped. Muslims do not draw Allah. We talk about Him with words.
+    question:
+      id: allah
+      prompt: Who do Muslims worship?
+      options:
+        - id: allah
+          text: Allah alone
+          feedback: Yes. Muslims worship only Allah.
+          correct: true
+        - id: sun
+          text: The sun
+          feedback: Muslims believe Allah made the sun.
+        - id: helper
+          text: A kind helper
+          feedback: We thank helpers. Worship is for Allah.
+      unsure: Listen to the card again.
+      hint: Think of the One who made everything.
+    example: A grown-up says thank you to Allah for bread.
+    used_in: Every unit.
+  - id: is-g01.bridge.thanks
+    title: Saying thank you
+    minutes: 2
+    idea: Being thankful means noticing something good. We can thank Allah. We can thank people too. We can say, sign or think it.
+    question:
+      id: ways
+      prompt: How can we show thanks?
+      options:
+        - id: many
+          text: Words, signs or kind acts
+          feedback: Yes. There are many ways.
+          correct: true
+        - id: loud
+          text: Only by shouting
+          feedback: Thanks can be quiet.
+        - id: party
+          text: Only at a party
+          feedback: Any day is good.
+      unsure: Think of Rami and the soup.
+      hint: There is more than one way.
+    example: Sami thinks thank you for his milk.
+    used_in: Units 1 and 2.
+  - id: is-g01.bridge.quran
+    title: What is the Qur'an?
+    minutes: 2
+    idea: Muslims believe the Qur'an is Allah's words. He revealed them to Prophet Muhammad. We treat a copy with care.
+    question:
+      id: care
+      prompt: A Qur'an is on the floor. What can you do?
+      options:
+        - id: tell
+          text: Tell a grown-up, lift it carefully
+          feedback: Yes. A grown-up can help.
+          correct: true
+        - id: leave
+          text: Leave it lying there
+          feedback: It is better to help.
+        - id: draw
+          text: Draw in it
+          feedback: We keep it clean.
+      unsure: Think of soft hands.
+      hint: Who can help you?
+    example: A closed book rests on a clean shelf.
+    used_in: Lessons that show a verse.
+  - id: is-g01.bridge.report
+    title: What is a report?
+    minutes: 2
+    idea: A report tells what Prophet Muhammad said, did or allowed. People passed it on carefully. Scholars check reports.
+    question:
+      id: report
+      prompt: Who helped pass reports on?
+      options:
+        - id: people
+          text: People who remembered them
+          feedback: Yes. People passed them on.
+          correct: true
+        - id: stones
+          text: Stones by the road
+          feedback: Stones cannot remember or tell.
+        - id: books
+          text: Toy books only
+          feedback: Real people passed reports on.
+      unsure: Think of telling a story.
+      hint: Who can remember words?
+    example: A grown-up tells what Prophet Muhammad said.
+    used_in: Unit 3 and more.

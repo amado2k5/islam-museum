@@ -1,0 +1,148 @@
+id: hd-g01.u3.l2
+unit: hd-g01.u3
+number: 10
+slug: next-door
+title: Next door
+question: Who is a neighbour?
+outcome:
+  id: hd-g01.u3.o2
+  can: point to who lives near
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: next-door
+    term: next door
+    plain: the home right beside yours
+sources:
+  - h:muslim-2625
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor looks at the homes on her street.
+      - type: figure
+        asset: hd-g01-two-houses
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who is Noor's neighbour?
+        options:
+          - id: the-family-next-door
+            text: The family next door
+            correct: true
+            feedback: Yes. They live near.
+            picture: hd-g01-two-houses
+          - id: a-family-far-away
+            text: A family far away
+            feedback: A neighbour lives near.
+            picture: is-g01-bus
+          - id: nobody-nearby
+            text: Nobody nearby
+            feedback: Someone lives close by.
+            picture: is-g01-closed-door
+        unsure: Look at the doors.
+        hint: Think of who lives close.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A neighbour lives near you. Maybe next door. Maybe down the hall. Homes can be big or small. Noor and her trusted grown-up knock softly. They bring a bowl of soup. A trusted grown-up always goes with her. They ask about allergies. The neighbour may say no, thank you.
+      - type: gloss
+        term: next-door
+      - type: source
+        ref: h:muslim-2625
+        teach: A report says Prophet Muhammad taught this. Share your broth with neighbours.
+      - type: example
+        title: Hear how Noor visits
+        setup: Noor has soup to share.
+        moves:
+          - label: Go
+            text: She goes with her trusted grown-up.
+          - label: Give
+            text: She hands over the bowl.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is near?
+        options:
+          - id: the-home-next-door
+            text: The home next door
+            correct: true
+            feedback: Yes. That is near.
+            picture: hd-g01-two-houses
+          - id: a-home-across-the-sea
+            text: A home across the sea
+            feedback: That home is not near.
+            picture: is-g01-suitcase
+          - id: a-far-off-city
+            text: A far-off city
+            feedback: A city far away is not near.
+            picture: is-g01-bus
+        unsure: Where did Noor go?
+        hint: Think of walking a few steps.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who goes with Noor?
+        options:
+          - id: her-trusted-grown-up
+            text: Her trusted grown-up
+            correct: true
+            feedback: Yes. A grown-up goes too.
+            picture: is-g01-heart-card
+          - id: nobody-at-all
+            text: Nobody at all
+            feedback: A grown-up comes too.
+            picture: is-g01-closed-door
+          - id: her-toy
+            text: Her toy
+            feedback: A toy cannot keep her safe.
+            picture: is-g01-toys
+        unsure: Who helps her carry?
+        hint: Think of staying safe.
+        retry:
+          prompt: Rami lives in a flat. Who is near?
+          options:
+            - id: the-flat-beside-his
+              text: The flat beside his
+              correct: true
+              feedback: Yes. That is a neighbour.
+              picture: hd-g01-two-houses
+            - id: a-faraway-city
+              text: A faraway city
+              feedback: That is not near.
+              picture: is-g01-bus
+            - id: a-home-far-off
+              text: A home far off
+              feedback: That is not near.
+              picture: is-g01-suitcase
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a door near yours.
+        criteria:
+          - I showed who lives near.
+          - I know a grown-up comes too.
+recall:
+  - id: hd-g01.u3.l2.r1
+    q: Who is a neighbour?
+    a: Someone who lives near.
+  - id: hd-g01.u3.l2.r2
+    q: What is next door?
+    a: The home beside yours.
+paper:
+  title: On paper
+  text: Draw your home and one beside it. Or tell it.
+band: 1-2
+adult_note: "Any home works: a flat, tent or house. Nobody needs to visit for this lesson."

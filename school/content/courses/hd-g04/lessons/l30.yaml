@@ -1,0 +1,163 @@
+id: hd-g04.u8.l30
+unit: hd-g04.u8
+number: 30
+slug: my-own-example
+title: My own example
+question: Can I make my own example?
+outcome:
+  id: hd-g04.u8.o2
+  can: make an example and label it as my own
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: example
+  term: example
+  plain: a made-up or real case that helps explain an idea
+- id: label
+  term: label
+  plain: a word or tag that says what something is
+- id: meaning
+  term: meaning
+  plain: what something says, told in your own words
+sources:
+- h:bukhari-2320
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: text
+    text: "From lesson 29: keep the report and added parts apart."
+  - type: story
+    text: This story is made up. Sami wants to explain report 2320 to a friend. He makes up a story about a plum tree. His friend thinks the plum tree is in the report.
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: What would help Sami's friend?
+    options:
+    - id: label
+      text: 'Sami says: This is my example.'
+      correct: true
+      feedback: Yes. A label stops the mix-up.
+    - id: louder
+      text: Sami says the story in a louder voice.
+      feedback: A louder voice does not show what is added.
+    - id: longer
+      text: Sami makes the story much longer.
+      feedback: A longer story can cause more mix-ups.
+    unsure: How could the friend know which part Sami made?
+    hint: Think of a short tag before a story.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-writing-tools, caption: "Tools for writing your own example." }
+  - type: source
+    ref: h:bukhari-2320
+    teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says this. When a Muslim plants a tree or sows a crop, eating from it counts as charity. A bird, a person or an animal may eat.
+    applies: The meaning above is from the report. A plum tree story would be an example.
+  - type: gloss
+    term: meaning
+  - type: gloss
+    term: example
+  - type: gloss
+    term: label
+  - type: text
+    text: |-
+      An example helps a friend picture an idea. You may invent the people and the plants in it. Your example must not pretend to be the report.
+
+      Keep your example small and kind. First give the report's meaning. Next say your label. Then tell your story. Your friend will know which words are yours.
+
+      A label also helps you. Later, you can read your card and remember what you made up. You can also change your story, but keep the report the same.
+  - type: figure
+    asset: hd-g04-u8-my-label
+    caption: A teaching diagram of a labelled example.
+  - type: example
+    title: A worked example
+    setup: 'Sami''s card:'
+    moves:
+    - label: Meaning
+      text: Eating from what a Muslim plants counts as charity.
+    - label: Label
+      text: 'My example:'
+    - label: Story
+      text: A made-up Muslim gardener's plum tree feeds a bird.
+- id: try
+  title: Choose the label
+  minutes: 2
+  blocks:
+  - type: choice
+    id: careful
+    evidence: guided
+    prompt: Which card is careful?
+    options:
+    - id: good
+      text: 'My example: A made-up gardener grows peas and a bird eats one.'
+      correct: true
+      feedback: Yes. The label says the story is made up by the speaker.
+    - id: claim
+      text: The report says a gardener grew peas and a bird ate one.
+      feedback: The report says nothing about peas or a gardener.
+    - id: none
+      text: A gardener grew peas and a bird ate one. That is from the report.
+      feedback: Peas are not in the report. It is an example.
+    unsure: Which card tells the listener who made the story?
+    hint: Look for words that mark a made-up story.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: 'A made-up story: Lina wants to explain the report with a tomato plant. What should she write first?'
+    options:
+    - id: my
+      text: 'My example:'
+      correct: true
+      feedback: Yes. This label comes before her own story.
+    - id: says
+      text: 'The report says:'
+      feedback: That would claim the tomato plant is in the report.
+    - id: know
+      text: 'Everyone knows:'
+      feedback: This does not show whose story it is.
+    unsure: Ask who made the tomato plant story.
+    hint: What tag shows the story is yours?
+    reason:
+      prompt: Why that label?
+      options:
+      - id: mine
+        text: The tomato plant story is not in the report.
+        correct: true
+        feedback: Right. Her label keeps the two apart.
+      - id: short
+        text: The label makes the card shorter.
+        feedback: Length is not the point.
+      - id: tomato
+        text: The label shows the story really happened.
+        feedback: The label shows who made the story, not that it happened.
+    retry:
+      prompt: 'A made-up story: Adam says a fig tree fed a goat. He made it up. Which is careful?'
+      options:
+      - id: mine
+        text: 'My example: a fig tree fed a goat.'
+        correct: true
+        feedback: Yes. It is marked as his own story.
+      - id: says
+        text: A report says a fig tree fed a goat.
+        feedback: The report does not mention a fig tree.
+      - id: sure
+        text: It is true that a fig tree fed a goat.
+        feedback: He made it up, so it should be marked.
+recall:
+- id: hd-g04.u8.l30.r1
+  q: What label goes before your own story?
+  a: My example.
+- id: hd-g04.u8.l30.r2
+  q: Can a made-up plum tree be part of report 2320?
+  a: No. It is an example. The report does not say it.
+paper:
+  title: My example card
+  text: 'On a paper card, write the report''s meaning in your own words. Under it, write My example: and your own short story.'

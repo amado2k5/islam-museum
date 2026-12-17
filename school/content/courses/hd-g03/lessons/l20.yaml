@@ -9,14 +9,11 @@ outcome:
   can: choose help that is safe and ask a grown-up when the job is too big
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: need
   term: need
-  plain: something a person really has to have
+  plain: something a person lacks, like water when thirsty
 - id: report
   term: report
   plain: words passed on about what was said or done
@@ -24,11 +21,11 @@ sources:
 - h:bukhari-2442-g03
 steps:
 - id: open
-  title: Glass on the floor
+  title: A bench in the way
   minutes: 2
   blocks:
   - type: story
-    text: A glass jar breaks on the kitchen floor. Rayan sees sharp bits. A broom and dustpan stand by the wall. Rayan wants to help. He is eight. He does not touch the glass. He calls, "Can a grown-up come, please?"
+    text: A broom stands by the wall. Rayan wants to help sweep the hall. A big, heavy bench is in the way. Rayan is eight. He does not push the bench. He asks, "Can a grown-up help, please?"
   - type: figure
     asset: is-g03-broom
   - type: choice
@@ -37,30 +34,30 @@ steps:
     prompt: Why does Rayan call a grown-up?
     options:
     - id: sharp
-      text: The glass is sharp and not safe.
+      text: The bench is too heavy for him.
       correct: true
-      feedback: Yes. Sharp glass is a job for a grown-up.
+      feedback: Yes. A heavy bench is a job for a grown-up.
     - id: lazy
       text: He does not want to help anyone.
       feedback: He wants to help. He chose a safe way.
     - id: broom
       text: The broom is too pretty to use.
-      feedback: The broom is fine. Think about the floor.
-    unsure: Look at what is on the floor.
-    hint: Sharp bits can cut.
+      feedback: The broom is fine. Think about the bench.
+    unsure: Look at what is in the way.
+    hint: He does not push it by himself.
 - id: read
   title: Read about helping
   minutes: 3
   blocks:
   - type: text
-    text: 'A *need* is something that really has to be done. Some needs are too big or unsafe for one child. A *report* about helping comes from Abdullah ibn Umar. He told what Prophet Muhammad said.
+    text: 'A thirsty child lacks water. That is a *need*. Some needs are too big or unsafe for one child. A *report* about helping comes from Abdullah ibn Umar. He told what Prophet Muhammad said.
 
 
-      You can still help in a safe way. You can watch, call, or fetch something light. A grown-up does the hard part.'
+      You can still help in a safe way. You can step back and tell a grown-up. A grown-up does anything sharp, hot or heavy.'
   - type: source
     ref: h:bukhari-2442-g03
     teach_heading: Helping a brother
-    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. Whoever helps his brother, Allah helps him.
+    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. Whoever helps his brother in need, Allah helps him. This is part of a longer report.
     applies: Helping does not mean doing everything alone. Fetching a grown-up is help too.
   - type: gloss
     term: need
@@ -73,7 +70,7 @@ steps:
     - label: Is it safe?
       text: The frame is high. Lina should not climb after him.
     - label: Get help
-      text: She tells the teacher and waits close by.
+      text: She tells the teacher and waits where it is safe.
 - id: picture
   title: Four safe steps
   minutes: 2
@@ -85,29 +82,35 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Sort each job. Can a child do it alone, or ask first?
+    prompt: Sort each job. What should a child do?
     categories:
     - id: me
-      label: I can do this
+      label: A small safe job
     - id: ask
-      label: Ask a grown-up first
+      label: Check with a grown-up
+    - id: tell
+      label: Step back and tell
     items:
     - id: crayon
       text: Pick up crayons
       category: me
       feedback: Crayons are safe to pick up.
     - id: glass
-      text: Pick up broken glass
-      category: ask
-      feedback: Sharp glass can cut. A grown-up helps.
+      text: Broken glass on the floor
+      category: tell
+      feedback: Sharp glass can cut. Step back and tell a grown-up.
     - id: table
-      text: Wipe a small spill of water
+      text: Push in your own chair
       category: me
-      feedback: A small spill is a safe job.
-    - id: pan
-      text: Move a hot pan
+      feedback: This is a small, safe job.
+    - id: books
+      text: Carry a big pile of books
       category: ask
-      feedback: Hot things can burn. Ask a grown-up.
+      feedback: A big pile may be too heavy. Ask a grown-up to split or carry it.
+    - id: pan
+      text: A hot pan on the cooker
+      category: tell
+      feedback: Hot things can burn. A grown-up handles it.
     hint: 'Think: could this hurt me?'
 - id: try
   title: Try a new one
@@ -116,12 +119,12 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Zara sees a heavy box that someone needs moved. What is a safe way to help?
+    prompt: Zara sees a heavy box in the way. What is a safe way to help?
     options:
     - id: ask
-      text: Ask a grown-up, then help in a small way.
+      text: Tell a grown-up, and let them move it.
       correct: true
-      feedback: Yes. She helps and stays safe.
+      feedback: Yes. Telling is help, and she stays safe.
     - id: alone
       text: Lift the heavy box all by herself.
       feedback: The box is heavy. She might get hurt.
@@ -129,15 +132,15 @@ steps:
       text: Walk past and tell nobody.
       feedback: Then the need is not met. A grown-up could help.
     reason:
-      prompt: Why ask a grown-up?
+      prompt: Why tell a grown-up?
       options:
       - id: big
         text: The job is too big for one child.
         correct: true
-        feedback: Yes. Asking is a safe way to help.
+        feedback: Yes. Telling is a safe way to help.
       - id: rule
         text: Children must never help at all.
-        feedback: Children can help. Some jobs need a grown-up too.
+        feedback: Children can help. Some jobs are for grown-ups.
     unsure: Is the box light or heavy?
     hint: When help is too big, who can join?
     retry:
@@ -159,4 +162,4 @@ recall:
   a: Yes. It helps the need get met safely.
 paper:
   title: My safe helper
-  text: Draw one job that needs a grown-up. Draw what a child can do. Write one sentence about each.
+  text: Draw a thing from a job that needs a grown-up. Then draw a sign for telling. Write one sentence about each.

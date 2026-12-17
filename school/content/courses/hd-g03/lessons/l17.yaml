@@ -9,17 +9,14 @@ outcome:
   can: say what the report calls a Muslim, and give one way a brother acts
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: report
   term: report
   plain: words passed on about what was said or done
 - id: brother
   term: brother
-  plain: here, a fellow Muslim who needs care
+  plain: here, a fellow Muslim
 sources:
 - h:bukhari-2442-g03
 steps:
@@ -53,14 +50,14 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *report* is words passed on about what was said or done. This one tells what Prophet Muhammad said. It uses the word *brother*. Here it does not only mean a brother in one home. It means a fellow Muslim too.
+    text: 'A *report* is words passed on about what was said or done. This one tells what Prophet Muhammad said. It uses the word *brother*. Here it does not only mean a brother in one home. It means a fellow Muslim too. We can be kind to everyone.
 
 
       Read the report slowly. Look for two ways a brother acts.'
   - type: source
     ref: h:bukhari-2442-g03
     teach_heading: What the report says
-    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. A brother does not wrong him. Whoever helps his brother, Allah helps him.
+    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. A brother does not wrong him. Whoever helps his brother in need, Allah helps him. This is part of a longer report.
     applies: So the report gives two ideas. Do not wrong him. Help him.
   - type: gloss
     term: report
@@ -101,9 +98,9 @@ steps:
       category: 'no'
       feedback: Hiding a shoe wrongs him. The report says not to.
     - id: carry
-      text: Help carry books
+      text: Ask to help carry books
       category: 'yes'
-      feedback: Carrying books is a way to help.
+      feedback: Asking first is a kind way to help.
     - id: mock
       text: Laugh when he falls
       category: 'no'
@@ -159,4 +156,4 @@ recall:
   a: He does not wrong him.
 paper:
   title: Two hands
-  text: Draw two children. Show one helping the other. Write one sentence about what the helper does. Say why it fits the report.
+  text: Draw a thing a friend may need, such as a book. Write how a helper asks first. Say why it fits the report.

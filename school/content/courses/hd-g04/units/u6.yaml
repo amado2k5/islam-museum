@@ -1,0 +1,281 @@
+id: hd-g04.u6
+number: 6
+slug: unit-6
+title: The thirsty dog
+question: What did a man do for a thirsty dog?
+intro: A thirsty man meets a thirsty dog. In this unit you tell what happened, ask why, and choose a safe way to be kind. Never climb into or lean over a well.
+lessons:
+- hd-g04.u6.l21
+- hd-g04.u6.l22
+- hd-g04.u6.l23
+- hd-g04.u6.l24
+likely_error: Go and climb down any well.
+repair: We copy the kindness, safely and with an adult.
+summary_points:
+- In the report, a thirsty man drank and then gave water to a thirsty dog.
+- He knew what thirst was like, and he saw the dog had it too.
+- Prophet Muhammad said there is reward for helping every living creature.
+- We copy the kindness safely, with a grown-up's help.
+key_visual: hd-g04-u6-well
+handout:
+  title: Four frames
+  task: Fold a sheet into four frames. Draw the well story in order. Use simple signs, such as a drop of water and a well. Words are fine too. Do not draw any person.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u6.inv
+  title: Draw the story in four frames
+  minutes: 16
+  brief: Retell the story of the well in four frames, with no person drawn.
+  steps:
+  - id: sort
+    title: Choose the frames
+    minutes: 6
+    blocks:
+    - type: safety
+      title: Stay safe
+      text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
+    - type: story
+      text: You have four empty frames. Use our own simple signs. The report's events go in your words.
+    - type: order
+      id: frames
+      evidence: guided
+      prompt: Put the frame ideas in order.
+      items:
+      - id: sun
+        text: 'Sign for the man: thirsty.'
+      - id: well
+        text: 'Sign for the well: the man drinks.'
+      - id: pant
+        text: 'Sign or word for the dog: thirsty.'
+      - id: full
+        text: 'Sign for water: the man gives the dog a drink.'
+      orders:
+      - - sun
+        - well
+        - pant
+        - full
+      why: Thirst comes first, then the drink from the well. Then the man sees the thirsty dog and gives it water.
+      hint: Think about who was thirsty first.
+  - id: draw
+    title: Draw and tell
+    minutes: 10
+    blocks:
+    - type: text
+      text: Make your four frames on paper. Add one short line under each. Your signs are not in the report. Keep your lines to what it says.
+    - type: teachback
+      id: retell
+      prompt: Point to each frame and tell what happened.
+      model: A man was thirsty. He drank water from a well. He saw a thirsty dog. He brought water to the dog.
+      criteria:
+      - The four parts are in order.
+      - Nothing is added that the report does not say.
+      - It says that the man gave the dog water.
+  product: A sheet of four frames with one short line under each.
+  self_check:
+  - My frames are in order.
+  - I drew no person.
+  - My lines keep to the report.
+  paper: Use one sheet folded twice. Draw a frame in each part and write a line under it.
+checks:
+  a:
+    id: hd-g04.u6.ca
+    title: Check A
+    items:
+    - id: hd-g04.u6.ca.1
+      goal: hd-g04.u6.o1
+      kind: recall
+      rationale: Recall of lesson 21.
+      type: choice
+      prompt: What did the man do just before he saw the dog?
+      options:
+      - id: drank
+        text: He drank water from a well.
+        correct: true
+        feedback: Yes.
+      - id: slept
+        text: He fell asleep under a tree.
+        feedback: The report does not say this.
+      - id: sold
+        text: He sold water to travellers.
+        feedback: The report does not say this.
+      unsure: Where did the man get water?
+      hint: Think of the first part of the story.
+    - id: hd-g04.u6.ca.2
+      goal: hd-g04.u6.o2
+      kind: meaning
+      rationale: Meaning of linked reasons, lesson 22.
+      type: choice
+      prompt: What does it mean that the man's two reasons were linked?
+      options:
+      - id: join
+        text: One joins with the other to lead him to act.
+        correct: true
+        feedback: Yes.
+      - id: same
+        text: He said the same thing twice.
+        feedback: Linked means joined, not repeated.
+      - id: tie
+        text: He tied the dog with a rope.
+        feedback: This is about ideas joining, not ropes.
+      unsure: What do the two reasons lead to?
+      hint: Think of two cards joined by an arrow.
+    - id: hd-g04.u6.ca.3
+      goal: hd-g04.u6.o3
+      kind: source
+      rationale: Source use, lesson 23.
+      show: h:bukhari-2363-g04
+      type: choice
+      prompt: Never climb into a well or lean over it. Read the report. What did Prophet Muhammad say?
+      options:
+      - id: every
+        text: There is reward for helping every living creature.
+        correct: true
+        feedback: Yes. The report gives this answer.
+      - id: dogs
+        text: Only helping dogs brings reward.
+        feedback: The report speaks more widely.
+      - id: must
+        text: Every home should keep a dog.
+        feedback: The report does not say this.
+      unsure: Find the answer to the people's question.
+      hint: Look for what is said after the question.
+    - id: hd-g04.u6.ca.4
+      goal: hd-g04.u6.o4
+      kind: apply
+      rationale: Lesson 24 applied to a new animal.
+      type: choice
+      prompt: You see a thirsty rabbit in a neighbour's yard. What is a safe, kind step?
+      options:
+      - id: tell
+        text: Tell a grown-up, who can help.
+        correct: true
+        feedback: Yes.
+      - id: climb
+        text: Climb over the wall on your own.
+        feedback: Climbing alone is not safe. Ask a grown-up.
+      - id: skip
+        text: Say nothing and go inside.
+        feedback: Then nobody knows the rabbit needs water.
+      unsure: Who can help you do this safely?
+      hint: Choose a step that does not put you at risk.
+    - id: hd-g04.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: copying kindness, not each step.'
+      type: choice
+      prompt: Ben says, "To copy the man, I must climb down a well." What do you tell him?
+      options:
+      - id: kind
+        text: Copy the kindness, safely and with a grown-up.
+        correct: true
+        feedback: Yes. The kindness is what we copy.
+      - id: go
+        text: Yes, do every step of the story alone.
+        feedback: Wells are not safe for children. Think again about what we copy.
+      - id: never
+        text: Never help any animal at all.
+        feedback: The report is about caring. We can still help safely.
+      unsure: What is the kind thing at the heart of the story?
+      hint: Separate the kindness from the place.
+  b:
+    id: hd-g04.u6.cb
+    title: Check B
+    items:
+    - id: hd-g04.u6.cb.1
+      goal: hd-g04.u6.o1
+      kind: recall
+      rationale: Recall of lesson 21.
+      type: choice
+      prompt: Which came first in the story?
+      options:
+      - id: thirst
+        text: The man felt thirsty.
+        correct: true
+        feedback: Yes.
+      - id: dog
+        text: The dog drank the man's water.
+        feedback: That comes later.
+      - id: ask
+        text: People asked about animals.
+        feedback: The question comes after the story.
+      unsure: What made the man go to water?
+      hint: Think about why he needed a drink.
+    - id: hd-g04.u6.cb.2
+      goal: hd-g04.u6.o2
+      kind: meaning
+      rationale: Meaning of reason, lesson 22.
+      type: choice
+      prompt: Which sentence gives a reason?
+      options:
+      - id: because
+        text: He brought water because the dog was thirsty.
+        correct: true
+        feedback: Yes. It tells why.
+      - id: what
+        text: He brought water to the dog.
+        feedback: This says what he did, not why.
+      - id: where
+        text: The water came from a well.
+        feedback: This says where, not why.
+      unsure: Which sentence answers why?
+      hint: A reason tells why.
+    - id: hd-g04.u6.cb.3
+      goal: hd-g04.u6.o3
+      kind: source
+      rationale: Source use, lesson 23.
+      show: h:muslim-2244
+      type: choice
+      prompt: Read the report. Which sentence belongs to it?
+      options:
+      - id: water
+        text: A traveller gave water to a thirsty dog.
+        correct: true
+        feedback: Yes.
+      - id: food
+        text: A traveller gave meat to a hungry cat.
+        feedback: The report speaks of water and a dog.
+      - id: name
+        text: The traveller named the dog.
+        feedback: The report does not say this.
+      unsure: Check the animal and what it was given.
+      hint: Read the report's words about the dog.
+    - id: hd-g04.u6.cb.4
+      goal: hd-g04.u6.o4
+      kind: apply
+      rationale: Lesson 24 applied near home.
+      type: choice
+      prompt: A hedgehog sits in the garden on a hot day. What is safe and kind?
+      options:
+      - id: ask
+        text: Keep away and tell a grown-up, who decides what to do.
+        correct: true
+        feedback: Yes.
+      - id: hold
+        text: Hold it in your bare hands for a long time.
+        feedback: Do not hold wild animals. Tell a grown-up.
+      - id: poke
+        text: Poke it with a stick to see if it moves.
+        feedback: Poking is not kind.
+      unsure: Which choice brings help without touching?
+      hint: Look for the grown-up.
+    - id: hd-g04.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a wider use of the two reasons.'
+      type: choice
+      prompt: A classmate has no pencil. You know how that feels. What follows?
+      options:
+      - id: offer
+        text: Offer a spare one, or tell the teacher.
+        correct: true
+        feedback: Yes. You use what you know to help.
+      - id: laugh
+        text: Say they should have remembered.
+        feedback: This does not meet the need.
+      - id: wait
+        text: Keep quiet and keep working.
+        feedback: The need stays, though you could help.
+      unsure: What do you know, and what do you see?
+      hint: Join your own experience with the need.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

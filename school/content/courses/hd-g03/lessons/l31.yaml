@@ -9,21 +9,18 @@ outcome:
   can: match three narrators to three teachings
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 - id: teaching
   term: teaching
   plain: the message the report teaches
 sources:
 - h:bukhari-1-g03
 - h:bukhari-13-g03
-- h:bukhari-6021-g03
+- h:bukhari-6021-g03-hd
 steps:
 - id: open
   title: Three cards
@@ -43,10 +40,10 @@ steps:
       correct: true
       feedback: Yes. That is what she says.
     - id: paint
-      text: Paint the book covers.
+      text: Copy the longest card.
       feedback: Her job is about cards and names.
     - id: count
-      text: Count the plants.
+      text: Put the cards in size order.
       feedback: Look again at what she must match.
     unsure: Read what she says aloud.
     hint: It is about names and cards.
@@ -55,7 +52,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *narrator* is the Companion who told a report. A *teaching* is its message. Each report here is in al-Bukhari''s book. Read all three before you match.
+    text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. A *teaching* is its message. Each report here is in al-Bukhari''s book. Read all three before you match.
 
 
       Read slowly and match one at a time. Each name goes with only one teaching here. If you are not sure, look back at the report. You can point to each name.'
@@ -66,9 +63,9 @@ steps:
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: Second report
-    teach: Anas ibn Malik told it. Prophet Muhammad taught to want good for your brother as for yourself.
+    teach: Anas ibn Malik told it. Prophet Muhammad taught that full faith includes this. You want for your brother what you want for yourself.
   - type: source
-    ref: h:bukhari-6021-g03
+    ref: h:bukhari-6021-g03-hd
     teach_heading: Third report
     teach: Jabir ibn Abdullah told it. Prophet Muhammad said that every good deed is charity.
   - type: gloss
@@ -81,7 +78,7 @@ steps:
     moves:
     - label: Read the teaching
       text: '"Actions go by their intentions."'
-    - label: Find the name
+    - label: Find the narrator
       text: She finds Umar ibn al-Khattab.
 - id: picture
   title: Three names
@@ -108,7 +105,7 @@ steps:
       category: umar
       feedback: Umar told this one.
     - id: bro
-      text: Want good for your brother
+      text: Want for your brother what you want for yourself
       category: anas
       feedback: Anas told this one.
     - id: deed
@@ -131,7 +128,7 @@ steps:
       feedback: Yes. He told this report.
     - id: anas
       text: Anas ibn Malik
-      feedback: Anas told about wanting good for your brother.
+      feedback: Anas told about wanting for your brother what you want.
     - id: jabir
       text: Jabir ibn Abdullah
       feedback: Jabir told that every good deed is charity.
@@ -143,9 +140,9 @@ steps:
         correct: true
         feedback: Yes. The name is on the report.
       - id: guess
-        text: It is the name I like best.
-        feedback: Liking a name does not show who told it.
-    unsure: Find the first report again.
+        text: It was the first name I read.
+        feedback: Reading it first does not show who told it.
+    unsure: Which report speaks of this teaching?
     hint: Match the teaching with its own report.
     retry:
       prompt: Who told that every good deed is charity?

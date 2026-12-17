@@ -1,0 +1,150 @@
+id: ih-g01.u7.l4
+unit: ih-g01.u7
+number: 28
+slug: why-welcome-is-kind
+title: Welcome is kind
+question: How can a welcome help?
+outcome:
+  id: ih-g01.u7.o4
+  can: pick a safe way to welcome
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: kind
+    term: kind
+    plain: gentle and helpful to others
+sources:
+  - w:museum-records
+  - q:59:9
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A new child joins the class.
+      - type: figure
+        asset: ih-g01-welcome-children
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How might a new child feel?
+        options:
+          - id: many-ways-are-possible
+            text: Many ways are possible
+            correct: true
+            feedback: Yes. Shy, glad or something else.
+          - id: always-shy
+            text: Always shy
+            feedback: Some feel glad or calm.
+          - id: never-anything
+            text: Never anything
+            feedback: Everyone can have feelings.
+        unsure: Think of your first day.
+        hint: Do all people feel alike?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Being new can feel many ways. A welcome can help. You can wave or say hello. You can show where to sit. Your teacher or grown-up can help. A new child may want quiet. You may keep what you need.
+      - type: safety
+        title: Stay safe
+        text: Never go with someone you do not know.
+      - type: gloss
+        term: kind
+      - type: text
+        text: The verse praises love for those who came.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Sami welcomes
+        setup: A new child joins his class.
+        moves:
+          - label: See
+            text: Sami asks his teacher.
+          - label: Help
+            text: He shows where to sit.
+      - type: more
+        title: For the grown-up
+        text: The verse praises the helpers in Madinah.
+        source: q:59:9
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a welcome?
+        options:
+          - id: a-friendly-wave
+            text: A friendly wave
+            correct: true
+            feedback: Yes. A wave can say welcome.
+          - id: taking-their-bag
+            text: Taking their bag
+            feedback: We do not take their things.
+          - id: turning-away
+            text: Turning away
+            feedback: That may feel lonely.
+        unsure: What would help you?
+        hint: Which is friendly?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A new child cannot find a seat. What helps?
+        options:
+          - id: show-them-a-seat
+            text: Show them a seat
+            correct: true
+            feedback: Yes. That helps them join.
+            picture: is-g01-table
+          - id: take-all-the-seats
+            text: Take all the seats
+            feedback: Then there is no room.
+            picture: is-g01-shelf
+          - id: bang-a-drum
+            text: Bang a drum
+            feedback: Noise does not find a seat.
+            picture: is-g01-drum
+        unsure: Think of Sami.
+        hint: What do they need?
+        retry:
+          prompt: The new child wants quiet. What is kind?
+          options:
+            - id: give-them-some-space
+              text: Give them some space
+              correct: true
+              feedback: Yes. Space can be kind too.
+            - id: shout-hello
+              text: Shout hello
+              feedback: Shouting may upset them.
+            - id: pull-them-to-play
+              text: Pull them to play
+              feedback: We do not pull people.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Show one way to welcome a classmate.
+        criteria:
+          - I picked a welcome.
+          - I said how it helps.
+recall:
+  - id: ih-g01.u7.l4.r1
+    q: Name one welcome.
+    a: A wave or a hello.
+  - id: ih-g01.u7.l4.r2
+    q: Who can help you welcome?
+    a: A teacher or grown-up.
+paper:
+  title: On paper
+  text: Draw a wave.
+band: 1-2
+adult_note: All feelings are fine. A wave or nod is a welcome too.

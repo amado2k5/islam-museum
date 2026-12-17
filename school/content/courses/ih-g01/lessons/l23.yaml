@@ -1,0 +1,141 @@
+id: ih-g01.u6.l3
+unit: ih-g01.u6
+number: 23
+slug: who-went-with-him
+title: Who went with him
+question: Who went with Prophet Muhammad?
+outcome:
+  id: ih-g01.u6.o3
+  can: say Abu Bakr went with him
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: friend
+    term: friend
+    plain: someone who cares about you
+sources:
+  - h:bukhari-3905
+  - q:9:40
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A path goes over the sand.
+      - type: figure
+        asset: ih-g01-path-sand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a kind friend do?
+        options:
+          - id: help-and-listen
+            text: Help and listen
+            correct: true
+            feedback: Yes. A friend can help and listen.
+          - id: take-your-bags
+            text: Take your bags
+            feedback: A friend does not take your things.
+          - id: be-unkind
+            text: Be unkind
+            feedback: A friend is kind.
+        unsure: What do you like friends to do?
+        hint: Think of a good friend.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Abu Bakr went with Prophet Muhammad. He was a close friend. A guide showed them the way. They rested in a cave. Prophet Muhammad told his friend Allah would help. It is fine to feel sad or scared. Feeling sad is not wrong.
+      - type: gloss
+        term: friend
+      - type: source
+        ref: h:bukhari-3905
+        teach: A report tells of the journey.
+      - type: example
+        title: Watch how Noor tells
+        setup: Noor tells of the journey.
+        moves:
+          - label: Who
+            text: Abu Bakr went with him.
+          - label: Where
+            text: They went to Madinah.
+      - type: more
+        title: For the grown-up
+        text: The verse tells of the two in a cave.
+        source: q:9:40
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who went with Prophet Muhammad?
+        options:
+          - id: abu-bakr
+            text: Abu Bakr
+            correct: true
+            feedback: Yes. His friend Abu Bakr went.
+          - id: nobody
+            text: Nobody
+            feedback: A friend went with him.
+          - id: the-whole-city
+            text: The whole city
+            feedback: He travelled with a friend.
+        unsure: Whose name did we hear?
+        hint: Think of the close friend.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What did he remind his friend?
+        options:
+          - id: allah-would-help-them
+            text: Allah would help them
+            correct: true
+            feedback: Yes. He gave his friend courage.
+          - id: to-go-back
+            text: To go back
+            feedback: They went on to Madinah.
+          - id: to-stay-in-makkah
+            text: To stay in Makkah
+            feedback: They went on to Madinah.
+        unsure: Who would help them?
+        hint: Think of courage.
+        retry:
+          prompt: Who showed them the way?
+          options:
+            - id: a-guide
+              text: A guide
+              correct: true
+              feedback: Yes. A guide knew the way.
+            - id: a-trader-from-far-away
+              text: A trader from far away
+              feedback: The report tells of a guide.
+            - id: nobody-at-all
+              text: Nobody at all
+              feedback: A guide showed them the way.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say who went. Name one kind act.
+        criteria:
+          - I named Abu Bakr.
+          - I named a kind act.
+recall:
+  - id: ih-g01.u6.l3.r1
+    q: Who went with him?
+    a: Abu Bakr.
+  - id: ih-g01.u6.l3.r2
+    q: Who showed the way?
+    a: A guide.
+paper:
+  title: On paper
+  text: Draw a path with two sets of prints.
+band: 1-2
+adult_note: "Say A-boo BAKR. Report 3905: Abu Bakr went along. They hired a guide. They rested in a cave. Footprints are signs, not tracks."

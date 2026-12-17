@@ -9,14 +9,11 @@ outcome:
   can: say that verse 2:186 tells Muslims Allah is near and answers when a person calls
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: near
   term: near
-  plain: close by, not far away
+  plain: Allah hears us when we ask Him
 - id: call
   term: call on
   plain: to speak to someone and ask them for help
@@ -48,16 +45,20 @@ steps:
       text: That Zayd must shout very loud.
       feedback: Zayd only whispered. Read the verse before you decide.
     unsure: Zayd asks if Allah is far. What might the answer be?
-    hint: Think about the opposite of far.
+    hint: Grandpa says a verse has the answer. Find it in the reading.
 - id: read
   title: Read the verse
   minutes: 3
   blocks:
   - type: text
-    text: '*Near* means close by. To *call on* someone is to speak to them for help.
+    text: 'Allah tells us He is *near*. He hears and answers those who call on Him. To *call on* someone is to speak to them for
+      help.
 
 
-      Muslims do not see Allah, and they do not draw Him. They trust what He has said.
+      This is not like being near a chair or a star. We do not measure or draw Allah''s nearness.
+
+
+      Muslims do not see Allah in this life, and they do not draw Him. They trust what He has said.
 
 
       This verse speaks about people who ask about Allah. It gives them an answer. You can read it with a grown-up.
@@ -67,43 +68,55 @@ steps:
     teach_heading: What the verse tells us
     teach: Allah says He is near. He answers the one who calls on Him.
     applies: A child or a grown-up can call on Allah. A quiet voice is welcome.
+  - type: text
+    text: 'You can ask Allah. The answer may not be the thing or time you hoped for.
+
+
+      If something sad happens, it does not mean you are bad. It does not mean Allah did not hear you. Talk to
+      a grown-up you trust.'
   - type: gloss
     term: near
   - type: gloss
     term: call
   - type: example
     title: Watch how
-    setup: Maya is new at swimming and feels unsure.
+    setup: Maya is new at swimming and feels unsure. She tells her swim teacher.
     moves:
     - label: She calls on Allah
-      text: She asks Him for help, in a quiet voice.
+      text: She stays with her teacher. She asks Allah for help, in a quiet voice.
     - label: What she trusts
       text: The verse says He is near.
 - id: picture
-  title: Three steps in a row
+  title: Who does what?
   minutes: 2
   blocks:
   - type: text
-    text: Look at the three cards. Read them in order.
+    text: Look at the two cards. They tell what Allah says in the verse.
   - type: figure
     asset: is-g03-u5-near
-  - type: choice
+  - type: sort
     id: guided
     evidence: guided
-    prompt: Which card shows what the person does?
-    options:
-    - id: calls
-      text: A person calls
-      correct: true
-      feedback: Yes. Calling is what the person does.
+    prompt: Is each one about Allah, or about a person?
+    categories:
+    - id: allah
+      label: About Allah
+    - id: person
+      label: About a person
+    items:
     - id: near
-      text: Allah is near
-      feedback: This card is about Allah. Find the card about the person.
+      text: Is near
+      category: allah
+      feedback: The verse says Allah is near.
     - id: answers
-      text: Allah answers
-      feedback: This card tells what Allah does. Find the card about the person.
-    unsure: Find the word person.
-    hint: It is the first card.
+      text: Answers the caller
+      category: allah
+      feedback: Allah answers the one who calls.
+    - id: calls
+      text: Asks for help
+      category: person
+      feedback: A person is the one who asks.
+    hint: Think about who calls, and who answers.
 - id: try
   title: Try a new one
   minutes: 2
@@ -150,8 +163,8 @@ recall:
   q: What does verse 2:186 say about Allah?
   a: He is near, and He answers the one who calls on Him.
 - id: is-g03.u5.l20.r2
-  q: What does near mean?
-  a: Close by, not far away.
+  q: Is Allah's nearness like a chair being near you?
+  a: No. We do not measure or draw Allah's nearness.
 paper:
-  title: Near and far
-  text: Draw a star far away. Draw something close to you. Write one sentence about what the verse says.
+  title: What the verse says
+  text: Write one sentence about what the verse says. Or say it to a grown-up you trust.

@@ -1,0 +1,148 @@
+id: is-g01.u4.l1
+unit: is-g01.u4
+number: 13
+slug: giving-for-others
+title: Giving for others
+question: What is giving for others?
+outcome:
+  id: is-g01.u4.o1
+  can: tell zakat and charity apart simply
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: zakat
+    term: zakat
+    plain: a special kind of giving with rules
+  - id: charity
+    term: charity
+    plain: a kind gift or help to others
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A jar holds a few coins.
+      - type: figure
+        asset: is-g01-coin-jar
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which use of coins helps a hungry person?
+        options:
+          - id: buying-them-some-food
+            text: Buying them some food
+            correct: true
+            feedback: Yes. That helps someone hungry.
+          - id: buying-sweets-for-yourself
+            text: Buying sweets for yourself
+            feedback: That does not feed them.
+          - id: saving-them-all-in-the-jar
+            text: Saving them all in the jar
+            feedback: Saving is fine, but does not feed yet.
+        unsure: Who needs food?
+        hint: Think what a hungry person needs.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Zakat is a special giving. It is one of the five pillars. It has rules. Grown-ups take care of it. It helps people in need. Sharing a snack is kind too. We call that charity.
+      - type: gloss
+        term: zakat
+      - type: gloss
+        term: charity
+      - type: source
+        ref: h:bukhari-8
+        teach: The report names zakat as one of five.
+      - type: example
+        title: Try it together
+        setup: Put two dates on a plate.
+        moves:
+          - label: Ask
+            text: Ask a grown-up if you may share.
+          - label: Give
+            text: Put one on a second plate.
+      - type: more
+        title: For the grown-up
+        text: Zakat is taken from the rich for the poor.
+        source: h:bukhari-1395
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one could be a gift of food?
+        options:
+          - id: bread
+            text: Bread
+            correct: true
+            feedback: Yes. Bread can feed someone.
+            picture: is-g01-bread
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket helps with cold, not hunger.
+            picture: is-g01-blanket
+          - id: a-book
+            text: A book
+            feedback: A book is not food.
+            picture: is-g01-book
+        unsure: Think of a hungry friend.
+        hint: Which one can you eat?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami carries Gran's light bag. What is this?
+        options:
+          - id: a-kind-help-called-charity
+            text: A kind help, called charity
+            correct: true
+            feedback: Yes. Kind help counts.
+          - id: zakat-the-pillar
+            text: Zakat, the pillar
+            feedback: Zakat is a special required giving.
+          - id: hajj
+            text: Hajj
+            feedback: Hajj is a journey.
+        unsure: What is the word for kind help?
+        hint: Is it a special required giving?
+        retry:
+          prompt: Which pillar is the special required giving?
+          options:
+            - id: zakat
+              text: Zakat
+              correct: true
+              feedback: Yes. Zakat is that pillar.
+            - id: charity-of-any-kind
+              text: Charity of any kind
+              feedback: Charity is extra kind help.
+            - id: hajj
+              text: Hajj
+              feedback: Hajj is a journey.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Choose a kind help with a grown-up.
+        criteria:
+          - I chose a kind help.
+          - I said who it helps.
+recall:
+  - id: is-g01.u4.l1.r1
+    q: What is zakat?
+    a: A special required giving.
+  - id: is-g01.u4.l1.r2
+    q: What is charity?
+    a: A kind gift or help.
+paper:
+  title: On paper
+  text: Draw a jar with a kind help.
+band: 1-2
+adult_note: Do not ask about money at home. Schools differ on zakat on a child's own wealth.

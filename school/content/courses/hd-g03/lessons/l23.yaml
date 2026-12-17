@@ -9,26 +9,23 @@ outcome:
   can: name a good deed and call it charity, using the report
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: charity
   term: charity
-  plain: a good gift or good deed for others
+  plain: giving to help, or doing good
 - id: deed
   term: deed
   plain: something a person does
 sources:
-- h:bukhari-6021-g03
+- h:bukhari-6021-g03-hd
 steps:
 - id: open
   title: Dates and a chair
   minutes: 2
   blocks:
   - type: story
-    text: A wooden bowl of dates sits on a cloth. Grandad says, "Would you like one?" Jana takes a date. Then she sees a chair out of place. She pushes it in. "Was that charity too?" she asks. Grandad says, "Let us look at a report."
+    text: A wooden bowl of dates sits on a cloth. Grandad knows dates are safe for Jana. "Would you like one?" he asks. Jana takes a date. Then she sees a chair out of place. She pushes it in. "Was that charity too?" she asks. Grandad says, "Let us look at a report."
   - type: figure
     asset: is-g03-dates-bowl
   - type: choice
@@ -53,15 +50,15 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *deed* is something a person does. *Charity* is a good gift or deed for others. A report answers Jana. The man who told it is Jabir ibn Abdullah.
+    text: 'A *deed* is something a person does. *Charity* is giving to help, or doing good. A report answers Jana. The man who told it is Jabir ibn Abdullah.
 
 
       The word every is important. It means all good deeds, small ones too. Read the report and look for that word. A deed can happen at school or anywhere.'
   - type: source
-    ref: h:bukhari-6021-g03
+    ref: h:bukhari-6021-g03-hd
     teach_heading: Every good deed
     teach: Prophet Muhammad said that every good deed is charity. Jabir ibn Abdullah told this report.
-    applies: So a good deed counts, big or small. It can be quiet.
+    applies: So a good deed counts, big or small. Ask a grown-up before sharing food. Some food can make a person ill.
   - type: gloss
     term: charity
   - type: gloss
@@ -79,7 +76,7 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: The picture has charity in the middle. Around it are good deeds. Each one is for others.
+    text: The picture has charity in the middle. Around it are good deeds. Each one is a good thing to do.
   - type: figure
     asset: hd-g03-u6-deed-ring
   - type: sort
@@ -93,11 +90,11 @@ steps:
       label: Not a good deed
     items:
     - id: share
-      text: Share dates with a friend
+      text: Share crayons with a friend
       category: 'yes'
       feedback: Sharing is good for your friend.
     - id: grab
-      text: Grab all the dates
+      text: Grab all the crayons
       category: 'no'
       feedback: That leaves none for others.
     - id: door
@@ -159,4 +156,4 @@ recall:
   a: Jabir ibn Abdullah.
 paper:
   title: One good deed
-  text: Draw one good deed you could do at school. Write one sentence saying why it is charity.
+  text: Draw a thing used in one good deed at school. Write one sentence saying why it is charity.

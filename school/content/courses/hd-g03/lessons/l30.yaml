@@ -6,22 +6,19 @@ title: Mark the teaching
 question: Which part is the teaching?
 outcome:
   id: hd-g03.u8.o2
-  can: say the message of a report in their own words
+  can: say the message of a report in your own words
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: teaching
   term: teaching
   plain: the message the report teaches
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 sources:
-- h:bukhari-2989-g03
+- h:bukhari-2989-g03-hd
 steps:
 - id: open
   title: A card with two boxes
@@ -53,14 +50,14 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'The *teaching* is the message of the report. A *narrator* is the Companion who told it. You do not need exact words. Say the message in your own plain words.
+    text: 'The *teaching* is the message of the report. A *narrator* is a person who passes on a report. In these lessons it is a Companion. You do not need exact words. Say the message in your own plain words.
 
 
-      Read the whole report first. Then close your eyes and remember the main idea. Now say it simply. Check that the meaning did not change. A grown-up can listen to you. Short words are fine for this.'
+      Read the report card first. Then close your eyes and remember the main idea. Now say it simply. Check that the meaning did not change. A grown-up can listen to you. If you are unsure, copy the card''s sentence.'
   - type: source
-    ref: h:bukhari-2989-g03
+    ref: h:bukhari-2989-g03-hd
     teach_heading: The message
-    teach: Abu Hurayrah told it. Prophet Muhammad taught that small good acts are charity. Helping with a load and a good word both count.
+    teach: Abu Hurayrah told it. Prophet Muhammad taught that small good acts are charity. Helping with a load and a good word both count. These are two examples from a longer report.
     applies: 'Your own words could be: small kind acts count as charity.'
   - type: gloss
     term: teaching
@@ -73,7 +70,7 @@ steps:
     - label: Read the report
       text: He reads about loads and good words.
     - label: Say it his way
-      text: '"Small kind acts are a gift to others."'
+      text: '"Small kind acts count as charity."'
 - id: picture
   title: Read, find, say
   minutes: 2
@@ -126,7 +123,7 @@ steps:
       text: Abu Hurayrah told it.
       feedback: That tells the teller, not the teaching.
     - id: big
-      text: Only big gifts are charity.
+      text: Charity only means giving money.
       feedback: That changes the message.
     reason:
       prompt: Why is it a good way to say it?
@@ -141,15 +138,15 @@ steps:
     unsure: Which one says what we learn?
     hint: Look for the message, not the name.
     retry:
-      prompt: A report says every good deed is charity. Say it your way.
+      prompt: Jabir's report says every good deed is charity (Sahih al-Bukhari 6021). Which says it?
       options:
       - id: 'yes'
-        text: Any good thing you do for others counts.
+        text: Every good act counts as charity, even a small one.
         correct: true
         feedback: Yes. It keeps the meaning.
       - id: 'no'
-        text: Only one deed a year counts.
-        feedback: That changes the meaning.
+        text: Only giving money counts as charity.
+        feedback: The report says every good deed.
 recall:
 - id: hd-g03.u8.l30.r1
   q: What is the teaching of a report?
@@ -159,4 +156,4 @@ recall:
   a: No. Keep the message in your own words.
 paper:
   title: Your own words
-  text: Write the teller name. Under it, write the teaching in one sentence of your own.
+  text: Write the teller name. Under it, write the teaching in one sentence. Add Sahih al-Bukhari 2989. You may copy the card's sentence. A grown-up can check the meaning.

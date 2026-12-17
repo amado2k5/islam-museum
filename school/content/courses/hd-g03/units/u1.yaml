@@ -1,9 +1,9 @@
 id: hd-g03.u1
 number: 1
 slug: unit-1
-title: A report has two parts
+title: Teller and teaching
 question: What is a report about Prophet Muhammad?
-intro: A report has two parts. There is a teller and a teaching. In this unit you learn to find both.
+intro: Our report cards show a teller and a teaching. Real reports often passed through many people.
 lessons:
 - hd-g03.u1.l1
 - hd-g03.u1.l2
@@ -12,13 +12,13 @@ lessons:
 likely_error: Thinking the narrator made up the teaching.
 repair: The narrator heard it and told others.
 summary_points:
-- A hadith reports what Prophet Muhammad said or did.
-- A narrator is the person who told it.
+- A hadith reports what Prophet Muhammad said, did or agreed with.
+- A narrator is a person who passed on a report.
 - Keep the teller and the teaching apart.
 key_visual: hd-g03-u1-narrator-strip
 handout:
   title: Two cards
-  task: Make two cards. Write one teller on the first. Write one teaching on the second. Say which card is which.
+  task: Make two cards, a teller and a teaching. Add Sahih al-Bukhari, report 13. Say which is which.
   needs: Paper and a pencil.
 investigation:
   id: hd-g03.u1.inv
@@ -31,7 +31,7 @@ investigation:
     minutes: 6
     blocks:
     - type: text
-      text: A report has a teller and a teaching. Sort these lines first.
+      text: Our cards show a teller and a teaching. Sort these lines first.
     - type: sort
       id: lines
       evidence: guided
@@ -47,7 +47,7 @@ investigation:
         category: t
         feedback: Anas is a person who told it.
       - id: b
-        text: Want good for others
+        text: Want for your brother what you want
         category: m
         feedback: This is an idea to learn.
       - id: c
@@ -66,9 +66,9 @@ investigation:
     - type: teachback
       id: tell
       prompt: Make your two cards. Then say what each one holds.
-      model: One card says Anas ibn Malik. He told it. One card says want good for others too.
+      model: 'One card says Anas ibn Malik, Sahih al-Bukhari, report 13. One card says, in our words: want for your brother what you want.'
       criteria:
-      - One card names a teller.
+      - One card names a teller, book and number.
       - One card holds a teaching.
       - I can say which is which.
   product: Two cards, one for the teller and one for the teaching.
@@ -76,6 +76,7 @@ investigation:
   - My teller card has a name.
   - My teaching card has an idea.
   - I did not mix the two cards.
+  - I wrote the book and number.
   paper: Fold a paper in half. Write a teller on one half. Write a teaching on the other.
 checks:
   a:
@@ -109,12 +110,12 @@ checks:
       prompt: What is a hadith?
       options:
       - id: h
-        text: A report of what Prophet Muhammad said or did
+        text: A report of what Prophet Muhammad said, did or agreed with
         correct: true
         feedback: Yes. That is a hadith.
       - id: s
         text: Any story at bedtime
-        feedback: Stories can be nice. A hadith is about him.
+        feedback: Stories can be nice. A hadith is about Prophet Muhammad.
       - id: n
         text: A list of names
         feedback: A list is not a report about him.
@@ -129,7 +130,7 @@ checks:
       prompt: What is the teaching in this report?
       options:
       - id: w
-        text: Want good for others, as for yourself.
+        text: Want for your brother the good you want.
         correct: true
         feedback: Yes. That is the idea to learn.
       - id: a
@@ -145,7 +146,7 @@ checks:
       kind: apply
       rationale: Finding the teller.
       type: choice
-      prompt: Hana says, "Ravi told me the park is open." Who is the teller?
+      prompt: Hana says, "Ravi told me the park is open." Who told Hana?
       options:
       - id: r
         text: Ravi
@@ -158,7 +159,7 @@ checks:
         text: The park
         feedback: The park is part of the news.
       unsure: Who spoke to Hana?
-      hint: A teller passes news on.
+      hint: Find the name before told me.
     - id: hd-g03.u1.ca.5
       goal: transfer
       kind: apply
@@ -187,18 +188,18 @@ checks:
       kind: recall
       rationale: Recall of hadith.
       type: choice
-      prompt: A hadith reports what who said or did?
+      prompt: Whose words and actions does a hadith report?
       options:
       - id: pm
         text: Prophet Muhammad
         correct: true
-        feedback: Yes. A hadith is about him.
+        feedback: Yes. A hadith is about Prophet Muhammad.
       - id: t
         text: A teacher at school
-        feedback: A teacher can tell a report. A hadith is about him.
+        feedback: A teacher can pass on a report. A hadith is about Prophet Muhammad.
       - id: f
         text: A friend
-        feedback: A friend is not who a hadith is about.
+        feedback: A friend can share news. A hadith is about Prophet Muhammad.
       unsure: Think of the book on the stand.
       hint: Grandma and Yusuf spoke of him.
     - id: hd-g03.u1.cb.2
@@ -239,7 +240,7 @@ checks:
         text: Sara
         feedback: Sara is in a story, not this report.
       unsure: Look for who told it.
-      hint: The narrator is a Companion.
+      hint: Find the name before told.
     - id: hd-g03.u1.cb.4
       goal: hd-g03.u1.o4
       kind: apply
@@ -289,7 +290,4 @@ checks:
       unsure: Which note is about him?
       hint: Look for who it speaks of.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }

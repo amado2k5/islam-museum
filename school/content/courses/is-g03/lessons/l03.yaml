@@ -9,7 +9,7 @@ outcome:
   can: say that Allah is One and that nothing is like Allah
 minutes: 9
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: one, term: One, plain: "only one, with no partner" }
   - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
@@ -49,9 +49,11 @@ steps:
         ref: "q:112:1-4"
         teach_heading: What the surah tells us
         teach: |
-          Allah is One. That means there is only one Allah, with no partner. Allah was not born and has no child. Nothing is like Allah.
-          These few lines are a clear answer to Yusuf.
-          You can read them with a grown-up.
+          Allah is the only God. Muslims worship Allah alone. Allah has no partner.
+          Allah was not born and has no child. Nothing is like Allah.
+          The second line has hard words. In simple words, Allah needs nothing.
+          Everyone needs Allah.
+          You can read these lines with a grown-up.
       - type: gloss
         term: one
       - type: text
@@ -78,7 +80,7 @@ steps:
           - { id: nothing, text: Nothing is like Allah, correct: true, feedback: "Yes. This card answers the question." }
           - { id: born, text: Allah was not born, feedback: "This is true in the surah. It answers a different question." }
           - { id: one, text: Allah is One, feedback: "This is true too. Find the card about being like Allah." }
-        unsure: "Look for the word like."
+        unsure: "Think about whether anything can be compared with Allah."
         hint: "Read each card slowly."
 
   - id: try
@@ -101,11 +103,11 @@ steps:
         unsure: "Think about the surah's last line."
         hint: "Can anything we draw be the same as Allah?"
         retry:
-          prompt: A boy says, "There are many Allahs." What does the surah tell us?
+          prompt: A boy asks, "Does Allah have a partner?" What does the surah tell us?
           options:
-            - { id: one, text: Allah is One., correct: true, feedback: "Yes. The surah begins by saying Allah is One." }
-            - { id: two, text: Allah has a partner., feedback: "The surah says Allah is One, with no partner." }
-            - { id: star, text: Allah is a star., feedback: "Nothing is like Allah. A star is a thing we can see." }
+            - { id: one, text: "No. Allah is the only God.", correct: true, feedback: "Yes. Allah is One, with no partner." }
+            - { id: two, text: "Yes. Allah has one partner.", feedback: "The surah says Allah is One, with no partner." }
+            - { id: star, text: "Yes. A star is a partner.", feedback: "Nothing is like Allah. Allah has no partner." }
 
 recall:
   - { id: is-g03.u1.l3.r1, q: "Who is Allah, in one sentence?", a: "Allah is One, and nothing is like Allah." }

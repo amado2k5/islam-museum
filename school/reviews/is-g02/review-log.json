@@ -1,0 +1,1758 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "is-g02",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction. Low findings were not acted on except where noted as fixed.",
+ "how_it_was_settled": "The signing AI (Claude Sonnet 5.5) read both reviews, changed the course records, rechecked them, sent both reviewers a summary of the changes to what lessons teach, and applied the three wording points they raised.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 334,
+  "committed": false
+ },
+ "request": "Course is-g02. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic Studies for Grade 2 (children of about 7 to 8), \"Trust, clean and pray\": 8 units, 32 lessons of about 6 minutes (four steps: Home, Story, Try, My work), an investigation and two check forms per unit, four refresher cards, a final exhibition (\"My day wheel\"), a podcast script and a guide for adults. It is free, self-paced, has no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised practice differs it is meant to say so and give no ruling. It was drafted by an AI from the sources each lesson cites. No teacher or scholar has reviewed it and no child has tried it. Pictures are made with an AI image tool (any people in them are made up, present day only) or drawn as exact SVG; no picture may show a prophet, an angel, a Companion, anything of the unseen, or anything that stands in for Allah or a prophet.\n\nThe attached PDF is the whole course. Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback for choosing it. Each AI picture is shown small beside the words that say what it shows; on the site the answer options also show these pictures. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue, in particular:\n1. Qur'an and hadith: wrong or unverifiable references; verses or reports that do not say what the lesson says; restatements that add to, soften or distort the source; misattributions.\n2. Facts that are wrong or unverifiable.\n3. Sunni scholarship: positions misrepresented; a recognised difference presented as the only view (for example washing, fasting); rulings in the school's own voice.\n4. Teaching and assessment: wrong answer keys; questions with two defensible answers or none; feedback that is wrong or unhelpful; hints that give the answer away.\n5. Internal consistency.\n\nThen review it as a teacher of children of 7 to 8 would, lesson by lesson, and rate each finding:\n(1) Is there any sentence, word or idea a child of that age cannot follow when it is read aloud to them?\n(2) Is any lesson too long, or does it ask for a skill the child does not have yet (reading alone, writing, typing, dates, maps, abstract comparison)?\n(3) Is anything frightening, shaming, or a ruling about the child's own duty?\n(4) Look at every picture: does it help the child do the task, could a child misread it, and does any picture show a person, writing, or anything a Muslim family might object to?\n(5) Does the course begin from what Grade 1 ends with and stop before what Grade 3 teaches? Grade 1 Islamic Studies taught: Allah and gratitude, the five pillars in pictures, kindness at home, a giving story; it left belief and trust, cleanliness and prayer, Ramadan and the day wheel to Grade 2. Grade 3 will teach: the six beliefs, the purposes of prayer, charity, and why two actions matter.\n(6) What would a child of this age enjoy here, and where would they give up?\n\nFor each finding give: an ID; severity (critical, high, medium or low); location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence; and a proposed fix. A finding about age, fear, shame or a picture is never low by default: rate it by what it would do to a child.\nSeverity: critical = serious harm to a child or a fundamental misrepresentation of Islam; high = substantial error of fact, doctrine or safeguarding, or a wrong answer key; medium = meaningful defect of accuracy, attribution, balance, age-fit or pedagogy; low = local precision or presentation improvement.\nDo not approve the course or confirm religious accuracy on anyone's behalf. Read every page in full and tell me how many pages you read in detail (\"N of N pages\"). If you could not read all of it, say which pages remain.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g02/chatgpt-review-2026-12-17.md",
+   "passes": "One chat; it said 334 of 334 pages, 32 lessons and 67 pictures. A confirmation message followed.",
+   "said_it_did_not": "test the live site, Listen or timing with children; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 37,
+    "medium": 131,
+    "low": 9
+   },
+   "decisions": {
+    "fixed": 158,
+    "rejected": 14,
+    "deferred-low": 5
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g02/gemini-review-2026-12-17.md",
+   "passes": "The PDF in three parts in one chat (pages 1-111, 112-222, 223-334); it said 334 of 334. A confirmation message followed.",
+   "said_it_did_not": "approve the course or confirm religious accuracy",
+   "findings": {
+    "critical": 1,
+    "high": 5,
+    "medium": 4,
+    "low": 2
+   },
+   "decisions": {
+    "fixed": 7,
+    "rejected": 3,
+    "deferred-low": 2
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IS-G02-R1-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-001 in the review file",
+   "summary": "Fasting safeguard is insufficient",
+   "decision": "fixed",
+   "change": "Lesson 28, unit 7 and the podcast now say children do not have to fast (Abu Dawud 4398, graded and already registered); the adult guide says they must not be pressed."
+  },
+  {
+   "id": "IS-G02-R1-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-002 in the review file",
+   "summary": "Six-minute lesson lengths remain unvalidated",
+   "decision": "fixed",
+   "change": "The course now says each lesson is designed to take about 6 minutes; the adult guide already says the lengths are a design, not a measurement."
+  },
+  {
+   "id": "IS-G02-R1-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-003 in the review file",
+   "summary": "The Qur'an translations are not accessible to Grade 2",
+   "decision": "rejected",
+   "reason": "The school shows a cited verse whole, with Pickthall's 1930 English, by design (Qur'an text is never cut or rewritten); every verse is followed by plain words of 12 words a sentence at most, and an adult reads it."
+  },
+  {
+   "id": "IS-G02-R1-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-004 in the review file",
+   "summary": "Source-reading questions frequently test guessing rather than source comprehension",
+   "decision": "rejected",
+   "reason": "A source question must show its verse or report (decision D22); the adult reads it, and the plain-words note in the lesson has already explained it."
+  },
+  {
+   "id": "IS-G02-R1-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-005 in the review file",
+   "summary": "Repeated implausible distractors undermine assessment",
+   "decision": "fixed",
+   "change": "About 60 absurd or unsafe wrong options were replaced with plausible misunderstandings."
+  },
+  {
+   "id": "IS-G02-R1-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-006 in the review file",
+   "summary": "Hints reveal correct answers",
+   "decision": "fixed",
+   "change": "Every hint was replaced with one that sends the child back to the story and names no answer."
+  },
+  {
+   "id": "IS-G02-R1-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-007 in the review file",
+   "summary": "Picture-based assessment is frequently not genuinely picture-based",
+   "decision": "fixed",
+   "change": "A picture now stays on an option only where each option shows its own words and no two options share a picture; otherwise the question is heard or read without pictures."
+  },
+  {
+   "id": "IS-G02-R1-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-008 in the review file",
+   "summary": "Independent accessibility is asserted but not demonstrated",
+   "decision": "rejected",
+   "reason": "The Listen button is the school engine's and is not changed here; the guide for adults says to read aloud, and no claim is made that Listen was tested with children."
+  },
+  {
+   "id": "IS-G02-R1-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-009 in the review file",
+   "summary": "Abstract vocabulary is defined using other abstract vocabulary",
+   "decision": "fixed",
+   "change": "The meanings of \"believe\" and \"trust\" were reworded in everyday words."
+  },
+  {
+   "id": "IS-G02-R1-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-010 in the review file",
+   "summary": "Emotional calm is repeatedly presented as evidence of successful belief and trust",
+   "decision": "fixed",
+   "change": "Lines say that hard feelings are all right and a child can still trust Allah; the calm-only wording was removed from the self-check."
+  },
+  {
+   "id": "IS-G02-R1-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-011 in the review file",
+   "summary": "No clear progression from the Grade 1 five pillars",
+   "decision": "fixed",
+   "change": "The refresher cards now recall the five pillars, and the day card names dawn, midday, afternoon, sunset and night."
+  },
+  {
+   "id": "IS-G02-R1-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-012 in the review file",
+   "summary": "All lessons are described as independently accessible despite dependencies",
+   "decision": "rejected",
+   "reason": "The school never locks a lesson; each lesson restates what it needs, and the grown-up is beside the child."
+  },
+  {
+   "id": "IS-G02-R1-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-013 in the review file",
+   "summary": "Belief and exclusive worship are not adequately distinguished",
+   "decision": "fixed",
+   "change": "Lesson 1 and unit 1 now say Muslims worship Allah alone."
+  },
+  {
+   "id": "IS-G02-R1-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-014 in the review file",
+   "summary": "Sunrise illustration creates unnecessary association with Allah",
+   "decision": "fixed",
+   "change": "No picture stands beside an answer that names Allah; the sunrise question was reworded and the \"big hat\" option removed."
+  },
+  {
+   "id": "IS-G02-R1-015",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-015 in the review file",
+   "summary": "Incorrect feedback convention",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M013 (medium): Feedback reworded to begin \"Correct\"."
+  },
+  {
+   "id": "IS-G02-R1-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-016 in the review file",
+   "summary": "Theological statement lacks its essential qualification",
+   "decision": "fixed",
+   "change": "Lesson, unit 1 and podcast say Muslims do not see Allah in this life."
+  },
+  {
+   "id": "IS-G02-R1-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-017 in the review file",
+   "summary": "The wind analogy may be misunderstood",
+   "decision": "fixed",
+   "change": "The wind line now says Allah is not like the wind or anything."
+  },
+  {
+   "id": "IS-G02-R1-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-018 in the review file",
+   "summary": "Closed-box question does not provide enough evidence",
+   "decision": "fixed",
+   "change": "The question now gives a clue (a rattle in the box)."
+  },
+  {
+   "id": "IS-G02-R1-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-019 in the review file",
+   "summary": "Inappropriate distractor invites imagining Allah in a human form",
+   "decision": "fixed",
+   "change": "No picture stands beside an answer that names Allah; the sunrise question was reworded and the \"big hat\" option removed."
+  },
+  {
+   "id": "IS-G02-R1-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-020 in the review file",
+   "summary": "Qur'an 2:83 is insufficiently contextualised",
+   "decision": "fixed",
+   "change": "Verse 2:83 is no longer cited in that lesson."
+  },
+  {
+   "id": "IS-G02-R1-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-021 in the review file",
+   "summary": "Kind behaviour is insufficient evidence of another person's belief",
+   "decision": "fixed",
+   "change": "The check question now names the boy's faith as the reason."
+  },
+  {
+   "id": "IS-G02-R1-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-022 in the review file",
+   "summary": "Sharing activity lacks consent and food-safety qualification",
+   "decision": "fixed",
+   "change": "The sorting items now say \"when a grown-up says it is safe\" and \"on purpose\"."
+  },
+  {
+   "id": "IS-G02-R1-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-023 in the review file",
+   "summary": "Accidental damage may be treated as unkindness",
+   "decision": "fixed",
+   "change": "The sorting items now say \"when a grown-up says it is safe\" and \"on purpose\"."
+  },
+  {
+   "id": "IS-G02-R1-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-024 in the review file",
+   "summary": "Identical pictures for opposing choices",
+   "decision": "fixed",
+   "change": "A picture now stays on an option only where each option shows its own words and no two options share a picture; otherwise the question is heard or read without pictures."
+  },
+  {
+   "id": "IS-G02-R1-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-025 in the review file",
+   "summary": "Source does not establish the whole lesson claim",
+   "decision": "fixed",
+   "change": "The lesson now cites 3:191, which speaks of remembering Allah in every posture."
+  },
+  {
+   "id": "IS-G02-R1-026",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-026 in the review file",
+   "summary": "Indoor/outdoor sorting has ambiguous answer keys",
+   "decision": "fixed",
+   "change": "The sorting items now name the place (a kitchen, a garden, a living room)."
+  },
+  {
+   "id": "IS-G02-R1-027",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-027 in the review file",
+   "summary": "Mosque definition could be more inclusive",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G02-R1-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-028 in the review file",
+   "summary": "Investigation introduces an unnecessary checklist item about Allah",
+   "decision": "fixed",
+   "change": "The self-check no longer mentions drawing Allah."
+  },
+  {
+   "id": "IS-G02-R1-029",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-029 in the review file",
+   "summary": "Waiting to thank Allah is not inherently a wrong answer",
+   "decision": "fixed",
+   "change": "The question now asks whether a Muslim must wait until night."
+  },
+  {
+   "id": "IS-G02-R1-030",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-030 in the review file",
+   "summary": "Trust may be understood as producing a desired outcome",
+   "decision": "fixed",
+   "change": "A story line shows a bean that does not grow and says Lina did nothing wrong."
+  },
+  {
+   "id": "IS-G02-R1-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-031 in the review file",
+   "summary": "Trying and trusting need a more direct source",
+   "decision": "fixed",
+   "change": "Verse 3:159 (decide, then trust) was added to the trying-and-trusting lesson."
+  },
+  {
+   "id": "IS-G02-R1-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-032 in the review file",
+   "summary": "Disappointment is framed as insufficient trust or effort",
+   "decision": "fixed",
+   "change": "Lines say that hard feelings are all right and a child can still trust Allah; the calm-only wording was removed from the self-check."
+  },
+  {
+   "id": "IS-G02-R1-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-033 in the review file",
+   "summary": "The lesson asks children to infer actions from isolated objects",
+   "decision": "fixed",
+   "change": "Picture cards no longer carry numbers, and pictures that do not show an action were removed from the ordering questions."
+  },
+  {
+   "id": "IS-G02-R1-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-034 in the review file",
+   "summary": "Story illustration is unrelated to the story",
+   "decision": "fixed",
+   "change": "The kite lesson now uses the kite picture."
+  },
+  {
+   "id": "IS-G02-R1-035",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-035 in the review file",
+   "summary": "Unsafe kite-retrieval example is unnecessarily modelled",
+   "decision": "fixed",
+   "change": "The story no longer shows how to get a kite down; the uncle decides and Sami stays back."
+  },
+  {
+   "id": "IS-G02-R1-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-036 in the review file",
+   "summary": "The lost-child procedure needs greater precision",
+   "decision": "fixed",
+   "change": "The answer now says to stay in the shop and ask a shop worker."
+  },
+  {
+   "id": "IS-G02-R1-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-037 in the review file",
+   "summary": "Watering every day is not universally appropriate",
+   "decision": "fixed",
+   "change": "Watering is \"when it needs it\". The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-038 in the review file",
+   "summary": "Waiting activity may become an emotional compliance test",
+   "decision": "fixed",
+   "change": "Lines say that hard feelings are all right and a child can still trust Allah; the calm-only wording was removed from the self-check."
+  },
+  {
+   "id": "IS-G02-R1-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-039 in the review file",
+   "summary": "The ten-minute investigation takes multiple days",
+   "decision": "fixed",
+   "change": "The investigation says ten minutes to plant then short looks later, and lists seed, pot, soil and water."
+  },
+  {
+   "id": "IS-G02-R1-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-040 in the review file",
+   "summary": "Materials list is incomplete",
+   "decision": "fixed",
+   "change": "The investigation says ten minutes to plant then short looks later, and lists seed, pot, soil and water."
+  },
+  {
+   "id": "IS-G02-R1-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-041 in the review file",
+   "summary": "The assessment does not demonstrate trusting Allah",
+   "decision": "fixed",
+   "change": "The answer now names asking and trusting Allah."
+  },
+  {
+   "id": "IS-G02-R1-042",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-042 in the review file",
+   "summary": "Ritual purification is conflated with ordinary hygiene",
+   "decision": "fixed",
+   "change": "Lesson 9 now says the report speaks of purification, and washing before prayer is one kind; ordinary cleanliness is said separately."
+  },
+  {
+   "id": "IS-G02-R1-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-043 in the review file",
+   "summary": "“Faith” is defined too narrowly",
+   "decision": "fixed",
+   "change": "Faith is \"believing in Allah is at the heart of it\"."
+  },
+  {
+   "id": "IS-G02-R1-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-044 in the review file",
+   "summary": "The lesson's spiritual framing may shame children with poor hygiene",
+   "decision": "fixed",
+   "change": "A line says getting muddy does not mean less faith."
+  },
+  {
+   "id": "IS-G02-R1-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-045 in the review file",
+   "summary": "Qur'an 74:4 is presented as having only one straightforward interpretation",
+   "decision": "fixed",
+   "change": "The lesson says one meaning of 74:4; the question now says the verse was told to Prophet Muhammad."
+  },
+  {
+   "id": "IS-G02-R1-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-046 in the review file",
+   "summary": "The source question requires knowledge not contained in the displayed verse",
+   "decision": "fixed",
+   "change": "The lesson says one meaning of 74:4; the question now says the verse was told to Prophet Muhammad."
+  },
+  {
+   "id": "IS-G02-R1-047",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-047 in the review file",
+   "summary": "Folding is treated as evidence of cleanliness",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M045 (medium): The item is \"a freshly washed towel\"."
+  },
+  {
+   "id": "IS-G02-R1-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-048 in the review file",
+   "summary": "Disability inclusion is undermined by the story's wording",
+   "decision": "fixed",
+   "change": "The story names a friend in a wheelchair moving safely."
+  },
+  {
+   "id": "IS-G02-R1-049",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-049 in the review file",
+   "summary": "Spill-cleaning instruction does not distinguish hot liquids or broken glass",
+   "decision": "fixed",
+   "change": "The spill is cool water from a strong cup."
+  },
+  {
+   "id": "IS-G02-R1-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-050 in the review file",
+   "summary": "Public litter collection needs clearer boundaries",
+   "decision": "fixed",
+   "change": "The story says a grown-up checks first. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-051 in the review file",
+   "summary": "The hadith citation does not directly support litter removal",
+   "decision": "fixed",
+   "change": "Sahih al-Bukhari 2989 is now cited. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-052",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-052 in the review file",
+   "summary": "Insufficient handwashing duration",
+   "decision": "fixed",
+   "change": "Washing counts to twenty, and the order is wet, soap, rinse and dry."
+  },
+  {
+   "id": "IS-G02-R1-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-053 in the review file",
+   "summary": "Hygiene benefit is overstated",
+   "decision": "fixed",
+   "change": "Reworded: washing helps keep people well."
+  },
+  {
+   "id": "IS-G02-R1-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-054 in the review file",
+   "summary": "Source attribution for hygiene instruction is inadequate",
+   "decision": "fixed",
+   "change": "The note for the adult says the germ and washing steps are health advice, not words of the report."
+  },
+  {
+   "id": "IS-G02-R1-055",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-055 in the review file",
+   "summary": "The handwashing model answer omits rinsing",
+   "decision": "fixed",
+   "change": "Washing counts to twenty, and the order is wet, soap, rinse and dry."
+  },
+  {
+   "id": "IS-G02-R1-056",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-056 in the review file",
+   "summary": "Question and keyed answer are grammatically mismatched",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M055 (medium): The question now asks how to put clean clothes away."
+  },
+  {
+   "id": "IS-G02-R1-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-057 in the review file",
+   "summary": "Wudu is reduced to optional washing before prayer",
+   "decision": "fixed",
+   "change": "The lesson calls wudu a special washing for prayer that can be kept, and the \"guest\" question was replaced."
+  },
+  {
+   "id": "IS-G02-R1-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-058 in the review file",
+   "summary": "The guest analogy is pedagogically imprecise",
+   "decision": "fixed",
+   "change": "The lesson calls wudu a special washing for prayer that can be kept, and the \"guest\" question was replaced."
+  },
+  {
+   "id": "IS-G02-R1-059",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-059 in the review file",
+   "summary": "Wiping the head is missing from the assessed wudu sequence",
+   "decision": "fixed",
+   "change": "The six steps are now hands, mouth and nose, face, arms, wipe the head, feet, in the story, cards, ordering, investigation and podcast."
+  },
+  {
+   "id": "IS-G02-R1-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-060 in the review file",
+   "summary": "The lesson contradicts its own story",
+   "decision": "fixed",
+   "change": "The six steps are now hands, mouth and nose, face, arms, wipe the head, feet, in the story, cards, ordering, investigation and podcast."
+  },
+  {
+   "id": "IS-G02-R1-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-061 in the review file",
+   "summary": "Numbered cards give away their order",
+   "decision": "fixed",
+   "change": "Picture cards no longer carry numbers, and pictures that do not show an action were removed from the ordering questions."
+  },
+  {
+   "id": "IS-G02-R1-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-062 in the review file",
+   "summary": "Water-drop symbols are insufficient for identifying the body areas",
+   "decision": "rejected",
+   "reason": "The cards carry the word for each part for the adult to read; no body or action is drawn, by the school rule on washing pictures."
+  },
+  {
+   "id": "IS-G02-R1-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-063 in the review file",
+   "summary": "Water conservation is attributed to an insufficient source",
+   "decision": "fixed",
+   "change": "Verse 7:31 is now cited for not wasting, and the tap is called an example."
+  },
+  {
+   "id": "IS-G02-R1-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-064 in the review file",
+   "summary": "Nonessential equipment is confused with what wudu requires",
+   "decision": "fixed",
+   "change": "The outcome now says water and things that can help."
+  },
+  {
+   "id": "IS-G02-R1-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-065 in the review file",
+   "summary": "Alternative purification is not acknowledged",
+   "decision": "fixed",
+   "change": "The guide for adults now notes other purification, school differences in Asr and Isha, and joining prayers."
+  },
+  {
+   "id": "IS-G02-R1-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-066 in the review file",
+   "summary": "Recognised differences are reduced to vague family preferences",
+   "decision": "fixed",
+   "change": "The story gives a concrete difference (three times or once), citing Sahih al-Bukhari 159 and 157."
+  },
+  {
+   "id": "IS-G02-R1-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-067 in the review file",
+   "summary": "One hadith cannot establish all the differences asserted",
+   "decision": "fixed",
+   "change": "The story gives a concrete difference (three times or once), citing Sahih al-Bukhari 159 and 157."
+  },
+  {
+   "id": "IS-G02-R1-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-068 in the review file",
+   "summary": "Shoe-tying analogy is unsupported by the illustration",
+   "decision": "fixed",
+   "change": "The question now uses drawing a house two ways."
+  },
+  {
+   "id": "IS-G02-R1-069",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-069 in the review file",
+   "summary": "Unsafe response to a wet step",
+   "decision": "fixed",
+   "change": "The answer is to stop before the wet step and tell a grown-up."
+  },
+  {
+   "id": "IS-G02-R1-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-070 in the review file",
+   "summary": "Unqualified supervision instruction for reaching sinks",
+   "decision": "fixed",
+   "change": "A grown-up helps with the step. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-071 in the review file",
+   "summary": "Obligatory prayers are not distinguished from additional prayers",
+   "decision": "fixed",
+   "change": "The lesson calls these the daily prayers and the adult note says Muslims also pray extra prayers."
+  },
+  {
+   "id": "IS-G02-R1-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-072 in the review file",
+   "summary": "Qur'an 30:17–18 is insufficient by itself to establish five distinct prayer times",
+   "decision": "fixed",
+   "change": "The five times are cited to Sahih Muslim 612; 30:17-18 is described as praise."
+  },
+  {
+   "id": "IS-G02-R1-073",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-073 in the review file",
+   "summary": "Incorrect visual representation of a three-stop problem",
+   "decision": "fixed",
+   "change": "A new drawing shows three places with two gaps, and the day wheel has a start arrow at Fajr."
+  },
+  {
+   "id": "IS-G02-R1-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-074 in the review file",
+   "summary": "Day-wheel diagram has insufficient ordering cues",
+   "decision": "fixed",
+   "change": "A new drawing shows three places with two gaps, and the day wheel has a start arrow at Fajr."
+  },
+  {
+   "id": "IS-G02-R1-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-075 in the review file",
+   "summary": "Counting fingers is not an accessible universal activity",
+   "decision": "fixed",
+   "change": "The question counts stones, not fingers."
+  },
+  {
+   "id": "IS-G02-R1-076",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-076 in the review file",
+   "summary": "Fajr is confused with sunrise",
+   "decision": "fixed",
+   "change": "Dawn is described as the sky getting light before sunrise, with a new question."
+  },
+  {
+   "id": "IS-G02-R1-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-077 in the review file",
+   "summary": "Dawn and sunset may look alike",
+   "decision": "fixed",
+   "change": "Dawn is described as the sky getting light before sunrise, with a new question."
+  },
+  {
+   "id": "IS-G02-R1-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-078 in the review file",
+   "summary": "Qur'an 17:78 is explained too narrowly",
+   "decision": "fixed",
+   "change": "An adult note on 17:78 was added. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-079",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-079 in the review file",
+   "summary": "Dhuhr is associated with the sun at its highest point",
+   "decision": "fixed",
+   "change": "Dhuhr is \"after the sun has passed its highest point\", and the sequence question asks what comes after Dhuhr."
+  },
+  {
+   "id": "IS-G02-R1-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-080 in the review file",
+   "summary": "Asr timings do not account for Sunni differences",
+   "decision": "fixed",
+   "change": "The guide for adults now notes other purification, school differences in Asr and Isha, and joining prayers."
+  },
+  {
+   "id": "IS-G02-R1-081",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-081 in the review file",
+   "summary": "School dismissal is not a dependable indicator of Asr",
+   "decision": "fixed",
+   "change": "The retry says later that afternoon. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-082",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-082 in the review file",
+   "summary": "Midday illustration does not clearly show the described short shadow",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G02-R1-083",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-083 in the review file",
+   "summary": "Maghrib illustration may indicate a time before the prayer begins",
+   "decision": "fixed",
+   "change": "The sunset picture was replaced with a drawing of the sky after the sun has gone."
+  },
+  {
+   "id": "IS-G02-R1-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-084 in the review file",
+   "summary": "Isha is presented as beginning whenever it is dark",
+   "decision": "fixed",
+   "change": "The guide for adults now notes other purification, school differences in Asr and Isha, and joining prayers."
+  },
+  {
+   "id": "IS-G02-R1-085",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-085 in the review file",
+   "summary": "The five-position wheel activity omits the afternoon",
+   "decision": "fixed",
+   "change": "The five-times ordering now includes the afternoon."
+  },
+  {
+   "id": "IS-G02-R1-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-086 in the review file",
+   "summary": "Combining prayers is implicitly excluded",
+   "decision": "fixed",
+   "change": "The guide for adults now notes other purification, school differences in Asr and Isha, and joining prayers."
+  },
+  {
+   "id": "IS-G02-R1-087",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-087 in the review file",
+   "summary": "“Which comes after midday?” has more than one defensible interpretation",
+   "decision": "fixed",
+   "change": "Dhuhr is \"after the sun has passed its highest point\", and the sequence question asks what comes after Dhuhr."
+  },
+  {
+   "id": "IS-G02-R1-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-088 in the review file",
+   "summary": "Salah is defined too narrowly",
+   "decision": "fixed",
+   "change": "Salah is a special way to worship in which Muslims remember Allah; the question asks what words we can say."
+  },
+  {
+   "id": "IS-G02-R1-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-089 in the review file",
+   "summary": "Analogy with remembering a person may encourage visualisation",
+   "decision": "fixed",
+   "change": "Salah is a special way to worship in which Muslims remember Allah; the question asks what words we can say."
+  },
+  {
+   "id": "IS-G02-R1-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-090 in the review file",
+   "summary": "Prayer is presented without accessibility qualification",
+   "decision": "fixed",
+   "change": "The story says people who cannot stand or bow pray in other ways."
+  },
+  {
+   "id": "IS-G02-R1-091",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-091 in the review file",
+   "summary": "Awkward theological sentence",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M088 (medium): Reworded to \"In prayer, Muslims remember Allah\"."
+  },
+  {
+   "id": "IS-G02-R1-092",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-092 in the review file",
+   "summary": "The forgiveness lesson lacks a necessary boundary",
+   "decision": "fixed",
+   "change": "The river is told as a picture Prophet Muhammad asked people to imagine; a line says we still put right any hurt; the adult note mentions serious wrongs."
+  },
+  {
+   "id": "IS-G02-R1-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-093 in the review file",
+   "summary": "Hypothetical comparison becomes a historical story",
+   "decision": "fixed",
+   "change": "The river is told as a picture Prophet Muhammad asked people to imagine; a line says we still put right any hurt; the adult note mentions serious wrongs."
+  },
+  {
+   "id": "IS-G02-R1-094",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-094 in the review file",
+   "summary": "The model answer weakens the cited report",
+   "decision": "fixed",
+   "change": "The river is told as a picture Prophet Muhammad asked people to imagine; a line says we still put right any hurt; the adult note mentions serious wrongs."
+  },
+  {
+   "id": "IS-G02-R1-095",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-095 in the review file",
+   "summary": "River safety wording is inadequate",
+   "decision": "fixed",
+   "change": "A safety line says never to go into a river to copy it."
+  },
+  {
+   "id": "IS-G02-R1-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-096 in the review file",
+   "summary": "The same river picture supports contradictory answers",
+   "decision": "fixed",
+   "change": "A picture now stays on an option only where each option shows its own words and no two options share a picture; otherwise the question is heard or read without pictures."
+  },
+  {
+   "id": "IS-G02-R1-097",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-097 in the review file",
+   "summary": "A clean and quiet place is presented as sufficient for prayer",
+   "decision": "fixed",
+   "change": "The outcome is a place that can help someone pray, and a line says a mat is not needed."
+  },
+  {
+   "id": "IS-G02-R1-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-098 in the review file",
+   "summary": "Neither cited Qur'anic verse directly teaches the preparation activity",
+   "decision": "fixed",
+   "change": "The adult notes call the cleaning and the quiet a practical example, not the verse's words."
+  },
+  {
+   "id": "IS-G02-R1-099",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-099 in the review file",
+   "summary": "Ordering activity has multiple valid answers",
+   "decision": "fixed",
+   "change": "The ordering now asks what Omar did. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-100 in the review file",
+   "summary": "A prayer mat appears necessary",
+   "decision": "fixed",
+   "change": "The outcome is a place that can help someone pray, and a line says a mat is not needed."
+  },
+  {
+   "id": "IS-G02-R1-101",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-101 in the review file",
+   "summary": "Waiting silently during prayer needs an urgent-help exception",
+   "decision": "fixed",
+   "change": "An urgent need is an exception, and the unsafe wrong option was replaced."
+  },
+  {
+   "id": "IS-G02-R1-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-102 in the review file",
+   "summary": "Potentially dangerous infant-care distractor is unnecessarily introduced",
+   "decision": "fixed",
+   "change": "An urgent need is an exception, and the unsafe wrong option was replaced."
+  },
+  {
+   "id": "IS-G02-R1-103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-103 in the review file",
+   "summary": "Story implies affection and emotional reward are expected outcomes",
+   "decision": "fixed",
+   "change": "Grandma thanks Lina, and drawing or waiting in another room is offered."
+  },
+  {
+   "id": "IS-G02-R1-104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-104 in the review file",
+   "summary": "Quietness activity may disadvantage neurodivergent children",
+   "decision": "fixed",
+   "change": "Grandma thanks Lina, and drawing or waiting in another room is offered."
+  },
+  {
+   "id": "IS-G02-R1-105",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-105 in the review file",
+   "summary": "Source does not establish the social behaviour being taught",
+   "decision": "fixed",
+   "change": "The adult notes call the cleaning and the quiet a practical example, not the verse's words."
+  },
+  {
+   "id": "IS-G02-R1-106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-106 in the review file",
+   "summary": "Lantern question has insufficient evidence",
+   "decision": "fixed",
+   "change": "The lantern is one family’s custom, and months that go with the moon are named."
+  },
+  {
+   "id": "IS-G02-R1-107",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-107 in the review file",
+   "summary": "Lunar calendar context is missing",
+   "decision": "fixed",
+   "change": "The lantern is one family’s custom, and months that go with the moon are named."
+  },
+  {
+   "id": "IS-G02-R1-108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-108 in the review file",
+   "summary": "Religious observance and cultural decoration are not distinguished",
+   "decision": "fixed",
+   "change": "The lantern is one family’s custom, and months that go with the moon are named."
+  },
+  {
+   "id": "IS-G02-R1-109",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-109 in the review file",
+   "summary": "The cited moon-sighting report is materially incomplete",
+   "decision": "fixed",
+   "change": "The moon lesson now says it looks different, names the new crescent, says they finish thirty days if hidden and that communities may start on different days."
+  },
+  {
+   "id": "IS-G02-R1-110",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-110 in the review file",
+   "summary": "Recognised differences over establishing Ramadan are omitted",
+   "decision": "fixed",
+   "change": "The moon lesson now says it looks different, names the new crescent, says they finish thirty days if hidden and that communities may start on different days."
+  },
+  {
+   "id": "IS-G02-R1-111",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-111 in the review file",
+   "summary": "The moon does not physically change shape",
+   "decision": "fixed",
+   "change": "The moon lesson now says it looks different, names the new crescent, says they finish thirty days if hidden and that communities may start on different days."
+  },
+  {
+   "id": "IS-G02-R1-112",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-112 in the review file",
+   "summary": "Astronomical new moon and visible new crescent are confused",
+   "decision": "fixed",
+   "change": "The moon lesson now says it looks different, names the new crescent, says they finish thirty days if hidden and that communities may start on different days."
+  },
+  {
+   "id": "IS-G02-R1-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-113 in the review file",
+   "summary": "Looking after dark is not a reliable guaranteed sighting activity",
+   "decision": "fixed",
+   "change": "The moon lesson now says it looks different, names the new crescent, says they finish thirty days if hidden and that communities may start on different days."
+  },
+  {
+   "id": "IS-G02-R1-114",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-114 in the review file",
+   "summary": "Moon diagram represents only the waxing sequence",
+   "decision": "fixed",
+   "change": "The handout says the shapes are the first half of a month."
+  },
+  {
+   "id": "IS-G02-R1-115",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-115 in the review file",
+   "summary": "Gradual revelation is not distinguished from revelation in Ramadan",
+   "decision": "fixed",
+   "change": "The story says Prophet Muhammad received the Qur’an over many years and this book is one copy."
+  },
+  {
+   "id": "IS-G02-R1-116",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-116 in the review file",
+   "summary": "Handling the Qur'an is presented without distinction between forms of practice",
+   "decision": "fixed",
+   "change": "The adult note says no recitation is recorded and scholars differ on touching the Arabic Qur’an."
+  },
+  {
+   "id": "IS-G02-R1-117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-117 in the review file",
+   "summary": "The green book illustration cannot identify the Qur'an by itself",
+   "decision": "fixed",
+   "change": "The story says Prophet Muhammad received the Qur’an over many years and this book is one copy."
+  },
+  {
+   "id": "IS-G02-R1-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-118 in the review file",
+   "summary": "Audio instruction conflicts with the course reading approach",
+   "decision": "fixed",
+   "change": "The adult note says no recitation is recorded and scholars differ on touching the Arabic Qur’an."
+  },
+  {
+   "id": "IS-G02-R1-119",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-119 in the review file",
+   "summary": "Ramadan fasting is defined with an inaccurate time boundary",
+   "decision": "fixed",
+   "change": "Fasting is from dawn until sunset, a duty for grown-ups who are able; children do not have to; some who are ill or travelling are excused."
+  },
+  {
+   "id": "IS-G02-R1-120",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-120 in the review file",
+   "summary": "The course softens an obligation into a general adult preference",
+   "decision": "fixed",
+   "change": "Fasting is from dawn until sunset, a duty for grown-ups who are able; children do not have to; some who are ill or travelling are excused."
+  },
+  {
+   "id": "IS-G02-R1-121",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-121 in the review file",
+   "summary": "Important exemptions are left unexplained",
+   "decision": "fixed",
+   "change": "Fasting is from dawn until sunset, a duty for grown-ups who are able; children do not have to; some who are ill or travelling are excused."
+  },
+  {
+   "id": "IS-G02-R1-122",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-122 in the review file",
+   "summary": "Eating in Ramadan is incorrectly generalised",
+   "decision": "fixed",
+   "change": "Fasting is from dawn until sunset, a duty for grown-ups who are able; children do not have to; some who are ill or travelling are excused."
+  },
+  {
+   "id": "IS-G02-R1-123",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-123 in the review file",
+   "summary": "The child who eats may experience unnecessary shame",
+   "decision": "fixed",
+   "change": "The eating child is ordinary and fine, and the friend examples are a child who eats and a grown-up who is excused."
+  },
+  {
+   "id": "IS-G02-R1-124",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-124 in the review file",
+   "summary": "Nonfasting friend example is poorly matched to the target age",
+   "decision": "fixed",
+   "change": "The eating child is ordinary and fine, and the friend examples are a child who eats and a grown-up who is excused."
+  },
+  {
+   "id": "IS-G02-R1-125",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-125 in the review file",
+   "summary": "Identical image represents kindness and judgment",
+   "decision": "fixed",
+   "change": "A picture now stays on an option only where each option shows its own words and no two options share a picture; otherwise the question is heard or read without pictures."
+  },
+  {
+   "id": "IS-G02-R1-126",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-126 in the review file",
+   "summary": "Sunset visual can misrepresent the end of fasting",
+   "decision": "fixed",
+   "change": "The sunset picture was replaced with a drawing of the sky after the sun has gone."
+  },
+  {
+   "id": "IS-G02-R1-127",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-127 in the review file",
+   "summary": "Evening meal ordering has a wrong or unjustifiably exclusive model answer",
+   "decision": "fixed",
+   "change": "The order is table set, sun sets, family eats."
+  },
+  {
+   "id": "IS-G02-R1-128",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-128 in the review file",
+   "summary": "The cited report is paraphrased as a general instruction to eat dinner",
+   "decision": "fixed",
+   "change": "The report is about breaking a fast without waiting; iftar is taught; dates are \"many families\"; Lina ate lunch."
+  },
+  {
+   "id": "IS-G02-R1-129",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-129 in the review file",
+   "summary": "The key word “iftar” is absent",
+   "decision": "fixed",
+   "change": "The report is about breaking a fast without waiting; iftar is taught; dates are \"many families\"; Lina ate lunch."
+  },
+  {
+   "id": "IS-G02-R1-130",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-130 in the review file",
+   "summary": "Dates and water are not distinguished from the specific wording of the source",
+   "decision": "fixed",
+   "change": "The report is about breaking a fast without waiting; iftar is taught; dates are \"many families\"; Lina ate lunch."
+  },
+  {
+   "id": "IS-G02-R1-131",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-131 in the review file",
+   "summary": "The story may imply that Lina has waited all day to eat",
+   "decision": "fixed",
+   "change": "The report is about breaking a fast without waiting; iftar is taught; dates are \"many families\"; Lina ate lunch."
+  },
+  {
+   "id": "IS-G02-R1-132",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-132 in the review file",
+   "summary": "Generosity is narrowed to giving physical things",
+   "decision": "fixed",
+   "change": "A basket is one way to give, the toy is the child’s own with permission, a grown-up makes it ready, and the story matches the picture."
+  },
+  {
+   "id": "IS-G02-R1-133",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-133 in the review file",
+   "summary": "Child is implicitly expected to give away personal property",
+   "decision": "fixed",
+   "change": "A basket is one way to give, the toy is the child’s own with permission, a grown-up makes it ready, and the story matches the picture."
+  },
+  {
+   "id": "IS-G02-R1-134",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-134 in the review file",
+   "summary": "Food-gift example needs an adult safety and consent note",
+   "decision": "fixed",
+   "change": "A basket is one way to give, the toy is the child’s own with permission, a grown-up makes it ready, and the story matches the picture."
+  },
+  {
+   "id": "IS-G02-R1-135",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-135 in the review file",
+   "summary": "Story and picture give inconsistent descriptions of delivery",
+   "decision": "fixed",
+   "change": "A basket is one way to give, the toy is the child’s own with permission, a grown-up makes it ready, and the story matches the picture."
+  },
+  {
+   "id": "IS-G02-R1-136",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-136 in the review file",
+   "summary": "Source does not directly support every example of nonmaterial giving",
+   "decision": "fixed",
+   "change": "Sahih al-Bukhari 2989 is now cited. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-137",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-137 in the review file",
+   "summary": "Lending and giving are conflated",
+   "decision": "fixed",
+   "change": "The toy is lent as use, and the story says give when you are able."
+  },
+  {
+   "id": "IS-G02-R1-138",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-138 in the review file",
+   "summary": "Kindness is presented as something the child must always provide",
+   "decision": "fixed",
+   "change": "The toy is lent as use, and the story says give when you are able."
+  },
+  {
+   "id": "IS-G02-R1-139",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-139 in the review file",
+   "summary": "Illustration does not support the story's key actions",
+   "decision": "fixed",
+   "change": "A picture now stays on an option only where each option shows its own words and no two options share a picture; otherwise the question is heard or read without pictures."
+  },
+  {
+   "id": "IS-G02-R1-140",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-140 in the review file",
+   "summary": "The final lesson again omits Asr",
+   "decision": "fixed",
+   "change": "The five-times ordering now includes the afternoon."
+  },
+  {
+   "id": "IS-G02-R1-141",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-141 in the review file",
+   "summary": "Dawn is presented as the universal beginning of a day",
+   "decision": "fixed",
+   "change": "The wheel starts at Fajr with five sky places, and the lesson cites Bukhari 1902 for giving."
+  },
+  {
+   "id": "IS-G02-R1-142",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-142 in the review file",
+   "summary": "Five suns is a misleading description",
+   "decision": "fixed",
+   "change": "The wheel starts at Fajr with five sky places, and the lesson cites Bukhari 1902 for giving."
+  },
+  {
+   "id": "IS-G02-R1-143",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-143 in the review file",
+   "summary": "The stated sources do not support the combined clean-and-giving outcome",
+   "decision": "fixed",
+   "change": "The wheel starts at Fajr with five sky places, and the lesson cites Bukhari 1902 for giving."
+  },
+  {
+   "id": "IS-G02-R1-144",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-144 in the review file",
+   "summary": "Gift delivery is treated as a required achievement",
+   "decision": "fixed",
+   "change": "A drawn gift counts, and the handout offers drawing."
+  },
+  {
+   "id": "IS-G02-R1-145",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-145 in the review file",
+   "summary": "Handout materials do not support the required real-world task",
+   "decision": "fixed",
+   "change": "A drawn gift counts, and the handout offers drawing."
+  },
+  {
+   "id": "IS-G02-R1-146",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-146 in the review file",
+   "summary": "Dates-and-water answer is incompletely illustrated",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G02-R1-147",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-147 in the review file",
+   "summary": "Gratitude to Allah is indistinguishable from ordinary manners",
+   "decision": "fixed",
+   "change": "The refresher cards now recall the five pillars, and the day card names dawn, midday, afternoon, sunset and night."
+  },
+  {
+   "id": "IS-G02-R1-148",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-148 in the review file",
+   "summary": "Afternoon is missing from the day refresher",
+   "decision": "fixed",
+   "change": "The refresher cards now recall the five pillars, and the day card names dawn, midday, afternoon, sunset and night."
+  },
+  {
+   "id": "IS-G02-R1-149",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-149 in the review file",
+   "summary": "Generic feedback refers to pictures that are not present",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G02-R1-150",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-150 in the review file",
+   "summary": "Guidance assumes that the accompanying adult can answer Islamic questions correctly",
+   "decision": "fixed",
+   "change": "The guide says to say \"I do not know\" and ask someone qualified; the unit repairs were updated."
+  },
+  {
+   "id": "IS-G02-R1-151",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-151 in the review file",
+   "summary": "Common-mistake repairs repeat oversimplified teaching",
+   "decision": "fixed",
+   "change": "The guide says to say \"I do not know\" and ask someone qualified; the unit repairs were updated."
+  },
+  {
+   "id": "IS-G02-R1-152",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-152 in the review file",
+   "summary": "Worked example does not meet the exhibition's main learning objective",
+   "decision": "fixed",
+   "change": "The example and model answers now name all five prayers and the rubric levels are observable."
+  },
+  {
+   "id": "IS-G02-R1-153",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-153 in the review file",
+   "summary": "Model labels receive inaccurate descriptions",
+   "decision": "fixed",
+   "change": "The example and model answers now name all five prayers and the rubric levels are observable."
+  },
+  {
+   "id": "IS-G02-R1-154",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-154 in the review file",
+   "summary": "Rubric levels cannot be distinguished reliably",
+   "decision": "fixed",
+   "change": "The example and model answers now name all five prayers and the rubric levels are observable."
+  },
+  {
+   "id": "IS-G02-R1-155",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-155 in the review file",
+   "summary": "Exhibition contains two competing assignments",
+   "decision": "rejected",
+   "reason": "The exhibition cards are the school’s standard parts and support the one wheel task; no second product is asked."
+  },
+  {
+   "id": "IS-G02-R1-156",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-156 in the review file",
+   "summary": "Exhibition layout merges separate choices and questions",
+   "decision": "rejected",
+   "reason": "The layout of the cards is the school engine’s and is not changed by this course."
+  },
+  {
+   "id": "IS-G02-R1-157",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-157 in the review file",
+   "summary": "Exhibition may become a record of personal religious practice",
+   "decision": "fixed",
+   "change": "The wheel may be for a made-up child. The lesson records were changed to match."
+  },
+  {
+   "id": "IS-G02-R1-158",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-158 in the review file",
+   "summary": "Podcast lacks the theological qualification about seeing Allah",
+   "decision": "fixed",
+   "change": "Lesson, unit 1 and podcast say Muslims do not see Allah in this life."
+  },
+  {
+   "id": "IS-G02-R1-159",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-159 in the review file",
+   "summary": "Podcast repeats the incomplete wudu lesson",
+   "decision": "fixed",
+   "change": "The six steps are now hands, mouth and nose, face, arms, wipe the head, feet, in the story, cards, ordering, investigation and podcast."
+  },
+  {
+   "id": "IS-G02-R1-160",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding IS-G02-R1-160 in the review file",
+   "summary": "Podcast fails to repeat the fasting safeguard",
+   "decision": "fixed",
+   "change": "The podcast says children do not have to fast."
+  },
+  {
+   "id": "IS-G02-R1-161",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-161 in the review file",
+   "summary": "Podcast source list is incomplete",
+   "decision": "fixed",
+   "change": "The podcast source list now includes 64:13 and Abu Dawud 4398."
+  },
+  {
+   "id": "IS-G02-R1-162",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-162 in the review file",
+   "summary": "Podcast timing does not account for learner participation",
+   "decision": "rejected",
+   "reason": "The script has pauses written as questions; no recording exists, so no running time is claimed."
+  },
+  {
+   "id": "IS-G02-R1-163",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-163 in the review file",
+   "summary": "The source register is inadequately filtered to this course",
+   "decision": "rejected",
+   "reason": "The Sources page is the engine’s register of the whole school and is not filtered by course."
+  },
+  {
+   "id": "IS-G02-R1-164",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-164 in the review file",
+   "summary": "Muslim 612 requires a clearer edition-specific locator",
+   "decision": "rejected",
+   "reason": "The register keeps collection, number and narrator; the dataset variant is noted in the entry."
+  },
+  {
+   "id": "IS-G02-R1-165",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-165 in the review file",
+   "summary": "The source register's statement of Muslim 223 repeats the purification problem",
+   "decision": "fixed",
+   "change": "Lesson 9 now says the report speaks of purification, and washing before prayer is one kind; ordinary cleanliness is said separately."
+  },
+  {
+   "id": "IS-G02-R1-166",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-166 in the review file",
+   "summary": "Source summaries omit important context",
+   "decision": "fixed",
+   "change": "The register entries for the new reports were written short, and the river report’s limits are in the adult note."
+  },
+  {
+   "id": "IS-G02-R1-167",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-167 in the review file",
+   "summary": "Fictional people may be unacceptable to some Muslim families",
+   "decision": "rejected",
+   "reason": "The founder decided that made-up people may appear in present-day scenes (16 December 2026); the guide says they are made up."
+  },
+  {
+   "id": "IS-G02-R1-168",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-168 in the review file",
+   "summary": "Toy drum is repeatedly associated with wrongdoing",
+   "decision": "fixed",
+   "change": "The drum stays only where a drum or a loud noise is meant."
+  },
+  {
+   "id": "IS-G02-R1-169",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-169 in the review file",
+   "summary": "Bare-headed adult women may raise family-specific concerns",
+   "decision": "rejected",
+   "reason": "The founder allowed made-up adults and children; dress is modest and varied, and no picture is a ruling."
+  },
+  {
+   "id": "IS-G02-R1-170",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-170 in the review file",
+   "summary": "Bird illustration may raise an additional animate-image objection",
+   "decision": "rejected",
+   "reason": "Animals drawn naturally are allowed by the school’s picture rules."
+  },
+  {
+   "id": "IS-G02-R1-171",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-171 in the review file",
+   "summary": "Identical or misleading image assignments are systemic",
+   "decision": "fixed",
+   "change": "A picture now stays on an option only where each option shows its own words and no two options share a picture; otherwise the question is heard or read without pictures."
+  },
+  {
+   "id": "IS-G02-R1-172",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding IS-G02-R1-172 in the review file",
+   "summary": "Some object illustrations do not exactly follow their descriptions",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G02-R1-173",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-173 in the review file",
+   "summary": "SVG and AI-image provenance labels are inconsistent",
+   "decision": "rejected",
+   "reason": "The credit lines are printed by the school engine for AI pictures and drawings; not changed by this course."
+  },
+  {
+   "id": "IS-G02-R1-174",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding IS-G02-R1-174 in the review file",
+   "summary": "Curriculum boundaries are not consistently maintained",
+   "decision": "fixed",
+   "change": "Grade 3 topics (the six beliefs, purposes of prayer, charity) are not taught; the worded definitions were narrowed."
+  },
+  {
+   "id": "G-F01",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "gemini-review-2026-12-17.md F01",
+   "summary": "The kite story showed a picture of picking up books.",
+   "decision": "fixed",
+   "change": "The lesson now shows the kite picture. The lesson records were changed to match."
+  },
+  {
+   "id": "G-F02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "gemini-review-2026-12-17.md F02",
+   "summary": "Archaic Pickthall verses are read to 7 year olds.",
+   "decision": "rejected",
+   "reason": "The school shows a cited verse whole with Pickthall's English by design; plain words of 12 words a sentence follow each, and an adult reads it."
+  },
+  {
+   "id": "G-F03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "gemini-review-2026-12-17.md F03",
+   "summary": "Muslim 223 was applied to tidying without the meaning of purification.",
+   "decision": "fixed",
+   "change": "The lesson says purification; washing for prayer is one kind; ordinary cleanliness is said separately."
+  },
+  {
+   "id": "G-F04",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "gemini-review-2026-12-17.md F04",
+   "summary": "Washing steps left out mouth, nose and head.",
+   "decision": "fixed",
+   "change": "Six steps in story, cards, ordering and checks."
+  },
+  {
+   "id": "G-F05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "gemini-review-2026-12-17.md F05",
+   "summary": "Hints gave answers and wrong options were silly.",
+   "decision": "fixed",
+   "change": "Hints and about 60 wrong options rewritten."
+  },
+  {
+   "id": "G-F06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "gemini-review-2026-12-17.md F06",
+   "summary": "Reports were read only in an English dataset.",
+   "decision": "rejected",
+   "reason": "No scholar or printed Arabic edition is available to this AI; every register entry says so, and the course is released on its AI review under D20 with that stated."
+  },
+  {
+   "id": "G-F07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "gemini-review-2026-12-17.md F07",
+   "summary": "\"A bit differently\" for washing three times.",
+   "decision": "fixed",
+   "change": "The story names three times or once. The lesson records were changed to match."
+  },
+  {
+   "id": "G-F08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "gemini-review-2026-12-17.md F08",
+   "summary": "Dataset numbering 612.01 and 17:78 used for dawn.",
+   "decision": "fixed",
+   "change": "An adult note on 17:78 added; the register note records the dataset variant."
+  },
+  {
+   "id": "G-F09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "gemini-review-2026-12-17.md F09",
+   "summary": "File names looked inconsistent (101.yaml).",
+   "decision": "rejected",
+   "reason": "The files are l01.yaml to l32.yaml; the reviewer read a PDF line wrongly."
+  },
+  {
+   "id": "G-F10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "gemini-review-2026-12-17.md F10",
+   "summary": "Two \"Where this comes from\" blocks in a row.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-CF1",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "gemini-review-2026-12-17.md CF1",
+   "summary": "Confirmation: the head is wiped once, so \"each part three times\" is imprecise.",
+   "decision": "fixed",
+   "change": "Reworded to \"wash the washed parts three times\" and \"wash those parts once\"."
+  },
+  {
+   "id": "G-CF2",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "gemini-review-2026-12-17.md CF2",
+   "summary": "Confirmation: make the sunset drawing clearly just after sunset.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-CF-1",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "confirmation reply in the same chat",
+   "summary": "Confirmation: distinguish washed parts from the wiped head.",
+   "decision": "fixed",
+   "change": "Reworded in lesson 16 to say the washed parts, three times or once."
+  },
+  {
+   "id": "C-CF-2",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "confirmation reply in the same chat",
+   "summary": "Confirmation: fasting is a duty for Muslims who are mature and able; cite 2:187 for times.",
+   "decision": "fixed",
+   "change": "A line says it is a duty for grown-ups who are able; the adult note cites 2:187."
+  },
+  {
+   "id": "C-CF-5",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "confirmation reply in the same chat",
+   "summary": "Confirmation: say thirty days are completed if the moon is hidden.",
+   "decision": "fixed",
+   "change": "Lesson 26 now says that if the moon is hidden they finish thirty days."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred unless marked fixed. This is the sign-off of the AI that revised the course, under the founder’s instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

@@ -1,0 +1,153 @@
+id: ar-g01.u8.l4
+unit: ar-g01.u8
+number: 32
+slug: find-and-greet
+title: Find and greet
+question: Can I find a letter and greet?
+outcome:
+  id: ar-g01.u8.o4
+  can: find three letters and greet a grown-up
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: turn
+    term: turn
+    plain: your go in a game
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina has three letter cards and a grown-up.
+      - type: figure
+        asset: ar-g01-row-u8
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Lina plays find and greet. What comes first?
+        options:
+          - id: find-a-letter-card
+            text: Find a letter card
+            correct: true
+            feedback: Yes. First she finds a card.
+            picture: ar-g01-row-u8
+          - id: say-goodbye
+            text: Say goodbye
+            feedback: Goodbye comes at the end.
+            picture: ar-g01-speech-bubbles
+          - id: say-good-night
+            text: Say good night
+            feedback: Bedtime words come later.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of the game's name.
+        hint: Look at what lies on the rug.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina takes the first turn. She finds {w:letter-alif}. It is tall and straight. Next, she finds {w:letter-ba}. It has one dot below. Then she finds {w:letter-mim}. It has a knot and tail. Now she says {w:salam}. Her grown-up replies. Then it is your turn.
+      - type: gloss
+        term: turn
+      - type: text
+        text: The same grammar book gives letters and greetings.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: How Lina plays
+        setup: Three cards lie on the rug.
+        moves:
+          - label: Find
+            text: Lina finds each letter.
+          - label: Say
+            text: She says each name.
+          - label: Greet
+            text: She greets her grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card is alif?
+        options:
+          - id: a-tall-straight-line
+            text: A tall straight line
+            correct: true
+            feedback: Yes. That is {w:letter-alif}.
+            picture: ar-g01-letter-alif
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            feedback: That is lam. A tall line with a deep curl.
+            picture: ar-g01-letter-lam
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+        unsure: Look at your cards again.
+        hint: Look for one straight line.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Find ba. Which card?
+        options:
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            correct: true
+            feedback: Yes. That is {w:letter-ba}.
+            picture: ar-g01-letter-ba
+          - id: a-deep-round-cup-one-dot-above
+            text: A deep round cup, one dot above
+            feedback: That is nun. A deep round cup, one dot above.
+            picture: ar-g01-letter-nun
+          - id: a-swan-shape-two-dots-below
+            text: A swan shape, two dots below
+            feedback: That is ya. A swan shape, two dots below.
+            picture: ar-g01-letter-ya
+        unsure: Look at your cards again.
+        hint: Look for a flat boat.
+        retry:
+          prompt: Now find mim. Which card?
+          options:
+            - id: a-round-knot-tail-straight-dow
+              text: A round knot, tail straight down
+              correct: true
+              feedback: Yes. That is {w:letter-mim}.
+              picture: ar-g01-letter-mim
+            - id: a-round-head-tail-curling-left
+              text: A round head, tail curling left
+              feedback: That is waw. A round head, tail curling left.
+              picture: ar-g01-letter-waw
+            - id: a-round-head-flat-base-one-dot
+              text: A round head, flat base, one dot
+              feedback: That is fa. A round head, flat base, one dot.
+              picture: ar-g01-letter-fa
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Find three letters. Then greet your grown-up.
+        criteria:
+          - I looked for three letters.
+          - I listened or greeted.
+recall:
+  - id: ar-g01.u8.l4.r1
+    q: Name a greeting.
+    a: The greeting of peace, or good morning.
+  - id: ar-g01.u8.l4.r2
+    q: What helps tell letters apart?
+    a: Shape and dots.
+paper:
+  title: On paper
+  text: Draw three letters and a smiling sun.
+band: 1-2
+adult_note: "Lay out three letter cards: alif, ba and mim."

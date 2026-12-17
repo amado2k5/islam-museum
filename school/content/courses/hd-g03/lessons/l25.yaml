@@ -9,14 +9,11 @@ outcome:
   can: say that believers care for each other like one body
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: believer
   term: believer
-  plain: a person who believes in Allah
+  plain: a person who believes in Allah and His Messenger
 - id: report
   term: report
   plain: words passed on about what was said or done
@@ -28,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Sana bumps her toe on a chair. Her hands hold the toe. Her eyes look down to check it. She hops to the quiet corner. She sits on a cushion by the window. "Ouch," she says. Her whole self is busy with one small toe.
+    text: Sana walks to a quiet corner by the window. She bumps her toe by the folded mat. "Ouch," she says. Her hands hold the toe. Her eyes look down to check it. She hops to the round cushion and sits. Her whole self is busy with one small toe.
   - type: figure
     asset: is-g03-quiet-corner
   - type: choice
@@ -53,15 +50,15 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *believer* is a person who believes in Allah. A *report* compares believers to one body. Al-Numan ibn Bashir told it. It tells what Prophet Muhammad said.
+    text: 'A *believer* believes in Allah and His Messenger. A *report* compares believers to one body. Al-Numan ibn Bashir told it. It tells what Prophet Muhammad said.
 
 
       Think how your own body works together. Your eyes, hands and feet help each other. The report uses this picture for believers. It helps us understand caring. Look for the part that hurts.'
   - type: source
     ref: h:bukhari-6011-g03
     teach_heading: One body
-    teach: Prophet Muhammad said believers care like one body. When one part hurts, the whole body feels it.
-    applies: So a believer notices when another is hurting. Then they can care.
+    teach: Prophet Muhammad compared believers to one body. Believers show each other mercy, love and kindness. When one part is unwell, the whole body responds.
+    applies: This is a picture of caring together. The people are separate. They care for each other, as parts of a body do.
   - type: gloss
     term: believer
   - type: gloss
@@ -73,7 +70,7 @@ steps:
     - label: Notice
       text: He sees that his classmate is hurting.
     - label: Care
-      text: He tells the teacher and stays close.
+      text: He tells the teacher. He stays where the teacher says.
 - id: picture
   title: Care from every part
   minutes: 2
@@ -155,8 +152,8 @@ recall:
   q: What does the report compare believers to?
   a: One body.
 - id: hd-g03.u7.l25.r2
-  q: What happens when one part hurts?
-  a: The whole body feels it.
+  q: In the report, what does the body do when one part is unwell?
+  a: The whole body responds.
 paper:
-  title: One body picture
-  text: Draw a body outline. Mark one sore part. Draw how other parts help. Write one sentence about caring.
+  title: One body card
+  text: Write one sore part in the middle of your paper. Draw arrows to words for helping parts. Write one sentence about caring. You do not need to draw people.

@@ -9,17 +9,14 @@ outcome:
   can: choose who to ask when a saying has no source
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: source
   term: source
   plain: the place where we can find a saying
 - id: check
   term: check
-  plain: to look and find out if it is right
+  plain: to look for where a saying comes from
 sources:
 - h:bukhari-1-g03
 steps:
@@ -53,17 +50,17 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *source* is the place where we can find a saying. To *check* means to find out if it is right.
+    text: 'A *source* is the place where we can find a saying. To *check* a saying means to look for where it comes from.
 
 
-      A nice saying is not always a hadith. A hadith has a teller and a place to find it. When those are missing, we can ask. We can say we are not sure yet.
+      A nice saying is not always a hadith. A teller, book and number help us find it. Finding it is one step. Knowing it is sound is another. Scholars study that. When we are not sure, we can ask.
 
 
       Asking is not rude. It helps us be careful with words about Prophet Muhammad.'
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: A saying we can check
-    teach: Umar ibn al-Khattab told this report. It is the first report in Sahih al-Bukhari. It teaches that actions go by their intentions.
+    teach: Umar ibn al-Khattab told this report. It is the first report in Sahih al-Bukhari. It teaches that actions go by their intentions. An intention is why you mean something.
   - type: gloss
     term: source
   - type: gloss
@@ -87,25 +84,25 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Which saying can we check now?
+    prompt: Which saying can we look up now?
     categories:
     - id: y
-      label: Has a teller and a place
+      label: We can look it up
     - id: n
       label: Ask a grown-up first
     items:
     - id: a
-      text: Umar told it. Found in al-Bukhari.
+      text: Umar told it. Sahih al-Bukhari, report 1.
       category: y
-      feedback: It has both things.
+      feedback: We can find it. Scholars study if it is sound.
     - id: b
       text: A nice line on a cup
       category: n
       feedback: No teller or place is given.
     - id: c
-      text: Anas told it. Found in al-Bukhari.
+      text: Anas told it. Sahih al-Bukhari, report 13.
       category: y
-      feedback: It has both things.
+      feedback: We can find it. Scholars study if it is sound.
     - id: d
       text: Someone said it once
       category: n
@@ -123,7 +120,7 @@ steps:
     - id: ask
       text: Ask a grown-up where it comes from.
       correct: true
-      feedback: Yes. She can check before calling it a hadith.
+      feedback: Yes. She can ask before calling it a hadith.
     - id: say
       text: Tell everyone it is a hadith.
       feedback: We do not know that yet.
@@ -138,7 +135,7 @@ steps:
       - id: src
         text: We do not know its source.
         correct: true
-        feedback: Yes. A hadith has a teller and a place.
+        feedback: Yes. We do not know where it comes from.
       - id: col
         text: The poster has few colours.
         feedback: Colours do not tell us the source.
@@ -148,7 +145,7 @@ steps:
       - id: 'no'
         text: No, we need to know more.
         correct: true
-        feedback: Yes. We need a teller and a place.
+        feedback: Yes. We need to know where it comes from.
       - id: 'yes'
         text: Yes, all kind words are hadiths.
         feedback: Kind words are not all hadiths.
@@ -157,8 +154,8 @@ steps:
         feedback: Sharing can be good. The question is the source.
 recall:
 - id: hd-g03.u2.l8.r1
-  q: What does a hadith have?
-  a: A teller and a place to find it.
+  q: What helps us look up a report?
+  a: The teller, the book and the number.
 - id: hd-g03.u2.l8.r2
   q: Who can you ask when you are not sure?
   a: A grown-up you trust.

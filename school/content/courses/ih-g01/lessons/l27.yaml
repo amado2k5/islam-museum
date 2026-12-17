@@ -1,0 +1,150 @@
+id: ih-g01.u7.l3
+unit: ih-g01.u7
+number: 27
+slug: a-mosque-is-built
+title: A mosque is built
+question: What did they build?
+outcome:
+  id: ih-g01.u7.o3
+  can: say a mosque was built to pray in
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: mosque
+    term: mosque
+    plain: a place where Muslims pray
+sources:
+  - h:bukhari-3906
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Our sign for a mosque.
+      - type: figure
+        asset: ih-g01-mosque-card
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a mosque for?
+        options:
+          - id: prayer
+            text: Prayer
+            correct: true
+            feedback: Yes. It is a place to pray.
+            picture: is-g01-prayer-mat
+          - id: selling-goods
+            text: Selling goods
+            feedback: It is a place to pray.
+            picture: ih-g01-goods
+          - id: keeping-camels
+            text: Keeping camels
+            feedback: It is a place to pray.
+            picture: ih-g01-camel
+        unsure: What do people do there?
+        hint: Think of Muslims praying.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "In Madinah, Prophet Muhammad built a mosque. He carried bricks to help build it. Muslims could pray there together. Our drawing is only a sign. It does not show the old building. Say: mosque, a place to pray."
+      - type: gloss
+        term: mosque
+      - type: source
+        ref: h:bukhari-3906
+        teach: A report tells how the mosque was built.
+      - type: example
+        title: Watch how Lina tells
+        setup: Lina tells what happened.
+        moves:
+          - label: First
+            text: They reached Madinah.
+          - label: Then
+            text: A mosque was built.
+      - type: more
+        title: For the grown-up
+        text: Museum records support the history in this lesson.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What was built in Madinah?
+        options:
+          - id: a-mosque
+            text: A mosque
+            correct: true
+            feedback: Yes. A mosque was built.
+            picture: ih-g01-mosque-card
+          - id: a-market
+            text: A market
+            feedback: The story tells of a mosque.
+            picture: ih-g01-goods
+          - id: a-new-farm
+            text: A new farm
+            feedback: The story tells of a mosque.
+            picture: ih-g01-farm
+        unsure: What did we hear?
+        hint: Think of praying.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who helped carry the bricks?
+        options:
+          - id: prophet-muhammad
+            text: Prophet Muhammad
+            correct: true
+            feedback: Yes. He carried bricks too.
+          - id: only-the-camels
+            text: Only the camels
+            feedback: The report tells that he carried bricks.
+          - id: no-one
+            text: No one
+            feedback: People built it, and he helped.
+        unsure: Who led them there?
+        hint: Think of who helped.
+        retry:
+          prompt: What could Muslims do there together?
+          options:
+            - id: pray
+              text: Pray
+              correct: true
+              feedback: Yes. They could pray together.
+              picture: is-g01-prayer-mat
+            - id: sell-goods
+              text: Sell goods
+              feedback: A mosque is for prayer.
+              picture: ih-g01-goods
+            - id: grow-crops
+              text: Grow crops
+              feedback: Crops grow on farms.
+              picture: ih-g01-farm
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say what a mosque is for.
+        criteria:
+          - I said mosque.
+          - I said what it is for.
+recall:
+  - id: ih-g01.u7.l3.r1
+    q: What was built?
+    a: A mosque.
+  - id: ih-g01.u7.l3.r2
+    q: What is it for?
+    a: Prayer.
+paper:
+  title: On paper
+  text: Draw a place to pray, your way.
+band: 1-2
+adult_note: This is Prophet Muhammad's mosque. Our drawing is a sign, not its old shape.

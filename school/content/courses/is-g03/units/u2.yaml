@@ -7,23 +7,25 @@ intro: |
   Muslims believe Allah sent guidance. In this unit you meet holy books and messengers.
 lessons: [is-g03.u2.l5, is-g03.u2.l6, is-g03.u2.l7, is-g03.u2.l8]
 likely_error: "Thinking Muslims honour only one messenger."
-repair: "Muslims believe in all the messengers, and Prophet Muhammad is the last."
+repair: "Muslims believe in all the messengers. Prophet Muhammad is the last prophet."
 summary_points:
   - "Guidance is help to find the good way."
-  - "The Qur'an is a holy book Muslims read today."
+  - "The Qur'an is Allah's last book, which Muslims follow."
   - "A messenger brings Allah's message to people."
-  - "Muslims respect all the messengers. Prophet Muhammad is the last."
+  - "Muslims respect all messengers. Prophet Muhammad is the last prophet."
 key_visual: is-g03-u2-messengers
 handout:
   title: My messenger book
   task: |
-    Fold paper into a small book of four pages. Write one thing a messenger does. Name two messengers. Do not draw people.
+    Make four boxes. In box 1 write Messengers. In box 2 write one job.
+    In box 3 write two names. In box 4 write why Muslims respect them.
+    You may say your answers aloud instead.
   needs: Paper and a pencil.
 investigation:
   id: is-g03.u2.inv
   title: A small book about messengers
   minutes: 15
-  brief: "Make a four-page book about what a messenger does."
+  brief: "Make a small book, or four boxes, about messengers."
   steps:
     - id: order
       title: Put a message in order
@@ -45,27 +47,35 @@ investigation:
           why: "The message comes first. Then the messenger brings it. Then people can hear it."
           hint: "Who has the message at the start?"
     - id: book
-      title: Make four pages
+      title: Fill four boxes
       minutes: 10
       blocks:
         - type: figure
           asset: is-g03-u2-messengers
+        - type: text
+          text: |
+            Fold paper to make four pages, or draw four boxes.
+            Box 1: write Messengers and draw a small star.
+            Box 2: write one job: brings Allah's message.
+            Box 3: copy two names from the ring.
+            Box 4: finish: Muslims respect them because...
+            You may say the words aloud to a grown-up instead.
         - type: teachback
           id: tell
-          prompt: Make your book. Then tell what a messenger does.
+          prompt: Fill your four boxes. Then tell what a messenger does.
           model: |
-            A messenger brings Allah's message to people. Prophet Musa and Prophet Isa were messengers. Prophet Muhammad is the last.
+            A messenger brings Allah's message to people. Prophet Musa and Prophet Isa were messengers. Prophet Muhammad is the last prophet.
           criteria:
             - "It says what a messenger does."
             - "It names at least two messengers."
             - "It has no pictures of messengers."
-  product: "A small book of four pages."
+  product: "A small book or page with four filled boxes."
   self_check:
-    - "My book has four pages."
+    - "I filled four boxes, or said them aloud."
     - "It says a messenger brings a message."
     - "It names two messengers."
     - "I drew no pictures of messengers."
-  paper: "Page 1 is the title. Page 2 tells what a messenger does. Page 3 lists names. Page 4 says why we respect them."
+  paper: "Box 1 is the title. Box 2 is the job. Box 3 has two names. Box 4 has the reason."
 checks:
   a:
     id: is-g03.u2.ca
@@ -76,9 +86,9 @@ checks:
         kind: recall
         rationale: "Recall of the Qur'an from lesson 6."
         type: choice
-        prompt: Which holy book do Muslims read today?
+        prompt: Which holy book do Muslims follow?
         options:
-          - { id: q, text: The Qur'an, correct: true, feedback: "Yes. It is the holy book Muslims read today." }
+          - { id: q, text: The Qur'an, correct: true, feedback: "Yes. Muslims follow it as Allah's last book." }
           - { id: story, text: A bedtime story book, feedback: "A story book is not a holy book." }
           - { id: map, text: A map, feedback: "A map shows places." }
         unsure: "Think of the book on the stand."
@@ -93,7 +103,7 @@ checks:
           - { id: help, text: Help to find the good way., correct: true, feedback: "Yes. A guide shows a good way." }
           - { id: noise, text: A very loud sound., feedback: "A sound does not show the way by itself." }
           - { id: guess, text: A quick guess., feedback: "A guess is not the same as being shown the way." }
-        unsure: "Think of the gardener."
+        unsure: "Think of Sami's uncle."
         hint: "It has to do with a path."
       - id: is-g03.u2.ca.3
         goal: is-g03.u2.o3
@@ -151,11 +161,11 @@ checks:
       - id: is-g03.u2.cb.2
         goal: is-g03.u2.o4
         kind: meaning
-        rationale: "Meaning of last messenger from lesson 8."
+        rationale: "Meaning of last prophet from lesson 8."
         type: choice
-        prompt: What does "last messenger" mean?
+        prompt: What does "last prophet" mean?
         options:
-          - { id: after, text: No new messenger comes after him., correct: true, feedback: "Yes. That is what last means here." }
+          - { id: after, text: No new prophet comes after him., correct: true, feedback: "Yes. That is what last means here." }
           - { id: first, text: He came before all others., feedback: "That would be first, not last." }
           - { id: only, text: He is the only one who matters., feedback: "Muslims respect all the messengers." }
         unsure: "Think about the end of a line."
@@ -168,7 +178,7 @@ checks:
         type: choice
         prompt: Which other book does this verse name?
         options:
-          - { id: torah, text: The Torah, correct: true, feedback: "Yes. The verse names the Torah." }
+          - { id: torah, text: "The Torah, or Tawrat", correct: true, feedback: "Yes. The verse names the Torah." }
           - { id: note, text: A school notebook, feedback: "A notebook is not named in the verse." }
           - { id: atlas, text: An atlas, feedback: "An atlas is a book of maps. It is not named." }
         unsure: "Read the end of the verse."
@@ -184,7 +194,7 @@ checks:
           - { id: guess, text: Guess and tell nobody., feedback: "A guide could show him how." }
           - { id: stop, text: Give up at once., feedback: "Help can show him the way." }
         unsure: "Who could show Kai the way?"
-        hint: "Think of Sami and the gardener."
+        hint: "Think of Sami and his uncle."
       - id: is-g03.u2.cb.5
         goal: transfer
         kind: apply
@@ -195,10 +205,10 @@ checks:
           - { id: book, label: "Holy book" }
           - { id: man, label: "Messenger" }
         items:
-          - { id: quran, text: "The Qur'an", category: book, feedback: "It is the book Muslims read today." }
-          - { id: torah, text: "The Torah", category: book, feedback: "The Torah is a holy book." }
+          - { id: quran, text: "The Qur'an", category: book, feedback: "It is the book Muslims follow." }
+          - { id: torah, text: "The Tawrat (Torah)", category: book, feedback: "The Torah is a holy book." }
           - { id: musa, text: "Prophet Musa", category: man, feedback: "He is a messenger." }
           - { id: ibrahim, text: "Prophet Ibrahim", category: man, feedback: "Muslims believe he received Allah's message." }
         hint: "Which ones are names of people?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }

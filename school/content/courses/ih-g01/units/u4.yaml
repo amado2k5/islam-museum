@@ -1,0 +1,275 @@
+id: ih-g01.u4
+number: 4
+slug: unit-4
+title: Makkah
+question: What was Makkah like?
+intro: Makkah sits in a valley among hills. We learn about it.
+lessons:
+  - ih-g01.u4.l1
+  - ih-g01.u4.l2
+  - ih-g01.u4.l3
+  - ih-g01.u4.l4
+likely_error: Makkah had big crop fields.
+repair: A verse tells of a valley without crops.
+summary_points:
+  - Makkah is in a valley.
+  - The Ka'bah is in Makkah.
+  - Prophet Muhammad was born there.
+key_visual: ih-g01-valley
+handout:
+  title: My valley picture
+  task: Show hills and a low valley.
+  needs: Blocks, cushions or paper.
+investigation:
+  id: ih-g01.u4.inv
+  title: Build two hills
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: A grown-up finds blocks or soft things. Build two hills with a gap between.
+        - type: figure
+          asset: ih-g01-valley
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Point to a hill and the valley.
+        - type: selfcheck
+          id: made
+          prompt: Show or tell a grown-up.
+          criteria:
+            - I pointed to a hill.
+            - I pointed to the valley.
+  product: Something you show, say or point to.
+  self_check:
+    - I did it with a grown-up.
+    - I pointed to a hill.
+    - I pointed to the valley.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u4.ca
+    title: Check A
+    items:
+      - id: ih-g01.u4.ca.1
+        goal: ih-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is a valley?"
+        type: choice
+        prompt: What is a valley?
+        options:
+          - id: low-ground-between-hills
+            text: Low ground between hills
+            correct: true
+            feedback: Yes. It is low ground.
+            picture: ih-g01-valley
+          - id: a-high-roof
+            text: A high roof
+            feedback: A roof is on a house.
+            picture: ih-g01-house
+          - id: the-top-of-a-hill
+            text: The top of a hill
+            feedback: That is high ground.
+            picture: ih-g01-hills
+        unsure: Is it up or down?
+        hint: Think of the middle.
+      - id: ih-g01.u4.ca.2
+        goal: ih-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is the Ka'bah?"
+        type: choice
+        prompt: What is the Ka'bah?
+        options:
+          - id: a-sacred-building
+            text: A sacred building
+            correct: true
+            feedback: Yes. It is in Makkah.
+            picture: ih-g01-card-kaaba
+          - id: a-shop
+            text: A shop
+            feedback: It is not for selling things.
+            picture: ih-g01-goods
+          - id: a-hill
+            text: A hill
+            feedback: Hills stand around the city.
+            picture: ih-g01-hills
+        unsure: Is it a building or animal?
+        hint: Muslims face it to pray.
+      - id: ih-g01.u4.ca.3
+        goal: ih-g01.u4.o3
+        kind: source
+        rationale: "Reads the source shown: This verse speaks of the House. What is it for?"
+        show: q:2:125
+        type: choice
+        prompt: This verse speaks of the House. What is it for?
+        options:
+          - id: o1
+            text: A place of worship
+            correct: true
+            feedback: Yes. It tells of worship.
+          - id: o2
+            text: A place to trade
+            feedback: The verse tells of worship.
+          - id: o3
+            text: A home to sleep in
+            feedback: The verse tells of worship.
+        unsure: What do people do there?
+        hint: Think of prayer.
+      - id: ih-g01.u4.ca.4
+        goal: ih-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Where was Prophet Muhammad born?"
+        type: choice
+        prompt: Where was Prophet Muhammad born?
+        options:
+          - id: in-makkah
+            text: In Makkah
+            correct: true
+            feedback: Yes. He was born there.
+            picture: ih-g01-card-makkah
+          - id: in-madinah
+            text: In Madinah
+            feedback: He moved there later.
+            picture: ih-g01-card-madinah
+          - id: in-a-garden
+            text: In a garden
+            feedback: He was born in Makkah.
+            picture: ih-g01-place-garden
+        unsure: Which city did we meet first?
+        hint: Think of the hills.
+      - id: ih-g01.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Ali gives a toy and gets a book. This is what?"
+        type: choice
+        prompt: Ali gives a toy and gets a book. This is what?
+        options:
+          - id: a-trade
+            text: A trade
+            correct: true
+            feedback: Yes. He swapped one for another.
+          - id: a-nap
+            text: A nap
+            feedback: A nap is sleep.
+          - id: a-meal
+            text: A meal
+            feedback: A meal is food.
+        unsure: What did Lina play?
+        hint: Two things changed hands.
+  b:
+    id: ih-g01.u4.cb
+    title: Check B
+    items:
+      - id: ih-g01.u4.cb.1
+        goal: ih-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What stands around Makkah?"
+        type: choice
+        prompt: What stands around Makkah?
+        options:
+          - id: hills
+            text: Hills
+            correct: true
+            feedback: Yes. Hills stand around it.
+            picture: ih-g01-hills
+          - id: snow
+            text: Snow
+            feedback: Our lesson told of no snow.
+            picture: ih-g01-snow-hill
+          - id: sea
+            text: Sea
+            feedback: Our lesson told of no sea.
+            picture: ih-g01-boat
+        unsure: What is high?
+        hint: Think of the card.
+      - id: ih-g01.u4.cb.2
+        goal: ih-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does trade mean?"
+        type: choice
+        prompt: What does trade mean?
+        options:
+          - id: buy-sell-or-swap
+            text: Buy, sell or swap
+            correct: true
+            feedback: Yes. That is trade.
+            picture: ih-g01-goods
+          - id: sleep-a-lot
+            text: Sleep a lot
+            feedback: That is not trade.
+            picture: is-g01-bed
+          - id: draw-a-picture
+            text: Draw a picture
+            feedback: That is not trade.
+            picture: is-g01-paint
+        unsure: What did Lina give?
+        hint: Think of the shop game.
+      - id: ih-g01.u4.cb.3
+        goal: ih-g01.u4.o3
+        kind: source
+        rationale: "Reads the source shown: The verse tells of people and the House."
+        show: q:2:125
+        type: choice
+        prompt: The verse tells of people and the House.
+        options:
+          - id: o1
+            text: It is a safe place
+            correct: true
+            feedback: Yes. Sanctuary means a safe place.
+          - id: o2
+            text: It is only for trade
+            feedback: The verse tells of worship too.
+          - id: o3
+            text: It is far from people
+            feedback: The verse says people come there.
+        unsure: Would anyone be hurt there?
+        hint: How should people feel there?
+      - id: ih-g01.u4.cb.4
+        goal: ih-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Who do Muslims pray to?"
+        type: choice
+        prompt: Who do Muslims pray to?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. Muslims worship Allah alone.
+          - id: a-building
+            text: A building
+            feedback: They face it, and pray to Allah.
+          - id: the-hills
+            text: The hills
+            feedback: They pray to Allah.
+        unsure: Whom do Muslims worship?
+        hint: Think of the Ka'bah lesson.
+      - id: ih-g01.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Which could carry bags over sand long ago?"
+        type: choice
+        prompt: Which could carry bags over sand long ago?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes. Camels could carry bags.
+            picture: ih-g01-camel
+          - id: a-small-cat
+            text: A small cat
+            feedback: A cat is too small.
+            picture: is-g01-cat-bowl
+          - id: a-bus
+            text: A bus
+            feedback: There were no buses then.
+            picture: is-g01-bus
+        unsure: Think of the desert.
+        hint: It has long legs.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }

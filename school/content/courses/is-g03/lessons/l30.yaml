@@ -9,16 +9,14 @@ outcome:
   can: give one reason why charity matters, using a report
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: charity
   term: charity
   plain: a gift or good act for someone, without asking for pay
 sources:
 - h:bukhari-6021-g03
+- h:bukhari-2989-g03
 - q:2:261
 steps:
 - id: open
@@ -57,6 +55,8 @@ steps:
 
       A smile of welcome, a good word and a helping hand can be gifts too.
 
+      Muslims give for Allah and to help others.
+
       Think of the basket by the door. Auntie gives food. Zara can give her help. Both gifts are for someone else.
   - type: source
     ref: h:bukhari-6021-g03
@@ -66,10 +66,15 @@ steps:
     applies: |-
       A deed is something you do. So many small acts can count. Holding a door is a deed. So is sharing a pencil.
   - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: Another report
+    teach: |-
+      Helping a person with their load is charity. A good word is too. Choose light things, and ask a grown-up.
+  - type: source
     ref: q:2:261
     teach_heading: Remember the grain
     teach: |-
-      The verse says a gift for Allah is like a grain. It grows seven ears, with a hundred grains in each. So a small gift can grow into much good.
+      The verse says a gift for Allah is like a grain. It grows seven ears, with a hundred grains in each. Muslims believe Allah can make the reward grow.
   - type: gloss
     term: charity
   - type: example
@@ -79,7 +84,7 @@ steps:
     - label: Name the action
       text: Charity matters.
     - label: Give one reason
-      text: Because every good deed is charity, so anyone can give.
+      text: Because Muslims give for Allah, to help others.
 - id: picture
   title: Ways to give
   minutes: 2
@@ -113,30 +118,30 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which reason shows why charity matters to a Muslim?
+    prompt: Which sentence says why charity matters to a Muslim?
     options:
     - id: good
-      text: Every good deed is charity, so anyone can give.
+      text: It is for Allah, and it helps others.
       correct: true
-      feedback: Yes. The report supports this.
+      feedback: Yes. This gives a reason, not just a name.
     - id: rich
-      text: Only rich people can give it.
+      text: Only people with money can do it.
       feedback: The report says every good deed. That includes people without money.
     - id: praise
-      text: It helps the giver get praise.
+      text: It makes people praise the giver.
       feedback: Muslims can give quietly. Praise is not the reason.
-    unsure: Think about the words of the report. Who can do a good deed?
-    hint: Look for the reason from the report.
+    unsure: Who is the gift for, and who does it help?
+    hint: Think about why Auntie takes the basket.
     reason:
-      prompt: Where does this reason come from?
+      prompt: Why can a person without money give too?
       options:
       - id: report
-        text: From a report of what Prophet Muhammad said.
+        text: Because every good deed is charity.
         correct: true
-        feedback: Yes. It comes from that report.
+        feedback: Yes. So a person without money can give too.
       - id: advert
-        text: From a shop sign.
-        feedback: A shop sign is not where Muslims learn this.
+        text: Because only bought things count.
+        feedback: The report speaks of every good deed, not only bought things.
     retry:
       prompt: Lina shares a pencil. Why can this be charity?
       options:

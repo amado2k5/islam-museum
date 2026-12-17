@@ -1,0 +1,287 @@
+id: ar-g01.u8
+number: 8
+slug: unit-8
+title: Greetings
+question: How do we say hello?
+intro: We learn two greetings and their replies.
+lessons:
+  - ar-g01.u8.l1
+  - ar-g01.u8.l2
+  - ar-g01.u8.l3
+  - ar-g01.u8.l4
+likely_error: I must say it perfectly.
+repair: Try it. A grown-up or teacher helps.
+summary_points:
+  - We greet with peace and reply.
+  - We say good morning and reply.
+  - Trying is good. Help is welcome.
+key_visual: ar-g01-row-u8
+handout:
+  title: My greeting picture
+  task: Draw a door and two speech bubbles. Say both greetings.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u8.inv
+  title: Greeting swap
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Your grown-up greets you. You answer. Then swap. You greet, and they answer.
+        - type: figure
+          asset: ar-g01-row-u8
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Try the morning pair if you like.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u8.ca
+    title: Check A
+    items:
+      - id: ar-g01.u8.ca.1
+        goal: ar-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which words greet with peace?"
+        type: choice
+        prompt: Which words greet with peace?
+        options:
+          - id: w-salam
+            text: "{w:salam}"
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
+        unsure: What did Noor say?
+        hint: Think of hello.
+      - id: ar-g01.u8.ca.2
+        goal: ar-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Mum says {w:salam}. Which is the reply?"
+        type: choice
+        prompt: Mum says {w:salam}. Which is the reply?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. Peace goes back.
+            picture: ar-g01-speech-bubbles
+          - id: w-sabah-al-khayr
+            text: "{w:sabah-al-khayr}"
+            feedback: That is a morning greeting.
+            picture: ar-g01-speech-bubbles
+          - id: w-sabah-an-nur
+            text: "{w:sabah-an-nur}"
+            feedback: That replies to good morning.
+            picture: ar-g01-speech-bubbles
+        unsure: What did Omar say?
+        hint: Send peace back.
+      - id: ar-g01.u8.ca.3
+        goal: ar-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the verse say to do first?"
+        show: q:24:27
+        type: choice
+        prompt: What does the verse say to do first?
+        options:
+          - id: ask-then-greet
+            text: Ask, then greet
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: ar-g01-open-door
+          - id: eat-then-rest
+            text: Eat, then rest
+            feedback: Ask your grown-up to read again.
+            picture: ar-g01-open-door
+          - id: read-then-draw
+            text: Read, then draw
+            feedback: Ask your grown-up to read again.
+            picture: ar-g01-open-door
+        unsure: Listen to the English once more.
+        hint: Your grown-up can read again.
+      - id: ar-g01.u8.ca.4
+        goal: ar-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Hana wants to say good morning. Which words?"
+        type: choice
+        prompt: Hana wants to say good morning. Which words?
+        options:
+          - id: w-sabah-al-khayr
+            text: "{w:sabah-al-khayr}"
+            correct: true
+            feedback: Yes. A morning greeting.
+            picture: ar-g01-speech-bubbles
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            feedback: That replies to the peace greeting.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+        unsure: What did Hana say?
+        hint: It is the start of the day.
+      - id: ar-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Dad says {w:sabah-al-khayr}. What can you say?"
+        type: choice
+        prompt: Dad says {w:sabah-al-khayr}. What can you say?
+        options:
+          - id: w-sabah-an-nur
+            text: "{w:sabah-an-nur}"
+            correct: true
+            feedback: Yes. A morning of light.
+            picture: ar-g01-speech-bubbles
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            feedback: That replies to the peace greeting.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+        unsure: How did Dad answer Hana?
+        hint: Think of the morning reply.
+  b:
+    id: ar-g01.u8.cb
+    title: Check B
+    items:
+      - id: ar-g01.u8.cb.1
+        goal: ar-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Aunt has arrived. What can you say?"
+        type: choice
+        prompt: Aunt has arrived. What can you say?
+        options:
+          - id: w-salam
+            text: "{w:salam}"
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+        unsure: Which words wish peace?
+        hint: She has just arrived.
+      - id: ar-g01.u8.cb.2
+        goal: ar-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Gran says {w:salam}. What can you say?"
+        type: choice
+        prompt: Gran says {w:salam}. What can you say?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. That answers the greeting.
+            picture: ar-g01-speech-bubbles
+          - id: w-sabah-an-nur
+            text: "{w:sabah-an-nur}"
+            feedback: That replies to good morning.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of the ball game.
+        hint: Send peace back.
+      - id: ar-g01.u8.cb.3
+        goal: ar-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The verse is about going where?"
+        show: q:24:27
+        type: choice
+        prompt: The verse is about going where?
+        options:
+          - id: into-other-homes
+            text: Into other homes
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: ar-g01-open-door
+          - id: into-a-shop
+            text: Into a shop
+            feedback: Ask your grown-up to read again.
+            picture: ar-g01-open-door
+          - id: into-a-garden
+            text: Into a garden
+            feedback: Ask your grown-up to read again.
+            picture: ar-g01-open-door
+        unsure: Your grown-up can read again.
+        hint: Think of a door.
+      - id: ar-g01.u8.cb.4
+        goal: ar-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: At breakfast, how can Sami greet Mum?"
+        type: choice
+        prompt: At breakfast, how can Sami greet Mum?
+        options:
+          - id: w-sabah-al-khayr
+            text: "{w:sabah-al-khayr}"
+            correct: true
+            feedback: Yes. A morning greeting.
+            picture: ar-g01-speech-bubbles
+          - id: w-sabah-an-nur
+            text: "{w:sabah-an-nur}"
+            feedback: That is the reply.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+        unsure: What did Hana say?
+        hint: His day is just starting.
+      - id: ar-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Mum says {w:sabah-al-khayr}. Which is the reply?"
+        type: choice
+        prompt: Mum says {w:sabah-al-khayr}. Which is the reply?
+        options:
+          - id: w-sabah-an-nur
+            text: "{w:sabah-an-nur}"
+            correct: true
+            feedback: Yes. A morning of light.
+            picture: ar-g01-speech-bubbles
+          - id: w-salam
+            text: "{w:salam}"
+            feedback: That greets with peace.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of breakfast.
+        hint: The reply speaks of light.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

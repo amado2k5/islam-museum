@@ -9,58 +9,55 @@ outcome:
   can: name Abu Hurayrah as the narrator of the report about helping with a load
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 - id: charity
   term: charity
-  plain: a good gift or good deed for others
+  plain: giving to help, or doing good
 sources:
-- h:bukhari-2989-g03
+- h:bukhari-2989-g03-hd
 steps:
 - id: open
-  title: A load on the path
+  title: Baskets and books
   minutes: 2
   blocks:
   - type: story
-    text: A calm grey donkey carries two baskets on a sandy path. A girl with a big bag walks beside it. Her bag keeps slipping off her shoulder. Idris sees this. He asks, "May I carry one end with you?" She smiles and says yes.
+    text: Idris looks at a picture of a donkey with two baskets. "That is a load," he says. Then he sees Sana. She has many books to put on the shelf. Idris asks, "Would you like some help?" Sana smiles and says yes.
   - type: figure
     asset: hd-g03-donkey-load
   - type: choice
     id: predict
     evidence: predict
-    prompt: What problem does the girl have?
+    prompt: What job does Sana have?
     options:
     - id: bag
-      text: Her big bag keeps slipping.
+      text: Many books to put away.
       correct: true
-      feedback: Yes. Her load is hard to hold.
+      feedback: Yes. It is a big job for one.
     - id: donkey
-      text: Her donkey is lost.
-      feedback: The donkey is right on the path. Look at her bag.
+      text: A donkey to feed.
+      feedback: The donkey is only in a picture. Look at Sana.
     - id: hungry
-      text: She is hungry.
-      feedback: The story does not say that. Look at what slips.
-    unsure: What keeps moving off her shoulder?
-    hint: It is something she carries.
+      text: A lunch to make.
+      feedback: The story does not say that. Look at the shelf.
+    unsure: What does Sana need to put on the shelf?
+    hint: You can read them.
 - id: read
   title: Meet the narrator
   minutes: 3
   blocks:
   - type: text
-    text: 'A *narrator* is the Companion who told a report. A Companion met Prophet Muhammad and believed in him. *Charity* is a good deed or gift for others. Today you learn who told about helping with a load.
+    text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. A Companion met Prophet Muhammad, believed in him and stayed Muslim. *Charity* is giving to help, or doing good. Today you learn who told about helping with a load.
 
 
       The name Abu Hurayrah appears on the report card. Look for it, then read what he told. You will meet his name again in this course.'
   - type: source
-    ref: h:bukhari-2989-g03
+    ref: h:bukhari-2989-g03-hd
     teach_heading: Who told it
-    teach: Abu Hurayrah is the narrator. He told that Prophet Muhammad taught small good acts are charity. Helping someone with their load counts.
+    teach: Abu Hurayrah is the narrator. He told that Prophet Muhammad taught small good acts are charity. Helping someone with their load counts. This is part of a longer report.
     applies: Idris did a small good act. It was a way to help with a load.
   - type: gloss
     term: narrator
@@ -137,11 +134,11 @@ steps:
         feedback: Yes. A narrator passes it on.
       - id: made
         text: He made up a new rule.
-        feedback: The narrator did not invent it. He told it.
+        feedback: A narrator's job is to pass it on.
     unsure: Which name was on the teller card?
     hint: Think of the report about small good acts.
     retry:
-      prompt: You see the words "Abu Hurayrah told it." What is Abu Hurayrah?
+      prompt: You see "Sahih al-Bukhari 2989. Abu Hurayrah told it." What is Abu Hurayrah?
       options:
       - id: nar
         text: The narrator
@@ -159,4 +156,4 @@ recall:
   a: Charity.
 paper:
   title: A load to share
-  text: Draw two children carrying something together. Write the narrator under it. Write one sentence about the teaching.
+  text: Draw two light bags joined by an arrow. Write the narrator under them. Write one sentence about the teaching. Add Sahih al-Bukhari 2989. You may copy the card's sentence. A grown-up can check the meaning.

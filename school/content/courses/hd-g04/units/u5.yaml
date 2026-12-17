@@ -1,0 +1,275 @@
+id: hd-g04.u5
+number: 5
+slug: unit-5
+title: Honest in giving and taking
+question: What does honesty look like at a stall?
+intro: At a stall, one person sells and one person buys. In this unit you look for what is hidden, what is full and what is true.
+lessons:
+- hd-g04.u5.l17
+- hd-g04.u5.l18
+- hd-g04.u5.l19
+- hd-g04.u5.l20
+likely_error: Hiding a flaw is just clever.
+repair: The report says telling the truth and the faults brings blessing.
+summary_points:
+- A report in Sahih Muslim tells of wet food found under the top of a heap.
+- A report in Sahih al-Bukhari asks buyer and seller to be truthful and make things clear.
+- The Qur'an says to give full measure and weigh with a true balance.
+- A buyer can be honest too, by saying when a mistake has been made.
+key_visual: hd-g04-u5-heap
+handout:
+  title: My stall card
+  task: Draw a small stall with one thing to sell. Write its name. Under it, write what you will tell the buyer. Include one fault and one true good point.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u5.inv
+  title: Make a stall card
+  minutes: 15
+  brief: Make a card for a pretend stall. It says what you will tell the buyer.
+  steps:
+  - id: look
+    title: Look for the fault
+    minutes: 5
+    blocks:
+    - type: story
+      text: Your pretend stall sells one used puzzle box. One piece is missing. The picture on the lid is bright.
+    - type: choice
+      id: must
+      evidence: guided
+      prompt: Which fact must the buyer hear?
+      options:
+      - id: piece
+        text: One piece is missing.
+        correct: true
+        feedback: Yes. This is the fault the buyer cannot see from the lid.
+      - id: lid
+        text: The lid is bright.
+        feedback: The buyer can see that. It is not a hidden fault.
+      - id: best
+        text: It is the best puzzle ever.
+        feedback: This is praise, not a fact about a fault.
+      unsure: What is hidden inside the box?
+      hint: Think about what the buyer cannot see.
+  - id: make
+    title: Write your card
+    minutes: 10
+    blocks:
+    - type: text
+      text: Draw your own stall item. Give it one small fault. Then write what you will tell the buyer.
+    - type: teachback
+      id: card
+      prompt: Say or write two sentences you will tell the buyer.
+      model: This puzzle box has one piece missing. The other pieces are here, and you can count them before you choose.
+      criteria:
+      - It names the fault.
+      - Every part of it is true.
+      - It lets the buyer check or choose.
+  product: A stall card with a drawing and the words for the buyer.
+  self_check:
+  - My card names one fault.
+  - My words are true.
+  - The buyer can understand them before choosing.
+  paper: Do the whole task on one sheet. Draw the item at the top and write your words underneath.
+checks:
+  a:
+    id: hd-g04.u5.ca
+    title: Check A
+    items:
+    - id: hd-g04.u5.ca.1
+      goal: hd-g04.u5.o1
+      kind: recall
+      rationale: Recall of lesson 17.
+      type: choice
+      prompt: In the report about the heap of food, what was found underneath?
+      options:
+      - id: wet
+        text: The food was wet.
+        correct: true
+        feedback: Yes. It was wet underneath.
+      - id: hot
+        text: The food was hot.
+        feedback: The report does not say it was hot. Think of the rain.
+      - id: stone
+        text: There were stones.
+        feedback: The report does not mention stones. Think of the rain.
+      unsure: What did the seller say had reached the food?
+      hint: The seller spoke about the weather.
+    - id: hd-g04.u5.ca.2
+      goal: hd-g04.u5.o2
+      kind: meaning
+      rationale: Meaning of making things clear, lesson 18.
+      type: choice
+      prompt: What does it mean for a seller to make things clear?
+      options:
+      - id: tell
+        text: To show or say what the buyer needs to understand.
+        correct: true
+        feedback: Yes. The buyer learns what is true.
+      - id: shine
+        text: To polish the thing until it shines.
+        feedback: Polishing does not tell the buyer about a fault.
+      - id: loud
+        text: To call out prices in a loud voice.
+        feedback: A loud voice is not the same as making things understood.
+      unsure: Which choice helps the buyer understand?
+      hint: Ask what the buyer learns.
+    - id: hd-g04.u5.ca.3
+      goal: hd-g04.u5.o3
+      kind: source
+      rationale: Source use, lesson 19.
+      show: q:17:35
+      type: choice
+      prompt: Read the verse. Which act does it ask for?
+      options:
+      - id: full
+        text: Give full measure when you measure.
+        correct: true
+        feedback: Yes. The verse says this.
+      - id: cheap
+        text: Sell every thing at a low price.
+        feedback: The verse does not speak about price.
+      - id: gift
+        text: Give a free gift with each sale.
+        feedback: The verse does not speak about gifts.
+      unsure: Which choice is about measuring or weighing?
+      hint: Point to the words in the verse about measuring.
+    - id: hd-g04.u5.ca.4
+      goal: hd-g04.u5.o4
+      kind: apply
+      rationale: Lesson 20 applied to a new purchase.
+      type: choice
+      prompt: A pretend buyer is given an extra bun by mistake. What fits honesty?
+      options:
+      - id: say
+        text: Tell the seller and ask what to do.
+        correct: true
+        feedback: Yes. The mistake is made clear.
+      - id: eat
+        text: Eat it, since the seller gave it.
+        feedback: The seller does not know about the mistake yet.
+      - id: hide
+        text: Put it in a pocket and leave.
+        feedback: This hides what happened.
+      unsure: Does the seller know?
+      hint: Look for the choice that makes the mistake clear.
+    - id: hd-g04.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: hiding a flaw outside a shop.'
+      type: choice
+      prompt: Lina swaps a card with a friend. One corner is torn, hidden by her thumb. What is fair?
+      options:
+      - id: show
+        text: Move her thumb and show the torn corner before swapping.
+        correct: true
+        feedback: Yes. The friend can see and choose.
+      - id: clever
+        text: Keep the thumb there, because hiding it is clever.
+        feedback: Then the friend cannot choose well. Think of the wet food.
+      - id: after
+        text: Show it only after the swap is done.
+        feedback: By then the friend has already chosen.
+      unsure: When does the friend need to know?
+      hint: Think about what the friend can see before choosing.
+  b:
+    id: hd-g04.u5.cb
+    title: Check B
+    items:
+    - id: hd-g04.u5.cb.1
+      goal: hd-g04.u5.o1
+      kind: recall
+      rationale: Recall of lesson 17.
+      type: choice
+      prompt: What did Prophet Muhammad ask the seller about the wet food?
+      options:
+      - id: top
+        text: Why it was not on top, where people could see it.
+        correct: true
+        feedback: Yes.
+      - id: price
+        text: Why it cost so much.
+        feedback: The report does not speak of price.
+      - id: where
+        text: Why it was sold at that stall.
+        feedback: The question was about where the wet part lay in the heap.
+      unsure: Think about top and bottom.
+      hint: The question was about what people could see.
+    - id: hd-g04.u5.cb.2
+      goal: hd-g04.u5.o2
+      kind: meaning
+      rationale: Meaning of a fault, lesson 18.
+      type: choice
+      prompt: A seller knows about a fault in a notebook. Which is it?
+      options:
+      - id: torn
+        text: Some pages are torn out.
+        correct: true
+        feedback: Yes. Something is wrong with the notebook.
+      - id: blue
+        text: The notebook is blue.
+        feedback: A colour is not something wrong.
+      - id: small
+        text: The buyer likes big notebooks.
+        feedback: That is about the buyer, not a problem in the notebook.
+      unsure: What is torn or missing?
+      hint: A fault is something wrong in the thing itself.
+    - id: hd-g04.u5.cb.3
+      goal: hd-g04.u5.o3
+      kind: source
+      rationale: Source use, lesson 19.
+      show: q:26:181-183
+      type: choice
+      prompt: Read the verses. Which act goes against them?
+      options:
+      - id: less
+        text: Giving a buyer less than is due.
+        correct: true
+        feedback: Yes. The verses say not to do this.
+      - id: 'true'
+        text: Weighing with a true balance.
+        feedback: The verses ask for this.
+      - id: fill
+        text: Filling the measure full.
+        feedback: The verses ask for this.
+      unsure: Which choice takes something from the buyer?
+      hint: Find the words about giving less.
+    - id: hd-g04.u5.cb.4
+      goal: hd-g04.u5.o4
+      kind: apply
+      rationale: Lesson 20 applied to counting.
+      type: choice
+      prompt: A pretend seller gives a buyer one coin too many. What words are honest?
+      options:
+      - id: more
+        text: You gave me one coin more than you should.
+        correct: true
+        feedback: Yes. They are true and clear.
+      - id: ok
+        text: All is fine, thank you.
+        feedback: All is not fine, because there is a mistake.
+      - id: lost
+        text: I think I had it already.
+        feedback: That is not true, so it is not honest.
+      unsure: Which words tell the seller what happened?
+      hint: Check that each word is true.
+    - id: hd-g04.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a flaw hidden in a shared thing.'
+      type: choice
+      prompt: Omar lends a torch to a neighbour. He knows its battery is nearly empty. What is clear and true?
+      options:
+      - id: battery
+        text: Say the battery is nearly empty.
+        correct: true
+        feedback: Yes. The neighbour knows before using it.
+      - id: work
+        text: Say it will work all night.
+        feedback: He does not believe this, so it is not true.
+      - id: quiet
+        text: Say nothing and let the neighbour find out.
+        feedback: Keeping quiet leaves the neighbour unprepared.
+      unsure: What does Omar know that the neighbour does not?
+      hint: Say what you know about the thing.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

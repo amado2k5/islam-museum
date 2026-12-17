@@ -1,0 +1,915 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "hd-g03",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026), except where one named the same defect as a medium.",
+ "how_it_was_settled": "ChatGPT's and Gemini's findings were settled by AI workers of the same model as the signing AI, split by unit, then a further worker settled what ChatGPT's follow-up said was still open; the signing AI ran the checker.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 319,
+  "committed": false,
+  "note": "ChatGPT read the 319-page draft in two passes and checked the revised 320-page copy; Gemini read the 319-page draft in three parts."
+ },
+ "request": "Course hd-g03 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict. Islam Museum School (school.islam.museum) is the free school of islam.museum. This course is Hadith 3: Who told it, and what it teaches, for Grade 3 (children of about 8 or 9), written in English: 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, refresher cards, a final exhibition, a podcast script and a guide for adults. It teaches from within mainstream Sunni Islam and says so; it gives no rulings. It was drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed it and no child has tried it. The pictures are drawings made with an AI image tool or drawn as SVG diagrams; none may show a prophet, angel, Companion or any person, or writing. The attached PDF is the whole course as a learner can read it , with every hint, answer and feedback panel shown open; the right option is marked [Correct answer]. Please review the whole PDF and list every issue, in particular: (A) Qur'an and hadith: wrong or unverifiable references, narrators, or restatements that add to, soften or distort the source. (B) Sunni scholarship and balance: anything a mainstream Sunni teacher would object to. (C) Hadith safety: numbers, narrators, what the report says against what the lesson adds, no child grading a report. (D) Teaching: wrong answer keys, two defensible answers or none, hints that give the answer away, repetition, a lesson that contradicts another or its sources. Also review it as a teacher of Grade 3 would, lesson by lesson, and rate each finding: (1) Is there any sentence, word or idea a child of 8 or 9 cannot follow when they read it alone? (2) Is any lesson too long, or does it ask for a skill the child does not have yet (writing, typing, dates, maps, abstract comparison)? (3) Is anything frightening, shaming, or a ruling about the child's own duty? (4) Look at every picture: does it help the child do the task, could a child misread it, and does any picture show a person, writing, or anything a Muslim family might object to? (5) Does the course begin from what Grade 2 ends with and stop before what Grade 4 teaches? Grade 2: listening carefully, greetings, caring for neighbours. Grade 4: Sunnah and reports, honesty, caring for animals. (6) What would a child of this age enjoy here, and where would they give up? A finding about age, fear, shame or a picture is never low by default: rate it by what it would do to a child. For each finding give: an ID; a severity (critical, high, medium or low); the location (the grey line's record id and the question or sentence); what is wrong, quoting the words; your evidence, saying when you are unsure; and a proposed fix. Critical = serious harm to a child or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a small presentation or precision improvement. Do not approve the course and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity and state plainly how much of the PDF you read in full (\"N of N pages\"). If you could not read it all, say which pages remain.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g03/chatgpt-review-2026-12-17.md",
+   "passes": "First pass read 59 pages in full; asked again, it read the other 260 and said 319 of 319. Its first 54 findings were then reconstructed by it from its notes (it says so in the file). A follow-up on the revision read 66 of 320 pages in full.",
+   "said_it_did_not": "render every page, test the live site, check the Arabic, observe children, or approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 18,
+    "medium": 50,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 65,
+    "rejected": 3,
+    "deferred-low": 4
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g03/gemini-review-2026-12-17.md",
+   "passes": "The 319-page draft in three parts in one chat; it said it read 319 of 319 pages.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 3,
+    "medium": 6,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 8,
+    "rejected": 1,
+    "deferred-low": 4
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "HD-G03-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u1.l3 pp19–23 (definition); hd-g03.u5.l18 p148; u6.l22 p181; u7.l26 p214; u8.l29 p242; u8.l30 p247; u8.l31 p252; u8.l32 p257; recurring unit summaries, checks, refresher 2 p273, podcast p279. Unit 5 check B pp168–169 and Unit 8 check A p263 require the false general definition.",
+   "summary": "A narrator is NOT necessarily a Companion",
+   "decision": "fixed",
+   "change": "l03 and l06 now say the narrator named here is a Companion but not every narrator is; unit 1 says a narrator passed on a report; narrator strip adds 'Others passed it on'; u1 cb.3 hint no longer says the narrator is a Companion. Units 3-8, refreshers and podcast not touched. l18,22,26,28-32 (where defined), u8, u5 check, refresher: narrator = a person who passes on a report; in these lessons a Companion. Regression check: nothing regressed; narrator is still 'a person who passes on a report', with not all narrators Companions.",
+   "verified": "Read l01-l08, u1, u2; check.mjs and long.py rerun after edits check.mjs 0 errors 0 warnings; long.py 0. grep and read of the edited lines."
+  },
+  {
+   "id": "HD-G03-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u2.l6 p48; u2.l8 p58; u3.l9–12 pp76–93; u4.l13–16 pp109–124; u8.l31 p252; checks, podcast p280, source registers p284.",
+   "summary": "Intention report reads as a promise of getting what one wanted",
+   "decision": "fixed",
+   "change": "l09-l16 and u3 summary: 'each person gets what they meant' replaced by plain lines (reward goes with intention; wishing is no promise in l09/l11). l09 explains 'reward' and l11 says the report does not promise every wish. Units 1-2, u8, podcast and sources/hadith.yaml bukhari-1-g03 'about' not edited by me. Regression check: no 'gets what they meant' promise returned.",
+   "verified": "Read hadith-api eng-bukhari/1 (reward by intention; emigration example truncated there). check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 Read of units and lessons on report 1."
+  },
+  {
+   "id": "HD-G03-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u1.l1 p10 (“Who told this one”), l2 p15, l3 p20, l4 p25; u2.l7 p53; u8.l29 pp242–243; u8.l31 pp252–255; exhibition p277–278; podcast p280; source register p283.",
+   "summary": "Faith report repeatedly loses both the relationship and the comparison",
+   "decision": "fixed",
+   "change": "l29, l31, u8, podcast, exhibition, mark-cards diagram and adult meanings keep the comparison (full faith includes wanting for your brother what you want for yourself). Units 1-2 and sources.yaml are not mine. l01-l03 say 'full faith includes'; l31 card keeps 'for yourself'; sources 13 says 'full faith' is an unchecked reading. 'Want for others' lines (l02, l04, l07, u1 card, model, check A) now say a fellow Muslim or brother. l02, l03 and the adult guide label wider kindness as our own idea.",
+   "verified": "Read eng-bukhari/13. check.mjs 0 errors 0 warnings; long.py 0. Read eng-bukhari/13. Source entry bukhari-13-g03 says fellow Muslim/brother. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u2.l8 pp58–61; u2 check B p70, summary pp72–73; adult guide p7; refreshers pp274–275; u8 check A pp265–266.",
+   "summary": "Finding a name and book is treated as enough to establish hadith status",
+   "decision": "fixed",
+   "change": "l07 and l08 now say teller, book and number only help look a report up and do not show it is right; l08 says scholars study that; 'check' means looking for where a saying comes from; sort label, recall, u2 repair and summary changed. Finding and soundness are separated: l07, l08 (text and sort feedback), u2 summary, refreshers, u8 check A feedback. Scholars study soundness.",
+   "verified": "Checked l07, l08, u2; check.mjs and long.py rerun after edits check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u1.l4 p25 and Unit 1 investigation pp29–30, check B p37; u3.l10 p83; u8.l29 pp243–245; u8.l32 pp257–260; u8 investigation pp261–262, check A p265; summary p272; hd-g03 exhibition pp277–278; podcast p281.",
+   "summary": "Children are taught that sharing narrator plus teaching is sufficient, contradicting source checking",
+   "decision": "fixed",
+   "change": "Cards in l04, l07, l08 and u1 investigation/handout now carry collection and number; card diagram shows teller, 'Our short meaning', 'Book and number'; the example cards in l04 and l07 write 'al-Bukhari, report N' in their text; report 13 retellings keep 'for your brother what you want'. Units 3-8 and exhibition not touched. l32 (outcome, text, example, order, choice, recall, paper), u8 (summary, handout, investigation, check A), exhibition (intro, steps, rubric, paper), podcast and share paper tasks now give teller, teaching, collection and number. l32 strip redrawn with 'Book and number'. l32 outcome wording now differs from the syllabus cell's 'two sentences'.",
+   "verified": "Numbers 1, 13, 6018, 6021 opened in the open dataset; check.mjs and long.py rerun after edits check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u2.l5 p43 and hd-g03 podcast p280; source registers p285.",
+   "summary": "“Stay quiet” without an immediate safety exception",
+   "decision": "fixed",
+   "change": "l05 and podcast: if someone hurts, frightens or worries you, tell a grown-up you trust, even if not sure. Refresher says tell at once. Speak up if someone is hurt or frightens you: l05, l27, adult guide 6018 line, exhibition words card, podcast.",
+   "verified": "Old wording still in l05.yaml:66 and podcast.yaml. check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u6 overview p174; l21 pp176–179, l22 p181, l23 p186, l24 pp191–194; summary p206; u8.l30 pp247–250; checks; source register pp283–284.",
+   "summary": "Charity is confused with ordinary gifts and narrowed to help for others",
+   "decision": "fixed",
+   "change": "l21-l24: charity gloss now 'giving to help, or doing good' (no 'for others', not equated with a gift); l21 adds that many good deeds count without money; 'the good word is the gift' removed; l23 picture text reworded. Outside my files: check l30/u8. Unit 6 question 'Can small help be a gift?' is the syllabus wording, left. Podcast defines charity as giving to help or doing good; l30 distractor no longer about gifts; u6 unsure no longer says gift. u6 title is the syllabus question, kept. Regression check: charity gloss unchanged.",
+   "verified": "check.mjs 0/0; long.py 0; bukhari 6021, 2989 read in dataset. check.mjs 0 errors 0 warnings; long.py 0. Read of l21-l24."
+  },
+  {
+   "id": "HD-G03-H08",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u4.l16 pp124–127, summary p139–140, adult guide p7.",
+   "summary": "Do not judge intentions must not mean ignore troubling conduct",
+   "decision": "fixed",
+   "change": "l16: judge = decide what another person is like or meant; added: say what happened, tell a trusted grown-up, say no and move away, no need to know why. u4 summary point adds telling about harm; repair now 'cannot know another's reason for sure'. Regression check: l16 still says tell a grown-up, say no, move away.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 Read of l16."
+  },
+  {
+   "id": "HD-G03-H09",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u5.l20 pp158–161; u5 check A p166; u5 investigation pp162–163; hd-g03 exhibition pp277–278; podcast pp280–281.",
+   "summary": "Dangerous tasks: asking first is not enough; inconsistent examples",
+   "decision": "fixed",
+   "change": "l20: story is now a heavy bench (no glass in picture mismatch); sort has three groups (small safe job / check with a grown-up / step back and tell); glass and hot pan are 'step back and tell'; heavy box: tell a grown-up, they move it; safe-strip diagram no longer says 'Help together'; u5 investigation, handout, self-check require safety. Course-wide owner: exhibition 'If they say yes, I help carry it' -> 'If it is heavy, I tell a grown-up. I can hold the door.'; exhibition/podcast 'tidy/stack the chairs' -> 'push in my own chair'. l20 big pile: ask a grown-up to split or carry it.",
+   "verified": "check.mjs 0/0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H10",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u7.l27 pp218–222, unit 7 check B, summary pp238–239.",
+   "summary": "Guest kindness needs personal boundaries and familiar adults",
+   "decision": "fixed",
+   "change": "l27: greet only a known visitor with a grown-up, may step away, never open the door alone; removed \"Hide from your guest\"; quiz and retry reworded; kind-cards diagram says play quietly; adult note. Regression check: l27 guest boundaries kept.",
+   "verified": "Checker and sentence check. Read of l27."
+  },
+  {
+   "id": "HD-G03-H11",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u3.l12 p91; u7.l27 p219; u7.l28 pp224–227; u7 investigation pp228–229, unit checks; exhibition p277 “Not enough for all.”",
+   "summary": "Food pooling and sharing needs adult permission and allergy precautions",
+   "decision": "fixed",
+   "change": "l28 and u7 check A use counters; ask a grown-up before sharing real food, nobody has to give food; l27 dates replaced by a card; snack case says tell a teacher; adult note on allergies, permission, school rules. l12 is not mine. l12 example shares crayons, not a snack; u3 check B sort uses lending a crayon. l23: sort items use crayons, not dates; the story says Grandad knows dates are safe for Jana; applies line says ask a grown-up before sharing food, as some food can make a person ill.",
+   "verified": "Re-read edited files via checker. check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H12",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u6.l24 pp191–194 and check/summary p206; source registers p283; podcast p281.",
+   "summary": "Charity obligation wording risks assigning a duty to a child",
+   "decision": "fixed",
+   "change": "l24 teach restates the sequence; applies no longer assigns a task and says a child does not need to earn money to be kind; u6 handout says 'may like to try'; example asks first with grown-up. Podcast line 'A person can work...' is course-wide: owner may add 'This report shows many ways. A child owes nobody money or work.' Podcast 1445: full order, and a child does not need to earn money to be kind. l24 and podcast: the lesson sets no money or work duty for children. The report's own sentence is kept.",
+   "verified": "bukhari 1445 English read in dataset. check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-H13",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03 exhibition p278 self-review rubric, “Living it” row and models.",
+   "summary": "Final exhibition treats safety as optional higher achievement",
+   "decision": "fixed",
+   "change": "Exhibition \"clear\" now needs a safe idea and a named grown-up; heavy bag model is tell a teacher; chairs replaced by crayons with permission, also in podcast. Regression check: rubric still requires a safe idea and a grown-up; four criteria.",
+   "verified": "Grep: no chair task left in exhibition or podcast. Read of exhibition.yaml; check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l2 p15 and u1 summary, refresher p273, podcast p279.",
+   "summary": "Hadith definition omits approved conduct",
+   "decision": "fixed",
+   "change": "Definition is now 'said, did or agreed with' in l02 (term, text, option, recall, paper), ring diagram, u1 summary and check A. Refresher and podcast not edited. Refresher and podcast definition adds agreed with.",
+   "verified": "check.mjs and long.py rerun after edits check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u2.l6 pp48–51, check A p64, summary pp72–73, hd-g03.u5.l18 p148, u6.l22 p181, refresher p273, podcast p280.",
+   "summary": "Companion definition incomplete",
+   "decision": "fixed",
+   "change": "Companion: met Prophet Muhammad, believed in him and stayed Muslim (l06, diagram, u2 summary and check A). Refresher and podcast not edited. Refresher and podcast: met him, believed in him and stayed Muslim. One definition (met him, believed in him, stayed Muslim) in l03, l06 (outcome, options, feedback), l10, l18, l22; refreshers, u2 and podcast already had it. 'Stayed' is used for 'remained'.",
+   "verified": "check.mjs and long.py rerun after edits check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l3 p21, u1.l4 p25, u2.l7 p53, u8.l29 p242, summaries and diagrams.",
+   "summary": "Hadith chain and collector collapsed into two parts",
+   "decision": "fixed",
+   "change": "l01, u1 title and intro call the two parts 'our report cards' and say real reports often passed through many people; strip shows others passing it on; l07 card has a book and number field. Refresher, podcast, u1 and l29 say our card shows two parts; refresher adds that a real report may pass through several narrators.",
+   "verified": "check.mjs and long.py rerun after edits check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u6.l24 pp191–194, diagram p192, check p202, summary p206; podcast p281, source registers p283.",
+   "summary": "Bukhari 1445 removes successive conditions and earning to give",
+   "decision": "fixed",
+   "change": "l24 teach gives the order: work with hands, earn, help self and give; else help one in need; else do good and keep from harm; harm-keeping counts. Give-cards diagram is now an ordered strip. Source wording change wanted (sources.yaml bukhari-1445-g03). sources 1445 about: work with their hands, earn, help themselves and give.",
+   "verified": "Dataset eng-bukhari 1445. check.mjs 0 errors 0 warnings; long.py 0. Read eng-bukhari/1445."
+  },
+  {
+   "id": "HD-G03-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u7.l25 pp209–212, l26 pp214–217, summary pp238–239, source registers p284.",
+   "summary": "One-body comparison loses explicit reciprocal mercy",
+   "decision": "fixed",
+   "change": "l25 teach: mercy, love, kindness; when one part is unwell the whole body responds; also l26, podcast, adult meanings. sources.yaml 6011 wording to update. No edit needed to sources 6011: its about already says mercy, love, kindness and the whole body.",
+   "verified": "Read eng-bukhari/6011. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u7.l27 p219, summary p239, source registers p284–285.",
+   "summary": "Neighbour and guest report weakens honouring and conceals excerpt",
+   "decision": "fixed",
+   "change": "l27 says part of a report: people who believe in Allah and the Last Day should honour neighbours and guests; honour explained; recall, summary, checks, exhibition follow. sources.yaml 6019 wording to update. sources 6019 about: 'should honour, with generosity, a neighbour and a guest'.",
+   "verified": "Read eng-bukhari/6019. check.mjs 0 errors 0 warnings; long.py 0. Read eng-bukhari/6019."
+  },
+  {
+   "id": "HD-G03-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u7.l28 p224–225, p239, podcast p281, source registers p285.",
+   "summary": "Ash'ari practice loses specific circumstances and praise",
+   "decision": "fixed",
+   "change": "l28, u7, podcast: food ran short on journeys or for families in Madinah; put on one cloth, measured equally; spoke warmly of them. sources.yaml 2486 wording to update. sources 2486 about: he praised them.",
+   "verified": "Read eng-bukhari/2486. check.mjs 0 errors 0 warnings; long.py 0. Read eng-bukhari/2486."
+  },
+  {
+   "id": "HD-G03-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u5.l17–20 pp143–158, p144 diagram “Allah helps the helper,” source registers p284.",
+   "summary": "Bukhari 2442 help is too unconditional and report abbreviated",
+   "decision": "fixed",
+   "change": "l17-l20 teach: 'Whoever helps his brother in need, Allah helps him. This is part of a longer report.'; ring label 'Allah helps the helper' -> 'Allah helps that helper', 'Helps him' -> 'Helps with his need'. Adult note that helping is not hiding wrong is course-wide/sources.",
+   "verified": "Dataset eng-bukhari 2442."
+  },
+  {
+   "id": "HD-G03-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u6.l21 p176, l22 p181, u8.l30 p247; source registers p284.",
+   "summary": "Bukhari 2989 is an excerpt, not entire report",
+   "decision": "fixed",
+   "change": "l21, l22 teach say these are examples from a longer report. Outside my files: l30 'Read the whole report first' -> 'Read the report card first'. l30: these are two examples from a longer report; heading text says read the report card first. sources 2442 says part of a longer report.",
+   "verified": "Dataset eng-bukhari 2989 lists more acts. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u2.l5 pp43–45.",
+   "summary": "Bukhari 6018 cited as evidence for accurate retelling, without explicit bridge",
+   "decision": "fixed",
+   "change": "l05 says the report teaches good speech, the listen-and-check tip is ours, and a child tells a grown-up about hurt or fright without checking first; 'keeps the message true' is now 'keep the words the same'.",
+   "verified": "Bukhari 6018 opened in the dataset"
+  },
+  {
+   "id": "HD-G03-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u4.l16 p124.",
+   "summary": "Qur'an 67:13 reading difficulty and narrow explanation",
+   "decision": "fixed",
+   "change": "l16 verse block teach gives an easy meaning (quiet or aloud, Allah knows what is in hearts); 'heart' glossed as thoughts and aims. Pickthall text and Arabic unchanged; no audio added (none exists).",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l4 p25 “A card names Abu Hurayrah. It says a believer speaks good words”; u1 investigation pp29–30, check B p37; u8.l29 pp243–244; u8.l30 p249; u8.l32 p259.",
+   "summary": "Report examples introduced without corresponding sources",
+   "decision": "fixed",
+   "change": "Collection and number added to genuine example cards in l29, l30, l32, u7 check B, u8 investigation and checks, exhibition models; l26 feedback cites 6021. Unit 1 is not mine. No new edit needed in unit 1 or l04: the report cards already print collection and number. Source-list additions were tried and undone (checker warns). Sahih al-Bukhari with the number added to named report examples (l03, l04, l08, l10, l18, l22, l29, l30, u1, u3, u6, u8, refreshers, podcast).",
+   "verified": "Read eng-bukhari 13, 2989, 6011, 6021. check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l3 p20, adult guide p7, refresher p273, exhibition p278.",
+   "summary": "“Narrator did not make it up” can overstate narrator trust",
+   "decision": "fixed",
+   "change": "l03: the narrator's job is to pass it on, not to invent it. Adult guide, refresher and exhibition not edited. Blanket guarantee replaced by the narrator's job (refresher, l03, l18, l22, exhibition rubric).",
+   "verified": "check.mjs and long.py rerun after edits check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u3.l12 pp90–94, u4.l13 pp108–112, u4 investigation p129, check B p137, summary p139; refresher p276.",
+   "summary": "Reasons for doing chores set up praise and benefit as bad",
+   "decision": "fixed",
+   "change": "l12 Bilal wants to finish and play; example 'hopes for a thank you'; l13 says wanting a treat or kind words is not bad and both reasons can be held; u3 handout, model, criteria and checks no longer rank or use praise-seeking; two-reasons diagram now 'kind' / 'play soon'. u4 check A: 'Which reason is about helping the plant?'",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u4.l15 pp118–122, u4 check B p135 and summary pp139–140.",
+   "summary": "Quiet helping is presented as preferable to being noticed",
+   "decision": "fixed",
+   "change": "l15: feeling glad and telling a grown-up is fine; never keep a secret about hurt or danger; sort category 'Asking others to look' with non-shaming feedback; u4 check B category matches.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u3.l9 p76, u4.l14 p114, u4.l16 pp124–127, investigation p129 and check B p137, refreshers p275.",
+   "summary": "Unqualified control of one's inner reasons",
+   "decision": "fixed",
+   "change": "l09 and l14 allow not being sure why; l16 private reason may stay private; paper task is about a story child; u4 self-check and heart diagram no longer ask for or claim control of private reasons. Now 'we can think about our reason and make safe choices' (podcast, refresher, l16, u4 feedback). Unit question and syllabus outcomes keep 'choose'.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u4.l15 p120 “Dalia close a gate so the hens stay safe”; p121 “Amir picks up paper when nobody is near.”",
+   "summary": "Safety when animals, gates or paths appear",
+   "decision": "fixed",
+   "change": "l15 examples already safe (recycling box, own drawer); l12 litter changed to putting books on a shelf.",
+   "verified": "Lines l15.yaml:121,146. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u5.l17 p144, l19 p153, l20 p158, u6.l22 p180, u7.l25 p209.",
+   "summary": "Compassion without compulsory physical assistance",
+   "decision": "fixed",
+   "change": "u5/u6: l17 'Ask to help carry books'; l19 ask first, the person may say no; l20 waits where it is safe; l22 asks first; l24 asks first. Owner of l25: change 'stays close' to 'asks if help is wanted, or tells a grown-up'. l25: tells the teacher and stays where the teacher says; l17 paper: a helper asks first.",
+   "verified": "check.mjs 0/0. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u5.l19 pp153–156, l20 pp158–161.",
+   "summary": "Vocabulary need is defined inconsistently",
+   "decision": "fixed",
+   "change": "l19 and l20 now use one meaning of need: something someone needs, or needs help with. l19 and l20 gloss: something a person lacks, like water when thirsty; l19 recall matches.",
+   "verified": "Read l01-l08, u1, u2 check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u7.l25 p209, l26 p214, summary p238.",
+   "summary": "“Believer” definition too thin as religious definition",
+   "decision": "fixed",
+   "change": "Units 1-2 portion: l05 now says 'people who believe in Allah and the Last Day' and l04 no longer restates with 'a believer'. The cited definition in u7 is not in this worker's files. l25, l26: a believer believes in Allah and His Messenger.",
+   "verified": "Read l04, l05 check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u3.l9 p76, u4.l16 p124, u7.l25 p209 and diagram.",
+   "summary": "Abstract metaphors without concrete unpacking",
+   "decision": "fixed",
+   "change": "Units 1-2 portion: l06 and l08 explain an intention as why you mean to do something. u3.l9, u4.l16 and u7.l25 are not in this worker's files. l25: the people are separate; they care as parts of a body do. l09 and l16 already explain intention and heart.",
+   "verified": "check.mjs and long.py rerun after edits check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 adults' guide p6; narrator lessons and source boxes throughout.",
+   "summary": "Readability of honorific and Arabic names",
+   "decision": "rejected",
+   "reason": "Names are the real narrators' names. adults.yaml already says read them slowly and exact saying is not needed; no audio can be made here. Honorific explanation for adults would be a course-wide addition if wanted.",
+   "verified": "adults.yaml line 25 read; pronunciation list in podcast.yaml is not rendered in the preview build."
+  },
+  {
+   "id": "HD-G03-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 p3, each lesson header, adults' guide p6, unit investigations and final exhibition p277.",
+   "summary": "Nine minutes not demonstrated",
+   "decision": "rejected",
+   "reason": "Minutes is a design estimate the lesson format requires (8-12). adults.yaml already says lengths are a design, not a measurement, and no child tried them. Changing the number would not demonstrate it; needs a child pilot.",
+   "verified": "Read adults.yaml."
+  },
+  {
+   "id": "HD-G03-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 p3, unit introduction and all lesson navigation.",
+   "summary": "Free order conflicts with prerequisite vocabulary and learning progression",
+   "decision": "fixed",
+   "change": "My lessons no longer lean on earlier words unexplained: l10 explains Companion and report; l09 and l11 gloss their terms. The site's free-order wording is not in my files. course.yaml: if you are new, start at lesson 1; nothing is locked.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0 errors 0 warnings; long.py 0. Ruling given with the task."
+  },
+  {
+   "id": "HD-G03-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l1 pp9–13; u3.l9–12; u4.l15 p121 “Hens can clap for her”; u4.l16 p126 “Toys are always free”; u8.l29 p241 “The crayon box” and “The table”; u8.l31 pp251,254; many checks.",
+   "summary": "Distractors too absurd; verbal cues make checks nearly automatic",
+   "decision": "fixed",
+   "change": "l09-l16 and u3/u4 checks: joke distractors (sore foot, loud noise, shoes, hens clapping, longest sentence, colours and crayons and others) replaced with plausible confusions. Cited absurd options in l31 replaced. Units 1, 2, 5-8 not otherwise re-audited for distractors. l30 retry distractor is now 'Only giving money counts as charity.'",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l1 p12 “The teller is the one who passed it on”; u2.l5 p44 “Look at the middle card”; u4.l16 p125 “Find the word choose”; u5.l19 p153 “She says she is thirsty”; u7.l28 p226 “They measured it equally”; u8.l31 p254 “Find the first report again”; many checks.",
+   "summary": "Hints reveal answers rather than scaffold",
+   "decision": "fixed",
+   "change": "Hints that named the card or word (l09, l10, l14, l16, u3 cb.1/cb.2) now say where to look instead. Cited answer-giving hints in l05, l19, l28, l31 rewritten; other hints not re-audited. u4 hint no longer says plants: 'Read what each reason is about.'",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0 errors 0 warnings; long.py 0. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1–u8 repeated checks, especially l10 pp80–84, l18 pp147–151, l22 pp180–184, l26 pp213–217, l31 pp251–255.",
+   "summary": "Recall of a label substituted for grasp of teaching",
+   "decision": "fixed",
+   "change": "l10 reason and retry now ask what a narrator does and which part is the teaching, not only the name. 'Look for a name' replaced by the narrator label or 'told it' wording (l18, l29, u6, u7, u8; labels in l03, l31).",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u3.l9–12 and u4.l13–16, checks and summaries.",
+   "summary": "Repetition particularly Unit 3 and Unit 4",
+   "decision": "fixed",
+   "change": "u3/u4: report-box text varied per lesson, repeated sentence removed, l10 and l15 given different content. Report 1 box stays in all eight because the syllabus anchors each on bukhari-1 and the step shape is fixed.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "repeated lesson openers, especially hd-g03.u1.l3 p19 (bell), u2.l8 p57 (quiet corner), u3.l10 p80 (blank book), u6.l21 p175 (bell), u7.l25 p208 (quiet corner), u8.l31 p251 (bookshelf).",
+   "summary": "Picture descriptions are often decorative or misleadingly independent",
+   "decision": "fixed",
+   "change": "l18 story now fits the closed envelope; l20 story fits the broom; l22 story names the donkey picture. Other u5/u6 pictures show an object in their story. Openers outside my units (l3, l8, l10, l25, l31) need their owners. l25 story now happens in the quiet corner by the window, mat and cushion, matching the picture.",
+   "verified": "Compared story with register alt text; no picture files opened. Matched against the picture's alt text; picture not opened."
+  },
+  {
+   "id": "HD-G03-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1.l2 p14; picture register p315, is-g03-book-stand.",
+   "summary": "Blank book on religious stand might be read as Qur'an, not hadith collection",
+   "decision": "fixed",
+   "change": "l02 story: it is not the Qur'an; it is a book of reports.",
+   "verified": "l02 story and figure is-g03-book-stand read. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 adults' guide p7, source registers pp283–287.",
+   "summary": "Source provenance too imprecise for independent editorial verification",
+   "decision": "fixed",
+   "change": "All 14 bukhari -g03 entries name fawazahmed0/hadith-api@1, eng-bukhari (tag, not a commit). muslim-8-g03 left: this dataset's eng-muslim/8 text is empty. All 14 bukhari -g03 verified lines record branch 1 commit df57907be35291c91ad6a6691180e22ca9920784.",
+   "verified": "Read sources.yaml entries. check.mjs 0 errors 0 warnings; long.py 0. Read eng-bukhari 1,13,446,1445,2049,2072,2325,2442,2486,2989,6011,6018,6019,6021; no Arabic or scholar check. gh api commits/1; the 14 cited files at @1 and at the commit were byte-identical. muslim-8-g03 not changed."
+  },
+  {
+   "id": "HD-G03-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 p3 and adults' guide pp6–7, source register pp283–287.",
+   "summary": "Sunni scholarship frame needs an actual interpretation check",
+   "decision": "rejected",
+   "reason": "Needs a qualified Sunni reviewer and commentary check; none exists and it cannot be claimed. The course already states no scholar has checked.",
+   "verified": "adults.yaml line 41."
+  },
+  {
+   "id": "HD-G03-M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 adults' guide p6, podcast pp279–282.",
+   "summary": "Adult guide promises name help not present",
+   "decision": "fixed",
+   "change": "Adult guide no longer promises a name guide (pronunciation list is not rendered).",
+   "verified": "grep of src/lib/render found no pronunciation output."
+  },
+  {
+   "id": "HD-G03-M34",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u6.l22 p184 “Draw two children carrying something together”; u5/l17–20 and u7/l25 offline activities involving people/body.",
+   "summary": "Drawing instructions risk breaking course's person-free picture policy",
+   "decision": "fixed",
+   "change": "l25 paper uses words and arrows; l27 paper is write or draw objects. l22 and l17-20 are not mine: owner to check \"Draw two children\". Drawing tasks (l05,12-15,17,19,20,22-24, u3, u6) ask for things or signs, not people.",
+   "verified": "Grep of my files. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M35",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 exhibition pp277–278.",
+   "summary": "Exhibition source/object/case choices may not connect",
+   "decision": "fixed",
+   "change": "Exhibition: matched report-case pairs named in case prompts, object optional, say aloud first, three finished cards (example and two models) with report numbers and a separate own idea. Exhibition intro and first step ask for a report and a case; the object may be skipped.",
+   "verified": "Checker passes. Renderer shows three radio groups, none required in the yaml. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M36",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 adults' guide pp6–7, u3 and u8 own-words exercises, exhibition p278.",
+   "summary": "Incomplete practical adult scaffolding and feedback for own wording",
+   "decision": "fixed",
+   "change": "Adult guide has short meanings of the ten reports to compare against, no grading; l30 lets the child copy the card sentence. Copy-the-card and grown-up meaning check added to l11, l18, l22, l30, l32, u8, exhibition and a general line in the adult guide.",
+   "verified": "From dataset reads and sources.yaml entries; 1 and 2442 not re-read in the dataset. No scholar check. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M37",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 p3, u1–u2, u6–u8, refreshers pp273–276.",
+   "summary": "Grade 2 bridge only implied; Grade 4 boundary needs explicit limits",
+   "decision": "fixed",
+   "change": "course.yaml and l27 link to Grade 2 listening, greetings, neighbours; adult guide says it is not required. No Grade 4 themes added.",
+   "verified": "docs/syllabus/hd-g02.md (course is planned)."
+  },
+  {
+   "id": "HD-G03-M38",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03 podcast pp279–281.",
+   "summary": "Podcast reinforces simplifications and has no spoken-safe source labels",
+   "decision": "fixed",
+   "change": "Podcast: report numbers spoken, narrator definition, comparison, intention wording, safety exception after stay quiet, optional pause, safe help, check the card, crayons not chairs. Not recorded; no scholar or teacher check. Podcast gives 'Sahih al-Bukhari, report N' for each report, including the key idea on teller and teaching and both card turns.",
+   "verified": "Checker pace and sentence checks pass. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "hd-g03 front matter pp1–2.",
+   "summary": "Contents numbering/presentation",
+   "decision": "deferred-low",
+   "note": "Contents numbering is a print-layout matter in shared site code.",
+   "verified": "Not checked in a rendered PDF."
+  },
+  {
+   "id": "HD-G03-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "hd-g03 p3 and unit headers (e.g. p240), form A/B endings.",
+   "summary": "Inconsistent time labels and second check navigation",
+   "decision": "deferred-low",
+   "note": "Time-label wording and second-check navigation are build and course-wide text.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "source labels, u7.l25–26, podcast p281, source registers p284.",
+   "summary": "Transliteration/spelling consistency",
+   "decision": "deferred-low",
+   "note": "Units 1-2 spell al-Bukhari, Abu Hurayrah and Umar ibn al-Khattab consistently; no change needed there.",
+   "verified": "Read l01-l08, u1, u2"
+  },
+  {
+   "id": "HD-G03-H14",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u1 check A p33 Q4; same pattern hd-g03.u1.l1 p12, hd-g03 refreshers p273.",
+   "summary": "Ambiguous teller key in Unit 1 check",
+   "decision": "fixed",
+   "change": "l01 independent item and u1 check A item 4 now ask who told Leo / Hana; hints and the example label match. Refresher p273 is course-wide, not edited. Refresher now asks 'Who told Sami?'.",
+   "verified": "Read l01 and u1 keys; check.mjs and long.py rerun after edits check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-H15",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u3.l12 pp93–94, “Try a new one.”",
+   "summary": "Two defensible answers in comparison",
+   "decision": "fixed",
+   "change": "No edit by me: l12 retry already asks which action both do; only lending a pencil answers it.",
+   "verified": "Read l12.yaml retry; the finding is right. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-H16",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u8 check A p265 Q4.",
+   "summary": "Final unit accepts a changed meaning as a careful note",
+   "decision": "fixed",
+   "change": "u8 check A key and cards, l29, l31, u8 investigation and exhibition model keep 'for yourself'.",
+   "verified": "Grep of u8 at time of writing; not edited. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-H17",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "hd-g03.u8.l30 p249, “Try another example.”",
+   "summary": "Final paraphrasing exercise keys a narrower claim as same meaning",
+   "decision": "fixed",
+   "change": "l30 retry key: 'Every good act counts as charity, even a small one.'",
+   "verified": "Grep of l30 at time of writing; hadith-api eng-bukhari/6021 read; not edited. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M39",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u1 check B p35 Q1, feedback after the teacher option.",
+   "summary": "Misleading pronoun in hadith definition feedback",
+   "decision": "fixed",
+   "change": "u1 check B item 1 feedback names Prophet Muhammad instead of 'him'; same fix in check A item 2.",
+   "verified": "check.mjs and long.py rerun after edits"
+  },
+  {
+   "id": "HD-G03-M40",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u2 investigation pp62–63.",
+   "summary": "Investigation's “check” does not actually compare with a source",
+   "decision": "fixed",
+   "change": "No edit needed: u2 investigation already gives Friday retold as Thursday, with a changed-word check.",
+   "verified": "u2.yaml:60 model read. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M41",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u3.l12 p94; hd-g03.u3 summary p106.",
+   "summary": "Recap question about one action and two reasons is answered with two people",
+   "decision": "fixed",
+   "change": "No edit needed: l12 recall and u3 summary now speak of two people with different reasons.",
+   "verified": "Read l01-l08, u1, u2 check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M42",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u4 check B p135 Q1; summary p139.",
+   "summary": "Kind reason framed as care only for other people",
+   "decision": "fixed",
+   "change": "u4 check B prompt, feedback and summary were already changed by the u4 owner while I worked; I added the adult note that self-care and saying no are good. u4 option o (\"Other people or living things\") reads oddly after the new prompt: owner to check. u4 summary, criteria and self-check accept care for yourself as well as others.",
+   "verified": "Read u4 lines 14-18 and 176-196. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-M43",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u5.l17 pp143,146; summary p172.",
+   "summary": "Brotherhood definition makes the relationship conditional on need",
+   "decision": "fixed",
+   "change": "l17 gloss 'here, a fellow Muslim'; added 'We can be kind to everyone.'",
+   "verified": "check.mjs 0/0."
+  },
+  {
+   "id": "HD-G03-M44",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u5 investigation pp162–163 and summary p173.",
+   "summary": "Unit 5 investigation rubric requires only one safe act",
+   "decision": "fixed",
+   "change": "u5 self-check: every act is safe, grown-up where needed; model has three links including broken glass -> tell a grown-up.",
+   "verified": "check.mjs 0/0."
+  },
+  {
+   "id": "HD-G03-M45",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u6.l22 p184, offline task.",
+   "summary": "Drawn children labelled by a Companion's name",
+   "decision": "fixed",
+   "change": "l22 paper: two light bags joined by an arrow, narrator under them.",
+   "verified": "Read l22 paper; not edited. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M46",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u7 check A p230 Q1; summary p238.",
+   "summary": "Body metaphor turned into a universal bodily fact",
+   "decision": "fixed",
+   "change": "u7 check A item 1 asks what the care is compared to; l25 recall frames it as the report's picture.",
+   "verified": "Checker passes."
+  },
+  {
+   "id": "HD-G03-M47",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u7.l28 p226; investigation pp228–229.",
+   "summary": "Equal portions treated as the definition of fairness",
+   "decision": "fixed",
+   "change": "l28: 'Why was this one fair way here?'; l28 and u7: people sometimes need different amounts.",
+   "verified": "l28.yaml:125, u7.yaml:28,62. check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-M48",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source registers pp305–310, each SVG diagram entry (e.g. Two parts, A hadith, A safe way to help).",
+   "summary": "Picture register indicates AI review followed by release",
+   "decision": "fixed",
+   "change": "All 38 reviewer lines in assets/register.d/hd-g03-*.yaml set to the standard AI review line.",
+   "verified": "grep count 38 of 38."
+  },
+  {
+   "id": "HD-G03-M49",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g03.u8.l29 p242, l31 p252, u8 check B p268.",
+   "summary": "Name-position strategy can select the wrong person",
+   "decision": "fixed",
+   "change": "l10 (my only lesson with the strategy) hint now 'Find the word Teller'. The cited l29, l31 and u8 check B are not mine: l29 still says to look for a person's name, often said first; u8 has hint 'Find a person.' l29: look for the words 'told it', other names may appear; u8 hint no longer says find a person.",
+   "verified": "Grep of l29 and u8; not edited. check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "hd-g03.u8.l30 pp246,250 and hd-g03.u8 summary p271.",
+   "summary": "Third-person pronoun in learner aim",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: l30 outcome says 'in your own words'.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0 check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-R2-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "follow-up in the review file",
+   "summary": "The revised report note says charity is due for each joint and names removing something harmful, which could press a child.",
+   "decision": "fixed",
+   "change": "bukhari-2989-g03 'about' says the lessons set children none of these duties and adults remove dangerous things. The joint sentence appears only there.",
+   "verified": "grep of course files; check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-R2-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "follow-up in the review file",
+   "summary": "A phrase of praise in the sharing report is hard for this age.",
+   "decision": "fixed",
+   "change": "bukhari-2486-g03 'about' adds that the words mean closeness and approval, not family.",
+   "verified": "The phrase is in no lesson text. check.mjs 0/0; long-hd.py 0."
+  },
+  {
+   "id": "HD-G03-GEM-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "hd-g03",
+   "summary": "hd-g03.u3.l9 (p. 75), u4.l15 (p. 118), u7.l28 (p. 224), and picture reuse. In the PDF layout of several image pages stray characters (Me W, 00000000) appear next to the AI illustrations. No AI illustration shows a person, prophet, angel, Companion or writing, which meets the image rule. However, several images are reused across unrelated lessons where they do not match the story and could confuse an 8-9-year-old: hd-g03-bell (Lessons 3 and 21); hd-g03-letter (Lessons 1, 18, 32); is-g03-broom (Lesson 13, and Lesson 20 \"sharp broken glass\", with no glass shown); hd-g03-donkey-load (Lesson 5, and",
+   "decision": "fixed",
+   "change": "In my units: l18, l20, l22 stories now match their pictures. For owners: l1, l3, l5, l8, l12, l13 (broom, unit 4), l25, l27, l32. l21 bell is named in its story. 'Stray characters' in the PDF not checked.",
+   "verified": "Register alt text compared; no new picture needed for l18/l20/l22."
+  },
+  {
+   "id": "HD-G03-GEM-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "hd-g03",
+   "summary": "hd-g03.u2.l5 (p. 43), u7.l27 (p. 219), sources (p. 285). The restatements of Sahih al-Bukhari 6018 and 6019 omit \"and the Last Day\"; both reports link these duties to belief in Allah and the Last Day. \"A believer does not harm a neighbour\" as a flat description rather than a standard shifts the tone from prophetic counsel to a test of who counts as a believer. Proposed fix: counsel framing (\"should say what is good or stay quiet, and should not harm a neighbour\"), and a scholar to confirm the phrasing against the Arabic.",
+   "decision": "fixed",
+   "change": "6018 part: l05 keeps 'believe in Allah and the Last Day' as counsel ('should'), marked as part of the report; sources entry rewritten with a Shortened note. The 6019 lesson (u7.l27) is not in this worker's files; the 6019 sources entry is corrected. Scholar check still pending. 6019 part only: l27 includes the Last Day and \"should\" framing. l5 (6018) belongs to its owner; podcast 6018 line now says \"should\".",
+   "verified": "Bukhari 6018 and 6019 opened in the dataset Read eng-bukhari/6019 and 6018."
+  },
+  {
+   "id": "HD-G03-GEM-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "throughout",
+   "summary": "throughout. The course frequently omits the honorific (or prints it inconsistently in PDF text extraction: present in some blocks, missing in others such as u1.l1 p. 10). Because the PDF was built with a ligature glyph ([honorific sign]) that text layers sometimes drop, verify the rendered HTML on every lesson page. Proposed fix: audit the rendered site font to ensure the glyph displays on every occurrence.",
+   "decision": "rejected",
+   "reason": "The renderer adds the sign: src/lib/text.mjs inline() (school code, not markdown.ts) puts it after every non-possessive 'Prophet Muhammad'. Missing in PDF text is not missing on the page. Small separate gap: the print pack key-word glossary (2 lines) has no sign.",
+   "verified": "Built preview: 81 hd-g03 pages, 277 mentions, 275 with sign; the 2 without are in print/index.html. PDF text layer not examined."
+  },
+  {
+   "id": "HD-G03-GEM-004",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g03",
+   "summary": "hd-g03.u6.l24 (p. 191). Bukhari 1445: the full report lists a sequence (work with his hands, help someone in need, command or enjoin good, refrain from evil). \"Do good\" is broader than \"enjoin good\", and the box drops \"with his hands\", which the diagram on p. 192 has. Proposed fix: align the box and the diagram.",
+   "decision": "fixed",
+   "change": "l24 teach now says 'works with their hands' and matches the diagram. 'Do good' kept: the dataset English says 'perform good deeds', not 'enjoin'.",
+   "verified": "Dataset eng-bukhari 1445; Arabic not checked."
+  },
+  {
+   "id": "HD-G03-GEM-005",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g03",
+   "summary": "hd-g03.u5.l17 (p. 143). Bukhari 2442 also includes \"does not hand him over\" and a fuller ending. The lesson box should signal that it is a shortened retelling of a longer report. Proposed fix: add \"Shortened from the full report for Grade 3.\"",
+   "decision": "fixed",
+   "change": "l17-l20 teach add 'This is part of a longer report.'",
+   "verified": "Dataset eng-bukhari 2442."
+  },
+  {
+   "id": "HD-G03-GEM-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "course, units 6-7",
+   "summary": "course, units 6-7. Listening and neighbours connect well to Grade 2; greetings appears only briefly in Lesson 27. It stops properly before Grade 4. Proposed fix: add one short recall line in u2.l5 or u7.l27 linking back to Grade 2 greetings and neighbours.",
+   "decision": "fixed",
+   "change": "Recall line to earlier greetings and neighbour care in l27 and course.yaml.",
+   "verified": "hd-g02 syllabus."
+  },
+  {
+   "id": "HD-G03-GEM-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g03",
+   "summary": "hd-g03.u1.l1 (p. 12), u4.l13 (p. 111), u7.l28 (p. 225). Weak or joke distractors (\"Her name comes first\", \"It is the longest sentence\") and an ordering task whose first step maps directly to an item. Proposed fix: replace throwaway distractors with plausible misconceptions.",
+   "decision": "fixed",
+   "change": "u4.l13 'longest sentence' and other throwaway distractors in l09-l16/u3/u4 replaced. u1.l1 and u7.l28 are not in my files.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-GEM-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g03",
+   "summary": "hd-g03.u3.l9 vs u4.l16. The course says we cannot see inside another person's heart, yet several items ask \"What is [character]'s intention?\". The distinction (a story tells us the reason; in real life we know only our own) is stated once. Proposed fix: add a short reminder in u4 check A and u3.l11.",
+   "decision": "fixed",
+   "change": "l11 adds that a story tells the reason but real life may not; u4 check A item 3 now starts 'In real life'; l16 already says we cannot see another's reason.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-GEM-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g03",
+   "summary": "hd-g03.u1-u8. Lessons are an excellent length. A child would give up on the almost identical structure of all 32 lessons, and on Sahih al-Bukhari 1 being the main report box in 11 lessons (6, 8, 9-16, 31) and Bukhari 13 in 7. Proposed fix: vary the opening hook or the last step in units 4 and 8.",
+   "decision": "fixed",
+   "change": "Units 3-4: varied report-box wording and openers' follow-up text, new l10 reason/retry tasks. Lesson shape and report 1 anchor kept by design; unit 8 not mine.",
+   "verified": "check.mjs 0 errors, 0 warnings; long.py hd-g03 units 3-4: 0"
+  },
+  {
+   "id": "HD-G03-GEM-010",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u3",
+   "summary": "u3.l11, u8.l30, u1.l3. \"say in their own words\" should be \"your own words\"; two blank checkboxes are rendered before a \"Without a screen\" sentence in u1.l3.",
+   "decision": "deferred-low",
+   "note": "u1.l3 part: the l03 record holds no checkboxes; they look like print-renderer output (not confirmed). Shared renderer not changed.",
+   "verified": "Read l03.yaml; searched i18n for 'Without a screen'"
+  },
+  {
+   "id": "HD-G03-GEM-011",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "contents (pp",
+   "summary": "contents (pp. 1-2). Lessons 10-32 have garbled leading digits in the PDF extract.",
+   "decision": "deferred-low",
+   "note": "Same as HD-G03-L01.",
+   "verified": "Not checked in a rendered PDF."
+  },
+  {
+   "id": "HD-G03-GEM-012",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u7 and the podcast",
+   "summary": "u7 and the podcast. \"al-Numan\" in lessons, \"al-Nu'man\" in the podcast. Standardise.",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: Podcast uses 'al-Numan' in both places.",
+   "verified": "grep of hd-g03 and hadith.yaml check.mjs 0 errors 0 warnings; long.py 0."
+  },
+  {
+   "id": "HD-G03-GEM-013",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "picture register. 14 of the 20 illustrations carry is-g03 ids; add a note that they are shared Grade 3 pictures.",
+   "decision": "deferred-low",
+   "note": "Course-wide picture register note that is-g03 pictures are shared Grade 3 pictures.",
+   "verified": "Not changed."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that wrote and revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

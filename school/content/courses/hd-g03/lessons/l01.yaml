@@ -9,10 +9,7 @@ outcome:
   can: point to the teller and the message in a short story
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: teller
   term: teller
@@ -56,14 +53,14 @@ steps:
     text: 'A *teller* is a person who passes something on. A *message* is what gets passed on. In the story, the picnic on Friday is the message. Sara is one teller. Ben is another teller.
 
 
-      Muslims also pass on messages about Prophet Muhammad. Each one has a teller and a teaching. Today you will find both.
+      Muslims also pass on reports about Prophet Muhammad. Our cards show a teller and a teaching. Real reports often passed through many people.
 
 
       When you hear news, you can ask who told it. You can also ask what the news is.'
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: Who told this one
-    teach: Anas ibn Malik told this report. Prophet Muhammad taught that faith means wanting good things for others. Anas is the teller. The teaching is the message.
+    teach: Anas ibn Malik told this report. Prophet Muhammad taught about full faith. It includes wanting for your brother what you want yourself. Brother here means another Muslim. Anas is the teller. The teaching is the message.
   - type: gloss
     term: teller
   - type: gloss
@@ -72,8 +69,8 @@ steps:
     title: Watch how
     setup: Omar says, "Grandpa told me the shop opens at nine."
     moves:
-    - label: The teller
-      text: Grandpa told it.
+    - label: Who told Omar
+      text: Grandpa told him.
     - label: The message
       text: The shop opens at nine.
 - id: picture
@@ -105,7 +102,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Leo says, "Nina told me the library is closed today." Who is the teller?
+    prompt: Leo says, "Nina told me the library is closed today." Who told Leo?
     options:
     - id: nina
       text: Nina
@@ -118,9 +115,9 @@ steps:
       text: The library
       feedback: The library is part of the news. It does not tell it.
     unsure: Think about who spoke to Leo.
-    hint: The teller is the one who passed it on.
+    hint: Find the name before told me.
     reason:
-      prompt: Why is Nina the teller?
+      prompt: Why is Nina a teller here?
       options:
       - id: passed
         text: She passed the news to Leo.

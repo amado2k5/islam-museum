@@ -9,14 +9,11 @@ outcome:
   can: choose a thank-you and give one reason for it
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: thanks
   term: thanks
-  plain: words or acts that show you noticed something good
+  plain: showing you are glad for a good thing
 - id: notice
   term: notice
   plain: to see something and pay attention to it
@@ -54,15 +51,15 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'When someone does a good thing, you can *notice* it. To notice is to pay attention. Then you can give
-      *thanks*.
+    text: 'When someone does a good thing, you can *notice* it. To notice is to pay attention. To give
+      *thanks* is to show you are glad for it.
 
 
       Some good things are small, like a clean cup. Thanks can be words, like "thank you". Thanks can be an act,
       like helping to clear the table.
 
 
-      Muslims also thank Allah. They believe good things come from Him. A date, a friend and a new day are things
+      Muslims also thank Allah with words and good acts. They believe good things come from Him. A date, a friend and a new day are things
       to notice. Thanking does not need money or a big gift.'
   - type: source
     ref: q:2:152
@@ -165,7 +162,7 @@ recall:
   a: To see it and pay attention to it.
 - id: is-g03.u5.l17.r2
   q: Why might a person say thank you?
-  a: Because they noticed something good that was done or given.
+  a: To show they are glad for something good that was done or given.
 paper:
   title: Draw a thank-you
   text: Draw one good thing a person could notice. Under it, write a thank-you. Add one reason.

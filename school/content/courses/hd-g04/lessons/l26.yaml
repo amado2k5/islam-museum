@@ -1,0 +1,164 @@
+id: hd-g04.u7.l26
+unit: hd-g04.u7
+number: 26
+slug: when-a-bird-eats
+title: When a bird eats
+question: Is it charity if a bird eats?
+outcome:
+  id: hd-g04.u7.o2
+  can: give the report as the reason why a bird eating can count as charity
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: charity
+  term: charity
+  plain: a gift or a good deed that helps others
+- id: reason
+  term: reason
+  plain: what shows why something is so
+- id: report
+  term: report
+  plain: a telling of something Prophet Muhammad said or did
+sources:
+- h:bukhari-2320
+- h:bukhari-6012
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: hd-g04-pic-bird-bean, caption: "Someone has planted, and a bird has come." }
+  - type: story
+    text: Mira is a Muslim. She plants beans by a wall. Weeks later, beans grow, and a small bird pecks one. Mira looks sad. Her uncle says the bean was not wasted.
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: Why might her uncle say that?
+    options:
+    - id: charity
+      text: A bird eating can count as charity.
+      correct: true
+      feedback: Let us check this against a report.
+    - id: more
+      text: Birds make beans grow twice as fast.
+      feedback: Nothing in this lesson says that. Let us see what a report says.
+    - id: never
+      text: The bird did not really eat anything.
+      feedback: The story says the bird ate one bean.
+    unsure: Think of who ate. Then read the report.
+    hint: What kind of gift helps others?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2320
+    teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says this. A Muslim plants a tree or sows a crop. A bird, a person or an animal eats from it. It counts as charity for the planter.
+    applies: This report names a bird, so it helps Mira.
+  - type: source
+    ref: h:bukhari-6012
+    teach: Report 6012 also tells of a Muslim's plant. A person or an animal eats from it.
+    applies: It does not name a bird, so we use report 2320 for Mira.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: charity
+  - type: gloss
+    term: reason
+  - type: text
+    text: |-
+      A reason answers the word why. A good reason points to where an idea comes from. Saying a thing loudly does not make it a reason. Saying a report's number helps a friend find it.
+
+      This report does not ask the planter to watch the eater. It does not ask for a thank you. It does not let anyone take from a plant without asking.
+  - type: figure
+    asset: hd-g04-u7-reason-chain
+    caption: A teaching diagram. The report gives the last step.
+  - type: example
+    title: A worked example
+    setup: 'Someone asks: why is it charity if a bird eats Mira''s bean?'
+    moves:
+    - label: Weak reason
+      text: Because birds are nice. This does not show it.
+    - label: Strong reason
+      text: A report says eating from a Muslim's plant counts as charity.
+    - label: Name the report
+      text: It is in Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: A friend asks why Mira's bean counts. Which reason is best?
+    options:
+    - id: report
+      text: A report says eating from a Muslim's plant counts as charity.
+      correct: true
+      feedback: Yes. This is the reason the report gives.
+    - id: pretty
+      text: The bird is small and pretty, so it must count.
+      feedback: How a bird looks is not the reason in the report.
+    - id: sorry
+      text: Mira felt sorry, so it must count.
+      feedback: Mira's feeling is not what the report speaks of.
+    unsure: 'Ask yourself: which choice points to a source?'
+    hint: A strong reason tells where the idea comes from.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: rabbit
+    evidence: independent
+    prompt: 'A made-up story: Yusra, a Muslim, plants lettuce. A rabbit nibbles a leaf. What can you say?'
+    options:
+    - id: counts
+      text: The report says this counts as charity for her.
+      correct: true
+      feedback: Yes. A rabbit is an animal that ate from her plant.
+    - id: notbird
+      text: It does not count, because a rabbit is not a bird.
+      feedback: The report names animals. A rabbit is an animal.
+    - id: buy
+      text: It counts only if Yusra bought the rabbit.
+      feedback: The report says nothing about owning the animal.
+    unsure: Which eaters does the report name?
+    hint: Ask if a rabbit is an animal.
+    reason:
+      prompt: What is your reason?
+      options:
+      - id: animal
+        text: The report speaks of an animal eating from a plant.
+        correct: true
+        feedback: Right. That is what the report says.
+      - id: small
+        text: Small animals are always allowed to eat.
+        feedback: The report does not speak of size.
+      - id: leaf
+        text: Leaves do not matter as much as fruit.
+        feedback: The report does not rank leaves and fruit.
+    retry:
+      prompt: 'A made-up story: Hana, a Muslim, grows wheat. A man eats some. What can you say?'
+      options:
+      - id: 'yes'
+        text: A person eating from a Muslim's plant counts as charity.
+        correct: true
+        feedback: Yes. A person is named in the report.
+      - id: 'no'
+        text: It counts only for animals.
+        feedback: The report names a person too.
+      - id: maybe
+        text: It counts only if Hana hands him the wheat.
+        feedback: The report does not ask the planter to hand food over.
+recall:
+- id: hd-g04.u7.l26.r1
+  q: Name a reason why a bird eating a bean can count as charity.
+  a: A report says eating from a Muslim's plant counts as charity.
+- id: hd-g04.u7.l26.r2
+  q: Who narrated the report numbered 2320?
+  a: Anas ibn Malik.
+paper:
+  title: A reason card
+  text: 'Fold a paper in half. On the left, write the question: Why does it count? On the right, write the reason. Add the report number.'

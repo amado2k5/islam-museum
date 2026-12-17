@@ -1,0 +1,166 @@
+id: hd-g04.u8.l32
+unit: hd-g04.u8
+number: 32
+slug: present-a-report-card
+title: Present a report card
+question: Can I explain a report card to someone?
+outcome:
+  id: hd-g04.u8.o4
+  can: present a report card with narrator, meaning and my example
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: narrator
+  term: narrator
+  plain: the person who told the report
+- id: neighbour
+  term: neighbour
+  plain: someone who lives near you
+- id: present
+  term: present
+  plain: to show and explain to someone else
+sources:
+- h:bukhari-89
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "Neighbours can share news and food." }
+  - type: text
+    text: "From lesson 9: a card shows collection, number, narrator and meaning."
+  - type: story
+    text: This story is made up. Maya has a card about two neighbours. She wants to explain it to her grandmother.
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: What should Maya say near the start?
+    options:
+    - id: where
+      text: The collection and number of the report.
+      correct: true
+      feedback: Good. Then the listener knows where to look.
+    - id: mine
+      text: Her own example, with no label.
+      feedback: The listener may mix it up with the report.
+    - id: meaning
+      text: Only the meaning, with no source.
+      feedback: The listener could not find the report.
+    unsure: What does a listener need to check the report?
+    hint: Ask how her grandmother could find the report.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-89
+    teach: A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, tells of him and a neighbour. They took turns, one day each, to go to Prophet Muhammad. Each brought the other the news of that day.
+    applies: We practise presenting. The report goes on to another matter, which this card leaves out.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: neighbour
+  - type: gloss
+    term: present
+  - type: text
+    text: |-
+      Presenting means telling someone what you know, clearly and slowly. A good card helps you remember the order.
+
+      Start with the source, so your listener knows where to look. Then name the narrator. Then give the meaning in your own words. Keep your example for the end, with its label. If your listener asks a question, look back at your card. You may say, the report does not tell us that. That is an honest answer. It is fine not to know.
+  - type: figure
+    asset: hd-g04-u8-report-card
+    caption: A teaching diagram of a report card.
+  - type: example
+    title: A worked card
+    setup: 'Maya''s card has four lines:'
+    moves:
+    - label: Source
+      text: Sahih al-Bukhari, number 89.
+    - label: Narrator
+      text: Umar ibn al-Khattab.
+    - label: Meaning
+      text: Two neighbours took turns and shared the news.
+    - label: My example
+      text: 'My example: Two friends take turns to share lesson notes.'
+- id: try
+  title: Put the talk in order
+  minutes: 2
+  blocks:
+  - type: order
+    id: talk
+    evidence: guided
+    prompt: Order Maya's talk. She names the source first, and her example last.
+    items:
+    - id: source
+      text: Sahih al-Bukhari, number 89.
+    - id: who
+      text: Narrated by Umar ibn al-Khattab.
+    - id: mean
+      text: He and a neighbour took turns and shared the news.
+    - id: mine
+      text: 'My example: Two friends take turns to share notes.'
+    orders:
+    - - source
+      - who
+      - mean
+      - mine
+    why: The source opens, the narrator follows, then the meaning. Her own example comes last.
+    hint: The task tells you which comes first and which comes last.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: card
+    evidence: independent
+    prompt: 'A made-up story: Jad writes a card. Which line must start with My example?'
+    options:
+    - id: own
+      text: Two cousins take turns watering a plant.
+      correct: true
+      feedback: Yes. This is Jad's own story.
+    - id: who
+      text: Narrated by Umar ibn al-Khattab.
+      feedback: This tells who told the report.
+    - id: news
+      text: Each brought the other the news of that day.
+      feedback: This meaning is from the report.
+    unsure: Which line did Jad make up?
+    hint: Which line does the report not say?
+    reason:
+      prompt: Why does that line need the label?
+      options:
+      - id: notinreport
+        text: The report does not speak of cousins or a plant.
+        correct: true
+        feedback: Right. It is Jad's own case.
+      - id: long
+        text: It is the longest line.
+        feedback: Length does not matter.
+      - id: last
+        text: It is written last.
+        feedback: Position does not decide. The source of the words does.
+    retry:
+      prompt: Which line belongs to the report?
+      options:
+      - id: turns
+        text: They took turns, one day each.
+        correct: true
+        feedback: Yes. The report says this.
+      - id: bikes
+        text: They rode bikes to the meeting.
+        feedback: The report does not say this.
+      - id: snack
+        text: They shared a snack afterwards.
+        feedback: The report does not say this.
+recall:
+- id: hd-g04.u8.l32.r1
+  q: Who narrated the report about the two neighbours?
+  a: Umar ibn al-Khattab.
+- id: hd-g04.u8.l32.r2
+  q: Which line of your card needs My example?
+  a: The story you made up yourself.
+paper:
+  title: My report card
+  text: 'Fold a paper card. Write four lines: source, narrator, meaning, and My example. Practise saying it aloud or in your head.'

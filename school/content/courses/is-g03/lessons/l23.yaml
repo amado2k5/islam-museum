@@ -2,21 +2,18 @@ id: is-g03.u6.l23
 unit: is-g03.u6
 number: 23
 slug: can-a-kind-word-be-a-gift
-title: The pencil on the floor
+title: A torn drawing
 question: Can a kind word be a gift?
 outcome:
   id: is-g03.u6.o3
   can: choose a kind word for a sad friend and say why it is a gift
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: kindword
   term: kind word
-  plain: words that are gentle and help someone
+  plain: something gentle and helpful you say
 - id: gift
   term: gift
   plain: something given freely to another
@@ -29,8 +26,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Hana packs her school bag. Across the room, Omar looks sad. His drawing has a big tear in it. Hana has
-      no new paper to give him. She walks over and sits down. "What could I say?" she thinks.
+    text: Omar sits by his school bag, pencil and closed notebook. He looks sad. His drawing inside it got torn. The book is closed, so we cannot see it. Hana has no new paper to give him. She walks over and sits down. "What could I say?" she thinks.
   - type: figure
     asset: is-g03-school-bag
   - type: choice
@@ -55,7 +51,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *kind word* is gentle and helps someone. A *gift* is something given freely.
+    text: 'A *kind word* is something gentle and helpful you say. A *gift* is something given freely.
 
 
       You do not need coins to give a kind word. You can give it to a friend, a helper or a new child.
@@ -66,12 +62,12 @@ steps:
   - type: source
     ref: h:bukhari-2989-g03
     teach_heading: What the report tells us
-    teach: Prophet Muhammad taught that helping someone with their load is charity. A good word is charity too.
-    applies: A good word to a sad friend can be a gift.
+    teach: The report names helping someone with a riding animal or luggage. A good word is charity too.
+    applies: A good word can be a gift. Today, ask a grown-up to help with a heavy bag.
   - type: source
     ref: q:2:263
     teach_heading: What the verse tells us
-    teach: A kind word with forgiveness is better than a gift that hurts.
+    teach: A kind word with forgiveness is better than a gift that hurts. Absolute means Allah needs nothing. Clement means gentle.
   - type: gloss
     term: kindword
   - type: gloss
@@ -95,7 +91,7 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Omar is sad about his torn drawing. Which card offers help?
+    prompt: Omar wants to mend his drawing. Which card offers to help him do it?
     options:
     - id: help
       text: I can help you
@@ -103,12 +99,12 @@ steps:
       feedback: Yes. This card offers help to Omar.
     - id: sit
       text: Come and sit with me
-      feedback: This invites him to sit. Which card offers help?
+      feedback: This invites him to sit. Which card offers to do the job with him?
     - id: tried
       text: You tried hard
-      feedback: This praises his effort. Which card offers help?
-    unsure: Find the word help.
-    hint: It offers to do something.
+      feedback: This praises his effort. Which card offers to do the job with him?
+    unsure: Which card is about doing something for him?
+    hint: His drawing needs mending.
 - id: try
   title: Try a new one
   minutes: 2

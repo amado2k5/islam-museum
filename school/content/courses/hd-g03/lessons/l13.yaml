@@ -9,10 +9,7 @@ outcome:
   can: choose a kind reason before helping at home
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: chore
   term: chore
@@ -41,8 +38,8 @@ steps:
       correct: true
       feedback: Yes. He cared about others.
     - id: b
-      text: To break the broom
-      feedback: He did not want that.
+      text: So he can play with the broom
+      feedback: He said it was about crumbs.
     - id: n
       text: He did not know why
       feedback: Hadi gave a clear reason.
@@ -56,14 +53,14 @@ steps:
     text: 'A *chore* is a small job that helps at home. An *intention* is why you do it.
 
 
-      The same chore can have many reasons. You can sweep to get a treat. You can sweep to keep others safe. Choosing a reason is yours to do.
+      The same chore can have many reasons. You may want a treat and also want others safe. Liking a treat or kind words is not bad.
 
 
-      A grown-up may ask you to help with a chore. You can think about who the help will serve. Then you can choose a kind reason. You do not need to say it loudly.'
+      A grown-up may ask you to help with a chore. You can think about who the help will serve. Then you can choose a kind reason. You can say no to a job that is not safe.'
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: Reasons and actions
-    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. Each person gets what they meant.
+    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. So why we do a chore matters.
   - type: gloss
     term: chore
   - type: gloss
@@ -81,7 +78,7 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: This picture shows two reasons for one chore.
+    text: This picture shows two reasons for one chore. A child can have both.
   - type: figure
     asset: hd-g03-u4-home-cards
   - type: choice
@@ -130,8 +127,8 @@ steps:
         correct: true
         feedback: Yes. Others are helped.
       - id: l
-        text: It is the longest sentence.
-        feedback: Length does not make it kind.
+        text: It gets the job done fastest.
+        feedback: Speed is not the same as kindness.
     retry:
       prompt: Sana feeds the fish. Which reason is kind?
       options:
@@ -141,7 +138,7 @@ steps:
         feedback: Yes. It cares for the fish.
       - id: p
         text: So she gets a gift.
-        feedback: That is about a gift.
+        feedback: A gift is nice. This one does not help the fish.
       - id: s
         text: So she can splash water.
         feedback: Splashing does not care for the fish.
@@ -154,4 +151,4 @@ recall:
   a: Yes, and you can choose a kind one.
 paper:
   title: Chore card
-  text: Draw a small chore. Write one kind reason under it.
+  text: Draw a thing used in a small chore. Write one kind reason under it.
