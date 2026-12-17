@@ -1,0 +1,232 @@
+id: ar-g12.u2
+number: 2
+slug: unit-2
+title: Sentence shapes
+question: Who is doing what?
+intro: |
+  A museum visit told in eight sentences. In this unit you notice whether a sentence opens with a thing or an action, read who did each verb, use noun endings as clues and split long sentences into parts.
+lessons: [ar-g12.u2.l5, ar-g12.u2.l6, ar-g12.u2.l7, ar-g12.u2.l8]
+likely_error: "Turning each Arabic word into one English word in the same order."
+repair: "Find the verb, the doer and the joining words first. Then write English in its own order and check the meaning."
+summary_points:
+  - "A sentence may open with a noun or a verb; English often reorders."
+  - "-at marks she on the past verbs met; on the present verbs met, ya- marks he and ta- marks she."
+  - "u, a and i often show the nominative, accusative and genitive cases; as clues to meaning they are not proof."
+  - "Cut long sentences at joining words and verbs, then check the whole."
+key_visual: ar-g12-u2-endings
+handout:
+  title: A sentence map
+  task: |
+    Choose two sentences from passage 2. Mark the opening, circle each verb and write who did it, underline one noun ending and say what it suggests, and draw a line at each split point. Write your English under each.
+  needs: Paper, a pen and the print pack.
+investigation:
+  id: ar-g12.u2.inv
+  title: The museum visit
+  minutes: 30
+  brief: "Rebuild who did what during Huda's visit. Start with openings and verbs, then test noun endings and split the last sentence."
+  steps:
+    - id: openings
+      title: Openings
+      minutes: 8
+      blocks:
+        - type: words
+          title: Passage 2
+          entries: [p2s1, p2s2, p2s3, p2s4, p2s5, p2s6, p2s7, p2s8]
+        - type: sort
+          id: open-kinds
+          evidence: guided
+          prompt: "Sort these openings."
+          categories:
+            - { id: thing, label: Noun first }
+            - { id: action, label: Verb first }
+          items:
+            - { id: s1, text: "{w:p2s1}", category: thing, feedback: "al-matḥafu, the museum." }
+            - { id: s2, text: "{w:p2s2}", category: action, feedback: "zaarat, visited." }
+            - { id: s6, text: "{w:p2s6}", category: thing, feedback: "al-jawaabu, the answer." }
+            - { id: s7, text: "{w:p2s7}", category: action, feedback: "katabat, wrote." }
+          hint: "Look only at the first word."
+    - id: doers
+      title: Who did it
+      minutes: 7
+      blocks:
+        - type: sort
+          id: doers-sort
+          evidence: guided
+          prompt: "Who is the doer of each verb?"
+          categories:
+            - { id: huda, label: Huda }
+            - { id: guide, label: The guide }
+          items:
+            - { id: visited, text: zaarat, category: huda, feedback: "Past she-form: she visited." }
+            - { id: explained, text: sharaḥa, category: guide, feedback: "al-murshidu follows it, the guide." }
+            - { id: asked, text: sa'alat, category: huda, feedback: "Past she-form, with her name after it." }
+            - { id: wrote, text: katabat, category: huda, feedback: "Past she-form: Huda wrote." }
+          hint: "Read the word after each verb, and the ending of the verb."
+    - id: account
+      title: Retell and test
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: visit
+          prompt: "Write an account of the visit in at most five English sentences. Put the doer first in each, and write the Arabic verb beside it in Latin letters."
+          model: |
+            The museum is open today (maftuuḥun is a description, with no verb). Huda visited it with her family (zaarat). The guide explained the maps clearly (sharaḥa); I infer he did so in the first hall, where the passage says there are old maps. Huda asked about the trade routes (sa'alat) and wrote her notes before she could forget (katabat). The visit was short, but its benefit is great (kaanati).
+          criteria:
+            - "Each sentence shows its doer or thing."
+            - "Huda's actions use she."
+            - "The contrast in the last sentence is kept."
+        - type: choice
+          id: order-check
+          evidence: independent
+          prompt: "An English account begins: \"Visited Huda the museum.\" What should change?"
+          options:
+            - { id: move, text: "Put Huda before visited.", correct: true, feedback: "Yes. English usually puts the doer first." }
+            - { id: keep, text: "Keep it to show the Arabic order.", feedback: "That English is not natural, and the order does not change the meaning." }
+            - { id: verb, text: "Drop the verb and keep the names.", feedback: "Without a verb the action is lost." }
+          unsure: "Which order does English normally use?"
+          hint: "Say it aloud as you would in English."
+          retry:
+            prompt: "Another one. An account says \"Explained the guide the maps.\" What should it be?"
+            options:
+              - { id: g, text: "The guide explained the maps.", correct: true, feedback: "Yes. Same meaning, English order." }
+              - { id: m, text: "The maps explained the guide.", feedback: "That swaps doer and target. al-murshidu ends in u, a clue to the doer." }
+              - { id: e, text: "Explained maps the guide did.", feedback: "That is still not natural English." }
+  product: "A five-sentence account with a verb or description beside each, and a marked sentence map."
+  self_check:
+    - "Every English sentence has its doer in the right place."
+    - "I used endings as clues and checked them against the meaning."
+    - "I kept the but in the last sentence."
+  paper: "Cut passage 2 from the print pack into strips. Sort them by opening, then by doer, and write the account on a separate sheet."
+checks:
+  a:
+    id: ar-g12.u2.ca
+    title: Check A
+    items:
+      - id: ar-g12.u2.ca.1
+        goal: ar-g12.u2.o2
+        kind: recall
+        rationale: "Recall of the past she-marker, from lesson 6."
+        type: choice
+        prompt: "What marks she on the past verbs you met?"
+        options:
+          - { id: at, text: "-at at the end", correct: true, feedback: "Yes, as in zaarat." }
+          - { id: ya, text: "ya- at the start", feedback: "ya- is a present he-marker." }
+          - { id: al, text: "al- at the start", feedback: "al- means the and goes with nouns." }
+        unsure: "Think of zaarat and katabat."
+        hint: "Recall where the two verbs look alike."
+      - id: ar-g12.u2.ca.2
+        goal: ar-g12.u2.o1
+        kind: meaning
+        rationale: "Meaning of a verbal sentence, from lesson 5."
+        type: choice
+        prompt: "What is a verb-first sentence?"
+        options:
+          - { id: opens, text: "One that opens with a verb.", correct: true, feedback: "Yes. Position decides." }
+          - { id: has, text: "One that has a verb somewhere.", feedback: "A noun-first sentence can contain a verb." }
+          - { id: only, text: "One that has no noun at all.", feedback: "Verb-first sentences usually have nouns too." }
+        unsure: "Look at where the verb stands."
+        hint: "Think about the first word."
+      - id: ar-g12.u2.ca.3
+        goal: ar-g12.u2.o4
+        kind: source
+        show: "q:20:114"
+        rationale: "Splitting an English rendering at joining words, from lesson 8."
+        type: choice
+        prompt: "In the English shown, which word marks the time before which he is not to hasten?"
+        options:
+          - { id: ere, text: "ere", correct: true, feedback: "Yes. It means before." }
+          - { id: then, text: "Then", feedback: "It opens the verse and does not mark that time." }
+          - { id: and, text: "and", feedback: "It adds ideas, but does not mean before." }
+        unsure: "Look for an old word that means before."
+        hint: "Find the phrase about revelation."
+      - id: ar-g12.u2.ca.4
+        goal: ar-g12.u2.o3
+        kind: apply
+        rationale: "Applying endings as clues, from lesson 7."
+        type: choice
+        prompt: "{w:p2s4} has al-murshidu and al-kharaa'iṭa. Which is the likely doer?"
+        options:
+          - { id: guide, text: "al-murshidu", correct: true, feedback: "Yes. It ends in u, and the meaning agrees." }
+          - { id: maps, text: "al-kharaa'iṭa", feedback: "It ends in a, which often marks the target." }
+          - { id: clear, text: "sharḥan", feedback: "It tells how the explaining was done." }
+        unsure: "Which noun ends in u?"
+        hint: "Recall what u often suggests."
+      - id: ar-g12.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Independent reading of a sentence not taught elsewhere: who is doing the asking, shown by the endings."
+        type: choice
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u2a} Which English matches it?"
+        options:
+          - { id: one, text: "The guide asked Salim.", feedback: "The guide ends in a here, so he is the one asked, although he is named first." }
+          - { id: two, text: "Salim and the guide asked.", feedback: "There is no word for and, and the two nouns have different endings." }
+          - { id: right, text: "Salim asked the guide.", correct: true, feedback: "Yes. The u ending marks the doer, even though that name comes last." }
+        unsure: "Which noun ends in u?"
+        hint: "Look at the endings before the word order."
+  b:
+    id: ar-g12.u2.cb
+    title: Check B
+    items:
+      - id: ar-g12.u2.cb.1
+        goal: ar-g12.u2.o3
+        kind: recall
+        rationale: "Recall of the i clue, from lesson 7."
+        type: choice
+        prompt: "Which ending often follows a word like ʿan, about?"
+        options:
+          - { id: i, text: "i", correct: true, feedback: "Yes, as in ʿan ṭuruqi." }
+          - { id: u, text: "u", feedback: "u often marks the doer or the thing talked about." }
+          - { id: a, text: "a", feedback: "a often marks the target of an action or how." }
+        unsure: "Say the phrase about routes."
+        hint: "Recall the words after ʿan in sentence 5."
+      - id: ar-g12.u2.cb.2
+        goal: ar-g12.u2.o4
+        kind: meaning
+        rationale: "Meaning of a split point, from lesson 8."
+        type: choice
+        prompt: "What is a split point in a long sentence?"
+        options:
+          - { id: cut, text: "A place to cut it into parts for reading.", correct: true, feedback: "Yes. It is a reading aid." }
+          - { id: stop, text: "A place where the meaning ends and may be dropped.", feedback: "Nothing is dropped; the parts are read together." }
+          - { id: error, text: "A place where the writer made a mistake.", feedback: "It is not a fault at all." }
+        unsure: "Think of where a reader may pause."
+        hint: "Ask what you do with the two parts."
+      - id: ar-g12.u2.cb.3
+        goal: ar-g12.u2.o1
+        kind: source
+        show: "q:96:4"
+        rationale: "Reading a verse's English for what it says, from lesson 5."
+        type: choice
+        prompt: "Which statement keeps to what this verse, in the English shown, says?"
+        options:
+          - { id: teach, text: "The One spoken of teaches by the pen.", correct: true, feedback: "Yes. That is what it says." }
+          - { id: write, text: "Man teaches others to use a pen.", feedback: "The verse does not say that man teaches." }
+          - { id: book, text: "A book is given to people with a pen.", feedback: "No book appears in this verse." }
+        unsure: "Who teaches, and by what?"
+        hint: "Check each claim against the words shown."
+      - id: ar-g12.u2.cb.4
+        goal: ar-g12.u2.o2
+        kind: apply
+        rationale: "Applying the present markers, from lesson 6."
+        type: choice
+        prompt: "{w:p1s7} has yaktubu, he writes. Which form would be said of a woman?"
+        options:
+          - { id: ta, text: "taktubu", correct: true, feedback: "Yes. On this verb ta- marks she." }
+          - { id: at, text: "katabat", feedback: "That is the past: she wrote." }
+          - { id: ya, text: "yaktubuuna", feedback: "That means they write, said of a group, not of one woman." }
+        unsure: "Is the tense past or present?"
+        hint: "Look at the front of the present verbs you met."
+      - id: ar-g12.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Independent reading of a sentence not taught elsewhere: the verb and what follows it."
+        type: choice
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u2b} Which English matches it?"
+        options:
+          - { id: right, text: "Huda wrote a question about the maps.", correct: true, feedback: "Yes. The verb, the thing written and the topic all fit." }
+          - { id: one, text: "Huda asked a question about the maps.", feedback: "The verb is katabat, wrote, not sa'alat, asked." }
+          - { id: two, text: "Huda wrote a question on one of the maps.", feedback: "ʿan means about here, and al-kharaa'iṭ is more than one map." }
+        unsure: "Which verb is this, and what does ʿan do?"
+        hint: "Read the first word again before you choose."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }

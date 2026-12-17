@@ -1,0 +1,128 @@
+id: ar-g12.u4.l16
+unit: ar-g12.u4
+number: 16
+slug: show-your-choices
+title: Show your choices
+question: How do you say what you chose and why?
+outcome:
+  id: ar-g12.u4.o4
+  can: write a short translator's note that names the choice, another option, the reason and what is unchecked
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: note, term: translator's note, plain: "a few lines that tell a reader what you chose, why and what you are unsure of" }
+  - { id: cite, term: reference, plain: "the details that let someone find what you used" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: A question from a reader
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nour sends a friend her English of a course sentence. The friend asks, "Why 'goes over' and not 'revises'?" Nour chose well, but she cannot remember why, and she does not know which part she checked. She has to go back to the Arabic and start the thinking again.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would have helped Nour most?
+        options:
+          - { id: note, text: "A note of reason and doubts, made then.", correct: true, feedback: "Yes. A note keeps the reason while it is fresh." }
+          - { id: long, text: "A longer translation that used both words side by side.", feedback: "Both words together still give no reason." }
+          - { id: sure, text: "A firmer statement that her English is the right one.", feedback: "Confidence is not a reason." }
+        unsure: "What did her friend actually ask for?"
+        hint: "Think about what gets forgotten."
+
+  - id: read
+    title: The parts of a note
+    minutes: 6
+    blocks:
+      - type: words
+        title: Passage 4. Cover the meaning column first
+        entries: [p4s1, p4s2, p4s3, p4s4, p4s5, p4s6, p4s7, p4s8]
+      - type: gloss
+        term: note
+      - type: gloss
+        term: cite
+      - type: text
+        text: |
+          A useful note has four parts: **the choice**, **another option**, **the reason**, and **what is not checked**. Two to four sentences are enough.
+
+          Write it while you work, not afterwards. A reason is easiest to state when you have just weighed the two words.
+
+          Keep three things apart: the Arabic you quote, your rendering, and your comment on it.
+
+          The strongest other option is the one a careful reader might prefer. Name it fairly, then say why you did not take it. If you cannot find a reason, say that too.
+      - type: source
+        ref: "q:20:114"
+        teach_heading: Brackets in a translation
+        teach: |
+          Pickthall's English of this verse has words in brackets: (O Muhammad).
+        applies: |
+          The Arabic of the verse has no such name in it. Brackets let a reader see words added in English. In your own note, mark additions the same way. Cite like this: Qur'an 20:114, Pickthall, 1930.
+      - type: example
+        title: A worked note
+        setup: "For the sentence about not having read a book yet."
+        moves:
+          - { label: Choice, text: "\"I have not read this book yet.\"" }
+          - { label: Other option, text: "\"I still haven't read this book.\" Softer and more spoken." }
+          - { label: Reason, text: "\"yet\" answers baʿdu at the end of the sentence." }
+          - { label: Unchecked, text: "I have not asked a teacher whether \"still\" adds a tone of complaint." }
+
+  - id: try
+    title: Which part is which?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-note
+        evidence: guided
+        prompt: "Sort these lines from a note on {w:p4s3}."
+        categories:
+          - { id: choice, label: The choice or another option }
+          - { id: reason, label: The reason }
+          - { id: open, label: Not checked }
+        items:
+          - { id: a, text: "\"The train has arrived.\"", category: choice, feedback: "This is the rendering chosen." }
+          - { id: b, text: "\"qad confirms the arrival, and here 'has' links it to now.\"", category: reason, feedback: "It explains why \"has\"." }
+          - { id: c, text: "\"I have not confirmed this with a teacher.\"", category: open, feedback: "It states a limit honestly." }
+          - { id: d, text: "\"'The train is here' would also do.\"", category: choice, feedback: "Another option." }
+        hint: "Ask what each line does for the reader."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "A note that admits doubt looks weak." A reader can use an honest doubt: they know where to check. A note that claims the only possible English invites one counter-example. If an AI assistant helped, say what it suggested and what you checked against a dictionary or a person.
+
+  - id: transfer
+    title: Judge a note
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "For {w:p4s2} which note is strongest?"
+        options:
+          - { id: full, text: "\"'Loves', not 'likes': yuḥibbu; 'likes' is milder. Not checked with a teacher.\"", correct: true, feedback: "Yes. Choice, other option, reason and limit in few words." }
+          - { id: claim, text: "\"'Loves' is the only correct English, as any reader of Arabic can see at once.\"", feedback: "It gives no reason and no limit." }
+          - { id: praise, text: "\"This sentence is beautiful and I enjoyed translating it very much indeed.\"", feedback: "A feeling is not a translator's note." }
+        unsure: "Look for the four parts."
+        hint: "Count which parts each note has."
+        retry:
+          prompt: "Another one. Which addition most improves \"I wrote 'Time is precious' for inna l-waqta thamiinun\"?"
+          options:
+            - { id: inna, text: "That \"Truly\" could carry inna, and why it was left out.", correct: true, feedback: "Yes. It names the option and the reason." }
+            - { id: again, text: "The same English sentence written again in capital letters.", feedback: "Repeating the choice gives no reason." }
+            - { id: hide, text: "A statement that nothing in the Arabic was left out of the English.", feedback: "That is untrue: the emphasis of inna is not in the words." }
+
+recall:
+  - { id: ar-g12.u4.l16.r1, q: "What are the four parts of a translator's note?", a: "The choice, another option, the reason, and what is not checked." }
+  - { id: ar-g12.u4.l16.r2, q: "How do you cite the English of a verse in this course?", a: "Qur'an sura and verse, translator and year, such as Qur'an 20:114, Pickthall, 1930." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose two sentences from passage 4. For each, write your English and a note of four short lines, one for each part. Read the notes a day later and cross out any claim you cannot support.

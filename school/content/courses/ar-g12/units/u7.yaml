@@ -1,0 +1,241 @@
+id: ar-g12.u7
+number: 7
+slug: unit-7
+title: Helping another reader in
+question: How do you help another reader into a text?
+intro: |
+  Too many notes bury a passage, and too few leave a new reader stuck. In this unit you choose what needs a note, build a glossary, cite what you checked and decide what an AI assistant may do for you.
+lessons: [ar-g12.u7.l25, ar-g12.u7.l26, ar-g12.u7.l27, ar-g12.u7.l28]
+likely_error: "Thinking that a fluent, confident note or answer must be correct."
+repair: "Fluency is not a check. Look things up outside the tool or with a knowledgeable person, and mark what is still unchecked."
+summary_points:
+  - "Write a note where this reader is likely to stumble or be misled."
+  - "A glossary entry gives the word, a root only if sure, the meaning here and the source."
+  - "Cite what you read, in one style, and say what is not checked."
+  - "An assistant may help you ask; it cannot certify Arabic."
+key_visual: ar-g12-u7-glossary-card
+handout:
+  title: One annotated page
+  task: |
+    Choose two sentences of passage 7. Copy them with their transliteration, add up to three notes for a made-up new reader, two glossary entries with four lines each, one reference line and a list of what a teacher should check.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g12.u7.inv
+  title: A page for Idris
+  minutes: 30
+  brief: "Idris, a fictional new reader, has studied passage 1 and nothing else. Prepare an annotated page of passage 7 for him: notes, a glossary, references and an honest list of gaps."
+  steps:
+    - id: notes
+      title: Choose the notes
+      minutes: 8
+      blocks:
+        - type: words
+          title: Passage 7
+          entries: [p7s1, p7s2, p7s3, p7s4, p7s5, p7s6]
+        - type: sort
+          id: pick-notes
+          evidence: guided
+          prompt: "Which places should Idris get a note for?"
+          categories:
+            - { id: note, label: Give a note }
+            - { id: none, label: No note needed }
+          items:
+            - { id: haa, text: "-haa on zaraʿat-haa, pointing back to the tree", category: note, feedback: "He could think it points to the mother, who is named next." }
+            - { id: inna, text: "inna after taquulu, introducing what is said", category: note, feedback: "It is a small word that joins the saying to its speaker." }
+            - { id: kul, text: "fii, in, at the start of sentence one", category: none, feedback: "Passage 1 begins with the same word." }
+            - { id: bidaaya, text: "fii l-bidaayati, at first", category: none, feedback: "He met these words in passage 1." }
+          hint: "Ask what passage 1 has already given him."
+    - id: gloss
+      title: Build two entries
+      minutes: 7
+      blocks:
+        - type: teachback
+          id: two-entries
+          prompt: "Make two glossary entries from passage 7: one for yuthmiru and one for a word of your choice. Use the four lines."
+          model: |
+            yuthmiru; root th-m-r; meaning here: bears fruit, said of patience; source: Arabic 12, passage 7, sentence 4; not checked in a dictionary. ṭawiilin; root ṭ-w-l; meaning here: long, of time; source: passage 7, sentence 6; not checked.
+          criteria:
+            - "Each entry has four lines."
+            - "The meaning is the one in this sentence."
+            - "Unsure roots or meanings are marked."
+    - id: refs
+      title: Cite and limit
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Nadia closes her page."
+          moves:
+            - { label: Reference, text: "Qur'an 20:114, Pickthall, 1930." }
+            - { label: Source of sentence, text: "Islam Museum School, Arabic 12, passage 7, sentence 6." }
+            - { label: Gaps, text: "Meaning of yuthmiru not looked up; no teacher has checked." }
+        - type: choice
+          id: close-page
+          evidence: guided
+          prompt: "Nadia asked an assistant for help with one note. What should her page say?"
+          options:
+            - { id: say, text: "How it helped, and what she checked outside it.", correct: true, feedback: "Yes. A reader can weigh the note fairly." }
+            - { id: none, text: "Nothing, since the note is in her own words now.", feedback: "Rewording does not remove the help, or check the content." }
+            - { id: full, text: "That every part of the page has been checked by it.", feedback: "An assistant cannot certify Arabic." }
+          unsure: "What would a reader want to know about how the note was made?"
+          hint: "Think about what honest work shows."
+    - id: review
+      title: Read it as Idris
+      minutes: 7
+      blocks:
+        - type: choice
+          id: test-read
+          evidence: independent
+          prompt: "You read the page as Idris would. One note repeats the meaning list word for word. What do you do?"
+          options:
+            - { id: keep, text: "Keep it, since repeating helps a beginner remember.", feedback: "The list already holds it; the note should add something." }
+            - { id: change, text: "Replace it with something the list does not tell, or cut it.", correct: true, feedback: "Yes. Every note should earn its place." }
+            - { id: longer, text: "Make it longer, adding several more grammar words and terms to it.", feedback: "Length and terms do not make a note useful." }
+          unsure: "What does the note give Idris that he did not already have?"
+          hint: "Compare the note with the meaning column."
+          retry:
+            prompt: "Another one. A note gives a root you guessed from the letters. What do you do?"
+            options:
+              - { id: mark, text: "Mark it unchecked or remove it until you have looked it up.", correct: true, feedback: "Yes. A guess is not shown as fact." }
+              - { id: leave, text: "Leave it as it is, since the letters on the page clearly show it.", feedback: "Letters can suggest a root wrongly." }
+              - { id: bold, text: "Write it larger so that Idris learns it first.", feedback: "Emphasis on a guess spreads a possible error." }
+  product: "An annotated page of passage 7 with notes, two glossary entries, a reference line and a list of gaps."
+  self_check:
+    - "Each note adds something the meaning list does not."
+    - "Each entry has four lines and the meaning of this sentence."
+    - "Unchecked points are marked."
+    - "References follow the course style."
+  paper: "Do every step on paper: tick or cross the four places, write the two entries, and draft the reference and gap lines."
+checks:
+  a:
+    id: ar-g12.u7.ca
+    title: Check A
+    items:
+      - id: ar-g12.u7.ca.1
+        goal: ar-g12.u7.o2
+        kind: recall
+        rationale: "Recall of the four lines of an entry, from lesson 26."
+        type: choice
+        prompt: "Which set of lines makes a glossary entry in this course?"
+        options:
+          - { id: four, text: "Word, root if sure, meaning here, source.", correct: true, feedback: "Yes. Each line lets a reader find and check." }
+          - { id: all, text: "Word, every meaning it has, a root, a picture.", feedback: "One meaning, the one here, and a source are needed." }
+          - { id: score, text: "Word, how hard it is, and how many times it appears.", feedback: "These do not tell the meaning or where it was met." }
+        unsure: "Picture the card. What would a reader need to find and check the word?"
+        hint: "Ask what a reader needs to check you."
+      - id: ar-g12.u7.ca.2
+        goal: ar-g12.u7.o1
+        kind: meaning
+        rationale: "Meaning of a useful note, from lesson 25."
+        type: choice
+        prompt: "What makes a note worth adding?"
+        options:
+          - { id: need, text: "It gives this reader something they need and do not have.", correct: true, feedback: "Yes. It serves the reader." }
+          - { id: clever, text: "It shows a teacher how much the writer has learned about Arabic words.", feedback: "Notes serve the reader, not the writer." }
+          - { id: every, text: "It gives a meaning for one of the words in the line.", feedback: "A meaning list already does that." }
+        unsure: "Whom is the note for?"
+        hint: "Ask who gains from it."
+      - id: ar-g12.u7.ca.3
+        goal: ar-g12.u7.o3
+        kind: source
+        show: "q:20:114"
+        rationale: "Reading 20:114 for what it says before citing it, from lesson 27."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: ask, text: "Prophet Muhammad is told to ask his Lord for more knowledge.", correct: true, feedback: "Yes. The verse ends with that prayer." }
+          - { id: fast, text: "Prophet Muhammad is told to hurry to speak the Qur'an first.", feedback: "The verse says the opposite: not to hasten with it." }
+          - { id: cite, text: "Every reader is told to give a source for what they say.", feedback: "The verse says nothing about citing." }
+        unsure: "Read the last words of the verse again."
+        hint: "Check each statement against the verse."
+      - id: ar-g12.u7.ca.4
+        goal: ar-g12.u7.o4
+        kind: apply
+        rationale: "Using an assistant within limits, from lesson 28."
+        type: choice
+        prompt: "Laila has a meaning from an AI assistant for her glossary. What comes next?"
+        options:
+          - { id: check, text: "Look it up in a dictionary, then record the source and the help.", correct: true, feedback: "Yes. The check goes outside the tool." }
+          - { id: again, text: "Ask the same assistant a second time and copy the meaning in if both answers match.", feedback: "The same tool may repeat the same mistake." }
+          - { id: copy, text: "Copy it in, since it came with a root and a rule.", feedback: "Detail is not proof." }
+        unsure: "Where could an independent check come from?"
+        hint: "Ask whether anything outside the tool has been consulted."
+      - id: ar-g12.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Independent reading of a sentence not taught elsewhere: family words and endings."
+        type: choice
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u7a} Which English matches it?"
+        options:
+          - { id: right, text: "My grandfather planted a tree in our garden.", correct: true, feedback: "Yes. Who planted and whose garden are both right." }
+          - { id: one, text: "My grandmother planted a tree in our garden.", feedback: "Grandmother is jaddatii, with -at. This is jaddii." }
+          - { id: two, text: "We planted a tree in my grandfather's garden.", feedback: "zaraʿa is he planted, and -naa on the last word means our." }
+        unsure: "What do -ii and -naa mean?"
+        hint: "Read the second word and the end of the last."
+  b:
+    id: ar-g12.u7.cb
+    title: Check B
+    items:
+      - id: ar-g12.u7.cb.1
+        goal: ar-g12.u7.o3
+        kind: recall
+        rationale: "Recall of the reference style for a verse, from lesson 27."
+        type: choice
+        prompt: "How does this course cite a verse shown in English?"
+        options:
+          - { id: full, text: "Sura and verse, translator, year.", correct: true, feedback: "Yes. It finds the verse and names the English." }
+          - { id: name, text: "The name of the sura only.", feedback: "The verse number and the translator are needed." }
+          - { id: web, text: "The first words of the verse, in your own English.", feedback: "The course does not ask you to translate verses." }
+        unsure: "What would someone need to find the same words?"
+        hint: "Ask what a reader needs to find it."
+      - id: ar-g12.u7.cb.2
+        goal: ar-g12.u7.o4
+        kind: meaning
+        rationale: "Meaning of fluent, from lesson 28."
+        type: choice
+        prompt: "What does it mean to say an answer is fluent?"
+        options:
+          - { id: smooth, text: "It reads smoothly and confidently, whether or not it is right.", correct: true, feedback: "Yes. It is about style, not truth." }
+          - { id: true, text: "It has been checked against a source and found by someone to be right in every part.", feedback: "That is verification, not fluency." }
+          - { id: long, text: "It gives a great number of details about the word.", feedback: "A short answer can be fluent too." }
+        unsure: "Is fluency about style or about truth?"
+        hint: "Think of how it sounds versus whether it holds."
+      - id: ar-g12.u7.cb.3
+        goal: ar-g12.u7.o2
+        kind: source
+        show: "q:96:4"
+        rationale: "Using a verse word in a glossary with its source, from lesson 26."
+        type: choice
+        prompt: "A learner writes a glossary entry for the word the course gives as by the pen. Which source line is right for this verse?"
+        options:
+          - { id: ref, text: "Qur'an 96:4, Pickthall, 1930.", correct: true, feedback: "Yes. It gives the place and the translator." }
+          - { id: sura, text: "A sura about the pen, in English.", feedback: "A reader cannot find the verse from this." }
+          - { id: mine, text: "My own translation of this verse, 2026.", feedback: "The course does not ask learners to translate verses." }
+        unsure: "Which line lets someone open the same verse?"
+        hint: "Ask what finds the verse and whose English it is."
+      - id: ar-g12.u7.cb.4
+        goal: ar-g12.u7.o1
+        kind: apply
+        rationale: "Choosing what needs a note in a new sentence, from lesson 25."
+        type: choice
+        prompt: "For a new reader, which place in this sentence most needs a note? {w:p7s5}"
+        options:
+          - { id: lam, text: "lam, which makes the verb that follows mean the past.", correct: true, feedback: "Yes. The verb shape could mislead." }
+          - { id: fii, text: "fii, meaning in, which starts the last two words.", feedback: "A meaning list handles it." }
+          - { id: word, text: "The end of the sentence, where the reader has to pause before going on.", feedback: "It carries no difficulty for a reader." }
+        unsure: "Which part could make a reader get the time wrong?"
+        hint: "Ask where a reader could be misled."
+      - id: ar-g12.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Independent reading of a sentence not taught elsewhere: lam and the verb after it."
+        type: choice
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u7b} Which English matches it?"
+        options:
+          - { id: one, text: "Salim does not write in his notebook.", feedback: "lam makes the denial about the past, although the verb has ya-." }
+          - { id: right, text: "Salim did not write in his notebook.", correct: true, feedback: "Yes. This is the place a note would help a new reader." }
+          - { id: two, text: "Salim will not write in his notebook.", feedback: "lam looks back, not forward." }
+        unsure: "What does lam do to the time?"
+        hint: "Think about the word you met in passage 7."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }

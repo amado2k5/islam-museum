@@ -1,0 +1,134 @@
+id: ar-g12.u3.l11
+unit: ar-g12.u3
+number: 11
+slug: when-a-good-guess-fails
+title: When a good guess fails
+question: When does guessing from a root mislead?
+outcome:
+  id: ar-g12.u3.o3
+  can: make a guess from a root, mark it as a guess and check it before relying on it
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: guess, term: working guess, plain: "a meaning you hold for now and intend to check" }
+  - { id: lookup, term: look up, plain: "check a word in a dictionary or with someone who knows Arabic well" }
+sources: ["q:96:5"]
+
+steps:
+  - id: open
+    title: The wrong door
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami knows that *ʿilm* means knowledge. A sentence on a worksheet has a word with the same three consonants, and it starts with *ma-*.
+
+          "A place of knowledge," he decides. "So the sentence is about a school." He writes three lines of English built on that idea. None of them makes sense.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where did Sami go wrong first?
+        options:
+          - { id: certain, text: "He took a guess from the shape as fact.", correct: true, feedback: "Yes. A clue is a start. It was never checked." }
+          - { id: root, text: "He was wrong to look for a root in the word at all.", feedback: "The root is a useful clue. The trouble came from trusting it alone." }
+          - { id: slow, text: "He took too long over one word before moving on.", feedback: "Speed is not the problem. His three lines rest on an unchecked idea." }
+        unsure: "Which of his steps did he never test?"
+        hint: "Look for the point where a perhaps became a fact."
+
+  - id: read
+    title: One root, many meanings
+    minutes: 6
+    blocks:
+      - type: words
+        title: The ʿ, l, m family
+        entries: [alima, ilm, alim, muallim, taallama]
+      - type: gloss
+        term: guess
+      - type: gloss
+        term: lookup
+      - type: text
+        text: |
+          All five words share ʿ, l, m. They name an action, a thing, two kinds of person and another action. *ʿAlima* is he knew; *taʿallama* is he learned. Knowing and learning are close, but not the same.
+
+          Guess in three moves. Say the root. Say what you think the word means **and label it a guess**. Then look it up, and read the sentence again with what you found.
+
+          An AI assistant can suggest a meaning. Treat that as another guess: check it in a dictionary or with a person.
+
+          Keep your guess and your result apart on paper, so that a week later you can still tell which was which.
+      - type: source
+        ref: "q:96:5"
+        teach_heading: Two words of one family in a verse
+        teach: |
+          Pickthall's English of this verse says that man was taught that which he knew not.
+        applies: |
+          Two words of this verse, the one for taught and the one for know, share ʿ, l, m. His English uses two quite different words for them. How the verse is understood is for a scholar to explain, not a root table.
+      - type: example
+        title: A worked example
+        setup: "The word is taʿallama and you have not seen it."
+        moves:
+          - { label: Root, text: "ʿ, l, m: something to do with knowing." }
+          - { label: Guess, text: "Perhaps teach, or perhaps know. I write: guess." }
+          - { label: Look up, text: "He learned. My first guesses were near, and both were wrong." }
+
+  - id: try
+    title: Which guesses need a check?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-claims
+        evidence: guided
+        prompt: "Sort these notes. Which state a clue and which claim a meaning without checking?"
+        categories:
+          - { id: clue, label: An honest clue }
+          - { id: claim, label: An unchecked claim }
+        items:
+          - { id: a, text: "\"Shares ʿ, l, m. Perhaps about knowing. Check.\"", category: clue, feedback: "It names the root, hedges and plans a check." }
+          - { id: b, text: "\"Starts ma-, so it is a place.\"", category: claim, feedback: "The shape is only a clue, and this note drops the doubt." }
+          - { id: c, text: "\"Same root as a word I know, so same meaning.\"", category: claim, feedback: "Family members differ in meaning." }
+          - { id: d, text: "\"My guess is teacher; the sentence has a person doing something.\"", category: clue, feedback: "A guess with a reason, still open to checking." }
+        hint: "Look for words that leave room to be wrong."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "A good reader never needs to look words up." The opposite is nearer the truth. A careful reader knows which of their meanings are checked and which are guesses, and says so.
+
+  - id: transfer
+    title: A new case
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Lina knows {w:kitab}. She meets {w:maktaba} and writes \"a big book\". What should she do?"
+        options:
+          - { id: mark, text: "Mark it as a guess, look it up and reread the sentence.", correct: true, feedback: "Yes. The list gives a library or a bookshop, not a book." }
+          - { id: keep, text: "Keep it, since the root guarantees something to do with books.", feedback: "A root does not guarantee a meaning. A library is a place, not a big book." }
+          - { id: skip, text: "Delete the root idea and never use roots to guess again.", feedback: "The root did point her near books. Keep it as a clue and check." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: near, text: "A root can put you close and still leave you wrong about the word.", correct: true, feedback: "Yes. That is why the check matters." }
+            - { id: never, text: "A root is never related to the meanings of the words built on it.", feedback: "Related meanings are common. The problem is taking them as exact." }
+            - { id: ai, text: "A root is useful only when an AI assistant has confirmed it.", feedback: "An assistant can be wrong too. Use a dictionary or a person." }
+        unsure: "Is a library the same thing as a book?"
+        hint: "Ask what has been checked so far."
+        retry:
+          prompt: "Another one. Omar meets {w:diraasa} and writes \"a school\", because he knows {w:madrasa}. What is best?"
+          options:
+            - { id: check, text: "Call it a guess and check: same root, new pattern.", correct: true, feedback: "Yes. The list says study." }
+            - { id: accept, text: "Accept it, because two words with one root name one thing.", feedback: "They need not. A school and study are different things." }
+            - { id: blank, text: "Leave the word blank and translate the sentence without it.", feedback: "The clue is useful. Check it rather than dropping the word." }
+
+recall:
+  - { id: ar-g12.u3.l11.r1, q: "What are the three moves of a careful guess?", a: "Name the root, label your meaning as a guess, then look it up and reread the sentence." }
+  - { id: ar-g12.u3.l11.r2, q: "Give a pair from the ʿ, l, m family that are close but not the same.", a: "For example ʿalima, he knew, and taʿallama, he learned." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take three words from a lesson. Cover their meanings. For each, write the root if you are sure, then a meaning followed by the word guess. Uncover, and write beside each: right, near or wrong.
