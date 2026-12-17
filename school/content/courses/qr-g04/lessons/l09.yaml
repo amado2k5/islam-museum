@@ -30,7 +30,7 @@ steps:
         prompt: "What might a question at the start do?"
         options:
           - { id: notice, text: "Ask the listener to notice something and think.", correct: true, feedback: "Yes. A question like this wakes up your attention." }
-          - { id: name, text: "Ask the listener to say their own name.", feedback: "The surah asks nothing personal. Read the verse and see what it points to." }
+          - { id: name, text: "Ask the listener to make up a story.", feedback: "Read the verse and see what it points to." }
           - { id: stop, text: "Tell the listener that nothing is known.", feedback: "A question can point to something known. Read on to see what." }
         unsure: "Think about what happens in your mind when someone asks a question."
         hint: "Ask what a good question makes you do."
@@ -42,9 +42,9 @@ steps:
         ref: "q:105:1"
         teach_heading: What this verse asks
         teach: |
-          This verse asks if you have not seen how your Lord dealt with some people. It calls them the owners of the Elephant. The old words thou and thy mean you and your.
+          This verse asks if you have not seen how your Lord dealt with some people. It calls them the owners of the Elephant. The old words thou and thy mean you and your. It does not mean you watched it. It asks you to think about it.
         applies: |
-          The question asks the listener to notice what the Lord did. The verse does not yet say what He did. The next verses tell more.
+          The question asks the listener to notice what the Lord did. The verse does not yet say what He did. The next verses tell more. A teacher can tell you who these people were.
       - type: gloss
         term: surah
       - type: gloss
@@ -92,21 +92,21 @@ steps:
         prompt: "Which best says what verse 1 asks us to notice?"
         options:
           - { id: lord, text: "What the Lord did with the owners of the Elephant.", correct: true, feedback: "Yes. That is where the question points." }
-          - { id: size, text: "How big an elephant is.", feedback: "The verse names the owners of the Elephant. It does not speak of size." }
-          - { id: self, text: "What the reader did last week.", feedback: "The verse asks about what your Lord did, not what you did." }
+          - { id: size, text: "How the reader saw it happen.", feedback: "The question invites thought. It does not say you were there." }
+          - { id: self, text: "What the owners of the Elephant were called.", feedback: "The verse gives no names." }
         reason:
           prompt: "Why is that the answer?"
           options:
             - { id: words, text: "The verse asks how your Lord dealt with them.", correct: true, feedback: "Right. The words of the verse settle it." }
             - { id: name, text: "The surah has an animal name, so it is about animals.", feedback: "A name helps you find a surah. Read what the verse asks." }
-            - { id: long, text: "It is the longest verse in the Qur'an.", feedback: "Length does not tell you this. The words do." }
+            - { id: long, text: "It comes first, so it tells the whole surah.", feedback: "Verse 1 asks. Later verses tell more." }
         unsure: "Which words come after the word how?"
         hint: "Find the doer in the verse."
         retry:
           prompt: "A card asks, have you seen how Sami folded the cloth? What should you notice?"
           options:
             - { id: how, text: "The way Sami folded it.", correct: true, feedback: "Yes. The word how points to the way it was done." }
-            - { id: price, text: "The price of the cloth.", feedback: "The card asks how it was folded." }
+            - { id: price, text: "What the cloth is made of.", feedback: "The card asks how it was folded." }
             - { id: you, text: "What you folded yourself.", feedback: "The card asks about Sami." }
 recall:
   - { id: "qr-g04.u3.l9.r1", q: "What kind of sentence opens al-Fil?", a: "A question." }

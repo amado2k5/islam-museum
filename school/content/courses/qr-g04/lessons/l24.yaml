@@ -11,7 +11,7 @@ minutes: 10
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: helper, term: helper, plain: "a teacher, reciter or trusted grown-up who can listen" }
+  - { id: helper, term: helper, plain: "a teacher or trusted grown-up who recites well" }
 sources: ["q:106:1-4"]
 
 steps:
@@ -19,7 +19,7 @@ steps:
     title: Before you ask
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-home-lamp, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-home-lamp, caption: "A calm place to practise." }
       - type: story
         text: |
           Lina has found many signs on a page. She wonders if she knows how they sound. Her uncle says, seeing is a start. Now let a person listen.
@@ -50,7 +50,7 @@ steps:
         asset: qr-g04-u6-helper-steps
       - type: text
         text: |
-          Point to one word or one verse. Say what sign you see. Then ask the helper to read it. Listen, then try.
+          Point to one word or one verse. Say what sign you see. Then ask the helper to read it, as it is read in its verse. Listen, then try.
       - type: example
         title: A worked example
         setup: "Lina chooses verse 3, word 2."
@@ -60,7 +60,7 @@ steps:
           - { label: Ask, text: "She asks, please read it, then listen to me." }
       - type: text
         text: |
-          A helper can be a teacher, a reciter or a trusted grown-up who reads. You may not have one today. That is fine.
+          A helper can be a teacher, a reciter or a trusted grown-up who recites well. You may not have one today. That is fine. The looking tasks still count, and listening can wait.
 
           Keep your card with the verse and word. When a helper has time, show it.
 
@@ -100,7 +100,7 @@ steps:
           prompt: Why does it help?
           options:
             - { id: small, text: "It names one word, so the helper knows what to check.", correct: true, feedback: "Right. A small, clear piece is easy to check." }
-            - { id: long, text: "It makes the reading very long.", feedback: "The request is small on purpose." }
+            - { id: long, text: "It asks the helper to read the whole surah.", feedback: "The request names one word only." }
             - { id: skip, text: "It means you can skip listening.", feedback: "Listening is part of the request." }
         unsure: "Which request tells the helper where to look?"
         hint: "A good request says which piece."
@@ -108,8 +108,8 @@ steps:
           prompt: "Omar saw a sukun in verse 1. What can he ask?"
           options:
             - { id: ask, text: "Please read word 2 of verse 1, then hear me.", correct: true, feedback: "Yes. It points to one word and asks to be heard." }
-            - { id: know, text: "Tell me nothing, I already know it.", feedback: "Seeing the sign does not show the sound. Ask to be heard." }
-            - { id: rush, text: "Read the whole book quickly for me.", feedback: "A big fast request is hard to follow. Choose one small piece." }
+            - { id: know, text: "Tell me if my reading is right, without hearing it.", feedback: "A helper must hear you to check you." }
+            - { id: rush, text: "Read all of Surah Quraysh while I just listen.", feedback: "That is a big piece, and nobody checks his reading. Choose one word." }
 
 recall:
   - { id: qr-g04.u6.l24.r1, q: "What can a helper give that a page cannot?", a: "The sound, and a check of your reading." }

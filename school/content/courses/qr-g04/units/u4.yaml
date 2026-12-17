@@ -11,10 +11,10 @@ lessons: [
  "qr-g04.u4.l16"
 ]
 likely_error: "Thinking a shaddah makes a word louder."
-repair: "It shows that one letter is held and doubled. A person can show you how."
+repair: "It shows that a letter is doubled. A helper can say the word as it is read in its verse."
 summary_points: [
  "A shaddah is a tiny w above a letter.",
- "It shows that the letter is held and doubled.",
+ "It shows that the letter is doubled.",
  "A sukun is a small circle that shows no short vowel follows.",
  "In al-Fil, verses 1, 4 and 5 have words with a shaddah.",
  "A teacher or a reciter gives the sound."
@@ -127,7 +127,7 @@ investigation: {
      "type": "teachback",
      "id": "key",
      "prompt": "Make your key for the two signs, with a letter and one job each.",
-     "model": "S, a small circle: no short vowel follows. D, a tiny w: the letter is held and doubled.",
+     "model": "S, a small circle: no short vowel follows. D, a tiny w: the letter is doubled.",
      "criteria": [
       "Both shapes are drawn.",
       "Each has a letter.",
@@ -171,8 +171,8 @@ checks: {
      },
      {
       "id": "line",
-      "text": "A long line under a whole verse.",
-      "feedback": "Shaddah sits on one letter."
+      "text": "A short stroke above a letter.",
+      "feedback": "That is a short vowel mark."
      }
     ],
     "unsure": "Picture the drawing of the sign.",
@@ -199,8 +199,8 @@ checks: {
      },
      {
       "id": "loud",
-      "text": "The letter is shouted.",
-      "feedback": "Signs do not ask for shouting."
+      "text": "A short vowel follows the letter.",
+      "feedback": "A sukun shows the opposite."
      }
     ],
     "unsure": "Which job belongs to the circle?",
@@ -335,7 +335,7 @@ checks: {
     "options": [
      {
       "id": "held",
-      "text": "It is held and counted as two of that letter.",
+      "text": "It counts as two of that letter.",
       "correct": true,
       "feedback": "Yes. The shaddah shows this."
      },
@@ -346,7 +346,7 @@ checks: {
      },
      {
       "id": "two",
-      "text": "The verse is read two times.",
+      "text": "The whole word is said two times.",
       "feedback": "The sign is about one letter."
      }
     ],
@@ -420,7 +420,7 @@ checks: {
     "options": [
      {
       "id": "letter",
-      "text": "It tells you one letter is held and doubled.",
+      "text": "It tells you one letter is doubled.",
       "correct": true,
       "feedback": "Yes. A person can show how."
      },

@@ -31,8 +31,8 @@ steps:
         prompt: Before you read, what do you think Quraysh is?
         options:
           - { id: people, text: "A group of people.", correct: true, feedback: "Yes. You will see why as you read." }
-          - { id: place, text: "A kind of weather.", feedback: "Keep that idea for now. The next step tells you who Quraysh were." }
-          - { id: book, text: "A title of a book.", feedback: "Quraysh is also the name of a surah. The surah is named after a group of people." }
+          - { id: place, text: "A town.", feedback: "Keep that idea for now. The next step tells you who Quraysh were." }
+          - { id: book, text: "A journey.", feedback: "The surah speaks of journeys later. Quraysh is the name of the people." }
         unsure: "Many surahs take their name from a word inside them. Read on and check."
         hint: "A name in a surah can stand for people, places or things. Which fits a group that travels?"
 
@@ -46,7 +46,9 @@ steps:
         teach: |
           This is the first verse of Surah Quraysh. It names Quraysh. The English spells the name Qureysh.
 
-          The word taming is old English here. Explanations say it speaks of Quraysh being used to something.
+          Taming is an old word here. It does not mean taming animals. Explanations say it means Quraysh were used to their journeys.
+
+          Verse 2 carries on with "their taming" and names those journeys, in winter and summer.
         applies: |
           The verse gives the name. It does not say who they were. For that we read an explanation.
       - type: gloss

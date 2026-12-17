@@ -19,7 +19,7 @@ terms:
   plain: to say the words of the Qur'an aloud
 - id: in-measure
   term: in measure
-  plain: steadily, giving each part its own time
+  plain: clearly and carefully, without rushing
 sources:
 - q:73:4
 steps:
@@ -53,13 +53,12 @@ steps:
   title: Read the verse
   minutes: 3
   blocks:
-  - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-stepping-stones, caption: "One careful step, then the next." }
   - type: source
     ref: q:73:4
     teach_heading: What this means
-    teach: The first words belong to the verses just before this one. Then the verse says to chant the
-      Qur'an in measure.
-    applies: In measure means steadily, not in a rush. This verse does not tell us to race or to count
+    teach: The opening words, *Or add (a little) thereto*, are part of verse 73:4. They point back to the verses before it. Then the verse says to chant the Qur'an in measure.
+    applies: In measure means clearly and carefully, not in a rush. This verse does not tell us to race or to count
       beats.
   - type: gloss
     term: recite
@@ -67,14 +66,12 @@ steps:
     term: in-measure
   - type: figure
     asset: qr-g04-u7-calm-path
-    caption: Look, read, rest, then go on.
+    caption: Look, listen, then read calmly.
   - type: text
-    text: 'When we *recite*, each word can have its own space and time. Reading *in measure* is calm and
-      clear.
+    text: 'When we *recite*, we try to be clear. Reading *in measure* is careful and calm.
 
 
-      Slow does not mean stopping at every letter. It means no rushing. A teacher or reciter can listen
-      and show a good pace. Ask them when you are not sure of a sound.
+      Slow does not mean stopping at every letter. It means no rushing. A teacher or someone who recites well can listen. They can show a good pace and where to pause.
 
 
       You can read a little and do it well. A short, clear part is a good start.'
@@ -92,7 +89,6 @@ steps:
   title: Choose a pace
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
   - type: choice
     id: pace
     evidence: guided
@@ -106,8 +102,8 @@ steps:
       text: Read it as fast as she can.
       feedback: The verse asks for measured reading, not a race.
     - id: c
-      text: Jump from the first word to the last.
-      feedback: This misses words.
+      text: Read it very softly, so nobody hears a slip.
+      feedback: Soft reading can still rush. A helper can only check what is heard.
     unsure: Which plan gives every word its time?
     hint: Look for the words in measure.
 - id: new
@@ -144,8 +140,8 @@ steps:
         text: Fast reading shows who is best.
         feedback: Reading is not a race.
       - id: c
-        text: Short words do not need to be heard.
-        feedback: Each word is part of the verse.
+        text: Short readings are always right.
+        feedback: A short reading can still be rushed. Keep it clear.
     retry:
       prompt: Amira is tired and wants to finish fast. What is a good choice?
       options:
@@ -168,5 +164,5 @@ recall:
   a: A teacher or a reciter who listens.
 paper:
   title: A calm reading card
-  text: 'Draw three steps: Look, Read, Rest. Put a small picture beside each one. Keep the card near where
+  text: 'Draw three steps: Look, Listen, Read. Put a small picture beside each one. Keep the card near where
     you read.'

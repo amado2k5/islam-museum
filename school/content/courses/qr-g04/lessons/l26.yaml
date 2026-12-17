@@ -46,8 +46,8 @@ steps:
       text: Every small sign above a letter.
       feedback: Small signs sit on letters. They do not mark where words end.
     - id: c
-      text: The biggest letter in the row.
-      feedback: Size does not show where a word ends.
+      text: Every gap, even a very small one.
+      feedback: A small gap can sit inside one word. Look for wider spaces.
     unsure: Look at how words are kept apart on a page.
     hint: Think about what sits between two words.
 - id: read
@@ -72,14 +72,13 @@ steps:
       one word at a time.
 
 
-      The *opening line* stands before verse 1. We see it, but we do not number its words here. Count
+      The *opening line* stands before verse 1. It is not counted as part of verse 1. Count
       only the words of the verse. Ask a teacher or reciter to say any sound you are not sure of.'
   - type: text
     text: Some words look long and some look short. Each still counts as one. Go slowly and touch each
       word once.
   - type: text
-    text: Some letters leave a tiny gap inside one word. The space between words is wider. The numbers
-      help you check.
+    text: Some letters do not join the next one. Look at word 5. It has a small gap inside, but it is one word. Spaces between words are wider.
   - type: example
     title: Counting a verse
     setup: Omar counts the words of verse 1.
@@ -87,7 +86,7 @@ steps:
     - label: Start
       text: He puts a finger at the right.
     - label: Step
-      text: He stops at each space.
+      text: He stops at each wider space.
     - label: Total
       text: He counts seven words.
 - id: try
@@ -142,9 +141,9 @@ steps:
       prompt: Which reason fits best?
       options:
       - id: a
-        text: Each space marks the edge between two words.
+        text: A wider space marks the edge between two words.
         correct: true
-        feedback: Yes. Spaces show the edges.
+        feedback: Yes. Wider spaces show the edges.
       - id: b
         text: Each letter counts as its own word.
         feedback: Letters join to make a word.

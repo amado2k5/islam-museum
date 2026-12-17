@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: sukun, term: sukun, plain: "a small circle above a letter, showing no short vowel follows" }
-sources: ["q:105:3", "q:105:4", "q:105:5"]
+sources: ["q:105:3", "q:105:4", "q:105:5", "q:106:3"]
 steps:
   - id: open
     title: A sign hunt
@@ -32,7 +32,7 @@ steps:
           - { id: "no", text: "No. Only one word in a verse may have it.", feedback: "No rule like that. Look and count." }
           - { id: end, text: "Only the last word of a verse.", feedback: "The sign can sit on many words." }
         unsure: "Look at the verses below and see for yourself."
-        hint: "Think of the sign as a mark on a letter. Many letters can have one."
+        hint: "What does the sign belong to: a letter or a verse?"
   - id: read
     title: Look at the verses
     minutes: 3
@@ -49,7 +49,7 @@ steps:
         ref: "q:105:3"
         marks:
           - { words: [1, 2, 3], label: "Each of these words has a sukun." }
-        teach: "This verse says He sent flocks of flying creatures against them."
+        teach: "This verse says He sent swarms of flying creatures against them."
       - type: verse
         ref: "q:105:4"
         numbered: true
@@ -62,13 +62,18 @@ steps:
         setup: "Count the words with a sukun in verse 105:3."
         moves:
           - { label: Start, text: "Go from the right, one word at a time." }
-          - { label: Mark, text: "Count a word once if it has any circle." }
+          - { label: Mark, text: "Count a word once if it has a sukun." }
           - { label: Total, text: "Three words have a sukun." }
       - type: text
         text: |
           Your eyes can find the sign. Then ask a helper to say the words so you can hear them.
       - type: text
-        text: "Some words have two circles. Count that word only once. A verse can have several marked words, or just one. The other marks on the words are not sukun. Look for the round shape."
+        text: "A word can have two sukun. Count that word only once. Not every round mark is a sukun."
+      - type: verse
+        ref: "q:106:3"
+        marks:
+          - { words: [1, 4], label: "These words have a sukun." }
+        teach: "This verse is from Quraysh. Word 1 has two sukun. It also has another small round mark over an alif. That one is not a sukun."
   - id: try
     title: Try with a guide
     minutes: 2
@@ -76,13 +81,13 @@ steps:
       - type: choice
         id: find
         evidence: guided
-        prompt: In verse 105:3, which word has no sukun?
+        prompt: In verse 105:4, which word has a sukun?
         options:
-          - { id: w4, text: "Word 4", correct: true, feedback: "Yes. Words 1, 2 and 3 are the marked ones." }
-          - { id: w1, text: "Word 1", feedback: "Word 1 is one of the marked words." }
-          - { id: w3, text: "Word 3", feedback: "Word 3 is one of the marked words." }
-        unsure: "Look at the underlined words. Which one is left?"
-        hint: "The marked words are underlined and lettered."
+          - { id: w1, text: "Word 1", correct: true, feedback: "Yes. It has a small circle." }
+          - { id: w2, text: "Word 2", feedback: "Word 2 has no small circle." }
+          - { id: w3, text: "Word 3", feedback: "Word 3 has another sign, not a circle." }
+        unsure: "Look at each numbered word of verse 105:4."
+        hint: "What shape are you looking for above the letters?"
   - id: new
     title: Somewhere new
     minutes: 3
@@ -108,11 +113,11 @@ steps:
         unsure: "Look at each word for a tiny circle."
         hint: "Check every numbered word, one by one."
         retry:
-          prompt: "In verse 105:4, which word has a sukun?"
+          prompt: "In verse 105:4, how many words have a sukun?"
           options:
-            - { id: w1, text: "Word 1", correct: true, feedback: "Yes. It has a small circle." }
-            - { id: w2, text: "Word 2", feedback: "Word 2 has no small circle." }
-            - { id: w3, text: "Word 3", feedback: "Word 3 has another sign, not a circle." }
+            - { id: one, text: "One", correct: true, feedback: "Yes. Only word 1 has one." }
+            - { id: two, text: "Two", feedback: "Check the shapes. A tiny w is not a circle." }
+            - { id: four, text: "Four", feedback: "Other marks are not sukun. Look for a circle." }
 recall:
   - { id: qr-g04.u2.l6.r1, q: "What clue shows a sukun?", a: "A small circle above a letter." }
   - { id: qr-g04.u2.l6.r2, q: "How do you count words with a sukun?", a: "Look at each word in turn. Count it once if it has a circle." }

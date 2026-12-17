@@ -53,7 +53,7 @@ steps:
   title: Read Quraysh
   minutes: 3
   blocks:
-  - { type: figure, asset: qr-g04-pic-summer-field, caption: "Summer, one of the two journey seasons." }
+  - { type: figure, asset: qr-g04-pic-summer-field, caption: "A general summer picture. It does not show their journey." }
   - type: source
     ref: q:106:1-4
     teach_heading: What this means
@@ -84,7 +84,6 @@ steps:
   title: Find the message
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-food-sacks, caption: "A picture to look at." }
   - type: text
     text: Verse 1 and verse 2 speak of Quraysh and their journeys. Verse 3 tells what they should do.
       Verse 4 names what the Lord gave them.
@@ -101,8 +100,8 @@ steps:
       text: To travel only in summer.
       feedback: The surah names winter and summer and gives no travel rule.
     - id: c
-      text: To count the weather each day.
-      feedback: The surah does not ask this.
+      text: To give food to travellers.
+      feedback: Verse 4 says the Lord fed them. It does not ask this.
     unsure: Look for the verse that starts with So.
     hint: Which verse tells what they should do?
 - id: new
@@ -146,8 +145,8 @@ steps:
         text: It names two seasons, so it is complete.
         feedback: The message is more than the seasons.
       - id: c
-        text: It uses long words.
-        feedback: Long words do not make it better.
+        text: It tells what I picture happening.
+        feedback: A summary keeps to the verses.
     retry:
       prompt: Which two gifts should a summary of Quraysh name?
       options:
@@ -156,11 +155,11 @@ steps:
         correct: true
         feedback: Yes. The last verse names them.
       - id: b
-        text: Gold and silver.
-        feedback: The surah does not name these.
+        text: Food and money.
+        feedback: Read the words about fear.
       - id: c
-        text: Sun and rain.
-        feedback: The surah names seasons for journeys, not gifts.
+        text: Winter and summer.
+        feedback: These are seasons for journeys, not gifts.
   - type: teachback
     id: own
     prompt: Now say or write your own two sentences about Quraysh.
@@ -178,5 +177,5 @@ recall:
   q: Which two gifts are named?
   a: Food against hunger and safety from fear.
 paper:
-  title: A thank-you picture
-  text: Draw a winter sky and a summer field side by side. Under them, write food and safety.
+  title: A two-box picture
+  text: In one box, draw a winter sky and a summer field for the journeys. In another box, write food and safety.

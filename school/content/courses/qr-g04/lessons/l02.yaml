@@ -30,17 +30,17 @@ steps:
         prompt: What could help Yusuf find where a verse ends?
         options:
           - { id: number, text: "The number beside each verse.", correct: true, feedback: "Yes. Each new number marks a new verse." }
-          - { id: colour, text: "The colour of the screen.", feedback: "The screen colour does not split the verses." }
-          - { id: size, text: "The size of the biggest word.", feedback: "Big or small letters do not mark a verse." }
+          - { id: colour, text: "The place where a line on the screen turns.", feedback: "A line can turn in the middle of a verse." }
+          - { id: size, text: "The space between two words.", feedback: "Spaces come between words inside a verse too." }
         unsure: "Look for something that changes from one verse to the next."
         hint: "Think about what counts them one by one."
   - id: read
     title: Read the five verses
     minutes: 4
     blocks:
-      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "One step, then the next, like verses." }
       - type: text
-        text: "Think of the labels as signposts. They tell you where you are. When a new label appears, a new verse has begun. When you reach the last word, stop for a moment."
+        text: "Think of the labels as signposts. They tell you where you are. When a new label appears, a new verse has begun. The labels, such as 105:3, are added by this page. A printed Qur'an shows a numbered mark at each verse end."
       - type: text
         text: |
           A *surah* is a chapter of the Qur'an. A *verse* is one numbered part of it.
@@ -60,14 +60,14 @@ steps:
         caption: "A teaching diagram. Each arrow runs from right to left."
       - type: example
         title: A worked example
-        setup: "Put a finger at the right side of verse 105:1."
+        setup: "Find verse 105:1, under the opening line."
         moves:
-          - { label: Start, text: "Begin on the right of the Arabic line." }
+          - { label: Start, text: "Begin on the right of the verse." }
           - { label: Move, text: "Slide your finger left as you follow." }
           - { label: End, text: "Stop at the last word. The label 105:2 starts the next verse." }
       - type: text
         text: |
-          Verse 105:1 starts with a line that opens the surah. The page tells you about it. You do not need to say the Arabic alone. Ask a helper.
+          Above verse 105:1 is the line that opens the surah. Here it has no number. We do not count its words. Ask a helper to read it.
       - type: text
         text: "You can follow with a finger near the screen. A grown-up can show you how to do it gently."
   - id: try
@@ -103,7 +103,7 @@ steps:
           prompt: Why is that the next verse?
           options:
             - { id: up, text: "The verse number goes up by one.", correct: true, feedback: "Right. Numbers show the order." }
-            - { id: long, text: "It has the longest line.", feedback: "Line length does not set the order." }
+            - { id: long, text: "Each new box starts the count again.", feedback: "The count goes on until the surah ends." }
             - { id: last, text: "It is the surah number.", feedback: "The surah number stays at 105." }
         unsure: "Say the labels in order, from the first one."
         hint: "Count on from the verse you just finished."

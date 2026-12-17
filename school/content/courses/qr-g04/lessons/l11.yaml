@@ -30,8 +30,8 @@ steps:
         prompt: "Where should Hana look for the answer?"
         options:
           - { id: verses, text: "In the next verses of the same surah.", correct: true, feedback: "Yes. The surah goes on to tell more." }
-          - { id: guess, text: "In a picture she draws from her own ideas.", feedback: "Her drawing can only show her ideas, not what the surah says." }
-          - { id: none, text: "Nowhere, because no one can know any of it.", feedback: "The surah does tell something. Read on." }
+          - { id: guess, text: "In any story about elephants she has heard.", feedback: "Another story is not what this surah says." }
+          - { id: none, text: "Only in the name of the surah.", feedback: "The name helps you find it. The verses tell more." }
         unsure: "What comes after verse 2?"
         hint: "Ask which words she said she wants to use."
   - id: read
@@ -44,7 +44,7 @@ steps:
         teach: |
           Verse 3 says He sent swarms of flying creatures against them. Verse 4 says these pelted them with stones of baked clay.
         applies: |
-          Many people explain the flying creatures as flocks of birds. That is an explanation. We do not add how many, what size or what colour.
+          The Arabic word for them can mean birds. So many say flocks of birds. We do not add how many, what size or what colour.
       - type: gloss
         term: swarm
       - type: gloss
@@ -93,7 +93,7 @@ steps:
         options:
           - { id: "no", text: "No. It adds things the verses do not say.", correct: true, feedback: "Yes. The verses give no number, size or colour." }
           - { id: "yes", text: "Yes, because it mentions creatures that fly.", feedback: "One right part does not make the added parts right." }
-          - { id: half, text: "Yes, if the card is written neatly.", feedback: "Neat writing does not change what the verses say." }
+          - { id: half, text: "Yes, because many birds are white.", feedback: "What is often true is not what these verses say." }
         reason:
           prompt: "Why?"
           options:

@@ -79,7 +79,7 @@ steps:
         categories:
           - { id: s, label: "S: sukun" }
           - { id: d, label: "D: shaddah" }
-          - { id: n, label: "No mark" }
+          - { id: n, label: "Neither sign" }
         items:
           - { id: w1, text: "Word 1", category: s, feedback: "It has a small circle." }
           - { id: w2, text: "Word 2", category: n, feedback: "It has neither sign." }
@@ -102,7 +102,7 @@ steps:
           prompt: "Why?"
           options:
             - { id: each, text: "Each sign tells the reader something of its own.", correct: true, feedback: "Right. Leave none out." }
-            - { id: full, text: "Two letters fill the space nicely.", feedback: "Marks are there to inform, not to fill space." }
+            - { id: full, text: "The second letter is a spare in case one is wrong.", feedback: "Each letter stands for a sign that is there." }
             - { id: louder, text: "Two marks make the word louder.", feedback: "Neither sign asks for a louder voice." }
         unsure: "How many different signs does the word have?"
         hint: "Count the signs, then count the letters you need."
@@ -118,4 +118,4 @@ recall:
 paper:
   title: Mark a verse
   text: |
-    Draw three boxes in a row for verse 5, and number them from the right. Write S or D under each. Add two colours. Ask a helper to check.
+    Draw three boxes in a row for verse 5, and number them from the right. Mark S for sukun, D for shaddah, S and D for both, or leave it empty. Add two colours. Ask a helper to check.

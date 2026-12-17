@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: reciter, term: reciter, plain: "a person who recites the Qur'an carefully aloud" }
-  - { id: measured, term: measured, plain: "calm and unhurried, with care" }
+  - { id: measured, term: measured, plain: "calm, clear and unhurried" }
 sources: ["q:73:4"]
 steps:
   - id: open
@@ -31,7 +31,7 @@ steps:
         options:
           - { id: helper, text: "Ask a teacher or a careful reciter to help.", correct: true, feedback: "Yes. A person can let him hear the sounds." }
           - { id: guess, text: "Make up the sounds from the shapes.", feedback: "Shapes do not give their sound. Guessing can teach him wrong." }
-          - { id: skip, text: "Stop reading and close the book for ever.", feedback: "He does not need to give up. He needs a helper." }
+          - { id: skip, text: "Copy the shapes until the sound comes to him.", feedback: "Copying trains the hand. It does not give a sound." }
         unsure: "Can a page make a sound? Who can?"
         hint: "Sounds come from a person's voice."
   - id: read
@@ -43,7 +43,7 @@ steps:
         text: "The marks on the page are helpful clues. They show where a sound may change. But a clue is not a voice. Only a person can let you hear it."
       - type: text
         text: |
-          A *reciter* is a person who recites the Qur'an carefully. *Measured* reading is calm and unhurried.
+          A *reciter* is a person who recites the Qur'an carefully. *Measured* reading is calm, clear and unhurried.
       - type: gloss
         term: reciter
       - type: gloss
@@ -52,7 +52,7 @@ steps:
         ref: "q:73:4"
         teach_heading: What this verse tells
         teach: |
-          Part of this verse says to recite the Qur'an in a measured way. It means calm and unhurried.
+          Part of this verse says to recite the Qur'an in a measured way. It means calm, clear and unhurried.
         applies: |
           A helper can show what calm reading sounds like. You can listen first, then try.
       - type: figure
@@ -71,7 +71,7 @@ steps:
       - type: text
         text: "You might ask one small question at a time. Then there is time to listen with care. There is no need to hurry, and it is fine to try again."
       - type: text
-        text: "Many Muslims learn to recite with a teacher. A helper can also be a family member who reads well."
+        text: "Many Muslims learn to recite with a teacher. A helper can also be a family member who recites well."
   - id: try
     title: Choose the helper
     minutes: 2
@@ -82,8 +82,8 @@ steps:
         prompt: Who is the best help for a new sound?
         options:
           - { id: teacher, text: "A teacher who reads the Qur'an carefully.", correct: true, feedback: "Yes. A careful reader can show the sound." }
-          - { id: baby, text: "A small child who cannot read yet.", feedback: "A child who cannot read cannot show the sound." }
-          - { id: drawing, text: "A drawing of an open book.", feedback: "A drawing is silent." }
+          - { id: baby, text: "A friend who has just started to learn.", feedback: "A new learner may still be unsure of the sound." }
+          - { id: drawing, text: "A pupil who guesses in a sure voice.", feedback: "Sounding sure is not the same as knowing." }
         unsure: "Who can say the word aloud and say it well?"
         hint: "The helper needs a voice and needs to know how to read."
   - id: new
@@ -96,14 +96,14 @@ steps:
         prompt: Nur sees a mark she does not know. What does she do?
         options:
           - { id: ask, text: "Ask a teacher to let her hear it.", correct: true, feedback: "Yes. A careful reader can help." }
-          - { id: invent, text: "Choose a sound she likes.", feedback: "Her favourite sound may not be the right one." }
-          - { id: rush, text: "Read the line very fast to get past it.", feedback: "Rushing does not teach the sound." }
+          - { id: invent, text: "Use an English sound that seems near.", feedback: "Arabic has its own sounds. A near one may be wrong." }
+          - { id: rush, text: "Look at its shape and decide the sound.", feedback: "A shape alone does not give the sound." }
         reason:
           prompt: Why is asking better?
           options:
             - { id: voice, text: "A page shows signs but cannot let her hear them.", correct: true, feedback: "Right. A person gives the sound." }
             - { id: fast, text: "Asking makes reading faster.", feedback: "The verse asks for calm reading, not speed." }
-            - { id: page, text: "Pages are always wrong.", feedback: "The page is not wrong. It just cannot speak." }
+            - { id: page, text: "A page has no signs about sound.", feedback: "The page has signs. It just cannot speak." }
         unsure: "What can a voice give that paper cannot?"
         hint: "Think about what a page cannot do."
         retry:

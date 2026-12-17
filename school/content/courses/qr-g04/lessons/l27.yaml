@@ -54,7 +54,7 @@ steps:
   title: Read both
   minutes: 3
   blocks:
-  - { type: figure, asset: qr-g04-pic-two-doors, caption: "Two neighbours, side by side." }
+  - { type: figure, asset: qr-g04-pic-two-doors, caption: "Two doors side by side, like two surahs next to each other." }
   - type: source
     ref: q:105:1-5
     teach_heading: What this means
@@ -158,8 +158,8 @@ steps:
         text: Both surahs have the same number of verses.
         feedback: Al-Fil has five verses and Quraysh has four.
       - id: c
-        text: Both surahs have the same name.
-        feedback: Each surah has its own name.
+        text: Quraysh is shorter, so it must come next.
+        feedback: Length does not set the place. The number does.
     retry:
       prompt: Mina is at surah 106, Quraysh. Which surah did she pass just before it?
       options:

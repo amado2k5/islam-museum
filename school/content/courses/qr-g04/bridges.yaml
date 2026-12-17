@@ -41,26 +41,26 @@ cards:
 - id: qr-g04.bridge.vowel
   title: Short vowels
   minutes: 2
-  idea: Small marks above and below letters are *short vowels*. You met them before.
+  idea: Three small marks are *short vowels*. They sound like a, i and u. Not every small mark is a vowel.
   question:
     id: vowel
-    prompt: What do the small marks show?
+    prompt: What does a short vowel mark show?
     options:
     - id: a
-      text: How a letter is voiced.
+      text: The short sound after a letter.
       correct: true
-      feedback: Yes. They guide the sound.
+      feedback: Yes. It tells the reader which short sound to say.
     - id: b
-      text: How long the surah is.
-      feedback: A short mark belongs to one letter, not the whole surah.
+      text: That the surah is long.
+      feedback: A small mark belongs to one letter, not the whole surah.
     unsure: Think about one letter with its mark.
     hint: Look at just one letter.
-  example: A teacher says the sound for each mark.
+  example: A helper says ba, bi and bu for you.
   used_in: Units 2 and 4.
 - id: qr-g04.bridge.helper
   title: Asking a helper
   minutes: 2
-  idea: Ask a teacher or reciter to say the words.
+  idea: Ask someone who recites well to say the words. You can wait until one is there.
   question:
     id: helper
     prompt: Who can give you the sound?

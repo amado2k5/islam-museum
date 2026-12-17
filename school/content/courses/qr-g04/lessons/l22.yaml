@@ -11,7 +11,7 @@ minutes: 9
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: sukun, term: sukun, plain: "a small circle above a letter, with no short vowel after it" }
+  - { id: sukun, term: sukun, plain: "a small circle above a letter that has no vowel" }
 sources: ["q:106:2"]
 
 steps:
@@ -19,7 +19,6 @@ steps:
     title: A circle hunt
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
       - type: story
         text: |
           Sami has a pencil and a small card. His aunt says, verse 2 has some small circles. Count the words that have one.
@@ -29,10 +28,10 @@ steps:
         prompt: What shape are you looking for?
         options:
           - { id: circle, text: "A small circle above a letter.", correct: true, feedback: "Yes. That is the sukun." }
-          - { id: line, text: "A long line under a word.", feedback: "That is not this sign. Look for a small circle above a letter." }
-          - { id: star, text: "A small star.", feedback: "The sukun is a circle, not a star." }
-        unsure: "Think of the sign that means no short vowel follows."
-        hint: "It is round and very small."
+          - { id: line, text: "A tiny w above a letter.", feedback: "That is the shaddah. The sukun is a small circle." }
+          - { id: star, text: "Any round mark anywhere on the line.", feedback: "Not every round mark is a sukun. Look above a letter for the small circle." }
+        unsure: "Think of the sign for a letter that has no vowel."
+        hint: "Which sign did you learn for a letter with no vowel?"
 
   - id: read
     title: Look at verse 2
@@ -65,7 +64,7 @@ steps:
         text: |
           Go along the words one at a time. Put a finger under each word. Look for the small round sign above a letter.
 
-          A circle tells you that no short vowel follows that letter. It does not tell you the whole sound.
+          A sukun tells you that the letter has no vowel. Not every round mark is a sukun. It does not tell you the whole sound.
 
           You may also see other small marks on the page. Ask a helper about them. Today you only hunt for circles.
 
@@ -82,13 +81,13 @@ steps:
           - { id: two, text: "Word 2.", feedback: "Word 2 has a small circle. Look again." }
           - { id: four, text: "Word 4.", feedback: "Word 4 has a circle and a tiny w." }
         unsure: "Compare the numbered words one at a time."
-        hint: "One word has the tiny w and no circle."
+        hint: "Have you looked for a circle on each word?"
 
   - id: transfer
     title: Point it out
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-reed-pen, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-reed-pen, caption: "A pen for your circle card." }
       - type: choice
         id: list
         evidence: independent
@@ -102,7 +101,7 @@ steps:
           options:
             - { id: circ, text: "I looked for a small circle on each word.", correct: true, feedback: "Right. The shape tells you which sign it is." }
             - { id: tiny, text: "I looked for a tiny w on each word.", feedback: "The tiny w is the shaddah. This question asks about sukun." }
-            - { id: long, text: "I picked the longest words.", feedback: "Length does not show a sign. Look for the circle." }
+            - { id: long, text: "I picked every word with any round shape.", feedback: "Not every round mark is a sukun. Look for a small circle above a letter." }
         unsure: "Which words have a round mark above a letter?"
         hint: "A word can carry both signs."
         retry:
@@ -114,7 +113,7 @@ steps:
 
 recall:
   - { id: qr-g04.u6.l22.r1, q: "Which words of verse 2 have a sukun?", a: "Words 1, 2 and 4." }
-  - { id: qr-g04.u6.l22.r2, q: "Who gives the sound of a sign?", a: "A teacher or reciter." }
+  - { id: qr-g04.u6.l22.r2, q: "Who gives the sound of a sign?", a: "A teacher or someone who recites well." }
 
 paper:
   title: Circle card

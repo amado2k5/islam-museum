@@ -31,7 +31,7 @@ steps:
         options:
           - { id: main, text: "The main points of the surah.", correct: true, feedback: "Yes. A small card holds the main points." }
           - { id: every, text: "Every word from all five verses.", feedback: "Two sentences cannot hold every word." }
-          - { id: new, text: "An exciting scene that Omar makes up.", feedback: "A made-up scene is not what the surah says." }
+          - { id: new, text: "The part Omar likes best, and nothing else.", feedback: "A favourite part may miss the main point." }
         unsure: "What does a short card have room for?"
         hint: "Ask what matters most."
   - id: read
@@ -44,7 +44,7 @@ steps:
         teach: |
           The surah asks you to notice how your Lord dealt with the owners of the Elephant. He brought their plan to nothing. He sent flying creatures, which pelted them. He made them like crops that had been eaten.
         applies: |
-          The last picture in words is about what became of them. We say it once and add nothing.
+          The last picture in words is about what became of them. We add nothing to it. You can pause, or talk with a grown-up.
       - type: gloss
         term: crops
       - type: gloss
@@ -55,7 +55,7 @@ steps:
         asset: qr-g04-u3-five-steps
       - type: text
         text: |
-          A message in two sentences can say this. The Lord dealt with the owners of the Elephant. He brought their plan to nothing.
+          In our own words, not a translation, the message can be this. The Lord dealt with the owners of the Elephant. He brought their plan to nothing.
       - type: text
         text: |
           A message is what you most want someone to hear. It is shorter than the whole surah. Read the five verses once. Then ask what stays when the small parts are left out. Most important is what your Lord did. The second point is what happened to their plan. Your own words can be simple. They should still match the verses.
@@ -93,7 +93,7 @@ steps:
         options:
           - { id: good, text: "Your Lord dealt with the owners of the Elephant. Their plan came to nothing.", correct: true, feedback: "Yes. These are the main points." }
           - { id: name, text: "The surah is named al-Fil. It has five verses.", feedback: "These are facts about the surah, not its message." }
-          - { id: scene, text: "A brave man rode out. Then he lost his way home.", feedback: "No brave man or lost way is in these verses." }
+          - { id: scene, text: "The owners of the Elephant made a plan. It worked for them.", feedback: "Verse 2 says their plan came to nothing." }
         reason:
           prompt: "Why is that card best?"
           options:

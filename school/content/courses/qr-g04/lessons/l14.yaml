@@ -11,7 +11,7 @@ minutes: 10
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: shaddah, term: "shaddah", plain: "a tiny w-shaped mark showing a letter is held and doubled" }
+  - { id: shaddah, term: "shaddah", plain: "a tiny w-shaped mark showing a letter is doubled" }
   - { id: tally, term: "tally", plain: "a simple count kept with short lines" }
 sources: ["q:105:1", "q:105:4", "q:105:5"]
 steps:
@@ -29,8 +29,8 @@ steps:
         prompt: "What is a good way to search?"
         options:
           - { id: each, text: "Check each word, one verse at a time.", correct: true, feedback: "Yes. Then no word is missed." }
-          - { id: first, text: "Check only the first word of each verse.", feedback: "The sign can sit in a later word." }
-          - { id: guess, text: "Guess which verse looks longest.", feedback: "Length does not tell you where signs are." }
+          - { id: first, text: "Check only the words that have a small circle.", feedback: "A word with no circle can have the sign." }
+          - { id: guess, text: "Check only the long words.", feedback: "A short word can have the sign too." }
         unsure: "Which way will miss no word?"
         hint: "A sign can be anywhere in a verse."
   - id: read
@@ -39,7 +39,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A shaddah shows that a letter is held and doubled. The page shows where it is. A teacher or a reciter gives the sound.
+          A shaddah shows that a letter is doubled. Some are there because of how two words are read together. So a helper says the word as it is read in its verse.
       - type: gloss
         term: shaddah
       - type: figure

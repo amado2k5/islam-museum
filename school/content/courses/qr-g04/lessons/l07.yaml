@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: vowel, term: short vowel, plain: "a short sound shown by a small mark on a letter" }
   - { id: sukun, term: sukun, plain: "a small circle above a letter, showing no short vowel follows" }
-sources: ["q:105:1"]
+sources: ["q:105:1", "q:105:2"]
 steps:
   - id: open
     title: Two shapes
@@ -38,7 +38,7 @@ steps:
     title: Compare them
     minutes: 4
     blocks:
-      - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-writing-tools, caption: "Tools for drawing the marks." }
       - type: text
         text: "It helps to look at the shape and the place. A short vowel mark is a little line or a little curl. A sukun is a round ring. It sits above the letter."
       - type: text
@@ -52,7 +52,13 @@ steps:
         term: sukun
       - type: figure
         asset: qr-g04-u2-three-marks
-        caption: "Two strokes are vowels. The circle is not."
+        caption: "Two strokes are vowels, and so is a small curl. The circle is not."
+      - type: verse
+        ref: "q:105:2"
+        marks:
+          - { words: [3], label: "Fathah is the stroke above. Dammah is the curl above. It has two sukun." }
+          - { words: [4], label: "Kasrah is the stroke below. Then comes a long ee sound." }
+        teach: "Here are the three short vowels you know. Not every small mark is a vowel."
       - type: verse
         ref: "q:105:1"
         marks:
@@ -112,7 +118,7 @@ steps:
           prompt: "A letter has a small stroke below. Is it a sukun?"
           options:
             - { id: "no", text: "No. It is a short vowel mark.", correct: true, feedback: "Yes. A sukun is a circle above." }
-            - { id: "yes", text: "Yes. Any small mark is a sukun.", feedback: "Only the small circle is a sukun." }
+            - { id: "yes", text: "Yes. Any small mark is a sukun.", feedback: "A stroke is never a sukun." }
 recall:
   - { id: qr-g04.u2.l7.r1, q: "Name one short vowel mark.", a: "A small stroke above a letter, a stroke below, or a small curl above." }
   - { id: qr-g04.u2.l7.r2, q: "Is a sukun a vowel?", a: "No. It shows that no short vowel follows." }

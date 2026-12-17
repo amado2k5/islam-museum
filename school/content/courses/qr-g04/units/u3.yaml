@@ -3,7 +3,7 @@ number: 3
 slug: "unit-3"
 title: "What al-Fil tells"
 question: "What does al-Fil say?"
-intro: "Al-Fil is a short surah with five verses. In this unit you read them and say what they say. You keep your words calm and add no scenes."
+intro: "Al-Fil is a short surah with five verses. In this unit you read them and say what they say. You keep your words calm and add no scenes. The surah tells of stones and what became of those people. You can pause, or read it with a grown-up."
 lessons: [
  "qr-g04.u3.l9",
  "qr-g04.u3.l10",
@@ -140,13 +140,13 @@ checks: {
      },
      {
       "id": "age",
-      "text": "How old the listener is.",
-      "feedback": "The verse asks nothing about the listener."
+      "text": "How the listener saw it happen.",
+      "feedback": "The verse does not say the listener saw it."
      },
      {
       "id": "rain",
-      "text": "How much rain fell.",
-      "feedback": "The verse does not speak of rain."
+      "text": "What the owners of the Elephant were called.",
+      "feedback": "The verse gives no names."
      }
     ],
     "unsure": "What does the verse ask about?",
@@ -196,13 +196,13 @@ checks: {
      },
      {
       "id": "water",
-      "text": "Water.",
+      "text": "Sand.",
       "feedback": "Verse 4 speaks of stones."
      },
      {
       "id": "leaf",
-      "text": "Green leaves.",
-      "feedback": "Verse 4 speaks of stones. Read it again."
+      "text": "Hailstones.",
+      "feedback": "Verse 4 names another kind of stone. Read it again."
      }
     ],
     "unsure": "Read verse 4 slowly.",
@@ -225,8 +225,8 @@ checks: {
      },
      {
       "id": "long",
-      "text": "A long tale with a map, names and dates.",
-      "feedback": "The surah gives no map, names or dates."
+      "text": "It is about how to make a good plan.",
+      "feedback": "The verses speak of a plan that failed."
      },
      {
       "id": "other",
@@ -243,7 +243,7 @@ checks: {
     "kind": "apply",
     "rationale": "Aimed at the likely error of picturing the whole story.",
     "type": "choice",
-    "prompt": "A pupil wants to draw a full battle to show the surah. What is a better plan?",
+    "prompt": "A pupil wants to add names and a date to a summary. What is a better plan?",
     "options": [
      {
       "id": "words",
@@ -253,17 +253,17 @@ checks: {
      },
      {
       "id": "more",
-      "text": "Draw more, so it feels real.",
-      "feedback": "More drawing adds things the surah does not say."
+      "text": "Add them if a friend remembers them.",
+      "feedback": "A memory is not what these verses say."
      },
      {
       "id": "guess",
-      "text": "Guess the names of the people and write them.",
-      "feedback": "The verses give no such names."
+      "text": "Guess them and write them in small letters.",
+      "feedback": "Small guesses are still additions."
      }
     ],
     "unsure": "What does the surah itself give?",
-    "hint": "Ask where each part of the drawing would come from."
+    "hint": "Ask where each part of the summary comes from."
    }
   ]
  },
@@ -287,13 +287,13 @@ checks: {
      },
      {
       "id": "trees",
-      "text": "Tall trees.",
+      "text": "Green fields.",
       "feedback": "Verse 5 speaks of crops."
      },
      {
       "id": "sand",
-      "text": "Sand by the sea.",
-      "feedback": "Verse 5 does not speak of the sea."
+      "text": "Fallen leaves.",
+      "feedback": "Verse 5 speaks of eaten crops."
      }
     ],
     "unsure": "Think about the last verse.",
@@ -320,8 +320,8 @@ checks: {
      },
      {
       "id": "name",
-      "text": "To ask your own name.",
-      "feedback": "The surah asks nothing personal."
+      "text": "To ask the listener to guess a story.",
+      "feedback": "The surah tells what was done. No guessing is needed."
      }
     ],
     "unsure": "What does a question do to you?",
@@ -343,17 +343,17 @@ checks: {
      },
      {
       "id": "win",
-      "text": "It won.",
-      "feedback": "The word naught means nothing, not winning."
+      "text": "It was only delayed.",
+      "feedback": "Delayed is not the same as naught."
      },
      {
       "id": "saved",
-      "text": "It was kept for later.",
-      "feedback": "The verse gives no later time."
+      "text": "It was changed into another plan.",
+      "feedback": "The verse speaks of no new plan."
      }
     ],
     "unsure": "Find the word naught.",
-    "hint": "Naught means nothing.",
+    "hint": "What does the old word naught mean?",
     "show": "q:105:2"
    },
    {
@@ -377,8 +377,8 @@ checks: {
      },
      {
       "id": "walk",
-      "text": "Walking creatures were sent.",
-      "feedback": "Verse 3 speaks of flying ones."
+      "text": "One flying creature was sent.",
+      "feedback": "Verse 3 speaks of swarms."
      }
     ],
     "unsure": "Look for numbers that are not there.",
@@ -405,8 +405,8 @@ checks: {
      },
      {
       "id": "red",
-      "text": "Yes, it says red in verse 4.",
-      "feedback": "Verse 4 speaks of baked clay, not of colours of animals."
+      "text": "Yes, baked clay tells us their colour.",
+      "feedback": "Baked clay is about the stones, not the elephants."
      }
     ],
     "unsure": "Is a colour in any verse?",

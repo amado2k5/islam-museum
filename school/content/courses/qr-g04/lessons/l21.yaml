@@ -11,8 +11,8 @@ minutes: 9
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: shaddah, term: shaddah, plain: "a small mark like a tiny w, for a letter held and doubled" }
-  - { id: sukun, term: sukun, plain: "a small circle above a letter, with no short vowel after it" }
+  - { id: shaddah, term: shaddah, plain: "a small mark like a tiny w; the letter is doubled" }
+  - { id: sukun, term: sukun, plain: "a small circle above a letter that has no vowel" }
 sources: ["q:106:1", "q:106:2"]
 
 steps:
@@ -20,7 +20,7 @@ steps:
     title: A sign hunt
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-writing-tools, caption: "Get ready to note what you find." }
       - type: story
         text: |
           Omar wants to find a tiny w in the first verse of Surah Quraysh. His teacher says, look at each word, then say honestly what you find.
@@ -45,6 +45,8 @@ steps:
         marks:
           - { words: [2], label: "This word has a sukun, a small circle." }
         teach: |
+          The line above verse 1 opens the surah. It is not counted as part of verse 1.
+
           Check word 1, then word 2. Neither word has a *shaddah*. Word 2 has a *sukun*.
       - type: gloss
         term: shaddah
@@ -54,7 +56,7 @@ steps:
         asset: qr-g04-u6-verse1-check
       - type: text
         text: |
-          Arabic is read from right to left. Not every verse holds both signs. A good reader can say, there is none here. Ask a helper to read the word to you.
+          Arabic is read from right to left. The page adds word numbers to help you. They are not Qur'an signs. Not every verse holds both signs. A good reader can say, there is none here. Ask a helper to read the word to you.
       - type: example
         title: A worked example
         setup: "Omar checks verse 1 and writes what he sees."
@@ -107,7 +109,7 @@ steps:
           prompt: What makes your answer trustworthy?
           options:
             - { id: each, text: "I looked at each word of the verse.", correct: true, feedback: "Right. Checking every word is how you know." }
-            - { id: fast, text: "I answered very quickly.", feedback: "Speed does not show you checked." }
+            - { id: fast, text: "Shaddah is common, so every verse should have one.", feedback: "A sign may be missing from a verse. Check the words." }
             - { id: other, text: "Verse 2 has a shaddah.", feedback: "That tells about verse 2, not verse 1." }
         unsure: "What did you find on word 1 and word 2?"
         hint: "Look for the tiny w, not the circle."
@@ -116,7 +118,7 @@ steps:
           options:
             - { id: su, text: "A sukun.", correct: true, feedback: "Yes. A small circle is a sukun." }
             - { id: sh, text: "A shaddah.", feedback: "A shaddah looks like a tiny w." }
-            - { id: num, text: "A verse number.", feedback: "Verse numbers sit at the end of a verse, not above a letter." }
+            - { id: num, text: "A verse number.", feedback: "A verse number names a whole verse. It is not a sign on a letter." }
 
 recall:
   - { id: qr-g04.u6.l21.r1, q: "Does verse 1 of Surah Quraysh have a shaddah?", a: "No. Neither of its two words has one." }
@@ -125,4 +127,4 @@ recall:
 paper:
   title: A two-word check
   text: |
-    Draw two boxes side by side. Label the right box word 1 and the left box word 2. In each box write sukun, shaddah, or no sign. Ask a helper to check.
+    Draw two boxes side by side. Label the right box word 1 and the left box word 2. In each box write sukun, shaddah, or neither. Ask a helper to check.

@@ -39,7 +39,7 @@ investigation:
           prompt: Which idea fits the verse?
           options:
             - { id: quiet, text: "Be quiet and give your attention.", correct: true, feedback: "Yes. That is listening and paying heed." }
-            - { id: fast, text: "Finish your game as fast as you can.", feedback: "The verse speaks of listening, not of speed." }
+            - { id: fast, text: "Listen while you carry on chatting softly.", feedback: "Chatting takes attention away from the words." }
             - { id: louder, text: "Talk louder over the reciting.", feedback: "That gets in the way of hearing." }
           unsure: "What does the verse ask your ears to do?"
           hint: "Look for the word attention."
@@ -82,8 +82,8 @@ checks:
         prompt: "What does the verse ask when the Qur'an is recited?"
         options:
           - { id: listen, text: "Listen and pay attention.", correct: true, feedback: "Yes. That is what the verse asks." }
-          - { id: talk, text: "Talk about other things.", feedback: "Talking covers the words." }
-          - { id: run, text: "Run round the room.", feedback: "Running does not help you listen." }
+          - { id: talk, text: "Repeat each word aloud over the reciter.", feedback: "Your voice can cover the words." }
+          - { id: run, text: "Listen only to the last part.", feedback: "The verse sets no such part." }
         unsure: "Which choice uses your ears well?"
         hint: "Think about ears and attention."
       - id: qr-g04.u1.ca.2
@@ -107,7 +107,7 @@ checks:
         prompt: "Which summary matches the surah shown?"
         options:
           - { id: q, text: "Journeys, worship of the Lord, food and safety.", correct: true, feedback: "Yes. These are all in the verses." }
-          - { id: f, text: "A plan that was stopped by flying creatures.", feedback: "That is the story of Al-Fil." }
+          - { id: f, text: "A plan that your Lord brought to nothing.", feedback: "That is what Al-Fil tells." }
           - { id: l, text: "How to listen when words are recited.", feedback: "That is about a different verse." }
         unsure: "Find one word from a choice in the verses."
         hint: "Which summary uses ideas you can read above?"
@@ -132,7 +132,7 @@ checks:
         options:
           - { id: helper, text: "The page shows signs. A reciter or teacher gives the sound.", correct: true, feedback: "Yes. The page cannot speak." }
           - { id: agree, text: "Yes. A page always tells every sound.", feedback: "A page is silent." }
-          - { id: book, text: "Buy a bigger page and the sound will appear.", feedback: "Size does not give sound." }
+          - { id: book, text: "Look at the marks long enough and the sound comes.", feedback: "Marks are clues. A voice gives the sound." }
         unsure: "Can a sheet of paper make a noise?"
         hint: "Think about what a page can and cannot do."
   b:
@@ -159,10 +159,10 @@ checks:
         prompt: "What does it mean to pay heed?"
         options:
           - { id: notice, text: "To take notice and care about it.", correct: true, feedback: "Yes. You give your attention." }
-          - { id: coins, text: "To give someone money.", feedback: "Here pay does not mean money." }
+          - { id: coins, text: "To copy the words down.", feedback: "Copying can be done without taking notice." }
           - { id: walk, text: "To walk away quickly.", feedback: "Walking away is not noticing." }
-        unsure: "Pay heed and pay attention are alike."
-        hint: "Think of pay attention."
+        unsure: "What do your ears and mind do when you heed someone?"
+        hint: "Which choice is about your mind?"
       - id: qr-g04.u1.cb.3
         goal: qr-g04.u1.o3
         kind: source
@@ -185,9 +185,9 @@ checks:
         options:
           - { id: hear, text: "Listen first, then try it calmly.", correct: true, feedback: "Yes. Listening comes first." }
           - { id: talk, text: "Speak over your helper.", feedback: "Then you cannot hear." }
-          - { id: race, text: "Race ahead as fast as you can.", feedback: "Calm reading is better than rushing." }
+          - { id: race, text: "Say it at the same moment as your helper.", feedback: "Then it is hard to hear the helper." }
         unsure: "What should happen before you try?"
-        hint: "First hear it."
+        hint: "What do you need before you can copy a sound?"
       - id: qr-g04.u1.cb.5
         goal: transfer
         kind: apply
@@ -196,7 +196,7 @@ checks:
         prompt: "You hear reciting in a new place and do not know the words. What is a good choice?"
         options:
           - { id: quiet, text: "Listen quietly, and ask a helper about words later.", correct: true, feedback: "Yes. You can listen now and learn later." }
-          - { id: shout, text: "Shout to ask about every word now.", feedback: "Shouting covers the reciting." }
+          - { id: shout, text: "Ask about each new word while the reciting goes on.", feedback: "Questions now can cover the words. They can wait." }
           - { id: invent, text: "Say your own sounds along loudly.", feedback: "That can cover the words and teach wrong sounds." }
         unsure: "What helps you hear, and what helps you learn?"
         hint: "One step comes now, and one can wait."

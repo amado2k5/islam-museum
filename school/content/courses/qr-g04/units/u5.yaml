@@ -21,9 +21,9 @@ handout:
   needs: Paper and a pencil.
 investigation:
   id: qr-g04.u5.inv
-  title: A private thank-you list
+  title: A thank-you list
   minutes: 12
-  brief: "Verse 4 names food and safety. Make a thank-you list for these two kinds of good things. Keep it private."
+  brief: "Verse 4 names food and safety. Make a thank-you list for these two kinds of good things. You choose whether to share it."
   steps:
     - id: read
       title: Read the verse again
@@ -39,13 +39,16 @@ investigation:
       blocks:
         - type: text
           text: |
-            Draw two columns. Write food at the top of one and safety at the top of the other. Add up to three things in each. You may use made-up things. Nobody needs to see your list.
+            Draw two columns. Write food at the top of one and safety at the top of the other. Add up to three things in each. You may use made-up things, such as bread and a warm home. Sharing your list is your choice.
+        - type: safety
+          title: If you need help
+          text: "If you feel hungry or unsafe, tell a trusted adult straight away. You do not need proof. If that person cannot help, tell another."
         - type: selfcheck
           id: check
           prompt: Look at your list.
           criteria:
             - "I wrote food in one column and safety in the other."
-            - "My list is only for me."
+            - "I chose whether to share my list."
     - id: finish
       title: Finish with the verse
       minutes: 3
@@ -60,11 +63,11 @@ investigation:
             - { id: count, text: "Verse 106:4 says to list ten things.", feedback: "The verse gives no number of things." }
           unsure: "Which two good things does verse 4 name?"
           hint: "Think of hunger and fear."
-  product: "A private two-column thank-you list."
+  product: "A two-column thank-you list."
   self_check:
     - "My list has a food column and a safety column."
     - "I wrote the verse number on it."
-    - "I kept my list private."
+    - "Each thing in my list is real or made up, as I chose."
   paper: "Use one sheet folded in two. Label one side food and the other safety. Write the verse number at the bottom."
 checks:
   a:
@@ -82,7 +85,7 @@ checks:
           - { id: sa, text: "Spring and autumn.", feedback: "These seasons are not named. Think of the two in verse 2." }
           - { id: wa, text: "Winter and autumn.", feedback: "One is right. The other is not named." }
         unsure: "Think of the journeys in verse 2."
-        hint: "One season is often cold, one often warm."
+        hint: "Which seasons did the journeys use?"
       - id: qr-g04.u5.ca.2
         goal: qr-g04.u5.o1
         kind: meaning
@@ -169,7 +172,7 @@ checks:
         prompt: Read the verse. Which two things does it name?
         options:
           - { id: fs, text: "Being fed, and being kept safe.", correct: true, feedback: "Yes. Food and safety." }
-          - { id: sleep, text: "Sleep and play.", feedback: "These are not in the verse." }
+          - { id: sleep, text: "Food and money.", feedback: "Money is not named. Read the words about fear." }
           - { id: trips, text: "Two journeys.", feedback: "Journeys are in verse 2, not here." }
         unsure: "Find the words about hunger and fear."
         hint: "Read the whole verse, both halves."
@@ -197,7 +200,7 @@ checks:
         options:
           - { id: journeys, text: "These mark journeys. Worship the Lord of this House.", correct: true, feedback: "Yes. It shows what the seasons are for and the message." }
           - { id: coat, text: "Wear a coat when it is cold.", feedback: "That is advice about weather, not the surah." }
-          - { id: best, text: "Summer is the best season.", feedback: "The surah does not say one season is best." }
+          - { id: best, text: "The surah is about travelling only when it is warm.", feedback: "Verse 2 names winter as well as summer." }
         unsure: "What do the two seasons tell about?"
         hint: "Think of journeys and of the Lord."
 updated: "2026-12-16"

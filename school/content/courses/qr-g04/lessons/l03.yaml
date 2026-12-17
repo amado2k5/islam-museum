@@ -37,7 +37,7 @@ steps:
     title: Read both surahs
     minutes: 4
     blocks:
-      - { type: figure, asset: is-g04-pic-two-ribbons, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-two-ribbons, caption: "Two ribbons side by side, like two surahs." }
       - type: text
         text: "Both surahs are short, so you can read them more than once. Pick out one or two words that help you remember each. Elephant and plan go with Al-Fil. Journeys, winter, summer and food go with Quraysh."
       - type: text
@@ -103,7 +103,7 @@ steps:
           options:
             - { id: words, text: "Verse 106:4 speaks of safety from fear.", correct: true, feedback: "Right. The verse words decide it." }
             - { id: short, text: "It is the surah with fewer verses.", feedback: "The number of verses does not tell you what it says." }
-            - { id: name, text: "The note has a short sentence.", feedback: "Sentence length does not decide the surah." }
+            - { id: name, text: "Al-Fil is a serious surah, and fear is serious.", feedback: "A feeling does not decide it. Find the words." }
         unsure: "Find the word safe in one of the surahs."
         hint: "Look for the verse about fear."
         retry:

@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: shaddah, term: "shaddah", plain: "a small mark shaped like a tiny w above a letter" }
-  - { id: double, term: "doubled", plain: "held and counted as two of the same letter" }
+  - { id: double, term: "doubled", plain: "counted as two of the same letter" }
 sources: ["q:105:1", "q:105:2"]
 steps:
   - id: open
@@ -39,7 +39,7 @@ steps:
     blocks:
       - type: text
         text: |
-          This sign is called a *shaddah*. It looks like a tiny w and sits above a letter. It shows that the letter is held and doubled.
+          This sign is called a *shaddah*. It looks like a tiny w and sits above a letter. It shows that the letter is doubled.
       - type: gloss
         term: shaddah
       - type: gloss
@@ -58,7 +58,7 @@ steps:
           A page can show the sign. It cannot give you the sound. Ask a teacher or a reciter to say the word for you.
       - type: text
         text: |
-          Letters can carry small marks above and below them. Each mark gives the reader some help. A shaddah is one of these marks. It does not add a new letter on the page. Instead, one letter counts twice when you say it. A reader looks at the mark first. Then a person who recites shows how to hold the letter.
+          Letters can carry small marks above and below them. Each mark gives the reader some help. A shaddah is one of these marks. It does not add a new letter on the page. Instead, one letter counts twice when you say it. A reader looks at the mark first. Then a person who recites says the word as it is read in its verse.
   - id: example
     title: Look, then ask
     minutes: 2
@@ -68,7 +68,7 @@ steps:
         setup: "Lina wants to know about word 5 of verse 1."
         moves:
           - { label: Look, text: "She finds the tiny w above one letter. That is a shaddah." }
-          - { label: Ask, text: "She asks a reciter to say the word, and listens." }
+          - { label: Ask, text: "She asks a reciter to say the word in its verse, and listens." }
       - type: verse
         ref: "q:105:2"
         numbered: true
@@ -93,7 +93,7 @@ steps:
         evidence: independent
         prompt: "A boy says a tiny w means shout the word. What fits better?"
         options:
-          - { id: hold, text: "The letter is held and doubled.", correct: true, feedback: "Yes. The sign is about the letter, not about loudness." }
+          - { id: hold, text: "The letter is doubled.", correct: true, feedback: "Yes. The sign is about the letter, not about loudness." }
           - { id: loud, text: "The whole word is said loudly.", feedback: "A shaddah does not ask for a louder voice." }
           - { id: skip, text: "The letter is left out.", feedback: "The sign makes the letter count twice. It is not left out." }
         reason:
@@ -107,12 +107,12 @@ steps:
         retry:
           prompt: "A girl sees a tiny w over a letter in another word. What should she do?"
           options:
-            - { id: ask, text: "Hold that letter, and ask a helper to show how.", correct: true, feedback: "Yes. The page shows where and a person shows how." }
-            - { id: shout, text: "Shout that word.", feedback: "The sign is about doubling a letter." }
-            - { id: ignore, text: "Pass over the mark.", feedback: "The mark tells you something about the letter." }
+            - { id: ask, text: "Ask a helper to say the word as it is read in its verse.", correct: true, feedback: "Yes. The page shows where and a person gives the sound." }
+            - { id: shout, text: "Just say the whole word more slowly.", feedback: "The sign is about doubling a letter." }
+            - { id: ignore, text: "Stop for a moment after that letter.", feedback: "The sign does not mark a stop. It is about the letter." }
 recall:
   - { id: "qr-g04.u4.l13.r1", q: "What does a shaddah look like?", a: "A tiny w above a letter." }
-  - { id: "qr-g04.u4.l13.r2", q: "What does a shaddah tell the reader?", a: "That the letter is held and doubled." }
+  - { id: "qr-g04.u4.l13.r2", q: "What does a shaddah tell the reader?", a: "That the letter is doubled." }
 paper:
   title: Draw the sign
   text: |

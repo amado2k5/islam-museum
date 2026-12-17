@@ -12,18 +12,19 @@ summary_points:
   - "A sukun is a small circle above a letter."
   - "It shows that no short vowel follows that letter."
   - "Strokes above or below are short vowel marks."
+  - "Not every round mark is a sukun."
   - "Ask a teacher or reciter to say the word."
 key_visual: qr-g04-u2-circle-sign
 handout:
   title: Two marked words
   task: |
-    Look at word 1 of verse 105:1 and word 1 of verse 105:4. Copy their shapes with care. Circle the sukun in each. A helper can show you where to look.
+    Look at word 1 of verse 105:1 and word 1 of verse 105:4. Copy or trace their shapes. Circle the sukun in each. If copying is hard, point to each word and its sukun instead.
   needs: Paper and a pencil.
 investigation:
   id: qr-g04.u2.inv
   title: Copy two marked words
   minutes: 18
-  brief: "Copy the shapes of two words that carry a sukun, with a helper beside you."
+  brief: "Copy or trace two words that carry a sukun. A helper is welcome but not needed."
   steps:
     - id: look
       title: Look closely
@@ -33,12 +34,12 @@ investigation:
           ref: "q:105:1"
           marks:
             - { words: [1], label: "Copy this word first." }
-          teach: "Its last letter has a small circle. Ask a helper to say the word."
+          teach: "Its last letter has a small circle. A helper can say the word."
         - type: verse
           ref: "q:105:4"
           marks:
             - { words: [1], label: "Copy this word second." }
-          teach: "Find its small circle. Ask a helper to say the word."
+          teach: "Find its small circle. A helper can say the word."
     - id: copy
       title: Copy with care
       minutes: 12
@@ -52,16 +53,16 @@ investigation:
             - { label: Add, text: "Add the marks, then check the circle." }
         - type: selfcheck
           id: mine
-          prompt: "Check your two copied words with your helper."
+          prompt: "Check your two words against the verses."
           criteria:
-            - "I copied from right to left."
-            - "I drew the small circle above the right letter."
-            - "My helper said the two words for me."
-  product: "Two copied words with their sukun circled."
+            - "I copied, traced or pointed from right to left."
+            - "I found the small circle above the right letter."
+            - "I can hear the words now, or later from someone who recites well."
+  product: "Two words, copied or traced, with their sukun circled."
   self_check:
     - "I found the sukun in each word."
-    - "I copied with care and kept my paper neat."
-    - "I asked a helper about the sound."
+    - "I took care with my paper."
+    - "I know which words I want to hear."
   paper: "Copy on plain paper. Keep it somewhere clean and respectful."
 checks:
   a:
@@ -77,9 +78,9 @@ checks:
         options:
           - { id: circle, text: "A small circle above a letter.", correct: true, feedback: "Yes. That is the sukun." }
           - { id: stroke, text: "A small stroke below a letter.", feedback: "That is a short vowel mark." }
-          - { id: square, text: "A large square round a verse.", feedback: "No sign like that is the sukun." }
+          - { id: square, text: "A small curl above a letter.", feedback: "That is a short vowel mark." }
         unsure: "Think of the shape you drew above the box."
-        hint: "Its shape is round."
+        hint: "Which sign shows that no short vowel follows?"
       - id: qr-g04.u2.ca.2
         goal: qr-g04.u2.o3
         kind: meaning
@@ -89,7 +90,7 @@ checks:
         options:
           - { id: none, text: "No short vowel follows that letter.", correct: true, feedback: "Yes. That is its job." }
           - { id: add, text: "Add a short vowel after that letter.", feedback: "It is the other way round." }
-          - { id: stop, text: "Stop reading for the day.", feedback: "A sign on a letter does not end the lesson." }
+          - { id: stop, text: "Hold the letter twice as long.", feedback: "The sukun does not ask for a longer sound." }
         unsure: "Does the circle add a sound or not?"
         hint: "Think about what comes after the letter."
       - id: qr-g04.u2.ca.3
@@ -113,8 +114,8 @@ checks:
         prompt: "Which question helps a reciter help you?"
         options:
           - { id: word, text: "Please say word 2 of verse 105:2 slowly.", correct: true, feedback: "Yes. It names the verse and word." }
-          - { id: any, text: "Say anything you like.", feedback: "The reciter cannot tell what you need." }
-          - { id: me, text: "Tell me I already know it.", feedback: "That does not help you hear the sound." }
+          - { id: any, text: "Please say the whole surah.", feedback: "The reciter cannot tell which word you need." }
+          - { id: me, text: "Please say the word with the circle.", feedback: "Many words have one. Name the verse and word." }
         unsure: "Which one points to a place?"
         hint: "Look for a verse and a word."
       - id: qr-g04.u2.ca.5
@@ -153,8 +154,8 @@ checks:
         prompt: "A letter has a sukun. What is missing after it?"
         options:
           - { id: vowel, text: "A short vowel.", correct: true, feedback: "Yes. No short vowel follows." }
-          - { id: word, text: "The next word.", feedback: "Words still follow. The sign is about one letter." }
-          - { id: verse, text: "The verse number.", feedback: "The number labels the verse, not the letter." }
+          - { id: word, text: "The letter's own sound.", feedback: "The letter is still said." }
+          - { id: verse, text: "The next letter.", feedback: "Letters still follow. Think about vowels." }
         unsure: "Say what the circle shows."
         hint: "Think about the sound that does not come."
       - id: qr-g04.u2.cb.3
@@ -189,11 +190,11 @@ checks:
         kind: apply
         rationale: "Likely error carried to a new setting."
         type: choice
-        prompt: "A new mark is a small circle above a letter. A friend says it adds a short sound. What do you say?"
+        prompt: "A friend finds a sukun in a new verse and says it adds a short sound. What do you say?"
         options:
           - { id: "no", text: "No. It shows no short vowel follows.", correct: true, feedback: "Yes. It is the sukun." }
           - { id: "yes", text: "Yes, it adds a short sound.", feedback: "The circle does not add a short vowel." }
-          - { id: loud, text: "It means read louder.", feedback: "The circle says nothing about loudness." }
+          - { id: loud, text: "It means pause before that letter.", feedback: "The sukun is not a sign to pause." }
         unsure: "Which job did the sukun have?"
         hint: "Remember the difference between a stroke and a circle."
 updated: "2026-12-16"

@@ -47,15 +47,14 @@ steps:
       text: The length of each card.
       feedback: A long card may come early or late. Length does not show order.
     - id: c
-      text: The card she likes best.
-      feedback: Liking a card does not tell us where its verse belongs.
+      text: The card whose words sound like a beginning.
+      feedback: A guess from the words may be wrong. Find the number.
     unsure: Look for something on a card that counts up.
     hint: Think about what counts up, one step at a time.
 - id: read
   title: Read the whole surah
   minutes: 3
   blocks:
-  - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
   - type: source
     ref: q:105:1-5
     teach_heading: What this means

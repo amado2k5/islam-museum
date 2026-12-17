@@ -11,12 +11,12 @@ lessons:
 - qr-g04.u8.l31
 - qr-g04.u8.l32
 likely_error: Thinking that I can check my own sound.
-repair: Only a listener can check it. Say what you will ask a helper.
+repair: Someone who recites well can check it. Say what you will ask.
 summary_points:
-- A sukun is a small circle. No short vowel follows that letter.
-- A shaddah looks like a tiny w. The letter is held and doubled.
+- A sukun is a small circle above a letter that has no vowel.
+- A shaddah looks like a tiny w. The letter is doubled.
 - A summary keeps the main points and adds nothing.
-- A helper who listens can check your sound.
+- A helper who recites well can check your sound.
 key_visual: qr-g04-u8-two-signs
 handout:
   title: Reading and meaning card
@@ -50,8 +50,8 @@ investigation:
         text: A sukun.
         feedback: There is no small circle in word 3.
       - id: c
-        text: No small mark.
-        feedback: There is a tiny w above a letter.
+        text: Neither a sukun nor a shaddah.
+        feedback: Word 3 has a shaddah, a tiny w above a letter.
       unsure: Look at the shape above word 3.
       hint: Is it round or pointed?
   - id: make
@@ -67,15 +67,15 @@ investigation:
       - label: Meaning
         text: 'He writes: Quraysh travelled in winter and summer.'
       - label: Ask
-        text: 'He writes: please listen to this word.'
+        text: 'He writes: please read Surah 106, verse 2, word 3, then hear me.'
     - type: teachback
       id: card
       prompt: Say or write your card with a sign, a meaning and a question.
-      model: A tiny w. Quraysh travelled in winter and summer. Please listen to the third word.
+      model: A tiny w, a shaddah. Quraysh travelled in winter and summer. Please read Surah 106, verse 2, word 3, then hear me.
       criteria:
       - My card names a sign.
       - My meaning keeps to the verse.
-      - My question names what to hear.
+      - My question names the surah, verse and word number.
   - id: check
     title: Check it
     minutes: 3
@@ -118,7 +118,7 @@ checks:
       - id: a
         text: A small circle.
         correct: true
-        feedback: Yes. No short vowel follows that letter.
+        feedback: Yes. That letter has no vowel.
       - id: b
         text: A tiny w.
         feedback: That is a shaddah.
@@ -159,10 +159,10 @@ checks:
         correct: true
         feedback: Yes. Verse 3 says so.
       - id: b
-        text: Stay home all winter.
-        feedback: The verses speak of journeys.
+        text: Honour the House itself.
+        feedback: Read the words Lord of. They worship the Lord.
       - id: c
-        text: Count their food each day.
+        text: Make more journeys each year.
         feedback: The verses do not ask this.
       unsure: Find the verse that starts with So.
       hint: What does it ask them to do?
@@ -174,14 +174,14 @@ checks:
       prompt: Hana wants help with one word. What should she ask?
       options:
       - id: a
-        text: Please listen to this word.
+        text: Please read verse 4, word 6, then hear me.
         correct: true
         feedback: Yes. It tells the helper where to listen.
       - id: b
-        text: Please say something.
-        feedback: The helper does not know which word.
+        text: Is my reading good?
+        feedback: The helper has not heard her, and no word is named.
       - id: c
-        text: Please finish it for me.
+        text: Please read it all, so I can skip trying.
         feedback: She wants to practise, not skip.
       unsure: Which question points to the word?
       hint: Say which word.
@@ -200,8 +200,8 @@ checks:
         text: Yes, if you saw the signs.
         feedback: Signs do not give the sound.
       - id: c
-        text: Yes, if you read it fast.
-        feedback: Speed does not check sound.
+        text: Yes, if it sounds right to him.
+        feedback: It may sound right to him and still have a slip.
       unsure: Who can hear him?
       hint: Think about ears.
   b:
@@ -216,11 +216,11 @@ checks:
       prompt: What does a shaddah show?
       options:
       - id: a
-        text: A letter held and doubled.
+        text: That the letter is doubled.
         correct: true
-        feedback: Yes. A helper shows how.
+        feedback: Yes. A helper can read it as it is in its verse.
       - id: b
-        text: No short vowel after a letter.
+        text: That the letter has no vowel.
         feedback: That is a sukun.
       - id: c
         text: The end of a verse.
@@ -239,8 +239,8 @@ checks:
         correct: true
         feedback: Yes. That keeps the main message.
       - id: b
-        text: Winter is better than summer.
-        feedback: The surah does not compare the seasons.
+        text: Quraysh should travel in both seasons.
+        feedback: The verses name the journeys. They do not order them.
       - id: c
         text: Travel is the only thing that matters.
         feedback: The surah also asks them to worship.
@@ -259,11 +259,11 @@ checks:
         correct: true
         feedback: Yes. Verse 3 says this.
       - id: b
-        text: He sent a great flood of water.
-        feedback: The passage does not say water.
+        text: The flying creatures made their own plan.
+        feedback: Verse 3 says He sent them.
       - id: c
-        text: He sent a long dark night.
-        feedback: The passage does not say night.
+        text: Their plan worked for a while.
+        feedback: Verse 2 says He brought their plan to nothing.
       unsure: Find the verse about what was sent.
       hint: Check each choice in the verses.
     - id: qr-g04.u8.cb.4
@@ -278,11 +278,11 @@ checks:
         correct: true
         feedback: Yes. She needs to know what to read.
       - id: b
-        text: Her favourite colour.
-        feedback: This does not help with reading.
+        text: Only the sign she likes best.
+        feedback: She needs to know which verse to read.
       - id: c
-        text: How fast she can go.
-        feedback: Fast reading is not the aim.
+        text: A promise to finish the whole surah.
+        feedback: One small piece is easier to practise well.
       unsure: What will she read?
       hint: Think about the card lines.
     - id: qr-g04.u8.cb.5

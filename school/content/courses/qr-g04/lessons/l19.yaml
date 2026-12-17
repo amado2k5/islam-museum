@@ -20,7 +20,7 @@ steps:
     title: A helper's question
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-book-stand, caption: "A place to read the verse with a teacher." }
       - type: story
         text: |
           Omar sits with his teacher in a quiet corner. They read the first two verses of Surah Quraysh. The teacher asks, what might come after the journeys?
@@ -30,8 +30,8 @@ steps:
         prompt: What do you think the next verse asks Quraysh to do?
         options:
           - { id: worship, text: "To worship.", correct: true, feedback: "Yes. Now find whom they are to worship." }
-          - { id: travel, text: "To travel even more.", feedback: "Keep reading. The next verse turns to worship." }
-          - { id: build, text: "To build a new town.", feedback: "The surah does not say this. Read the next verse." }
+          - { id: travel, text: "To thank their caravans.", feedback: "Keep reading. The next verse turns to the Lord." }
+          - { id: build, text: "To honour the House itself.", feedback: "Read the next verse with care. Look at the words Lord of." }
         unsure: "Think about what a gift from Allah might ask of people."
         hint: "The surah moves from journeys to how people answer Allah."
 
@@ -63,7 +63,7 @@ steps:
           - { label: Say it, text: "He says, they are to worship the Lord of this House." }
       - type: text
         text: |
-          The verse begins with the word so. It follows the gifts of the journeys in the surah. That is why worship comes next.
+          The verse begins with the word So. It follows the two verses about the journeys. Then it turns to worship, our topic today.
 
           Muslims worship Allah alone. In this verse Allah is called the Lord of this House.
 
@@ -80,7 +80,7 @@ steps:
         options:
           - { id: lord, text: "Worship the Lord of this House.", correct: true, feedback: "Yes. The verse names the Lord." }
           - { id: house, text: "Worship this House.", feedback: "Look at the words Lord of. They are to worship the Lord, not the House." }
-          - { id: cara, text: "Worship the caravans.", feedback: "The caravans are travellers. They are not to be worshipped." }
+          - { id: cara, text: "Honour the journeys that bring food.", feedback: "The verse turns to the Lord, not to the journeys." }
         unsure: "Find the word that comes before House."
         hint: "Which short word joins the House to the One who is worshipped?"
 
@@ -94,8 +94,8 @@ steps:
         prompt: "A friend asks, whom does this verse tell them to worship? What do you answer?"
         options:
           - { id: ans, text: "The Lord of this House.", correct: true, feedback: "Yes. That is the answer in the verse." }
-          - { id: ans2, text: "The people who travel.", feedback: "The verse does not say that. It speaks of the Lord." }
-          - { id: ans3, text: "The winter and the summer.", feedback: "Winter and summer are seasons. The verse turns to the Lord." }
+          - { id: ans2, text: "This House.", feedback: "Read the words Lord of. They worship the Lord of the House." }
+          - { id: ans3, text: "Their own tribe.", feedback: "The verse does not say that. It turns to the Lord." }
         reason:
           prompt: Why that answer?
           options:

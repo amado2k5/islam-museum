@@ -19,7 +19,7 @@ terms:
   plain: to do something again to get better
 - id: helper
   term: helper
-  plain: a person who listens and helps you read
+  plain: a person who recites well, listens and helps you read
 sources:
 - q:73:4
 steps:
@@ -46,20 +46,18 @@ steps:
       text: Look at the signs again.
       feedback: Signs help, but they do not listen.
     - id: c
-      text: Say it faster.
-      feedback: Going faster does not check anything.
+      text: Say it again until it sounds right to him.
+      feedback: Saying it again does not check it. Someone must listen.
     unsure: Who can hear him?
     hint: Think about who has ears for his reading.
 - id: read
   title: Read with care
   minutes: 3
   blocks:
-  - { type: figure, asset: is-g04-pic-red-notebook, caption: "A picture to look at." }
   - type: source
     ref: q:73:4
     teach_heading: What this means
-    teach: The first words belong to the verses just before this one. Then it says to chant the Qur'an
-      in measure.
+    teach: The opening words, *Or add (a little) thereto*, are part of verse 73:4. They point back to the verses before it. Then it says to chant the Qur'an in measure.
     applies: A practice card can help you read calmly and ask good questions.
   - type: gloss
     term: practise
@@ -67,13 +65,12 @@ steps:
     term: helper
   - type: figure
     asset: qr-g04-u8-practice-card
-    caption: Read, ask, try again.
+    caption: Read, ask, listen, then try.
   - type: text
-    text: 'You can see a sign. Only a listener can check your sound. A *helper* may be a teacher or a
-      reciter.
+    text: 'You can see a sign. Someone who recites well can check your sound. A *helper* may be a teacher or a reciter. No helper today? Do the looking now. Listening can wait.
 
 
-      To *practise*, choose one verse. Read it slowly. Say what you want your helper to listen for.'
+      To *practise*, choose one verse. On your card, write the surah, verse and word number. Listen to your helper first. Then try it.'
   - type: example
     title: A card for Quraysh
     setup: Sumaya fills in her card.
@@ -81,31 +78,30 @@ steps:
     - label: Read
       text: She chooses verse 4 of Quraysh.
     - label: Ask
-      text: Please listen to the word with both signs.
+      text: Please read Surah 106, verse 4, word 6, as it is read in the verse.
     - label: Try
-      text: She reads it again after the helper.
+      text: She listens first, then tries it.
 - id: try
   title: A good question
   minutes: 2
   blocks:
   - type: text
-    text: A good question names one small thing. It can name a word, a sign or a verse number. Then your
-      helper knows where to listen.
+    text: A good question names the surah, the verse and the word number. Then your helper knows where to listen.
   - type: choice
     id: ask
     evidence: guided
     prompt: Which question will help a helper most?
     options:
     - id: a
-      text: Please listen to this word. Is my sound right?
+      text: Please read Surah 106, verse 4, word 6. Then hear me try.
       correct: true
       feedback: Yes. It names what to check.
     - id: b
       text: Is everything fine?
       feedback: This is hard to answer, because it names no word.
     - id: c
-      text: Can I stop now?
-      feedback: This does not ask for help with reading.
+      text: Which surah has five verses?
+      feedback: That asks about a fact, not about her reading.
     unsure: Which one tells the helper where to listen?
     hint: Say which word you mean.
 - id: new
@@ -145,8 +141,8 @@ steps:
         correct: true
         feedback: Yes. A clear question helps.
       - id: b
-        text: Cards make reading loud.
-        feedback: A card does not change the sound.
+        text: The card can check her sound later.
+        feedback: A card holds notes. A person who listens checks sound.
       - id: c
         text: Signs alone give the sound.
         feedback: Only a listener can check a sound.
@@ -166,10 +162,10 @@ steps:
 recall:
 - id: qr-g04.u8.l32.r1
   q: Why ask a helper?
-  a: A listener can check the sound.
+  a: Someone who recites well can listen and check the sound.
 - id: qr-g04.u8.l32.r2
   q: What goes on a practice card?
   a: What to read, what to ask and what to try.
 paper:
   title: My practice card
-  text: 'Make a card with three lines: Read, Ask, Try. Fill each line for one verse.'
+  text: 'Make a card with three lines: Read, Ask, Try. Write the surah, verse and word number.'

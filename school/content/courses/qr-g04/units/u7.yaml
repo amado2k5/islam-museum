@@ -1,8 +1,8 @@
 id: qr-g04.u7
 number: 7
 slug: unit-7
-title: Reading words joined
-question: What happens when words are read together?
+title: Words, verse order and calm reading
+question: How do words and verses follow in order?
 intro: Words and verses come one after another. In this unit you follow verse numbers, find word edges
   and see two surahs side by side. You choose a calm pace.
 lessons:
@@ -14,9 +14,9 @@ likely_error: Thinking that faster is better.
 repair: The verse asks for measured reading. Go calmly, and let a helper listen.
 summary_points:
 - Verse numbers show which part comes first and which comes next.
-- A space marks the edge between two words.
+- A wider space marks the edge between two words.
 - Quraysh, surah 106, follows al-Fil, surah 105.
-- 'Read in measure: calmly and without rushing.'
+- 'Read in measure: clearly and carefully, without rushing.'
 key_visual: qr-g04-u7-word-boxes
 handout:
   title: My reading order
@@ -36,7 +36,7 @@ investigation:
     - type: verse
       ref: q:105:1
       numbered: true
-      teach: Count the words from the right. Each space is a word edge.
+      teach: Count the words from the right. A wider space marks a word edge.
     - type: choice
       id: many
       evidence: guided
@@ -71,11 +71,11 @@ investigation:
     - type: teachback
       id: tell
       prompt: Draw your strip. Then tell how you knew where each word ended.
-      model: I drew seven boxes. I numbered them from the right. A space showed me where each word ended.
+      model: I drew seven boxes. I numbered them from the right. The numbers and wider spaces showed me where each word ended.
       criteria:
       - The strip has seven boxes.
       - The numbers start at the right.
-      - I say that a space marks each word edge.
+      - I say that a wider space marks each word edge.
   - id: check
     title: Check with care
     minutes: 3
@@ -94,7 +94,7 @@ investigation:
         feedback: A helper can check your guess.
       - id: c
         text: Count the signs instead of the spaces.
-        feedback: Signs sit on letters. Spaces show word edges.
+        feedback: Signs sit on letters. Wider spaces show word edges.
       unsure: Who can show you?
       hint: Think about who reads with you.
   product: A strip of seven numbered boxes for verse 1 of al-Fil.
@@ -135,7 +135,7 @@ checks:
       prompt: What does it mean to read in measure?
       options:
       - id: a
-        text: Steadily, without rushing.
+        text: Clearly and carefully, without rushing.
         correct: true
         feedback: Yes. Each part gets its time.
       - id: b
@@ -200,8 +200,8 @@ checks:
         text: She is right, so always hurry.
         feedback: Speed can squash words.
       - id: c
-        text: Reading should never be heard by others.
-        feedback: A helper can listen to you.
+        text: Slow is always best, even one letter at a time.
+        feedback: Calm reading keeps words whole. It does not stop at each letter.
       unsure: What did the verse ask for?
       hint: Think of the pace in the verse.
   b:
@@ -223,8 +223,8 @@ checks:
         text: Its length.
         feedback: A short verse may come anywhere.
       - id: c
-        text: Its colour on the page.
-        feedback: Colour does not set the place.
+        text: Where its card sits on the desk.
+        feedback: Cards can move. The number stays with the verse.
       unsure: What counts up?
       hint: Think of the cards in the first lesson.
     - id: qr-g04.u7.cb.2
@@ -274,15 +274,15 @@ checks:
       prompt: Hamza reads to his aunt and starts to rush. What can he do?
       options:
       - id: a
-        text: Pause, breathe and go on calmly.
+        text: Slow down and ask her to show a clear way.
         correct: true
         feedback: Yes. That keeps the words clear.
       - id: b
         text: Rush more so it ends soon.
         feedback: Words may run together.
       - id: c
-        text: Cover the words and guess.
-        feedback: Guessing changes what is read.
+        text: Skip the hard word and carry on.
+        feedback: Skipping changes what is read.
       unsure: What helps the words stay clear?
       hint: Think about reading in measure.
     - id: qr-g04.u7.cb.5

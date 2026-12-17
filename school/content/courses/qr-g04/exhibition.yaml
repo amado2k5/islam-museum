@@ -3,14 +3,14 @@ title: My sign and meaning card
 minutes: 30
 intro: This is the last piece of the course. You make one card about a sign and one surah. Nobody collects your work.
 steps:
-- title: Choose a surah
-  text: Choose al-Fil or Quraysh. About 5 minutes.
+- title: Choose a verse
+  text: Choose one verse of al-Fil or Quraysh and write its number. About 5 minutes.
 - title: Find a sign
-  text: Find one sukun or shaddah with your finger. About 10 minutes.
+  text: Find one sukun or shaddah and write the word's place in the verse. About 10 minutes.
 - title: Write the meaning
   text: Write two plain sentences about what the surah says. About 10 minutes.
-- title: Check and ask
-  text: Compare with a model. Ask a helper to say the word. About 5 minutes.
+- title: Check
+  text: Compare with a model. If someone who recites well is there, ask to hear the word. About 5 minutes.
 cards:
   sources:
   - id: src-fil
@@ -24,7 +24,7 @@ cards:
   - id: src-listen
     label: Listen
     ref: q:7:204
-    prompt: What should you do when the Qur'an is recited?
+    prompt: What does this verse ask people to do while the Qur'an is recited?
   - id: src-measure
     label: In measure
     ref: q:73:4
@@ -63,27 +63,27 @@ example:
   link: How can I take care with a surah?
 models:
 - level: clear
-  label: I found a sukun in al-Fil, verse 1. The surah asks about people who had a plan, and Allah stopped it. I will ask my helper to say the word.
+  label: Al-Fil, verse 1, word 3 has a sukun. The surah says Allah made a plan go wrong. I would like to hear the word later.
   comment: Clear. A sign, a meaning and a next step.
 - level: strong
-  label: In al-Fil, verse 2, there is a sukun. The surah says Allah made their plan go wrong. I kept to the verses and added no scene. I will ask my aunt to recite it slowly.
+  label: Al-Fil, verse 2, word 2 has a sukun. The surah says Allah made their plan go wrong. I kept to the verses. I will listen to someone who recites well.
   comment: Strong. It keeps to the surah and plans to ask.
 rubric:
 - criterion: The sign
-  look: I cannot find a sign.
+  look: Next I can look above each letter again.
   clear: I find a sukun or a shaddah.
-  strong: I say where it is.
+  strong: I give the verse and the word number.
 - criterion: The meaning
-  look: I added a story.
+  look: Next I can read the verses again.
   clear: I say what the verses say.
   strong: I keep to the verses.
-- criterion: The helper
-  look: I think I know the sound.
-  clear: I will ask a helper.
-  strong: I say what I will ask.
+- criterion: The sound
+  look: Next I can plan who to ask.
+  clear: I will listen to someone who recites well.
+  strong: I say which word I want to hear.
 - criterion: Care
-  look: I rushed.
-  clear: I read slowly.
+  look: Next I can take one word at a time.
+  clear: I read with care.
   strong: I can tell why.
 paper: Fold a sheet in two. Draw your sign on one side. Write your meaning on the other.
 updated: '2026-12-16'

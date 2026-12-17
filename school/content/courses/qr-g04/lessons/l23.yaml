@@ -11,8 +11,8 @@ minutes: 11
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: shaddah, term: shaddah, plain: "a small mark like a tiny w, for a letter held and doubled" }
-  - { id: sukun, term: sukun, plain: "a small circle above a letter, with no short vowel after it" }
+  - { id: shaddah, term: shaddah, plain: "a small mark like a tiny w; the letter is doubled" }
+  - { id: sukun, term: sukun, plain: "a small circle above a letter that has no vowel" }
 sources: ["q:106:3", "q:106:4"]
 
 steps:
@@ -20,7 +20,7 @@ steps:
     title: An empty table
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-writing-tools, caption: "Get ready to fill your table." }
       - type: story
         text: |
           Hana draws an empty table. She wants to fill it with the signs in the last two verses. Her teacher says, fill one row at a time.
@@ -32,8 +32,8 @@ steps:
         prompt: How will you fill each box in the table?
         options:
           - { id: num, text: "With the numbers of the words that show the sign.", correct: true, feedback: "Yes. Then a helper can check each word." }
-          - { id: tick, text: "With a tick for every word.", feedback: "A tick everywhere would not show where the signs are." }
-          - { id: col, text: "With any colour you like.", feedback: "Colour can help, but the table needs to say which words." }
+          - { id: tick, text: "With a tick if the verse has that sign.", feedback: "A tick shows that a sign is there, but not on which word." }
+          - { id: col, text: "With how many marks there are.", feedback: "A count does not show which words to check." }
         unsure: "What would help someone find the sign again?"
         hint: "Think about pointing to the exact word."
 
@@ -63,7 +63,7 @@ steps:
         term: shaddah
       - type: text
         text: |
-          You may see other small marks too. One is a tiny round mark on a last letter of verse 3. That is another sign. Ask your helper.
+          Not every round mark is a sukun. Word 1 of verse 3 has another small round mark over its last letter, an alif. Do not count it.
       - type: text
         text: |
           A table keeps your finds in order. Each row is one verse. Each column is one sign.
@@ -92,7 +92,7 @@ steps:
           - { id: su, text: "2, 6 and 7.", feedback: "Those words carry the small circle, the sukun." }
           - { id: some, text: "1 and 3 only.", feedback: "Word 6 has both signs, so it goes in too." }
         unsure: "Look at the marks named for verse 4."
-        hint: "One word sits in both boxes."
+        hint: "Which shape is a shaddah? Check each word for it."
 
   - id: transfer
     title: Check a friend's table
@@ -111,9 +111,9 @@ steps:
           options:
             - { id: two, text: "It carries two signs, so one may be seen and not the other.", correct: true, feedback: "Right. Look for both signs on each word." }
             - { id: last, text: "It is the last word of the verse.", feedback: "Word 7 is the last one. Word 6 is not." }
-            - { id: none, text: "It has no sign at all.", feedback: "It has both signs. Look closely." }
+            - { id: none, text: "A word with a shaddah cannot have a sukun too.", feedback: "One word can carry both signs." }
         unsure: "Which word of verse 4 shows both a circle and a tiny w?"
-        hint: "Think of a word that sits in both columns."
+        hint: "Have you checked each word for both shapes?"
         retry:
           prompt: "Another table says verse 3 shaddah: 4. What is the fix?"
           options:

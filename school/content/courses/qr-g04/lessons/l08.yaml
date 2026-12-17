@@ -30,15 +30,15 @@ steps:
         prompt: Which question helps the teacher most?
         options:
           - { id: clear, text: "Please say word 1 of verse 105:1 for me.", correct: true, feedback: "Yes. It names the verse and the word." }
-          - { id: vague, text: "Can you say something nice?", feedback: "The teacher cannot tell which word you mean." }
-          - { id: all, text: "Please explain every sign in the whole book.", feedback: "That is too big for one go. Start with one word." }
+          - { id: vague, text: "Please say the whole surah for me.", feedback: "The teacher cannot tell which word you want." }
+          - { id: all, text: "Please tell me what a sukun is.", feedback: "That asks what it is, not how your word sounds." }
         unsure: "Which question points to one place?"
         hint: "A helper needs to know where to look."
   - id: read
     title: Look, then ask
     minutes: 4
     blocks:
-      - { type: figure, asset: qr-g04-pic-helper-chairs, caption: "A picture to look at." }
+      - { type: figure, asset: qr-g04-pic-helper-chairs, caption: "Two chairs: one for you, one for a helper." }
       - type: text
         text: "A good question is short and clear. It tells your helper where to look. It names one word, not the whole surah."
       - type: text
@@ -67,7 +67,7 @@ steps:
           - { label: Ask, text: "Please say it slowly so I can hear the sukun." }
       - type: text
         text: |
-          Listen closely. Then try once. Your helper can tell you if it sounds right.
+          Listen closely. Then try once. A helper who recites well can check your sound. No helper yet? Listening can wait.
       - type: text
         text: "You can also point to the word on the screen. After you hear it, wait a moment. Then try it quietly. If it is hard, ask to hear it again. Asking again is a good thing to do."
   - id: try
@@ -96,13 +96,13 @@ steps:
         prompt: You want to hear the sukun in verse 105:3. What do you ask?
         options:
           - { id: point, text: "Please say word 1 of verse 105:3 slowly.", correct: true, feedback: "Yes. It gives the verse and the word." }
-          - { id: number, text: "How many verses does Al-Fil have?", feedback: "That asks about counting, not a sound." }
+          - { id: number, text: "Please say Al-Fil for me.", feedback: "That does not point to one word." }
           - { id: guess, text: "I will guess the sound and ask nothing.", feedback: "A guess does not check your sound." }
         reason:
           prompt: Why is it a good question?
           options:
             - { id: place, text: "It names the exact place to hear.", correct: true, feedback: "Right. The helper knows what to say." }
-            - { id: long, text: "It is a very long question.", feedback: "Long does not make a question clear." }
+            - { id: long, text: "It asks for the whole surah.", feedback: "This question asks for one word only." }
             - { id: brave, text: "It shows you already know the sound.", feedback: "You ask because you do not know it yet." }
         unsure: "Which question points to a word?"
         hint: "Look for the question that says where."
@@ -110,7 +110,7 @@ steps:
           prompt: "You want to hear a sukun in verse 105:4. What helps?"
           options:
             - { id: say, text: "Please say word 1 of verse 105:4.", correct: true, feedback: "Yes. Word 1 there has a circle." }
-            - { id: draw, text: "Please draw a picture of the story.", feedback: "A drawing does not give the sound." }
+            - { id: draw, text: "Please say a word with a circle.", feedback: "Several words may have one. Say which." }
 recall:
   - { id: qr-g04.u2.l8.r1, q: "What two things make a question clear?", a: "The verse and the word." }
   - { id: qr-g04.u2.l8.r2, q: "Why ask a helper?", a: "The page shows the sign, but a person gives the sound." }

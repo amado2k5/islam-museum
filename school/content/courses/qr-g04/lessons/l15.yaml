@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: sukun, term: "sukun", plain: "a small circle above a letter, showing no short vowel follows" }
-  - { id: shaddah, term: "shaddah", plain: "a tiny w above a letter, showing it is held and doubled" }
+  - { id: shaddah, term: "shaddah", plain: "a tiny w above a letter, showing it is doubled" }
   - { id: vowel, term: "short vowel", plain: "a quick a, i or u sound after a letter" }
 sources: ["q:105:1", "q:105:2"]
 steps:
@@ -20,7 +20,7 @@ steps:
     title: A circle and a w
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-two-ribbons, caption: "Two things that are alike in one way but not the same." }
+      - { type: figure, asset: qr-g04-pic-magnifier, caption: "Look closely at the shape of each sign." }
       - type: story
         text: |
           Maya sees two marks in al-Fil. One is a small circle. One is shaped like a tiny w. She thinks they might mean the same.
@@ -30,8 +30,8 @@ steps:
         prompt: "What do you expect about two different shapes?"
         options:
           - { id: diff, text: "They give the reader different help.", correct: true, feedback: "Yes. Each shape has its own job." }
-          - { id: same, text: "They always mean the same thing.", feedback: "Two shapes are used because they tell different things." }
-          - { id: deco, text: "Neither one tells the reader anything.", feedback: "Both marks help the reader." }
+          - { id: same, text: "They are two ways to write one sign.", feedback: "Each shape is its own sign." }
+          - { id: deco, text: "One is for reading and one is decoration.", feedback: "Both marks help the reader." }
         unsure: "Why might a page use two shapes?"
         hint: "Think about why shapes differ."
   - id: read
@@ -40,7 +40,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A *sukun* is a small circle above a letter. It shows that no short vowel follows that letter. A *shaddah* is a tiny w. It shows that the letter is held and doubled.
+          A *sukun* is a small circle above a letter. It shows that no short vowel follows that letter. A *shaddah* is a tiny w. It shows that the letter is doubled.
       - type: gloss
         term: sukun
       - type: gloss
@@ -70,7 +70,7 @@ steps:
         ref: "q:105:1"
         numbered: true
         marks:
-          - { words: [1, 6, 7], label: "These words have a sukun." }
+          - { words: [1, 3, 6, 7], label: "These words have a sukun." }
           - { words: [5], label: "This word has a shaddah." }
       - type: example
         title: A worked example
@@ -89,7 +89,7 @@ steps:
           - { id: a, text: "It looks like a small circle.", category: su, feedback: "The circle is the sukun." }
           - { id: b, text: "It looks like a tiny w.", category: sh, feedback: "The w shape is the shaddah." }
           - { id: c, text: "No short vowel follows the letter.", category: su, feedback: "This is what a sukun shows." }
-          - { id: d, text: "The letter is held and doubled.", category: sh, feedback: "This is what a shaddah shows." }
+          - { id: d, text: "The letter is doubled.", category: sh, feedback: "This is what a shaddah shows." }
         hint: "Match the shape first, then its job."
   - id: new
     title: Choose the reason
@@ -108,13 +108,13 @@ steps:
           options:
             - { id: shape, text: "Its shape is a small circle, which is the sukun.", correct: true, feedback: "Right. Read the shape first." }
             - { id: place, text: "It is above a letter, and only one sign can be there.", feedback: "Both signs sit above letters. The shape tells them apart." }
-            - { id: colour, text: "Its colour is darker.", feedback: "Colour does not tell the signs apart." }
+            - { id: colour, text: "It sits in the middle of the word.", feedback: "Place in the word does not tell the signs apart." }
         unsure: "Is the shape round or like a w?"
         hint: "Both sit above a letter, so look at the shape."
         retry:
           prompt: "A letter has a tiny w above it. What does it tell you?"
           options:
-            - { id: hold, text: "The letter is held and doubled.", correct: true, feedback: "Yes. That is the shaddah." }
+            - { id: hold, text: "The letter is doubled.", correct: true, feedback: "Yes. That is the shaddah." }
             - { id: none, text: "No short vowel follows it.", feedback: "That is the job of the small circle." }
             - { id: stop, text: "The surah ends there.", feedback: "The sign is about one letter." }
 recall:

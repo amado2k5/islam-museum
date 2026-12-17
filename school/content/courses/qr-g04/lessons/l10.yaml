@@ -52,7 +52,7 @@ steps:
         asset: qr-g04-u3-plan-to-nothing
       - type: text
         text: |
-          A calm summary says the main point in simple words. It does not shout. It does not add fighting or faces. It stays close to the verse.
+          A calm summary says the main point in simple words. It does not shout. It adds no details of its own. It stays close to the verse.
       - type: source
         ref: "q:105:2"
         teach: |
@@ -92,13 +92,13 @@ steps:
         prompt: "Which is the best calm summary of verse 2?"
         options:
           - { id: calm, text: "Allah brought their plan to nothing.", correct: true, feedback: "Yes. It is short and stays with the verse." }
-          - { id: add, text: "A long battle ran all night until everyone fled.", feedback: "Verse 2 speaks of no battle, night or flight." }
-          - { id: flip, text: "Their plan worked well for them.", feedback: "The verse says the plan came to nothing." }
+          - { id: add, text: "Allah put their plan off for a while.", feedback: "To put off is not to bring to nothing." }
+          - { id: flip, text: "They changed their plan and it worked.", feedback: "The verse speaks of no new plan." }
         reason:
           prompt: "Why is it the best one?"
           options:
             - { id: close, text: "It says what the verse says and adds no scene.", correct: true, feedback: "Right. That is a good summary." }
-            - { id: excite, text: "It sounds the most exciting.", feedback: "Excitement is not the test. Closeness to the verse is." }
+            - { id: excite, text: "It uses the old words of the translation.", feedback: "Plain words are fine. Closeness to the verse is the test." }
             - { id: longer, text: "It is the longest sentence.", feedback: "A summary should be short." }
         unsure: "Which choice could you find in the verse?"
         hint: "Look for words about the plan."
@@ -106,7 +106,7 @@ steps:
           prompt: "A line says, did the rain not stop the picnic plan? What is a calm summary?"
           options:
             - { id: stop, text: "The rain stopped the picnic plan.", correct: true, feedback: "Yes. It answers the question simply." }
-            - { id: storm, text: "A huge storm broke every window in town.", feedback: "The line says nothing about windows." }
+            - { id: storm, text: "The rain moved the picnic to another day.", feedback: "The line gives no other day." }
             - { id: went, text: "The picnic went ahead as planned.", feedback: "The line says the plan was stopped." }
 recall:
   - { id: "qr-g04.u3.l10.r1", q: "What does the old word naught mean?", a: "Nothing." }
