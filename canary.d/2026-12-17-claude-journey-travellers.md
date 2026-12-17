@@ -1,5 +1,5 @@
 ### Added
-- The homepage now answers "What is Islam?" and "Who was Muhammad?" in all seven languages, each linking to its sourced page.
+- The homepage now answers "What is Islam?" and "Who is the Prophet Muhammad?" in all seven languages, each linking to its sourced page.
 
 ### Changed
 - `llms.txt` is now a short guide that AI tools can read whole. The entry-by-entry list is served by the graph dump and the sitemap.

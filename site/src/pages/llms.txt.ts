@@ -141,7 +141,7 @@ export const GET: APIRoute = () => {
     "## Start here",
     `- [New to Islam](${SITE}${viewpointPath("en", "new")}) — first steps, a first-week reading list and sourced answers`,
     `- [What is Islam?](${SITE}${href("en", INTRO)})`,
-    `- [Who was Muhammad?](${SITE}${href("en", "question/who-was-muhammad")})`,
+    `- [Who is the Prophet Muhammad?](${SITE}${href("en", "question/who-was-muhammad")})`,
     `- [The Prophet Muhammad](${SITE}${href("en", "person/muhammad")}) — life, relations, journeys and sources`,
     `- [Journeys](${SITE}/en/journeys/) — every recorded journey with its stations; each journey page names who travelled`,
     "",
