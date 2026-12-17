@@ -1,0 +1,155 @@
+id: ar-g01.u4.l3
+unit: ar-g01.u4
+number: 15
+slug: meet-daad
+title: Meet daad
+question: What does daad look like?
+outcome:
+  id: ar-g01.u4.o3
+  can: find daad and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: daad
+    term: daad
+    plain: "the letter: a loop and bowl, one dot"
+sources:
+  - q:96:3
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina finds a card on the table.
+      - type: figure
+        asset: ar-g01-letter-dad
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-dad}. The loop and bowl now have a dot. One dot sits above it. A grown-up says its name aloud. It is a deeper d sound. Draw its shape in the air.
+      - type: gloss
+        term: daad
+      - type: source
+        ref: q:96:3
+        teach: "For your grown-up: this verse says read."
+      - type: example
+        title: Lina traces
+        setup: A big card lies flat.
+        moves:
+          - label: Trace
+            text: Lina follows the shape slowly.
+          - label: Check
+            text: One dot sits above it.
+          - label: Say
+            text: Lina says daad once.
+      - type: more
+        title: Where the letter comes from
+        text: A grammar book lists this letter.
+        source: w:thatcher-arabic-grammar
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows daad?
+        options:
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-dad}.
+            picture: ar-g01-letter-dad
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That is saad. A loop and bowl, no dot.
+            picture: ar-g01-letter-sad
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            feedback: That is shin. Little bumps and a bowl, three dots.
+            picture: ar-g01-letter-shin
+        unsure: Look back at the first card.
+        hint: Think of a loop and bowl. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where is the dot on daad?
+        options:
+          - id: above-the-shape
+            text: Above the shape
+            correct: true
+            feedback: Yes. You saw the place.
+            picture: ar-g01-place-above
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at daad again.
+            picture: ar-g01-place-below
+          - id: inside-the-shape
+            text: Inside the shape
+            feedback: Look at daad again.
+            picture: ar-g01-place-inside
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
+        retry:
+          prompt: Which card has one dot above?
+          options:
+            - id: a-loop-and-bowl-one-dot
+              text: A loop and bowl, one dot
+              correct: true
+              feedback: Yes. That is {w:letter-dad}.
+              picture: ar-g01-letter-dad
+            - id: a-loop-with-a-tall-stick
+              text: A loop with a tall stick
+              feedback: That is loop ta. A loop with a tall stick.
+              picture: ar-g01-letter-ta-heavy
+            - id: little-bumps-and-a-bowl-no-dot
+              text: Little bumps and a bowl, no dots
+              feedback: That is seen. Little bumps and a bowl, no dots.
+              picture: ar-g01-letter-sin
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Draw daad in the air. Then point.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u4.l3.r1
+    q: What does daad look like?
+    a: A loop and bowl, one dot.
+  - id: ar-g01.u4.l3.r2
+    q: How does daad sound?
+    a: A deeper d sound.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-dad}. Use any colour.
+band: 1-2
+adult_note: A deep d, not a loud one. It has no exact English match. Ask someone who knows Arabic.

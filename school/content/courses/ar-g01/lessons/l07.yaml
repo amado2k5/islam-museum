@@ -1,0 +1,155 @@
+id: ar-g01.u2.l3
+unit: ar-g01.u2
+number: 7
+slug: meet-kha
+title: Meet kha
+question: What does kha look like?
+outcome:
+  id: ar-g01.u2.o3
+  can: find kha and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: kha
+    term: kha
+    plain: "the letter: a hook with a dot above"
+sources:
+  - q:96:4
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana sees a card on a shelf.
+      - type: figure
+        asset: ar-g01-letter-kha
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-kha}. The big hook wears a dot on top. One dot sits above it. A grown-up says its name aloud. It is like ch in Scottish loch. Draw its shape in the air.
+      - type: gloss
+        term: kha
+      - type: source
+        ref: q:96:4
+        teach: "For your grown-up: this verse names the pen."
+      - type: example
+        title: Hana traces
+        setup: A big card lies flat.
+        moves:
+          - label: Trace
+            text: Hana follows the shape slowly.
+          - label: Check
+            text: One dot sits above it.
+          - label: Say
+            text: Hana says kha once.
+      - type: more
+        title: Where the letter comes from
+        text: A grammar book lists this letter.
+        source: w:thatcher-arabic-grammar
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows kha?
+        options:
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            correct: true
+            feedback: Yes. That is {w:letter-kha}.
+            picture: ar-g01-letter-kha
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That is hook ha. A hook with no dot.
+            picture: ar-g01-letter-ha
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
+        unsure: Look back at the first card.
+        hint: Think of a hook. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where is the dot on kha?
+        options:
+          - id: above-the-shape
+            text: Above the shape
+            correct: true
+            feedback: Yes. You saw the place.
+            picture: ar-g01-place-above
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at kha again.
+            picture: ar-g01-place-below
+          - id: inside-the-shape
+            text: Inside the shape
+            feedback: Look at kha again.
+            picture: ar-g01-place-inside
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
+        retry:
+          prompt: Which card has one dot above?
+          options:
+            - id: a-hook-with-a-dot-above
+              text: A hook with a dot above
+              correct: true
+              feedback: Yes. That is {w:letter-kha}.
+              picture: ar-g01-letter-kha
+            - id: a-small-bent-corner
+              text: A small bent corner
+              feedback: That is dal. A small bent corner.
+              picture: ar-g01-letter-dal
+            - id: a-flat-boat-three-dots-above
+              text: A flat boat, three dots above
+              feedback: That is tha. A flat boat, three dots above.
+              picture: ar-g01-letter-tha
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Draw kha in the air. Then point.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u2.l3.r1
+    q: What does kha look like?
+    a: A hook with a dot above.
+  - id: ar-g01.u2.l3.r2
+    q: How does kha sound?
+    a: Like ch in Scottish loch.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-kha}. Use any colour.
+band: 1-2
+adult_note: Like ch in Scottish loch or German Bach. Listen to someone who knows it.

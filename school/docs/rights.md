@@ -285,6 +285,11 @@ exist); and that no picture resembles another person's work. This is not legal a
 ## Qur'an 1: Listen and learn (`qr-g01`), 17 December 2026
 
 7 pictures made with ChatGPT's image tool and 14 drawings written as code by an AI, each recorded in `assets/register.d/qr-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Arabic 1: My first letters (`ar-g01`), 17 December 2026
+
+1 pictures made with ChatGPT's image tool and 44 drawings written as code by an AI, each recorded in `assets/register.d/ar-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
 ## Islamic Studies 2 (`is-g02`), 17 December 2026
 
 - Pictures: 69 WebP pictures made with ChatGPT's image tool from the school's prompts (recorded word for word in `assets/register.d/is-g02.yaml`), on the terms of D43, converted by `tools/picture.mjs` settings; made-up children and adults appear only in present-day story scenes. 18 SVG drawings written by the AI as code. No third-party picture.

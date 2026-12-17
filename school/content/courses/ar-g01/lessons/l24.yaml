@@ -1,0 +1,153 @@
+id: ar-g01.u6.l4
+unit: ar-g01.u6
+number: 24
+slug: meet-mim
+title: Meet mim
+question: What does mim look like?
+outcome:
+  id: ar-g01.u6.o4
+  can: find mim and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: mim
+    term: mim
+    plain: "the letter: a round knot, tail straight down"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor sees a card by the window.
+      - type: figure
+        asset: ar-g01-letter-mim
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Look again. There is no separate mark.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look again. There is no separate mark.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-mim}. A small knot has a straight tail. It has no dots at all. A grown-up says its name aloud. Its sound is like m in moon. Draw its shape in the air.
+      - type: gloss
+        term: mim
+      - type: text
+        text: A grammar book lists mim as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Noor listens and finds
+        setup: A grown-up says one name.
+        moves:
+          - label: Listen
+            text: Noor listens for mim.
+          - label: Find
+            text: Noor looks across the cards.
+          - label: Point
+            text: Noor points to mim.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows mim?
+        options:
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
+            picture: ar-g01-letter-fa
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+        unsure: Look back at the first card.
+        hint: Think of a straight tail. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which card has no dots?
+        options:
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
+            picture: ar-g01-letter-fa
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
+            feedback: That is qaf. A round head, deep bowl, two dots.
+            picture: ar-g01-letter-qaf
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
+        retry:
+          prompt: Omar wants a card without dots. Which?
+          options:
+            - id: a-round-knot-tail-straight-dow
+              text: A round knot, tail straight down
+              correct: true
+              feedback: Yes. That is {w:letter-mim}.
+              picture: ar-g01-letter-mim
+            - id: an-open-curl-and-bowl-one-dot
+              text: An open curl and bowl, one dot
+              feedback: That is ghayn. An open curl and bowl, one dot.
+              picture: ar-g01-letter-ghayn
+            - id: a-loop-a-stick-and-a-dot
+              text: A loop, a stick and a dot
+              feedback: That is loop za. A loop, a stick and a dot.
+              picture: ar-g01-letter-za-heavy
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Find mim among your letter cards.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u6.l4.r1
+    q: What does mim look like?
+    a: A round knot, tail straight down.
+  - id: ar-g01.u6.l4.r2
+    q: How does mim sound?
+    a: Like m in moon.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-mim}. Use any colour.
+band: 1-2
+adult_note: Mim's tail drops straight down. Waw's tail curls to the left.

@@ -1,0 +1,153 @@
+id: ar-g01.u4.l1
+unit: ar-g01.u4
+number: 13
+slug: meet-shin
+title: Meet shin
+question: What does shin look like?
+outcome:
+  id: ar-g01.u4.o1
+  can: find shin and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: shin
+    term: shin
+    plain: "the letter: little bumps and a bowl, three dots"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami finds a card inside a book.
+      - type: figure
+        asset: ar-g01-letter-shin
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: three-dots
+            text: Three dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-three
+          - id: no-dots
+            text: No dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-one
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-shin}. The bumps and bowl now carry three dots. Three dots sit above it. A grown-up says its name aloud. Its sound is like sh in shoes. Draw its shape in the air.
+      - type: gloss
+        term: shin
+      - type: text
+        text: A grammar book lists shin as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Try it like Rami
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Rami looks at each shape.
+          - label: Count
+            text: Rami checks the dots. Three dots sit above it.
+          - label: Say
+            text: Rami says shin with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows shin?
+        options:
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            correct: true
+            feedback: Yes. That is {w:letter-shin}.
+            picture: ar-g01-letter-shin
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            feedback: That is seen. Little bumps and a bowl, no dots.
+            picture: ar-g01-letter-sin
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That is tha. A flat boat, three dots above.
+            picture: ar-g01-letter-tha
+        unsure: Look back at the first card.
+        hint: Think of bumps and a bowl.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where are the dots on shin?
+        options:
+          - id: above-the-shape
+            text: Above the shape
+            correct: true
+            feedback: Yes. You saw the place.
+            picture: ar-g01-place-above
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at shin again.
+            picture: ar-g01-place-below
+          - id: inside-the-shape
+            text: Inside the shape
+            feedback: Look at shin again.
+            picture: ar-g01-place-inside
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
+        retry:
+          prompt: Which card has three dots above?
+          options:
+            - id: little-bumps-and-a-bowl-three
+              text: Little bumps and a bowl, three dots
+              correct: true
+              feedback: Yes. That is {w:letter-shin}.
+              picture: ar-g01-letter-shin
+            - id: a-loop-and-bowl-one-dot
+              text: A loop and bowl, one dot
+              feedback: That is daad. A loop and bowl, one dot.
+              picture: ar-g01-letter-dad
+            - id: a-loop-and-bowl-no-dot
+              text: A loop and bowl, no dot
+              feedback: That is saad. A loop and bowl, no dot.
+              picture: ar-g01-letter-sad
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace a big shin with your finger.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u4.l1.r1
+    q: What does shin look like?
+    a: Little bumps and a bowl, three dots.
+  - id: ar-g01.u4.l1.r2
+    q: How does shin sound?
+    a: Like sh in shoes.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-shin}. Use any colour.
+band: 1-2
+adult_note: It has the same body as seen, with three dots.
