@@ -1,0 +1,184 @@
+id: ar-g04.u3.l9
+unit: ar-g04.u3
+number: 9
+slug: what-hadha-means
+title: Pointing with a word
+question: What does hadha mean?
+outcome:
+  id: ar-g04.u3.o1
+  can: say that {w:hadha} means this and use it for a masculine word
+minutes: 11
+updated: '2026-12-17'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 17 December 2026
+  human_review: none
+terms:
+- id: masculine
+  term: masculine word
+  plain: a word Arabic grammar treats as the he kind, even for a thing
+- id: point
+  term: pointing word
+  plain: a word that shows which thing you mean
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: The finger and the door
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ar-g04-pic-door, caption: "A door you can point to." }
+  - type: story
+    text: Sami stands in a made-up school. He points at a door. He wants to say this in Arabic.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does Sami need first?
+    options:
+    - id: word
+      text: A word that means this.
+      correct: true
+      feedback: Yes. A word for this goes with your pointing finger.
+    - id: long
+      text: The word for what.
+      feedback: That word asks. Sami wants to tell, not ask.
+    - id: count
+      text: Only the word for a door.
+      feedback: That names a door, but it does not say this.
+    unsure: Think about what you say when you point.
+    hint: Is Sami asking, naming, or pointing?
+- id: read
+  title: The pointing word
+  minutes: 4
+  blocks:
+  - type: text
+    text: Arabic has a word for this. It is {w:hadha}. You say it while you point at one thing. You hear a long a after the h, but no tall letter is written for it.
+  - type: gloss
+    term: point
+  - type: text
+    text: Arabic words for things have a grammar kind. For one thing, use {w:hadha} with a masculine word. A door is a thing, but its Arabic word, {w:bab}, is masculine.
+  - type: gloss
+    term: masculine
+  - type: text
+    text: Feminine words take a different pointing word. In this lesson, every word in the table below is masculine, except the sheet of paper.
+  - type: text
+    text: Look at the Arabic letters you know; the Latin letters help you. A grown-up who reads Arabic can say the words.
+  - type: words
+    title: Words for this lesson
+    entries:
+    - hadha
+    - bab
+    - kursi
+    - qalam
+    - waraqah
+  - type: figure
+    asset: ar-g04-u3-point
+  - type: example
+    title: A worked example
+    setup: You see a chair. Its word is masculine.
+    moves:
+    - label: Point
+      text: Point at the chair and say {w:hadha}.
+    - label: Name
+      text: Then say its word, {w:kursi}.
+    - label: Meaning
+      text: 'Together they make {w:s-hadha-kursi}. It means: this is a chair.'
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 gives the pointing words and says which kind of word each one serves.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Which word can follow?
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Sort the words. Ask one thing: can {w:hadha} go before it?'
+  - type: text
+    text: Look at the meaning beside each word. Then look at its kind. The kind belongs to the Arabic word, not to the thing itself.
+  - type: sort
+    id: can-follow
+    evidence: guided
+    prompt: Which words can {w:hadha} point to?
+    categories:
+    - id: 'yes'
+      label: 'Masculine: {w:hadha} fits'
+    - id: 'no'
+      label: 'Feminine: {w:hadha} does not fit'
+    items:
+    - id: s1
+      text: '{w:bab}, a door'
+      category: 'yes'
+      feedback: The door word is masculine.
+    - id: s2
+      text: '{w:kursi}, a chair'
+      category: 'yes'
+      feedback: The chair word is masculine.
+    - id: s3
+      text: '{w:qalam}, a pen'
+      category: 'yes'
+      feedback: The pen word is masculine.
+    - id: s4
+      text: '{w:waraqah}, a sheet of paper'
+      category: 'no'
+      feedback: The sheet word is feminine. It takes another pointing word.
+    after: '{w:hadha} does not go with every word.'
+    hint: Read the list in the lesson. Which one is not masculine?
+- id: transfer
+  title: A new room
+  minutes: 2
+  blocks:
+  - type: text
+    text: A common slip is to use one pointing word for every word. Check the kind of the word first.
+  - type: choice
+    id: shelf
+    evidence: independent
+    prompt: In a new room you see a desk. The card says {w:maktab}, a masculine word. What do you say to point?
+    options:
+    - id: 'yes'
+      text: '{w:hadha}, then {w:maktab}.'
+      correct: true
+      feedback: Yes. A masculine word takes this pointing word.
+    - id: back
+      text: '{w:maktab}, then {w:hadha}.'
+      feedback: The pointing word comes first. Look at the worked example.
+    - id: none
+      text: Only {w:maktab}, with no other word.
+      feedback: That names the desk, but it does not say this.
+    unsure: Which part means this, and where does it stand?
+    hint: Look at the order in the worked example.
+    reason:
+      prompt: Why can {w:hadha} be used here?
+      options:
+      - id: masc
+        text: The desk word is masculine.
+        correct: true
+        feedback: Yes. The kind of the word decides.
+      - id: all
+        text: '{w:hadha} goes before every naming word.'
+        feedback: It does not go before a feminine word.
+      - id: things
+        text: Words for things are always masculine.
+        feedback: The sheet word names a thing, and it is feminine.
+    retry:
+      prompt: A card says {w:sarir}, a bed, masculine. Which is right?
+      options:
+      - id: ok
+        text: '{w:hadha}, then {w:sarir}.'
+        correct: true
+        feedback: Yes. The pointing word comes first.
+      - id: back
+        text: '{w:sarir}, then {w:hadha}.'
+        feedback: Put the pointing word first.
+      - id: 'no'
+        text: '{w:hadha} cannot be used, because a bed is a thing.'
+        feedback: Things have a grammar kind too.
+recall:
+- id: ar-g04.u3.l9.r1
+  q: What does {w:hadha} mean?
+  a: It means this, for a masculine word.
+- id: ar-g04.u3.l9.r2
+  q: Can things be masculine in Arabic grammar?
+  a: Yes. A door word is masculine, though a door is a thing.
+paper:
+  title: A pointing card
+  text: Fold a sheet of paper in half. Draw a door on the front. Copy the Latin letters of {w:hadha} above it. Point and say it.

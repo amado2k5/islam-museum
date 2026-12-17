@@ -14,7 +14,7 @@ Written 16 December 2026 by an AI (Claude Sonnet 5.5), before the lessons. No te
 
 ## Anchors
 
-Forms checked against Thatcher's grammar (1911) and Hava's dictionary (1899), both registered. No verse is used. Picture words are chosen so a drawing can show each thing.
+Forms checked against Thatcher's grammar (1911) and Hava's dictionary (1899), both registered. Lessons use no verse. The checker requires one source question in each check form, so those questions show one short verse by its English meaning and ask about a course word. Picture words are chosen so a drawing can show each thing.
 
 ## Unit 1. Naming words
 

@@ -1,0 +1,128 @@
+id: ar-g04.u4.l13
+unit: ar-g04.u4
+number: 13
+slug: what-hadhihi-means
+title: The other this
+question: What does hadhihi mean?
+outcome: { id: ar-g04.u4.o1, can: "say that hadhihi means this and use it with a feminine noun" }
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: pointing, term: pointing word, plain: "a word such as this, which points to a thing" }
+  - { id: feminine, term: feminine, plain: "one of the two grammar kinds of Arabic nouns" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A card for the window
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor makes a paper tour of a made-up school. She stops at a window. She wants a card that says, "This is a window." The word for a window is {w:nafidhah}.
+
+          Noor already knows one word for this: {w:hadha}. But her word sheet shows a second one too.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess the second word, {w:hadhihi}, means?"
+        options:
+          - { id: this, text: "It also means this.", correct: true, feedback: "Yes. Both words mean this. You will see when each one is used." }
+          - { id: that, text: "It means that, for something far away.", feedback: "That is a sensible guess, but this word points like this. Read on and check." }
+          - { id: many, text: "It means these, for many things.", feedback: "It points to one thing only. The next part shows how." }
+        unsure: "Keep your guess in mind. Watch for the meaning in the next part."
+        hint: "Is the second word doing the same job as the first?"
+  - id: read
+    title: Two words for this
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-window, caption: "A window. The course word for it is feminine." }
+      - type: gloss
+        term: pointing
+      - type: text
+        text: |
+          Arabic has two pointing words that both mean this. For one thing, use {w:hadha} with a masculine noun. Use {w:hadhihi} with a feminine noun. You hear a long a after the h, but no tall letter is written for it.
+      - type: gloss
+        term: feminine
+      - type: text
+        text: |
+          Masculine and feminine are grammar kinds. A thing such as a window has a grammar kind too. It does not mean the window is a person.
+
+          The pointing word comes first. Then comes the noun. For Noor, the card reads {w:s-hadhihi-nafidhah}. It means this is a window.
+      - type: text
+        text: |
+          Look at the order again. You point first, and then you name the thing.
+
+          To pick the right word, ask one small question. What kind is the noun? The word list shows it beside each meaning.
+      - type: figure
+        asset: ar-g04-u4-two-this
+      - type: words
+        entries: [hadhihi, hadha, nafidhah, tawilah, bab]
+      - type: example
+        title: A worked example
+        setup: "Noor wants a card for a table. The word is {w:tawilah}, a feminine noun."
+        moves:
+          - { label: Find the kind, text: "A table word here is feminine." }
+          - { label: Choose the word, text: "Feminine takes {w:hadhihi}." }
+          - { label: Write the card, text: "{w:s-hadhihi-tawilah} means this is a table." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the cards
+    minutes: 3
+    blocks:
+      - type: text
+        text: "Noor has four nouns. The word sheet tells her the kind of each one."
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "Which pointing word does each noun take?"
+        categories:
+          - { id: m, label: "{w:hadha}" }
+          - { id: f, label: "{w:hadhihi}" }
+        items:
+          - { id: s1, text: "{w:nafidhah}, a window, feminine", category: f, feedback: "A feminine noun takes {w:hadhihi}." }
+          - { id: s2, text: "{w:bab}, a door, masculine", category: m, feedback: "A masculine noun takes {w:hadha}." }
+          - { id: s3, text: "{w:tawilah}, a table, feminine", category: f, feedback: "A feminine noun takes {w:hadhihi}." }
+          - { id: s4, text: "{w:qalam}, a pen, masculine", category: m, feedback: "A masculine noun takes {w:hadha}." }
+        hint: "Read the kind written after each noun. Then look at the diagram."
+      - type: text
+        text: |
+          Read each card aloud in your head after you sort it. The pointing word comes first.
+
+          If a card feels wrong, look at the noun again. Do not guess from the size or colour of the thing.
+  - id: new
+    title: A new card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Noor stops by a bag. {w:haqibah} is feminine. Which card says this is a bag?"
+        options:
+          - { id: f, text: "{w:hadhihi}, then {w:haqibah}", correct: true, feedback: "Yes. The card reads {w:s-hadhihi-haqibah}." }
+          - { id: m, text: "{w:hadha}, then {w:haqibah}", feedback: "This word goes with masculine nouns. Check the kind of the bag word." }
+          - { id: o, text: "{w:haqibah}, then {w:hadhihi}", feedback: "Put the pointing word first. Then the noun." }
+        reason:
+          prompt: "Why is that card right?"
+          options:
+            - { id: kind, text: "The bag word is feminine.", correct: true, feedback: "Yes. The noun's kind decides the word." }
+            - { id: either, text: "Either word fits, since both mean this.", feedback: "Both mean this, but the noun decides which one fits." }
+            - { id: things, text: "Every word for a thing is feminine.", feedback: "The door word names a thing, and it is masculine." }
+        unsure: "First find the kind of the noun. Then choose."
+        hint: "Which pointing word goes with a feminine noun?"
+        retry:
+          prompt: "Now a ruler. {w:mistarah} is feminine. Which card says this is a ruler?"
+          options:
+            - { id: ok, text: "{w:hadhihi}, then {w:mistarah}", correct: true, feedback: "Yes. The card reads {w:s-hadhihi-mistarah}." }
+            - { id: no, text: "{w:hadha}, then {w:mistarah}", feedback: "That word is for masculine nouns." }
+recall:
+  - { id: ar-g04.u4.l13.r1, q: "What do {w:hadha} and {w:hadhihi} both mean?", a: "Both mean this." }
+  - { id: ar-g04.u4.l13.r2, q: "Which one goes with a feminine noun?", a: "{w:hadhihi} goes with a feminine noun." }
+paper:
+  title: Make a window card
+  text: |
+    Draw a window on paper. Under it, copy the Latin letters for {w:hadhihi} and {w:nafidhah}. Add the English: this is a window.

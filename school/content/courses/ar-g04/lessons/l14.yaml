@@ -1,0 +1,125 @@
+id: ar-g04.u4.l14
+unit: ar-g04.u4
+number: 14
+slug: this-is-a-bag
+title: This is a bag
+question: How do I say this is a bag?
+outcome: { id: ar-g04.u4.o2, can: "build a two-word card with hadhihi and a feminine noun" }
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: round-ta, term: round ta, plain: "an Arabic letter at the end of many feminine nouns" }
+  - { id: noun, term: noun, plain: "a word that names a person, place or thing" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A bag in the classroom
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up classroom, a bag stands by the wall. Sami wants a label for it. He has two small cards. One says {w:hadhihi}. The other says {w:haqibah}.
+
+          He is not sure which card goes first.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which order do you guess is right?"
+        options:
+          - { id: point, text: "{w:hadhihi} first, then {w:haqibah}.", correct: true, feedback: "Yes. The pointing word comes first. You will check this next." }
+          - { id: noun, text: "{w:haqibah} first, then {w:hadhihi}.", feedback: "That is the other way round. Read the next part and compare." }
+          - { id: either, text: "Either order says the same label.", feedback: "For this label, one order is taught. Read on to find it." }
+        unsure: "In English, what comes first in this is a bag?"
+        hint: "Say the English label slowly."
+  - id: read
+    title: Build it in two steps
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-school-bag, caption: "A closed school bag standing on the floor." }
+      - type: gloss
+        term: noun
+      - type: text
+        text: |
+          To say this is a bag, you need two words. First comes {w:hadhihi}. Next comes the noun {w:haqibah}. Together they mean this is a bag. Arabic needs no extra word for is.
+      - type: gloss
+        term: round-ta
+      - type: text
+        text: |
+          Many feminine nouns end in the round ta. This is an Arabic letter: {w:round-ta}. Here it sounds like atun, but atun is not the letter itself. Arabic sometimes changes the little sound at the end of a word.
+
+          The ending is a clue. Check the word list too.
+      - type: text
+        text: |
+          Sami can check his label in two ways. He looks at the order. Then he looks at the noun.
+
+          The label says one thing about one object: this is a bag. To ask about the bag, say {w:ma} first, then {w:hadhihi}.
+      - type: figure
+        asset: ar-g04-u4-build
+      - type: words
+        entries: [haqibah, mistarah, waraqah, sabburah, hadhihi]
+      - type: example
+        title: A worked example
+        setup: "Sami wants a label for a sheet of paper."
+        moves:
+          - { label: Choose the noun, text: "A sheet of paper is {w:waraqah}." }
+          - { label: Check the ending, text: "The round ta is a clue. The word list says feminine." }
+          - { label: Build the label, text: "{w:s-hadhihi-waraqah} means this is a sheet of paper." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Match the labels
+    minutes: 3
+    blocks:
+      - type: text
+        text: "Sami makes more labels. Help him keep the pointing word first and the right noun second."
+      - type: choice
+        id: ruler
+        evidence: guided
+        prompt: "Which label says this is a ruler?"
+        options:
+          - { id: ok, text: "{w:hadhihi}, then {w:mistarah}", correct: true, feedback: "Yes. The label reads {w:s-hadhihi-mistarah}." }
+          - { id: bag, text: "{w:hadhihi}, then {w:haqibah}", feedback: "That says this is a bag. Find the ruler word." }
+          - { id: order, text: "{w:mistarah}, then {w:hadhihi}", feedback: "The noun is right, but the pointing word should come first." }
+        reason:
+          prompt: "Why does this label use {w:hadhihi}?"
+          options:
+            - { id: ta, text: "The ruler word is feminine. Its round ta is a clue.", correct: true, feedback: "Yes. Its kind decides the pointing word." }
+            - { id: either, text: "Either pointing word fits, since both mean this.", feedback: "Both mean this, but the noun decides which one fits." }
+            - { id: all, text: "Every school thing takes this word.", feedback: "The pen is a school thing, and its word is masculine." }
+        unsure: "Find the ruler word in the table first."
+        hint: "Check the order, then the noun."
+      - type: text
+        text: |
+          A good label is short and clear. A visitor can read it in one look.
+
+          When you finish a label, point to the object. Say the English meaning quietly.
+  - id: new
+    title: The board
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A board hangs in the classroom. The word is {w:sabburah}. Which label says this is a board?"
+        options:
+          - { id: ok, text: "{w:hadhihi}, then {w:sabburah}", correct: true, feedback: "Yes. The label reads {w:s-hadhihi-sabburah}." }
+          - { id: m, text: "{w:hadha}, then {w:sabburah}", feedback: "That pointing word is for masculine nouns. Look at the ending." }
+          - { id: o, text: "{w:sabburah}, then {w:hadhihi}", feedback: "The pointing word comes first." }
+        unsure: "Do two things: choose the pointing word, then the order."
+        hint: "Look at the end of the noun."
+        retry:
+          prompt: "A tree stands in the yard. The word is {w:shajarah}. Which label says this is a tree?"
+          options:
+            - { id: ok, text: "{w:hadhihi}, then {w:shajarah}", correct: true, feedback: "Yes. The label reads {w:s-hadhihi-shajarah}." }
+            - { id: m, text: "{w:hadha}, then {w:shajarah}", feedback: "This word is for masculine nouns. Look at the ending again." }
+recall:
+  - { id: ar-g04.u4.l14.r1, q: "What are the two words for this is a bag, in order?", a: "{w:hadhihi} then {w:haqibah}." }
+  - { id: ar-g04.u4.l14.r2, q: "What ending do many feminine nouns have?", a: "The round ta, {w:round-ta}. Here it sounds like atun." }
+paper:
+  title: Make a bag label
+  text: |
+    Draw a bag with a box under it. In the box, copy the Latin letters for {w:s-hadhihi-haqibah}. Write: this is a bag.

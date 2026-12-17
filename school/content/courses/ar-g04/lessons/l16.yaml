@@ -1,0 +1,126 @@
+id: ar-g04.u4.l16
+unit: ar-g04.u4
+number: 16
+slug: label-two-kinds
+title: Label two kinds
+question: Can I label two kinds?
+outcome: { id: ar-g04.u4.o4, can: "label six pictures with hadha or hadhihi and a noun" }
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: label, term: label, plain: "a short card that says what a thing is" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Six empty labels
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami draws six things for a made-up school. There is a bag, a ruler and a window. There is a pen, a chair and a door.
+
+          Each one needs a label. He wants to sort them into two groups first.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess Sami should sort by?"
+        options:
+          - { id: kind, text: "By the noun's grammar kind.", correct: true, feedback: "Yes. The kind tells which word for this to use." }
+          - { id: first, text: "By the first sound of each noun.", feedback: "The first sound does not show the kind. Think about the nouns." }
+          - { id: use, text: "By which things are used for writing.", feedback: "What a thing does is not its grammar kind." }
+        unsure: "What helped you choose {w:hadha} or {w:hadhihi} before?"
+        hint: "Why are there two words for this?"
+  - id: read
+    title: Two groups
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-school-bag, caption: "A closed school bag." }
+      - type: gloss
+        term: label
+      - type: text
+        text: |
+          Each label has two words. First comes the pointing word. Then comes the noun.
+
+          For one thing, feminine nouns take {w:hadhihi}. In this set they are {w:haqibah}, {w:mistarah} and {w:nafidhah}. Each ends in the round ta.
+
+          Masculine nouns take {w:hadha}. In this set they are {w:qalam}, {w:kursi} and {w:bab}. Both pointing words mean this.
+      - type: text
+        text: |
+          Sorting first makes labelling easier. Put the feminine nouns on one side. Put the masculine nouns on the other side.
+
+          Then each side needs just one pointing word. Check each label before you move on.
+      - type: figure
+        asset: ar-g04-u4-six
+      - type: words
+        entries: [haqibah, mistarah, nafidhah, qalam, kursi, bab]
+      - type: example
+        title: A worked example
+        setup: "Sami starts with the chair."
+        moves:
+          - { label: Find the noun, text: "The chair word is {w:kursi}." }
+          - { label: Find the kind, text: "It is masculine." }
+          - { label: Write the label, text: "{w:s-hadha-kursi} means this is a chair." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort all six
+    minutes: 3
+    blocks:
+      - type: text
+        text: "Help Sami put all six things into the two groups."
+      - type: sort
+        id: six
+        evidence: guided
+        prompt: "Which pointing word does each thing need?"
+        categories:
+          - { id: m, label: "{w:hadha}" }
+          - { id: f, label: "{w:hadhihi}" }
+        items:
+          - { id: s1, text: "bag, {w:haqibah}", category: f, feedback: "It ends in the round ta and is feminine." }
+          - { id: s2, text: "pen, {w:qalam}", category: m, feedback: "The pen word is masculine." }
+          - { id: s3, text: "ruler, {w:mistarah}", category: f, feedback: "It is feminine, with a round ta." }
+          - { id: s4, text: "chair, {w:kursi}", category: m, feedback: "The chair word is masculine." }
+          - { id: s5, text: "window, {w:nafidhah}", category: f, feedback: "It is feminine, with a round ta." }
+          - { id: s6, text: "door, {w:bab}", category: m, feedback: "The door word is masculine." }
+        hint: "Is the ending a clue? What does the word list say?"
+      - type: text
+        text: |
+          When all six are sorted, read each pair of words. The pointing word always comes first.
+
+          You can draw a small ring beside each feminine noun. It helps you see the two groups.
+  - id: new
+    title: A label to fix
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A label by a table shows {w:hadha}, then {w:tawilah}. How do you fix it?"
+        options:
+          - { id: swap, text: "Change the first word to {w:hadhihi}.", correct: true, feedback: "Yes. The noun is feminine, so the pointing word changes." }
+          - { id: noun, text: "Change the noun to {w:maktab}.", feedback: "That names a desk, not a table. Keep the noun." }
+          - { id: order, text: "Put the noun before the pointing word.", feedback: "The order is already right. Look at the first word." }
+        reason:
+          prompt: "Why does it need that change?"
+          options:
+            - { id: fem, text: "The table word is feminine.", correct: true, feedback: "Yes. The noun decides." }
+            - { id: mean, text: "The first word does not mean this.", feedback: "It does mean this. It just suits the other kind." }
+            - { id: big, text: "Big things always take the second word.", feedback: "Size does not decide. A desk is big, and its word is masculine." }
+        unsure: "Look at the noun first. Is it masculine or feminine?"
+        hint: "Which part of the label depends on the noun?"
+        retry:
+          prompt: "A label by a book shows {w:hadhihi}, then {w:kitab}. How do you fix it?"
+          options:
+            - { id: ok, text: "Change the first word to {w:hadha}.", correct: true, feedback: "Yes. A masculine noun takes this word." }
+            - { id: keep, text: "Keep it, because both words mean this.", feedback: "Both mean this, but the noun decides which one fits." }
+recall:
+  - { id: ar-g04.u4.l16.r1, q: "What two words go on a label for a window?", a: "{w:hadhihi} then {w:nafidhah}." }
+  - { id: ar-g04.u4.l16.r2, q: "What two words go on a label for a door?", a: "{w:hadha} then {w:bab}." }
+paper:
+  title: Make six labels
+  text: |
+    Draw a bag, ruler, window, pen, chair and door. Under each, write the pointing word, then the noun. Copy the Latin letters from the word table.

@@ -1,0 +1,133 @@
+id: ar-g04.u5.l17
+unit: ar-g04.u5
+number: 17
+slug: places-at-school
+title: Three places at school
+question: What are the school's places?
+outcome:
+  id: ar-g04.u5.o1
+  can: match the Arabic words for classroom, library and yard to their places
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+adult_note: "If you read Arabic, say the three place words aloud. The lesson works without this."
+terms:
+  - { id: noun, term: noun, plain: "in this course, a word that names a person, a place or a thing" }
+  - { id: masculine, term: masculine, plain: "one of the two grammar kinds of Arabic nouns" }
+  - { id: feminine, term: feminine, plain: "the other grammar kind of Arabic nouns" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A new pupil
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new pupil stands at the door of a made-up school. She wants to find three places. One has desks. One has many books. One is open to the sky.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One card says {w:maktabah}. Which place do you guess it names?"
+        options:
+          - { id: library, text: "The place with many books.", correct: true, feedback: "Yes. It means a library." }
+          - { id: classroom, text: "The place with desks.", feedback: "A good try. The classroom has another word, which you meet next." }
+          - { id: yard, text: "The place open to the sky.", feedback: "A good try. The yard has another word, which you meet next." }
+        unsure: "Any guess is fine. You will check it soon."
+        hint: "Guess first. The word list comes next."
+  - id: read
+    title: Three place words
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-library, caption: "A library." }
+      - { type: figure, asset: ar-g04-pic-classroom, caption: "A classroom." }
+      - type: text
+        text: |
+          Thatcher's Arabic grammar says nouns have two kinds, masculine and feminine. Many feminine nouns end in an Arabic letter called the round ta. These words sound like {w:round-ta} at the end here. The ending is a clue. The word list shows each kind.
+      - type: gloss
+        term: noun
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: feminine
+      - type: words
+        title: Places at school
+        entries: [saff, maktabah, fina]
+      - type: figure
+        asset: ar-g04-u5-three-places
+      - type: text
+        text: |
+          This school is made up. It is only for practice. Your school may have other places, and that is fine.
+
+          Each place word names a place you can point to on a drawing. Read the Latin letters slowly. Then read the English meaning.
+
+          The line over a letter, as in ā, means a long sound. The dot under ṣ marks a different Arabic letter. The small mark ʾ shows a catch in the throat.
+      - type: example
+        title: A worked example
+        setup: "Which word names the place with shelves of books?"
+        moves:
+          - { label: Look, text: "The place is full of books. It is a library." }
+          - { label: Find, text: "In the list, a library is {w:maktabah}." }
+          - { label: Kind, text: "The list shows it is feminine. Its ending is a clue." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Match the clue
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now use clues. A clue is something you can see. Desks, books and open ground are clues.
+
+          First say the place in English. Then find its Arabic word in the list. Take one clue at a time.
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: "Which word names each place?"
+        categories:
+          - { id: saff, label: "{w:saff}" }
+          - { id: maktabah, label: "{w:maktabah}" }
+          - { id: fina, label: "{w:fina}" }
+        items:
+          - { id: books, text: "Shelves full of books.", category: maktabah, feedback: "Books on shelves show a library." }
+          - { id: desks, text: "Rows of desks facing a board.", category: saff, feedback: "Desks and a board show a classroom." }
+          - { id: open, text: "Open ground with no roof.", category: fina, feedback: "Open ground at school is the yard." }
+        hint: "Read the meaning of each word in the list."
+  - id: transfer
+    title: A card for a room
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A card on a door helps a visitor find the right room. The card must match what is inside. Look at the room first, then choose the word.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: "A room has a board and many small desks. Which card goes on its door?"
+        options:
+          - { id: saff, text: "{w:saff}", correct: true, feedback: "Yes. This word means a class, and here names the classroom." }
+          - { id: maktabah, text: "{w:maktabah}", feedback: "That is a library. Look for the word for a class." }
+          - { id: fina, text: "{w:fina}", feedback: "That is a yard. This room has walls, desks and a board." }
+        unsure: "First say in English what the room is."
+        hint: "Which clues are in the room?"
+        reason:
+          prompt: "Why does that card fit?"
+          options:
+            - { id: clues, text: "Its meaning matches the board and desks.", correct: true, feedback: "Yes. The meaning must fit what you see." }
+            - { id: ending, text: "It has a round ta ending.", feedback: "An ending shows a kind of word, not a place." }
+            - { id: kind, text: "It is a masculine noun.", feedback: "That is true, but many words are masculine. Meaning picks the place." }
+        retry:
+          prompt: "Pupils walk outside on open ground. Which card names it?"
+          options:
+            - { id: fina, text: "{w:fina}", correct: true, feedback: "Yes. It means a yard." }
+            - { id: saff, text: "{w:saff}", feedback: "That means a class. This place is outside." }
+            - { id: maktabah, text: "{w:maktabah}", feedback: "That is a library. Think of open ground." }
+recall:
+  - { id: ar-g04.u5.l17.r1, q: "What does {w:maktabah} mean?", a: "A library." }
+  - { id: ar-g04.u5.l17.r2, q: "Which word means a yard?", a: "{w:fina}" }
+paper:
+  title: Three door cards
+  text: |
+    Draw three doors on a sheet. Under each, draw a clue: desks, books or open ground. Write the Latin letters of the right word under each door.

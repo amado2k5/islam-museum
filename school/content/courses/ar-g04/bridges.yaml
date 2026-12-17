@@ -1,0 +1,78 @@
+intro: Four short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
+cards:
+- id: ar-g04.bridge.letters
+  title: Latin letters
+  minutes: 2
+  idea: Each Arabic word is shown with *Latin letters* beside it, to help you say it.
+  question:
+    id: letters
+    prompt: What do the Latin letters help you do?
+    options:
+    - id: a
+      text: Say the Arabic word.
+      correct: true
+      feedback: Yes. They show how the word sounds.
+    - id: b
+      text: Spell it in English.
+      feedback: The word stays Arabic. The letters only help you say it.
+    unsure: Look beside the Arabic word.
+    hint: They sit in brackets.
+  example: Beside the word for book you see kitābun.
+  used_in: Every unit.
+- id: ar-g04.bridge.right
+  title: Right to left
+  minutes: 2
+  idea: Arabic is read *from right to left*.
+  question:
+    id: right
+    prompt: Where does an Arabic word start?
+    options:
+    - id: a
+      text: At the right end.
+      correct: true
+      feedback: Yes. Read towards the left.
+    - id: b
+      text: At the left end.
+      feedback: English starts at the left. Arabic starts at the right.
+    unsure: Think of your finger on the word.
+    hint: It moves leftwards.
+  example: Put your finger at the right end of a word.
+  used_in: Every unit.
+- id: ar-g04.bridge.noun
+  title: Naming words
+  minutes: 2
+  idea: A *noun* names a person, a place or a thing.
+  question:
+    id: noun
+    prompt: Which of these names a thing?
+    options:
+    - id: a
+      text: A door.
+      correct: true
+      feedback: Yes. It names a thing, so it is a noun.
+    - id: b
+      text: To run.
+      feedback: To run tells what someone does. It does not name a thing here.
+    unsure: Which one can you point to?
+    hint: Think of a thing in a room.
+  example: A door, a garden and a teacher are nouns.
+  used_in: Units 1 to 8.
+- id: ar-g04.bridge.helper
+  title: Asking a helper
+  minutes: 2
+  idea: A grown-up who reads Arabic can *say the words* for you.
+  question:
+    id: helper
+    prompt: Who can say a word aloud for you?
+    options:
+    - id: a
+      text: A teacher or a grown-up who reads Arabic.
+      correct: true
+      feedback: Yes. Ask them.
+    - id: b
+      text: The page.
+      feedback: The page shows the word. It makes no sound.
+    unsure: Who has a voice?
+    hint: Think of a person.
+  example: You ask your teacher to say a new word.
+  used_in: Every unit.

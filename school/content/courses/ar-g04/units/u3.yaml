@@ -1,0 +1,274 @@
+id: ar-g04.u3
+number: 3
+slug: unit-3
+title: 'This: the masculine word'
+question: How do we say "this" for a masculine word?
+intro: You learn a small pointing word, {w:hadha}. You use it to name masculine things, then you ask what something is. A grown-up who reads Arabic can say the words.
+lessons:
+- ar-g04.u3.l9
+- ar-g04.u3.l10
+- ar-g04.u3.l11
+- ar-g04.u3.l12
+likely_error: Thinking that {w:hadha} goes with every word.
+repair: 'For one thing, use {w:hadha} with a masculine word. Check the kind first.'
+summary_points:
+- '{w:hadha} means this, for one thing with a masculine word.'
+- '{w:s-hadha-kitab} means this is a book. No word for is is needed.'
+- Keep {w:hadha} and change the masculine noun to name another thing.
+- Ask {w:ma} then {w:hadha}. Answer with {w:hadha} and a noun.
+key_visual: ar-g04-u3-point
+handout:
+  title: My this-is sheet
+  task: Draw four boxes. In each box draw a masculine thing. Under each, write the Latin letters of {w:hadha} and the noun. Fold and test yourself by asking {w:ma} then {w:hadha}.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u3.inv
+  title: Three this-is labels
+  minutes: 15
+  brief: Draw three things and give each one a label that says this is.
+  steps:
+  - id: choose
+    title: Choose three things
+    minutes: 5
+    blocks:
+    - type: text
+      text: Choose three masculine nouns. You can use a book {w:kitab}, a pen {w:qalam}, a door {w:bab} or a chair {w:kursi}. Draw each one.
+    - type: words
+      title: Words for this lesson
+      entries:
+      - hadha
+      - kitab
+      - qalam
+      - bab
+      - kursi
+  - id: label
+    title: Write the labels
+    minutes: 10
+    blocks:
+    - type: text
+      text: Under each drawing, write the Latin letters of {w:hadha}, then the noun. Point and say each label.
+    - type: selfcheck
+      id: labels
+      prompt: Check your three labels.
+      criteria:
+      - Each label starts with the pointing word.
+      - Each noun is masculine.
+      - Each noun matches its drawing.
+  product: A sheet with three drawings, each with a this-is label.
+  self_check:
+  - My three nouns are masculine.
+  - The pointing word comes first in each label.
+  - Each drawing matches its noun.
+  paper: Use one sheet of paper and a pencil. Fold it into three parts, one for each thing.
+checks:
+  a:
+    id: ar-g04.u3.ca
+    title: Check A
+    items:
+    - id: ar-g04.u3.ca.1
+      goal: ar-g04.u3.o1
+      kind: recall
+      rationale: Recall of the meaning of the pointing word, lesson 9.
+      type: choice
+      prompt: What does {w:hadha} mean?
+      options:
+      - id: this
+        text: This, for a masculine word.
+        correct: true
+        feedback: Yes. It points to a masculine word.
+      - id: what
+        text: What, when you ask.
+        feedback: The word for what is different. It asks.
+      - id: is
+        text: Is, between two words.
+        feedback: Arabic here needs no word for is.
+      unsure: Think of a pointing finger.
+      hint: What do you say while you point?
+    - id: ar-g04.u3.ca.2
+      goal: ar-g04.u3.o2
+      kind: meaning
+      rationale: Meaning of the two-word sentence, lesson 10.
+      type: choice
+      prompt: What does {w:hadha} then {w:kitab} mean?
+      options:
+      - id: 'yes'
+        text: This is a book.
+        correct: true
+        feedback: Yes. A pointing word and a noun.
+      - id: q
+        text: Is this a book?
+        feedback: There is no word that asks here.
+      - id: desk
+        text: This is a desk.
+        feedback: Look at the second word again. It is the book word.
+      unsure: Read each word's meaning.
+      hint: One word points. The other names.
+    - id: ar-g04.u3.ca.3
+      goal: ar-g04.u3.o4
+      kind: source
+      rationale: The verse shown names a House in English; the learner picks the course word for house. No claim is made about the grammar of the verse.
+      show: q:106:3
+      type: choice
+      prompt: The English says this House. It means the Sacred House in Makkah, the Ka'bah. Which word of our course means house?
+      options:
+      - id: bayt
+        text: '{w:bayt}'
+        correct: true
+        feedback: Yes. It means a house.
+      - id: bab
+        text: '{w:bab}'
+        feedback: This looks a bit alike, but it means a door.
+      - id: maktab
+        text: '{w:maktab}'
+        feedback: This means a desk or an office.
+      unsure: Say each word and think of its meaning.
+      hint: Is each word a house, a door or a place to work?
+    - id: ar-g04.u3.ca.4
+      goal: ar-g04.u3.o3
+      kind: apply
+      rationale: Changing the noun in the frame, lesson 11.
+      type: choice
+      prompt: 'The frame starts with {w:hadha}. You want to say: this is a notebook. Which noun goes next?'
+      options:
+      - id: d
+        text: '{w:daftar}'
+        correct: true
+        feedback: Yes. It means a notebook.
+      - id: q
+        text: '{w:qalam}'
+        feedback: That means a pen.
+      - id: b
+        text: '{w:bab}'
+        feedback: That means a door.
+      unsure: Think of the thing with pages you write in.
+      hint: Say each meaning to yourself.
+    - id: ar-g04.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: the pointing word does not go with every noun.'
+      type: sort
+      prompt: Sort each noun. Can {w:hadha} go before it?
+      categories:
+      - id: 'yes'
+        label: 'Yes'
+      - id: 'no'
+        label: 'No'
+      items:
+      - id: s1
+        text: '{w:matbakh}'
+        category: 'yes'
+        feedback: The kitchen word is masculine.
+      - id: s2
+        text: '{w:nafidhah}'
+        category: 'no'
+        feedback: The window word is feminine.
+      - id: s3
+        text: '{w:talib}'
+        category: 'yes'
+        feedback: The word for a boy student is masculine.
+      hint: Does the ending give a clue? What does your word list say?
+  b:
+    id: ar-g04.u3.cb
+    title: Check B
+    items:
+    - id: ar-g04.u3.cb.1
+      goal: ar-g04.u3.o1
+      kind: recall
+      rationale: Recall that the pointing word serves masculine words, lesson 9.
+      type: choice
+      prompt: Which kind of noun does {w:hadha} point to?
+      options:
+      - id: m
+        text: A masculine noun.
+        correct: true
+        feedback: Yes. That is its job.
+      - id: f
+        text: A feminine noun.
+        feedback: Feminine nouns take another pointing word.
+      - id: all
+        text: Every noun.
+        feedback: It does not go with every noun.
+      unsure: Think of the door and the sheet of paper.
+      hint: One of those two did not fit.
+    - id: ar-g04.u3.cb.2
+      goal: ar-g04.u3.o4
+      kind: meaning
+      rationale: Meaning of the question, lesson 12.
+      type: choice
+      prompt: What does {w:ma} then {w:hadha} mean?
+      options:
+      - id: 'yes'
+        text: What is this?
+        correct: true
+        feedback: Yes. It asks for a name.
+      - id: where
+        text: Where is this?
+        feedback: The first word means what, not where.
+      - id: tell
+        text: This is mine.
+        feedback: It asks, and it has no word for mine.
+      unsure: What does the first word mean?
+      hint: The first word asks for a name.
+    - id: ar-g04.u3.cb.3
+      goal: ar-g04.u3.o2
+      kind: source
+      rationale: The verse shown speaks of the pen in English; the learner picks the course sentence about a pen. No claim is made about the grammar of the verse.
+      show: q:96:4
+      type: choice
+      prompt: 'The English speaks of the pen. Teacheth is an old way to say teaches. Which card says: this is a pen?'
+      options:
+      - id: 'yes'
+        text: '{w:s-hadha-qalam}'
+        correct: true
+        feedback: Yes. It uses the pen word.
+      - id: book
+        text: '{w:s-hadha-kitab}'
+        feedback: That says this is a book.
+      - id: chair
+        text: '{w:s-hadha-kursi}'
+        feedback: That says this is a chair.
+      unsure: Which word means a pen?
+      hint: Which part of each card names the thing?
+    - id: ar-g04.u3.cb.4
+      goal: ar-g04.u3.o3
+      kind: apply
+      rationale: Changing the noun for a new thing, lesson 11.
+      type: choice
+      prompt: A teacher says {w:hadha} and shows a cup. Which noun comes next?
+      options:
+      - id: k
+        text: '{w:kub}'
+        correct: true
+        feedback: Yes. It means a cup.
+      - id: t
+        text: '{w:tabaq}'
+        feedback: That means a plate.
+      - id: s
+        text: '{w:sarir}'
+        feedback: That means a bed.
+      unsure: What thing is shown?
+      hint: Match the meaning to the thing.
+    - id: ar-g04.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the likely error, with a new noun.
+      type: choice
+      prompt: A card says {w:shajarah}. A child writes {w:hadha} before it. What is the best advice?
+      options:
+      - id: 'no'
+        text: Do not use {w:hadha}. This noun is feminine.
+        correct: true
+        feedback: Yes. The kind of the noun decides.
+      - id: 'yes'
+        text: Keep it, because words for things are masculine.
+        feedback: Things can be either kind. This one is feminine.
+      - id: move
+        text: Put the pointing word after the noun.
+        feedback: Moving it does not change the noun's kind.
+      unsure: Look at the end of the noun.
+      hint: What kind is this noun, and which kind does the pointing word serve?
+updated: '2026-12-17'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 17 December 2026
+  human_review: none

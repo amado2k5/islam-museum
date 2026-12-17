@@ -1,0 +1,198 @@
+id: ar-g04.u4
+number: 4
+slug: unit-4
+title: "This: hadhihi"
+question: How do we say this for a feminine word?
+intro: "Arabic has a second word for this. You meet it, build labels with it, and choose between the two."
+lessons: [ar-g04.u4.l13, ar-g04.u4.l14, ar-g04.u4.l15, ar-g04.u4.l16]
+likely_error: "Thinking that hadha and hadhihi mean different things."
+repair: "They both mean this. For one thing, the noun's kind decides which one you use."
+summary_points:
+  - "{w:hadha} and {w:hadhihi} both mean this."
+  - "For one thing, use {w:hadhihi} with a feminine noun, and {w:hadha} with a masculine noun."
+  - "The pointing word comes first, then the noun."
+  - "The round ta, {w:round-ta}, is a clue. {w:shams}, {w:ard} and {w:dar} are feminine without it."
+key_visual: ar-g04-u4-two-this
+handout:
+  title: My two-colour labels
+  task: "Draw four things. Write a label under each: {w:hadha} or {w:hadhihi}, then the noun. Use one colour for each word."
+  needs: "Paper and two coloured pencils."
+investigation:
+  id: ar-g04.u4.inv
+  title: The two-colour label sheet
+  minutes: 15
+  brief: "Make a label sheet for a made-up school. Use one colour for each word for this."
+  steps:
+    - id: plan
+      title: Sort first
+      minutes: 6
+      blocks:
+        - type: words
+          entries: [haqibah, sabburah, maktab, kursi]
+        - type: sort
+          id: plan-sort
+          evidence: guided
+          prompt: "Which colour group does each noun join?"
+          categories:
+            - { id: m, label: "{w:hadha}" }
+            - { id: f, label: "{w:hadhihi}" }
+          items:
+            - { id: s1, text: "bag, {w:haqibah}", category: f, feedback: "Feminine, with a round ta." }
+            - { id: s2, text: "desk, {w:maktab}", category: m, feedback: "The desk word is masculine." }
+            - { id: s3, text: "board, {w:sabburah}", category: f, feedback: "Feminine, with a round ta." }
+            - { id: s4, text: "chair, {w:kursi}", category: m, feedback: "The chair word is masculine." }
+          hint: "Is the ending a clue? What does the word list say?"
+    - id: make
+      title: Make the sheet
+      minutes: 9
+      blocks:
+        - type: text
+          text: "Draw the four things. Under each, write its two-word label in Latin letters. Colour the labels in two groups."
+        - type: selfcheck
+          id: sheet
+          prompt: "Look at your sheet."
+          criteria:
+            - "Each label starts with a pointing word."
+            - "Feminine nouns take {w:hadhihi}."
+  product: "A label sheet with four labels in two colours."
+  self_check:
+    - "My four labels start with a pointing word."
+    - "Feminine nouns have {w:hadhihi}."
+    - "Masculine nouns have {w:hadha}."
+  paper: "One sheet of paper and two coloured pencils are enough."
+checks:
+  a:
+    id: ar-g04.u4.ca
+    title: Check A
+    items:
+      - id: ar-g04.u4.ca.1
+        goal: ar-g04.u4.o1
+        kind: recall
+        rationale: "Meaning of hadhihi, from lesson 13."
+        type: choice
+        prompt: "What does {w:hadhihi} mean?"
+        options:
+          - { id: this, text: "This, used with a feminine noun.", correct: true, feedback: "Yes. It points to one thing with a feminine noun." }
+          - { id: masc, text: "This, used with a masculine noun.", feedback: "That is the other word for this." }
+          - { id: far, text: "That, for something far away.", feedback: "Here it means this." }
+        unsure: "Think of the labels you made."
+        hint: "Ask what a label says first."
+      - id: ar-g04.u4.ca.2
+        goal: ar-g04.u4.o2
+        kind: meaning
+        rationale: "Meaning of a two-word card, from lesson 14."
+        type: choice
+        prompt: "What does {w:s-hadhihi-waraqah} mean?"
+        options:
+          - { id: sheet, text: "This is a sheet of paper.", correct: true, feedback: "Yes. Pointing word, then the noun." }
+          - { id: note, text: "This is a notebook.", feedback: "Look at the noun again. A notebook has another word." }
+          - { id: book, text: "This is a book.", feedback: "Look at the noun again." }
+        unsure: "Read the two words one at a time."
+        hint: "Which object does the second word name?"
+      - id: ar-g04.u4.ca.3
+        goal: ar-g04.u4.o3
+        kind: source
+        show: "q:106:3"
+        rationale: "Picks the word for this that goes with the house word, from lesson 15. No claim is made about the grammar of the verse."
+        type: choice
+        prompt: "The English says this House. It means the Sacred House in Makkah. Now think of any house. Which card says this is a house?"
+        options:
+          - { id: m, text: "{w:hadha}, then {w:bayt}", correct: true, feedback: "Yes. The card reads {w:s-hadha-bayt}." }
+          - { id: f, text: "{w:hadhihi}, then {w:bayt}", feedback: "That word is for feminine nouns." }
+          - { id: o, text: "{w:bayt}, then {w:hadha}", feedback: "The pointing word comes first." }
+        unsure: "What kind is the house word?"
+        hint: "Which kind is the noun, and which word comes first?"
+      - id: ar-g04.u4.ca.4
+        goal: ar-g04.u4.o4
+        kind: apply
+        rationale: "Labels a window, from lesson 16."
+        type: choice
+        prompt: "You label a window. Which label is right?"
+        options:
+          - { id: f, text: "{w:hadhihi}, then {w:nafidhah}", correct: true, feedback: "Yes. The label reads {w:s-hadhihi-nafidhah}." }
+          - { id: m, text: "{w:hadha}, then {w:nafidhah}", feedback: "Look at the ending of the noun. It is a clue." }
+          - { id: o, text: "{w:nafidhah}, then {w:hadhihi}", feedback: "The pointing word comes first." }
+        unsure: "Check the kind, then the order."
+        hint: "What does the ending tell you?"
+      - id: ar-g04.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error that the two words mean different things."
+        type: choice
+        prompt: "A friend says the two pointing words mean different things. What is true?"
+        options:
+          - { id: same, text: "Both mean this. The noun's kind picks one.", correct: true, feedback: "Yes. The meaning is the same." }
+          - { id: far, text: "One means this and the other means that.", feedback: "Both point the same way here. The kind of noun differs." }
+          - { id: people, text: "One is for people and one is for things.", feedback: "Things can be either kind. A table word is feminine." }
+        unsure: "Think of a door label and a table label."
+        hint: "What does each label say in English?"
+  b:
+    id: ar-g04.u4.cb
+    title: Check B
+    items:
+      - id: ar-g04.u4.cb.1
+        goal: ar-g04.u4.o1
+        kind: recall
+        rationale: "Which pointing word suits a feminine noun, from lesson 13."
+        type: choice
+        prompt: "Which word for this goes with a feminine noun?"
+        options:
+          - { id: f, text: "{w:hadhihi}", correct: true, feedback: "Yes. This one is for feminine nouns." }
+          - { id: m, text: "{w:hadha}", feedback: "That one is for masculine nouns." }
+          - { id: any, text: "Either one, since both mean this.", feedback: "Both mean this, but the noun decides which one fits." }
+        unsure: "Think of the window card."
+        hint: "Which word did Noor's window need?"
+      - id: ar-g04.u4.cb.2
+        goal: ar-g04.u4.o2
+        kind: meaning
+        rationale: "Builds meaning into a card, from lesson 14."
+        type: choice
+        prompt: "Which card means this is a school?"
+        options:
+          - { id: ok, text: "{w:hadhihi}, then {w:madrasah}", correct: true, feedback: "Yes. The card reads {w:s-hadhihi-madrasah}." }
+          - { id: lib, text: "{w:hadhihi}, then {w:maktabah}", feedback: "That names a library." }
+          - { id: m, text: "{w:hadha}, then {w:madrasah}", feedback: "Look at the ending of the school word. It is a clue." }
+        unsure: "Find the school word first."
+        hint: "Which noun means a school?"
+      - id: ar-g04.u4.cb.3
+        goal: ar-g04.u4.o3
+        kind: source
+        show: "q:88:20"
+        rationale: "Uses a feminine noun without round ta, from lesson 15, after the English of a verse that speaks of the earth. No claim is made about the grammar of the verse."
+        type: choice
+        prompt: "The English speaks of the earth. The verse has our word {w:ard} in a slightly different form. Which card says this is ground?"
+        options:
+          - { id: f, text: "{w:hadhihi}, then {w:ard}", correct: true, feedback: "Yes. It is feminine even with no round ta." }
+          - { id: m, text: "{w:hadha}, then {w:ard}", feedback: "No round ta, but the word is still feminine." }
+          - { id: o, text: "{w:ard}, then {w:hadhihi}", feedback: "The pointing word comes first." }
+        unsure: "Think of the short list of feminine words."
+        hint: "Is a missing round ta enough to decide the kind?"
+      - id: ar-g04.u4.cb.4
+        goal: ar-g04.u4.o4
+        kind: apply
+        rationale: "Sorts labels by kind, from lesson 16."
+        type: sort
+        prompt: "Which pointing word does each noun take?"
+        categories:
+          - { id: m, label: "{w:hadha}" }
+          - { id: f, label: "{w:hadhihi}" }
+        items:
+          - { id: s1, text: "{w:matbakh}", category: m, feedback: "The kitchen word is masculine." }
+          - { id: s2, text: "{w:ghurfah}", category: f, feedback: "The room word is feminine. The round ta is a clue." }
+          - { id: s3, text: "{w:hadiqah}", category: f, feedback: "The garden word is feminine. The round ta is a clue." }
+          - { id: s4, text: "{w:sarir}", category: m, feedback: "The bed word is masculine." }
+        hint: "Does the ending give a clue? What does your word list say?"
+      - id: ar-g04.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, with a new pair."
+        type: choice
+        prompt: "One card says {w:s-hadha-kub}. Another says {w:s-hadhihi-shajarah}. What do both first words mean?"
+        options:
+          - { id: this, text: "Both mean this.", correct: true, feedback: "Yes. The noun decides which one is used." }
+          - { id: cup, text: "One means a cup and one means a tree.", feedback: "Those are the second words. Look at the first ones." }
+          - { id: diff, text: "One means this and one means that.", feedback: "Both mean this. They differ only in the noun's kind." }
+        unsure: "Look only at the first word on each card."
+        hint: "What does a label start by saying?"
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }

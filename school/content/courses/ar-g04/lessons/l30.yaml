@@ -1,0 +1,128 @@
+id: ar-g04.u8.l30
+unit: ar-g04.u8
+number: 30
+slug: what-to-say-at-each-stop
+title: "Say what you see"
+question: "What do I say at each stop?"
+outcome:
+  id: ar-g04.u8.o2
+  can: "name each stop with this is plus a noun, choosing the right word for this"
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: masculine, term: masculine, plain: "one of the two kinds of noun; it takes {w:hadha}" }
+  - { id: feminine, term: feminine, plain: "the other kind of noun; it takes {w:hadhihi}" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: At the first stop
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-door, caption: "A door." }
+      - type: story
+        text: |
+          The guide stops at the entrance. The visitor points and waits. The guide wants to say, this is an entrance. Which word for this should come first?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The word is {w:madkhal}. Which word for this do you guess goes before it?"
+        options:
+          - { id: hadha, text: "{w:hadha}", correct: true, feedback: "Yes. {w:madkhal} is masculine, so it takes this word." }
+          - { id: hadhihi, text: "{w:hadhihi}", feedback: "That word goes before a feminine noun. {w:madkhal} is masculine." }
+          - { id: ma, text: "{w:ma}", feedback: "That word asks what. The guide is telling, not asking." }
+        unsure: "Which word for this goes with a masculine noun?"
+        hint: "Is the noun masculine or feminine?"
+  - id: read
+    title: Two words for this
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-classroom, caption: "A classroom." }
+      - type: text
+        text: |
+          Arabic has two words for this in our lessons. For one thing, a masculine noun takes {w:hadha}. A feminine noun takes {w:hadhihi}.
+
+          The entrance, the class and the yard are masculine here. The library and the garden are feminine. Their words end in a round ta.
+
+          You do not need long sentences. Point, then say this and the noun.
+      - type: text
+        text: |
+          The guide does not have to guess. Each stop card shows the kind of the noun. A card with the word masculine needs one word for this. A card with the word feminine needs the other.
+
+          Teal cards say masculine. Gold cards say feminine. Always read the word on the card too.
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: feminine
+      - type: figure
+        asset: ar-g04-u8-stop-cards
+      - type: words
+        title: Words for your stops
+        entries: [hadha, hadhihi, madkhal, saff, maktabah, fina, hadiqah]
+      - type: example
+        title: A worked example
+        setup: "The guide is at the library. What can the guide say?"
+        moves:
+          - { label: Name it, text: "The word is {w:maktabah}." }
+          - { label: Check its kind, text: "It ends in a round ta. This one is feminine." }
+          - { label: Say it, text: "Say {w:s-hadhihi-maktabah}." }
+      - type: more
+        title: Where this comes from
+        text: "The words and forms used here are checked against Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Sort the stops
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Try saying your line in two beats. First say the word for this. Then say the name of the stop. If it sounds wrong, check the kind of the noun on its card. Then say the line again.
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "Which word for this goes before each stop word?"
+        categories:
+          - { id: m, label: "{w:hadha}" }
+          - { id: f, label: "{w:hadhihi}" }
+        items:
+          - { id: s1, text: "{w:saff}", category: m, feedback: "The class word is masculine." }
+          - { id: s2, text: "{w:hadiqah}", category: f, feedback: "The garden word is feminine. It ends in a round ta." }
+          - { id: s3, text: "{w:fina}", category: m, feedback: "The yard word is masculine." }
+          - { id: s4, text: "{w:maktabah}", category: f, feedback: "The library word is feminine. It ends in a round ta." }
+        hint: "Look at the kind of each noun on the stop cards."
+  - id: own
+    title: A new stop
+    minutes: 2
+    blocks:
+      - type: choice
+        id: school
+        evidence: independent
+        prompt: "The last stop is a view of the whole school, {w:madrasah}. What can the guide say?"
+        options:
+          - { id: right, text: "{w:s-hadhihi-madrasah}", correct: true, feedback: "Yes. The word ends in a round ta and is feminine." }
+          - { id: wrong, text: "{w:hadha} {w:madrasah}", feedback: "This word for this goes with masculine nouns. Look at the end of the noun." }
+          - { id: ask, text: "{w:ayna} {w:madrasah}", feedback: "That asks where. The guide is standing there and telling." }
+        unsure: "Is the school word masculine or feminine?"
+        hint: "Look at how the school word ends."
+        reason:
+          prompt: "Pick the reason card for your answer."
+          options:
+            - { id: ta, text: "The noun is feminine; here the round ta shows it.", correct: true, feedback: "Yes. The noun decides which word for this you use." }
+            - { id: place, text: "Every place takes the same word for this.", feedback: "The class word takes the other one. The noun decides." }
+            - { id: size, text: "A big place needs a different word.", feedback: "Size does not matter. The kind of the noun matters." }
+        retry:
+          prompt: "There is also a door, {w:bab}. It is masculine. What can the guide say?"
+          options:
+            - { id: ok, text: "{w:s-hadha-bab}", correct: true, feedback: "Yes. A masculine noun takes this word." }
+            - { id: no, text: "{w:hadhihi} {w:bab}", feedback: "That word is for feminine nouns. The door word is masculine." }
+            - { id: q, text: "{w:ma} {w:bab}", feedback: "That starts a what question. You want to say this." }
+
+recall:
+  - { id: ar-g04.u8.l30.r1, q: "Which word for this goes with a masculine noun?", a: "{w:hadha}." }
+  - { id: ar-g04.u8.l30.r2, q: "What can you say at the library?", a: "{w:s-hadhihi-maktabah}." }
+
+paper:
+  title: Make stop cards
+  text: |
+    Fold a sheet of paper into four parts. Draw one stop in each part. Under each drawing, write masculine or feminine. Then say the words for this is aloud.

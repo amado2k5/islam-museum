@@ -1,0 +1,125 @@
+id: ar-g04.u1.l2
+unit: ar-g04.u1
+number: 2
+slug: what-is-in-my-school-bag
+title: Inside the bag
+question: What is in my school bag?
+outcome:
+  id: ar-g04.u1.o2
+  can: match Arabic words to a book, a pen, a sheet of paper and a bag
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: noun, term: noun, plain: "a word that names a person, place or thing" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A full bag
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil packs a bag for school. A card is tied to each thing. One card says {w:qalam}. The pupil wants to know which thing gets that card.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which thing do you guess gets the card {w:qalam}?
+        options:
+          - { id: pen, text: "The pen.", correct: true, feedback: "Yes. This word means a pen. You will see it in the table." }
+          - { id: book, text: "The book.", feedback: "The book has its own word. Read the table to find it." }
+          - { id: sheet, text: "The sheet of paper.", feedback: "The sheet has its own word too. The table will help you." }
+        unsure: "Guess now, then check the table on the next step."
+        hint: "A guess is fine. You will check it soon."
+  - id: read
+    title: Meet four words
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-school-bag, caption: "A school bag with a handle and straps." }
+      - type: text
+        text: |
+          Each thing in the bag has a name. A naming word is a *noun*. So the words for book, pen and paper are all nouns. The word for bag is a noun too.
+
+          Read the table slowly. Say the Latin letters. Then look at the meaning.
+
+          The drawing shows four things, each with a number. The number helps you point to a thing. It does not tell you which word comes first.
+      - type: more
+        title: Where this comes from
+        text: "Words that name are described in Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: gloss
+        term: noun
+      - type: words
+        title: Words in the bag
+        entries: [kitab, qalam, waraqah, haqibah]
+      - type: figure
+        asset: ar-g04-u1-bag
+        caption: "Four numbered things."
+      - type: example
+        title: A worked example
+        setup: "Which word goes with number 1 in the drawing?"
+        moves:
+          - { label: Look, text: "Number 1 is a closed book with two bands across it." }
+          - { label: Find, text: "In the table, a book is {w:kitab}." }
+          - { label: Match, text: "So number 1 gets the word {w:kitab}." }
+  - id: try
+    title: Match the things
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now match the other words. Read the meaning of a word first. Then find that thing in the drawing. Check the number beside it before you choose.
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which number in the drawing goes with each word?
+        categories:
+          - { id: two, label: "Number 2" }
+          - { id: three, label: "Number 3" }
+          - { id: four, label: "Number 4" }
+        items:
+          - { id: s1, text: "{w:waraqah}", category: three, feedback: "This word means a sheet of paper. The sheet is number 3." }
+          - { id: s2, text: "{w:haqibah}", category: four, feedback: "This word means a bag. The bag is number 4." }
+          - { id: s3, text: "{w:qalam}", category: two, feedback: "This word means a pen. The pen is number 2." }
+        hint: "First read the meaning. Then find that thing in the drawing."
+  - id: new
+    title: Another thing
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The pupil adds two more things. One is a notebook. One is a ruler, which helps to draw straight lines.
+
+          Each new thing has its own noun. Read both meanings before you choose.
+      - type: words
+        title: Two new words
+        entries: [daftar, mistarah]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: The pupil wants to draw a straight line. Which word names the thing to take out?
+        options:
+          - { id: mistarah, text: "{w:mistarah}", correct: true, feedback: "Yes. This word means a ruler." }
+          - { id: daftar, text: "{w:daftar}", feedback: "This word means a notebook. You can draw in it, but it is not the ruler." }
+          - { id: haqibah, text: "{w:haqibah}", feedback: "This word means a bag. The bag holds things but does not make lines straight." }
+        reason:
+          prompt: Why did you choose that word?
+          options:
+            - { id: means, text: "Its meaning is a ruler, which helps with straight lines.", correct: true, feedback: "Right. The meaning tells you which thing it names." }
+            - { id: ending, text: "It ends with the same sounds as the word for bag.", feedback: "Words can end alike and name different things. Use the meaning." }
+            - { id: inbag, text: "Every word here names something in the bag.", feedback: "That is true of several words. Only the meaning picks the right one." }
+        unsure: "Read the two new meanings again. Which one is used for lines?"
+        hint: "Look at what each word means."
+        retry:
+          prompt: "Now the pupil wants pages to write on, all joined together. Which word names that?"
+          options:
+            - { id: daftar, text: "{w:daftar}", correct: true, feedback: "Yes. This word means a notebook." }
+            - { id: waraqah, text: "{w:waraqah}", feedback: "This word means one sheet of paper, not pages joined together." }
+            - { id: mistarah, text: "{w:mistarah}", feedback: "This word means a ruler. It has no pages." }
+recall:
+  - { id: ar-g04.u1.l2.r1, q: "What do the words for book, pen and bag have in common?", a: "They name things, so they are nouns." }
+  - { id: ar-g04.u1.l2.r2, q: "How can you find the word for a thing in a table?", a: "Read the meanings and pick the one that names the thing." }
+paper:
+  title: My bag drawing
+  text: |
+    Draw a bag on paper. Inside it, draw a book, a pen and a sheet. Copy the Latin letters of each word from the table beside its drawing.

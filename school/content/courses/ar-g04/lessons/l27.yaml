@@ -1,0 +1,190 @@
+id: ar-g04.u7.l27
+unit: ar-g04.u7
+number: 27
+slug: the-book-is-on-the-table
+title: Say where it is
+question: How do we say the book is on the table?
+outcome:
+  id: ar-g04.u7.o3
+  can: build a short sentence that says what a thing is and where it is
+minutes: 10
+updated: '2026-12-17'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 17 December 2026
+  human_review: none
+terms:
+- id: sentence
+  term: sentence
+  plain: words that together tell a whole idea
+- id: thing
+  term: thing word
+  plain: a word that names an object, such as book or cup
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A note for Nur
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Nur cannot find her book. Her friend Omar can see it lying on the table.
+
+
+      Omar wants to tell her in a short way.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What must Omar tell Nur?
+    options:
+    - id: both
+      text: What the thing is, and where it is.
+      correct: true
+      feedback: Yes. She needs the thing and the place.
+    - id: thing
+      text: Only the word book.
+      feedback: She knows she has lost a book. She needs the place.
+    - id: place
+      text: Only the word table.
+      feedback: A place alone does not say what is there.
+    unsure: What would you need to know to find something?
+    hint: Think about what Nur still does not know.
+- id: read
+  title: Two parts of a sentence
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Put the thing first, with the word the. Then put the place words after it. We build only the two parts shown here. We do not add other forms.
+  - type: more
+    title: Where this comes from
+    text: "This rule follows Thatcher's Arabic grammar of 1911."
+    source: "w:thatcher-arabic-grammar"
+  - type: gloss
+    term: sentence
+  - type: gloss
+    term: thing
+  - type: words
+    title: Words for this lesson
+    entries:
+    - al-kitab
+    - al-qalam
+    - al-waraqah
+    - al-kub
+    - ala-t-tawilah
+    - fi-l-haqibah
+  - type: text
+    text: 'First part: the thing. {w:al-kitab} means the book.
+
+
+      Second part: the place. {w:ala-t-tawilah} means on the table.
+
+
+      Together, {w:s-al-kitab-ala-t-tawilah} means the book is on the table.
+
+
+      Arabic does not need a separate word for is here.
+
+
+      Change the thing, and the sentence changes. Change the place, and it changes too.'
+  - type: text
+    text: 'Read the sentence slowly. Point to the thing when you read the first part. Point to the place when you read the second.
+
+
+      Arabic has other orders too. In the sentence we are practising, keep the thing first.'
+  - type: figure
+    asset: ar-g04-u7-sentence
+    caption: Thing first, then place.
+- id: try
+  title: Build one
+  minutes: 3
+  blocks:
+  - { type: figure, asset: ar-g04-pic-cup-on-table, caption: "Where is the cup?" }
+  - type: example
+    title: A worked example
+    setup: The pen is inside the bag. Build the sentence.
+    moves:
+    - label: Thing
+      text: The pen is {w:al-qalam}.
+    - label: Place
+      text: In the bag is {w:fi-l-haqibah}.
+    - label: Join
+      text: '{w:s-al-qalam-fi-l-haqibah} means the pen is in the bag.'
+  - type: text
+    text: Try it with your own drawing later. Pick one thing and one place from the word list. Then check that both match what you drew.
+  - type: choice
+    id: build
+    evidence: guided
+    prompt: The cup is on the table. Which sentence says this?
+    options:
+    - id: good
+      text: '{w:s-al-kub-ala-t-tawilah}'
+      correct: true
+      feedback: Yes. The cup, then on the table.
+    - id: in
+      text: '{w:s-al-kub-fi-l-haqibah}'
+      feedback: This says the cup is in the bag. The cup is on the table.
+    - id: wrong
+      text: '{w:s-al-kitab-ala-t-tawilah}'
+      feedback: This says the book is on the table. We want the cup.
+    unsure: First find the word for cup. Then find the place.
+    hint: Check the thing, then check the place.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Now build a sentence for a different thing and a new place.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A sheet of paper rests on a chair. Which sentence fits?
+    options:
+    - id: good
+      text: '{w:s-al-waraqah-ala-l-kursi}'
+      correct: true
+      feedback: Yes. It says the sheet is on the chair.
+    - id: desk
+      text: '{w:s-al-waraqah-ala-l-maktab}'
+      feedback: This puts the sheet on the desk, not the chair.
+    - id: bag
+      text: '{w:s-al-waraqah-fi-l-haqibah}'
+      feedback: This puts the sheet in the bag.
+    unsure: Name the thing, then name the place.
+    hint: Where is the sheet resting?
+    reason:
+      prompt: Why is this sentence right?
+      options:
+      - id: a
+        text: It names the sheet, and it says on the chair.
+        correct: true
+        feedback: Yes. Both parts match what we see.
+      - id: b
+        text: The sheet comes first, so the place can be any place.
+        feedback: The first part names the thing. The second part must match the place too.
+      - id: c
+        text: Any place word would do after the sheet.
+        feedback: The place words must match where the sheet is.
+    retry:
+      prompt: A book is shut inside a bag. Which sentence fits?
+      options:
+      - id: g
+        text: '{w:s-al-kitab-fi-l-haqibah}'
+        correct: true
+        feedback: Yes. The book is in the bag.
+      - id: t
+        text: '{w:s-al-kitab-ala-t-tawilah}'
+        feedback: This puts the book on the table.
+      - id: p
+        text: '{w:s-al-qalam-fi-l-haqibah}'
+        feedback: This names the pen, not the book.
+recall:
+- id: ar-g04.u7.l27.r1
+  q: Which part comes first, the thing or the place?
+  a: The thing comes first.
+- id: ar-g04.u7.l27.r2
+  q: What does {w:s-al-kitab-ala-t-tawilah} mean?
+  a: The book is on the table.
+paper:
+  title: Two-part cards
+  text: Draw two boxes on paper. Write a thing in the first and a place in the second. Read them together.

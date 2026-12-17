@@ -1,0 +1,136 @@
+id: ar-g04.u6.l23
+unit: ar-g04.u6
+number: 23
+slug: where-things-belong
+title: Where does it belong?
+question: Where does each thing belong in the made-up home?
+outcome:
+  id: ar-g04.u6.o3
+  can: put a thing in the kitchen, room or garden of the made-up plan and say where it is
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: phrase, term: phrase, plain: "a few words that go together" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Things on the floor
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-bed, caption: "A bed." }
+      - type: story
+        text: |
+          A pupil has small paper pictures of a cup, a plate, a bed and a tree. Each one must go back to a space on the made-up plan.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Where do you guess the {w:sarir}, the bed, goes on this plan?"
+        options:
+          - { id: room, text: "In the room.", correct: true, feedback: "Yes. On this plan, the bed is in the room." }
+          - { id: kitchen, text: "In the kitchen.", feedback: "The kitchen on this plan holds the cup and plate." }
+          - { id: garden, text: "In the garden.", feedback: "The garden on this plan holds the tree." }
+        unsure: "You will see the plan in the next step."
+        hint: "Think about where a person rests."
+
+  - id: read
+    title: Read where things are
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-plate, caption: "A plate." }
+      - type: text
+        text: |
+          The word {w:fi} means in. It tells you a thing is inside a place. This is a first look, and Unit 7 practises it more.
+
+          Arabic sometimes changes the little sound at the end of a word. You see this after {w:fi}.
+      - type: gloss
+        term: phrase
+      - type: text
+        text: |
+          {w:fi-l-matbakh} means in the kitchen. {w:fi-l-ghurfah} means in the room. {w:fi-l-hadiqah} means in the garden.
+
+          This plan shows one invented home. Other homes keep their things in other places.
+      - type: figure
+        asset: ar-g04-u6-home-things
+      - type: text
+        text: |
+          Read the plan like a picture. First find the space. Then find the thing inside it. Last, choose the phrase that names that space.
+
+          A thing can be moved to a new space. Then its phrase changes too. Always look at where the thing is on the card in front of you.
+
+          You can try this at home with your own drawing. You may put anything you like in each box.
+      - type: words
+        title: Words for this lesson
+        entries: [sarir, kub, tabaq, shajarah, fi, fi-l-matbakh, fi-l-ghurfah, fi-l-hadiqah]
+      - type: example
+        title: A worked example
+        setup: "Where is the {w:kub}, the cup, on the plan?"
+        moves:
+          - { label: Look, text: "Find the cup on the plan. It is in the kitchen." }
+          - { label: Pick, text: "The phrase for in the kitchen is {w:fi-l-matbakh}." }
+          - { label: Say, text: "The cup: {w:fi-l-matbakh}." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort by the plan
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sort each thing by where the plan shows it.
+      - type: sort
+        id: places
+        evidence: guided
+        prompt: "Where does the plan show each thing?"
+        categories:
+          - { id: kitchen, label: "{w:fi-l-matbakh}" }
+          - { id: room, label: "{w:fi-l-ghurfah}" }
+          - { id: garden, label: "{w:fi-l-hadiqah}" }
+        items:
+          - { id: s1, text: "{w:kub}, a cup", category: kitchen, feedback: "The cup is in the kitchen." }
+          - { id: s2, text: "{w:sarir}, a bed", category: room, feedback: "The bed is in the room." }
+          - { id: s3, text: "{w:shajarah}, a tree", category: garden, feedback: "The tree is in the garden." }
+          - { id: s4, text: "{w:tabaq}, a plate", category: kitchen, feedback: "The plate is in the kitchen." }
+        hint: "Look at the labelled spaces on the plan."
+
+  - id: use
+    title: A new story
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          On another card, a paper cup has been moved. It now sits on the grass beside a tree.
+      - type: choice
+        id: moved
+        evidence: independent
+        prompt: "Which phrase says where this cup is now?"
+        options:
+          - { id: g, text: "{w:fi-l-hadiqah}", correct: true, feedback: "Yes. Grass and a tree show the cup is in the garden." }
+          - { id: k, text: "{w:fi-l-matbakh}", feedback: "Cups are often in kitchens, but this one was moved." }
+          - { id: r, text: "{w:fi-l-ghurfah}", feedback: "The card shows grass, not a room." }
+        unsure: "Look at what is around the cup now."
+        hint: "Where do you find grass and a tree?"
+        reason:
+          prompt: "Why is that phrase right?"
+          options:
+            - { id: card, text: "The card shows the cup on grass by a tree now.", correct: true, feedback: "Yes. Use what you can see now." }
+            - { id: usual, text: "A cup must always stay in a kitchen.", feedback: "Things can move. Say where this cup is on the card." }
+        retry:
+          prompt: "Next, a plate has been moved onto the bed in the room. Which phrase fits?"
+          options:
+            - { id: r, text: "{w:fi-l-ghurfah}", correct: true, feedback: "Yes. The bed is in the room, so the plate is too." }
+            - { id: k, text: "{w:fi-l-matbakh}", feedback: "The plate was moved. It is not in the kitchen now." }
+            - { id: g, text: "{w:fi-l-hadiqah}", feedback: "The bed is not in the garden." }
+
+recall:
+  - { id: ar-g04.u6.l23.r1, q: "What does {w:fi} mean?", a: "It means in." }
+  - { id: ar-g04.u6.l23.r2, q: "What does {w:fi-l-matbakh} mean?", a: "It means in the kitchen." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes for a kitchen, a room and a garden. Draw one thing in each. Under each thing, copy the Latin letters for its place phrase.

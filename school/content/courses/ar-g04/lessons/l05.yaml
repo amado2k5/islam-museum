@@ -1,0 +1,134 @@
+id: ar-g04.u2.l5
+unit: ar-g04.u2
+number: 5
+slug: two-boxes-for-naming-words
+title: Two boxes
+question: What is masculine and feminine?
+outcome:
+  id: ar-g04.u2.o1
+  can: put naming words into the masculine or the feminine box from a shown list
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: masculine, term: masculine, plain: "one of the two kinds of Arabic naming word" }
+  - { id: feminine, term: feminine, plain: "the other kind of Arabic naming word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two boxes on the floor
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up school, a pupil finds two boxes. One card says masculine. The other says feminine. Beside them lie word cards for a book, a door and a table.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which cards do you think can go into a box?"
+        options:
+          - { id: all, text: "All of them, because things have a kind too.", correct: true, feedback: "Yes. In Arabic, every naming word has a kind, even a word for a thing." }
+          - { id: people, text: "Only words for people.", feedback: "A natural first guess. In Arabic, words for things go into a box as well." }
+          - { id: ending, text: "Only words with a special ending.", feedback: "Endings can help later. A word with a plain ending has a kind too." }
+        unsure: "Think about whether a word for a door could have a kind."
+        hint: "Ask what the boxes sort: people, or words?"
+
+  - id: read
+    title: Two kinds of naming word
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-door, caption: "A closed door. The word for door is masculine." }
+      - type: text
+        text: |
+          A naming word can be for a person, a place or a thing. Every one goes into one of two boxes. The box is about the word. It does not mean a table is a girl or a book is a boy.
+      - type: text
+        text: |
+          Arabic naming words come in two kinds, masculine and feminine. This is true for words for things too. We use it to sort school words. It tells us about words, not about what a thing is like.
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: feminine
+      - type: figure
+        asset: ar-g04-u2-two-boxes
+      - type: words
+        title: Words for this lesson
+        entries: [kitab, bab, kursi, tawilah, nafidhah, mudarris, mudarrisah]
+      - type: example
+        title: A worked example
+        setup: "A word names a man teacher: {w:mudarris}. Another names a woman teacher: {w:mudarrisah}."
+        moves:
+          - { label: Ask, text: "Does the word name a man or a woman?" }
+          - { label: Sort, text: "The man teacher word is masculine. The woman teacher word is feminine." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Use the list
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-table, caption: "A table. The word for table is feminine." }
+      - type: text
+        text: |
+          Take one word at a time. Find it in the list, then choose its box.
+      - type: text
+        text: |
+          Here is the list for things. A book, a door and a chair are masculine words. A table and a window are feminine words. Use this list to sort.
+      - type: sort
+        id: sort-boxes
+        evidence: guided
+        prompt: Which box does each word go in?
+        categories:
+          - { id: m, label: Masculine }
+          - { id: f, label: Feminine }
+        items:
+          - { id: s1, text: "{w:kitab}, a book", category: m, feedback: "The list puts a book in the masculine words." }
+          - { id: s2, text: "{w:tawilah}, a table", category: f, feedback: "The list puts a table in the feminine words." }
+          - { id: s3, text: "{w:bab}, a door", category: m, feedback: "The list puts a door in the masculine words." }
+          - { id: s4, text: "{w:nafidhah}, a window", category: f, feedback: "The list puts a window in the feminine words." }
+          - { id: s5, text: "{w:mudarrisah}, a woman teacher", category: f, feedback: "It names a woman, so the word is feminine." }
+        hint: "Look at the list above, one thing at a time."
+
+  - id: transfer
+    title: A friend's idea
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now help your friend. Think about where the things went when you sorted them. A good answer says what is true about words. It also stays kind to your friend, who is still learning.
+      - type: story
+        text: |
+          A friend says, "A door is not a person. So the word for door has no kind."
+      - type: choice
+        id: door-kind
+        evidence: independent
+        prompt: "What is the best answer to your friend?"
+        options:
+          - { id: word, text: "Words for things have a kind too, and door is masculine.", correct: true, feedback: "Yes. The kind belongs to the word, so a door has one." }
+          - { id: none, text: "Right, only people words have a kind.", feedback: "Look at the list. A door was on it, in the masculine words." }
+          - { id: fem, text: "Every word for a thing is feminine.", feedback: "Some are, but a book and a door are masculine." }
+        unsure: "Did the list include any things?"
+        hint: "Ask if the list had things in it, and which box the door was in."
+        reason:
+          prompt: "Why does your answer make sense?"
+          options:
+            - { id: list, text: "The list put things in both boxes.", correct: true, feedback: "Yes. A table went in one box and a book in the other." }
+            - { id: size, text: "Big things are masculine.", feedback: "Size does not decide it. A table is big, and its word is feminine." }
+            - { id: things, text: "A door is a thing, and things are masculine.", feedback: "A table is a thing too, yet its word is feminine." }
+        retry:
+          prompt: "Another friend says, \"The word {w:kursi}, a chair, has no kind.\" What is the best answer?"
+          options:
+            - { id: m, text: "It has a kind. It is a masculine word.", correct: true, feedback: "Yes. The list put a chair with the masculine words." }
+            - { id: none, text: "It has no kind, because a chair is a thing.", feedback: "Things have a word kind too. Look for chair in the list." }
+            - { id: f, text: "It is feminine like table, because both are furniture.", feedback: "Words for similar things can differ. Look for chair in the list." }
+
+recall:
+  - { id: ar-g04.u2.l5.r1, q: "What are the two kinds of Arabic naming word?", a: "Masculine and feminine." }
+  - { id: ar-g04.u2.l5.r2, q: "Do words for things have a kind?", a: "Yes. A word for a book or a table has a kind, just like a word for a person." }
+
+paper:
+  title: Make two boxes
+  text: |
+    Draw two boxes on paper. Write masculine above one and feminine above the other. Draw a book, a door, a table and a window. Put each drawing in its box.

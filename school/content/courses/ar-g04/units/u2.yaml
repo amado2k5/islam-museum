@@ -1,0 +1,223 @@
+id: ar-g04.u2
+number: 2
+slug: unit-2
+title: Two kinds of naming word
+question: What are the two kinds of noun?
+intro: |
+  Arabic naming words come in two kinds, even words for things. In this unit you learn a helpful clue at the end of a word. You also meet three words that do not follow it. Then you guess, and check.
+lessons: [ar-g04.u2.l5, ar-g04.u2.l6, ar-g04.u2.l7, ar-g04.u2.l8]
+likely_error: "Only people are masculine or feminine."
+repair: "Things have a grammar kind too. The kind belongs to the word, so a book or a table has one."
+summary_points:
+  - "Arabic naming words are masculine or feminine, including words for things."
+  - "A round ta at the end of a word is a clue that it is often feminine."
+  - "The words for sun, earth and home are feminine without it."
+  - "Guess from the ending, then check the word list."
+key_visual: ar-g04-u2-two-boxes
+handout:
+  title: Two boxes of word cards
+  task: |
+    Cut or fold paper into eight cards. Write bag, book, door, table, sun, window, house and tree, with their Latin letters. Make a masculine box and a feminine box. Guess each card's place, then check the list in your lessons.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u2.inv
+  title: Fill the two boxes
+  minutes: 15
+  brief: "A pupil has a pile of word cards and two boxes. Sort the cards, find the ones that need care, and make your own two boxes on paper."
+  steps:
+    - id: clue
+      title: Use the ending
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Arabic words end at the left. The round ta is the letter {w:round-ta}. In these words it sounds like atun. Words with it are often feminine.
+        - type: sort
+          id: ending
+          evidence: guided
+          prompt: Which cards show the round ta?
+          categories:
+            - { id: yes, label: "Round ta" }
+            - { id: no, label: "No round ta" }
+          items:
+            - { id: s1, text: "{w:ghurfah}, a room", category: yes, feedback: "It ends in atun." }
+            - { id: s2, text: "{w:matbakh}, a kitchen", category: no, feedback: "It ends in khun." }
+            - { id: s3, text: "{w:hadiqah}, a garden", category: yes, feedback: "It ends in atun." }
+            - { id: s4, text: "{w:saff}, a class", category: no, feedback: "It ends in fun." }
+          hint: "Read each word to the end."
+    - id: care
+      title: Cards that need care
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            The words for sun, earth and home are feminine without a round ta. The word for house is masculine.
+        - type: sort
+          id: care-sort
+          evidence: guided
+          prompt: Which box does each card need?
+          categories:
+            - { id: f, label: Feminine }
+            - { id: m, label: Masculine }
+          items:
+            - { id: s1, text: "{w:shams}, a sun", category: f, feedback: "It is feminine without the sign." }
+            - { id: s2, text: "{w:bayt}, a house", category: m, feedback: "The word for house is masculine." }
+            - { id: s3, text: "{w:ard}, earth", category: f, feedback: "It is feminine without the sign." }
+            - { id: s4, text: "{w:dar}, a home", category: f, feedback: "It is feminine without the sign." }
+          hint: "Ask if the word is one of the three special ones."
+    - id: make
+      title: Make your two boxes
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: boxes
+          prompt: "Draw two boxes. Put four of these cards in them. Say how you chose each box."
+          model: |
+            The room card goes in the feminine box, because it ends in the round ta. The kitchen card goes in the masculine box. The sun card goes in the feminine box, because it is a special word. The house card goes in the masculine box.
+          criteria:
+            - "There are two boxes, masculine and feminine."
+            - "Each card has a reason: the ending or the special list."
+            - "At least one card is a thing, not a person."
+  product: "Two drawn boxes with word cards inside."
+  self_check:
+    - "I looked at the end of each word."
+    - "I checked the three special words."
+    - "I put things into boxes, not only people."
+  paper: "Draw two boxes on a sheet. Write four word cards in Latin letters and place each in a box."
+checks:
+  a:
+    id: ar-g04.u2.ca
+    title: Check A
+    items:
+      - id: ar-g04.u2.ca.1
+        goal: ar-g04.u2.o1
+        kind: recall
+        rationale: "Recall of the two kinds taught in lesson 5."
+        type: choice
+        prompt: "Which are the two kinds of Arabic naming word?"
+        options:
+          - { id: mf, text: "Masculine and feminine.", correct: true, feedback: "Yes. These are the two kinds." }
+          - { id: pt, text: "People and things.", feedback: "People and things are what words name. The two kinds are different." }
+          - { id: ls, text: "With a round ta and without one.", feedback: "That is a clue for guessing. It is not the name of the two kinds." }
+        unsure: "Think of the two boxes."
+        hint: "Ask what the labels on the two boxes said."
+      - id: ar-g04.u2.ca.2
+        goal: ar-g04.u2.o2
+        kind: meaning
+        rationale: "Meaning of the round ta clue from lesson 6."
+        type: choice
+        prompt: "A word ends in a round ta. What does this clue suggest?"
+        options:
+          - { id: fem, text: "The word is often feminine.", correct: true, feedback: "Yes. It is a helpful clue." }
+          - { id: thing, text: "The word names a thing.", feedback: "Words for things can have it or not. The clue is about the kind." }
+          - { id: place, text: "The word names a place.", feedback: "Some place words have it and some do not. It is about the kind." }
+        unsure: "Think about which box the bag card went in."
+        hint: "Ask which box words like {w:haqibah} belong in."
+      - id: ar-g04.u2.ca.3
+        goal: ar-g04.u2.o4
+        kind: source
+        show: "q:14:24"
+        rationale: "Uses the guess-and-check steps on a word for a thing named in the verse shown."
+        type: choice
+        prompt: "Similitude means comparison, and goodly means good. The verse names a tree. Our word {w:shajarah} is the same word in another form. Which box do you guess?"
+        options:
+          - { id: f, text: "Feminine, because our word ends in the round ta.", correct: true, feedback: "Yes. A check of the word table agrees." }
+          - { id: m, text: "Masculine, because a tree is not a girl.", feedback: "The box is about the word, not the thing. Look at its ending." }
+          - { id: none, text: "Masculine, because it is not one of the three words.", feedback: "Those three lack the round ta. Look at the end of this word." }
+        unsure: "Look at the left end of the Arabic word."
+        hint: "Ask which letter ends the word."
+      - id: ar-g04.u2.ca.4
+        goal: ar-g04.u2.o3
+        kind: apply
+        rationale: "Applies the exceptions from lesson 7."
+        type: sort
+        prompt: "Sort the cards into the two boxes."
+        categories:
+          - { id: f, label: Feminine }
+          - { id: m, label: Masculine }
+        items:
+          - { id: c1, text: "{w:ard}", category: f, feedback: "This word means earth. It is feminine without the sign." }
+          - { id: c2, text: "{w:bab}", category: m, feedback: "This word means a door. It is masculine." }
+          - { id: c3, text: "{w:shams}", category: f, feedback: "This word means sun. It is feminine without the sign." }
+        hint: "Ask which words are on the special list."
+      - id: ar-g04.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error that only people have a kind."
+        type: choice
+        prompt: "A friend says {w:sabburah} has no kind, since it is not a person. What is true?"
+        options:
+          - { id: yes, text: "It has a kind, like every naming word.", correct: true, feedback: "Yes. Things have a grammar kind too." }
+          - { id: no, text: "Only words for boys and girls have a kind.", feedback: "Think of the words for book and table. They had boxes too." }
+          - { id: some, text: "It has one only because it has a round ta.", feedback: "Words without the round ta have a kind too." }
+        unsure: "Think of the book and table cards."
+        hint: "Ask if things went into the boxes."
+  b:
+    id: ar-g04.u2.cb
+    title: Check B
+    items:
+      - id: ar-g04.u2.cb.1
+        goal: ar-g04.u2.o2
+        kind: recall
+        rationale: "Recall of the round ta at the end of a word, from lesson 6."
+        type: choice
+        prompt: "Which word ends in the round ta?"
+        options:
+          - { id: waraqah, text: "{w:waraqah}", correct: true, feedback: "Yes. The round letter is at its end." }
+          - { id: bayt, text: "{w:bayt}", feedback: "This word ends in a different letter, not the round ta." }
+          - { id: qalam, text: "{w:qalam}", feedback: "This word does not end in the round ta. Look at its left end." }
+        unsure: "Look at the left end of each Arabic word."
+        hint: "Ask which word has a round letter with two dots at its end."
+      - id: ar-g04.u2.cb.2
+        goal: ar-g04.u2.o1
+        kind: meaning
+        rationale: "Meaning of kind from lesson 5: it belongs to the word, even for a thing."
+        type: choice
+        prompt: "What does it mean that the word for table is feminine?"
+        options:
+          - { id: word, text: "The word belongs to the feminine kind.", correct: true, feedback: "Yes. The kind is about the word." }
+          - { id: thing, text: "A table is a woman or a girl.", feedback: "A table is a thing. The kind is about its word." }
+          - { id: use, text: "Every word for furniture is feminine.", feedback: "A chair is furniture too, but its word is masculine." }
+        unsure: "Is the kind about the thing, or about the word?"
+        hint: "Ask if a table is a person."
+      - id: ar-g04.u2.cb.3
+        goal: ar-g04.u2.o3
+        kind: source
+        show: "q:88:20"
+        rationale: "Uses the exceptions of lesson 7 on a word for something named in the verse shown."
+        type: choice
+        prompt: "The verse's English names the earth. Its Arabic has our word {w:ard} with a small word for \"the\" added. Which box is right?"
+        options:
+          - { id: f, text: "Feminine, although it has no round ta.", correct: true, feedback: "Yes. Earth is one of the three special words." }
+          - { id: m, text: "Masculine, because it has no round ta.", feedback: "The ending is only a clue. Think of the special words." }
+          - { id: none, text: "Masculine, because the earth is not alive.", feedback: "Being alive does not decide the box. Think of the special words." }
+        unsure: "Think of the three words you learned by heart."
+        hint: "Ask if earth is on the special list."
+      - id: ar-g04.u2.cb.4
+        goal: ar-g04.u2.o4
+        kind: apply
+        rationale: "Applies the two steps of lesson 8 in order."
+        type: order
+        prompt: "Lesson 8 gave a way to guess first. Put its three steps in order."
+        items:
+          - { id: look, text: "Look at the end of the word." }
+          - { id: guess, text: "Guess the box from the ending." }
+          - { id: check, text: "Check the word list." }
+        orders:
+          - [look, guess, check]
+        why: "In this guessing way, you see the ending, guess, then check."
+        hint: "Ask what you need to see before you can guess."
+      - id: ar-g04.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, using a new pair of thing and person."
+        type: choice
+        prompt: "Which list shows a thing word and a person word that both have a kind?"
+        options:
+          - { id: both, text: "{w:nafidhah} and {w:mudarris}.", correct: true, feedback: "Yes. A window word and a teacher word both have a kind." }
+          - { id: person, text: "Only the teacher word has a kind.", feedback: "The window word has a kind too. Things are included." }
+          - { id: neither, text: "Only the word with a round ta has a kind.", feedback: "The other word has a kind too. It is masculine." }
+        unsure: "Think about whether a window went in a box."
+        hint: "Ask if both words are naming words."
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }

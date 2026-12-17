@@ -1,0 +1,203 @@
+id: ar-g04.u6
+number: 6
+slug: unit-6
+title: Places at home
+question: Where are things at home?
+intro: |
+  A made-up house on paper has a kitchen, a room and a garden. You learn their words. You say this with each place, and tell where things are.
+lessons: [ar-g04.u6.l21, ar-g04.u6.l22, ar-g04.u6.l23, ar-g04.u6.l24]
+likely_error: "Thinking that every home has these rooms."
+repair: "Our house is made up for practice. Real homes differ in many ways, and every home is welcome."
+summary_points:
+  - "{w:bayt} is a house, {w:matbakh} a kitchen, {w:ghurfah} a room and {w:hadiqah} a garden."
+  - "For one thing, {w:hadha} goes before a masculine noun, {w:hadhihi} before a feminine one."
+  - "{w:fi} means in, as in {w:fi-l-matbakh}."
+  - "{w:ayna} asks where."
+  - "A plan shows what is next to what."
+key_visual: ar-g04-u6-home-plan
+handout:
+  title: My made-up house plan
+  task: |
+    Draw a made-up house from above. Add a kitchen, a room and a garden. Label each with its word in Latin letters. Add three things and say where each one is.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u6.inv
+  title: The house on the desk
+  minutes: 12
+  brief: "Draw a made-up house plan and label its places and things. Use only the words shown here."
+  steps:
+    - id: look
+      title: Look at a sample plan
+      minutes: 4
+      blocks:
+        - type: figure
+          asset: ar-g04-u6-home-things
+        - type: words
+          title: Words you may use
+          entries: [bayt, matbakh, ghurfah, hadiqah, sarir, kub, tabaq, shajarah]
+        - type: sort
+          id: find
+          evidence: guided
+          prompt: "Where does the sample plan show each thing?"
+          categories:
+            - { id: kitchen, label: "{w:fi-l-matbakh}" }
+            - { id: room, label: "{w:fi-l-ghurfah}" }
+            - { id: garden, label: "{w:fi-l-hadiqah}" }
+          items:
+            - { id: s1, text: "{w:kub}", category: kitchen, feedback: "The cup is drawn in the kitchen." }
+            - { id: s2, text: "{w:sarir}", category: room, feedback: "The bed is drawn in the room." }
+            - { id: s3, text: "{w:shajarah}", category: garden, feedback: "The tree is drawn in the garden." }
+          hint: "Read the space labels on the plan."
+    - id: make
+      title: Draw your own made-up plan
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Draw a new made-up house. Choose where the kitchen, room and garden go. Write each place word in Latin letters. Draw three things and label them.
+        - type: selfcheck
+          id: plan-check
+          prompt: "Look at your plan."
+          criteria:
+            - "I labelled a kitchen, a room and a garden."
+            - "I drew three things and named them."
+            - "I can point to a thing and say where it is."
+  product: "A labelled drawing of a made-up house with three things."
+  self_check:
+    - "Each place has its word."
+    - "Each thing has its word."
+    - "I can say where one thing is."
+  paper: "Do all of this on one sheet with a pencil. You do not need to draw neatly."
+checks:
+  a:
+    id: ar-g04.u6.ca
+    title: Check A
+    items:
+      - id: ar-g04.u6.ca.1
+        goal: ar-g04.u6.o1
+        kind: recall
+        rationale: "Recall of the place words from lesson 21."
+        type: choice
+        prompt: "Which word means a garden?"
+        options:
+          - { id: g, text: "{w:hadiqah}", correct: true, feedback: "Yes. It is the garden word." }
+          - { id: r, text: "{w:ghurfah}", feedback: "That is a room." }
+          - { id: k, text: "{w:matbakh}", feedback: "That is a kitchen." }
+        unsure: "Say the four place words."
+        hint: "Ask which word names a place with plants."
+      - id: ar-g04.u6.ca.2
+        goal: ar-g04.u6.o3
+        kind: meaning
+        rationale: "Meaning of the in-phrases from lesson 23."
+        type: choice
+        prompt: "What does {w:fi-l-ghurfah} mean?"
+        options:
+          - { id: r, text: "In the room.", correct: true, feedback: "Yes. It says in the room." }
+          - { id: k, text: "In the kitchen.", feedback: "The kitchen phrase has a different noun." }
+          - { id: on, text: "On the room.", feedback: "This word tells of being inside, not on top." }
+        unsure: "Split it into the word for in and the place."
+        hint: "Which place word do you hear inside it?"
+      - id: ar-g04.u6.ca.3
+        goal: ar-g04.u6.o2
+        kind: source
+        show: "q:106:3"
+        rationale: "Finding the course word for house for a word in the English shown (lesson 21)."
+        type: choice
+        prompt: "Here 'this House' means the Sacred House in Makkah. Which course word means house?"
+        options:
+          - { id: t, text: "{w:bayt}", correct: true, feedback: "Yes. It means a house. In the verse it is the Sacred House." }
+          - { id: w, text: "{w:ghurfah}", feedback: "That means a room, one part of a building." }
+          - { id: l, text: "{w:matbakh}", feedback: "That means a kitchen." }
+        unsure: "Say the meaning of each choice."
+        hint: "Which choice names a whole building?"
+      - id: ar-g04.u6.ca.4
+        goal: ar-g04.u6.o4
+        kind: apply
+        rationale: "Reading a plan, lesson 24."
+        type: choice
+        prompt: "A new plan has a row: first {w:ghurfah}, then {w:hadiqah}, then {w:matbakh}. What is next to the kitchen?"
+        options:
+          - { id: g, text: "The garden.", correct: true, feedback: "Yes. On this new plan the garden is in the middle." }
+          - { id: r, text: "The room.", feedback: "The room is at the other end. Read the three words in order." }
+          - { id: b, text: "The room and the garden.", feedback: "The kitchen is at one end, so only one space touches it." }
+        unsure: "Draw the three spaces in order."
+        hint: "Say what each Arabic word means, then draw the row."
+      - id: ar-g04.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer against the error that all homes have the same rooms."
+        type: choice
+        prompt: "A card shows a home with one room and no garden. What is true?"
+        options:
+          - { id: d, text: "Homes differ, and {w:bayt} still fits this one.", correct: true, feedback: "Yes. Homes come in many shapes." }
+          - { id: n, text: "It is only {w:ghurfah}, since a house needs more spaces.", feedback: "A home with one room is still a home." }
+          - { id: w, text: "{w:bayt} is only for a home with a garden.", feedback: "The word does not need a garden. Our plan was one made-up house." }
+        unsure: "Think about our made-up plan."
+        hint: "Did the lesson say every home looks the same?"
+  b:
+    id: ar-g04.u6.cb
+    title: Check B
+    items:
+      - id: ar-g04.u6.cb.1
+        goal: ar-g04.u6.o1
+        kind: recall
+        rationale: "Recall of the house word from lesson 21."
+        type: choice
+        prompt: "Which word means a house?"
+        options:
+          - { id: b, text: "{w:bayt}", correct: true, feedback: "Yes. It is the house word." }
+          - { id: g, text: "{w:ghurfah}", feedback: "That is a room." }
+          - { id: h, text: "{w:hadiqah}", feedback: "That is a garden." }
+        unsure: "Say the place words in your head."
+        hint: "Which word names the whole building?"
+      - id: ar-g04.u6.cb.2
+        goal: ar-g04.u6.o2
+        kind: meaning
+        rationale: "Choosing the word for this, lesson 22."
+        type: choice
+        prompt: "Which word for this goes before {w:ghurfah}?"
+        options:
+          - { id: f, text: "{w:hadhihi}", correct: true, feedback: "Yes. The room word is feminine." }
+          - { id: m, text: "{w:hadha}", feedback: "That one goes with masculine nouns." }
+          - { id: a, text: "{w:ayna}", feedback: "That word asks where." }
+        unsure: "Think of the two words for this."
+        hint: "Which kind does the word list give this noun?"
+      - id: ar-g04.u6.cb.3
+        goal: ar-g04.u6.o3
+        kind: source
+        show: "q:18:39"
+        rationale: "Choosing the in-phrase for a place named in the English shown (lesson 23)."
+        type: choice
+        prompt: "'Thou enteredst thy garden' means you went into your garden. Which of our phrases says in the garden?"
+        options:
+          - { id: g, text: "{w:fi-l-hadiqah}", correct: true, feedback: "Yes. It says in the garden. The verse has its own Arabic words." }
+          - { id: r, text: "{w:fi-l-ghurfah}", feedback: "That says in the room." }
+          - { id: h, text: "{w:fi-l-bayt}", feedback: "That says in the house." }
+        unsure: "Say the meaning of each phrase."
+        hint: "Which place word do you hear in each phrase?"
+      - id: ar-g04.u6.cb.4
+        goal: ar-g04.u6.o4
+        kind: apply
+        rationale: "Using ayna, lesson 24."
+        type: choice
+        prompt: "A bed is drawn in the room. A friend asks {w:ayna} and points to the bed. What do you answer?"
+        options:
+          - { id: r, text: "{w:fi-l-ghurfah}", correct: true, feedback: "Yes. The bed is in the room." }
+          - { id: k, text: "{w:fi-l-matbakh}", feedback: "The bed is not drawn in the kitchen." }
+          - { id: g, text: "{w:fi-l-hadiqah}", feedback: "The bed is not in the garden." }
+        unsure: "Find the bed first."
+        hint: "Find the bed, then name its space."
+      - id: ar-g04.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a home with other arrangements."
+        type: choice
+        prompt: "In a drawing, someone keeps cups in a room, not a kitchen. What should you say about the cups?"
+        options:
+          - { id: r, text: "{w:fi-l-ghurfah}", correct: true, feedback: "Yes. Say where they are in this drawing." }
+          - { id: k, text: "{w:fi-l-matbakh}", feedback: "Cups are often in kitchens, but not in this drawing." }
+          - { id: g, text: "{w:fi-l-hadiqah}", feedback: "That says in the garden. Look for the room word." }
+        unsure: "Use the drawing, not a rule."
+        hint: "Where are the cups in this drawing?"
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }

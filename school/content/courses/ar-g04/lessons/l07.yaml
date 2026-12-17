@@ -1,0 +1,131 @@
+id: ar-g04.u2.l7
+unit: ar-g04.u2
+number: 7
+slug: sun-earth-and-home
+title: Feminine without the sign
+question: Which words are feminine without it?
+outcome:
+  id: ar-g04.u2.o3
+  can: name sun, earth and home as feminine words that have no round ta
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: exception, term: exception, plain: "a word that does not follow the usual clue" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card that looks plain
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil sorts cards by looking for the round ta. One card says {w:shams}, a sun. It has no round ta.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Where do you guess the sun card goes?"
+        options:
+          - { id: f, text: "In the feminine box, even without the sign.", correct: true, feedback: "Yes. Some words are feminine with no round ta. Read on." }
+          - { id: m, text: "In the masculine box, since it has no sign.", feedback: "That is how the clue would guess. A few words do not follow it." }
+          - { id: none, text: "In a third box for words without the sign.", feedback: "There are two kinds only. Every naming word goes in one." }
+        unsure: "Think about whether a clue can ever miss a word."
+        hint: "Ask whether a clue can ever miss."
+
+  - id: read
+    title: Words that break the pattern
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-sun, caption: "The sun in a blue sky. The word for sun is feminine." }
+      - type: text
+        text: |
+          A clue is helpful, but it can miss a word. When that happens, we remember the word. Three words to remember are the sun, the earth and a home. None of them ends in atun. Still, all three belong to the feminine kind. A grown-up who reads Arabic can say them with you.
+      - type: text
+        text: |
+          Some naming words are feminine although they have no round ta. The sun, the earth and a home are examples. We learn these three by heart. They are a small part of a longer list in the grammar.
+      - type: gloss
+        term: exception
+      - type: figure
+        asset: ar-g04-u2-three-words
+      - type: words
+        title: Words for this lesson
+        entries: [shams, ard, dar, bayt, kitab]
+      - type: text
+        text: |
+          Be careful with two home words. The word {w:dar}, a home, is feminine. The word {w:bayt}, a house, is masculine. Both can name a place to live. Remember {w:dar} with sun and earth.
+      - type: example
+        title: A worked example
+        setup: "A pupil finds {w:ard}, which means ground or earth."
+        moves:
+          - { label: Look, text: "There is no atun at the end." }
+          - { label: Remember, text: "Earth is one of the three exceptions, so it is feminine." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort with the three words
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-earth, caption: "Brown ground with stones. The word for earth is feminine." }
+      - type: text
+        text: |
+          Start with the three words you learned. If a word is one of them, it goes in the feminine box. If not, look for the round ta. No sign? Guess masculine, then check the word table.
+      - type: sort
+        id: three
+        evidence: guided
+        prompt: Which box does each word go in?
+        categories:
+          - { id: f, label: Feminine }
+          - { id: m, label: Masculine }
+        items:
+          - { id: s1, text: "{w:shams}, a sun", category: f, feedback: "It is one of the three exceptions." }
+          - { id: s2, text: "{w:dar}, a home", category: f, feedback: "It is one of the three exceptions." }
+          - { id: s3, text: "{w:bayt}, a house", category: m, feedback: "It is not one of the three. The word for house is masculine." }
+          - { id: s4, text: "{w:ard}, ground or earth", category: f, feedback: "It is one of the three exceptions." }
+          - { id: s5, text: "{w:kitab}, a book", category: m, feedback: "It has no round ta and is not an exception. It is masculine." }
+        hint: "Ask if the word is one of the three you learned."
+
+  - id: transfer
+    title: A friend's rule
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Your friend has learned the round ta clue well. Now the friend thinks it is a rule that never fails. One card can show what happens. Look for a word with no sign that still belongs to the feminine kind.
+      - type: story
+        text: |
+          A friend says, "No round ta means masculine, every time."
+      - type: choice
+        id: every-time
+        evidence: independent
+        prompt: "Which word shows that your friend is not right?"
+        options:
+          - { id: dar, text: "{w:dar}, a home", correct: true, feedback: "Yes. It has no round ta, yet it is feminine." }
+          - { id: kitab, text: "{w:kitab}, a book", feedback: "This word fits the friend's rule. Look for one that breaks it." }
+          - { id: haqibah, text: "{w:haqibah}, a bag", feedback: "This one has a round ta. Your friend is talking about words without it." }
+        unsure: "Find a word with no round ta that is still feminine."
+        hint: "Ask which word is one of the three exceptions."
+        reason:
+          prompt: "Why does it break the rule?"
+          options:
+            - { id: ex, text: "It has no round ta, but it is feminine.", correct: true, feedback: "Yes. It is an exception." }
+            - { id: place, text: "All places to live are feminine.", feedback: "The word {w:bayt}, a house, is masculine. So that cannot be the reason." }
+            - { id: short, text: "All short words are feminine.", feedback: "Length does not decide it. The word bab is short and masculine." }
+        retry:
+          prompt: "Your friend tries again: \"Every word without the sign is masculine.\" Which word shows this is not right?"
+          options:
+            - { id: shams, text: "{w:shams}, a sun", correct: true, feedback: "Yes. It has no round ta and is feminine." }
+            - { id: bab, text: "{w:bab}, a door", feedback: "A door is masculine, so it fits the rule." }
+            - { id: maktabah, text: "{w:maktabah}, a library", feedback: "It has a round ta, so it is not the kind of word the rule is about." }
+
+recall:
+  - { id: ar-g04.u2.l7.r1, q: "Name three feminine words that have no round ta.", a: "The words for sun, earth and home." }
+  - { id: ar-g04.u2.l7.r2, q: "Is the round ta a clue for every feminine word?", a: "No. Some feminine words do not have it." }
+
+paper:
+  title: A three-picture card
+  text: |
+    Fold a sheet into three parts. Draw a sun, the ground and a home. Write feminine under each one. Add the Latin letters for each word.

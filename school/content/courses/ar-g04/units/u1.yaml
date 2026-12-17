@@ -1,0 +1,236 @@
+id: ar-g04.u1
+number: 1
+slug: unit-1
+title: Naming words
+question: Which words name things?
+intro: |
+  Look around a school. A book, a door and a shelf all have names. In this unit you meet Arabic nouns. You match them to pictures and label a drawn shelf and desk.
+lessons: [ar-g04.u1.l1, ar-g04.u1.l2, ar-g04.u1.l3, ar-g04.u1.l4]
+likely_error: "Thinking that every word in Arabic names a thing."
+repair: "A noun names a person, place or thing. Words such as the ones for in and on are not nouns."
+summary_points:
+  - "In this course, we learn nouns that name people, places and things."
+  - "Not every word is a noun. The words for in and on tell where."
+  - "Book, pen, sheet of paper and bag each have their own noun."
+  - "Door, window, table and chair each have their own noun."
+  - "A label puts a noun beside the thing it names."
+key_visual: ar-g04-u1-desk
+handout:
+  title: My desk labels
+  task: |
+    Draw a desk with a book, a pen, a sheet, a notebook and a ruler. Give each a number. Write the Latin letters of each word beside its number.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u1.inv
+  title: Label the desk
+  minutes: 15
+  brief: "A made-up desk has five things and no names. Find the word for each one. Then make five labels on paper."
+  steps:
+    - id: look
+      title: Look at the desk
+      minutes: 4
+      blocks:
+        - type: figure
+          asset: ar-g04-u1-desk
+        - type: words
+          title: Five words
+          entries: [kitab, qalam, waraqah, daftar, mistarah]
+        - type: choice
+          id: first
+          evidence: guided
+          prompt: "Which number gets the label {w:qalam}?"
+          options:
+            - { id: two, text: "Number 2.", correct: true, feedback: "Yes. This word means a pen, and number 2 is the pen." }
+            - { id: one, text: "Number 1.", feedback: "Number 1 is the book. Read the meaning of the word again." }
+            - { id: five, text: "Number 5.", feedback: "Number 5 is the ruler. It is long and has marks." }
+          unsure: "Read the meaning of the word, then look for that thing."
+          hint: "What does the word mean in the table?"
+    - id: match
+      title: Match the rest
+      minutes: 5
+      blocks:
+        - type: sort
+          id: rest
+          evidence: guided
+          prompt: Which number gets each label?
+          categories:
+            - { id: one, label: "Number 1" }
+            - { id: three, label: "Number 3" }
+            - { id: four, label: "Number 4" }
+            - { id: five, label: "Number 5" }
+          items:
+            - { id: s1, text: "{w:daftar}", category: four, feedback: "A notebook is number 4." }
+            - { id: s2, text: "{w:mistarah}", category: five, feedback: "A ruler is number 5." }
+            - { id: s3, text: "{w:kitab}", category: one, feedback: "A book is number 1." }
+            - { id: s4, text: "{w:waraqah}", category: three, feedback: "A sheet of paper is number 3." }
+          hint: "Read each meaning, then find the shape."
+    - id: make
+      title: Make your labels
+      minutes: 6
+      blocks:
+        - type: teachback
+          id: five-labels
+          prompt: "Draw the desk and write your five labels in Latin letters. Then read them."
+          model: |
+            1 {w:kitab}, 2 {w:qalam}, 3 {w:waraqah}, 4 {w:daftar}, 5 {w:mistarah}.
+          criteria:
+            - "All five things have one label."
+            - "Each label matches the meaning of its thing."
+            - "Each label is a noun."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "You add a cup to the desk. Which label goes beside it?"
+          options:
+            - { id: kub, text: "{w:kub}", correct: true, feedback: "Yes. This word means a cup." }
+            - { id: kitab, text: "{w:kitab}", feedback: "This word means a book, not a cup." }
+            - { id: fi, text: "{w:fi}", feedback: "This word means in. It names nothing, so it cannot label a cup." }
+          unsure: "Look for the word that means a cup."
+          hint: "A label needs a word that names the thing."
+          retry:
+            prompt: "You add a bag under the desk. Which label goes beside it?"
+            options:
+              - { id: haqibah, text: "{w:haqibah}", correct: true, feedback: "Yes. This word means a bag." }
+              - { id: daftar, text: "{w:daftar}", feedback: "This word means a notebook." }
+              - { id: ala, text: "{w:ala}", feedback: "This word means on. It does not name the bag." }
+  product: "A drawing of a desk with five labels."
+  self_check:
+    - "Each of my five things has one label."
+    - "Each label matches its thing."
+    - "My labels are nouns."
+  paper: "Draw the desk on paper. Number the five things. Write each word in Latin letters beside its number."
+checks:
+  a:
+    id: ar-g04.u1.ca
+    title: Check A
+    items:
+      - id: ar-g04.u1.ca.1
+        goal: ar-g04.u1.o1
+        kind: recall
+        rationale: "Recall of the meaning of noun from lesson 1."
+        type: choice
+        prompt: "What does a noun do?"
+        options:
+          - { id: names, text: "It names a person, place or thing.", correct: true, feedback: "Yes. That is what a noun does." }
+          - { id: where, text: "It only tells where something is.", feedback: "Words like in and on help tell where. A noun names." }
+          - { id: ask, text: "It only tells what someone does.", feedback: "Doing is a different job. Think about what a label does." }
+        unsure: "Think about the word box in the first lesson."
+        hint: "What does a name card do?"
+      - id: ar-g04.u1.ca.2
+        goal: ar-g04.u1.o4
+        kind: meaning
+        rationale: "Meaning of a label from lesson 4."
+        type: choice
+        prompt: "A shelf has a label beside a cup. What is the label for?"
+        options:
+          - { id: name, text: "To name the thing beside it.", correct: true, feedback: "Yes. A label names what it sits beside." }
+          - { id: count, text: "To tell where on the shelf the cup is.", feedback: "Telling where is a different job. A label gives a name." }
+          - { id: colour, text: "To show which pupil owns the cup.", feedback: "A label here gives the name of the thing, not of an owner." }
+        unsure: "Think about the four cards for the shelf."
+        hint: "What does a name card tell a reader?"
+      - id: ar-g04.u1.ca.3
+        goal: ar-g04.u1.o2
+        kind: source
+        show: "q:96:4"
+        rationale: "Finds a noun for a thing in the English meaning of a verse; no Arabic reading is asked."
+        type: choice
+        prompt: "Read the English meaning shown. \"Teacheth\" means teaches. Which word names a thing you can hold?"
+        options:
+          - { id: pen, text: "pen", correct: true, feedback: "Yes. A pen is a thing, so this word is a noun." }
+          - { id: who, text: "Who", feedback: "This word points to the one who teaches. It does not name a thing to hold." }
+          - { id: teach, text: "teacheth", feedback: "This word tells what is done. It does not name a thing." }
+        unsure: "Which word could you also put on a label for your bag?"
+        hint: "Look for something that could go in a school bag."
+      - id: ar-g04.u1.ca.4
+        goal: ar-g04.u1.o3
+        kind: apply
+        rationale: "Applies the room words from lesson 3."
+        type: choice
+        prompt: "A card must go on the thing you walk through to enter. Which card?"
+        options:
+          - { id: bab, text: "{w:bab}", correct: true, feedback: "Yes. A door is what you walk through." }
+          - { id: nafidhah, text: "{w:nafidhah}", feedback: "This word means a window. You do not usually walk through it." }
+          - { id: kursi, text: "{w:kursi}", feedback: "This word means a chair. You sit on it." }
+        unsure: "Which of the three is a way in?"
+        hint: "Which thing opens so people can go in?"
+      - id: ar-g04.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: not every word names a thing."
+        type: choice
+        prompt: "A friend says every Arabic word names a thing. Which word shows this is not so?"
+        options:
+          - { id: fi, text: "{w:fi}", correct: true, feedback: "Yes. In does not name a person, place or thing." }
+          - { id: bayt, text: "{w:bayt}", feedback: "A house is a place. This word does name something." }
+          - { id: kitab, text: "{w:kitab}", feedback: "A book is a thing. This word does name something." }
+        unsure: "Which meaning can you not point at?"
+        hint: "Try to point at what each word means."
+  b:
+    id: ar-g04.u1.cb
+    title: Check B
+    items:
+      - id: ar-g04.u1.cb.1
+        goal: ar-g04.u1.o2
+        kind: recall
+        rationale: "Recall of a school bag word from lesson 2."
+        type: choice
+        prompt: "Which word names a sheet of paper?"
+        options:
+          - { id: waraqah, text: "{w:waraqah}", correct: true, feedback: "Yes. This word means a sheet of paper." }
+          - { id: qalam, text: "{w:qalam}", feedback: "This word means a pen." }
+          - { id: haqibah, text: "{w:haqibah}", feedback: "This word means a bag." }
+        unsure: "Think about the things in the school bag."
+        hint: "One is for writing with, one holds things, one you write on."
+      - id: ar-g04.u1.cb.2
+        goal: ar-g04.u1.o3
+        kind: meaning
+        rationale: "Meaning of a room word from lesson 3."
+        type: choice
+        prompt: "A card says {w:nafidhah}. What does it name?"
+        options:
+          - { id: window, text: "A window.", correct: true, feedback: "Yes. This word means a window." }
+          - { id: door, text: "A door.", feedback: "The door has a different word." }
+          - { id: table, text: "A table.", feedback: "The table has a different word." }
+        unsure: "Think of the square thing high on the wall."
+        hint: "It is one of the four things in the made-up room."
+      - id: ar-g04.u1.cb.3
+        goal: ar-g04.u1.o1
+        kind: source
+        show: "q:2:127"
+        rationale: "Matches the course word for house to the word House in a verse."
+        type: choice
+        prompt: "In this verse, House means the Sacred House, the Ka'bah. Foundations are a building's base. Which course word means house?"
+        options:
+          - { id: house, text: "{w:bayt}", correct: true, feedback: "Yes. This word means a house, so it is a noun." }
+          - { id: book, text: "{w:kitab}", feedback: "This word means a book. Look for the word for house." }
+          - { id: door, text: "{w:bab}", feedback: "This word means a door. A door is one part of a house." }
+        unsure: "Think of the words for places you met."
+        hint: "Ask what each Arabic word means."
+      - id: ar-g04.u1.cb.4
+        goal: ar-g04.u1.o4
+        kind: apply
+        rationale: "Applies shelf labelling from lesson 4 to new pairs."
+        type: sort
+        prompt: "Two things on a shelf need labels. Sort each word."
+        categories:
+          - { id: eat, label: "Put beside something you eat from" }
+          - { id: write, label: "Put beside something with pages" }
+        items:
+          - { id: s1, text: "{w:tabaq}", category: eat, feedback: "A plate is what you eat from." }
+          - { id: s2, text: "{w:daftar}", category: write, feedback: "A notebook has pages." }
+          - { id: s3, text: "{w:kitab}", category: write, feedback: "A book has pages." }
+        hint: "Read what each word means."
+      - id: ar-g04.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a new word."
+        type: choice
+        prompt: "A card says {w:ayna}. Should it label a chair?"
+        options:
+          - { id: "no", text: "No. It does not name a thing.", correct: true, feedback: "Yes. It asks where. It does not name the chair." }
+          - { id: "yes", text: "Yes, because an Arabic word on a card names something.", feedback: "Not every word names something. This one means where." }
+          - { id: near, text: "Yes, because a chair is somewhere.", feedback: "A chair is somewhere, but this word does not name it." }
+        unsure: "Does the meaning name a chair?"
+        hint: "Ask what a label must do."
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }

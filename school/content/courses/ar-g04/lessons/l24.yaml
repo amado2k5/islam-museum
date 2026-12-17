@@ -1,0 +1,128 @@
+id: ar-g04.u6.l24
+unit: ar-g04.u6
+number: 24
+slug: what-is-near-what
+title: What is next to what?
+question: What is near what on the plan?
+outcome:
+  id: ar-g04.u6.o4
+  can: read a plan to say what is next to what and where a thing is
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: next-to, term: next to, plain: "beside, with no other space between" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A row of spaces
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil lays three paper spaces in a row. First comes the room, then the kitchen, then the garden. A friend asks what is next to the garden.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "In that row, which space is next to the garden?"
+        options:
+          - { id: k, text: "The kitchen.", correct: true, feedback: "Yes. The kitchen is right beside the garden." }
+          - { id: r, text: "The room.", feedback: "The kitchen is between the room and the garden." }
+        unsure: "Picture the three spaces in order."
+        hint: "Which space sits just before the garden?"
+
+  - id: read
+    title: Read the plan
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-tree, caption: "A tree." }
+      - type: gloss
+        term: next-to
+      - type: text
+        text: |
+          On this plan the kitchen is in the middle. The room is on one side of it. The garden is on the other side.
+
+          The room is not next to the garden, because the kitchen is between them.
+
+          The question word {w:ayna} asks where. You can ask {w:s-ayna-al-kub}, where is the cup? Answer with {w:fi-l-matbakh}.
+      - type: figure
+        asset: ar-g04-u6-near
+      - type: text
+        text: |
+          The word next to is about touching sides. Two spaces are next to each other when nothing lies between them. Run your finger along the row to check.
+
+          A plan is a drawing seen from above. It shows where things are, not how big they are. This one is invented for practice.
+
+          A question with {w:ayna} asks for a place. Your answer can be short. One phrase is enough, such as in the kitchen.
+      - type: words
+        title: Words for this lesson
+        entries: [ayna, al-kub, ghurfah, matbakh, hadiqah, fi-l-matbakh]
+      - type: example
+        title: A worked example
+        setup: "Which space is next to the room?"
+        moves:
+          - { label: Find, text: "Find the room on the plan." }
+          - { label: Look beside, text: "Only the kitchen touches it." }
+          - { label: Name, text: "The answer is {w:matbakh}." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: True or not on this plan
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Look at the plan again. Decide which sentences fit it.
+      - type: sort
+        id: fits
+        evidence: guided
+        prompt: "Does each sentence fit the plan?"
+        categories:
+          - { id: yes, label: "Fits the plan" }
+          - { id: no, label: "Does not fit" }
+        items:
+          - { id: s1, text: "The kitchen is next to the garden.", category: "yes", feedback: "They sit side by side." }
+          - { id: s2, text: "The room is next to the garden.", category: "no", feedback: "The kitchen is between them." }
+          - { id: s3, text: "The cup is in the kitchen.", category: "yes", feedback: "The plan shows the cup there." }
+          - { id: s4, text: "The tree is in the room.", category: "no", feedback: "The tree is in the garden." }
+        hint: "Find both places before you decide."
+
+  - id: use
+    title: Ask where
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-cup, caption: "A cup." }
+      - type: choice
+        id: where
+        evidence: independent
+        prompt: "On the plan, a friend asks {w:s-ayna-al-kub}. Which answer fits?"
+        options:
+          - { id: k, text: "{w:fi-l-matbakh}", correct: true, feedback: "Yes. The cup is in the kitchen." }
+          - { id: r, text: "{w:fi-l-ghurfah}", feedback: "Look for the cup. It is not beside the bed." }
+          - { id: g, text: "{w:fi-l-hadiqah}", feedback: "The garden has the tree, not the cup." }
+        unsure: "Find the cup on the plan first."
+        hint: "The question asks where. Which space holds the cup?"
+        reason:
+          prompt: "How did you know?"
+          options:
+            - { id: see, text: "The plan draws the cup in the kitchen space.", correct: true, feedback: "Yes. The plan is your clue." }
+            - { id: near, text: "The kitchen is next to the garden.", feedback: "That is true, but it does not say where the cup is." }
+        retry:
+          prompt: "A new plan has a cup drawn beside a tree. A friend asks {w:s-ayna-al-kub}. Which answer fits?"
+          options:
+            - { id: g, text: "{w:fi-l-hadiqah}", correct: true, feedback: "Yes. The tree shows the garden." }
+            - { id: k, text: "{w:fi-l-matbakh}", feedback: "On this new plan the cup is by the tree." }
+            - { id: r, text: "{w:fi-l-ghurfah}", feedback: "A tree does not grow in the room on this plan." }
+
+recall:
+  - { id: ar-g04.u6.l24.r1, q: "What does {w:ayna} ask?", a: "It asks where." }
+  - { id: ar-g04.u6.l24.r2, q: "What does next to mean?", a: "Beside, with no other space between." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three spaces in a row and label them with the words for room, kitchen and garden. Draw one thing in one space. Write {w:ayna} and the thing's name below.

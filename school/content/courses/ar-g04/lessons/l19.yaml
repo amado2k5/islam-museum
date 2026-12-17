@@ -1,0 +1,128 @@
+id: ar-g04.u5.l19
+unit: ar-g04.u5
+number: 19
+slug: where-is-the-library
+title: Find the library
+question: Where is the library?
+outcome:
+  id: ar-g04.u5.o3
+  can: ask where the library is and find it on a plan with a key
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: plan, term: plan, plain: "a drawing of places as seen from above" }
+  - { id: key, term: key, plain: "a list that says what each mark on a plan means" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A visitor asks
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A visitor comes to a made-up school with a book to return. The visitor asks {w:s-ayna-al-maktabah}. You hold a plan with numbers on it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess the visitor wants to know?"
+        options:
+          - { id: where, text: "Where the library is.", correct: true, feedback: "Yes. The question asks where." }
+          - { id: what, text: "What the book is about.", feedback: "Think about the book to return. Where must it go?" }
+          - { id: whose, text: "Whose book it is.", feedback: "The question names the library, not a person." }
+        unsure: "Think about what a plan can show."
+        hint: "Which part of the question do you know already?"
+  - id: read
+    title: Read the plan
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-library, caption: "A library." }
+      - type: text
+        text: |
+          Thatcher's grammar gives {w:ayna} for where. It also gives al before a noun for the. So {w:al-maktabah} means the library.
+
+          Arabic sometimes changes the little sound at the end of a word. Compare {w:maktabah} with {w:al-maktabah}.
+      - type: gloss
+        term: plan
+      - type: gloss
+        term: key
+      - type: words
+        title: Asking where
+        entries: [ayna, al-maktabah, maktabah, madkhal]
+      - type: figure
+        asset: ar-g04-u5-plan-key
+      - type: text
+        text: |
+          A plan shows a place as if you look down from above. It does not show every small thing. It shows where each space is.
+
+          The key is the list beside the plan. It joins each number to an English name. To find a place, read the key first. Then look for the same number on the plan.
+
+          Words such as top, bottom, left and right help you tell a visitor where to go.
+      - type: example
+        title: A worked example
+        setup: "A visitor asks where the yard is."
+        moves:
+          - { label: Key, text: "Find the word yard in the key. It has number 3." }
+          - { label: Plan, text: "Find number 3 on the plan." }
+          - { label: Answer, text: "The yard is in the middle." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: From key to plan
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-door, caption: "A way in." }
+      - type: text
+        text: |
+          An entrance is the way into a place. The Arabic word for it is {w:madkhal}. On a plan, a way in is often near the edge.
+
+          Look for the word in the key before you pick a number.
+      - type: choice
+        id: entrance
+        evidence: guided
+        prompt: "Which number on the plan shows the entrance, {w:madkhal}?"
+        options:
+          - { id: five, text: "Number 5.", correct: true, feedback: "Yes. The key puts entrance beside 5." }
+          - { id: one, text: "Number 1.", feedback: "Number 1 is the classroom in the key." }
+          - { id: four, text: "Number 4.", feedback: "Number 4 is the garden in the key." }
+        unsure: "Read down the key."
+        hint: "Find the word first, then its number."
+  - id: transfer
+    title: Help the visitor
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          When a visitor asks a question, listen for the place. Then use the two steps again. Read the key, then find the number on the plan.
+      - type: choice
+        id: library
+        evidence: independent
+        prompt: "{w:s-ayna-al-maktabah} Which answer is right for this plan?"
+        options:
+          - { id: tr, text: "Top right, at number 2.", correct: true, feedback: "Yes. The key says 2 is the library." }
+          - { id: tl, text: "Top left, at number 1.", feedback: "Number 1 is the classroom. Read the key again." }
+          - { id: mid, text: "In the middle, at number 3.", feedback: "Number 3 is the yard." }
+        unsure: "Find library in the key."
+        hint: "Use the key first, then the plan."
+        reason:
+          prompt: "How did you know?"
+          options:
+            - { id: key, text: "The key gives the library a number.", correct: true, feedback: "Yes. Then you find that number." }
+            - { id: order, text: "We learned library second, so it is number 2.", feedback: "The order of a lesson does not number a plan. Read the key." }
+            - { id: always, text: "A library is number 2 on every plan.", feedback: "Numbers can change from plan to plan. Read the key." }
+        retry:
+          prompt: "Now the visitor asks where the garden is. Which answer is right?"
+          options:
+            - { id: bl, text: "Bottom left, at number 4.", correct: true, feedback: "Yes. The key puts garden beside 4." }
+            - { id: bm, text: "Bottom middle, at number 5.", feedback: "Number 5 is the entrance." }
+            - { id: tr, text: "Top right, at number 2.", feedback: "Number 2 is the library." }
+recall:
+  - { id: ar-g04.u5.l19.r1, q: "What does {w:ayna} ask?", a: "It asks where." }
+  - { id: ar-g04.u5.l19.r2, q: "What does a key on a plan do?", a: "It says what each mark on the plan means." }
+paper:
+  title: My made-up plan
+  text: |
+    Draw a made-up plan with three spaces. Number them. Make a key with the words for classroom, library and yard. Ask where the library is, then point.

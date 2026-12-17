@@ -1,0 +1,124 @@
+id: ar-g04.u8.l32
+unit: ar-g04.u8
+number: 32
+slug: guide-a-visitor
+title: "Be the guide"
+question: "Can I guide a visitor?"
+outcome:
+  id: ar-g04.u8.o4
+  can: "write and say a short tour with a few correct sentences at each stop"
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: guide, term: guide, plain: "a person who shows others around" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Ready to guide
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-garden, caption: "A garden. It can be one stop on a tour." }
+      - type: story
+        text: |
+          The pupil will be the guide today. The pupil thinks a good tour needs very long sentences. Is that true?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess a good tour needs most?"
+        options:
+          - { id: short, text: "Short sentences that are correct.", correct: true, feedback: "Yes. A visitor can follow short, clear sentences." }
+          - { id: long, text: "Very long sentences at each stop.", feedback: "Long sentences are hard to follow. They are also harder to get right." }
+          - { id: none, text: "One word at each stop, such as only the word book.", feedback: "One word helps a little. The visitor also wants to know where you are and where the thing is." }
+        unsure: "What helps a visitor understand you?"
+        hint: "Think about a visitor who is new to the words."
+  - id: read
+    title: Two lines at a stop
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-desk, caption: "The pen is on the desk." }
+      - type: text
+        text: |
+          A guide shows others around. At each stop, say two short lines.
+
+          Line one names the stop. Use {w:hadha} or {w:hadhihi}. Line two says where one thing is. Use a phrase with in or on.
+
+          A grown-up or teacher who reads Arabic can say the words with you. You can also read the Latin letters.
+      - type: text
+        text: |
+          Before you guide, think about your stops. Which place is it? Which word for this fits it? What thing can the visitor see there?
+
+          A good guide speaks slowly and points. The visitor can look while listening. If you forget a line, look at the plan and start the stop again.
+      - type: gloss
+        term: guide
+      - type: figure
+        asset: ar-g04-u8-tour-card
+      - type: words
+        title: Words for a tour
+        entries: [hadha, hadhihi, maktabah, saff, al-kitab, al-qalam, ala-t-tawilah, ala-l-maktab]
+      - type: example
+        title: A worked example
+        setup: "Stop: the library. A book is on a table there."
+        moves:
+          - { label: Name the stop, text: "Say {w:s-hadhihi-maktabah}." }
+          - { label: Show a thing, text: "Say {w:s-al-kitab-ala-t-tawilah}." }
+          - { label: Walk on, text: "Point to the arrow and go to the next stop." }
+      - type: more
+        title: Where this comes from
+        text: "The words and forms used here are checked against Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Build a stop
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          You can practise with no visitor at all. Point to a stop on your plan. Say line one. Then say line two. Move your finger along the arrow and do the same at the next stop.
+      - type: order
+        id: lines
+        evidence: guided
+        prompt: "Put the guide's actions in order for one stop."
+        items:
+          - { id: walk, text: "Walk on to the next stop." }
+          - { id: thing, text: "Say where one thing is." }
+          - { id: name, text: "Name the stop with a word for this." }
+        orders:
+          - [name, thing, walk]
+        why: "Line one names the stop. Line two shows a thing. Then you walk on."
+        hint: "Remember line one and line two."
+  - id: own
+    title: The class stop
+    minutes: 2
+    blocks:
+      - type: choice
+        id: classstop
+        evidence: independent
+        prompt: "You are at a class. A pen is on a desk. Which tour lines are right?"
+        options:
+          - { id: ok, text: "{w:s-hadha-saff}. {w:s-al-qalam-ala-l-maktab}.", correct: true, feedback: "Yes. The class word is masculine, and the pen is on the desk." }
+          - { id: fem, text: "{w:hadhihi} {w:saff}. {w:s-al-qalam-ala-l-maktab}.", feedback: "Line two is right. The class word is masculine, so check line one." }
+          - { id: where, text: "{w:s-hadha-saff}. {w:s-al-qalam-ala-t-tawilah}.", feedback: "Line one is right. Line two uses the course word for table. This stop has a desk." }
+        unsure: "Check line one, then line two."
+        hint: "Which kind is the class word? What is under the pen?"
+        reason:
+          prompt: "Pick the reason card for your answer."
+          options:
+            - { id: both, text: "Each line matches the noun and the place.", correct: true, feedback: "Yes. Both lines are short and correct." }
+            - { id: short, text: "Any short line is correct.", feedback: "Short helps, but the words must also match." }
+            - { id: same, text: "The word for this never changes.", feedback: "It changes with the kind of noun." }
+        retry:
+          prompt: "You are in a garden. A bag is there. Which tour lines are right?"
+          options:
+            - { id: ok, text: "{w:s-hadhihi-hadiqah}. {w:s-al-haqibah-fi-l-hadiqah}.", correct: true, feedback: "Yes. The garden word is feminine, and the bag is in the garden." }
+            - { id: m, text: "{w:hadha} {w:hadiqah}. {w:s-al-haqibah-fi-l-hadiqah}.", feedback: "Line two is right. The garden word is feminine." }
+            - { id: c, text: "{w:s-hadhihi-hadiqah}. {w:s-al-haqibah-ala-l-kursi}.", feedback: "Line one is right. The second line puts the bag on a chair." }
+
+recall:
+  - { id: ar-g04.u8.l32.r1, q: "What are the two lines at each stop?", a: "Name the stop, then say where one thing is." }
+  - { id: ar-g04.u8.l32.r2, q: "Does a tour need long sentences?", a: "No. Short correct sentences are enough." }
+
+paper:
+  title: A tour strip
+  text: |
+    Fold a long strip of paper into three parts. Each part is a stop. Draw the place and one thing. Write your two lines under each drawing. Then guide with the strip.

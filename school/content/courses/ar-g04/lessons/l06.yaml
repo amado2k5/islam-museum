@@ -1,0 +1,133 @@
+id: ar-g04.u2.l6
+unit: ar-g04.u2
+number: 6
+slug: the-round-ta-at-the-end
+title: The round ta
+question: What is the round ta?
+outcome:
+  id: ar-g04.u2.o2
+  can: spot the round ta ending and use it as a clue that a word is often feminine
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: round-ta, term: round ta, plain: "a round letter with two dots at the end of a word; also called ta marbutah" }
+  - { id: clue, term: clue, plain: "a sign that helps you make a good guess" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A small shape at the end
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil holds two word cards. One says {w:kitab}. The other says {w:maktabah}. The pupil sees a small shape at one end of the second card.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which box do you guess the second card belongs in?"
+        options:
+          - { id: f, text: "The feminine box.", correct: true, feedback: "Yes. The small shape is a helpful sign. Read on to learn it." }
+          - { id: m, text: "The masculine box.", feedback: "A fair first guess. Look at the end of the word after you read on." }
+          - { id: none, text: "The masculine box, because a library is not a girl.", feedback: "The box is about the word, not the thing. Read on to find the sign." }
+        unsure: "Look at the end of the second word."
+        hint: "What is different at the end of the second word?"
+
+  - id: read
+    title: Meet the round ta
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-school-bag, caption: "The word for a bag ends in the round ta." }
+      - type: text
+        text: |
+          This letter comes last, so look there first. The Arabic word on the card ends on the left side. The Latin letters end on the right side, just as English does.
+      - type: text
+        text: |
+          Many feminine naming words end in a special letter called ta marbutah. It is round and has two dots. Here it is: {w:round-ta}. Look for it in {w:maktabah} and {w:haqibah}. We use it as a clue. It helps with many words, but not with every word.
+      - type: gloss
+        term: round-ta
+      - type: gloss
+        term: clue
+      - type: text
+        text: |
+          Arabic words end at the left. In these words, the letter sounds like atun. That is the sound here, not the letter itself. Arabic sometimes changes the little sound at the end of a word. In {w:fi-l-haqibah}, the sound differs, but the letter stays.
+      - type: figure
+        asset: ar-g04-u2-word-end
+      - type: words
+        title: Words for this lesson
+        entries: [round-ta, waraqah, haqibah, mistarah, maktabah, sabburah, kitab, bayt]
+      - type: example
+        title: A worked example
+        setup: "Look at {w:haqibah}, a bag."
+        moves:
+          - { label: Find the end, text: "The round letter is at the left end. The Latin letters show atun." }
+          - { label: Guess, text: "The word is likely to be feminine. A bag is a feminine word." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Spot the ending
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Look at the left end of each Arabic word for the round letter. In these words, the Latin letters show atun. A plain t sound is not enough.
+      - type: sort
+        id: spot
+        evidence: guided
+        prompt: Does the word end in the round ta?
+        categories:
+          - { id: yes, label: "Ends in the round ta" }
+          - { id: no, label: "No round ta" }
+        items:
+          - { id: s1, text: "{w:waraqah}, a sheet of paper", category: yes, feedback: "Its Latin letters end in atun." }
+          - { id: s2, text: "{w:mistarah}, a ruler", category: yes, feedback: "Its Latin letters end in atun." }
+          - { id: s3, text: "{w:kitab}, a book", category: no, feedback: "It ends in bun, not atun." }
+          - { id: s4, text: "{w:sabburah}, a board", category: yes, feedback: "Its Latin letters end in atun." }
+          - { id: s5, text: "{w:bayt}, a house", category: no, feedback: "It ends in tun after a y. This is a different t." }
+        hint: "Ask what letter sits at the end of the Arabic word."
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some words for people come in pairs. One is for a boy or man. The other is for a girl or woman. Compare the two endings side by side before you choose.
+      - type: text
+        text: |
+          A friend wants to sort the words for a student. There is one for a boy, {w:talib}, and one for a girl, {w:talibah}.
+      - type: choice
+        id: students
+        evidence: independent
+        prompt: "Which of the two words ends in the round ta, and so is feminine?"
+        options:
+          - { id: girl, text: "{w:talibah}", correct: true, feedback: "Yes. It ends in atun, and it names a girl." }
+          - { id: boy, text: "{w:talib}", feedback: "Look at its end. It finishes with bun, not atun." }
+          - { id: both, text: "Both words.", feedback: "Only one of them ends in atun. Compare the last letters." }
+        unsure: "Read the Latin letters to the very end of each word."
+        hint: "Ask which one finishes with atun."
+        reason:
+          prompt: "What clue did you use?"
+          options:
+            - { id: end, text: "The ending of the word.", correct: true, feedback: "Yes. The ending is the clue." }
+            - { id: long, text: "The longer word is always feminine.", feedback: "Length is not a clue. Look at the ending instead." }
+            - { id: person, text: "Any word for a person can be feminine.", feedback: "Both words name a student. The ending tells them apart." }
+        retry:
+          prompt: "Another pair is {w:mudarris} and {w:mudarrisah}. Which one ends in the round ta?"
+          options:
+            - { id: f, text: "{w:mudarrisah}", correct: true, feedback: "Yes. It ends in atun." }
+            - { id: m, text: "{w:mudarris}", feedback: "It ends in sun, not atun." }
+            - { id: neither, text: "Both, because both name teachers.", feedback: "Sharing a job does not share an ending. Compare the two ends." }
+
+recall:
+  - { id: ar-g04.u2.l6.r1, q: "What is the round ta?", a: "A round letter with two dots at the end of a word. It is also called ta marbutah." }
+  - { id: ar-g04.u2.l6.r2, q: "What does the round ta often tell you?", a: "That the word is feminine." }
+
+paper:
+  title: Circle the clue
+  text: |
+    Draw six word cards. Write the Latin letters for bag, ruler, book, board, house and sheet. Circle every atun ending. Put the circled cards in a feminine box.

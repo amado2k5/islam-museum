@@ -1,0 +1,125 @@
+id: ar-g04.u1.l1
+unit: ar-g04.u1
+number: 1
+slug: what-is-a-noun
+title: Words that name
+question: What is a noun?
+outcome:
+  id: ar-g04.u1.o1
+  can: tell which words name a person, place or thing
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: noun, term: noun, plain: "a word that names a person, place or thing" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Three cards in a box
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up school there is a word box. A pupil pulls out three cards. They say {w:kitab}, {w:madrasah} and {w:fi}. Two cards name something. One card does not.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card do you guess does not name a person, place or thing?
+        options:
+          - { id: fi, text: "{w:fi}, which means in.", correct: true, feedback: "Yes. In does not name anyone or anything. It helps to tell where." }
+          - { id: kitab, text: "{w:kitab}, which means a book.", feedback: "A book is a thing you can hold, so this card names something." }
+          - { id: madrasah, text: "{w:madrasah}, which means a school.", feedback: "A school is a place, so this card names something." }
+        unsure: "Try to point at each meaning. Which one can you not point at?"
+        hint: "Ask of each card: does it name something?"
+  - id: read
+    title: Read about nouns
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-school-building, caption: "A school is a place, so its name is a noun." }
+      - type: text
+        text: |
+          A word that names a person, place or thing is called a *noun*. In this course, we learn nouns like these. You will meet them at school and at home.
+
+          Not every word is a noun. The words {w:fi} and {w:ala} mean in and on. They help to tell where something is. They do not name it.
+
+          A grown-up or teacher who reads Arabic can say these words for you. Look at the Arabic letters you know; the Latin letters help you.
+      - type: text
+        text: |
+          A line over a letter, as in {w:bab}, means a long sound. A dot under a letter, as in {w:haqibah}, means a different sound. Two small marks look like apostrophes, and each has its own sound. See {w:ala} and {w:fina}. Hold a doubled letter longer, as in {w:kursi}.
+      - type: more
+        title: Where this comes from
+        text: "Words that name are described in Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: gloss
+        term: noun
+      - type: words
+        title: Words for this lesson
+        entries: [mudarris, madrasah, kitab, bayt, fi, ala]
+      - type: figure
+        asset: ar-g04-u1-three-kinds
+        caption: "Three kinds of thing a noun can name."
+      - type: example
+        title: A worked example
+        setup: "Is {w:madrasah} a noun?"
+        moves:
+          - { label: Read the meaning, text: "The table says it means a school." }
+          - { label: Ask the question, text: "Does it name a person, a place or a thing? A school is a place." }
+          - { label: Decide, text: "It is a noun." }
+  - id: try
+    title: Sort the cards
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now sort the cards. Read the meaning of each word first. Then ask one question. Does this word name a person, a place or a thing? If it does, it goes in the noun box.
+      - type: sort
+        id: boxes
+        evidence: guided
+        prompt: Put each word in a box.
+        categories:
+          - { id: noun, label: "A noun" }
+          - { id: other, label: "Not a noun" }
+        items:
+          - { id: s1, text: "{w:mudarris}", category: noun, feedback: "A teacher is a person, so this word is a noun." }
+          - { id: s2, text: "{w:ala}", category: other, feedback: "On tells where. It does not name a person, place or thing." }
+          - { id: s3, text: "{w:bayt}", category: noun, feedback: "A house is a place, so this word is a noun." }
+          - { id: s4, text: "{w:kitab}", category: noun, feedback: "A book is a thing, so this word is a noun." }
+          - { id: s5, text: "{w:fi}", category: other, feedback: "In tells where. It names nothing." }
+        hint: "Look at the meaning. Can it name someone or something?"
+  - id: new
+    title: A new card
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to think that every word names a thing. Some words only join or point to a place in a sentence. Check the meaning before you choose.
+      - type: words
+        title: Two new cards
+        entries: [shajarah, ayna]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A new card says {w:shajarah}. Is it a noun?
+        options:
+          - { id: "yes", text: "Yes, it is a noun.", correct: true, feedback: "Yes. A tree is a thing that the word names." }
+          - { id: "no", text: "No, it is not a noun.", feedback: "Look at the meaning again. A tree is something you can name." }
+        reason:
+          prompt: What is the reason?
+          options:
+            - { id: names, text: "It names a thing.", correct: true, feedback: "Right. Naming a thing is what makes it a noun here." }
+            - { id: hold, text: "Only things you can hold are nouns, and I can hold it.", feedback: "A big tree is too big to hold, yet its word names it." }
+            - { id: every, text: "Every Arabic word is a noun.", feedback: "The words for in and on tell where. They are not nouns." }
+        unsure: "Read what the word means. Does the meaning name something?"
+        hint: "Use the meaning, not the size of the word."
+        retry:
+          prompt: "A card says {w:ala}. What is it?"
+          options:
+            - { id: other, text: "Not a noun, because it tells where.", correct: true, feedback: "Yes. On does not name a person, place or thing." }
+            - { id: noun, text: "A noun, because every word names a thing.", feedback: "Not every word names something. On only helps to tell where." }
+recall:
+  - { id: ar-g04.u1.l1.r1, q: "What is a noun?", a: "A word that names a person, place or thing." }
+  - { id: ar-g04.u1.l1.r2, q: "Is every Arabic word a noun?", a: "No. Words like the ones for in and on are not nouns." }
+paper:
+  title: My two boxes
+  text: |
+    Draw two boxes on paper. Write Noun on one and Not a noun on the other. Copy the meaning of each card into one box. Use school, book, in and on.

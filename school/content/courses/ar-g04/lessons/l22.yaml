@@ -1,0 +1,131 @@
+id: ar-g04.u6.l22
+unit: ar-g04.u6
+number: 22
+slug: this-is-a-kitchen
+title: This is a kitchen
+question: How do you say this with a place?
+outcome:
+  id: ar-g04.u6.o2
+  can: choose the right word for this before house, kitchen, room or garden
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: masculine, term: masculine, plain: "one of the two kinds of Arabic noun" }
+  - { id: feminine, term: feminine, plain: "the other kind of Arabic noun" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two signs
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil makes signs for a paper house. One sign will sit by the kitchen. Another will sit by the room. Both signs should begin with the word for this. But there are two such words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "{w:matbakh} means a kitchen. Which word for this do you guess goes first?"
+        options:
+          - { id: hadha, text: "{w:hadha}", correct: true, feedback: "Yes. The kitchen word is masculine, so it takes this form." }
+          - { id: hadhihi, text: "{w:hadhihi}", feedback: "That form goes with feminine words. The kitchen word is masculine." }
+        unsure: "You will find the clue in the next step."
+        hint: "Look at the end of the kitchen word. Is it a round ta?"
+
+  - id: read
+    title: Pick by the noun
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-kitchen, caption: "A kitchen." }
+      - type: text
+        text: |
+          A noun names a thing or a place. Each Arabic noun has a kind. The kind decides which word for this you use.
+      - type: gloss
+        term: masculine
+      - type: text
+        text: |
+          For one thing or place, masculine nouns take {w:hadha}. {w:bayt} and {w:matbakh} are masculine.
+      - type: gloss
+        term: feminine
+      - type: text
+        text: |
+          Feminine nouns take {w:hadhihi}. {w:ghurfah} and {w:hadiqah} are feminine. Both end with a round ta. It is a clue, so check the word list too. Here it sounds like {w:round-ta}.
+      - type: figure
+        asset: ar-g04-u6-two-kinds
+      - type: text
+        text: |
+          Now try saying the two words in your head. Put the word for this first. Then add the place word. Keep the two words together.
+
+          A grown-up who reads Arabic can say the pair for you. The lesson does not need you to hear it. You can choose the right word just by checking the kind.
+      - type: words
+        title: Words for this lesson
+        entries: [hadha, hadhihi, bayt, matbakh, ghurfah, hadiqah]
+      - type: example
+        title: A worked example
+        setup: "Say this is a room."
+        moves:
+          - { label: Find the noun, text: "The room word is {w:ghurfah}." }
+          - { label: Check the kind, text: "It ends with a round ta, and it is feminine." }
+          - { label: Build it, text: "Say {w:s-hadhihi-ghurfah}." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the places
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sort each place by the word for this that it needs.
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "Which word for this goes before each noun?"
+        categories:
+          - { id: hadha, label: "{w:hadha}" }
+          - { id: hadhihi, label: "{w:hadhihi}" }
+        items:
+          - { id: s1, text: "{w:bayt}", category: hadha, feedback: "A house is a masculine word here." }
+          - { id: s2, text: "{w:ghurfah}", category: hadhihi, feedback: "The room word is feminine. It ends with a round ta." }
+          - { id: s3, text: "{w:matbakh}", category: hadha, feedback: "The kitchen word is masculine." }
+          - { id: s4, text: "{w:hadiqah}", category: hadhihi, feedback: "The garden word is feminine. It ends with a round ta." }
+        hint: "Look at the end of each noun and remember the lesson's two groups."
+
+  - id: use
+    title: A new sign
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-garden, caption: "A garden." }
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: "You point at a garden on a new plan. Which sign is right?"
+        options:
+          - { id: a, text: "{w:s-hadhihi-hadiqah}", correct: true, feedback: "Yes. The garden word is feminine." }
+          - { id: b, text: "{w:hadha} {w:hadiqah}", feedback: "The garden word is feminine, so it needs the other word for this." }
+          - { id: c, text: "{w:hadhihi} {w:bayt}", feedback: "That names a house, and the house word is masculine." }
+        unsure: "Find the garden word first. Then think about its kind."
+        hint: "Which kind does the word list give the garden word?"
+        reason:
+          prompt: "What is the reason?"
+          options:
+            - { id: kind, text: "The garden word is feminine, so it takes the matching word for this.", correct: true, feedback: "Yes. The noun decides." }
+            - { id: outside, text: "Outside places always take the feminine word.", feedback: "Where a place is does not decide. The noun's kind decides." }
+        retry:
+          prompt: "Now you point at a kitchen. Which sign is right?"
+          options:
+            - { id: a, text: "{w:s-hadha-matbakh}", correct: true, feedback: "Yes. The kitchen word is masculine." }
+            - { id: b, text: "{w:hadhihi} {w:matbakh}", feedback: "The kitchen word is masculine, so it takes the other form." }
+            - { id: c, text: "{w:hadha} {w:ghurfah}", feedback: "That names a room, and the room word is feminine." }
+
+recall:
+  - { id: ar-g04.u6.l22.r1, q: "Which word for this goes with {w:matbakh}?", a: "{w:hadha}, because the kitchen word is masculine." }
+  - { id: ar-g04.u6.l22.r2, q: "Which word for this goes with {w:ghurfah}?", a: "{w:hadhihi}, because the room word is feminine." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into four parts. Draw a house, a kitchen, a room and a garden. Under each, write the right word for this and the place word in Latin letters.

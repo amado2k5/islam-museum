@@ -1,0 +1,205 @@
+id: ar-g04.u5
+number: 5
+slug: unit-5
+title: Places at school
+question: Where are we at school?
+intro: |
+  A made-up school has a classroom, a library, a yard, a garden and an entrance. You name them in Arabic and find them on a plan.
+lessons: [ar-g04.u5.l17, ar-g04.u5.l18, ar-g04.u5.l19, ar-g04.u5.l20]
+likely_error: "Thinking a place name needs no kind."
+repair: "Each place word has a kind too. It is masculine or feminine, and that chooses the word for this."
+summary_points:
+  - "{w:saff} is a class, here a classroom. {w:maktabah} is a library and {w:fina} a yard."
+  - "For one place, use {w:hadha} with a masculine noun and {w:hadhihi} with a feminine noun."
+  - "{w:ayna} asks where."
+  - "A key tells what each mark on a plan means."
+key_visual: ar-g04-u5-plan-key
+handout:
+  title: My school plan
+  task: |
+    Draw a made-up school from above with five spaces. Draw a clue in each. Write a label with the word for this beside each space, in Latin letters.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u5.inv
+  title: Label the school plan
+  minutes: 15
+  brief: "Label a drawn plan of a made-up school. Say what each space is, with the right word for this."
+  steps:
+    - id: look
+      title: Read the clues
+      minutes: 5
+      blocks:
+        - type: figure
+          asset: ar-g04-u5-plan-blank
+        - type: sort
+          id: spaces
+          evidence: guided
+          prompt: "Which word for this goes with the noun for each space?"
+          categories:
+            - { id: m, label: "{w:hadha}" }
+            - { id: f, label: "{w:hadhihi}" }
+          items:
+            - { id: b, text: "Space B: {w:saff}.", category: m, feedback: "A class is a masculine noun." }
+            - { id: c, text: "Space C: {w:maktabah}.", category: f, feedback: "A library is a feminine noun." }
+            - { id: e, text: "Space E: {w:madkhal}.", category: m, feedback: "An entrance is a masculine noun." }
+            - { id: a, text: "Space A: {w:hadiqah}.", category: f, feedback: "A garden is a feminine noun." }
+          hint: "Look at each ending, then check the word list."
+    - id: make
+      title: Write your labels
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Space D is open ground with a ball."
+          moves:
+            - { label: Name, text: "It is a yard, {w:fina}." }
+            - { label: Kind, text: "The noun is masculine." }
+            - { label: Label, text: "Write {w:s-hadha-fina}." }
+        - type: teachback
+          id: tour
+          prompt: "On paper, copy the plan. Copy the label for D, then label A, B, C and E."
+          model: |
+            A: {w:s-hadhihi-hadiqah}. B: {w:s-hadha-saff}. C: {w:s-hadhihi-maktabah}. D: {w:s-hadha-fina}. E: {w:s-hadha-madkhal}.
+          criteria:
+            - "Each label fits the clue in its space."
+            - "Each label has the right word for this."
+            - "The word for this comes before the noun."
+  product: "A labelled plan of a made-up school."
+  self_check:
+    - "Each space has a label."
+    - "I used hadha for masculine nouns."
+    - "I used hadhihi for feminine nouns."
+  paper: "Draw five boxes on any sheet, add the clues, then label them."
+checks:
+  a:
+    id: ar-g04.u5.ca
+    title: Check A
+    items:
+      - id: ar-g04.u5.ca.1
+        goal: ar-g04.u5.o3
+        kind: recall
+        rationale: "Recall of the question word from lesson 19."
+        type: choice
+        prompt: "What does {w:ayna} ask?"
+        options:
+          - { id: where, text: "Where.", correct: true, feedback: "Yes. It asks for a place." }
+          - { id: what, text: "What.", feedback: "Another word asks what. This one asks for a place." }
+          - { id: this, text: "This.", feedback: "The words for this point at something. They do not ask." }
+        unsure: "Think of the visitor with the library book."
+        hint: "Ask what the visitor wanted to find."
+      - id: ar-g04.u5.ca.2
+        goal: ar-g04.u5.o2
+        kind: meaning
+        rationale: "Meaning of this is with a place word, from lesson 18."
+        type: choice
+        prompt: "What does {w:s-hadhihi-maktabah} mean?"
+        options:
+          - { id: lib, text: "This is a library.", correct: true, feedback: "Yes. The noun means a library." }
+          - { id: where, text: "Where is a library?", feedback: "No asking word is there. The first word points." }
+          - { id: desk, text: "This is a classroom.", feedback: "A classroom has another word. Check the noun." }
+        unsure: "Take the two words one at a time."
+        hint: "The first word points. What does the noun name?"
+      - id: ar-g04.u5.ca.3
+        goal: ar-g04.u5.o1
+        kind: source
+        show: "q:18:33"
+        rationale: "Picking the course's place word for a word in the English meaning shown."
+        type: choice
+        prompt: "In the verse, 'withheld naught' means held nothing back. It speaks of gardens. Which course word means a garden? The verse uses a different Arabic word."
+        options:
+          - { id: hadiqah, text: "{w:hadiqah}", correct: true, feedback: "Yes. It means a garden." }
+          - { id: fina, text: "{w:fina}", feedback: "This means a yard." }
+          - { id: maktabah, text: "{w:maktabah}", feedback: "This means a library." }
+        unsure: "Think of the space with a tree and flowers."
+        hint: "Say the English meaning of each choice."
+      - id: ar-g04.u5.ca.4
+        goal: ar-g04.u5.o4
+        kind: apply
+        rationale: "Labelling a new space, from lesson 20."
+        type: choice
+        prompt: "A new plan shows a space with a board and desks. Which label fits?"
+        options:
+          - { id: saff, text: "{w:s-hadha-saff}", correct: true, feedback: "Yes. The clue is a classroom, and the noun is masculine." }
+          - { id: wrong, text: "{w:hadhihi} {w:saff}", feedback: "The noun is masculine." }
+          - { id: lib, text: "{w:s-hadhihi-maktabah}", feedback: "That names a library. Look at the clue." }
+        unsure: "Name the clue, then the noun, then its kind."
+        hint: "Which place has a board?"
+      - id: ar-g04.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: a place word has a kind."
+        type: choice
+        prompt: "A pupil says, a place word has no kind, so any this will do. What do you say?"
+        options:
+          - { id: kind, text: "It has a kind, and that chooses the word for this.", correct: true, feedback: "Yes. Place words are nouns, so they have a kind." }
+          - { id: people, text: "Only words for people have a kind.", feedback: "Words for things and places have a kind too." }
+          - { id: size, text: "All places are masculine, so one word for this is enough.", feedback: "A library is a place, and its noun is feminine." }
+        unsure: "Think about a library and a yard."
+        hint: "Ask whether a place word is a noun."
+  b:
+    id: ar-g04.u5.cb
+    title: Check B
+    items:
+      - id: ar-g04.u5.cb.1
+        goal: ar-g04.u5.o1
+        kind: recall
+        rationale: "Recall of the yard word from lesson 17."
+        type: choice
+        prompt: "Which word means a yard?"
+        options:
+          - { id: fina, text: "{w:fina}", correct: true, feedback: "Yes. It names open ground at school." }
+          - { id: saff, text: "{w:saff}", feedback: "This means a class." }
+          - { id: madkhal, text: "{w:madkhal}", feedback: "This means an entrance." }
+        unsure: "Think of the open space."
+        hint: "Say the meaning of each word."
+      - id: ar-g04.u5.cb.2
+        goal: ar-g04.u5.o3
+        kind: meaning
+        rationale: "Meaning of the where question from lesson 19."
+        type: choice
+        prompt: "What does {w:s-ayna-al-maktabah} mean?"
+        options:
+          - { id: where, text: "Where is the library?", correct: true, feedback: "Yes. It asks for the place." }
+          - { id: this, text: "This is a library.", feedback: "This begins with an asking word." }
+          - { id: what, text: "What is in the library?", feedback: "The first word asks where, not what is inside." }
+        unsure: "Start with the first word."
+        hint: "What does the first word ask?"
+      - id: ar-g04.u5.cb.3
+        goal: ar-g04.u5.o2
+        kind: source
+        show: "q:18:32"
+        rationale: "Choosing this for a garden, using a word met in the English meaning shown."
+        type: choice
+        prompt: "'Coin for them a similitude' means give them an example. The verse uses another word for gardens. Which says this is a garden, with our word?"
+        options:
+          - { id: f, text: "{w:s-hadhihi-hadiqah}", correct: true, feedback: "Yes. The noun is feminine." }
+          - { id: m, text: "{w:hadha} {w:hadiqah}", feedback: "Look at the ending of the noun." }
+          - { id: swap, text: "{w:hadiqah} {w:hadha}", feedback: "The word for this comes first and must fit the noun." }
+        unsure: "Find the kind of the noun."
+        hint: "Look at how the noun ends."
+      - id: ar-g04.u5.cb.4
+        goal: ar-g04.u5.o4
+        kind: apply
+        rationale: "Labelling the way in, from lesson 20."
+        type: choice
+        prompt: "A plan marks the way in with an arrow. Which label fits?"
+        options:
+          - { id: m, text: "{w:s-hadha-madkhal}", correct: true, feedback: "Yes. An entrance is masculine." }
+          - { id: f, text: "{w:hadhihi} {w:madkhal}", feedback: "This noun is masculine." }
+          - { id: yard, text: "{w:s-hadha-fina}", feedback: "That names a yard, not the way in." }
+        unsure: "Find the word for an entrance first."
+        hint: "What is the arrow showing?"
+      - id: ar-g04.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, with a school instead of a room."
+        type: choice
+        prompt: "A sign writer puts {w:hadha} before every place. Which sign needs to change?"
+        options:
+          - { id: school, text: "The sign for {w:madrasah}.", correct: true, feedback: "Yes. It is feminine, so it takes the other word." }
+          - { id: saff, text: "The sign for {w:saff}.", feedback: "This noun is masculine, so the sign is fine." }
+          - { id: fina, text: "The sign for {w:fina}.", feedback: "This noun is masculine, so the sign is fine." }
+        unsure: "Sort the three nouns by kind."
+        hint: "Check the kind of each noun in the word list."
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }

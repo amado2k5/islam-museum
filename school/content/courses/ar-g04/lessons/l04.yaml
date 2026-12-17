@@ -1,0 +1,126 @@
+id: ar-g04.u1.l4
+unit: ar-g04.u1
+number: 4
+slug: can-i-label-a-shelf
+title: Labels for a shelf
+question: Can I label a shelf?
+outcome:
+  id: ar-g04.u1.o4
+  can: label a drawn shelf with words for a book, notebook, cup and plate
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: label, term: label, plain: "a small card with a name, placed beside a thing" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A shelf with no names
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          There is a shelf in a made-up classroom. On it are a book, a notebook, a cup and a plate. None has a name card. A pupil wants to make four cards.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should each card show first?
+        options:
+          - { id: name, text: "A word that names the thing beside it.", correct: true, feedback: "Yes. A label names the thing it sits beside." }
+          - { id: in, text: "The word for in, because the things are on a shelf.", feedback: "That word tells where. It does not name the cup or the book." }
+          - { id: room, text: "A word for the room, because the things are there.", feedback: "That names the room. It does not name the cup or the book." }
+        unsure: "Think about what a name card is for."
+        hint: "What does a name card help a reader to know?"
+  - id: read
+    title: Words for the shelf
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-cup, caption: "A cup on a shelf. It could have a label." }
+      - type: text
+        text: |
+          A *label* is a small card with a name. Each label on this shelf uses a noun. A noun names a person, place or thing.
+
+          Read the four words. Each word names one kind of thing. Then look at the drawing and its numbers.
+
+          A good label sits close to its thing. A reader can then tell which word belongs to which thing.
+      - type: more
+        title: Where this comes from
+        text: "Words that name are described in Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: gloss
+        term: label
+      - type: words
+        title: Words for the shelf
+        entries: [kitab, daftar, kub, tabaq]
+      - type: figure
+        asset: ar-g04-u1-shelf
+        caption: "A shelf with four numbered things."
+      - type: example
+        title: A worked example
+        setup: "Make the label for number 3."
+        moves:
+          - { label: Look, text: "Number 3 has a handle and holds a drink. It is a cup." }
+          - { label: Find, text: "In the table, a cup is {w:kub}." }
+          - { label: Write, text: "The label for number 3 says {w:kub}." }
+  - id: try
+    title: Make the other labels
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-plate, caption: "A plate on a shelf. It could have a label." }
+      - type: text
+        text: |
+          Now make the other three labels. Look closely at the drawing. A notebook has rings down one side. A book has bands on its spine. A plate is round and flat.
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: Which number gets each label?
+        categories:
+          - { id: one, label: "Number 1" }
+          - { id: two, label: "Number 2" }
+          - { id: four, label: "Number 4" }
+        items:
+          - { id: s1, text: "{w:tabaq}", category: four, feedback: "This word means a plate. The round plate is number 4." }
+          - { id: s2, text: "{w:kitab}", category: one, feedback: "This word means a book. The book is number 1." }
+          - { id: s3, text: "{w:daftar}", category: two, feedback: "This word means a notebook. The ringed notebook is number 2." }
+        hint: "Find the meaning first. Then look for that shape on the shelf."
+  - id: new
+    title: A new shelf
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A second shelf holds a pen and a ruler. Choose by meaning, not by where a thing stands.
+
+          First decide what each thing is. Then look for the word with that meaning.
+      - type: words
+        title: Two words for the new shelf
+        entries: [qalam, mistarah]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A thing on the new shelf is long and flat, with marks for measuring. Which label is it?
+        options:
+          - { id: mistarah, text: "{w:mistarah}", correct: true, feedback: "Yes. This word means a ruler." }
+          - { id: qalam, text: "{w:qalam}", feedback: "This word means a pen. A pen writes, but it is not for measuring." }
+          - { id: kitab, text: "{w:kitab}", feedback: "This word means a book. A book has pages, not measuring marks." }
+        reason:
+          prompt: Why does that label fit?
+          options:
+            - { id: names, text: "It names the thing that the clues describe.", correct: true, feedback: "Right. A label must name the thing beside it." }
+            - { id: school, text: "It is a school thing, like the pen.", feedback: "Many school things have different names. Use the clues." }
+            - { id: ending, text: "Its ending sounds like other school words.", feedback: "An ending does not tell what a word names. The meaning does." }
+        unsure: "Think about what a long flat thing with marks is used for."
+        hint: "Decide what the thing is, then read the meanings."
+        retry:
+          prompt: "Another thing on the new shelf has a tip that writes. Which label is it?"
+          options:
+            - { id: qalam, text: "{w:qalam}", correct: true, feedback: "Yes. This word means a pen." }
+            - { id: mistarah, text: "{w:mistarah}", feedback: "This word means a ruler. It helps to draw lines but does not write." }
+            - { id: daftar, text: "{w:daftar}", feedback: "This word means a notebook. You write in it, but it has no tip." }
+recall:
+  - { id: ar-g04.u1.l4.r1, q: "What is a label?", a: "A small card with a name, placed beside a thing." }
+  - { id: ar-g04.u1.l4.r2, q: "What kind of word names a thing on a label?", a: "A noun." }
+paper:
+  title: My labelled shelf
+  text: |
+    Draw a shelf on paper with a book, a notebook, a cup and a plate. Cut or draw four small cards. Copy one word in Latin letters onto each card.

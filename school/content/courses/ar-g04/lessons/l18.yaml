@@ -1,0 +1,128 @@
+id: ar-g04.u5.l18
+unit: ar-g04.u5
+number: 18
+slug: this-is-a-classroom
+title: This is a classroom
+question: How do we say this is a classroom?
+outcome:
+  id: ar-g04.u5.o2
+  can: say this is with a place word, choosing hadha or hadhihi
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: masculine, term: masculine, plain: "one of the two grammar kinds of Arabic nouns" }
+  - { id: feminine, term: feminine, plain: "the other grammar kind of Arabic nouns" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Two door signs
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend makes signs for a made-up school. One sign is for a classroom. One is for a library. Each sign must start with the word for this.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Do you guess both signs start with the same word for this?"
+        options:
+          - { id: two, text: "No, the two places need two different words.", correct: true, feedback: "Yes. The two nouns are of different kinds." }
+          - { id: one, text: "Yes, this is always one word.", feedback: "English has one word here. Arabic has two for these nouns." }
+          - { id: speaker, text: "It depends on whether a boy or a girl is speaking.", feedback: "The speaker does not change it. The noun's kind decides." }
+        unsure: "Any guess is fine. Read on to check."
+        hint: "Think about the two kinds of noun."
+  - id: read
+    title: Two words for this
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-classroom, caption: "A classroom." }
+      - type: text
+        text: |
+          Thatcher's grammar gives words for this. For one thing or place, {w:hadha} goes with a masculine noun. {w:hadhihi} goes with a feminine noun. Each comes before the noun.
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: feminine
+      - type: words
+        title: This and the places
+        entries: [hadha, hadhihi, saff, maktabah, madrasah, fina]
+      - type: figure
+        asset: ar-g04-u5-two-kinds
+      - type: text
+        text: |
+          In English, we say this for a library and for a classroom. Arabic has one word for masculine nouns and another for feminine nouns.
+
+          The noun decides which word to use. The room itself is not a man or a woman. The kind belongs to the grammar of the word.
+
+          Put the word for this first. Put the place noun after it. Together they make a short sentence.
+      - type: example
+        title: A worked example
+        setup: "You want to say: this is a classroom."
+        moves:
+          - { label: Noun, text: "A classroom is {w:saff}." }
+          - { label: Kind, text: "This word is masculine." }
+          - { label: Say, text: "Put this first: {w:s-hadha-saff}." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the places
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Look at the end of each noun. The round ta ending is a clue to a feminine noun.
+
+          It is only a clue. Some feminine words do not have it. Check each word in the chart or word list.
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "Which word for this goes before each noun?"
+        categories:
+          - { id: m, label: "{w:hadha}" }
+          - { id: f, label: "{w:hadhihi}" }
+        items:
+          - { id: saff, text: "{w:saff}", category: m, feedback: "This noun is masculine." }
+          - { id: maktabah, text: "{w:maktabah}", category: f, feedback: "This noun is feminine. Its ending is a clue." }
+          - { id: madrasah, text: "{w:madrasah}", category: f, feedback: "A school is a feminine noun. Its ending is a clue." }
+          - { id: fina, text: "{w:fina}", category: m, feedback: "This noun is masculine." }
+        hint: "Look at the chart and the endings."
+  - id: transfer
+    title: A sign for the school
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A sign should be short and clear. Choose the noun for the place first. Then ask which kind it is. Last, choose the word for this.
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: "A sign stands by the school. Which one says this is a school?"
+        options:
+          - { id: f, text: "{w:s-hadhihi-madrasah}", correct: true, feedback: "Yes. The noun is feminine." }
+          - { id: m, text: "{w:hadha} {w:madrasah}", feedback: "Check the ending of the noun. Which kind is it?" }
+          - { id: swap, text: "{w:madrasah} {w:hadha}", feedback: "The word for this comes first, and it must fit the noun." }
+        unsure: "First find the kind of the noun."
+        hint: "Look at the end of the noun."
+        reason:
+          prompt: "What is the reason?"
+          options:
+            - { id: fem, text: "The noun is feminine.", correct: true, feedback: "Yes. The noun decides the word for this." }
+            - { id: place, text: "All places take that word.", feedback: "A yard is a place, but its noun is masculine." }
+            - { id: sign, text: "Door signs always start with that word.", feedback: "A classroom sign starts with the other word. Check the noun." }
+        retry:
+          prompt: "A sign stands in the yard. Which one says this is a yard?"
+          options:
+            - { id: m, text: "{w:s-hadha-fina}", correct: true, feedback: "Yes. This noun is masculine." }
+            - { id: f, text: "{w:hadhihi} {w:fina}", feedback: "This noun is masculine in the chart." }
+            - { id: swap, text: "{w:fina} {w:hadhihi}", feedback: "The word for this comes first, and it must fit." }
+recall:
+  - { id: ar-g04.u5.l18.r1, q: "Which word for this goes with a masculine noun?", a: "{w:hadha}" }
+  - { id: ar-g04.u5.l18.r2, q: "How do you say this is a library?", a: "{w:s-hadhihi-maktabah}" }
+paper:
+  title: Two signs
+  text: |
+    Make two paper signs. Write this is a classroom in Latin letters on one. Write this is a library on the other. Draw a clue on each.

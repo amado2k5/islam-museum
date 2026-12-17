@@ -1,0 +1,128 @@
+id: ar-g04.u4.l15
+unit: ar-g04.u4
+number: 15
+slug: which-this-do-i-need
+title: Choose the right word
+question: Which one do I need?
+outcome: { id: ar-g04.u4.o3, can: "choose hadha or hadhihi for a noun and give the reason" }
+minutes: 10
+updated: "2026-12-17"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+terms:
+  - { id: kind, term: grammar kind, plain: "whether a noun is masculine or feminine" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: The sun card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Layla draws a sun for her school tour. The word is {w:shams}. She sees no round ta at the end.
+
+          "No round ta," she thinks. "So it must take {w:hadha}."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Is Layla's idea right?"
+        options:
+          - { id: check, text: "Not surely. She should check the word's kind.", correct: true, feedback: "Yes. An ending is a clue, but not every feminine word has it." }
+          - { id: sure, text: "Yes. No round ta always means masculine.", feedback: "The clue does not work both ways. The next part shows why." }
+          - { id: both, text: "Either word is fine for the sun.", feedback: "Each noun has one kind, so one pointing word fits." }
+        unsure: "Think: is a clue the same as a rule with no exceptions?"
+        hint: "Read on to see how Layla can check."
+  - id: read
+    title: Ask about the noun
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-sun, caption: "The sun in a blue sky. Its word is feminine." }
+      - type: gloss
+        term: kind
+      - type: text
+        text: |
+          Both pointing words mean this. They do not mean different things. The noun's grammar kind picks which one you use.
+
+          Ask first: what kind is this noun? A round ta, {w:round-ta}, is a clue that it is feminine. But {w:shams}, {w:ard} and {w:dar} are feminine without it. So they take {w:hadhihi}.
+      - type: text
+        text: |
+          Think of it as a two-step habit. First, look at the end of the word. Next, check the short list.
+
+          If the word is on the list, it is feminine. If you are not sure, your word sheet can help. It is fine to look. Learning the list takes a little time.
+      - type: figure
+        asset: ar-g04-u4-fork
+      - type: words
+        entries: [shams, ard, dar, qalam, hadha]
+      - type: example
+        title: A worked example
+        setup: "Layla wants a card for a home, {w:dar}."
+        moves:
+          - { label: Look at the ending, text: "There is no round ta." }
+          - { label: Check the word sheet, text: "This word is on the list of feminine words without it." }
+          - { label: Choose, text: "{w:s-hadhihi-dar} means this is a home." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Reason cards
+    minutes: 3
+    blocks:
+      - type: text
+        text: "Layla writes a card for each thing. Pick the right reason each time."
+      - type: choice
+        id: sun-card
+        evidence: guided
+        prompt: "Her card says {w:s-hadhihi-shams}. Which reason is right?"
+        options:
+          - { id: fem, text: "The sun word is feminine, even without a round ta.", correct: true, feedback: "Yes. It is one of the words to remember." }
+          - { id: ta, text: "The sun word ends in a round ta.", feedback: "Look at the word again. There is no round ta." }
+          - { id: big, text: "All words for things take this one.", feedback: "The door word names a thing, and it takes the other one." }
+        unsure: "Look at the list in the reading."
+        hint: "Which list was this word on?"
+      - type: choice
+        id: pen-card
+        evidence: guided
+        prompt: "Her next card says {w:s-hadha-qalam}. Which reason is right?"
+        options:
+          - { id: masc, text: "The pen word is masculine.", correct: true, feedback: "Yes. A masculine noun takes this word." }
+          - { id: none, text: "Any word with no round ta takes this one.", feedback: "{w:dar} has no round ta, yet it is feminine." }
+          - { id: thing, text: "Things always take this one.", feedback: "Things can be either kind. A window word is feminine." }
+        unsure: "Think about the noun, not the object."
+        hint: "What kind is the pen word?"
+      - type: text
+        text: |
+          A reason is more useful than a guess. It helps you with the next word too.
+
+          The size of a thing does not help. Neither does its colour. Ask only about the noun.
+  - id: new
+    title: The ground card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "The word for the ground is {w:ard}. Which card fits?"
+        options:
+          - { id: f, text: "{w:hadhihi}, then {w:ard}", correct: true, feedback: "Yes. The card reads {w:s-hadhihi-ard}." }
+          - { id: m, text: "{w:hadha}, then {w:ard}", feedback: "No round ta here, but it is still feminine. Remember the short list." }
+        reason:
+          prompt: "Why?"
+          options:
+            - { id: kind, text: "It is feminine, though it has no round ta.", correct: true, feedback: "Yes. The kind decides." }
+            - { id: none, text: "It has no round ta, so it is masculine.", feedback: "That rule does not work both ways." }
+            - { id: all, text: "All words for things take this word.", feedback: "The door word names a thing, and it takes the other one." }
+        unsure: "Which list did {w:shams} belong to? Is this word there too?"
+        hint: "Think about the three words with no round ta."
+        retry:
+          prompt: "A door is {w:bab}. It is masculine. Which card fits?"
+          options:
+            - { id: m, text: "{w:hadha}, then {w:bab}", correct: true, feedback: "Yes. The card reads {w:s-hadha-bab}." }
+            - { id: f, text: "{w:hadhihi}, then {w:bab}", feedback: "That word is for feminine nouns." }
+recall:
+  - { id: ar-g04.u4.l15.r1, q: "Name a feminine noun that has no round ta.", a: "{w:shams}, {w:ard} or {w:dar}." }
+  - { id: ar-g04.u4.l15.r2, q: "What decides which word for this you use?", a: "The noun's grammar kind, masculine or feminine." }
+paper:
+  title: Make a reason card
+  text: |
+    Fold a sheet in half. On the front, draw a sun. Copy the Latin letters for {w:s-hadhihi-shams}. Inside, write one line: the word is feminine.
