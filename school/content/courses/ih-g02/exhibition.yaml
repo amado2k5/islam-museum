@@ -1,34 +1,34 @@
 id: ih-g02.exhibition
-title: My journey
-minutes: 20
-intro: Move a marker from Makkah to Madinah on a picture map. Say one thing at each place.
+title: Their journey
+minutes: 15
+intro: Point to four places. Say one thing about their journey.
 steps:
-- title: Draw the map
-  text: 'Draw four dots: Makkah, cave, Quba, Madinah.'
-- title: Start at Makkah
-  text: Say one thing about Makkah.
+- title: Lay four cards
+  text: Makkah, cave, Quba, Madinah. An adult can help.
+- title: Start
+  text: Point to Makkah. Say one thing.
 - title: Travel
-  text: Move the marker and say what happens.
+  text: Point to the cave, then Quba.
 - title: Arrive
-  text: Say one thing about Madinah.
+  text: Point to Madinah. Say one thing.
 cards:
   sources:
   - id: s-valley
     label: A valley
     ref: q:14:37
-    prompt: What did the valley lack?
+    prompt: What did the valley not have?
   - id: s-house
     label: The House
     ref: q:2:127
-    prompt: Who built the walls?
+    prompt: What did they raise?
   - id: s-cave
     label: The cave
     ref: q:9:40
-    prompt: What calm words were said?
+    prompt: What calm words did you hear?
   - id: s-welcome
     label: The welcome
     ref: q:59:9
-    prompt: What did the helpers do?
+    prompt: Who was welcomed?
   places:
   - id: p-makkah
     label: Makkah
@@ -37,18 +37,18 @@ cards:
   - id: p-cave
     label: The cave
     prompt: Who waited here?
-    caution: Never go in a cave alone.
+    caution: Never go in a real cave.
   - id: p-madinah
     label: Madinah
-    prompt: Who welcomed them?
+    prompt: Who greeted them?
     caution: Our map is a sketch.
   cases:
   - id: c-unkind
     label: An unkind word
-    prompt: What helps?
+    prompt: Which grown-up can you tell?
   - id: c-guest
     label: A guest
-    prompt: How do you welcome?
+    prompt: Who opens the door?
   - id: c-worry
     label: A worried friend
     prompt: What can you say?
@@ -60,34 +60,42 @@ example:
   source: The cave verse
   place: The cave
   case: A worried friend
-  link: Words of hope help a friend who is waiting.
+  link: Kind words can help a worried friend.
 models:
 - level: clear
   label: We start in Makkah. We end in Madinah.
   comment: This gives the start and end.
 - level: strong
-  label: From Makkah, to the cave, Quba, then Madinah.
-  comment: This names every stop in order.
+  label: Makkah, then the cave, Quba and Madinah.
+  comment: This names every place in order.
 rubric:
 - criterion: Places
-  look: Stops named.
+  look: Places named.
   clear: Two places.
   strong: Four places in order.
-- criterion: Events
-  look: What happened.
-  clear: One event.
-  strong: An event at each place.
-- criterion: Kindness
-  look: A welcome.
-  clear: Says welcome.
-  strong: Says how.
-- criterion: Care
-  look: Safety.
-  clear: Walks with a grown-up.
-  strong: Says why.
-paper: Draw the four places. Join them with a line. Say one thing at each.
+- criterion: Order
+  look: Start and end.
+  clear: Names the start.
+  strong: Names start and end.
+- criterion: Story
+  look: One thing said.
+  clear: Says one thing.
+  strong: Says two things.
+- criterion: Own way
+  look: Telling, pointing or drawing.
+  clear: Uses one way.
+  strong: Says it or shows it clearly.
+paper: Draw four places, or point to four cards. Say one thing.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json

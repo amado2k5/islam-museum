@@ -539,3 +539,12 @@ No person has checked any of these.
 1. Sahih al-Bukhari 95, 5049, 6232, 6247, read in an English dataset only; whether the door clause of 95 and 6245 are kept apart enough.
 2. The salam phrases and their meaning.
 3. The safety lines, for a safeguarding reader.
+
+## Islamic History 2 (`ih-g02`), 17 December 2026: for a teacher, a historian and a scholar
+
+1. Sahih al-Bukhari 3, 2325, 3905, 3906 and 3932, read in an English dataset only.
+2. The museum records used (`sources/register.yaml`, ids ending `-ihg02`): no historian has checked them for the school.
+3. The mosque land: reports differ on whether it was offered or bought; the lesson says only that the price was asked about.
+4. The sketch maps: directions only, not a surveyed route.
+5. The older summary `bukhari-3932` (used by another course) says the mosque was built on offered land; report 3906 says it was bought.
+6. The safety lines, for a safeguarding reader.

@@ -6,18 +6,25 @@ title: Two friends travel
 question: Who went with Abu Bakr?
 outcome:
   id: ih-g02.u6.o1
-  can: choose Prophet Muhammad and Abu Bakr
+  can: choose Prophet Muhammad and say how Abu Bakr's family helped
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- h:bukhari-3905
-- q:9:40
+- h:bukhari-3905-ihg02
 steps:
 - id: home
   title: Home
@@ -26,73 +33,67 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Two friends travel together. How is that?
+    prompt: A friend goes on a trip. Who goes with a child?
     options:
     - id: a
-      text: Safer with a friend.
+      text: A trusted grown-up.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Children travel with grown-ups.
     - id: b
-      text: Just the same as alone.
-      feedback: A friend can help you.
-    unsure: That is fine. Look at the pictures again.
-    hint: How can a friend help?
+      text: No one at all.
+      feedback: Children need a grown-up.
+    unsure: That is fine. Hear the story again.
+    hint: Think who keeps you safe.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: hd-g02-path
+    asset: ih-g02-map-places
   - type: story
     text: 'Prophet Muhammad left Makkah with Abu Bakr.
 
 
-      They left quietly to stay safe.
+      Both were grown-ups.
 
 
-      They wanted to reach Madinah.
-
-
-      Abu Bakr asked to go with him.
-
-
-      His daughter Asma brought them food.
+      Asma, Abu Bakr''s daughter, helped tie up their food bag.
 
 
       His son Abdullah brought them news.
 
 
-      Later, a guide showed them the way.
+      A helper brought them milk.
 
 
-      Today, Sami goes for a walk with Dad.
+      Later, a guide and a helper travelled with them.
 
 
-      They take water and dates.
+      Now a made-up story of today.
+
+
+      Sami goes for a walk with Dad.
+
+
+      They pack water and dates.
 
 
       They walk side by side.
 
 
-      They tell Mum before they go.'
+      Mum knows where they are going.'
   - type: example
     title: Watch how
     setup: Watch how Sami gets ready today.
     moves:
     - label: Water
       text: He packs water.
-    - label: Dates
-      text: He packs dates.
     - label: Walk
       text: He walks with Dad.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: h:bukhari-3905
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:9:40
+    source: h:bukhari-3905-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -105,64 +106,55 @@ steps:
     - id: a
       text: Prophet Muhammad.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Those two left together.
     - id: b
-      text: Ismail.
-      feedback: Ismail lived long before.
-    - id: c
       text: The king of Abyssinia.
       feedback: The king stayed in his own land.
-    unsure: That is fine. Look at the pictures again.
-    hint: Who was in the cave with him?
+    unsure: That is fine. Hear the story again.
+    hint: Think who was with him in the cave.
   - type: choice
     id: own
     evidence: independent
-    prompt: You go on a long walk. Who goes too?
+    prompt: What did Asma help with?
     options:
     - id: a
-      text: A trusted grown-up.
+      text: The food bag.
+      picture: is-g02-bag
       correct: true
-      feedback: Yes.
+      feedback: Yes. She helped tie it.
     - id: b
-      text: Only a small friend.
-      feedback: Children need a grown-up.
-    - id: c
-      text: Just your teddy.
-      feedback: A grown-up keeps you safe.
-    unsure: That is fine. Look at the pictures again.
-    hint: Who keeps you safe?
+      text: The boat.
+      picture: is-g02-boat
+      feedback: She helped with the food bag.
+    unsure: That is fine. Hear the story again.
+    hint: Think of what travellers eat from.
     retry:
       prompt: A friend invites you to walk far. What helps?
       options:
       - id: a
-        text: Ask your grown-up first.
+        text: Ask your grown-up to decide.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Go only with their say-so.
       - id: b
-        text: Go and tell later.
-        feedback: Ask before you go.
-      - id: c
-        text: Go with the friend alone.
-        feedback: A grown-up needs to know.
+        text: Tell them after you go.
+        feedback: Ask first, and wait.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "I walk with a grown-up."
+    text: Say "I walk with my grown-up."
   - type: safety
     title: Stay safe
-    text: Never leave home without telling a trusted grown-up.
-  - type: figure
-    asset: hd-g02-path
+    text: Go only with a trusted grown-up who says yes.
 recall:
 - id: ih-g02.u6.l21.r1
   q: Who were the two travellers?
   a: Prophet Muhammad and Abu Bakr.
 - id: ih-g02.u6.l21.r2
-  q: Where were they going?
-  a: To Madinah.
+  q: Who brought them news?
+  a: Abdullah.
 paper:
-  title: Two dots
-  text: Draw two dots walking a line.
-adult_note: 'Say clearly: walk only with a grown-up.'
+  title: Food bag
+  text: Draw a food bag with a knot.
+adult_note: Say clearly that children travel only with a trusted grown-up.

@@ -3,18 +3,29 @@ unit: ih-g02.u5
 number: 18
 slug: welcomers
 title: Welcoming helpers
-question: Who welcomed people in Madinah?
+question: Who welcomed believers in Madinah?
 outcome:
   id: ih-g02.u5.o2
-  can: retell the verse about welcoming
+  can: say the Helpers welcomed the believers
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
-terms: []
+terms:
+- id: ansar
+  term: Helpers
+  plain: the people of Madinah who welcomed believers
 sources:
 - q:59:9
 steps:
@@ -25,67 +36,67 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A new friend arrives tired. What is kind?
+    prompt: A new child arrives at your class. What is kind?
     options:
     - id: a
-      text: Welcome them in.
+      text: Say hello with your teacher.
       correct: true
-      feedback: Yes.
+      feedback: Yes. A kind start.
     - id: b
-      text: Wait until they ask.
-      feedback: You can offer first.
-    unsure: That is fine. Look at the pictures again.
-    hint: What would help a tired person?
+      text: Turn away from them.
+      feedback: A hello helps a new child.
+    unsure: That is fine. Hear the story again.
+    hint: Think what helps someone feel at home.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-cup-water
+    asset: is-g02-grandfather-chair
+    caption: A chair of today.
   - type: story
     text: 'People in Madinah welcomed the believers who came.
 
 
-      They are known as the helpers.
+      These hosts are called the Helpers, or Ansar.
 
 
-      A verse of the Qur''an praises them.
+      A verse of the Qur''an praises their generous welcome.
 
 
-      They loved those who moved to them.
+      It says they loved those who moved to them.
 
 
-      They did not envy what the newcomers were given.
+      Now a made-up story of today.
 
 
-      They put others before themselves.
+      Sami sees a new boy at school.
 
 
-      They did this even when they needed things too.
+      He asks his teacher what he can share.
 
 
-      That is a very big kindness.
+      The teacher says he may share a spare crayon.
 
 
-      Today, Sami sees a new boy at school.
+      Sami keeps the food he needs for lunch.
 
 
-      He shares his snack after asking the teacher.
-
-
-      The boy smiles.'
+      The new boy says thank you.'
   - type: source
     ref: q:59:9
-    teach_heading: What it says
-    teach: This verse praises people who welcomed others and put them first.
+    teach_heading: In easy words
+    teach: This verse praises people who welcomed others generously.
+  - type: gloss
+    term: ansar
   - type: example
     title: Watch how
     setup: Watch how Sami welcomes today.
     moves:
-    - label: See
-      text: A new boy.
+    - label: Ask
+      text: He asks his teacher first.
     - label: Share
-      text: He gives a snack.
+      text: He shares a spare crayon.
 - id: try
   title: Try
   minutes: 2
@@ -101,64 +112,64 @@ steps:
       label: Not welcoming
     items:
     - id: i1
-      text: Sharing food
+      text: Saying hello with a grown-up
       category: good
-      feedback: Yes.
+      feedback: Yes. It is a kind start.
     - id: i2
-      text: Offering a seat
+      text: Offering a spare chair
       category: good
-      feedback: Yes.
+      feedback: Yes. A place to sit.
     - id: i3
-      text: Keeping all the seats
+      text: Turning away
       category: 'no'
-      feedback: A guest needs a place too.
-    hint: How would a newcomer feel?
+      feedback: It may feel unkind.
+    hint: Think how a new person might feel.
   - type: choice
     id: own
     evidence: independent
-    prompt: What did the helpers do?
+    prompt: What did the Helpers do?
     options:
     - id: a
-      text: Put others first.
+      text: They welcomed those who came.
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is their welcome.
     - id: b
-      text: Kept the best for themselves.
-      feedback: The verse says they put others first.
-    - id: c
-      text: Asked to be paid first.
-      feedback: They put others first.
-    unsure: That is fine. Look at the pictures again.
-    hint: What does the verse praise?
+      text: They sent them away.
+      feedback: The verse praises their welcome.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the word welcome.
     retry:
       prompt: A new neighbour moves in. What is kind?
       options:
       - id: a
-        text: Welcome them with your family.
+        text: Say hello with your family.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Your grown-up leads.
       - id: b
-        text: Wait a long time to say hello.
-        feedback: An early hello feels kind.
-      - id: c
-        text: Only watch from the window.
-        feedback: Go and greet them with your family.
+        text: Go to their home alone.
+        feedback: Stay with your grown-up.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "Welcome, please come in."
+    text: Say "Welcome" with your grown-up.
   - type: figure
-    asset: is-g02-cup-water
+    asset: ih-g02-chat-bubbles
+  - type: safety
+    title: Stay safe
+    text: Only your grown-up decides who comes into your home.
+  - type: figure
+    asset: is-g02-grandfather-chair
+    caption: A chair of today.
 recall:
 - id: ih-g02.u5.l18.r1
-  q: Who welcomed the travellers?
-  a: The helpers of Madinah.
+  q: What are the hosts in Madinah called?
+  a: The Helpers, or Ansar.
 - id: ih-g02.u5.l18.r2
   q: What did they do?
-  a: Put others first.
+  a: They welcomed the believers.
 paper:
   title: Welcome mat
-  text: Draw an open door with a mat.
-adult_note: Plan a small welcome for a neighbour.
+  text: Draw a welcome mat.
+adult_note: Plan a small welcome together, led by you.

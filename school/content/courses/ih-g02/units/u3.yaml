@@ -3,59 +3,59 @@ number: 3
 slug: unit-3
 title: The first believers
 question: Who were the first believers?
-intro: A small group believed. They learned and helped each other.
+intro: A few believed first. Later there were more.
 lessons:
 - ih-g02.u3.l9
 - ih-g02.u3.l10
 - ih-g02.u3.l11
 - ih-g02.u3.l12
-likely_error: Thinking the community started big.
+likely_error: Thinking the group started big.
 repair: It started small.
 summary_points:
 - Khadijah comforted him.
 - Abu Bakr was a close friend.
-- The believers learned and helped.
-- The group grew slowly.
-key_visual: is-g02-seeds
+- Khadijah is remembered as the first believer.
+- At first only a few believed.
+key_visual: ih-g02-groups
 handout:
-  title: Growing pile
-  task: Count seeds into a growing pile.
-  needs: Paper and a pencil. A grown-up.
+  title: Growing dots
+  task: Draw dots in groups that get bigger.
+  needs: Paper and a pencil. An adult or helper. Pointing and speaking are fine.
 investigation:
   id: ih-g02.u3.inv
-  title: Growing pile
+  title: Growing dots
   minutes: 10
-  brief: Count beans into bigger piles.
+  brief: Use paper and a pencil. Draw groups of dots.
   steps:
   - id: step1
     title: Get ready
     minutes: 5
     blocks:
     - type: story
-      text: Lina puts one bean down.
+      text: Lina draws one dot.
     - type: order
       id: act1
       evidence: guided
-      prompt: Put the piles in order.
+      prompt: Put the groups in order.
       items:
       - id: i1
         text: One
       - id: i2
-        text: Some
+        text: A few
       - id: i3
         text: Many
       orders:
       - - i1
         - i2
         - i3
-      why: One, some, many.
-      hint: Which pile is smallest?
+      why: One, a few, then many.
+      hint: Think which group is smallest.
   - id: step2
     title: Try it
     minutes: 5
     blocks:
     - type: story
-      text: She shares a bean with her brother.
+      text: She shows her dots to her brother.
     - type: choice
       id: act2
       evidence: guided
@@ -64,18 +64,18 @@ investigation:
       - id: a
         text: Sharing
         correct: true
-        feedback: Yes.
+        feedback: Yes. Sharing is kind.
       - id: b
         text: Grabbing
-        feedback: Grabbing leaves others with nothing.
-      unsure: That is fine. Look at the pictures again.
-      hint: What feels kind?
-  product: Piles from small to big.
+        feedback: Grabbing leaves others out.
+      unsure: That is fine. Think about the story again.
+      hint: Think what feels kind.
+  product: Three groups of dots from small to big.
   self_check:
-  - I started with one.
-  - I added more.
-  - I shared.
-  paper: Draw three piles.
+  - I drew one dot.
+  - I drew more dots.
+  - I shared my page.
+  paper: Draw three groups.
 checks:
   a:
     id: ih-g02.u3.ca
@@ -83,23 +83,24 @@ checks:
     items:
     - id: ih-g02.u3.ca.1
       goal: ih-g02.u3.o1
-      kind: recall
-      rationale: Checks retell Khadijah's kind words.
+      kind: source
+      rationale: Checks say one good thing Khadijah named.
+      show: h:bukhari-3-ihg02
       type: choice
-      prompt: Who comforted Prophet Muhammad?
+      prompt: This report is read aloud. What did Khadijah say he welcomed?
       options:
       - id: a
-        text: Khadijah
+        text: Guests
         correct: true
-        feedback: Yes.
+        feedback: Yes. He welcomed guests.
       - id: b
-        text: The Negus
-        feedback: The Negus was a king in another land.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who was at home with him?
+        text: Camels
+        feedback: She spoke of welcoming guests.
+      unsure: That is fine. Think about the story again.
+      hint: Listen for the word welcomed.
     - id: ih-g02.u3.ca.2
       goal: ih-g02.u3.o2
-      kind: meaning
+      kind: recall
       rationale: Checks say Abu Bakr was a close friend.
       type: choice
       prompt: Who was a close friend?
@@ -107,148 +108,155 @@ checks:
       - id: a
         text: Abu Bakr
         correct: true
-        feedback: Yes.
+        feedback: Yes. He was his friend.
       - id: b
-        text: The Negus
-        feedback: Abu Bakr was his friend on the journey.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who travelled with him?
+        text: A trader from far away
+        feedback: We learned about Abu Bakr.
+      unsure: That is fine. Think about the story again.
+      hint: Think who later travelled with him.
     - id: ih-g02.u3.ca.3
       goal: ih-g02.u3.o3
-      kind: source
-      rationale: Checks choose learning and helping.
-      show: h:bukhari-3
+      kind: meaning
+      rationale: Checks say Khadijah is remembered as the first believer.
       type: choice
-      prompt: This report tells of whose kind words?
+      prompt: What is a believer in our story?
       options:
       - id: a
-        text: Khadijah
+        text: Someone who believed Prophet Muhammad
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the meaning.
       - id: b
-        text: Abu Bakr
-        feedback: This report tells of Khadijah speaking to him.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who was at home with him?
+        text: Someone who only traded
+        feedback: A believer believed Prophet Muhammad.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the word believe.
     - id: ih-g02.u3.ca.4
       goal: ih-g02.u3.o4
       kind: apply
-      rationale: 'Checks put cards in order: one, then more.'
+      rationale: Checks say the group began small, then more joined.
       type: choice
-      prompt: A new child joins. What helps?
+      prompt: Each day one more child joins. What happens?
       options:
       - id: a
-        text: Include them
+        text: The group gets bigger
         correct: true
-        feedback: Yes.
+        feedback: Yes. It grows.
       - id: b
-        text: Wait and watch
-        feedback: You can invite a new child first.
-      unsure: That is fine. Look at the pictures again.
-      hint: What would you like, if new?
+        text: The group stays at one
+        feedback: More joined, so it grows.
+      unsure: That is fine. Think about the story again.
+      hint: Count after a few days.
     - id: ih-g02.u3.ca.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A plant grows. How does it start?
+      prompt: A new child joins your group. What helps?
       options:
       - id: a
-        text: Small
+        text: Include them
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is kind.
       - id: b
-        text: Already huge
-        feedback: A seed starts small and grows.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of a seed.
+        text: Turn your back
+        feedback: Help them join.
+      unsure: That is fine. Think about the story again.
+      hint: Think how you would like it.
   b:
     id: ih-g02.u3.cb
     title: Check B
     items:
     - id: ih-g02.u3.cb.1
-      goal: ih-g02.u3.o1
-      kind: recall
-      rationale: Checks retell Khadijah's kind words.
-      type: choice
-      prompt: How did the group grow?
-      options:
-      - id: a
-        text: Little by little
-        correct: true
-        feedback: Yes.
-      - id: b
-        text: All in one day
-        feedback: The group grew bit by bit.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of the bean pile.
-    - id: ih-g02.u3.cb.2
-      goal: ih-g02.u3.o2
-      kind: meaning
-      rationale: Checks say Abu Bakr was a close friend.
-      type: choice
-      prompt: What did believers do together?
-      options:
-      - id: a
-        text: Learn and help
-        correct: true
-        feedback: Yes.
-      - id: b
-        text: Work alone
-        feedback: Friends learn better when they help.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of friends.
-    - id: ih-g02.u3.cb.3
       goal: ih-g02.u3.o3
-      kind: source
-      rationale: Checks choose learning and helping.
-      show: h:bukhari-3905
+      kind: recall
+      rationale: Checks say Khadijah is remembered as the first believer.
       type: choice
-      prompt: This report says who travelled with him?
+      prompt: Who is remembered as the first believer?
+      options:
+      - id: a
+        text: Khadijah
+        correct: true
+        feedback: Yes. She is remembered so.
+      - id: b
+        text: A king across the sea
+        feedback: She is Khadijah, at home.
+      unsure: That is fine. Think about the story again.
+      hint: Think who was at home.
+    - id: ih-g02.u3.cb.2
+      goal: ih-g02.u3.o1
+      kind: meaning
+      rationale: Checks say one good thing Khadijah named.
+      type: choice
+      prompt: What did Khadijah give him?
+      options:
+      - id: a
+        text: Kind words
+        correct: true
+        feedback: Yes. She comforted him.
+      - id: b
+        text: A boat
+        feedback: She spoke kind words.
+      unsure: That is fine. Think about the story again.
+      hint: Think how she helped.
+    - id: ih-g02.u3.cb.3
+      goal: ih-g02.u3.o2
+      kind: source
+      rationale: Checks say Abu Bakr was a close friend.
+      show: h:bukhari-3905-ihg02
+      type: choice
+      prompt: This report is read aloud. Who waited with him?
       options:
       - id: a
         text: Abu Bakr
         correct: true
-        feedback: Yes.
+        feedback: Yes. Abu Bakr waited too.
       - id: b
-        text: Ismail
-        feedback: The close friend we learned about is Abu Bakr.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of his close friend.
+        text: A king
+        feedback: The report names Abu Bakr.
+      unsure: That is fine. Think about the story again.
+      hint: Listen for the name of the friend.
     - id: ih-g02.u3.cb.4
       goal: ih-g02.u3.o4
       kind: apply
-      rationale: 'Checks put cards in order: one, then more.'
+      rationale: Checks say the group began small, then more joined.
       type: choice
-      prompt: A friend drops books. What helps?
+      prompt: At first only a few believed. What came next?
       options:
       - id: a
-        text: Help pick them up
+        text: More believed
         correct: true
-        feedback: Yes.
+        feedback: Yes. The group grew.
       - id: b
-        text: Wait and watch
-        feedback: Waiting is patient, but helping is kinder.
-      unsure: That is fine. Look at the pictures again.
-      hint: What would a friend do?
+        text: No one believed
+        feedback: Later more believed.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the growing dots.
     - id: ih-g02.u3.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A new club starts. How?
+      prompt: A club starts with two. One more joins. What happens?
       options:
       - id: a
-        text: With a few
+        text: It gets bigger
         correct: true
-        feedback: Yes.
+        feedback: Yes. Now it has more.
       - id: b
-        text: With everyone
-        feedback: Our story began with only a few believers.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think how ours began.
+        text: It gets smaller
+        feedback: One more joined it.
+      unsure: That is fine. Think about the story again.
+      hint: Count two and one more.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json

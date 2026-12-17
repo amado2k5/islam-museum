@@ -3,63 +3,63 @@ number: 5
 slug: unit-5
 title: Getting ready
 question: Who waited in Madinah?
-intro: Madinah was green. Its people welcomed the believers.
+intro: Madinah had many palms. The Helpers welcomed the believers.
 lessons:
 - ih-g02.u5.l17
 - ih-g02.u5.l18
 - ih-g02.u5.l19
 - ih-g02.u5.l20
 likely_error: Thinking everyone left at once.
-repair: They went in small groups.
+repair: They left at different times.
 summary_points:
 - Madinah is north of Makkah.
-- The helpers welcomed travellers.
-- Sharing can be food or a place.
-- Believers left in small groups.
+- The Helpers welcomed the believers.
+- The Helpers offered to share their palms.
+- Believers left at different times.
 key_visual: ih-g02-palm-trees
 handout:
-  title: Guest room
-  task: Make room for a guest with cushions.
-  needs: Paper and a pencil. A grown-up.
+  title: Guest spot
+  task: Draw a welcome spot with a chair.
+  needs: Paper and a pencil. An adult or helper. Pointing and speaking are fine.
 investigation:
   id: ih-g02.u5.inv
-  title: Welcome corner
+  title: Welcome spot
   minutes: 10
-  brief: Get a welcome corner ready.
+  brief: Use a chair and paper. Make a welcome spot with a grown-up.
   steps:
   - id: step1
     title: Get ready
     minutes: 5
     blocks:
     - type: story
-      text: Sami finds a cushion.
+      text: Sami draws a welcome mat.
     - type: choice
       id: act1
       evidence: guided
-      prompt: Who is welcome?
+      prompt: Who decides who visits?
       options:
       - id: a
-        text: A new friend
+        text: A grown-up
         correct: true
-        feedback: Yes.
+        feedback: Yes. Grown-ups decide.
       - id: b
-        text: Only old friends
-        feedback: New friends need a welcome too.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of a new child.
+        text: Any child alone
+        feedback: Ask your grown-up.
+      unsure: That is fine. Think about the story again.
+      hint: Think who keeps the home safe.
   - id: step2
     title: Try it
     minutes: 5
     blocks:
     - type: story
-      text: He packs a small bag.
+      text: He sets a chair by the mat.
     - type: order
       id: act2
       evidence: guided
       prompt: Put these in order.
       items:
       - id: i1
-        text: Pack
+        text: Get ready
       - id: i2
         text: Walk
       - id: i3
@@ -68,14 +68,14 @@ investigation:
       - - i1
         - i2
         - i3
-      why: Pack, walk, arrive.
-      hint: What do you do before leaving?
-  product: A welcome corner.
+      why: Get ready, walk, arrive.
+      hint: Think what you do before leaving.
+  product: A welcome spot made with a grown-up.
   self_check:
-  - I made a seat.
-  - I offered water.
-  - I shared.
-  paper: Draw your corner.
+  - I drew a mat.
+  - I set a chair.
+  - I asked a grown-up.
+  paper: Draw your welcome spot.
 checks:
   a:
     id: ih-g02.u5.ca
@@ -91,63 +91,61 @@ checks:
       - id: a
         text: Madinah
         correct: true
-        feedback: Yes.
+        feedback: Yes. Madinah is north.
       - id: b
         text: Abyssinia
-        feedback: Abyssinia is across the sea. Madinah is north.
-      unsure: That is fine. Look at the pictures again.
+        feedback: It is across the sea.
+      unsure: That is fine. Think about the story again.
       hint: Look higher on the map.
     - id: ih-g02.u5.ca.2
-      goal: ih-g02.u5.o2
+      goal: ih-g02.u5.o4
       kind: meaning
-      rationale: Checks retell the verse about welcoming.
+      rationale: Checks say believers left at different times.
       type: choice
-      prompt: Who were the helpers?
+      prompt: How did the believers leave Makkah?
       options:
       - id: a
-        text: People who welcomed
+        text: At different times
         correct: true
-        feedback: Yes.
+        feedback: Yes. Not all at once.
       - id: b
-        text: People who travelled far
-        feedback: The helpers are remembered for welcoming others.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of an open door.
+        text: All on the same day
+        feedback: They left at different times.
+      unsure: That is fine. Think about the story again.
+      hint: Think of those who left later.
     - id: ih-g02.u5.ca.3
-      goal: ih-g02.u5.o3
+      goal: ih-g02.u5.o2
       kind: source
-      rationale: Checks choose sharing a home and food.
+      rationale: Checks say the Helpers welcomed the believers.
       show: q:59:9
       type: choice
-      prompt: This verse praises people who what?
+      prompt: In easy words, it praises their welcome. Point to one.
       options:
       - id: a
-        text: Put others first
+        text: Saying hello to a new child
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is welcoming.
       - id: b
-        text: Kept the best
-        feedback: The verse says they put others first.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of kindness.
+        text: Turning away from a new child
+        feedback: That is not a welcome.
+      unsure: That is fine. Think about the story again.
+      hint: Think what welcome looks like.
     - id: ih-g02.u5.ca.4
-      goal: ih-g02.u5.o4
+      goal: ih-g02.u5.o3
       kind: apply
-      rationale: Checks say believers left in small groups.
+      rationale: Checks say the Helpers offered to share their palm trees.
       type: choice
-      prompt: A friend has no lunch. What helps?
+      prompt: A friend has no snack. What is kind?
       options:
       - id: a
-        text: Share with a grown-up
-        picture: is-g02-share-plate
+        text: Ask a grown-up first
         correct: true
-        feedback: Yes.
+        feedback: Yes. They know what is safe.
       - id: b
-        text: Eat yours quickly
-        picture: is-g02-bread
-        feedback: Your friend is hungry now. Ask to share.
-      unsure: That is fine. Look at the pictures again.
-      hint: How would your friend feel?
+        text: Make your friend take yours
+        feedback: Ask a grown-up first.
+      unsure: That is fine. Think about the story again.
+      hint: Think who can help.
     - id: ih-g02.u5.ca.5
       goal: transfer
       kind: apply
@@ -156,14 +154,14 @@ checks:
       prompt: A new family moves in. What is kind?
       options:
       - id: a
-        text: Welcome them
+        text: Say hello with your family
         correct: true
-        feedback: Yes.
+        feedback: Yes. Go together.
       - id: b
-        text: Only watch them
-        feedback: A kind hello helps a new family.
-      unsure: That is fine. Look at the pictures again.
-      hint: What would help them feel at home?
+        text: Go to their home alone
+        feedback: Stay with your grown-up.
+      unsure: That is fine. Think about the story again.
+      hint: Think who goes with you.
   b:
     id: ih-g02.u5.cb
     title: Check B
@@ -173,66 +171,66 @@ checks:
       kind: recall
       rationale: Checks point to Madinah on the picture map.
       type: choice
-      prompt: What grew in Madinah?
+      prompt: What grows in Madinah in our story?
       options:
       - id: a
         text: Date palms
         correct: true
-        feedback: Yes.
+        feedback: Yes. Madinah has palms.
       - id: b
         text: Only sand
-        feedback: Madinah had water and many palm trees.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of an oasis with water.
+        feedback: Palms grow there.
+      unsure: That is fine. Think about the story again.
+      hint: Think of tall trees.
     - id: ih-g02.u5.cb.2
       goal: ih-g02.u5.o2
       kind: meaning
-      rationale: Checks retell the verse about welcoming.
+      rationale: Checks say the Helpers welcomed the believers.
       type: choice
-      prompt: How did believers leave?
+      prompt: Who were the Helpers?
       options:
       - id: a
-        text: In small groups
+        text: Hosts who welcomed believers
         correct: true
-        feedback: Yes.
+        feedback: Yes. They welcomed them.
       - id: b
-        text: All on one day
-        feedback: They went in small groups, not all together.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of packing and moving.
+        text: Traders from far away
+        feedback: The Helpers lived in Madinah.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the word welcome.
     - id: ih-g02.u5.cb.3
       goal: ih-g02.u5.o3
       kind: source
-      rationale: Checks choose sharing a home and food.
-      show: q:59:9
+      rationale: Checks say the Helpers offered to share their palm trees.
+      show: h:bukhari-2325-ihg02
       type: choice
-      prompt: This verse speaks about welcoming whom?
+      prompt: This report is read aloud. What did the Helpers offer?
       options:
       - id: a
-        text: Those who came to them
+        text: Their date palms
         correct: true
-        feedback: Yes.
+        feedback: Yes. They offered palms.
       - id: b
-        text: Only their old friends
-        feedback: The verse speaks of those who moved to them.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of newcomers.
+        text: Their ships
+        feedback: The report speaks of palms.
+      unsure: That is fine. Think about the story again.
+      hint: Listen for the trees.
     - id: ih-g02.u5.cb.4
       goal: ih-g02.u5.o4
       kind: apply
-      rationale: Checks say believers left in small groups.
+      rationale: Checks say believers left at different times.
       type: choice
-      prompt: A cousin is tired. What helps?
+      prompt: A big family moves. Does everyone go at once?
       options:
       - id: a
-        text: Offer a cushion
+        text: Not always
         correct: true
-        feedback: Yes.
+        feedback: Yes. Some go first.
       - id: b
-        text: Play tag
-        feedback: A tired person needs rest, not a game.
-      unsure: That is fine. Look at the pictures again.
-      hint: What does a tired body need?
+        text: Always all together
+        feedback: Some may go later.
+      unsure: That is fine. Think about the story again.
+      hint: Think of those who left later.
     - id: ih-g02.u5.cb.5
       goal: transfer
       kind: apply
@@ -241,16 +239,24 @@ checks:
       prompt: A class walks to the hall. What is safe?
       options:
       - id: a
-        text: Small groups with an adult
+        text: Small groups with a grown-up
         correct: true
-        feedback: Yes.
+        feedback: Yes. A grown-up leads.
       - id: b
         text: Racing each other
-        feedback: Walking together with a grown-up is safer.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who looks after you?
+        feedback: Racing can bump people.
+      unsure: That is fine. Think about the story again.
+      hint: Think who looks after you.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json

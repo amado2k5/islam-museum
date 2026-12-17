@@ -3,22 +3,31 @@ unit: ih-g02.u7
 number: 28
 slug: counting-years
 title: Counting from the journey
-question: Why is this journey remembered?
+question: What is this journey called?
 outcome:
   id: ih-g02.u7.o4
-  can: say Muslims count years from it
+  can: say the journey is called the Hijrah
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms:
 - id: hijrah
   term: Hijrah
   plain: the journey from Makkah to Madinah
 sources:
+- w:museum-hijri-calendar-ihg02
 - w:museum-records
 steps:
 - id: home
@@ -28,65 +37,70 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A family starts a new book of days. What marks page one?
+    prompt: A story has a start. What is the start?
     options:
     - id: a
-      text: An important day.
+      text: The first part.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Stories start at the first part.
     - id: b
-      text: Any day you forget.
-      feedback: A start is a day to remember.
-    unsure: That is fine. Look at the pictures again.
-    hint: Which day would you remember?
+      text: The last part.
+      feedback: The last part is the end.
+    unsure: That is fine. Hear the story again.
+    hint: Think about where a story begins.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-calendar
+    asset: ih-g02-calendar
+    caption: A drawing for a new start.
   - type: story
     text: 'The move from Makkah to Madinah is called the Hijrah.
 
 
-      Muslims count their years from it.
+      Later, Muslims began counting years from it.
 
 
-      This was chosen some years later.
+      So the Hijrah gives a calendar its starting year.
 
 
-      A leader called Umar made that choice.
+      A calendar helps people keep track of days.
 
 
-      So the journey marks a starting point.
+      Now a made-up story of today.
 
 
-      It was a new start for the believers.
+      Lina looks at a calendar with Dad.
 
 
-      Families can have special days to remember.
+      Dad says the name Hijrah.
 
 
-      Today, Lina remembers her first day of school.
+      Lina says it back to him.
 
 
-      She finds a calendar at home.
+      She draws a star for a new start.
 
 
-      She draws a star on a special day.
+      It is only her own picture.
 
 
-      She shows the star to Dad.'
+      Dad says she said the word well.'
   - type: gloss
     term: hijrah
   - type: example
     title: Watch how
-    setup: Watch how Lina marks a day.
+    setup: Watch how Lina learns the name.
     moves:
-    - label: Pick
-      text: She picks her first school day.
-    - label: Mark
-      text: She draws a star.
+    - label: Hear
+      text: Dad says "Hijrah."
+    - label: Say
+      text: Lina says it back.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-hijri-calendar-ihg02
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -103,53 +117,47 @@ steps:
     - id: a
       text: The Hijrah.
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is its name.
     - id: b
       text: The Hajj.
-      feedback: Hajj is a yearly visit to Makkah.
-    - id: c
-      text: Aqaba.
-      feedback: Aqaba is where a promise was made.
-    unsure: That is fine. Look at the pictures again.
-    hint: It is the name for this move.
+      feedback: Hajj is a visit to Makkah.
+    unsure: That is fine. Hear the story again.
+    hint: It starts like the word Hi.
   - type: choice
     id: own
     evidence: independent
-    prompt: What do Muslims count from it?
+    prompt: What do Muslims count from the Hijrah?
     options:
     - id: a
       text: Years.
       correct: true
-      feedback: Yes.
+      feedback: Yes. They count years.
     - id: b
-      text: Rainy days.
-      feedback: They count years from it.
-    - id: c
       text: Camels.
-      feedback: It is about time, not animals.
-    unsure: That is fine. Look at the pictures again.
-    hint: What does a calendar keep track of?
+      feedback: They count time, not camels.
+    unsure: That is fine. Hear the story again.
+    hint: Think what a calendar counts.
     retry:
-      prompt: Which fits a starting day?
+      prompt: Which fits a new start?
       options:
       - id: a
-        text: A new beginning.
+        text: The first step of a trip.
         correct: true
-        feedback: Yes.
+        feedback: Yes. A start is first.
       - id: b
-        text: The end of a holiday.
-        feedback: A start is a beginning.
-      - id: c
-        text: Any ordinary snack.
-        feedback: Think of something that begins.
+        text: The end of a game.
+        feedback: A start comes first.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "Muslims count years from the Hijrah."
+    text: Say "Hijrah" slowly.
   - type: figure
-    asset: is-g02-calendar
+    asset: ih-g02-map-madinah
+  - type: figure
+    asset: ih-g02-calendar
+    caption: A drawing for a new start.
 recall:
 - id: ih-g02.u7.l28.r1
   q: What is the Hijrah?
@@ -158,6 +166,6 @@ recall:
   q: What is counted from it?
   a: Years.
 paper:
-  title: Calendar
-  text: Draw a small calendar.
-adult_note: Mark a happy day on your own calendar.
+  title: New start
+  text: Draw a star for a new start.
+adult_note: 'Tell an adult: the count starts at the year, not the day.'

@@ -6,18 +6,26 @@ title: What happened in Makkah?
 question: What happened in Makkah?
 outcome:
   id: ih-g02.u8.o2
-  can: match place to event
+  can: say one thing that happened in Makkah
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- h:bukhari-3905
-- w:museum-records
+- h:bukhari-3-ihg02
+- h:bukhari-3905-ihg02
 steps:
 - id: home
   title: Home
@@ -26,17 +34,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Which belongs to Makkah?
+    prompt: Which of these happened in Makkah?
     options:
     - id: a
-      text: The first believers.
+      text: Khadijah gave him kind words.
       correct: true
-      feedback: Yes.
+      feedback: Yes. That was in Makkah.
     - id: b
-      text: The welcome in Madinah.
-      feedback: That was later.
-    unsure: That is fine. Look at the pictures again.
-    hint: Which happened before the move?
+      text: He stayed at Abu Ayyub's house.
+      feedback: That came later in Madinah.
+    unsure: That is fine. Hear the story again.
+    hint: Think what happened before the journey.
 - id: story
   title: Story
   minutes: 2
@@ -53,28 +61,28 @@ steps:
       Khadijah comforted him with kind words.
 
 
-      The first believers learned from him there.
+      Some believers there were treated badly.
 
 
-      Some people in Makkah were unkind to them.
+      Some of them left for a safer place.
 
 
-      So some believers moved to safer places.
+      The journey to Madinah came later.
 
 
-      All these things belong with Makkah.
+      Now a made-up story of today.
 
 
-      The welcome in Madinah came later.
+      Lina makes a card for Makkah.
 
 
-      Today, Lina makes a card for Makkah.
+      She wants to remember what happened there.
 
 
-      She draws a warm lamp for comfort.
+      She draws two speech bubbles.
 
 
-      She draws a map dot too.
+      She adds a map dot.
 
 
       Then she says the place aloud.
@@ -86,17 +94,17 @@ steps:
     setup: Watch how Lina matches today.
     moves:
     - label: Card
-      text: A warm lamp.
+      text: She draws kind words.
     - label: Place
-      text: Makkah.
+      text: She says, "Makkah."
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: h:bukhari-3905
+    source: h:bukhari-3-ihg02
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: w:museum-records
+    source: h:bukhari-3905-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -104,7 +112,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Match the events.
+    prompt: Match each thing to its town.
     categories:
     - id: mak
       label: Makkah
@@ -114,62 +122,58 @@ steps:
     - id: i1
       text: Khadijah gives comfort
       category: mak
-      feedback: Yes.
+      feedback: Yes. In Makkah.
     - id: i2
-      text: The helpers welcome
+      text: A mosque is built
       category: mad
-      feedback: Yes.
+      feedback: Yes. In Madinah.
     - id: i3
-      text: First believers learn
+      text: He comes home worried
       category: mak
-      feedback: Yes.
-    hint: Did it happen before or after moving?
+      feedback: Yes. In Makkah.
+    hint: Think if it was before or after the journey.
   - type: choice
     id: own
     evidence: independent
-    prompt: Where did Khadijah comfort him?
+    prompt: Where did Khadijah comfort him in our story?
     options:
     - id: a
       text: In Makkah.
+      picture: ih-g02-map-makkah
       correct: true
-      feedback: Yes.
+      feedback: Yes. At home in Makkah.
     - id: b
       text: In Madinah.
-      feedback: Earlier, in Makkah.
-    - id: c
-      text: In Abyssinia.
-      feedback: Khadijah's comfort was in Makkah.
-    unsure: That is fine. Look at the pictures again.
-    hint: Where did she live with him?
+      picture: ih-g02-map-madinah
+      feedback: This was earlier, in Makkah.
+    unsure: That is fine. Hear the story again.
+    hint: Think where their story began.
     retry:
-      prompt: A card shows unkind people and patient believers. Which town?
+      prompt: Which place do you go first on the sketch map?
       options:
       - id: a
         text: Makkah.
+        picture: ih-g02-map-makkah
         correct: true
-        feedback: Yes.
+        feedback: Yes. The story begins there.
       - id: b
         text: Madinah.
-        feedback: Madinah welcomed.
-      - id: c
-        text: Quba.
-        feedback: That was on the way.
+        picture: ih-g02-map-madinah
+        feedback: Madinah comes last.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say one thing from Makkah.
-  - type: figure
-    asset: ih-g02-map-makkah
 recall:
 - id: ih-g02.u8.l30.r1
-  q: Where was Khadijah's comfort?
+  q: Where did Khadijah comfort him?
   a: In Makkah.
 - id: ih-g02.u8.l30.r2
   q: Where did the story start?
   a: Makkah.
 paper:
   title: Makkah card
-  text: Draw a lamp on a card.
-adult_note: Ask your child to tell one thing about Makkah.
+  text: Draw speech bubbles on a card.
+adult_note: Ask your child to say one thing about Makkah.

@@ -3,20 +3,28 @@ unit: ih-g02.u4
 number: 16
 slug: some-came-back
 title: Some came back
-question: Did they stay forever?
+question: Did they all stay forever?
 outcome:
   id: ih-g02.u4.o4
-  can: say many came back later
+  can: say some came back, and not all at once
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- w:museum-records
+- w:museum-abyssinia-ihg02
 steps:
 - id: home
   title: Home
@@ -25,55 +33,58 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A trip can end. What can a traveller do?
+    prompt: A traveller is far away. What can they do later?
     options:
     - id: a
-      text: Come home again.
+      text: Come back.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Some travellers return.
     - id: b
-      text: Never go home again.
-      feedback: Travellers can often return.
-    unsure: That is fine. Look at the pictures again.
-    hint: Where does a traveller start from?
+      text: Never move again.
+      feedback: Travellers can come back.
+    unsure: That is fine. Hear the story again.
+    hint: Think where a trip can lead later.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: hd-g02-path
+    asset: ih-g02-map-habasha
   - type: story
-    text: 'The believers were safe in Abyssinia.
+    text: 'Early accounts say some heard news in Abyssinia.
 
 
-      Then some news reached them from far away.
+      The news said people in Makkah now believed.
 
 
-      It said the people of Makkah had become Muslims.
+      It was not true.
 
 
-      That news was not true.
+      Some travellers set out for Makkah.
 
 
-      Many of the travellers set off for home.
+      Near Makkah they learned the truth.
 
 
-      Near Makkah, they learned the truth.
+      Some went back to Abyssinia.
 
 
-      Some of them went back to Abyssinia.
+      Others stayed far away for many years.
+
+
+      Not everyone came back at once.
 
 
       News is not always right.
 
 
-      It is wise to check it.
+      Now a made-up story of today.
 
 
-      Today, Lina hears a surprising story at play.
+      Lina hears a surprising story at play.
 
 
-      She asks her dad if it is true.
+      She asks Dad if it is true.
 
 
       Dad helps her find out.'
@@ -82,13 +93,13 @@ steps:
     setup: Watch how Lina checks today.
     moves:
     - label: Hear
-      text: A story.
+      text: She hears a surprising story.
     - label: Ask
       text: She asks Dad.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: w:museum-records
+    source: w:museum-abyssinia-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -96,50 +107,44 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put these in order.
+    prompt: Put these in order for some of the travellers.
     items:
     - id: i1
-      text: Some go to Abyssinia
+      text: Sail to Abyssinia
     - id: i2
-      text: They hear news
+      text: Hear some news
     - id: i3
-      text: Many set off for home
+      text: Set out for Makkah
     orders:
     - - i1
       - i2
       - i3
-    why: They went, then heard news, then set off.
-    hint: Where were they when the news came?
+    why: They sailed, heard news, then set out.
+    hint: Think where they were when the news came.
   - type: choice
     id: own
     evidence: independent
-    prompt: What did many travellers do later?
+    prompt: Did everyone come back at once?
     options:
     - id: a
-      text: Came back.
+      text: No, some stayed longer.
       correct: true
-      feedback: Yes.
+      feedback: Yes. It was not all at once.
     - id: b
-      text: Went on to Quba.
-      feedback: Quba comes later in the story.
-    - id: c
-      text: All stayed away.
-      feedback: Many set off for home.
-    unsure: That is fine. Look at the pictures again.
-    hint: What did the news make them think?
+      text: Yes, on the same day.
+      feedback: Some stayed for many years.
+    unsure: That is fine. Hear the story again.
+    hint: Think of those who stayed far away.
     retry:
       prompt: You hear surprising news. What helps?
       options:
       - id: a
         text: Check it with a grown-up.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Then you know.
       - id: b
-        text: Tell your friends right away.
+        text: Tell all your friends at once.
         feedback: Check it first.
-      - id: c
-        text: Believe it because it sounds good.
-        feedback: Good news can be wrong too.
 - id: my-work
   title: My work
   minutes: 1
@@ -147,15 +152,18 @@ steps:
   - type: text
     text: Say "I will check the news."
   - type: figure
-    asset: hd-g02-path
+    asset: is-g02-boat
+    caption: A toy-like boat, not a ship from long ago.
+  - type: figure
+    asset: ih-g02-map-habasha
 recall:
 - id: ih-g02.u4.l16.r1
-  q: Did all stay away forever?
-  a: No, many came back.
+  q: Did all come back at once?
+  a: No.
 - id: ih-g02.u4.l16.r2
-  q: What should you do with news?
-  a: Check it.
+  q: What can you do with surprising news?
+  a: Check it with a grown-up.
 paper:
-  title: Home door
-  text: Draw an open door.
-adult_note: Talk about checking news before telling others.
+  title: News check
+  text: Draw two speech bubbles and a question mark.
+adult_note: Talk about checking news before telling it.

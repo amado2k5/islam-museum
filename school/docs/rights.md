@@ -309,3 +309,8 @@ exist); and that no picture resembles another person's work. This is not legal a
 
 - Pictures: its own ChatGPT pictures (prompts in `assets/register.d/hd-g02.yaml`) and its own SVG drawings, on the terms of D43, together with pictures of `is-g02` shown again. No third-party picture.
 - Reports: cited by collection and number from the open dataset; no translation is reproduced; no scholar has checked them.
+
+## Islamic History 2 (`ih-g02`), 17 December 2026
+
+- Pictures: its own ChatGPT pictures and SVG drawings (`assets/register.d/ih-g02.yaml`, each generated picture with its exact prompt and who looked at it), on the terms of D43, together with pictures of the other Grade 2 courses shown again. No third-party picture.
+- Reports from Sahih al-Bukhari, numbers checked in the open dataset, restated, never quoted. Museum records (CC0 data, CC BY-SA 4.0 prose) restated in the school's own words.

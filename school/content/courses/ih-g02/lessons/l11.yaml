@@ -3,21 +3,32 @@ unit: ih-g02.u3
 number: 11
 slug: learned-and-helped
 title: Together
-question: What did the believers do together?
+question: Who were the first believers?
 outcome:
   id: ih-g02.u3.o3
-  can: choose learning and helping
+  can: say Khadijah is remembered as the first believer
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
-terms: []
+terms:
+- id: believer
+  term: believer
+  plain: someone who believed Prophet Muhammad
 sources:
-- q:9:40
-- w:museum-records
+- w:museum-khadija-ihg02
+- h:bukhari-3-ihg02
 steps:
 - id: home
   title: Home
@@ -26,62 +37,60 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Friends want to learn something good. What helps?
+    prompt: Friends want to learn a new word. What helps?
     options:
     - id: a
-      text: Meeting and helping each other.
+      text: Share it with each other.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Sharing helps learning.
     - id: b
-      text: Each keeping it to yourself.
+      text: Keep it all to yourself.
       feedback: Sharing helps everyone learn.
-    unsure: That is fine. Look at the pictures again.
-    hint: What helps everyone learn?
+    unsure: That is fine. Hear the story again.
+    hint: Think how friends learn together.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: hd-g02-closed-book
+    asset: ih-g02-chat-bubbles
   - type: story
-    text: 'The first believers believed in Allah and His Messenger.
+    text: 'Believers are people who believed Prophet Muhammad.
 
 
-      They learned from Prophet Muhammad.
+      At first only a few people believed.
 
 
-      Believers help one another.
+      Khadijah is remembered as the first believer.
 
 
-      Khadijah gave comfort with kind words.
+      Abu Bakr was among the early believers.
 
 
-      Abu Bakr went with his friend on a hard journey.
+      Now a made-up story of today.
 
 
-      The Qur''an says Allah helped His Messenger.
+      Sami learns a new word.
 
 
-      We can learn and help too.
-
-
-      Today, Sami learns a new word.
-
-
-      He shows it to his little brother.
+      He tells it to his little brother.
 
 
       His brother tries to say it.
 
 
-      Sami helps him say it again.
+      Sami says it again with him.
 
 
-      They both feel pleased.'
-  - type: source
-    ref: q:9:40
-    teach_heading: What it says
-    teach: This verse says Allah helped His Messenger.
+      They practise it two times.
+
+
+      Then they draw a picture of it.
+
+
+      Mum listens to them.'
+  - type: gloss
+    term: believer
   - type: example
     title: Watch how
     setup: Watch how Sami shares today.
@@ -89,11 +98,15 @@ steps:
     - label: Learn
       text: He learns a word.
     - label: Share
-      text: He shows his brother.
+      text: He tells it to his brother.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: w:museum-records
+    source: w:museum-khadija-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -104,53 +117,47 @@ steps:
     prompt: Sort the actions.
     categories:
     - id: good
-      label: Good together
+      label: Learning together
     - id: 'no'
-      label: Not good
+      label: Not learning together
     items:
     - id: i1
-      text: Sharing what we learn
+      text: Saying a word together
       category: good
-      feedback: Yes.
+      feedback: Yes. That is learning together.
     - id: i2
-      text: Helping each other
+      text: Helping a brother try
       category: good
-      feedback: Yes.
+      feedback: Yes. That helps him.
     - id: i3
-      text: Grabbing all the toys
+      text: Hiding the word away
       category: 'no'
-      feedback: No.
-    hint: Who is helped by each one?
+      feedback: Then no one else can learn it.
+    hint: Think who gets to learn in each one.
   - type: choice
     id: own
     evidence: independent
-    prompt: What did the first believers do?
+    prompt: Who is remembered as the first believer?
     options:
     - id: a
-      text: Learn and help each other.
+      text: Khadijah.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Khadijah is remembered that way.
     - id: b
-      text: Work alone and never talk.
-      feedback: They learned and helped together.
-    - id: c
-      text: Keep what they learned secret.
-      feedback: Believers helped one another.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think how friends in a group act.
+      text: A trader from far away.
+      feedback: The first believer we remember is Khadijah.
+    unsure: That is fine. Hear the story again.
+    hint: Think who was at home with him.
     retry:
       prompt: A new child joins your group. What helps?
       options:
       - id: a
-        text: Show them and include them.
+        text: Show them the word too.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Everyone can learn.
       - id: b
-        text: Wait for them to ask.
-        feedback: You can invite them first.
-      - id: c
-        text: Play only with old friends.
-        feedback: Include the new child too.
+        text: Turn your back to them.
+        feedback: Help the new child join.
 - id: my-work
   title: My work
   minutes: 1
@@ -158,15 +165,18 @@ steps:
   - type: text
     text: Share one thing you learned.
   - type: figure
-    asset: hd-g02-closed-book
+    asset: is-g02-books
+    caption: Books of today.
+  - type: figure
+    asset: ih-g02-chat-bubbles
 recall:
 - id: ih-g02.u3.l11.r1
-  q: What did they do?
-  a: Learned and helped.
+  q: What is a believer?
+  a: Someone who believed Prophet Muhammad.
 - id: ih-g02.u3.l11.r2
-  q: Were they many at first?
-  a: No.
+  q: Who is remembered as first?
+  a: Khadijah.
 paper:
-  title: Helping hands
-  text: Draw two bags side by side.
+  title: Speech bubbles
+  text: Draw two speech bubbles for two friends.
 adult_note: Teach your child one short word together.

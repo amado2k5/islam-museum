@@ -6,17 +6,26 @@ title: They raised the House
 question: What did Ibrahim and Ismail raise?
 outcome:
   id: ih-g02.u1.o3
-  can: say they raised the walls of the House
+  can: say they raised the base of the House
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
 - q:2:127
+- w:museum-mecca-ihg02
 steps:
 - id: home
   title: Home
@@ -25,76 +34,77 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Two builders make a wall. What goes up?
+    prompt: Builders start a wall. What do they lay first?
     options:
     - id: a
-      text: Stones, one on another.
+      text: A low base of stones.
       correct: true
-      feedback: Yes. They raise the walls.
+      feedback: Yes. A wall starts from its base.
     - id: b
-      text: A wide hole.
-      feedback: Digging makes a hole. Walls rise with stones.
-    unsure: That is fine. Look at the pictures again.
-    hint: What do builders stack?
+      text: The very top stones.
+      feedback: The top needs something under it.
+    unsure: That is fine. Hear the story again.
+    hint: Think what holds the other stones up.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: ih-g02-stone-wall
+    asset: ih-g02-foundation
   - type: story
-    text: 'The Qur''an tells of two builders.
+    text: 'The Qur''an tells of Prophet Ibrahim and Ismail.
 
 
-      They were Prophet Ibrahim and Ismail.
+      Ismail was the son of Prophet Ibrahim.
 
 
-      Ismail was Ibrahim''s son.
+      Together they raised the foundations of the House.
 
 
-      Together they raised the walls of a House.
+      Foundations are the strong base of a building.
 
 
-      It is a House for worshipping Allah.
+      The House is called the Ka''bah, in Makkah.
 
 
-      While they built, they prayed.
+      Muslims honour it and pray facing it.
+
+
+      It is not a place where Allah lives.
+
+
+      While they worked, they prayed.
 
 
       They asked Allah to accept their work.
 
 
-      They said Allah hears and knows all.
+      Now a made-up story of today.
 
 
-      Muslims still honour this House today.
+      Sami builds a low block base with Dad.
 
 
-      It is in Makkah.
-
-
-      Today, Sami builds a block wall with Dad.
-
-
-      Sami puts one block on another.
-
-
-      Dad holds the wall steady.
+      He puts one block beside another.
 
 
       Then Sami says thank you.'
   - type: source
     ref: q:2:127
-    teach_heading: What it says
-    teach: This verse shows Ibrahim and Ismail raising the walls and praying.
+    teach_heading: In easy words
+    teach: This verse tells of the two raising the base. They prayed.
   - type: example
     title: Watch how
     setup: Watch how Sami builds today.
     moves:
     - label: Put
-      text: One block at a time.
+      text: He sets one block down.
     - label: Thank
       text: He says thank you to Dad.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-mecca-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -102,66 +112,63 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put these in order.
+    prompt: Put these in order for a made-up block wall.
     items:
     - id: i1
-      text: Lay the first stone
+      text: Lay one stone
     - id: i2
-      text: Add more stones
+      text: Set a low base of stones
     - id: i3
-      text: The walls stand tall
+      text: Add more stones on top
     orders:
     - - i1
       - i2
       - i3
-    why: A wall grows from the bottom up.
-    hint: What must happen before a wall is tall?
+    why: First one stone, then a base, then more.
+    hint: Think what happens before stones go on top.
   - type: choice
     id: own
     evidence: independent
-    prompt: Who raised the walls with Prophet Ibrahim?
+    prompt: Who raised the foundations with Prophet Ibrahim?
     options:
     - id: a
       text: His son, Ismail.
       correct: true
-      feedback: Yes.
+      feedback: Yes. The verse names Ismail.
     - id: b
-      text: Abu Bakr.
-      feedback: Abu Bakr comes later. The verse names Ismail.
-    - id: c
-      text: Khadijah.
-      feedback: Khadijah comes later. The verse names Ismail.
-    unsure: That is fine. Look at the pictures again.
-    hint: Who in the family helped him?
+      text: His friend, Abu Bakr.
+      feedback: Abu Bakr lived much later.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the name in the family.
     retry:
-      prompt: Two children build a block wall. What is good?
+      prompt: Two children agree to build one low wall. What helps?
       options:
       - id: a
-        text: Work together kindly.
+        text: Build it together.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Together is what they agreed.
       - id: b
-        text: Each build alone and not help.
-        feedback: Helping each other is kinder.
-      - id: c
-        text: One takes most of the blocks.
-        feedback: Sharing lets both build.
+        text: One takes all the blocks.
+        feedback: Then the other cannot build.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "They built it together."
+    text: Say "They raised the base together."
   - type: figure
-    asset: ih-g02-stone-wall
+    asset: is-g02-blocks
+    caption: Toy blocks of today.
+  - type: figure
+    asset: ih-g02-foundation
 recall:
 - id: ih-g02.u1.l3.r1
-  q: Who raised the House?
-  a: Ibrahim and Ismail.
+  q: Who raised the base of the House?
+  a: Prophet Ibrahim and Ismail.
 - id: ih-g02.u1.l3.r2
   q: What did they ask?
   a: That Allah accept their work.
 paper:
-  title: Block wall
-  text: Build a small wall and draw it.
-adult_note: Build a little wall together.
+  title: Base of blocks
+  text: Draw a low row of stones.
+adult_note: Build a low base with blocks and draw it.

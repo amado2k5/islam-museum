@@ -2,21 +2,30 @@ id: ih-g02.u5.l20
 unit: ih-g02.u5
 number: 20
 slug: small-groups
-title: Going in small groups
-question: Who left first?
+title: Leaving at different times
+question: Did everyone leave at once?
 outcome:
   id: ih-g02.u5.o4
-  can: say believers left in small groups
+  can: say believers left at different times
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
 - w:museum-records
+- h:bukhari-3905-ihg02
 steps:
 - id: home
   title: Home
@@ -25,16 +34,16 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Moving house, do all go at once?
+    prompt: A big family moves house. Do all go at once?
     options:
     - id: a
       text: Not always. Some go first.
       correct: true
-      feedback: Yes.
+      feedback: Yes. People can go at different times.
     - id: b
-      text: Yes, everyone on the same day.
-      feedback: Sometimes people go in groups.
-    unsure: That is fine. Look at the pictures again.
+      text: Yes, always on one day.
+      feedback: Some people can go first.
+    unsure: That is fine. Hear the story again.
     hint: Think how a big family might move.
 - id: story
   title: Story
@@ -42,17 +51,15 @@ steps:
   blocks:
   - type: figure
     asset: is-g02-bag
+    caption: A bag of today.
   - type: story
     text: 'The believers began to leave Makkah.
 
 
-      They did not all go at once.
+      They did not all leave at once.
 
 
-      They went in small groups.
-
-
-      They travelled to Madinah.
+      Some travelled in small groups.
 
 
       Prophet Muhammad left later with Abu Bakr.
@@ -64,19 +71,22 @@ steps:
       In Madinah, people welcomed those who came.
 
 
-      Today, Omar plays a moving game at home.
+      Now a made-up story of today.
+
+
+      Omar plays a moving game at home.
+
+
+      It is only a game, not a real trip.
 
 
       He packs one small bag.
 
 
-      His toys go to the next room.
+      His toys move a few at a time.
 
 
-      They go a few at a time.
-
-
-      Mum helps him carry the last group.'
+      Mum helps him with the last ones.'
   - type: example
     title: Watch how
     setup: Watch how Omar plays it.
@@ -89,6 +99,10 @@ steps:
     title: Where this comes from
     text: A grown-up can open the source below.
     source: w:museum-records
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -101,7 +115,7 @@ steps:
     - id: i1
       text: A group gets ready
     - id: i2
-      text: The group walks the road
+      text: The group walks the way
     - id: i3
       text: The group reaches Madinah
     orders:
@@ -109,53 +123,51 @@ steps:
       - i2
       - i3
     why: They got ready, travelled, then arrived.
-    hint: What do you do before a trip?
+    hint: Think what you do before a trip.
   - type: choice
     id: own
     evidence: independent
-    prompt: How did the believers leave?
+    prompt: Did the believers leave all at one time?
     options:
     - id: a
-      text: In small groups.
+      text: No, at different times.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Some went before others.
     - id: b
-      text: All at one time.
-      feedback: They did not all go at once.
-    - id: c
-      text: By ship across the sea.
-      feedback: The way to Madinah is by land.
-    unsure: That is fine. Look at the pictures again.
-    hint: Did they all go together?
+      text: Yes, all on one day.
+      feedback: They left at different times.
+    unsure: That is fine. Hear the story again.
+    hint: Think of those who left later.
     retry:
       prompt: Your class walks to the hall. What is safe?
       options:
       - id: a
         text: Small groups with a grown-up.
         correct: true
-        feedback: Yes.
+        feedback: Yes. A grown-up leads.
       - id: b
-        text: All squeezing through at once.
-        feedback: Small groups are safer.
-      - id: c
-        text: Each child finding the way alone.
-        feedback: Stay with your grown-up.
+        text: All rushing at once.
+        feedback: Rushing can bump people.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "They went in small groups."
+    text: Say "They left at different times."
+  - type: figure
+    asset: hd-g02-path
+    caption: A made-up path, not the real way.
   - type: figure
     asset: is-g02-bag
+    caption: A bag of today.
 recall:
 - id: ih-g02.u5.l20.r1
   q: Did all leave at once?
   a: No.
 - id: ih-g02.u5.l20.r2
-  q: Where did they go?
+  q: Where did many go?
   a: To Madinah.
 paper:
   title: Small groups
-  text: Draw three small dot groups.
-adult_note: Move toys in small groups to another place.
+  text: Draw three small groups of dots.
+adult_note: Move toys in small groups to a new spot.

@@ -3,20 +3,28 @@ unit: ih-g02.u4
 number: 14
 slug: to-abyssinia
 title: Over the sea
-question: Where did some go first?
+question: Where did some believers go?
 outcome:
   id: ih-g02.u4.o2
-  can: point to Abyssinia on the map
+  can: point to the sea way to Abyssinia
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- w:museum-records
+- w:museum-abyssinia-ihg02
 steps:
 - id: home
   title: Home
@@ -31,62 +39,65 @@ steps:
       text: A boat on the sea.
       picture: is-g02-boat
       correct: true
-      feedback: Yes.
+      feedback: Yes. Boats cross water.
     - id: b
       text: A camel on the sand.
       picture: ih-g02-camel
-      feedback: A camel goes over land.
-    unsure: That is fine. Look at the pictures again.
-    hint: What floats?
+      feedback: A camel walks on land.
+    unsure: That is fine. Hear the story again.
+    hint: Think what can float.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-boat
+    asset: ih-g02-map-habasha
   - type: story
-    text: 'Life in Makkah was hard for some believers.
+    text: 'Some believers needed a safe place.
 
 
-      Prophet Muhammad told them they could find safety in Abyssinia.
+      Early accounts say Prophet Muhammad told them to go.
 
 
-      A fair king ruled that land.
+      He told them of Abyssinia, a land across the sea.
 
 
-      So a group of believers left Makkah.
+      A just king ruled there.
 
 
-      Abyssinia is across the sea.
+      So a group left Makkah.
 
 
-      They went to the shore and sailed in ships.
+      They crossed the sea in ships.
 
 
-      Uthman and his wife Ruqayya were with them.
+      Our sea map shows the way.
 
 
-      Ruqayya was the daughter of Prophet Muhammad.
+      The accounts differ about some details.
 
 
-      Today, Omar finds the sea on his map.
+      Now a made-up story of today.
 
 
-      He moves a toy boat across the water.'
+      Omar finds the sea on the sketch map.
+
+
+      He moves a toy boat across the blue.'
   - type: example
     title: Watch how
     setup: Watch how Omar moves the boat today.
     moves:
     - label: Start
-      text: Near Makkah.
+      text: He starts near Makkah.
     - label: Cross
-      text: Over the water.
+      text: He moves over the blue sea.
     - label: Land
-      text: In Abyssinia.
+      text: He stops at Abyssinia.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: w:museum-records
+    source: w:museum-abyssinia-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -94,64 +105,58 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Where did some believers go?
+    prompt: Where did the first group go?
     options:
     - id: a
       text: To Abyssinia.
       correct: true
-      feedback: Yes.
+      feedback: Yes. They went across the sea.
     - id: b
-      text: To Madinah.
-      feedback: Many went there later. First, some crossed the sea.
-    - id: c
       text: To Quba.
       feedback: Quba comes much later in the story.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think of the fair king.
+    unsure: That is fine. Hear the story again.
+    hint: Think which land is across the sea.
   - type: choice
     id: own
     evidence: independent
     prompt: How did they cross the sea?
     options:
     - id: a
-      text: By boat.
+      text: By ship.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Ships cross the sea.
     - id: b
       text: On camels.
       feedback: A camel cannot cross the sea.
-    - id: c
-      text: On foot.
-      feedback: They could not walk over the sea.
-    unsure: That is fine. Look at the pictures again.
-    hint: What can carry people over the sea?
+    unsure: That is fine. Hear the story again.
+    hint: Think what can carry people over water.
     retry:
-      prompt: A family wants to be safe. What might they do?
+      prompt: A made-up family needs a safe place. What helps?
       options:
       - id: a
-        text: Move to a safer place together.
+        text: Grown-ups work out a safe way.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Grown-ups take care of this.
       - id: b
-        text: Stay where it is not safe.
-        feedback: Moving to safety helps.
-      - id: c
-        text: Send only the children.
-        feedback: A family stays together.
+        text: A child works it all out.
+        feedback: This is a job for grown-ups.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Point to the sea on the map.
+  - type: safety
+    title: Stay safe
+    text: Families travel in different ways. It is never a child's fault.
 recall:
 - id: ih-g02.u4.l14.r1
-  q: Where did some go first?
+  q: Where did the first group go?
   a: To Abyssinia.
 - id: ih-g02.u4.l14.r2
-  q: How did they travel?
-  a: By boat.
+  q: How did they cross the sea?
+  a: By ship.
 paper:
   title: Boat picture
   text: Draw a boat on waves.
-adult_note: Use a paper boat to cross a blue cloth.
+adult_note: Use a paper boat on a blue cloth.

@@ -2,21 +2,29 @@ id: ih-g02.u6.l24
 unit: ih-g02.u6
 number: 24
 slug: first-stop
-title: The first stop
-question: Where did they stop first?
+title: Quba, near Madinah
+question: Where did they stay near Madinah?
 outcome:
   id: ih-g02.u6.o4
-  can: point to Quba, near Madinah
+  can: say they stayed at Quba, near Madinah
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- w:museum-records
+- h:bukhari-3932-ihg02
 steps:
 - id: home
   title: Home
@@ -25,61 +33,61 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A long walk ends near a town. What helps?
+    prompt: A long walk is nearly over. Where can you rest?
     options:
     - id: a
-      text: A short rest nearby.
+      text: At a safe place nearby.
       correct: true
-      feedback: Yes.
+      feedback: Yes. A rest helps.
     - id: b
-      text: Run even faster.
-      feedback: Tired legs need rest.
-    unsure: That is fine. Look at the pictures again.
-    hint: What helps tired legs?
+      text: On a busy road.
+      feedback: Rest in a safe place.
+    unsure: That is fine. Hear the story again.
+    hint: Think where tired legs can rest safely.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: ih-g02-cave
+    asset: ih-g02-map-quba
   - type: story
-    text: 'After the cave, the two friends travelled on.
+    text: 'After the cave, the two men travelled on.
 
 
       A guide showed them the way.
 
 
-      They came to a place called Quba.
+      They stopped along the way too.
+
+
+      Then they came to the Madinah area.
+
+
+      A report says he first stayed with a family group there.
+
+
+      We call that place Quba.
 
 
       Quba is near Madinah.
 
 
-      People there were glad to see them.
+      They stayed there some days.
 
 
-      They stayed at Quba for some days.
+      Then they went on into the town.
 
 
-      Then they went into the town.
+      Now a made-up story of today.
 
 
-      A rest helps tired travellers.
-
-
-      Today, Omar goes for a long walk with Grandpa.
+      Omar walks with Grandpa.
 
 
       His legs feel tired.
 
 
-      They sit on a bench together.
-
-
-      Omar drinks some water.
-
-
-      Then they walk on.'
+      They sit on a bench together.'
   - type: example
     title: Watch how
     setup: Watch how Omar rests today.
@@ -87,13 +95,13 @@ steps:
     - label: Stop
       text: He is tired.
     - label: Rest
-      text: He sits and drinks.
+      text: He sits with Grandpa.
     - label: Go
-      text: He walks on.
+      text: Then they walk on.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: w:museum-records
+    source: h:bukhari-3932-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -105,61 +113,56 @@ steps:
     items:
     - id: i1
       text: Wait in the cave
+      picture: ih-g02-cave
     - id: i2
-      text: Rest at Quba
+      text: Stay at Quba
+      picture: ih-g02-map-quba
     - id: i3
       text: Go into Madinah
+      picture: ih-g02-map-madinah
     orders:
     - - i1
       - i2
       - i3
-    why: The cave came first, then Quba, then Madinah.
-    hint: Which place is farthest from Madinah?
+    why: The cave, then Quba, then Madinah.
+    hint: Think which place came before Quba.
   - type: choice
     id: own
     evidence: independent
-    prompt: Where did they stop near Madinah?
+    prompt: Where did they stay near Madinah?
     options:
     - id: a
       text: At Quba.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Quba is near Madinah.
     - id: b
       text: At Abyssinia.
-      feedback: That is across the sea.
-    - id: c
-      text: At Aqaba.
-      feedback: A promise was made there earlier.
-    unsure: That is fine. Look at the pictures again.
-    hint: Where did they stop before town?
+      feedback: Abyssinia is across the sea.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the place before the main town.
     retry:
-      prompt: A walker is very tired. What helps?
+      prompt: A made-up walker is very tired. What helps?
       options:
       - id: a
-        text: Rest and drink water.
+        text: Tell a grown-up and rest.
         correct: true
-        feedback: Yes.
+        feedback: Yes. A grown-up can help.
       - id: b
-        text: Keep walking until home.
-        feedback: Rest first.
-      - id: c
-        text: Wait to drink until tonight.
-        feedback: Drink water now.
+        text: Keep walking until night.
+        feedback: Rest and tell someone.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Point to Quba on the map.
-  - type: figure
-    asset: ih-g02-cave
 recall:
 - id: ih-g02.u6.l24.r1
-  q: Where did they rest first?
+  q: Where did they stay near Madinah?
   a: At Quba.
 - id: ih-g02.u6.l24.r2
-  q: Is Quba far from Madinah?
-  a: No, it is near.
+  q: Is Quba near Madinah?
+  a: Yes.
 paper:
   title: Rest spot
   text: Draw a bench and a water jug.

@@ -6,13 +6,21 @@ title: What grows in a dry valley?
 question: What grows in a dry valley?
 outcome:
   id: ih-g02.u1.o4
-  can: choose a few plants and no fields
+  can: draw a dry valley with few plants and no crops
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -25,43 +33,44 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Which place has big fields?
+    prompt: Which drawing looks more like the dry valley in our story?
     options:
     - id: a
-      text: A green farm.
+      text: Rocks and dry sand.
       correct: true
-      feedback: Yes. Fields grow there.
+      feedback: Yes. It looks dry.
     - id: b
-      text: A rocky dry valley.
-      feedback: Few plants grow there.
-    unsure: That is fine. Look at the pictures again.
-    hint: What do fields need?
+      text: Rows of fruit trees.
+      feedback: Those are crops that need water.
+    unsure: That is fine. Hear the story again.
+    hint: Think of what the verse says about crops.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
     asset: ih-g02-dry-valley
+    caption: A made-up dry valley, not Makkah itself.
   - type: story
-    text: 'The Qur''an calls this a valley without crops.
+    text: 'The verse speaks of a valley without crops.
 
 
-      That means no food was grown in fields there.
-
-
-      Prophet Ibrahim asked Allah to give fruits.
-
-
-      A dry place can have rocks and sand.
+      Crops are food plants grown in fields.
 
 
       Plants need water to grow.
 
 
-      Where water is scarce, fields are hard to grow.
+      Where there is little water, fields are hard.
 
 
-      Today, Omar draws a picture of a dry valley.
+      Prophet Ibrahim asked Allah to give fruit.
+
+
+      Now a made-up story of today.
+
+
+      Omar draws a made-up dry valley.
 
 
       He colours the sand yellow.
@@ -70,25 +79,25 @@ steps:
       He adds some grey rocks.
 
 
-      He draws one small bush in his picture.
+      He adds one small bush.
 
 
-      He leaves out the green fields.
+      He leaves out fields of crops.
 
 
       Then he tells Mum what the verse says.'
-  - type: source
-    ref: q:14:37
-    teach_heading: What it says
-    teach: The verse calls this valley untilled, so no crops grew.
   - type: example
     title: Watch how
     setup: Watch how Omar draws today.
     moves:
     - label: Sand
-      text: He draws the sand.
+      text: He draws yellow sand.
     - label: Bush
       text: He adds one small bush.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:14:37
 - id: try
   title: Try
   minutes: 2
@@ -96,7 +105,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Sort the pictures.
+    prompt: Which drawing is it most like?
     categories:
     - id: dry
       label: Dry valley
@@ -106,62 +115,60 @@ steps:
     - id: i1
       text: Rocks and sand
       category: dry
-      feedback: Yes. Dry.
+      feedback: Yes. It looks dry.
     - id: i2
-      text: Many fruit trees
+      text: Rows of fruit trees
       category: farm
-      feedback: Yes. Green.
+      feedback: Yes. It looks like a farm.
     - id: i3
-      text: One small bush
+      text: One small bush on sand
       category: dry
-      feedback: Yes. Little grows.
-    hint: Think how much water each one needs.
+      feedback: Yes. Only little grows.
+    hint: Look for how much water each one needs.
   - type: choice
     id: own
     evidence: independent
-    prompt: A friend says Makkah had many farms. What do you say?
+    prompt: What did the verse say about that valley?
     options:
     - id: a
-      text: The verse says no crops grew there.
+      text: It had no crops.
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is what the verse says.
     - id: b
-      text: Yes, it had big farms.
-      feedback: The verse says otherwise.
-    - id: c
-      text: It had one small farm.
-      feedback: The verse says no crops grew there.
-    unsure: That is fine. Look at the pictures again.
-    hint: What did the verse say about crops?
+      text: It had many big farms.
+      feedback: The verse says it had no crops.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the word crops in the verse.
     retry:
-      prompt: A family lives where little grows. What might they do?
+      prompt: A made-up garden gets no water. What may happen?
       options:
       - id: a
-        text: Bring food from far away.
+        text: Plants find it hard to grow.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Plants need water.
       - id: b
-        text: Wait for big fields by tomorrow.
-        feedback: Fields cannot grow that fast.
-      - id: c
-        text: Plant seeds and give no water.
-        feedback: Seeds need water to grow.
+        text: Plants grow bigger and bigger.
+        feedback: Without water, plants struggle.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "Little grows in a dry valley."
+    text: Say "Little grows without water."
+  - type: figure
+    asset: ih-g02-small-bush
+    caption: A made-up bush.
   - type: figure
     asset: ih-g02-dry-valley
+    caption: A made-up dry valley, not Makkah itself.
 recall:
 - id: ih-g02.u1.l4.r1
-  q: Were there many crops?
-  a: No.
+  q: Did the verse say the valley had crops?
+  a: No. It had none.
 - id: ih-g02.u1.l4.r2
-  q: What did Ibrahim ask Allah to give?
-  a: Fruits.
+  q: What did Prophet Ibrahim ask Allah to give?
+  a: Fruit.
 paper:
   title: One bush
-  text: Draw one bush in the sand.
+  text: Draw one bush on the sand.
 adult_note: Look at a potted plant and talk about water.

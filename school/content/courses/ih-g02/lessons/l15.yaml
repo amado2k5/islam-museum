@@ -3,23 +3,31 @@ unit: ih-g02.u4
 number: 15
 slug: a-fair-king
 title: A fair king
-question: Who welcomed them there?
+question: Who gave them a safe place?
 outcome:
   id: ih-g02.u4.o3
-  can: say a fair king kept them safe
+  can: say the king gave them a safe place to stay
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ih-g02/review-log.json
 band: 1-2
 terms:
 - id: fair
   term: fair
-  plain: treating people in an equal way
+  plain: giving each one a proper chance
 sources:
-- w:museum-records
+- w:museum-abyssinia-ihg02
 steps:
 - id: home
   title: Home
@@ -28,58 +36,58 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Which king is fair?
+    prompt: Two children want to go first. What is fair?
     options:
     - id: a
-      text: One who protects people.
+      text: Take turns.
       correct: true
-      feedback: Yes.
+      feedback: Yes. Each gets a turn.
     - id: b
-      text: One who helps only his friends.
-      feedback: A fair king protects everyone.
-    unsure: That is fine. Look at the pictures again.
-    hint: What does fair mean for everyone?
+      text: One goes every time.
+      feedback: Then the other never gets a turn.
+    unsure: That is fine. Hear the story again.
+    hint: Think how both get a chance.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-window-light
+    asset: ih-g02-two-cups
   - type: story
     text: 'The king of Abyssinia was called the Negus.
 
 
-      He was known as a fair king.
+      Negus means king there.
 
 
-      No one was wronged in his land.
+      Early accounts say he was a just king.
 
 
-      The believers went to him for safety.
+      He gave the travellers a safe place to stay.
 
 
-      He welcomed them kindly.
+      A just king treats people fairly.
 
 
-      They found safety in his land.
+      Fair means giving each one a proper chance.
 
 
-      Fair people help others feel safe.
+      Sometimes one person needs more help.
 
 
-      Today, Sami plays a game with friends.
+      Now a made-up story of today.
 
 
-      One friend wants to go first.
+      Sami plays a game with friends.
+
+
+      Each friend wants a turn.
 
 
       Sami gives each friend a turn.
 
 
-      He waits for his own turn too.
-
-
-      His friends are glad to play with him.'
+      He waits for his turn too.'
   - type: gloss
     term: fair
   - type: example
@@ -93,7 +101,7 @@ steps:
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: w:museum-records
+    source: w:museum-abyssinia-ihg02
 - id: try
   title: Try
   minutes: 2
@@ -111,46 +119,40 @@ steps:
     - id: i1
       text: Taking turns
       category: fair
-      feedback: Yes.
+      feedback: Yes. Both get a turn.
     - id: i2
       text: Listening to both
       category: fair
-      feedback: Yes.
+      feedback: Yes. Both are heard.
     - id: i3
       text: Grabbing it all
       category: 'no'
-      feedback: No.
-    hint: Who gets a chance in each one?
+      feedback: Then others get nothing.
+    hint: Think who gets a chance in each one.
   - type: choice
     id: own
     evidence: independent
-    prompt: What did the fair king do?
+    prompt: What did the king do for the travellers?
     options:
     - id: a
-      text: Kept them safe.
+      text: He gave them a safe place.
       correct: true
-      feedback: Yes.
+      feedback: Yes. They could stay safely.
     - id: b
-      text: Sent them straight home.
-      feedback: He let them stay safely.
-    - id: c
-      text: Did not care what happened.
-      feedback: He was fair and protected them.
-    unsure: That is fine. Look at the pictures again.
-    hint: How did the believers feel there?
+      text: He sent them away at once.
+      feedback: He let them stay.
+    unsure: That is fine. Hear the story again.
+    hint: Think what they needed.
     retry:
-      prompt: Two children want one toy. What is fair?
+      prompt: Two children both want one toy. They agree to share turns. What next?
       options:
       - id: a
-        text: Take turns.
+        text: Each has a turn.
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is what they agreed.
       - id: b
-        text: The bigger child keeps it.
-        feedback: Size does not make it fair.
-      - id: c
-        text: Nobody ever plays with it.
-        feedback: Taking turns lets both play.
+        text: Nobody plays with it.
+        feedback: They agreed to take turns.
 - id: my-work
   title: My work
   minutes: 1
@@ -158,15 +160,18 @@ steps:
   - type: text
     text: Give someone a turn first.
   - type: figure
-    asset: is-g02-window-light
+    asset: is-g02-clock-face
+    caption: A clock of today.
+  - type: figure
+    asset: ih-g02-two-cups
 recall:
 - id: ih-g02.u4.l15.r1
   q: What was the king called?
   a: The Negus.
 - id: ih-g02.u4.l15.r2
-  q: Why did they feel safe?
-  a: He was fair.
+  q: What did he give the travellers?
+  a: A safe place to stay.
 paper:
   title: Turns
-  text: Draw two cups, one for each.
-adult_note: Play taking turns together.
+  text: Draw two cups, one for each friend.
+adult_note: Play a taking-turns game together.
