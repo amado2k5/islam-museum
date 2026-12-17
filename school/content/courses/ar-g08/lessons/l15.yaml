@@ -1,0 +1,153 @@
+id: ar-g08.u4.l15
+unit: ar-g08.u4
+number: 15
+slug: old-books-on-one-shelf
+title: "Old books on one shelf"
+question: "Which adjective goes with plural things?"
+outcome:
+  id: ar-g08.u4.o3
+  can: choose a feminine singular adjective for a plural of things
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: adj, term: adjective, plain: "a word that describes a noun" }
+  - { id: things, term: plural of things, plain: "a plural (three or more) that names objects or places, not people" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A shelf label
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar, a made-up helper, writes a label for a shelf of old books. He knows the word for books and two forms of old: one he would use with a masculine word, and one with a feminine word. One book is a masculine word. Omar has to choose.
+      - type: words
+        title: Omar's words
+        entries: [kutub, qadim, qadima]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: which form of old goes with the word for books?"
+        options:
+          - { id: fem, text: "{w:qadima}", correct: true, feedback: "Yes. It may look surprising. The next part gives the rule." }
+          - { id: masc, text: "{w:qadim}", feedback: "This fits one book. A plural of things follows a different rule, coming next." }
+        unsure: "Make a guess either way, then read on and test it."
+        hint: "Is one book the same case as many books? Guess, then check."
+
+  - id: read
+    title: Many things, one feminine form
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          An **adjective** describes a noun and comes after it. In Arabic it agrees with its noun, and this includes number.
+
+          There is an important exception, the normal Modern Standard Arabic pattern taught here. A **plural of things** takes a **feminine singular** adjective. It does not matter that one of the things has a masculine name. This lesson uses broken plurals of things. It does not practise adjectives for broken plurals of people.
+
+          So ask a question before you choose: does the plural name objects or places, or does it name people? Books, doors, cities and lamps are not people.
+      - type: gloss
+        term: adj
+      - type: gloss
+        term: things
+      - type: words
+        title: Plural things with adjectives
+        entries: [p-old-books, p-big-doors, p-big-cities, p-old-lamps]
+      - type: text
+        text: |
+          "The" still matters. The word **al-** means "the". If a noun like this has al-, its describing adjective has al- too: {w:p-the-old-books}. After al- the ending -un loses its n.
+
+          Without al- on the adjective, {w:al-kutub} {w:qadima} is a sentence: the books are old.
+
+          Both forms are correct Arabic, but they do different jobs. A short label usually needs the phrase, so check what you want to say.
+      - type: figure
+        asset: ar-g08-u4-plural-paths
+      - type: example
+        title: A worked example
+        setup: "You want to label the big doors in a made-up museum."
+        moves:
+          - { label: Noun first, text: "{w:abwab} means doors. They are things, and there are several." }
+          - { label: Choose the adjective, text: "Use the feminine singular: {w:kabira}." }
+          - { label: Add the to both, text: "{w:al-abwab} {w:al-kabir-f} means the big doors." }
+      - type: more
+        title: Where the rules come from
+        text: "The course restates the plural rule from Thatcher's grammar of 1911 and the matching of the from Thornton's abridgement of Wright's grammar. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Matching the word the
+        text: "Thornton's book says that a describing adjective agrees with its noun in whether it is definite, that is, whether it counts as \"the\"."
+        source: "w:thornton-elementary-arabic"
+
+  - id: try
+    title: One or many
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which-form
+        evidence: guided
+        prompt: "Which form of new does each noun take?"
+        categories:
+          - { id: m, label: "jadīdun" }
+          - { id: f, label: "jadīdatun" }
+        items:
+          - { id: a, text: "{w:kitab}", category: m, feedback: "One masculine thing takes the masculine form." }
+          - { id: b, text: "{w:kutub}", category: f, feedback: "A plural of things takes the feminine singular." }
+          - { id: c, text: "{w:bab}", category: m, feedback: "One door, masculine." }
+          - { id: d, text: "{w:abwab}", category: f, feedback: "Several doors are a plural of things." }
+          - { id: e, text: "{w:buyut}", category: f, feedback: "Houses, a plural of things." }
+        hint: "Ask first whether the noun is one thing or several."
+
+  - id: repair
+    title: A plural adjective does not fit
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Omar tries {w:x-books-plural}. This is wrong. The ending -ūna is a plural ending for people, and books are things. The correct phrase is {w:p-old-books}.
+      - type: choice
+        id: rivers
+        evidence: guided
+        prompt: "A map key needs: wide rivers. Which phrase is right?"
+        options:
+          - { id: right, text: "{w:anhur} {w:arida}", correct: true, feedback: "Yes. Rivers are a plural of things, so the adjective is feminine singular." }
+          - { id: masc, text: "{w:anhur} {w:arid}", feedback: "This is wrong: the adjective is masculine singular, but a plural of things takes the feminine singular." }
+          - { id: order, text: "{w:arida} {w:anhur}", feedback: "This is wrong: a describing adjective comes after its noun." }
+        unsure: "Check the order first, then the form of the adjective."
+        hint: "Noun first. Then ask: one thing or several?"
+
+  - id: transfer
+    title: The harbour case
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A case holds several model ships. The label should read: small ships. Which phrase fits?"
+        options:
+          - { id: right, text: "{w:sufun} {w:saghira}", correct: true, feedback: "Yes. Ships are things, so small is feminine singular." }
+          - { id: masc, text: "{w:sufun} {w:saghir}", feedback: "This is wrong: a plural of things does not take the masculine singular adjective." }
+          - { id: one, text: "{w:safina} {w:saghira}", feedback: "This is good Arabic for one small ship, but the case holds several." }
+        reason:
+          prompt: Why is that adjective form right?
+          options:
+            - { id: things, text: "Ships are a plural of things.", correct: true, feedback: "Yes. That is what calls for the feminine singular." }
+            - { id: sound, text: "Ships is a sound plural.", feedback: "The word for ships changes inside, so it is not a sound plural." }
+            - { id: small, text: "Small things count as feminine.", feedback: "Size does not decide the form of the adjective." }
+        unsure: "How many are in the case, and are they people or things?"
+        hint: "Check the number on the label, then the adjective."
+        retry:
+          prompt: "A second label should read: the open doors. Which phrase fits?"
+          options:
+            - { id: right, text: "{w:al-abwab} {w:al-maftuh-f}", correct: true, feedback: "Yes. Feminine singular, with al- on both words." }
+            - { id: sent, text: "{w:al-abwab} {w:maftuha}", feedback: "This is a sentence: the doors are open. The label needs a phrase." }
+            - { id: masc, text: "{w:al-abwab} {w:al-maftuh}", feedback: "This is wrong: doors are a plural of things, so the masculine form does not fit." }
+
+recall:
+  - { id: ar-g08.u4.l15.r1, q: "Which adjective form goes with a plural of things?", a: "The feminine singular." }
+  - { id: ar-g08.u4.l15.r2, q: "How do you say: the old books?", a: "{w:p-the-old-books}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write {w:kutub}, {w:abwab}, {w:sufun} and {w:mudun} on four strips. Place {w:kabira} after each one. Say in English what each phrase means, then write one of them with al- on both words.

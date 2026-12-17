@@ -1,0 +1,155 @@
+id: ar-g08.u3.l9
+unit: ar-g08.u3
+number: 9
+slug: the-old-house-card
+title: "The card for the old house"
+question: "When does the adjective take \"al-\"?"
+outcome:
+  id: ar-g08.u3.o1
+  can: decide whether a describing word takes al- by checking the word it describes
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: adjective, term: adjective, plain: "a describing word, such as old or wide" }
+  - { id: definite, term: definite, plain: "meaning the, not a: one that is picked out" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic", "q:1:6"]
+
+steps:
+  - id: open
+    title: One word missing
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina is a made-up pupil helping with a school museum. A card must say *the old house*. She has written the word for the house, {w:al-bayt}, and stopped. She has two spellings of old to choose from. One begins with **al-** and one does not.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The card must say the old house. Guess which word for old should follow {w:al-bayt}."
+        options:
+          - { id: al, text: "{w:al-qadim}", correct: true, feedback: "Yes. The word for the house has al-, so the word describing it takes al- too." }
+          - { id: bare, text: "{w:qadim}", feedback: "After the house, this would say the house is old. The card only names a house." }
+          - { id: fem, text: "{w:al-qadim-f}", feedback: "This has the feminine ending. The word for house here is masculine." }
+        unsure: "Look at how the word for the house begins. What might the next word copy?"
+        hint: "Compare the start of each choice with the start of the word for the house."
+
+  - id: read
+    title: The describing word copies "the"
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          An **adjective** is a describing word. In Arabic it comes **after** the word it describes.
+
+          **al-** means *the*. A word with al- is **definite**. Arabic has no word for *a*. When al- is added, the ending -un loses its n: baytun becomes al-baytu.
+
+          The adjective follows the noun and matches it in being definite (a known one). For an ordinary noun, if the noun has al-, the adjective takes al- too; if it has no al-, the adjective has none. A noun with a joined ending, such as his, is already definite, so its describing word takes al- while the noun has none.
+      - type: gloss
+        term: adjective
+      - type: gloss
+        term: definite
+      - type: words
+        title: A house and the house
+        entries: [p-a-old-house, p-old-house]
+      - type: text
+        text: |
+          Before some letters, called sun letters, you do not hear the l of al-. The next letter is doubled: {w:al-saghir}. It is still al-. Inside a phrase our Latin spelling may write only l- for al-.
+      - type: verse
+        ref: "q:1:6"
+        marks:
+          - { words: [2], label: "The path. It has al-, heard as aṣ- before this letter." }
+          - { words: [3], label: "Straight, describing the path. It has al- too." }
+        teach: "This verse asks to be shown the straight path. We use one thing here: the noun and its adjective both have al-. The small upright stroke over the r marks a long ā in this spelling. Their last vowel is -a, not -u. This lesson does not teach that ending."
+      - type: example
+        title: A worked example
+        setup: "A card reads {w:p-old-city}, an old city. It should say the old city."
+        moves:
+          - { label: Check the noun, text: "The word for city ends in -atun, so it takes the feminine form of old." }
+          - { label: Add al- to the noun, text: "{w:al-madina} is the city." }
+          - { label: Add al- to the adjective, text: "The adjective copies it: {w:p-the-old-city}." }
+
+      - type: text
+        text: |
+          Before you write a describing word, ask one thing about the noun: does it have al-? Look for it at the front of the word. Do not decide from the English alone. Check what the card means, then what the Arabic noun shows.
+      - type: more
+        title: Where this comes from
+        text: "The course restates this from Thatcher's Arabic grammar of 1911 and from Thornton's shorter edition of another old grammar. No Arabic teacher has checked the restatement."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Sort the cards
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-the-a
+        evidence: guided
+        prompt: "Each card names one thing. Does it say the thing or a thing?"
+        categories:
+          - { id: the, label: "Says the" }
+          - { id: a, label: "Says a or an" }
+        items:
+          - { id: one, text: "{w:p-old-house}", category: the, feedback: "al- is on both words: the old house." }
+          - { id: two, text: "{w:p-new-book}", category: a, feedback: "Neither word has al-: a new book." }
+          - { id: three, text: "{w:p-the-river-wide}", category: the, feedback: "al- is on both words. Here its l is not heard on the first word: the wide river." }
+          - { id: four, text: "{w:p-old-picture}", category: a, feedback: "Neither word has al-: an old picture." }
+          - { id: five, text: "{w:p-the-old-city}", category: the, feedback: "al- is on both words: the old city." }
+          - { id: six, text: "{w:p-river-wide}", category: a, feedback: "Neither word has al-: a wide river." }
+        after: "In a phrase like these, with ordinary nouns, the two words agree about al-."
+        hint: "Look for al- on each word, including where its l is not heard."
+
+  - id: repair
+    title: One al- too many
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A card should say an old lamp. It reads {w:x-extra-al}. What is the fix?"
+        options:
+          - { id: off, text: "Take al- off the word for old.", correct: true, feedback: "Yes. The card was wrong because only the adjective had al-. The right form is {w:p-old-lamp}." }
+          - { id: on, text: "Put al- on the word for lamp as well.", feedback: "That would agree, but it would say the old lamp. The card should say an old lamp." }
+          - { id: swap, text: "Move the word for old to the front.", feedback: "The adjective comes after its noun. The trouble here is al-." }
+        unsure: "Which of the two words has al-? Should a card about a lamp have it at all?"
+        hint: "Start from the meaning the card should have."
+
+  - id: transfer
+    title: A new card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card must say the new door. It begins {w:al-bab}. Which word comes next?"
+        options:
+          - { id: al, text: "{w:al-jadid}", correct: true, feedback: "Yes. The door has al-, so new takes al-, in the masculine form." }
+          - { id: bare, text: "{w:jadid}", feedback: "This would say the door is new. It does not name the new door." }
+          - { id: fem, text: "{w:al-jadid-f}", feedback: "It has al-, but it is the feminine form. The word for door here is masculine." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: copy, text: "The noun has al-, so the adjective does too.", correct: true, feedback: "Yes. The adjective copies the noun." }
+            - { id: always, text: "A word for new takes al- wherever it is used.", feedback: "In a new book, {w:p-new-book}, it has no al-." }
+            - { id: one, text: "There is only one door, and al- is used to count one.", feedback: "al- means the. It does not count." }
+        unsure: "Does the noun have al-? Then what should its adjective do?"
+        hint: "Check the noun first, then its gender."
+        retry:
+          prompt: "Another card must say a small house. It begins {w:bayt}. Which word comes next?"
+          options:
+            - { id: bare, text: "{w:saghir}", correct: true, feedback: "Yes. No al- on the noun, so none on the adjective." }
+            - { id: al, text: "{w:al-saghir}", feedback: "This has al-, but the noun does not. The two would not agree." }
+            - { id: fem, text: "{w:saghira}", feedback: "This is the feminine form. The word for house here is masculine." }
+
+recall:
+  - { id: ar-g08.u3.l9.r1, q: "A noun has al-. What does its describing adjective do?", a: "It takes al- too. It matches the noun in being definite, so with an ordinary noun that has no al-, the adjective has none." }
+  - { id: ar-g08.u3.l9.r2, q: "Where does the adjective stand, and what does it mean if both words have al-?", a: "After the noun. With al- on both, it names the thing: the old house." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write {w:p-a-old-house} and {w:p-old-house} in Latin letters. Circle each al- or l-. Under each, write the English. Then say what changed besides al-.
+
+explore:
+  - title: Test the rule
+    text: "Cover the second word in {w:p-old-house}. Keep the first word. Which form of old would you write, and why? Check by uncovering it."
+    answer: "The form with al-, because the noun has al- and the adjective copies it."
+    source: "w:thornton-elementary-arabic"

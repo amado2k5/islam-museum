@@ -1,0 +1,153 @@
+id: ar-g08.u1.l4
+unit: ar-g08.u1
+number: 4
+slug: old-house-or-house-is-old
+title: "Old house, or house is old?"
+question: "How do \"the old house\" and \"the house is old\" differ?"
+outcome:
+  id: ar-g08.u1.o4
+  can: "tell a phrase such as the old house from a sentence such as the house is old"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: sentence, term: sentence, plain: "words that say something complete about a thing" }
+  - { id: present, term: present sentence, plain: "a sentence about how something is now; Arabic writes no is in it" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: Two cards, one difference
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two cards lie on Dana's desk. Both speak of a house and both speak of being old. One is a label for a house. The other tells you a fact about it. The words look almost alike.
+      - type: words
+        title: The two cards
+        entries: [p-old-house, s-house-old]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Where do you see the difference between the two cards?"
+        options:
+          - { id: al, text: "al- on the second word.", correct: true, feedback: "Yes. The second word has al- in the label and not in the sentence." }
+          - { id: order, text: "The order of the two words is swapped.", feedback: "Both cards put the house first." }
+          - { id: first, text: "On the first word only.", feedback: "The first word has al- in both." }
+        unsure: "Compare the two second words."
+        hint: "Compare the cards word by word."
+
+  - id: read
+    title: Phrase or sentence
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Arabic does not write *is* in a **present sentence**. In the two-word patterns practised here, a noun with al- followed by an adjective **without** al- makes a **sentence**. {w:s-house-old} means the house is old.
+
+          A noun with al- followed by an adjective **with** al- makes a phrase. {w:p-old-house} means the old house. It names a house but does not yet say anything about it.
+
+          So one small al- changes what the whole line does. Before you translate, find the noun, then check whether the second word carries al- or not.
+      - type: gloss
+        term: sentence
+      - type: gloss
+        term: present
+      - type: compare
+        title: One change, two meanings
+        columns: [Phrase, Sentence]
+        rows:
+          - { label: Noun, cells: ["al-baytu", "al-baytu"] }
+          - { label: Adjective, cells: ["al- on it: l-qadīmu", "no al-: qadīmun"] }
+          - { label: English, cells: ["the old house", "the house is old"] }
+      - type: figure
+        asset: ar-g08-u1-phrase-or-sentence
+      - type: example
+        title: A worked example
+        setup: "A card must say the lamp is old."
+        moves:
+          - { label: Decide the kind, text: "It tells something about the lamp, so it is a sentence." }
+          - { label: Start with the noun, text: "{w:al-misbah}, the lamp." }
+          - { label: Add the adjective without al-, text: "Write {w:qadim} after it. No word for is is needed." }
+      - type: text
+        text: "A noun with no al- and an adjective with no al-, such as {w:p-a-old-house}, is read in this course as a phrase: an old house. It names some old house and says nothing further."
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar shows the present sentence with no written is, and Thornton's states that a describing adjective matches in al-."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: The matching rule
+        text: "A describing adjective matches its noun in being definite. In a sentence like these, the adjective tells something and stays without al-."
+        source: "w:thornton-elementary-arabic"
+
+  - id: try
+    title: Label or fact
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-phrase
+        evidence: guided
+        prompt: "Which of these are labels (phrases) and which are facts (sentences)?"
+        categories:
+          - { id: ph, label: Phrase }
+          - { id: se, label: Sentence }
+        items:
+          - { id: a, text: "{w:s-river-wide}", category: se, feedback: "The noun has al- and the adjective does not: the river is wide." }
+          - { id: b, text: "{w:p-the-river-wide}", category: ph, feedback: "Both have al-: the wide river." }
+          - { id: c, text: "{w:s-book-new}", category: se, feedback: "al- on the noun only: the book is new." }
+          - { id: d, text: "{w:p-new-book}", category: ph, feedback: "Neither has al-: a new book." }
+          - { id: e, text: "{w:l-pottery-old}", category: se, feedback: "al- on the noun only: the pottery is old." }
+        hint: "Count the al- words, then see which word has it."
+
+  - id: repair
+    title: The missing al-
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Rami wants a label reading the old house and writes {w:s-house-old}. That says the house is old. It is correct Arabic, but it is a sentence, not the label he meant. Give the adjective al- and it becomes {w:p-old-house}.
+
+          Decide first what the card must do. A label names a thing; a fact tells you something about it. Then choose whether the adjective needs al-.
+
+  - id: transfer
+    title: In the museum
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for the cards
+        entries: [misbah, hasan, kitab, kabir]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A visitor asks about a lamp, and the guide answers with a full fact: the lamp is beautiful. Which line follows the noun-first pattern practised here to say it?"
+        options:
+          - { id: fact, text: "{w:l-lamp-beautiful}", correct: true, feedback: "Yes. al- on the noun only makes a sentence." }
+          - { id: phrase, text: "{w:al-misbah} then {w:al-hasan}", feedback: "Both have al-, so this is a phrase: the beautiful lamp." }
+          - { id: order, text: "{w:hasan} then {w:al-misbah}", feedback: "In the pattern taught here the noun comes first." }
+        reason:
+          prompt: How do you know it is a fact and not only a name?
+          options:
+            - { id: noal, text: "al- on the noun only.", correct: true, feedback: "Yes. That gap in al- makes the sentence." }
+            - { id: is, text: "It holds a written word for is.", feedback: "Arabic writes no is in this present sentence." }
+            - { id: long, text: "It has more words than a label would.", feedback: "Both have two words. The difference is al-." }
+        unsure: "Ask whether the line only names, or tells something about the thing."
+        hint: "Look at al- on each word."
+        retry:
+          prompt: "Now a sign must name the big book. Which line follows the noun-first pattern practised here for that label?"
+          options:
+            - { id: phrase, text: "{w:al-kitab} then {w:al-kabir}", correct: true, feedback: "Yes. al- on both makes the label the big book." }
+            - { id: fact, text: "{w:al-kitab} then {w:kabir}", feedback: "This is the sentence the book is big." }
+            - { id: order, text: "{w:al-kabir} then {w:al-kitab}", feedback: "In the pattern taught here the describing word follows its noun." }
+
+recall:
+  - { id: ar-g08.u1.l4.r1, q: "What is the difference between al-baytu l-qadīmu and al-baytu qadīmun?", a: "The first is the old house (a phrase); the second is the house is old (a sentence)." }
+  - { id: ar-g08.u1.l4.r2, q: "What word does Arabic write for is in this sentence?", a: "None." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write in Latin letters {w:s-book-new}. Turn it into the label for the new book. Then write the English of both and mark the one change.
+
+explore:
+  - title: Two readings of a case
+    text: "Pick {w:al-bab} and an adjective. Write one line as a label and one as a fact. Say which al- you added or left out."
+    answer: "With ṣaghīrun the label is al-bābu followed by aṣ-ṣaghīru, the small door; the fact is al-bābu followed by ṣaghīrun, the door is small."

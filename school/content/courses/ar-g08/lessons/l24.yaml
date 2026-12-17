@@ -1,0 +1,157 @@
+id: ar-g08.u6.l24
+unit: ar-g08.u6
+number: 24
+slug: endings-on-small-words
+title: "Endings on small words"
+question: "How do endings join fī, min, ʿalā and li?"
+outcome:
+  id: ar-g08.u6.o4
+  can: join an ending to fī, min, ʿalā or li and say what the new word means
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: preposition, term: preposition, plain: "a small word such as in, from, on or for that stands before another word" }
+  - { id: joined, term: joined word, plain: "a preposition and its ending written as one word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Tiny cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, a helper finds three very short cards in a drawer. None of them names a thing. Each is a small word with an ending stuck to it, and each points back to something or someone already mentioned.
+      - type: words
+        title: The three cards
+        entries: [fihi, minha, lahum]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: what is each card made of?"
+        options:
+          - { id: two, text: "A small word and an owner ending.", correct: true, feedback: "Yes. The endings you meet on nouns can join small words too." }
+          - { id: noun, text: "A noun that has lost its first letters.", feedback: "No noun is hidden here. Compare the fronts with the words for in and from." }
+          - { id: verb, text: "A verb that tells who acts.", feedback: "These cards do not tell an action. Compare their ends with -hu, -hā and -hum." }
+        unsure: "Do you recognise the end of any card?"
+        hint: "Split each card into a front and an end."
+
+  - id: read
+    title: Four small words
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Each of these four is a **preposition**: {w:fi} (in), {w:min} (from), {w:ala} (on) and li (to, for). An ending can join any of them, making one **joined word**.
+
+          To read a joined word, split it into the small word and the end. To build one, choose the small word first, then the person.
+
+          With the endings practised here, **min** takes the ending as it is: minhu, from him or it.
+
+          **fī** ends in i, so -hu and -hum become -hi and -him: fīhi, fīhim.
+
+          **ʿalā** becomes ʿalay- before an ending. After ay, -hu becomes -hi: ʿalayhi.
+
+          **li**, meaning to or for, becomes **la-** before an ending: lahu, lahā. With *me* it stays {w:li-me}. The forms for *my* after min, ʿalā and fī are different, and this course does not teach them.
+      - type: gloss
+        term: preposition
+      - type: gloss
+        term: joined
+      - type: words
+        title: Some joined words
+        entries: [minhu, fiha, alayha, lahu, lana, li-me]
+      - type: text
+        text: An ending that means his can also mean it, when it points to a masculine thing. An ending that means her can mean it for a feminine thing. The lines around the word tell you which.
+      - type: example
+        title: A worked example
+        setup: "A carpet has been mentioned. You want to say on it. The word for a carpet, {w:bisat}, is masculine."
+        moves:
+          - { label: Pick the small word, text: "On is {w:ala}." }
+          - { label: Change its end, text: "Before an ending it is ʿalay-." }
+          - { label: Join the ending, text: "For a masculine thing use -hu, which after ay is -hi: {w:alayhi}." }
+
+      - type: more
+        title: Where this comes from
+        text: "The joining of endings to small words follows Thatcher's grammar, a book from 1911. The examples here are built by the course from that pattern."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Join and match
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-small
+        evidence: guided
+        prompt: "Sort each joined word by the small word inside it."
+        categories:
+          - { id: fi, label: In }
+          - { id: min, label: From }
+          - { id: ala, label: "On" }
+          - { id: li, label: To or for }
+        items:
+          - { id: a, text: "{w:fiha}", category: fi, feedback: "It begins with fī: in it or in her." }
+          - { id: b, text: "{w:lakum}", category: li, feedback: "It begins with la-, the form of li before an ending." }
+          - { id: c, text: "{w:alayha}", category: ala, feedback: "It begins with ʿalay-, the form of ʿalā before an ending." }
+          - { id: d, text: "{w:minha}", category: min, feedback: "It begins with min." }
+          - { id: e, text: "{w:lana}", category: li, feedback: "la- and -nā: for us." }
+          - { id: f, text: "{w:fihim}", category: fi, feedback: "It begins with fī, and -hum has become -him." }
+        hint: "Take the ending off. Which small word could be left?"
+
+  - id: repair
+    title: li does not stay li
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Hadi, a made-up pupil, joins li and -hu and says lihu. That is a mistake. Before an ending li is heard as la-, so the word is {w:lahu}. The one form to keep apart is {w:li-me}, for me.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which word means for her?"
+        options:
+          - { id: laha, text: "{w:laha}", correct: true, feedback: "Yes. la- with -hā." }
+          - { id: lahu, text: "{w:lahu}", feedback: "This means for him." }
+          - { id: minha, text: "{w:minha}", feedback: "The ending fits, but the small word means from." }
+        unsure: "Check the small word, then the ending."
+        hint: "Ask two things: which small word, and which person."
+
+  - id: transfer
+    title: A note about a room
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A note has named a room, {w:ghurfa}, a feminine word. It goes on to say that a lamp is in it. Which word means in it here?"
+        options:
+          - { id: fiha, text: "{w:fiha}", correct: true, feedback: "Yes. The room is feminine, so the ending is -hā." }
+          - { id: fihi, text: "{w:fihi}", feedback: "This points to a masculine word. Check which word the ending stands for." }
+          - { id: minha, text: "{w:minha}", feedback: "This means from it. The lamp is inside the room." }
+        reason:
+          prompt: Which word did the ending have to match?
+          options:
+            - { id: room, text: "The room, which the ending points to.", correct: true, feedback: "Yes. The ending stands for the room." }
+            - { id: lamp, text: "The lamp, which is the thing being placed.", feedback: "The lamp is what is inside. The word it stands for the room." }
+            - { id: writer, text: "The person who is writing the note.", feedback: "The writer is not what it refers to." }
+        unsure: "In the sentence the lamp is in it, what does it stand for?"
+        hint: "Find the noun that the ending replaces."
+        retry:
+          prompt: "A note has named a house, {w:bayt}, a masculine word. It says that the guide came out of the house. Which word means from it?"
+          options:
+            - { id: minhu, text: "{w:minhu}", correct: true, feedback: "Yes. Masculine word, so -hu, and after n it stays -hu." }
+            - { id: minha, text: "{w:minha}", feedback: "This points to a feminine word." }
+            - { id: fihi, text: "{w:fihi}", feedback: "This means in it." }
+
+recall:
+  - { id: ar-g08.u6.l24.r1, q: "What happens to li and ʿalā before an ending?", a: "li becomes la- (but it stays lī for me). ʿalā becomes ʿalay-." }
+  - { id: ar-g08.u6.l24.r2, q: "How do you say: in it, for a masculine thing?", a: "{w:fihi}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a grid with fī, min, ʿalā and li down the side and his, her across the top. Fill the eight boxes in Latin letters. Ring every box where something changed besides adding the ending.
+
+explore:
+  - title: Who has it?
+    text: "{w:lahu} can be read as for him or as he has. Make two cards, one for he has and one for she has."
+    answer: "He has: {w:lahu}. She has: {w:laha}. The sentence around the word shows which English reading fits."

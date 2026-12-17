@@ -1,0 +1,151 @@
+id: ar-g08.u7.l25
+unit: ar-g08.u7
+number: 25
+slug: what-can-the-record-tell-us
+title: "The record card"
+question: "What can the record tell us?"
+outcome:
+  id: ar-g08.u7.o1
+  can: tell what a record card states, what can be worked out from it, and what it does not say
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: record, term: record, plain: "a collected set of facts, with the sources they came from" }
+  - { id: inference, term: inference, plain: "something you work out from facts; it is not written there itself" }
+sources: ["w:thatcher-arabic-grammar", "w:museum-ibn-battuta"]
+
+steps:
+  - id: open
+    title: A half-finished label
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A museum club is making a short label about Ibn Battuta, a traveller born at Tangier. Sami and Nur are two made-up helpers. Sami wants to write that Ibn Battuta had a big house. Nur asks where that comes from. Sami says that a great traveller surely had one. Before anything goes on the label, they need to see what their record actually says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should decide whether Sami's sentence goes on the label?"
+        options:
+          - { id: record, text: "Whether a source they can show says it.", correct: true, feedback: "Yes. A label states what can be shown, and Nur's question asks for that." }
+          - { id: likely, text: "Whether it seems likely for such a person.", feedback: "Something can seem likely and still be wrong. Nothing has been shown about a house." }
+          - { id: nice, text: "Whether it makes the label more lively.", feedback: "A lively line with no source can mislead the visitor." }
+        unsure: "If a visitor asked, How do you know, what could you point to?"
+        hint: "Think about what a visitor could check."
+
+  - id: read
+    title: Read the card
+    minutes: 4
+    blocks:
+      - type: sequence
+        title: The record card
+        note: "Restated from the museum's record on Ibn Battuta. This card is all that this unit treats as given."
+        items:
+          - { label: Birth, text: "He was born at Tangier in 1304 CE (703 AH)." }
+          - { label: Travel, text: "He set out from Tangier and travelled in stages from 1325 to 1354 CE (725 to 754 AH)." }
+          - { label: Places, text: "He reached, among other lands, India and the Maldives. His account also describes a journey to China, but historians dispute whether he made it." }
+          - { label: The account, text: "At the order of the Moroccan ruler Abu Inan, he dictated the account of his travels, the Rihla, to Ibn Juzayy." }
+          - { label: Writing, text: "The writing was finished in 1355 CE (756 AH). The museum's page gives a different conversion for one date." }
+          - { label: Death, text: "The sources do not agree on the year he died, so the card gives none." }
+      - type: gloss
+        term: record
+      - type: gloss
+        term: inference
+      - type: figure
+        asset: ar-g08-u7-life-line
+      - type: text
+        text: |
+          Read a card like this slowly. Some lines state a fact directly, such as where he was born. Other ideas you can **work out**. From 1325 to 1354 CE is 29 years, so you may say that his travels lasted about thirty years. That is an **inference**. It is fair, but say it as your own working, and keep it close to the card. The card says *in stages*, so it does not tell you that he was on the road every single day.
+
+          A third group is what the card does not say at all: his house, his food, what he looked like, how he felt. Silence does not prove that something is false. It only means you cannot state it from this card.
+      - type: example
+        title: A worked example
+        setup: "You want a line about when the account was written down."
+        moves:
+          - { label: Find the card line, text: "The writing was finished in 1355 CE (756 AH)." }
+          - { label: Keep its words close, text: "Write: the writing was finished in 1355 CE (756 AH). Do not write that it was begun that year, because the card does not say when it began." }
+          - { label: Check the name, text: "The account is called {w:al-rihla}. The same word also means the journey." }
+      - type: more
+        title: About the card and the Arabic
+        text: "The facts come from the museum's record on Ibn Battuta. The school has not opened the works that record cites. The Arabic forms in this unit follow Thatcher's grammar of 1911, and no Arabic teacher has checked them."
+        source: "w:museum-ibn-battuta"
+      - type: more
+        title: About the Arabic word
+        text: "The word for the journey, also used as the name of the account, is built with al- by the usual rule in Thatcher's grammar."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Three piles
+    minutes: 4
+    blocks:
+      - type: sort
+        id: piles
+        evidence: guided
+        prompt: "Use only the record card. Where does each line belong?"
+        categories:
+          - { id: says, label: The card says it }
+          - { id: works, label: Worked out from it }
+          - { id: none, label: Not on the card }
+        items:
+          - { id: a, text: "He was born at Tangier.", category: says, feedback: "The birth line says this directly." }
+          - { id: b, text: "His travels spread over about thirty years.", category: works, feedback: "You subtract 1325 from 1354. The card gives the two years, not the total." }
+          - { id: c, text: "He liked the sea more than the land.", category: none, feedback: "No line tells what he liked." }
+          - { id: d, text: "He reached India.", category: says, feedback: "India is named in the places line." }
+          - { id: e, text: "The writing was finished after the travel years ended.", category: works, feedback: "You compare 1355 with 1354. The card does not use the word after." }
+          - { id: f, text: "He had a large family.", category: none, feedback: "The card says nothing about a family." }
+        hint: "For each line, try to put your finger on the card line that states it."
+
+  - id: repair
+    title: Not on the card
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The likely mistake in this unit is adding a fact the record does not give. It often sounds harmless. The fix is to ask for the card line. If there is none, leave the sentence out, or find a source and name it first.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Sami now wants to write the year Ibn Battuta died. What fits the card?"
+        options:
+          - { id: none, text: "Give no year, and say that sources disagree.", correct: true, feedback: "Yes. That is what the card supports." }
+          - { id: pick, text: "Pick one year so the label looks complete.", feedback: "The card says the sources do not agree. Choosing one would hide that." }
+          - { id: alive, text: "Say that nothing shows that he ever died.", feedback: "The disagreement is about the year, not about whether he died." }
+        unsure: "Read the last line of the card again."
+        hint: "Ask what the card says about that year."
+
+  - id: transfer
+    title: A different card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up card about a fictional potter, Hana, says: she made bowls from 1900 to 1920. Which line states only what can be worked out fairly?"
+        options:
+          - { id: span, text: "Her bowl making covered about twenty years.", correct: true, feedback: "Yes. It comes from the two years and claims no more." }
+          - { id: best, text: "Her bowls were the finest in her town.", feedback: "Nothing on the card compares her with anyone." }
+          - { id: born, text: "She was born in the year 1900.", feedback: "1900 is when the bowl making starts on the card, not a birth year." }
+        reason:
+          prompt: Why is that line fair?
+          options:
+            - { id: sub, text: "It uses only the two years on the card.", correct: true, feedback: "Yes. You can show the working." }
+            - { id: sound, text: "It is the sort of thing potters usually did.", feedback: "Usual habits are not on this card." }
+            - { id: kind, text: "It says something pleasant about her work.", feedback: "A pleasant tone is no support." }
+        unsure: "Which line could you prove with a subtraction and nothing else?"
+        hint: "Show your working from the card to the line."
+        retry:
+          prompt: "Another made-up card: Omar, a fictional gardener, planted a tree in 1950, and it was cut down in 1990. Which line is a fair working out?"
+          options:
+            - { id: span, text: "The tree stood for about forty years.", correct: true, feedback: "Yes. It follows from the two years." }
+            - { id: fruit, text: "The tree gave Omar plenty of fruit.", feedback: "The card says nothing about fruit." }
+            - { id: cut, text: "Omar cut the tree down himself.", feedback: "The card does not say who cut it." }
+
+recall:
+  - { id: ar-g08.u7.l25.r1, q: "What is an inference?", a: "Something you work out from facts, which is not written there itself. Say that it is your working." }
+  - { id: ar-g08.u7.l25.r2, q: "What do you write about the year Ibn Battuta died?", a: "No year. The sources do not agree on it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: says, works out, not there. Copy the six card lines from memory or from this page. Write one sentence for each column, and under the middle one show your working.

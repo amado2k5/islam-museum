@@ -1,0 +1,155 @@
+id: ar-g08.u8.l31
+unit: ar-g08.u8
+number: 31
+slug: the-endings-that-slipped
+title: "The endings that slipped"
+question: "How do you fix endings?"
+outcome:
+  id: ar-g08.u8.o3
+  can: correct an attached ending and the word that carries it, and name the rule
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: ending, term: attached pronoun, plain: "a short ending joined to a word, meaning his, her, your, my, our or their, or him and it" }
+  - { id: tied, term: tied ta, plain: "the round letter with two dots that ends many feminine words" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: His book
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up museum is preparing cards about the traveller Ibn Battuta. One card should say his book. The helper has written {w:x-al-pronoun}. It has a word for the book and an ending for his, yet it is not right.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess is wrong?"
+        options:
+          - { id: al, text: "al- is used together with the ending.", correct: true, feedback: "Yes. The ending already makes the noun definite, so al- goes." }
+          - { id: her, text: "The ending used here is the one for her.", feedback: "The ending -hu means his, not her. Look at the front of the word." }
+          - { id: order, text: "The ending should stand in front.", feedback: "These pronouns join the end of a word. Look at what is at the front." }
+        unsure: "Look at the front of the word and at the end of the word."
+        hint: "Ask how many signs say which book is meant."
+
+  - id: read
+    title: Rules for the endings
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          An **attached pronoun** joins the end of a word. -hu is *his* and -hā is *her*. On a noun, check four things.
+
+          Drop al-. Take the n off the ending -un. If the noun ends in a **tied ta**, write it as an open ta. A describing word for that noun takes al-, because the noun is now definite.
+      - type: gloss
+        term: ending
+      - type: gloss
+        term: tied
+      - type: text
+        text: |
+          After a small word such as fī, *in*, the noun takes the genitive form, heard as -i for the ordinary singular nouns practised here. After an i sound, short or long, or ay, -hu is said as -hi, and -hum as -him.
+
+          So {w:kitab-hu} means his book, while {w:fi-kitabihi} means in his book.
+
+          Also check who is meant. An ending can be spelled well and still point to the wrong person.
+
+          Work from the plain noun. Ask who owns the thing, choose the ending, then apply the changes to the noun. If a small word stands before it, check the vowel last.
+      - type: example
+        title: A worked example
+        setup: "A card meant to say his city reads {w:x-tied-ta}. Its Latin letters look fine, so read the Arabic."
+        moves:
+          - { label: Look at the spelling, text: "The tied ta is still there before the ending." }
+          - { label: Apply the rule, text: "A tied ta is written as an open ta before an attached pronoun." }
+          - { label: Write the card, text: "It should read {w:madina-hu}." }
+      - type: more
+        title: Where these rules come from
+        text: "The endings and spelling changes are restated from an old grammar book. Sounds are shown in Latin letters only, so ask a parent, a teacher or an adult your parent or carer approves; never start private contact with strangers."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Why al- goes on the describing word
+        text: "A noun with an attached pronoun counts as definite, so a describing word in the same phrase takes al-."
+        source: "w:thornton-elementary-arabic"
+
+      - type: text
+        text: Some mistakes cannot be heard. The tied ta card sounds right but is spelled wrong, so an editor has to look at the Arabic letters and not only at the Latin ones.
+
+  - id: try
+    title: Match the fault
+    minutes: 3
+    blocks:
+      - type: sort
+        id: endings-sort
+        evidence: guided
+        prompt: "Each card has one fault in or before its ending. Which is it?"
+        categories:
+          - { id: al, label: al- left on }
+          - { id: n, label: n of -un left on }
+          - { id: ta, label: tied ta left on }
+          - { id: hi, label: -hu not changed }
+        items:
+          - { id: a, text: "Meant: his book. {w:x-al-pronoun}", category: al, feedback: "Remove al-: {w:kitab-hu}." }
+          - { id: b, text: "Meant: his book. {w:x-n-pronoun}", category: n, feedback: "The ending -un loses its n before the new ending: {w:kitab-hu}." }
+          - { id: c, text: "Meant: his city. {w:x-tied-ta}", category: ta, feedback: "Write an open ta: {w:madina-hu}." }
+          - { id: d, text: "Meant: in his book. {w:x-fi-hu}", category: hi, feedback: "After i the ending is -hi: {w:fi-kitabihi}." }
+        hint: "Compare each card with the form you would build from the plain noun."
+
+  - id: repair
+    title: His new book
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A card for his new book reads {w:x-his-new-book}. The ending is right, but al- is missing from the describing word. It should read {w:p-his-new-book}.
+      - type: choice
+        id: meaning
+        evidence: guided
+        prompt: "What would {w:s-his-book-new} say?"
+        options:
+          - { id: is, text: "His book is new.", correct: true, feedback: "Yes. Without al- on the describing word, it is a sentence." }
+          - { id: phr, text: "His new book.", feedback: "That phrase needs al- on the describing word." }
+          - { id: a, text: "A new book.", feedback: "The ending -hu says whose book it is." }
+        unsure: "Does the describing word have al-?"
+        hint: "Think of the difference between a phrase and a sentence."
+
+  - id: transfer
+    title: In his house
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card meant to say in his house reads {w:fi} {w:bayt-hu}. What should it read?"
+        options:
+          - { id: hi, text: "{w:fi-baytihi}", correct: true, feedback: "Yes. After fī this noun takes the genitive form, heard -i, and -hu becomes -hi." }
+          - { id: them, text: "{w:fi-baytihim}", feedback: "The spelling pattern fits, but -him points to their, not his." }
+          - { id: plain, text: "{w:fi} {w:al-bayt}", feedback: "This drops the ending, so it no longer says whose house. It also is not in the form needed after fī." }
+        reason:
+          prompt: "Which rule settles the ending's sound?"
+          options:
+            - { id: i, text: "-hu becomes -hi after i.", correct: true, feedback: "Yes. The i before the ending changes it." }
+            - { id: al, text: "al- turns -hu into -hi.", feedback: "No al- is used with an attached pronoun." }
+            - { id: f, text: "A house word always takes -hi.", feedback: "Without the i sound before it, the ending stays -hu." }
+        unsure: "Which vowel comes just before the ending, after fī?"
+        hint: "Look at what the small word does to the noun."
+        retry:
+          prompt: "A card about Ibn Battuta, a man, is meant to say his journey is long: {w:x-her-for-his}. What should it read?"
+          options:
+            - { id: his, text: "{w:b-long}", correct: true, feedback: "Yes. -hu is his. The describing word stays without al-, because this is a sentence." }
+            - { id: her, text: "{w:rihla-ha} {w:al-tawil-f}", feedback: "This keeps her, which points to the wrong person. With al- it would also mean her long journey, not a sentence." }
+            - { id: my, text: "{w:rihla-i}", feedback: "This means my journey and leaves out that it is long." }
+
+recall:
+  - { id: ar-g08.u8.l31.r1, q: "What happens to al-, the ending -un and a tied ta when a noun takes an attached pronoun?", a: "al- is not used, the ending -un loses its n and the tied ta is written as an open ta." }
+  - { id: ar-g08.u8.l31.r2, q: "When does -hu become -hi?", a: "After an i sound, short or long, or ay, as in {w:fi-kitabihi}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three cards of your own with faults: al- with an ending, a tied ta left in place, and -hu after i. Under each, write the correct form and the rule. Use {w:x-al-pronoun}, {w:x-tied-ta} and {w:x-fi-hu} as models of faults. They are wrong because al- cannot join an ending, a tied ta must open and -hu becomes -hi after i. The right forms are {w:kitab-hu}, {w:madina-hu} and {w:fi-kitabihi}.
+
+explore:
+  - title: Her city
+    text: "Start from {w:madina} and build her old city. Which three changes or rules did you use?"
+    answer: "{w:p-her-old-city}: the tied ta is written open, the ending -un loses its n, and the describing word takes al- in its feminine shape."
