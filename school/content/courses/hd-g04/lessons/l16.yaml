@@ -1,0 +1,139 @@
+id: hd-g04.u4.l16
+unit: hd-g04.u4
+number: 16
+slug: i-made-a-mistake
+title: "I made a mistake"
+question: "Is saying 'I made a mistake' honest?"
+outcome:
+  id: hd-g04.u4.o4
+  can: "choose words that tell the truth about a mistake and ask for help"
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+  - { id: mistake, term: "mistake", plain: "something done wrong without meaning to" }
+  - { id: help, term: "asking for help", plain: "telling someone you need a hand" }
+sources: ["h:bukhari-6094-g04"]
+
+steps:
+  - id: open
+    title: The tipped cup
+    minutes: 2
+    blocks:
+      - { type: figure, asset: hd-g04-pic-tipped-cup, caption: "A spill can be told and wiped." }
+      - type: story
+        text: |
+          This story is made up. Huda's elbow tips a cup of water. It spreads across the art table.
+
+          Her teacher asks, "What happened?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you think is the honest answer?"
+        options:
+          - { id: did, text: "I bumped the cup by mistake.", correct: true, feedback: "Yes. It says what happened and whose elbow it was." }
+          - { id: not, text: "I do not know. It just fell.", feedback: "Huda knows her elbow tipped it. This leaves that out." }
+          - { id: else, text: "Someone else must have done it.", feedback: "Nobody else touched it. This would not be true." }
+        unsure: "Which answer matches what happened?"
+        hint: "Huda saw what her elbow did."
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-6094-g04"
+        teach: |
+          A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says that truthfulness leads to goodness. It says a person who keeps telling the truth becomes truthful. The report also warns against lying.
+        applies: |
+          The report does not speak of spills. We use it for our own made-up case. Telling what happened is truthful.
+      - type: gloss
+        term: mistake
+      - type: gloss
+        term: help
+      - type: figure
+        asset: hd-g04-u4-three-parts
+        caption: "Three small parts of an honest message."
+      - type: example
+        title: A worked example
+        setup: "Huda tells her teacher."
+        moves:
+          - { label: What happened, text: "I bumped the cup." }
+          - { label: How it is, text: "There is water on the table." }
+          - { label: Help, text: "Can you help me wipe it?" }
+      - type: safety
+        title: Wet floors
+        text: |
+          If water or broken things are on the floor, step back. Tell a grown-up first. Explain after.
+          Never keep a secret about being hurt or unsafe. Tell a trusted adult, and another if needed.
+      - type: text
+        text: |
+          A mistake is not the same as a lie. A mistake happens without meaning to. A lie is saying what you know is not true.
+
+          After a mistake, you can tell the truth simply. You do not need many words. Say what happened, then how things are now.
+
+          Then you can ask for help. Asking for help is a good step. It lets other people work with you.
+
+          Huda can use this order. She says what her elbow did. Then she asks for a cloth.
+
+          A mistake does not give you a bad name. You can put things right and try again.
+
+  - id: try
+    title: Build the message
+    minutes: 3
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put Huda's message in the order our example card uses."
+        items:
+          - { id: w, text: "I bumped the cup by mistake." }
+          - { id: s, text: "Now water is on the table." }
+          - { id: h, text: "Please can you help me wipe it?" }
+        orders:
+          - [w, s, h]
+        why: "Our card tells what happened, then how things are, then asks. Other orders can work too."
+        hint: "Start with what happened first."
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why is saying 'I bumped the cup' honest?"
+        options:
+          - { id: true, text: "It tells what really happened.", correct: true, feedback: "Yes. Honest words match what happened." }
+          - { id: fast, text: "It makes the water dry faster.", feedback: "Words do not dry water. A cloth does." }
+          - { id: short, text: "It is a short sentence.", feedback: "Short is not the same as honest. Look at whether it is true." }
+        unsure: "What makes a sentence honest?"
+        hint: "Compare the words with what happened."
+
+  - id: new
+    title: A new scene
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf drew in the class book by mistake. He thought it was his own book.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which words tell the truth and ask for help?"
+        options:
+          - { id: good, text: "I drew in the class book. I thought it was mine. Can you help?", correct: true, feedback: "Yes. It says what happened and asks for help." }
+          - { id: hide, text: "The book was like this when I found it.", feedback: "Yusuf drew in it. This would not be true." }
+          - { id: sorry, text: "Books should have names on the front.", feedback: "This may be a good idea, but it does not tell what happened." }
+        unsure: "Which words say what Yusuf did?"
+        hint: "Look for two things: what he did, and a request."
+        retry:
+          prompt: "Hana lost a puzzle piece. Which words are honest and ask for help?"
+          options:
+            - { id: good, text: "I lost a piece. Can you help me look?", correct: true, feedback: "Yes. It is true and asks for help." }
+            - { id: blame, text: "My brother always loses things.", feedback: "This does not tell what happened to the piece." }
+            - { id: fine, text: "All the pieces are here.", feedback: "One is lost, so this is not true." }
+
+recall:
+  - { id: hd-g04.u4.l16.r1, q: "What makes a sentence honest?", a: "It tells what really happened." }
+  - { id: hd-g04.u4.l16.r2, q: "What can follow 'I made a mistake'?", a: "What happened, how things are now, and a request for help." }
+
+paper:
+  title: "Three boxes"
+  text: |
+    Draw three boxes. Write What happened, How it is now and Help. Fill them in for a spilled cup of water.

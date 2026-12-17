@@ -1,0 +1,170 @@
+id: hd-g04.u5.l18
+unit: hd-g04.u5
+number: 18
+slug: say-the-fault
+title: Say the fault
+question: Which words tell a buyer about a fault?
+outcome:
+  id: hd-g04.u5.o2
+  can: choose clear, true words for a seller who knows about a fault
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: fault
+  term: fault
+  plain: something wrong or broken in a thing
+- id: clear
+  term: make clear
+  plain: to show or say something so others understand it
+- id: blessing
+  term: blessing
+  plain: good that Allah puts into something
+sources:
+- h:bukhari-2079
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend seller has a clay pot with a small crack at the back. A buyer is looking at the front. The buyer says, "What a nice pot!"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the seller say?
+    options:
+    - id: crack
+      text: There is a small crack at the back. Please look.
+      correct: true
+      feedback: Keep this idea in mind. The report will help you test it.
+    - id: nice
+      text: Yes, it is a very nice pot.
+      feedback: The pot may be nice. The buyer still does not know about the crack.
+    - id: wait
+      text: Nothing. The buyer can find the crack later.
+      feedback: Finding it later is too late to choose well. Think again.
+    unsure: What would a buyer want to know before paying?
+    hint: Think about what the buyer cannot see.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: hd-g04-pic-cracked-pot
+    caption: A small fault can be easy to miss.
+  - type: source
+    ref: h:bukhari-2079
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It is about a buyer and a seller. It also has a point about cancelling, which scholars explain in different ways. This lesson is not about shop returns. If they are truthful and make things clear, their sale is blessed.
+    applies: If they hide something and lie, the blessing of the sale is lost. So in this lesson the seller says the fault.
+  - type: gloss
+    term: fault
+  - type: gloss
+    term: clear
+  - type: gloss
+    term: blessing
+  - type: figure
+    asset: hd-g04-u5-fault-tag
+  - type: text
+    text: The report asks for two things together. One is telling the truth. The other is making things clear. A seller who stays silent about a known fault is not making things clear.
+  - type: example
+    title: A worked example
+    setup: A pretend seller has a bag with a stuck zip.
+    moves:
+    - label: Know
+      text: The seller has seen that the zip sticks.
+    - label: Say
+      text: The seller says, The zip sticks near the end.
+    - label: Let choose
+      text: The buyer tries it and then decides.
+- id: try
+  title: Sort the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: A fault does not always show from the front. It may be at the back, inside or under something. A careful seller thinks about what the buyer cannot see yet. Then the seller says it in plain words. If something broken might hurt someone, a grown-up checks it first. Do not use it or sell it if it is unsafe.
+  - type: sort
+    id: words
+    evidence: guided
+    prompt: The seller knows the ball loses air and a book page is torn. Which words name the fault?
+    categories:
+    - id: clear
+      label: Names the known fault
+    - id: hide
+      label: Does not name the fault
+    items:
+    - id: i1
+      text: This ball loses air after a day.
+      category: clear
+      feedback: It names the fault, so the buyer knows.
+    - id: i2
+      text: This ball is great fun to play with.
+      category: hide
+      feedback: This may be true, but the buyer does not hear about the air.
+    - id: i3
+      text: One page of this book is torn.
+      category: clear
+      feedback: It tells the buyer exactly what is wrong.
+    - id: i4
+      text: You can read this book at home.
+      category: hide
+      feedback: The buyer still does not hear about the torn page.
+    hint: 'Ask: does the buyer learn what is wrong?'
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: bike
+    evidence: independent
+    prompt: A pretend seller knows some pages in a colouring book are already coloured. Which words tell the truth and make the problem clear?
+    options:
+    - id: pages
+      text: Some pages are already coloured. Look before you choose.
+      correct: true
+      feedback: Yes. It is true, and it shows the fault.
+    - id: colour
+      text: Look at this bright cover!
+      feedback: The cover may be bright, but the used pages stay hidden.
+    - id: fine
+      text: I enjoyed this book.
+      feedback: That does not tell the buyer about the coloured pages.
+    unsure: Which words let the buyer find the problem?
+    hint: Look for the words that name what is wrong.
+    reason:
+      prompt: Why choose those words?
+      options:
+      - id: truth
+        text: They are truthful and make things clear.
+        correct: true
+        feedback: Yes. The report names both.
+      - id: sell
+        text: They will make the buyer pay faster.
+        feedback: The report speaks of truth and clearness, not speed.
+      - id: kind
+        text: They sound cheerful and friendly.
+        feedback: Cheerful words can still hide something.
+    retry:
+      prompt: A pretend seller knows a kite has a small tear. What fits?
+      options:
+      - id: tear
+        text: The kite has a small tear. Look here.
+        correct: true
+        feedback: Yes. The buyer now knows the fault.
+      - id: glass
+        text: The kite has lovely colours.
+        feedback: This praises the kite and leaves out the tear.
+      - id: hush
+        text: I will not mention it unless I am asked.
+        feedback: The buyer may never think to ask. Make it clear.
+recall:
+- id: hd-g04.u5.l18.r1
+  q: What two things does the report ask of buyer and seller?
+  a: To be truthful and to make things clear.
+- id: hd-g04.u5.l18.r2
+  q: What happens to the blessing if they hide something and lie?
+  a: The blessing of the sale is lost.
+paper:
+  title: A fault tag
+  text: Draw something you might sell in a pretend shop. Give it one small fault. Draw a tag and write the fault clearly on it.

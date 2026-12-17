@@ -254,4 +254,12 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 
 **Grade 3, Islamic Studies (`is-g03`), released in the repository on 16 December 2026.** 8 units, 32 lessons, 19 pictures made with ChatGPT and 30 SVG diagrams. ChatGPT and Gemini reviewed the whole course; findings and decisions are in `reviews/is-g03/review-log.json`. No teacher or scholar has reviewed it and no child has tried it. Not deployed.
 
+## Grade 4, hd-g04 drafted, 16 December 2026
+
+- All 32 lessons, 8 units and course records written (Claude Sonnet 5.5, with helper agents). Checker with the catalogue temporarily listing it: no errors. 27 pictures for is-g04 made and looked at; waiting for the young-grades engine to add them.
+
+## Grade 4, hd-g04 released, 17 December 2026
+
+- `hd-g04` **released in the repository** on its AI review; `reviews/hd-g04/`, `docs/evidence/2026-12-16/checks-hd-g04.md`. Next: `ih-g04` (in review), `qr-g04`, `ar-g04`.
+
 **Grade 3, Hadith (`hd-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/hd-g03/`). No teacher or scholar has reviewed it and no child has tried it. Not deployed.

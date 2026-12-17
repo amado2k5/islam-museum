@@ -298,3 +298,5 @@ page of `person/ibn-battuta-muhammad` converts a date of 756 AH to December 1357
 
 
 - Islamic Studies 4 is released on its AI review (16 December 2026). No teacher or scholar has read it and no child has tried it. A scholar should first check the recognised differences on month starts, fasting age, Zakat al-Fitr and Hajj.
+
+- Hadith 4 is released on its AI review (17 December 2026). No teacher or scholar has read it and no child has tried it. A scholar should first check the report restatements and the animal-safety wording.

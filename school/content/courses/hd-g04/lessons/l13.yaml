@@ -1,0 +1,140 @@
+id: hd-g04.u4.l13
+unit: hd-g04.u4
+number: 13
+slug: truth-and-goodness
+title: "Where truth leads"
+question: "What does a truthful habit grow into?"
+outcome:
+  id: hd-g04.u4.o1
+  can: "follow a chain from truth to goodness"
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+  - { id: habit, term: "habit", plain: "something you keep doing again and again" }
+  - { id: truthful, term: "truthful", plain: "telling what is true" }
+  - { id: goodness, term: "goodness", plain: "doing what is good" }
+sources: ["h:bukhari-6094-g04"]
+
+steps:
+  - id: open
+    title: A small choice
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          This story is made up. Aya finds a book on a library chair. She tells the helper it is not hers. The helper smiles.
+
+          Aya keeps doing this kind of thing, again and again.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What might grow if Aya keeps telling the truth?"
+        options:
+          - { id: truth, text: "She becomes a truthful person.", correct: true, feedback: "Yes. Keeping on is what builds a habit." }
+          - { id: tall, text: "She will never need to try again.", feedback: "The report speaks of a person who keeps telling the truth." }
+          - { id: none, text: "Nothing changes at all.", feedback: "Habits grow with practice. Think again about keeping on." }
+        unsure: "Think about something you practise again and again. What happens to it?"
+        hint: "Practising often changes what a person is like."
+
+  - id: read
+    title: Read the chain
+    minutes: 3
+    blocks:
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "Steps, one then the next. Never try this near water." }
+      - type: source
+        ref: "h:bukhari-6094-g04"
+        teach: |
+          A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says that truthfulness leads to goodness. It says a person who keeps telling the truth becomes truthful. The report also warns against lying.
+        applies: |
+          We follow the good chain today. Truth leads to goodness. Keeping on makes a habit.
+      - type: gloss
+        term: truthful
+      - type: gloss
+        term: goodness
+      - type: gloss
+        term: habit
+      - type: figure
+        asset: hd-g04-u4-chain
+        caption: "Read the chain from left to right."
+      - type: example
+        title: A worked example
+        setup: "Follow the chain for Aya."
+        moves:
+          - { label: Truth, text: "Aya says the book is not hers." }
+          - { label: Goodness, text: "The book can now reach the right person." }
+          - { label: Keep on, text: "If Aya keeps doing this, she grows truthful." }
+      - type: text
+        text: |
+          Think of a path with two steps. The first step is telling what is true. The second is what that leads to. Report 6094 calls it goodness.
+
+          Goodness can look like giving something back. It can look like saying who drew a picture. It can look like a fair turn in a game.
+
+          A habit needs time. One true sentence is a start. Another one tomorrow adds to it.
+
+          Aya does not need to be perfect. A mistake is not a label. You can put things right and try again.
+
+  - id: try
+    title: Link the chain
+    minutes: 3
+    blocks:
+      - type: order
+        id: chain
+        evidence: guided
+        prompt: "Put the chain in order, starting with what comes first."
+        items:
+          - { id: t, text: "Tell the truth." }
+          - { id: k, text: "Keep telling the truth." }
+          - { id: b, text: "Become a truthful person." }
+        orders:
+          - [t, k, b]
+        why: "One true thing starts it. Keeping on builds the habit. Then a person becomes truthful."
+        hint: "A habit needs many turns. What comes after the first one?"
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Why does keeping on matter? Pick the best reason."
+        options:
+          - { id: keep, text: "The report speaks of a person who keeps telling the truth.", correct: true, feedback: "Yes. That is what the report says about becoming truthful." }
+          - { id: loud, text: "The report says truth must be told very loudly.", feedback: "The report says nothing about loudness." }
+          - { id: once, text: "The report says one true word is always enough.", feedback: "The report speaks of keeping on, not of one time only." }
+        unsure: "Look back at the report. Which word means doing it again and again?"
+        hint: "Find the word 'keeps' in the report."
+
+  - id: new
+    title: A new scene
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Kareem counts five marbles in a shared jar. He says five, even though he hoped for six. He does this every time.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which idea from the report fits Kareem best?"
+        options:
+          - { id: truthful, text: "Keeping on telling the truth helps him become truthful.", correct: true, feedback: "Yes. He tells what is true, and he keeps on." }
+          - { id: once, text: "One true count makes him truthful for ever.", feedback: "The report speaks of keeping on, not of one count." }
+          - { id: win, text: "Truth telling always gets him six marbles.", feedback: "The report speaks of goodness, not of getting more marbles." }
+        reason:
+          prompt: "Why does this fit?"
+          options:
+            - { id: again, text: "He tells the truth again and again.", correct: true, feedback: "Yes. That is the habit the report describes." }
+            - { id: num, text: "Five is a number.", feedback: "The number is not the point. Look at what he keeps doing." }
+        unsure: "What does Kareem do every time?"
+        hint: "Think about the word 'keeps'."
+        retry:
+          prompt: "Sara says, 'I did not water the plant yet,' each time it is true. What fits?"
+          options:
+            - { id: truthful, text: "Keeping on like this helps her become truthful.", correct: true, feedback: "Yes. She keeps telling what is true." }
+            - { id: easy, text: "This makes the plant grow by itself.", feedback: "Truth telling does not water the plant. It builds a truthful habit." }
+            - { id: none, text: "Small truths do not count at all.", feedback: "The report speaks of a person who keeps on. Small ones are part of that." }
+
+recall:
+  - { id: hd-g04.u4.l13.r1, q: "What does truthfulness lead to, according to report 6094?", a: "Goodness." }
+  - { id: hd-g04.u4.l13.r2, q: "What happens to a person who keeps telling the truth?", a: "That person becomes truthful." }
+
+paper:
+  title: "Draw a chain"
+  text: |
+    Draw three boxes joined by arrows. Write Tell the truth, Keep on and Become truthful. Under them, write Goodness.
