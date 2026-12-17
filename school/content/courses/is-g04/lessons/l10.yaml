@@ -1,0 +1,164 @@
+id: is-g04.u3.l10
+unit: is-g04.u3
+number: 10
+slug: new-moons
+title: A new moon, a new month
+question: What are the new moons for?
+outcome:
+  id: is-g04.u3.o2
+  can: say what a verse gives the new moons for
+minutes: 11
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: new-moon
+  term: new moon
+  plain: here, the first thin crescent that marks a new month
+- id: season
+  term: fixed season
+  plain: here, a known time or date that people go by
+- id: pilgrimage
+  term: pilgrimage
+  plain: a journey to a special place for worship; here, Hajj
+sources:
+- q:2:189
+steps:
+- id: open
+  title: The first thin curve
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-evening-crescent, caption: "A drawing, not a sighting guide." }
+  - type: story
+    text: Rayan's aunt points to a very thin crescent after sunset. "A new month may be starting," she says.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might people watch for a thin new crescent?
+    options:
+    - id: time
+      text: It helps them know times, such as when a month begins.
+      correct: true
+      feedback: Yes, that is a good idea to test. Now read the verse.
+    - id: light
+      text: 'It shows what the weather will be.'
+      feedback: 'The crescent does not tell the weather. Think about time.'
+    - id: warm
+      text: 'It tells the exact hour of the day.'
+      feedback: 'A clock does that. Think about something longer than an hour.'
+    unsure: What did Rayan's aunt say might be starting?
+    hint: Listen to the words about a month.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:2:189
+    teach: The verse says people asked about new moons. The answer is that they are fixed seasons for people and for the pilgrimage. Here seasons means set times or dates, not summer or winter. The rest of the verse says to go into houses by their doors. This lesson does not use it.
+    applies: This lesson uses only the first part, about new moons.
+  - type: gloss
+    term: new-moon
+  - type: gloss
+    term: season
+  - type: gloss
+    term: pilgrimage
+  - type: figure
+    asset: is-g04-u3-new-moon-uses
+    caption: Two uses that the verse names.
+  - type: text
+    text: A *new moon* here can show that a new month has begun. In science, new moon means the unseen stage just before that crescent. Some communities go by sightings of the crescent. Some use calculation. Even two that both look may start on different days.
+  - type: text
+    text: 'Think about a clock. It helps people agree on a time of day. The moon can help people agree on a time of the month.
+
+
+      The verse names people first. People plan many things by months. It also names the pilgrimage, which is called Hajj. Hajj comes in its own month each year.
+
+
+      This lesson does not say which way of finding the crescent is right. You can ask a parent how your community does it. Be kind when others do something different.'
+  - type: example
+    title: A worked example
+    setup: A family wants to know when a month of worship begins.
+    moves:
+    - label: Ask
+      text: What marks a new month? The new crescent.
+    - label: Check
+      text: The community may go by a sighting or by calculation.
+    - label: Answer
+      text: The family finds out what its community has decided.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: According to the verse, what are new moons?
+    options:
+    - id: seasons
+      text: Fixed seasons for people and for the pilgrimage.
+      correct: true
+      feedback: Yes. The verse names both.
+    - id: lamps
+      text: 'The start of summer and of winter.'
+      feedback: 'Here seasons means set times, not weather. The verse names people and the pilgrimage.'
+    - id: signs
+      text: 'Times for the pilgrimage only.'
+      feedback: 'The verse names people too.'
+    unsure: Look at the two boxes in the drawing.
+    hint: One use is for people. What is the other?
+    reason:
+      prompt: Why is a shared sign in the sky useful for people?
+      options:
+      - id: plan
+        text: Many people can watch it and plan the same times.
+        correct: true
+        feedback: Yes. A sign that all can see helps people plan.
+      - id: hide
+        text: 'It gives the exact hour, like a clock.'
+        feedback: 'The crescent does not give the hour. It helps with months.'
+      - id: never
+        text: 'It makes every community start on the same day.'
+        feedback: 'Communities can still differ. A shared sign still helps people plan.'
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: differ
+    evidence: independent
+    prompt: Ali's family starts a month today. Sara's community starts it tomorrow. What is a fair thing to say?
+    options:
+    - id: ways
+      text: Communities can begin a month on different days.
+      correct: true
+      feedback: Yes. Sightings and calculations can differ from one community to another.
+    - id: wrong
+      text: 'Only one day can be right, so one family is careless.'
+      feedback: 'Communities may use different sightings or calculations. We do not judge them.'
+    - id: nomoon
+      text: 'The two families see two different moons.'
+      feedback: 'There is one moon. The ways of deciding can differ.'
+    unsure: What two ways of finding the new month did you read about?
+    hint: How might each community find the new crescent?
+    retry:
+      prompt: Two friends in different towns start a month on different days. What should they do?
+      options:
+      - id: respect
+        text: Speak kindly. Each can ask how their own community decides.
+        correct: true
+        feedback: Yes. That is calm and fair.
+      - id: argue
+        text: 'Decide together which town is right for both.'
+        feedback: 'Two friends do not need to settle it. Each community decides.'
+      - id: quit
+        text: 'One friend switches day, so that they match.'
+        feedback: 'Matching is not needed. Each can ask how their own community decides.'
+recall:
+- id: is-g04.u3.l10.r1
+  q: What are new moons, according to the verse you read?
+  a: Fixed seasons, meaning set times, for people and for the pilgrimage.
+- id: is-g04.u3.l10.r2
+  q: Why might two communities start a month on different days?
+  a: They may go by different sightings or different calculations.
+paper:
+  title: A two-box card
+  text: Draw a thin crescent at the top of a page. Draw two boxes under it. Write one use of new moons in each box.

@@ -221,3 +221,12 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 - Grade 2, 16 December 2026: the engine for Grades 1 to 5 is on `main` and merged into `school/grade2-islamic-studies`. `is-g02` records are written (32 lessons, 8 units) and check clean except for pictures not yet registered. Picture bank for `is-g02`: 70 pictures from ChatGPT plus 14 SVG drawings (made-up people appear in present-day story scenes only). ChatGPT asked the account to slow down once ("try again in 2 minutes"), so generation now runs in one chat with pauses. Next: convert, register, check, review, sign off `is-g02`.
 
 - Grade 2, 17 December 2026: Islamic Studies 2 (`is-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", each said it read all 334 pages); `reviews/is-g02/`, 69 ChatGPT pictures and 18 drawings. 189 findings: 165 fixed, 17 rejected with reasons, 7 low ones deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Hadith (`hd-g02`).
+## Grade 4, is-g04 drafted, 16 December 2026
+
+- All 32 lessons, 8 units, cards, exhibition, podcast script and guide written (Claude Sonnet 5.5, with four helper agents). Checker with the old limits: no errors; core-reading warnings only. Waiting for the young-grades engine to make pictures, then review.
+
+## Grade 4, is-g04 released, 16 December 2026
+
+- `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.
+
+- Note for `is-g04`: the two whole-site browser crawls did not finish on this machine under load; see `evidence/2026-12-16/checks-is-g04.md`.
