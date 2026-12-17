@@ -1,0 +1,332 @@
+id: ar-g05.u6
+number: 6
+slug: unit-6
+title: I did
+question: How do you say what I did?
+intro: |
+  Now the past verb speaks about I and you. You will ask a made-up child a question, and answer as one. There is no recording, so ask a teacher or a fluent speaker to help you hear the words.
+lessons:
+- ar-g05.u6.l21
+- ar-g05.u6.l22
+- ar-g05.u6.l23
+- ar-g05.u6.l24
+likely_error: Mixing -tu, -ta and -ti.
+repair: Ask who is speaking and who is being spoken to. Then pick the ending.
+summary_points:
+- -tu says I did it.
+- -ta speaks to a boy, and -ti speaks to a girl.
+- mādhā asks what before a verb.
+- Keep one person through a whole answer.
+key_visual: ar-g05-u6-key
+handout:
+  title: My question and answer card
+  task: Fold a sheet in half. On one half write a question to a made-up child. On the other half write the child's answer with four verbs. Underline every ending.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g05.u6.inv
+  title: A question and answer card
+  minutes: 20
+  brief: A made-up boy, Zayd, is asked what he did. Make a card with the question and his answer.
+  steps:
+  - id: endings
+    title: Sort the endings
+    minutes: 8
+    blocks:
+    - type: text
+      text: |
+        Ask who is speaking, and who is spoken to.
+    - type: words
+      title: I and you
+      entries:
+      - wrote-i
+      - wrote-m
+      - wrote-f
+      - read-i
+      - read-m
+      - read-f
+    - type: example
+      title: A worked example
+      setup: Zayd says he wrote.
+      moves:
+      - label: Speaker
+        text: He talks about himself.
+      - label: Ending
+        text: 'Use -tu: katabtu.'
+    - type: sort
+      id: sort
+      evidence: guided
+      prompt: Who is it?
+      categories:
+      - {id: me, label: I}
+      - {id: boy, label: 'You, a boy'}
+      - {id: girl, label: 'You, a girl'}
+      items:
+      - {id: a, text: qaraʾtu, category: me, feedback: -tu is the speaker.}
+      - {id: b, text: qaraʾta, category: boy, feedback: -ta speaks to a boy.}
+      - {id: c, text: qaraʾti, category: girl, feedback: -ti speaks to a girl.}
+      hint: Look at the last vowel.
+  - id: card
+    title: Write the card
+    minutes: 7
+    blocks:
+    - type: text
+      text: |
+        Ask Zayd first. Then answer as Zayd.
+    - type: words
+      title: Card words
+      entries:
+      - madha
+      - did-m
+      - amsi
+      - read-i
+      - thumma
+      - played-i
+    - type: teachback
+      id: card
+      prompt: Write the question and an answer with two verbs.
+      model: |
+        mādhā faʿalta amsi? qaraʾtu kitāban. thumma laʿibtu fī al-ḥadīqati.
+      criteria:
+      - The question starts with mādhā.
+      - The question verb ends in -ta.
+      - Both answer verbs end in -tu.
+  - id: hind
+    title: Now ask Hind
+    minutes: 5
+    blocks:
+    - type: choice
+      id: ask
+      evidence: independent
+      prompt: Which question goes to Hind, a made-up girl?
+      options:
+      - id: f
+        text: mādhā faʿalti amsi?
+        correct: true
+        feedback: Yes. A girl listener takes -ti.
+      - id: m
+        text: mādhā faʿalta amsi?
+        feedback: That is to a boy.
+      - id: i
+        text: mādhā faʿaltu amsi?
+        feedback: That asks what I did.
+      unsure: Who is being asked?
+      hint: Think of -ti.
+      retry:
+        prompt: Which question goes to Zayd?
+        options:
+        - id: m
+          text: mādhā faʿalta amsi?
+          correct: true
+          feedback: Yes. A boy takes -ta.
+        - id: f
+          text: mādhā faʿalti amsi?
+          feedback: That is to a girl.
+        - id: i
+          text: mādhā faʿaltu amsi?
+          feedback: That asks what I did.
+  product: A card with a question and an answer about a made-up child.
+  self_check:
+  - The question starts with mādhā.
+  - The question ending matches who is asked.
+  - The answer verbs end in -tu.
+  paper: Fold a card in half. Write the question outside and the answer inside.
+checks:
+  a:
+    id: ar-g05.u6.ca
+    title: Check A
+    items:
+    - id: ar-g05.u6.ca.1
+      goal: ar-g05.u6.o24
+      kind: recall
+      rationale: Recall of a four-verb answer with one speaker, from lesson 4.
+      type: choice
+      prompt: Zayd says he woke up, drank, sat down and drew. Which answer is his?
+      options:
+      - id: a
+        text: '{w:s-ans-i}.'
+        correct: true
+        feedback: Yes. All four verbs speak about Zayd himself, in order.
+      - id: b
+        text: '{w:s-ans-he}.'
+        feedback: These talk about another boy, not about the speaker.
+      - id: c
+        text: '{w:s-ans-mix}.'
+        feedback: The person changes in the middle of the answer.
+      unsure: Check one verb at a time.
+      hint: Ask who is talking, and check every ending for that person.
+    - id: ar-g05.u6.ca.2
+      goal: ar-g05.u6.o23
+      kind: meaning
+      rationale: Meaning of mādhā from lesson 3.
+      type: choice
+      prompt: What does mādhā ask?
+      options:
+      - id: a
+        text: what, before an action
+        correct: true
+        feedback: Yes. It asks about what was done.
+      - id: b
+        text: where
+        feedback: That is ayna.
+      - id: c
+        text: when
+        feedback: It does not ask for a time.
+      unsure: Think of the card question.
+      hint: It comes before a verb.
+    - id: ar-g05.u6.ca.3
+      goal: ar-g05.u6.o21
+      kind: source
+      rationale: Seeing who I points to in a verse's English.
+      show: q:18:73
+      type: choice
+      prompt: In the English of this verse, who says I forgot? Wroth is an old word for angry.
+      options:
+      - id: a
+        text: Prophet Musa, speaking about himself
+        correct: true
+        feedback: Yes. The words I forgot are about the speaker.
+      - id: b
+        text: A person talking about someone else
+        feedback: The word I points at the speaker.
+      - id: c
+        text: No one. I is not a person
+        feedback: I always points at the speaker.
+      unsure: Look at who the verse says is speaking.
+      hint: I points at the one who talks.
+    - id: ar-g05.u6.ca.4
+      goal: ar-g05.u6.o22
+      kind: apply
+      rationale: Choosing -ti for a girl, from lesson 2.
+      type: choice
+      prompt: Zayd tells Hind you wrote. Which word does he say?
+      options:
+      - id: a
+        text: katabti
+        correct: true
+        feedback: Yes. She is a girl listener.
+      - id: b
+        text: katabta
+        feedback: That is for a boy.
+      - id: c
+        text: katabtu
+        feedback: That means I wrote.
+      unsure: Who hears it?
+      hint: Who hears it, and which ending goes with that listener?
+    - id: ar-g05.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer on mixing the endings, with a new verb.
+      type: choice
+      prompt: Hind says I came back. The he word is rajaʿa. Which word is it?
+      options:
+      - id: a
+        text: rajaʿtu
+        correct: true
+        feedback: Yes. She speaks about herself.
+      - id: b
+        text: rajaʿti
+        feedback: That speaks to a girl. Hind is speaking.
+      - id: c
+        text: rajaʿat
+        feedback: That talks about her.
+      unsure: Ask who is speaking.
+      hint: The speaker takes one special ending.
+  b:
+    id: ar-g05.u6.cb
+    title: Check B
+    items:
+    - id: ar-g05.u6.cb.1
+      goal: ar-g05.u6.o21
+      kind: recall
+      rationale: Recall of the speaker's ending, from lesson 1.
+      type: choice
+      prompt: Hind, a made-up girl, tells you that she read. Which word does she say?
+      options:
+      - id: a
+        text: '{w:read-i}'
+        correct: true
+        feedback: Yes. She speaks about herself.
+      - id: b
+        text: '{w:read-she}'
+        feedback: That is what someone else says about her.
+      - id: c
+        text: '{w:read-f}'
+        feedback: That is said to a girl who is listening.
+      unsure: Who is talking here?
+      hint: Decide whether she is speaking, spoken to or spoken about.
+    - id: ar-g05.u6.cb.2
+      goal: ar-g05.u6.o24
+      kind: meaning
+      rationale: Why one person is kept, from lesson 4.
+      type: choice
+      prompt: A made-up child answers with four verbs. What should the endings do?
+      options:
+      - id: a
+        text: All end in -tu, for one speaker.
+        correct: true
+        feedback: Yes. Keep one person.
+      - id: b
+        text: Change from -tu to -ta to -ti.
+        feedback: That would change the person mid story.
+      - id: c
+        text: All end in -a.
+        feedback: That talks about someone else.
+      unsure: Who is telling the story?
+      hint: Keep the same speaker.
+    - id: ar-g05.u6.cb.3
+      goal: ar-g05.u6.o22
+      kind: source
+      rationale: Seeing that one person speaks to another in a verse's English.
+      show: q:18:75
+      type: choice
+      prompt: A servant of Allah speaks to Prophet Musa about being patient. Which words show someone is spoken to? Couldst is an old way to say could.
+      options:
+      - id: a
+        text: thee and thou
+        correct: true
+        feedback: Yes. Both are old words for you, said to one listener.
+      - id: b
+        text: I
+        feedback: That is the speaker.
+      - id: c
+        text: He
+        feedback: That names the one who said it.
+      unsure: Find the person being addressed.
+      hint: Which words could you swap for the word you?
+    - id: ar-g05.u6.cb.4
+      goal: ar-g05.u6.o23
+      kind: apply
+      rationale: Asking a made-up girl about yesterday.
+      type: choice
+      prompt: Which question asks a made-up girl what she did yesterday?
+      options:
+      - id: a
+        text: mādhā faʿalti amsi?
+        correct: true
+        feedback: Yes. It speaks to a girl.
+      - id: b
+        text: mādhā faʿalta amsi?
+        feedback: That speaks to a boy.
+      - id: c
+        text: ayna faʿalti amsi?
+        feedback: Ayna asks where.
+      unsure: Check two things.
+      hint: The question word and the ending.
+    - id: ar-g05.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer on the likely error, with words not sorted before.
+      type: sort
+      prompt: Sort these words by who they are about.
+      categories:
+      - {id: me, label: 'I, the speaker'}
+      - {id: boy, label: 'You, a boy'}
+      - {id: girl, label: 'You, a girl'}
+      items:
+      - {id: a, text: '{w:sat-i}', category: me, feedback: -tu is the speaker.}
+      - {id: b, text: '{w:sat-m}', category: boy, feedback: -ta speaks to a boy.}
+      - {id: c, text: '{w:sat-f}', category: girl, feedback: -ti speaks to a girl.}
+      - {id: d, text: '{w:wore-i}', category: me, feedback: -tu is the speaker.}
+      hint: Read the last vowel.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

@@ -1,0 +1,140 @@
+id: ar-g05.u3.l9
+unit: ar-g05.u3
+number: 9
+slug: i-am
+title: "I am"
+question: "How do you say I am?"
+outcome:
+  id: ar-g05.u3.o9
+  can: say who a made-up child is with anā and a role word
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+  - { id: speaker, term: speaker, plain: "the person who is talking" }
+  - { id: role, term: role, plain: "what someone is, like a pupil or a teacher" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new voice
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zayd is a made-up boy in a made-up class. It is the first day. He wants to tell the others who he is.
+      - type: figure
+        asset: ar-g05-pic-classroom
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Zayd wants to say I am a pupil. Guess: how many Arabic words will he need?"
+        options:
+          - { id: two, text: "Two: one for I and one for pupil.", correct: true, feedback: "Yes. Arabic needs no separate word for am or a here." }
+          - { id: three, text: "Three: one each for I, am and pupil.", feedback: "English uses four words: I, am, a, pupil. Arabic can say this with two." }
+          - { id: one, text: "One: only the word for pupil.", feedback: "Then we would not know who is meant. The sentence needs a word for I." }
+        unsure: "Count the English words. Then ask which one Arabic might leave out."
+        hint: "Think about the words is and are in Arabic."
+
+  - id: read
+    title: I am
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [ana, tilmidh, tilmidha, muallim, muallima]
+      - type: gloss
+        term: speaker
+      - type: gloss
+        term: role
+      - type: text
+        text: |
+          The speaker says {w:ana} and then the role. {w:s-ana-m}. This is what a boy who is a pupil says. A girl who is a pupil says: {w:s-ana-f}.
+
+          Look at the two sentences. The first word stays the same. The role word changes. The word for a girl ends in -atun.
+      - type: figure
+        asset: ar-g05-u3-i-am
+      - type: text
+        text: |
+          Read the two rows again. A boy and a girl both start with anā. Only the second word changes. Look at its end.
+
+          In running speech, the last a of anā is short, like ana. When you stop on it, it is long.
+      - type: example
+        title: A worked example
+        setup: "Zayd is a made-up boy. He wants to say who he is."
+        moves:
+          - { label: Who is speaking, text: "Zayd is speaking about himself. He starts with {w:ana}." }
+          - { label: Pick the role, text: "He is a pupil and a boy. The word is {w:tilmidh}." }
+          - { label: Say it, text: "Put them side by side: {w:s-ana-m}. It means I am a pupil." }
+      - type: text
+        text: |
+          There is no recording here. To hear how the words sound, ask a teacher or a fluent speaker you trust.
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 24 and 31. It is used for the word for I and the way a sentence can do without am. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the speakers
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Who could say each line about themselves: a boy or man, or a girl or woman?"
+        categories:
+          - { id: boy, label: A boy or man }
+          - { id: girl, label: A girl or woman }
+        items:
+          - { id: a, text: "{w:s-ana-m}", category: boy, feedback: "The role word has no -atun ending. It is the form for a boy." }
+          - { id: b, text: "{w:s-ana-f}", category: girl, feedback: "The role word ends in -atun. It is the form for a girl." }
+          - { id: c, text: "{w:s-ana-teacher-m}", category: boy, feedback: "The word for a man teacher has no -atun ending." }
+          - { id: d, text: "{w:s-ana-teacher-f}", category: girl, feedback: "The word for a woman teacher ends in -atun." }
+        after: "The first word is the same every time. The role word shows the difference."
+        hint: "Look at the end of the second word."
+
+      - type: text
+        text: |
+          When you make a new line, ask two questions. Who is speaking? What role do they have? Then choose the words that fit both.
+
+          You can cover the English and guess the meaning. Then check your guess. A wrong guess is fine. It shows you where to look.
+
+  - id: transfer
+    title: A new speaker
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hind is a made-up girl. In a play, she pretends to be the teacher. She stands by the board and speaks.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line does Hind say to mean I am a teacher?"
+        options:
+          - { id: f, text: "{w:s-ana-teacher-f}", correct: true, feedback: "Yes. Hind is a girl, so the role word ends in -atun." }
+          - { id: m, text: "{w:s-ana-teacher-m}", feedback: "This is the form for a man or boy. Hind is a girl." }
+          - { id: p, text: "{w:s-ana-f}", feedback: "This says I am a pupil. In the play Hind is the teacher." }
+        reason:
+          prompt: "Why does that line fit?"
+          options:
+            - { id: role, text: "Hind is a girl and plays the teacher.", correct: true, feedback: "Yes. Both the role and the speaker matter." }
+            - { id: ana, text: "The word for I changes for girls.", feedback: "The word for I stays the same. The role word changes." }
+            - { id: board, text: "The board is a feminine thing.", feedback: "The board is not who Hind is. Look at the role word." }
+        unsure: "First find the role. Then ask if the speaker is a girl or a boy."
+        hint: "Two things must fit: the role and the speaker."
+        retry:
+          prompt: "Another one. In the play Zayd pretends to be the teacher. What does he say for I am a teacher?"
+          options:
+            - { id: m, text: "{w:s-ana-teacher-m}", correct: true, feedback: "Yes. Zayd is a boy, so the role word has no -atun." }
+            - { id: f, text: "{w:s-ana-teacher-f}", feedback: "This is the form for a woman or girl. Zayd is a boy." }
+            - { id: p, text: "{w:s-ana-m}", feedback: "This says I am a pupil. Zayd is playing the teacher." }
+
+recall:
+  - { id: ar-g05.u3.l9.r1, q: "Which word means I, and does it change for a girl?", a: "{w:ana}. It is the same for a boy and a girl." }
+  - { id: ar-g05.u3.l9.r2, q: "How does a girl say I am a pupil?", a: "{w:s-ana-f}." }
+
+paper:
+  title: A badge for a made-up child
+  text: |
+    Draw a badge on paper. Give your made-up child a name, such as Zayd or Hind. Write the Latin letters of the line that child would say. Use anā and one role word, tilmīdhun, tilmīdhatun, muʿallimun or muʿallimatun. Draw a small book beside it. Keep it about a made-up child.

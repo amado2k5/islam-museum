@@ -1,0 +1,224 @@
+id: ar-g05.u4
+number: 4
+slug: unit-4
+title: "Where it is"
+question: How do you say where something is?
+intro: |
+  In this unit you say where things are. You use small place words such as in, on, under and beside. There is no recording, so ask a teacher or a fluent speaker to help you hear the words.
+lessons: [ar-g05.u4.l13, ar-g05.u4.l14, ar-g05.u4.l15, ar-g05.u4.l16]
+likely_error: "Swapping the place and the thing."
+repair: "Start with the thing or with the place, as in the model sentences, and check what is where."
+summary_points:
+  - "fī means in and ʿalā means on."
+  - "amāma means in front of and khalfa means behind."
+  - "taḥta means under and bi-jānibi means beside."
+  - "A place sentence can start with the thing or with the place."
+key_visual: ar-g05-u4-key
+handout:
+  title: My room in sentences
+  task: |
+    Draw a made-up room on paper. Put a table, a bed, a door, a pen, a ball and a bag in it. Write three model sentences from this unit under your drawing. Draw the things so that each sentence is true. Read them to a teacher or a fluent speaker you trust.
+  needs: Paper and coloured pencils.
+investigation:
+  id: ar-g05.u4.inv
+  title: Draw a room with labels
+  minutes: 15
+  brief: "Make a room picture with labels. Each label says where a thing is."
+  steps:
+    - id: draw
+      title: Draw the room
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Draw a made-up room. Put a table with a pen on it. Put a chair in front of the table.
+        - type: sort
+          id: words
+          evidence: guided
+          prompt: "Which word tells where each thing is?"
+          categories:
+            - { id: ala, label: "ʿalā (on)" }
+            - { id: amama, label: "amāma (in front)" }
+          items:
+            - { id: a, text: "a pen on top of a table", category: ala, feedback: "On top means on." }
+            - { id: b, text: "a chair between you and a table", category: amama, feedback: "It is on your side of the table, so it is in front." }
+            - { id: c, text: "a cup on top of a shelf", category: ala, feedback: "On top means on." }
+            - { id: d, text: "a bench between you and a door", category: amama, feedback: "The bench is in front of the door." }
+          hint: "Ask if it is on top, or on your side of something."
+    - id: label
+      title: Add the labels
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Write one model sentence beside each thing. Copy the Latin letters from the lessons. Start with the thing.
+        - type: teachback
+          id: two
+          prompt: "Say or write two place sentences about your room."
+          model: "{w:s-pen-table}. {w:s-chair-table}."
+          criteria:
+            - "Each sentence names a thing."
+            - "Each sentence has a place word."
+            - "The picture shows what the sentence says."
+    - id: more
+      title: Add a window view
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Draw a second small picture of a house with a garden behind it. Add one more label. Check that the thing comes first.
+        - type: choice
+          id: garden
+          evidence: independent
+          prompt: "Which sentence matches your garden behind the house?"
+          options:
+            - { id: ok, text: "{w:s-garden-house}", correct: true, feedback: "Yes. The garden is behind the house." }
+            - { id: chair, text: "{w:s-chair-table}", feedback: "This is about a chair." }
+            - { id: pen, text: "{w:s-pen-table}", feedback: "This is about a pen." }
+          unsure: "Find the sentence with the word for behind."
+          hint: "Look at the middle word."
+          retry:
+            prompt: "Another one. A chair stands in front of a table. Which sentence?"
+            options:
+              - { id: ok, text: "{w:s-chair-table}", correct: true, feedback: "Yes. It says the chair is in front of the table." }
+              - { id: pen, text: "{w:s-pen-table}", feedback: "This is about the pen." }
+              - { id: garden, text: "{w:s-garden-house}", feedback: "This is about a garden." }
+  product: "A room picture with three or four labels."
+  self_check:
+    - "Each label names a thing first."
+    - "Each label has one place word."
+    - "The picture matches each label."
+  paper: "Draw the room on a sheet and write each sentence beside its thing. Fold the sheet so a partner or a grown-up you trust can guess each place."
+checks:
+  a:
+    id: ar-g05.u4.ca
+    title: Check A
+    items:
+      - id: ar-g05.u4.ca.1
+        goal: ar-g05.u4.o14
+        kind: recall
+        rationale: "Lesson 14: the word for behind."
+        type: choice
+        prompt: "Which word means behind?"
+        options:
+          - { id: kh, text: "{w:khalfa}", correct: true, feedback: "Yes. It means behind." }
+          - { id: am, text: "{w:amama}", feedback: "This means in front of." }
+          - { id: ta, text: "{w:tahta}", feedback: "This means under." }
+        unsure: "Think of the garden that the house hides."
+        hint: "It is the other one from in front."
+      - id: ar-g05.u4.ca.2
+        goal: ar-g05.u4.o15
+        kind: meaning
+        rationale: "Lesson 15: meaning of a model sentence."
+        type: choice
+        prompt: "What does {w:s-ball-bed} mean?"
+        options:
+          - { id: under, text: "The ball is under the bed.", correct: true, feedback: "Yes. taḥta means under." }
+          - { id: on, text: "The ball is on the bed.", feedback: "The word for on is ʿalā." }
+          - { id: beside, text: "The ball is beside the bed.", feedback: "The word for beside is bi-jānibi." }
+        unsure: "Which place word is in the middle?"
+        hint: "Find the second word."
+      - id: ar-g05.u4.ca.3
+        goal: ar-g05.u4.o13
+        kind: source
+        show: "q:30:18"
+        rationale: "Lesson 13: find the word for in, in a verse shown whole."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words count with their word. A last letter may be written without its two dots. Find word 3 of the verse. Which word of this unit is it?"
+        options:
+          - { id: fi, text: "{w:fi}, in", correct: true, feedback: "Yes. Word 3 is the word for in. The verse writes it without two dots." }
+          - { id: ala, text: "{w:ala}, on", feedback: "Look at word 3 again. It has a different first letter." }
+          - { id: kh, text: "{w:khalfa}, behind", feedback: "Word 3 is shorter than the word for behind." }
+        unsure: "Count three words from the right."
+        hint: "The verse shown in English says in the heavens."
+      - id: ar-g05.u4.ca.4
+        goal: ar-g05.u4.o16
+        kind: apply
+        rationale: "Lesson 16: matching a sentence to a new scene."
+        type: choice
+        prompt: "In a made-up room, a chair stands in front of a table. Which sentence?"
+        options:
+          - { id: ok, text: "{w:s-chair-table}", correct: true, feedback: "Yes. The chair is in front." }
+          - { id: pen, text: "{w:s-pen-table}", feedback: "This is about a pen on a table." }
+          - { id: ball, text: "{w:s-ball-bed}", feedback: "This is about a ball." }
+        unsure: "Find the sentence with the word for a chair."
+        hint: "Look at the first word."
+      - id: ar-g05.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error: thing and place swapped."
+        type: choice
+        prompt: "A made-up boy means a pen is on a table. He writes the table is on the pen. He keeps the word on. What is the fix?"
+        options:
+          - { id: swap, text: "Swap them so that the pen is the thing and the table is the place.", correct: true, feedback: "Yes. The thing that sits on top is the pen." }
+          - { id: word, text: "Change on to in, and keep the rest.", feedback: "Then it would say the table is in the pen. The two things are swapped." }
+          - { id: none, text: "Nothing. Both sentences mean the same.", feedback: "A table on a pen is not a pen on a table." }
+        unsure: "What is sitting on top?"
+        hint: "Ask which thing is where."
+  b:
+    id: ar-g05.u4.cb
+    title: Check B
+    items:
+      - id: ar-g05.u4.cb.1
+        goal: ar-g05.u4.o13
+        kind: recall
+        rationale: "Lesson 13: the word for on."
+        type: choice
+        prompt: "Which word means on?"
+        options:
+          - { id: ala, text: "{w:ala}", correct: true, feedback: "Yes. It means on." }
+          - { id: fi, text: "{w:fi}", feedback: "This means in." }
+          - { id: bi, text: "{w:bijanibi}", feedback: "This means beside." }
+        unsure: "Think of a pen lying on a table."
+        hint: "It is the word used with the pen."
+      - id: ar-g05.u4.cb.2
+        goal: ar-g05.u4.o14
+        kind: meaning
+        rationale: "Lesson 14: meaning of a model sentence."
+        type: choice
+        prompt: "What does {w:s-garden-house} mean?"
+        options:
+          - { id: behind, text: "The garden is behind the house.", correct: true, feedback: "Yes. khalfa means behind." }
+          - { id: front, text: "The garden is in front of the house.", feedback: "The word for in front is amāma." }
+          - { id: in, text: "The garden is in the house.", feedback: "The word for in is fī." }
+        unsure: "Find the middle word."
+        hint: "Is it amāma or khalfa?"
+      - id: ar-g05.u4.cb.3
+        goal: ar-g05.u4.o15
+        kind: source
+        show: "q:48:18"
+        rationale: "Lesson 15: find the word for under, in a verse shown whole."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words count with their word. Here believers make a serious promise to Prophet Muhammad. Thee means him. The round sign is not a word. Find word 8 of the verse. Which word of this unit is it?"
+        options:
+          - { id: tahta, text: "{w:tahta}, under", correct: true, feedback: "Yes. Word 8 is the word for under. Beneath means under, so it says under the tree." }
+          - { id: am, text: "{w:amama}, in front of", feedback: "Count again. Word 8 starts with a different letter." }
+          - { id: ala, text: "{w:ala}, on", feedback: "Word 8 has two dots above its first letter." }
+        unsure: "Count from the right until you reach eight."
+        hint: "The English says beneath the tree."
+      - id: ar-g05.u4.cb.4
+        goal: ar-g05.u4.o16
+        kind: apply
+        rationale: "Lesson 16: choose the sentence for a new scene."
+        type: choice
+        prompt: "In a made-up house, a bag stands next to a door. Which sentence?"
+        options:
+          - { id: ok, text: "{w:s-bag-door}", correct: true, feedback: "Yes. The bag is beside the door." }
+          - { id: ball, text: "{w:s-ball-bed}", feedback: "This is about a ball under a bed." }
+          - { id: chair, text: "{w:s-chair-table}", feedback: "This is about a chair." }
+        unsure: "Which sentence names a bag?"
+        hint: "Look for the word for a bag first."
+      - id: ar-g05.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error: place and thing swapped, new setting."
+        type: choice
+        prompt: "A bed is in a room. A made-up girl writes the room is in the bed. What is the fix?"
+        options:
+          - { id: ok, text: "Say the bed is in the room.", correct: true, feedback: "Yes. The bed is the thing and the room is the place." }
+          - { id: on, text: "Change in to on.", feedback: "The room is not on the bed either. The two are swapped." }
+          - { id: none, text: "Keep it as it is.", feedback: "A room cannot fit inside a bed." }
+        unsure: "Which is bigger, and which is inside?"
+        hint: "Start with the thing that is inside."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

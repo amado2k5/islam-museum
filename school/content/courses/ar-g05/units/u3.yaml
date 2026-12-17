@@ -1,0 +1,222 @@
+id: ar-g05.u3
+number: 3
+slug: unit-3
+title: "Who"
+question: How do you say who someone is?
+intro: |
+  In this unit you say who someone is. You speak about yourself, about a made-up friend and to a made-up friend. There is no recording, so ask a teacher or a fluent speaker to help you hear the words.
+lessons: [ar-g05.u3.l9, ar-g05.u3.l10, ar-g05.u3.l11, ar-g05.u3.l12]
+likely_error: "Mixing anta and anti."
+repair: "Check who is spoken to. Use anta for a boy or man and anti for a girl or woman."
+summary_points:
+  - "anā means I. It is the same for a boy and a girl."
+  - "For people, huwa is for a boy or man, and hiya for a girl or woman."
+  - "anta speaks to a boy or man, and anti speaks to a girl or woman."
+  - "To introduce a made-up child, name them and then say what they are."
+key_visual: ar-g05-u3-key
+handout:
+  title: Name card for a made-up child
+  task: |
+    Fold a sheet in half. Draw a made-up child's school bag on the front. Inside, write two Latin lines that introduce the child. Add one line with anta or anti, as if you were speaking to the child. Use only words from this unit. Ask a teacher or a fluent speaker you trust to read it with you.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g05.u3.inv
+  title: Make a name card
+  minutes: 15
+  brief: "Make a name card for a made-up child. It says who the child is, and it can be read out."
+  steps:
+    - id: pick
+      title: Pick the child
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Choose a made-up boy called Zayd or a made-up girl called Hind. Draw a small card. Write the name in Latin letters.
+        - type: sort
+          id: names
+          evidence: guided
+          prompt: "Which line goes with a boy and which with a girl?"
+          categories:
+            - { id: boy, label: A boy }
+            - { id: girl, label: A girl }
+          items:
+            - { id: a, text: "{w:s-ana-m}", category: boy, feedback: "This role word has no -atun ending." }
+            - { id: b, text: "{w:s-ana-f}", category: girl, feedback: "This role word ends in -atun." }
+            - { id: c, text: "{w:s-hiya-pupil}", category: girl, feedback: "hiya talks about a girl." }
+            - { id: d, text: "{w:s-huwa-pupil}", category: boy, feedback: "huwa talks about a boy." }
+          hint: "Look at the words and their endings."
+    - id: lines
+      title: Write two lines
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            On the card, write two lines. The first is what the child says about himself or herself. The second is what a friend says about the child.
+        - type: teachback
+          id: two
+          prompt: "Say or write the two lines about your made-up child."
+          model: "{w:s-ana-m}. {w:s-huwa-pupil}."
+          criteria:
+            - "The first line begins with the word for I."
+            - "The second line begins with huwa or hiya."
+            - "Both lines speak of the same child."
+    - id: speak
+      title: A friend's line
+      minutes: 5
+      blocks:
+        - type: choice
+          id: to
+          evidence: independent
+          prompt: "A friend talks about Hind and says she is a pupil. Which line?"
+          options:
+            - { id: she, text: "{w:s-hiya-pupil}", correct: true, feedback: "Yes. Hind is talked about, and she is a girl." }
+            - { id: he, text: "{w:s-huwa-pupil}", feedback: "This talks about a boy." }
+            - { id: ana, text: "{w:s-ana-f}", feedback: "This is Hind speaking about herself." }
+          unsure: "Who is talking, and who is talked about?"
+          hint: "The friend does not speak about herself."
+          retry:
+            prompt: "Another one. A friend talks about Zayd and says he is a pupil. Which line?"
+            options:
+              - { id: he, text: "{w:s-huwa-pupil}", correct: true, feedback: "Yes. Zayd is a boy." }
+              - { id: she, text: "{w:s-hiya-pupil}", feedback: "This talks about a girl." }
+              - { id: ana, text: "{w:s-ana-m}", feedback: "This is Zayd speaking about himself." }
+  product: "A name card with two lines about a made-up child."
+  self_check:
+    - "My card is about a made-up child."
+    - "The child's own line begins with the word for I."
+    - "Boy words stay with a boy and girl words stay with a girl."
+    - "The line about my friend begins with huwa or hiya."
+  paper: "Draw the card on paper. Write the Latin lines and the English meaning under each line. Draw a small flower on the front."
+checks:
+  a:
+    id: ar-g05.u3.ca
+    title: Check A
+    items:
+      - id: ar-g05.u3.ca.1
+        goal: ar-g05.u3.o9
+        kind: recall
+        rationale: "Lesson 9: the word for I."
+        type: choice
+        prompt: "Which word means I?"
+        options:
+          - { id: ana, text: "{w:ana}", correct: true, feedback: "Yes. It is the word for I." }
+          - { id: huwa, text: "{w:huwa}", feedback: "This means he." }
+          - { id: anta, text: "{w:anta}", feedback: "This means you, to a boy or man." }
+        unsure: "Think about how Zayd began his line."
+        hint: "The word points at the speaker."
+      - id: ar-g05.u3.ca.2
+        goal: ar-g05.u3.o12
+        kind: meaning
+        rationale: "Lesson 12: what the introduction means."
+        type: choice
+        prompt: "What does {w:s-this-zayd} mean?"
+        options:
+          - { id: this, text: "This is Zayd.", correct: true, feedback: "Yes. It points and names." }
+          - { id: he, text: "He is a pupil.", feedback: "The name is here, and there is no word for pupil." }
+          - { id: you, text: "You are Zayd.", feedback: "The first word means this, not you." }
+        unsure: "Which word points to a person?"
+        hint: "Look at the first word."
+      - id: ar-g05.u3.ca.3
+        goal: ar-g05.u3.o10
+        kind: source
+        show: "q:112:1"
+        rationale: "Lesson 10: find the word for he in a verse shown whole."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words count as part of the word they join. The line that opens the surah is not counted. Find word 2 of the verse. Which word of this unit is it?"
+        options:
+          - { id: huwa, text: "{w:huwa}, he", correct: true, feedback: "Yes. Word 2 is the word for he. Here it speaks of Allah, who is not a man." }
+          - { id: ana, text: "{w:ana}, I", feedback: "Count again. Word 2 begins with a different letter." }
+          - { id: anta, text: "{w:anta}, you", feedback: "Look at word 2 again. It is shorter than the word for you." }
+        unsure: "Count the words from the right, after the opening line."
+        hint: "Compare the shape of word 2 with the words of this unit."
+      - id: ar-g05.u3.ca.4
+        goal: ar-g05.u3.o11
+        kind: apply
+        rationale: "Lesson 11 in a new scene: the listener decides."
+        type: choice
+        prompt: "A grown-up praises a made-up girl for being lively. Which line?"
+        options:
+          - { id: ti, text: "{w:s-anti}", correct: true, feedback: "Yes. The listener is a girl." }
+          - { id: ta, text: "{w:s-anta}", feedback: "This speaks to a boy." }
+          - { id: ana, text: "{w:s-ana-f}", feedback: "This says who I am." }
+        unsure: "Who hears the words?"
+        hint: "The listener decides."
+      - id: ar-g05.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error: anta and anti mixed up, in a new setting."
+        type: choice
+        prompt: "A boy speaks to his aunt and writes {w:anta}. What is the fix?"
+        options:
+          - { id: ti, text: "Change it to {w:anti}, because he speaks to a woman.", correct: true, feedback: "Yes. The listener is a woman." }
+          - { id: keep, text: "Keep it, because the speaker is a boy.", feedback: "The speaker does not decide. The listener does." }
+          - { id: huwa, text: "Change it to {w:huwa}.", feedback: "huwa talks about someone. The boy speaks to his aunt." }
+        unsure: "Who is being spoken to?"
+        hint: "Think about the person who hears."
+  b:
+    id: ar-g05.u3.cb
+    title: Check B
+    items:
+      - id: ar-g05.u3.cb.1
+        goal: ar-g05.u3.o10
+        kind: recall
+        rationale: "Lesson 10: the word for she."
+        type: choice
+        prompt: "Which word talks about a girl or woman?"
+        options:
+          - { id: hiya, text: "{w:hiya}", correct: true, feedback: "Yes. It means she." }
+          - { id: huwa, text: "{w:huwa}", feedback: "This talks about a boy or man." }
+          - { id: anti, text: "{w:anti}", feedback: "This speaks to a girl. It does not talk about her." }
+        unsure: "Pick the word that means she."
+        hint: "It is not a word for you."
+      - id: ar-g05.u3.cb.2
+        goal: ar-g05.u3.o11
+        kind: meaning
+        rationale: "Lesson 11: meaning of a line with you."
+        type: choice
+        prompt: "What does {w:s-anta} mean?"
+        options:
+          - { id: boy, text: "You are a lively boy.", correct: true, feedback: "Yes. It speaks to a boy." }
+          - { id: girl, text: "You are a lively girl.", feedback: "This line has the boy form of the word for you." }
+          - { id: he, text: "He is a lively boy.", feedback: "The line begins with you, not he." }
+        unsure: "Find the first word."
+        hint: "Is it you, he or I?"
+      - id: ar-g05.u3.cb.3
+        goal: ar-g05.u3.o9
+        kind: source
+        show: "q:20:14"
+        rationale: "Lesson 9: find the word for I in a verse shown whole."
+        type: choice
+        prompt: "In this verse Allah speaks to Prophet Musa. Lo is an old word that draws attention to something important. The spelling has extra signs. Small attached words count with their word. Find word 2 of the verse. Which word of this unit is it?"
+        options:
+          - { id: ana, text: "{w:ana}, I", correct: true, feedback: "Yes. Word 2 is the word for I." }
+          - { id: huwa, text: "{w:huwa}, he", feedback: "Look at word 2 again. It does not start like the word for he." }
+          - { id: anta, text: "{w:anta}, you", feedback: "Count the letters. Word 2 does not end like the word for you." }
+        unsure: "Count two words from the right."
+        hint: "Compare word 2 with the words for people."
+      - id: ar-g05.u3.cb.4
+        goal: ar-g05.u3.o12
+        kind: apply
+        rationale: "Lesson 12: two sentences for a new child."
+        type: choice
+        prompt: "Which two lines introduce a made-up girl called Hind as a pupil?"
+        options:
+          - { id: ok, text: "{w:s-this-hind}. {w:s-hiya-pupil}.", correct: true, feedback: "Yes. Both lines are for a girl." }
+          - { id: m, text: "{w:s-this-zayd}. {w:s-huwa-pupil}.", feedback: "These lines are about Zayd, a boy. Hind is a girl." }
+          - { id: mix, text: "{w:s-this-hind}. {w:s-huwa-pupil}.", feedback: "The second line changes to a boy." }
+        unsure: "Is Hind a boy or a girl?"
+        hint: "Keep one person in both lines."
+      - id: ar-g05.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error, in a new setting."
+        type: choice
+        prompt: "A girl tells a boy in a made-up team that he is lively. Which word for you?"
+        options:
+          - { id: ta, text: "{w:anta}", correct: true, feedback: "Yes. The listener is a boy." }
+          - { id: ti, text: "{w:anti}", feedback: "The speaker is a girl, but she speaks to a boy." }
+          - { id: ana, text: "{w:ana}", feedback: "This means I." }
+        unsure: "Who hears it?"
+        hint: "Look for the listener."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

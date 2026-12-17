@@ -1,0 +1,200 @@
+id: ar-g05.u8.l32
+unit: ar-g05.u8
+number: 32
+slug: yesterday-in-four-sentences
+title: Yesterday in four sentences
+question: Can you write yesterday in four sentences?
+outcome:
+  id: ar-g05.u8.o32
+  can: write a made-up child's yesterday in four sentences and check it
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+- id: model
+  term: model answer
+  plain: one good example to compare with, not the only right one
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: The last task
+  minutes: 2
+  blocks:
+  - type: story
+    text: Hind is a made-up girl. A pupil now writes four sentences about her yesterday. The pupil has a plan and
+      knows the endings. What is left is to write and then check.
+  - type: figure
+    asset: ar-g05-pic-day-drawing
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Your sentences are not the same as the model. What might that mean?
+    options:
+    - id: o
+      text: They may still be correct in another way.
+      correct: true
+      feedback: Yes. There is often more than one good answer.
+    - id: w
+      text: They must be wrong.
+      feedback: A model is one good answer, not the only one.
+    - id: n
+      text: The model is wrong.
+      feedback: A model can be right while yours is also right.
+    unsure: Think about two friends telling the same day.
+    hint: Can two different tellings both be right?
+- id: read
+  title: Five checks
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: model
+  - type: text
+    text: Check your four sentences five times. Is each verb a past verb? Does each ending match the child? Does line one start with amsi? Do lines two to four start with then? Is it about a made-up child?
+  - type: figure
+    asset: ar-g05-u8-checklist
+  - type: text
+    text: Read the model below. It is one way to write a day. A teacher or fluent speaker is needed to hear whether
+      your sounds are right.
+  - type: text
+    text: Read each of your lines once for each check. It is easier to look for one thing at a time than for all
+      five together. If a line fails a check, change only that part.
+  - type: text
+    text: Your story may use other actions than the model. A made-up child can read, sit, draw or play. What matters
+      is that each action is finished and the ending fits.
+  - type: example
+    title: A worked example
+    setup: Here is a model for Hind.
+    moves:
+    - label: One
+      text: '{w:s-y-hind}.'
+    - label: Two
+      text: '{w:s-then-hind-milk}.'
+    - label: Three
+      text: '{w:s-then-played-she}.'
+    - label: Four
+      text: '{w:s-then-drew-she}.'
+  - type: more
+    title: Where this comes from
+    text: The past endings used here follow page 62 of Thatcher's grammar of 1911.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Check a friend
+  minutes: 2
+  blocks:
+  - type: choice
+    id: err
+    evidence: guided
+    prompt: A line about Hind says {w:s-then-ate-he}. Which check does it fail?
+    options:
+    - id: e
+      text: The ending does not match the child.
+      correct: true
+      feedback: Yes. Hind needs the she form.
+    - id: t
+      text: It does not start with then.
+      feedback: It does start with then.
+    - id: v
+      text: It has no past verb.
+      feedback: It has one, but the form is wrong for her.
+    unsure: Go through the five checks one by one.
+    hint: Who is the line about, and how does the verb end?
+    reason:
+      prompt: What would fix it?
+      options:
+      - id: s
+        text: Use the she form, ending in -at.
+        correct: true
+        feedback: Yes. That matches Hind.
+      - id: d
+        text: Use the I form, ending in -tu.
+        feedback: That would mean I ate.
+      - id: r
+        text: Remove then.
+        feedback: Then is right here.
+  - type: order
+    id: day
+    evidence: guided
+    prompt: Yesterday Zayd woke, ate, read and then sat down. Put the Arabic lines in that order.
+    items:
+    - id: day2
+      text: '{w:s-then-ate-he}.'
+    - id: day4
+      text: '{w:s-then-sat-he}.'
+    - id: day1
+      text: '{w:s-y-woke-zayd}.'
+    - id: day3
+      text: '{w:s-then-read-he}.'
+    orders:
+    - - day1
+      - day2
+      - day3
+      - day4
+    why: The first line says yesterday and names Zayd. The others follow the order in the English.
+    hint: Match each line to one action in the English.
+  - type: text
+    text: Check the other child's lines the same way you check your own. Start with the first line. Ask who it is
+      about. Then read each later line and look at its ending.
+- id: new
+  title: Write yours
+  minutes: 3
+  blocks:
+  - type: choice
+    id: first
+    evidence: independent
+    prompt: You write about a made-up boy called Zayd. Which first line is right?
+    options:
+    - id: a
+      text: '{w:s-y-zayd}.'
+      correct: true
+      feedback: Yes. It names the day, the action and the boy.
+    - id: b
+      text: '{w:s-y-hind}.'
+      feedback: That line is about a girl, Hind.
+    - id: c
+      text: '{w:s-zayd-woke}.'
+      feedback: It does not say yesterday.
+    unsure: Which day, and which form of the verb?
+    hint: Think about the day that is over and who did it.
+    retry:
+      prompt: Now the first line is about Hind. Which is right?
+      options:
+      - id: a
+        text: '{w:s-y-hind}.'
+        correct: true
+        feedback: Yes. It says yesterday and uses the she form.
+      - id: b
+        text: '{w:s-y-zayd}.'
+        feedback: That line is about a boy, Zayd.
+      - id: c
+        text: '{w:s-woke-hind}.'
+        feedback: It does not say yesterday.
+  - type: teachback
+    id: write
+    prompt: On paper, write four sentences about a made-up child's yesterday. Then check them.
+    model: |
+      1. {w:s-y-hind}.
+
+      2. {w:s-then-sat-she}.
+
+      3. {w:s-then-read-she}.
+
+      4. {w:s-then-played-she}.
+    criteria:
+    - Each sentence has a past verb that fits the child, and line one starts with amsi.
+    - Lines two to four start with then.
+    - The child is made up.
+  - type: text
+    text: Take your time. Write one line, check it, and then write the next. When you finish, read all four in order.
+      A grown-up who knows Arabic can listen if you wish.
+recall:
+- id: ar-g05.u8.l32.r1
+  q: What are the five checks?
+  a: Past verb, matching ending, amsi in line one, then on lines two to four, and a made-up child.
+- id: ar-g05.u8.l32.r2
+  q: Must your answer match the model?
+  a: No. Other correct sentences are fine.
+paper:
+  title: My final four
+  text: Copy your four sentences neatly in Latin letters. Add the Arabic if you can copy it from the word tables.
+    Tick each of the five checks. Ask a grown-up who knows Arabic to listen if you wish.

@@ -1,0 +1,159 @@
+id: ar-g05.u6.l24
+unit: ar-g05.u6
+number: 24
+slug: four-actions
+title: Four actions
+question: How do you answer with four verbs?
+outcome:
+  id: ar-g05.u6.o24
+  can: answer as a made-up child with four past verbs about yesterday
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Hind is asked
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd asks Hind what she did yesterday. Hind is a made-up girl. She wants to give a full answer.
+  - type: figure
+    asset: ar-g05-pic-breakfast
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: Hind talks about herself. Which ending do you guess her verbs take?
+    options:
+    - id: tu
+      text: -tu
+      correct: true
+      feedback: Yes. She is the speaker.
+    - id: ti
+      text: -ti
+      feedback: That ending is used when someone speaks to her.
+    - id: at
+      text: -at
+      feedback: That ending is used when someone talks about her.
+    unsure: Ask who is speaking now.
+    hint: Is Hind talking about herself?
+- id: read
+  title: An answer in order
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      Hind can answer with four verbs. She woke, washed, ate and played. Each one ends in -tu, because she speaks about herself.
+
+      The word {w:thumma} joins one action to the next.
+  - type: words
+    title: Four verbs
+    entries:
+    - woke-i
+    - washed-i
+    - ate-i
+    - played-i
+  - type: figure
+    asset: ar-g05-u6-four
+  - type: example
+    title: A worked example
+    setup: Hind gives her answer.
+    moves:
+    - label: First
+      text: She says {w:woke-i}, I woke up.
+    - label: Second
+      text: She says thumma ghasaltu, then I washed.
+    - label: Third
+      text: She says thumma akaltu, then I ate.
+    - label: Fourth
+      text: 'She finishes: {w:s-i-ball}.'
+  - type: text
+    text: |
+      The last sentence means then I played in the garden. A short answer can add more words, but the verbs carry it.
+
+      The verb {w:read-i} could also start an answer about a book. A teacher or fluent speaker can help you say it. There is no recording.
+  - type: figure
+    asset: ar-g05-pic-morning
+  - type: text
+    text: |
+      A full answer can tell a small story. Each action comes in order, and each verb keeps the same speaker. Hind stays the one who speaks.
+
+      If the person changes in the middle, a listener may get lost. Keep -tu all the way through.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's grammar of 1911, page 62, gives the past verb endings, such as -tu for I.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Order the answer
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Put Hind's day in the order she told it.
+  - type: text
+    text: |
+      Other correct answers are fine. You can choose other past verbs from your word list for a made-up child. Keep the ending -tu and keep a clear order.
+  - type: order
+    id: day
+    evidence: guided
+    prompt: Put the four actions in Hind's order.
+    items:
+    - {id: w, text: istayqaẓtu}
+    - {id: g, text: ghasaltu}
+    - {id: a, text: akaltu}
+    - {id: p, text: laʿibtu}
+    orders:
+    - - w
+      - g
+      - a
+      - p
+    why: She woke, then washed, then ate, then played.
+    hint: Which action opens a day?
+    unsure: Look back at the four steps.
+- id: use
+  title: A new answer
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd is asked the same question. He woke, drank, went somewhere and read.
+  - type: choice
+    id: zayd
+    evidence: independent
+    prompt: Which answer fits Zayd, speaking for himself?
+    options:
+    - id: good
+      text: istayqaẓtu. thumma sharibtu. thumma dhahabtu. thumma qaraʾtu.
+      correct: true
+      feedback: Yes. All four verbs end in -tu, and the order matches.
+    - id: he
+      text: istayqaẓa. thumma shariba. thumma dhahaba. thumma qaraʾa.
+      feedback: Those speak about someone else. Zayd speaks about himself.
+    - id: mix
+      text: istayqaẓtu. thumma sharibta. thumma dhahabti. thumma qaraʾtu.
+      feedback: The person changes in the middle. Keep -tu.
+    unsure: Keep the same person all the way.
+    hint: Is every verb about the speaker?
+    retry:
+      prompt: Hind says she read, drew, sat down and came back. Which answer is right?
+      options:
+      - id: good
+        text: qaraʾtu. thumma rasamtu. thumma jalastu. thumma rajaʿtu.
+        correct: true
+        feedback: Yes. She keeps -tu all the way.
+      - id: she
+        text: qaraʾat. thumma rasamat. thumma jalasat. thumma rajaʿat.
+        feedback: That is about her, not by her.
+      - id: mix
+        text: qaraʾtu. thumma rasamat. thumma jalasta. thumma rajaʿti.
+        feedback: The person keeps changing.
+recall:
+- {id: ar-g05.u6.l24.r1, q: 'Which ending keeps the answer about the speaker?', a: -tu.}
+- {id: ar-g05.u6.l24.r2, q: 'What word links the actions?', a: 'thumma, which means then.'}
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes in a row. Write istayqaẓtu, ghasaltu, akaltu and laʿibtu in them. Put thumma over each gap between boxes.

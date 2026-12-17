@@ -1,0 +1,135 @@
+id: ar-g05.u2.l5
+unit: ar-g05.u2
+number: 5
+slug: the-thing-is-big
+title: Big house, small house
+question: How do you describe a thing?
+outcome:
+  id: ar-g05.u2.o5
+  can: join a thing and a word about it to say what it is like
+minutes: 10
+terms:
+  - { id: describing, term: describing word, plain: "a word that says what a thing is like, such as big or small" }
+sources: ["w:thatcher-arabic-grammar", "q:1:6"]
+steps:
+  - id: open
+    title: Two model houses
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor builds two model houses from card. One is tall and wide. The other fits in her palm. She wants a card that says the house is big. She has the word for house and the word for big.
+      - type: figure
+        asset: ar-g05-pic-two-houses
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess goes between the two words?"
+        options:
+          - { id: nothing, text: "Nothing at all.", correct: true, feedback: "Yes. The two words sit side by side." }
+          - { id: is, text: "A special word for is.", feedback: "Arabic has no word for is in this kind of sentence." }
+          - { id: and, text: "A word for and.", feedback: "And would join two things. Here one word tells about another." }
+        unsure: "Think about how a two-part label works."
+        hint: "Do the two parts need a helper?"
+  - id: read
+    title: The thing and the word about it
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          In the sentences here, start with the thing. It takes al-, so it means the house. Then say the describing word. It has no al-.
+
+          No word for is goes between them. Together they make a full sentence: the house is big.
+
+          Put al- on both words and the meaning changes. Then you have the big house. That is a phrase, not a full sentence.
+
+          Before ṣ, a sun letter, al- sounds like aṣ-. So aṣ-ṣaghīru is small with al- on it.
+      - type: gloss
+        term: describing
+      - type: words
+        title: Words for this lesson
+        entries: [al-bayt, kabir, saghir, s-house-big]
+      - type: figure
+        asset: ar-g05-u2-thing-about
+      - type: example
+        title: A worked example
+        setup: "Noor wants to say the door is small. A door is {w:bab}."
+        moves:
+          - { label: Thing, text: "Add al- to make the door: {w:al-bab}." }
+          - { label: About it, text: "Add the word for small: {w:saghir}. No al- on it." }
+          - { label: Read, text: "al-bābu ṣaghīrun means the door is small." }
+      - type: verse
+        ref: "q:1:6"
+        marks:
+          - { words: [2], label: "aṣ-ṣirāṭa, path, with al-" }
+          - { words: [3], label: "al-mustaqīma, straight, with al-" }
+        teach: |
+          This verse asks to be shown the straight path. Both marked words have al-, so they mean the straight path, a thing. In this spelling the alif of al- carries a tiny loop. We only look at al- here.
+      - type: more
+        title: Where this comes from
+        text: "Using al- on the thing only is set out in Thatcher's Arabic grammar of 1911, page 26."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Build the sentence
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Noor has two word slips and a full stop. Put them in order to say the house is small.
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the slips in the order you read them aloud."
+        items:
+          - { id: thing, text: "al-baytu (the house)" }
+          - { id: about, text: "ṣaghīrun (small)" }
+          - { id: dot, text: "a full stop" }
+        orders: [[thing, about, dot]]
+        why: "The thing comes first, with al- joined on. Then the describing word, without al-. No word for is is needed."
+        hint: "Which word has al-?"
+  - id: use
+    title: A new sentence
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now try a book. The thing takes al-. The describing word does not. Say the sentence quietly before you choose.
+      - type: choice
+        id: book
+        evidence: independent
+        prompt: "Which sentence says the book is small?"
+        options:
+          - { id: ok, text: "al-kitābu ṣaghīrun", correct: true, feedback: "Yes. The thing has al- and the describing word does not." }
+          - { id: both, text: "al-kitābu aṣ-ṣaghīru", feedback: "Both words have al-. That means the small book, not the book is small." }
+          - { id: none, text: "kitābun ṣaghīrun", feedback: "Without al-, this is a small book, not the book is small." }
+        unsure: "Which word should carry al-?"
+        hint: "The thing is the only part that takes al-."
+        reason:
+          prompt: "Why is that right?"
+          options:
+            - { id: one, text: "Only the thing has al-.", correct: true, feedback: "Yes. That makes a full sentence." }
+            - { id: size, text: "Small words always go last.", feedback: "Place is not about word length. Think about al-." }
+            - { id: two, text: "Both words need al- to be a sentence.", feedback: "With al- on both, it means the small book." }
+        retry:
+          prompt: "Which sentence says the house is small?"
+          options:
+            - { id: ok, text: "al-baytu ṣaghīrun", correct: true, feedback: "Yes. The thing has al-, the other word does not." }
+            - { id: both, text: "al-baytu aṣ-ṣaghīru", feedback: "That means the small house." }
+            - { id: none, text: "baytun ṣaghīrun", feedback: "That means a small house." }
+      - type: teachback
+        id: model
+        prompt: "On paper, draw a big house and a small house. Write one sentence under each."
+        model: "{w:s-house-big}. al-baytu ṣaghīrun."
+        criteria:
+          - "Each sentence starts with al-baytu."
+          - "The describing word has no al-."
+          - "One house is big and one is small."
+recall:
+  - { id: ar-g05.u2.l5.r1, q: "Which part of the house is big takes al-?", a: "The thing, the house. The describing word has no al-." }
+  - { id: ar-g05.u2.l5.r2, q: "What do you put between the two words to mean is?", a: "Nothing. The two words sit side by side." }
+paper:
+  title: Without a screen
+  text: |
+    Cut two small card houses, or draw them. Write al-baytu on one slip and kabīrun or ṣaghīrun on others. Make the two sentences.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

@@ -317,6 +317,14 @@ and sukun shapes. Left for site code: contents clipping in the review PDF and ru
 ## Grade 4, qr-g04 released, 17 December 2026
 
 - `qr-g04` **released in the repository** on its AI review; `reviews/qr-g04/`, `docs/evidence/2026-12-16/checks-qr-g04.md`. Next: `ar-g04`.
+
+## Grade 5, `ar-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Arabic 5: 32 lessons, AI-made pictures and SVG tables; reviewed by ChatGPT and Gemini (whole PDF, then a confirmation
+pass), signed off by an AI. No Arabic teacher has reviewed it and no child has tried it. For a teacher to look at: verb
+forms built from the printed rule, the added whole-sentence entries, and the notes on anaa and naafidhatun. Left for
+site code: unit-check verses missing from the Sources page, the second check form wording, and the Listen button on
+Arabic lessons. All five Grade 5 courses are now released in the repository.
 - Grade 2, 17 December 2026: Arabic 2 (`ar-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 333 pages; Gemini after being given its last twelve pages as a second file); `reviews/ar-g02/`. 126 findings: 108 fixed, 15 rejected with reasons, 3 low ones deferred. No Arabic teacher or scholar has reviewed it and no child has tried it. All five Grade 2 courses are now released in the repository; nothing is live until the founder deploys.
 
 

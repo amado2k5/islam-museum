@@ -1,0 +1,150 @@
+id: ar-g05.u3.l10
+unit: ar-g05.u3
+number: 10
+slug: he-and-she
+title: "He and she"
+question: "How do you say he is and she is?"
+outcome:
+  id: ar-g05.u3.o10
+  can: say what a made-up boy or girl is with huwa or hiya
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+  - { id: about, term: about someone, plain: "talking of a person who is not the one you speak to" }
+  - { id: pronoun, term: pronoun, plain: "a short word that stands in for a name, such as he or she" }
+sources: ["w:thatcher-arabic-grammar", "q:112:1", "q:112:4"]
+
+steps:
+  - id: open
+    title: A friend across the room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up class, Zayd sits by the window. His friend points across the room. She wants to say something about him to a new pupil.
+      - type: figure
+        asset: ar-g05-pic-classroom
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "She wants to tell what Zayd is. Guess which word she needs."
+        options:
+          - { id: he, text: "A word that means he.", correct: true, feedback: "Yes. She talks about Zayd, not to him." }
+          - { id: i, text: "A word that means I.", feedback: "I is for the person who is speaking. She is talking about someone else." }
+          - { id: you, text: "A word that means you.", feedback: "You is for the person you speak to. She is speaking to the new pupil." }
+        unsure: "Ask who is speaking, who is listening and who is talked about."
+        hint: "The word points to the person talked about."
+
+  - id: read
+    title: huwa and hiya
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [huwa, hiya, walad, bint]
+      - type: gloss
+        term: about
+      - type: gloss
+        term: pronoun
+      - type: text
+        text: |
+          This lesson has two pronouns for people. Use {w:huwa} for a boy or a man. Use {w:hiya} for a girl or a woman. Then say what the person is.
+
+          {w:s-huwa}. It means he is a teacher. {w:s-hiya}. It means she is a teacher. There is no word for is in these sentences.
+      - type: figure
+        asset: ar-g05-u3-he-she
+      - type: text
+        text: |
+          Think of three people: the speaker, the listener and the person talked about. huwa and hiya point to the third one.
+      - type: example
+        title: A worked example
+        setup: "You tell a new pupil about a made-up boy by the window."
+        moves:
+          - { label: Who is talked about, text: "A boy. Choose {w:huwa}." }
+          - { label: Say what he is, text: "He is a boy. The word is {w:walad}." }
+          - { label: Join them, text: "{w:s-huwa-boy}. It means he is a boy." }
+      - type: text
+        text: |
+          For a made-up girl, choose {w:hiya}. Then add a word that matches, such as {w:bint}. You get {w:s-hiya-girl}, she is a girl.
+
+          Arabic also uses these two words for things. The Qur'an uses huwa for Allah. That does not mean Allah is a man. Can you find huwa in this verse?
+      - type: source
+        ref: "q:112:1"
+        teach_heading: He is Allah
+        teach: |
+          Here huwa means He, and it speaks of Allah.
+      - type: source
+        ref: "q:112:4"
+        teach_heading: None is like Him
+        teach: |
+          Another verse of this surah says that none is comparable to Allah. A grammar word used for Him does not make Him like a person.
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 24 and 31. It is used for the words for he and she. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: He or she?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: heshe
+        evidence: guided
+        prompt: "Which pronoun starts each sentence about a made-up person?"
+        categories:
+          - { id: he, label: "Starts with huwa" }
+          - { id: she, label: "Starts with hiya" }
+        items:
+          - { id: a, text: "a boy: {w:walad}", category: he, feedback: "A boy takes huwa." }
+          - { id: b, text: "a girl: {w:bint}", category: she, feedback: "A girl takes hiya." }
+          - { id: c, text: "a woman who teaches: {w:muallima}", category: she, feedback: "The role word ends in -atun and the person is a woman." }
+          - { id: d, text: "a man who teaches: {w:muallim}", category: he, feedback: "A man takes huwa." }
+        after: "The pronoun follows the person. The role word matches it."
+        hint: "Is the person a boy or man, or a girl or woman?"
+
+      - type: text
+        text: |
+          Picture two friends talking about Zayd. Zayd is across the room. They say huwa, because Zayd is not being spoken to.
+
+          To check a sentence, look at the person. Is it a boy or man? Start with huwa. Is it a girl or woman? Start with hiya.
+
+  - id: transfer
+    title: A new scene
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up garden club, Hind plants seeds. Her friend tells a visitor about her. Hind is a pupil.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line tells the visitor that Hind is a pupil?"
+        options:
+          - { id: ok, text: "{w:s-hiya-pupil}", correct: true, feedback: "Yes. Hind is talked about, and she is a girl." }
+          - { id: he, text: "{w:s-huwa-pupil}", feedback: "This is about a boy. Hind is a girl." }
+          - { id: i, text: "{w:s-ana-f}", feedback: "This is Hind speaking about herself. Here a friend speaks about her." }
+        reason:
+          prompt: "Why does that line fit?"
+          options:
+            - { id: talked, text: "The friend talks about Hind, and Hind is a girl.", correct: true, feedback: "Yes. Both facts decide the line." }
+            - { id: speaker, text: "The friend is the one speaking, so the friend decides the word.", feedback: "The pronoun follows the person talked about, not the speaker." }
+            - { id: garden, text: "The name in the story decides it, so the friend can use either word.", feedback: "Either word will not do. Ask who is talked about." }
+        unsure: "Ask who the line is about."
+        hint: "Find the person talked about. Then check girl or boy."
+        retry:
+          prompt: "Another one. Zayd waters a plant. His friend tells the visitor that Zayd is a pupil. Which line?"
+          options:
+            - { id: ok, text: "{w:s-huwa-pupil}", correct: true, feedback: "Yes. A boy talked about takes huwa." }
+            - { id: she, text: "{w:s-hiya-pupil}", feedback: "This is for a girl." }
+            - { id: i, text: "{w:s-ana-m}", feedback: "This is Zayd speaking about himself." }
+
+recall:
+  - { id: ar-g05.u3.l10.r1, q: "Which pronoun talks about a boy, and which about a girl?", a: "For people, {w:huwa} is for a boy or man. {w:hiya} is for a girl or woman." }
+  - { id: ar-g05.u3.l10.r2, q: "How do you say she is a teacher?", a: "{w:s-hiya}." }
+
+paper:
+  title: Two cards
+  text: |
+    Make two name cards. Write Zayd on one and Hind on the other. Both are made up. Under each name, write one line: huwa waladun, or hiya bintun. Swap the cards with a partner or a grown-up you trust, and read the lines.

@@ -1,0 +1,77 @@
+# Arabic 5, unit 2 pictures. Same fields as assets/register.yaml.
+assets:
+- id: ar-g05-u2-thing-about
+  kind: diagram
+  file: ar-g05-u2-thing-about.svg
+  status: original
+  title: A thing and a word about it
+  concept: The thing takes al- and the word about it does not.
+  alt_before: 'Two boxes. The first, the thing, is al-baytu and has al-. The second, about it, is kabīrun and has no al-. Below: The house is big.'
+  text_equivalent:
+  - al-baytu is the thing and has al-.
+  - kabīrun is the word about it and has no al-.
+  - Together they say the house is big.
+  caption: A teaching diagram of one sentence.
+  misconception: That al- goes on both words to say the house is big.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material.
+  reviewer: 'Pending: an Arabic teacher to check the forms; a teacher to check it reads at phone width.'
+  used_in:
+  - ar-g05.u2.l5
+- id: ar-g05-u2-match-table
+  kind: diagram
+  file: ar-g05-u2-match-table.svg
+  status: original
+  title: Matching describing words
+  concept: Each describing word has a masculine and a feminine form.
+  alt_before: 'A table of four rows. Big: kabīrun, kabīratun. Small: ṣaghīrun, ṣaghīratun. New: jadīdun, jadīdatun. Clean: naẓīfun, naẓīfatun.'
+  text_equivalent:
+  - Big is kabīrun or kabīratun.
+  - Small is ṣaghīrun or ṣaghīratun.
+  - New is jadīdun or jadīdatun.
+  - Clean is naẓīfun or naẓīfatun.
+  caption: A teaching table. The second form is for feminine words.
+  misconception: That the form depends on who is speaking.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material.
+  reviewer: 'Pending: an Arabic teacher to check the forms; a teacher to check it reads at phone width.'
+  used_in:
+  - ar-g05.u2
+  - ar-g05.u2.l6
+- id: ar-g05-u2-ask-ma
+  kind: diagram
+  file: ar-g05-u2-ask-ma.svg
+  status: original
+  title: Ask what, then answer
+  concept: mā hādhā asks what this is, and the answer starts with hādhā.
+  alt_before: A box marked Ask holds mā hādhā, what is this. An arrow leads down to a box marked Answer holding hādhā qalamun, this is a pen.
+  text_equivalent:
+  - The question is mā hādhā, what is this?
+  - The answer is hādhā qalamun, this is a pen.
+  - mā means what.
+  caption: A teaching diagram of one question and answer.
+  misconception: That the answer repeats the question word.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material.
+  reviewer: 'Pending: an Arabic teacher to check the forms; a teacher to check it reads at phone width.'
+  used_in:
+  - ar-g05.u2.l7
+- id: ar-g05-u2-where
+  kind: diagram
+  file: ar-g05-u2-where.svg
+  status: original
+  title: Where is the pen
+  concept: ayna asks where, and the answer starts with the thing.
+  alt_before: 'The question ayna al-qalamu, where is the pen. A pen lies on a table, labelled al-qalamu, with ʿalā meaning on. The answer: al-qalamu ʿalā aṭ-ṭāwilati, the pen is on the table.'
+  text_equivalent:
+  - The question is ayna al-qalamu, where is the pen?
+  - The pen is on the table.
+  - ʿalā means on.
+  - The answer is al-qalamu ʿalā aṭ-ṭāwilati.
+  caption: A teaching picture. Not to scale.
+  misconception: That ayna is part of the answer.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material.
+  reviewer: 'Pending: an Arabic teacher to check the forms; a teacher to check it reads at phone width.'
+  used_in:
+  - ar-g05.u2.l8

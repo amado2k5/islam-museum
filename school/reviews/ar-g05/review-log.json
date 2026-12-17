@@ -1,0 +1,2092 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g05",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "Findings were settled by AI workers of the same model as the signing AI, split by unit and one for course-wide findings, each given the findings, its records and the shared decisions. Where two workers disagreed the signing AI took the record that was changed. The signing AI merged the decisions, checked that every finding had exactly one, and ran the checker and tests.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 379,
+  "committed": false,
+  "supplement": "a revised 384-page PDF, sent to both reviewers for a confirmation pass; not committed"
+ },
+ "request": "ar-g05 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Arabic for Grade 5 (children of about 10 to 11), \"What is it, and what did you do?\": 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, four refreshers, a final task and a podcast script. It is free, self-paced, needs no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised Sunni practices differ, lessons should say so and give no ruling of their own. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them and no child has tried them. Some pictures were made with an AI image tool.\n\nThe attached PDF is the whole course as a learner can read it (379 pages; it may be sent in parts). Every hint, model answer and feedback panel is shown open. The right option is marked \"[Correct answer]\". The grey line above each page gives its address, record id and file.\n\nPlease review the WHOLE PDF and list every issue: (a) every Arabic word, vowel mark, ending, grammar statement and transliteration (no Arabic teacher has checked any of it); Qur'an and hadith references and restatements (wrong references, restatements that add to, soften or distort, misattributions); (b) facts; (c) Sunni scholarship, recognised differences, rulings in the school's voice; (d) wording; (e) answer keys (none or two defensible answers, hints that give the answer away) and consistency.\n\nAlso review it as a teacher of children of 10 to 11 would, lesson by lesson: (1) any sentence, word or idea a child of that age cannot follow when reading alone; (2) any lesson too long, or asking a skill the child does not have (reading alone, writing, typing, dates, maps, abstract comparison); (3) anything frightening, shaming, or a ruling about the child's own duty; (4) look at every picture: does it help the task, could a child misread it, does any show writing or anything a Muslim family might object to; (5) does it begin from what Grade 4 ends with (nouns and gender, this for masculine and feminine, places, in and on) and stop before what Grade 6 teaches (the present tense, roots and patterns, directions); (6) what would a child of this age enjoy here, and where would they give up? A finding about age, fear, shame or a picture is not \"low\" by default: rate it by what it would do to a child.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix. Do not approve the course. State at the end how many pages you read in full, as \"N of N pages\", and what you did not check.\n\nNumber your findings AR-G05-001 onwards (ChatGPT) or G-01 onwards (Gemini).\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g05/chatgpt-review-2026-12-16.md",
+   "passes": "Read all 379 pages through the PDF's extracted text (a first claim of a full read was withdrawn and the pages reread). A confirmation pass checked the revised PDF.",
+   "said_it_did_not": "a visual proofread of every page, pictures at full resolution, any trial with children",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 30,
+    "medium": 85,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 110,
+    "rejected": 5,
+    "deferred-low": 5
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g05/gemini-review-2026-12-16.md",
+   "passes": "Read all 379 pages in four parts, from extracted text and image crops. A confirmation pass checked the revised PDF.",
+   "said_it_did_not": "full rendered pages, the 25 AI illustrations in part 4",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 15,
+    "medium": 59,
+    "low": 31
+   },
+   "decisions": {
+    "fixed": 48,
+    "rejected": 26,
+    "deferred-low": 31
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G05-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l2",
+   "summary": "Round ta letter confused with the -atun ending",
+   "decision": "fixed",
+   "change": "Lesson 2 now teaches the letter as the clue and says -atun is how our fully marked words read; other sentences can differ. Recall answer and unit summary match."
+  },
+  {
+   "id": "AR-G05-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l2",
+   "summary": "End of a word described as the left side of the page",
+   "decision": "fixed",
+   "change": "Now says the left-hand end of the Arabic word, notes Latin runs the other way, and the diagram says which end is which."
+  },
+  {
+   "id": "AR-G05-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l1; vocabulary",
+   "summary": "Long a in hadha has no written alif; suggests dagger alif",
+   "decision": "fixed",
+   "change": "Kept the ordinary spelling, which is valid and used across the courses; lesson 1 now says the Latin long a is not written in the usual Arabic spelling."
+  },
+  {
+   "id": "AR-G05-018",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g05.u1.l3 diagram",
+   "summary": "qamaru and shamsu shown as standalone nouns",
+   "decision": "fixed",
+   "change": "Diagram and its register text now show qamarun and shamsun, and say the last n is dropped when al- is added."
+  },
+  {
+   "id": "AR-G05-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l3",
+   "summary": "Sun-letter assimilation explained as speed and stronger sound",
+   "decision": "fixed",
+   "change": "Removed the speed cue; the sun letter is now described as doubled, not louder, with the mark that shows it."
+  },
+  {
+   "id": "AR-G05-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l4",
+   "summary": "No-verb rule worded as a general definition",
+   "decision": "fixed",
+   "change": "Now says that in short sentences like these no separate word for is is needed; the term gloss is narrowed the same way."
+  },
+  {
+   "id": "AR-G05-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u2.l5; u2 summary",
+   "summary": "al- and adjective rule stated too generally; al- shown as a separate slip",
+   "decision": "fixed",
+   "change": "Lesson and summary say in these sentences; the ordering task now uses al-baytu as one word."
+  },
+  {
+   "id": "AR-G05-022",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g05.u2.l5 verse",
+   "summary": "Promised marking of two verse words was absent",
+   "decision": "fixed",
+   "change": "Source block replaced by a verse block that marks words 2 and 3 of 1:6 with labels; the Tanzil text is untouched."
+  },
+  {
+   "id": "AR-G05-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u2.l6 picture",
+   "summary": "Old bag may be told only by colour",
+   "decision": "fixed",
+   "change": "Opened the picture: the old bag has pale worn corners. The story now points to the worn, pale corners; the lesson asks only about new."
+  },
+  {
+   "id": "AR-G05-024",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g05.u2 investigation",
+   "summary": "Shelf said to hold a room and a house",
+   "decision": "fixed",
+   "change": "Brief now names only new and old books and bags on the shelf."
+  },
+  {
+   "id": "AR-G05-025",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g05.u2.l7",
+   "summary": "No feminine form of what is this",
+   "decision": "fixed",
+   "change": "Added that ma hadha asks about an unknown thing and ma hadhihi a thing known to be feminine, with vocabulary entry s-what-this-f and a summary line."
+  },
+  {
+   "id": "AR-G05-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u2.l7, l8",
+   "summary": "Model patterns presented as the only valid form",
+   "decision": "fixed",
+   "change": "Now worded as the full answer and question pattern being learned."
+  },
+  {
+   "id": "AR-G05-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u2.l7",
+   "summary": "Story roles reverse the picture",
+   "decision": "fixed",
+   "change": "Maya now holds the thing and answers, Tom asks, matching the picture; steps and prompts updated."
+  },
+  {
+   "id": "AR-G05-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u2 check B",
+   "summary": "New adjectives with no meanings",
+   "decision": "fixed",
+   "change": "The prompt says the words are new and give long, short, beautiful; each feedback gives its meaning."
+  },
+  {
+   "id": "AR-G05-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1 check A",
+   "summary": "English This in 2:2 may be read as hadha; hard words",
+   "decision": "fixed",
+   "change": "Prompt says the English gives meaning, not word for word, that the first Arabic word is not hadha, and defines Scripture. whereof is not needed to answer."
+  },
+  {
+   "id": "AR-G05-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l2",
+   "summary": "Self-check asks for hadhihi that the task never asked for",
+   "decision": "fixed",
+   "change": "The task now asks for it and the model shows an example."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g05.u1 check B and Qur'an cards",
+   "summary": "lam of lillahi and Uthmani marks seem missing in the PDF text",
+   "decision": "rejected",
+   "reason": "Checked sources/quran.snapshot.json: 1:2, 1:6 and 2:2 hold the full Tanzil Uthmani text with the lam and marks, and pages show the snapshot unchanged. A text-extraction artefact."
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g05.u1.l3",
+   "summary": "Child asked to hear sun and moon letters with no audio or visual rule",
+   "decision": "fixed",
+   "change": "Outcome says tell, not hear; lesson teaches the small circle on the l and the w-shaped mark, lists sh, ṣ, ṭ and n, and explains doubling."
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g05.u2 lessons and checks",
+   "summary": "aṣ-, aṭ- and an- appear unexplained",
+   "decision": "fixed",
+   "change": "Lesson 3 lists these sun letters; reminders added in lesson 5 (aṣ-), lesson 8 (aṭ-) and check A feedback (an-)."
+  },
+  {
+   "id": "G-06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g05.u1.l2",
+   "summary": "Round ta shape not shown; diagram puts the end on the right",
+   "decision": "fixed",
+   "change": "Lesson shows it joined in the word for room and alone in the word for ball; diagram now says Latin ends on the right and Arabic on the left. SVGs may not hold Arabic script."
+  },
+  {
+   "id": "G-07",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g05.u2.l7",
+   "summary": "ma hadha for a feminine thing unexplained; ma is for things",
+   "decision": "fixed",
+   "change": "Added: ma is for a thing, not a person; ma hadha when the thing is unknown, ma hadhihi when known feminine."
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l1, u1 summary",
+   "summary": "hadha/hadhihi rule omits singular",
+   "decision": "fixed",
+   "change": "Now says one masculine noun and one feminine noun; plurals are left for later."
+  },
+  {
+   "id": "G-10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l4",
+   "summary": "Glosses for nominal sentence and verb too narrow or broad",
+   "decision": "fixed",
+   "change": "Verb gloss includes a state such as is; nominal sentence gloss limited to our sentences with no word for is."
+  },
+  {
+   "id": "G-11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l2",
+   "summary": "-atun only in some forms; few understates the exceptions",
+   "decision": "fixed",
+   "change": "Says the ending sound can change in other sentences; a few became some common words."
+  },
+  {
+   "id": "G-12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l3 diagram; u2.l5 slips",
+   "summary": "Bare qamaru/shamsu/baytu and al- on a separate slip",
+   "decision": "fixed",
+   "change": "Diagram uses qamarun and shamsun; ordering slips use al-baytu as one word."
+  },
+  {
+   "id": "G-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l3 hint",
+   "summary": "Hint gives away the sorting",
+   "decision": "fixed",
+   "change": "Hint now points to the Arabic marks: the small circle or the w-shaped mark."
+  },
+  {
+   "id": "G-15",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit openers and model answers, units 1-2",
+   "summary": "Teaching charts and some model answers lack Arabic script",
+   "decision": "rejected",
+   "reason": "House rule: Arabic comes only from vocabulary.yaml, so SVG charts hold Latin letters and the word tables beside them give the Arabic. The model answers show the Latin letters the child is asked to write. Unit 3 items are outside this helper's share."
+  },
+  {
+   "id": "G-16",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "vocabulary tables, units 1-2",
+   "summary": "Vowel marks and cells seem missing in the PDF text",
+   "decision": "rejected",
+   "reason": "Checked the vocabulary.yaml entries named: every one has its Arabic and full marks. The gaps are PDF text extraction."
+  },
+  {
+   "id": "G-17",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05 u1 and u2 verse items",
+   "summary": "Alif wasla and extra marks not explained",
+   "decision": "fixed",
+   "change": "Lesson 5 verse and unit 1 check A and B now say the alif may carry a tiny loop. Unit 2 check hints now say the same."
+  },
+  {
+   "id": "G-18",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u2.l7, l8 Read more",
+   "summary": "Thatcher page citations look like index pages",
+   "decision": "fixed",
+   "change": "Checked the archive.org OCR: page 426 and page 384 are word-list pages giving what and where. Both notes now say word list. A teacher check of the forms remains pending."
+  },
+  {
+   "id": "G-19",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1 checks A and B",
+   "summary": "No sun or moon letter question",
+   "decision": "fixed",
+   "change": "Check A source item now also asks whether the l is heard (moon, 2:2); check B source item uses 1:6 and asks about a sun letter."
+  },
+  {
+   "id": "G-20",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u2 check B",
+   "summary": "Three untaught adjectives without meanings",
+   "decision": "fixed",
+   "change": "Meanings and a these words are new line added."
+  },
+  {
+   "id": "G-21",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u2.l8",
+   "summary": "fi introduced but never used",
+   "decision": "fixed",
+   "change": "Added a full sentence the pen is in the bag, with vocabulary entry s-pen-bag in the word table."
+  },
+  {
+   "id": "G-22",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u2.l8 title",
+   "summary": "Past tense in title before past verbs",
+   "decision": "fixed",
+   "change": "Lesson 8 is now titled Where is it, so no past tense comes before unit 5."
+  },
+  {
+   "id": "G-23",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u2.l6 and investigation",
+   "summary": "old not taught in lesson 6; clean and room mismatch on the shelf",
+   "decision": "fixed",
+   "change": "Lesson 6 story no longer asks for old labels; the investigation brief drops room and house, so clean is not needed in its pairs."
+  },
+  {
+   "id": "G-24",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 1-2 feedback",
+   "summary": "group of the thing and feminine here",
+   "decision": "fixed",
+   "change": "Now group of the noun, and here removed from the gender feedback lines in lessons 4 and unit 1 and 2 records."
+  },
+  {
+   "id": "G-25",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l4",
+   "summary": "Ordering instructions over a three-choice activity",
+   "decision": "fixed",
+   "change": "Step is titled Try each choice and the text matches the activity."
+  },
+  {
+   "id": "G-26",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 1-2 transliteration",
+   "summary": "hadha/ma/ta marbuta written with and without marks",
+   "decision": "fixed",
+   "change": "ta marbuta now written with its marks. ma and hadhihi in the unit 2 handout already have marks in the YAML. Lesson 1's question keeps the syllabus wording word for word."
+  },
+  {
+   "id": "G-27",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g05.u1.l1-l2; adults guide",
+   "summary": "Grade 4 review not flagged; boundary sentence incomplete",
+   "decision": "fixed",
+   "change": "Lessons 1 and 2 say to use them as a quick review; the adults guide now also names word patterns and directions."
+  },
+  {
+   "id": "G-29",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g05.u1.l1",
+   "summary": "qalam and ghurfa missing from the word list; is not previewed",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded and not acted on in this round."
+  },
+  {
+   "id": "G-30",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g05.u1.l2, l4",
+   "summary": "Rubric and lead-in mismatches",
+   "decision": "deferred-low",
+   "reason": "Low: not acted on as such; the lesson 2 part was fixed under AR-G05-080."
+  },
+  {
+   "id": "G-31",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "units 1-2 template and UI text",
+   "summary": "Headings, rubric header, closing messages",
+   "decision": "deferred-low",
+   "reason": "Low: mostly site-wide strings; not acted on in this round."
+  },
+  {
+   "id": "G-32",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "units 1-2 proofreading",
+   "summary": "Small wording slips",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded and not acted on in this round."
+  },
+  {
+   "id": "G-33",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit 1-2 Qur'an items",
+   "summary": "Archaic translation and repeated verses",
+   "decision": "deferred-low",
+   "reason": "Low: not acted on; the Pickthall text stays unchanged."
+  },
+  {
+   "id": "G-34",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "lessons 1, 2, 3, 5 hints",
+   "summary": "Minor hint and phrasing points",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded and not acted on in this round."
+  },
+  {
+   "id": "G-35",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "units 1-3 AI pictures",
+   "summary": "Pictures not visible to the reviewer; verify faults and modesty",
+   "decision": "rejected",
+   "reason": "Opened the unit 1-2 pictures and the classroom scene: no writing or hand faults seen, modest dress, objects match the text. No fault is named. The register keeps a human check pending; reuse of pictures is a house choice."
+  },
+  {
+   "id": "AR-G05-029",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l10, u3 check A, u3 summary",
+   "summary": "huwa rule could suggest Allah is male or human",
+   "decision": "fixed",
+   "change": "l10 now says the two pronouns are for people in this lesson, that Arabic also uses them for things, and that huwa for Allah does not mean Allah is a man; shows Qur'an 112:4. Check A feedback, summary and recall qualified. A scholar should still review the wording."
+  },
+  {
+   "id": "AR-G05-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l10 paper",
+   "summary": "Possession drawings labelled \"he is a boy\"",
+   "decision": "fixed",
+   "change": "The two cards are now name cards for the made-up Zayd and Hind, each with its sentence under the name."
+  },
+  {
+   "id": "AR-G05-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l11",
+   "summary": "anta/anti not stated as singular",
+   "decision": "fixed",
+   "change": "Text now says: when you speak to one person, there are two words for you. No dual or plural introduced."
+  },
+  {
+   "id": "AR-G05-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l12 transfer",
+   "summary": "Teacher pairs give no name",
+   "decision": "fixed",
+   "change": "The teachers now have made-up names (Hind, Zayd): each keyed pair is a name sentence (this is ...) then a role sentence; distractors and feedback updated to match."
+  },
+  {
+   "id": "AR-G05-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3 check B Q3",
+   "summary": "Qur'an 20:14 given without speaker or meaning of Lo",
+   "decision": "fixed",
+   "change": "Prompt now says Allah speaks to Prophet Musa (checked in the museum records for Qur'an 20:11 to 20:13) and that Lo means look. The task stays a word-finding one; verse and translation unchanged."
+  },
+  {
+   "id": "AR-G05-034",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l8, l13 to l16",
+   "summary": "Place-word endings stated too broadly",
+   "decision": "fixed",
+   "change": "l13 to l16 now say the -i ending is what these sentences show (\"Other words can end differently\" in l13); l16 source note narrowed. l8 belongs to the Unit 2 helper."
+  },
+  {
+   "id": "AR-G05-035",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l14, u4 investigation",
+   "summary": "In front/behind defined by nearness and hiding",
+   "decision": "fixed",
+   "change": "Definitions, question, scenes and hints now use a stated viewing spot: in front is between you and the other thing; behind is on its far side and may be partly hidden."
+  },
+  {
+   "id": "AR-G05-036",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l15",
+   "summary": "\"Below the table top\" treated as under",
+   "decision": "fixed",
+   "change": "Under now means right below the thing; the book item and feedback say it lies right below the table top; a thing beside may sit low. The room drawing already shows the ball under the bed frame."
+  },
+  {
+   "id": "AR-G05-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l16",
+   "summary": "Reference object not stated; drawing advice mixed up",
+   "decision": "fixed",
+   "change": "Sort items read \"X, compared with Y\"; the text now allows changing the drawing only for the child's own picture, and only the sentence for a given one."
+  },
+  {
+   "id": "AR-G05-038",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4 check A Q5",
+   "summary": "Distractor \"under\" also describes the picture",
+   "decision": "fixed",
+   "change": "The question now says the word on is kept, and the distractor is \"change on to in\", which is clearly wrong."
+  },
+  {
+   "id": "AR-G05-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4 check A Q3 (30:18)",
+   "summary": "Qur'an spelling of fi differs from the classroom one",
+   "decision": "fixed",
+   "change": "Prompt warns a last letter may be written without its two dots; the correct feedback shows the classroom word and says the verse writes it without them. Qur'an text untouched."
+  },
+  {
+   "id": "AR-G05-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4 check B Q3 (48:18)",
+   "summary": "Long verse is hard to count",
+   "decision": "fixed",
+   "change": "Prompt says the round sign at the start is not a word; feedback explains beneath. Highlighting inside the verse would give away the answer, so the whole verse stays as it is."
+  },
+  {
+   "id": "AR-G05-082",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l9 predict",
+   "summary": "\"English uses three words\" is wrong",
+   "decision": "fixed",
+   "change": "Feedback now says English uses four words (I, am, a, pupil) and Arabic two; the option and correct feedback mention that no word for am or a is needed."
+  },
+  {
+   "id": "AR-G05-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l13 order hint",
+   "summary": "Hint about the thing that moves is wrong",
+   "decision": "fixed",
+   "change": "Hint is now: ask which thing you want to find, and start with it."
+  },
+  {
+   "id": "G-28",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l10 table",
+   "summary": "huwa/hiya also mean it; glosses uneven",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on (the note on things added for AR-G05-029 partly covers it)."
+  },
+  {
+   "id": "G-P2-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u3 check B Q3",
+   "summary": "Possible wrong final vowel and punctuation in Qur'an 20:14",
+   "decision": "rejected",
+   "reason": "The snapshot text ends li-dhikri with alif maqsura and maddah, no fatha: a PDF extraction artefact. Arabic and Pickthall English are copied unchanged from the museum record with its hash; neither is typed or edited here."
+  },
+  {
+   "id": "G-P2-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u3, u5 (Hind)",
+   "summary": "Hind printed as Hindu beside Latin Hindun",
+   "decision": "rejected",
+   "reason": "Checked code points in vocabulary.yaml: hind and s-hind-milk both carry dammatan (U+064C), matching Hindun (Thatcher p. 26). The single-damma look is how the font or extraction shows it."
+  },
+  {
+   "id": "G-P2-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l12 Step 4",
+   "summary": "Teacher sentences repeat each other with no name",
+   "decision": "fixed",
+   "change": "Teachers are named Hind and Zayd: \"this is Hind. she is a teacher.\" and the matching pair for Zayd."
+  },
+  {
+   "id": "G-P2-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 3 lessons and unit record",
+   "summary": "Two-token phrases print Arabic words left to right",
+   "decision": "fixed",
+   "change": "Added nine whole-sentence vocabulary entries built from checked words and used them in l9 to l12 and u3, so each Arabic sentence runs right to left with one Latin line."
+  },
+  {
+   "id": "G-P2-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l11, u3 check A Q4",
+   "summary": "Possible single damma on bint and nashita",
+   "decision": "rejected",
+   "reason": "Code points checked: bintun and nashitatun in vocabulary.yaml (s-anti, bint, nashita) carry U+064C dammatan. The appearance is the font at small size, not the data."
+  },
+  {
+   "id": "G-P2-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Qur'an boxes 112:1, 30:18, 48:18",
+   "summary": "Confirm Uthmani orthography in verse boxes",
+   "decision": "rejected",
+   "reason": "The boxes print the snapshot text, copied unchanged from the museum records with a hash per verse; the missing marks are PDF text-extraction losses. The keyed word positions were recounted and hold."
+  },
+  {
+   "id": "G-P2-08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l11, l13 source notes",
+   "summary": "\"pages 31\" plural and repeated page citations",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper. Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P2-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l15, l15 diagram text",
+   "summary": "Copy typo and possible doubled tahta",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper."
+  },
+  {
+   "id": "G-P2-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u3/u4 check B",
+   "summary": "Check B closing line repeats Check A wording",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper."
+  },
+  {
+   "id": "G-P2-13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "investigations",
+   "summary": "Checklist header fits explanations only",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper."
+  },
+  {
+   "id": "G-P2-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 4 diagrams",
+   "summary": "Diagram depth and room clarity",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper."
+  },
+  {
+   "id": "G-P2-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 4 notes",
+   "summary": "Linguistic polish for teachers",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper. Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P2-16",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Units 3 to 5",
+   "summary": "Draft disclaimers differ between pages",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper. Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P2-17",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l11, l15 and offline tasks",
+   "summary": "Swimming pool setting, hiding-card wording, Grade 4 overlap",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper."
+  },
+  {
+   "id": "G-P2-18",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "inline examples",
+   "summary": "Formatting and English clarity nits",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on in this pass. Recorded by the Units 3-4 helper. Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "AR-G05-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U5 check B (U5/6 part only)",
+   "summary": "Hints hand the child the answer.",
+   "decision": "fixed",
+   "change": "U5/6 part: the U5 check B item 1 hint now asks the child to compare the two drinking sentences instead of naming sharibat; U6 hints on the listener item and the thee item now give a strategy. Changed the hints that restated the answer in unit 7 check A item 2 and unit 8 check A item 1 and check B item 2 into strategies. Units 5 and 6 are settled by their helper."
+  },
+  {
+   "id": "AR-G05-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "U5, l17",
+   "summary": "Past verb defined too absolutely as a finished action.",
+   "decision": "fixed",
+   "change": "Limited to this course: \"In these lessons, a past verb tells a finished action\" in l17, the unit 5 intro and summary point. The finished-action rule itself is Thatcher p. 62."
+  },
+  {
+   "id": "AR-G05-042",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "U5/U6 (l17, l21, l22)",
+   "summary": "\"-a means he\" is not limited enough (katabta, nama).",
+   "decision": "fixed",
+   "change": "l17 now says \"in verbs like these\"; l21 limits the -tu swap to these verbs and notes that he slept changes inside; l22 warns that -ta also ends in an a sound. Lesson 30, the past-verb refresher and the unit 8 summary now say to read the whole ending, since -ta also ends in a. Lessons 17 to 22 are settled by their helper."
+  },
+  {
+   "id": "AR-G05-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l17",
+   "summary": "A picture cannot show writing is finished.",
+   "decision": "fixed",
+   "change": "The l17 story now states that Zayd has finished writing, so the text establishes it and the picture only illustrates it."
+  },
+  {
+   "id": "AR-G05-044",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l18, U5 unit",
+   "summary": "\"Add -at\" could give katabaat.",
+   "decision": "fixed",
+   "change": "l18 and the unit 5 repair line now say to swap the last -a for -at."
+  },
+  {
+   "id": "AR-G05-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l18",
+   "summary": "Final t called vowel-less in all speech.",
+   "decision": "fixed",
+   "change": "l18 now says that the word said on its own ends in a t with no vowel after it; the \"sharp stop\" claim is gone."
+  },
+  {
+   "id": "AR-G05-046",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l18 picture",
+   "summary": "Glass described as empty shows a little milk.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "AR-G05-047",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l19, U5 investigation",
+   "summary": "Ordering task accepts only one morning routine.",
+   "decision": "fixed",
+   "change": "Both ordering tasks now ask the child to build the order a card states (woke, washed, ate), so one answer is right; feedback says another morning could differ."
+  },
+  {
+   "id": "AR-G05-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l19, l24",
+   "summary": "ghasala is transitive and needs a thing washed.",
+   "decision": "fixed",
+   "change": "l19 now says the verb is used with the thing washed, pointing to the face sentence; the face translation stays."
+  },
+  {
+   "id": "AR-G05-049",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l20",
+   "summary": "Doer -u taught as a universal ending.",
+   "decision": "fixed",
+   "change": "l20 now speaks only of this doer: Zaydun ends with the sounds -un; no general -u claim in the lesson text (Thatcher p. 279 stays under Read more)."
+  },
+  {
+   "id": "AR-G05-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l21",
+   "summary": "Writing picture used with a reading story.",
+   "decision": "fixed",
+   "change": "l21 opening and prediction now use writing (kataba to I wrote), matching the closed-notebook picture."
+  },
+  {
+   "id": "AR-G05-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l23",
+   "summary": "madha is not the only way to ask what before a verb.",
+   "decision": "fixed",
+   "change": "l23 now says madha is the way practised here and that Arabic has others."
+  },
+  {
+   "id": "AR-G05-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l24",
+   "summary": "Worked example omits thumma on the second and third lines.",
+   "decision": "fixed",
+   "change": "The second and third moves of the worked example now read \"thumma ghasaltu\" and \"thumma akaltu\", matching the diagram."
+  },
+  {
+   "id": "AR-G05-053",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l24 step 4",
+   "summary": "Answer says went, question says went to school.",
+   "decision": "fixed",
+   "change": "The story now reads \"went somewhere\", matching the keyed dhahabtu; no new untaught phrase was added."
+  },
+  {
+   "id": "AR-G05-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U6 checks",
+   "summary": "Archaic English in verses 18:73 and 18:75 blocks Arabic learning.",
+   "decision": "fixed",
+   "change": "Item prompts now gloss wroth and couldst, and the 18:75 key is \"thee and thou\". Verse text and Pickthall wording are unchanged."
+  },
+  {
+   "id": "AR-G05-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U5 check A and B, source items",
+   "summary": "Verse items only test English verbs.",
+   "decision": "fixed",
+   "change": "Each U5 source item now has a reason step using taught Arabic (the -a ending in kataba; jalasa against kitabun and thumma). No Quranic grammar is analysed."
+  },
+  {
+   "id": "AR-G05-083",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U5 check A item 3",
+   "summary": "Article \"the\" called a joining word.",
+   "decision": "fixed",
+   "change": "Feedback now says: and joins ideas, the points to a particular thing, neither is an action."
+  },
+  {
+   "id": "G-P2-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l19",
+   "summary": "ghasala al-wajha sounds unidiomatic.",
+   "decision": "fixed",
+   "change": "l19 now says Arabic often adds a small ending to say \"his face\" and that this course does not teach it; the sentence stays because attached pronouns are out of scope."
+  },
+  {
+   "id": "G-P2-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l20 words table",
+   "summary": "dhahaba listed but not used in the lesson.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P2-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U5 lessons",
+   "summary": "Doubled \"Without a screen\" heading.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "U6 check A item 1",
+   "summary": "Separate Arabic tokens with thumma render left to right.",
+   "decision": "fixed",
+   "change": "U6 check A item 1 options now use Latin letters only, so no Arabic phrase is split into left-to-right pieces. Lessons 25 to 32, units 7 and 8 and the final task now use whole-sentence entries, each running right to left with one Latin line."
+  },
+  {
+   "id": "G-P3-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l23 (U5/6 part)",
+   "summary": "Possible lost marks and question mark in U6 text.",
+   "decision": "fixed",
+   "change": "Checked YAML: istayqaẓtu, rasamtu, the option \"I\" and both question marks are correct (extraction loss). Added the missing full stops after the two questions in l23."
+  },
+  {
+   "id": "G-P3-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "U5/U6 Qur'an items",
+   "summary": "Check verse display and the thou/thee ambiguity.",
+   "decision": "fixed",
+   "change": "Verse text comes from the Tanzil snapshot unchanged. The 18:75 item now keys \"thee and thou\". No honorific is added, by house rule."
+  },
+  {
+   "id": "G-P3-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U5 and U6 check B",
+   "summary": "Check B closing message copied from check A.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U6 lessons",
+   "summary": "Doubled \"Without a screen\" heading.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U6 investigation",
+   "summary": "Generic \"A good explanation\" checklist heading.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U5/U6 citations",
+   "summary": "Citation page repetition and short source lines.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U5/U6 words",
+   "summary": "Some supporting words not glossed inline.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U5 summary",
+   "summary": "Two recall questions overlap on thumma.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U5/U6",
+   "summary": "Diacritic, punctuation and quoting polish.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P3-16",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "U6 lessons",
+   "summary": "Disclaimer and teacher-note polish.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P4-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "vocabulary, l30",
+   "summary": "Missing drew forms and suspected vocabulary defects.",
+   "decision": "fixed",
+   "change": "Added drew-m and drew-f. The other named defects are not in vocabulary.yaml, which has correct letters and marks; they are extraction losses."
+  },
+  {
+   "id": "G-P4-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l21 (hollow verb part)",
+   "summary": "-tu rule does not apply to nama.",
+   "decision": "fixed",
+   "change": "l21 now limits the swap to the verbs in the lesson and its source note says that he slept changes inside too. The amsi and window points are not about Units 5 or 6. Added an adults note that verbs such as nāma change inside. amsi has a single kasra in the YAML; the window word's caveat is already recorded for a teacher."
+  },
+  {
+   "id": "AR-G05-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "course, adults",
+   "summary": "Sound objectives cannot be met without recordings.",
+   "decision": "fixed",
+   "change": "Course page and adults guide now say saying words aloud is optional, with a trusted adult; the aim is words, meanings and patterns. No recordings can be made in this round."
+  },
+  {
+   "id": "AR-G05-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "course, adults, vocabulary",
+   "summary": "No key to the Latin letters.",
+   "decision": "fixed",
+   "change": "Added a short key to the course page and a 'How to read the Latin letters and endings' section to the adults guide."
+  },
+  {
+   "id": "AR-G05-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "course, lessons",
+   "summary": "Ten minutes is unverified.",
+   "decision": "fixed",
+   "change": "The course page now says each lesson is planned for about ten minutes; course and adults already say it is not measured. Splitting all lessons into core and extension was not done."
+  },
+  {
+   "id": "AR-G05-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "course, adults",
+   "summary": "Free order conflicts with a cumulative course.",
+   "decision": "fixed",
+   "change": "Course page now says later units use words from earlier ones, so a newcomer should follow the numbers, and that known material can be used as review."
+  },
+  {
+   "id": "AR-G05-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course",
+   "summary": "Promise that every Arabic word is glossed is too broad.",
+   "decision": "fixed",
+   "change": "Now says each word you learn comes with Latin letters and meaning, so words inside whole verses are not promised."
+  },
+  {
+   "id": "AR-G05-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course, adults, lessons",
+   "summary": "Child-facing wording on getting help is missing.",
+   "decision": "fixed",
+   "change": "Course page now tells the child to ask a parent, carer, teacher or an adult they know, with no online contact or recording."
+  },
+  {
+   "id": "AR-G05-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "course, adults",
+   "summary": "Word-by-word reading is not told apart from connected speech.",
+   "decision": "fixed",
+   "change": "Adults guide now says words are written one at a time with full endings, and that speech drops or joins some of them."
+  },
+  {
+   "id": "AR-G05-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27, u7, diagrams",
+   "summary": "sabahan and masaan appear without their marks.",
+   "decision": "fixed",
+   "change": "Lesson 27 title and text, unit 7 checks and summary, and the morning and evening diagram and its register now use ṣabāḥan and masāʾan."
+  },
+  {
+   "id": "AR-G05-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "adults, vocabulary",
+   "summary": "Verification claim is broader than the evidence.",
+   "decision": "fixed",
+   "change": "Adults guide now says checking is uneven: Thatcher, Wiktionary only, copied from the Arabic 6 list unread, or built from rules, with no teacher check. Per-entry notes already record this."
+  },
+  {
+   "id": "AR-G05-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u7, u8, exhibition",
+   "summary": "Arabic sentences are split into left-to-right pieces.",
+   "decision": "fixed",
+   "change": "Added whole-sentence vocabulary entries made from checked words and used them in lessons 25 to 32, units 7 and 8 and the final task. Units 1 to 6 are settled by their own helpers."
+  },
+  {
+   "id": "AR-G05-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course-wide",
+   "summary": "Script recognition does not progress.",
+   "decision": "fixed",
+   "change": "Lesson 30 paper task now offers an optional step: copy a drew form and circle its last letter and mark. No new script reading is required."
+  },
+  {
+   "id": "AR-G05-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l10, l11, l30",
+   "summary": "Some wrong choices are too implausible.",
+   "decision": "fixed",
+   "change": "Replaced the place-always-needs-a-pronoun reasons in lessons 10 and 11 with believable mistakes about name order. Lesson 30 options already use real beginner slips."
+  },
+  {
+   "id": "AR-G05-014",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF contents",
+   "summary": "Contents numbers are clipped in the PDF.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "AR-G05-055",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l25",
+   "summary": "Finished actions are tied to yesterday.",
+   "decision": "fixed",
+   "change": "Lesson 25 now says a past verb can tell of earlier today or yesterday, and amsi says it was yesterday; the question, hint and closing advice ask which day is meant."
+  },
+  {
+   "id": "AR-G05-056",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l26, u7",
+   "summary": "wa is shown apart from the next word.",
+   "decision": "fixed",
+   "change": "Added sentence entries with wa written joined, used it in lesson 26, and stated the spelling in lesson 26 and the unit 7 summary."
+  },
+  {
+   "id": "AR-G05-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l26, l28, l32, u7",
+   "summary": "then alone cannot fix the order of four lines.",
+   "decision": "fixed",
+   "change": "Ordering tasks in lessons 26 and 32 now state the order in English; the lesson 26 advice, lesson 28 hint and unit 7 repair now say the story sets the order."
+  },
+  {
+   "id": "AR-G05-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27",
+   "summary": "Orange sky does not prove evening.",
+   "decision": "fixed",
+   "change": "The lesson 27 story now states that it is evening and that the picture shows the sun going down."
+  },
+  {
+   "id": "AR-G05-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27",
+   "summary": "Card has two actions but the answer has one.",
+   "decision": "fixed",
+   "change": "The card now says only that he sat down in the evening, and the closing text speaks of one action."
+  },
+  {
+   "id": "AR-G05-060",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l28",
+   "summary": "Fourth Arabic line lacks thumma.",
+   "decision": "fixed",
+   "change": "Added the entry 'thumma jalasa' and used it as line four in lesson 28; also used in the final task and lessons 26, 29 and 32."
+  },
+  {
+   "id": "AR-G05-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8 diagram, l29",
+   "summary": "Plan diagram gives a different word order.",
+   "decision": "fixed",
+   "change": "Diagram box 1 and its text equivalent now read amsi, past verb, child, matching the models."
+  },
+  {
+   "id": "AR-G05-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l30",
+   "summary": "Drew five ways shows three forms.",
+   "decision": "fixed",
+   "change": "Added rasamta and rasamti, built from the past endings on Thatcher p. 62, and listed them in the lesson 30 table."
+  },
+  {
+   "id": "AR-G05-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l31",
+   "summary": "Verse numbering convention not named.",
+   "decision": "fixed",
+   "change": "Lesson 31 now says it is verse 2 of the first surah in the numbering used here."
+  },
+  {
+   "id": "AR-G05-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l31",
+   "summary": "rabbi is shown without its phrase.",
+   "decision": "fixed",
+   "change": "The verse note now says rabbi is part of the phrase Lord of the Worlds; the adults guide adds that it is not the word for my Lord."
+  },
+  {
+   "id": "AR-G05-065",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l31 picture",
+   "summary": "Picture is mostly decorative.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "AR-G05-066",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l32",
+   "summary": "Picture shows a boy although the story is about Hind.",
+   "decision": "fixed",
+   "change": "Lesson 32 now uses the existing picture of a girl drawing in a wheelchair instead of the boy walking to school."
+  },
+  {
+   "id": "AR-G05-067",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l32, u8",
+   "summary": "Self-check does not ask for yesterday.",
+   "decision": "fixed",
+   "change": "Added a fifth check, line one starts with amsi, to lesson 32, its diagram, unit 8 handout, investigation and the final task table."
+  },
+  {
+   "id": "AR-G05-068",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "sources page",
+   "summary": "Source register lists only lesson verses.",
+   "decision": "rejected",
+   "reason": "The register is built by site code from lesson sources, which this round does not change. The adults guide now lists every verse the course shows."
+  },
+  {
+   "id": "AR-G05-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources page",
+   "summary": "Basmalah sentence overgeneralises.",
+   "decision": "rejected",
+   "reason": "The sentence is a site-wide interface string shared by all courses; site code and strings are outside this course's files."
+  },
+  {
+   "id": "AR-G05-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l31",
+   "summary": "Notes are treated like Qur'an pages.",
+   "decision": "fixed",
+   "change": "Lesson 31 now calls them study notes about two words in the Qur'an, to be kept neat and clean."
+  },
+  {
+   "id": "AR-G05-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "adults",
+   "summary": "Sunni differences over pictures are not mentioned.",
+   "decision": "fixed",
+   "change": "Adults guide now says families and Sunni scholars differ about pictures of people, and a family may use the text descriptions alone."
+  },
+  {
+   "id": "AR-G05-074",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "exhibition",
+   "summary": "Choice cards are confusing.",
+   "decision": "fixed",
+   "change": "The step now says pick Zayd or Hind, a place and a kind of day; card labels mark children and optional times. The joined heading text is site rendering."
+  },
+  {
+   "id": "AR-G05-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Worked example ignores the chosen garden.",
+   "decision": "fixed",
+   "change": "The example and strong model now use 'thumma laʿibat fī al-ḥadīqati', then she played in the garden."
+  },
+  {
+   "id": "AR-G05-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Clear and strong models barely differ.",
+   "decision": "fixed",
+   "change": "The clear model has no time of day or place; the strong one has both, and the Order row and comments say so."
+  },
+  {
+   "id": "AR-G05-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Honesty criterion does not measure Arabic.",
+   "decision": "fixed",
+   "change": "Replaced with a Made up safeguard row; listening by an Arabic speaker moved to the paper note as optional and unmarked."
+  },
+  {
+   "id": "AR-G05-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "podcast",
+   "summary": "Podcast model omits amsi.",
+   "decision": "fixed",
+   "change": "The spoken four-sentence example now begins with amsi."
+  },
+  {
+   "id": "AR-G05-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "refreshers",
+   "summary": "No refresher on gender with in and on.",
+   "decision": "fixed",
+   "change": "The first refresher (exactly four are allowed) now also recalls the round ta, fī and ʿalā, and is marked for units 1 to 4."
+  },
+  {
+   "id": "AR-G05-081",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course page",
+   "summary": "Exhibition link label describes another task.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round. The label is also a site-wide string."
+  },
+  {
+   "id": "AR-G05-085",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7 investigation",
+   "summary": "Model is only masculine and self-check is thin.",
+   "decision": "fixed",
+   "change": "The model now shows a story for Zayd and one for Hind, with amsi; criteria and self-check ask for matching endings, amsi and thumma."
+  },
+  {
+   "id": "AR-G05-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7 checks",
+   "summary": "Both third questions test reading direction.",
+   "decision": "fixed",
+   "change": "Check B item 3 now finds ghadan in verse 12:12, and item 1 now asks about the short-day card, so each unit goal is still covered once."
+  },
+  {
+   "id": "AR-G05-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l29",
+   "summary": "Only test contradicts other requirements.",
+   "decision": "fixed",
+   "change": "Now lists all requirements: line one names day and child, lines two to four start with then, and each verb fits Hind."
+  },
+  {
+   "id": "AR-G05-088",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l32",
+   "summary": "A wrong option changes a word not shown.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round. It was still corrected while editing the lesson."
+  },
+  {
+   "id": "AR-G05-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "podcast",
+   "summary": "anta and anti sound like boy and girl.",
+   "decision": "fixed",
+   "change": "Now says to say anta to one boy and anti to one girl, both meaning you; the look-at-the-letters line was removed."
+  },
+  {
+   "id": "AR-G05-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources register",
+   "summary": "Hava and Wiktionary entries do not name Arabic 5.",
+   "decision": "rejected",
+   "reason": "Helpers may only add entries to school/sources, not edit these shared ones. A one-line edit to each 'use' field is left for the orchestrator."
+  },
+  {
+   "id": "AR-G05-091",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF sources pages",
+   "summary": "School-wide register is in the course PDF.",
+   "decision": "rejected",
+   "reason": "The PDF includes the school-wide sources page produced by site code, which this round does not change."
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "course, lessons",
+   "summary": "Listen button reads Arabic with an English voice.",
+   "decision": "fixed",
+   "change": "The course page now warns that the Listen button uses an English voice, not an Arabic one; disabling the button would be site code."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "adults",
+   "summary": "Says only one lesson shows a verse.",
+   "decision": "fixed",
+   "change": "Adults guide now says several lessons and checks show verses and lists all thirteen references."
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "course page",
+   "summary": "Take them in any order suits a cumulative course badly.",
+   "decision": "rejected",
+   "reason": "That sentence is a site-wide string that already adds 'New to a subject? Follow the numbers'; the course page now also advises newcomers to follow the numbers."
+  },
+  {
+   "id": "G-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "adults",
+   "summary": "Full endings are not explained to helpers.",
+   "decision": "fixed",
+   "change": "Added a note that full endings -un, -u and -i are printed and often dropped in speech or pauses. No claim about the length of anā was added, as none was checked."
+  },
+  {
+   "id": "G-P3-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "l30",
+   "summary": "Drew five ways lists three forms.",
+   "decision": "fixed",
+   "change": "Added the two 'you' forms of drew to the vocabulary and the lesson 30 table."
+  },
+  {
+   "id": "G-P3-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "l28",
+   "summary": "Row four lacks thumma.",
+   "decision": "fixed",
+   "change": "Lesson 28 line four is now 'thumma jalasa', matching the diagram and answers."
+  },
+  {
+   "id": "G-P3-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u8, l29 diagram",
+   "summary": "Diagram order contradicts verb-first models.",
+   "decision": "fixed",
+   "change": "Box 1 now reads amsi, past verb, child, and the text equivalent matches."
+  },
+  {
+   "id": "G-P3-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l26, l29",
+   "summary": "Space after wa.",
+   "decision": "fixed",
+   "change": "wa is now written joined to the next word in new sentence entries used by lessons 26 and 29."
+  },
+  {
+   "id": "G-P3-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l28, l29, l30",
+   "summary": "Hind spelled two ways.",
+   "decision": "rejected",
+   "reason": "vocabulary.yaml carries dammatan (U+064C) for Hind in every entry, matching Hindun; the single-damma look comes from the font or extraction."
+  },
+  {
+   "id": "G-P4-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "sources page",
+   "summary": "Unit verses and Arabic 5 credits missing from register.",
+   "decision": "rejected",
+   "reason": "Verse listing is site code, and existing register entries may not be edited by helpers; adults guide now lists the verses. Credit lines are left for the orchestrator."
+  },
+  {
+   "id": "G-P4-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "l32, exhibition",
+   "summary": "Model Arabic sentences run left to right.",
+   "decision": "fixed",
+   "change": "Lesson 32 and final task models now use whole Arabic sentences, right to left, each with one Latin line."
+  },
+  {
+   "id": "G-P4-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l32, exhibition, vocabulary",
+   "summary": "Hind written with and without tanwin.",
+   "decision": "rejected",
+   "reason": "Checked code points: all vocabulary entries for Hind carry dammatan, matching Hindun; no single-damma spelling is typed anywhere."
+  },
+  {
+   "id": "G-P4-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l31",
+   "summary": "rabbi note and verse display.",
+   "decision": "fixed",
+   "change": "Added that rabbi belongs to Lord of the Worlds, and in the adults guide that it is not my Lord. Verse text is the unchanged snapshot; highlighting is site rendering."
+  },
+  {
+   "id": "G-P4-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "podcast",
+   "summary": "Podcast omits amsi and has audio-only clashes.",
+   "decision": "fixed",
+   "change": "Added amsi to the model and reworded the anta and anti lines. No Qur'an recitation belongs in the podcast, and duplicate speaker labels are rendering."
+  },
+  {
+   "id": "G-P4-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l32, exhibition",
+   "summary": "Boy picture for Hind and untaught went out.",
+   "decision": "fixed",
+   "change": "Changed the lesson 32 picture, reworded the return case to 'went somewhere', and separated clear and strong models. The 'A source' heading is a site string."
+  },
+  {
+   "id": "G-P4-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF sources pages",
+   "summary": "Cross-school sources dump in the course PDF.",
+   "decision": "rejected",
+   "reason": "The PDF's sources pages are produced by site code for the whole school; this round does not change site code."
+  },
+  {
+   "id": "G-P4-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u8 pages",
+   "summary": "Template leaks and missing footers.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P4-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "refreshers, u8",
+   "summary": "Refresher scope and small consistency edits.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P4-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "sources, vocabulary",
+   "summary": "Repeated verse and metadata gaps.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P4-13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit 8, podcast",
+   "summary": "Diacritic and punctuation polish.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "G-P4-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "Register boilerplate and near-duplicate scenes.",
+   "decision": "deferred-low",
+   "reason": "Low severity: not acted on under the review rules for this round."
+  },
+  {
+   "id": "AR-G05-R2-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05 course about",
+   "summary": "\"this and that for he and she things\" is wrong and confusing",
+   "decision": "fixed",
+   "change": "The sentence now names hādhā and hādhihi as the two words for this."
+  },
+  {
+   "id": "AR-G05-R2-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05 course about",
+   "summary": "Follow the numbers conflicts with take them in any order",
+   "decision": "fixed",
+   "change": "About text now says number order the first time and any order for revision. The site-wide outline line is unchanged and agrees with this."
+  },
+  {
+   "id": "AR-G05-R2-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u3.l10",
+   "summary": "huwa example cited a verse that does not show huwa",
+   "decision": "fixed",
+   "change": "Lesson now shows 112:1 as the huwa example, then 112:4 separately for none being comparable. Both are listed as sources."
+  },
+  {
+   "id": "AR-G05-R2-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u3 check B q3",
+   "summary": "Lo glossed as a command to look",
+   "decision": "fixed",
+   "change": "Prompt now says Lo is an old word that draws attention to something important."
+  },
+  {
+   "id": "AR-G05-R2-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u6 check A q1; l32",
+   "summary": "Answer options given only in Latin letters",
+   "decision": "fixed",
+   "change": "Unit 6 options and the two Lesson 32 first-line choices now use vocabulary tokens, showing Arabic right to left with Latin letters. New phrase entries are built from checked entries; wrong Lesson 32 options are now grammatical lines."
+  },
+  {
+   "id": "AR-G05-R2-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u7 investigation",
+   "summary": "amsi and thumma arrows missing from the self-check",
+   "decision": "fixed",
+   "change": "Added one self-check line: amsi above the boxes and thumma on all three arrows (the list allows at most five lines)."
+  },
+  {
+   "id": "AR-G05-R2-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u7 check A q3",
+   "summary": "Form A tests reading direction, not Unit 7 words",
+   "decision": "fixed",
+   "change": "Replaced with Qur'an 18:92 (snapshot text): find the word for then, thumma. Form B still tests tomorrow."
+  },
+  {
+   "id": "AR-G05-R2-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u7 check B q3",
+   "summary": "Speakers of 12:12 not identified",
+   "decision": "fixed",
+   "change": "Prompt now says Yusuf's brothers speak to their father. Checked against 12:11 in the Pickthall open dataset, which opens with them addressing him."
+  },
+  {
+   "id": "AR-G05-R2-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u8.l32",
+   "summary": "Ordering exercise had no amsi though the check asks for it",
+   "decision": "fixed",
+   "change": "The first ordering line is now the entry with amsi, and the prompt and reason say yesterday."
+  },
+  {
+   "id": "AR-G05-R2-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u8.l32",
+   "summary": "Hint says four checks, lesson teaches five",
+   "decision": "fixed",
+   "change": "Changed four to five in the Check a friend item of Lesson 32."
+  },
+  {
+   "id": "AR-G05-R2-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u8.l32; exhibition",
+   "summary": "Four-sentence models run together",
+   "decision": "fixed",
+   "change": "Lesson 32 and Unit 8 investigation models are now four numbered paragraphs. Exhibition labels are numbered (1) to (4); that field takes one line only, so they still wrap."
+  },
+  {
+   "id": "AR-G05-R2-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05 exhibition",
+   "summary": "Place required in step 1 but absent from the Clear model",
+   "decision": "fixed",
+   "change": "Step 1 now asks for a child and a kind of day; a place card and a time card are optional."
+  },
+  {
+   "id": "AR-G05-R2-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources register, Hava",
+   "summary": "Register does not say which Hava citations were inherited",
+   "decision": "fixed",
+   "change": "Adults guide now says entries were copied from the Arabic 6 list without re-reading and Hava was not opened for Arabic 5. The shared register entry was not edited (additions only)."
+  },
+  {
+   "id": "AR-G05-R2-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources page, Qur'an list",
+   "summary": "Sources page lists only a few of the ar-g05 verses",
+   "decision": "rejected",
+   "reason": "The site code builds that list from lesson sources only, which course files cannot change without citing unit-check verses in lessons. The adults guide lists every verse, now including 18:92."
+  },
+  {
+   "id": "AR-G05-R2-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l2",
+   "summary": "-atun presented without the pause form -a",
+   "decision": "fixed",
+   "change": "Lesson, recall answer and unit summary now say the full form reads atun and you often hear -a when stopping. Checked in the Wiktionary ta marbuta usage notes."
+  },
+  {
+   "id": "AR-G05-R2-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1.l2 paper",
+   "summary": "Round ta sorting done from Latin letters only",
+   "decision": "fixed",
+   "change": "Paper task now copies the four Arabic words, circles each round ta, then sorts the slips."
+  },
+  {
+   "id": "AR-G05-R2-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u2.l7",
+   "summary": "mā hādhihi distinction not practised",
+   "decision": "fixed",
+   "change": "Added a worked move with mā hādhihi and its answer; the teachback, model, criterion and paper task now practise both questions."
+  },
+  {
+   "id": "AR-G05-R2-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u1 investigation",
+   "summary": "Self-check misses count and gender agreement",
+   "decision": "fixed",
+   "change": "Self-check now covers all six labels, the group of each noun in the word list, and matching hādhā or hādhihi."
+  },
+  {
+   "id": "AR-G05-R2-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u3 investigation",
+   "summary": "Pronoun requirement missing from self-check",
+   "decision": "fixed",
+   "change": "Added: the line about my friend begins with huwa or hiya."
+  },
+  {
+   "id": "AR-G05-R2-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u5 investigation",
+   "summary": "Self-check misses the full sequence and thumma",
+   "decision": "fixed",
+   "change": "Added checks for all three actions in order on both strips and thumma before the second and third action."
+  },
+  {
+   "id": "AR-G05-R2-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u5 and past-verb wording",
+   "summary": "Past verb defined too absolutely as finished",
+   "decision": "fixed",
+   "change": "Definitions and feedback in Lessons 17, 28, 29 and Unit 5 now say that in these stories the form tells what happened before now."
+  },
+  {
+   "id": "AR-G05-R2-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u6.l22",
+   "summary": "Listener confused with the doer",
+   "decision": "fixed",
+   "change": "Sentence now reads: when you say what the listener did, use an ending for you."
+  },
+  {
+   "id": "AR-G05-R2-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u7.l25",
+   "summary": "Zayd speaks of himself in the third person",
+   "decision": "fixed",
+   "change": "The worked example is now a friend speaking about Zayd and wanting to add yesterday."
+  },
+  {
+   "id": "AR-G05-R2-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u7.l28",
+   "summary": "Reason says then alone establishes order",
+   "decision": "fixed",
+   "change": "The correct reason now says the card gives lines in story order and then links each to the one before."
+  },
+  {
+   "id": "AR-G05-R2-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u7.l28",
+   "summary": "Lesson can be completed without reading any Arabic",
+   "decision": "fixed",
+   "change": "Replaced the English ordering task with matching four Arabic lines to meanings; the story asks the child to try the Arabic first, with Latin letters as help."
+  },
+  {
+   "id": "AR-G05-R2-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u8 investigation",
+   "summary": "Self-check does not test the whole four-sentence story",
+   "decision": "fixed",
+   "change": "Self-check now covers four sentences, a fitting past verb in each, the name and amsi in line one, and then on lines two to four."
+  },
+  {
+   "id": "AR-G05-R2-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u8 check B q1",
+   "summary": "Four sentences said to need verbs in general",
+   "decision": "fixed",
+   "change": "Prompt now limits it to our story of four sentences with one past action each."
+  },
+  {
+   "id": "AR-G05-R2-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05 vocabulary",
+   "summary": "faʿaltu, rajaʿti, jalasta, jalasti missing from vocabulary",
+   "decision": "fixed",
+   "change": "Added the four entries, built from checked entries with the Thatcher p. 62 endings and marked as not read printed. Unit 6 sorting now uses the sat-down ones."
+  },
+  {
+   "id": "AR-G05-R2-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g05.u4 and u6 check B q3",
+   "summary": "Archaic verses without speakers or listeners",
+   "decision": "fixed",
+   "change": "Unit 4 says believers promise Prophet Muhammad and thee means him; Unit 6 says a servant of Allah speaks to Prophet Musa about patience. The verse names no servant, so none is named."
+  },
+  {
+   "id": "R1-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "course page, adults guide, lessons",
+   "summary": "Listen button reads Arabic with an English voice; disable it",
+   "decision": "rejected",
+   "reason": "The button is site code outside these files. It skips Arabic script and reads the Latin letters with an English voice. Course about and adults guide now say it cannot say Arabic correctly and a teacher or fluent speaker is needed."
+  },
+  {
+   "id": "R1-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 1-2 check B end text",
+   "summary": "Check B invites the child to a second set that is Check B",
+   "decision": "rejected",
+   "reason": "The line is a shared interface string (i18n endText) used by every course and both forms; course files cannot change it."
+  },
+  {
+   "id": "R1-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 1-2 investigation, checks, summary",
+   "summary": "No unreviewed footer, contradicting every page says so",
+   "decision": "fixed",
+   "change": "The false promise in the adults guide is corrected: it names course, unit and lesson pages and says to treat everything as unreviewed. Page templates are site code and unchanged."
+  },
+  {
+   "id": "R1-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 1-2 summary sources",
+   "summary": "Summary sources omit unit-check verses",
+   "decision": "rejected",
+   "reason": "The site code builds summary sources from the lessons of a unit only. Each verse is shown with its reference and credit on the check page itself."
+  },
+  {
+   "id": "R1-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Lesson 3 and verse checks",
+   "summary": "Small circle and tiny loop may not match the Qur'an font",
+   "decision": "rejected",
+   "reason": "Rendered 1:2, 1:6 and 2:2 with the site's Amiri Quran font: the sukun on the l is a small circle and the alif carries a small loop, as the text says."
+  },
+  {
+   "id": "R1-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Lesson 4 and unit 1 investigation",
+   "summary": "shubbākun may not be the formal word for window",
+   "decision": "fixed",
+   "change": "Thatcher gives window, so the word stays. Lesson 4 and the adults guide now add that formal writing often uses nāfidhatun, a feminine word, as Wiktionary reports."
+  },
+  {
+   "id": "R1-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "adults guide, Lesson 9",
+   "summary": "Final vowel of anā is short in speech",
+   "decision": "fixed",
+   "change": "Lesson 9, the adults guide and the vocabulary note now say the last a is short in running speech and long when stopping. Checked in the Wiktionary pronunciation of the word."
+  },
+  {
+   "id": "R2-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 3 summary sources",
+   "summary": "Summary lists 112:4, said to be uncited",
+   "decision": "rejected",
+   "reason": "Lesson 10 shows and cites 112:4, so the listing is correct. Lesson 10 now also cites 112:1, so it appears too; 20:14 is check-only and the summary code reads lessons."
+  },
+  {
+   "id": "R2-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 4-5 summary sources",
+   "summary": "Summaries omit unit-check verses",
+   "decision": "rejected",
+   "reason": "The site code builds summary sources from lessons only; course files cannot add check verses without citing them in a lesson."
+  },
+  {
+   "id": "R2-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 3-5 check B end text",
+   "summary": "Check B points to a nonexistent third set",
+   "decision": "rejected",
+   "reason": "The line is a shared interface string used by every course and both forms; course files cannot change it."
+  },
+  {
+   "id": "R2-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 3-5 investigation, checks, summary",
+   "summary": "No unreviewed footer on standalone pages",
+   "decision": "fixed",
+   "change": "The adults guide no longer promises that every page says it; it names the pages that do. The templates are site code and were not changed."
+  },
+  {
+   "id": "R2-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 3 investigation and checks",
+   "summary": "anā repeated without a pronunciation note",
+   "decision": "fixed",
+   "change": "The note on the short final a is now in Lesson 9, which teaches the word, in the adults guide and in the vocabulary record."
+  },
+  {
+   "id": "R2-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 4 check B q3",
+   "summary": "No round sign at the start of 48:18",
+   "decision": "rejected",
+   "reason": "The snapshot text of 48:18 begins with the hizb sign U+06DE, and it renders as a round ornament in the site font. The prompt's statement is correct."
+  },
+  {
+   "id": "R2-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 5 checks; lesson 18",
+   "summary": "Untaught -tu distractors, verse questions in English, Hind tanwin",
+   "decision": "fixed",
+   "change": "Untaught -tu and -ta options in Unit 5 and Lesson 18 are replaced. Verse questions stay in English because their reason step asks the Arabic form; Hindun is accepted usage and unchanged."
+  },
+  {
+   "id": "R3-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 6 summary sources",
+   "summary": "Summary omits 18:73 and 18:75",
+   "decision": "rejected",
+   "reason": "Summary sources are built by site code from lessons only; these verses are shown and credited on the check pages."
+  },
+  {
+   "id": "R3-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 7 summary sources",
+   "summary": "Summary omits the unit-check verses",
+   "decision": "rejected",
+   "reason": "Summary sources are built by site code from lessons only; these verses are shown and credited on the check pages."
+  },
+  {
+   "id": "R3-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 6-8 check B end text",
+   "summary": "Check B points to a nonexistent third set",
+   "decision": "rejected",
+   "reason": "The line is a shared interface string used by every course and both forms; course files cannot change it."
+  },
+  {
+   "id": "R3-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 6-8 standalone pages, refreshers",
+   "summary": "No unreviewed footer on standalone pages",
+   "decision": "fixed",
+   "change": "The adults guide now names the pages that carry the statement and says to treat the whole course as unreviewed. Templates were not changed."
+  },
+  {
+   "id": "R3-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "noun endings; unit 7 check A q3",
+   "summary": "Noun endings unexplained and 1:2 reused three times",
+   "decision": "fixed",
+   "change": "Adults guide now explains -a on the thing acted on and -i after fī. Unit 7 Check A now uses 18:92 and asks for thumma."
+  },
+  {
+   "id": "R4-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources register, Qur'an table",
+   "summary": "Register table lists only lesson verses",
+   "decision": "rejected",
+   "reason": "That table is generated by site code from lesson sources; course files cannot add check-only verses to it. The adults guide lists all the verses."
+  },
+  {
+   "id": "R4-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "exhibition strong model",
+   "summary": "amsi may be missing from the Strong model",
+   "decision": "rejected",
+   "reason": "The entry s-y-hind-morning holds the Arabic beginning with amsi, as does its Latin line. The missing word is a text-extraction artefact."
+  },
+  {
+   "id": "R4-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources, vocabulary and picture pages",
+   "summary": "No unreviewed footer on appendix pages",
+   "decision": "fixed",
+   "change": "The adults guide no longer says every page states its status and tells adults to treat all of it as unreviewed. Appendix templates are site code."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}
