@@ -1,0 +1,90 @@
+id: qr-g04.exhibition
+title: My sign and meaning card
+minutes: 30
+intro: This is the last piece of the course. You make one card about a sign and one surah. Nobody collects your work.
+steps:
+- title: Choose a verse
+  text: Choose one verse of al-Fil or Quraysh and write its number. About 5 minutes.
+- title: Find a sign
+  text: Find one sukun or shaddah and write the word's place in the verse. About 10 minutes.
+- title: Write the meaning
+  text: Write two plain sentences about what the surah says. About 10 minutes.
+- title: Check
+  text: Compare with a model. If someone who recites well is there, ask to hear the word. About 5 minutes.
+cards:
+  sources:
+  - id: src-fil
+    label: The plan
+    ref: q:105:1-5
+    prompt: What did Allah send, according to these verses?
+  - id: src-quraysh
+    label: Two journeys
+    ref: q:106:1-4
+    prompt: Which two seasons are named?
+  - id: src-listen
+    label: Listen
+    ref: q:7:204
+    prompt: What does this verse ask people to do while the Qur'an is recited?
+  - id: src-measure
+    label: In measure
+    ref: q:73:4
+    prompt: How should the Qur'an be read?
+  places:
+  - id: pl-corner
+    label: A quiet corner
+    prompt: A quiet corner to sit.
+    caution: The corner helps you listen. It is not part of the verse.
+  - id: pl-stand
+    label: A book stand
+    prompt: A closed book on a stand.
+    caution: The book is treated with care.
+  - id: pl-helper
+    label: A chair for a helper
+    prompt: A chair beside yours.
+    caution: The helper gives the sound, not the page.
+  cases:
+  - id: case-rush
+    label: In a hurry
+    prompt: A child wants to rush through a surah.
+  - id: case-sound
+    label: An unsure sound
+    prompt: A child sees a sign and does not know the sound.
+  - id: case-noise
+    label: A noisy room
+    prompt: A radio is on during a recitation.
+  - id: case-share
+    label: Telling a friend
+    prompt: A child wants to tell what al-Fil says.
+example:
+  theme: Care with a surah
+  source: Qur'an 73:4 says to chant the Qur'an in measure.
+  place: A quiet corner.
+  case: A child slows down and asks a helper.
+  link: How can I take care with a surah?
+models:
+- level: clear
+  label: Al-Fil, verse 1, word 3 has a sukun. The surah says Allah made a plan go wrong. I would like to hear the word later.
+  comment: Clear. A sign, a meaning and a next step.
+- level: strong
+  label: Al-Fil, verse 2, word 2 has a sukun. The surah says Allah made their plan go wrong. I kept to the verses. I will listen to someone who recites well.
+  comment: Strong. It keeps to the surah and plans to ask.
+rubric:
+- criterion: The sign
+  look: Next I can look above each letter again.
+  clear: I find a sukun or a shaddah.
+  strong: I give the verse and the word number.
+- criterion: The meaning
+  look: Next I can read the verses again.
+  clear: I say what the verses say.
+  strong: I keep to the verses.
+- criterion: The sound
+  look: Next I can plan who to ask.
+  clear: I will listen to someone who recites well.
+  strong: I say which word I want to hear.
+- criterion: Care
+  look: Next I can take one word at a time.
+  clear: I read with care.
+  strong: I can tell why.
+paper: Fold a sheet in two. Draw your sign on one side. Write your meaning on the other.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }

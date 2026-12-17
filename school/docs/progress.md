@@ -298,3 +298,7 @@ warning, which is the course's own reading. Next: `ih-g05`.
 
 **Grade 3, closing notes, 17 December 2026.** All five Grade 3 courses are released in the repository (not deployed). The Latin spelling rule chosen for `ar-g03` while settling its reviews: long vowels doubled (aa, ii, uu), ʿ for ayn, ʾ for hamza inside or at the end of a word, no dotted letters; an Arabic teacher should confirm it. Diagrams redrawn after the AI reviews say in the picture register that the new version was not reviewed. Open for a person: Arabic forms and spellings (`ar-g03`); tafsir-level wording in `qr-g03` (yatim, "We", al-Kawthar's river report) and the huwa note in `ar-g03.u4`; the reports summarised in `hd-g03` and `ih-g03`; and a trial with children for reading level and lesson length.
 - Grade 2, 17 December 2026: Qur'an 2 (`qr-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 312 pages; Gemini after being given its last ten pages as a second file); `reviews/qr-g02/`. 99 findings: 78 fixed, 14 rejected with reasons, 7 low ones deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Arabic (`ar-g02`).
+
+## Grade 4, qr-g04 released, 17 December 2026
+
+- `qr-g04` **released in the repository** on its AI review; `reviews/qr-g04/`, `docs/evidence/2026-12-16/checks-qr-g04.md`. Next: `ar-g04`.

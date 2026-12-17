@@ -323,3 +323,8 @@ exist); and that no picture resembles another person's work. This is not legal a
 
 - Pictures: SVG drawings made for the course (`assets/register.d/qr-g02.yaml`) and pictures of the other Grade 2 courses shown again. No third-party picture.
 - Qur'an text comes only from the frozen records, shown whole with Pickthall (1930); verses 41:37 and 72:11 were added to `sources/quran.refs.yaml`.
+
+## Qur'an for Grade 4, "Al-Fil, Quraysh and two signs" (`qr-g04`)
+
+- 19 pictures made with ChatGPT on 16 and 17 December 2026 (WebP, `assets/register.d/qr-g04-pics.yaml`, each with its exact prompt and who looked at it), plus pictures shared with other Grade 4 courses, and 32 SVG drawings written as code. Terms of the tool as recorded under D43. No person, writing or real named place.
+- No report from the Sahih collections is used.

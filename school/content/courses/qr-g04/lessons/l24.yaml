@@ -1,0 +1,121 @@
+id: qr-g04.u6.l24
+unit: qr-g04.u6
+number: 24
+slug: ask-a-helper-to-check
+title: A helper checks
+question: Can I ask a helper to check?
+outcome:
+  id: qr-g04.u6.o4
+  can: choose a small piece to read to a helper and say what to check
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+  - { id: helper, term: helper, plain: "a teacher or trusted grown-up who recites well" }
+sources: ["q:106:1-4"]
+
+steps:
+  - id: open
+    title: Before you ask
+    minutes: 2
+    blocks:
+      - { type: figure, asset: is-g04-pic-home-lamp, caption: "A calm place to practise." }
+      - type: story
+        text: |
+          Lina has found many signs on a page. She wonders if she knows how they sound. Her uncle says, seeing is a start. Now let a person listen.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a page not give you?
+        options:
+          - { id: sound, text: "The sound of the words.", correct: true, feedback: "Yes. A person gives the sound and checks yours." }
+          - { id: shape, text: "The shape of a sign.", feedback: "You can see shapes on the page. Think about your ears." }
+          - { id: order, text: "The order of the verses.", feedback: "The page shows the order with numbers." }
+        unsure: "What would you need to hear?"
+        hint: "Think about what your ears need."
+
+  - id: read
+    title: The whole surah
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:106:1-4"
+        teach: |
+          These are the four verses of Surah Quraysh. They name Quraysh, their journeys, worship of the Lord and His gifts.
+        applies: |
+          You do not need to read it all at once. A small piece is fine.
+      - type: gloss
+        term: helper
+      - type: figure
+        asset: qr-g04-u6-helper-steps
+      - type: text
+        text: |
+          Point to one word or one verse. Say what sign you see. Then ask the helper to read it, as it is read in its verse. Listen, then try.
+      - type: example
+        title: A worked example
+        setup: "Lina chooses verse 3, word 2."
+        moves:
+          - { label: Point, text: "She puts her finger under the word." }
+          - { label: Say, text: "She says, I see a shaddah here." }
+          - { label: Ask, text: "She asks, please read it, then listen to me." }
+      - type: text
+        text: |
+          A helper can be a teacher, a reciter or a trusted grown-up who recites well. You may not have one today. That is fine. The looking tasks still count, and listening can wait.
+
+          Keep your card with the verse and word. When a helper has time, show it.
+
+          Listening comes first, then trying. A good helper is kind and slow. You can ask to hear the word again. Do not worry about getting it right at once. Each try helps you listen better.
+
+  - id: try
+    title: Put the steps in order
+    minutes: 2
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put Lina's steps in a helpful order.
+        items:
+          - { id: point, text: "Point to one word." }
+          - { id: say, text: "Say which sign you see on that word." }
+          - { id: listen, text: "Listen while the helper reads that word." }
+          - { id: try, text: "Try it, and let the helper listen." }
+        orders:
+          - [point, say, listen, try]
+        why: "You find a word, name its sign, hear it, then try. You try after listening."
+        hint: "You cannot copy a sound before you have heard it."
+
+  - id: transfer
+    title: Choose your request
+    minutes: 3
+    blocks:
+      - type: choice
+        id: ask
+        evidence: independent
+        prompt: Which request is most useful to a helper?
+        options:
+          - { id: clear, text: "Please read verse 2, word 3, then listen to me.", correct: true, feedback: "Yes. It names a small piece and asks for both listening and reading." }
+          - { id: vague, text: "Is my reading fine?", feedback: "The helper has not heard you read yet. Say what you want checked." }
+          - { id: page, text: "I saw the signs, so I do not need to read.", feedback: "Seeing a sign is not the sound. A person checks the sound." }
+        reason:
+          prompt: Why does it help?
+          options:
+            - { id: small, text: "It names one word, so the helper knows what to check.", correct: true, feedback: "Right. A small, clear piece is easy to check." }
+            - { id: long, text: "It asks the helper to read the whole surah.", feedback: "The request names one word only." }
+            - { id: skip, text: "It means you can skip listening.", feedback: "Listening is part of the request." }
+        unsure: "Which request tells the helper where to look?"
+        hint: "A good request says which piece."
+        retry:
+          prompt: "Omar saw a sukun in verse 1. What can he ask?"
+          options:
+            - { id: ask, text: "Please read word 2 of verse 1, then hear me.", correct: true, feedback: "Yes. It points to one word and asks to be heard." }
+            - { id: know, text: "Tell me if my reading is right, without hearing it.", feedback: "A helper must hear you to check you." }
+            - { id: rush, text: "Read all of Surah Quraysh while I just listen.", feedback: "That is a big piece, and nobody checks his reading. Choose one word." }
+
+recall:
+  - { id: qr-g04.u6.l24.r1, q: "What can a helper give that a page cannot?", a: "The sound, and a check of your reading." }
+  - { id: qr-g04.u6.l24.r2, q: "What do you name when you ask for help?", a: "A small piece, such as a verse and a word." }
+
+paper:
+  title: A request card
+  text: |
+    Write a small card. Write verse and word, then the sign you see. Add: please read it and listen to me. If no helper is near, keep the card for later.

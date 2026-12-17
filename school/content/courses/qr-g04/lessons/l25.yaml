@@ -1,0 +1,172 @@
+id: qr-g04.u7.l25
+unit: qr-g04.u7
+number: 25
+slug: read-in-order
+title: Verses in a row
+question: Why do we read in order?
+outcome:
+  id: qr-g04.u7.o1
+  can: put the verses of al-Fil in order by their numbers
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+- id: verse
+  term: verse
+  plain: one numbered part of a surah
+- id: order
+  term: order
+  plain: the way things follow, first to last
+sources:
+- q:105:1-5
+steps:
+- id: open
+  title: Five cards on the desk
+  minutes: 2
+  blocks:
+  - { type: figure, asset: qr-g04-pic-card-row, caption: "The breeze muddled the cards." }
+  - type: story
+    text: 'Hana writes the meaning of each verse of al-Fil on its own card. She lays five cards on her
+      desk.
+
+
+      Then the window blows open. The cards slide into a muddle. Hana wants to put them right.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can help Hana put the cards back in order?
+    options:
+    - id: a
+      text: The verse number beside each part.
+      correct: true
+      feedback: Yes. The numbers show which part comes first and which comes next.
+    - id: b
+      text: The length of each card.
+      feedback: A long card may come early or late. Length does not show order.
+    - id: c
+      text: The card whose words sound like a beginning.
+      feedback: A guess from the words may be wrong. Find the number.
+    unsure: Look for something on a card that counts up.
+    hint: Think about what counts up, one step at a time.
+- id: read
+  title: Read the whole surah
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:105:1-5
+    teach_heading: What this means
+    teach: Verse 1 asks if you have seen how your Lord dealt with the owners of the Elephant. Verse 2
+      asks about their plan. Verses 3 to 5 tell what He sent and what happened.
+    applies: The numbers 1 to 5 show the order. We read from 1 to 5 and skip nothing.
+  - type: gloss
+    term: verse
+  - type: gloss
+    term: order
+  - type: figure
+    asset: qr-g04-u7-five-steps
+    caption: Five steps, one for each verse.
+  - type: text
+    text: 'Each *verse* has its own number. The numbers go up one at a time. That is the *order*.
+
+
+      The parts fit together in this order. The question about the plan comes before what was sent. So
+      we do not jump about. Ask a teacher or reciter to say any sound you are not sure of.'
+  - type: example
+    title: Finding a place
+    setup: Hana holds a card marked 3.
+    moves:
+    - label: Look
+      text: The number is 3.
+    - label: Count
+      text: Number 3 comes after number 2.
+    - label: Place
+      text: It goes between cards 2 and 4.
+- id: try
+  title: Put them right
+  minutes: 2
+  blocks:
+  - type: order
+    id: line
+    evidence: guided
+    prompt: Put these meanings in the order of the verses.
+    items:
+    - id: v1
+      text: How did your Lord deal with the owners of the Elephant?
+    - id: v2
+      text: Did He not bring their plan to nothing?
+    - id: v3
+      text: He sent flocks of flying creatures against them.
+    - id: v4
+      text: The creatures threw stones of baked clay at them.
+    - id: v5
+      text: He made them like green crops that have been eaten.
+    orders:
+    - - v1
+      - v2
+      - v3
+      - v4
+      - v5
+    why: This is the order of verses 1 to 5. The question opens, and the ending comes last.
+    hint: Look back at the numbers beside the verses.
+    unsure: Find the question that begins the surah. That is number 1.
+- id: new
+  title: A new muddle
+  minutes: 3
+  blocks:
+  - type: text
+    text: Here is a new muddle. Zayd has three cards, marked 4, 2 and 3. Think about how the numbers go
+      up.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Which order should Zayd use?
+    options:
+    - id: a
+      text: 2, 3, 4.
+      correct: true
+      feedback: Yes. The numbers go up one at a time.
+    - id: b
+      text: 4, 2, 3.
+      feedback: This is how the cards lie now. The numbers do not yet go up.
+    - id: c
+      text: 4, 3, 2.
+      feedback: These numbers go down. A surah is read from the lower number to the higher.
+    unsure: Which card has the smallest number?
+    hint: Start with the smallest number.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: Verse numbers show which part comes first.
+        correct: true
+        feedback: Yes. The number gives each part its place.
+      - id: b
+        text: The shortest card should always go first.
+        feedback: Length does not show the place of a verse.
+      - id: c
+        text: Any order is fine if all the cards are read.
+        feedback: The order matters. Each verse has its own place.
+    retry:
+      prompt: Sami has cards marked 5, 1 and 2. Which order should he use?
+      options:
+      - id: a
+        text: 1, 2, 5.
+        correct: true
+        feedback: Yes. The numbers go up, even with a gap in them.
+      - id: b
+        text: 5, 1, 2.
+        feedback: Card 5 has the highest number, so it goes last.
+      - id: c
+        text: 2, 1, 5.
+        feedback: Card 1 comes before card 2.
+recall:
+- id: qr-g04.u7.l25.r1
+  q: Why do we read verses in order?
+  a: Each verse has its own place. The numbers show what comes first and next.
+- id: qr-g04.u7.l25.r2
+  q: How many verses does al-Fil have?
+  a: Al-Fil has five verses.
+paper:
+  title: My number path
+  text: Draw five stepping stones on a sheet. Number them 1 to 5. Point to each in turn and say what that
+    verse tells.

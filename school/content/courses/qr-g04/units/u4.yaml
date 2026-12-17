@@ -1,0 +1,445 @@
+id: "qr-g04.u4"
+number: 4
+slug: "unit-4"
+title: "The shaddah sign"
+question: "What does a shaddah tell the reader?"
+intro: "Some letters have a tiny w above them. That sign is a shaddah. In this unit you find it in al-Fil and compare it with the sukun."
+lessons: [
+ "qr-g04.u4.l13",
+ "qr-g04.u4.l14",
+ "qr-g04.u4.l15",
+ "qr-g04.u4.l16"
+]
+likely_error: "Thinking a shaddah makes a word louder."
+repair: "It shows that a letter is doubled. A helper can say the word as it is read in its verse."
+summary_points: [
+ "A shaddah is a tiny w above a letter.",
+ "It shows that the letter is doubled.",
+ "A sukun is a small circle that shows no short vowel follows.",
+ "In al-Fil, verses 1, 4 and 5 have words with a shaddah.",
+ "A teacher or a reciter gives the sound."
+]
+key_visual: "qr-g04-u4-al-fil-count"
+handout: {
+ "title": "My two-sign key",
+ "task": "Draw a key on a sheet. Show a small circle with S and a tiny w with D. Write one job under each.",
+ "needs": "Paper and a pencil. Two colours if you have them."
+}
+investigation: {
+ "id": "qr-g04.u4.inv",
+ "title": "A two-sign key",
+ "minutes": 15,
+ "brief": "Make a key that helps you tell the sukun and the shaddah apart.",
+ "steps": [
+  {
+   "id": "look",
+   "title": "Look at the signs",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "verse",
+     "ref": "q:105:5",
+     "numbered": true,
+     "marks": [
+      {
+       "words": [
+        1,
+        2,
+        3
+       ],
+       "label": "These words have a sukun."
+      },
+      {
+       "words": [
+        3
+       ],
+       "label": "This word has a shaddah."
+      }
+     ],
+     "teach": "Word 3 has both signs. A teacher or a reciter gives the sound."
+    },
+    {
+     "type": "sort",
+     "id": "jobs",
+     "evidence": "guided",
+     "prompt": "Which sign does each line describe?",
+     "categories": [
+      {
+       "id": "su",
+       "label": "Sukun"
+      },
+      {
+       "id": "sh",
+       "label": "Shaddah"
+      }
+     ],
+     "items": [
+      {
+       "id": "a",
+       "text": "A small circle.",
+       "category": "su",
+       "feedback": "The circle is the sukun."
+      },
+      {
+       "id": "b",
+       "text": "A tiny w.",
+       "category": "sh",
+       "feedback": "The w shape is the shaddah."
+      },
+      {
+       "id": "c",
+       "text": "The letter is doubled.",
+       "category": "sh",
+       "feedback": "A shaddah doubles the letter."
+      },
+      {
+       "id": "d",
+       "text": "No short vowel follows.",
+       "category": "su",
+       "feedback": "A sukun shows this."
+      }
+     ],
+     "hint": "Match shape and job."
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "title": "Draw your key",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "example",
+     "title": "A worked example",
+     "setup": "Here is a key for a weather chart.",
+     "moves": [
+      {
+       "label": "Draw the shape",
+       "text": "A round dot stands for a sunny day."
+      },
+      {
+       "label": "Say what it means",
+       "text": "Write Sunny next to it."
+      }
+     ]
+    },
+    {
+     "type": "teachback",
+     "id": "key",
+     "prompt": "Make your key for the two signs, with a letter and one job each.",
+     "model": "S, a small circle: no short vowel follows. D, a tiny w: the letter is doubled.",
+     "criteria": [
+      "Both shapes are drawn.",
+      "Each has a letter.",
+      "Each has one job written under it."
+     ]
+    }
+   ]
+  }
+ ],
+ "product": "A small key with two signs.",
+ "self_check": [
+  "My key shows a small circle and a tiny w.",
+  "Each sign has a letter and a job.",
+  "I will ask a helper for the sound."
+ ],
+ "paper": "Use the handout or any sheet."
+}
+checks: {
+ "a": {
+  "id": "qr-g04.u4.ca",
+  "title": "Check A",
+  "items": [
+   {
+    "id": "qr-g04.u4.ca.1",
+    "goal": "qr-g04.u4.o1",
+    "kind": "recall",
+    "rationale": "Recall of the shaddah shape from lesson 13.",
+    "type": "choice",
+    "prompt": "What does a shaddah look like?",
+    "options": [
+     {
+      "id": "w",
+      "text": "A tiny w above a letter.",
+      "correct": true,
+      "feedback": "Yes. That is its shape."
+     },
+     {
+      "id": "o",
+      "text": "A small circle above a letter.",
+      "feedback": "That is the sukun."
+     },
+     {
+      "id": "line",
+      "text": "A short stroke above a letter.",
+      "feedback": "That is a short vowel mark."
+     }
+    ],
+    "unsure": "Picture the drawing of the sign.",
+    "hint": "It sits above one letter."
+   },
+   {
+    "id": "qr-g04.u4.ca.2",
+    "goal": "qr-g04.u4.o3",
+    "kind": "meaning",
+    "rationale": "Meaning of sukun from lesson 15.",
+    "type": "choice",
+    "prompt": "What does a sukun show?",
+    "options": [
+     {
+      "id": "none",
+      "text": "No short vowel follows the letter.",
+      "correct": true,
+      "feedback": "Yes. That is its job."
+     },
+     {
+      "id": "twice",
+      "text": "The letter is doubled.",
+      "feedback": "That is the shaddah."
+     },
+     {
+      "id": "loud",
+      "text": "A short vowel follows the letter.",
+      "feedback": "A sukun shows the opposite."
+     }
+    ],
+    "unsure": "Which job belongs to the circle?",
+    "hint": "Think about the small circle."
+   },
+   {
+    "id": "qr-g04.u4.ca.3",
+    "goal": "qr-g04.u4.o2",
+    "kind": "source",
+    "rationale": "Reading verse 4 for shaddah words from lesson 14.",
+    "type": "choice",
+    "prompt": "Read the verse. Count the words from the right. Which two have a shaddah?",
+    "options": [
+     {
+      "id": "34",
+      "text": "Words 3 and 4.",
+      "correct": true,
+      "feedback": "Yes. Both have the tiny w."
+     },
+     {
+      "id": "12",
+      "text": "Words 1 and 2.",
+      "feedback": "Word 1 has a small circle, not a w."
+     },
+     {
+      "id": "13",
+      "text": "Words 1 and 3.",
+      "feedback": "Word 1 has a circle. Look at word 4."
+     }
+    ],
+    "unsure": "Look for a tiny w over each word.",
+    "hint": "Check the words one at a time.",
+    "show": "q:105:4"
+   },
+   {
+    "id": "qr-g04.u4.ca.4",
+    "goal": "qr-g04.u4.o4",
+    "kind": "apply",
+    "rationale": "Using the key from lesson 16 in a new case.",
+    "type": "choice",
+    "prompt": "You mark a word that has only a small circle. Which letter do you write?",
+    "options": [
+     {
+      "id": "s",
+      "text": "S",
+      "correct": true,
+      "feedback": "Yes. S means sukun."
+     },
+     {
+      "id": "d",
+      "text": "D",
+      "feedback": "D is for the tiny w."
+     },
+     {
+      "id": "sd",
+      "text": "S and D",
+      "feedback": "There is only a circle."
+     }
+    ],
+    "unsure": "Which sign is there?",
+    "hint": "Match the circle to the key."
+   },
+   {
+    "id": "qr-g04.u4.ca.5",
+    "goal": "transfer",
+    "kind": "apply",
+    "rationale": "Aimed at the likely error that shaddah means louder.",
+    "type": "choice",
+    "prompt": "A boy says each word with a tiny w much louder. What should you tell him?",
+    "options": [
+     {
+      "id": "double",
+      "text": "The sign doubles a letter. It does not ask for a louder voice.",
+      "correct": true,
+      "feedback": "Yes. Ask a helper to show the sound."
+     },
+     {
+      "id": "quiet",
+      "text": "Say those words in a whisper.",
+      "feedback": "The sign is not about loudness at all."
+     },
+     {
+      "id": "skip",
+      "text": "Skip those words.",
+      "feedback": "The sign gives help with a letter."
+     }
+    ],
+    "unsure": "What is the sign about?",
+    "hint": "Think about the letter, not the voice."
+   }
+  ]
+ },
+ "b": {
+  "id": "qr-g04.u4.cb",
+  "title": "Check B",
+  "items": [
+   {
+    "id": "qr-g04.u4.cb.1",
+    "goal": "qr-g04.u4.o2",
+    "kind": "recall",
+    "rationale": "Recall of where shaddah sits in al-Fil, from lesson 14.",
+    "type": "choice",
+    "prompt": "Which verses of al-Fil have a shaddah?",
+    "options": [
+     {
+      "id": "145",
+      "text": "Verses 1, 4 and 5.",
+      "correct": true,
+      "feedback": "Yes. These have the tiny w."
+     },
+     {
+      "id": "23",
+      "text": "Verses 2 and 3.",
+      "feedback": "These two have none."
+     },
+     {
+      "id": "all",
+      "text": "All five verses.",
+      "feedback": "Verses 2 and 3 have none."
+     }
+    ],
+    "unsure": "Think of the chart of verses.",
+    "hint": "Not every verse has one."
+   },
+   {
+    "id": "qr-g04.u4.cb.2",
+    "goal": "qr-g04.u4.o1",
+    "kind": "meaning",
+    "rationale": "Meaning of doubled from lesson 13.",
+    "type": "choice",
+    "prompt": "What does it mean that a letter is doubled?",
+    "options": [
+     {
+      "id": "held",
+      "text": "It counts as two of that letter.",
+      "correct": true,
+      "feedback": "Yes. The shaddah shows this."
+     },
+     {
+      "id": "loud",
+      "text": "It is said twice as loud.",
+      "feedback": "Doubled is not about loudness."
+     },
+     {
+      "id": "two",
+      "text": "The whole word is said two times.",
+      "feedback": "The sign is about one letter."
+     }
+    ],
+    "unsure": "Is it about one letter or the whole verse?",
+    "hint": "Think about a letter."
+   },
+   {
+    "id": "qr-g04.u4.cb.3",
+    "goal": "qr-g04.u4.o3",
+    "kind": "source",
+    "rationale": "Comparing signs in verse 2 from lesson 15.",
+    "type": "choice",
+    "prompt": "Read the verse. Which sign do you find in it?",
+    "options": [
+     {
+      "id": "su",
+      "text": "Sukun only.",
+      "correct": true,
+      "feedback": "Yes. It has small circles and no tiny w."
+     },
+     {
+      "id": "sh",
+      "text": "Shaddah only.",
+      "feedback": "Look again for a tiny w. There is none."
+     },
+     {
+      "id": "both",
+      "text": "Both signs.",
+      "feedback": "There is no tiny w in this verse."
+     }
+    ],
+    "unsure": "Look for circles and for w shapes.",
+    "hint": "Search for each shape.",
+    "show": "q:105:2"
+   },
+   {
+    "id": "qr-g04.u4.cb.4",
+    "goal": "qr-g04.u4.o4",
+    "kind": "apply",
+    "rationale": "Marking a word with both signs, as in lesson 16.",
+    "type": "choice",
+    "prompt": "A word has both a circle and a tiny w. How do you mark it?",
+    "options": [
+     {
+      "id": "both",
+      "text": "S and D.",
+      "correct": true,
+      "feedback": "Yes. Each sign gets its letter."
+     },
+     {
+      "id": "one",
+      "text": "S only.",
+      "feedback": "The w also needs D."
+     },
+     {
+      "id": "none",
+      "text": "Leave it unmarked.",
+      "feedback": "Both signs can be marked."
+     }
+    ],
+    "unsure": "How many signs are there?",
+    "hint": "Count the signs."
+   },
+   {
+    "id": "qr-g04.u4.cb.5",
+    "goal": "transfer",
+    "kind": "apply",
+    "rationale": "Aimed at the likely error with a new claim.",
+    "type": "choice",
+    "prompt": "A card says a tiny w tells you to speed up. What is right?",
+    "options": [
+     {
+      "id": "letter",
+      "text": "It tells you one letter is doubled.",
+      "correct": true,
+      "feedback": "Yes. A person can show how."
+     },
+     {
+      "id": "fast",
+      "text": "Yes, it means read faster.",
+      "feedback": "The sign does not set speed."
+     },
+     {
+      "id": "slow",
+      "text": "It means stop reading there.",
+      "feedback": "A shaddah does not mark a stop."
+     }
+    ],
+    "unsure": "What does the sign sit on?",
+    "hint": "Think about the job of the sign."
+   }
+  ]
+ }
+}
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }

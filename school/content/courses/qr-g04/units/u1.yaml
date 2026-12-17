@@ -1,0 +1,204 @@
+id: qr-g04.u1
+number: 1
+slug: unit-1
+title: Listening to two surahs
+question: How do we listen and follow?
+intro: |
+  In this unit you learn good ways to listen. You follow verse numbers, tell two short surahs apart and choose a helper for the sounds.
+lessons: [qr-g04.u1.l1, qr-g04.u1.l2, qr-g04.u1.l3, qr-g04.u1.l4]
+likely_error: "Thinking: I can learn the sound from the page alone."
+repair: "The page shows signs. A reciter or teacher gives the sound."
+summary_points:
+  - "When the Qur'an is recited, listen quietly and pay attention."
+  - "Verse labels show the order. Arabic is read from right to left."
+  - "Al-Fil has five verses. Quraysh has four."
+  - "A teacher or careful reciter gives the sound."
+key_visual: qr-g04-u1-listen-steps
+handout:
+  title: My listening card
+  task: |
+    Draw three boxes. Write one listening manner in each box. On the back, write: A reciter or teacher gives the sound.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g04.u1.inv
+  title: Make a listening card
+  minutes: 15
+  brief: "Make a card that shows three manners for listening to the Qur'an."
+  steps:
+    - id: gather
+      title: Gather ideas
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:7:204"
+          teach: |
+            This verse says that when the Qur'an is recited, we listen and pay attention. It says this may bring mercy.
+        - type: choice
+          id: pick
+          evidence: guided
+          prompt: Which idea fits the verse?
+          options:
+            - { id: quiet, text: "Be quiet and give your attention.", correct: true, feedback: "Yes. That is listening and paying heed." }
+            - { id: fast, text: "Listen while you carry on chatting softly.", feedback: "Chatting takes attention away from the words." }
+            - { id: louder, text: "Talk louder over the reciting.", feedback: "That gets in the way of hearing." }
+          unsure: "What does the verse ask your ears to do?"
+          hint: "Look for the word attention."
+    - id: make
+      title: Make your card
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is a card for listening to a story."
+          moves:
+            - { label: One, text: "Put toys down." }
+            - { label: Two, text: "Keep voices low." }
+            - { label: Three, text: "Think about one idea after." }
+        - type: teachback
+          id: card
+          prompt: "Write three manners for listening to the Qur'an."
+          model: |
+            Stop other noise. Listen with attention. Think about one thing you heard.
+          criteria:
+            - "There are three manners."
+            - "Each manner helps you listen."
+            - "The words are your own."
+  product: "A listening card with three manners."
+  self_check:
+    - "My card has three manners."
+    - "Each manner helps me hear and pay attention."
+    - "I can say one manner aloud."
+  paper: "Use any sheet. Fold it to make a card."
+checks:
+  a:
+    id: qr-g04.u1.ca
+    title: Check A
+    items:
+      - id: qr-g04.u1.ca.1
+        goal: qr-g04.u1.o1
+        kind: recall
+        rationale: "Recall of the listening manner from lesson 1."
+        type: choice
+        prompt: "What does the verse ask when the Qur'an is recited?"
+        options:
+          - { id: listen, text: "Listen and pay attention.", correct: true, feedback: "Yes. That is what the verse asks." }
+          - { id: talk, text: "Repeat each word aloud over the reciter.", feedback: "Your voice can cover the words." }
+          - { id: run, text: "Listen only to the last part.", feedback: "The verse sets no such part." }
+        unsure: "Which choice uses your ears well?"
+        hint: "Think about ears and attention."
+      - id: qr-g04.u1.ca.2
+        goal: qr-g04.u1.o2
+        kind: meaning
+        rationale: "Meaning of a verse label from lesson 2."
+        type: choice
+        prompt: "In the label 105:4, what does the 4 mean?"
+        options:
+          - { id: verse, text: "It is the fourth verse.", correct: true, feedback: "Yes. The last number is the verse." }
+          - { id: surah, text: "It is the fourth surah.", feedback: "The surah number comes first: 105." }
+          - { id: words, text: "The verse has four letters.", feedback: "The label does not count letters." }
+        unsure: "Which number comes first, and which comes last?"
+        hint: "The first number names the surah."
+      - id: qr-g04.u1.ca.3
+        goal: qr-g04.u1.o3
+        kind: source
+        show: "q:106:1-4"
+        rationale: "Matching a summary to the source shown, lesson 3."
+        type: choice
+        prompt: "Which summary matches the surah shown?"
+        options:
+          - { id: q, text: "Journeys, worship of the Lord, food and safety.", correct: true, feedback: "Yes. These are all in the verses." }
+          - { id: f, text: "A plan that your Lord brought to nothing.", feedback: "That is what Al-Fil tells." }
+          - { id: l, text: "How to listen when words are recited.", feedback: "That is about a different verse." }
+        unsure: "Find one word from a choice in the verses."
+        hint: "Which summary uses ideas you can read above?"
+      - id: qr-g04.u1.ca.4
+        goal: qr-g04.u1.o4
+        kind: apply
+        rationale: "Choosing a helper for sounds, lesson 4."
+        type: choice
+        prompt: "Mina wants to know how a word sounds. What helps most?"
+        options:
+          - { id: helper, text: "Hear it from a teacher who reads carefully.", correct: true, feedback: "Yes. A person can give the sound." }
+          - { id: stare, text: "Look at the shape for a long time.", feedback: "Looking does not give a sound." }
+          - { id: guess, text: "Pick a sound that seems fun.", feedback: "A fun sound may be wrong." }
+        unsure: "Who can say the word aloud?"
+        hint: "Sounds come from voices."
+      - id: qr-g04.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Likely error: the page alone gives the sound."
+        type: choice
+        prompt: "A boy says he has a printed page, so he needs no helper for sounds. What do you say?"
+        options:
+          - { id: helper, text: "The page shows signs. A reciter or teacher gives the sound.", correct: true, feedback: "Yes. The page cannot speak." }
+          - { id: agree, text: "Yes. A page always tells every sound.", feedback: "A page is silent." }
+          - { id: book, text: "Look at the marks long enough and the sound comes.", feedback: "Marks are clues. A voice gives the sound." }
+        unsure: "Can a sheet of paper make a noise?"
+        hint: "Think about what a page can and cannot do."
+  b:
+    id: qr-g04.u1.cb
+    title: Check B
+    items:
+      - id: qr-g04.u1.cb.1
+        goal: qr-g04.u1.o2
+        kind: recall
+        rationale: "Recall of reading direction, lesson 2."
+        type: choice
+        prompt: "Which way is Arabic read?"
+        options:
+          - { id: rtl, text: "From right to left.", correct: true, feedback: "Yes. Start on the right." }
+          - { id: ltr, text: "From left to right.", feedback: "English goes that way. Arabic goes the other way." }
+          - { id: up, text: "From the bottom up.", feedback: "Lines are read across, not upward." }
+        unsure: "Where did your finger start in the verse?"
+        hint: "Think about where the line begins."
+      - id: qr-g04.u1.cb.2
+        goal: qr-g04.u1.o1
+        kind: meaning
+        rationale: "Meaning of paying heed, lesson 1."
+        type: choice
+        prompt: "What does it mean to pay heed?"
+        options:
+          - { id: notice, text: "To take notice and care about it.", correct: true, feedback: "Yes. You give your attention." }
+          - { id: coins, text: "To copy the words down.", feedback: "Copying can be done without taking notice." }
+          - { id: walk, text: "To walk away quickly.", feedback: "Walking away is not noticing." }
+        unsure: "What do your ears and mind do when you heed someone?"
+        hint: "Which choice is about your mind?"
+      - id: qr-g04.u1.cb.3
+        goal: qr-g04.u1.o3
+        kind: source
+        show: "q:105:1-5"
+        rationale: "Matching a summary to the source shown, lesson 3."
+        type: choice
+        prompt: "Which note fits the surah shown?"
+        options:
+          - { id: plan, text: "A plan was made to come to nothing.", correct: true, feedback: "Yes. Verse 105:2 speaks of this." }
+          - { id: food, text: "People were fed against hunger.", feedback: "That is in the surah Quraysh." }
+          - { id: trip, text: "Winter and summer journeys are named.", feedback: "Those are in the surah Quraysh." }
+        unsure: "Read the verses and look for the word plan or stratagem."
+        hint: "Which note can you find in the verses above?"
+      - id: qr-g04.u1.cb.4
+        goal: qr-g04.u1.o4
+        kind: apply
+        rationale: "A page shows the sign, a person gives the sound, lesson 4."
+        type: choice
+        prompt: "Your helper reads one line slowly. What do you do?"
+        options:
+          - { id: hear, text: "Listen first, then try it calmly.", correct: true, feedback: "Yes. Listening comes first." }
+          - { id: talk, text: "Speak over your helper.", feedback: "Then you cannot hear." }
+          - { id: race, text: "Say it at the same moment as your helper.", feedback: "Then it is hard to hear the helper." }
+        unsure: "What should happen before you try?"
+        hint: "What do you need before you can copy a sound?"
+      - id: qr-g04.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of listening and helpers to a new setting."
+        type: choice
+        prompt: "You hear reciting in a new place and do not know the words. What is a good choice?"
+        options:
+          - { id: quiet, text: "Listen quietly, and ask a helper about words later.", correct: true, feedback: "Yes. You can listen now and learn later." }
+          - { id: shout, text: "Ask about each new word while the reciting goes on.", feedback: "Questions now can cover the words. They can wait." }
+          - { id: invent, text: "Say your own sounds along loudly.", feedback: "That can cover the words and teach wrong sounds." }
+        unsure: "What helps you hear, and what helps you learn?"
+        hint: "One step comes now, and one can wait."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }

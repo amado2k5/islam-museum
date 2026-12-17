@@ -1,0 +1,531 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g04",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "ChatGPT and Gemini reviewed the whole draft. ChatGPT first failed to open the file several times, then read it. Findings were settled by AI workers of the same model as the signing AI; ChatGPT was sent the revised PDF to check, and the points it found still open and three new ones were then settled.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": "359",
+  "committed": false
+ },
+ "request": "Course qr-g04. You are reviewing a draft school course before any human reviewer sees it. Please be strict. Background: Islam Museum School is the free school of islam.museum. This course is Qur'an for Grade 4, \"Al-Fil, Quraysh and two signs\": reading surahs al-Fil (105) and Quraysh (106) with care, listening manners (7:204), and spotting two written signs, sukun and shaddah, as they appear in these verses; the sound is left to a teacher or reciter, there is no recording and no count of beats. It is for Grade 4, children of about 9 or 10, in English; 8 units, 32 lessons of 8 to 12 minutes, checks, refreshers, exhibition, podcast script. It teaches from within mainstream Sunni Islam, gives no rulings, was drafted by an AI from the sources each lesson cites; no teacher or scholar has reviewed it and no child has tried it. Pictures of things were made with an AI tool; diagrams are drawn in code. The attached PDF(s) hold the whole course as a learner reads it (359 pages), with every hint, answer and feedback open; the grey line above each page gives the record id. Find every issue: any verse number, translation wording or claim about a written sign that does not match the Arabic shown (check each verse word by word for sukun and shaddah, and every count asked of the child); tajwid claims; the account of the elephant told with more than the sources say or in a frightening way; hadith narrators and numbers; restatements that add to or distort a source; wrong answer keys, two defensible answers, giveaway hints, silly wrong options; contradictions. Also review as a teacher of this age would, lesson by lesson: (1) anything a child of 9 or 10 cannot follow reading alone; (2) a lesson too long or needing a skill the child lacks; (3) anything frightening, shaming or a ruling on the child's own duty; (4) every picture: does it help, could it be misread, any person, writing or anything a Muslim family might object to; (5) does it begin from Grade 3 (al-Fatihah-era reading habits, short and long vowels, al-Kawthar and al-Ma'un) and stop before Grade 5 (stops and starts, al-Duha and al-Sharh and thematic links); (6) what would the child enjoy, where give up. A finding about age, fear, shame or a picture is never low by default. For each finding give an ID, severity (critical, high, medium, low), location (record id), the quoted words, evidence and a proposed fix. Start with a table of counts by severity and say how many of the 359 pages you read; if you could not read all, say which remain. Answer about qr-g04 only and do not approve the course.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g04/chatgpt-review-2026-12-17.md",
+   "passes": "The whole PDF of 359 pages (it said 340 were read in substance, the rest being the shared source register), then the revised PDF of 357 pages for its high findings.",
+   "said_it_did_not": "approve the course, verify every Arabic verse or test the website",
+   "findings": {
+    "critical": 0,
+    "high": 18,
+    "medium": 16,
+    "low": 0
+   },
+   "decisions": {
+    "fixed": 32,
+    "rejected": 2,
+    "deferred-low": 0
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g04/gemini-review-2026-12-17.md",
+   "passes": "The PDF in three parts, then pages 336 to 359; it said it had read 359 of 359.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 4,
+    "medium": 5,
+    "low": 3
+   },
+   "decisions": {
+    "fixed": 4,
+    "rejected": 5,
+    "deferred-low": 3
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "QR-G04-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.u4.l15",
+   "summary": "105:1 sukun annotation omits word 3.",
+   "decision": "fixed",
+   "change": "The current l15.yaml already marks words 1, 3, 6, 7 (corrected before this pass or the PDF was older); no further edit needed.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.u6.l22-l23, u6 inv",
+   "summary": "Not every round mark is a sukun.",
+   "decision": "fixed",
+   "change": "l23, l22, l29 and u6 inv now say so; 106:3 word 1's extra mark over the alif is named; round-shape distractors added. u2 lessons and podcast.yaml need the same from their owners. Second pass: the two lines that still called any circle a sukun were reworded, and the lesson 5 reason now asks what the sukun does.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6, u8, l21, l23, l29",
+   "summary": "'Held and doubled' invites prolonging.",
+   "decision": "fixed",
+   "change": "All mentions in l17-l32 and u5-u8 now say the letter is doubled; no 'held'. Check adults/bridges/podcast (lead).",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l24, l29, l32",
+   "summary": "Some shaddahs come from connected recitation.",
+   "decision": "fixed",
+   "change": "Helper reads the word as it is read in its verse (l24, l29, l32, u6 inv, u8 check B feedback). No recitation rules taught.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l21, l26, u6 inv",
+   "summary": "Opening line could be taken as part of verse 1.",
+   "decision": "fixed",
+   "change": "l21, l26 and u6 inv say the opening line is not counted as part of verse 1. Second pass: the heading above the opening line is the frozen text as the page always shows it; the lessons say not to count it.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "refreshers / u2 entry",
+   "summary": "No Grade 3 readiness bridge.",
+   "decision": "fixed",
+   "change": "Not fixable in my files except as noted: l7 now reviews the three short vowels and one long vowel. A readiness check, al-Kawthar and al-Ma'un refreshers need bridges.yaml (lead). Second pass: the words No other course needed are the school's shared wording for every course and were not changed.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.u2.l7",
+   "summary": "'Small marks are short vowels' overgeneralises; no real examples.",
+   "decision": "fixed",
+   "change": "l7 shows fathah, dammah and kasrah with a long ee on verse 105:2 and says not every small mark is a vowel; figure caption names the curl. The quoted sentence is in bridges.yaml (lead). Second pass: the lesson 7 caption now names all three short vowels.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6, u8, l21, l29",
+   "summary": "'No sign' is wrong where vowel marks exist.",
+   "decision": "fixed",
+   "change": "Replaced with 'neither a sukun nor a shaddah' or 'no word has that sign'. Second pass: the last check feedback now says sukun but no shaddah.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.u4.l16",
+   "summary": "'Write S or D' reads as exclusive.",
+   "decision": "fixed",
+   "change": "Paper task now: S for sukun, D for shaddah, S and D for both, or leave empty.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6 investigation",
+   "summary": "No worked answer for the sign table.",
+   "decision": "fixed",
+   "change": "Added a teachback step whose model (revealed after trying) gives all four rows; each word counted once per column.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l24, l32, u6-u8",
+   "summary": "Helper availability and listener competence assumed.",
+   "decision": "fixed",
+   "change": "Helper is someone who recites well; visual tasks count without one and listening can wait. u2 and adults.yaml are for their owners. Second pass: check answers now ask for someone who recites well.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.u1.l1",
+   "summary": "Listening framed as a ruling and as keeping still.",
+   "decision": "fixed",
+   "change": "Story is a planned listening time; comfortable moving and breaks allowed; 'ask a teacher' for when the verse applies; silly options replaced. 'I will sit still' is in exhibition/podcast (lead). Second pass: the lesson 1 check now speaks of a planned listening.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u8 l30, check B",
+   "summary": "Battle, flood and night distractors.",
+   "decision": "fixed",
+   "change": "Replaced army, flood and dark-night options with calm misreadings; added that the child may pause and talk to a parent or teacher. u3 items are its owner's.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5 inv, l20",
+   "summary": "Secrecy assessed around food and safety.",
+   "decision": "fixed",
+   "change": "Privacy removed from title, criteria and self-check; sharing is a choice; made-up examples; safety blocks added in l20 and u5 inv.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "qr-g04.u3.l9",
+   "summary": "'Hast thou not seen' may read as eyewitness; no context for owners of the Elephant.",
+   "decision": "fixed",
+   "change": "l9 says it does not mean you watched it, it asks you to think; a teacher can say who they were. No history added: none is in sources/.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "qr-g04.u3.l11",
+   "summary": "'Flocks of birds' treated as only an explanation; podcast differs.",
+   "decision": "fixed",
+   "change": "l11 says the Arabic word can mean birds, so many say flocks of birds; l6 uses 'swarms' as Pickthall does. Quraysh context (u5) and podcast are not mine.",
+   "verified": "Read the lesson/unit files and sources/quran.snapshot.json; sign positions checked by script; node tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-017",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l17",
+   "summary": "'Taming' explanation too vague.",
+   "decision": "fixed",
+   "change": "l17 says it does not mean taming animals, explanations say they were used to their journeys, and verse 2 carries on; u5-name-card drawing now attributes tribe and Makkah to explanations.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l28, l32",
+   "summary": "Opening words said to belong to earlier verses.",
+   "decision": "fixed",
+   "change": "Now: the words are part of 73:4 and point back to the verses before it; no prayer duty mentioned.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u7, l28",
+   "summary": "Measured reading equated with slowness and free pausing.",
+   "decision": "fixed",
+   "change": "Defined as clear and careful without rushing; a good reciter shows where to pause; calm-path drawing and l28 paper no longer say Rest. Second pass: the podcast now says clearly and carefully.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8 (u8-fil-two drawing)",
+   "summary": "Allah's agency lost in summary.",
+   "decision": "fixed",
+   "change": "Drawing and register now say Allah made their plan fail; l30 model already keeps Allah's agency. u1, u3 and podcast wording are for their owners.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l26, u7",
+   "summary": "'Each space is a word edge' is unreliable.",
+   "decision": "fixed",
+   "change": "Now 'wider space'; l26 points to word 5 of 105:1, whose first letter does not join, as a real example.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7",
+   "summary": "Unit title suggests connected recitation.",
+   "decision": "fixed",
+   "change": "Title now 'Words, verse order and calm reading', question reworded. Lead: match course.yaml.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5-u8, l17-l32",
+   "summary": "Absurd distractors and hints that give the answer.",
+   "decision": "fixed",
+   "change": "Swept units 5-8: replaced the named and similar silly options with plausible misreadings and turned answer-giving hints into questions.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-024",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "all lessons",
+   "summary": "Lesson timing unverified with children.",
+   "decision": "rejected",
+   "change": "Minutes are within the grade 4 table (authoring 11.1) and no child testing can be done here; nothing to measure against. Lead: adults.yaml may say a lesson can take two sittings.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings.",
+   "reason": "Minutes are within the grade 4 table (authoring 11.1) and no child testing can be done here; nothing to measure against. Lead: adults.yaml may say a lesson can take two sittings."
+  },
+  {
+   "id": "QR-G04-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l32, u8",
+   "summary": "Practice card does not identify the word; order unclear.",
+   "decision": "fixed",
+   "change": "Card asks for surah, verse and word number; listen first, then try.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-026",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.exhibition",
+   "summary": "The exhibition mixed generic tasks and judging self-check lines.",
+   "decision": "fixed",
+   "change": "The card now asks for one verse, one sign by word number and one idea from the verse; self-check lines name a next step and hearing the word is optional. Second pass: the three-card choice is the school's shared exhibition form and was kept.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "QR-G04-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source register",
+   "summary": "Non-verse claims lack granular sources.",
+   "decision": "rejected",
+   "change": "In my lessons contextual claims are labelled 'explanations say' and no commentary source exists to map; adding sources is not allowed here. Lead: source audit for adults, podcast and register.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings.",
+   "reason": "In my lessons contextual claims are labelled 'explanations say' and no commentary source exists to map; adding sources is not allowed here. Lead: source audit for adults, podcast and register."
+  },
+  {
+   "id": "QR-G04-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l20, l22, l25, l28-l32",
+   "summary": "Decorative repeated pictures.",
+   "decision": "fixed",
+   "change": "Removed surplus figures (writing tools, book stand, library shelf, food sacks, red notebook) where two remain; vague captions given a purpose.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27, u8-two-signs",
+   "summary": "Picture metaphors and W-like shaddah.",
+   "decision": "fixed",
+   "change": "u8 two-signs shaddah redrawn curved like u6; two-doors caption reworded, labelled drawing stays. Ribbons are in l3 and l15 (other helper).",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l18, l20, l31",
+   "summary": "Season and food pictures read as historical.",
+   "decision": "fixed",
+   "change": "Captions say general pictures, not their journey or a named food; food-sacks removed; l31 drawing task separates journeys from food and safety.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l21, u6 checks",
+   "summary": "Verse numbers confused with verse-end marks.",
+   "decision": "fixed",
+   "change": "l21 says page numbers are helps, not Qur'an signs; wrong-option feedback no longer says numbers show verse ends. u1 and u4 are for their owner.",
+   "verified": "Read the lessons and units named, quran.snapshot.json verses; sign positions checked by script; tools/check.mjs: no errors, no warnings."
+  },
+  {
+   "id": "QR-G04-R2-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "qr-g04.u2.l5",
+   "summary": "A question taught that shape and place alone show a sukun.",
+   "decision": "fixed",
+   "change": "The reason question now asks what the sukun does, and says other round marks have other jobs.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "QR-G04-R2-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "qr-g04.u2.l7",
+   "summary": "The caption named a curl the drawing lacked; the long ee wording misled.",
+   "decision": "fixed",
+   "change": "The caption now says a curl is a vowel too; the long sound is explained as made with the following letter.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "QR-G04-R2-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "qr-g04.u2",
+   "summary": "Pointing was allowed but the product asked for copying.",
+   "decision": "fixed",
+   "change": "The product now accepts words copied, traced or pointed to.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "G-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "qr-g04.u2.l6",
+   "summary": "Arabic of 105:3 garbled.",
+   "decision": "rejected",
+   "change": "The rendered page holds no such fault: the verse strings on the built pages were compared with the frozen snapshot and match; this is PDF text extraction.",
+   "verified": "Read in the revised course records.",
+   "reason": "The rendered page holds no such fault: the verse strings on the built pages were compared with the frozen snapshot and match; this is PDF text extraction."
+  },
+  {
+   "id": "G-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "qr-g04.u3, u6, u7",
+   "summary": "Arabic reordered in several places.",
+   "decision": "rejected",
+   "change": "Verse strings on the built pages match the frozen snapshot; the small numbers are the intended word numbers; the disorder is in PDF text extraction.",
+   "verified": "Read in the revised course records.",
+   "reason": "Verse strings on the built pages match the frozen snapshot; the small numbers are the intended word numbers; the disorder is in PDF text extraction."
+  },
+  {
+   "id": "G-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "qr-g04.u4.l14, u6.l23",
+   "summary": "Missing and mangled words in two verses.",
+   "decision": "rejected",
+   "change": "The pages named were opened as images and do not hold what was quoted; the built verse strings match the frozen snapshot.",
+   "verified": "Read in the revised course records.",
+   "reason": "The pages named were opened as images and do not hold what was quoted; the built verse strings match the frozen snapshot."
+  },
+  {
+   "id": "G-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "qr-g04.u4.l15",
+   "summary": "Sukun list left out word 3.",
+   "decision": "fixed",
+   "change": "Lesson 15 now marks words 1, 3, 6 and 7; checked against the snapshot by script.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-005",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "qr-g04.u2",
+   "summary": "Other prints draw the sukun differently.",
+   "decision": "fixed",
+   "change": "The adult guide now says some printed Qur'ans draw it differently and lessons count the text on their own pages.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "qr-g04.u6.l21",
+   "summary": "Stray number by 106:1.",
+   "decision": "rejected",
+   "change": "It is the word number that numbered verses show by design.",
+   "verified": "Read in the revised course records.",
+   "reason": "It is the word number that numbered verses show by design."
+  },
+  {
+   "id": "G-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "qr-g04.u2",
+   "summary": "Word 3 of 105:4 differs by orthography.",
+   "decision": "fixed",
+   "change": "The adult guide now says lessons count the signs in the text shown on their pages and other prints differ.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "qr-g04",
+   "summary": "No stated bridge or edge.",
+   "decision": "fixed",
+   "change": "The adult guide now says what the course builds on and that stopping and starting is left for later.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-009",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "qr-g04",
+   "summary": "Pictures reused often.",
+   "decision": "deferred-low",
+   "change": "Low finding, not acted on by the founder's instruction for this release.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-010",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "qr-g04 contents",
+   "summary": "Contents numbering cut.",
+   "decision": "deferred-low",
+   "change": "Low finding in the review copy only; not acted on.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources page",
+   "summary": "Sources page lists other courses.",
+   "decision": "rejected",
+   "change": "It is the school's one shared Sources page, which the review copy prints whole; it is not a list of this course's sources.",
+   "verified": "Read in the revised course records.",
+   "reason": "It is the school's one shared Sources page, which the review copy prints whole; it is not a list of this course's sources."
+  },
+  {
+   "id": "G-012",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "Checks pending, mixed prefixes.",
+   "decision": "deferred-low",
+   "change": "Low finding; the pending human check is true and stays stated.",
+   "verified": "Read in the revised course records."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

@@ -1,0 +1,120 @@
+id: qr-g04.u2.l5
+unit: qr-g04.u2
+number: 5
+slug: what-is-a-sukun
+title: The little circle
+question: What is a sukun?
+outcome:
+  id: qr-g04.u2.o1
+  can: find a sukun, the small circle above a letter, in a verse
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+  - { id: sukun, term: sukun, plain: "a small circle above a letter, showing no short vowel follows" }
+  - { id: vowel, term: short vowel, plain: "a short sound shown by a small mark on a letter" }
+sources: ["q:105:1", "q:105:2"]
+steps:
+  - id: open
+    title: A circle on top
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami looks at an Arabic line. Above some letters sits a tiny round shape.
+
+          It is not a dot and not a stroke. He wonders what job it does.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the little circle does?
+        options:
+          - { id: none, text: "It shows that no short vowel follows the letter.", correct: true, feedback: "Yes. This circle is called a sukun." }
+          - { id: stop, text: "It adds a short sound to the letter.", feedback: "That is what a short vowel mark does. The circle does not." }
+          - { id: count, text: "It shows that the word has ended.", feedback: "A sukun can come in the middle of a word." }
+        unsure: "The circle sits on one letter. What might it tell about that letter?"
+        hint: "It is a sign for one letter."
+  - id: read
+    title: Meet the sukun
+    minutes: 4
+    blocks:
+      - { type: figure, asset: qr-g04-pic-ring-on-stick, caption: "A ring above a stick, as a sukun sits above a letter. The real sign is tiny." }
+      - type: text
+        text: "Arabic letters often carry small marks above or below them. Some marks give a short vowel sound. The sukun is different. It tells you that no short vowel comes after that letter. Not every round mark is a sukun. Some sit over an alif and mean something else."
+      - type: text
+        text: |
+          A *short vowel* is a short sound shown by a small mark. A *sukun* is a small circle above a letter. It shows that no short vowel follows.
+      - type: gloss
+        term: sukun
+      - type: gloss
+        term: vowel
+      - type: figure
+        asset: qr-g04-u2-circle-sign
+        caption: "A teaching diagram. The circle sits above a letter."
+      - type: verse
+        ref: "q:105:1"
+        marks:
+          - { words: [1, 3, 6, 7], label: "Each of these words has a sukun." }
+        teach: |
+          This is the first verse of Al-Fil. It asks if you have seen how your Lord dealt with the owners of the Elephant.
+      - type: example
+        title: A worked example
+        setup: "Look at word 1 in the verse."
+        moves:
+          - { label: Look, text: "Find the tiny circle above a letter." }
+          - { label: Name, text: "That circle is a sukun." }
+          - { label: Ask, text: "Ask a helper to say the word so you can hear it." }
+      - type: text
+        text: "Look for a round shape that sits above a letter. It is small, so look closely. You can lean in and take your time. The page shows the sign, and a person can show the sound."
+  - id: try
+    title: Find the odd one
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:105:2"
+        numbered: true
+        teach: "This verse asks if your Lord did not make their plan come to nothing."
+      - type: choice
+        id: none-here
+        evidence: guided
+        prompt: In verse 105:2, which word has no sukun?
+        options:
+          - { id: w4, text: "Word 4", correct: true, feedback: "Yes. There is no small circle on that word." }
+          - { id: w1, text: "Word 1", feedback: "Look again. Word 1 has a small circle." }
+          - { id: w3, text: "Word 3", feedback: "Word 3 has small circles on it. Look closely." }
+          - { id: w5, text: "Word 5", feedback: "Word 5 has a small circle. Look in the middle." }
+        unsure: "Check each numbered word for a tiny circle above it."
+        hint: "Go along the numbered words, one at a time."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A new word has a small circle above a letter. What does it show?
+        options:
+          - { id: sukun, text: "A sukun on that letter.", correct: true, feedback: "Yes. The small circle is the sukun." }
+          - { id: vowel, text: "A short vowel on that letter.", feedback: "A sukun is not a vowel. It shows none follows." }
+          - { id: end, text: "The end of the word.", feedback: "The sign can sit on a middle letter." }
+        reason:
+          prompt: What does the sukun tell the reader?
+          options:
+            - { id: none, text: "No short vowel comes after that letter.", correct: true, feedback: "Right. That is its job. Some other round marks have a different job." }
+            - { id: long, text: "A short i sound comes after that letter.", feedback: "A stroke below does that. The sukun gives no vowel." }
+            - { id: loud, text: "The letter is doubled.", feedback: "That is the job of the shaddah." }
+        unsure: "Remember the diagram. What is written under the letter?"
+        hint: "Look at what the diagram says below the box."
+        retry:
+          prompt: "Which of these is a sukun?"
+          options:
+            - { id: circle, text: "A small circle above a letter.", correct: true, feedback: "Yes. That is the sukun." }
+            - { id: line, text: "A small stroke below a letter.", feedback: "A stroke below is a short vowel mark." }
+            - { id: num, text: "A number beside a verse.", feedback: "That labels the verse." }
+recall:
+  - { id: qr-g04.u2.l5.r1, q: "What does a sukun look like?", a: "A small circle above a letter." }
+  - { id: qr-g04.u2.l5.r2, q: "What does a sukun tell the reader?", a: "No short vowel follows that letter." }
+paper:
+  title: Draw the sign
+  text: |
+    Draw a box and write the word letter inside. Draw a small circle above the box. Write under it: sukun, no short vowel follows.

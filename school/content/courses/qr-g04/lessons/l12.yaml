@@ -1,0 +1,117 @@
+id: qr-g04.u3.l12
+unit: qr-g04.u3
+number: 12
+slug: the-message-of-al-fil
+title: "The message of al-Fil"
+question: "What is the lesson of al-Fil?"
+outcome:
+  id: qr-g04.u3.o4
+  can: "say the message of al-Fil in two sentences"
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+  - { id: summary, term: "summary", plain: "a short telling of the main points" }
+  - { id: message, term: "message", plain: "the main thing something tells us" }
+  - { id: crops, term: "crops", plain: "plants grown in fields for food" }
+sources: ["q:105:1-5"]
+steps:
+  - id: open
+    title: Two sentences only
+    minutes: 2
+    blocks:
+      - { type: figure, asset: is-g04-pic-red-notebook, caption: "A notebook for your two sentences." }
+      - type: story
+        text: |
+          Omar has one small card. Only two sentences will fit on it. He wants them to tell what al-Fil says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should go on such a small card?"
+        options:
+          - { id: main, text: "The main points of the surah.", correct: true, feedback: "Yes. A small card holds the main points." }
+          - { id: every, text: "Every word from all five verses.", feedback: "Two sentences cannot hold every word." }
+          - { id: new, text: "The part Omar likes best, and nothing else.", feedback: "A favourite part may miss the main point." }
+        unsure: "What does a short card have room for?"
+        hint: "Ask what matters most."
+  - id: read
+    title: Read the whole surah
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:105:1-5"
+        teach_heading: What the five verses tell
+        teach: |
+          The surah asks you to notice how your Lord dealt with the owners of the Elephant. He brought their plan to nothing. He sent flying creatures, which pelted them. He made them like crops that had been eaten.
+        applies: |
+          The last picture in words is about what became of them. We add nothing to it. You can pause, or talk with a grown-up.
+      - type: gloss
+        term: crops
+      - type: gloss
+        term: summary
+      - type: gloss
+        term: message
+      - type: figure
+        asset: qr-g04-u3-five-steps
+      - type: text
+        text: |
+          In our own words, not a translation, the message can be this. The Lord dealt with the owners of the Elephant. He brought their plan to nothing.
+      - type: text
+        text: |
+          A message is what you most want someone to hear. It is shorter than the whole surah. Read the five verses once. Then ask what stays when the small parts are left out. Most important is what your Lord did. The second point is what happened to their plan. Your own words can be simple. They should still match the verses.
+  - id: example
+    title: Keep the main points
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A long note tells that a lost bag was looked for, found under a chair and returned."
+        moves:
+          - { label: Pick the main points, text: "The bag was lost. Then it was found and returned." }
+          - { label: Drop the small parts, text: "The chair can be left out of a two sentence telling." }
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "Put these points in the order of the surah."
+        items:
+          - { id: sent, text: "Flying creatures are sent." }
+          - { id: ask, text: "A question about the owners of the Elephant." }
+          - { id: crops, text: "They are made like eaten crops." }
+          - { id: plan, text: "Their plan comes to nothing." }
+        orders:
+          - [ask, plan, sent, crops]
+        why: "Verse 1 asks, verse 2 speaks of the plan, verse 3 sends, verse 5 ends with the crops."
+        hint: "The question comes first and the crops come last."
+  - id: new
+    title: Choose the best card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which card gives the message in two sentences?"
+        options:
+          - { id: good, text: "Your Lord dealt with the owners of the Elephant. Their plan came to nothing.", correct: true, feedback: "Yes. These are the main points." }
+          - { id: name, text: "The surah is named al-Fil. It has five verses.", feedback: "These are facts about the surah, not its message." }
+          - { id: scene, text: "The owners of the Elephant made a plan. It worked for them.", feedback: "Verse 2 says their plan came to nothing." }
+        reason:
+          prompt: "Why is that card best?"
+          options:
+            - { id: said, text: "It tells what the surah says happened, and adds nothing.", correct: true, feedback: "Right. That is a fair message." }
+            - { id: count, text: "It counts the verses.", feedback: "Counting verses does not tell the message." }
+            - { id: story, text: "It makes a longer story.", feedback: "A longer story adds what is not there." }
+        unsure: "Which card tells what the Lord did?"
+        hint: "Look for the point of the question in verse 1."
+        retry:
+          prompt: "Which single sentence fits verse 2 of this surah?"
+          options:
+            - { id: nothing, text: "He brought their plan to nothing.", correct: true, feedback: "Yes. This is verse 2 in plain words." }
+            - { id: more, text: "He made their plan grow.", feedback: "Verse 2 says the plan came to nothing." }
+            - { id: crops, text: "He gave them green fields to own.", feedback: "Verse 5 compares them with eaten crops. No fields are given." }
+recall:
+  - { id: "qr-g04.u3.l12.r1", q: "What happened to the plan in al-Fil?", a: "The Lord brought it to nothing." }
+  - { id: "qr-g04.u3.l12.r2", q: "What does a good summary leave out?", a: "Scenes and details that the surah does not say." }
+paper:
+  title: My two sentences
+  text: |
+    On a small piece of paper, write two sentences about al-Fil in your own words. Read them beside the verses. Cross out anything added.

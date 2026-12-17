@@ -1,0 +1,122 @@
+id: qr-g04.u1.l2
+unit: qr-g04.u1
+number: 2
+slug: where-a-verse-ends
+title: Follow the numbers
+question: Where does a verse begin and end?
+outcome:
+  id: qr-g04.u1.o2
+  can: follow verse numbers with a finger and find where a verse starts and ends
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+  - { id: verse, term: verse, plain: "one numbered part of a surah" }
+  - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
+sources: ["q:105:1-5"]
+steps:
+  - id: open
+    title: Where do I stop?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf opens a surah on the screen. He sees boxes, numbers and lines of Arabic.
+
+          He puts a finger near the first box. He wonders where one verse ends.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could help Yusuf find where a verse ends?
+        options:
+          - { id: number, text: "The number beside each verse.", correct: true, feedback: "Yes. Each new number marks a new verse." }
+          - { id: colour, text: "The place where a line on the screen turns.", feedback: "A line can turn in the middle of a verse." }
+          - { id: size, text: "The space between two words.", feedback: "Spaces come between words inside a verse too." }
+        unsure: "Look for something that changes from one verse to the next."
+        hint: "Think about what counts them one by one."
+  - id: read
+    title: Read the five verses
+    minutes: 4
+    blocks:
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "One step, then the next, like verses." }
+      - type: text
+        text: "Think of the labels as signposts. They tell you where you are. When a new label appears, a new verse has begun. The labels, such as 105:3, are added by this page. A printed Qur'an shows a numbered mark at each verse end."
+      - type: text
+        text: |
+          A *surah* is a chapter of the Qur'an. A *verse* is one numbered part of it.
+      - type: gloss
+        term: surah
+      - type: gloss
+        term: verse
+      - type: source
+        ref: "q:105:1-5"
+        teach_heading: What you can see
+        teach: |
+          This is the surah Al-Fil. Each verse has its own box and its own label. In the label 105:3, 105 is the surah and 3 is the verse.
+        applies: |
+          Arabic is read from right to left. So each line starts on the right side and moves left.
+      - type: figure
+        asset: qr-g04-u1-verse-row
+        caption: "A teaching diagram. Each arrow runs from right to left."
+      - type: example
+        title: A worked example
+        setup: "Find verse 105:1, under the opening line."
+        moves:
+          - { label: Start, text: "Begin on the right of the verse." }
+          - { label: Move, text: "Slide your finger left as you follow." }
+          - { label: End, text: "Stop at the last word. The label 105:2 starts the next verse." }
+      - type: text
+        text: |
+          Above verse 105:1 is the line that opens the surah. Here it has no number. We do not count its words. Ask a helper to read it.
+      - type: text
+        text: "You can follow with a finger near the screen. A grown-up can show you how to do it gently."
+  - id: try
+    title: Try with a guide
+    minutes: 2
+    blocks:
+      - type: order
+        id: follow
+        evidence: guided
+        prompt: Put these verse labels in reading order.
+        items:
+          - { id: a, text: "105:1" }
+          - { id: b, text: "105:2" }
+          - { id: c, text: "105:3" }
+          - { id: d, text: "105:4" }
+        orders:
+          - [a, b, c, d]
+        why: "The last number goes up by one each time."
+        hint: "Look at the number after the two dots."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: You finish verse 105:4. Where do you go next?
+        options:
+          - { id: five, text: "To the verse labelled 105:5.", correct: true, feedback: "Yes. The next verse number is five." }
+          - { id: one, text: "Back to the verse labelled 105:1.", feedback: "That goes back to the start." }
+          - { id: three, text: "Up to the verse labelled 105:3.", feedback: "That goes backward by one." }
+        reason:
+          prompt: Why is that the next verse?
+          options:
+            - { id: up, text: "The verse number goes up by one.", correct: true, feedback: "Right. Numbers show the order." }
+            - { id: long, text: "Each new box starts the count again.", feedback: "The count goes on until the surah ends." }
+            - { id: last, text: "It is the surah number.", feedback: "The surah number stays at 105." }
+        unsure: "Say the labels in order, from the first one."
+        hint: "Count on from the verse you just finished."
+        retry:
+          prompt: "You finish verse 105:2. What comes next?"
+          options:
+            - { id: three, text: "105:3", correct: true, feedback: "Yes. It is the next number." }
+            - { id: one, text: "105:1", feedback: "That is the verse before." }
+            - { id: two, text: "106:2", feedback: "That changes the surah number." }
+recall:
+  - { id: qr-g04.u1.l2.r1, q: "In the label 105:3, what does the 3 tell you?", a: "It is verse three of the surah." }
+  - { id: qr-g04.u1.l2.r2, q: "Which way is Arabic read?", a: "From right to left." }
+paper:
+  title: Verse strip
+  text: |
+    Draw five long boxes down a sheet. Label them 105:1 to 105:5. In each box, draw an arrow from right to left.
