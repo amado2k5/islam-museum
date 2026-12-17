@@ -116,6 +116,19 @@ ${ctx.hasAdults ? `<p><a href="${ctx.url("adults")}">${U("home.adults")}</a></p>
   return { path: ctx.url("home"), html: shell(ctx, { path: ctx.url("home"), kind: "home", section: "home", title: ctx.text("brand.full"), desc: ctx.text("home.promise"), main, jsonld: websiteLd(ctx) }) };
 }
 
+// ---- every course ------------------------------------------------------------------------------
+/** /en/courses/: where "Courses" leads once there is more than one grade. Each grade with its courses. */
+export function coursesPage(ctx) {
+  const { U } = ctx;
+  const grades = new Map();
+  for (const c of ctx.listed) { if (!grades.has(c.grade)) grades.set(c.grade, []); grades.get(c.grade).push(c); }
+  const main = `<header class="page-head"><h1>${U("many.courses")}</h1></header>
+${[...grades.values()].map((list) => { const g = gradeOf(ctx, list[0]); return `<section aria-labelledby="g${g.number}-h"><h2 id="g${g.number}-h"><a href="${ctx.url("grade", list[0])}">${U("grade.n", { n: g.number })}</a></h2>
+${courseCards(ctx, list, (c) => ctx.url("course", c))}</section>`; }).join("\n")}`;
+  const path = ctx.url("courses");
+  return { path, html: shell(ctx, { path, kind: "courses", section: "course", title: ctx.text("many.courses"), desc: ctx.text("home.promise"), crumbs: [crumbHome(ctx), here(U("many.courses"))], main }) };
+}
+
 // ---- grade -------------------------------------------------------------------------------------
 // Suggested combinations, by subject. A way is offered only when every course it names is released.
 /** @type {[string, string[]][]} */

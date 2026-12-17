@@ -9,13 +9,15 @@ test.beforeEach(async ({ request }) => {
 });
 
 test("the menu leads to the courses, and each card to its course", async ({ page, request }, info) => {
-  // While every course is of one grade, "Courses" opens that grade's list; with a second grade it opens the home page's cards.
+  // While every course is of one grade, "Courses" opens that grade's list; with a second grade it opens the list of every grade.
   const others = await Promise.all([1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12].map(async (n) => (await request.get(`/en/grades/${n}/`)).ok()));
   const several = others.some(Boolean);
   await open(page, several ? "/en/help/" : "/en/");
   const nav = info.project.name === "phone" ? page.locator("nav.tabbar") : page.locator("header.site-head nav.main-nav");
   await nav.getByRole("link", { name: "Courses" }).click();
-  await expect(page).toHaveURL(several ? /\/en\/$/ : /\/en\/grades\/6\/$/);
+  await expect(page).toHaveURL(several ? /\/en\/courses\/$/ : /\/en\/grades\/6\/$/);
+  // The menu marks where the reader is.
+  await expect(nav.getByRole("link", { name: "Courses" })).toHaveAttribute("aria-current", "page");
   await intoCourse(page);
   await expect(page).toHaveURL(new RegExp(`${COURSE}$`));
 });
