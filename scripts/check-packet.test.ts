@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { checkPacket } from "./check-packet";
+import { CANARY_KINDS } from "./lib/canary";
 
 const made: string[] = [];
 afterAll(() => { for (const d of made) rmSync(d, { recursive: true, force: true }); });
@@ -55,6 +56,13 @@ describe("check-packet", () => {
     const r = checkPacket(good());
     expect(r.errors).toEqual([]);
     expect(r.entities).toEqual(["place/zz-test-town"]);
+  });
+  it("takes the kinds of a release note from scripts/lib/canary.ts: each one passes, any other word fails", () => {
+    const id = "place/zz-test-town";
+    const withKind = (kind: string) => checkPacket(packet({ [`data/${id}.yaml`]: dataYaml(id) }, MANIFEST([id]).replace("kind: Data", `kind: "${kind}"`)));
+    for (const kind of CANARY_KINDS) expect(withKind(kind).errors.filter((e) => /canary\.kind/.test(e))).toEqual([]);
+    expect(has(withKind("Docs"), new RegExp(`canary\\.kind must be one of ${CANARY_KINDS.join(", ")}, got "Docs"`))).toBe(true);
+    expect(has(withKind("data"), /canary\.kind must be one of/)).toBe(true);
   });
   it("fails on a missing manifest, bad YAML and a missing verifier", () => {
     expect(has(checkPacket(mkdtempSync(join(tmpdir(), "packet-"))), /manifest.yaml: missing/)).toBe(true);
