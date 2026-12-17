@@ -9,10 +9,7 @@ outcome:
   can: sort things a city may have and say one meaning al-Muqaddasi gave for a great city
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
 - id: misr
   term: misr
@@ -101,34 +98,34 @@ steps:
   - type: sort
     id: needs
     evidence: guided
-    prompt: What is each one mostly for? Use your own thinking.
+    prompt: What is the main thing each one is for?
     categories:
-    - id: meet
-      label: Mostly for gathering
-    - id: daily
-      label: Mostly for living each day
+    - id: trade
+      label: Buying and selling
+    - id: pray
+      label: Praying together
+    - id: live
+      label: Living at home
+    - id: wash
+      label: Drinking and washing
     items:
     - id: i1
       text: A congregational mosque
-      category: meet
-      feedback: People gather there to pray. It is part of daily life too.
+      category: pray
+      feedback: This is its main use in our sorting.
     - id: i2
       text: A market
-      category: meet
-      feedback: People meet there to buy and sell. It serves daily life too.
+      category: trade
+      feedback: People go there to buy and sell.
     - id: i3
       text: Water
-      category: daily
+      category: wash
       feedback: Homes need water every day.
     - id: i4
       text: Homes
-      category: daily
-      feedback: Families live in homes every day.
-    - id: i5
-      text: An open ground
-      category: meet
-      feedback: Open space lets many people gather.
-    hint: 'Ask: do people mainly gather there, or live by it each day?'
+      category: live
+      feedback: Families live in them.
+    hint: Think of the main thing people do with each.
 - id: use
   title: Try it yourself
   minutes: 2
@@ -193,4 +190,4 @@ recall:
   a: No. People used it in different ways.
 paper:
   title: Without a screen
-  text: 'Cut five slips: mosque, market, water, homes, open ground. Sort them into mostly for gathering and mostly for living. A slip may fit both. Say why for one slip.'
+  text: 'Cut four slips: mosque, market, water, homes. Beside each, write its main use. Then say why for one slip.'

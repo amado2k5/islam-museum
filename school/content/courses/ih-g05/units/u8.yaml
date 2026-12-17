@@ -10,12 +10,12 @@ lessons:
 - ih-g05.u8.l31
 - ih-g05.u8.l32
 likely_error: Leaving out what is unsure.
-repair: Mark the unsure stops. Say a gap plainly, such as road not known.
+repair: Mark what is unsure. Say a gap plainly, such as year not exact.
 summary_points:
 - Al-Khwarizmi wrote his algebra book in Baghdad, between 813 and 833.
 - A historian says its first part was put into Latin in Segovia, in 1145.
 - Printed versions appeared in London in 1831 and in Cairo in 1939.
-- Each stop card says the place, what happened and who tells us.
+- Each stop card says the place, what happened, the source and one limit.
 - A route sketch needs a key and a limit.
 key_visual: ih-g05-u8-route-sketch
 handout:
@@ -26,7 +26,7 @@ investigation:
   id: ih-g05.u8.inv
   title: Draw the route
   minutes: 20
-  brief: Turn three stop cards into one sketch of a book route, and mark what is not known.
+  brief: Turn three stop cards into one sketch of book versions, and mark what is not known.
   steps:
   - id: cards
     title: Read the stop cards
@@ -73,34 +73,34 @@ investigation:
     minutes: 10
     blocks:
     - type: text
-      text: Copy the stops onto your page as boxes. Join them with arrows. Dash any line for something not known. Add a key, and write not to scale.
+      text: Copy the stops onto your page as boxes. Join them with arrows meaning "later in time". Dash a box whose year is not exact. Add a key, and write not to scale.
     - type: choice
       id: dash
       evidence: independent
-      prompt: Which part of the sketch should be dashed?
+      prompt: Which box should be dashed?
       options:
       - id: road
-        text: The arrows, because the road between stops is not known.
+        text: The Baghdad box, because only the reign is given.
         correct: true
-        feedback: Yes. Mark what is not known.
+        feedback: Yes. The exact year is not known.
       - id: bag
-        text: The Baghdad box, because it is the first stop.
-        feedback: The book was written in Baghdad. Its place is given.
+        text: The London box, because it is far from Baghdad.
+        feedback: The year 1831 is given. Distance does not make a date unsure.
       - id: lat
-        text: The Latin box, because it is far from Baghdad.
-        feedback: A source gives Segovia. Distance does not make a place unknown.
-      unsure: Look for something no card tells you.
-      hint: Ask how a copy got from one card to the next.
+        text: The Latin box, because Latin is a different language.
+        feedback: A source gives 1145. Language does not make a date unsure.
+      unsure: Which stop has no single year?
+      hint: Look at each date.
       retry:
-        prompt: You add Cairo 1939. How should the arrow to it look?
+        prompt: You add Cairo 1939. What does the arrow to it mean?
         options:
         - id: dashed
-          text: Dashed, because no road is given.
+          text: It is later in time.
           correct: true
-          feedback: Yes. The order is known, but not a road.
+          feedback: Yes. It does not show a journey.
         - id: thick
-          text: Solid and thick, because 1939 is recent.
-          feedback: A recent year does not give a road.
+          text: A copy travelled from London to Cairo.
+          feedback: No source used here shows that.
         - id: none
           text: There should be no Cairo box.
           feedback: Cairo is a recorded stop.
@@ -108,7 +108,7 @@ investigation:
   self_check:
   - My stops are in time order.
   - Each stop has a date or a stretch of time.
-  - The unknown road is dashed.
+  - A year that is not exact has a dashed box.
   - My sketch says not to scale.
   paper: Make three slips for the stops. Lay them on a page, draw arrows, and write a key and one limit underneath.
 checks:
@@ -140,12 +140,12 @@ checks:
       kind: meaning
       rationale: Meaning of how sure, from lesson 30.
       type: choice
-      prompt: A card says "A historian says so". What is that line about?
+      prompt: A card says "Folkerts, page 15; no road given". What is that line about?
       options:
       - id: sure
-        text: How sure we are.
+        text: The source and one limit.
         correct: true
-        feedback: Yes. It says who tells us.
+        feedback: Yes. It names who tells us and what is missing.
       - id: place
         text: Where it happened.
         feedback: The place has its own line.
@@ -153,7 +153,7 @@ checks:
         text: What colour the card is.
         feedback: The colour is not one of the card lines.
       unsure: Think of the three lines.
-      hint: It tells who says it.
+      hint: It names a source.
     - id: ih-g05.u8.ca.3
       goal: ih-g05.u8.o31
       kind: source
@@ -182,7 +182,7 @@ checks:
       prompt: A sketch shows three stops and arrows. Which sentence states a limit?
       options:
       - id: road
-        text: My sketch cannot show the road between the stops.
+        text: My sketch cannot show who carried a copy.
         correct: true
         feedback: Yes. It says what is missing.
       - id: three
@@ -221,20 +221,20 @@ checks:
       kind: recall
       rationale: Recall of the dashed arrow, from lesson 31.
       type: choice
-      prompt: What do the dashed arrows mean on the algebra route sketch?
+      prompt: What do the arrows mean on the algebra sketch?
       options:
       - id: unk
-        text: The road is not known.
+        text: Later in time, not a journey.
         correct: true
         feedback: Yes. The key says so.
       - id: old
-        text: The road is very old.
-        feedback: The dashed line is not about age.
+        text: One copy walked this road.
+        feedback: No source used here shows a road.
       - id: big
-        text: The road is very long.
-        feedback: The dashed line is not about distance.
+        text: The places are very close.
+        feedback: The arrows are not about distance.
       unsure: Think of the key.
-      hint: It marks a gap.
+      hint: Think about what the key says.
     - id: ih-g05.u8.cb.2
       goal: ih-g05.u8.o32
       kind: meaning
@@ -297,9 +297,9 @@ checks:
         category: happened
         feedback: It tells what took place.
       - id: i3
-        text: A museum record says so.
+        text: A museum record; it gives no day.
         category: sure
-        feedback: It says who tells us.
+        feedback: It gives the source and a limit.
       hint: 'Ask: where, what, or how we know?'
     - id: ih-g05.u8.cb.5
       goal: transfer
@@ -321,7 +321,4 @@ checks:
       unsure: Think of how to show doubt on a drawing.
       hint: Use the dashed mark.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

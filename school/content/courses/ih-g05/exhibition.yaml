@@ -9,11 +9,11 @@ steps:
   - title: Choose your three stops.
     text: "Look at the source cards. Start in Baghdad, where the book was written. Then pick any two later stops. About 5 minutes."
   - title: Make three stop cards.
-    text: "On each card write the place, the date, what happened and who tells you. If something is not known, say so. About 10 minutes."
+    text: "On each card write the place, the date, what happened, the source and one limit. About 10 minutes."
   - title: Draw the route sketch.
-    text: "Draw one box for each stop, with arrows in time order. Write not to scale. Arrows show time order, not one copy moving. Dash what is not known, and add a key. About 10 minutes."
+    text: "Draw one box for each stop, with arrows in time order. Write not to scale. Arrows mean later in time, not one copy moving. Dash the box if its year is not exact. Add a key. About 10 minutes."
   - title: Name one limit.
-    text: "Write one thing your sketch cannot show. For example, the road between stops. About 5 minutes."
+    text: "Write one thing your sketch cannot show. For example, whether a copy went from one stop to the next. About 5 minutes."
   - title: Explain and improve.
     text: "Say, point to or show your route in your own way. It is fine to pause. Read the two model answers. Change one sentence in yours. About 10 minutes."
 cards:
@@ -28,7 +28,7 @@ cards:
     - { id: place-shelf, label: "A library shelf", prompt: "A shelf where books are kept.", caution: "A shelf shows where a book rests, not where it has travelled." }
     - { id: place-page, label: "A blank page", prompt: "A clean page ready for your sketch.", caution: "A sketch is not to scale. It does not show a road." }
   cases:
-    - { id: case-road, label: "The road question", prompt: "A friend asks which road the book took to London. What can you say?" }
+    - { id: case-road, label: "The road question", prompt: "A friend asks if the Latin copy went on to London. What can you say?" }
     - { id: case-place, label: "A town on the way", prompt: "A friend wants a town between Baghdad and Segovia. Your cards have none." }
     - { id: case-carrier, label: "The carrier", prompt: "Someone says a sailor carried the book. No card says who carried it." }
     - { id: case-year, label: "The exact year", prompt: "A classmate asks for the exact year the book was written." }
@@ -36,21 +36,21 @@ cards:
 example:
   theme: "How can a sketch show what we know and what we do not?"
   source: "The museum's records: Al-Khwarizmi wrote his algebra book in Arabic in Baghdad, between 813 and 833."
-  place: "A sketch key. Label: a dashed arrow means the road is not known."
+  place: "A sketch key. Label: an arrow means later in time, not a journey."
   case: "A town on the way. Label: I would say my cards name no town between these stops."
-  link: "The record gives the time. The key marks the gap. The answer stays honest."
+  link: "The record gives the time. The key marks what arrows mean. The answer stays honest."
 models:
   - level: clear
-    label: "Baghdad, 813 to 833: the book was written in Arabic. Segovia, 1145: its first part was put into Latin, says Menso Folkerts. London, 1831: it was printed. My sketch cannot show the road. Sources: the museum's records and Menso Folkerts."
+    label: "Baghdad, 813 to 833: the book was written in Arabic. Segovia, 1145: its first part was put into Latin, says Menso Folkerts. London, 1831: it was printed. My sketch cannot show a journey. Sources: the museum's record on the book, and Folkerts, page 15."
     comment: "A clear answer with three stops, times, sources and one limit."
   - level: strong
-    label: "Baghdad, between 813 and 833: al-Khwarizmi wrote the book in Arabic. A record gives the reign, not the year. A historian, Menso Folkerts, says Robert of Chester put its first part into Latin in Segovia in 1145. A museum record says a new Arabic edition appeared in Cairo in 1939. My sketch shows the order, not the road or who carried a copy."
+    label: "Baghdad, between 813 and 833: al-Khwarizmi wrote the book in Arabic. A record gives the reign, not the year. A historian, Menso Folkerts, says Robert of Chester put its first part into Latin in Segovia in 1145. A museum record says a new Arabic edition appeared in Cairo in 1939. My sketch shows time order, not a journey or who carried a copy."
     comment: "Each stop has a sentence and a source. It says clearly what is not known."
 rubric:
   - { criterion: "Three stops", look: "Are there three stops in time order?", clear: "Three stops.", strong: "Each starts from a record and is in order." }
   - { criterion: "Dates", look: "Does each stop have a date or estimate?", clear: "A year or a reign for each.", strong: "Says when a date is a reign, not one year." }
-  - { criterion: "Sentences", look: "Does each stop say what happened?", clear: "One sentence for each stop.", strong: "Names who says it, and adds nothing more." }
+  - { criterion: "Sentences", look: "Does each stop say what happened?", clear: "One sentence for each stop.", strong: "Names the source and one limit, and adds nothing more." }
   - { criterion: "Limit", look: "Is there one thing the sketch cannot show?", clear: "Names a limit.", strong: "Explains why it cannot be shown." }
 paper: "Put three slips of paper in time order. Join them with a drawn arrow. Write your limit underneath."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

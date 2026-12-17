@@ -9,10 +9,7 @@ outcome:
   can: order the steps of making a copied book by hand
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
 - id: copyist
   term: copyist
@@ -71,8 +68,6 @@ steps:
   - type: figure
     asset: ih-g05-u6-copy-steps
   - type: text
-    text: At the House of Wisdom, scribes wrote while a translator worked.
-  - type: text
     text: Making a book by hand took several jobs. One person could do more than one of them. A copyist needed paper and ink before he could start. A long book needed many sheets. Each sheet had to stay in its place. If pages were mixed up, the story would be hard to follow. Joining them made one book that could be carried and read.
   - type: example
     title: A worked example
@@ -99,7 +94,7 @@ steps:
   - type: order
     id: steps
     evidence: guided
-    prompt: Put the steps for making a copied book in order.
+    prompt: Put one common way of making a copied book in order.
     items:
     - id: get
       text: Get paper and ink.
@@ -134,7 +129,7 @@ steps:
       feedback: The words are already copied. Now they need joining.
     - id: cover
       text: Add a cover around nothing, before joining the sheets.
-      feedback: A cover holds the joined sheets, so join them first.
+      feedback: In this example, the sheets are sewn before the cover.
     unsure: 'Look at what he has now: loose sheets.'
     hint: What turns loose sheets into one book?
     reason:
@@ -146,7 +141,7 @@ steps:
         feedback: Yes. Joining keeps them together.
       - id: pretty
         text: A cover is pretty, so it always comes first.
-        feedback: A cover cannot hold pages that are not joined.
+        feedback: In this example, sewing holds the sheets together before the cover goes on.
       - id: ink
         text: Thread is a kind of ink, so it is for writing.
         feedback: Thread joins pages. Ink writes words.
@@ -172,4 +167,4 @@ recall:
   a: Copy, then gather and sew, then the cover.
 paper:
   title: A tiny book
-  text: Fold two sheets in half. Put one inside the other. Write one short line on four pages. Leave them loose, or ask a grown-up to help tie them with thread. Draw a plain cover on the outside. Then say which step came first, and which came last.
+  text: This is a simple model. Fold two sheets in half. Put one inside the other. Write one short line on four pages. Leave them loose, or ask a grown-up to thread them. Draw a plain cover on the outside. Then say which step came first, and which came last.

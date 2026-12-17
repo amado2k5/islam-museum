@@ -9,10 +9,7 @@ outcome:
   can: make stop cards that say the place, what happened and how sure we are
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
 - id: record
   term: record
@@ -59,18 +56,18 @@ steps:
     term: record
   - type: text
     text: |-
-      Each card has three lines. Line one is the place. Line two is what happened, and when. Line three is how sure we are.
+      Each card has three lines. Line one is the place. Line two is what happened, and when. Line three is how sure: the source, and one limit.
 
-      For how sure, we say who tells us. A museum record says. A historian says. We do not know.
+      Say who tells us, and one thing the source does not show. A named source is not always certain.
 
       Name the source on the card. A reader can then go and check it. Use "we do not know" when nothing says.
   - type: figure
     asset: ih-g05-u8-stop-card
   - type: text
     text: |-
-      For the Latin stop, the place line says Segovia. Line two says Robert of Chester put the first part into Latin, in 1145. Line three says a historian, Menso Folkerts, says so.
+      For the Latin stop, the place line says Segovia. Line two says Robert of Chester put the first part into Latin, in 1145. Line three says Folkerts, page 15; it shows no copy's journey.
 
-      Some things stay unknown, such as the road a copy took. Say so, and a reader can ask about it.
+      Some things our sources do not show, such as how a copy got there. Say so.
   - type: example
     title: A worked example
     setup: Make the card for London.
@@ -80,7 +77,7 @@ steps:
     - label: Happened
       text: In 1831 the Arabic text was printed with an English translation by Frederic Rosen.
     - label: How sure
-      text: A museum record says so.
+      text: A museum record on the book. It gives no day.
   - type: more
     title: Where this comes from
     text: The museum's records give the stops. Menso Folkerts, a historian, gives Segovia and 1145.
@@ -114,9 +111,9 @@ steps:
       category: happened
       feedback: This tells what took place.
     - id: i3
-      text: A museum record says so.
+      text: A museum record; it gives no day.
       category: sure
-      feedback: This says how we know.
+      feedback: This gives the source and a limit.
     - id: i4
       text: Segovia
       category: place
@@ -127,22 +124,22 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Omar is adding how a copy reached Segovia. He wants to write a town it passed, so there is no gap.
+    text: Omar wants to add how a copy reached Segovia. He wants to write a town it passed.
   - type: choice
     id: latin
     evidence: independent
-    prompt: What should Omar write about the road?
+    prompt: What can Omar say about a link between these copies?
     options:
     - id: unknown
-      text: The road is not known.
+      text: Our sources do not show how a copy got there.
       correct: true
-      feedback: Yes. No source used here gives the road.
+      feedback: Yes. They show a Latin version, not its journey.
     - id: rome
       text: It went through Rome.
-      feedback: That is a guess. No source here says so.
+      feedback: No source used here shows that route.
     - id: london
       text: It went through London.
-      feedback: London belongs to a different stop, in 1831.
+      feedback: No source used here shows that route.
     unsure: Does any source name a town on the way?
     hint: Think about what stays unknown in the text.
     reason:
@@ -177,14 +174,14 @@ steps:
     criteria:
     - Each card has a place or says it is not known.
     - Each card says what happened, and when.
-    - Each card says who tells us.
+    - Each card names its source and one limit.
 recall:
 - id: ih-g05.u8.l30.r1
   q: What are the three lines of a stop card?
-  a: Place, what happened, and how sure we are.
+  a: Place, what happened, and how sure, with source and limit.
 - id: ih-g05.u8.l30.r2
   q: What goes on the place line for the Latin translation?
   a: Segovia.
 paper:
   title: Without a screen
-  text: 'Cut three cards. On each write three lines: Place, Happened and when, How sure. Fill them for Baghdad, the Latin translation and London.'
+  text: 'Cut three cards. On each write three lines: Place, Happened and when, Source and limit. Fill them for Baghdad, the Latin translation and London.'

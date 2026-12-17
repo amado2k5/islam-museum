@@ -7,7 +7,7 @@ language: en
 target_minutes: 6
 question: How can a book travel from one city to another?
 summary: |
-  A guide and a learner walk through Islamic History 5 in about six minutes: dates, the Umayyad and Abbasid times, cities, paper, translators and one book route. You pause and answer aloud.
+  A guide and a learner walk through Islamic History 5 in about six minutes. They cover dates, the two ruling times, cities, paper, translators and one book route. You pause and answer aloud.
 key_ideas:
   - One time can carry a Hijri year and a CE year.
   - The Umayyad time was followed by the Abbasid time.
@@ -64,7 +64,7 @@ chapters:
       - who: learner
         text: "Did anything else change?"
       - who: guide
-        text: "Coins did. Under Caliph Abd al-Malik they came to carry Arabic writing, about 696. He did not invent money. Reports differ a little on the year, so we say about."
+        text: "Coins did. Some earlier coins already had Arabic words. Under Caliph Abd al-Malik, new coins carried writing instead of pictures of people, about 696. He did not invent money. Reports differ a little on the year, so we say about."
       - who: learner
         text: "I like that we can say about."
       - who: guide
@@ -112,7 +112,7 @@ chapters:
       - who: learner
         text: "And the translators?"
       - who: guide
-        text: "Many people, including Muslims and people of other faiths, put books into Arabic from Greek, Syriac, Persian and Sanskrit. A library in Baghdad was called the House of Wisdom."
+        text: "Many people, including Muslims and people of other faiths, put books into Arabic from Greek, Syriac, Persian and Sanskrit. A library in Baghdad was called the House of Wisdom. Historians disagree about its part in translating Greek books."
       - who: learner
         text: "Where exactly did it stand?"
       - who: guide
@@ -128,7 +128,7 @@ chapters:
     lessons: [ih-g05.u7.l26, ih-g05.u7.l28, ih-g05.u8.l29, ih-g05.u8.l32]
     lines:
       - who: guide
-        text: "A story book can travel too. Kalila and Dimna is a book of animal tales. Its stories most likely began in India, though old writers disagreed. It came into Arabic from a Persian book, translated by Ibn al-Muqaffa."
+        text: "A story book can travel too. Kalila and Dimna is a book of animal tales. Many of its tales have roots in India. Old writers disagreed about who made the book. It came into Arabic from a Persian book, translated by Ibn al-Muqaffa."
       - who: learner
         text: "Can we draw its road?"
       - who: guide
@@ -136,13 +136,13 @@ chapters:
       - who: learner
         text: "So a dashed line can mark something we do not know."
       - who: guide
-        text: "Yes. Add a key, so a reader knows what the dashed line means. Now trace al-Khwarizmi's algebra book. He wrote it in Arabic in Baghdad, between 813 and 833."
+        text: "Yes. Add a key, so a reader knows what each mark means. Now trace al-Khwarizmi's algebra book. He wrote it in Arabic in Baghdad, between 813 and 833."
       - who: learner
         text: "Then Robert of Chester put its first part into Latin. A historian says this was in Segovia, in 1145."
       - who: guide
         text: "Good. Later it was printed in London in 1831, with an English translation. A new Arabic edition appeared in Cairo in 1939. These are separate versions. Our records do not show one copy travelling between them."
       - who: learner
-        text: "My three stops can be Baghdad, the Latin translation and London."
+        text: "My three stops can be Baghdad, the Latin translation and London, 1831."
       - who: guide
         text: "Pause now. Say one thing your sketch cannot show."
       - who: learner
@@ -163,4 +163,4 @@ prohibited:
 sources: ["w:museum-records", "w:folkerts-early-texts"]
 disclosure: "This script was written by AI. No teacher or scholar has reviewed it, and no recording exists."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

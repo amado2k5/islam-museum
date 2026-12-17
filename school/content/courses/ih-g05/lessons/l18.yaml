@@ -9,10 +9,7 @@ outcome:
   can: say what the records tell about paper at Samarkand, and which part is not certain
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
 - id: historian
   term: historian
@@ -94,18 +91,18 @@ steps:
     prompt: Which words fit each sentence?
     categories:
     - id: sure
-      label: Our records report it
+      label: Given as supported
     - id: story
-      label: A later story that is doubted
+      label: A later account that is debated
     items:
     - id: s1
       text: Paper was made in China first.
       category: sure
-      feedback: The museum's records give this.
+      feedback: The records give this as supported.
     - id: s2
       text: Samarkand became famous for its paper.
       category: sure
-      feedback: The museum's records give this.
+      feedback: The records give this as supported.
     - id: s3
       text: Chinese craftsmen taught paper-making in Samarkand.
       category: story
@@ -113,8 +110,8 @@ steps:
     - id: s4
       text: Samarkand paper was made from old rags.
       category: sure
-      feedback: The museum's record on the paper mill gives this.
-    hint: Only one sentence comes from the story that is doubted.
+      feedback: The record on the paper mill gives this as supported.
+    hint: Ask which sentence a historian doubts.
 - id: use
   title: Write a fair label
   minutes: 2
@@ -171,4 +168,4 @@ recall:
   a: It was written down about two hundred years later, and a modern historian doubts it.
 paper:
   title: A two-column note
-  text: 'Fold a sheet down the middle. On the left, write "Our records report". On the right, write "A story that is doubted". Put these under the right heading: Samarkand was famous for paper. Chinese craftsmen taught paper-making there. Add one question you would ask a historian.'
+  text: 'Fold a sheet down the middle. On the left, write "Given as supported". On the right, write "A debated later account". Both are written in records. Put these under the right heading: Samarkand was famous for paper. Chinese craftsmen taught paper-making there. Add one question you would ask a historian.'

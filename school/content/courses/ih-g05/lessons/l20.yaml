@@ -9,14 +9,8 @@ outcome:
   can: give one reason why cheaper writing material helped with books
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
-- id: estimate
-  term: estimate
-  plain: a careful guess, not an exact count
 - id: office
   term: government office
   plain: a place where people do the work of ruling a land
@@ -53,7 +47,7 @@ steps:
   minutes: 4
   blocks:
   - type: text
-    text: Paper often cost less than papyrus and parchment. It was used first for records and letters. Later it was used for books.
+    text: Where paper was easier to get and cost less, it could make copying books easier. Paper often cost less than papyrus and parchment. People used it for letters, official records and books.
   - type: gloss
     term: office
   - type: text
@@ -61,9 +55,7 @@ steps:
   - type: figure
     asset: ih-g05-u5-why-paper
   - type: text
-    text: Paper did not make every book cheap. Books could still cost a lot. One estimate says a better book cost about one dinar, a gold coin. It does not tell us every place or year.
-  - type: gloss
-    term: estimate
+    text: Paper did not make every book cheap. A book could still cost a lot.
   - type: text
     text: We do not have paper prices for Baghdad. So we cannot say how much cheaper it was there. We can say that cheaper material made it easier to copy words.
   - type: text
@@ -75,34 +67,34 @@ steps:
     - label: Look for
       text: The words every and very.
     - label: Check
-      text: An estimate says a better book could still cost about a gold dinar.
+      text: Copying and joining the pages still take work.
     - label: Say it fairly
       text: Paper was cheaper, but some books still cost a lot.
   - type: more
     title: Where these facts come from
-    text: The reports come from the museum's records on paper and on copyists. The museum has no price for paper in Baghdad. No historian has checked these records for this course.
+    text: The reports come from the museum's records on paper. The museum has no price for paper in Baghdad. No historian has checked these records for this course.
     source: w:museum-records
 - id: try
-  title: Build the chain
+  title: Count the cost
   minutes: 2
   blocks:
-  - type: order
+  - type: choice
     id: chain
     evidence: guided
-    prompt: Put these in an order that makes sense.
-    items:
-    - id: cheap
-      text: Paper costs less than parchment.
-    - id: records
-      text: It is used for records and letters.
-    - id: books
-      text: It is used for books too.
-    orders:
-    - - cheap
-      - records
-      - books
-    why: The records say paper was cheaper, used first for records and letters, and then for books.
-    hint: 'Which use came first: letters or books?'
+    prompt: In a made-up shop, ten paper sheets cost 2 tokens. Ten parchment sheets cost 6. Which costs less for a long book?
+    options:
+    - id: paper
+      text: Paper pages cost less.
+      correct: true
+      feedback: Yes. In this made-up shop, each paper sheet is cheaper.
+    - id: parch
+      text: Parchment pages cost less.
+      feedback: Compare 2 tokens with 6 tokens.
+    - id: none
+      text: A long book would cost nothing.
+      feedback: Every sheet still has a price, and copying takes work.
+    unsure: Compare the price of ten sheets of each.
+    hint: Look at the two numbers of tokens.
 - id: use
   title: A new case
   minutes: 2
@@ -118,7 +110,7 @@ steps:
       feedback: Yes. A cheaper page makes a long book easier to make.
     - id: free
       text: It is free, so copying has no cost at all.
-      feedback: Paper was cheaper, not free. A better book could still cost a lot.
+      feedback: Paper often cost less, but it was not free.
     - id: never
       text: Words on paper can never be wrong or spoiled.
       feedback: Paper does not stop mistakes. Its reason here is the lower price.
@@ -136,7 +128,7 @@ steps:
         feedback: People wrote on other materials long before.
       - id: free
         text: Paper books cost nothing to buy.
-        feedback: One estimate says a better book could cost about a gold dinar.
+        feedback: Sheets, copying and joining all take money or work.
     retry:
       prompt: An official wants changes to be easier to spot. Which report helps?
       options:
@@ -156,7 +148,7 @@ recall:
   a: It often cost less than papyrus and parchment, so it was easier to use for copying.
 - id: ih-g05.u5.l20.r2
   q: Did paper make every book cheap?
-  a: No. An estimate says a better book could still cost about a gold dinar.
+  a: No. A book could still cost a lot, because copying and joining take work.
 paper:
-  title: A three-step strip
-  text: Cut a long strip of paper. Fold it into three parts. In the first part, write "cheaper". In the second, write "records and letters". In the third, write "books". Read the strip aloud from the first part to the last.
+  title: Three uses of paper
+  text: Cut a long strip of paper. Fold it into three parts. Write "letters", "records" and "books", one in each part. Under the strip, write why a cheaper page can help.

@@ -80,7 +80,7 @@ investigation:
     - type: teachback
       id: explain
       prompt: Say or write two sentences about your strip.
-      model: My strip has three centuries. The Umayyad time began in the 7th century and ended in the 8th. Work on Baghdad began in the 8th century.
+      model: The Umayyad time began in 661 CE, or 41 AH. That is the 7th century CE. Work on Baghdad began in 762 CE, or 145 AH. That is the 8th century CE.
       criteria:
       - It names at least one century.
       - It gives at least one year with its CE or AH letters.
@@ -293,7 +293,4 @@ checks:
       unsure: Which block of one hundred years ends at 900?
       hint: Think about the last year of each block.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

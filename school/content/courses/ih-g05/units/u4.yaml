@@ -108,7 +108,7 @@ investigation:
     - type: choice
       id: claim
       evidence: independent
-      prompt: A friend says, "Umayyads and Abbasids led at the same time." What do you say?
+      prompt: A friend says, "The Damascus caliphs and the Baghdad caliphs led at the same time." What do you say?
       options:
       - id: row
         text: No. The Abbasid period began when the Umayyad period ended.
@@ -354,7 +354,4 @@ checks:
       unsure: Look at the times.
       hint: One ends when the other starts.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

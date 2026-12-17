@@ -9,7 +9,7 @@ outcome:
   can: read an AH date and a CE date for one event and say why the numbers differ
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
   - { id: ah, term: AH, plain: "the letters beside a year counted from the Hijrah, in the Hijri calendar" }
   - { id: lunar, term: lunar, plain: "following the moon" }
@@ -80,16 +80,16 @@ steps:
       - type: sort
         id: pairs
         evidence: guided
-        prompt: Is each date written in AH or in CE?
+        prompt: Which count does each date use?
         categories:
           - { id: ah, label: "AH count" }
           - { id: ce, label: "CE count" }
         items:
-          - { id: i1, text: "Baghdad work began in 145.", category: ah, feedback: "145 is the Hijri number for that work." }
-          - { id: i2, text: "Baghdad work began in 762.", category: ce, feedback: "762 is the everyday number for that work." }
-          - { id: i3, text: "A gold coin with writing, 77.", category: ah, feedback: "77 AH is about 696 or 697 CE." }
-          - { id: i4, text: "A gold coin with writing, about 697.", category: ce, feedback: "This is the everyday count." }
-        hint: "Check the card's letters. Then think which count started later."
+          - { id: i1, text: "Baghdad work began: 145 AH.", category: ah, feedback: "AH marks the Hijri count." }
+          - { id: i2, text: "Baghdad work began: 762 CE.", category: ce, feedback: "CE marks the everyday count." }
+          - { id: i3, text: "A gold coin with writing: 77 AH.", category: ah, feedback: "77 AH is about 696 or 697 CE." }
+          - { id: i4, text: "A gold coin with writing: about 697 CE.", category: ce, feedback: "This is the everyday count." }
+        hint: "Look at the letters beside each year."
       - type: choice
         id: why
         evidence: guided

@@ -9,10 +9,7 @@ outcome:
   can: put the stages of Kalila and Dimna in order and say which part is not sure
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
 - id: stage
   term: stage
@@ -49,7 +46,7 @@ steps:
       feedback: 'There was a step in between: a book in Pahlavi.'
     - id: arab
       text: They were Arabic stories from the very start.
-      feedback: The record says the stories began in India.
+      feedback: Many tales have roots in India. The book came to Arabic from Pahlavi.
     unsure: Think about whether a book might change language more than once.
     hint: Sami named a Persian book. Where might it sit in the row?
 - id: read
@@ -62,7 +59,7 @@ steps:
     text: |-
       The record lets us list four *stages*.
 
-      First, there were stories from India. Many come from an old book in Sanskrit, called the Panchatantra.
+      First, there were tales from India. Many have roots in an old Sanskrit book, the Panchatantra. Writers later added other stories.
   - type: gloss
     term: pahlavi
   - type: text
@@ -105,7 +102,7 @@ steps:
     prompt: Put the four stages in order, from first to last.
     items:
     - id: india
-      text: Stories from India
+      text: Many tales from India
     - id: pahlavi
       text: A Pahlavi book
     - id: arabic
@@ -131,24 +128,24 @@ steps:
     prompt: What should Hana do with her guess?
     options:
     - id: mark
-      text: Cross it out, and write what a source says about Burzoy.
+      text: Ask it as a question in a separate box, not as a fact.
       correct: true
-      feedback: Yes. A named source is better than a guess.
+      feedback: Yes. A research institute names Burzoy as translator. That does not say who carried a copy.
     - id: keep
       text: Keep it, because traders often carried things.
       feedback: It may sound likely, but no source here says it.
     - id: king
       text: Change it to "A king carried it to Persia."
       feedback: That is another guess. No source here says a king carried it.
-    unsure: Ask whether any source names a trader.
-    hint: Look at what a source says about the Pahlavi book.
+    unsure: Ask whether we know this, or only wonder.
+    hint: Think about how to keep a question apart from a fact.
     reason:
       prompt: Why is that the careful choice?
       options:
       - id: rec
-        text: No source used here names a trader.
+        text: No source used here names who carried it.
         correct: true
-        feedback: Right. We write what a source says, not a guess.
+        feedback: Right. A question can stay, if it is not shown as fact.
       - id: short
         text: A shorter chain looks neater.
         feedback: Neatness is not the reason. The reason is what the record says.
@@ -173,12 +170,12 @@ steps:
     prompt: On paper, draw four boxes joined by arrows. Write one stage in each.
     criteria:
     - My stages are in order.
-    - My first box says stories from India.
-    - I did not add a guess.
+    - My first box says tales from India.
+    - I did not write a guess as a fact.
 recall:
 - id: ih-g05.u7.l26.r1
   q: Name the three main stages before the later Arabic versions.
-  a: Stories from India, then a Pahlavi book, then an Arabic translation.
+  a: Tales from India, then a Pahlavi book, then an Arabic translation.
 - id: ih-g05.u7.l26.r2
   q: Name one thing the record does not say about the journey.
   a: The road it took, or where it was put into Arabic.

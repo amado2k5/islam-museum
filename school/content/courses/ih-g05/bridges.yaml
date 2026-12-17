@@ -41,13 +41,13 @@ cards:
       A *caliph* is a leader of the Muslim community after Prophet Muhammad. The first four were Abu Bakr, Umar, Uthman and Ali. They led from 632 to 661 CE. In Sunni history they are called the rightly guided caliphs. Then al-Hasan, Ali's son, led briefly in 661. He agreed that Muawiya would lead, which helped bring peace.
     question:
       id: four
-      prompt: "Which time came after the first four caliphs?"
+      prompt: "Which family's time began after al-Hasan's short time as caliph?"
       options:
         - { id: right, text: "The Umayyad time.", correct: true, feedback: "Yes. It ran from 661 to 750 CE." }
         - { id: abbasid, text: "The Abbasid time.", feedback: "The Abbasid time came later, from 750 CE." }
         - { id: ottoman, text: "The Ottoman time.", feedback: "The Ottomans came many centuries later." }
       unsure: "Put the two family names on a line of years."
-      hint: "Check which time starts in the year the first four end."
+      hint: "Look for the family named in the year 661."
     example: |
       Four caliphs led first. Then came the Umayyad family.
     used_in: "Units 1, 2 and 4."

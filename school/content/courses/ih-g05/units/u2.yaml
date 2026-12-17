@@ -14,7 +14,7 @@ repair: Name the ruler the record names.
 summary_points:
 - The Umayyad period ran from 661 to 750 CE, with its capital at Damascus.
 - Damascus had the Barada river, a green oasis and a road across Syria.
-- Under Abd al-Malik coins came to carry Arabic writing.
+- Under Abd al-Malik new coins carried writing instead of pictures of people.
 - Abd al-Malik ordered the Dome of the Rock. Al-Walid I built the Great Mosque of Damascus.
 key_visual: ih-g05-u2-four-facts
 handout:
@@ -55,7 +55,7 @@ investigation:
     minutes: 10
     blocks:
     - type: text
-      text: 'Add these: Muawiya begins, 661. The Dome of the Rock, 691 or 692, ordered by Abd al-Malik. A dinar with writing, about 696. The Great Mosque, begun about 706 by al-Walid I.'
+      text: 'Add these: Muawiya begins, 661. The Dome of the Rock, ordered by Abd al-Malik. Its inscription gives 691 or 692. A dinar with writing, about 696. The Great Mosque, begun about 706 by al-Walid I.'
     - type: order
       id: sequence
       evidence: guided
@@ -83,7 +83,7 @@ investigation:
     - type: teachback
       id: explain
       prompt: Say or write one short sentence for each fact on your timeline.
-      model: 'Muawiya led first, from 661. Abd al-Malik ordered the Dome of the Rock, 691 or 692. A dinar with writing is from about 696, in his time. Al-Walid I had the Great Mosque of Damascus built, begun about 706.'
+      model: 'Muawiya led first, from 661. Abd al-Malik ordered the Dome of the Rock. Its inscription gives 691 or 692. A dinar with writing is from about 696, in his time. Al-Walid I had the Great Mosque of Damascus built, begun about 706.'
       criteria:
       - It names the ruler for each fact where the record names one.
       - It does not say one ruler did everything.
@@ -296,7 +296,4 @@ checks:
       unsure: How many rulers did the unit name?
       hint: Think of Abd al-Malik and al-Walid I.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

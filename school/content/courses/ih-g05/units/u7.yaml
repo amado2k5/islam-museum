@@ -13,7 +13,7 @@ likely_error: Drawing a single exact road for the book.
 repair: A route on a sketch is a simplification. Show the order of stages, and say what is not known.
 summary_points:
 - Kalila and Dimna is a book of animal tales, named after two jackals.
-- Many of its stories come from India, though old writers disagreed about who made it.
+- Many of its tales have roots in India. Old writers disagreed about who made the book.
 - It reached Arabic from a Persian book, translated by Ibn al-Muqaffa.
 - Copies and versions of this story book differed, such as in the number of chapters.
 - A route sketch can show stages, but not the road, the carriers or exact years.
@@ -40,7 +40,7 @@ investigation:
       clues:
       - id: india
         label: Card A
-        reveal: Stories from India. Many come from the Sanskrit Panchatantra.
+        reveal: Many tales have roots in the Indian Panchatantra, written in Sanskrit.
       - id: pahlavi
         label: Card B
         reveal: A book in Pahlavi, an older form of Persian.
@@ -60,7 +60,7 @@ investigation:
       prompt: Put the cards in order from first to last.
       items:
       - id: a
-        text: Stories from India
+        text: Many tales from India
       - id: b
         text: The Pahlavi book
       - id: c
@@ -318,7 +318,4 @@ checks:
       unsure: What has the record given?
       hint: A road was never given.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

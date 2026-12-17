@@ -21,7 +21,7 @@ summary_points:
 key_visual: ih-g05-u5-paper-route
 handout:
   title: A paper's journey
-  task: 'Draw three boxes: China, Samarkand and Baghdad. Join them with arrows. Under each box write one thing the unit told you about that place. Then write one sentence that begins, "This sketch cannot show...".
+  task: 'Draw three boxes: China, Samarkand and Baghdad. Draw one wide arrow pointing west under them. Under each box write one thing the unit told you about that place. Then write one sentence that begins, "This sketch cannot show...".
 
     '
   needs: Paper and a pencil.
@@ -67,7 +67,7 @@ investigation:
     minutes: 7
     blocks:
     - type: text
-      text: One more card is about Samarkand. It must say what a record tells and what a story tells.
+      text: One more card is about Samarkand. It must say what is given as supported and what is debated.
     - type: choice
       id: card
       evidence: guided
@@ -76,7 +76,7 @@ investigation:
       - id: fair
         text: Samarkand was famous for paper. A story says who taught it there, but we are not sure.
         correct: true
-        feedback: Yes. Fame is in the records; the teaching is a story.
+        feedback: Yes. The fame is given as supported. The teaching is a debated later account.
       - id: sure
         text: Chinese craftsmen surely taught the paper makers of Samarkand.
         feedback: One historian doubts this story.
@@ -172,10 +172,10 @@ checks:
       kind: apply
       rationale: Using the route sketch from lesson 19.
       type: choice
-      prompt: A sketch shows China, then Samarkand, then Baghdad, with arrows. What does it show?
+      prompt: A sketch shows China, Samarkand and Baghdad, with one wide arrow. What does it show?
       options:
       - id: dir
-        text: A simple direction in which paper-making moved.
+        text: A broad direction in which papermaking spread.
         correct: true
         feedback: Yes. That is all the sketch claims.
       - id: road
@@ -258,7 +258,7 @@ checks:
       - id: know
         text: What they have no knowledge of.
         correct: true
-        feedback: Yes. The verse begins with this. In history you may guess, if you say it is a guess.
+        feedback: Yes. The verse begins with this. A separate history skill is to write a possible answer as a question.
       - id: old
         text: Anything that is old.
         feedback: The verse is about knowledge, not age.
@@ -296,7 +296,7 @@ checks:
       - id: lot
         text: Some books could still cost a lot, though paper was cheaper.
         correct: true
-        feedback: Yes. One estimate gives about a gold dinar for a better book.
+        feedback: Yes. Copying by hand and joining the pages still took work.
       - id: agree
         text: Yes, all of them were nearly free.
         feedback: The records do not say that.
@@ -306,7 +306,4 @@ checks:
       unsure: 'Remember that there are two ideas: cheaper and still costly.'
       hint: Cheaper is not the same as free.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

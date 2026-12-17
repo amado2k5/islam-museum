@@ -6,10 +6,10 @@ title: Writing on coins
 question: What changed on coins?
 outcome:
   id: ih-g05.u2.o7
-  can: say that coins began to carry Arabic words in the time of Abd al-Malik
+  can: say that under Abd al-Malik new coins carried writing instead of pictures of people
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
   - { id: dinar, term: dinar, plain: "a gold coin, in the coins of this story" }
   - { id: dirham, term: dirham, plain: "a silver coin, in the coins of this story" }
@@ -29,7 +29,7 @@ steps:
         evidence: predict
         prompt: What do you think changed on Umayyad coins?
         options:
-          - { id: words, text: "Arabic writing came onto them.", correct: true, feedback: "Yes. Under Abd al-Malik, coins carried Arabic writing." }
+          - { id: words, text: "Writing took the place of pictures of people.", correct: true, feedback: "Yes. That is the big change under Abd al-Malik." }
           - { id: none, text: "Money was invented for the first time.", feedback: "Money existed before. The coins changed." }
           - { id: paper, text: "Coins were swapped for paper notes.", feedback: "The change was in what the coins showed." }
         unsure: "Think about what can be stamped on a coin."
@@ -42,7 +42,7 @@ steps:
         text: |
           Before the change, people used Byzantine gold coins and Persian silver coins. A gold coin is a *dinar*. A silver coin is a *dirham*.
 
-          Under Abd al-Malik, coins changed. He did not invent money. First there were some in-between coins, which showed a standing figure.
+          Some earlier coins already had Arabic words beside pictures. Under Abd al-Malik, coins changed again. He did not invent money. First there were some in-between coins, which showed a standing figure.
 
           Then came a gold dinar with writing and no human figure. One is known from 77 AH, which is about 696 or 697 CE.
 
@@ -63,7 +63,7 @@ steps:
         setup: "A friend says, \"Abd al-Malik made the first coin ever.\""
         moves:
           - { label: Check, text: "Byzantine and Persian coins came before." }
-          - { label: Fix, text: "He changed coins so they carried Arabic writing." }
+          - { label: Fix, text: "New coins carried writing instead of pictures of people." }
           - { label: Keep care, text: "Say \"in Abd al-Malik's time\", since reports differ a little." }
       - type: more
         title: A coin in a museum
@@ -108,7 +108,7 @@ steps:
         evidence: independent
         prompt: Which card could go beside the writing-only coin?
         options:
-          - { id: change, text: "In Abd al-Malik's time, gold dinars began to carry writing.", correct: true, feedback: "Yes. This says what changed, and when." }
+          - { id: change, text: "In Abd al-Malik's time, new gold dinars carried writing, not pictures of people.", correct: true, feedback: "Yes. This says what changed, and when." }
           - { id: invent, text: "This coin proves money was invented in Damascus.", feedback: "Money was older. Nothing shows that." }
           - { id: price, text: "This coin bought one loaf of bread.", feedback: "A coin cannot tell what someone bought with it." }
         reason:
@@ -126,7 +126,7 @@ steps:
             - { id: yes, text: "The card is right.", feedback: "Some coin types showed a standing figure." }
             - { id: none, text: "Coins had no writing or pictures at all.", feedback: "They could carry writing, and some showed a figure." }
 recall:
-  - { id: ih-g05.u2.l7.r1, q: "What changed on coins under Abd al-Malik?", a: "They came to carry Arabic writing." }
+  - { id: ih-g05.u2.l7.r1, q: "What changed on coins under Abd al-Malik?", a: "New coins carried writing instead of pictures of people." }
   - { id: ih-g05.u2.l7.r2, q: "What is a dirham?", a: "A silver coin." }
 paper:
   title: A coin fact card

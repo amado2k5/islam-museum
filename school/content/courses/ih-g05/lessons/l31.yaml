@@ -6,13 +6,10 @@ title: Draw the route sketch
 question: How do you draw the route?
 outcome:
   id: ih-g05.u8.o31
-  can: draw a sketch of the route with a key that shows what is unsure
+  can: draw a sketch of the versions with a key that shows what is unsure
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
 terms:
 - id: scale
   term: scale
@@ -64,14 +61,14 @@ steps:
     text: |-
       Draw each stop as a box. Join them with arrows in time order. Write *not to scale* on the page. Here the spacing shows no years and no distance.
 
-      No source used here gives the road between stops. So draw each arrow as a *dashed line*. Then add a key that says what the dashes mean.
+      Each arrow means "later in time". It does not mean a journey. Make the Baghdad box a *dashed line*, because the exact year is not known.
 
-      A *dashed line* is made of short separate marks. It helps the reader see the unsure part at once.
+      A *dashed line* is made of short separate marks. Add a key for the arrows and the dashes.
   - type: figure
     asset: ih-g05-u8-route-sketch
   - type: text
     text: |-
-      The arrows show the order of the stops in time. They do not show that one copy moved from stop to stop. They do not show a road.
+      These are separate versions. Our sources do not show one copy moving from stop to stop.
 
       The boxes are set out to be easy to read. Their places on the page are only a rough guide.
 
@@ -83,12 +80,12 @@ steps:
     - label: Box
       text: A box that says Latin, Segovia, 1145.
     - label: Mark
-      text: A dashed arrow, because the road is not known.
+      text: A plain arrow from Baghdad, meaning later in time.
     - label: Key
-      text: Dashed means road not known.
+      text: Arrow means later in time. Dashed means year not exact.
   - type: more
     title: Where this comes from
-    text: The stops come from the museum's records. A historian, Menso Folkerts, gives Segovia and 1145. Neither gives a road.
+    text: The stops come from the museum's records. A historian, Menso Folkerts, gives Segovia and 1145. Neither shows a link between these versions.
     source: w:museum-records
   - type: more
     title: About 1145
@@ -106,7 +103,7 @@ steps:
     - id: boxes
       text: Draw a box for each stop.
     - id: arrows
-      text: Join the boxes with dashed arrows in time order.
+      text: Join the boxes with arrows in time order.
     - id: key
       text: Add a key and write "not to scale".
     orders:
@@ -126,31 +123,31 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Yusuf draws solid lines between stops. One line bends through a town he picked himself. There is no key.
+    text: Yusuf draws arrows between stops. He writes "road of the copy" on them. There is no key.
   - type: choice
     id: fix
     evidence: independent
     prompt: What is the best fix?
     options:
     - id: dash
-      text: Take off the town, use dashed arrows, and add a key.
+      text: Take off the road words, and add a key saying "later in time".
       correct: true
-      feedback: Yes. The sketch then shows what is not known.
+      feedback: Yes. Our sources show versions, not a road.
     - id: colour
-      text: Colour the town bright, so it stands out.
+      text: Colour the road words bright, so they stand out.
       feedback: Colour makes a guess look more certain.
     - id: erase
-      text: Rub out every line.
-      feedback: The time order is known. Only the road is unknown.
-    unsure: Which change tells the truth about the road?
-    hint: Keep what is known. Mark what is not.
+      text: Rub out every box.
+      feedback: The versions and their dates are still known.
+    unsure: Do our sources show a copy moving?
+    hint: Keep what is known. Drop what is not.
     reason:
       prompt: Why keep arrows at all?
       options:
       - id: rec
-        text: They show which stop came first.
+        text: They show which version came later.
         correct: true
-        feedback: Right. The dates give the order, not a road.
+        feedback: Right. The dates give the order, not a journey.
       - id: pretty
         text: The sketch looks fuller with more lines.
         feedback: Looks are not a reason to draw a line.
@@ -158,12 +155,12 @@ steps:
         text: They show the road a copy took.
         feedback: No source used here gives a road.
     retry:
-      prompt: A sketch shows the London stop with a road from Baghdad drawn in thick ink. What should change?
+      prompt: A sketch shows a thick road from Baghdad to London. What should change?
       options:
       - id: arrow
-        text: Use a dashed arrow and say it shows time order, not a road.
+        text: Use a plain arrow and say it means later in time.
         correct: true
-        feedback: Yes. No record gives a road.
+        feedback: Yes. No source here shows that journey.
       - id: thick
         text: Make the road thicker so it is clear.
         feedback: That makes a guess look more certain.
@@ -175,15 +172,15 @@ steps:
     prompt: On paper, draw your route sketch with three stops.
     criteria:
     - My arrows go in time order.
-    - Unknown roads or places are dashed.
+    - A date that is not exact has a dashed box.
     - I wrote a key and "not to scale".
 recall:
 - id: ih-g05.u8.l31.r1
-  q: What do the dashed arrows mean on your sketch?
-  a: The road between the stops is not known.
+  q: What does a dashed box mean on your sketch?
+  a: The year is not exact.
 - id: ih-g05.u8.l31.r2
   q: What do the arrows show?
-  a: The order of the stops in time, not a road.
+  a: Later in time, not a journey or a road.
 paper:
   title: Without a screen
-  text: Draw three boxes on a page. Join them with dashed arrows. Add a key and write "not to scale".
+  text: Draw three boxes on a page. Join them with arrows. Dash the Baghdad box. Add a key and write "not to scale".
