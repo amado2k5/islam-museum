@@ -1,0 +1,170 @@
+id: qr-g03.u2.l7
+unit: qr-g03.u2
+number: 7
+slug: the-small-round-sign
+title: The little curl
+question: What is the small round sign?
+outcome:
+  id: qr-g03.u2.o3
+  can: recognise the damma, the small curled sign above a letter, in al-Kawthar
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: damma
+  term: damma
+  plain: a tiny curl above a letter, for a short u
+- id: curl
+  term: curl
+  plain: a small shape that turns round
+sources:
+- q:108:3
+steps:
+- id: open
+  title: A curled little sign
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Kareem puts his three coins on a small cloth. He looks at a page with his teacher.
+      He sees a tiny sign with a curl. It is not flat like a line.
+      He asks what sound it makes.
+  - type: figure
+    asset: is-g03-coins
+    caption: Three round coins on a cloth.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the curled sign tell a reader?
+    options:
+    - id: sound
+      text: A short sound to say.
+      correct: true
+      feedback: Yes. It guides the sound.
+    - id: money
+      text: A long sound to hold.
+      feedback: These small signs are for short sounds.
+    - id: pause
+      text: The end of a verse.
+      feedback: A verse number marks the end. This sign belongs to a letter.
+    unsure: What did the other signs do?
+    hint: Think about saying a letter.
+- id: read
+  title: Read about the damma
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The *damma* is a tiny *curl* above a letter. It gives a short u sound.
+
+      Here is the letter ba with a damma: {w:ba-u}. A teacher or reciter can show the sound.
+
+      The curl has a shape of its own. A fatha is a straight little line.
+  - type: gloss
+    term: damma
+  - type: gloss
+    term: curl
+  - type: verse
+    ref: q:108:3
+    marks:
+    - words:
+      - 3
+      label: A short word. A damma sits on its first letter.
+    - words:
+      - 4
+      label: The last word. It ends with a damma.
+    teach: |
+      Look at the two marked words. Find the little curls above the letters.
+      The last curl is written. A reciter who stops there may sound different.
+  - type: text
+    text: |
+      Look at the shape first, then the place. A curl on top is the damma. A straight line on top is the fatha. A reciter can show how each one sounds. Draw the curl in the air with your finger. Then say its name. Look once more before you answer.
+  - type: example
+    title: Watch how
+    setup: Salma sees a small curl above a letter.
+    moves:
+    - label: What she notices
+      text: It is curled and on top.
+    - label: What she says
+      text: This is a damma, for a short u.
+- id: picture
+  title: Three clues
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Three cards tell about the damma.
+  - type: figure
+    asset: qr-g03-u2-damma-place
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which three things are true of the damma?
+    options:
+    - id: all
+      text: A curl, above, short u.
+      correct: true
+      feedback: Yes. All three cards agree.
+    - id: low
+      text: A curl, below, short u.
+      feedback: The second card says it sits above.
+    - id: line
+      text: A straight line, above, short a.
+      feedback: That describes a fatha.
+    unsure: Read all three cards.
+    hint: Check place, shape and sound.
+- id: try
+  title: What do you hear?
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Jana sees {w:ba-u}. Which short sound does its sign show?
+    options:
+    - id: bu
+      text: bu
+      correct: true
+      feedback: Yes. A damma gives a short u.
+    - id: ba
+      text: ba
+      feedback: Ba goes with a line above, the fatha.
+    - id: bi
+      text: bi
+      feedback: Bi goes with a line below, the kasra.
+    reason:
+      prompt: What tells you?
+      options:
+      - id: curl
+        text: The curled sign above the letter.
+        correct: true
+        feedback: Yes. That is the damma.
+      - id: ba
+        text: The letter ba is always bu.
+        feedback: Ba can be ba, bi or bu. The sign decides.
+    unsure: Look at the shape of the sign.
+    hint: Is it a straight line or a curl?
+    retry:
+      prompt: A tiny curl sits above a letter. Which sign is it?
+      options:
+      - id: d
+        text: A damma.
+        correct: true
+        feedback: Yes. The curl is a damma.
+      - id: f
+        text: A fatha.
+        feedback: A fatha is a straight slanted line.
+      - id: k
+        text: A kasra.
+        feedback: A kasra sits below.
+recall:
+- id: qr-g03.u2.l7.r1
+  q: What does the damma look like?
+  a: A tiny curl above a letter.
+- id: qr-g03.u2.l7.r2
+  q: What sound does it give?
+  a: A short u.
+paper:
+  title: Draw the curl
+  text: |
+    Draw a box for a letter. Draw a little curl above it. Write damma and short u.

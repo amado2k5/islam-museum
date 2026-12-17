@@ -1,0 +1,286 @@
+id: qr-g03.u7
+number: 7
+slug: unit-7
+title: A sincere heart
+question: What should prayer and help be like?
+intro: Prayer and help can be sincere. The surah warns about doing them only to be seen.
+lessons:
+- qr-g03.u7.l25
+- qr-g03.u7.l26
+- qr-g03.u7.l27
+- qr-g03.u7.l28
+likely_error: Thinking we can tell who prays for show.
+repair: We cannot see another person's aim. We can think kindly about our own.
+summary_points:
+- The surah warns about neglecting prayer and praying for show.
+- A sincere person does good for Allah, not for praise.
+- One example of al-ma'un is lending a cup.
+- Lend only what is safe and yours.
+key_visual: qr-g03-u7-small
+handout:
+  title: Small things to share
+  task: Draw a list of small things. Put a tick beside the safe ones.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g03.u7.inv
+  title: Make a sharing list
+  minutes: 15
+  brief: Make a list of small things you could share safely.
+  steps:
+  - id: check
+    title: Check each thing
+    minutes: 5
+    blocks:
+    - type: text
+      text: A small thing should be safe and yours to share.
+    - type: sort
+      id: safe
+      evidence: guided
+      prompt: Can you share it?
+      categories:
+      - id: 'yes'
+        label: Yes, safely
+      - id: 'no'
+        label: 'No'
+      items:
+      - id: a
+        text: Your own book
+        category: 'yes'
+        feedback: It is safe and yours.
+      - id: b
+        text: Medicine
+        category: 'no'
+        feedback: Only a grown-up handles medicine.
+      - id: c
+        text: Your own crayons
+        category: 'yes'
+        feedback: These are small and safe.
+      - id: d
+        text: A sharp knife
+        category: 'no'
+        feedback: Sharp things are not safe.
+      hint: 'Ask: is it safe, and is it yours?'
+  - id: list
+    title: Write your list
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u7-small
+    - type: teachback
+      id: mine
+      prompt: Write three things to share. Add a helper, such as a teacher.
+      model: I could lend a spare crayon, a book or a cup. A teacher can help me.
+      criteria:
+      - There are three small things.
+      - Each thing is safe to share.
+      - A helper is there, with no real name.
+  product: A list of small things to share.
+  self_check:
+  - My list has three things.
+  - Each one is safe.
+  - Each one is mine to share, or I asked first.
+  - I know a grown-up can help.
+  paper: Write three small things on a page. Draw one of them.
+checks:
+  a:
+    id: qr-g03.u7.ca
+    title: Check A
+    items:
+    - id: qr-g03.u7.ca.1
+      goal: qr-g03.u7.o1
+      kind: recall
+      rationale: Recall of the warning.
+      type: choice
+      prompt: What does the surah warn about?
+      options:
+      - id: show
+        text: Praying only for show.
+        correct: true
+        feedback: Yes. It warns about wanting to be seen.
+      - id: dawn
+        text: Praying while still learning how.
+        feedback: Learning is not the warning.
+      - id: short
+        text: Reading short surahs.
+        feedback: That is not the warning.
+      unsure: Think of being looked at.
+      hint: It is about praise.
+    - id: qr-g03.u7.ca.2
+      goal: qr-g03.u7.o2
+      kind: meaning
+      rationale: Meaning of sincere.
+      type: choice
+      prompt: What does sincere mean?
+      options:
+      - id: mean
+        text: Doing good for Allah, not for praise.
+        correct: true
+        feedback: Yes. That is being sincere.
+      - id: loud
+        text: Doing good only where people see.
+        feedback: That waits for people to look.
+      - id: fast
+        text: Doing good to win a prize.
+        feedback: That is for the prize.
+      unsure: Think of Yara and her broom.
+      hint: It is about your aim.
+    - id: qr-g03.u7.ca.3
+      goal: qr-g03.u7.o3
+      kind: source
+      rationale: Reading verse 7.
+      show: q:107:7
+      type: choice
+      prompt: Read the meaning. Which words tell what they refuse?
+      options:
+      - id: small
+        text: Small kindnesses.
+        correct: true
+        feedback: Yes. Such as a thing a neighbour borrows.
+      - id: sleep
+        text: Their prayer.
+        feedback: Prayer is in verse 5. Look at this verse.
+      - id: school
+        text: To be seen.
+        feedback: That is in verse 6.
+      unsure: Look for the last words.
+      hint: Think of small things.
+    - id: qr-g03.u7.ca.4
+      goal: qr-g03.u7.o4
+      kind: apply
+      rationale: Safe lending.
+      type: choice
+      prompt: Which is an ordinary, safe thing to lend in class?
+      options:
+      - id: pen
+        text: Your own spare pencil.
+        correct: true
+        feedback: Yes. It is safe and yours.
+      - id: phone
+        text: Your aunt's phone.
+        feedback: It is not yours.
+      - id: pill
+        text: A bottle of medicine.
+        feedback: Medicine is for grown-ups to handle.
+      unsure: Is it safe, and is it yours?
+      hint: Think of the two checks.
+    - id: qr-g03.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: judging others.'
+      type: choice
+      prompt: A child thinks a friend prays just to be seen. What is wise?
+      options:
+      - id: self
+        text: Do not judge. Check your own aim.
+        correct: true
+        feedback: Yes. We cannot see hearts.
+      - id: tell
+        text: Tell others the friend shows off.
+        feedback: We cannot know that.
+      - id: mock
+        text: Laugh at the friend.
+        feedback: That would hurt, and we cannot know.
+      unsure: Can we see into a heart?
+      hint: Look at your own aim.
+  b:
+    id: qr-g03.u7.cb
+    title: Check B
+    items:
+    - id: qr-g03.u7.cb.1
+      goal: qr-g03.u7.o1
+      kind: recall
+      rationale: Recall of who is warned.
+      type: choice
+      prompt: What do the warned people want?
+      options:
+      - id: seen
+        text: To be seen.
+        correct: true
+        feedback: Yes. They want others to look.
+      - id: quiet
+        text: To be left quiet.
+        feedback: The verse says they want to be seen.
+      - id: food
+        text: To eat.
+        feedback: Food is not in these verses.
+      unsure: Think of verse 6.
+      hint: It is about others looking.
+    - id: qr-g03.u7.cb.2
+      goal: qr-g03.u7.o2
+      kind: meaning
+      rationale: Sincere help.
+      type: choice
+      prompt: Which act helps even when nobody sees?
+      options:
+      - id: own
+        text: Picking up litter when alone.
+        correct: true
+        feedback: Yes. It helps without praise.
+      - id: cheer
+        text: Helping only while a teacher watches.
+        feedback: That help needs someone to see.
+      - id: boast
+        text: Saying you will help, then not helping.
+        feedback: No help happens there.
+      unsure: Would the child do it unseen?
+      hint: Think of the broom.
+    - id: qr-g03.u7.cb.3
+      goal: qr-g03.u7.o3
+      kind: source
+      rationale: Reading verse 6.
+      show: q:107:6
+      type: choice
+      prompt: Read the verse. Which warning is this?
+      options:
+      - id: see
+        text: Praying so as to be looked at.
+        correct: true
+        feedback: Yes. The meaning speaks of being seen.
+      - id: rain
+        text: Pushing an orphan away.
+        feedback: That is verse 2.
+      - id: work
+        text: Not lending small things.
+        feedback: That is verse 7.
+      unsure: Which words in the meaning are about looking?
+      hint: It is about looking.
+    - id: qr-g03.u7.cb.4
+      goal: qr-g03.u7.o4
+      kind: apply
+      rationale: Small kindness in action.
+      type: choice
+      prompt: A friend asks to borrow your spare eraser. You are happy to. What fits?
+      options:
+      - id: 'yes'
+        text: Lend it and ask for it back.
+        correct: true
+        feedback: Yes. It is a small, safe kindness.
+      - id: 'no'
+        text: Lend them another child's eraser.
+        feedback: That one is not yours to lend.
+      - id: take
+        text: Take their ruler first.
+        feedback: That is not kind.
+      unsure: Is it safe, and is it yours?
+      hint: Think of small kindnesses.
+    - id: qr-g03.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error: judging another in a new setting.'
+      type: choice
+      prompt: A girl gives quietly, and a boy gives in front of everyone. What can we know?
+      options:
+      - id: 'no'
+        text: We cannot know either heart for sure.
+        correct: true
+        feedback: Yes. Only check your own aim.
+      - id: boy
+        text: The boy must be showing off.
+        feedback: Giving openly can be fine. We cannot see his aim.
+      - id: girl
+        text: The girl must be the only sincere one.
+        feedback: We cannot see either heart.
+      unsure: Can anyone see a heart?
+      hint: We judge ourselves, not others.
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
