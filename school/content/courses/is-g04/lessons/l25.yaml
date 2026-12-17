@@ -69,11 +69,16 @@ steps:
   - type: gloss
     term: trust
   - type: text
-    text: A *trust* can be a book, a task or a promise. It can also be a secret that is safe to keep. It is not only money.
+    text: A *trust* can be a book, a task or a promise. It can also be a happy surprise, kept quiet for a short time. It is not only money.
   - type: figure
     asset: is-g04-u7-trust-shelf
   - type: text
-    text: Something lent to you is still the owner's. A job you agreed to do is waiting to be done. A safe secret is waiting to be kept. In each case, somebody is counting on you.
+    text: In each case, somebody is counting on you.
+
+      You look after your own things too. Here we sort what someone left with you. A gift to keep is yours.
+  - type: safety
+    title: Secrets that are not safe
+    text: "A birthday surprise is a happy secret for a short time. Tell a trusted adult about a secret that worries or confuses you. Also tell if it is about hurting, touching or pictures. Tell if someone says to hide it from grown-ups. Tell even if you promised. It is not your fault. If one adult does not help, tell another."
 - id: try
   title: Which shelf?
   minutes: 3
@@ -91,10 +96,10 @@ steps:
   - type: sort
     id: shelves
     evidence: guided
-    prompt: Which things are held in trust, and which are your own?
+    prompt: Which things were left with you, and which are your own?
     categories:
     - id: trust
-      label: Held in trust
+      label: Left with you
     - id: own
       label: Your own
     items:
@@ -115,13 +120,10 @@ steps:
       category: own
       feedback: These are yours. You are still careful, but nobody is waiting for them.
     - id: i5
-      text: A message an aunt asked you to pass to a neighbour.
+      text: A message an aunt asked you to pass to your dad.
       category: trust
       feedback: The message was left with you to carry. It is a task in your care.
     hint: 'Ask of each one: is somebody else counting on getting it back or getting it done?'
-  - type: safety
-    title: Secrets
-    text: A trusted adult should hear any secret that is unsafe. That includes a secret that could hurt someone. Never keep it, even if you promised.
 - id: new
   title: Somewhere new
   minutes: 2
@@ -159,7 +161,7 @@ steps:
         text: It is in his bag, so it is his now.
         feedback: Where a thing is does not say who owns it.
     retry:
-      prompt: A neighbour asks Hana to hold a parcel until four o'clock. Hana is curious. What should she do?
+      prompt: A neighbour the family knows leaves a parcel. Hana's mum asks her to mind it until four. What should Hana do?
       options:
       - id: hold
         text: Keep it closed and hand it to the neighbour.
@@ -177,7 +179,7 @@ recall:
   a: Something left in your care, which you must look after and give back or finish.
 - id: is-g04.u7.l25.r2
   q: Name a trust that is not money.
-  a: A borrowed book, a job you agreed to do, a promise, or a safe secret.
+  a: A borrowed book, a job you agreed to do, a promise, or a happy surprise kept quiet.
 paper:
   title: Without a screen
-  text: Draw two shelves on paper. Label them Held in trust and My own. Draw two things on each shelf. No money or printer is needed.
+  text: Draw two shelves on paper. Label them Left with me and My own. Draw two things on each shelf. No money or printer is needed.

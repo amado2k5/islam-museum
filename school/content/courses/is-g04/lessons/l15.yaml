@@ -24,7 +24,7 @@ steps:
   title: A full basket
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-dates-bowl, caption: "Food ready to share." }
+  - { type: figure, asset: is-g04-pic-dates-bowl, caption: "A drawing of food ready to share." }
   - type: story
     text: Bilal has a basket of dates. A neighbour has just moved in. Ramadan has started.
   - type: choice
@@ -33,15 +33,15 @@ steps:
     prompt: What might Bilal do that fits this month?
     options:
     - id: share
-      text: Share some dates with the neighbour.
+      text: 'Offer some dates, if a grown-up agrees.'
       correct: true
-      feedback: A kind idea. Now see what the report says about giving.
+      feedback: 'A kind idea. Now see what the report says about giving.'
     - id: hide
-      text: Hide the basket so no one asks.
-      feedback: Hiding does not help anyone. Think about giving.
+      text: 'Wait until the neighbour asks for food.'
+      feedback: 'A gift can come first. Think about offering.'
     - id: sell
-      text: Ask the neighbour to pay for every date.
-      feedback: That is selling. Think about a gift.
+      text: 'Give away the family''s food without asking.'
+      feedback: 'Ask a grown-up before giving what the family shares.'
     unsure: What would a friendly neighbour do?
     hint: Think about giving.
 - id: read
@@ -62,7 +62,7 @@ steps:
     asset: is-g04-u4-generous
     caption: Two things the report links with Ramadan.
   - type: text
-    text: Being generous can be small. You can give a kind word, share, help tidy, or make someone welcome. No money is needed.
+    text: Being generous can be small. You can give a kind word, share, help tidy, or make someone welcome. No money is needed. Share only what is yours to give, and ask a grown-up about food.
   - type: text
     text: 'The report talks about two things. The first is giving. The second is going over the Qur''an at night. Both belong to this month.
 
@@ -94,15 +94,15 @@ steps:
     prompt: Which act is generous?
     options:
     - id: help
-      text: Carrying plates for someone who is busy.
+      text: 'Offering to set out spoons for someone busy.'
       correct: true
-      feedback: Yes. You give your help and time.
+      feedback: 'Yes. You give your help and time.'
     - id: boast
-      text: Telling everyone how good you are.
-      feedback: Boasting gives nothing to another person.
+      text: 'Helping only when others are watching.'
+      feedback: 'A generous act is for the other person, watched or not.'
     - id: keep
-      text: Keeping the last treat and saying nothing.
-      feedback: Keeping it is not sharing it.
+      text: 'Promising a big present you cannot give.'
+      feedback: 'A kind act can be small and real.'
     unsure: Which act gives something to another person?
     hint: Generous means happy to give.
     reason:
@@ -113,11 +113,11 @@ steps:
         correct: true
         feedback: Yes. It gives a reason to give more in this month.
       - id: prize
-        text: Every kind act in Ramadan wins a toy.
-        feedback: The report says nothing about prizes.
+        text: 'A child must give a thing every day.'
+        feedback: 'The report does not set a rule about what you give.'
       - id: only
-        text: It is the only month when kindness is allowed.
-        feedback: Kindness is good all year. Ramadan can bring even more.
+        text: 'Giving only matters in this one month.'
+        feedback: 'Kindness is good all year. Ramadan can bring even more.'
 - id: own
   title: On your own
   minutes: 2
@@ -132,11 +132,11 @@ steps:
       correct: true
       feedback: Yes. You give welcome and time.
     - id: wait
-      text: Wait until Ramadan ends, then say hello.
-      feedback: The report links this month with even more giving.
+      text: 'Leave the child alone, as they did not ask.'
+      feedback: 'A welcome can come before anyone asks.'
     - id: stare
-      text: Stare and tell others the child has no friends.
-      feedback: That would hurt. A generous act helps.
+      text: 'Give the child your lunch without asking anyone.'
+      feedback: 'Some food is unsafe for some people. Offer a welcome, or ask a grown-up.'
     unsure: Which choice gives something kind?
     hint: Think about what a lonely child could use.
     retry:
@@ -147,11 +147,11 @@ steps:
         correct: true
         feedback: Yes. Help and gentle words are gifts.
       - id: noise
-        text: Play a loud game right beside them.
-        feedback: Noise takes away rest. Think about what helps.
+        text: 'Cook them a hot meal on your own.'
+        feedback: 'Hot food needs a grown-up. Choose a safe, small job.'
       - id: ask
-        text: Keep asking them for presents.
-        feedback: Asking for presents is not giving.
+        text: 'Wait until you have money for a present.'
+        feedback: 'No money is needed to give help.'
 recall:
 - id: is-g04.u4.l15.r1
   q: What does the report say Prophet Muhammad was like in Ramadan?

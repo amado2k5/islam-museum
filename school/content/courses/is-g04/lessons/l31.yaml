@@ -34,7 +34,7 @@ steps:
   - type: story
     text: Ruqayya straightens the library shelf. No one sees her. Later, the books are mixed up again.
   - type: text
-    text: She put each book in its place with care. Then others took some out. Her work is hard to see now. Did it matter at all?
+    text: Her work is hard to see now. Did it matter at all?
   - type: choice
     id: predict
     evidence: predict
@@ -82,7 +82,7 @@ steps:
     - label: What he did
       text: He did a good, useful thing.
     - label: What the verse says
-      text: Good work of believers is not lost with Allah.
+      text: Allah does not lose the reward of believers' good work.
     - label: Where it stops
       text: It does not say the ground will stay clean.
   - type: text
@@ -98,7 +98,7 @@ steps:
       label: The verse does not say this
     items:
     - id: i1
-      text: Good work is not lost with Allah.
+      text: Allah does not lose the reward of believers' good work.
       category: says
       feedback: This is what the verse says.
     - id: i2
@@ -119,14 +119,16 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: Praise from people can be nice. It is not the same as the reward the verse speaks about.
+    text: Praise from people can be nice. It is not the same as the reward the verse speaks about. We cannot judge anyone's reward.
+
+      You may feel sad if another person gets your praise. You can calmly tell a grown-up.
   - type: choice
     id: new
     evidence: independent
     prompt: Idris helps fold chairs. Another pupil gets the praise. What fits the verse?
     options:
     - id: still
-      text: His good work is not lost with Allah, even without praise.
+      text: Allah does not lose the reward of believers' good work, even without praise.
       correct: true
       feedback: Yes. The verse speaks of reward that is not lost.
     - id: stop
@@ -145,16 +147,16 @@ steps:
         correct: true
         feedback: Yes. That keeps to the verse.
       - id: loud
-        text: Loud helpers are the best helpers.
-        feedback: The verse does not speak of loudness.
+        text: Helping counts only when a teacher sees it.
+        feedback: The verse does not say anyone must see it.
       - id: chairs
-        text: Folding chairs is the biggest job there is.
-        feedback: The verse does not rank jobs.
+        text: The chairs stay folded, so the work cannot be lost.
+        feedback: The verse speaks of reward, not of chairs staying folded.
     retry:
       prompt: Aisha cleans paint brushes. Later, someone uses them and leaves them dirty. What fits?
       options:
       - id: kept
-        text: Her good work is not lost with Allah.
+        text: Allah does not lose the reward of believers' good work.
         correct: true
         feedback: Yes. The later mess does not erase her work.
       - id: useless
@@ -172,4 +174,4 @@ recall:
   a: Allah does not let the reward of good work be lost.
 paper:
   title: Without a screen
-  text: Draw a jar. Inside, draw small good actions from a story. Under the jar, write Good work is not lost with Allah.
+  text: Draw a jar. Inside, draw small good actions from a story. Under the jar, write Allah keeps the reward of believers' good work.

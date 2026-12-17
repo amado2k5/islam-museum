@@ -31,7 +31,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-window-crescent, caption: "A new crescent is one sign of a new month." }
+  - { type: figure, asset: is-g04-pic-window-crescent, caption: "A drawing, not a sighting guide." }
   - type: story
     text: A pupil has a paper calendar of moon months. The month of Ramadan is coloured in. There is a gold star to stick on for Eid al-Fitr. The pupil holds the star and stops. Where should it go?
   - type: choice
@@ -42,7 +42,7 @@ steps:
     - id: after
       text: Just after Ramadan ends.
       correct: true
-      feedback: Yes. You will check this against the sources next.
+      feedback: Yes. Read on to check this.
     - id: middle
       text: In the middle of Ramadan.
       feedback: Ramadan is the month of the fast. Read on and see what comes when it ends.
@@ -50,14 +50,14 @@ steps:
       text: Just before Ramadan begins.
       feedback: This is a fair guess. Look again at the name of this Eid after you read.
     unsure: Think about which month is the month of fasting.
-    hint: Does a festival at the end of a fast come before or after it?
+    hint: Ask what this festival is glad about.
 - id: read
   title: Read the sources
   minutes: 4
   blocks:
   - type: source
     ref: q:2:185
-    teach: This verse speaks of the month of Ramadan. It says the Qur'an was revealed in it. It tells people who are there to fast it. It also speaks of completing the days and praising Allah for His guidance. It says people who are ill or travelling make up days later.
+    teach: This verse speaks of the month of Ramadan. It says the Qur'an was revealed in it. It tells people who are there to fast it. It also speaks of completing the days and praising Allah for His guidance. It says people who are ill or travelling make up days later. To magnify Allah means to praise His greatness.
     applies: The verse does not name a festival. It shows that Ramadan has days that are completed.
   - type: source
     ref: h:bukhari-956
@@ -70,7 +70,7 @@ steps:
   - type: gloss
     term: shawwal
   - type: text
-    text: Muslims count months by the moon. Eid al-Fitr is the first day of Shawwal. So it comes when the month of Ramadan has ended. A new crescent is one sign that a new month has begun. Some communities start the month on different days. Many Muslims follow their own community.
+    text: Muslims count months by the moon. In the Islamic calendar, a new day begins at sunset. Eid al-Fitr is the first day of Shawwal. So it comes when the month of Ramadan has ended. The verse and report here do not give this date. It comes from the Islamic calendar. A new crescent is one sign that a new month has begun. Some communities start the month on different days. Many Muslims follow their own community.
   - type: example
     title: A worked example
     setup: 'A calendar shows: Ramadan, then Shawwal. Where is Eid al-Fitr?'
@@ -101,10 +101,10 @@ steps:
       text: The first day of Ramadan.
       feedback: That day begins the fast. The festival comes when the fast is over.
     - id: hajj
-      text: A day in Dhu al-Hijjah.
+      text: A day in Dhul-Hijjah.
       feedback: That month has the other festival, Eid al-Adha.
     unsure: Look for the month right after Ramadan.
-    hint: Which month is marked with a star and named after Fitr?
+    hint: Ask which month is for fasting, and what follows it.
     reason:
       prompt: Which reason card fits your answer?
       options:
@@ -113,11 +113,11 @@ steps:
         correct: true
         feedback: Yes. That is why the star goes just after Ramadan.
       - id: name
-        text: It has the longest name on the calendar.
-        feedback: The length of a name does not place a festival. Look at the month before it.
+        text: It comes when a new year of months begins.
+        feedback: Shawwal is the tenth month, so the year does not start there.
       - id: middle
-        text: Festivals are always in the middle of the year.
-        feedback: The two Eids are in different parts of the year. Look at the drawing.
+        text: It comes in the last days of the fast.
+        feedback: Those days are still Ramadan. The festival comes after them.
 - id: transfer
   title: Try somewhere new
   minutes: 2
@@ -125,20 +125,20 @@ steps:
   - type: choice
     id: new
     evidence: independent
-    prompt: A family calendar says Ramadan ends on Tuesday evening, when the new crescent is seen. Which day is Eid al-Fitr?
+    prompt: A family's community sees the new crescent on Tuesday at sunset. When is the daytime Eid prayer?
     options:
     - id: wed
-      text: Wednesday, the first day of the next month.
+      text: Wednesday morning.
       correct: true
-      feedback: Yes. The new month has begun, and its first day is the festival.
+      feedback: Yes. Shawwal began at sunset on Tuesday, so Wednesday is its first daytime.
     - id: mon
-      text: Monday, while Ramadan is still going.
-      feedback: On Monday the fast has not ended yet.
+      text: Tuesday morning, before the crescent is seen.
+      feedback: On Tuesday morning it is still Ramadan.
     - id: week
-      text: Wednesday of the following week.
-      feedback: The festival is the first day of the new month, not a week later.
-    unsure: Think about the first day of the month after Ramadan.
-    hint: Ask what happens on the day after the last day of the fast.
+      text: Thursday morning, after one quiet day.
+      feedback: No day is left between. The festival is the first day of Shawwal.
+    unsure: Think about when a new day begins in this calendar.
+    hint: Ask which daytime comes first after that sunset.
     retry:
       prompt: Another one. A friend's calendar has a star in the middle of Ramadan, marked Eid al-Fitr. What should change?
       options:
@@ -150,8 +150,8 @@ steps:
         text: Leave it, because Ramadan is a special month.
         feedback: Ramadan is special, but its middle is still part of the fast.
       - id: remove
-        text: Take the star away, as the calendar has no Eid.
-        feedback: The calendar does have it. It just belongs after Ramadan.
+        text: Move the star to the last day of Ramadan.
+        feedback: That is still a day of the fast. The festival comes after it.
 recall:
 - id: is-g04.u5.l17.r1
   q: When is Eid al-Fitr?
@@ -161,4 +161,4 @@ recall:
   a: He began with the prayer. Then he stood and spoke to the people.
 paper:
   title: A two-month strip
-  text: Draw two boxes side by side. Write Ramadan in the first and Shawwal in the second. Draw a star on the first day of Shawwal. Say out loud why the star goes there.
+  text: Draw two boxes side by side. Write Ramadan in the first and Shawwal in the second. Draw a star in the Shawwal box and write day 1 beside it. Say out loud why the star goes there.

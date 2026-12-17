@@ -22,7 +22,7 @@ terms:
   plain: to break the trust of someone who counts on you
 - id: early
   term: early
-  plain: before it is too late for the other person to plan
+  plain: while the other person still has time to plan
 sources:
 - q:4:58
 - q:8:27
@@ -40,7 +40,7 @@ steps:
     prompt: What might help most now?
     options:
     - id: tell
-      text: Tell her group on Sunday, so they can plan.
+      text: Ask a grown-up to help her tell the group on Sunday.
       correct: true
       feedback: Yes. They still have time to find another way.
     - id: wait
@@ -64,7 +64,7 @@ steps:
     ref: q:8:27
     teach_heading: What this can teach us
     teach: This verse speaks to believers. It says not to betray Allah and His messenger, and not to betray your trusts knowingly.
-    applies: The verse is about what is done on purpose. So we do not hide a problem from someone who counts on us.
+    applies: The verse speaks of betraying on purpose. Still, we do not hide a problem from someone counting on us.
   - type: gloss
     term: betray
   - type: gloss
@@ -75,6 +75,8 @@ steps:
     asset: is-g04-u7-tell-early
   - type: text
     text: Sometimes a promise cannot be kept. A thing is lost, or a plan changes. Hiding it leaves the other person waiting. Telling them early gives them time to choose a new way.
+
+      Forgetting, or being unable to do a job, is not choosing to betray someone. Tell the truth when you notice. A grown-up can help you put it right.
 - id: try
   title: Three honest parts
   minutes: 3
@@ -84,13 +86,15 @@ steps:
     setup: Karim cannot return a borrowed book on Friday.
     moves:
     - label: Say it early
-      text: He speaks on Wednesday, not on Friday afternoon.
+      text: He speaks on Wednesday, as soon as he knows.
     - label: Say what is true
       text: I left it at my cousin's house.
     - label: Offer a plan
       text: I can bring it on Monday.
   - type: text
     text: Telling early is not the same as giving up. You can still help. Offer a new time, or another person who can do it.
+
+      If you only find out on the due day, tell then. Telling still helps.
   - type: choice
     id: words
     evidence: guided
@@ -115,10 +119,10 @@ steps:
   - type: choice
     id: new
     evidence: independent
-    prompt: Hamza said he would water a neighbour's plant, but his family will be away. What is best?
+    prompt: Hamza and his dad said they would water a neighbour's plant. Now the family will be away. What is best?
     options:
     - id: tell
-      text: Tell the neighbour before he leaves, and ask who else can help.
+      text: Tell the neighbour with his dad before they leave, and ask who else can help.
       correct: true
       feedback: Yes. It is honest, early and keeps the plant cared for.
     - id: go
@@ -156,8 +160,8 @@ steps:
         text: Say a friend has it, without asking.
         feedback: That is not true, and it would put a friend in trouble.
   - type: safety
-    title: Unsafe secrets
-    text: If someone asks you to keep a secret that could hurt someone, tell a trusted adult. That is not breaking a good trust.
+    title: Secrets that are not safe
+    text: "Some secrets worry or confuse you, or must be hidden from grown-ups. Some are about hurting, touching or pictures. Tell a trusted adult, even if you promised. It is not your fault. If one does not help, tell another."
 recall:
 - id: is-g04.u7.l28.r1
   q: What are the three honest parts of saying you cannot?

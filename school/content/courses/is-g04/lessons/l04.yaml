@@ -22,27 +22,27 @@ steps:
     blocks:
       - type: story
         text: |
-          Prophet Muhammad had heard the first words in the cave of Hira. Then he went home. Someone there was ready to help him.
+          Prophet Muhammad had heard the first words in the cave of Hira. He was frightened. He went home to his wife, Khadijah.
       - type: choice
         id: predict
         evidence: predict
-        prompt: Who do you think comforted him at home?
+        prompt: What do you think could help a frightened person first?
         options:
-          - { id: khadijah, text: "Khadijah.", correct: true, feedback: "Yes. The report names Khadijah." }
-          - { id: trader, text: "A trader in the market.", feedback: "He went home, not to the market." }
-          - { id: nobody, text: "Nobody was there.", feedback: "The report says someone did comfort him." }
-        unsure: "Think about who is at home with him in the report."
-        hint: "Think about who was waiting at home."
+          - { id: khadijah, text: "Stay close and speak kindly.", correct: true, feedback: "Yes. Now read what the report says Khadijah did." }
+          - { id: trader, text: "Say there is nothing to fear, and walk off.", feedback: "Kind words help more when someone stays to listen." }
+          - { id: nobody, text: "Leave them alone until they feel better.", feedback: "Some people like quiet. A frightened person often needs someone near." }
+        unsure: "Think about what helps you when you are scared."
+        hint: "Ask what a good friend does first."
   - id: read
     title: What the report says
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-home-lamp, caption: "Home can be a warm, calm place." }
+      - { type: figure, asset: is-g04-pic-home-lamp, caption: "A drawing of a warm home. It is not Khadijah's home." }
       - type: source
         ref: "h:bukhari-3-g04"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 3), narrated by Aishah, says that he went home to Khadijah. She comforted him. She also reminded him of the good he did for others.
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, says this. He went home frightened to Khadijah, his wife. He asked to be covered. She comforted him and reminded him of the good he did.
         applies: |
           So Khadijah did two things. She comforted him, and she reminded him of his good deeds.
       - type: gloss
@@ -53,13 +53,11 @@ steps:
         term: report
       - type: text
         text: |
-          Read the two things slowly. The first is comfort. Comfort helps a person feel calm and cared for.
-
-          The second is reminding. Khadijah reminded him of the good he did for others. To remind is to help someone think of something again.
+          The report gives examples of what Khadijah reminded him of. He kept good ties with family, helped people in need and welcomed guests. These were real things he had already done.
 
           These are two different kinds of help. One is about how a person feels now. The other looks back at good things already done.
 
-          A friend can do both. They can stay close and also remember something good about you.
+          A friend can do both too. They can listen first, and then speak. The stories below are made up.
       - type: figure
         asset: is-g04-u1-two-things
   - id: try
@@ -81,7 +79,7 @@ steps:
           - { id: one, text: "She comforted him and asked him to stay away from people.", feedback: "Only the first part is in the report. Check the second." }
           - { id: other, text: "She told him a story and made a meal.", feedback: "The report does not say this. Keep to what it says." }
         unsure: "Look for the two doing words in the report."
-        hint: "One is about feeling calm. One is about remembering."
+        hint: "Check each answer against the report, one half at a time."
   - id: new
     title: Somewhere new
     minutes: 2
@@ -101,7 +99,7 @@ steps:
             - { id: loud, text: "It uses the most words.", feedback: "Many words do not make a reminder." }
             - { id: new, text: "It tells him something new about towers.", feedback: "A reminder is about something he already knows." }
         unsure: "Which words speak about something Adam has already done?"
-        hint: "A reminder looks back."
+        hint: "Ask what the word remind means."
         retry:
           prompt: "Maya is nervous about a match. Which words comfort her?"
           options:

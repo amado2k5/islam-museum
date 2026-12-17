@@ -22,7 +22,7 @@ terms:
   plain: a serious promise
 - id: covenant
   term: covenant
-  plain: a solemn agreement that people are bound to keep
+  plain: an important agreement that people promise to keep
 sources:
 - q:23:8
 steps:
@@ -51,7 +51,7 @@ steps:
     - id: all
       text: It becomes everyone's job, so no one has to think about it.
       feedback: Only Yusuf said he would. The teacher did not ask anyone else.
-    unsure: Who is the teacher counting on?
+    unsure: What did the teacher do after Yusuf spoke?
     hint: Look at what the teacher did not do.
 - id: read
   title: Read the verse
@@ -60,7 +60,7 @@ steps:
   - type: source
     ref: q:23:8
     teach_heading: What this can teach us
-    teach: This verse describes people who look after their pledges and their covenant, like shepherds watching over something.
+    teach: This verse describes people who look after what is trusted to them and keep their agreements. Pickthall calls them shepherds of these.
     applies: A promise is one kind of pledge. We look after it, as we look after a thing left with us.
   - type: gloss
     term: promise
@@ -71,7 +71,9 @@ steps:
   - type: figure
     asset: is-g04-u7-promise-chain
   - type: text
-    text: The verse uses the idea of watching over something, the way a shepherd watches sheep. A shepherd does not look once and walk away. A promise needs watching too. You keep it in mind until it is done.
+    text: Here, shepherds is a picture for watching with care. A promise needs that care too. You keep it in mind until it is done.
+
+      Try to keep promises that are safe and fair. If one is unsafe, or plans change, tell a grown-up. Together, make a new plan.
 - id: chain
   title: Follow the chain
   minutes: 3
@@ -83,7 +85,7 @@ steps:
     - label: Step one
       text: She makes a promise with her words.
     - label: Step two
-      text: Her brother counts on it, so the promise is now a trust.
+      text: Her brother counts on it, so we picture the promise as a trust.
     - label: Keeping it
       text: She returns the scarf tonight.
   - type: text
@@ -106,8 +108,6 @@ steps:
     why: The words come first. Then others count on them. Last, the promise is kept.
     hint: Which one must happen before anyone can count on it?
     unsure: Ask what the friends need to hear before they plan.
-  - type: text
-    text: A promise does not need to be big. A small one still leaves someone waiting. So it is worth keeping.
 - id: new
   title: Somewhere new
   minutes: 2
@@ -145,10 +145,10 @@ steps:
         text: Someone may be watching her.
         feedback: A promise matters whether or not anyone watches.
     retry:
-      prompt: Adam says he will save a seat for Zain. Another child asks for it. What is best?
+      prompt: The teacher says Adam may save one seat for Zain. Adam says he will. Another child asks for it. What is best?
       options:
       - id: keep
-        text: Say kindly that the seat is saved for Zain.
+        text: Say the seat is saved, and help find another one.
         correct: true
         feedback: Yes. Zain is counting on the promise.
       - id: give

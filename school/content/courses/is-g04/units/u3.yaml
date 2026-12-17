@@ -10,16 +10,16 @@ lessons:
 - is-g04.u3.l11
 - is-g04.u3.l12
 likely_error: A new month starts on the same day everywhere.
-repair: Sighting and calculation differ. Many Muslims follow their community.
+repair: Communities may use different sightings or calculations. Ask a parent how yours decides.
 summary_points:
 - The moon's shapes change in a repeating order and help people count time.
-- The verse calls new moons fixed seasons for people and for the pilgrimage.
+- The verse calls new moons fixed seasons, meaning set times, for people and the pilgrimage.
 - The twelve months go round in a ring, from Muharram to Dhul-Hijjah.
 - The moon year is about 11 days shorter. So its months move through the seasons.
 key_visual: is-g04-u3-moon-shapes
 handout:
   title: A ring of months
-  task: Draw a ring with twelve places. Write the month names in order. Draw a small crescent in the middle. Put a star by one month you know.
+  task: Draw a ring with twelve places. Write the month names or numbers in order, and say the names. Draw a small crescent in the middle. Put a star by one month you know.
   needs: Paper and a pencil.
 investigation:
   id: is-g04.u3.inv
@@ -60,7 +60,7 @@ investigation:
     minutes: 7
     blocks:
     - type: text
-      text: Draw your own ring on paper. Put a small star by any month you have heard of. There is no right number of stars.
+      text: Numbers may stand for names, and spelling does not matter. Draw your own ring on paper. Put a small star by any month you have heard of. There is no right number of stars.
     - type: selfcheck
       id: look
       prompt: Look at your ring and check it.
@@ -70,10 +70,10 @@ investigation:
       - After number 12, the ring goes back to number 1.
   product: A ring of twelve months with stars on the ones you know.
   self_check:
-  - My ring has twelve names.
+  - My ring has twelve places, named or numbered.
   - The months are in the right order.
   - Ramadan and Dhul-Hijjah are in the right places.
-  paper: Draw a big circle on any paper. Write the month names round it and add your stars.
+  paper: Draw a big circle on any paper. Write month names or numbers round it and add your stars.
 checks:
   a:
     id: is-g04.u3.ca
@@ -97,7 +97,7 @@ checks:
         text: A moon that is not seen.
         feedback: The unseen moon comes at the end of the round.
       unsure: Is the lit part growing or shrinking?
-      hint: Growing means more light next.
+      hint: What happens to the lit part as it grows?
     - id: is-g04.u3.ca.2
       goal: is-g04.u3.o3
       kind: meaning
@@ -110,11 +110,11 @@ checks:
         correct: true
         feedback: Yes. After the twelfth comes the first.
       - id: random
-        text: Months come in any order each year.
-        feedback: The order stays the same every year.
+        text: 'Months come in any order each year.'
+        feedback: 'The order stays the same every year.'
       - id: ten
-        text: A year has ten months.
-        feedback: The ring has twelve months.
+        text: 'Each year brings a new set of months.'
+        feedback: 'The same names come round each year.'
       unsure: Count the places on a ring of months.
       hint: What happens after the last one?
     - id: is-g04.u3.ca.3
@@ -126,15 +126,15 @@ checks:
       prompt: Read the verse. What does it say new moons are?
       options:
       - id: seasons
-        text: Fixed seasons for people and for the pilgrimage.
+        text: 'Fixed seasons for people and for the pilgrimage.'
         correct: true
-        feedback: Yes. Both are named in the verse.
+        feedback: 'Yes. Both are named. Seasons here means set times.'
       - id: food
-        text: Signs of what to eat each day.
-        feedback: The verse does not speak of food in this way.
+        text: 'Times for the pilgrimage only.'
+        feedback: 'The verse names people too.'
       - id: rain
-        text: Signs that rain is coming.
-        feedback: The verse does not mention rain.
+        text: 'The start of summer and of winter.'
+        feedback: 'Here seasons means set times, not weather.'
       unsure: Look near the start of the verse.
       hint: Two groups of uses are named.
     - id: is-g04.u3.ca.4
@@ -152,10 +152,10 @@ checks:
         text: It must still begin in the same weather.
         feedback: The moon year is shorter, so the month moves.
       - id: lost
-        text: It is taken out of the ring.
-        feedback: Months stay on the ring.
+        text: 'It can only move later, never earlier.'
+        feedback: 'It moves earlier each sun year.'
       unsure: Which year is shorter?
-      hint: Think about small moves adding up.
+      hint: What happens to the start day each sun year?
     - id: is-g04.u3.ca.5
       goal: transfer
       kind: apply
@@ -168,13 +168,13 @@ checks:
         correct: true
         feedback: Yes. Many Muslims follow their community.
       - id: error
-        text: One cousin cannot count.
-        feedback: A different day does not show that someone cannot count.
+        text: 'One place must have made a mistake.'
+        feedback: 'A different day does not show a mistake.'
       - id: moons
         text: There are two moons.
         feedback: There is one moon. The ways of deciding can differ.
       unsure: How is a new month found?
-      hint: Some communities look and some calculate.
+      hint: How might each place decide?
   b:
     id: is-g04.u3.cb
     title: Check B
@@ -196,8 +196,8 @@ checks:
       - id: raj
         text: Rajab
         feedback: Rajab comes before Shaban.
-      unsure: Shaban is month 8.
-      hint: Find month 9.
+      unsure: Find Shaban on the ring.
+      hint: Which place on the ring comes next?
     - id: is-g04.u3.cb.2
       goal: is-g04.u3.o1
       kind: meaning
@@ -210,13 +210,13 @@ checks:
         correct: true
         feedback: Yes. That is what the verse says.
       - id: warm
-        text: Stay warm at night.
-        feedback: The moon does not give us warmth in that way.
+        text: 'Know what the weather will be.'
+        feedback: 'The verse speaks of counting, not weather.'
       - id: rain
-        text: Bring rain to the fields.
-        feedback: The verse speaks of counting, not rain.
+        text: 'Know the hour of the day.'
+        feedback: 'The verse speaks of years and reckoning, not hours.'
       unsure: Think of the word reckoning.
-      hint: It is about numbers.
+      hint: What did reckoning mean in the lesson?
     - id: is-g04.u3.cb.3
       goal: is-g04.u3.o4
       kind: source
@@ -233,8 +233,8 @@ checks:
         text: The sun alone.
         feedback: The verse calls the sun a splendour. The stages belong to the moon.
       - id: clock
-        text: A clock.
-        feedback: The verse does not mention a clock.
+        text: 'The sun and the moon, both in the same way.'
+        feedback: 'The verse gives the stages to the moon.'
       unsure: Find the word stages.
       hint: Which light in the sky does it follow?
     - id: is-g04.u3.cb.4
@@ -249,11 +249,11 @@ checks:
         correct: true
         feedback: Yes. That is how a shared time helps planning.
       - id: secret
-        text: Only the teacher can ever see it.
-        feedback: Many people can see the crescent.
+        text: 'Every town must then start on the same day.'
+        feedback: 'Communities may differ. It is still a sign many can watch.'
       - id: fixed
-        text: It means there is no need to agree.
-        feedback: People may still differ, and they can follow their community.
+        text: 'It tells the class the weather for that day.'
+        feedback: 'A crescent does not tell the weather.'
       unsure: Who can see the sky?
       hint: Think about planning together.
     - id: is-g04.u3.cb.5
@@ -261,19 +261,19 @@ checks:
       kind: apply
       rationale: 'Transfer: aimed at the same-day error in a new setting.'
       type: choice
-      prompt: A phone friend says the month starts today. Your family starts it tomorrow. What do you do?
+      prompt: A printed calendar starts the month on Monday. Your community says Tuesday. What fits?
       options:
       - id: kind
-        text: Say kindly that communities can differ.
+        text: A community may decide by a sighting or another calculation.
         correct: true
-        feedback: Yes. That is fair and calm.
+        feedback: Yes. Ask a parent how your community decides.
       - id: tease
-        text: Tell the friend the family is wrong.
-        feedback: Teasing is unkind and may not be true.
+        text: A printed date must be right for every place.
+        feedback: Communities can differ. One printed page does not settle it for all.
       - id: fight
-        text: Refuse to talk until they agree.
-        feedback: A difference in day is no reason to stop being friends.
+        text: Your community has skipped a whole day of the month.
+        feedback: No day is skipped. The month simply starts on another day.
       unsure: Is there only one way to find a new month?
-      hint: Stay kind.
+      hint: How would you want a friend to answer you?
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

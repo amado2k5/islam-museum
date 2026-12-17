@@ -48,15 +48,15 @@ steps:
       text: At the last stop only.
       feedback: The last stop may not be the ninth day. Read the key.
     unsure: What tells us what a shape means?
-    hint: Look for the small box.
+    hint: Ask which part of a drawing helps you read it.
 - id: read
   title: Read the report
   minutes: 4
   blocks:
   - type: source
     ref: h:muslim-1218
-    teach: A report in Sahih Muslim (number 1218), narrated by Jabir ibn Abdullah, is about a pilgrimage. It says pilgrims went to Mina on the eighth of Dhu al-Hijjah. Prophet Muhammad then went to Arafah and stayed until sunset. He spent the night at Muzdalifah, and then went on to Mina. The report does not give the distance between these places.
-    applies: The drawing uses only this order of places.
+    teach: A report in Sahih Muslim (number 1218), narrated by Jabir ibn Abdullah, is about a pilgrimage. It says pilgrims went to Mina on the eighth of Dhul-Hijjah. Prophet Muhammad then went to Arafah and stayed until sunset. He spent the night at Muzdalifah, and then went on to Mina. The report does not give the distance between these places.
+    applies: The drawing shows only this part of the order. Hajj goes on after it.
   - type: gloss
     term: route
   - type: gloss
@@ -64,7 +64,7 @@ steps:
   - type: gloss
     term: key
   - type: text
-    text: The ninth day is at Arafah. Pilgrims stay there until the sun sets. Then they move to Muzdalifah. The drawing is not to scale. Its arrows show order, not distance. A key helps you read it. The circle shows Mina. The sun shows the ninth. The moon shape shows the night. Read the key first, then follow the arrows from left to right.
+    text: The drawing is not to scale. Its arrows show order, not distance. A key helps you read it. Read the key first, then follow the arrows from left to right. To find a day, look for its sign in the key. Then find that sign on the route.
   - type: example
     title: A worked example
     setup: On the drawing, how do we find the ninth?
@@ -116,7 +116,7 @@ steps:
   title: Try somewhere new
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-sunset-plain, caption: "The report says to stay until the sun sets." }
+  - { type: figure, asset: is-g04-pic-sunset-plain, caption: "A drawing of a sunset, not the real place. It is not Arafah." }
   - type: choice
     id: new
     evidence: independent
@@ -130,10 +130,10 @@ steps:
       text: Yes. Longer lines mean longer roads.
       feedback: That is true only of a drawing made to scale.
     - id: half
-      text: Yes, but only for the ninth day.
-      feedback: No day changes what a sketch can show.
+      text: Yes, because Arafah is drawn second.
+      feedback: Being second shows order, not how far away it is.
     unsure: What does the label under the drawing say?
-    hint: Read the words about scale.
+    hint: Ask whether this drawing measures distance.
     retry:
       prompt: 'A second pupil says: the route ends at Arafah. Using the order, what comes after?'
       options:
@@ -156,4 +156,4 @@ recall:
   a: It tells what the shapes or signs mean.
 paper:
   title: My route
-  text: Draw three dots and join them with arrows. Label them Mina, Arafah and Muzdalifah. Add a small key with a sun for the ninth.
+  text: Draw four dots joined by arrows. Label them Mina, Arafah, Muzdalifah and Mina. Add a key with a sun for the ninth. Write that Hajj goes on.

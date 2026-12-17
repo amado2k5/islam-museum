@@ -6,7 +6,7 @@ title: Who goes on Hajj?
 question: Who is called to Hajj?
 outcome:
   id: is-g04.u6.o1
-  can: sort who is asked to make Hajj, using the words about finding a way
+  can: sort which grown-ups are asked to make Hajj, using the words about a way
 minutes: 11
 updated: '2026-12-16'
 review:
@@ -47,7 +47,7 @@ steps:
       text: Everyone must go each year.
       feedback: That is a big claim. Read the verse and look for a limit.
     - id: few
-      text: Only teachers may go.
+      text: It is only for people who are very old.
       feedback: Read the verse and see whom it speaks of.
     unsure: Think about people who are far away or not well.
     hint: Look for words that say who can go.
@@ -57,11 +57,11 @@ steps:
   blocks:
   - type: source
     ref: q:3:97
-    teach: This verse speaks of a place where Ibrahim stood to pray. The meaning writes his name as Abraham. It says pilgrimage to the House is a duty to Allah. The duty is for people who can find a way there.
+    teach: This verse speaks of a place where Ibrahim stood to pray. The meaning writes his name as Abraham. It says pilgrimage to the House is a duty to Allah. The duty is for people who can find a way there. Thither means to that place. The House is the Ka'bah in Makkah. Muslims worship Allah, not the building.
     applies: The words about finding a way show that Hajj is for those who can.
   - type: source
     ref: q:22:27
-    teach: This verse speaks of announcing the pilgrimage to people. It says they will come, on foot and on lean camels, from deep valleys and far places.
+    teach: This verse speaks of announcing the pilgrimage to people. It says they will come, on foot and on lean, or thin, camels. A ravine is a deep valley.
     applies: It shows that people travel from far to make this journey.
   - type: gloss
     term: hajj
@@ -70,15 +70,15 @@ steps:
   - type: gloss
     term: way
   - type: text
-    text: Finding a way can depend on health, money and a safe road. The verse does not ask everyone to go. It speaks of people who can. Many Muslims go once in their life if they are able. Some cannot go, and that is all right.
+    text: Finding a way can depend on safe travel, money and a safe road. Help such as a wheelchair or a companion can open a way. Hajj is a duty once in a life, for grown-ups who can. Children do not have this duty. Some grown-ups cannot go, and they are not blamed.
   - type: example
     title: A worked example
-    setup: A pretend woman wants to go. She cannot walk far and has no money for travel.
+    setup: A pretend woman wants to go. Just now she is too ill to travel safely.
     moves:
     - label: Ask the question
       text: Can she find a way now?
     - label: Look at the clues
-      text: She lacks the money and the strength.
+      text: Travelling now could harm her health.
     - label: Answer
       text: For now she cannot find a way.
 - id: try
@@ -91,7 +91,7 @@ steps:
   - type: sort
     id: sort
     evidence: guided
-    prompt: Can this pretend person find a way now?
+    prompt: Can this pretend grown-up find a way now?
     categories:
     - id: can
       label: Can find a way
@@ -99,22 +99,22 @@ steps:
       label: Cannot yet
     items:
     - id: s1
-      text: A man who is well, has money and a safe road.
+      text: A man who can travel safely, has money and a safe road.
       category: can
       feedback: He has what he needs for the journey.
     - id: s2
-      text: A woman who is too ill to travel.
+      text: A woman who is too ill to travel safely just now.
       category: not
       feedback: Illness can stop the journey.
     - id: s3
-      text: A boy whose family has no money for travel.
+      text: A man who cannot yet pay for the journey.
       category: not
       feedback: Without money for the road, there is no way yet.
     - id: s4
-      text: A traveller who is strong and has saved for the trip.
+      text: A woman using a wheelchair, with a helper, money and a safe road.
       category: can
-      feedback: Strength and savings help make a way.
-    hint: Look for health, money and a safe way.
+      feedback: With help and the other things, she has a way.
+    hint: Ask what each person needs, and if they have it.
   - type: choice
     id: reason
     evidence: guided
@@ -125,8 +125,8 @@ steps:
       correct: true
       feedback: Yes. The reason is in the words of the verse.
     - id: tired
-      text: Journeys always make people tired.
-      feedback: Tiredness is not the reason the verse gives.
+      text: The verse says ill people must stay at home.
+      feedback: The verse does not name illness. It speaks of finding a way.
     - id: far
       text: Only people who live nearby should go.
       feedback: The second verse says people come from far places.
@@ -142,17 +142,17 @@ steps:
     prompt: 'A pupil writes: Everyone must go on Hajj every year. Which fix is best?'
     options:
     - id: able
-      text: Say that Hajj is for those who can find a way.
+      text: Say it is once in a life, for grown-ups who can.
       correct: true
-      feedback: Yes. That matches the verse.
+      feedback: Yes. It is not every year, and only for those able.
     - id: never
-      text: Say that nobody needs to go.
-      feedback: The verse does speak of a duty for those who can.
+      text: Say it is every year, for those with money.
+      feedback: It is asked once in a life, and money is only one part.
     - id: rich
       text: Say that only rich people may go.
       feedback: Money is one part. The verse speaks of finding a way, not of being rich.
-    unsure: What does the verse say about who?
-    hint: Find the words about finding a way.
+    unsure: Think about who is asked, and how often.
+    hint: Ask two things, who is asked and how often.
     retry:
       prompt: 'A second pupil writes: Only people near Makkah can go. What would you change?'
       options:
@@ -169,10 +169,10 @@ steps:
 recall:
 - id: is-g04.u6.l21.r1
   q: Who is the duty of Hajj for, in the verse?
-  a: For people who can find a way there.
+  a: For people who can find a way. Grown-ups who can are asked once in a life.
 - id: is-g04.u6.l21.r2
   q: Name one thing that can affect finding a way.
-  a: Health, money or a safe road.
+  a: Safe travel, money or a safe road.
 paper:
   title: Two circles
   text: Draw two circles. Label one Can and the other Not yet. Draw a suitcase in one and a waiting chair in the other. Do not draw any people.

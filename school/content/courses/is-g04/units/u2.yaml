@@ -7,23 +7,24 @@ intro: |
   Muslims call the Qur'an a guide. In this unit you follow a signpost. You see how it came in parts and is kept.
 lessons: [is-g04.u2.l5, is-g04.u2.l6, is-g04.u2.l7, is-g04.u2.l8]
 likely_error: "Thinking that the Qur'an came as one printed book."
-repair: "It came in parts over years. People remembered and wrote it, and it was gathered later."
+repair: "It came in parts over years. People learned and wrote parts. Muslims say these were gathered into one book later."
 summary_points:
   - "A guide shows the right way, and verse 2:2 calls the book guidance."
   - "Verse 17:106 says the Qur'an was divided and sent at intervals."
   - "In verse 14:1, light stands for guidance."
   - "Verse 15:9 says Allah is the Guardian of the Reminder."
+  - "People also care for the words by learning, reciting and writing them."
 key_visual: is-g04-u2-signpost
 handout:
-  title: My lamp and three helps
+  title: My lamp and three examples
   task: |
-    Draw a lamp on a sheet. Beside it, write three things a guide helps a person do.
+    Draw a lamp on a sheet. Beside it, write three different things a Muslim may learn from guidance.
   needs: Paper and a pencil.
 investigation:
   id: is-g04.u2.inv
   title: What a guide does
   minutes: 15
-  brief: "Draw a lamp and write three things a guide helps a person do."
+  brief: "Give three different examples of how guidance may help a Muslim."
   steps:
     - id: think
       title: Think about guides
@@ -43,7 +44,7 @@ investigation:
           items:
             - { id: i1, text: "Find the right way.", category: guide, feedback: "Showing the way is what a guide does." }
             - { id: i2, text: "Choose what is good.", category: guide, feedback: "A guide can help with choices." }
-            - { id: i3, text: "Make the floor wet.", category: other, feedback: "This has nothing to do with showing a way." }
+            - { id: i3, text: "Make the choice for you.", category: other, feedback: "A guide shows a way. The person still chooses." }
             - { id: i4, text: "Learn what to do next.", category: guide, feedback: "A guide shows the next step." }
           hint: "Think about the signpost."
     - id: make
@@ -52,25 +53,25 @@ investigation:
       blocks:
         - type: example
           title: A worked example
-          setup: "Here is how a pupil wrote helps for a signpost."
+          setup: "Here are three different examples for a school guidebook."
           moves:
-            - { label: Help one, text: "It shows which path to take." }
-            - { label: Help two, text: "It stops you feeling lost." }
-            - { label: Help three, text: "It shows how to reach the pond." }
+            - { label: Help one, text: "It shows where the library is." }
+            - { label: Help two, text: "It tells how to borrow a book." }
+            - { label: Help three, text: "It reminds you to share the quiet space." }
         - type: teachback
           id: lamp
-          prompt: "Draw a lamp. Write or say three things a guide helps a person do."
+          prompt: "The verse calls the book guidance. Write or say three different things a Muslim may learn from it. A lamp drawing may help."
           model: |
-            A guide helps a person find the right way. A guide helps a person choose what is good. A guide helps a person know the next step.
+            A Muslim may learn to choose a fair action. A Muslim may learn a way to worship Allah. A Muslim may learn to be kind to a neighbour.
           criteria:
-            - "There are three different helps."
-            - "Each help is about showing a way."
+            - "The three examples are about different things."
+            - "Each is something a person can choose to do."
             - "The words are your own and short."
-  product: "A drawing of a lamp with three helps written beside it."
+  product: "Three examples, written or spoken, with a lamp drawing if you like."
   self_check:
-    - "I drew a lamp."
-    - "I wrote three helps."
-    - "Each help is about what a guide does."
+    - "I used the idea that the book is guidance."
+    - "I gave three examples."
+    - "My three examples are different."
   paper: "Use the handout, or draw a lamp on any sheet."
 checks:
   a:
@@ -87,7 +88,7 @@ checks:
           - { id: parts, text: "In parts, at intervals.", correct: true, feedback: "Yes. It came part after part." }
           - { id: day, text: "All on one day.", feedback: "Verse 17:106 speaks of parts." }
           - { id: print, text: "As a printed book.", feedback: "It was recited, written and later gathered." }
-        unsure: "Think of the story of one chapter each week."
+        unsure: "Think of the letter that came in small pieces."
         hint: "Ask whether there was space between the pieces."
       - id: is-g04.u2.ca.2
         goal: is-g04.u2.o3
@@ -97,8 +98,8 @@ checks:
         prompt: In verse 14:1, what does light stand for?
         options:
           - { id: guide, text: "Guidance to the right way.", correct: true, feedback: "Yes. It is linked to the path." }
-          - { id: fire, text: "A lamp at night.", feedback: "The verse uses light as a picture word." }
-          - { id: morning, text: "Waking up early.", feedback: "The verse does not speak of waking." }
+          - { id: fire, text: "Being clever at lessons.", feedback: "The verse speaks of the path of Allah." }
+          - { id: morning, text: "Having a happy day.", feedback: "The verse does not say this. Look at where the light leads." }
         unsure: "Where does the light lead?"
         hint: "Think about where the light leads in the verse."
       - id: is-g04.u2.ca.3
@@ -110,8 +111,8 @@ checks:
         prompt: Read the verse. What does Allah say He is?
         options:
           - { id: guardian, text: "The Guardian of the Reminder.", correct: true, feedback: "Yes. He keeps it safe." }
-          - { id: writer, text: "A writer of many books for schools.", feedback: "The verse does not say this." }
-          - { id: traveller, text: "A traveller on a path.", feedback: "No traveller is in this verse." }
+          - { id: writer, text: "The one who prints it.", feedback: "The verse does not speak of printing." }
+          - { id: traveller, text: "The one who gathered the pages.", feedback: "People gathered pages. Read what Allah says of Himself." }
         unsure: "Find the last word about keeping."
         hint: "Look for the word that means keeping safe."
       - id: is-g04.u2.ca.4
@@ -122,8 +123,8 @@ checks:
         prompt: Which thing is most like a guide?
         options:
           - { id: arrow, text: "An arrow that shows the way to the library.", correct: true, feedback: "Yes. It shows the way." }
-          - { id: chair, text: "A soft chair.", feedback: "A chair lets you rest. It shows no way." }
-          - { id: ball, text: "A red ball.", feedback: "A ball is for play. It shows no way." }
+          - { id: chair, text: "A sign with a name but no arrow.", feedback: "It names a place. It does not show the way." }
+          - { id: ball, text: "A picture of a library.", feedback: "It shows what a library looks like, not how to reach it." }
         unsure: "Which one helps a person know where to go?"
         hint: "Think of the signpost."
       - id: is-g04.u2.ca.5
@@ -134,8 +135,8 @@ checks:
         prompt: A child says the Qur'an arrived as one printed book. Which reply is best?
         options:
           - { id: gathered, text: "It came in parts and was gathered into a book later.", correct: true, feedback: "Yes. That fits the verse and how it was kept." }
-          - { id: small, text: "It came as one small printed book.", feedback: "Size is not the point. It did not come all at once." }
-          - { id: never, text: "It was never written down.", feedback: "People did write it down." }
+          - { id: small, text: "It came all at once and was copied by hand.", feedback: "Hand copies are not the point. It came at intervals." }
+          - { id: never, text: "Nobody wrote any part until much later.", feedback: "Muslims say people wrote parts down as they came." }
         unsure: "Did it come all at once?"
         hint: "Ask when the parts were put together."
   b:
@@ -150,8 +151,8 @@ checks:
         prompt: What does verse 2:2 call the book?
         options:
           - { id: guidance, text: "A guidance.", correct: true, feedback: "Yes. It shows the way." }
-          - { id: poem, text: "A poem.", feedback: "The verse does not call it a poem." }
-          - { id: map, text: "A map of lands.", feedback: "It is guidance for living, not a map." }
+          - { id: poem, text: "A story book.", feedback: "The verse uses a word about showing the way." }
+          - { id: map, text: "A list of rules only.", feedback: "Read the verse again. It names what the book is." }
         unsure: "Think about the signpost."
         hint: "It is a word for showing the way."
       - id: is-g04.u2.cb.2
@@ -178,7 +179,7 @@ checks:
           - { id: mankind, text: "Mankind.", feedback: "That word says who hears it." }
           - { id: recite, text: "Recite.", feedback: "That word says it is said aloud. It does not show timing." }
         unsure: "Which word is about time?"
-        hint: "Look for a word about spaces of time."
+        hint: "Find where the verse speaks of reciting, then read on."
       - id: is-g04.u2.cb.4
         goal: is-g04.u2.o3
         kind: apply
@@ -188,7 +189,7 @@ checks:
         options:
           - { id: helped, text: "Your help made things clearer and better.", correct: true, feedback: "Yes. Light is a picture word here." }
           - { id: lamp, text: "You brought him a lamp.", feedback: "He is speaking about your help, not a lamp." }
-          - { id: bright, text: "Your clothes are bright.", feedback: "The sentence is about help, not clothes." }
+          - { id: bright, text: "You are the cleverest in the family.", feedback: "He is thanking you for help, not judging who is clever." }
         unsure: "What is he thanking you for?"
         hint: "Ask if a real lamp is needed."
       - id: is-g04.u2.cb.5

@@ -4,26 +4,27 @@ slug: unit-1
 title: A book that came down
 question: How did the Qur'an begin to reach Prophet Muhammad?
 intro: |
-  Muslims believe the Qur'an came from Allah. In this unit you follow how it began. You meet a quiet cave, the first words and a kind welcome at home.
+  Muslims believe the Qur'an came from Allah. In this unit you follow how it began. You meet a quiet cave, the first words and Khadijah's kind help at home.
 lessons: [is-g04.u1.l1, is-g04.u1.l2, is-g04.u1.l3, is-g04.u1.l4]
 likely_error: "Thinking that Prophet Muhammad made up the words himself."
 repair: "Muslims believe the words came from Allah. The report says an angel told him to read. Muslims know this angel as Jibril."
 summary_points:
   - "Revelation is what Allah sent to a prophet, as Muslims believe."
   - "Prophet Muhammad was in the cave of Hira when the first words came."
+  - "He was frightened and went home to his wife, Khadijah."
   - "The first words speak of reading, the Lord who creates and the pen."
   - "Khadijah comforted him and reminded him of the good he did."
 key_visual: is-g04-u1-strip
 handout:
-  title: My three-frame strip
+  title: After the dreams
   task: |
-    Draw three boxes in a row on a sheet of paper. Write Cave, First words and Home at the top. Add one short sentence in each. Draw no person.
+    Draw three boxes in a row on a sheet of paper. They show three events after the first dreams. Write Cave, First words and Home at the top. Add one short sentence in each. Draw no person.
   needs: Paper and a pencil.
 investigation:
   id: is-g04.u1.inv
   title: The story strip
   minutes: 15
-  brief: "Make a three-frame story strip of the first revelation. Use words only, and draw no person."
+  brief: "Make a strip of three events after the first dreams. Use words only, and draw no person."
   steps:
     - id: facts
       title: Gather the facts
@@ -32,11 +33,11 @@ investigation:
         - type: source
           ref: "h:bukhari-3-g04"
           teach: |
-            A report in Sahih al-Bukhari (number 3), narrated by Aishah, says revelation began with good dreams. Then came times alone in the cave of Hira. There an angel told him to read. He heard the first words and went home to Khadijah.
+            A report in Sahih al-Bukhari (number 3), narrated by Aishah, says revelation began with good dreams. Then came times alone in the cave of Hira. There an angel told him to read. He heard the first words. He was frightened and went home to Khadijah.
         - type: order
           id: frames
           evidence: guided
-          prompt: Put the three frames in order.
+          prompt: Put these three events after the dreams in order.
           items:
             - { id: home, text: "Home, where Khadijah comforts him." }
             - { id: cave, text: "The cave of Hira, where he goes to worship." }
@@ -44,7 +45,7 @@ investigation:
           orders:
             - [cave, words, home]
           why: "He was in the cave. The first words came there. Then he went home."
-          hint: "Where did the words come before he went home?"
+          hint: "Start with where he went to be alone."
     - id: make
       title: Write your strip
       minutes: 10
@@ -60,7 +61,7 @@ investigation:
           id: strip
           prompt: "Write or say your three frames: cave, first words and home."
           model: |
-            Cave: Prophet Muhammad spent time alone in the cave of Hira to worship. First words: an angel told him to read, and he heard the words. Home: Khadijah comforted him and reminded him of the good he did.
+            Cave: Prophet Muhammad spent time alone in the cave of Hira to worship. First words: an angel told him to read, and he heard the words. Home: he was frightened, and Khadijah comforted him and reminded him of the good he did.
           criteria:
             - "The frames are in the order of the report."
             - "No person is drawn."
@@ -85,7 +86,7 @@ checks:
         options:
           - { id: cave, text: "In the cave of Hira.", correct: true, feedback: "Yes. The report names this cave." }
           - { id: home, text: "At home with Khadijah.", feedback: "He went home after the words came." }
-          - { id: market, text: "In a busy market.", feedback: "The report speaks of a quiet place where he went alone." }
+          - { id: market, text: "In his town, among other people.", feedback: "The report speaks of a place where he went alone." }
         unsure: "Think about where he went to be alone."
         hint: "Ask which place comes before home."
       - id: is-g04.u1.ca.2
@@ -109,7 +110,7 @@ checks:
         prompt: Read the verses. Which tool for writing do they name?
         options:
           - { id: pen, text: "The pen.", correct: true, feedback: "Yes. The meaning says He teaches by the pen." }
-          - { id: brush, text: "A paint brush.", feedback: "No brush is in these verses." }
+          - { id: brush, text: "A book.", feedback: "A book is not a tool that writes. Read verse 4 again." }
           - { id: none, text: "No tool is named.", feedback: "Read verse 4 again." }
         unsure: "Look for something a person writes with."
         hint: "Read the verses one at a time and find a thing."
@@ -124,7 +125,7 @@ checks:
           - { id: comfort, text: "I am with you. I will stay.", feedback: "This comforts, but reminds him of nothing good." }
           - { id: remind, text: "You helped me yesterday, so stop being upset.", feedback: "This reminds him, but it tells him off. It does not comfort." }
         unsure: "Does the reply do two things?"
-        hint: "Check for calm and for remembering."
+        hint: "Think of the two things Khadijah did."
       - id: is-g04.u1.ca.5
         goal: transfer
         kind: apply
@@ -146,11 +147,11 @@ checks:
         kind: recall
         rationale: "Recall of who comforted him, from lesson 4."
         type: choice
-        prompt: Who comforted Prophet Muhammad when he came home?
+        prompt: Which person does the report say comforted him at home?
         options:
           - { id: khadijah, text: "Khadijah.", correct: true, feedback: "Yes. The report names her." }
           - { id: aishah, text: "Aishah.", feedback: "Aishah told the report. It says he went home to Khadijah." }
-          - { id: trader, text: "A trader.", feedback: "No trader is in the report." }
+          - { id: trader, text: "The angel.", feedback: "The angel came in the cave. Ask who was at home." }
         unsure: "Whose home did he go to?"
         hint: "Ask who was waiting at home."
       - id: is-g04.u1.cb.2
@@ -160,9 +161,9 @@ checks:
         type: choice
         prompt: What do the first five verses speak about?
         options:
-          - { id: read, text: "Reading, the Lord who creates and teaching by the pen.", correct: true, feedback: "Yes. These are the three main things." }
-          - { id: food, text: "Food, sleep and travel.", feedback: "The verses do not speak of these." }
-          - { id: dates, text: "Dates, months and festivals.", feedback: "Those are not in these verses." }
+          - { id: read, text: "Reading, the Lord who creates and teaching by the pen.", correct: true, feedback: "Yes. These are three ideas in the verses." }
+          - { id: food, text: "Praying, fasting and giving.", feedback: "Muslims do these. These five verses speak of other things." }
+          - { id: dates, text: "A cave, an angel and a home.", feedback: "These come from the story. Ask what the words themselves say." }
         unsure: "Say the first word of the meaning."
         hint: "Think about what the first word asks."
       - id: is-g04.u1.cb.3
@@ -175,7 +176,7 @@ checks:
         options:
           - { id: words, text: "He heard the first words in the cave.", correct: true, feedback: "Yes. The cave comes before home." }
           - { id: comfort, text: "Khadijah comforted him.", feedback: "That happened after he reached home." }
-          - { id: journey, text: "He went on a long sea trip.", feedback: "The report says nothing about a sea trip." }
+          - { id: journey, text: "He told others about the words.", feedback: "The report puts the words first, then going home." }
         unsure: "Find the part about going home. What comes before it?"
         hint: "Read the report in order."
       - id: is-g04.u1.cb.4
@@ -186,10 +187,10 @@ checks:
         prompt: Which sentence is a person's own idea?
         options:
           - { id: own, text: "I think we should plant roses.", correct: true, feedback: "Yes. It is what one person thinks." }
-          - { id: verse, text: "Muslims believe this verse was sent by Allah.", feedback: "This is about revelation." }
-          - { id: quran, text: "Muslims believe the Qur'an came as revelation.", feedback: "This is about revelation, not one person's idea." }
+          - { id: verse, text: "Muslims believe this verse was sent by Allah.", feedback: "This is a sentence about revelation." }
+          - { id: quran, text: "Muslims believe the Qur'an came as revelation.", feedback: "This tells a belief about revelation." }
         unsure: "Which sentence starts with a person's own view?"
-        hint: "Look for words like I think."
+        hint: "Ask which sentence tells what one person wants."
       - id: is-g04.u1.cb.5
         goal: transfer
         kind: apply

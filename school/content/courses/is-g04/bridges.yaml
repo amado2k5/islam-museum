@@ -13,53 +13,59 @@ cards:
           text: Belief in the books Allah sent.
           correct: true
           feedback: "Yes. The Qur'an is one of those books."
-        - id: clothes
-          text: Belief in wearing one colour.
-          feedback: "Colours are not one of the six beliefs. Think about what guides people."
-      unsure: "Think about what Allah sent to guide people."
-      hint: "Think about what the Qur'an is."
-    example: "A book on the shelf can guide you to do something. Muslims believe the Qur'an guides them."
+        - id: all
+          text: Belief that every book comes from Allah.
+          feedback: "People write many books. The belief is about the books Allah sent."
+      unsure: "Read the two options again. Which books does the card talk about?"
+      hint: "Ask who sent the books on the card."
+    example: "A story book is written by a person. Muslims believe the Qur'an was sent by Allah."
     used_in: "Units 1 and 2."
-  - id: is-g04.bridge.surah
-    title: Surah and ayah
+  - id: is-g04.bridge.sources
+    title: Verses and reports
     minutes: 2
     idea: |
-      The Qur'an has chapters. A chapter is called a *surah*. A surah is made of verses. A verse is called an *ayah*.
+      A *surah* is a chapter of the Qur'an. An *ayah* is a verse. A *report* tells something passed down about Prophet Muhammad. It may tell his words, his actions or what he approved. People passed it on, and collectors wrote it down. The *narrator* is a person who passed it on.
     question:
-      id: surah
-      prompt: "In \"Qur'an 96:1\", what is 96?"
+      id: sources
+      prompt: What did the narrator of a report do?
       options:
-        - id: surah
-          text: The number of the surah.
+        - id: passed
+          text: Passed the account on to others.
           correct: true
-          feedback: "Yes. The surah comes first, then the ayah."
-        - id: ayah
-          text: The number of the ayah.
-          feedback: "The first number is the surah. The ayah comes after the colon."
-      unsure: "Look before the colon. The bigger part comes first."
-      hint: "A chapter comes before its verse."
-    example: "Qur'an 2:189 means surah 2, ayah 189."
-    used_in: "Every lesson with a verse."
-  - id: is-g04.bridge.report
-    title: What a report is
+          feedback: "Yes. The narrator may also have learned it from someone else."
+        - id: saw
+          text: Always saw the event happen.
+          feedback: "Not always. A person can pass on what someone else told them."
+        - id: collector
+          text: Wrote the whole book of reports.
+          feedback: "That is the work of a collector. A narrator passed an account on."
+      unsure: "Think about how news travels from one person to another."
+      hint: "Look for what the card says about the narrator."
+    example: "Qur'an 2:189 means surah 2, ayah 189. A report narrated by Aishah tells how the first words came."
+    used_in: "Lessons with verses or reports."
+  - id: is-g04.bridge.giving
+    title: Prayer and giving
     minutes: 2
     idea: |
-      A *report* tells what Prophet Muhammad said or did. A person who saw or heard it told it. A collector wrote it in a book.
+      In prayer, Muslims remember Allah, thank Him and ask Him. A gift is something given freely. At the end of Ramadan there is also Zakat al-Fitr. It is a set gift of food, and a duty for Muslims. A family gives it. Unit 5 tells more.
     question:
-      id: report
-      prompt: Who is the narrator of a report?
+      id: giving
+      prompt: "Nadia gives a friend a drawing because she wants to. What is it?"
       options:
-        - id: teller
-          text: The person who told it.
+        - id: gift
+          text: A gift, given freely.
           correct: true
-          feedback: "Yes. The narrator passed it on."
-        - id: reader
-          text: Anyone who reads it today.
-          feedback: "A reader today did not tell it first. Think about who passed it on."
-      unsure: "Narrate means to tell."
-      hint: "The word is about telling."
-    example: "A report in Sahih al-Bukhari, narrated by Aishah, tells how the first words came."
-    used_in: "Lessons that use reports."
+          feedback: "Yes. Nobody set it as a duty."
+        - id: trust
+          text: A trust, to be given back.
+          feedback: "A trust is kept for someone. Nadia wants her friend to have the drawing."
+        - id: fitr
+          text: Zakat al-Fitr.
+          feedback: "That is a set gift of food at the end of Ramadan. This is a drawing."
+      unsure: "Think about why Nadia gave the drawing."
+      hint: "Ask whether the friend must give it back, and whether it is food."
+    example: "Praying and giving a gift are different acts. Both can help a person think of others and of Allah."
+    used_in: "Units 4 and 5."
   - id: is-g04.bridge.calendar
     title: Two ways to count a year
     minutes: 2
@@ -74,9 +80,9 @@ cards:
           correct: true
           feedback: "Yes. Each new month starts with a new crescent."
         - id: weather
-          text: The weather.
-          feedback: "Weather changes too often to count months. Look up at night."
-      unsure: "Think of what you can see at night that changes shape."
-      hint: "Think about the night sky."
+          text: The sun.
+          feedback: "Many calendars follow the sun. The card says this one is different."
+      unsure: "Read the card again. It names two kinds of calendar."
+      hint: "Look for the words Islamic calendar."
     example: "When a thin moon shape appears, a new month can begin."
     used_in: "Units 3 to 8."

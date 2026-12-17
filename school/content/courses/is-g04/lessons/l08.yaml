@@ -29,15 +29,15 @@ steps:
         prompt: Which is the best way to help keep words the same?
         options:
           - { id: learn, text: "Learn them by heart and check them with others.", correct: true, feedback: "Yes. Many memories can check one another." }
-          - { id: once, text: "Hear them once and never say them again.", feedback: "Words heard once can easily slip away." }
-          - { id: change, text: "Let each person change a few words.", feedback: "Changing words does not keep them the same." }
+          - { id: once, text: "Let one person keep the only copy.", feedback: "One copy can be lost, and nobody can check it." }
+          - { id: change, text: "Let each person retell it in new words.", feedback: "The meaning may stay close, but the words change." }
         unsure: "Think about how you would keep a song from being forgotten."
-        hint: "Think of saying it often and checking it."
+        hint: "Ask what would help someone notice a mistake."
   - id: read
     title: The verse
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-writing-tools, caption: "Writing is one way people keep words." }
+      - { type: figure, asset: is-g04-pic-writing-tools, caption: "A drawing of writing tools. These are not the first ones used." }
       - type: source
         ref: "q:15:9"
         teach_heading: What this verse tells
@@ -51,18 +51,16 @@ steps:
         term: promise
       - type: text
         text: |
-          People also take care of it. They *memorise* it, recite it and write it down. Later, the written parts were gathered into one book.
+          Muslims believe Allah keeps it. People also care for it. They *memorise* it, recite it and write it down.
       - type: gloss
         term: memorise
       - type: text
         text: |
-          Think about how a poem stays the same. People learn it, say it and check each other.
+          Think about how a poem is passed on. People learn it and say it. One person can slip, so they check with teachers and one another.
 
-          To memorise means to learn words by heart. To recite means to say them aloud. To write means to put them on paper.
+          A printed copy is one way, and the words are also learned and recited.
 
-          The verse says Allah is the Guardian. A guardian keeps something safe.
-
-          People also care for the words. These are two different things. One is Allah's promise. The other is what people do.
+          Allah keeping the words and people caring for them are two different things. One is Allah's promise. The other is what people do. A pupil can take part by learning some of the words.
       - type: figure
         asset: is-g04-u2-keeping
   - id: try
@@ -98,21 +96,21 @@ steps:
         prompt: Dana asks how people help keep the Qur'an. Which answer is best?
         options:
           - { id: all, text: "They memorise, recite and write it, and check one another.", correct: true, feedback: "Yes. These are ways people care for the words." }
-          - { id: cover, text: "They put it in a shiny cover and never open it.", feedback: "A closed book is not learned or checked." }
-          - { id: none, text: "They do nothing at all.", feedback: "Allah keeps it, and people also take care of it." }
+          - { id: cover, text: "Each person memorises alone and never checks.", feedback: "Memory can slip. Checking with a teacher helps." }
+          - { id: none, text: "They only need a printed copy.", feedback: "A printed copy helps. People also learn, recite and check." }
         reason:
           prompt: Why is this answer good?
           options:
             - { id: use, text: "Using the words often helps people remember and check them.", correct: true, feedback: "Right. Saying and checking them keeps them fresh." }
-            - { id: shiny, text: "Shiny covers last longest.", feedback: "A cover does not keep words in the memory." }
-            - { id: easy, text: "It takes the least work.", feedback: "Memorising takes effort. Ease is not the reason." }
+            - { id: shiny, text: "One learner can never make a mistake.", feedback: "Anyone can slip. That is why checking helps." }
+            - { id: easy, text: "It means no one needs a teacher.", feedback: "A teacher is one person who helps to check." }
         unsure: "Which answer keeps the words in people's minds?"
         hint: "Think about what keeps a poem remembered."
         retry:
           prompt: "Which of these is the promise in verse 15:9?"
           options:
             - { id: god, text: "Allah is the Guardian of the Reminder.", correct: true, feedback: "Yes. This is what the verse says." }
-            - { id: child, text: "Every child must write it out.", feedback: "The verse does not say this." }
+            - { id: child, text: "People will write it down.", feedback: "People do write it. The verse speaks of what Allah does." }
 recall:
   - { id: is-g04.u2.l8.r1, q: "What does verse 15:9 promise?", a: "Allah sends down the Reminder and is its Guardian." }
   - { id: is-g04.u2.l8.r2, q: "Name two things people do to keep the Qur'an.", a: "Any two: memorise it, recite it, write it down." }

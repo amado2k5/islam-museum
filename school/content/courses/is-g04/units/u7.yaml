@@ -11,22 +11,22 @@ lessons:
 - is-g04.u7.l27
 - is-g04.u7.l28
 likely_error: Thinking that a trust is only money.
-repair: A trust can be a book, a task, a promise or a secret that is safe to keep. Unsafe secrets go to a trusted adult.
+repair: A trust can be a book, a task, a promise or a happy surprise. Tell a trusted adult about any secret that is not safe.
 summary_points:
-- A trust is something left in your care. It may be a thing, a job, a promise or a safe secret.
+- A trust is something left in your care. It may be a thing, a job, a promise or a happy surprise.
 - A promise becomes a trust when someone counts on it.
 - A report says each person is like a shepherd with someone or something in their care.
-- If you cannot keep a promise, say so early, say what is true and offer a plan.
+- If you cannot keep a promise, say so as soon as you know. Say what is true and offer a plan.
 key_visual: is-g04-u7-trust-shelf
 handout:
   title: My two shelves
-  task: Draw two shelves on a sheet of paper. Label them Held in trust and My own. Draw three things on each shelf. Pick one trust and write how you would give it back or finish it.
+  task: Draw two shelves on a sheet of paper. Label them Left with me and My own. Draw three things on each shelf. Pick one trust and write how you would give it back or finish it.
   needs: Paper and a pencil.
 investigation:
   id: is-g04.u7.inv
   title: My care list
   minutes: 15
-  brief: Make a private list of things a child might have in their care. Then choose how to look after one of them.
+  brief: Make a story list of things a child might have in their care. Then choose how to look after one. Use no real names.
   steps:
   - id: sort
     title: Sort the care
@@ -57,13 +57,13 @@ investigation:
         category: out
         feedback: Nobody asked you to look after it.
       - id: i4
-        text: A safe secret a friend asked you to keep.
+        text: A birthday surprise a friend asked you to keep for now.
         category: in
-        feedback: It was trusted to you.
+        feedback: It was trusted to you for a short time.
       hint: Ask who gave it to you to look after.
     - type: safety
       title: Secrets that are not safe
-      text: If a secret could hurt someone, tell a trusted adult. Do not add it to your list.
+      text: "Tell a trusted adult about any secret that worries you or must be hidden from grown-ups. Tell even if you promised. It is not your fault. Do not put it on your list."
   - id: make
     title: Make your list
     minutes: 7
@@ -87,32 +87,32 @@ investigation:
       - It says why it is in someone's care.
       - It says one honest action.
   - id: check
-    title: Keep it private
+    title: Keep it safe
     minutes: 3
     blocks:
     - type: choice
       id: private
       evidence: independent
-      prompt: The list belongs to you. What is a good way to keep it?
+      prompt: What is a safe way to make and keep your story list?
       options:
       - id: keep
-        text: Keep the paper for yourself, and use it when you need it.
+        text: Use no real names, and show a trusted adult if you like.
         correct: true
-        feedback: Yes. The list is private and yours.
-      - id: show
-        text: Make every classmate read it aloud.
-        feedback: No one needs to share a private list.
-      - id: secret
-        text: Add a secret that could hurt someone, and hide it.
-        feedback: An unsafe secret is not for hiding. Tell a trusted adult.
-      unsure: What did the brief say about the list?
-      hint: Look for the word private.
-  product: A short private care list on paper.
+        feedback: Yes. It is a story list, and a safe grown-up may see it.
+      - id: names
+        text: Write your friends' real names and secrets, so you remember.
+        feedback: Other people's secrets do not belong on the list. Use story names.
+      - id: hide
+        text: Never let any grown-up see it, because it is private.
+        feedback: You can always show a trusted adult. Nothing here must be hidden from them.
+      unsure: What did the brief say about names?
+      hint: Think about who can help keep you safe.
+  product: A short story care list on paper.
   self_check:
   - My list names at least one thing and why it is in my care.
   - I wrote one honest action.
-  - I left out any secret that is not safe to keep.
-  paper: Fold a sheet into three strips. Write a thing, a reason and an action. Keep the paper to yourself.
+  - I used no real names and no secrets.
+  paper: Fold a sheet into three strips. Write a thing, a reason and an action. Use no real names or secrets. You may show it to a grown-up.
 checks:
   a:
     id: is-g04.u7.ca
@@ -128,10 +128,10 @@ checks:
       - id: four
         text: A ruler, a man, a woman and a servant.
         correct: true
-        feedback: Yes. The report names these four.
+        feedback: Yes. These are four examples from the report.
       - id: sea
-        text: A sailor, a farmer, a baker and a teacher.
-        feedback: These are good jobs, but the report does not name them.
+        text: A ruler, a teacher, a farmer and a child.
+        feedback: The report names the ruler, but not the other three.
       - id: sheep
         text: Only a shepherd who keeps real sheep.
         feedback: The report uses the shepherd as a picture. Then it names other people.
@@ -169,11 +169,11 @@ checks:
         correct: true
         feedback: Yes. The verse speaks of looking after pledges and covenants.
       - id: cold
-        text: Keeping your own coat warm and dry.
-        feedback: The verse is about pledges and covenants, not about your own coat.
+        text: Saying a promise, then leaving others to carry it out.
+        feedback: The verse praises people who look after their pledge.
       - id: fast
-        text: Running faster than everyone else in a race.
-        feedback: Running fast is not mentioned in the verse.
+        text: Keeping an agreement only while someone is watching.
+        feedback: The verse speaks of looking after it, with no word about being watched.
       unsure: Read the verse again. What do these people look after?
       hint: Find the two things the verse names.
     - id: is-g04.u7.ca.4
@@ -207,11 +207,11 @@ checks:
         correct: true
         feedback: Yes. It belongs to the friend and is in your care.
       - id: sock
-        text: Choosing which of your own socks to wear.
-        feedback: Your own socks are not left with you by someone else.
-      - id: cloud
-        text: Watching a cloud move across the sky.
-        feedback: Nobody gave you the cloud to look after.
+        text: Saving your own money for a toy.
+        feedback: The money is yours. Nobody left it with you.
+      - id: gift
+        text: Caring for a toy that was given to you to keep.
+        feedback: A gift to keep is yours now.
       unsure: 'Ask of each: is someone counting on you?'
       hint: Look for something that belongs to another person.
   b:
@@ -232,9 +232,9 @@ checks:
       - id: forget
         text: The promise is finished.
         feedback: Saying it is only the start. It still has to be done.
-      - id: money
-        text: Someone gives you money.
-        feedback: The chain needs no money.
+      - id: write
+        text: Someone writes it down.
+        feedback: Writing can help, but the chain needs someone counting on you.
       unsure: Think of the plant on the sill.
       hint: What did the teacher do after the words?
     - id: is-g04.u7.cb.2
@@ -268,14 +268,14 @@ checks:
         text: People will be asked about those in their care.
         correct: true
         feedback: Yes. That is what the report says.
-      - id: sheep
-        text: Only people who keep sheep have anyone in their care.
-        feedback: The report names other people too.
-      - id: free
-        text: Nobody needs to look after anything.
-        feedback: The report says the opposite.
+      - id: ruler
+        text: Only a ruler will be asked about others.
+        feedback: The report names a man, a woman and a servant too.
+      - id: own
+        text: People are asked only about things they own.
+        feedback: A servant looks after what belongs to another person.
       unsure: Read the report again. Who is asked about what?
-      hint: Look for the words about care.
+      hint: What does the report say will happen to each person?
     - id: is-g04.u7.cb.4
       goal: is-g04.u7.o1
       kind: apply
@@ -284,7 +284,7 @@ checks:
       prompt: Sort each thing.
       categories:
       - id: trust
-        label: Held in trust
+        label: Left with you
       - id: own
         label: Your own
       items:
@@ -315,10 +315,10 @@ checks:
       - id: tell
         text: Tell a trusted adult.
         correct: true
-        feedback: Yes. A secret that could hurt someone is not one to keep.
+        feedback: Yes. It is not safe to keep. If one adult does not help, tell another.
       - id: keep
         text: Keep it, because a trust is a trust.
-        feedback: A safe secret can be kept. One that could hurt someone cannot.
+        feedback: A happy surprise can wait. A secret that could hurt someone cannot.
       - id: share
         text: Tell many children so they can help.
         feedback: Telling many children spreads it. A trusted adult can help.

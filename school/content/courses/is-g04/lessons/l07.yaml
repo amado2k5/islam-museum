@@ -29,8 +29,8 @@ steps:
         prompt: What does the lamp help Ibra do?
         options:
           - { id: see, text: "See where things are.", correct: true, feedback: "Yes. Light helps us see what is there." }
-          - { id: find, text: "Make new shoes appear.", feedback: "The lamp adds no shoes. It helps him see the ones there." }
-          - { id: warm, text: "Keep his feet warm.", feedback: "He wants to find the shoes. Think about seeing." }
+          - { id: find, text: "Choose which shoes to wear.", feedback: "Ibra does the choosing. Think about what the lamp changes." }
+          - { id: warm, text: "Remember where he left them.", feedback: "He could not tell where they were. Think about seeing." }
         unsure: "What changes when the lamp comes on?"
         hint: "Think about what eyes need."
   - id: read
@@ -53,16 +53,10 @@ steps:
         term: picture-word
       - type: text
         text: |
-          Light in this verse stands for guidance. It helps a person know what is right. It does not mean a lamp in a room.
+          Light in this verse stands for Allah's guidance. By His permission, it leads people from going wrong to faith and to obeying Him. It does not mean a lamp.
       - type: text
         text: |
-          Think about a dim room. Before the lamp is on, it is hard to see. After it is on, you can see where to step.
-
-          The verse uses darkness and light as picture words. Darkness is like not knowing the way. Light is like being shown the way.
-
-          The verse says the light leads to the path of Allah. A path is a way to walk along.
-
-          So when you read light here, think about guidance.
+          In Ibra's room, the lamp helped his eyes. The verse uses darkness and light as picture words. Darkness is like not knowing the way. Light is like being shown the way. It does not mean someone who finds work hard is bad. The verse says the light leads to the path of Allah.
       - type: figure
         asset: is-g04-u2-lamp-path
   - id: try
@@ -81,16 +75,16 @@ steps:
         prompt: In verse 14:1, what does light stand for?
         options:
           - { id: guide, text: "Guidance to the right way.", correct: true, feedback: "Yes. The verse joins light with the path of Allah." }
-          - { id: sun, text: "Only the morning sun.", feedback: "The verse says the scripture brings people into light. That is not the sun." }
-          - { id: electric, text: "Electric lamps in houses.", feedback: "The verse uses light as a picture for something else." }
+          - { id: sun, text: "Being clever at school work.", feedback: "People do say light that way. This verse speaks of the path of Allah." }
+          - { id: electric, text: "Feeling happy all the time.", feedback: "The verse does not say this. Look at where the light leads." }
         reason:
           prompt: Why did you choose it?
           options:
             - { id: path, text: "The verse links the light to a path.", correct: true, feedback: "Right. A path is a way to follow." }
-            - { id: bright, text: "Bright things are always the answer.", feedback: "Use what the verse says, not a rule about brightness." }
-            - { id: short, text: "It is the shortest answer.", feedback: "Length is not a clue." }
+            - { id: bright, text: "Light always means feeling cheerful.", feedback: "Not always. Use what this verse says." }
+            - { id: short, text: "The verse names the morning.", feedback: "Read it again. It does not speak of the morning." }
         unsure: "Look at where the light leads in the verse."
-        hint: "The verse speaks of a path."
+        hint: "Ask where the verse says the light leads."
   - id: new
     title: Somewhere new
     minutes: 2
@@ -100,22 +94,22 @@ steps:
         evidence: independent
         prompt: A teacher says, the lesson brought light to a hard sum. What does light mean here?
         options:
-          - { id: understand, text: "It helped the class understand.", correct: true, feedback: "Yes. It is a picture word for seeing an idea clearly." }
-          - { id: lamp, text: "A lamp was carried in.", feedback: "No lamp is mentioned. The light is about the sum." }
-          - { id: paper, text: "The paper turned white.", feedback: "The words are about understanding, not colour." }
+          - { id: understand, text: "It helped the class understand.", correct: true, feedback: "Yes. This is everyday talk, not the verse's meaning." }
+          - { id: lamp, text: "It made the sum shorter.", feedback: "The sum is the same size. Ask what changed for the class." }
+          - { id: paper, text: "It gave the class the answer to copy.", feedback: "Copying is not the same as seeing how it works." }
         reason:
           prompt: What kind of word is light here?
           options:
             - { id: picture, text: "A picture word for understanding.", correct: true, feedback: "Right. It helps you picture an idea." }
-            - { id: real, text: "A real beam in the room.", feedback: "Nothing in the sentence shows a beam." }
-            - { id: name, text: "A person's name.", feedback: "No person is named." }
+            - { id: real, text: "A word for something quick.", feedback: "Nothing here is about speed." }
+            - { id: name, text: "A word for something easy.", feedback: "The sum is still hard. The lesson helped them see it." }
         unsure: "Is anything switched on in the sentence?"
         hint: "Think about the sum, not the room."
         retry:
           prompt: "A book gave light to my question. What does light mean here?"
           options:
             - { id: clear, text: "It made the question clearer.", correct: true, feedback: "Yes. Light stands for seeing clearly." }
-            - { id: glow, text: "The book began to glow.", feedback: "That is not what the saying means." }
+            - { id: glow, text: "The book answered every question.", feedback: "The sentence speaks of one question becoming clearer." }
 recall:
   - { id: is-g04.u2.l7.r1, q: "In verse 14:1, what are people brought out of and into?", a: "Out of darkness and into light." }
   - { id: is-g04.u2.l7.r2, q: "What does light stand for in the verse?", a: "Guidance to the path of Allah." }

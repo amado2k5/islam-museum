@@ -39,18 +39,18 @@ steps:
       correct: true
       feedback: Good idea. Let us measure the two years.
     - id: moved
-      text: Each family picks any month it likes for Ramadan.
-      feedback: The month's name and place in the ring stay the same.
+      text: 'Ramadan moves to a new place in the ring each year.'
+      feedback: 'Ramadan stays the ninth month. Think about the length of the year.'
     - id: clock
-      text: Clocks run faster during Ramadan.
-      feedback: Clocks keep the same speed. Look at the length of a year.
+      text: 'Both years are the same length, but weather changes by chance.'
+      feedback: 'Measure both years first. One may be shorter.'
     unsure: Think of two rulers of different lengths.
     hint: Are the two kinds of year the same length?
 - id: read
   title: Read and see
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-two-ribbons, caption: "One year is a little shorter." }
+  - { type: figure, asset: is-g04-pic-two-ribbons, caption: "Two different lengths. Not the real year lengths." }
   - type: source
     ref: q:10:5
     teach: This verse names both the sun and the moon. It says the moon has measured stages. So people may know the number of years and the reckoning.
@@ -60,7 +60,7 @@ steps:
   - type: gloss
     term: lunar
   - type: text
-    text: A *solar* year is about 365 days. That is about 11 days more.
+    text: A *solar* year is about 365 days. Take 354 from 365 and you have 11.
   - type: gloss
     term: solar
   - type: gloss
@@ -74,20 +74,20 @@ steps:
     text: 'Picture two runners going round the same track. One finishes a lap a little sooner each time. After many laps, they are far apart. The moon year and the sun year are like that.
 
 
-      This is why a month such as Ramadan can come in different weather at different times of life. Grandad was right, and nothing was mixed up.
+      This is why a month such as Ramadan can come in different weather at different times of life. Grandad was right.
 
 
       The name of the month stays the same. Its place in the ring stays the same. Only the weather and the length of daylight around it change.'
   - type: example
     title: A worked example
-    setup: A lunar month begins on a certain day of the sun year.
+    setup: Pretend a lunar month begins on 20 March. These are made-up dates.
     moves:
     - label: One moon year later
-      text: About 354 days pass, and the month begins again.
+      text: About 354 days pass, and the month begins again, near 9 March.
     - label: Compare
-      text: The sun year needs about 365 days to come round.
+      text: The calendar that follows the sun needs about 365 days to reach 20 March.
     - label: Answer
-      text: So the month begins about 11 days earlier than before.
+      text: So the month begins about 11 days earlier. The number is not exact every year.
 - id: try
   title: Give a reason
   minutes: 3
@@ -136,11 +136,11 @@ steps:
       correct: true
       feedback: Yes. It moves earlier by about 11 days each sun year.
     - id: stay
-      text: It will always start in cool weather.
-      feedback: It begins earlier each year, so the weather around it changes.
+      text: 'It will always start in cool weather.'
+      feedback: 'It begins earlier each year, so the weather around it changes.'
     - id: gone
-      text: It will drop off the ring.
-      feedback: All twelve months stay on the ring.
+      text: 'It will start a few days later each sun year.'
+      feedback: 'It moves earlier, not later.'
     unsure: Think about 11 days, again and again.
     hint: Small moves add up.
     retry:
@@ -154,8 +154,8 @@ steps:
         text: Yes, because month 12 is always a summer month.
         feedback: Month numbers on the moon ring do not fix the weather.
       - id: half
-        text: It moves only if someone decides to move it.
-        feedback: No one needs to move it. The shorter year does that.
+        text: 'It moves only in years with cloudy skies.'
+        feedback: 'Clouds do not do this. The shorter year does.'
 recall:
 - id: is-g04.u3.l12.r1
   q: About how many days are in a lunar year and in a solar year?

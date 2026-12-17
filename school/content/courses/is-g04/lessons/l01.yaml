@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: revelation, term: revelation, plain: "what Allah sent to a prophet, as Muslims believe" }
   - { id: quran, term: "Qur'an", plain: "the book Muslims believe Allah sent to Prophet Muhammad" }
-  - { id: prophet, term: prophet, plain: "a person Allah chose to bring a message to people" }
+  - { id: prophet, term: prophet, plain: "a human being Allah chose, who received His guidance and taught people" }
 sources: ["q:17:106", "q:2:2"]
 steps:
   - id: open
@@ -22,24 +22,24 @@ steps:
     blocks:
       - type: story
         text: |
-          Sami has two cards. One says, "I think blue is the best colour." The other says, "This is a verse from the Qur'an."
+          Sami has two cards. One says, "I believe Allah sent the Qur'an." The other says, "Blue is the best colour."
 
-          He wants to know how the two cards are different.
+          A person wrote each card. Neither card is a verse. He wants to know how they differ.
       - type: choice
         id: predict
         evidence: predict
-        prompt: Muslims believe Allah sent books. Which card is about something sent by Allah?
+        prompt: Which card is about revelation?
         options:
-          - { id: verse, text: "The card with a verse from the Qur'an.", correct: true, feedback: "Yes. Muslims believe the Qur'an was sent by Allah." }
-          - { id: colour, text: "The card about the best colour.", feedback: "That card starts with I think. It is Sami's own idea." }
-          - { id: both, text: "Both cards, because both are written down.", feedback: "Writing something down does not change where it came from. Look at who each one comes from." }
-        unsure: "Ask of each card: did a person think of this, or do Muslims believe Allah sent it?"
-        hint: "Find the words I think on one card."
+          - { id: verse, text: "The card about Allah sending the Qur'an.", correct: true, feedback: "Yes. It is a person's sentence, and it is about revelation." }
+          - { id: colour, text: "The card about blue, because it does not say I think.", feedback: "Leaving out I think does not change it. Blue is still someone's own idea." }
+          - { id: both, text: "Both cards, because a person wrote both.", feedback: "Who wrote the card matters less here. Ask what each card is about." }
+        unsure: "Ask of each card: what is it speaking about?"
+        hint: "Ask what each card is about."
   - id: read
     title: Read about revelation
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-book-stand, caption: "A book kept with care." }
+      - { type: figure, asset: is-g04-pic-book-stand, caption: "A drawing of a closed book." }
       - type: text
         text: |
           Muslims believe Allah sent messages to prophets. This is called *revelation*. A prophet did not make up the message. He received it and passed it on.
@@ -56,6 +56,9 @@ steps:
           So the verse itself speaks of the Qur'an as something sent. It was not someone's own idea.
       - type: gloss
         term: quran
+      - type: text
+        text: |
+          Keep three things apart. A verse is from the Qur'an itself. A person's sentence can be about revelation. A person can also give their own opinion.
       - type: figure
         asset: is-g04-u1-two-arrows
   - id: example
@@ -79,14 +82,14 @@ steps:
         evidence: guided
         prompt: Put each sentence in the right box.
         categories:
-          - { id: sent, label: "About revelation" }
-          - { id: own, label: "A person's own idea" }
+          - { id: sent, label: "A person's words about revelation" }
+          - { id: own, label: "A person's own opinion" }
         items:
           - { id: i1, text: "Muslims believe Allah sent the Qur'an to Prophet Muhammad.", category: sent, feedback: "This is about what Muslims believe Allah sent." }
           - { id: i2, text: "I like reading in the morning.", category: own, feedback: "This is what one person likes." }
-          - { id: i3, text: "A verse says the book is guidance.", category: sent, feedback: "This comes from the Qur'an, at verse 2:2." }
-          - { id: i4, text: "My favourite season is spring.", category: own, feedback: "This is a choice a person made." }
-        hint: "Ask where each sentence comes from."
+          - { id: i3, text: "A pupil says the Qur'an calls itself guidance.", category: sent, feedback: "This is a pupil's sentence about verse 2:2." }
+          - { id: i4, text: "Allah made spring, and I like it best.", category: own, feedback: "It names Allah, but it tells what this person likes." }
+        hint: "Ask what each sentence is mainly telling you."
   - id: new
     title: Somewhere new
     minutes: 2

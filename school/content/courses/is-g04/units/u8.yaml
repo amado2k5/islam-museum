@@ -4,7 +4,7 @@ slug: unit-8
 title: My year, annotated
 question: How can I show the year and keep my task?
 intro: |
-  A calendar can show the year of worship. In this unit you label the months and choose a small deed. You also think about good work. You finish by giving reasons for your marks.
+  A calendar can show the year of worship. An annotated calendar has short notes on it. In this unit you label the months and choose a small deed. You also think about good work. You finish by giving reasons for your marks.
 lessons:
 - is-g04.u8.l29
 - is-g04.u8.l30
@@ -13,20 +13,20 @@ lessons:
 likely_error: Thinking that only big deeds count.
 repair: A report says the deed Allah loves most is the one kept up, even if it is small.
 summary_points:
-- The lunar months include Ramadan, Shawwal with Eid al-Fitr, and Dhu al-Hijjah with Hajj and Eid al-Adha.
+- The lunar months include Ramadan, Shawwal with Eid al-Fitr, and Dhul-Hijjah with Hajj and Eid al-Adha.
 - A report prefers a deed that is kept up, even if it is small.
 - A verse says Allah does not let the reward of believers' good work be lost.
 - A good reason for a calendar mark can be checked against a source.
 key_visual: is-g04-u8-moon-year
 handout:
   title: My annotated year
-  task: Draw twelve boxes and number them. Label Ramadan, Eid al-Fitr, Hajj and Eid al-Adha. Under two labels, write two linked reasons. Add one small deed you could keep up.
+  task: Draw twelve boxes and number them. Label Ramadan, Eid al-Fitr, Hajj and Eid al-Adha. Under two labels, write one reason each from a source. Add one small deed you could keep up.
   needs: Paper and a pencil.
 investigation:
   id: is-g04.u8.inv
   title: Finish the wall calendar
   minutes: 18
-  brief: Finish an annotated wall calendar. Add the marks, two reasons and one small deed.
+  brief: Finish an annotated wall calendar. Add the marks, a reason and one small deed. You may add a second reason for another mark.
   steps:
   - id: order
     title: Put the months in place
@@ -37,22 +37,22 @@ investigation:
     - type: order
       id: order
       evidence: guided
-      prompt: Put these in calendar order.
+      prompt: Put these in the order they begin.
       items:
       - id: ram
         text: Ramadan
       - id: fitr
-        text: Eid al-Fitr, start of Shawwal
+        text: Eid al-Fitr, day 1 of Shawwal
       - id: hajj
-        text: Hajj in Dhu al-Hijjah
+        text: The Hajj days begin, in Dhul-Hijjah
       - id: adha
-        text: Eid al-Adha, day ten of that month
+        text: Eid al-Adha, day 10, during the Hajj days
       orders:
       - - ram
         - fitr
         - hajj
         - adha
-      why: Ramadan is month nine. Shawwal is next. Hajj days lead up to Eid al-Adha in month twelve.
+      why: Ramadan is month nine, then Shawwal. The Hajj days begin before day ten. Eid comes during them.
       hint: Start with the fasting month.
       unsure: Think about which month comes first.
   - id: reason
@@ -65,18 +65,18 @@ investigation:
       moves:
       - label: Label
         text: Ramadan, month nine.
-      - label: Reason one
-        text: The Qur'an was revealed in it.
-      - label: Reason two
-        text: So it is a month of fasting and guidance.
+      - label: Reason
+        text: Surah 2, verse 185, says the Qur'an was revealed in it.
+      - label: Join them
+        text: I marked Ramadan because the Qur'an was revealed in it.
     - type: teachback
       id: reasons
-      prompt: Write or say two linked reasons for one mark on your calendar.
-      model: Hajj is marked in Dhu al-Hijjah. New moons mark set times, so they help us find the pilgrimage.
+      prompt: Write or say one reason from a source for one mark on your calendar.
+      model: I marked Hajj because new moons mark pilgrimage times, and Hajj is in Dhul-Hijjah.
       criteria:
       - It names one mark.
       - It gives a reason from a source.
-      - It joins a second reason with so or because.
+      - It joins them with because.
   - id: deed
     title: Add a small deed
     minutes: 4
@@ -91,19 +91,19 @@ investigation:
         correct: true
         feedback: Yes. It is small and can be kept up.
       - id: once
-        text: Clean the whole town once.
+        text: Tidy your whole home in one day, then stop.
         feedback: It is too large to repeat.
       - id: never
         text: Do nothing until a big day comes.
         feedback: A kept up small deed matters.
       unsure: Which choice can happen again tomorrow?
-      hint: Think small and regular.
-  product: An annotated calendar with two linked reasons and one small deed.
+      hint: Which one could you still do on a busy day?
+  product: An annotated calendar with a reason and one small deed.
   self_check:
   - I labelled Ramadan, both Eids and Hajj.
-  - I gave two linked reasons for one mark.
+  - I gave a reason from a source for one mark.
   - I chose a small deed I could keep up.
-  paper: Draw twelve boxes on paper. Add your labels, reasons and deed beside them.
+  paper: Draw twelve boxes on paper. Add your labels, reason and deed beside them. You may say them aloud.
 checks:
   a:
     id: is-g04.u8.ca
@@ -117,7 +117,7 @@ checks:
       prompt: Which month holds Eid al-Adha?
       options:
       - id: dhu
-        text: Dhu al-Hijjah, month twelve.
+        text: Dhul-Hijjah, month twelve.
         correct: true
         feedback: Yes. It is the month of Hajj.
       - id: ram
@@ -156,15 +156,15 @@ checks:
       prompt: Which sentence does the verse shown here support?
       options:
       - id: lost
-        text: Good work by believers is not lost with Allah.
+        text: Allah does not lose the reward of believers' good work.
         correct: true
         feedback: Yes. The verse speaks of reward not being lost.
       - id: praise
         text: People always praise good workers.
         feedback: The verse does not speak of praise from people.
-      - id: easy
-        text: Good work is always easy.
-        feedback: The verse does not say this.
+      - id: undone
+        text: Nobody can ever undo good work.
+        feedback: The verse speaks of reward, not of work staying as it is.
       unsure: Read the verse again and match each sentence to it.
       hint: Look for what is not lost.
     - id: is-g04.u8.ca.4
@@ -178,14 +178,14 @@ checks:
         text: The Qur'an was revealed in that month.
         correct: true
         feedback: Yes. The verse says so.
-      - id: long
-        text: It is the month with the longest name.
-        feedback: A name's length is not a reason from the verse.
+      - id: hajj
+        text: It is the month of Hajj.
+        feedback: Hajj is in Dhul-Hijjah.
       - id: after
         text: It is the month after Shawwal.
         feedback: Ramadan comes before Shawwal, not after it.
-      unsure: What did the verse say about Ramadan?
-      hint: Look for something about the Qur'an.
+      unsure: Read the verse again. What does it tell first?
+      hint: Find what the verse says happened in that month.
     - id: is-g04.u8.ca.5
       goal: transfer
       kind: apply
@@ -204,7 +204,7 @@ checks:
         text: One great deed a year is enough for everyone.
         feedback: The report speaks of a deed that is kept up.
       unsure: What words does the report use about size?
-      hint: Think about what is kept up.
+      hint: Ask which answer matches the report on size.
   b:
     id: is-g04.u8.cb
     title: Check B
@@ -224,10 +224,10 @@ checks:
         text: The biggest one, done once.
         feedback: The report does not say this.
       - id: hard
-        text: The hardest one, done quickly.
-        feedback: The report does not speak of speed or hardness.
+        text: The hardest one, even if done only once.
+        feedback: The report speaks of a deed that is kept up.
       unsure: Think of the small drops picture.
-      hint: Remember the words even if.
+      hint: Think back to the report about deeds.
     - id: is-g04.u8.cb.2
       goal: is-g04.u8.o1
       kind: meaning
@@ -239,11 +239,11 @@ checks:
         text: Add short labels or notes to it.
         correct: true
         feedback: Yes. The labels explain the marks.
-      - id: cut
-        text: Cut it into pieces.
-        feedback: Cutting does not add labels.
+      - id: copy
+        text: Copy the month names and add nothing else.
+        feedback: Names alone do not say what happens in a month.
       - id: colour
-        text: Only colour it in.
+        text: Colour some months without saying why.
         feedback: Colour alone does not explain a mark.
       unsure: What did you add to Dina's blank months?
       hint: Think of words beside a mark.
@@ -259,12 +259,12 @@ checks:
         text: The Hajj mark, because new moons mark times for pilgrimage.
         correct: true
         feedback: Yes. The verse names the pilgrimage.
-      - id: shoe
-        text: A mark for buying shoes.
-        feedback: The verse does not speak of shoes.
-      - id: day
-        text: A mark for a school day off.
-        feedback: The verse does not speak of school.
+      - id: fitr
+        text: A mark giving the day of Eid al-Fitr.
+        feedback: The verse does not name Eid al-Fitr or its day.
+      - id: days
+        text: A mark giving each Hajj day its number.
+        feedback: The verse names the pilgrimage, but no day numbers.
       unsure: Read the verse again. What are new moons for?
       hint: Look for a journey of worship.
     - id: is-g04.u8.cb.4
@@ -280,7 +280,7 @@ checks:
         label: Goes beyond it
       items:
       - id: i1
-        text: Good work by believers is not lost with Allah.
+        text: Allah keeps the reward for believers who do good.
         category: 'yes'
         feedback: That is the verse.
       - id: i2
@@ -314,7 +314,7 @@ checks:
         text: Wait for a huge chance before doing anything.
         feedback: Small deeds need not wait.
       unsure: Which plan can be done again next week?
-      hint: Think small and repeated.
+      hint: Which plan would be easy on an ordinary day?
 updated: '2026-12-16'
 review:
   status: draft

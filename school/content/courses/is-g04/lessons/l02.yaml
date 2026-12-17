@@ -12,8 +12,8 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: cave, term: cave, plain: "a hollow space inside rock" }
-  - { id: worship, term: worship, plain: "to honour and pray to Allah" }
-  - { id: angel, term: angel, plain: "one of Allah's messengers whom people do not usually see" }
+  - { id: worship, term: worship, plain: "what Muslims do for Allah, such as praying" }
+  - { id: angel, term: angel, plain: "a being Allah made, who obeys Him; some carry messages" }
 sources: ["h:bukhari-3-g04"]
 steps:
   - id: open
@@ -29,15 +29,15 @@ steps:
         prompt: Where do you think Prophet Muhammad went to be alone and worship?
         options:
           - { id: cave, text: "A cave.", correct: true, feedback: "Yes. The report names the cave of Hira." }
-          - { id: market, text: "A busy market.", feedback: "A market is full of people. He wanted to be alone." }
-          - { id: ship, text: "A ship at sea.", feedback: "The report does not speak of a ship. Read on to see." }
+          - { id: market, text: "His home in the town.", feedback: "He did go home, but later. Read where he went to be alone." }
+          - { id: ship, text: "A quiet garden.", feedback: "A garden can be quiet. The report names another place." }
         unsure: "Think of a place where one person could be alone and quiet."
-        hint: "It is a place made of rock."
+        hint: "Ask: where could someone be far from other people?"
   - id: read
     title: The report
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-cave, caption: "A picture of a cave. It is not the cave of Hira." }
+      - { type: figure, asset: is-g04-pic-cave, caption: "A drawing of a cave. It is not the cave of Hira." }
       - type: source
         ref: "h:bukhari-3-g04"
         teach_heading: What the report says
@@ -51,16 +51,14 @@ steps:
         term: worship
       - type: text
         text: |
-          There an *angel* came and told him to read. Muslims know this angel as Jibril. Then he heard the first words. They were about reading in the name of his Lord who created. After that he went home to Khadijah.
+          There an *angel* came and told him to read. Muslims know this angel as Jibril. Then he heard the first words. They were about reading in the name of his Lord who created. It was new and very big. He was frightened and went home to his wife, Khadijah. She helped him feel safe.
       - type: gloss
         term: angel
       - type: text
         text: |
-          Look at the order in the report. First came dreams that came true. Next came quiet times alone. He went to the cave of Hira to worship. Worship means to honour and pray to Allah.
+          This lesson tells part of the report, in gentle words.
 
-          Then came something new. An angel told him to read. The first words were about reading in the name of his Lord who created. After that, he went home.
-
-          So a story strip can help you. It can show the cave first, the words next and home last.
+          A story strip can show what came after the dreams: the cave, the words, then home.
       - type: figure
         asset: is-g04-u1-strip
   - id: order
@@ -93,16 +91,16 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: Omar draws the first words arriving in a busy shop. What should he change?
+        prompt: Omar draws an empty busy shop to show where the first words came. What should he change?
         options:
-          - { id: cave, text: "The place. It should be the cave of Hira.", correct: true, feedback: "Yes. The report says the words came in the cave." }
-          - { id: home, text: "The place. It should be his home.", feedback: "He went home after the words came. Check the order." }
-          - { id: none, text: "Nothing. The place does not matter in the report.", feedback: "The report does name the place. Read it once more." }
+          - { id: cave, text: "Draw an empty cave, with no person or angel.", correct: true, feedback: "Yes. The report says the words came in a cave." }
+          - { id: home, text: "Draw an empty home, because he went there.", feedback: "He went home after the words came. Check the order." }
+          - { id: none, text: "Draw the angel in the shop.", feedback: "We draw no angel or prophet. Also check the place." }
         reason:
           prompt: How do you know?
           options:
             - { id: report, text: "The report says he was in the cave of Hira.", correct: true, feedback: "Right. You used the report as your reason." }
-            - { id: quiet, text: "Shops are never good places.", feedback: "The report says nothing about shops. Use what it does say." }
+            - { id: quiet, text: "Any quiet place would do.", feedback: "The report names one place. Use what it says." }
             - { id: guess, text: "A cave looks nicer in a drawing.", feedback: "How a drawing looks is not evidence about what happened." }
         unsure: "Look at the report again. Where was he when the angel came?"
         hint: "The report names one place."
@@ -117,4 +115,4 @@ recall:
 paper:
   title: A story strip in words
   text: |
-    Fold a sheet into three parts. Write Cave in the first part. Write First words in the second. Write Home in the third. Add one short sentence under each. Do not draw any person.
+    Fold a sheet into three parts for what came after the dreams. Write Cave in the first part. Write First words in the second. Write Home in the third. Add one short sentence under each. Do not draw any person.

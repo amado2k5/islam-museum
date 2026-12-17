@@ -29,7 +29,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: It is the month of Hajj. A pupil is at home, far from Makkah. The pupil would like to join in somehow. What could be a good act?
+    text: It is the month of Hajj. A pupil is at home, far from Makkah. Staying at home is not doing Hajj. The pupil can still mark Eid. What could be a good act?
   - type: choice
     id: predict
     evidence: predict
@@ -53,8 +53,8 @@ steps:
   blocks:
   - type: source
     ref: q:22:27
-    teach: This verse speaks of announcing the pilgrimage to people. They will come on foot and on lean camels from far places.
-    applies: It tells of travellers. People who are not travelling can still join in the joy of Eid.
+    teach: This verse speaks of announcing the pilgrimage to people. They will come on foot and on lean, or thin, camels from far places.
+    applies: This verse is about pilgrims. It does not tell what people at home do.
   - type: source
     ref: h:bukhari-956
     teach: A report in Sahih al-Bukhari (number 956), narrated by Abu Said al-Khudri, says this. On the two Eid days, Prophet Muhammad went out to the prayer place. He began with the prayer and then spoke to the people.
@@ -64,7 +64,7 @@ steps:
   - type: gloss
     term: remember
   - type: text
-    text: People at home have many good choices. They can pray, share a meal and speak kindly. They can help a neighbour. Many Muslims do these things. Each home does what it can, and no money is needed. Even a small act counts as a good choice. A quiet prayer at home is one. A kind word to a brother or a friend is another.
+    text: Kind acts at home are not Hajj. They are ways to mark Eid and remember Allah. A person can pray, share a meal or speak kindly. A safe job, agreed with an adult, can help. No money is needed. Someone who is unwell can simply rest.
   - type: example
     title: A worked example
     setup: A pretend girl has no money. How can she share joy on Eid?
@@ -91,20 +91,20 @@ steps:
     - id: good
       label: A kind or worshipful act
     - id: not
-      label: Not a way to share
+      label: A mistaken idea
     items:
     - id: s1
       text: Saying a warm Eid greeting to a neighbour.
       category: good
       feedback: A kind word is easy and welcome.
     - id: s2
-      text: Keeping all the food and hiding it.
+      text: Waiting to be kind until you can travel to Makkah.
       category: not
-      feedback: Sharing is the kind choice.
+      feedback: Kindness can start today, at home.
     - id: s3
-      text: Praying with others at home or nearby.
+      text: Remembering Allah quietly.
       category: good
-      feedback: Prayer is an act of worship.
+      feedback: Remembering Allah is an act of worship.
     - id: s4
       text: Helping to tidy before guests come.
       category: good
@@ -120,8 +120,8 @@ steps:
       correct: true
       feedback: Yes. It needs no journey.
     - id: paid
-      text: It will bring a payment.
-      feedback: A kind act is not done for pay.
+      text: It only counts if other people see it.
+      feedback: It shows care, even when nobody sees.
     - id: travel
       text: It is a kind of Hajj.
       feedback: Helping is good, but it is not Hajj itself.
@@ -137,14 +137,14 @@ steps:
     prompt: A pretend boy cannot travel and has no money. What could he do on Eid?
     options:
     - id: help
-      text: Help cook and greet people kindly.
+      text: Set out napkins with an adult and greet people kindly.
       correct: true
       feedback: Yes. These need no travel or money.
     - id: wait
-      text: Stay silent and wait for next year.
+      text: Wait, because Eid is mainly for pilgrims.
       feedback: There are kind acts he can do today.
     - id: buy
-      text: Buy a big gift before he does anything.
+      text: Save up first, since Eid needs presents.
       feedback: He has no money, and no gift is needed.
     unsure: What needs no money and no journey?
     hint: Look at the drawing of acts.
@@ -152,19 +152,19 @@ steps:
       prompt: 'A new case: a girl is ill in bed on Eid. Which act suits her?'
       options:
       - id: call
-        text: Send a kind message to a relative.
+        text: Rest, and say a kind word if she feels able.
         correct: true
-        feedback: Yes. She can do this from bed.
+        feedback: Yes. Resting is fine, and a kind word can come from bed.
       - id: walk
-        text: Walk a long way to visit many homes.
-        feedback: That may be too hard when she is ill.
+        text: Get up and help cook, so she is not left out.
+        feedback: She needs rest. Joining in should not make her feel worse.
       - id: none
-        text: Feel she cannot join in at all.
-        feedback: A kind word can be a way of joining in.
+        text: Wait until she is well, because resting does not count.
+        feedback: She can share the day gently, in her own way.
 recall:
 - id: is-g04.u6.l24.r1
   q: Name one kind act for Eid at home.
-  a: Sharing a meal, greeting a neighbour or helping to tidy.
+  a: Sharing a meal, greeting a neighbour or helping to tidy. These are not Hajj.
 - id: is-g04.u6.l24.r2
   q: Who went out to the prayer place on the two Eid days?
   a: Prophet Muhammad, who began with the prayer.

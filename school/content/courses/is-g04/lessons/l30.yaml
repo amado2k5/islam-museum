@@ -19,7 +19,7 @@ terms:
   plain: something a person does
 - id: regular
   term: regular
-  plain: done again and again, at set times
+  plain: done again and again, at sensible times
 - id: moderation
   term: moderation
   plain: not too much and not too little
@@ -45,9 +45,9 @@ steps:
     - id: huge
       text: Tidying everything in one huge day.
       feedback: A huge job is hard to repeat.
-    - id: none
-      text: Neither plan can ever be kept.
-      feedback: A small plan can often be kept.
+    - id: same
+      text: Both the same, because both are tidying.
+      feedback: The size differs. One is much easier to repeat.
     unsure: Which plan could you imagine doing next week too?
     hint: Think about the size of each plan.
 - id: read
@@ -58,7 +58,7 @@ steps:
     ref: h:bukhari-6464
     teach_heading: What this report says
     teach: A report in Sahih al-Bukhari (number 6464), narrated by Aishah, gives advice. It asks people to aim for what is right and keep to moderation. It says the deed Allah loves most is the one kept up, even if it is small.
-    applies: We use it to choose a deed that can be done again and again.
+    applies: We look at the part about steady deeds, and choose one to do again and again.
   - type: gloss
     term: deed
   - type: gloss
@@ -69,8 +69,10 @@ steps:
     asset: is-g04-u8-small-drops
   - type: text
     text: Think of a path across grass. One big jump does not make it. Many small steps, again and again, can. A small deed kept up is like those steps.
+
+      The report also says deeds alone do not bring anyone into Paradise. Muslims hope for Allah's mercy. Good deeds still matter.
   - type: text
-    text: Moderation means you do not take on more than you can keep. A plan that is too large can tire a person quickly.
+    text: Moderation means you do not take on more than you can keep. A plan that is too large can tire a person quickly. If you are ill or need rest, start again later.
 - id: try
   title: Choose the lasting one
   minutes: 3
@@ -93,7 +95,7 @@ steps:
     prompt: Which plan is most like the report?
     options:
     - id: daily
-      text: Water the class plant for a minute every school day.
+      text: Check the class plant each school day, and water it only if needed.
       correct: true
       feedback: Yes. It is small and kept up.
     - id: once
@@ -102,14 +104,12 @@ steps:
     - id: wait
       text: Wait until there is a very big deed to do.
       feedback: The report speaks well of small deeds that are kept up.
-    unsure: Which plan has the words every day?
+    unsure: Which plan comes back, and still looks after the plant?
     hint: Look for something repeated.
 - id: new
   title: Somewhere new
   minutes: 2
   blocks:
-  - type: text
-    text: A plan can be kind and still be too big. Look for the one that can happen again and again.
   - type: choice
     id: new
     evidence: independent
@@ -151,8 +151,8 @@ steps:
         text: Read a whole shelf in one night.
         feedback: That is too much to keep up.
       - id: skip
-        text: Read only when she feels like it.
-        feedback: That is not regular.
+        text: Read ten pages every night, even when she is ill.
+        feedback: That leaves no room for rest. Regular does not mean never stopping.
 recall:
 - id: is-g04.u8.l30.r1
   q: What does the report about deeds say Allah loves most?

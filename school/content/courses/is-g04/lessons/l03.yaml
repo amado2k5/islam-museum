@@ -29,20 +29,20 @@ steps:
         prompt: What do you think the first words asked him to do?
         options:
           - { id: read, text: "To read.", correct: true, feedback: "Yes. The first word in the meaning is Read." }
-          - { id: run, text: "To run.", feedback: "The meaning does not ask for running. Read the verses next." }
-          - { id: sleep, text: "To sleep.", feedback: "The meaning does not speak of sleep here." }
+          - { id: run, text: "To pray.", feedback: "Muslims do pray. The first word of these verses asks for something else." }
+          - { id: sleep, text: "To write.", feedback: "The verses do name a pen. The first word asks for something else." }
         unsure: "Think about what a notebook and words are used for."
-        hint: "It is something you do with words."
+        hint: "Ask what a person can do with words."
   - id: read
     title: The first five verses
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-reed-pen, caption: "A pen is a tool for writing." }
+      - { type: figure, asset: is-g04-pic-reed-pen, caption: "A drawing of a pen." }
       - type: source
         ref: "q:96:1-5"
         teach_heading: What these verses tell
         teach: |
-          These verses begin with the command to read. Read in the name of the Lord who creates. He made people. The Lord is the most generous. He teaches by the pen. He teaches people what they did not know.
+          These verses begin with the command to read. Read in the name of the Lord who creates. He made people from a clot. The Lord is the most generous. He teaches by the pen. He teaches people what they did not know.
         applies: |
           Look for three things here. There is reading, the Lord who creates and the pen.
       - type: gloss
@@ -53,15 +53,13 @@ steps:
         term: pen
       - type: text
         text: |
-          The first word in the meaning is Read. It is a doing word. It asks for an action.
+          The first word in the meaning is Read. It is a command to read or recite. The report tells of no book in his hands.
 
-          Next, the verses speak of the Lord who creates. This means Allah makes things. The verses also say He made people.
+          Next, the verses speak of the Lord who creates. This means Allah makes things. The old word clot points to the very start of a person's life.
 
           Then the verses speak of teaching. The pen is a tool for writing. With a pen, people can save words and share them.
 
-          Last, the verses say the Lord teaches people what they did not know. Learning is part of the first words.
-
-          So the first words bring three ideas together: reading, creating and learning with the pen.
+          The verses hold more, and this lesson picks three ideas: reading, creating and learning with the pen.
       - type: figure
         asset: is-g04-u1-three-things
   - id: try

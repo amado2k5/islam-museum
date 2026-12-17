@@ -2,8 +2,8 @@ id: is-g04.u6.l22
 unit: is-g04.u6
 number: 22
 slug: the-days-of-hajj
-title: Three days on a strip
-question: Which days are the days of Hajj?
+title: Three days of the journey
+question: Where are pilgrims on three days of Hajj?
 outcome:
   id: is-g04.u6.o2
   can: read a day strip for the eighth, ninth and tenth days of Hajj
@@ -53,11 +53,11 @@ steps:
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-white-tents, caption: "Pilgrims can rest in places like these." }
+  - { type: figure, asset: is-g04-pic-white-tents, caption: "A drawing of tents, not the real place. It is not Mina." }
   - type: source
     ref: h:muslim-1218
-    teach: A report in Sahih Muslim (number 1218), narrated by Jabir ibn Abdullah, is about one journey. It tells part of the pilgrimage of Prophet Muhammad. On the eighth of Dhu al-Hijjah the pilgrims went to Mina. Then he went to Arafah and stayed until the sun set. He went to Muzdalifah for the night. Then he went on to Mina to finish the rites.
-    applies: This gives an order of places for the days of Hajj.
+    teach: A report in Sahih Muslim (number 1218), narrated by Jabir ibn Abdullah, is about one journey. It tells part of the pilgrimage of Prophet Muhammad. On the eighth of Dhul-Hijjah the pilgrims went to Mina. Then he went to Arafah and stayed until the sun set. He went to Muzdalifah for the night. Then he went on to Mina for more of the rites.
+    applies: This gives an order of places for part of Hajj.
   - type: gloss
     term: mina
   - type: gloss
@@ -65,7 +65,7 @@ steps:
   - type: gloss
     term: muzdalifah
   - type: text
-    text: The eighth is for Mina. The ninth is the day of Arafah. The night that follows is at Muzdalifah. On the tenth, pilgrims are back at Mina. The tenth is also Eid al-Adha. So the day strip has three days in it. Each day has its own place. A strip helps us see what comes first. Pilgrims move from one place to the next in order.
+    text: In the Islamic calendar, the night after Arafah starts the tenth. The tenth is also Eid al-Adha. To read the strip, find the day first. Then look for its place. Pilgrims move on, so the place changes. The strip shows only three days. Hajj goes on after them, with more worship in Mina and Makkah.
   - type: example
     title: A worked example
     setup: Where are pilgrims on the night after Arafah?
@@ -108,8 +108,8 @@ steps:
         correct: true
         feedback: Yes. The reason is the report.
       - id: big
-        text: Mina has the longest name.
-        feedback: The length of a name does not tell the day.
+        text: Mina comes first in every list of places.
+        feedback: A list can start anywhere. The report gives the day.
       - id: night
         text: Pilgrims spend every night at Mina.
         feedback: On one night they are at Muzdalifah.

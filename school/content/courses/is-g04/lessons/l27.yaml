@@ -22,7 +22,7 @@ terms:
   plain: looking after someone or something well
 - id: servant
   term: servant
-  plain: a person who works for someone and helps them
+  plain: a person who works for someone
 sources:
 - h:bukhari-893
 steps:
@@ -70,10 +70,12 @@ steps:
     term: servant
   - type: text
     text: The report names a ruler and the people. It names a man and his household. It names a woman and her husband's home. It names a servant and what is trusted to them.
+
+      These are four examples, not a list of every job. The report speaks of people of its time. Women and men can have many kinds of care.
   - type: figure
     asset: is-g04-u7-carers
   - type: text
-    text: A shepherd watches the sheep that are given to the shepherd. The report uses this picture for people. What they look after is different. The idea is the same. Each one has a care of their own.
+    text: The report uses the shepherd as a picture for people. Each one has a care of their own.
 - id: try
   title: Match the care
   minutes: 3
@@ -115,24 +117,26 @@ steps:
     hint: Look back at the picture with four cards.
   - type: text
     text: A child is not a ruler. Still, the picture fits small things too. You might look after a borrowed book or a class job.
+
+      Children practise small, safe jobs. Grown-ups look after safety and carry the grown-up jobs.
 - id: new
   title: Somewhere new
   minutes: 2
   blocks:
   - type: text
-    text: Think about one job at a time. What was given to the child? That is what is in the child's care. Other things may belong to someone else's care.
+    text: Think about one job at a time. What was given to the child?
   - type: choice
     id: new
     evidence: independent
-    prompt: Rania has the job of closing the window after art. What is in her care?
+    prompt: Rania has the job of putting the art brushes back in their jar. What is in her care?
     options:
-    - id: window
-      text: The window job she agreed to do.
+    - id: brushes
+      text: The brush job she agreed to do.
       correct: true
       feedback: Yes. The job was given to her, so it is in her care.
     - id: school
-      text: The whole school and everyone in it.
-      feedback: Her job is much smaller. It is the window after art.
+      text: Everything in the art room.
+      feedback: Her job is smaller. It is the brushes after art.
     - id: nothing
       text: Nothing, because she is a child.
       feedback: A child can look after a small thing well.
@@ -146,11 +150,11 @@ steps:
         correct: true
         feedback: Yes. That is what puts a thing in your care.
       - id: big
-        text: It is the biggest job in the room.
-        feedback: A job does not need to be big.
+        text: She used a brush in art.
+        feedback: Using a thing does not give you the job. She was asked to do it.
       - id: own
-        text: She owns the window.
-        feedback: She does not own it. She looks after it.
+        text: She owns the brushes now.
+        feedback: She does not own them. She looks after them.
     retry:
       prompt: Ben holds the class book for the reading corner this week. What is in his care?
       options:
@@ -159,8 +163,8 @@ steps:
         correct: true
         feedback: Yes. It was given to him to look after.
       - id: all
-        text: Every book in the whole town.
-        feedback: His care is the book he was given.
+        text: Every book in the reading corner, for ever.
+        feedback: His care is one class book, for this week.
       - id: none
         text: Nothing, because the book is not his.
         feedback: Not owning it is why he looks after it carefully.
