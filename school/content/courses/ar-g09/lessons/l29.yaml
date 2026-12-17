@@ -107,19 +107,19 @@ steps:
     blocks:
       - type: words
         title: News of an open day
-        entries: [u8-b-1, u8-b-3, u8-b-5]
+        entries: [u8-b-1, u8-b-2, u8-b-3, u8-b-5]
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "A notice about this open day has room for two of these three sentences. Which one should go?"
+        prompt: "The second sentence says who 'they' are: the fathers and mothers. Of the first, third and last sentences, the notice keeps two. Which should be left out?"
         options:
           - { id: home, text: "{w:u8-b-5}", correct: true, feedback: "Yes. Going home in the evening adds little about the open day itself." }
           - { id: held, text: "{w:u8-b-1}", feedback: "This says what the event was. Without it the reader does not know the subject." }
-          - { id: saw, text: "{w:u8-b-3}", feedback: "This says what visitors did at the event, which is the heart of the news." }
+          - { id: saw, text: "{w:u8-b-3}", feedback: "This says what the fathers and mothers did at the event, which is the heart of the news." }
         unsure: "Which sentence could a reader guess, or do without?"
         hint: "Ask which one says least about the subject of the news."
         retry:
-          prompt: "Another one, in English. An invented report: The club planted six trees. The sky was grey. The trees were watered. Which sentence should go first?"
+          prompt: "Another one, in English. An invented report: The club planted six trees. The sky was grey. The trees were watered. Which sentence should be left out first when shortening the report?"
           options:
             - { id: sky, text: "The sky was grey.", correct: true, feedback: "Yes. It describes, and nothing depends on it." }
             - { id: plant, text: "The club planted six trees.", feedback: "This is the main event of the report." }

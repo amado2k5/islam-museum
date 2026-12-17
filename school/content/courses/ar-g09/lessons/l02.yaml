@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: form-ii, term: form II, plain: "a verb shape that doubles the middle letter of the root" }
-  - { id: double, term: doubled letter, plain: "one letter sounded twice as long, written here as two letters" }
+  - { id: double, term: doubled letter, plain: "a consonant held longer: one Arabic letter with a small sign, shadda, and two Latin letters" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -43,7 +43,7 @@ steps:
     blocks:
       - type: text
         text: |
-          **Form II** takes the three root letters and doubles the middle one. In Latin letters you see it twice: kas-sa-ra. Its pattern is written faʿʿala, using f, ʿ and l to stand for the three root letters.
+          **Form II** takes the three root letters and doubles the middle one. Arabic writes that letter once, with a shadda sign above it. Latin letters write it twice: kas-sa-ra. Its pattern is written faʿʿala, using f, ʿ and l to stand for the three root letters.
       - type: gloss
         term: form-ii
       - type: gloss
@@ -64,7 +64,7 @@ steps:
         setup: "You see {w:allama-pres} and want to name its form."
         moves:
           - { label: Check the front, text: "It starts with yu-, not ya-." }
-          - { label: Check the middle, text: "The l is written twice, so it is doubled." }
+          - { label: Check the middle, text: "The l is doubled: ll in Latin letters, one letter with a shadda in Arabic." }
           - { label: Name it, text: "It is form II, meaning he teaches." }
       - type: words
         title: Sentences
@@ -131,7 +131,7 @@ steps:
             - { id: clue, text: "The doubling marks form II, but meaning varies.", correct: true, feedback: "Yes. You read the shape and then check the meaning." }
             - { id: rule, text: "Every form II verb has a single fixed meaning.", feedback: "Its usual meanings differ from verb to verb." }
             - { id: front, text: "The first letter always shows which form it is.", feedback: "The f here is a root letter." }
-        unsure: "Which letter is written twice?"
+        unsure: "Which letter is doubled?"
         hint: "Decide what the shape shows and what it leaves open."
         retry:
           prompt: "Another note has {w:darrasa}. What can you say from its shape alone?"

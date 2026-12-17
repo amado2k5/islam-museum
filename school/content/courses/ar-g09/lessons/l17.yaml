@@ -44,26 +44,28 @@ steps:
 
           {w:wa} means "and". It joins words or whole sentences. In a story it simply adds the next thing.
 
-          {w:fa} usually joins sentences and shows the story moving on, as in "and so" or "and then". It is generally used when the **subject** changes. It is written joined to the next word.
+          {w:fa} usually shows that the next event follows closely, or follows as a result, as in "and so" or "and then". It is written joined to the next word.
 
-          {w:thumma} means "then". {w:wa} is also written joined to the next word.
+          {w:thumma} means "then", usually after a gap or as a separate later step. It is written on its own.
+
+          Compare the first four model sentences. With {w:wa} and with {w:fa}, the **subject** may stay the same or change. So a new subject does not decide which word you need.
       - type: gloss
         term: connector
       - type: gloss
         term: subject
       - type: words
-        title: Three model sentences
-        entries: [u5-s-wa, u5-s-fa, u5-s-thumma]
+        title: Model sentences
+        entries: [u5-s-wa, u5-s-fa-one, u5-s-wa-two, u5-s-fa, u5-s-thumma]
       - type: example
         title: A worked example
-        setup: "Look at the second model sentence. Why might it use fa?"
+        setup: "Look at the sentence about the broken pen. Why might it use fa?"
         moves:
           - { label: Find the two events, text: "First the pen broke. Then Samir took another pen." }
-          - { label: Check the subjects, text: "The first is about the pen. The second is about Samir. The subject changes." }
-          - { label: Read the join, text: "fa fits here: the story moves on, and it can be read as and so." }
+          - { label: Check the link, text: "Samir took a new pen because the first one broke. The second event is a result." }
+          - { label: Read the join, text: "fa fits here: the second event grows out of the first, and it can be read as and so." }
       - type: text
         text: |
-          To choose, ask two things. Is the next event simply added? Does it grow out of the first one, perhaps with someone or something new doing it? If you only mean then, you have a third word ready.
+          To choose, ask two things. Is the next event simply added? Does it follow closely or grow out of the first? If it comes later, after a gap, you have a third word ready.
 
           These are usual jobs, not strict rules. Read the whole sentence before you decide.
       - type: more
@@ -85,11 +87,11 @@ steps:
           - { id: thumma, label: thumma }
         items:
           - { id: a, text: "Joins two words or two sentences and means and.", category: wa, feedback: "This is the plain job of wa." }
-          - { id: b, text: "Often marks a change of subject and can be read and so.", category: fa, feedback: "This is how fa is generally used." }
-          - { id: c, text: "Means then, and stands as a word on its own.", category: thumma, feedback: "thumma is written separately and means then." }
-          - { id: d, text: "In Huda read the lesson, then wrote it, the middle word.", category: thumma, feedback: "The third model sentence uses thumma." }
-          - { id: e, text: "In Karim came in and sat down, the added join.", category: wa, feedback: "The first model sentence uses wa." }
-        hint: "Look back at the three model sentences."
+          - { id: b, text: "Shows a result or a close follow-on, and can be read and so.", category: fa, feedback: "This is how fa is usually used." }
+          - { id: c, text: "Means then, after a gap, and stands on its own.", category: thumma, feedback: "thumma is written separately and means then." }
+          - { id: d, text: "In Huda read the lesson, then wrote it, the middle word.", category: thumma, feedback: "The sentence about Huda uses thumma." }
+          - { id: e, text: "In Karim came in and Samir sat down, the plain join.", category: wa, feedback: "Nothing shows a result or a gap, so wa simply adds." }
+        hint: "Look back at the model sentences."
 
   - id: repair
     title: Do not use one word for every join
@@ -97,13 +99,13 @@ steps:
     blocks:
       - type: text
         text: |
-          It is easy to join every event with {w:wa}. Sometimes that is fine. But when one event leads on to another, above all when a new subject starts, a reader is helped by {w:fa}.
+          It is easy to join every event with {w:wa}. Sometimes that is fine. But when one event leads on to another, a reader is helped by {w:fa}.
       - type: choice
         id: fix
         evidence: guided
-        prompt: "Lina writes: the glass fell, and so Adam swept the floor. Which join shows the story moving on to a new subject?"
+        prompt: "Lina writes: the glass fell, and so Adam swept the floor. Which join shows that the second event follows from the first?"
         options:
-          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. fa moves the story on, and it is common when the subject changes." }
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. fa shows that the sweeping follows from the fall." }
           - { id: aw, text: "{w:aw}", feedback: "This means or. It offers a choice, but Lina tells what happened next." }
           - { id: lakin, text: "{w:lakin}", feedback: "This means but. Nothing here goes against the fall." }
         unsure: "Does the second event choose, contrast or follow?"
@@ -118,34 +120,34 @@ steps:
         evidence: independent
         prompt: "In an invented museum, a guide says: the bell rang, and so the visitors left the hall. Which join suits this report?"
         options:
-          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. A new subject starts, and the event follows on from the bell." }
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The leaving follows at once, as a result of the bell." }
           - { id: aw, text: "{w:aw}", feedback: "This would mean that one of the two happened, not that one followed the other." }
           - { id: lakinna, text: "{w:lakinna}", feedback: "This means but. Leaving after a bell is not a surprise here." }
         reason:
           prompt: "What makes your choice fit?"
           options:
-            - { id: move, text: "It moves the story on and the subject changes.", correct: true, feedback: "Yes. Both features are in this sentence." }
+            - { id: move, text: "The second event follows from the first one.", correct: true, feedback: "Yes. The bell leads the visitors to leave." }
             - { id: choose, text: "It offers the reader a choice between two events.", feedback: "Nothing here is a choice: both events happened." }
             - { id: against, text: "It sets the second event against the first one.", feedback: "The visitors leaving agrees with the bell." }
-        unsure: "Who does the first action, and who does the second?"
-        hint: "Look at the subjects, then at how the events relate."
+        unsure: "Does the second event follow from the first, or compete with it?"
+        hint: "Ask how the two events relate."
         retry:
-          prompt: "Another one. Huda opens a book, then she reads it. Which word here means then?"
+          prompt: "Another one. Huda borrows a book, and some days later she reads it. Which word shows that gap?"
           options:
             - { id: thumma, text: "{w:thumma}", correct: true, feedback: "Yes. thumma means then." }
             - { id: aw, text: "{w:aw}", feedback: "This means or. Huda does both things." }
             - { id: lakin, text: "{w:lakin}", feedback: "This means but. There is no contrast." }
 
 recall:
-  - { id: ar-g09.u5.l17.r1, q: "What does fa usually do, and when is it often used?", a: "It joins sentences and shows the story moving on. It is generally used when the subject changes." }
+  - { id: ar-g09.u5.l17.r1, q: "What does fa usually show between two events?", a: "That the next event follows closely, or follows as a result." }
   - { id: ar-g09.u5.l17.r2, q: "Which connector means then and is written on its own?", a: "{w:thumma}" }
 
 paper:
   title: Without a screen
   text: |
-    Invent four short events at a made-up library, in English. Write them in order on four lines. In each gap write wa, fa or thumma, and beside each a few words saying why you chose it. Then copy the three model sentences in Latin letters and underline the joins.
+    Invent four short events at a made-up library, in English. Write them in order on four lines. In each gap write wa, fa or thumma, and beside each a few words saying why you chose it. Then copy three model sentences in Latin letters and underline the joins.
 
 explore:
-  - title: Change the subject
-    text: "Read the second model sentence. Explain in one sentence what changes if the same person does both actions. Keep your answer to what this lesson states."
-    answer: "If one person does both, the change of subject that often brings fa is gone. A plain wa or thumma could then suit, depending on the meaning you want."
+  - title: Same subject, new subject
+    text: "Find a model sentence with fa where one person does both actions, and one where the subject changes. Say what fa shows in both."
+    answer: "Karim came in and then sat down keeps one subject. In the pen sentence the subject changes. In both, fa shows that the second event follows closely or as a result."

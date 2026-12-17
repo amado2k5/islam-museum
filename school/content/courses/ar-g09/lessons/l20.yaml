@@ -13,6 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: contrast, term: contrast, plain: "a second idea that goes against what you might expect" }
   - { id: choice-word, term: choice, plain: "two or more things, one of which may be the case" }
+  - { id: accusative, term: accusative, plain: "a case form that an Arabic noun takes in some places in a sentence" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -42,17 +43,21 @@ steps:
         text: |
           A **contrast** is a second idea that goes against what you might expect.
 
-          {w:lakin} means but. It comes before a verb or a noun ending in -u.
+          {w:lakin} means but. A verb or a noun may follow, and it does not change the case of that noun.
 
-          {w:lakinna} also means but. It comes before a noun ending in -a, or before a suffix, which is a part joined to the end of a word.
+          {w:lakinna} also means but. It puts its noun in the **accusative** case, or takes a suffix, which is a part joined to the end of a word. A verb does not come straight after it.
 
           {w:aw} means or. It is not a contrast. It offers a choice between two things.
 
           In the first two models, {w:wa} stands in front of the word for but.
+
+          Both words for but have a long a after the l, shown in Latin letters as ā. The usual Arabic spelling does not write an alif for it.
       - type: gloss
         term: contrast
       - type: gloss
         term: choice-word
+      - type: gloss
+        term: accusative
       - type: words
         title: Model sentences
         entries: [u5-s-lakin, u5-s-lakinna, u5-s-aw]
@@ -61,11 +66,11 @@ steps:
         setup: "Look at the second model: The library is small, but its books are many."
         moves:
           - { label: Find the surprise, text: "Small library, many books: the second goes against what you expect." }
-          - { label: Look after the word, text: "A word for books follows, ending in -a before the suffix -ha." }
+          - { label: Look after the word, text: "A word for books follows, in the accusative: here -a before the suffix -ha." }
           - { label: Choose the form, text: "That calls for lakinna, not lakin." }
       - type: text
         text: |
-          To choose between the two words for but, look at what follows. A verb or a noun ending in -u goes with the first. A noun ending in -a, or a suffix, goes with the second.
+          To choose between the two words for but, look at what follows. A verb goes with the first. A suffix, or an accusative noun as in this model, goes with the second. Other nouns do not always show case with -u or -a.
 
           Now keep jobs apart. A contrast surprises the listener. A reason explains. In the third model, Salma does one of two things, reading or drawing, so no idea goes against another.
 
@@ -120,16 +125,16 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "An invented report says: the museum room is small, but it fills up fast. In Arabic, a verb would follow but here. Which word for but fits?"
+        prompt: "An invented report says: the museum room is large, but it fills up quickly. In Arabic, a verb would follow but here. Which word for but fits?"
         options:
           - { id: lakin, text: "{w:lakin}", correct: true, feedback: "Yes. A verb follows, so this word fits." }
-          - { id: lakinna, text: "{w:lakinna}", feedback: "This one comes before a noun ending in -a or a suffix." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This one comes before an accusative noun or a suffix, not straight before a verb." }
           - { id: aw, text: "{w:aw}", feedback: "This means or." }
         reason:
           prompt: "Why is it a contrast?"
           options:
-            - { id: surprise, text: "Filling fast adds a turn you might not expect.", correct: true, feedback: "Yes. The second idea is unexpected." }
-            - { id: cause, text: "Filling fast is why the room is small.", feedback: "A crowd does not change the size of a room." }
+            - { id: surprise, text: "A large room is not expected to fill so fast.", correct: true, feedback: "Yes. The second idea is unexpected." }
+            - { id: cause, text: "Filling fast is why the room is large.", feedback: "A crowd does not change the size of a room." }
             - { id: pick, text: "The reader may pick one of the two, not both.", feedback: "The report says both are true." }
         unsure: "Is the word after but a verb or a noun with a suffix?"
         hint: "Match the form to what comes after it."
@@ -141,7 +146,7 @@ steps:
             - { id: liana, text: "{w:li-anna}", feedback: "This gives a reason, not a choice." }
 
 recall:
-  - { id: ar-g09.u5.l20.r1, q: "When do you use lakinna rather than lakin?", a: "Use lakinna before a noun ending in -a or before a suffix. Use lakin before a verb or a noun ending in -u." }
+  - { id: ar-g09.u5.l20.r1, q: "When do you use lakinna rather than lakin?", a: "Use lakinna with an accusative noun or a suffix. lakin can stand before a verb and does not change the case of a noun." }
   - { id: ar-g09.u5.l20.r2, q: "Which word means or, and is it a contrast?", a: "{w:aw}. It offers a choice, so it is not a contrast." }
 
 paper:

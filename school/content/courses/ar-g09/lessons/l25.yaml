@@ -50,9 +50,9 @@ steps:
         text: |
           Before you write, ask who will read. A boy or man is addressed with ʿazīzī, "my dear". A girl or woman is addressed with ʿazīzatī. For a group of friends, the phrase in the table means "my dear friends".
 
-          The question "How are you?" changes too. It ends in -ka for one boy or man, -ki for one girl or woman, and -kum for a group. In this course, the name after "my dear" ends in -u, without an n.
+          The question "How are you?" changes too. It ends in -ka for one boy or man, -ki for one girl or woman, and -kum for a group of men or a mixed group. For women only it is -kunna, and for two people -kumā. A name spoken to directly usually ends in -u without n, as in Samīru; a name like Hudā cannot show it.
 
-          A greeting such as as-salāmu ʿalaykum can follow the name. The answer to it is wa-ʿalaykumu s-salām. You can also say marḥaban, a friendly word of welcome.
+          The set greeting as-salāmu ʿalaykum can follow the name; it usually keeps -kum even for one person. The answer to it is wa-ʿalaykumu s-salām. You can also say marḥaban, a friendly word of welcome.
       - type: gloss
         term: formal
       - type: words
@@ -86,7 +86,7 @@ steps:
           - { id: woman, label: "One girl or woman" }
           - { id: group, label: "A group" }
         items:
-          - { id: a, text: "{w:u7-kayfa-p}", category: group, feedback: "The ending -kum speaks to a group." }
+          - { id: a, text: "{w:u7-kayfa-p}", category: group, feedback: "The ending -kum speaks to a group of men or a mixed group." }
           - { id: b, text: "{w:u7-aziz-m}", category: man, feedback: "ʿazīzī with the name Samir speaks to one boy." }
           - { id: c, text: "{w:u7-kayfa-f}", category: woman, feedback: "The ending -ki speaks to one girl or woman." }
           - { id: d, text: "{w:u7-aziza-many}", category: group, feedback: "It names friends, more than one." }
@@ -134,7 +134,7 @@ steps:
             - { id: man, text: "{w:u7-aziza-many} then {w:u7-kayfa-m}", feedback: "The first line fits a group, but the question speaks to one man." }
 
 recall:
-  - { id: ar-g09.u7.l25.r1, q: "Which endings on 'how are you' speak to a man, a girl and a group?", a: "-ka for a boy or man, -ki for a girl or woman, -kum for a group." }
+  - { id: ar-g09.u7.l25.r1, q: "Which endings on 'how are you' speak to a man, a girl and a group?", a: "-ka for a boy or man, -ki for a girl or woman, -kum for a group of men or a mixed group." }
   - { id: ar-g09.u7.l25.r2, q: "What does a formal letter name at the top instead of a first name?", a: "The reader's title, such as {w:u7-sayyid-mudir}." }
 
 paper:

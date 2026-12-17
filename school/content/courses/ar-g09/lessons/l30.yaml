@@ -45,7 +45,7 @@ steps:
         entries: [wa, fa, thumma]
       - type: text
         text: |
-          **wa** joins words or sentences. **fa** usually joins sentences and shows the story moving on, like "and so" or "and then"; it is generally used when the subject changes. Both are written joined to the next word. **thumma** means "then".
+          **wa** joins words or sentences. **fa** usually shows that the next event follows closely or as a result, like "and so" or "and then". Both are written joined to the next word. **thumma** means "then", usually after a gap. A change of subject alone does not decide.
       - type: gloss
         term: merge
       - type: words
@@ -53,7 +53,7 @@ steps:
         entries: [u8-a-3, u8-a-4, u8-s-1]
       - type: text
         text: |
-          The new sentence uses **wa**. It also uses one wider idea: tidying the library, in place of the books. "It" then stands for the library, so the word is not said again. A wider word is fair only if it stays true to the account.
+          The new sentence names the students once, because they did both jobs. It keeps **thumma**, since the tables were cleaned after the books were put in order. It still says "the old books" and "the tables". Saying that they cleaned the whole library would add something the account does not say.
       - type: words
         title: The next part of the summary
         entries: [u8-s-2, u8-s-3]
@@ -63,7 +63,7 @@ steps:
         moves:
           - { label: Keep, text: "The finding: {w:u8-s-2}" }
           - { label: Drop, text: "That she told the teacher. The next line still makes sense." }
-          - { label: Join, text: "The subject changes to the teacher, so fa fits: {w:u8-s-3}" }
+          - { label: Join, text: "The wall comes next, as a result of the find, so fa fits: {w:u8-s-3}" }
       - type: more
         title: Where this comes from
         text: "The uses of wa, fa and thumma follow Thatcher's grammar of 1911, restated. They are usual uses, not rules that never fail."
@@ -73,21 +73,21 @@ steps:
         text: |
           An account often shrinks in two ways. First, some sentences are dropped. Second, two sentences are merged into one. Merging works best when both sentences have the same people, because they need naming only once.
 
-          Look at what the connector does at each join. Is it only adding one job to another? Is the story moving on to a new doer? Is one thing simply later than the other? Answer that before you choose the word.
+          Look at what the connector does at each join. Is it only adding one job to another? Does one thing lead straight on to the next? Is one thing simply later than the other? Answer that before you choose the word.
   - id: try
     title: One sentence for two
     minutes: 4
     blocks:
       - type: words
-        title: Two things the visitors did
-        entries: [u8-b-3, u8-b-4]
+        title: What the fathers and mothers did
+        entries: [u8-b-2, u8-b-3, u8-b-4]
       - type: choice
         id: merge-two
         evidence: guided
         prompt: "Which one sentence keeps both of these events?"
         options:
           - { id: both, text: "{w:u8-b-sum-2}", correct: true, feedback: "Yes. It keeps the drawings and the story, joined by wa." }
-          - { id: came, text: "{w:u8-b-sum-1}", feedback: "This says that families came. It has neither the drawings nor the story." }
+          - { id: came, text: "{w:u8-b-sum-1}", feedback: "This says that fathers and mothers came. It has neither the drawings nor the story." }
           - { id: first, text: "{w:u8-b-3}", feedback: "This keeps the drawings only. The story is lost." }
         unsure: "Check each choice for two things: drawings and a story."
         hint: "Read the English under each line."
@@ -112,7 +112,7 @@ steps:
         evidence: independent
         prompt: "An invented account: a bell rang, and so the players stopped. You want the Arabic connector for \"and so\". Which is it?"
         options:
-          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. It shows the story moving on, and the subject changes here." }
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. It shows that the second event follows from the first." }
           - { id: wa, text: "{w:wa}", feedback: "This joins with a plain and. It does not by itself say and so." }
           - { id: thumma, text: "{w:thumma}", feedback: "This means then. It does not by itself say and so." }
         unsure: "Which of the three has and so among its meanings?"
@@ -125,7 +125,7 @@ steps:
             - { id: thumma, text: "{w:thumma}", feedback: "This says then, an order the account does not give." }
 
 recall:
-  - { id: ar-g09.u8.l30.r1, q: "What does fa usually show, and when is it generally used?", a: "It usually shows the story moving on, and is generally used when the subject changes." }
+  - { id: ar-g09.u8.l30.r1, q: "What does fa usually show?", a: "That the next event follows closely, or as a result." }
   - { id: ar-g09.u8.l30.r2, q: "Which connector means then?", a: "{w:thumma}" }
 
 paper:
@@ -135,5 +135,5 @@ paper:
 
 explore:
   - title: Count what went
-    text: "Compare {w:u8-b-2} with {w:u8-b-sum-1}. What did the summary put in place of two words, and what did it add from another sentence?"
-    answer: "It says families in place of fathers and mothers. It adds the open day at the school, which comes from the first sentence of the news."
+    text: "Compare {w:u8-b-2} with {w:u8-b-sum-1}. Who is named in both, and what did the summary add from another sentence?"
+    answer: "It puts nothing in place of the fathers and mothers: they are still named. It adds the open day at the school, which comes from the first sentence of the news."

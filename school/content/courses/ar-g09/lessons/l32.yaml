@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          An invented writer sends Karim a short letter about a visit. You must tell a friend what the letter says in one Arabic sentence.
+          An invented boy sends his friend Karim a short letter about a visit. You must tell a friend what the letter says in one Arabic sentence.
       - type: words
         title: The letter
         entries: [u8-l-1, u8-l-2, u8-l-3, u8-l-4]
@@ -50,9 +50,9 @@ steps:
         term: viewpoint
       - type: text
         text: |
-          The letter says "I visited". A summary is told by someone else, so it says "the writer visited". This change of viewpoint changes the form of the words.
+          The letter says "I visited". In this exercise another person retells it, so the summary says "the writer visited". The writer is a boy, so the words take the forms for "he". A writer summarising his own letter could keep "I".
 
-          The letter also says the grandfather taught the writer. The summary says the writer learned from him, using a verb of form V with the added ta-. Form V usually turns form II back on the doer: "teach oneself", that is, learn.
+          The letter also says the grandfather taught the writer. The summary says the writer learned from him, using a verb of form V with the added ta-. Form V usually turns form II back on the doer: here the doer comes to know something, that is, learns, with or without a teacher.
       - type: example
         title: A worked example
         setup: "Shorten the four lines of the letter."
@@ -104,14 +104,19 @@ steps:
         prompt: "Write a summary of the library day in four or five Arabic sentences, with a plain English line under each."
         model: |
           {w:u8-a-1}
+          The students gathered in the library on Thursday morning.
 
           {w:u8-s-1}
+          The students put the old books in order, then cleaned the tables.
 
           {w:u8-s-2}
+          Then Huda found an old map.
 
           {w:u8-s-3}
+          So the teacher put it on the wall.
 
           {w:u8-a-8}
+          In the end they drank juice and left.
         criteria:
           - "The events are in the same order as in the account."
           - "No line says something the account does not say."
@@ -143,7 +148,7 @@ steps:
 
 recall:
   - { id: ar-g09.u8.l32.r1, q: "What are the four moves for writing a summary?", a: "Mark the main events, drop small details, join what is left, and check it against the account." }
-  - { id: ar-g09.u8.l32.r2, q: "Why may a summary of a letter say the writer where the letter says I?", a: "Because someone else is now telling what the writer did." }
+  - { id: ar-g09.u8.l32.r2, q: "Why may a summary of a letter say the writer where the letter says I?", a: "Because in that exercise someone else is telling what the writer did." }
 
 paper:
   title: Without a screen
@@ -153,4 +158,4 @@ paper:
 explore:
   - title: One sentence for the library day
     text: "Say in one English sentence what happened on the library day. Then name what you had to leave out."
-    answer: "For example: the students tidied the library and a found map was put on the wall. This leaves out, among other things, the meeting time, the juice and the leaving."
+    answer: "For example: the students put the old books in order and cleaned the tables, and then the map Huda found was put on the wall. This leaves out, among other things, the meeting time, the juice and the leaving."

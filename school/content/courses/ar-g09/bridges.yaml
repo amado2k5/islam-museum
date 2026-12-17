@@ -3,7 +3,7 @@ cards:
   - id: ar-g09.bridge.letters
     title: "Reading with help"
     minutes: 2
-    idea: "Arabic is written from **right to left**. The Latin letters beside each word are a guide to its sound. A line over a, i or u makes the sound long. A dot under a letter marks a heavier sound."
+    idea: "Arabic is written from **right to left**. The Latin letters beside each word are a guide to its sound. A line over a, i or u makes it long. ʿ is the letter ʿayn and ʾ is hamza, a catch in the throat. A dot under s, d, t or z marks a heavier sound; ḥ is a different, breathy h. Pairs such as th, sh, kh, gh and dh stand for one Arabic letter. A doubled consonant is held longer. Endings such as -u or -a are written Arabic forms. This page cannot check how you say them."
     question:
       id: letters
       prompt: "What does a line over a vowel, as in kitābun, tell you?"
@@ -14,7 +14,7 @@ cards:
           feedback: "Yes. Hold that vowel longer."
         - id: heavy
           text: "The vowel sound is heavy."
-          feedback: "A dot under a letter marks a heavier sound, not a line."
+          feedback: "Under s, d, t or z, a dot marks a heavier sound. A line marks length."
         - id: silent
           text: "The vowel is not said."
           feedback: "It is said, and held longer."
@@ -40,8 +40,8 @@ cards:
         - id: we
           text: "A we."
           feedback: "We has its own ending, not -at."
-      unsure: "Compare the verb for Salma in the example with the verb for a boy."
-      hint: "Look at the end of the first word in the example."
+      unsure: "Compare a past verb about a boy with one about a girl."
+      hint: "Think of which person the added t belongs to."
     example: "{w:kataba} means he wrote. With she: {w:u2-s-ajlasa} This means: Salma sat her sister on the chair."
     used_in: "All units."
   - id: ar-g09.bridge.present
@@ -72,7 +72,7 @@ cards:
     idea: "Some small words stand before a noun. **fī** means in, **ilā** means to, and **min** means from. You will meet them inside sentences."
     question:
       id: prepositions
-      prompt: "In the example sentence, what does ilā tell you?"
+      prompt: "Read this sentence. What does ilā tell you in it? {w:u2-s-arsala}"
       options:
         - id: to
           text: "Where the letter was sent to."

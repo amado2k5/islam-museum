@@ -62,13 +62,17 @@ investigation:
           id: card
           prompt: "Copy your four sentences in order, with English under each. Beside each, write the numbers of the account sentences it comes from."
           model: |
-            {w:u8-a-1} From sentence 1.
+            {w:u8-a-1}
+            The students gathered in the library on Thursday morning. From sentence 1.
 
-            {w:u8-s-1} From sentences 3 and 4.
+            {w:u8-s-1}
+            The students put the old books in order, then cleaned the tables. From sentences 3 and 4.
 
-            {w:u8-s-2} From sentence 5.
+            {w:u8-s-2}
+            Then Huda found an old map. From sentence 5.
 
-            {w:u8-s-3} From sentence 7.
+            {w:u8-s-3}
+            So the teacher put it on the wall. From sentence 7.
           criteria:
             - "There are four sentences and each has its English."
             - "The source numbers rise from the first line to the last."
@@ -113,15 +117,15 @@ checks:
         goal: ar-g09.u8.o30
         kind: source
         show: "q:28:25"
-        rationale: "Uses the word Then in the English shown to choose a connector, from lesson 30. It does not ask what the verse means."
+        rationale: "Reads the joined connector on the first Arabic word of a verse, after lesson 30."
         type: choice
-        prompt: "The English meaning uses the word Then. In an Arabic sentence of your own, which course word means then?"
+        prompt: "Look at the first word of the Arabic verse. The English begins with Then. Which course connector is joined to the front of that first word?"
         options:
-          - { id: thumma, text: "{w:thumma}", correct: true, feedback: "Yes. It means then." }
-          - { id: wa, text: "{w:wa}", feedback: "This means and. It does not by itself say then." }
-          - { id: lakin, text: "{w:lakin}", feedback: "This means but, which marks a contrast." }
-        unsure: "Think of the three connectors and their English."
-        hint: "Match the English word, not the story."
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The first word begins with fa. In English it can be Then, as here, or So." }
+          - { id: thumma, text: "{w:thumma}", feedback: "thumma also means then, but it is a separate word and does not begin this verse." }
+          - { id: wa, text: "{w:wa}", feedback: "Look at the first letter again. It is not the letter for wa." }
+        unsure: "The verse starts at the right. Compare its first letter with each choice."
+        hint: "Read the first letter, not the English word."
       - id: ar-g09.u8.ca.4
         goal: ar-g09.u8.o32
         kind: apply
@@ -180,24 +184,24 @@ checks:
         goal: ar-g09.u8.o30
         kind: source
         show: "q:12:63"
-        rationale: "Uses the word So in the English shown to choose a connector, from lesson 30. It does not ask what the verse means."
+        rationale: "Reads the joined connector on the first Arabic word of a verse, after lesson 30."
         type: choice
-        prompt: "The English meaning begins with So. In an Arabic sentence of your own, which course word usually shows and so?"
+        prompt: "Look at the first word of the Arabic verse. The English begins with So. Which course connector is joined to the front of that first word?"
         options:
-          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. It usually shows the story moving on." }
-          - { id: thumma, text: "{w:thumma}", feedback: "This means then. It does not by itself say and so." }
-          - { id: lakin, text: "{w:lakin}", feedback: "This means but, which marks a contrast." }
-        unsure: "Which connector is written joined and moves a story on?"
-        hint: "Recall the meanings of the connectors."
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The first word begins with fa, written joined." }
+          - { id: thumma, text: "{w:thumma}", feedback: "thumma is a separate word and does not begin this verse." }
+          - { id: lakin, text: "{w:lakin}", feedback: "lakin means but, and it is not the start of this word." }
+        unsure: "The verse starts at the right. Compare its first letter with each choice."
+        hint: "Read the first letter of the first word."
       - id: ar-g09.u8.cb.4
         goal: ar-g09.u8.o32
         kind: apply
         rationale: "Choosing lines for a summary of the open day, using lessons 30 and 32."
         type: choice
-        prompt: "In the open day news, visitors looked at drawings and listened to a story. Which one line reports both?"
+        prompt: "In the open day news, the fathers and mothers looked at drawings and listened to a story. Which one line reports both?"
         options:
           - { id: both, text: "{w:u8-b-sum-2}", correct: true, feedback: "Yes. It holds both actions." }
-          - { id: came, text: "{w:u8-b-sum-1}", feedback: "This reports only that families came." }
+          - { id: came, text: "{w:u8-b-sum-1}", feedback: "This reports only that fathers and mothers came." }
           - { id: home, text: "{w:u8-b-5}", feedback: "This reports only the going home." }
         unsure: "Look for drawings and a story in one line."
         hint: "Check each line for both actions."

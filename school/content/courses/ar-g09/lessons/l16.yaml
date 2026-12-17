@@ -6,7 +6,7 @@ title: "Name that shape"
 question: "Can you name the form of a verb you meet?"
 outcome:
   id: ar-g09.u4.o16
-  can: name the form of a verb you meet by finding its added letters and checking that the root remains
+  can: name the form of a verb you meet by using its added letters and vowels as clues and checking the root
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -43,9 +43,9 @@ steps:
     blocks:
       - type: text
         text: |
-          A **pattern** is the shape that holds the root. Each derived form adds one or more letters to the three root letters, and that changes the meaning. To name a form, work in order.
+          A **pattern** is the shape that holds the root: its vowels and any added letters. To name a form, work in order.
 
-          First, if the verb is in the present, set aside the **person prefix**, such as ya-. Second, look for added letters. Third, check that three root letters remain. Fourth, look the verb up.
+          First, in the present, note the vowel of the **person prefix**, such as ya- or yu-, then set the prefix aside. Second, compare the whole shape with the past and present patterns. Added letters are a clue, not a proof. Third, check that three root letters remain. Fourth, look the verb up.
       - type: gloss
         term: pattern
       - type: gloss
@@ -59,6 +59,9 @@ steps:
           - { label: With ta-, cells: ["V tafaʿʿala, VI tafāʿala", "ta- in front of form II or III shapes."] }
           - { label: With n, cells: ["VII infaʿala", "n before the first root letter."] }
           - { label: With t or st, cells: ["VIII iftaʿala, X istafʿala", "t after the first root letter, or s and t before it."] }
+      - type: text
+        text: |
+          The present can hide a form. In {w:ajlasa-pres}, form IV, no added letter is left after yu-: the hamza of the past has gone. So compare vowels too. II, III and IV take u on the prefix and i on the second root letter. V and VI take a on both.
       - type: figure
         asset: ar-g09-u4-long-shapes
       - type: text
@@ -112,7 +115,7 @@ steps:
         evidence: guided
         prompt: "What shows that the word meaning and teaches you is form II?"
         options:
-          - { id: double, text: "Its middle root letter is written and said twice.", correct: true, feedback: "Yes. The doubled middle letter is the mark of form II." }
+          - { id: double, text: "Its middle root letter is doubled: one letter, said twice.", correct: true, feedback: "Yes. Arabic writes it once with a doubling mark; Latin spelling writes ll." }
           - { id: yu, text: "Its front has yu, which only form II verbs use.", feedback: "Forms II, III and IV all take u in the present." }
           - { id: ka, text: "Its ending ka shows that the form is II.", feedback: "That ending means you. It can follow many forms." }
         unsure: "Compare the middle of the word with the patterns in the table."
@@ -146,7 +149,7 @@ steps:
             - { id: five, text: "Form V.", feedback: "Form V has ta- in front and a doubled middle letter." }
 
 recall:
-  - { id: ar-g09.u4.l16.r1, q: "What are the steps for naming a form?", a: "Set aside any person prefix, look for added letters, check that three root letters remain, then look the verb up." }
+  - { id: ar-g09.u4.l16.r1, q: "What are the steps for naming a form?", a: "Note the prefix vowel and set the prefix aside, compare the shape with the past and present patterns, check for three root letters, then look the verb up." }
   - { id: ar-g09.u4.l16.r2, q: "Why is a verb that starts ist- not always form X?", a: "The s can be the first root letter with an added t after it, as in form VIII." }
 
 paper:

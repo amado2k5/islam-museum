@@ -10,8 +10,8 @@ likely_error: "Mixing the forms for a man, a woman and a group."
 repair: "Decide who will read before you write. Then check the word for 'dear', the ending on the question and the sign-off, all against that one reader."
 summary_points:
   - "A letter opens by naming the reader, then greets and may ask how they are."
-  - "The endings -ka, -ki and -kum speak to a boy or man, a girl or woman, and a group."
-  - "News in the body often uses verbs ending in -tu, meaning I. A yes-or-no question starts with hal."
+  - "The endings -ka, -ki and -kum speak to a boy or man, a girl or woman, and a group of men or a mixed group. -kum can also show respect to one person."
+  - "News in the body often uses verbs ending in -tu, meaning I. A yes-or-no question can start with hal."
   - "A formal letter uses titles and respectful plurals, and closes with 'Yours sincerely' and a name."
 key_visual: ar-g09-u7-letter-parts
 handout:
@@ -44,8 +44,8 @@ investigation:
             - { id: b, text: "{w:u7-kayfa-m}", category: no, feedback: "The ending -ka speaks to a boy or man." }
             - { id: c, text: "{w:u7-kayfa-f}", category: yes, feedback: "The ending -ki speaks to a girl." }
             - { id: d, text: "{w:u7-aziz-m}", category: no, feedback: "It names Samir, a boy." }
-            - { id: e, text: "{w:salam}", category: yes, feedback: "This greeting can open a letter to Huda." }
-            - { id: f, text: "{w:u7-kayfa-p}", category: no, feedback: "The ending -kum speaks to a group." }
+            - { id: e, text: "{w:salam}", category: yes, feedback: "This set greeting can open a letter to Huda. It usually keeps -kum even for one person." }
+            - { id: f, text: "{w:u7-kayfa-p}", category: no, feedback: "The ending -kum speaks to a group of men or a mixed group." }
           hint: "Check the ending first, then the name."
     - id: middle
       title: Choose the news
@@ -94,14 +94,35 @@ investigation:
           id: explain-letter
           prompt: "Copy your letter on paper. Then write in English how you know every line speaks to Huda."
           model: |
-            The first line uses the word for a girl with Huda's name. The question about the museum uses a verb that speaks to a girl. The sign-off ends in -ki, which speaks to the reader as a girl.
+            {w:u7-aziza-f}
+            My dear Huda
+
+            {w:salam}
+            Peace be on you (hello)
+
+            {w:u7-kayfa-f}
+            How are you?
+
+            {w:u7-l2-1}
+            I travelled with my family to a small town.
+
+            {w:u7-l2-3}
+            Do you remember our day at the museum?
+
+            {w:u7-maa-tahiyyati}
+            With best greetings
+
+            {w:u7-sadiqatuki}
+            Your friend, Salma
+
+            Why it fits Huda: her name follows the word for a girl, the question about the museum uses a verb that speaks to a girl, and the sign-off ends in -ki. The set greeting keeps -kum even for one person.
           criteria:
             - "It points to the opening word and the name."
             - "It points to at least one ending."
             - "It says who writes and who reads."
   product: "A letter of six or seven model lines to Huda, with its plain English under each line and a note on the forms."
   self_check:
-    - "Every form that speaks to the reader is for one girl."
+    - "Every form that speaks to the reader is for one girl, apart from the set greeting."
     - "My lines run opening, news, question, closing."
     - "I added no news that my lines do not say."
     - "I compared each copied line with the model."
@@ -139,21 +160,21 @@ checks:
         goal: ar-g09.u7.o25
         kind: source
         show: "q:24:27"
-        rationale: "Reads the English of a verse about greeting before entering, after lesson 25."
+        rationale: "Reads one Arabic word of a verse that shares its letters with the greeting of lesson 25."
         type: choice
-        prompt: "Read the English of this verse. Which statement keeps to what it says about greeting?"
+        prompt: "In the Arabic of this verse, find the word with the letters s, l and m, as in the greeting salām. The English renders it 'invoking peace'. Which small connector is joined to its front?"
         options:
-          - { id: enter, text: "Before entering another's house, invoke peace on its people.", correct: true, feedback: "Yes. The English speaks of announcing and invoking peace before entering." }
-          - { id: leave, text: "When leaving another's house, invoke peace on its people.", feedback: "The English speaks of entering, not leaving." }
-          - { id: letter, text: "Before writing to another house, invoke peace on its people.", feedback: "Nothing in the English is about writing a letter." }
-        unsure: "Find the words that say when the peace is given."
-        hint: "Compare each statement with the words about houses."
+          - { id: wa, text: "{w:wa}", correct: true, feedback: "Yes. The word is wa-tusallimū, with wa joined in front." }
+          - { id: fa, text: "{w:fa}", feedback: "Look at the first letter of the word again. It is not f." }
+          - { id: thumma, text: "{w:thumma}", feedback: "thumma is written as a separate word, not joined to the front." }
+        unsure: "Look for the letters s and l together, then read the letter at the right-hand start of that word."
+        hint: "Arabic is read from right to left, so the front of the word is on the right."
       - id: ar-g09.u7.ca.4
         goal: ar-g09.u7.o27
         kind: apply
         rationale: "Matching an answer to a question, from lesson 27."
         type: choice
-        prompt: "A friend wrote {w:u7-l1-3} You agree. Which reply answers it?"
+        prompt: "Your friend Samir, a boy, wrote {w:u7-l1-3} You agree. Which reply answers it?"
         options:
           - { id: yes, text: "{w:u7-l1-ans}", correct: true, feedback: "Yes. It says yes and that the picture will be sent." }
           - { id: ask, text: "{w:u7-l3-3}", feedback: "This is another question, about borrowing something." }
@@ -204,15 +225,15 @@ checks:
         goal: ar-g09.u7.o25
         kind: source
         show: "q:24:27"
-        rationale: "Reads whom the English addresses, after lesson 25."
+        rationale: "Reads one Arabic word of a verse that is also inside the greeting of lesson 25."
         type: choice
-        prompt: "Read the English of this verse. To whom is the greeting of peace to be offered?"
+        prompt: "The greeting {w:salam} ends in ʿalaykum, 'on you'. In the verse, find the word with the letters s, l and m. The next word begins like ʿalaykum. What does that next word mean?"
         options:
-          - { id: folk, text: "To the people of the house being entered.", correct: true, feedback: "Yes. The English says peace upon the folk thereof." }
-          - { id: own, text: "To the people of the visitor's own home.", feedback: "The English speaks of houses other than your own." }
-          - { id: road, text: "To the people met on the road to a house.", feedback: "The English does not mention people on a road." }
-        unsure: "Find the words that come after 'peace upon'."
-        hint: "Which house is the verse about?"
+          - { id: upon, text: "Upon, or on", correct: true, feedback: "Yes. It is ʿalā, 'upon', which is also the start of ʿalaykum." }
+          - { id: from, text: "From, or out of", feedback: "The greeting of peace goes on or upon someone, not out of them." }
+          - { id: with, text: "With, or along with", feedback: "The English of the verse says 'invoking peace upon the folk'." }
+        unsure: "Compare the first two letters of that word with ʿalaykum in the greeting."
+        hint: "The English of the verse has a small word between 'peace' and 'the folk'."
       - id: ar-g09.u7.cb.4
         goal: ar-g09.u7.o26
         kind: apply

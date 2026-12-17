@@ -272,7 +272,7 @@ All from Thatcher, *Arabic Grammar of the Written Language* (1911), restated; pa
 - II: strengthens the meaning (kasara, kassara), or usually makes someone do or become (ʿalima, ʿallama); a verb with no object gains one, a verb with one object can take two; sometimes "consider someone ..." (ṣaddaqa); also makes verbs from nouns (pp. 100-101).
 - III: relates the action to a person (kātaba, write to someone) or an attempt (sābaqa, compete); it takes a direct object, the person (p. 102).
 - IV: causative (ajlasa, seat); II and IV are both causatives, sometimes with different shades (ʿallama teach, aʿlama inform); also forms verbs from nouns (pp. 103-104).
-- V: reflexive of II (taʿallama, "teach oneself", learn; tafarraqa); also from nouns, and "to think or present oneself as" (p. 108).
+- V: reflexive of II (taʿallama, learn, with or without a teacher; tafarraqa); also from nouns, and "to think or present oneself as" (p. 108).
 - VI: reflexive of III, "one another"; with a verb in the singular the subject is a plural or a collective; also "to pretend" (p. 109).
 - VII: originally reflexive of I, generally a passive sense (inkasara, inkashafa); not formed from roots beginning with hamza, w, y, r, l or n (pp. 111-112).
 - VIII: a t comes after the first root letter; reflexive of I (ijtamaʿa), also doing something for oneself, sometimes "with one another" (pp. 95-96, 114). After some first letters the t changes (ṣ, ḍ, ṭ, ẓ, d, dh, z, th) (p. 113): use only verbs where it stays t.
@@ -280,7 +280,7 @@ All from Thatcher, *Arabic Grammar of the Written Language* (1911), restated; pa
 - Finding the root: take away the added letters of the pattern (the doubling, the long ā, the opening alif or hamza, ta-, n, t, sta) and look for the three that remain. This is a working method worked out from the patterns (pp. 94-96), not a sentence of the book; it needs care with weak and doubled roots.
 
 **Connecting words**
-- wa joins words or sentences; fa usually joins sentences and shows the story moving on ("and so", "and then"), and is generally used when the subject changes. Both are written joined (p. 313). fa with a subjunctive can mean "so that" (p. 313).
+- wa joins words or sentences; fa usually shows that the next event follows closely or as a result ("and so", "and then"); thumma usually comes after a gap; a change of subject alone does not decide. Both are written joined (p. 313). fa with a subjunctive can mean "so that" (p. 313).
 - wa before a sentence that starts with a noun can mean "while" (p. 314).
 - li with a subjunctive: "so that" (p. 314).
 - thumma "then, thereupon"; baynamā "while"; ḥattā "until"; aw "or"; kay, likay "in order that" with the subjunctive (p. 317).
@@ -291,3 +291,5 @@ All from Thatcher, *Arabic Grammar of the Written Language* (1911), restated; pa
 
 **Not checked against a page (write lessons carefully)**
 - The position of the verb and agreement rules, the case endings after prepositions and after kāna, letter openings and closings, and the use of inna after "he said" were not read on a page for this bank; they are general knowledge of the AI writer.
+
+Added after the first review (16 December 2026): u3-taawana (lesson 10, in place of talaaaba), u3-s-yatahaadathu and u4-sawfa (units 3 and 4), u5-s-wa-two and u5-s-fa-one (lesson 17), u7-l1-no (lesson 27).

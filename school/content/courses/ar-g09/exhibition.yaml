@@ -41,10 +41,10 @@ example:
 models:
   - level: clear
     label: "{w:u8-a-1} / {w:u8-a-3} / {w:u8-a-4} / {w:u8-a-5} / {w:u8-a-7}"
-    comment: "Clear. Five sentences copied from the account, in order and with nothing added. To make it strong, join the two tasks into one sentence and keep the link between finding the map and putting it up."
+    comment: "Clear. Five sentences from the account, in order, nothing added. To be strong, join the two tasks and keep the link from finding the map to putting it up. English: The students gathered in the library on Thursday morning. They put the old books in order. Then they cleaned the tables. Huda found an old map among the books. The teacher put the map on the wall."
   - level: strong
     label: "{w:u8-a-1} / {w:u8-s-1} / {w:u8-s-2} / {w:u8-s-3}"
-    comment: "Strong. Four sentences: who gathered and when, the two tasks joined in one, the find, and what followed. The weather and the juice are dropped. English: The students met in the library on Thursday morning and tidied and cleaned it. Then Hudā found an old map, so the teacher put it on the wall."
+    comment: "Strong. Four sentences: who gathered and when, the two tasks joined in one, the find, and what followed. The weather and the juice are dropped. English: The students gathered in the library on Thursday morning. They put the old books in order, then cleaned the tables. Then Huda found an old map, so the teacher put it on the wall."
 rubric:
   - criterion: Main events
     look: "A main event is missing."

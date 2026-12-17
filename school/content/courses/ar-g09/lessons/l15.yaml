@@ -3,7 +3,7 @@ unit: ar-g09.u4
 number: 15
 slug: the-welcome-desk
 title: "The welcome desk"
-question: "What does asta- often add (form X)?"
+question: "What does ista- often add (form X)?"
 outcome:
   id: ar-g09.u4.o15
   can: recognise a form X verb and choose among its usual meanings of asking, considering and causing
@@ -43,7 +43,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Form X has the pattern istafʿala: a short vowel, then **s** and **t**, then the three root letters. It is the reflexive of form IV, and it often has one of these senses.
+          Form X has the pattern istafʿala: a short vowel, then **s** and **t**, then the three root letters. One of its meanings turns a form IV action back on the doer. It has others too, so learn each verb in its sentence. Often it has one of these senses.
 
           It can have an **asking meaning**: asking for something. {w:istafhama} is to ask in order to understand.
 
@@ -77,10 +77,10 @@ steps:
     blocks:
       - type: text
         text: |
-          Two form X words from the Qur'an are shown inside their whole verses. Read only each word and its plain sense. One means "I shall ask forgiveness". The other means "he brought it out". In the first, the a- at the front means "I".
+          Two form X words from the Qur'an are shown inside their whole verses. Read only each word and its plain sense. One means "I ask forgiveness". In its verse the word sawfa comes before it and makes it future: "I shall ask forgiveness". The a- at the front means "I", so asta- here is a present verb. The other word means "he brought it out".
       - type: words
         title: Words in their verses
-        entries: [q-astaghfiru, q-istakhrajaha]
+        entries: [q-astaghfiru, q-istakhrajaha, u4-sawfa]
       - type: sort
         id: senses
         evidence: guided
@@ -90,7 +90,7 @@ steps:
           - { id: think, label: Considering }
           - { id: other, label: Another sense }
         items:
-          - { id: a, text: "The word meaning I shall ask forgiveness.", category: ask, feedback: "It asks for something: forgiveness." }
+          - { id: a, text: "The verb astaghfiru, I ask forgiveness.", category: ask, feedback: "It asks for something: forgiveness." }
           - { id: b, text: "{w:istahsana}", category: think, feedback: "He thought something was good." }
           - { id: c, text: "{w:istafhama}", category: ask, feedback: "He asked in order to understand." }
           - { id: d, text: "{w:istakhraja}", category: other, feedback: "He took something out: making it come out, not asking or judging." }

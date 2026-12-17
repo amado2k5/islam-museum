@@ -41,12 +41,12 @@ steps:
         term: yesno
       - type: words
         title: Friendly questions and an answer
-        entries: [u7-l1-3, u7-l1-ans, u7-l2-3, naam]
+        entries: [u7-l1-3, u7-l1-ans, u7-l1-no, u7-l2-3, naam]
       - type: text
         text: |
-          Put hal at the front, then write the rest as a plain sentence. In Karim's line, tursilu means "you send", and ilayya means "to me".
+          This course practises hal for yes-or-no questions; Arabic has other ways too. Put hal at the front, then write a plain sentence. In Karim's line, tursilu means "you send", and ilayya means "to me".
 
-          The answer begins with naʿam, "yes". Then it says what will happen: sa-ursiluhā ilayka ghadan, "I will send it to you tomorrow". The word for "it" points back to the picture, and ilayka means "to you", said to a boy.
+          The answer begins with naʿam, "yes". Then it says what will happen: sa-ursiluhā ilayka ghadan, "I will send it to you tomorrow". The word for "it" points back to the picture, and ilayka means "to you", said to a boy. A no answer begins with lā, "no". Samir could write the line that says he has no picture.
 
           Salma's question to Huda, about a shared day at a museum, uses a verb that speaks to a girl. It ends in -īna.
       - type: words
@@ -97,7 +97,7 @@ steps:
       - type: safety
         title: Pictures and questions
         text: |
-          A letter or message may ask for a picture or a detail about you. Do not send pictures or private details to anyone you do not know well. If a request makes you feel unsure or uncomfortable, tell a trusted adult straight away.
+          These letters are made up. Do not send them, and put no real photo or private detail in them. In real life, ask a trusted adult before sharing anything private, even with someone you know. Never give in to pressure or keep such a request secret: tell that adult, or another if the first cannot help.
 
   - id: transfer
     title: Ask somewhere new
@@ -127,7 +127,7 @@ steps:
             - { id: week, text: "{w:u7-l3-3}", feedback: "This asks to borrow something for longer." }
 
 recall:
-  - { id: ar-g09.u7.l27.r1, q: "What does hal do at the start of a sentence?", a: "It starts a yes-or-no question." }
+  - { id: ar-g09.u7.l27.r1, q: "What does hal do at the start of a sentence?", a: "It starts a yes-or-no question. It is the marker practised in this course." }
   - { id: ar-g09.u7.l27.r2, q: "How can an answer of yes begin?", a: "With {w:naam}, followed by what will happen." }
 
 paper:

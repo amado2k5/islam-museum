@@ -43,7 +43,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A **present verb** carries a **prefix**. In form V the pattern is yatafaʿʿalu. In form VI it is yatafāʿalu. The ta- of the form stays, and ya- goes in front of it.
+          A **present verb** carries a **prefix**. The list below shows the he-form, with ya-. In form V the pattern is yatafaʿʿalu. In form VI it is yatafāʿalu. The ta- of the form stays, and ya- goes in front of it.
 
           Two vowels matter. The prefix takes a, so you say ya- and not yu-. The second root letter also takes a.
 
@@ -56,7 +56,7 @@ steps:
         term: prefix
       - type: words
         title: Present verbs
-        entries: [taallama-pres, takallama-pres, tadhakkara-pres, taqaabala-pres, tahaadatha-pres]
+        entries: [taallama-pres, takallama-pres, tadhakkara-pres, taqaabala-pres, tahaadatha-pres, u3-s-yatahaadathu]
       - type: example
         title: A worked example
         setup: "The sign says {w:u3-s-yataallamu}"
@@ -66,7 +66,7 @@ steps:
           - { label: Read the sentence, text: "The verb stands first and stays in the one-person shape, though the children are many." }
       - type: text
         text: |
-          When the doer is female, the verb in these sentences starts ta- in place of ya-. In {w:u3-s-taallam-f} you see ta- twice: once for the doer and once for the form.
+          With she as the doer, the verb starts ta- in place of ya-. In {w:u3-s-taallam-f} you see ta- twice: once for the doer and once for the form.
       - type: words
         title: A form V request in a verse
         entries: [q-tafassahu]
@@ -105,7 +105,7 @@ steps:
     blocks:
       - type: text
         text: |
-          After learning {w:allama-pres}, it is tempting to begin every longer present verb with yu-. Forms V and VI begin with ya-, or ta- for a female doer. Say the two side by side: {w:allama-pres}, he teaches, and {w:taallama-pres}, he learns.
+          After learning {w:allama-pres}, it is tempting to begin every longer present verb with yu-. With he, forms V and VI begin ya-; with she, ta-. Other persons have other front letters, and ta- can also mean you. In all of them these forms take a, not u. Say the two side by side: {w:allama-pres}, he teaches, and {w:taallama-pres}, he learns.
 
   - id: transfer
     title: A new sign
@@ -123,16 +123,16 @@ steps:
           prompt: "Which clue shows the present?"
           options:
             - { id: ya, text: "The prefix ya- stands before the ta- of the form.", correct: true, feedback: "Yes. ya- is added for the present." }
-            - { id: double, text: "The middle letter of the root is written twice over.", feedback: "The past has the doubling too, so it cannot show the time." }
+            - { id: double, text: "The middle letter of the root is doubled in the word.", feedback: "The past has the doubling too, so it cannot show the time." }
             - { id: ta, text: "The letters ta stand somewhere inside the whole word.", feedback: "The past has ta- as well. Look at what comes before it." }
         unsure: "Which word starts differently from the past?"
         hint: "Look for the part that the past verb does not have."
         retry:
-          prompt: "Another one. A sign should say that people talk together now. Which word fits?"
+          prompt: "Another one. A sign should say that students talk together now. Which verb goes before ṭ-ṭullābu, the students?"
           options:
-            - { id: pres, text: "{w:tahaadatha-pres}", correct: true, feedback: "Yes. ya- shows the present, and the long ā shows form VI." }
-            - { id: past, text: "{w:tahaadatha}", feedback: "This is the past: they talked together." }
-            - { id: meet, text: "{w:taqaabala-pres}", feedback: "This is present and form VI, but it means they meet." }
+            - { id: pres, text: "{w:tahaadatha-pres}", correct: true, feedback: "Yes. It stays singular before the plural subject: {w:u3-s-yatahaadathu}" }
+            - { id: past, text: "{w:tahaadatha}", feedback: "This is the past: talked together." }
+            - { id: meet, text: "{w:taqaabala-pres}", feedback: "This is present and form VI, but it is about meeting." }
 
 recall:
   - { id: ar-g09.u3.l11.r1, q: "What are the present patterns of forms V and VI?", a: "V: yatafaʿʿalu. VI: yatafāʿalu." }

@@ -120,9 +120,9 @@ steps:
         evidence: independent
         prompt: "Which line about the open day passes all three checks?"
         options:
-          - { id: ok, text: "Families saw the drawings and heard a story.", correct: true, feedback: "Yes. Every part is in the news, in the same order." }
-          - { id: add, text: "Families saw the drawings and bought some.", feedback: "Nothing in the news says that anything was bought." }
-          - { id: order, text: "Families went home and then heard a story.", feedback: "In the news they hear the story before they go home." }
+          - { id: ok, text: "The parents saw the drawings and heard a story.", correct: true, feedback: "Yes. Every part is in the news, in the same order." }
+          - { id: add, text: "The parents saw the drawings and bought some.", feedback: "Nothing in the news says that anything was bought." }
+          - { id: order, text: "The parents went home and then heard a story.", feedback: "In the news they hear the story before they go home." }
         unsure: "Find each action of a line in the five sentences."
         hint: "Point to the sentence behind every action."
         retry:

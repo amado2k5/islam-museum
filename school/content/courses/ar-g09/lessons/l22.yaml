@@ -42,6 +42,8 @@ steps:
         text: |
           To report who did what, find the **action** first, which is the verb. Then ask who did it. That is the **doer**. Then ask what it was done to.
 
+          Word endings can help. In this lesson's sentences the doer often ends in -u, as in al-murshidu, the guide. Some plurals for people, such as the teachers, end in -ūna instead.
+
           Do not decide by the order of the English words. Decide by what each Arabic word does in the sentence, and check against the meaning.
 
           A sentence can hold two actions joined by {w:wa}. It often means *and*. Take each half on its own, with its own doer.
@@ -123,7 +125,7 @@ steps:
         evidence: independent
         prompt: "Read {w:u6-b-2} Here al-murshidu is the guide, al-madkhali the entrance, and {w:istaqbala} means he welcomed. Which report is right?"
         options:
-          - { id: guide, text: "The guide welcomed them at the entrance.", correct: true, feedback: "Yes. The guide is the doer and the visitors are the ones welcomed." }
+          - { id: guide, text: "The guide welcomed them at the entrance.", correct: true, feedback: "Yes. The guide is the doer, and the ones called them are welcomed." }
           - { id: rev, text: "They welcomed the guide at the entrance.", feedback: "This turns the doer and the receiver round." }
           - { id: meet, text: "The guide and they welcomed someone else.", feedback: "No third person appears in the sentence." }
         reason:
@@ -151,6 +153,6 @@ paper:
     Copy the Latin spelling of {w:u6-a-2}. Draw a line under each verb and a box round each doer. Then write in English who did each action.
 
 explore:
-  - title: Three words for the board
-    text: "For the cat story, write three pairs in English: doer and action. Use only what the two sentences say."
+  - title: Two pairs for the board
+    text: "For the cat story, write two pairs in English: doer and action. Use only what the two sentences say."
     answer: "Salma's cat went out; Salma searched. Where and when are extra pieces, not doers or actions."

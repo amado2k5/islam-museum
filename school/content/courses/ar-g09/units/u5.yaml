@@ -9,8 +9,8 @@ lessons: [ar-g09.u5.l17, ar-g09.u5.l18, ar-g09.u5.l19, ar-g09.u5.l20]
 likely_error: "Using a word for contrast where a reason is meant."
 repair: "Ask what the second part does. If it explains, give a reason with li-anna. If it goes against what you expect, use a word for but. If it offers a second option, use aw."
 summary_points:
-  - "wa adds, fa usually moves the story on and often marks a new subject, and thumma means then."
-  - "qabla and bada go before things. qabla an and bada an go before actions. lamma is used with a past action; baynama means while."
+  - "wa adds, fa usually shows a close follow-on or a result, and thumma usually means then, after a gap."
+  - "qabla and baʿda go before noun phrases. qabla an and baʿda an go before verb clauses. lamma is used with a past action; baynama means while."
   - "li-anna gives a reason. li and likay give an aim."
   - "lakin and lakinna mean but. aw offers a choice."
 key_visual: ar-g09-u5-link-map
@@ -50,14 +50,14 @@ investigation:
           evidence: guided
           prompt: "Which kind of join does each need?"
           categories:
-            - { id: thing, label: "bada or qabla, before a thing" }
-            - { id: action, label: "bada an or qabla an, before an action" }
+            - { id: thing, label: "qabla or baʿda + noun phrase" }
+            - { id: action, label: "qabla an or baʿda an + verb clause" }
           items:
-            - { id: a, text: "after the lesson", category: thing, feedback: "A lesson is a noun here." }
-            - { id: b, text: "before they left", category: action, feedback: "Leaving is an action." }
-            - { id: c, text: "before the meal", category: thing, feedback: "A meal is a thing." }
+            - { id: a, text: "after the lesson", category: thing, feedback: "The lesson is a noun phrase." }
+            - { id: b, text: "before they left", category: action, feedback: "They left has a verb." }
+            - { id: c, text: "before the meal", category: thing, feedback: "The meal is a noun phrase." }
             - { id: d, text: "after the bell rang", category: action, feedback: "Rang is a verb." }
-          hint: "Look at the word after before or after."
+          hint: "Ask whether a verb follows before or after."
     - id: write
       title: Write the account
       minutes: 15
@@ -66,7 +66,7 @@ investigation:
           id: account
           prompt: "In English, write five or six sentences about the club's afternoon using the four events. Under every join write the Arabic word from the unit in Latin letters. Use at least one order word, one time word, one reason or aim, and one contrast or choice."
           model: |
-            The club opened its door, and (wa) the visitors came in. A pupil met them, then (thumma) showed them the books. Before (qabla) the tea, they looked at a map. The room was small, but (lakin) it was warm. They stayed because (li-anna) the books were interesting. In the end they left.
+            The club opened its door, and (wa) the visitors came in. A pupil met them, then (thumma) showed them the books. Before (qabla) the tea, they looked at a map. The room was large, but (lakin) it soon filled up. They stayed because (li-anna) the books were interesting. In the end they left.
           criteria:
             - "The events are in an order that makes sense."
             - "Each join has a word from the unit that does the job of that place."
@@ -88,13 +88,13 @@ checks:
         kind: recall
         rationale: "Recall of fa, from lesson 17."
         type: choice
-        prompt: "Which connector usually shows the story moving on and is generally used when the subject changes?"
+        prompt: "Which connector usually shows that the next event follows closely, or follows as a result?"
         options:
           - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. It can be read as and so or and then." }
           - { id: aw, text: "{w:aw}", feedback: "This offers a choice between things." }
           - { id: lakin, text: "{w:lakin}", feedback: "This means but and shows contrast." }
-        unsure: "Think of the second model sentence about the pen."
-        hint: "Recall which word was joined to the front of a new sentence."
+        unsure: "Think of the sentence about the broken pen."
+        hint: "Recall the word that ties a result to what came before."
       - id: ar-g09.u5.ca.2
         goal: ar-g09.u5.o18
         kind: meaning
@@ -111,15 +111,15 @@ checks:
         goal: ar-g09.u5.o20
         kind: source
         show: "q:7:31"
-        rationale: "Uses the word but in the English shown to choose a word for a sentence of your own, from lesson 20. It does not ask what the verse means."
+        rationale: "Finds the Arabic joining word behind an English but, using lessons 17 and 20. It does not ask what the verse means."
         type: choice
-        prompt: "The English shown uses but. In a sentence of your own with but before a verb, which word from this course would you use? (It is not necessarily a word in the verse.)"
+        prompt: "The English shown says but be not prodigal. In the Arabic, which small joining word is attached to the front of that part?"
         options:
-          - { id: lakin, text: "{w:lakin}", correct: true, feedback: "Yes. Before a verb, use this word for but." }
-          - { id: aw, text: "{w:aw}", feedback: "This means or, a choice." }
-          - { id: likay, text: "{w:likay}", feedback: "This gives an aim, not a contrast." }
-        unsure: "Which word means but before a verb?"
-        hint: "Recall the two words for but and what follows each."
+          - { id: wa, text: "{w:wa}", correct: true, feedback: "Yes. The Arabic has wa here, and the translator wrote but." }
+          - { id: lakin, text: "{w:lakin}", feedback: "The English says but, yet this word is not in the Arabic." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This also means but, yet it is not in the Arabic here." }
+        unsure: "Look at the last words before the pause mark, not only at the English."
+        hint: "Find the Arabic word that begins the part about not doing too much."
       - id: ar-g09.u5.ca.4
         goal: ar-g09.u5.o19
         kind: apply
@@ -156,10 +156,10 @@ checks:
         kind: recall
         rationale: "Recall of qabla an, from lesson 18."
         type: choice
-        prompt: "Which form stands before an action to say before?"
+        prompt: "Which form stands before a verb to say before?"
         options:
           - { id: qablaan, text: "{w:qabla-an}", correct: true, feedback: "Yes. It is followed by a verb." }
-          - { id: qabla, text: "{w:qabla}", feedback: "This is the form for before a thing." }
+          - { id: qabla, text: "{w:qabla}", feedback: "This is the form for before a noun." }
           - { id: badaan, text: "{w:bada-an}", feedback: "This means after." }
         unsure: "Think of the sentence about Salma and the room."
         hint: "Recall what is added when a verb follows."
@@ -179,27 +179,27 @@ checks:
         goal: ar-g09.u5.o20
         kind: source
         show: "q:67:13"
-        rationale: "Uses the word or in the English shown to choose a word for a choice, from lesson 20. It does not ask what the verse means."
+        rationale: "Finds the Arabic word for a choice in the verse shown, from lesson 20. It does not ask what the verse means."
         type: choice
-        prompt: "The English shown uses or. Which word from this course gives or in a sentence of your own? (It is not necessarily a word in the verse.)"
+        prompt: "The English shown uses or between two commands. Which joining word stands between them in the Arabic? (Its last vowel may differ where it links to the next word.)"
         options:
-          - { id: aw, text: "{w:aw}", correct: true, feedback: "Yes. It offers a choice." }
-          - { id: fa, text: "{w:fa}", feedback: "This moves a story on." }
-          - { id: lakinna, text: "{w:lakinna}", feedback: "This means but." }
-        unsure: "Which word lets a reader pick one of two?"
+          - { id: aw, text: "{w:aw}", correct: true, feedback: "Yes. It offers a choice between the two commands." }
+          - { id: fa, text: "{w:fa}", feedback: "This moves a story on, and it does not stand there." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This means but, and it does not stand there." }
+        unsure: "Look between the two commands in the Arabic."
         hint: "Recall the word for a choice between two things."
       - id: ar-g09.u5.cb.4
         goal: ar-g09.u5.o17
         kind: apply
-        rationale: "Choosing an order word, from lesson 17."
+        rationale: "Choosing an order word for a result, from lesson 17."
         type: choice
-        prompt: "An invented record: the lamp went out, and so Noor lit a candle. A new subject starts. Which connector fits?"
+        prompt: "An invented record: the lamp went out, and so Noor lit a candle at once. Which connector fits?"
         options:
-          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The story moves on and the subject changes." }
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The candle is a result, and it follows at once." }
           - { id: aw, text: "{w:aw}", feedback: "This would offer a choice, not an order." }
           - { id: lakin, text: "{w:lakin}", feedback: "Lighting a candle does not go against the lamp going out." }
-        unsure: "Who or what does each action?"
-        hint: "Look for a change of subject and a story moving on."
+        unsure: "Why did Noor light the candle?"
+        hint: "Look for a result that follows closely."
       - id: ar-g09.u5.cb.5
         goal: transfer
         kind: apply

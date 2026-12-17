@@ -34,7 +34,7 @@ steps:
           - { id: added, text: "Spot the letters that the shape has added.", correct: true, feedback: "Yes. Once they are set aside, the root can be read." }
           - { id: guess, text: "Guess the meaning from its first sound.", feedback: "One sound tells nothing sure about meaning." }
           - { id: end, text: "Take the last three letters as the root.", feedback: "Endings and added letters can sit anywhere. Look at the shape." }
-        unsure: "Is any letter written twice here?"
+        unsure: "Is any letter doubled here?"
         hint: "Look at the shape before you look for meaning."
 
   - id: read
@@ -43,9 +43,9 @@ steps:
     blocks:
       - type: text
         text: |
-          Each form puts a **pattern** around the root. To find the root, take away the added letters and see which three remain. Added letters can be a doubling, a long ā, an opening alif or hamza, ta-, n, t or sta.
+          Each form puts a **pattern** around the root. This course mainly works with three-letter roots. Start from the plain past form, the one for he, when you know it. Take away the added letters and see which three remain. Added letters can be a doubling, a long ā, an opening alif or hamza, ta-, n, t or sta.
 
-          This is a **working method** worked out from the patterns. It is not a promise. Roots with weak or doubled letters can trick you, so check your answer in a dictionary.
+          This is a **working method** worked out from the patterns. It is not a promise. It does not suit every word: other verb forms add fronts and endings, and weak or doubled roots can trick you. Check your answer in a dictionary.
       - type: gloss
         term: pattern
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         title: A worked example
         setup: "Find the root of {w:fattasha}."
         moves:
-          - { label: Find the doubling, text: "The t is written twice, so one t is the added copy." }
+          - { label: Find the doubling, text: "The t is doubled (tt here, one letter with a shadda in Arabic), so one t is the added copy." }
           - { label: Keep what remains, text: "f, t and sh. The sh is one Arabic letter." }
           - { label: Say the root, text: "f-t-sh. The verb is form II, he searched." }
       - type: words

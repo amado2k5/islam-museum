@@ -13,6 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: reason, term: reason, plain: "why something happens or is so" }
   - { id: purpose, term: purpose, plain: "what someone wants to get by doing something" }
+  - { id: accusative, term: accusative, plain: "a case form that an Arabic noun takes in some places in a sentence" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -42,13 +43,15 @@ steps:
         text: |
           A **reason** tells why something is so. A **purpose** tells what someone wants by doing it. English can blur them, so ask which you mean.
 
-          For a reason, use {w:li-anna}, "because". The noun that follows it ends in -a.
+          For a reason, use {w:li-anna}, "because". The noun that follows it is in the **accusative** case. In the model that shows as -a. Duals and some plurals show it in other ways. What is said about that noun does not take it: in the model, mughlaqun, closed, still ends in -un.
 
           For a purpose, two words are useful. {w:li-subj} is joined to the front of a verb and means "so that" or "in order to". {w:likay} means "in order that". In both the verb takes the subjunctive, a form of the present verb used after some small words.
       - type: gloss
         term: reason
       - type: gloss
         term: purpose
+      - type: gloss
+        term: accusative
       - type: words
         title: Model sentences
         entries: [u5-s-li-anna, u5-s-li-subj, u5-s-likay]
@@ -137,7 +140,7 @@ steps:
 
 recall:
   - { id: ar-g09.u5.l19.r1, q: "What is the difference between a reason and a purpose?", a: "A reason is a fact that explains. A purpose is what someone wants to get by acting." }
-  - { id: ar-g09.u5.l19.r2, q: "Which word means because, and how does the noun after it end?", a: "{w:li-anna}. The noun after it ends in -a." }
+  - { id: ar-g09.u5.l19.r2, q: "Which word means because, and which case does its noun take?", a: "{w:li-anna}. The noun takes the accusative, shown by -a in the model." }
 
 paper:
   title: Without a screen

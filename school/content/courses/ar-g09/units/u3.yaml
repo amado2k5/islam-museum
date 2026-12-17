@@ -90,20 +90,20 @@ investigation:
           options:
             - { id: six, text: "{w:tasaabaqa}", correct: true, feedback: "Yes. The race is shared." }
             - { id: three, text: "{w:saabaqa}", feedback: "This aims at one opponent, who must then be named." }
-            - { id: five, text: "{w:tafarraqa}", feedback: "This says they split up, not that they raced." }
+            - { id: five, text: "{w:tafarraqa}", feedback: "This means split up, not raced." }
           unsure: "Who races whom?"
           hint: "Ask whether the action goes one way or between them."
           retry:
-            prompt: "The board needs a caption for Salma learning handwriting. Which verb fits?"
+            prompt: "The board needs a caption for Karim learning handwriting. Which verb fits?"
             options:
               - { id: five, text: "{w:taallama}", correct: true, feedback: "Yes. The learner gains the knowledge." }
-              - { id: two, text: "{w:allama}", feedback: "This says he taught someone else." }
-              - { id: six, text: "{w:takaataba}", feedback: "This says they wrote to one another." }
+              - { id: two, text: "{w:allama}", feedback: "This means taught someone else." }
+              - { id: six, text: "{w:takaataba}", feedback: "This means wrote to one another." }
         - type: teachback
           id: inv-captions
           prompt: "Write three captions in Latin letters: one with a form V verb, one with form VI, and one present caption. Add plain English under each."
           model: |
-            V: {w:u3-s-tasallama} VI: {w:u3-s-takaataba} Present: {w:u3-s-yataallamu} Each caption has its English under it, and the verb's added parts are underlined. Compare yours with these; the page cannot check your own Arabic.
+            V: {w:u3-s-tasallama} English: Karim received the letter. Added: ta- and a doubled l. VI: {w:u3-s-takaataba} English: The two friends wrote to one another. Added: ta- and a long ā. Present: {w:u3-s-yataallamu} English: The children learn drawing. Added: ya-, before ta- and a doubled l. Compare yours with these; the page cannot check your own Arabic.
           criteria:
             - "One caption has a verb with ta- and a doubled letter."
             - "One caption has a shared action with a long ā."
@@ -139,7 +139,7 @@ checks:
         type: choice
         prompt: "Form V is usually the reflexive of form II. What does this mean?"
         options:
-          - { id: back, text: "The action of form II comes back to the doer.", correct: true, feedback: "Yes, as in teaching oneself: learning." }
+          - { id: back, text: "The action of form II comes back to the doer.", correct: true, feedback: "Yes. The doer gains it, as a learner does." }
           - { id: again, text: "The action of form II is done a second time over.", feedback: "Reflexive is not about doing something again." }
           - { id: other, text: "The action of form II is passed to a third person.", feedback: "That would push the action further away, not back." }
         unsure: "Think of taught and learned."
@@ -162,11 +162,11 @@ checks:
         kind: apply
         rationale: "Choosing a form from who acts and who receives, lesson 12."
         type: choice
-        prompt: "In an invented scene, two neighbours meet each other at the gate. Which verb fits?"
+        prompt: "In an invented scene, two neighbours meet each other at the gate. Which verb goes before their two names?"
         options:
           - { id: six, text: "{w:taqaabala}", correct: true, feedback: "Yes. Each meets and is met." }
-          - { id: five, text: "{w:taqaddama}", feedback: "This says one male came forward. It has no meeting in it." }
-          - { id: three, text: "{w:shaahada}", feedback: "This says he watched. The action goes one way." }
+          - { id: five, text: "{w:taqaddama}", feedback: "Form V: came forward. It has no meeting in it." }
+          - { id: three, text: "{w:shaahada}", feedback: "Form III: watched. The action goes one way." }
         unsure: "Who does the meeting?"
         hint: "Ask whether the action goes both ways."
       - id: ar-g09.u3.ca.5
@@ -176,7 +176,7 @@ checks:
         type: choice
         prompt: "A museum caption about two guides reads taʿallama. The writer means that they taught each other. What is the best comment?"
         options:
-          - { id: shape, text: "The verb says one man learned, so it misses the two-way idea.", correct: true, feedback: "Yes. A two-way action needs a verb of shared action, not this one." }
+          - { id: shape, text: "The verb means learned, so it misses the two-way idea.", correct: true, feedback: "Yes. A two-way action needs a verb of shared action, not this one." }
           - { id: fine, text: "The verb starts with ta-, so it already means they shared it.", feedback: "ta- alone does not show sharing. taʿallama is form V." }
           - { id: tense, text: "The verb is past, so it needs a present form to show sharing.", feedback: "Tense does not decide whether an action is shared." }
         unsure: "What does taʿallama mean on its own?"
@@ -202,7 +202,7 @@ checks:
         kind: meaning
         rationale: "Meaning of the present of form VI, lesson 11."
         type: choice
-        prompt: "What does {w:tahaadatha-pres} tell you about the time and the action?"
+        prompt: "In {w:u3-s-yatahaadathu} what does the verb tell you about the time and the action?"
         options:
           - { id: now, text: "It happens now or regularly, and they talk together.", correct: true, feedback: "Yes. ya- marks the present and the long ā the shared action." }
           - { id: past, text: "It happened before, and they talked together.", feedback: "The past is taḥādatha, without ya-." }
@@ -230,8 +230,8 @@ checks:
         prompt: "In an invented scene, a coach teaches a new player a rule. Which verb fits?"
         options:
           - { id: two, text: "{w:allama}", correct: true, feedback: "Yes. The knowledge passes to someone else." }
-          - { id: five, text: "{w:taallama}", feedback: "This says one male learned. The coach is giving, not taking in." }
-          - { id: six, text: "{w:tahaadatha}", feedback: "This says they talked together. It does not say anyone was taught." }
+          - { id: five, text: "{w:taallama}", feedback: "This means learned. The coach is giving, not taking in." }
+          - { id: six, text: "{w:tahaadatha}", feedback: "This means talked together. It does not say anyone was taught." }
         unsure: "Who gains the knowledge?"
         hint: "Follow the knowledge from one person to the other."
       - id: ar-g09.u3.cb.5

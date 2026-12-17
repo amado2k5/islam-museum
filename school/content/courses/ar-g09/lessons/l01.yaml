@@ -11,7 +11,7 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: root, term: root, plain: "the three letters that a family of words is built on" }
+  - { id: root, term: root, plain: "the letters that a family of words is built on, usually three" }
   - { id: simple-verb, term: simple verb (form I), plain: "a verb made from the root without extra letters added" }
   - { id: added, term: added letter, plain: "a letter that is in a word but is not part of its root" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -44,7 +44,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Many Arabic words come in families. A family is built on a **root**, which is usually three letters in a fixed order. The root k-t-b is about writing. You can see it in all four of Karim's words. Other letters and vowels are placed around or between the root letters, and they shape the meaning.
+          Many Arabic words come in families. A family is built on a **root**, which is usually three letters in a fixed order. Some roots have four; this course mainly studies roots of three. The root k-t-b is about writing. You can see it in all four of Karim's words. Other letters and vowels are placed around or between the root letters, and they shape the meaning.
       - type: gloss
         term: root
       - type: figure

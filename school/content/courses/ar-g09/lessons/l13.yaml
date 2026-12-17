@@ -32,11 +32,11 @@ steps:
         evidence: predict
         prompt: "Compare the two Latin spellings. What do you think the longer verb does?"
         options:
-          - { id: happen, text: "It reports what happened to the thing itself.", correct: true, feedback: "Yes. Its meaning is that something broke, with nobody named as the breaker." }
+          - { id: happen, text: "It reports what happened to the thing itself.", correct: true, feedback: "Yes. Its meaning is that something broke. Who or what did it is not said." }
           - { id: harder, text: "It says that someone broke the thing very hard.", feedback: "Making an action stronger is usually the job of doubling the middle letter. Look at what was added here." }
           - { id: ask, text: "It says that someone asked for it to be broken.", feedback: "Nothing in this pair shows a request. Read the two English meanings again." }
         unsure: "Read the meaning beside each verb. Who does the action in each?"
-        hint: "Check whether each meaning names a doer."
+        hint: "Check whether each meaning has someone acting on a thing."
 
   - id: read
     title: The added n
@@ -49,7 +49,7 @@ steps:
           Form VII adds **n** before the first root letter, with a short vowel in front to help you start. Its pattern is infaʿala. The letters f, ʿ and l stand for the three root letters.
       - type: text
         text: |
-          Form VII began as a meaning that turns back on the subject. It generally has a **passive sense**: something happens to the subject, and no doer is named. {w:kasara} is what a person does to a cup. {w:inkasara} is what happens to the cup.
+          Form VII began as a meaning that turns back on the subject. It generally has a **passive sense**: something happens to the subject, and the verb does not say who caused it. {w:kasara} describes breaking something. {w:inkasara} describes something breaking.
       - type: gloss
         term: root
       - type: gloss
@@ -71,7 +71,7 @@ steps:
           - { label: Read it, text: "{w:u4-s-inkasara}" }
           - { label: Find the added letters, text: "The verb begins with in-. That n is added." }
           - { label: Take them away, text: "What is left is k, s and r, the root of breaking." }
-          - { label: Say the sense, text: "The cup is the subject. It broke, and no doer is named." }
+          - { label: Say the sense, text: "The cup is the subject. It broke, and nobody is said to have done it." }
       - type: more
         title: Where this comes from
         text: "The pattern and its usual meaning follow Thatcher's grammar, a book from 1911, restated here. The course cannot check how you say these words."
@@ -103,7 +103,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Tariq reads {w:u4-s-inkasara} and says it means "He broke the cup." It does not. The cup is the subject, and the sentence names nobody who did it. To say that a person broke something, form I is the one that fits.
+          Tariq reads {w:u4-s-inkasara} and says it means "He broke the cup." It does not. The cup is the subject, and the sentence names nobody who did it. To say that someone broke something, form I is the one that fits.
       - type: choice
         id: fix
         evidence: guided
@@ -124,9 +124,9 @@ steps:
         evidence: independent
         prompt: "A made-up museum guard reports that a secret box lid became uncovered. Nobody is named. Which verb fits?"
         options:
-          - { id: seven, text: "{w:inkashafa}", correct: true, feedback: "Yes. It reports what happened to the thing, with no doer." }
+          - { id: seven, text: "{w:inkashafa}", correct: true, feedback: "Yes. It reports what happened to the thing and names no cause." }
           - { id: broke, text: "{w:inkasara}", feedback: "This has the right shape, but it means it broke. The lid was uncovered." }
-          - { id: doer, text: "{w:kasara}", feedback: "This means he broke. It names a breaker, and here nobody is named." }
+          - { id: doer, text: "{w:kasara}", feedback: "This is about breaking something, and here the lid was uncovered with no one said to act." }
         reason:
           prompt: "Why does it fit?"
           options:
@@ -144,12 +144,12 @@ steps:
 
 recall:
   - { id: ar-g09.u4.l13.r1, q: "What letters does form VII add, and where?", a: "An n before the first root letter, with a short vowel in front of it. The pattern is infaʿala." }
-  - { id: ar-g09.u4.l13.r2, q: "What meaning does form VII generally have?", a: "A passive sense: something happens to the subject and no doer is named. It is usual, not certain." }
+  - { id: ar-g09.u4.l13.r2, q: "What meaning does form VII generally have?", a: "A passive sense: something happens to the subject and the verb does not say who caused it. It is usual, not certain." }
 
 paper:
   title: Without a screen
   text: |
-    Copy {w:kasara} and {w:inkasara} one under the other. Circle the added letters in the longer verb. Write the English for each. Then write one sentence saying which of the two names a doer, and compare it with the meanings shown above.
+    Copy {w:kasara} and {w:inkasara} one under the other. Circle the added letters in the longer verb. Write the English for each. Then write one sentence saying which of the two is about breaking something else, and compare it with the meanings shown above.
 
 explore:
   - title: The present

@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: verb, term: verb, plain: "a word for an action, such as went or heard" }
-  - { id: noun, term: noun, plain: "a word for a person, place or thing, such as meal or lesson" }
+  - { id: noun, term: noun, plain: "a word that names a person, place, thing or event, such as meal or departure" }
   - { id: subjunctive, term: subjunctive, plain: "a form of the Arabic present verb used after some small words" }
 sources: ["w:thatcher-arabic-grammar"]
 
@@ -41,9 +41,11 @@ steps:
     blocks:
       - type: text
         text: |
-          Some time words stand before a **noun**, and some before a **verb**.
+          A time word may stand before a **noun** phrase, such as "the meal", or before a clause with a **verb**, such as "she went out".
 
-          {w:qabla} means before, and {w:bada} means after. In the model sentences, qabla stands in front of a meal. Before an action, the course uses {w:qabla-an} and {w:bada-an}. The verb after qabla an takes the **subjunctive**.
+          {w:qabla} means before, and {w:bada} means after. In the model sentences, qabla stands in front of a noun, the meal. Before a verb, the course uses {w:qabla-an} and {w:bada-an}. A noun can name an action too, such as departure, and then no an is needed.
+
+          A present verb after an takes the **subjunctive**. In a regular singular verb it often ends in -a. Some other forms, such as plurals, drop a final n instead. After {w:bada-an} a past event can have a past verb, as in the model.
 
           {w:lamma} means when or after and is used with a past verb. English often turns that into had. {w:baynama} means while.
       - type: gloss
@@ -59,14 +61,14 @@ steps:
         title: A worked example
         setup: "You want to say: Salma tidied the room before she went out."
         moves:
-          - { label: What comes after before, text: "Went out is an action, so the word after it is a verb." }
+          - { label: What comes after before, text: "She went out is a clause with a verb, not a noun." }
           - { label: Choose the pair, text: "Use qabla an, not qabla alone." }
           - { label: Compare with the model, text: "{w:u5-s-qabla-an}" }
       - type: text
         text: "The course cannot check your own Arabic. Compare what you write with the model, letter by letter."
       - type: text
         text: |
-          Ask two questions. First, do you mean before or after, or while? Then, is the next part a thing, such as a meal, or an action, such as going out? The first question picks the meaning. The second picks the form.
+          Ask two questions. First, do you mean before or after, or while? Then, is the next part a noun phrase, such as "the meal", or a clause with a verb, such as "she went out"? The first question picks the meaning. The second picks the form.
 
           In the fourth model, lamma comes first and names the moment. The second event, the students falling silent, follows it. In the second model, the tidying happens first, although the word before comes later in the sentence.
       - type: more
@@ -75,7 +77,7 @@ steps:
         source: "w:thatcher-arabic-grammar"
 
   - id: try
-    title: Thing or action
+    title: Noun or verb
     minutes: 4
     blocks:
       - type: sort
@@ -83,15 +85,15 @@ steps:
         evidence: guided
         prompt: "Which words would you use? Choose by what follows."
         categories:
-          - { id: thing, label: "qabla, before a thing" }
-          - { id: action, label: "qabla an, before an action" }
+          - { id: thing, label: "qabla, before a noun phrase" }
+          - { id: action, label: "qabla an, before a verb clause" }
         items:
-          - { id: a, text: "before the meal", category: thing, feedback: "A meal is a thing, so qabla stands alone." }
-          - { id: b, text: "before she went out", category: action, feedback: "Going out is an action, so an comes in." }
+          - { id: a, text: "before the meal", category: thing, feedback: "The meal is a noun phrase, so qabla stands alone." }
+          - { id: b, text: "before she went out", category: action, feedback: "She went out has a verb, so an comes in." }
           - { id: c, text: "before the lesson", category: thing, feedback: "A lesson is a noun here." }
           - { id: d, text: "before he reads", category: action, feedback: "Reads is a verb." }
         after: "The next word decides which form you need."
-        hint: "Ask whether the words after before name a thing or tell what someone does."
+        hint: "Ask whether the words after before are a noun phrase or have a verb."
 
   - id: repair
     title: A mix-up to mend
@@ -120,32 +122,32 @@ steps:
         evidence: independent
         prompt: "An invented gardener writes: the children went home after they watered the plants. Which form is needed for after?"
         options:
-          - { id: badaan, text: "{w:bada-an}", correct: true, feedback: "Yes. An action follows, so use the form with an." }
-          - { id: bada, text: "{w:bada}", feedback: "This form suits a thing, such as after the lesson. Here an action follows." }
+          - { id: badaan, text: "{w:bada-an}", correct: true, feedback: "Yes. A verb follows, so use the form with an." }
+          - { id: bada, text: "{w:bada}", feedback: "This form suits a noun, such as after the lesson. Here a verb follows." }
           - { id: qablaan, text: "{w:qabla-an}", feedback: "This means before. The gardener says after." }
         reason:
           prompt: "Why this form?"
           options:
-            - { id: action, text: "An action follows, and the meaning is after.", correct: true, feedback: "Yes. Both checks agree." }
-            - { id: thing, text: "A thing follows, and the meaning is after.", feedback: "Watering the plants is told as an action here." }
+            - { id: action, text: "A verb clause follows, and the meaning is after.", correct: true, feedback: "Yes. Both checks agree." }
+            - { id: thing, text: "A noun phrase follows, and the meaning is after.", feedback: "They watered the plants has a verb." }
             - { id: long, text: "The longer form is used for longer sentences.", feedback: "Length does not decide. What follows does." }
-        unsure: "Is it a thing or an action that comes after the word after?"
+        unsure: "Does a noun or a verb come after the word after?"
         hint: "First choose before or after, then look at what follows."
         retry:
           prompt: "Another one. A sign says: wash your hands before food. Which form fits before the noun food?"
           options:
             - { id: qabla, text: "{w:qabla}", correct: true, feedback: "Yes. A noun follows." }
-            - { id: qablaan, text: "{w:qabla-an}", feedback: "This goes before an action. Food is a thing." }
+            - { id: qablaan, text: "{w:qabla-an}", feedback: "This goes before a verb. Food is a noun." }
             - { id: bada, text: "{w:bada}", feedback: "This means after." }
 
 recall:
-  - { id: ar-g09.u5.l18.r1, q: "What is the difference between qabla and qabla an?", a: "qabla stands before a thing. qabla an stands before an action, and the verb after it takes the subjunctive." }
+  - { id: ar-g09.u5.l18.r1, q: "What is the difference between qabla and qabla an?", a: "qabla stands before a noun phrase. qabla an stands before a verb clause, and the present verb takes the subjunctive." }
   - { id: ar-g09.u5.l18.r2, q: "Which word means while?", a: "{w:baynama}" }
 
 paper:
   title: Without a screen
   text: |
-    Write six short English phrases, three that start with before and three with after. Mark each one T for thing or A for action. Beside each, write the Latin form you would use, then check yourself against the model sentences.
+    Write six short English phrases, three that start with before and three with after. Mark each one N for noun phrase or V for verb clause. Beside each, write the Latin form you would use, then check yourself against the model sentences.
 
 explore:
   - title: When or while

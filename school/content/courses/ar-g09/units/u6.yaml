@@ -131,15 +131,15 @@ checks:
         goal: ar-g09.u6.o23
         kind: source
         show: "q:12:16"
-        rationale: "Uses the English shown to find the time words, from lesson 23. It asks nothing about the verse beyond its plain sense."
+        rationale: "Finds the time word in the Arabic verse by its ending and the English shown, from lessons 22 and 23. It asks nothing about the verse beyond its plain sense."
         type: choice
-        prompt: "Which words in the English meaning tell when they came?"
+        prompt: "Count the Arabic words from the right. Which one answers when? It ends with the same sound as {w:masaan}."
         options:
-          - { id: eve, text: "in the evening", correct: true, feedback: "Yes. These words answer when. {w:masaan} is the course's word for it." }
-          - { id: fath, text: "to their father", feedback: "This says whom they came to." }
-          - { id: weep, text: "came weeping", feedback: "This says how they came." }
-        unsure: "Which words could answer 'at what time'?"
-        hint: "Test each phrase with the question when."
+          - { id: third, text: "The third word of the verse", correct: true, feedback: "Yes. It gives the time, which the English puts last: in the evening." }
+          - { id: second, text: "The second word of the verse", feedback: "This ends in -hum, meaning their: it is the word for their father." }
+          - { id: fourth, text: "The fourth word of the verse", feedback: "This tells how they came, weeping. It does not end like the time word." }
+        unsure: "Say the end of each word and compare it with the course's word for evening."
+        hint: "Look for the same last vowels as in the word for in the evening."
       - id: ar-g09.u6.ca.4
         goal: ar-g09.u6.o24
         kind: apply
@@ -199,24 +199,24 @@ checks:
         goal: ar-g09.u6.o24
         kind: source
         show: "q:28:11"
-        rationale: "Uses the English shown to separate spoken words from actions, from lesson 24. It asks nothing about the verse beyond its plain sense."
+        rationale: "Finds the Arabic saying verb that marks spoken words, from lessons 22 and 24. It asks nothing about the verse beyond its plain sense."
         type: choice
-        prompt: "In the English meaning, which words are what someone said?"
+        prompt: "Which saying verb from this unit is in the Arabic, after the first letter, to show that spoken words follow?"
         options:
-          - { id: trace, text: "Trace him.", correct: true, feedback: "Yes. These follow the words 'she said'." }
-          - { id: obs, text: "So she observed him from afar.", feedback: "This tells what someone did." }
-          - { id: per, text: "They perceived not.", feedback: "This reports what happened, not spoken words." }
-        unsure: "Find the word said and look at what comes right after it."
-        hint: "Separate the speech from the actions that follow."
+          - { id: shesaid, text: "{w:qaalat}", correct: true, feedback: "Yes. It means she said, so the words after it are speech." }
+          - { id: hesaid, text: "{w:qaala}", feedback: "This means he said. The verse has the form for a woman or girl." }
+          - { id: found, text: "{w:wajada}", feedback: "This means he found. It does not signal speech." }
+        unsure: "Look at the very start of the Arabic, just after the joining letter."
+        hint: "The English shown tells you who spoke."
       - id: ar-g09.u6.cb.4
         goal: ar-g09.u6.o21
         kind: apply
-        rationale: "Telling a headline from a first sentence, from lesson 21."
+        rationale: "Telling a headline from a first sentence in the course's way, from lesson 21."
         type: choice
-        prompt: "A made-up editor has two lines. Which should be the headline?"
+        prompt: "A made-up editor wants a headline that only names the news and leaves the day to the first sentence. Which line?"
         options:
           - { id: short, text: "A new room for the chess club.", correct: true, feedback: "Yes. It is short and names the news." }
-          - { id: sent, text: "The chess club opened its new room today.", feedback: "This tells who did what and when: a first sentence." }
+          - { id: sent, text: "The chess club opened its new room today.", feedback: "This gives the day and tells the event: a first sentence here." }
           - { id: said, text: "Omar said that he liked the new room.", feedback: "This reports one person's view, not the name of the news." }
         unsure: "Which line names the news without telling the story?"
         hint: "Look at length and job."

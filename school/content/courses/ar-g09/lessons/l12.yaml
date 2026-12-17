@@ -29,8 +29,8 @@ steps:
         prompt: "For the photo of students chatting with each other, which verb would you try first?"
         options:
           - { id: six, text: "{w:tahaadatha}", correct: true, feedback: "Yes. The talk is shared among them." }
-          - { id: five, text: "{w:takallama}", feedback: "This says he spoke. It does not itself say they spoke to each other." }
-          - { id: two, text: "{w:allama}", feedback: "This says he taught. Chatting is not teaching." }
+          - { id: five, text: "{w:takallama}", feedback: "Form V: spoke. It does not itself say they spoke to each other." }
+          - { id: two, text: "{w:allama}", feedback: "This means taught. Chatting is not teaching." }
         unsure: "Which verb means talking together?"
         hint: "Think about who speaks and who listens."
 
@@ -61,7 +61,7 @@ steps:
           - { label: Notice, text: "The teacher comes in after maʿa, with. A second person does not by itself make it form VI." }
       - type: text
         text: |
-          Form VI is for a shared action, with all who share it as the subject. In {w:u3-s-tahaadatha} the students are one subject and they talk among themselves.
+          A form VI verb often describes an action shared between people. They need not all be its subject, since one side can follow maʿa, with. In {w:u3-s-tahaadatha} the students are one subject and they talk among themselves.
       - type: words
         title: More form V sentences
         entries: [u3-s-taqaddama, u3-s-tadhakkara, u3-s-tafarraqa]
@@ -85,6 +85,7 @@ steps:
           - { id: meaning, text: "Check the meaning of the verb you picked." }
         orders:
           - [who, whom, form, meaning]
+          - [whom, who, form, meaning]
         why: "You need to know the people before you can pick a form, and the last check catches a verb whose own meaning differs."
         hint: "Ask what you need to know before you can pick anything."
       - type: sort
@@ -121,8 +122,8 @@ steps:
         prompt: "An invented photo shows two cousins who wrote letters to each other all summer. Which verb goes in front of the caption?"
         options:
           - { id: six, text: "{w:takaataba}", correct: true, feedback: "Yes. Both write and both receive." }
-          - { id: three, text: "{w:kaataba}", feedback: "This says one male wrote to someone, not that the letters went both ways." }
-          - { id: five, text: "{w:tasallama}", feedback: "This says he received. It leaves out the writing both ways." }
+          - { id: three, text: "{w:kaataba}", feedback: "Form III aims writing at someone. It does not say the letters went both ways." }
+          - { id: five, text: "{w:tasallama}", feedback: "This means received. It leaves out the writing both ways." }
         reason:
           prompt: "Which question settled it?"
           options:
@@ -132,9 +133,9 @@ steps:
         unsure: "Who writes, and who gets the letters?"
         hint: "Follow the letters: in which direction do they travel?"
         retry:
-          prompt: "Another one. A student steps forward on her own. The caption uses {w:taqaddama}. Which reason names its form?"
+          prompt: "Another one. A male student steps forward on his own. The caption uses {w:taqaddama}. Which reason names its form?"
           options:
-            - { id: five, text: "Form V: the doer moves herself, and no partner is needed.", correct: true, feedback: "Yes. ta- and the doubled d give form V." }
+            - { id: five, text: "Form V: the doer moves himself, and no partner is needed.", correct: true, feedback: "Yes. ta- and the doubled d give form V." }
             - { id: six, text: "Form VI: other people are watching the student move.", feedback: "Watchers do not share the action." }
             - { id: two, text: "Form II: the student is making someone else move on.", feedback: "No one else is moved, and the verb has ta- in front." }
 
