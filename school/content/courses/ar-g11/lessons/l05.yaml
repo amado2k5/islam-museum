@@ -1,0 +1,140 @@
+id: ar-g11.u2.l5
+unit: ar-g11.u2
+number: 5
+slug: the-expected-when
+title: The expected when
+question: What does idha expect?
+outcome:
+  id: ar-g11.u2.o5
+  can: contrast in and idha by how the speaker sees the chance of the event
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+  - { id: expected, term: expected, plain: "something the speaker looks for to happen" }
+  - { id: possible, term: possible, plain: "something that may happen or may not" }
+  - { id: past, term: past form, plain: "the verb shape Arabic often uses for what already happened" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: The bell
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up school the bell rings every day at break. A pupil wants to write: when the bell rings, the students go out to the yard. In English, "when" and "if" do not feel the same.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which English word fits a bell that rings every day?
+        options:
+          - { id: when, text: "When", correct: true, feedback: "Yes. You look for it to happen. That is the idea this lesson follows in Arabic." }
+          - { id: if, text: "If", feedback: "If leaves it open whether the bell rings. Here you look for it." }
+          - { id: had, text: "If it had rung", feedback: "That speaks of something that did not happen. This bell rings every day." }
+        unsure: "Ask whether the speaker doubts the event."
+        hint: "Think about how sure the speaker is."
+
+  - id: read
+    title: Two words for if
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: expected
+      - type: gloss
+        term: possible
+      - type: gloss
+        term: past
+      - type: words
+        title: Words for this lesson
+        entries: [idha, in, s8, u2-matar]
+      - type: text
+        text: |
+          Arabic has {w:idha} for an *expected* event and {w:in} for a *possible* one. In English, {w:idha} is often "when", and sometimes "if".
+
+          After {w:idha} the *past form* is usual, even when the sentence speaks of now or later. Stories about the past can use {w:idha} too, as in whenever he came home; this unit practises the forward-looking kind.
+
+          Compare: {w:s8} means when the bell rings, the students go out to the yard. And {w:u2-matar} means if rain falls, we will stay in the classroom. The first speaker looks for the bell. The second is not sure about rain.
+
+          The choice shows how the speaker sees the event. It is not a measurement. Another speaker, somewhere rain comes every day, might treat rain as expected.
+      - type: figure
+        asset: ar-g11-u2-expected
+      - type: example
+        title: A worked example
+        setup: "You want to say that the sun sets every evening, and then you light the lamps."
+        moves:
+          - { label: How likely, text: "The sunset is expected." }
+          - { label: Choose the word, text: "Use idha." }
+          - { label: Write it, text: "{w:u2-shams}" }
+      - type: more
+        title: Where this comes from
+        text: "W. Wright's grammar says that idha is used of what is expected, and that the past form is usual after it."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Which speaker is sure?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: chance
+        evidence: guided
+        prompt: Does the speaker expect the event, or only treat it as possible?
+        categories:
+          - { id: exp, label: Expected }
+          - { id: pos, label: Possible }
+        items:
+          - { id: i1, text: "{w:u2-sayf} (when summer comes, the days grow long)", category: exp, feedback: "The sentence opens with idha: summer is looked for." }
+          - { id: i2, text: "{w:u2-hafila} (when the bus arrives, we get on)", category: exp, feedback: "Idha shows that the speaker looks for the bus." }
+          - { id: i3, text: "{w:u2-matar} (if rain falls, we will stay in the classroom)", category: pos, feedback: "In leaves the rain open." }
+          - { id: i4, text: "{w:u1-zaraa} (if you plant the seed, it sprouts)", category: pos, feedback: "In treats the planting as something you may do." }
+        hint: "Look at the first word of each sentence."
+
+  - id: repair
+    title: The word shows the speaker
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to think that the future itself decides the word. It does not. The bell and the rain both lie ahead, yet the first takes idha and the second in.
+
+          It is also tempting to think that idha means the event is certain. Say instead that the speaker expects it. A bell can break, but the speaker still looks for it at break.
+
+          When you choose a word, say first what you expect, then pick.
+
+  - id: elsewhere
+    title: A new event
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A gardening club waters its beds each morning as usual. A member wants to say that when the morning comes, they water the beds. A second member is not sure a visitor will call today.
+      - type: choice
+        id: visitor
+        evidence: independent
+        prompt: Which pair of opening words fits the two members?
+        options:
+          - { id: a, text: "idha for the morning, in for the visitor", correct: true, feedback: "Yes. The morning is looked for; the visit is only possible." }
+          - { id: b, text: "in for the morning, idha for the visitor", feedback: "That treats the sure morning as doubtful and the doubtful visit as looked for." }
+          - { id: c, text: "idha for both, because both are about the future", feedback: "Being in the future is not the test. Ask how the speaker sees the chance." }
+        unsure: "Ask of each event: does the speaker look for it, or only allow it?"
+        hint: "Compare how sure each member is."
+        reason:
+          prompt: What decides the word?
+          options:
+            - { id: chance, text: "How the speaker sees the chance of the event.", correct: true, feedback: "Right. The word shows what the speaker expects or allows." }
+            - { id: length, text: "How long the sentence is.", feedback: "Length plays no part in the choice." }
+            - { id: people, text: "How many people are in the sentence.", feedback: "The number of people does not change the chance." }
+        retry:
+          prompt: "A pupil writes: the school library closes each day, so when it closes, we leave. A guest may or may not bring a book. Which words fit?"
+          options:
+            - { id: a, text: "idha for closing, in for the book", correct: true, feedback: "Yes. Closing is expected; the book is possible." }
+            - { id: b, text: "in for closing, idha for the book", feedback: "Swap them: the sure event takes idha." }
+            - { id: c, text: "in for both, since both may be read as if", feedback: "English if can hide the difference. Ask what is expected." }
+
+recall:
+  - { id: ar-g11.u2.l5.r1, q: "What kind of event does idha mark?", a: "One that the speaker expects." }
+  - { id: ar-g11.u2.l5.r2, q: "Which verb shape is usual after idha?", a: "The past form, even when the sentence is about now or later." }
+paper:
+  title: Sure and unsure
+  text: "Draw two boxes headed idha and in. Put two English events in each box, one sentence for each, and beside each write why the speaker expects it or only allows it."

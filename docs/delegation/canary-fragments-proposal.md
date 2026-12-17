@@ -1,7 +1,8 @@
 # Proposal: release notes as separate files (`canary.d/`)
 
 Status: **approved by the founder on 16 December 2026, in chat ("Yes, build it"), and built in the pull request
-that adds this file. The wording of `AGENTS.md` (section 7) is not applied: it waits for the founder.**
+that adds this file (11711). The wording of `AGENTS.md` (section 7) and the daily fold were approved by the
+founder the same day, in chat ("Yes, do both"), and the wording is applied as written in section 7.**
 
 Risk rating: `non-impacting`. No submission document under `docs/outreach/` names `CANARY.md`; the public
 changelog page keeps its address and its content.
@@ -108,7 +109,7 @@ repository already uses it for stubs (`data/_stubs.d/`), for the school's pictur
 - The other shared files where agents met on 16 December 2026 (the school's decision numbers and catalogue). The
   same pattern would serve them; that is a separate proposal.
 
-## 7. Proposed wording for `AGENTS.md` (not applied; the founder's to approve)
+## 7. Wording for `AGENTS.md` (approved by the founder on 16 December 2026 and applied)
 
 In the rule **"Canary release notes"**, replace "appends its entry to `CANARY.md` in the same commit, under the
 current version block, grouped by kind and written for readers" with:
@@ -132,11 +133,12 @@ top with the new version and today's date." with:
 
 ## 8. Open points for the founder
 
-1. **Who runs the fold, and when.** The natural place is once a day, before the daily release, by whoever
-   prepares it; or the lander at the end of a train. Until someone runs it, notes wait in `canary.d/` and are
-   shown on the changelog page all the same.
-2. **The wording of section 7.**
-3. **Moving the lander and the scripts over**, so that `CANARY.md` has one writer, the fold. After that the
+1. **Who runs the fold, and when.** Decided by the founder on 16 December 2026 ("Yes, do both"): the session
+   that runs the school's course sessions folds once a day, in a pull request of its own, until the founder
+   names another writer. Until a fold, notes wait in `canary.d/` and are shown on the changelog page all the
+   same.
+2. **The wording of section 7.** Approved and applied on 16 December 2026.
+3. **Moving the lander and the scripts over** (still open), so that `CANARY.md` has one writer, the fold. After that the
    union merge can be removed from `.gitattributes`.
 
 ## 9. Sources

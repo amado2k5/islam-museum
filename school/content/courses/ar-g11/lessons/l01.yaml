@@ -1,0 +1,135 @@
+id: ar-g11.u1.l1
+unit: ar-g11.u1
+number: 1
+slug: two-parts
+title: Two parts, one sentence
+question: What are the two parts of a conditional sentence?
+outcome:
+  id: ar-g11.u1.o1
+  can: point to the condition and the answer in a conditional sentence
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+  - { id: conditional, term: conditional sentence, plain: "a sentence that says one thing depends on another" }
+  - { id: condition, term: condition, plain: "the part that says if something happens (Arabic: shart)" }
+  - { id: answer, term: answer, plain: "the part that says what follows then (Arabic: jawab)" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A note on the board
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A walking club at a made-up school has pinned a note to its board. In English it says: "If you study the map, you will know the way." Somebody has torn the note in two. One half says that you study the map. The other half says that you will know the way.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which half depends on the other?
+        options:
+          - { id: way, text: "Knowing the way depends on studying the map.", correct: true, feedback: "Yes. The first half sets something up. The second half says what follows from it." }
+          - { id: map, text: "Studying the map depends on knowing the way.", feedback: "That turns the note round. Read it again: which half begins with if?" }
+          - { id: none, text: "Neither. They are two separate facts.", feedback: "The word if ties the halves together. Without it they would be two statements." }
+        unsure: "Ask which half you would have to do first."
+        hint: "Look at the word that opens the note."
+
+  - id: read
+    title: Names for the parts
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: conditional
+      - type: gloss
+        term: condition
+      - type: gloss
+        term: answer
+      - type: words
+        title: Words for this lesson
+        entries: [in, shart, jawab, s2]
+      - type: text
+        text: |
+          Here is the note in Arabic: {w:s2}
+
+          It begins with the small word {w:in}, which means if. What comes straight after it is the *condition*, {w:shart}. It does not say that anybody has studied the map. It only sets up a case.
+
+          The rest is the *answer*, {w:jawab}. It says what follows in that case. The answer is not a reply to a question. It is the other half of the sentence.
+
+          The word {w:in} is used for something possible. The answer here has no separate word for the English then. The order of the parts and the opening word show how they belong together.
+      - type: figure
+        asset: ar-g11-u1-two-parts
+      - type: example
+        title: A worked example
+        setup: "Take the note: {w:s2} It means: if you study the map, you will know the way."
+        moves:
+          - { label: Find the opening word, text: "The sentence opens with in." }
+          - { label: Mark the condition, text: "In darasta l-kharitata: if you study the map." }
+          - { label: Mark the answer, text: "'Arafta t-tariqa: you will know the way." }
+      - type: more
+        title: Where this comes from
+        text: "An old English grammar of Arabic, by W. Wright, treats conditional sentences as two clauses, one setting the condition and one answering it."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Cut the sentence
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Here is another sentence: {w:s1} It means: if you read every day, your language improves. Before you sort, find the opening word. Then ask what it sets up, and what follows.
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Put each piece under the part it belongs to.
+        categories:
+          - { id: cond, label: Condition }
+          - { id: ans, label: Answer }
+        items:
+          - { id: i1, text: "in taqra' kulla yawmin (if you read every day)", category: cond, feedback: "This piece opens with in, so it sets up the case." }
+          - { id: i2, text: "tatahassan lughatuka (your language improves)", category: ans, feedback: "This says what follows in that case." }
+          - { id: i3, text: "If you study the map", category: cond, feedback: "This is the case being set up." }
+          - { id: i4, text: "you will know the way", category: ans, feedback: "This is what follows from studying the map." }
+        hint: "For each piece, ask whether it sets up a case or says what comes of it."
+
+  - id: repair
+    title: Do not mix the parts up
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to treat the first words as a fact. In "if you study the map", nobody has said that you study it. A second slip is to call any two statements a condition. "You study the map. You know the way." is only two reports.
+
+          To test a sentence, ask two questions. Is there a word that opens a case? Is there a part that depends on that case? If both answers are yes, you have a condition and an answer.
+
+  - id: elsewhere
+    title: A new window
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a made-up classroom a card by the window reads: {w:u1-fatahta} It means: if you open the window, the air comes in.
+      - type: choice
+        id: window
+        evidence: independent
+        prompt: Which words make up the answer?
+        options:
+          - { id: air, text: "dakhala l-hawa'u (the air comes in)", correct: true, feedback: "Yes. It says what follows once the window is open." }
+          - { id: open, text: "in fatahta n-nafidhata (if you open the window)", feedback: "This piece opens with in. It sets up the case, so it is the condition." }
+          - { id: whole, text: "The whole card", feedback: "The card holds both parts. Look for the one that says what follows." }
+        unsure: "Find the word in and ask where the case it sets up ends."
+        hint: "Ask which piece depends on the other."
+        retry:
+          prompt: "Another card says: {w:u1-zaraa} It means: if you plant the seed, it sprouts. Which words make up the condition?"
+          options:
+            - { id: plant, text: "in zara'ta l-badhrata (if you plant the seed)", correct: true, feedback: "Yes. It opens with in and sets up the case." }
+            - { id: sprout, text: "nabatat (it sprouts)", feedback: "This says what follows, so it is the answer." }
+            - { id: seed, text: "l-badhrata (the seed) on its own", feedback: "One word names a thing. A condition says that something happens." }
+
+recall:
+  - { id: ar-g11.u1.l1.r1, q: "What are the two parts of a conditional sentence called?", a: "The condition (shart) and the answer (jawab)." }
+  - { id: ar-g11.u1.l1.r2, q: "Does the condition state that the thing has happened?", a: "No. It only sets up a case; the answer says what follows in it." }
+paper:
+  title: Two halves on paper
+  text: "Write three sentences of your own in English that begin with If. Draw a line between the condition and the answer in each one, and label both parts."

@@ -1,0 +1,365 @@
+id: ar-g11.u7
+number: 7
+slug: unit-7
+title: Speeches
+question: How is a short speech built?
+intro: A short speech has a shape. In this unit you learn its four parts, let conditions carry your reasoning, answer
+  a listener's worry, and keep your claims no bigger than what you know. All speeches and speakers are fictional.
+lessons:
+- ar-g11.u7.l25
+- ar-g11.u7.l26
+- ar-g11.u7.l27
+- ar-g11.u7.l28
+likely_error: 'A claim without a reason: saying the point, perhaps twice, and giving nothing that supports it.'
+repair: Add a condition or a reason that tells the listener something new, such as who benefits or what would follow.
+summary_points:
+- A short speech has an opening, a point, a reason and a close.
+- In marks a possible case; law marks a case that did not happen or is unlikely.
+- Answer a worry by saying what would follow if it came true, and check whether the answer needs fa.
+- Say no more than you know, and name what you do not know.
+key_visual: ar-g11-u7-speech-shape
+handout:
+  title: A six-sentence speech sheet
+  task: 'Choose a fictional project at a school, museum or garden. Write six sentences: a greeting, your point,
+    a reason, a worry, your reply to it, and a close. Underline any condition and circle any unknown you admit.
+    Read it aloud once and ask: what would a doubting listener say?'
+  needs: Paper and a pen.
+investigation:
+  id: ar-g11.u7.inv
+  title: Draft a six-sentence speech
+  minutes: 30
+  brief: A fictional community garden needs volunteers to water young plants. Put a speech in order, choose a condition
+    that argues honestly, then write your own six sentences.
+  steps:
+  - id: order
+    title: Find the shape
+    minutes: 8
+    blocks:
+    - type: story
+      text: A volunteer has written four loose lines about the fictional Greenfield garden.
+    - type: order
+      id: o
+      evidence: guided
+      prompt: Put the four lines in order.
+      items:
+      - id: hello
+        text: Dear neighbours, thank you for coming.
+      - id: point
+        text: I am asking you to help water on Saturdays.
+      - id: reason
+        text: My reason for asking this is that young plants dry out quickly.
+      - id: end
+        text: To finish, please write your name on the list.
+      orders:
+      - - hello
+        - point
+        - reason
+        - end
+      why: The greeting comes first. The request is the point. The next line refers back to it with "asking this".
+        "To finish" marks the close.
+      hint: Find the greeting and the ending first, then ask which line the word "this" looks back to.
+  - id: condition
+    title: Add a condition
+    minutes: 7
+    blocks:
+    - type: choice
+      id: c
+      evidence: guided
+      prompt: Which sentence adds a condition that argues without promising too much?
+      options:
+      - id: may
+        text: If a few of us water each week, more of the young plants may survive.
+        correct: true
+        feedback: Yes. It links an action to a possible result.
+      - id: all
+        text: If one person waters once, every plant will grow huge.
+        feedback: This promises far more than anyone knows.
+      - id: none
+        text: The plants are pleased with the summer weather.
+        feedback: This has no condition and does not argue for watering.
+      unsure: Look for a link between an action and a possible result.
+      hint: Watch for words that promise something about every plant.
+  - id: write
+    title: Write your speech
+    minutes: 15
+    blocks:
+    - type: example
+      title: A shape to follow
+      setup: A six-sentence speech about a fictional reading club.
+      moves:
+      - label: Greet and state
+        text: Say hello and give the point.
+      - label: Support
+        text: Give a reason, then one worry.
+      - label: Answer and close
+        text: Reply to the worry with if, then finish.
+    - type: teachback
+      id: t
+      prompt: 'Write or say six sentences for a fictional project: greeting, point, reason, worry, reply, close.
+        Draft in English first if it helps, then write the greeting, one condition and the close in Arabic script.'
+      model: '{w:sayyidat}. I ask you to support the fictional reading club. Reading together gives us practice. You may worry that pupils
+        will not come. If only a few come, we will still read together. {w:khitam}, we thank you.'
+      criteria:
+      - There are six sentences with a clear point and a reason.
+      - At least one sentence uses a condition and does not promise too much.
+      - The worry and the reply are about the same thing.
+    - type: choice
+      id: chk
+      evidence: independent
+      prompt: Read your draft again. It says "Everyone will love it." What should you do?
+      options:
+      - id: soften
+        text: Change it to what you know, such as "We hope many will enjoy it."
+        correct: true
+        feedback: Yes. It keeps the wish without claiming knowledge.
+      - id: repeat
+        text: Keep it and say it twice so that people remember.
+        feedback: Saying it twice does not make it known.
+      - id: big
+        text: Add more claims like it to sound confident.
+        feedback: More unsupported claims make the speech weaker to a careful listener.
+      unsure: Could anyone know this?
+      hint: Ask whether a doubting listener could check it.
+      retry:
+        prompt: Your draft says "This will certainly save lots of money." No cost has been checked. What do you
+          do?
+        options:
+        - id: say
+          text: Say that you do not know the cost yet and will check it.
+          correct: true
+          feedback: Yes. It is true and open.
+        - id: keep
+          text: Keep it, because a confident line persuades.
+          feedback: It may persuade but it is not known.
+        - id: cut
+          text: Delete the whole speech.
+          feedback: Only the unsupported claim needs changing.
+  product: A six-sentence speech with a point, a reason, a condition and an honest reply to one worry.
+  self_check:
+  - My speech has a greeting, a point, a reason and a close.
+  - A doubting listener would find an answer to one worry.
+  - No sentence claims more than I know.
+  paper: Cut six strips and write one sentence on each. Lay them in order, then swap one sentence for a better reason
+    and read the speech again.
+checks:
+  a:
+    id: ar-g11.u7.ca
+    title: Check A
+    items:
+    - id: ar-g11.u7.ca.1
+      goal: ar-g11.u7.o1
+      kind: recall
+      rationale: Recalls the four-part plan from lesson 25.
+      type: choice
+      prompt: Which list names the parts of a short speech in this unit?
+      options:
+      - id: four
+        text: Opening, point, reason, close.
+        correct: true
+        feedback: Yes. Greet, say what you want accepted, support it, then finish.
+      - id: story
+        text: Opening, story, joke, close.
+        feedback: A story or a joke may appear, but neither is one of the four parts in the unit.
+      - id: nodots
+        text: Point, point again, louder point, close.
+        feedback: Repeating the point gives no support. A reason must add something new.
+      unsure: Which part answers the question why?
+      hint: Think of the job each part does for the listener.
+    - id: ar-g11.u7.ca.2
+      goal: ar-g11.u7.o3
+      kind: meaning
+      rationale: Meaning of answering a worry, from lesson 27.
+      type: choice
+      prompt: What does it mean to answer a listener's worry in a speech?
+      options:
+      - id: meet
+        text: Take the doubt seriously and say what would follow if it came true.
+        correct: true
+        feedback: Yes. That meets the worry instead of denying it.
+      - id: deny
+        text: Say firmly that the doubt cannot happen.
+        feedback: A speaker often cannot know that, so listeners may stop trusting the speech.
+      - id: switch
+        text: Move to a happier subject so the worry is forgotten.
+        feedback: The listener still has the doubt, and it was not answered.
+      unsure: What should the listener get back?
+      hint: Ask what the listener would feel was answered.
+    - id: ar-g11.u7.ca.3
+      goal: ar-g11.u7.o2
+      kind: source
+      rationale: Reads a condition and its answer in a verse shown whole, as lesson 26 teaches conditions carry
+        reasoning.
+      show: q:2:280
+      type: choice
+      prompt: Read the verse. When does the verse speak of postponement?
+      options:
+      - id: strait
+        text: When the debtor is in straitened circumstances.
+        correct: true
+        feedback: Yes. That is the condition the verse names before postponement.
+      - id: every
+        text: For every debtor, whatever their situation.
+        feedback: The verse begins with a condition, so it does not speak of every debtor.
+      - id: lender
+        text: When the lender does not need the money back.
+        feedback: The verse does not mention the lender's need.
+      unsure: Find the word if and read what follows it.
+      hint: Look at the first clause of the verse.
+    - id: ar-g11.u7.ca.4
+      goal: ar-g11.u7.o4
+      kind: apply
+      rationale: Applies honest claims from lesson 28.
+      type: choice
+      prompt: A speaker wants a mural but has not asked anyone to paint. Which sentence is honest?
+      options:
+      - id: if
+        text: If painters volunteer, we could start the mural next month.
+        correct: true
+        feedback: Yes. It names what the plan depends on.
+      - id: sure
+        text: Painters will rush to help, and the wall will be finished soon.
+        feedback: Nothing shows that anyone will volunteer.
+      - id: done
+        text: The mural is already as good as finished.
+        feedback: No one has started, so this is not true.
+      unsure: What would need to happen first?
+      hint: Ask what the speaker actually knows about helpers.
+    - id: ar-g11.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a claim without a reason.'
+      type: choice
+      prompt: A poster speech says, "The bird table is wonderful." A friend asks, "Why?" Which answer repairs the
+        gap?
+      options:
+      - id: why
+        text: Children can watch birds from the window and draw what they see.
+        correct: true
+        feedback: Yes. This gives a new fact that supports the claim.
+      - id: again
+        text: Because it is a really wonderful bird table.
+        feedback: This repeats the claim.
+      - id: thanks
+        text: Thank you for asking; I enjoyed it very much.
+        feedback: This is polite but gives no support.
+      unsure: Does the answer tell you something new?
+      hint: Check whether each answer would help a doubter believe the claim.
+  b:
+    id: ar-g11.u7.cb
+    title: Check B
+    items:
+    - id: ar-g11.u7.cb.1
+      goal: ar-g11.u7.o1
+      kind: recall
+      rationale: Recalls the job of the close, from lesson 25.
+      type: choice
+      prompt: What does the close of a short speech do?
+      options:
+      - id: end
+        text: It shows that the speech is finishing, often with a last request or thought.
+        correct: true
+        feedback: Yes.
+      - id: greet
+        text: It greets the listeners before the point.
+        feedback: That is the job of the opening.
+      - id: prove
+        text: It adds new evidence for the point.
+        feedback: New evidence belongs with the reason.
+      unsure: Which part comes last?
+      hint: Think about what the listener needs to hear at the end.
+    - id: ar-g11.u7.cb.2
+      goal: ar-g11.u7.o2
+      kind: meaning
+      rationale: Meaning of in and law, from lesson 26.
+      type: sort
+      prompt: Does each idea suit in or law?
+      categories:
+      - id: in
+        label: 'in: possible'
+      - id: law
+        label: 'law: did not happen'
+      items:
+      - id: i1
+        text: A fair we may hold next month.
+        category: in
+        feedback: It can still happen.
+      - id: i2
+        text: A train we did not catch yesterday.
+        category: law
+        feedback: It did not happen.
+      - id: i3
+        text: A class that may visit a farm soon.
+        category: in
+        feedback: It is still open.
+      - id: i4
+        text: A letter that nobody sent last week.
+        category: law
+        feedback: It did not happen.
+      hint: Ask whether it can still happen.
+    - id: ar-g11.u7.cb.3
+      goal: ar-g11.u7.o4
+      kind: source
+      rationale: Reads a condition inside a verse shown whole, so the learner can keep it when restating, as lesson
+        28 asks.
+      show: q:4:58
+      type: choice
+      prompt: Read the verse. A speaker says, "The verse tells people to judge justly at all times, with no condition."
+        What is wrong?
+      options:
+      - id: cond
+        text: The verse ties judging justly to the case of judging between people.
+        correct: true
+        feedback: Yes. The words "if ye judge" set the situation, and the speaker dropped them.
+      - id: deposit
+        text: The verse does not mention justice at all.
+        feedback: 'It does: it speaks of judging justly.'
+      - id: order
+        text: The verse says to judge before returning deposits.
+        feedback: The verse gives no such order of steps.
+      unsure: Find the word if in the verse and read what follows.
+      hint: Read the whole verse, including its conditions.
+    - id: ar-g11.u7.cb.4
+      goal: ar-g11.u7.o3
+      kind: apply
+      rationale: Applies replying to a worry, from lesson 27.
+      type: choice
+      prompt: A listener asks, "What if the music club is too loud for the room next door?" Which reply stays with
+        the worry?
+      options:
+      - id: move
+        text: If it is too loud, we can meet in the far hall.
+        correct: true
+        feedback: Yes. It names a step for the case that worries them.
+      - id: love
+        text: If you love music, you will enjoy the songs.
+        feedback: This does not answer the noise question.
+      - id: 'no'
+        text: It will never be loud, so there is nothing to discuss.
+        feedback: The speaker cannot promise that.
+      unsure: What exactly is the worry about?
+      hint: Pick the reply that deals with noise next door.
+    - id: ar-g11.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a claim without a reason, in a new setting.'
+      type: order
+      prompt: Put the lines of a fictional recycling speech in order.
+      items:
+      - id: greet
+        text: Good morning, everyone.
+      - id: ask
+        text: Please put used paper in the blue box.
+      - id: why
+        text: We say this because paper in that box can be used again.
+      - id: end
+        text: Finally, thank you for your help.
+      orders:
+      - - greet
+        - ask
+        - why
+        - end
+      why: A greeting opens. The request states the point. The line beginning "We say this because" refers back
+        to the request. The word "Finally" marks the end.
+      hint: Find the words that greet and finish, then ask which line the word "this" looks back to.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }

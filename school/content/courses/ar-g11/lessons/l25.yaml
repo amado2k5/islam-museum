@@ -1,0 +1,209 @@
+id: ar-g11.u7.l25
+unit: ar-g11.u7
+number: 25
+slug: parts-of-a-short-speech
+title: The four parts
+question: What parts does a short speech have?
+outcome:
+  id: ar-g11.u7.o1
+  can: name the opening, point, reason and close of a short speech and put them in a sensible order
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: point
+  term: point
+  plain: the one thing a speaker wants listeners to accept
+- id: reason
+  term: reason
+  plain: what makes the point believable
+- id: close
+  term: close
+  plain: the last words, which show the speech is ending
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: A speech that drifts
+  minutes: 3
+  blocks:
+  - type: story
+    text: At the fictional Willowbrook School, a pupil called Nadia has one minute to speak about the school library.
+      Her first draft has three nice sentences. A listener says afterwards, "I liked it, but what did you want us
+      to think?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is most likely missing from Nadia's draft?
+    options:
+    - id: point
+      text: A clear statement of what she wants listeners to accept.
+      correct: true
+      feedback: Yes. Without a point, kind sentences do not add up to anything the listener can accept or question.
+    - id: long
+      text: More sentences, so that the speech lasts longer.
+      feedback: A longer speech can drift even further. Length does not tell the listener what you want.
+    - id: hard
+      text: Harder words, so that the speech sounds important.
+      feedback: Difficult words can hide a point. The listener asked what she wanted them to think.
+    unsure: Think about the listener's question. What did they want to know?
+    hint: Read the listener's question again. Which part of a speech would answer it?
+- id: read
+  title: The four parts
+  minutes: 7
+  blocks:
+  - type: text
+    text: A short speech in this course has four parts. The **opening** greets the listeners. The *point* says what
+      you want them to accept. The *reason* shows why. The *close* says that you are finishing, often with a last
+      request or thought. This four-part plan is the course's guidance, not a rule of Arabic.
+  - type: gloss
+    term: point
+  - type: gloss
+    term: reason
+  - type: gloss
+    term: close
+  - type: words
+    title: Words for this lesson
+    entries:
+    - sayyidat
+    - s5
+    - u7-reason
+    - khitam
+  - type: example
+    title: A speech with all four parts
+    setup: A fictional pupil speaks to parents and teachers about the library.
+    moves:
+    - label: Opening
+      text: '{w:sayyidat}.'
+    - label: Point
+      text: '{w:s5}'
+    - label: Reason
+      text: '{w:u7-reason}'
+    - label: Close
+      text: '{w:khitam}, we thank you for listening.'
+  - type: text
+    text: 'Look at the point. It begins with a condition: if you want my view. Then comes the view itself. The reason
+      does not repeat the view. It adds a fact that supports it.'
+  - type: text
+    text: Why does the order help? A listener cannot turn back a page. The greeting tells them the talk has begun.
+      The point, placed early, lets them judge each reason against it. The reason follows while the point is still
+      fresh. The close tells them the talk is over, so they are not left waiting.
+  - type: more
+    title: Why the answer starts with fa
+    text: The point in this example is a conditional sentence. Its answer is a nominal sentence, so it begins with
+      fa. This is one of the rules the course checked in an old printed grammar.
+    source: w:wright-grammar-v2
+- id: try
+  title: Sort the parts
+  minutes: 4
+  blocks:
+  - type: sort
+    id: parts
+    evidence: guided
+    prompt: Which part is each sentence? A fictional speech asks for a reading corner in the museum.
+    categories:
+    - id: point
+      label: Point
+    - id: reason
+      label: Reason
+    - id: close
+      label: Close
+    items:
+    - id: i1
+      text: We should add a reading corner to the museum.
+      category: point
+      feedback: It states what the speaker wants accepted.
+    - id: i2
+      text: Visitors often stand while they read the long labels.
+      category: reason
+      feedback: It gives a fact that makes the request sensible.
+    - id: i3
+      text: Thank you, and I hope to see you there.
+      category: close
+      feedback: It signals that the speaker is finishing.
+    - id: i4
+      text: Seats would let older visitors stay longer.
+      category: reason
+      feedback: It explains why the corner would help.
+    - id: i5
+      text: In closing, please think about our plan.
+      category: close
+      feedback: The words "In closing" announce the end.
+    hint: 'Ask of each sentence: does it state a wish, support it, or end the speech?'
+- id: repair
+  title: A claim with no reason
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A common slip is to state the point twice and call the second one a reason: "The garden is good, because
+      it is good." A reason must tell the listener something new, such as who benefits or what happens.'
+  - type: text
+    text: A quick test is to cover the reason and read the rest. If the speech now only asks listeners to agree,
+      the reason was doing real work. If nothing changes, the line was probably a repeat.
+  - type: choice
+    id: fix
+    evidence: guided
+    prompt: 'A draft says: "The club room is useful." Which sentence adds a real reason?'
+    options:
+    - id: new
+      text: It gives pupils a quiet place to finish homework.
+      correct: true
+      feedback: Yes. It adds a new fact that supports the claim.
+    - id: same
+      text: It is very, very useful for all of us.
+      feedback: This says the claim again with more force. It gives no new support.
+    - id: thanks
+      text: Thank you all for listening to me today.
+      feedback: This could close a speech, but it does not support the claim.
+    unsure: Ask what you learn from the second sentence that you did not know from the first.
+    hint: 'Test each choice: does it tell you something new that supports the claim?'
+- id: new
+  title: A new speech
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A volunteer at a fictional community garden writes four lines: "Dear neighbours." / "Please help us water
+      on Saturdays." / "Young plants dry out fast." / "Thank you, and see you Saturday."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which line is the reason?
+    options:
+    - id: dry
+      text: Young plants dry out fast.
+      correct: true
+      feedback: Yes. It explains why watering matters.
+    - id: help
+      text: Please help us water on Saturdays.
+      feedback: 'This is the point: what the speaker wants.'
+    - id: dear
+      text: Dear neighbours.
+      feedback: This is the opening greeting.
+    unsure: Find the request first. Then find the line that supports it.
+    hint: Look for the line that answers the question why.
+    retry:
+      prompt: 'Another one: "Friends." / "Join the reading club." / "Members can borrow one extra book." / "See
+        you on Monday." Which line is the reason?'
+      options:
+      - id: extra
+        text: Members can borrow one extra book.
+        correct: true
+        feedback: Yes. It tells listeners why joining is worthwhile.
+      - id: join
+        text: Join the reading club.
+        feedback: This is the request itself.
+      - id: see
+        text: See you on Monday.
+        feedback: This ends the speech.
+recall:
+- id: ar-g11.u7.l25.r1
+  q: What are the four parts of a short speech in this course?
+  a: Opening, point, reason and close.
+- id: ar-g11.u7.l25.r2
+  q: Why is repeating the point not a reason?
+  a: A reason adds something new that makes the point easier to believe.
+paper:
+  title: Four strips
+  text: 'Cut a sheet into four strips. Write one sentence on each about a fictional museum plan: opening, point,
+    reason, close. Mix them, then put them back in order and check that the reason adds something new.'
