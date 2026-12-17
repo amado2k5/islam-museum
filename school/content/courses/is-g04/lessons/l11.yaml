@@ -1,0 +1,171 @@
+id: is-g04.u3.l11
+unit: is-g04.u3
+number: 11
+slug: twelve-months
+title: The ring of twelve months
+question: What are the twelve months?
+outcome:
+  id: is-g04.u3.o3
+  can: put month names of the lunar year in order on a ring
+minutes: 11
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: lunar-year
+  term: lunar year
+  plain: here, the Islamic year of twelve months that follow the moon
+- id: ring
+  term: ring
+  plain: a circle that goes round and starts again
+sources:
+- q:10:5
+steps:
+- id: open
+  title: What comes after?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor has a paper ring with month names. Ramadan is on it. She wonders where it sits and what follows it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: After the last month of a year, what do you think happens?
+    options:
+    - id: again
+      text: The first month comes round again.
+      correct: true
+      feedback: Yes, that is what a ring shows. Let us see the names.
+    - id: stop
+      text: 'The year ends, and no more months follow.'
+      feedback: 'More months follow. A new year begins.'
+    - id: new
+      text: 'The next year starts with a different month.'
+      feedback: 'The same month starts each year.'
+    unsure: Think of the days of a week. What happens after the last day?
+    hint: What happens when you go all the way round a circle?
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-paper-ring, caption: "A drawing of twelve places in a circle." }
+  - type: source
+    ref: q:10:5
+    teach: This verse says the moon has measured stages. So people may know the number of years and the reckoning.
+    applies: It does not give the number of months or their names. Those below are from the Islamic calendar.
+  - type: text
+    text: 'The Islamic *lunar year* has twelve months. In order they are: Muharram, Safar, Rabi al-Awwal, Rabi al-Thani, Jumada al-Ula and Jumada al-Akhirah. Then come Rajab, Shaban, Ramadan, Shawwal, Dhul-Qadah and Dhul-Hijjah.'
+  - type: gloss
+    term: lunar-year
+  - type: figure
+    asset: is-g04-u3-month-ring
+    caption: Twelve months in a ring. After 12 comes 1 again.
+  - type: gloss
+    term: ring
+  - type: text
+    text: Ramadan is the ninth month. The pilgrimage called Hajj is in Dhul-Hijjah, the twelfth.
+  - type: text
+    text: 'Say the names slowly, a few at a time. Start with Muharram and Safar. Then come the two months called Rabi. After them come the two months called Jumada.
+
+
+      Then carry on round the ring, four names and then two.
+
+
+      You do not need to know them all today. A ring helps because you can find a name, then step forward or back. Stepping forward moves you to the next month. Stepping back shows the month before.
+
+
+      When you reach the end of the ring, keep going. A new year begins with Muharram.'
+  - type: example
+    title: A worked example
+    setup: Where does Shawwal go?
+    moves:
+    - label: Find Ramadan
+      text: Ramadan is month 9.
+    - label: Step on once
+      text: The next place on the ring is 10.
+    - label: Answer
+      text: Shawwal comes straight after Ramadan.
+- id: try
+  title: Put them in order
+  minutes: 3
+  blocks:
+  - type: order
+    id: three
+    evidence: guided
+    prompt: Put these months in order, starting from the earliest on the ring.
+    items:
+    - id: sh
+      text: Shaban
+    - id: ra
+      text: Ramadan
+    - id: sw
+      text: Shawwal
+    - id: dq
+      text: Dhul-Qadah
+    orders:
+    - - sh
+      - ra
+      - sw
+      - dq
+    why: Shaban is 8, Ramadan is 9, Shawwal is 10 and Dhul-Qadah is 11.
+    hint: Find each name on the ring and read its number.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Why is a ring a good picture for the months?
+    options:
+    - id: round
+      text: After the twelfth month, the first one comes again.
+      correct: true
+      feedback: Yes. The ring shows that the year starts over.
+    - id: round-moon
+      text: 'A ring shows that all months are the same length.'
+      feedback: 'Months can be 29 or 30 days. Think about what follows month 12.'
+    - id: any
+      text: 'A ring lets the year start at any month.'
+      feedback: 'The order stays the same, and the year starts with Muharram.'
+    unsure: What happens after Dhul-Hijjah?
+    hint: Follow the ring past its last place.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: after
+    evidence: independent
+    prompt: Which month comes straight after Dhul-Hijjah?
+    options:
+    - id: muh
+      text: Muharram
+      correct: true
+      feedback: Yes. It is month 1, so the ring starts again.
+    - id: saf
+      text: Safar
+      feedback: Safar is month 2. One month comes before it.
+    - id: dhq
+      text: Dhul-Qadah
+      feedback: Dhul-Qadah is month 11. It comes before Dhul-Hijjah.
+    unsure: Find Dhul-Hijjah on the ring. What comes after it?
+    hint: What does a ring do after its last place?
+    retry:
+      prompt: Which month comes straight before Ramadan?
+      options:
+      - id: shaban
+        text: Shaban
+        correct: true
+        feedback: Yes. Shaban is month 8 and Ramadan is month 9.
+      - id: shawwal
+        text: Shawwal
+        feedback: Shawwal is month 10. It comes after Ramadan.
+      - id: rajab
+        text: Rajab
+        feedback: Rajab is month 7. One month lies between it and Ramadan.
+recall:
+- id: is-g04.u3.l11.r1
+  q: How many months are in the Islamic year, and which comes first?
+  a: Twelve. Muharram comes first.
+- id: is-g04.u3.l11.r2
+  q: Which month is the ninth?
+  a: Ramadan.
+paper:
+  title: My month ring
+  text: Draw a big circle with places 1 to 12. Write the names, or point to each place and say them. Spelling does not matter.
