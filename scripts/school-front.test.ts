@@ -158,7 +158,7 @@ describe("the school banner and links on the museum", () => {
     // The lede names the five subjects and no grade, so it stays true as grades are added; the note says which
     // grades there are on the day it was written.
     expect(en.lede).toMatch(/Islamic Studies, Qur'an, Hadith, Islamic History and Arabic\. The courses are in English\.$/);
-    expect(en.note).toMatch(/Courses for Grades \d+ to \d+ so far, in English/);
+    expect(en.note).toMatch(/Courses for Grades \d+ to \d+, in English/);
     // The note says what the school is not, and promises nothing it cannot keep: it says the courses are written by
     // AI and that no teacher or scholar has checked them; no approval, accreditation or review is claimed, and
     // there is no audio to promise.

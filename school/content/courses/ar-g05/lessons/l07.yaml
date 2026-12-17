@@ -1,0 +1,137 @@
+id: ar-g05.u2.l7
+unit: ar-g05.u2
+number: 7
+slug: what-is-this
+title: Ask what it is
+question: How do you ask what is this?
+outcome:
+  id: ar-g05.u2.o7
+  can: ask mā hādhā and answer with this and the name of the thing
+minutes: 10
+terms:
+  - { id: question-word, term: question word, plain: "a word that starts a question, such as what or where" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: The mystery object
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maya plays a game with her classmate Tom. Maya holds up a thing from the desk. Tom must ask what it is in Arabic. It could be a pen, a book or a bag. Maya must answer. Tom has a small word for what. Where does it go?
+      - type: figure
+        asset: ar-g05-pic-asking
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Where do you guess the word for what goes?"
+        options:
+          - { id: start, text: "At the start of the question.", correct: true, feedback: "Yes. The question word comes first." }
+          - { id: end, text: "At the very end.", feedback: "A fair guess. Here the question starts with what." }
+          - { id: none, text: "No word is needed for a question.", feedback: "Here a short word asks what." }
+        unsure: "Think about how you ask what is this in English."
+        hint: "Which English word comes first?"
+  - id: read
+    title: Ask and answer
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The word {w:ma} means what. To ask what is this, put it before the word for this. There is still no word for is.
+
+          Use it for a thing, not a person. You can ask mā hādhā when you do not yet know the thing. If you know it is feminine, ask {w:s-what-this-f}
+
+          In the full answer we are learning, say this, then the thing. Choose the word for this that matches the thing.
+
+          Put a question mark at the end when you write it.
+      - type: text
+        text: |
+          A game like this helps you practise. One person holds a thing and asks. The other person answers with this.
+          Then they swap. Keep each answer short: this, then the thing.
+          If you are not sure of the group, check the word list.
+      - type: gloss
+        term: question-word
+      - type: words
+        title: Words for this lesson
+        entries: [ma, s-what-this, s-what-this-f, qalam, daftar, kursi]
+      - type: figure
+        asset: ar-g05-u2-ask-ma
+      - type: example
+        title: A worked example
+        setup: "Maya holds up a notebook. A notebook is {w:daftar}, a masculine noun."
+        moves:
+          - { label: Ask, text: "Tom asks {w:s-what-this}" }
+          - { label: Think, text: "A notebook is masculine, so this is hādhā." }
+          - { label: Answer, text: "Maya says hādhā daftarun, which means this is a notebook." }
+          - { label: A feminine thing, text: "For a bag, you may ask {w:s-what-this-f} The answer is {w:s-this-bag}." }
+      - type: more
+        title: Where this comes from
+        text: "Source: Thatcher's grammar of 1911. Page 53 gives the words for this. Its word list, page 426, gives what."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Play the game
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now they play with other things. Help Maya and Tom by putting the talk in order.
+      - type: order
+        id: talk
+        evidence: guided
+        prompt: "Put the game in order."
+        items:
+          - { id: hold, text: "Maya points at a chair." }
+          - { id: ask, text: "Tom asks: mā hādhā?" }
+          - { id: answer, text: "Maya answers: hādhā kursiyyun." }
+        orders: [[hold, ask, answer]]
+        why: "First there is a thing to ask about. Then the question, then the answer."
+        hint: "A question needs a thing to point at."
+  - id: use
+    title: A new thing
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Use the question on a new thing. Think about the group of the noun before you answer.
+      - type: choice
+        id: bag
+        evidence: independent
+        prompt: "Maya holds up a bag, a feminine noun. Tom asks mā hādhā? Which answer fits?"
+        options:
+          - { id: ok, text: "hādhihi ḥaqībatun", correct: true, feedback: "Yes. A bag is feminine, so the answer begins hādhihi." }
+          - { id: masc, text: "hādhā ḥaqībatun", feedback: "A bag is feminine. Change the word for this." }
+          - { id: ask, text: "mā ḥaqībatun", feedback: "That starts with what. An answer starts with this." }
+        unsure: "An answer begins with this."
+        hint: "Which group is the bag in?"
+        reason:
+          prompt: "Why does your answer begin that way?"
+          options:
+            - { id: fem, text: "The bag is a feminine noun.", correct: true, feedback: "Yes. The thing decides the word for this." }
+            - { id: q, text: "The question used that word.", feedback: "The answer follows the thing, not the question." }
+            - { id: maya, text: "Maya is a girl.", feedback: "Who asks does not change it." }
+        retry:
+          prompt: "Maya holds up a pen. Tom asks mā hādhā? Which answer fits?"
+          options:
+            - { id: ok, text: "hādhā qalamun", correct: true, feedback: "Yes. A pen is masculine." }
+            - { id: fem, text: "hādhihi qalamun", feedback: "A pen is masculine, so use hādhā." }
+            - { id: ask, text: "mā qalamun", feedback: "That asks again. Give an answer with this." }
+      - type: teachback
+        id: game
+        prompt: "Draw a pen and a bag. Ask mā hādhā about the pen and mā hādhihi about the bag. Answer both."
+        model: |
+          About the pen, ask {w:s-what-this} The answer is hādhā qalamun.
+
+          About the bag, ask {w:s-what-this-f} The answer is hādhihi ḥaqībatun.
+        criteria:
+          - "Each question starts with mā, and the bag one uses mā hādhihi."
+          - "Each answer starts with a word for this."
+          - "The word for this matches the thing."
+recall:
+  - { id: ar-g05.u2.l7.r1, q: "What does mā mean?", a: "It means what." }
+  - { id: ar-g05.u2.l7.r2, q: "Answer mā hādhā for a book.", a: "hādhā kitābun." }
+paper:
+  title: Without a screen
+  text: |
+    Make four picture cards: a pen, a book, a chair and a bag. Turn one over and ask what it is. Use mā hādhā, or mā hādhihi for the bag. Then answer.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

@@ -1,0 +1,132 @@
+id: ar-g05.u1.l2
+unit: ar-g05.u1
+number: 2
+slug: the-round-ta
+title: The clue at the end
+question: How can a word tell you it is feminine?
+outcome:
+  id: ar-g05.u1.o2
+  can: spot the round ta at the end of many feminine words
+minutes: 10
+terms:
+  - { id: round-ta, term: round ta, plain: "an ending, also called tāʾ marbūṭa, that many feminine words carry" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A mystery bundle
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami finds a bundle of word cards in the classroom. Some words are feminine and some are not. There is no list of groups on the back. Sami turns a card over, then another. Can the word itself give him a clue?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Where might a clue hide in an Arabic word?"
+        options:
+          - { id: end, text: "At the end of the word.", correct: true, feedback: "Yes. Many feminine words share an ending." }
+          - { id: start, text: "At the start of the word.", feedback: "The start of a word can carry small words, but the group clue is often elsewhere." }
+          - { id: colour, text: "In the colour of the thing.", feedback: "The clue is in the word, not in the thing." }
+        unsure: "Think about the two ends of a word."
+        hint: "Compare the word for a bag with the word for a table."
+  - id: read
+    title: The round ta
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Many feminine words end in a round ta. Its Arabic name is tāʾ marbūṭa. It is a small round letter with two dots. It can join the letter before it, as in {w:ghurfa}. It can stand alone, as in {w:kura}.
+
+          We practise the full form, so the end reads a-t-u-n. When you stop on the word, you often hear just -a. Both are right.
+
+          Say many, not all. A hand is feminine, but it has no round ta.
+
+          Arabic is read from right to left. So look at the left-hand end of an Arabic word to find its last letter. Latin letters run the other way. Know this already? Use it as a quick review.
+      - type: gloss
+        term: round-ta
+      - type: words
+        title: Words for this lesson
+        entries: [tawila, ghurfa, madrasa, haqiba, yad]
+      - type: figure
+        asset: ar-g05-u1-ta-ending
+      - type: figure
+        asset: ar-g05-pic-classroom-things
+      - type: example
+        title: A worked example
+        setup: "Sami reads the card {w:madrasa}, a school."
+        moves:
+          - { label: Look, text: "Find the left-hand end of the Arabic word." }
+          - { label: Spot, text: "A round ta is there. In Latin letters the word ends in atun." }
+          - { label: Decide, text: "It is feminine, so it takes {w:hadhihi}." }
+      - type: more
+        title: Where this comes from
+        text: "Source: Thatcher's grammar of 1911, page 26. It covers the round ta and words without it."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Sort the cards
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami lays the cards on the table. Help him make two piles: cards with a round ta, and cards without one.
+      - type: sort
+        id: piles
+        evidence: guided
+        prompt: "Does each word end in a round ta?"
+        categories:
+          - { id: yes, label: "It has a round ta" }
+          - { id: no, label: "It has no round ta" }
+        items:
+          - { id: s1, text: "{w:ghurfa}", category: yes, feedback: "Yes, it ends in atun. A room is feminine." }
+          - { id: s2, text: "{w:kitab}", category: no, feedback: "It ends in bun, not atun. A book is masculine." }
+          - { id: s3, text: "{w:tawila}", category: yes, feedback: "Yes, it ends in atun. A table is feminine." }
+          - { id: s4, text: "{w:yad}", category: no, feedback: "No round ta, yet a hand is feminine. This is why we say many, not all." }
+        hint: "Look at the last sounds in the Latin letters."
+  - id: use
+    title: A card you have not sorted
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now use the clue on a new card. If a word has a round ta, you can guess that it is feminine. If it has no round ta, the word may be masculine. Some common words without it are still feminine, so check a word list when unsure.
+      - type: choice
+        id: apple
+        evidence: independent
+        prompt: "An apple is {w:tuffaha}. Which label fits it?"
+        options:
+          - { id: ok, text: "hādhihi tuffāḥatun", correct: true, feedback: "Yes. The round ta is a clue that the word is feminine." }
+          - { id: masc, text: "hādhā tuffāḥatun", feedback: "The word ends in atun, so it is a feminine word." }
+          - { id: none, text: "Neither, because food has no group.", feedback: "Every Arabic noun is in a group, food words too." }
+        unsure: "Look at the end of the word."
+        hint: "What ending does the word have?"
+        reason:
+          prompt: "What told you the group?"
+          options:
+            - { id: ta, text: "The round ta at the end.", correct: true, feedback: "Yes. That ending is the clue." }
+            - { id: eat, text: "That we eat apples.", feedback: "What we do with a thing does not decide its group." }
+            - { id: len, text: "That the word is long.", feedback: "Length is not the clue. Look at the ending." }
+        retry:
+          prompt: "A ball is {w:kura}. Which label fits it?"
+          options:
+            - { id: ok, text: "hādhihi kuratun", correct: true, feedback: "Yes. It ends in atun, so it is feminine." }
+            - { id: masc, text: "hādhā kuratun", feedback: "Look at the ending: it has a round ta." }
+            - { id: flip, text: "kuratun hādhihi", feedback: "The word for this comes first." }
+      - type: teachback
+        id: draw
+        prompt: "On paper, write three words with a round ta. Circle the ending in each. Write hādhihi next to one."
+        model: "Three good ones are {w:tawila}, {w:ghurfa} and {w:haqiba}. Next to one you could write hādhihi ṭāwilatun."
+        criteria:
+          - "Each word ends in atun."
+          - "I circled the ending, not the start."
+          - "I wrote hādhihi next to one of them."
+recall:
+  - { id: ar-g05.u1.l2.r1, q: "What ending is a clue that a word may be feminine?", a: "The round ta. In its full form it reads atun. When stopping, you often hear -a." }
+  - { id: ar-g05.u1.l2.r2, q: "Why do we say many feminine words, not all?", a: "Some feminine words, such as hand, have no round ta." }
+paper:
+  title: Without a screen
+  text: |
+    Copy four Arabic words onto slips: first {w:tawila}, next {w:bab}, then {w:haqiba} and last {w:yad}.
+    Circle each round ta you find. Then sort the slips into with a round ta and without.
+    Put a star on the feminine word that has no round ta.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

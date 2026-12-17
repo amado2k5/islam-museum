@@ -1,0 +1,133 @@
+id: ar-g05.u2.l8
+unit: ar-g05.u2
+number: 8
+slug: where-is-it
+title: Where is it?
+question: How do you ask where is it?
+outcome:
+  id: ar-g05.u2.o8
+  can: ask where something is with ayna and answer with a place
+minutes: 10
+terms:
+  - { id: place-word, term: place word, plain: "a small word that says where, such as in or on" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: The lost pen
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sara cannot find her pen. It was on the table in her room a minute ago. She has looked under a book already. Her brother wants to help. He asks her, in Arabic, where is the pen? She looks around the room.
+      - type: figure
+        asset: ar-g05-pic-bedroom
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What must a where question tell the listener?"
+        options:
+          - { id: thing, text: "Which thing you are looking for.", correct: true, feedback: "Yes. In this question pattern, you name the thing." }
+          - { id: place, text: "The exact place, before you know it.", feedback: "If you knew the place, you would not need to ask." }
+          - { id: colour, text: "The colour of the thing, every time.", feedback: "A colour can help, but it is not needed to ask." }
+        unsure: "Think about what you say when a thing is lost."
+        hint: "What does the listener need to know first?"
+  - id: read
+    title: Ask with ayna
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The word {w:ayna} means where. To ask where the pen is, say ayna, then the thing with al-.
+
+          In our full answer, say the thing, then a place word, then the place. Two place words you may know are {w:ala}, on, and {w:fi}, in.
+
+          After a place word, the noun ends in the sound i. You can see it, and you are not tested on it. For a pen in a bag, say {w:s-pen-bag}.
+
+          Before ṭ, a sun letter, al- sounds like aṭ-. So aṭ-ṭāwilati means the table here.
+      - type: text
+        text: |
+          A where question helps in a home or a classroom. You name the thing you lost.
+          Then the listener can answer with a place, such as on the table or in the room.
+          Use al- on the thing you ask about, because you mean one thing you both know.
+      - type: gloss
+        term: place-word
+      - type: words
+        title: Words for this lesson
+        entries: [ayna, ala, fi, s-where-pen, s-pen-table, s-pen-bag]
+      - type: figure
+        asset: ar-g05-u2-where
+      - type: example
+        title: A worked example
+        setup: "The pen is on the table."
+        moves:
+          - { label: Ask, text: "Her brother asks {w:s-where-pen}." }
+          - { label: Thing, text: "Sara starts with the thing: al-qalamu." }
+          - { label: Place, text: "Then on, then the table: {w:s-pen-table}." }
+      - type: more
+        title: Where this comes from
+        text: "The word for where is in the word list of Thatcher's Arabic grammar of 1911, page 384. The ending after a place word is on page 41."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Put the answer together
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sara answers in parts. Put the parts in the order you say them. The thing comes first here.
+      - type: order
+        id: answer
+        evidence: guided
+        prompt: "Order the answer to: where is the pen?"
+        items:
+          - { id: thing, text: "al-qalamu (the pen)" }
+          - { id: word, text: "ʿalā (on)" }
+          - { id: place, text: "aṭ-ṭāwilati (the table)" }
+        orders: [[thing, word, place]]
+        why: "Name the thing, then the place word, then the place."
+        hint: "Which part is the thing you looked for?"
+  - id: use
+    title: A different thing
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now the ball is lost. Ask about it in the same way, then answer. Keep the question word at the start.
+      - type: choice
+        id: ball
+        evidence: independent
+        prompt: "A ball is {w:kura}. Which question asks where the ball is?"
+        options:
+          - { id: ok, text: "ayna al-kuratu?", correct: true, feedback: "Yes. ayna, then the ball with al-." }
+          - { id: what, text: "mā al-kuratu?", feedback: "mā asks what. You want to ask where." }
+          - { id: end, text: "al-kuratu ayna?", feedback: "Put the question word first." }
+        unsure: "Which word means where?"
+        hint: "The question word comes first."
+        reason:
+          prompt: "Why did you choose it?"
+          options:
+            - { id: ayna, text: "ayna means where and comes first.", correct: true, feedback: "Yes. That is the pattern." }
+            - { id: short, text: "It is the shortest question.", feedback: "Length does not decide it. Look for the word for where." }
+            - { id: mark, text: "It has a question mark.", feedback: "Every question has a mark. Look at the first word." }
+        retry:
+          prompt: "A book is lost. Which question asks where the book is?"
+          options:
+            - { id: ok, text: "ayna al-kitābu?", correct: true, feedback: "Yes. Where, then the book." }
+            - { id: what, text: "mā hādhā?", feedback: "That asks what this is." }
+            - { id: end, text: "al-kitābu ayna?", feedback: "Put ayna first." }
+      - type: teachback
+        id: room
+        prompt: "On paper, draw a table with a pen on it. Write the question and the answer."
+        model: "{w:s-where-pen} {w:s-pen-table}."
+        criteria:
+          - "The question starts with ayna."
+          - "The answer starts with the thing."
+          - "The answer has a place word."
+recall:
+  - { id: ar-g05.u2.l8.r1, q: "What does ayna mean?", a: "It means where." }
+  - { id: ar-g05.u2.l8.r2, q: "Say the pen is on the table.", a: "al-qalamu ʿalā aṭ-ṭāwilati." }
+paper:
+  title: Without a screen
+  text: |
+    Put a pen on a table or a book, or draw it. Ask ayna al-qalamu and answer in three parts. Move the pen and try again.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

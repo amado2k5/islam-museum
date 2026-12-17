@@ -1,0 +1,138 @@
+id: ar-g05.u4.l15
+unit: ar-g05.u4
+number: 15
+slug: under-and-beside
+title: "Under and beside"
+question: "How do you say under and beside?"
+outcome:
+  id: ar-g05.u4.o15
+  can: use taḥta and bi-jānibi to say where a thing is
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+  - { id: beside, term: beside, plain: "next to something, at its side" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The lost ball
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up boy named Zayd cannot find his ball. His bag is near the door. He looks around the room.
+      - type: figure
+        asset: ar-g05-pic-ball-under-bed
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The ball is right below the bed. Guess which English word tells that."
+        options:
+          - { id: under, text: "Under.", correct: true, feedback: "Yes. Under means below something." }
+          - { id: on, text: "On.", feedback: "On means on top. The ball is below the bed." }
+          - { id: beside, text: "Beside.", feedback: "Beside means at the side. The ball is below." }
+        unsure: "Point to where the ball sits and compare it with the bed."
+        hint: "Is the ball above, below or at the side?"
+
+  - id: read
+    title: Two more place words
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [tahta, bijanibi, kura, haqiba]
+      - type: gloss
+        term: beside
+      - type: text
+        text: |
+          {w:tahta} means under. {w:bijanibi} means beside.
+
+          {w:s-ball-bed}. It means the ball is under the bed. {w:s-bag-door}. It means the bag is beside the door.
+
+          The thing comes first. Then the place word. Then the place, which ends in -i.
+      - type: figure
+        asset: ar-g05-u4-under-beside
+      - type: text
+        text: |
+          Look at the thing and then at the place. If the thing is right below it, choose taḥta. If it is at the side, choose bi-jānibi.
+      - type: example
+        title: A worked example
+        setup: "Zayd wants to say where his bag is."
+        moves:
+          - { label: Start with the thing, text: "The thing is the bag." }
+          - { label: Choose the place word, text: "It is next to the door, so choose {w:bijanibi}." }
+          - { label: Say it, text: "{w:s-bag-door}." }
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 299 to 301. It is used for the place words taḥta and bi-jānibi. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Under or beside?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: ub
+        evidence: guided
+        prompt: "Which place word fits each made-up scene?"
+        categories:
+          - { id: under, label: "taḥta" }
+          - { id: beside, label: "bi-jānibi" }
+        items:
+          - { id: a, text: "Shoes sit below a chair.", category: under, feedback: "Below a chair means under it." }
+          - { id: b, text: "A lamp stands next to a bed.", category: beside, feedback: "Next to means at its side." }
+          - { id: c, text: "A book lies on the floor, right below a table top.", category: under, feedback: "The table is right above the book, so it is under." }
+          - { id: d, text: "A plant stands at the side of a door.", category: beside, feedback: "At the side means beside." }
+        after: "Under is right below. Beside is at the side."
+        hint: "Ask if the thing is below or at the side."
+
+      - type: text
+        text: |
+          Under and beside are easy to mix up. A thing under a table has the table right above it. A thing beside it may sit low, but it is at the side.
+
+          Try saying both model sentences. Then close your eyes and picture each one. Which way does each word point?
+
+          A made-up room can hold many things. Each thing gets its own sentence and its own place word.
+
+          In the model sentences, the thing is first and the place comes last. The place word sits in the middle.
+
+  - id: transfer
+    title: A new room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up girl named Hind puts her slippers below the sofa. Then she sets a cup of water next to her book.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which place word tells where the slippers are?"
+        options:
+          - { id: ok, text: "{w:tahta}", correct: true, feedback: "Yes. They are under the sofa." }
+          - { id: side, text: "{w:bijanibi}", feedback: "That means beside. The slippers are below the sofa." }
+          - { id: ala, text: "{w:ala}", feedback: "That means on. The slippers are not on top." }
+        reason:
+          prompt: "Why does that word fit?"
+          options:
+            - { id: below, text: "The slippers are below the sofa.", correct: true, feedback: "Yes. Under means below." }
+            - { id: pair, text: "There are two slippers.", feedback: "How many does not choose the place word." }
+            - { id: soft, text: "A sofa is soft.", feedback: "What the sofa feels like does not say where." }
+        unsure: "Find the slippers. Are they above, below or beside?"
+        hint: "Look for the word below in the story."
+        retry:
+          prompt: "Another one. Which word tells where the cup is, next to the book?"
+          options:
+            - { id: ok, text: "{w:bijanibi}", correct: true, feedback: "Yes. Next to means beside." }
+            - { id: under, text: "{w:tahta}", feedback: "That means under. The cup is at the side." }
+            - { id: fi, text: "{w:fi}", feedback: "That means in. The cup is not inside the book." }
+
+recall:
+  - { id: ar-g05.u4.l15.r1, q: "What do taḥta and bi-jānibi mean?", a: "{w:tahta} means under. {w:bijanibi} means beside." }
+  - { id: ar-g05.u4.l15.r2, q: "How do you say the ball is under the bed?", a: "{w:s-ball-bed}." }
+
+paper:
+  title: Fold a hiding card
+  text: |
+    Fold a card into a bed shape. Cut a paper ball and hide it below the bed. Draw a door with a bag beside it. Write taḥta next to the bed and bi-jānibi next to the bag.

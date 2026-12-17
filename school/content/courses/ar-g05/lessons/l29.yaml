@@ -1,0 +1,198 @@
+id: ar-g05.u8.l29
+unit: ar-g05.u8
+number: 29
+slug: plan-four-sentences
+title: Plan four sentences
+question: What belongs in each sentence?
+outcome:
+  id: ar-g05.u8.o29
+  can: plan four sentences about a made-up child, one past verb in each
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+- id: plan
+  term: plan
+  plain: a short list of what you will write, made before writing
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A blank page
+  minutes: 2
+  blocks:
+  - type: story
+    text: A blank notebook waits on a desk. A pupil wants to write about yesterday for Zayd, a made-up boy. If the
+      pupil starts without a plan, the actions may get mixed up.
+  - type: figure
+    asset: ar-g05-pic-day-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should each of the four sentences have?
+    options:
+    - id: v
+      text: One thing the child did.
+      correct: true
+      feedback: Yes. Each sentence tells one action.
+    - id: a
+      text: All four actions at once.
+      feedback: Then the other three sentences have nothing left to say.
+    - id: n
+      text: Only a name.
+      feedback: A name alone does not say what happened.
+    unsure: Think about how many things happen in a day.
+    hint: There are four sentences and four things to tell.
+- id: read
+  title: The parts of a plan
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: plan
+  - type: text
+    text: Your plan has one line for each sentence. Line one names the child and the day. Lines two to four begin
+      with then. Every line has one past verb.
+  - type: figure
+    asset: ar-g05-u8-four-plan
+  - type: text
+    text: Use {w:amsi} for yesterday. Use {w:thumma} for then. Pick verbs you have met. A teacher or fluent speaker
+      is needed to hear how the words sound.
+  - type: words
+    title: Verbs to plan with
+    entries:
+    - woke-he
+    - ate-he
+    - sat-he
+    - played-he
+  - type: text
+    text: A plan is not the finished writing. It can be short, with only the words you need. You can cross out a
+      box and change it before you write.
+  - type: example
+    title: A worked example
+    setup: Plan a day for Zayd.
+    moves:
+    - label: Line one
+      text: '{w:s-y-zayd}.'
+    - label: Lines two and three
+      text: '{w:s-then-ate-he}. {w:s-then-sat-he}.'
+    - label: Line four
+      text: '{w:s-then-played-he}. Every line has one past verb.'
+  - type: more
+    title: Where this comes from
+    text: In our stories, past verbs tell what happened before now. Thatcher's grammar of 1911 gives them on page 62.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Check a plan
+  minutes: 2
+  blocks:
+  - type: sort
+    id: lines
+    evidence: guided
+    prompt: Which lines are ready for a plan?
+    categories:
+    - id: ready
+      label: Ready
+    - id: not
+      label: Not ready
+    items:
+    - id: lines1
+      text: '{w:s-then-ate-he}.'
+      category: ready
+      feedback: It has then and a past verb.
+    - id: lines2
+      text: '{w:s-then-kitab}.'
+      category: not
+      feedback: A book is a thing, not an action.
+    - id: lines3
+      text: '{w:s-then-sat-he}.'
+      category: ready
+      feedback: It has then and a past verb.
+    - id: lines4
+      text: '{w:s-zayd-and-hind}.'
+      category: not
+      feedback: Two names, but nothing anyone did.
+    hint: Look for a doing word in each line.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Which line can go second in the plan?
+    options:
+    - id: a
+      text: '{w:s-then-ate-he}.'
+      correct: true
+      feedback: Yes. It begins with then and tells one action.
+    - id: b
+      text: '{w:amsi}.'
+      feedback: A day word alone tells nothing that happened.
+    - id: c
+      text: '{w:al-bayt}.'
+      feedback: The house is a thing, not an action.
+    unsure: What does a second line need?
+    hint: It follows the first line, and something happens in it.
+    reason:
+      prompt: Why can it go second?
+      options:
+      - id: t
+        text: It starts with then and has a past verb.
+        correct: true
+        feedback: Yes. Both parts are there.
+      - id: s
+        text: It is the shortest line.
+        feedback: Short is not the test.
+      - id: n
+        text: It names the child again.
+        feedback: It does not need to.
+  - type: text
+    text: Read each line and ask two questions. Does it start in the right way? Does something happen in it? A line
+      with only a thing or a name is not ready yet.
+- id: new
+  title: Plan for Hind
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Now plan for Hind, a made-up girl. Her line one is ready: {w:s-y-hind}.'
+  - type: choice
+    id: hind
+    evidence: independent
+    prompt: Which line two keeps the plan in order?
+    options:
+    - id: a
+      text: '{w:s-then-sat-she}.'
+      correct: true
+      feedback: Yes. It says then and uses the she form.
+    - id: b
+      text: '{w:s-then-sat-he}.'
+      feedback: That ending means he sat.
+    - id: c
+      text: '{w:s-sat-she-y}.'
+      feedback: The day is already named, and the order word is missing.
+    unsure: Think about who the story is about, and what joins the lines.
+    hint: Keep the same person as line one.
+    retry:
+      prompt: Which line three fits after line two?
+      options:
+      - id: a
+        text: '{w:s-then-drew-she}.'
+        correct: true
+        feedback: Yes. It says then and she drew.
+      - id: b
+        text: '{w:s-then-drew-he}.'
+        feedback: That means he drew, but the story is about Hind.
+      - id: c
+        text: '{w:drew-she}.'
+        feedback: It needs then to show it comes after.
+  - type: text
+    text: Keep one child through all four lines. You may choose other correct actions than these. Line one names the day and the child. Lines two to four start with then. Every past verb fits Hind.
+  - type: text
+    text: Hind is one child from the first line to the last. Her verbs should all take the she ending.
+recall:
+- id: ar-g05.u8.l29.r1
+  q: How many past verbs go in four sentences?
+  a: Four, one in each sentence.
+- id: ar-g05.u8.l29.r2
+  q: What word starts lines two to four?
+  a: thumma, which means then.
+paper:
+  title: My plan sheet
+  text: Draw four numbered boxes. Choose a made-up child and give each box one action. Write thumma at the start
+    of boxes two, three and four. Keep it to yourself.

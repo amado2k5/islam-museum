@@ -1,0 +1,207 @@
+id: ar-g05.u8.l31
+unit: ar-g05.u8
+number: 31
+slug: a-word-met-whole
+title: A word met whole
+question: How can a Qur'an word be met whole?
+outcome:
+  id: ar-g05.u8.o31
+  can: find two Arabic words in one verse shown whole and say their meanings
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+- id: verse
+  term: verse
+  plain: one numbered part of the Qur'an
+sources:
+- w:thatcher-arabic-grammar
+- q:1:2
+steps:
+- id: open
+  title: A word and its verse
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil learns a single word on a card. Another pupil sees the whole verse with that word marked. Which
+      one can tell where the word sits? This lesson shows the word inside its verse.
+  - type: figure
+    asset: ar-g05-pic-day-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does showing the whole verse help you see?
+    options:
+    - id: p
+      text: Where the word sits and what is around it.
+      correct: true
+      feedback: Yes. The word is not cut out from its place.
+    - id: a
+      text: Every meaning of every word at once.
+      feedback: A lesson teaches only the words it studies.
+    - id: n
+      text: Nothing more than the card.
+      feedback: The card has only the word, so the place is missing.
+    unsure: Think about a picture cut out of a page.
+    hint: What does a single card leave out?
+- id: read
+  title: The verse, whole
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: verse
+  - type: text
+    text: The verse below is verse 2 of the first surah, in the numbering used here. A surah is a chapter of the Qur'an. Each verse
+      has a number.
+  - type: verse
+    ref: q:1:2
+    marks:
+    - words:
+      - 1
+      label: al-ḥamdu, praise
+    - words:
+      - 3
+      label: rabbi, Lord
+    teach: 'The English reads: Praise be to Allah, Lord of the Worlds. Here we only study the two marked words. rabbi is part of the phrase Lord of the Worlds.'
+  - type: words
+    title: Two words from the verse
+    entries:
+    - v-al-hamdu
+    - v-rabbi
+  - type: figure
+    asset: ar-g05-u8-word-boxes
+  - type: text
+    text: 'Count from the right: word one, then two, then three. The first word begins with al-, meaning the, a
+      part you have met. A teacher or fluent reader is needed for how the verse sounds. This course has no recording
+      and does not teach recitation.'
+  - type: text
+    text: A verse is a numbered part of the Qur'an. The English under it is one meaning of the Arabic words.
+  - type: example
+    title: A worked example
+    setup: Find word three.
+    moves:
+    - label: Start
+      text: Begin at the right end of the line.
+    - label: Count
+      text: One, two, three.
+    - label: Meet
+      text: Word three is {w:v-rabbi}, shown marked in its whole verse.
+  - type: more
+    title: Where this comes from
+    text: Arabic is read from right to left. al- is met in Thatcher's grammar of 1911, pages 5 and 8.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Meet the words
+  minutes: 2
+  blocks:
+  - type: choice
+    id: one
+    evidence: guided
+    prompt: Which word means praise?
+    options:
+    - id: h
+      text: Word 1, al-ḥamdu.
+      correct: true
+      feedback: Yes. It means praise.
+    - id: r
+      text: Word 3, rabbi.
+      feedback: That means Lord.
+    - id: t
+      text: Word 2.
+      feedback: This lesson does not give its meaning.
+    unsure: Look at the two marked words.
+    hint: Praise comes first in the English too.
+    reason:
+      prompt: How did you find it?
+      options:
+      - id: c
+        text: I counted words from the right.
+        correct: true
+        feedback: Yes. The first word sits at the right.
+      - id: l
+        text: I picked the longest word.
+        feedback: Length does not give the meaning.
+      - id: e
+        text: I counted from the left.
+        feedback: Arabic runs from the right.
+  - type: sort
+    id: two
+    evidence: guided
+    prompt: Sort each meaning to its word.
+    categories:
+    - id: h
+      label: al-ḥamdu
+    - id: r
+      label: rabbi
+    items:
+    - id: two1
+      text: praise
+      category: h
+      feedback: al-ḥamdu means praise.
+    - id: two2
+      text: Lord
+      category: r
+      feedback: rabbi means Lord.
+    - id: two3
+      text: the first word, at the right
+      category: h
+      feedback: It is word 1.
+    - id: two4
+      text: the third word
+      category: r
+      feedback: It is word 3.
+    hint: Think of the labels under the verse.
+  - type: text
+    text: You do not need to learn the other words now. It is enough to find the two marked ones and say what each
+      means.
+- id: new
+  title: Your turn
+  minutes: 2
+  blocks:
+  - type: story
+    text: You copy the two marked meanings onto paper. A grown-up you trust asks where rabbi is.
+  - type: choice
+    id: where
+    evidence: independent
+    prompt: Where does rabbi stand in the verse?
+    options:
+    - id: third
+      text: Third from the right.
+      correct: true
+      feedback: Yes. It is word three.
+    - id: first
+      text: First from the right.
+      feedback: That is al-ḥamdu.
+    - id: last
+      text: Last, at the left end.
+      feedback: Another word stands there.
+    unsure: Count from the right end.
+    hint: It is not at either end.
+    retry:
+      prompt: Where does al-ḥamdu stand?
+      options:
+      - id: first
+        text: First, at the right end.
+        correct: true
+        feedback: Yes. It is word one.
+      - id: third
+        text: Third from the right.
+        feedback: That is rabbi.
+      - id: left
+        text: At the left end.
+        feedback: That is the last word of the line.
+  - type: text
+    text: Muslims treat the Qur'an with respect. Handle any page that shows it with care.
+  - type: text
+    text: Keep your notes in a neat, clean place. They are study notes about two words in the Qur'an.
+recall:
+- id: ar-g05.u8.l31.r1
+  q: What do al-ḥamdu and rabbi mean?
+  a: al-ḥamdu means praise, and rabbi means Lord.
+- id: ar-g05.u8.l31.r2
+  q: Why is the whole verse shown?
+  a: So the words are seen in their place, not cut out.
+paper:
+  title: Two marked words
+  text: Draw a long line for the verse. Divide it into four boxes. Start at the right and number them. Write al-ḥamdu
+    in box 1 and rabbi in box 3, in Latin letters.

@@ -1,0 +1,177 @@
+id: ar-g05.u5.l17
+unit: ar-g05.u5
+number: 17
+slug: he-did
+title: A finished action
+question: What does a past verb tell you?
+outcome:
+  id: ar-g05.u5.o17
+  can: spot a past verb that says he did something, and give its meaning
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+- {id: verb, term: verb, plain: 'a word that tells an action, such as write or drink'}
+- {id: past-verb, term: past verb, plain: 'a verb that, in these stories, tells what happened before now'}
+- {id: ending, term: ending, plain: 'the last sound of a word, which can change'}
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: The finished page
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd is a made-up boy. He has finished writing, and the page is full. He puts his pen down and closes his notebook.
+
+      His friend asks what happened. One Arabic word can say that he wrote.
+  - type: figure
+    asset: ar-g05-pic-desk
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: The word is {w:wrote-he}. What do you guess it tells?
+    options:
+    - id: done
+      text: He wrote, and it is finished.
+      correct: true
+      feedback: Yes. This word tells a finished action by one man or boy.
+    - id: now
+      text: He is writing right now.
+      feedback: This word is for an action that is over. The page is already full.
+    - id: later
+      text: He will write later.
+      feedback: Nothing is left to do here. The word looks back at what happened.
+    unsure: Think about whether the page is full or empty.
+    hint: Has the writing happened already?
+- id: read
+  title: Meet the past verb
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: verb
+  - type: gloss
+    term: past-verb
+  - type: text
+    text: |
+      Arabic can tell a whole small sentence with one word. In our stories, a *past verb* tells what happened before now. Later you will meet its other uses.
+
+      The word for he wrote ends in the sound -a. In verbs like these, that last -a says he did it.
+  - type: gloss
+    term: ending
+  - type: words
+    title: Four finished actions
+    entries:
+    - wrote-he
+    - read-he
+    - drank-he
+    - sat-he
+  - type: figure
+    asset: ar-g05-u5-ending
+  - type: example
+    title: A worked example
+    setup: A card shows {w:drank-he}. What does it tell?
+    moves:
+    - label: Look
+      text: 'Find the last sound in the Latin letters: -a.'
+    - label: Think
+      text: The -a says that he did it.
+    - label: Meaning
+      text: The word says he drank. The drinking is over.
+  - type: text
+    text: |
+      You do not need a separate word for he. The ending carries it. A teacher or a fluent speaker can help you hear these words. There is no recording here.
+  - type: text
+    text: |
+      The action can be small. A boy writes a line, reads a page or drinks some water. When the action is over, Arabic can tell it with one past verb.
+
+      Look at the empty or full page to help you. A finished thing leaves a sign behind.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911, page 62, gives the past verb and its ending -a for he.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Choose the reason
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Now pick the meaning, and then pick why. Look at the last sound, and at what the word tells.
+  - type: text
+    text: |
+      You may see these verbs on a card beside a picture. Find the last sound first. Then think about the meaning. That way you know who did it and what happened.
+  - type: choice
+    id: meaning
+    evidence: guided
+    prompt: What does {w:read-he} mean?
+    options:
+    - id: read
+      text: He read.
+      correct: true
+      feedback: Yes. The word tells a finished action by him.
+    - id: reads
+      text: He is reading now.
+      feedback: Here the word tells what happened before now.
+    - id: she
+      text: She read.
+      feedback: The ending -a is for he. A girl needs another ending.
+    reason:
+      prompt: Why is it he?
+      options:
+      - id: a
+        text: The word ends in the sound -a.
+        correct: true
+        feedback: Yes. The -a ending means he did it.
+      - id: book
+        text: The word is about books.
+        feedback: The topic does not show who did it.
+      - id: short
+        text: The word is short.
+        feedback: Length does not show who did it.
+    unsure: Look at the last sound of the word.
+    hint: Which ending does the word have?
+- id: use
+  title: A new word
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      A card beside a chair shows a new past verb. Zayd came into the room a moment ago.
+  - type: choice
+    id: new-card
+    evidence: independent
+    prompt: The card says {w:sat-he}. Which sentence matches it?
+    options:
+    - id: sat
+      text: He sat down.
+      correct: true
+      feedback: Yes. This finished action was done by him.
+    - id: will
+      text: He will sit down.
+      feedback: In this story the word tells what happened, not what comes next.
+    - id: you
+      text: You sit down now.
+      feedback: This is not a request. The word tells what happened.
+    unsure: Think of the ending and the time.
+    hint: Who did it, and is it over?
+    retry:
+      prompt: Another card says {w:wrote-he}. Which sentence matches?
+      options:
+      - id: wrote
+        text: He wrote.
+        correct: true
+        feedback: Yes. The action is finished, and he did it.
+      - id: writes
+        text: He is writing.
+        feedback: Here the word tells what happened before now.
+      - id: wrote-you
+        text: She wrote.
+        feedback: The -a ending is for he.
+recall:
+- {id: ar-g05.u5.l17.r1, q: 'What does a past verb tell?', a: 'In our stories, what happened before now.'}
+- {id: ar-g05.u5.l17.r2, q: 'Which ending says he did it?', a: 'The sound -a at the end, as in kataba.'}
+paper:
+  title: Without a screen
+  text: |
+    Draw a box with a tick in it for finished. Under it write kataba and he wrote. Draw a second ticked box and write shariba and he drank. Underline the last -a in each word.

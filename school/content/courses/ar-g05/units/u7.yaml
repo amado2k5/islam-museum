@@ -1,0 +1,311 @@
+id: ar-g05.u7
+number: 7
+slug: unit-7
+title: A day's routine
+question: How do you tell a day in order?
+intro: A day has an order. In this unit you name yesterday, today and tomorrow. You join actions with then. You
+  sort morning from evening and read four lines. They are about a made-up boy. A teacher or fluent speaker is needed
+  to hear how the words sound.
+lessons:
+- ar-g05.u7.l25
+- ar-g05.u7.l26
+- ar-g05.u7.l27
+- ar-g05.u7.l28
+likely_error: Losing the order of the actions.
+repair: Use thumma for then. Use the story or time words to set the whole order.
+summary_points:
+- amsi means yesterday, al-yawma means today, and ghadan means tomorrow.
+- wa means and, and is written joined to the next word. thumma means then and shows what came next.
+- ṣabāḥan means in the morning and masāʾan means in the evening.
+- A short day can be told in four sentences, one past verb in each.
+key_visual: ar-g05-u7-three-days
+handout:
+  title: My day words
+  task: Fold a card into three. Write amsi, al-yawma and ghadan, one in each part. Under each write its English
+    meaning. On the back write wa, and, and thumma, then.
+  needs: Card or paper and a pencil.
+investigation:
+  id: ar-g05.u7.inv
+  title: A day strip
+  minutes: 20
+  brief: Make a strip that shows a made-up child's yesterday. It will have four boxes in order, with a then arrow
+    between them.
+  steps:
+  - id: when
+    title: Name the day
+    minutes: 7
+    blocks:
+    - type: text
+      text: Draw four boxes in a row. Choose a made-up child, not yourself. Write the word for yesterday above the
+        strip.
+    - type: choice
+      id: head
+      evidence: guided
+      prompt: Which word goes above your strip?
+      options:
+      - id: a
+        text: '{w:amsi}'
+        correct: true
+        feedback: Yes. It means yesterday.
+      - id: g
+        text: '{w:ghadan}'
+        feedback: That means tomorrow.
+      - id: y
+        text: '{w:al-yawm}'
+        feedback: That means today.
+      unsure: Which day has passed?
+      hint: The strip shows the day before today.
+  - id: join
+    title: Join the boxes
+    minutes: 8
+    blocks:
+    - type: text
+      text: Draw one thing in each box. Put an arrow between boxes and write thumma on it.
+    - type: sort
+      id: arrow
+      evidence: guided
+      prompt: What goes on an arrow and what goes in a box?
+      categories:
+      - id: join
+        label: On an arrow
+      - id: act
+        label: In a box
+      items:
+      - id: arrow1
+        text: '{w:thumma}'
+        category: join
+        feedback: It links two actions.
+      - id: arrow2
+        text: '{w:ate-he}'
+        category: act
+        feedback: It is an action.
+      - id: arrow3
+        text: '{w:sat-he}'
+        category: act
+        feedback: It is an action.
+      hint: One of these words links the others.
+  - id: tell
+    title: Tell the strip
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: say
+      prompt: Under each box write a past verb. Then say the strip in order.
+      model: 'For Zayd: {w:s-y-zayd}. {w:s-then-ate-he}. {w:s-then-read-he}. {w:s-then-sat-he}. For Hind: {w:s-y-hind}. {w:s-then-ate-she}. {w:s-then-read-she}. {w:s-then-sat-she}.'
+      criteria:
+      - Each box has one past verb that fits the child.
+      - Arrows say thumma, and amsi is above the strip.
+      - The order is the same from start to end.
+  product: A four-box strip about a made-up child, with thumma on each arrow.
+  self_check:
+  - My child is made up.
+  - Each box has one action.
+  - The boxes are in order.
+  - Each verb ending fits the child.
+  - I wrote amsi above the boxes and thumma on all three arrows.
+  paper: Use a strip of paper. Draw four boxes and three arrows. Write the day word above and a past verb under
+    each box.
+checks:
+  a:
+    id: ar-g05.u7.ca
+    title: Check A
+    items:
+    - id: ar-g05.u7.ca.1
+      goal: ar-g05.u7.o25
+      kind: recall
+      rationale: Recall of amsi from lesson 1.
+      type: choice
+      prompt: Which word means yesterday?
+      options:
+      - id: a
+        text: amsi
+        correct: true
+        feedback: Yes.
+      - id: g
+        text: ghadan
+        feedback: That is tomorrow.
+      - id: y
+        text: al-yawma
+        feedback: That is today.
+      unsure: Which day word points back?
+      hint: It is the day that is over.
+    - id: ar-g05.u7.ca.2
+      goal: ar-g05.u7.o26
+      kind: meaning
+      rationale: Meaning of thumma from lesson 2.
+      type: choice
+      prompt: What does thumma tell you about two actions?
+      options:
+      - id: a
+        text: One came after the other.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: They happened at exactly the same time.
+        feedback: Then puts one later.
+      - id: c
+        text: Neither one happened.
+        feedback: The word is about order.
+      unsure: Think of the English word then.
+      hint: Picture this word between two steps of a story.
+    - id: ar-g05.u7.ca.3
+      goal: transfer
+      kind: source
+      rationale: Finds the word for then, from lesson 2, inside a short verse.
+      show: q:18:92
+      type: choice
+      prompt: Look at the verse shown. Which word, counting from the right, means then?
+      options:
+      - id: '1'
+        text: Word 1.
+        correct: true
+        feedback: Yes. It is thumma, then.
+      - id: '2'
+        text: Word 2.
+        feedback: The English gives then before the word about following.
+      - id: '3'
+        text: Word 3.
+        feedback: Compare its letters with thumma. They are not the same.
+      unsure: Say the word for then to yourself first.
+      hint: Look for the letters you saw in thumma.
+    - id: ar-g05.u7.ca.4
+      goal: ar-g05.u7.o27
+      kind: apply
+      rationale: Applies the morning word to a new sentence.
+      type: choice
+      prompt: A made-up girl read in the morning. Which word tells the time?
+      options:
+      - id: s
+        text: ṣabāḥan
+        correct: true
+        feedback: Yes.
+      - id: m
+        text: masāʾan
+        feedback: That is in the evening.
+      - id: a
+        text: thumma
+        feedback: That means then.
+      unsure: Which word means in the morning?
+      hint: Look for the time of day.
+    - id: ar-g05.u7.ca.5
+      goal: ar-g05.u7.o28
+      kind: apply
+      rationale: Applies the order of a short day.
+      type: choice
+      prompt: A card says Zayd ate, then he went. What happened first?
+      options:
+      - id: e
+        text: He ate.
+        correct: true
+        feedback: Yes. Then points to what followed.
+      - id: w
+        text: He went.
+        feedback: That came after then.
+      - id: n
+        text: Both at once.
+        feedback: Then shows one came first.
+      unsure: Which part comes before then?
+      hint: Then follows something.
+  b:
+    id: ar-g05.u7.cb
+    title: Check B
+    items:
+    - id: ar-g05.u7.cb.1
+      goal: ar-g05.u7.o28
+      kind: recall
+      rationale: Recall of the order on the short-day card from lesson 4.
+      type: choice
+      prompt: On Zayd's four-line card, what did he do first?
+      options:
+      - id: w
+        text: He woke up.
+        correct: true
+        feedback: Yes. That is line one.
+      - id: a
+        text: He ate the bread.
+        feedback: That is line three.
+      - id: s
+        text: He sat down.
+        feedback: That is the last line.
+      unsure: Think of the card from top to bottom.
+      hint: His day began in the morning.
+    - id: ar-g05.u7.cb.2
+      goal: ar-g05.u7.o26
+      kind: meaning
+      rationale: Meaning of wa from lesson 2.
+      type: choice
+      prompt: What does wa do between two words?
+      options:
+      - id: a
+        text: It means and.
+        correct: true
+        feedback: Yes.
+      - id: t
+        text: It means then.
+        feedback: That is thumma.
+      - id: y
+        text: It means yesterday.
+        feedback: That is amsi.
+      unsure: Think of the word and.
+      hint: It is one of the joining words.
+    - id: ar-g05.u7.cb.3
+      goal: ar-g05.u7.o25
+      kind: source
+      rationale: Finds the word for tomorrow from lesson 1 inside a verse.
+      show: q:12:12
+      type: choice
+      prompt: In this verse, Yusuf's brothers speak to their father. Which word, counting from the right, means tomorrow?
+      options:
+      - id: '3'
+        text: Word 3.
+        correct: true
+        feedback: Yes. It is ghadan.
+      - id: '1'
+        text: Word 1.
+        feedback: The English begins with send him, not tomorrow.
+      - id: '2'
+        text: Word 2.
+        feedback: That word stands for with us.
+      unsure: Say the three day words to yourself first.
+      hint: Look for the word that starts with the same letter as ghadan.
+    - id: ar-g05.u7.cb.4
+      goal: ar-g05.u7.o27
+      kind: apply
+      rationale: Applies the evening word.
+      type: choice
+      prompt: Zayd came back home in the evening. Which word fits?
+      options:
+      - id: m
+        text: masāʾan
+        correct: true
+        feedback: Yes.
+      - id: s
+        text: ṣabāḥan
+        feedback: That is in the morning.
+      - id: g
+        text: ghadan
+        feedback: That is tomorrow.
+      unsure: Which word is for later in the day?
+      hint: Look for the time of day.
+    - id: ar-g05.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to keeping order in a new story.
+      type: choice
+      prompt: A made-up gardener planted seeds, then watered them. You mix the lines. Which clue helps you put them
+        back?
+      options:
+      - id: t
+        text: The word then shows which came second.
+        correct: true
+        feedback: Yes.
+      - id: l
+        text: The longer line always comes first.
+        feedback: Length does not show order.
+      - id: n
+        text: Nothing can show order.
+        feedback: The word then does.
+      unsure: What did you use for Zayd?
+      hint: Look for the order word.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

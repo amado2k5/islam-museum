@@ -1,0 +1,205 @@
+id: ar-g05.u7.l27
+unit: ar-g05.u7
+number: 27
+slug: morning-and-evening
+title: Morning and evening
+question: What happens in the morning and in the evening?
+outcome:
+  id: ar-g05.u7.o27
+  can: sort routine sentences by the words for morning and evening
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
+terms:
+- id: routine
+  term: routine
+  plain: things that happen regularly, often in the same order
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Two times of a day
+  minutes: 2
+  blocks:
+  - type: story
+    text: Hind is a made-up girl. At the start of her day she woke up. In the evening she came back home.
+      The picture shows the sun going down. Two words can show these two times.
+  - type: figure
+    asset: ar-g05-pic-day-evening
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which would best show that time at the end of the day?
+    options:
+    - id: e
+      text: A word for in the evening.
+      correct: true
+      feedback: Yes. It names the later time of day.
+    - id: m
+      text: A word for in the morning.
+      feedback: Morning is the early time, when the day begins.
+    - id: p
+      text: A word for behind.
+      feedback: That tells where, not when.
+    unsure: Think of the end of a day.
+    hint: Is this early or late in the day?
+- id: read
+  title: ṣabāḥan and masāʾan
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: routine
+  - type: text
+    text: '{w:sabahan} means in the morning. {w:masaan} means in the evening. A routine often has a morning part
+      and an evening part. Each family and each child may have a different one.'
+  - type: words
+    title: Time of day
+    entries:
+    - sabahan
+    - masaan
+  - type: words
+    title: Verbs for a routine
+    entries:
+    - woke-she
+    - returned-she
+    - sat-she
+    - played-she
+  - type: figure
+    asset: ar-g05-u7-morning-evening
+  - type: text
+    text: Check the Latin letters before you say a word. A teacher or a fluent speaker can show you how it sounds,
+      since there is no recording.
+  - type: text
+    text: The verbs in the second table tell what a made-up girl did. Each one ends in the sound that shows she.
+      Read them slowly and match each to its English meaning.
+  - type: example
+    title: A worked example
+    setup: 'Sort one sentence: {w:s-evening}.'
+    moves:
+    - label: Find the time
+      text: The first word means in the evening.
+    - label: Find the action
+      text: She came back home.
+    - label: Place it
+      text: It goes under evening.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 gives ṣabāḥan, in the morning, on page 279.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Sort the sentences
+  minutes: 2
+  blocks:
+  - type: sort
+    id: time
+    evidence: guided
+    prompt: Where does each sentence go?
+    categories:
+    - id: morning
+      label: Morning
+    - id: evening
+      label: Evening
+    items:
+    - id: time1
+      text: '{w:s-woke-she-morning}.'
+      category: morning
+      feedback: ṣabāḥan means in the morning.
+    - id: time2
+      text: '{w:s-evening}'
+      category: evening
+      feedback: The first word means in the evening.
+    - id: time3
+      text: '{w:s-zayd-woke}'
+      category: morning
+      feedback: Its last word means in the morning.
+    - id: time4
+      text: '{w:s-evening-played}.'
+      category: evening
+      feedback: masāʾan means in the evening.
+    hint: Find the word that names the time of day, then sort.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: In which part of the day does {w:s-woke-she-morning} belong?
+    options:
+    - id: m
+      text: Morning
+      correct: true
+      feedback: Yes. The sentence says so.
+    - id: e
+      text: Evening
+      feedback: Look at the last word again.
+    - id: n
+      text: It does not say.
+      feedback: One word in it does name a time.
+    unsure: Read the last word.
+    hint: One word tells the time of day.
+    reason:
+      prompt: What told you?
+      options:
+      - id: s
+        text: The word ṣabāḥan.
+        correct: true
+        feedback: Yes. It means in the morning.
+      - id: v
+        text: The verb alone.
+        feedback: The verb says what she did, not the time of day.
+      - id: g
+        text: The name of a girl.
+        feedback: The verb ending shows she, but not the time.
+  - type: text
+    text: Do not sort by the action. Washing, reading and sitting can happen at any time. Sort by the word that
+      names the time. If a line has no time word, you cannot know.
+- id: new
+  title: A new routine
+  minutes: 3
+  blocks:
+  - type: story
+    text: Zayd is a made-up boy. His card says he sat down in the evening.
+  - type: choice
+    id: zayd
+    evidence: independent
+    prompt: Which sentence opens with the right time?
+    options:
+    - id: a
+      text: '{w:s-evening-sat}.'
+      correct: true
+      feedback: Yes. It opens with in the evening.
+    - id: b
+      text: '{w:s-morning-sat}.'
+      feedback: That says in the morning.
+    - id: c
+      text: '{w:s-today-sat}.'
+      feedback: al-yawma means today.
+    unsure: Which word on the card gives the time of day?
+    hint: Zayd sat down late in the day, not early.
+    retry:
+      prompt: A new card says Zayd woke up early in the day. Which line fits?
+      options:
+      - id: a
+        text: '{w:s-woke-he-morning}.'
+        correct: true
+        feedback: Yes. It says he woke up in the morning.
+      - id: b
+        text: '{w:s-woke-he-evening}.'
+        feedback: That says in the evening.
+      - id: c
+        text: '{w:s-woke-she-morning}.'
+        feedback: That verb ending means she woke.
+  - type: text
+    text: Notice that a sentence can name the time at the start or later. Both can be right. In open writing, other
+      correct forms are fine.
+  - type: text
+    text: Read the card again. It gives a time and an action. The time word tells you when, and the past verb
+      tells you what happened.
+recall:
+- id: ar-g05.u7.l27.r1
+  q: What do ṣabāḥan and masāʾan mean?
+  a: ṣabāḥan means in the morning, and masāʾan means in the evening.
+- id: ar-g05.u7.l27.r2
+  q: Is every routine the same?
+  a: No. Each family and child may have a different one.
+paper:
+  title: Two boxes
+  text: Fold a paper in half. Label one half ṣabāḥan and the other masāʾan. Draw two made-up things in each half.
+    Write the past verb under each drawing.
