@@ -262,8 +262,9 @@ against no reference. No recording exists, and no person is pictured.
 
 **What the school does:** an AI session writes the request in the founder's own ChatGPT account, one picture at a
 time, saves it with the page's own download button, looks at it, and records the tool, the date and the exact
-request. Every page credits the pictures as made with an AI tool and not photographs. No person, prophet, writing,
-logo or real place is asked for.
+request. Every page credits the pictures as made with an AI tool and not photographs. No prophet, writing,
+logo or real place is asked for. Since the founder's answer of 16 December 2026, made-up, drawn people of today may
+be asked for, never a real person (D44, `docs/authoring.md` section 11).
 
 **Assumed, not verified:** that these terms apply to the founder's account and country; that copyright exists in a
 generated picture at all (in some countries it may not, so the school's CC BY-SA licence covers only whatever rights
