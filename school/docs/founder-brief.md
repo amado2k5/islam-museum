@@ -263,3 +263,7 @@ about stopping. Please have a reciter or tajwid teacher look at unit 3 first.
 ## Qur'an 11, 16 December 2026
 
 The fourth Grade 11 course, Qur'an 11 (32 lessons on passages about justice, their context reports and named commentaries, ending with a reading defended and a limitation named), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. Nobody qualified has checked its statements about meaning, and there is no recitation audio. A scholar should look first at what each commentator is said to hold. Going live is your deploy.
+
+## Arabic 11, 16 December 2026
+
+The fifth Grade 11 course, Arabic 11 (32 lessons on conditional sentences, register and short speeches, ending with one argument adapted for two audiences), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No Arabic teacher has checked the language. An Arabic teacher should look first at the vocabulary file and the grammar rules. Going live is your deploy.

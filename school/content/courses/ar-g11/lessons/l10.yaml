@@ -1,0 +1,148 @@
+id: ar-g11.u3.l10
+unit: ar-g11.u3
+number: 10
+slug: the-answer-of-law
+title: The answer of law
+question: What does the answer of *law* look like?
+outcome:
+  id: ar-g11.u3.o2
+  can: build and check the answer of a law sentence, using la- or ma
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+  - { id: la, term: la- (the answer marker), plain: "a short prefix that often opens the answer of law" }
+  - { id: ma, term: ma, plain: "a word that means 'not' and can open a negative answer" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A club president's wish
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a fictional reading club, Sami is not the head. Still, he says what he would do in that job.
+      - type: words
+        entries: [s12]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The answer begins with a small prefix. What do you think it is?"
+        options:
+          - { id: la, text: "la-, joined to the front of the verb", correct: true, feedback: "Yes. It is *la-*, and it often marks where the answer of *law* begins." }
+          - { id: fa, text: "fa-, joined to the front of the verb", feedback: "Some answers of other conditions take *fa-*. Look closely at this one: the joined letter is different." }
+          - { id: none, text: "No prefix at all, only the plain past verb", feedback: "Compare the two verbs. The second has an extra sound at its start." }
+        unsure: "Look at the second verb in the Latin letters. What comes before 'fatahtu'?"
+        hint: "Split the line into two halves and look at how the second half starts."
+
+  - id: read
+    title: Two shapes of answer
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: la
+      - type: gloss
+        term: ma
+      - type: text
+        text: |
+          A *law* sentence has a condition and an answer. The answer often takes *la-*. This is usual, but it is not the only shape.
+
+          A negative answer can begin with *ma* and a past verb. It says that something would not have happened.
+      - type: words
+        entries: [s13]
+      - type: text
+        text: |
+          Read the sentence in two halves. First find where the condition ends. In this one the condition is *law lam tusa'idni*, "if you had not helped me". Then look at how the second half begins. Here it begins with *ma*, and the sentence says that the project was in fact finished.
+
+          Both halves are imagined. The speaker is thanking a helper, so in real life help was given and the project was done.
+      - type: example
+        title: A worked example
+        setup: "Build an answer for: law sa'altani (if you had asked me) ... I answered you."
+        moves:
+          - { label: Keep the past form, text: "The verb of the answer is past: ajabtuka, I answered you." }
+          - { label: Add the marker, text: "Put *la-* on its front: {w:u3-ask}" }
+          - { label: Check the meaning, text: "You did not ask, and I am saying that I did not answer." }
+      - type: text
+        text: |
+          One rule of this course matters most: *la-* never goes before *lam*. If an answer begins with *lam*, leave *la-* off.
+      - type: text
+        text: |
+          Why check the first word of the answer? Because the choice of marker hangs on it. A past verb that says something positive often gets *la-*. A negative verb with *ma* does not need it here. A verb that starts with *lam* never gets it.
+
+          For the exercises here, make a negative answer with *ma* and a past verb. Other shapes occur, such as *lam* with a jussive; this course does not practise them.
+      - type: more
+        title: Where this comes from
+        text: "The course checked the answer of *law* in an old Arabic grammar. No Arabic teacher has checked these lessons."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Build answers
+    minutes: 5
+    blocks:
+      - type: choice
+        id: fit
+        evidence: guided
+        prompt: "Law hafizta l-milaffa ... (If you had saved the file ...). Which answer fits 'it would not have been lost'?"
+        options:
+          - { id: ma, text: "ma da'a", correct: true, feedback: "Yes. *Ma* with the past verb gives 'it would not have been lost'." }
+          - { id: la, text: "la-da'a", feedback: "This says 'it would have been lost', which turns the meaning round." }
+          - { id: fa, text: "fa-da'a", feedback: "The answer of *law* is not opened with *fa-* in the course's examples. Think about which word means 'not'." }
+        unsure: "Which choice carries the idea 'not'?"
+        hint: "The English answer is negative. Which opener can say 'not' with a past verb?"
+      - type: sort
+        id: mark
+        evidence: guided
+        prompt: "An answer of law begins with each of these. May la- be added in front of it, as this course teaches?"
+        categories:
+          - { id: yes, label: "la- is used" }
+          - { id: no, label: "la- is left off" }
+        items:
+          - { id: a1, text: "fatahtu (I opened)", category: yes, feedback: "A positive past answer often takes *la-*." }
+          - { id: a2, text: "lam ... (did not ...)", category: no, feedback: "*La-* never goes before *lam*." }
+          - { id: a3, text: "adrakna (we caught)", category: yes, feedback: "As in the line about the train." }
+        hint: "Find the word that *la-* is never allowed before."
+
+  - id: repair
+    title: Repair a common mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some learners put *la-* on every answer. Stop and read the first word of the answer. If it is *lam*, *la-* stays away. If it is a positive past verb, *la-* is often right.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional museum team checks its list after an event. Read their line.
+      - type: words
+        entries: [u3-list]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What does the answer part, after the condition, tell you?"
+        options:
+          - { id: keep, text: "They would have remembered the chair, but in fact they forgot it.", correct: true, feedback: "Yes. *Ma* with the past verb says 'would not have forgotten', and the sentence is unreal." }
+          - { id: forgot, text: "They did not forget the chair, because they checked.", feedback: "That treats the line as a report. After *law* the list was not checked, and the chair was forgotten." }
+          - { id: will, text: "They will not forget the chair next time.", feedback: "This would be a promise about the future. The line looks back at a day that has passed." }
+        unsure: "Read it as two imagined halves, then ask what the real day was."
+        hint: "Remember that the team is looking back after its event, and what *ma* does."
+        retry:
+          prompt: "Another one. Which shows a correct answer for 'if you had read the notice, you would have known the time'?"
+          options:
+            - { id: ok, text: "law qara'ta l-i'lana la-'arafta l-maw'ida", correct: true, feedback: "Yes. *La-* stands before a positive past verb." }
+            - { id: lam, text: "law qara'ta l-i'lana la-lam ta'rif", feedback: "*La-* never goes before *lam*, and the meaning also turns negative." }
+            - { id: fa, text: "law qara'ta l-i'lana fa-'arafta l-maw'ida", feedback: "*Fa-* is not the marker the course uses for the answer of *law*." }
+
+recall:
+  - { id: ar-g11.u3.l10.r1, q: "Which prefix often opens the answer of law?", a: "La-. It is usual with a past verb, but not the only shape: ma can open a negative answer." }
+  - { id: ar-g11.u3.l10.r2, q: "Before which word does la- never go?", a: "Before lam." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy three openings: "law kuntu (if I were)", "law sa'altani (if you had asked me)" and "law hafizta (if you had saved it)". Finish each in your own words in English. Then note whether its Arabic answer would take la-, ma or neither. Check your notes against the two rules: la- often; never before lam.

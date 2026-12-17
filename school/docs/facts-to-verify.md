@@ -497,3 +497,12 @@ No person has checked any of these.
 - **Course framing:** the reasons offered for and against a reading, the bias check, the swap test and the fictional
   cases are the course's own.
 - **Arabic:** the word numbers pointed at in verses were not checked by anyone qualified.
+
+## Arabic 11 (`ar-g11`), 16 December 2026
+
+- **Arabic:** every example sentence, vowel mark and transliteration was written by an AI and checked against two
+  old grammars by AI only.
+- **Register:** the formal and plainer labels and the four-part speech plan are course guidance, not rules.
+- **Rules:** the conditional rules come from Wright (vol. 2) and Harder-Thatcher as read by an AI.
+- **Known limitation:** the transliteration does not mark long vowels or emphatic letters (ChatGPT, medium); the fully
+  vowelled Arabic beside it does. Kept for a human Arabic teacher to decide.
