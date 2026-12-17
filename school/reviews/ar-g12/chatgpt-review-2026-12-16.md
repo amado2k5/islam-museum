@@ -975,3 +975,12 @@ Produce a complete final exhibition model.
 Conduct an independent Arabic spelling, vocalisation and transliteration audit directly against the source files.
 
 Review status: The course remains a draft with 2 high, 25 medium and 7 low confirmed findings, and three unresolved verification doubts. This review is not course approval, certification of Arabic accuracy, or religious approval on behalf of any scholar.
+
+---
+
+## Follow-up on the changes (same chat)
+
+Sent a description of the changes, not a new copy of the course. Its answer: "No", no new medium, high or critical
+problem in the changes as described. It added that the exhibition should send learners to the complete model in
+lesson 32, and that covering the transliteration does not by itself show unaided reading of Arabic. It said it had
+assessed the description only.
