@@ -204,6 +204,11 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 
 - Grade 2, 16 December 2026: grade map (`docs/syllabus/g02-overview.md`) and syllabi for `is-g02`, `hd-g02`, `ih-g02`, `qr-g02`, `ar-g02` written (documents only, AI, no teacher or scholar review). Baseline at `1bb20b3e0ef`: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Next: `is-g02` records.
 
+- Museum banner, 16 December 2026: `SCHOOL_IS_LIVE` set to `true` at the founder's instruction, and the banner's lede and note
+  rewritten in seven languages (they said "one course so far"). A release build from `main` at `e8cbdedbc22` lists 34
+  courses on the home page (Grades 6 to 12; Grade 10 has four, Arabic 10 not yet released). Not live: the founder deploys
+  the school first, then the museum. `docs/museum-integration.md` has the record and what was not checked.
+
 **Grade 3, 16 December 2026.** The grade map (`docs/syllabus/g03-overview.md`) and the five syllabi (`is-g03`, `hd-g03`, `ih-g03`, `qr-g03`, `ar-g03`) are written. Next: `is-g03` lessons; pictures wait for the engine for Grades 1 to 5.
 
 ## Grade 4, 16 December 2026
