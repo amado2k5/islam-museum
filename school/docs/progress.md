@@ -123,7 +123,8 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 - 16 Dec: **`is-g09` released** in the repository on its AI review (`reviews/is-g09/`, `docs/evidence/2026-12-16/checks-is-g09.md`). ChatGPT 6.2 Sol High and Gemini Hydrogen read all of it; 94 log entries, none medium or worse left open. No teacher or scholar reviewed it.
 - 16 Dec: **`hd-g09` released** in the repository on its AI review (`reviews/hd-g09/`). ChatGPT and Gemini read all of it; no medium or worse finding left open.
 - 16 Dec: **`ih-g09` released** in the repository on its AI review (`reviews/ih-g09/`).
-- Next: `qr-g09` and `ar-g09` (the Arabic and verse-word mechanisms, D28, are on `main`).
+- 16 Dec: **`qr-g09` released** in the repository on its AI review (`reviews/qr-g09/`); 97 log entries, none medium or worse left open.
+- Next: `ar-g09`.
 
 
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
@@ -175,5 +176,18 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `qr-g08` **released in the repository** on its AI review; `reviews/qr-g08/`,
   `docs/evidence/2026-12-16/checks-qr-g08.md`. Next: `ar-g08`.
 
+- Grade 11, 16 December 2026: Qur'an 11 (`qr-g11`) **released in the repository** on its AI review; `reviews/qr-g11/`,
+  `docs/evidence/2026-12-16/checks-qr-g11.md`. 
+
+- `qr-g12` **released in the repository** on its AI review; `reviews/qr-g12/`, `docs/evidence/2026-12-16/checks-qr-g12.md`.
+
+
+- Islamic History 10 (`ih-g10`): **released in the repository** on its AI review; `reviews/ih-g10/`,
+  `docs/evidence/2026-12-16/checks-ih-g10.md`. Next: Qur'an (`qr-g10`).
+
+- Grade 11, 16 December 2026: Arabic 11 (`ar-g11`) **released in the repository** on its AI review; `reviews/ar-g11/`,
+  `docs/evidence/2026-12-16/checks-ar-g11.md`. 
+
 - Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
+

@@ -1,0 +1,27 @@
+id: qr-g12
+grade: g12
+subject: quran
+slug: quran
+title: "Qur'an 12: Themes, commentary and a reading pathway"
+short: A reading pathway
+status: published
+language: en
+edition: "2026.12-ai.1"
+updated: "2026-12-16"
+band: "9-12"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+headline: How would you guide someone through one theme?
+lede: Follow speech, justice and knowledge across passages, read what named commentators say, and build a cited reading pathway.
+about: |
+  Eight units, each built around one question. You follow an idea through several passages, learn what a commentary adds, compare two readings fairly, keep your own record of recitation practice and, at the end, curate a reading pathway with every step cited. The themes are speech, justice and knowledge.
+
+  Grade 12 is the school's last year, so the course also practises habits that further study asks for. You may start here. Reading Arabic is not needed.
+perspective: |
+  This course teaches from within mainstream Sunni Islam, as the museum does, and says so. Commentators are named with their works, and where they differ the lesson reports both and gives no verdict. It gives no personal rulings. There is no recording: the course cannot check anyone's recitation, and a qualified teacher does that.
+time: |
+  Each unit has four 20-minute lessons, a 30-minute investigation and a 10-minute check: about two hours. Eight units and a final exhibition of at least 90 minutes, often about five hours over several sittings, come to between 17 and a half and 21 hours.
+units: [qr-g12.u1, qr-g12.u2, qr-g12.u3, qr-g12.u4, qr-g12.u5, qr-g12.u6, qr-g12.u7, qr-g12.u8]
+connections:
+  - { kind: builds-on, course: qr-g06, lesson: qr-g06.u1.l1, skill: Finding a surah and verse, reason: Unit 1 uses the same skill to follow a theme. }
+  - { kind: alongside, course: is-g12, lesson: is-g12.u1.l2, skill: "Quotation, paraphrase and comment kept apart", reason: "The same three-part note is used for verse, commentator and comment." }
+licence: "The school's own text and pictures: Creative Commons Attribution-ShareAlike 4.0. Qur'an text: Tanzil Project, shown unchanged, under its own terms. English meaning: Pickthall, 1930. The Sources page gives the terms of each."

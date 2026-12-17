@@ -1,0 +1,105 @@
+id: ih-g10.exhibition
+title: Compare two patrons using objects
+minutes: 45
+intro: This last piece is yours. You choose two works from two of the three states, set out what each record says about who paid, who made it and when, and compare them without claiming more than the records give. You work on paper or out loud. Nobody collects it.
+steps:
+- title: Choose two works.
+  text: Pick one from the Ottoman, Safavid or Mughal cards and another from a different state. About 5 minutes.
+- title: Set out the facts.
+  text: 'For each: patron, maker if named, dates, what kind of date each is. Mark what the record does not say. About 12 minutes.'
+- title: Compare one thing.
+  text: Choose one question, such as how it was kept going, and answer it for both. About 10 minutes.
+- title: Write the limits.
+  text: Say what your comparison cannot show. About 8 minutes.
+- title: Revise one claim.
+  text: Read the models and the checklist and rewrite one claim that goes too far. About 10 minutes.
+cards:
+  sources:
+  - id: s-news
+    label: Check before believing
+    ref: q:49:6
+    prompt: What does this verse ask before acting on news?
+  - id: s-know
+    label: Do not follow without knowledge
+    ref: q:17:36
+    prompt: What does it forbid?
+  - id: s-news2
+    label: Say what you know
+    ref: q:17:36
+    prompt: Which part of your comparison do you know, and which do you guess?
+  - id: s-check2
+    label: Ask where it comes from
+    ref: q:49:6
+    prompt: Where did your claim come from?
+  places:
+  - id: p-sul
+    label: The Süleymaniye in Istanbul
+    prompt: Who was it for, and what did it hold?
+    caution: Dates differ for the mosque and its other parts.
+  - id: p-shah
+    label: The Shah Mosque of Isfahan
+    prompt: Who do its inscriptions name?
+    caution: Its makers are named; say what each did.
+  - id: p-taj
+    label: The Taj Mahal
+    prompt: What paid for its upkeep?
+    caution: Reported dates of completion differ.
+  - id: p-hum
+    label: Humayun's tomb
+    prompt: Who commissioned it?
+    caution: Two foundation dates are reported.
+  cases:
+  - id: c-poster
+    label: The confident poster
+    prompt: A poster says one patron built a famous building alone.
+  - id: c-best
+    label: Which is greater?
+    prompt: A friend asks which of two buildings proves which state was greater.
+  - id: c-gap
+    label: A missing maker
+    prompt: A record names a patron but no craftworker.
+  - id: c-spans
+    label: Two records, two spans
+    prompt: The museum's record of the Selimiye gives work from 1564-5 to 1574-5 from one article, and 1569 to 1575 from Freely. Write what you can say and what you cannot.
+  - id: c-square
+    label: Two sizes
+    prompt: One museum record gives the square of Isfahan as 510 by 165 metres, another as 507 by 158. Report it for a reader.
+  - id: c-upkeep
+    label: Weigh the upkeep income
+    prompt: 'Records: Taj Mahal upkeep (Mughal) had income of bazaars, caravanserais and thirty villages; a mosque''s upkeep (Ottoman) had Edirne market profits. Which drew on more kinds of income? Justify it from those words, then state its limit: no amounts are given.'
+  - id: c-two
+    label: Two dates
+    prompt: Two sources give different years for one foundation.
+example:
+  theme: Who paid to keep it going?
+  source: 'Qur''an 17:36: the verse tells a person not to follow what they have no knowledge of; I use it as a habit of saying only what I know.'
+  place: 'The Taj Mahal: the record says income of bazaars, caravanserais and thirty villages was assigned to its upkeep.'
+  case: 'Two dates: inscriptions date the main tomb to 1638 to 1639, and histories report the complex finished in 1643, as the record says. The record also says decoration ran until at least 1647; one writer gives 1654.'
+  link: I compare upkeep only where both records speak of it, and I mark the gap where one is silent.
+models:
+- level: clear
+  label: The museum's record says income from bazaars, caravanserais and villages was set aside for the Taj Mahal. The record of the Edirne market says its profits paid for a mosque's upkeep. Both used income from trade or land. I cannot say which was larger.
+  comment: 'Clear: two facts, a shared point and one limit. To make it strong, name the patrons, the dates and the underlying works.'
+- level: strong
+  label: 'Question: how was income tied to upkeep? Shah Jahan''s Taj Mahal (Mughal): Amanat Khan designed inscriptions; architect unsettled. Begun 1632; inscriptions date the main tomb to 1638 to 1639; histories report the complex done in 1643; decoration ran until at least 1647; one writer gives 1654. Bazaar, inn and village income went to upkeep. Mehmed I''s Edirne bedesten (Ottoman): no maker named; built after the Eski Cami mosque, year not given. Its profits kept up that mosque. Tomb received; hall produced. No amounts to compare. I removed "the Mughals cared more": nothing shows it.'
+  comment: 'Strong: two works, patrons, makers or gaps, dated stages, money, one question, a difference in kind, limits and a removed overclaim. Facts from the museum''s records, which rest here on the Encyclopaedia of Islam and Freely.'
+rubric:
+- criterion: The facts
+  look: I mix facts and guesses.
+  clear: Each fact has its record.
+  strong: I also say which kind of date or source it is.
+- criterion: The comparison
+  look: I say one is better.
+  clear: I compare one question for both.
+  strong: I compare like with like and say where they differ in kind.
+- criterion: The patrons
+  look: A patron does everything.
+  clear: I keep patron, maker and user apart.
+  strong: I also say who is not named.
+- criterion: The limits
+  look: I claim what no record says.
+  clear: I say what I cannot tell.
+  strong: I revised one claim and can say why.
+paper: Fold a sheet into two columns headed Work one and Work two. Write patron, maker, dates and upkeep. Under them write your comparison and its limits, then revise one sentence.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

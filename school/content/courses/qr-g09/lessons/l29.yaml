@@ -1,0 +1,137 @@
+id: qr-g09.u8.l29
+unit: qr-g09.u8
+number: 29
+slug: the-shirt-and-the-request
+title: The shirt and the request
+question: What do the sons ask their father?
+outcome:
+  id: qr-g09.u8.o29
+  can: order the shirt, the news and the request for forgiveness, and say what the father answers
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: forgiveness, term: forgiveness, plain: "not holding a wrong against someone; here the sons ask their father to ask Allah for it" }
+  - { id: dotard, term: dotard, plain: "an old word for an old person whose mind has become confused" }
+sources: ["q:12:93", "q:12:94-95", "q:12:96", "q:12:97-98", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before the news arrives
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf tells of the Prophet Yusuf and his father, the Prophet Yaqub. Pickthall's English calls them Joseph and Jacob. After a long time apart, Yusuf makes himself known to his brothers and sends them home with his shirt.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Make a first guess, to check against the verses: the brothers wronged Yusuf long ago. After the good news, what might they say to their father?"
+        options:
+          - { id: admit, text: "Something that admits they did wrong.", correct: true, feedback: "A fair first guess. Check it against verse 97 to see what they ask." }
+          - { id: blame, text: "Something that puts the fault on someone else.", feedback: "That is a way people sometimes speak. Read verse 97 and see what these sons say." }
+          - { id: silent, text: "Nothing about the past, only about the journey.", feedback: "Read on. The verses do return to what happened." }
+        unsure: "Think about what a person might say after a wrong comes to light."
+        hint: "Ask what the shirt might bring back to mind."
+
+  - id: read
+    title: Shirt, news, request
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:93"
+        teach: |
+          The Prophet Yusuf tells his brothers to take his shirt and lay it on their father's face, so that he will see again, and to bring all their family.
+      - type: source
+        ref: "q:12:94-95"
+        teach: |
+          As the caravan leaves, the father says he perceives the scent of Yusuf, if only they would not think him confused. Those around him answer that he is in his old mistake.
+      - type: text
+        text: "Pickthall writes \"breath\" and \"though ye call me dotard\". The abridged English Ibn Kathir explains this as Yusuf's smell, and as: if only you do not think me senile."
+      - type: gloss
+        term: dotard
+      - type: source
+        ref: "q:12:96"
+        teach: |
+          Then the bearer of good news comes and lays the shirt on his face, and he sees again. He reminds them that he had said he knows from Allah what they do not know.
+      - type: source
+        ref: "q:12:97-98"
+        teach: |
+          The sons ask him to seek forgiveness for their sins and admit they were sinful. He says he will ask his Lord to forgive them, for He is the Forgiving, the Merciful.
+      - type: gloss
+        term: forgiveness
+      - type: example
+        title: A worked example
+        setup: "Keep what a verse says apart from what a commentary adds."
+        moves:
+          - { label: Verse 98, text: "The father says he will ask his Lord to forgive them. No time is given." }
+          - { label: Commentary, text: "The abridged English Ibn Kathir reports that several early scholars said the Prophet Yaqub delayed the request until the last part of the night." }
+      - type: more
+        title: Why the father could not see
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir explains that the Prophet Yaqub had lost his sight from much weeping. Verses 93 and 96 speak of his seeing again."
+      - type: words
+        title: One word of verse 93
+        entries: [idhhabu]
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "Put these events from verses 93 to 98 in order."
+        items:
+          - { id: send, text: "Yusuf sends his shirt with the instruction to lay it on his father's face." }
+          - { id: breath, text: "As the caravan leaves, the father speaks of the scent of Yusuf." }
+          - { id: news, text: "The bearer of good news arrives and the father sees again." }
+          - { id: ask, text: "The sons ask him to seek forgiveness for their sins." }
+          - { id: answer, text: "The father says he will ask his Lord to forgive them." }
+        orders:
+          - [send, breath, news, ask, answer]
+        why: "The verses move from sending the shirt to the caravan, then the news, the request and the answer."
+        hint: "Which event must happen before the father can see?"
+
+  - id: repair
+    title: Read the request closely
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The verses report words. They do not tell us what each son felt. Say what they asked and admitted, and stop there.
+
+          Notice the order too. First the shirt is sent. Then the father speaks before the shirt has reached him, and others doubt him. Only after the news does he remind them, and then the sons make their request.
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented story, Samir tells his aunt, "I broke the lamp. I was wrong. Please help me put it right." A pupil writes, "Samir felt terrible for a week."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line reports the story without adding to it?"
+        options:
+          - { id: said, text: "Samir admits he was wrong and asks for help.", correct: true, feedback: "Yes. It reports what he said, as verse 97 reports what the sons said." }
+          - { id: week, text: "Samir was upset for a week before he spoke.", feedback: "The story gives no week and no feeling." }
+          - { id: aunt, text: "Samir's aunt has already decided to forgive him.", feedback: "Her answer is not in the story." }
+        unsure: "Find each part of the line in Samir's words."
+        hint: "Ask which words the story gives, and which are a guess."
+        retry:
+          prompt: "A new one. A teacher says, \"I will look at it tonight.\" A pupil writes, \"The teacher has fixed it.\" Which line is fair?"
+          options:
+            - { id: will, text: "The teacher says they will look at it tonight.", correct: true, feedback: "Yes. It keeps the future, as verse 98 keeps \"I shall ask\"." }
+            - { id: done, text: "The teacher fixed it that same hour.", feedback: "The words speak of looking later, not of anything finished." }
+            - { id: never, text: "The teacher refused to look at it.", feedback: "Nothing in the words refuses." }
+
+recall:
+  - { id: qr-g09.u8.l29.r1, q: "What do the sons ask their father in verse 97?", a: "To ask forgiveness for their sins, since they were sinful." }
+  - { id: qr-g09.u8.l29.r2, q: "What does the father answer?", a: "He says he will ask his Lord to forgive them, and calls Him the Forgiving, the Merciful." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a sheet, draw five boxes joined by arrows. Write in them: shirt sent, father speaks, news and sight, sons ask, father answers. Put the verse number under each box.

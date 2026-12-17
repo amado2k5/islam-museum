@@ -1,0 +1,133 @@
+id: qr-g09.u1.l4
+unit: qr-g09.u1
+number: 4
+slug: a-map-with-references
+title: A map with references
+question: How do you record a theme with references?
+outcome:
+  id: qr-g09.u1.o4
+  can: start a theme map in which every entry has a verse number and says whose words it gives
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: theme, term: theme, plain: "an idea that a passage deals with, such as family" }
+  - { id: reference, term: reference, plain: "the surah and verse numbers that show where to look" }
+  - { id: theme-map, term: theme map, plain: "a drawing that joins themes to the verses that show them" }
+sources: ["q:12:7", "q:12:5", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A map that can be checked
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yara, an invented pupil, draws circles marked family and trust. Her classmate asks, "Where did you find trust?" Yara cannot say. A good map lets anyone go back to the page.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess, to check as you go: What should sit beside each entry on a theme map?"
+        options:
+          - { id: ref, text: "A verse number.", correct: true, feedback: "A good first guess. Check it in the lesson: anyone can then test the entry." }
+          - { id: opinion, text: "Whether you like the idea.", feedback: "That is not something a reader can check in the passage." }
+          - { id: colour, text: "A bright colour.", feedback: "Colour can help, but it cannot show where the idea is." }
+        unsure: "Think about Yara's classmate. What would answer the question?"
+        hint: "Ask what would let someone else find the place."
+
+  - id: read
+    title: Signs for those who ask
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:7"
+        teach: |
+          In Yusuf and his brothers there are signs for those who ask.
+        applies: |
+          Verse 7 is a good first pin on a map. This verse tells the reader that the story has something to look for. It does not list themes. The themes on your map are labels you choose, and each needs a verse that supports it.
+
+          Verse 7 names Yusuf and his brothers, so you may expect the family to matter. Which themes matter, and where, you find by reading on and noting the numbers.
+      - type: words
+        entries: [ayatun-7]
+      - type: gloss
+        term: theme
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: theme-map
+      - type: text
+        text: |
+          Pickthall puts "(of Allah's Sovereignty)" in brackets after signs. The brackets show wording he added to explain. The abridged English Ibn Kathir explains that there are lessons and wisdom to learn from the story for those who ask about it and seek its knowledge.
+      - type: more
+        title: Where this comes from
+        text: "The commentary points in this lesson were read in the abridged English Ibn Kathir and are told here in the school's own words. No scholar has checked them."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: source
+        ref: "q:12:5"
+        teach: |
+          The father tells his son not to tell his brothers about the vision, or they may plot against him.
+      - type: example
+        title: A worked example
+        setup: "Make one map entry for verse 12:5."
+        moves:
+          - { label: Theme, text: "Family. This label is your choice." }
+          - { label: Reference, text: "12:5." }
+          - { label: Restatement, text: "A father warns his son not to tell his brothers about the dream." }
+
+  - id: try
+    title: Sound entries
+    minutes: 3
+    blocks:
+      - type: sort
+        id: entries
+        evidence: guided
+        prompt: Is each map entry ready, or does it need work?
+        categories:
+          - { id: ready, label: Ready }
+          - { id: work, label: Needs work }
+        items:
+          - { id: a, text: "Family, 12:5: the father speaks of the brothers.", category: ready, feedback: "It has a theme, a number and a point found in the verse." }
+          - { id: b, text: "Family: the story is about families.", category: work, feedback: "There is no verse number." }
+          - { id: c, text: "Dream, 12:4: Yusuf tells his father what he saw.", category: ready, feedback: "Theme, number and a point from the verse." }
+          - { id: d, text: "Kindness, 12:7: the brothers were kind.", category: work, feedback: "Verse 7 speaks of signs in Yusuf and his brothers. It does not say they were kind." }
+        hint: "Check two things: is there a number, and does the verse say it?"
+
+  - id: repair
+    title: One verse, one claim
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A number alone is not proof. Read the verse again and ask whether it says your point. Then ask who is speaking. In verse 5 the warning is the father's, so an entry that gives it to Yusuf would be wrong.
+
+          Keep the theme and the point apart. The theme, such as family, is your heading. The point is what the verse reports. A reader may choose another heading for the same verse, but should still find the same point there. A map may have an empty branch. Write *no verse yet* beside it. That is honest and useful.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented pupil writes: Patience, 12:7, Yusuf waited calmly. What should change?"
+        options:
+          - { id: verse, text: "Verse 7 does not say this, so the entry needs another verse or an empty branch.", correct: true, feedback: "Yes. The number must support the claim." }
+          - { id: number, text: "Nothing, because the entry has a theme and a number.", feedback: "A number helps only if the verse says the point." }
+          - { id: theme, text: "Change the theme to signs and keep the sentence as it is, because verse 7 speaks of signs and so supports whatever the entry says.", feedback: "Verse 7 does speak of signs, but not of anyone waiting calmly." }
+        unsure: "Read verse 7 again. Who is said to do what?"
+        hint: "Compare each part of the sentence with verse 7."
+        retry:
+          prompt: "Another entry reads: Warning, 12:5, the father speaks of a possible plot. What should change?"
+          options:
+            - { id: fine, text: "It can stay, because verse 5 says this.", correct: true, feedback: "Yes. Theme, number and claim agree." }
+            - { id: seven, text: "Change the number to 12:7.", feedback: "Verse 7 says nothing about a plot." }
+            - { id: cut, text: "Remove the number to keep it short.", feedback: "Without the number nobody can check the claim." }
+
+recall:
+  - { id: qr-g09.u1.l4.r1, q: "What does a map entry need besides a theme?", a: "A verse number and a point that the verse really says." }
+  - { id: qr-g09.u1.l4.r2, q: "For whom does verse 12:7 say there are signs?", a: "For those who ask." }
+
+paper:
+  title: Without a screen
+  text: |
+    Put Yusuf in the middle of a page. Draw branches for dream and family. Add one verse number and one short point to each branch. Draw one empty branch and write no verse yet.

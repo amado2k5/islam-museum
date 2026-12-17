@@ -1,0 +1,194 @@
+id: ar-g11.u5.l17
+unit: ar-g11.u5
+number: 17
+slug: if-not
+title: If it does not happen
+question: How do you say "if ... not"?
+outcome:
+  id: ar-g11.u5.o1
+  can: say "if ... not" with in lam for something still open and law lam for something that did not happen
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: negation
+  term: negation
+  plain: a word or form that says "not"
+- id: jussive
+  term: jussive
+  plain: a verb form that shows its mood with a shortened or closed ending, used after lam
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: Two kinds of "not"
+  minutes: 3
+  blocks:
+  - type: story
+    text: Rana and Sami are planning a school garden. Rana says, "If we do not plant now, we will harvest nothing." Later that year Sami looks back at a finished project and says, "If you had not helped me, I would not have finished."
+  - type: text
+    text: Both sentences hold a "not" inside the condition. One speaks of something still open. The other speaks of something already over.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which sentence speaks about something that can still change?
+    options:
+    - id: garden
+      text: Rana's sentence about planting now.
+      correct: true
+      feedback: Yes. The planting has not happened yet, so the choice is still open.
+    - id: project
+      text: Sami's sentence about the finished project.
+      feedback: Sami looks back. The help was given and the project was finished, so nothing in it is open.
+    - id: both
+      text: Both, because each one has the word "not".
+      feedback: The word "not" does not tell you the time. Look at whether the event is still ahead or already over.
+    unsure: For each sentence, ask whether the speaker could still change what happens.
+    hint: Find the event in each condition. Has it happened yet?
+- id: read
+  title: Read in lam and law lam
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: negation
+  - type: gloss
+    term: jussive
+  - type: text
+    text: 'Arabic can say "if not" with {w:in} followed by {w:lam}, or with {w:law} followed by {w:lam}. In both, {w:lam} is followed by a verb in the *jussive*. Before al-, a jussive borrows an i to join the words (lam nazra''i l-hadiqata): it is not a new ending. What changes is the first word. It tells you how the speaker sees the event.'
+  - type: words
+    title: Two sentences with "not"
+    entries:
+    - s3
+    - s13
+  - type: text
+    text: 'In the garden sentence, {w:in} marks something possible. The planting may or may not happen. In the project sentence, {w:law} marks something that did not happen: the help was given.'
+  - type: example
+    title: A worked example
+    setup: 'Take the garden sentence: {w:s3}'
+    moves:
+    - label: Opening word
+      text: It begins with in, so the event is still possible.
+    - label: The negation
+      text: lam comes before the verb and turns it into "do not".
+    - label: The answer
+      text: The answer begins with fa because it starts with lan, "will not".
+  - type: more
+    title: Why the answer has fa here
+    text: An answer that begins with lan takes fa. With lam at the start of the answer, fa is optional. After law, the answer often takes la-, but la- never goes before lam. An answer can also begin with ma, as in the project sentence.
+    source: w:wright-grammar-v2
+  - type: text
+    text: 'A good way to check a "not" sentence is to say it again in plain English without the "not", and then ask what the speaker expects. For the garden: will we plant now, or not? That question is still open. For the project: did you help me? The answer is yes, and the sentence imagines that you had not. The English words "do not" and "had not" carry this difference, and the Arabic carries it with {w:in} or {w:law}.'
+- id: try
+  title: Sort the situations
+  minutes: 4
+  blocks:
+  - type: sort
+    id: sort-open
+    evidence: guided
+    prompt: Would you open each condition with in lam or law lam?
+    categories:
+    - id: open
+      label: 'in lam: still possible'
+    - id: over
+      label: 'law lam: did not happen'
+    items:
+    - id: x1
+      text: The match is next week. "If it does not rain ..."
+      category: open
+      feedback: The match is ahead, so rain is still a possibility.
+    - id: x2
+      text: Yesterday the bus came on time. "If the bus had not come on time ..."
+      category: over
+      feedback: The bus did come. The sentence imagines that it had not come.
+    - id: x3
+      text: The form is due on Friday and today is Monday. "If you do not send it ..."
+      category: open
+      feedback: Friday is still ahead, so sending it is open.
+    - id: x4
+      text: The show ended and the lights worked. "If the lights had not worked ..."
+      category: over
+      feedback: The show is over and the lights worked, so this is unreal.
+    hint: For each one, ask whether the event is ahead or already settled.
+- id: repair
+  title: Time and meaning
+  minutes: 3
+  blocks:
+  - type: text
+    text: A common mistake is to read the verb form alone and decide the time from it. After {w:lam} the verb looks like a present form, yet the time comes from the opening word and the whole sentence. Mark the opening word first, then the verb form.
+  - type: text
+    text: 'A quick routine: first find {w:in} or {w:law}, then find {w:lam} and the verb after it, and only then look at how the answer begins.'
+  - type: choice
+    id: repair-law
+    evidence: guided
+    prompt: A friend says, "{w:u5-law-lam}" What does the speaker know?
+    options:
+    - id: reminded
+      text: That the reminder was given, and the appointment was not forgotten.
+      correct: true
+      feedback: Yes. law lam imagines that what did happen had not.
+    - id: may
+      text: That the reminder may or may not happen later.
+      feedback: That would be in lam. Here the word is law, so the matter is closed.
+    - id: forgot
+      text: That the appointment was in fact forgotten.
+      feedback: The answer says what would have happened without the reminder. It did not happen.
+    unsure: Look at the first word. Does it open a possibility or imagine that something which happened had not?
+    hint: Name the opening word before you translate anything.
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-lib
+    evidence: independent
+    prompt: 'A librarian is talking to pupils on Monday. The books are due on Thursday, and nobody knows yet who will bring them. She wants to say: "If you do not note the date, you may forget it." Which opening fits?'
+    options:
+    - id: in
+      text: '{w:in} {w:lam}, because the return is still possible either way.'
+      correct: true
+      feedback: Yes. Thursday is ahead, so the matter is open.
+    - id: law
+      text: '{w:law} {w:lam}, because she uses the word "not".'
+      feedback: law lam is for what did not happen. Nothing has happened yet.
+    - id: lan
+      text: '{w:lan}, because it means "will not".'
+      feedback: lan negates the future on its own. It does not open a condition.
+    unsure: Ask when the books are due and what is known now.
+    hint: Is the event ahead or already settled?
+    reason:
+      prompt: What decides between in lam and law lam?
+      options:
+      - id: time
+        text: Whether the event is still possible or did not happen.
+        correct: true
+        feedback: Right. The opening word carries that.
+      - id: length
+        text: How long the sentence is.
+        feedback: Length does not choose the word.
+      - id: fa
+        text: Whether the answer has fa.
+        feedback: fa depends on how the answer begins, not on in or law.
+    retry:
+      prompt: A week later the books are all back, on time. A pupil says, "If I had not been reminded ..." Which opening fits?
+      options:
+      - id: law
+        text: law lam, because the reminder did happen and the books are back.
+        correct: true
+        feedback: Yes. It imagines the opposite of a finished event.
+      - id: in
+        text: in lam, because a reminder can happen again.
+        feedback: This sentence is about last week's reminder, which is finished.
+      - id: lan
+        text: lan, because the books are not late.
+        feedback: lan says "will not". It does not open a condition about the past.
+recall:
+- id: ar-g11.u5.l17.r1
+  q: What follows lam, and what changes between in lam and law lam?
+  a: A jussive verb. in lam keeps the event possible; law lam imagines that what did happen had not.
+- id: ar-g11.u5.l17.r2
+  q: When the answer begins with lan, what goes in front of it?
+  a: fa, as in the garden sentence.
+paper:
+  title: Without a screen
+  text: Write the garden sentence and the project sentence from your notes. Under each, write the opening word and then "open" or "over". Then write one English "if not" sentence of each kind about a school garden.

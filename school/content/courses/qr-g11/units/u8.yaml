@@ -1,0 +1,221 @@
+id: qr-g11.u8
+number: 8
+slug: unit-8
+title: Defend a reading and name a limitation
+question: Can you defend a reading fairly and say what it leaves open?
+intro: |
+  Now you use what you have practised. You choose one passage and a named reading, give reasons, weigh a second view, say what stays open and revise. This prepares you for the final demonstration.
+lessons: [qr-g11.u8.l29, qr-g11.u8.l30, qr-g11.u8.l31, qr-g11.u8.l32]
+likely_error: "Defending a reading as if it were the verse itself, or naming a limitation so vague that it says nothing."
+repair: "Put the commentator's name on the reading, and write one specific thing that your reading does not settle."
+summary_points:
+  - "A claim you can defend states a view with an owner."
+  - "Give reasons a reader can check, and state a second view at its best."
+  - "A limitation names something specific that stays open."
+  - "Revise when a check shows a gap, and say why."
+key_visual: qr-g11-u8-defence-card
+handout:
+  title: My defence card
+  task: |
+    Choose a passage and one commentator's reading. Write five labelled lines: Verse, Reading, Support, Second view, Limitation. Change one sentence after checking it, and note why.
+  needs: Paper and a pen, and the source references from the lessons.
+investigation:
+  id: qr-g11.u8.inv
+  title: A practice defence
+  minutes: 30
+  brief: "Practise the final demonstration on the verse about trusts and judging, with a reading you name and a limitation you can stand behind."
+  steps:
+    - id: claim
+      title: Verse and reading
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:4:58"
+          teach: |
+            Allah commands that trusts be returned to their owners and that those who judge between people judge justly. The verse praises what Allah advises and says He hears and sees.
+        - type: choice
+          id: owner
+          evidence: guided
+          prompt: Which line is a reading with an owner?
+          options:
+            - { id: named, text: "al-Qurtubi finds the address general.", correct: true, feedback: "Yes. It names who holds it and what it is." }
+            - { id: bare, text: "The address is obviously general.", feedback: "No owner, and no way to check it." }
+            - { id: quote, text: "The verse commands that trusts be returned.", feedback: "That restates the verse; it is not a reading of whom it addresses." }
+          unsure: "Who would you go to check the view?"
+          hint: "Look for a name and a claim about the address."
+    - id: support
+      title: Support and second view
+      minutes: 12
+      blocks:
+        - type: text
+          text: |
+            al-Qurtubi finds the verse most evidently general, covering officials and ordinary people. al-Tabari reports several views and prefers that it addresses those in authority. Write your chosen reading, two reasons of your own with one from the words, and the other view at its best.
+        - type: selfcheck
+          id: reasons
+          prompt: Check your support.
+          criteria:
+            - "One reason points to the words of the verse."
+            - "I marked which reasons are my own."
+            - "The second view is stated as its holder could accept."
+    - id: limit
+      title: Limit and revision
+      minutes: 10
+      blocks:
+        - type: example
+          title: A finished card
+          setup: "A made-up pupil's defence."
+          moves:
+            - { label: Verse and reading, text: "4:58: give trusts back, and judge justly if you judge. al-Tabari (on 4:58, vol. 8, pp. 492-493) prefers that those in authority are addressed." }
+            - { label: Two reasons, text: "From the words: the second command concerns judging between people. From al-Tabari: the next verse tells people to obey those in authority." }
+            - { label: Other view, text: "al-Qurtubi (on 4:58) finds it most evidently general, covering officials and ordinary people; the words name no office." }
+            - { label: Limit, text: "I read only a short account of each, and neither reason rules out others who hold trusts." }
+            - { label: Revision, text: "I changed 'only rulers' to 'those in authority', because he prefers that and allows a wider cover." }
+        - type: teachback
+          id: card
+          prompt: "Write your own limitation and revision, then compare with the model."
+          model: |
+            My limitation: the words of the verse do not by themselves say how wide the address is. I changed my first line to give al-Qurtubi's name, because it sounded like the verse's own words.
+          criteria:
+            - "The limitation is specific."
+            - "The revision says what changed and why."
+            - "No line applies the verse to a real dispute."
+  product: "A five-line defence card with one revision."
+  self_check:
+    - "My reading has a commentator's name."
+    - "My reasons can be checked, and my own are marked."
+    - "My limitation says something specific."
+    - "I revised one sentence and said why."
+  paper: "Fold a sheet into five strips: Verse, Reading, Support, Second view, Limitation. Fill them in order."
+checks:
+  a:
+    id: qr-g11.u8.ca
+    title: Check A
+    items:
+      - id: qr-g11.u8.ca.1
+        goal: qr-g11.u8.o29
+        kind: recall
+        rationale: "Recall of what a defendable claim is, taught in lesson 29."
+        type: choice
+        prompt: "What makes a claim one you can defend?"
+        options:
+          - { id: owned, text: "It states a view that others can support or question.", correct: true, feedback: "Yes. A named view can be tested." }
+          - { id: feel, text: "It says how much you like the passage.", feedback: "Liking is not a claim about meaning." }
+          - { id: none, text: "It cannot be questioned by anyone.", feedback: "Something nobody can question cannot be tested either." }
+        unsure: "Could someone disagree with it and give reasons?"
+        hint: "Think about what a reader could check."
+      - id: qr-g11.u8.ca.2
+        goal: qr-g11.u8.o31
+        kind: meaning
+        rationale: "Meaning of a limitation, taught in lesson 31."
+        type: choice
+        prompt: "What is a limitation of a reading?"
+        options:
+          - { id: open, text: "Something that the reading or its evidence does not settle.", correct: true, feedback: "Yes. It shows where support stops." }
+          - { id: flaw, text: "A reason to throw the reading away.", feedback: "A reading with a limit may still be a good one." }
+          - { id: style, text: "A spelling or grammar slip in the answer.", feedback: "That is a mistake in writing, not a limit of the reading." }
+        unsure: "Think of where your evidence ends."
+        hint: "It is about reach, not about writing."
+      - id: qr-g11.u8.ca.3
+        goal: qr-g11.u8.o32
+        kind: source
+        show: "q:5:8"
+        rationale: "Keeping a source apart from one's own checks, taught in lesson 32."
+        type: choice
+        prompt: "Which claim can rest on this verse?"
+        options:
+          - { id: just, text: "Hatred of a people must not lead a believer to act unjustly.", correct: true, feedback: "Yes. This is in the verse." }
+          - { id: steps, text: "A person must check their bias in three set steps.", feedback: "No steps are listed." }
+          - { id: like, text: "A believer must like everyone before judging them.", feedback: "The verse asks for justice despite hatred; it does not require liking." }
+        unsure: "Find what the verse says hatred must not do."
+        hint: "Which option says no more than the verse?"
+      - id: qr-g11.u8.ca.4
+        goal: qr-g11.u8.o30
+        kind: apply
+        rationale: "Weighing a second reading, taught in lesson 30."
+        type: choice
+        prompt: "A made-up pupil defends one reading of a verse and writes of the other, \"Some people are just confused.\" What should change?"
+        options:
+          - { id: best, text: "Name who holds the other view and give its best point.", correct: true, feedback: "Yes. A fair second view can be weighed." }
+          - { id: drop, text: "Leave the other view out altogether.", feedback: "Then the reading is never tested." }
+          - { id: longer, text: "Explain at length why those people are confused.", feedback: "It still judges people rather than the reason." }
+        unsure: "How would the holder of the other view want it stated?"
+        hint: "Weigh reasons, not people."
+      - id: qr-g11.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up card says, \"The verse means X. Limitation: nothing is ever certain.\" What is the best fix?"
+        options:
+          - { id: both, text: "Attribute X to whoever holds it, and name one specific thing it does not settle.", correct: true, feedback: "Yes. Both parts become checkable." }
+          - { id: cert, text: "Remove the limitation, since the verse is certain.", feedback: "A reader's account of a verse still has limits." }
+          - { id: louder, text: "Keep it and add more examples of uncertainty.", feedback: "More vagueness does not name anything specific." }
+        unsure: "Which two parts of the card are weak?"
+        hint: "Look at who says X and what the limit names."
+  b:
+    id: qr-g11.u8.cb
+    title: Check B
+    items:
+      - id: qr-g11.u8.cb.1
+        goal: qr-g11.u8.o32
+        kind: recall
+        rationale: "Recall of what a revision includes, taught in lesson 32."
+        type: choice
+        prompt: "What should a revision record?"
+        options:
+          - { id: why, text: "What changed and why.", correct: true, feedback: "Yes. It shows the check behind the change." }
+          - { id: count, text: "The new sentence only, since it replaces the old one.", feedback: "A reader then cannot see what the check found or judge the change." }
+          - { id: who, text: "That a partner agreed the new version reads more smoothly.", feedback: "Smoothness does not show that a gap was closed." }
+        unsure: "What would a reader want to know about the change?"
+        hint: "Think of the reason for changing."
+      - id: qr-g11.u8.cb.2
+        goal: qr-g11.u8.o30
+        kind: meaning
+        rationale: "Difference between a reason and a repetition, taught in lesson 30."
+        type: choice
+        prompt: "Which best describes a reason that supports a reading?"
+        options:
+          - { id: add, text: "It adds something a reader can check.", correct: true, feedback: "Yes. It does more than state the claim again." }
+          - { id: again, text: "It names a great scholar who holds the reading.", feedback: "That says who holds it, not why the words support it." }
+          - { id: famous, text: "It says the reading is popular.", feedback: "Popularity does not show that the words support it." }
+        unsure: "Does it add anything new?"
+        hint: "Compare adding with repeating."
+      - id: qr-g11.u8.cb.3
+        goal: qr-g11.u8.o29
+        kind: source
+        show: "q:4:58"
+        rationale: "Choosing a claim the verse can carry, taught in lesson 29."
+        type: choice
+        prompt: "Which claim can this verse itself support, with no commentator named?"
+        options:
+          - { id: trust, text: "Trusts are to be returned to their owners.", correct: true, feedback: "Yes. The verse says this." }
+          - { id: rulers, text: "Only rulers are addressed.", feedback: "That is a disputed reading, not stated in the words." }
+          - { id: key, text: "It was revealed about a key.", feedback: "That is from context reports, not the verse." }
+        unsure: "Which option is in the words shown?"
+        hint: "Separate the words from readings and reports."
+      - id: qr-g11.u8.cb.4
+        goal: qr-g11.u8.o31
+        kind: apply
+        rationale: "Choosing a specific limitation, taught in lesson 31."
+        type: choice
+        prompt: "A made-up pupil defends a reading of 16:90 and wants to add a limit. Which is best?"
+        options:
+          - { id: spec, text: "The general words do not decide what is owed in a particular case.", correct: true, feedback: "Yes. It names something specific." }
+          - { id: vague, text: "Someone somewhere may disagree.", feedback: "It does not say what stays open." }
+          - { id: false, text: "The verse says nothing about justice.", feedback: "It commands justice, so this is not true." }
+        unsure: "What would a reader still not know after your answer?"
+        hint: "Think of a question the words leave unanswered."
+      - id: qr-g11.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up speaker says, \"The Qur'an says officials only,\" pointing to al-Tabari. What should be said?"
+        options:
+          - { id: his, text: "al-Tabari prefers that those in authority are chiefly addressed; that does not make trusts their duty alone.", correct: true, feedback: "Yes. He also allows that the verse may cover everyone who holds a trust." }
+          - { id: right, text: "It is right, since al-Tabari is a great commentator.", feedback: "A commentator's preference is still not the verse's words." }
+          - { id: none, text: "No commentator ever discussed officials.", feedback: "al-Tabari did." }
+        unsure: "Whose statement is it really?"
+        hint: "Ask where the words officials only come from."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

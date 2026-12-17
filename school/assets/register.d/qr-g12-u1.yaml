@@ -1,0 +1,36 @@
+# Unit 1 pictures for qr-g12. Same fields as assets/register.yaml. Drawn for this course.
+assets:
+  - id: qr-g12-u1-theme-map
+    kind: diagram
+    file: qr-g12-u1-theme-map.svg
+    status: original
+    title: A theme is a reader's choice
+    concept: "A theme gathers chosen verses and leaves other things out."
+    alt_before: "A diagram. A top card reads: Theme: Speech, chosen by a reader. Lines join it to three cards: 17:53, kindlier; 31:19, lower voice; 33:70-71, straight. A dashed card below reads: Not shown here: other verses, neighbouring lines, other translations."
+    text_equivalent:
+      - "The theme is Speech, and a reader chose it."
+      - "Three verses are gathered: 17:53, 31:19 and 33:70-71."
+      - "Other verses, neighbouring lines and other translations are not shown."
+    caption: "A teaching diagram of one selection, not a list made by the Qur'an."
+    misconception: "That these verses are the only ones on speech, or that the grouping is in the text itself."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width; a subject scholar to confirm the framing."
+    used_in: [qr-g12.u1, qr-g12.u1.l1, qr-g12.u1.l2, qr-g12.u1.l4]
+  - id: qr-g12-u1-three-columns
+    kind: diagram
+    file: qr-g12-u1-three-columns.svg
+    status: original
+    title: Verse, commentary, comment
+    concept: "Notes keep three voices apart."
+    alt_before: "A diagram of three columns headed Verse 16:43, Commentary named, and My comment. The first says ask those of the Remembrance. The second says al-Sa'di: earlier scriptures, also scholars. The third asks whom could I ask."
+    text_equivalent:
+      - "The verse column restates 16:43: ask those of the Remembrance."
+      - "The commentary column names al-Sa'di: earlier scriptures, and also scholars."
+      - "My comment column holds a question: whom could I ask?"
+    caption: "A teaching sketch of one set of notes."
+    misconception: "That a commentator's point belongs in the verse column."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width; a subject scholar to confirm the framing."
+    used_in: [qr-g12.u1.l3]

@@ -1,0 +1,510 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "ar-g11",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+  "how_it_was_settled": "ChatGPT and Gemini reviewed the whole course. Helpers of the same model as the signing AI checked every medium, high and critical finding against the records and sources and fixed or rejected it; the signing AI ran the checker and told ChatGPT what had changed after its findings (its answer was from the description, not a revised PDF). Gemini reviewed the text after those changes. 'verified' says what was opened.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 343,
+    "committed": false
+  },
+  "request": "Course id ar-g11. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Arabic for Grade 11 (ages 16 to 17), \"If, so, and to whom\": conditional sentences (in, idha, law, fa-, negation, man, mahma), register and short fictional speeches; the learner adapts an argument for two audiences. Modern Standard Arabic with a labelled strand of words shown inside whole Qur'an verses from a frozen Tanzil text. It has 8 units and 32 lessons of about 20 minutes, a project and two check forms per unit, four refreshers, a final demonstration and a podcast script. Every Arabic word comes with a transliteration and meaning. It is free and in English. No audio. The grammar was checked against W. Wright (3rd ed., vol. 2) and Harder-Thatcher by an AI; the lessons and vocabulary were drafted by an AI model. No Arabic teacher has checked the language.\n\nThe school also has a hard rule: no course may mention, quote, link or allude to any terrorist organisation or its media. Flag any mention you see.\n\nThe PDF is the whole course as a learner can read it. Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue you find, in particular:\n1. Arabic: spelling, vowel marks, grammar and agreement in every Arabic word and sentence; transliteration that does not match the Arabic; meanings that do not match; word numbers pointed at in a verse.\n2. Grammar rules: anything taught that is wrong, too broad or missing an important condition (conditional particles, moods, fa- and la- in the answer).\n3. Register and speech advice: anything misleading.\n4. Suitability for ages 16 to 17.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful feedback; hints that give the answer away; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix.\nSeverity: critical = serious harm. High = a substantial error of Arabic or grammar, or a wrong answer key. Medium = a meaningful defect of accuracy, age-fit or pedagogy. Low = a local improvement.\nDo not approve the course. Start with a table of counts by severity, and say plainly how many pages you read in full, as \"N of N pages\".",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ar-g11/chatgpt-review-2026-12-16.md",
+      "passes": "One pass of the first review copy, 337 pages (\"337 of 337 pages\"), and one follow-up on the changes: it named no new problem and recommended keeping the transliteration point (M07) as a documented limitation.",
+      "said_it_did_not": "check the revised PDF after the changes; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 11,
+        "medium": 17,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 27,
+        "rejected": 1,
+        "deferred-low": 5
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ar-g11/gemini-review-2026-12-16.md",
+      "passes": "The copy after ChatGPT's changes, 343 pages in three PDFs with the instructions typed; it said it had read \"343 of 343\".",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 3,
+        "medium": 5,
+        "low": 4
+      },
+      "decisions": {
+        "fixed": 0,
+        "rejected": 8,
+        "deferred-low": 4
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u1.l3, u1 unit, vocabulary, syllabus",
+      "summary": "Kana was taught as always keeping a past meaning after in.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) p. 16, paragraphs (d) and (e) of section 6.",
+      "change": "Lesson 3, unit 1 and the syllabus now say kana with qad and a perfect looks back, and that kana can also stand in a condition about now."
+    },
+    {
+      "id": "H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u3, l9-l12, l17, u5",
+      "summary": "Counterfactual law was taught as proving both halves did not happen.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) section 4 on law; logic of counterfactuals. Ibn Hisham as cited by the reviewer was not checked.",
+      "change": "The condition is taught as not having happened; the result is read from the speaker or story, and answer keys and stories now say so."
+    },
+    {
+      "id": "H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u2.l5, u2 unit",
+      "summary": "Idha was said never to report past events.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2, sections 5-6, pp. 14-16 (idha in narratives of the past, archive.org djvu).",
+      "change": "Lesson 5 and the unit summary note past narrative idha (whenever); the check question now gives a forward-looking context."
+    },
+    {
+      "id": "H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u4.l13, l16, l27, u4, podcast, syllabus",
+      "summary": "Nominal sentence was defined as beginning with a noun.",
+      "decision": "fixed",
+      "verified": "Standard jumla ismiyya usage with fronted khabar; not checked by an Arabic teacher.",
+      "change": "Redefined as a statement of subject and predicate, with a fronted predicate allowed; 'noun-first' labels replaced and lesson 27 points out the fronted phrase."
+    },
+    {
+      "id": "H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u1.l2, u5.l18, syllabus",
+      "summary": "The four verb pairings were presented as the only ones.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) section 17, p. 39: the imperfect indicative is also admissible after a perfect condition.",
+      "change": "Lessons 2 and 18 and the syllabus call them the patterns this course practises and name the present-form answer as another."
+    },
+    {
+      "id": "H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u4.l16",
+      "summary": "A correction option removing sa- was arguably acceptable.",
+      "decision": "fixed",
+      "verified": "Read against the lesson text.",
+      "change": "The question now asks which correction keeps the explicit future prefix sa-, and the feedback for removing it says so."
+    },
+    {
+      "id": "H07",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u4.l14",
+      "summary": "Lan was presented as the only future negation.",
+      "decision": "fixed",
+      "verified": "Standard usage of lan with the subjunctive; vocabulary s3 shows najniya.",
+      "change": "Lesson 14 now says it practises lan with the subjunctive for a clear future negative, and that Arabic has other ways; the recall is worded the same way."
+    },
+    {
+      "id": "H08",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u5.l18, u5 check A",
+      "summary": "Conditional man was taught as excluding a past reading.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) section 6 (c)-(d): particles take the perfect in either sense by context.",
+      "change": "Both questions now set a future context (next week's show, a poster before opening), and lesson 18 says context decides the time."
+    },
+    {
+      "id": "H09",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u6.l24, vocabulary",
+      "summary": "Recall wrote thumma where wa-min thamma was taught.",
+      "decision": "fixed",
+      "verified": "Matched against the vocabulary entry's Arabic and transliteration.",
+      "change": "Recall now reads wa-khitaman with wa-min thamma and wa-akhiran with li-dhalika; the vocabulary id is renamed thamma everywhere."
+    },
+    {
+      "id": "H10",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u8.l31",
+      "summary": "Two options preserved the same reason.",
+      "decision": "fixed",
+      "verified": "Read against the three options.",
+      "change": "The question now asks which line both keeps the reason and uses the plainer greeting taught for classmates."
+    },
+    {
+      "id": "H11",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "exhibition",
+      "summary": "Final models were incomplete and partly off topic.",
+      "decision": "fixed",
+      "verified": "New sentences u8-law, u8-but-formal and u8-but-plain checked by hand for case and mood; checker passes. No teacher review.",
+      "change": "Both models are now complete Arabic speeches about the made-up library with claim, comparing reason, law condition, unknown cost, linkers and close, with English glosses."
+    },
+    {
+      "id": "M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u2.l8, u2",
+      "summary": "In versus idha was too rigidly tied to likelihood.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) section 6 on in and idha; reviewer's point agrees with usage.",
+      "change": "Lesson 8 and the unit now present it as the usual preference shaped by context, not a ban; the recall is softened."
+    },
+    {
+      "id": "M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l11, u3, syllabus",
+      "summary": "Lawla was limited to nouns.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) section 4 examples of law-la with a pronoun.",
+      "change": "Lesson 11 says lawla also takes a pronoun (lawlaka) and that the course practises the noun pattern."
+    },
+    {
+      "id": "M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l11, u3, syllabus",
+      "summary": "Law anna was said to need a clause beginning with a noun.",
+      "decision": "fixed",
+      "verified": "Standard rule for anna and its ism; reference not rechecked page by page.",
+      "change": "Now: anna, its subject as a noun or attached pronoun (law annaka), then what is said about it."
+    },
+    {
+      "id": "M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l10, u3",
+      "summary": "Negative answers to law were reduced to ma.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 (archive.org djvu) section 4 on the apodosis of law.",
+      "change": "Lesson 10 and unit 3 say the exercises use ma and that other shapes such as lam occur."
+    },
+    {
+      "id": "M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u4.l13, syllabus",
+      "summary": "Laysa was said to have only one form.",
+      "decision": "fixed",
+      "verified": "Standard conjugation of laysa (lastu, laysat, laysu).",
+      "change": "Now: it lacks the usual tense and mood forms but still changes for person, number and gender."
+    },
+    {
+      "id": "M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u4.l13, syllabus",
+      "summary": "Fa list lacked an underlying test.",
+      "decision": "fixed",
+      "verified": "Wright vol. 2 pp. 345-347 as recorded in the earlier research notes; not re-read in this pass.",
+      "change": "Added the test: the answer cannot stand where a jussive verb would, so a past answer with qad can also need fa-."
+    },
+    {
+      "id": "M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "course-wide",
+      "summary": "Transliteration does not mark long vowels, emphatics or ayn versus hamza.",
+      "decision": "rejected",
+      "verified": "Read bridges.yaml card on transliteration.",
+      "reason": "The course states this simplified system on its refresher card and prints fully vowelled Arabic beside every transliteration; a change means retyping all inline Latin text in 32 lessons. The card now warns that emphatics are not marked."
+    },
+    {
+      "id": "M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u1.l2, u5.l17, bridges",
+      "summary": "Connecting vowels were not explained.",
+      "decision": "fixed",
+      "verified": "Standard helping vowel at a word joint; checked against the tazuri and nazra'i forms in the vocabulary.",
+      "change": "Lesson 2, lesson 17 and the transliteration card explain the helping vowel and that the verb is still jussive."
+    },
+    {
+      "id": "M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6.l23, l24, u6",
+      "summary": "Formal and plainer words were marked as right or wrong too rigidly.",
+      "decision": "fixed",
+      "verified": "Read against the lesson and check texts.",
+      "change": "Lessons say all the words are sound Standard Arabic; prompts and feedback now refer to the course's formal set."
+    },
+    {
+      "id": "M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6.l23, vocabulary",
+      "summary": "Contrast connectors were taught without their syntax.",
+      "decision": "fixed",
+      "verified": "Standard rule of inna and its sisters; new examples vowelled and checked by hand.",
+      "change": "Lesson 23 states the accusative subject or joined pronoun, shows two full clauses, and separates lakinna from lakin; meanings updated."
+    },
+    {
+      "id": "M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "vocabulary, u8 investigation",
+      "summary": "Zumalai wa-zamilati was glossed only as classmates.",
+      "decision": "fixed",
+      "verified": "Dictionary sense of zamil; checked by hand.",
+      "change": "Meaning widened to colleagues, used here for classmates; the garden model greets young volunteers with a new entry, ayyuha l-asdiqa'u."
+    },
+    {
+      "id": "M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "vocabulary u7-reason, u7",
+      "summary": "The recurring reason did not support the comparison.",
+      "decision": "fixed",
+      "verified": "amma ... fa- construction and li-fariqayni checked by hand; checker's verse-repeat test passes.",
+      "change": "The reason now compares: open to all students at break, while the pitch is for two teams only; the reading-club model no longer borrows it."
+    },
+    {
+      "id": "M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u7.l28",
+      "summary": "A conditional promise was called not a promise.",
+      "decision": "fixed",
+      "verified": "Read against the lesson and recall.",
+      "change": "Lesson 28 now says it is a promise or forecast that holds only on its condition, with 'we hope' or 'we may' for doubt."
+    },
+    {
+      "id": "M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u5 investigation",
+      "summary": "The five-rule task modelled four rules.",
+      "decision": "fixed",
+      "verified": "Counted the five ideas in the brief.",
+      "change": "Added the fifth model rule about bringing a book, with its opener, command answer and fa marked."
+    },
+    {
+      "id": "M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "unit investigations, exhibition",
+      "summary": "Too little Arabic production.",
+      "decision": "fixed",
+      "verified": "Model answers reuse checked vocabulary entries.",
+      "change": "All eight unit writing tasks now ask for Arabic-script writing with Arabic model answers, and the exhibition asks for both versions in Arabic."
+    },
+    {
+      "id": "M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u8.l30, l32",
+      "summary": "Speech models lacked topic or close.",
+      "decision": "fixed",
+      "verified": "Read the rendered token sequence.",
+      "change": "The adult opening in lesson 30 now names the library, and both comparison models in lesson 32 have openings and closes."
+    },
+    {
+      "id": "M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "vocabulary qad",
+      "summary": "Qad was glossed only as already, indeed.",
+      "decision": "fixed",
+      "verified": "Standard grammar of qad with the imperfect; lesson 17/18 usage.",
+      "change": "Meaning now adds may or might with a present verb, with the example fa-qad tansahu."
+    },
+    {
+      "id": "L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "course, adults' guide",
+      "summary": "'No other course needed' may mislead about prior knowledge.",
+      "decision": "deferred-low",
+      "verified": "Not checked.",
+      "reason": "Low severity: not acted on in this round, by the instruction for this pass."
+    },
+    {
+      "id": "L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "u5.l17",
+      "summary": "Feedback mentions returning books, not noting a date.",
+      "decision": "deferred-low",
+      "verified": "Not checked.",
+      "reason": "Low severity: not acted on in this round, by the instruction for this pass."
+    },
+    {
+      "id": "L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "u2.l5, vocabulary u2-sayf",
+      "summary": "'Days grow long' in summer is imprecise.",
+      "decision": "deferred-low",
+      "verified": "Not checked.",
+      "reason": "Low severity: not acted on in this round, by the instruction for this pass."
+    },
+    {
+      "id": "L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "source registers",
+      "summary": "Qur'an source list omits some verses used.",
+      "decision": "deferred-low",
+      "verified": "Not checked.",
+      "reason": "Low severity: not acted on in this round, by the instruction for this pass."
+    },
+    {
+      "id": "L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "course-wide",
+      "summary": "Hints are repetitive and not graduated.",
+      "decision": "deferred-low",
+      "verified": "Not checked.",
+      "reason": "Low severity: not acted on in this round, by the instruction for this pass."
+    },
+    {
+      "id": "AR11-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for 'ilawatan 'ala dhalika is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for 'ilawatan 'ala dhalika; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-02",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for taqra' kulla is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for taqra' kulla; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-03",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for tazuri is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for tazuri; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for al-maktabata is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for al-maktabata; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for al-mataru is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for al-mataru; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-06",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for mubakkirina is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for mubakkirina; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-07",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for ad-dajiji and hadi'un is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for ad-dajiji and hadi'un; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-08",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for fa-nazzifi is misspelled or wrongly vowelled.",
+      "decision": "rejected",
+      "reason": "The record holds the correct Arabic for fa-nazzifi; the reported form does not occur in any record. The reviewer's text extraction of the PDF misread the Arabic.",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-09",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for al-badhrata is misspelled or wrongly vowelled.",
+      "decision": "deferred-low",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-10",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for al-masabiha is misspelled or wrongly vowelled.",
+      "decision": "deferred-low",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-11",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for wa-khitaman is misspelled or wrongly vowelled.",
+      "decision": "deferred-low",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    },
+    {
+      "id": "AR11-12",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "vocabulary.yaml, shown in the review PDF",
+      "summary": "Says the Arabic for wa-zamilati is misspelled or wrongly vowelled.",
+      "decision": "deferred-low",
+      "verified": "Searched vocabulary.yaml for both forms; page 11 of the review PDF, rendered as an image, shows the correct vowels."
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

@@ -1,0 +1,159 @@
+id: qr-g12.u5.l17
+unit: qr-g12.u5
+number: 17
+slug: the-word-read
+title: The word Read
+question: What is the first word of the revelation asking?
+outcome:
+  id: qr-g12.u5.o1
+  can: say what 96:1-5 asks and teaches, keeping the verses, a commentator and your own comment apart
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: iqra, term: iqra, plain: "the Arabic word at the start of 96:1, meaning read or recite" }
+  - { id: qalam, term: qalam, plain: "the Arabic word for the pen in 96:4" }
+sources: ["q:96:1-5", "h:bukhari-3-g08", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor, a fictional student, starts a study notebook. On page one she writes: "The first word is Read, so the whole point is to get through many books."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Noor do before she keeps that sentence?
+        options:
+          - { id: around, text: "Read the words around it and what commentators explain.", correct: true, feedback: "Yes. One word on its own can carry almost any idea. The verses around it and named commentators narrow what can fairly be said." }
+          - { id: count, text: "Choose how many books to finish so that the sentence can be tested.", feedback: "A target tests her own plan, not her reading of the verse. First find out what the verses say." }
+          - { id: keep, text: "Keep it, because a plain word such as Read needs no explaining.", feedback: "The word is plain, but her claim about its whole point goes further than the word. That part needs checking." }
+        unsure: "Ask how much of her sentence comes from the verse and how much from Noor."
+        hint: "Ask what else is said near that word."
+
+  - id: read
+    title: Read the five verses
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: What the verses say
+        teach: |
+          These verses say to read in the name of the Lord who creates. He created the human being from a clot. He is the Most Bounteous. He taught by the pen, and taught the human being what he did not know.
+        applies: |
+          Anything this lesson says about your own study is the lesson's step, not the wording of the verses.
+      - type: gloss
+        term: iqra
+      - type: text
+        text: |
+          Al-Qurtubi says that most commentators take these to be the first verses revealed, relying on a report from Aishah in al-Bukhari (Sahih al-Bukhari 3). He records other views and judges this one sound.
+
+          Al-Sa'di explains that Prophet Muhammad did not then know scripture, and that Jibril pressed him until he recited. Al-Tabari explains reading in the name of your Lord as mentioning your Lord.
+      - type: gloss
+        term: qalam
+      - type: text
+        text: |
+          Al-Tabari and al-Qurtubi take the pen to mean writing. Al-Tabari quotes an early scholar, Qatada: without it, neither religion nor life would be in good order.
+      - type: more
+        title: More on writing and on the human being
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an, by Muhammad Shafi, notes that knowledge passes by speech, as in reading, and also by writing.
+      - type: more
+        title: Who is "man" in the last verse?
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi records different answers: Adam, Prophet Muhammad, or people in general.
+      - type: more
+        title: What humans start with
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di says that humans are born knowing nothing and are given hearing, sight, a heart and the means to learn.
+      - type: more
+        title: "Al-Tabari on reading and the pen"
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari is a source for two points above: what reading in your Lord's name means, at 96:1, and the words of Qatada about the pen, at 96:4."
+      - type: more
+        title: "The report from Aishah"
+        source: "h:bukhari-3-g08"
+        text: >-
+          Sahih al-Bukhari 3, narrated by Aishah: revelation began with good dreams; later, in the cave of Hira, the angel came to Prophet Muhammad and asked him to read. Checked in the open hadith dataset, 16 December 2026.
+      - type: figure
+        asset: qr-g12-u5-four-moves
+      - type: example
+        title: A worked example on 96:4
+        setup: "Noor makes three columns for one verse."
+        moves:
+          - { label: The verse says, text: "He teaches by the pen." }
+          - { label: A commentator says, text: "Al-Tabari: the pen means writing." }
+          - { label: I add, text: "So my notes are one small use of writing. This is my thought, not his." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 3
+    blocks:
+      - type: sort
+        id: column-sort
+        evidence: guided
+        prompt: "Which column does each sentence from Noor's notebook belong in?"
+        categories:
+          - { id: verse, label: The verses say }
+          - { id: comm, label: A commentator says }
+          - { id: mine, label: Noor adds }
+        items:
+          - { id: taught, text: "The human being was taught what he did not know.", category: verse, feedback: "This restates 96:5." }
+          - { id: name, text: "Reading in your Lord's name means mentioning your Lord.", category: comm, feedback: "This is al-Tabari's explanation, so it needs his name." }
+          - { id: diary, text: "A study diary would help me keep what I learn.", category: mine, feedback: "This is a plan of her own. The verses do not mention diaries." }
+          - { id: pen, text: "The Lord who teaches does so by the pen.", category: verse, feedback: "This restates 96:4." }
+          - { id: order, text: "Without the pen, religion and life would not be in good order.", category: comm, feedback: "Al-Tabari quotes Qatada for this. The verse itself does not say it." }
+        hint: "For each one, ask who would have to be named beside it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Noor's first sentence turned one word into a whole programme. A better line is: "The verses open with a command to read or recite in the Lord's name, and speak of His teaching." Her hopes for her own reading go in the third column.
+
+          Notice what the verses join: reading or reciting, the Lord who creates, and teaching. Keeping all three in view stops one word from standing in for the whole passage.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami writes for a talk: \"Every scholar agrees that 96:1-5 came first.\" Which revision fits what you read?"
+        options:
+          - { id: most, text: "Al-Qurtubi says most commentators hold that these came first.", correct: true, feedback: "Yes. It names who says so and keeps the size of the agreement as reported." }
+          - { id: none, text: "Nobody can know which came first, so it is better not to mention it.", feedback: "That drops more than the source does. Al-Qurtubi records other views and still judges one sound." }
+          - { id: all, text: "The verses themselves state that they were the first ones revealed.", feedback: "The five verses you read say nothing about their own order. The point comes from reports and commentators." }
+        reason:
+          prompt: Why is that revision better?
+          options:
+            - { id: size, text: "It claims only the agreement the source reports.", correct: true, feedback: "Yes. Most is not all, and the name lets a listener check." }
+            - { id: soft, text: "A softer sentence is always safer than a firm one.", feedback: "Softness is not the test. A firm sentence is right when the source supports it." }
+            - { id: long, text: "Adding a famous name makes a talk more convincing.", feedback: "A name is there so the claim can be checked, not to impress." }
+        unsure: "What did al-Qurtubi actually say about how many agree, and about other views?"
+        hint: "Compare the words every and most."
+        retry:
+          prompt: "Another one. Layla writes: \"The Qur'an says writing protects people's rights.\" Al-Sa'di, on 96:4, says writing keeps knowledge, secures rights and carries messages. Which revision fits?"
+          options:
+            - { id: saadi, text: "Al-Sa'di, explaining 96:4, says writing secures rights.", correct: true, feedback: "Yes. The point is his explanation of the pen, so his name goes with it." }
+            - { id: keep, text: "Keep it, since the pen in the verse must include every use of it.", feedback: "The verse speaks of teaching by the pen. Listing its uses is a commentator's work." }
+            - { id: me, text: "In my own view, the Qur'an clearly teaches that writing protects rights.", feedback: "Calling it her view hides whose point it is and still puts it on the Qur'an." }
+
+recall:
+  - { id: qr-g12.u5.l17.r1, q: "What does al-Qurtubi say about the order of 96:1-5?", a: "That most commentators take them to be the first verses revealed. He records other views and judges this one sound." }
+  - { id: qr-g12.u5.l17.r2, q: "What do al-Tabari and al-Qurtubi take the pen to mean?", a: "Writing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule three columns: the verses say, a commentator says, I add. Put two sentences from this lesson in each of the first two. In the third, write one honest thought of your own about learning.

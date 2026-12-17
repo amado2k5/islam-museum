@@ -1,0 +1,131 @@
+id: qr-g09.u3.l9
+unit: qr-g09.u3
+number: 9
+slug: a-pail-into-the-pit
+title: A pail into the pit
+question: Who finds Yusuf, and what happens next?
+outcome:
+  id: qr-g09.u3.o9
+  can: put the events of verses 12:19-20 in order and say only what the two verses report
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: caravan, term: caravan, plain: "a group of travellers moving together" }
+  - { id: waterdrawer, term: waterdrawer, plain: "the person sent to fetch water for a group" }
+sources: ["q:12:19-20", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf tells how the brothers of the Prophet Yusuf planned to put him in the depth of a pit, and led him away. One of them had said that some caravan would find him. Now the story moves on.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A first guess, to check against the verses. Travellers reach the pit. What do you expect their first reason for going near it to be?
+        options:
+          - { id: water, text: "They are looking for water.", correct: true, feedback: "A sound first guess. Check it: see whom the caravan sends, and why." }
+          - { id: search, text: "They are searching for a missing boy.", feedback: "A fair guess before reading. Look at whom the caravan sends, and what he lets down." }
+          - { id: rest, text: "They are sent there by the brothers.", feedback: "Check the verse for this. See what it says about why the man comes." }
+        unsure: "Think about what travellers need on a long road. Then read."
+        hint: "Ask what a pit like this might hold."
+
+  - id: read
+    title: Two verses, many events
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:19-20"
+        teach: |
+          Here is a restatement in the school's words. A caravan came and sent its waterdrawer. He let down his pail, spoke of good luck and said that here was a youth. They hid him as goods to be sold (Pickthall says "as a treasure"), and Allah knew what they did. Then they sold him for a low price, some silver coins, and did not value him.
+        applies: |
+          Pickthall writes "Joseph" for Yusuf in this surah. These verses use "him" and "youth" for him. Watch the word "they": it is not always clear from these two verses alone who is meant.
+      - type: gloss
+        term: caravan
+      - type: gloss
+        term: waterdrawer
+      - type: text
+        text: |
+          The events come quickly. A caravan arrives, a man is sent, a pail goes down, a shout follows. Then there is hiding and a sale.
+      - type: text
+        text: |
+          A commentary adds another layer. The abridged English Ibn Kathir reports from early scholars, Ibn Abbas among them, that "they sold him" refers to Yusuf's brothers. Name it as a report; the verse says "they".
+      - type: text
+        text: |
+          Notice the short line in the middle of the action: Allah was aware of what they did. Ibn Kathir explains that Allah could have stopped it, but in His wisdom He let it take place, so that what He had decreed would come about.
+      - type: more
+        title: The low price
+        text: "On verse 20, the abridged English Ibn Kathir explains that the word behind \"low\" means decreased, so the price was far less than it should have been."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"The waterdrawer sold Yusuf for a few coins.\""
+        moves:
+          - { label: Find the words, text: "The verse of the sale says \"they sold him\"." }
+          - { label: Spot the change, text: "The pupil has put one named person in the place of \"they\"." }
+          - { label: Repair, text: "\"They sold him for a low price, a number of silver coins (12:20).\"" }
+
+  - id: try
+    title: Put them in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: events
+        evidence: guided
+        prompt: Put these events from 12:19-20 in the order the verses tell them.
+        items:
+          - { id: pail, text: "A pail is let down." }
+          - { id: came, text: "A caravan comes." }
+          - { id: sold, text: "He is sold for a low price." }
+          - { id: sent, text: "The waterdrawer is sent." }
+          - { id: youth, text: "Someone says that here is a youth." }
+          - { id: hid, text: "He is hidden, as goods to be sold." }
+        orders: [[came, sent, pail, youth, hid, sold]]
+        why: "Verse 19 runs from the arrival to the hiding. Verse 20 then tells the sale."
+        hint: "Follow the verses clause by clause, and ask what had to happen before each event."
+
+  - id: repair
+    title: Care with a hard scene
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A story can move fast while something serious happens. Here a young person is hidden and then sold, as if he were goods. Say this plainly, without adding scenes.
+      - type: safety
+        title: If this is hard to read
+        text: |
+          If anyone is being hurt, hidden away or treated as something to be traded, or if this story upsets you, tell a trusted adult straight away. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: An invented audio guide retells 12:19-20. Which line keeps to the verses?
+        options:
+          - { id: a, text: "A caravan came, its waterdrawer found a youth, and later they sold him cheaply.", correct: true, feedback: "Yes. The order is right, and \"they\" is left as the verse has it." }
+          - { id: b, text: "A caravan came looking for Yusuf, and its waterdrawer took him out to sell.", feedback: "The verses do not say the caravan was looking for him." }
+          - { id: c, text: "A youth was sold for silver coins, and after that a waterdrawer let down a pail.", feedback: "The order is turned round. The pail comes before the sale." }
+        unsure: "Test each line for two things: the order, and anything added."
+        hint: "Check who does what, and when, against the two verses."
+        retry:
+          prompt: "A second guide says more. Which sentence should be changed before it is read out?"
+          options:
+            - { id: a, text: "\"The waterdrawer had waited three days for this youth.\"", correct: true, feedback: "Yes. Neither verse gives a number of days or says he was waiting for anyone." }
+            - { id: b, text: "\"He let down his pail.\"", feedback: "Verse 19 says this." }
+            - { id: c, text: "\"Allah was aware of what they did.\"", feedback: "Verse 19 says this too." }
+
+recall:
+  - { id: qr-g09.u3.l9.r1, q: "Name the main events of 12:19-20 in order.", a: "A caravan comes, the waterdrawer is sent and lets down his pail, he announces a youth, he is hidden as goods to be sold, and he is sold for a low price." }
+  - { id: qr-g09.u3.l9.r2, q: "What does the verse say about Allah while this happens?", a: "Allah was aware of what they did." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw six boxes in a row. In each, write one event from 12:19-20 in a few words, with its verse number. Under the row, write one thing the two verses do not tell you.

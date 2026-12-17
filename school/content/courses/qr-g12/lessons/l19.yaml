@@ -1,0 +1,156 @@
+id: qr-g12.u5.l19
+unit: qr-g12.u5
+number: 19
+slug: claim-only-what-you-know
+title: What did you see?
+question: What must you not claim?
+outcome:
+  id: qr-g12.u5.o3
+  can: separate what you saw, what you were told and what you guess, and check a claim before passing it on
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "a statement offered as true" }
+  - { id: verify, term: verify, plain: "to check that something is so, from a source you can look at" }
+sources: ["q:17:36", "w:maarif-al-quran", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maya, a fictional student, asks an AI assistant about a verse. It replies, "Al-Tabari says this clearly," and gives a neat sentence. She has not opened al-Tabari. Her talk is in an hour.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Maya truthfully say in her talk right now?
+        options:
+          - { id: unchecked, text: "An assistant told me this, and I have not checked it.", correct: true, feedback: "Yes. It states exactly what she knows: she was told. It does not put words in a commentator's mouth." }
+          - { id: tabari, text: "Al-Tabari says this clearly, as the assistant has just explained.", feedback: "That claims to know what al-Tabari wrote. So far she knows only what an assistant said about it." }
+          - { id: scholars, text: "Scholars generally say this, so no single name is needed here.", feedback: "Removing the name makes the claim bigger and harder to check, not safer." }
+        unsure: "Ask what Maya herself has seen."
+        hint: "Ask who she actually heard it from."
+
+  - id: read
+    title: Read the verse
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+        applies: |
+          The verse does not mention assistants or messages. Using it for checking an answer on a screen is this lesson's step.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: verify
+      - type: text
+        text: |
+          Ma'arif al-Qur'an places the verse among a series of commands about life with others. Al-Tabari, al-Qurtubi and Ibn Kathir report Qatada's explanation: do not claim to have seen, heard or known what you have not.
+
+          Other reports stress accusing people or giving false witness, and al-Tabari and al-Qurtubi judge these meanings close. Al-Sa'di says to verify everything you say and do. Ma'arif al-Qur'an separates basic beliefs, needing full certainty, from subsidiary rulings, where strong likelihood is enough.
+      - type: more
+        title: "Al-Tabari on a key word"
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari notes that the root of the verb for follow here carries a sense of slandering someone."
+      - type: more
+        title: "Al-Qurtubi on the reports"
+        source: "w:tafsir-al-qurtubi"
+        text: "Al-Qurtubi also records that sense, and judges the different reports close in meaning."
+      - type: more
+        title: "Ibn Kathir on hearing and sight"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir notes that hearing, sight and the heart will be questioned."
+      - type: more
+        title: "Al-Sa'di on checking"
+        source: "w:tafsir-al-saadi"
+        text: "Al-Sa'di draws a broad habit from the verse: verify what you say and what you do."
+      - type: more
+        title: "Ma'arif al-Qur'an on certainty"
+        source: "w:maarif-al-quran"
+        text: "Ma'arif al-Qur'an, by Muhammad Shafi, draws that line about religious beliefs and rulings, not about everyday research."
+      - type: figure
+        asset: qr-g12-u5-four-moves
+      - type: example
+        title: A worked example
+        setup: "Maya rewrites her line about the assistant's answer."
+        moves:
+          - { label: The claim, text: "Al-Tabari explains the verse this way." }
+          - { label: What I know, text: "Only that an assistant said so." }
+          - { label: How to check, text: "Open al-Tabari at that verse, or ask a teacher to." }
+      - type: safety
+        title: Telling a trusted adult
+        text: |
+          Care with claims never means staying silent about danger. If someone threatens, harms or frightens you, tell a trusted adult promptly. If that adult does not help, tell another. If you are in immediate danger, contact local emergency services when safe to do so. You do not need proof before seeking help. Do not confront someone or collect evidence if doing so could put you at risk. Reporting harm is not backbiting.
+
+  - id: try
+    title: Seen, told or guessed
+    minutes: 4
+    blocks:
+      - type: sort
+        id: source-sort
+        evidence: guided
+        prompt: "A fictional pupil, Adam, finds a cracked shelf in the reading room. Sort these sentences."
+        categories:
+          - { id: saw, label: He saw it }
+          - { id: told, label: He was told it }
+          - { id: guess, label: He guessed it }
+        items:
+          - { id: crack, text: "The shelf has a crack across it.", category: saw, feedback: "He looked at it himself." }
+          - { id: omar, text: "Omar says it was fine this morning.", category: told, feedback: "Adam heard this from Omar. He did not see the shelf this morning." }
+          - { id: heavy, text: "Someone must have put heavy books on it.", category: guess, feedback: "It may be so, but he did not see it happen." }
+          - { id: books, text: "Three large books are lying under it now.", category: saw, feedback: "This is in front of him." }
+        hint: "Ask whether he could point at it now."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          "If I cannot be certain, I should say nothing." Not so. Say what you know and how you know it. "I have not checked this yet" is a full, honest sentence.
+
+          A guess is not useless either. It can start a good question, as long as you call it a guess and look for a way to check it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A group note says a club meeting is cancelled. No one says who decided it. Hana is asked to pass it on. What fits 17:36 best, as a step of your own?"
+        options:
+          - { id: ask, text: "Ask the club leader before telling anyone it is off.", correct: true, feedback: "Yes. She checks with someone in a position to know before others act on it." }
+          - { id: send, text: "Send it on as fact, since a group note is likely to be right.", feedback: "Likely is not the same as known, and others may miss the meeting because of her." }
+          - { id: deny, text: "Tell everyone it is false, because nobody has proved it.", feedback: "That is a new claim she has no knowledge of either." }
+          - { id: guess, text: "Say it is probably off and let each person decide what to do.", feedback: "This still spreads a guess, though someone who knows could be asked." }
+        reason:
+          prompt: Why check before passing it on?
+          options:
+            - { id: basis, text: "She does not yet know it, and someone does.", correct: true, feedback: "Yes. Checking turns something heard into something she can stand behind." }
+            - { id: blame, text: "Checking means nobody can ever blame her.", feedback: "Checking lowers error, but its aim is truth, not protection from blame." }
+            - { id: rule, text: "Notes written by classmates are never true.", feedback: "Many are true. The point is that she cannot tell yet." }
+        unsure: "What does Hana know, and who would know more?"
+        hint: "Find who is able to say whether it is so."
+        retry:
+          prompt: "Another one. Tariq remembers that a verse he likes is in a certain surah, but he is not sure. He is writing its reference. What should he do?"
+          options:
+            - { id: open, text: "Open a copy and find the verse before writing it.", correct: true, feedback: "Yes. A reference is a claim about where something is, and this one can be checked." }
+            - { id: memory, text: "Write the surah he remembers, since his memory is usually good.", feedback: "A good memory still slips, and a reader will trust the number he writes." }
+            - { id: vague, text: "Write that it is somewhere in the Qur'an and leave it at that.", feedback: "That hides the gap without filling it. A copy would settle it." }
+
+recall:
+  - { id: qr-g12.u5.l19.r1, q: "What is Qatada's explanation of 17:36, as al-Tabari, al-Qurtubi and Ibn Kathir report it?", a: "Do not claim to have seen, heard or known what you have not." }
+  - { id: qr-g12.u5.l19.r2, q: "What three things does the lesson ask you to keep apart?", a: "What you saw, what you were told and what you guess." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short rumour about a lost object. Make three columns: seen, told, guessed. Put each part of the rumour in a column. Then write one question and name the made-up person who could answer it.

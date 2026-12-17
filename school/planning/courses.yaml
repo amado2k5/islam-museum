@@ -37,10 +37,10 @@ courses:
   - { id: qr-g06, grade: g06, subject: quran, status: published }
   - { id: qr-g07, grade: g07, subject: quran, status: published }
   - { id: qr-g08, grade: g08, subject: quran, status: pilot }
-  - { id: qr-g09, grade: g09, subject: quran, status: planned }
+  - { id: qr-g09, grade: g09, subject: quran, status: published }
   - { id: qr-g10, grade: g10, subject: quran, status: planned }
-  - { id: qr-g11, grade: g11, subject: quran, status: planned }
-  - { id: qr-g12, grade: g12, subject: quran, status: planned }
+  - { id: qr-g11, grade: g11, subject: quran, status: pilot }
+  - { id: qr-g12, grade: g12, subject: quran, status: published }
   # Arabic
   - { id: ar-g01, grade: g01, subject: arabic, status: planned }
   - { id: ar-g02, grade: g02, subject: arabic, status: planned }
@@ -52,7 +52,7 @@ courses:
   - { id: ar-g08, grade: g08, subject: arabic, status: pilot }
   - { id: ar-g09, grade: g09, subject: arabic, status: planned }
   - { id: ar-g10, grade: g10, subject: arabic, status: planned }
-  - { id: ar-g11, grade: g11, subject: arabic, status: planned }
+  - { id: ar-g11, grade: g11, subject: arabic, status: pilot }
   - { id: ar-g12, grade: g12, subject: arabic, status: planned }
   # Islamic History
   - { id: ih-g01, grade: g01, subject: islamic-history, status: planned }
@@ -64,7 +64,7 @@ courses:
   - { id: ih-g07, grade: g07, subject: islamic-history, status: published }
   - { id: ih-g08, grade: g08, subject: islamic-history, status: pilot }
   - { id: ih-g09, grade: g09, subject: islamic-history, status: published }
-  - { id: ih-g10, grade: g10, subject: islamic-history, status: planned }
+  - { id: ih-g10, grade: g10, subject: islamic-history, status: published }
   - { id: ih-g11, grade: g11, subject: islamic-history, status: pilot }
   - { id: ih-g12, grade: g12, subject: islamic-history, status: published }
   # Hadith

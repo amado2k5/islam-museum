@@ -3,7 +3,21 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Qur'an 9, 16 December 2026
 
+`qr-g09` ("Follow the story of Yusuf", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed it. A scholar should look
+first at the points restated from the abridged English Ibn Kathir, the seven places in surah Yusuf where the digital copy
+of Pickthall differed from the 1930 printing, and the word numbers, transliterations and meanings in the word list (the
+first draft numbered several words wrongly; the reviewers caught it and the numbers were recomputed). It cannot check
+anyone's recitation and has no recording. It goes live only at your next school deploy.
+
+
+
+## Qur'an 12, 16 December 2026
+
+`qr-g12` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, settled and signed off by the AI. No teacher, scholar or reciter has reviewed it. A scholar should look first at the statements about the five commentaries (units 2, 3, 4 and 6): they were read on quran.com in excerpt, only partly rechecked after the review, and Ma'arif and al-Sa'di's year rest on web pages.
 
 ## Islamic History 12, 16 December 2026
 
@@ -110,6 +124,9 @@ No teacher or scholar has reviewed it. A scholar should look first at the unit o
 claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
+
+Islamic History 10 (`ih-g10`, "Who built it, and who paid?") is released the same way; its facts rest mostly on
+draft museum records and no historian has checked them.
 
 Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
@@ -243,9 +260,18 @@ route. ChatGPT reported 352 of 352 pages read; Gemini first reported 305 and the
 again, 352 of 352. No person has reviewed it. There is no recording and nobody qualified has checked what it says
 about stopping. Please have a reciter or tajwid teacher look at unit 3 first.
 
+## Qur'an 11, 16 December 2026
+
+The fourth Grade 11 course, Qur'an 11 (32 lessons on passages about justice, their context reports and named commentaries, ending with a reading defended and a limitation named), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. Nobody qualified has checked its statements about meaning, and there is no recitation audio. A scholar should look first at what each commentator is said to hold. Going live is your deploy.
+
+## Arabic 11, 16 December 2026
+
+The fifth Grade 11 course, Arabic 11 (32 lessons on conditional sentences, register and short speeches, ending with one argument adapted for two audiences), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No Arabic teacher has checked the language. An Arabic teacher should look first at the vocabulary file and the grammar rules. Going live is your deploy.
+
 ## Arabic 8, 16 December 2026
 
 `ar-g08` ("Fix the label", adjective agreement, attached pronouns, a short life of Ibn Battuta, 32 lessons) is released
 in the repository on the AI-review route. ChatGPT reported 377 of 377 pages read; Gemini first reported 325 and,
 after the other 52 were sent, 377 of 377. No Arabic teacher has seen it. One museum record needs a correction: the
 page of `person/ibn-battuta-muhammad` converts a date of 756 AH to December 1357, which should be 1355.
+

@@ -1,0 +1,135 @@
+id: ar-g11.u2.l6
+unit: ar-g11.u2
+number: 6
+slug: instructions-with-idha
+title: When you finish, do this
+question: How do you give instructions with idha?
+outcome:
+  id: ar-g11.u2.o6
+  can: build a two-part instruction with idha and a command that begins with fa-
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+  - { id: command, term: command, plain: "a verb that tells someone to do something" }
+  - { id: fa, term: fa-, plain: "a short letter-word joined to the front of some answers" }
+  - { id: expected, term: expected, plain: "something the speaker looks for to happen" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A shelf card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A card on a made-up class shelf should tell readers what to do with a book after reading it. The writer expects every reader to finish sooner or later.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What two parts does such a card need?
+        options:
+          - { id: both, text: "The moment, and what to do at that moment.", correct: true, feedback: "Yes. One part sets the moment and the other gives the instruction." }
+          - { id: order, text: "Only the instruction, with no moment at all.", feedback: "Then a reader cannot tell when to act." }
+          - { id: story, text: "A story about the book and its author.", feedback: "A card for readers has to say when and what." }
+        unsure: "Think about the words when and do."
+        hint: "Ask what a reader must know to act."
+
+  - id: read
+    title: Idha and a command
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: command
+      - type: gloss
+        term: fa
+      - type: gloss
+        term: expected
+      - type: words
+        title: Words for this lesson
+        entries: [idha, fa, s9, s10]
+      - type: text
+        text: |
+          To give an instruction for an *expected* moment, put {w:idha} first, then the moment, then the instruction.
+
+          In {w:s9} (when you finish the book, put it back on the shelf), ntahayta is a past form, "you finish". The answer is a *command*, a'idhu, "put it back".
+
+          An answer that is a command takes {w:fa} at its front. So we hear fa-a'idhu. In the second card, {w:s10}, the moment is "you do not understand the question", with lam. The command is fa-tlub, "ask".
+
+          A polite card can still be a command in grammar. The tone comes from the words and the setting.
+      - type: example
+        title: A worked example
+        setup: "A card must say: when you enter the library, lower your voice."
+        moves:
+          - { label: Open, text: "Idha." }
+          - { label: The moment, text: "Dakhalta l-maktabata: you enter the library." }
+          - { label: The command with fa-, text: "Fa-khfid sawtaka. All together: {w:u2-maktaba}" }
+      - type: more
+        title: Where this comes from
+        text: "W. Wright's grammar says that the answer takes fa- when it is a command."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Put a card together
+    minutes: 5
+    blocks:
+      - type: order
+        id: card
+        evidence: guided
+        prompt: "Build the card: when the lesson ends, put the chairs back."
+        items:
+          - { id: idha, text: "idha (when)" }
+          - { id: end, text: "ntaha (ends)" }
+          - { id: lesson, text: "d-darsu (the lesson)" }
+          - { id: back, text: "fa-a'idu (put back)" }
+          - { id: chairs, text: "l-karasiyya (the chairs)" }
+        orders:
+          - [idha, end, lesson, back, chairs]
+        why: "Idha opens, then the moment (verb then lesson), then the command with fa- and what it acts on."
+        hint: "Ask which piece sets the moment and which piece is what people are told to do."
+
+  - id: repair
+    title: Do not drop the fa-
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A frequent slip is to write the moment and then the command with nothing between. In this pattern the command takes fa-, so the two are joined: fa-a'idhu, not a'idhu alone.
+
+          Another slip is to put fa- on the moment instead. The fa- belongs to the answer, the part that tells someone what to do.
+
+          Check your card in this order. Is there idha? Is there an expected moment? Is there a command? Does the command begin with fa-? A card that passes all four says clearly when to act and what to do.
+
+          This is a pattern of grammar. It does not decide which rules a real class should have.
+
+  - id: elsewhere
+    title: Spot the good card
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A new pupil writes three cards for the art room. The room expects every painter to finish.
+      - type: choice
+        id: art
+        evidence: independent
+        prompt: Which card follows the pattern of the lesson?
+        options:
+          - { id: good, text: "idha + finish painting + fa- + wash the brush", correct: true, feedback: "Yes. An expected moment, then a command with fa-." }
+          - { id: nofa, text: "idha + finish painting + wash the brush (no fa-)", feedback: "The answer is a command, so it takes fa- in front." }
+          - { id: swap, text: "wash the brush + idha + finish painting (no fa-)", feedback: "The pattern of this lesson puts the moment first, then the command with fa-." }
+        unsure: "Check what kind of answer it is."
+        hint: "Ask whether the answer tells someone to act."
+        retry:
+          prompt: "A card for the garden: when you come back from the beds, wash your hands. Which pattern fits?"
+          options:
+            - { id: good, text: "idha + come back + fa- + wash your hands", correct: true, feedback: "Yes. Expected moment, command, fa-." }
+            - { id: in, text: "in + come back + fa- + wash your hands, to show it is expected", feedback: "In marks a possible case. For an expected moment this lesson uses idha." }
+            - { id: nofa, text: "idha + come back + wash your hands", feedback: "A command in the answer takes fa-." }
+
+recall:
+  - { id: ar-g11.u2.l6.r1, q: "What goes at the front of a command answer?", a: "Fa-, joined to the command." }
+  - { id: ar-g11.u2.l6.r2, q: "What three pieces make an instruction with idha?", a: "Idha, the expected moment, and a command that begins with fa-." }
+paper:
+  title: Three cards
+  text: "Write three instruction cards in English for an imagined room, each with When. Under each, mark the moment and the command, and write fa- before the command."

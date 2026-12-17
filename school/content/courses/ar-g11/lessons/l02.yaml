@@ -1,0 +1,131 @@
+id: ar-g11.u1.l2
+unit: ar-g11.u1
+number: 2
+slug: possible-if
+title: A possible if
+question: What does in express?
+outcome:
+  id: ar-g11.u1.o2
+  can: read and build a sentence with in and say that it treats the condition as possible
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+  - { id: possible, term: possible, plain: "something that may happen or may not" }
+  - { id: past, term: past form, plain: "the verb shape Arabic often uses for what already happened (also called the perfect)" }
+  - { id: jussive, term: jussive, plain: "a verb shape Arabic uses after some words, such as in" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A poster by the door
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up museum has a poster by its door. It reads: {w:u1-tazur} In English: if you visit the museum, you will see the maps. A pupil reads it and says, "So the poster says I will visit."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the poster claim about your visit?
+        options:
+          - { id: may, text: "You may visit. If you do, you will see the maps.", correct: true, feedback: "Yes. The poster leaves the visit open and says what follows from it." }
+          - { id: will, text: "You will visit, and you will see the maps.", feedback: "The first word means if. It does not promise that anyone visits." }
+          - { id: did, text: "You have already visited and seen the maps.", feedback: "Nothing on the poster reports a visit that has happened." }
+        unsure: "Think about what the word if leaves open."
+        hint: "Ask whether the poster knows you will come."
+
+  - id: read
+    title: In and its sentences
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: possible
+      - type: gloss
+        term: past
+      - type: gloss
+        term: jussive
+      - type: words
+        title: Words for this lesson
+        entries: [in, s1, s2]
+      - type: text
+        text: |
+          The word {w:in} introduces a condition that the speaker treats as *possible*. It may happen, or it may not.
+
+          The verbs after it can take different shapes. In {w:s1} both verbs are *jussive*: taqra' and tatahassan. In {w:s2} both verbs are in the *past form*: darasta and 'arafta. You will also meet lines such as {w:u1-tazur} The final i of tazuri and tushahidi only helps the voice on to the next word: both verbs are still jussive.
+
+          Two more pairs mix them: a jussive in one part and a past form in the other. These four are the ones this course practises, not the only ones: a present-form answer (not jussive) can also follow a past-form condition. In all these pairs the sentence can still be about now or later, even when a verb looks past.
+      - type: example
+        title: A worked example
+        setup: "You want to say: if you ask, you learn. Build it with in."
+        moves:
+          - { label: Start with in, text: "In." }
+          - { label: Add the condition, text: "Tas'al (you ask), jussive." }
+          - { label: Add the answer, text: "Tata'allam (you learn), jussive. The sentence is {w:u1-tasal}" }
+      - type: more
+        title: Where this comes from
+        text: "W. Wright's Arabic grammar describes in as the word for a possible condition, and lists the verb shapes that may pair after it."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Build one
+    minutes: 5
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Build this sentence: if you open the window, the air comes in."
+        items:
+          - { id: in, text: "in (if)" }
+          - { id: fatahta, text: "fatahta (you open)" }
+          - { id: nafidha, text: "n-nafidhata (the window)" }
+          - { id: dakhala, text: "dakhala (comes in)" }
+          - { id: hawa, text: "l-hawa'u (the air)" }
+        orders:
+          - [in, fatahta, nafidha, dakhala, hawa]
+        why: "The particle in comes first, then the condition (verb, then what is opened), then the answer (verb, then who comes in)."
+        hint: "Ask which word sets up the case, and in your finished answer check that each verb comes before its noun, as in the example sentences."
+
+  - id: repair
+    title: A past shape is not a past time
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is to see a past-form verb and read it as something finished. After in, that reading does not hold. In {w:s2} nobody is reported to have studied anything.
+
+          A second mistake is to think in promises the event. It does not. A writer who says in leaves the door open: the thing may happen or may not. When you translate, "if" in English does the same job.
+
+          So when you meet a sentence with in, read the first word, then the two parts, then the verbs.
+
+  - id: elsewhere
+    title: Read the claim
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A club leader writes on a sheet: {w:u1-taktub} It means: if you write your notes, you will remember the lesson.
+      - type: choice
+        id: claim
+        evidence: independent
+        prompt: What does the sentence say about whether you write notes?
+        options:
+          - { id: open, text: "It is possible. The writer does not say that you will.", correct: true, feedback: "Yes. The word in leaves the condition open." }
+          - { id: certain, text: "It is certain, so the writer expects nothing else.", feedback: "Think about what in marks. It presents a case that may or may not happen." }
+          - { id: past, text: "It is over: you wrote notes before.", feedback: "Both verbs here are jussive, and the sentence looks forward." }
+        unsure: "Say the sentence in English and notice the first word."
+        hint: "Ask what the opening word does to the first half."
+        retry:
+          prompt: "A sign reads: {w:u1-in-wasala} It means: if the guests arrive, we will begin the show. What does the sign say about the guests?"
+          options:
+            - { id: open, text: "They may arrive. The show begins if they do.", correct: true, feedback: "Yes. The verbs look past, but after in they speak of later." }
+            - { id: came, text: "They have arrived already, because the verb is in the past form.", feedback: "After in, a past-form verb can speak of now or later. Check the opening word first." }
+            - { id: never, text: "They will not arrive.", feedback: "Nothing here says so. The word in leaves the matter open." }
+
+recall:
+  - { id: ar-g11.u1.l2.r1, q: "What kind of condition does in introduce?", a: "A possible one: it may happen or it may not." }
+  - { id: ar-g11.u1.l2.r2, q: "Name one verb pairing that in allows.", a: "Past form in both parts, or jussive in both parts, or one of each in either order. Other patterns exist too." }
+paper:
+  title: Three open ifs
+  text: "Copy {w:s1} and {w:s2} in transliteration. Circle in, underline the condition and put a box round the answer. Then write in English why neither sentence says that the condition has happened."

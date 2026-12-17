@@ -1,0 +1,147 @@
+id: qr-g12.u2.l6
+unit: qr-g12.u2
+number: 6
+slug: two-newer-voices
+title: Two newer voices
+question: "What does a modern commentary add?"
+outcome:
+  id: qr-g12.u2.o2
+  can: compare a modern commentator's point with an older one without claiming more than was read
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: modern, term: modern commentary, plain: "here, the works of al-Sa'di and Muhammad Shafi, both of the twentieth century" }
+  - { id: emphasis, term: emphasis, plain: "what a writer gives the most weight or room to" }
+sources: ["q:2:83", "q:33:70-71", "w:tafsir-al-saadi", "w:maarif-al-quran", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi"]
+
+steps:
+  - id: open
+    title: Newer, so better?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ivo tells his study partner, "Use the newest commentary and skip the rest, because it has learned everything the old ones knew." His partner, Salma, answers, "Or skip the new ones, since they only repeat."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would be a better way to decide what a newer work adds?
+        options:
+          - { id: compare, text: "Read what each says on the same verse, and compare them.", correct: true, feedback: "Yes. Then you can report what you actually saw." }
+          - { id: date, text: "Check which of them was written later, and then trust that one more.", feedback: "A date tells you when, not what is said or how well." }
+          - { id: length, text: "Count which gives the longer entry, and trust that one.", feedback: "Length does not show that something new or sound has been added." }
+        unsure: "What would you need to see before you could say that one adds something?"
+        hint: "Think about evidence you could point to."
+
+  - id: read
+    title: One verse, several readers
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:2:83"
+        teach_heading: What the verse says
+        teach: |
+          God recalls a covenant with the Children of Israel: to worship none but God, to be good to parents, relatives, orphans and the needy, to speak kindly to people, to keep up prayer and to pay the poor-due. It then says most of them turned back.
+        applies: |
+          The lesson follows only the words about speaking kindly.
+      - type: gloss
+        term: modern
+      - type: gloss
+        term: emphasis
+      - type: text
+        text: |
+          The key word is *husnan*, good speech. Al-Tabari discusses two ways of reading the word and prefers *hasanan*, because what is asked is good in speech, not other kinds of good. He also records gentle speech (al-Hasan) and urging right (Sufyan al-Thawri). Al-Qurtubi collects early explanations, such as to say pleasant words, and adds that one should be gentle and open with good and bad people alike, without flattery.
+
+          Al-Sa'di, who died in 1957, lists kinds of good speech: urging right, forbidding wrong, teaching, greeting and cheerfulness. He also gives a reason: wealth cannot reach everyone, but good words can.
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: A second verse
+        teach: |
+          Believers are told to keep their duty to God and speak straight to the point, and God will adjust their works and forgive their sins.
+        applies: |
+          Muhammad Shafi (died 1976), in Ma'arif al-Qur'an, argues that getting speech right makes the rest of conduct easier to set right.
+      - type: text
+        text: |
+          What does a newer work add? Here: sometimes a reason linking the verse to daily life, or a summary joining several qualities. It may restate older points. Say what you compared and no more.
+      - type: more
+        title: "Al-Tabari on the good speech"
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari prefers the reading *hasanan*, meaning what is good in speech. The text shown in this course reads *husnan*.
+      - type: more
+        title: "Early explanations"
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi records Abu al-Aliya's explanation: say pleasant words and answer people as you would wish to be answered.
+      - type: more
+        title: "Good words reach further"
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di says wealth cannot reach everyone, but good words can.
+      - type: more
+        title: "Several qualities in one word"
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an says the word in 33:70 joins truth, accuracy, seriousness and softness.
+      - type: figure
+        asset: qr-g12-u2-commentators
+      - type: example
+        title: A worked example
+        setup: "Salma reports one comparison."
+        moves:
+          - { label: Older, text: "Al-Tabari discusses the forms of the word and records explanations of good speech." }
+          - { label: Newer, text: "Al-Sa'di lists kinds of good speech and gives a reason about wealth and words." }
+          - { label: Limit, text: "I read these passages only, so I cannot say no older writer says it." }
+
+  - id: try
+    title: Fair or too far?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-claims
+        evidence: guided
+        prompt: "Which claims keep to what was read?"
+        categories:
+          - { id: fair, label: Supported by the reading }
+          - { id: far, label: Goes too far }
+        items:
+          - { id: reason, text: "Al-Sa'di links kind words to what wealth cannot reach.", category: fair, feedback: "This reports his reason." }
+          - { id: first, text: "Al-Sa'di was the first person ever to give that reason.", category: far, feedback: "A few passages cannot show who was first." }
+          - { id: conduct, text: "Ma'arif links right speech with setting conduct right.", category: fair, feedback: "This is its argument on 33:71." }
+          - { id: same, text: "All commentators explain husnan in exactly the same way.", category: far, feedback: "The entries take up different things, and a few entries cannot show what all commentators say." }
+        hint: "Look for words such as first, all or only, and ask what would prove them."
+      - type: safety
+        title: Gentle is not silent
+        text: |
+          Being gentle does not mean staying near someone who harms you. If someone threatens, harms or frightens you, tell a trusted adult promptly. If that adult does not help, tell another. If you are in immediate danger, contact local emergency services when safe to do so. You do not need proof before seeking help. Do not confront someone or collect evidence if doing so could put you at risk.
+
+  - id: transfer
+    title: Report a new comparison
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "On 96:3, al-Sa'di explains most generous as abundant in generosity and goodness, and Ma'arif says God creates from grace, not for His own benefit. Which report is fair?"
+        options:
+          - { id: stress, text: "Both speak of generosity; Ma'arif also stresses that it brings God no gain.", correct: true, feedback: "Yes. It states the shared ground and the added stress, and stops there." }
+          - { id: fight, text: "They contradict each other on this word, so one of the two writers must be mistaken here.", feedback: "Two different points are not by that fact opposed." }
+          - { id: only, text: "Only Ma'arif understands the word, since it adds a further point.", feedback: "An added point does not show that the other reader missed the meaning." }
+        unsure: "Do the two points clash, or can both be held?"
+        hint: "Find what is shared before you name what differs."
+        retry:
+          prompt: "Another one. A learner writes, \"Modern commentaries prove the older ones wrong.\" On the evidence of this lesson, what should replace it?"
+          options:
+            - { id: differ, text: "In the passages read, newer writers sometimes stressed different things.", correct: true, feedback: "Yes. It keeps to the passages and to a difference of stress." }
+            - { id: rev, text: "In the passages read, it was the older writers who proved all of the newer ones wrong.", feedback: "Nothing here shows either side disproving the other." }
+            - { id: none, text: "In the passages read, no writer added anything to any other writer.", feedback: "Al-Sa'di's reason about wealth and words is an added point in this comparison." }
+
+recall:
+  - { id: qr-g12.u2.l6.r1, q: "Which two modern commentaries does this course use?", a: "Al-Sa'di's commentary and Muhammad Shafi's Ma'arif al-Qur'an." }
+  - { id: qr-g12.u2.l6.r2, q: "What reason does al-Sa'di give on 2:83 for the value of good words?", a: "Wealth cannot reach everyone, but good words can." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule two columns headed older and newer. Under each, write one point on 2:83 with its author's name. Below, write one sentence that says what you cannot tell from so small a reading.

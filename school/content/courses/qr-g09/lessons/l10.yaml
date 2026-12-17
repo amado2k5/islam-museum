@@ -1,0 +1,129 @@
+id: qr-g09.u3.l10
+unit: qr-g09.u3
+number: 10
+slug: a-mans-words-and-a-comment
+title: A man's words, and more
+question: What does the man in Egypt say, and what does the verse add?
+outcome:
+  id: qr-g09.u3.o10
+  can: separate the man's words in 12:21 from what the verse goes on to say
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: speech, term: reported speech, plain: "the words that a story says someone spoke" }
+  - { id: comment, term: comment in the story, plain: "lines that step outside what a character says and tell the reader more" }
+sources: ["q:12:21", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In surah Yusuf, a caravan finds the Prophet Yusuf in a pit, and he is sold for a low price. In the next verse he is in Egypt, and the man who bought him speaks to his wife.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A first guess, to check against the verse. What do you expect the man to tell his wife about the newcomer?
+        options:
+          - { id: well, text: "To treat him well.", correct: true, feedback: "A sound first guess. Check it against verse 21, and read what follows." }
+          - { id: hide, text: "To keep him out of sight.", feedback: "Verse 19 spoke of hiding him, but that was earlier. See what this man says." }
+          - { id: ask, text: "To ask him where his family is.", feedback: "A natural question to imagine. Check whether the verse reports it." }
+        unsure: "Guess, then check the verse."
+        hint: "Think about why someone might speak for a new member of a household."
+
+  - id: read
+    title: Who is speaking?
+    minutes: 8
+    blocks:
+      - type: verse
+        ref: "q:12:21"
+        marks:
+          - { words: [7, 8], label: "The man's order about how to receive him." }
+          - { words: [9, 10, 11, 12, 13, 14], label: "The man's hope." }
+          - { words: [15, 16, 17, 18, 19], label: "Where the comment begins: in this way Yusuf is established in the land." }
+          - { words: [24, 25, 26, 27], label: "A statement about Allah." }
+        teach: |
+          Restated in the school's words: the man from Egypt who bought him told his wife to receive him honourably, since he might be useful to them, or they might adopt him as a son. In this way, the verse goes on, "We" gave Yusuf a place in the land, to teach him how to interpret events. Allah's will prevailed, though most people do not know.
+      - type: gloss
+        term: speech
+      - type: gloss
+        term: comment
+      - type: words
+        title: A word that turns the verse
+        entries: [wakadhalika]
+      - type: text
+        text: |
+          The man's speech ends with his hope of a son. Then the word for "thus" turns from the man and his wife to a wider view. The man says "us" about himself and his wife. After the turn, "We" is Allah speaking. Two different speakers use words that look alike in English.
+      - type: text
+        text: |
+          Keep a commentary apart again. The abridged English Ibn Kathir reports early scholars who understood "the interpretation of events" as the interpretation of dreams. It also explains that when Allah wills something, nothing can stop it.
+      - type: more
+        title: Most people do not know
+        text: "The abridged English Ibn Kathir explains the last words of 12:21 as people having no knowledge of Allah's wisdom in what He does with His creation."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil says: \"The man planned to teach Yusuf to interpret events.\""
+        moves:
+          - { label: The man, text: "He hopes Yusuf may be useful or may be adopted as a son." }
+          - { label: The comment, text: "The teaching is said by \"We\", after the man has finished." }
+          - { label: Repair, text: "\"Allah says He established Yusuf so as to teach him the interpretation of events.\"" }
+
+  - id: try
+    title: Sort the lines
+    minutes: 4
+    blocks:
+      - type: sort
+        id: speakers
+        evidence: guided
+        prompt: In 12:21, is each point part of the man's words or part of what follows them?
+        categories:
+          - { id: man, label: "The man's words" }
+          - { id: after, label: "What the verse adds" }
+        items:
+          - { id: a, text: "Receive him honourably.", category: man, feedback: "He says this to his wife." }
+          - { id: b, text: "Yusuf is established in the land.", category: after, feedback: "This comes after the man's speech, with \"We\"." }
+          - { id: c, text: "We may adopt him as a son.", category: man, feedback: "Here \"we\" means the man and his wife." }
+          - { id: d, text: "Most people do not know.", category: after, feedback: "The man does not say this. The verse closes with it." }
+        hint: "Find where the man stops speaking, then place each line before or after that point."
+
+  - id: repair
+    title: A hope is not a result
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The man says "perchance", which means perhaps. His words are a hope. The verse does not say here that he did adopt Yusuf. It does say that he purchased him, and also that he asked for him to be received honourably. Keep both facts, and do not turn the hope into something that happened.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A class wall chart needs a caption for 12:21. Which one keeps the two voices apart?
+        options:
+          - { id: a, text: "The man hopes for help or a son; then the verse tells of Allah's purpose.", correct: true, feedback: "Yes. His hope stays his, and the purpose is not put into his mouth." }
+          - { id: b, text: "The man says he will settle Yusuf in the land and teach him to interpret events.", feedback: "Settling and teaching are said after his words, by \"We\"." }
+          - { id: c, text: "The man adopts Yusuf, and then the verse tells of Allah's purpose.", feedback: "The verse gives a hope of adopting, not an adoption." }
+        unsure: "Ask two things of each caption: who says it, and is it a hope or an event?"
+        hint: "Look at where the man stops speaking and at the word \"perchance\"."
+        retry:
+          prompt: "An invented story reads: \"Sami said, 'The plant may flower.' That spring the garden woke.\" Which report is accurate?"
+          options:
+            - { id: a, text: "Sami hoped for a flower; the narrator then told of the garden.", correct: true, feedback: "Yes. The hope belongs to Sami and the next sentence to the narrator." }
+            - { id: b, text: "Sami said that the plant would flower and that the whole garden woke that spring.", feedback: "That sentence is outside the quotation marks." }
+            - { id: c, text: "The plant flowered, as Sami said it would.", feedback: "He said it might, and nothing says it did." }
+
+recall:
+  - { id: qr-g09.u3.l10.r1, q: "What does the man ask of his wife in 12:21, and what does he hope?", a: "To receive Yusuf honourably. He hopes Yusuf may prove useful to them or that they may adopt him as a son." }
+  - { id: qr-g09.u3.l10.r2, q: "What does the verse say after the man's words?", a: "That Yusuf was established in the land so that he might be taught the interpretation of events, that Allah was predominant, and that most people do not know." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Head one side "The man says" and the other "The verse goes on". Restate 12:21 in short points on the correct sides. Circle any word that means perhaps.

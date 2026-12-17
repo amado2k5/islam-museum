@@ -490,9 +490,27 @@ No person has checked any of these.
 5. Al-Nawawi's chapter on speech about a person that is allowed (the start of the Arabic was read on Wikisource).
 6. The reports Muslim 2564 and 2589 and Bukhari 5269, 6018 and 6064, read in an open dataset only.
 
+## Qur'an 11 (`qr-g11`), 16 December 2026
+
+- **Commentary:** all six commentaries were read in Arabic through quran.com or tafsir.app by an AI, without named
+  editions; every view and context report attributed to a commentator wants a scholar's check.
+- **Course framing:** the reasons offered for and against a reading, the bias check, the swap test and the fictional
+  cases are the course's own.
+- **Arabic:** the word numbers pointed at in verses were not checked by anyone qualified.
+
+## Arabic 11 (`ar-g11`), 16 December 2026
+
+- **Arabic:** every example sentence, vowel mark and transliteration was written by an AI and checked against two
+  old grammars by AI only.
+- **Register:** the formal and plainer labels and the four-part speech plan are course guidance, not rules.
+- **Rules:** the conditional rules come from Wright (vol. 2) and Harder-Thatcher as read by an AI.
+- **Known limitation:** the transliteration does not mark long vowels or emphatic letters (ChatGPT, medium); the fully
+  vowelled Arabic beside it does. Kept for a human Arabic teacher to decide.
+
 ## Arabic 8 (`ar-g08`), 16 December 2026: for an Arabic teacher and a historian
 
 1. Every typed word, sentence and deliberate mistake form in `vocabulary.yaml`; many were worked out from rules.
 2. The rules on definiteness, case after prepositions, plural agreement and attached endings.
 3. The forms checked in Wiktionary only (Tangier, India, China, "he dictated").
 4. Ibn Battuta: the dates, the departure from Tangier, and the wording on China.
+

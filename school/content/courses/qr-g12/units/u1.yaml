@@ -1,0 +1,241 @@
+id: qr-g12.u1
+number: 1
+slug: unit-1
+title: Reading by theme
+question: "How do you follow one idea through the Qur'an?"
+intro: |
+  A heading such as Speech can gather verses from far apart. In this unit you build a small theme page and learn what it can honestly claim: who chose the theme, what stands around each verse, whose voice is whose, and what you have not looked at.
+lessons: [qr-g12.u1.l1, qr-g12.u1.l2, qr-g12.u1.l3, qr-g12.u1.l4]
+likely_error: "Thinking that a theme and its verses are the Qur'an's own list."
+repair: "A theme is a reader's tool. Say what you chose, read each verse with its neighbours, mark each voice and state what your study leaves out."
+summary_points:
+  - "A theme and its selection of verses are the reader's choices, and an honest page says so."
+  - "Read a verse with what stands around it before using a part of it."
+  - "Keep the verse, a named commentator and your own comment in separate columns."
+  - "Say the limits of your study: translation, selection and context."
+key_visual: qr-g12-u1-theme-map
+handout:
+  title: My theme page
+  task: |
+    Choose a theme: speech, justice or knowledge. Write two verse references under it. For each, add one note on what stands around it, one named commentator's point if you have read one, and your own comment. End with three lines on translation, selection and context.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u1.inv
+  title: A theme page under repair
+  minutes: 30
+  brief: "A fictional learner, Dario, hands you a theme page on speech that claims too much. Find what is his choice, what comes from the verses and what comes from a commentator, then rewrite it."
+  steps:
+    - id: page
+      title: Read Dario's page
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Dario's page is headed "Everything the Qur'an says about speech". Under it he has: "31:19: subdue thy voice." and "33:70: speak words straight to the point." Below is one line: "Scholars agree that this means never raising your voice, at any time."
+        - type: source
+          ref: "q:31:19"
+          teach: "The verse asks the hearer to be modest in bearing and to lower the voice, and calls the donkey's voice the harshest of all."
+        - type: source
+          ref: "q:33:70-71"
+          teach: "Believers are told to keep their duty to God and speak straight to the point. God will then adjust their works and forgive their sins."
+        - type: choice
+          id: heading
+          evidence: guided
+          prompt: "Which change to the heading is the most honest?"
+          options:
+            - { id: mine, text: "Two verses I chose on the theme of speech", correct: true, feedback: "Yes. It owns the choice and gives the size of the page." }
+            - { id: main, text: "The Qur'an's main verses on the theme of speech", feedback: "Nothing on the page shows which verses are main ones." }
+            - { id: all, text: "All that believers need to know about speech", feedback: "Two verses cannot support a claim this large." }
+          unsure: "How many verses did he put down, and who picked them?"
+          hint: "Compare each heading with what is actually on the page."
+    - id: around
+      title: Put back the neighbours
+      minutes: 7
+      blocks:
+        - type: sort
+          id: missing
+          evidence: guided
+          prompt: "What did Dario's short quotations drop?"
+          categories:
+            - { id: lost, label: Dropped from the page }
+            - { id: kept, label: Already on the page }
+          items:
+            - { id: bearing, text: "The request to be modest in bearing.", category: lost, feedback: "It stands in the same verse as the lowered voice." }
+            - { id: duty, text: "The command to keep duty to God.", category: lost, feedback: "It comes just before the words on straight speech." }
+            - { id: promise, text: "The promise that follows in verse 71.", category: lost, feedback: "Verse 70 leads on to it." }
+            - { id: voice, text: "Lowering the voice.", category: kept, feedback: "This is the part he copied." }
+            - { id: straight, text: "Speaking straight to the point.", category: kept, feedback: "This is the part he copied." }
+          hint: "Compare each item with the two lines on his page."
+    - id: rewrite
+      title: Repair the claim and write the page
+      minutes: 15
+      blocks:
+        - type: choice
+          id: claim
+          evidence: independent
+          prompt: "Dario's line says scholars agree the verse means never raising your voice at any time. Ibn Kathir and al-Qurtubi say it means not raising it beyond need. What should replace the line?"
+          options:
+            - { id: need, text: "Ibn Kathir and al-Qurtubi: do not raise the voice beyond need.", correct: true, feedback: "Yes. Both are named and the limit, beyond need, is kept." }
+            - { id: never, text: "All scholars teach that a raised voice is always wrong for anyone.", feedback: "This keeps the unsupported agreement and drops the words beyond need." }
+            - { id: mine, text: "The verse shows that I should never raise my voice, as I see it.", feedback: "It turns a named explanation into a personal rule and states it too strongly." }
+          unsure: "Who said what, and how far does it reach?"
+          hint: "Check the names and the strength of each claim."
+          retry:
+            prompt: "Another one. A line says, \"Commentators agree that 33:70 is about truthful speech alone.\" Ma'arif says the key word joins truth, accuracy, seriousness and softness. What is fair?"
+            options:
+              - { id: name, text: "Ma'arif reads the word as joining several qualities, truth among them.", correct: true, feedback: "Yes. It names the reader and keeps the breadth of the explanation." }
+              - { id: keep, text: "Keep it, since truth is one of the qualities that the reading includes.", feedback: "Including truth is not the same as being about truth alone." }
+              - { id: drop, text: "Say the verse has no settled meaning, so nothing can be reported.", feedback: "A named explanation can be reported without settling everything." }
+        - type: teachback
+          id: rewrite-page
+          prompt: "Rewrite Dario's page on paper in about eighty words: an honest heading, the two verses in plain words, the named point on the voice, and a line on what the page leaves out."
+          model: |
+            Two verses I chose on speech. 31:19 asks for modest bearing and a lowered voice. 33:70 asks believers to keep their duty to God and speak straight, and 33:71 promises that God will adjust their works and forgive them. Ibn Kathir and al-Qurtubi: do not raise the voice beyond need. I used one English meaning, chose only two verses and read little around them.
+          criteria:
+            - "The heading and selection are described as my own."
+            - "A commentator's point carries a name."
+            - "At least one limit is stated."
+  product: "A rewritten theme page of about eighty words with an honest heading, two verses, one named point and a limit."
+  self_check:
+    - "My heading does not claim to be complete."
+    - "Each verse is restated without dropping what goes with it."
+    - "I named who gives the explanation."
+    - "I said what I did not look at."
+  paper: "Copy Dario's page by hand, cross out what claims too much and write your replacement beside it."
+checks:
+  a:
+    id: qr-g12.u1.ca
+    title: Check A
+    items:
+      - id: qr-g12.u1.ca.1
+        goal: qr-g12.u1.o4
+        kind: recall
+        rationale: "Recall of the three limits named in lesson 4."
+        type: choice
+        prompt: "Which three limits of a theme study did this unit name?"
+        options:
+          - { id: tsc, text: "Translation, selection and context.", correct: true, feedback: "Yes. Each points to something a reader can check." }
+          - { id: agl, text: "Age, grammar and length of the passage.", feedback: "These were not the three limits of the lesson." }
+          - { id: mmf, text: "Memory, mood and favourite passages.", feedback: "A reader's feelings may matter, but these were not the limits named." }
+        unsure: "Think about the language, the choosing and the surroundings."
+        hint: "Ask what stands between your page and everything the text says."
+      - id: qr-g12.u1.ca.2
+        goal: qr-g12.u1.o2
+        kind: meaning
+        rationale: "Meaning of context, from lesson 2."
+        type: choice
+        prompt: "What does reading a verse in context mean in this unit?"
+        options:
+          - { id: around, text: "Looking at what surrounds it and what is known of its setting.", correct: true, feedback: "Yes. It asks for the neighbours, the surah and any reported setting." }
+          - { id: today, text: "Matching it to whatever happens to be going on in your own life today.", feedback: "That is application, which comes after, and should be marked as yours." }
+          - { id: count, text: "Counting how many times its main word is used elsewhere.", feedback: "A count alone does not show what stands around this verse." }
+        unsure: "Think of the line on the poster and what was missing from it."
+        hint: "Which answer looks at the text's own surroundings?"
+      - id: qr-g12.u1.ca.3
+        goal: qr-g12.u1.o3
+        kind: source
+        show: "q:16:43"
+        rationale: "Separating verse words from an explanation, from lesson 3."
+        type: choice
+        prompt: "Which statement keeps to the verse itself?"
+        options:
+          - { id: ask, text: "Those who do not know are told to ask the followers of the Remembrance.", correct: true, feedback: "Yes. This restates the closing words." }
+          - { id: scholars, text: "Those who do not know are told to take every question they have to the scholars.", feedback: "The word scholars is not in the verse, and every question is not said." }
+          - { id: former, text: "Messengers before were known to the people of earlier scriptures.", feedback: "Earlier scriptures is a commentators' explanation, and the sentence alters it." }
+        unsure: "Which words could you point to in the verse?"
+        hint: "Set aside what commentators add and look at the wording."
+      - id: qr-g12.u1.ca.4
+        goal: qr-g12.u1.o1
+        kind: apply
+        rationale: "Saying that a selection is a choice, from lesson 1."
+        type: choice
+        prompt: "Ana puts 17:53 and 33:70 under the heading \"Good words\". Which statement can she make?"
+        options:
+          - { id: hers, text: "These are two verses I grouped under a heading of mine.", correct: true, feedback: "Yes. It owns the grouping." }
+          - { id: given, text: "The Qur'an places these two verses together as one topic.", feedback: "Nothing shows that. The grouping is hers." }
+          - { id: whole, text: "These two verses are the whole teaching on good words.", feedback: "Two chosen verses cannot show this." }
+        unsure: "Who decided on the heading and on the two verses?"
+        hint: "Ask what each statement claims about who did the grouping."
+      - id: qr-g12.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: taking a theme to be the Qur'an's own list."
+        type: choice
+        prompt: "A club leaflet prints four verses headed \"The Qur'an's rules on friendship\". Who chose these four verses is not said. What is the best question?"
+        options:
+          - { id: who, text: "Who chose the verses and the heading, and on what rule?", correct: true, feedback: "Yes. It brings the hidden choice into view." }
+          - { id: size, text: "Why are the verses printed in such small letters on the leaflet?", feedback: "Print size says nothing about who chose." }
+          - { id: order, text: "Why did the leaflet not print the verses in number order?", feedback: "Order is a smaller matter than who selected and why." }
+        unsure: "Something is presented as given. What has been left unsaid?"
+        hint: "Look behind the heading."
+  b:
+    id: qr-g12.u1.cb
+    title: Check B
+    items:
+      - id: qr-g12.u1.cb.1
+        goal: qr-g12.u1.o1
+        kind: recall
+        rationale: "Recall of the meaning of selection, from lesson 1."
+        type: choice
+        prompt: "In this unit, what is a selection?"
+        options:
+          - { id: picked, text: "The passages a reader has picked out, leaving others aside.", correct: true, feedback: "Yes. The leaving aside is part of it." }
+          - { id: all, text: "Every passage, in any surah, in which one certain word happens to be found.", feedback: "That would be a search, which is itself one rule among others." }
+          - { id: surah, text: "The chapter in which a passage happens to stand.", feedback: "That is its surah, a different matter." }
+        unsure: "Think about what the reader does when gathering verses."
+        hint: "Which answer includes what is left out?"
+      - id: qr-g12.u1.cb.2
+        goal: qr-g12.u1.o3
+        kind: meaning
+        rationale: "Meaning of a comment in notes, from lesson 3."
+        type: choice
+        prompt: "What belongs in the comment column of your notes?"
+        options:
+          - { id: mine, text: "Your own question, thought or use, marked as yours.", correct: true, feedback: "Yes. It is kept apart from the other two voices." }
+          - { id: scholar, text: "A commentator's explanation that you happen to agree with.", feedback: "It is still the commentator's, so it goes in the commentary column." }
+          - { id: verse, text: "The wording of the verse once you have memorised it well.", feedback: "Remembering words does not turn them into your comment." }
+        unsure: "Whose voice goes there?"
+        hint: "Think about ownership, not agreement."
+      - id: qr-g12.u1.cb.3
+        goal: qr-g12.u1.o2
+        kind: source
+        show: "q:33:70-71"
+        rationale: "Reading two neighbouring verses together, from lesson 2."
+        type: choice
+        prompt: "Which statement uses both verses fairly?"
+        options:
+          - { id: both, text: "Straight speech is asked with duty to God, and a promise follows.", correct: true, feedback: "Yes. It keeps the command and what comes with it." }
+          - { id: lone, text: "Straight speech is the one command in these two verses.", feedback: "Keeping duty to God is also asked, and obedience is mentioned." }
+          - { id: effort, text: "Good works are sure to follow for anyone who speaks with very great confidence.", feedback: "The verses say straight speech, not confidence, and address believers." }
+        unsure: "Read what comes before and after the words on speech."
+        hint: "Test each statement against every part of the two verses."
+      - id: qr-g12.u1.cb.4
+        goal: qr-g12.u1.o4
+        kind: apply
+        rationale: "Spotting which limit is at work, from lesson 4."
+        type: sort
+        prompt: "Sort these problems in a study of knowledge."
+        categories:
+          - { id: tr, label: Translation }
+          - { id: sel, label: Selection }
+          - { id: con, label: Context }
+        items:
+          - { id: word, text: "A whole point hangs on one English word.", category: tr, feedback: "Another translator might choose differently." }
+          - { id: pick, text: "Only the verses that suit the thesis are listed.", category: sel, feedback: "The others were left out." }
+          - { id: cut, text: "A clause is lifted from the middle of a verse.", category: con, feedback: "Its surroundings were not read." }
+          - { id: two, text: "Three verses are offered as the whole subject.", category: sel, feedback: "A small choice is presented as complete." }
+        hint: "Ask what you would have to check to repair each."
+      - id: qr-g12.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A friend shows a list titled \"Seven verses that define patience in Islam\". What is the most useful reply?"
+        options:
+          - { id: ask, text: "Say it is a chosen list, and ask by what rule it was made.", correct: true, feedback: "Yes. It welcomes the list and tests what it claims." }
+          - { id: accept, text: "Accept it, because seven verses are enough to define a word.", feedback: "No number of chosen verses defines a word on its own." }
+          - { id: reject, text: "Reject it, because no theme can ever be studied in the Qur'an.", feedback: "Themes can be studied if the study says what it is." }
+        unsure: "Is the word define a claim that the verses themselves make?"
+        hint: "Look at what the title claims and who could have made it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }

@@ -1,0 +1,116 @@
+id: qr-g11.u4.l16
+unit: qr-g11.u4
+number: 16
+slug: two-sides-of-partiality
+title: "Two sides of one lean"
+question: "How do 4:135 and 5:8 fit?"
+outcome:
+  id: qr-g11.u4.o4
+  can: "compare 4:135 and 5:8 as two warnings against partiality, and say what each names"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: partiality, term: partiality, plain: "treating one side better or worse than the facts support" }
+  - { id: compare, term: compare, plain: "to set two things side by side and say what is shared and what differs" }
+sources: ["q:4:135", "q:5:8"]
+
+steps:
+  - id: open
+    title: One panel, two dangers
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional science fair has two judges. Sana is tempted to score her cousin high. Faris is tempted to score an old rival low. Sana says, "His problem is unfairness. Mine is just kindness."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect to be true of the two judges?
+        options:
+          - { id: both, text: "Both may bend the score, though the pull comes from opposite sides.", correct: true, feedback: "Test this against the two verses." }
+          - { id: rival, text: "Only scoring a rival low is unfair.", feedback: "Think about the other entrants when a cousin is scored too high." }
+          - { id: cousin, text: "Only scoring a relative high is unfair.", feedback: "Think about the rival whose work was marked down." }
+        unsure: "Who loses out in each case?"
+        hint: "Look at the effect on the other entrants as well."
+
+  - id: read
+    title: Two verses side by side
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          Be firm in justice, witnesses for Allah, even against yourselves, parents or relatives, for rich or poor, since Allah has a greater claim on both. Do not follow passion and lapse from truth; if you lapse or fall away, Allah knows what you do.
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          Be stedfast witnesses for Allah in fairness. Do not let hatred of any people lead you to deal unjustly. Deal justly, as nearer to your duty, and observe your duty to Allah, who knows what you do.
+      - type: gloss
+        term: partiality
+      - type: gloss
+        term: compare
+      - type: text
+        text: |
+          Both call believers witnesses for Allah and both say Allah knows what they do. They differ in the pull they name. The first names oneself, family, and the case of rich and poor. The second names hatred of a people. Read together, the course sees a warning from both sides. Neither gives a procedure for a particular case.
+      - type: text
+        text: |
+          Why read them together? A reader who only hears the warning about hatred may miss how liking someone can bend a judgement. A reader who only hears about family may miss how dislike can do the same. Holding both, you can test a judgement from two sides: am I shielding someone, or am I adding blame to my account of them?
+
+          Say what each verse names before you say what you learn from the pair. The pairing is the course's reading, not a sentence of either verse.
+      - type: example
+        title: A worked comparison
+        setup: "A fictional claim: \"These two verses say exactly the same thing.\""
+        moves:
+          - { label: Shared, text: "Witnesses for Allah, justice, and Allah knowing what is done." }
+          - { label: Different, text: "Closeness, wealth and poverty in one; hatred in the other." }
+          - { label: Better claim, text: "They share an aim and name different dangers to it." }
+
+  - id: try
+    title: Which verse names it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: names
+        evidence: guided
+        prompt: Put each item with the verse or verses that name it.
+        categories:
+          - { id: a, label: "4:135 only" }
+          - { id: b, label: "5:8 only" }
+          - { id: c, label: Both }
+        items:
+          - { id: kin, text: "Testimony against relatives.", category: a, feedback: "Relatives are named in 4:135." }
+          - { id: hate, text: "Hatred of a people.", category: b, feedback: "This is named in 5:8." }
+          - { id: wit, text: "Being witnesses for Allah.", category: c, feedback: "Both verses use this idea." }
+          - { id: rich, text: "A rich or a poor person.", category: a, feedback: "This is in 4:135." }
+        hint: "Read the two passages again and mark each item on the one where you find it."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: At a fictional village bake sale, a helper is asked to count two stalls' takings. One stall is her sister's; the other belongs to someone she cannot stand. Which plan answers both verses?
+        options:
+          - { id: same, text: "Count both in the same way and record what is there, even if it disappoints her sister.", correct: true, feedback: "Yes. One method for both guards against both pulls." }
+          - { id: check, text: "Check the disliked stall twice and accept the sister's figure as told.", feedback: "That treats the two differently because of who they are." }
+          - { id: soft, text: "Round both her sister's and the rival's figures up, but her sister's more.", feedback: "Unequal rounding bends the record." }
+        unsure: "Would the method change if the names were hidden?"
+        hint: "Compare the steps taken for each stall."
+        retry:
+          prompt: "A new example. A fictional club officer must report who left a gate open: it was either his friend or a member he dislikes, and he saw which. What answers both verses?"
+          options:
+            - { id: saw, text: "Report the one he saw, whichever it is.", correct: true, feedback: "Yes. Neither liking nor dislike changes what he saw." }
+            - { id: share, text: "Report that both may have done it.", feedback: "He knows which one. This shields one and clouds the other." }
+            - { id: rival, text: "Report the member he dislikes, since that person has caused trouble before.", feedback: "Earlier trouble does not change who was seen." }
+
+recall:
+  - { id: qr-g11.u4.l16.r1, q: "What do 4:135 and 5:8 share?", a: "Both call for justice as witnesses for Allah, and both say that Allah knows what is done." }
+  - { id: qr-g11.u4.l16.r2, q: "Which pull does each name?", a: "4:135 names oneself, family and the case of rich or poor. 5:8 names hatred of a people." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two overlapping circles, one for each verse. Put what they share in the middle and what each names on its own side. Below, write one sentence about what neither verse settles.
