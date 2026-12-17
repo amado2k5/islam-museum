@@ -1,0 +1,269 @@
+id: ar-g02.u4
+number: 4
+slug: unit-4
+title: Marks i and u
+question: What do the other marks do?
+intro: A line below says i. A curl above says u.
+lessons:
+- ar-g02.u4.l13
+- ar-g02.u4.l14
+- ar-g02.u4.l15
+- ar-g02.u4.l16
+likely_error: Mixing up above and below.
+repair: i sits below; a and u sit above.
+summary_points:
+- Kasra sits below.
+- Damma is a curl above.
+- Bi, ba, bu differ.
+- Listen then look.
+key_visual: ar-g02-letter-ba-u
+handout:
+  title: Sound song
+  task: Say the three sounds with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ar-g02.u4.inv
+  title: Sort the sounds
+  minutes: 10
+  brief: Sort cards by mark.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami has three cards.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the sounds in order.
+      items:
+      - id: i1
+        text: ba
+        picture: ar-g02-letter-ba-a
+      - id: i2
+        text: bi
+        picture: ar-g02-letter-ba-i
+      - id: i3
+        text: bu
+        picture: ar-g02-letter-ba-u
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Ba, bi, bu.
+      hint: Ba first.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Mum calls a sound.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which is bi?
+      options:
+      - id: a
+        text: '{w:ba-i}'
+        picture: ar-g02-letter-ba-i
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ba-u}'
+        picture: ar-g02-letter-ba-u
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which mark says i?
+  product: Sorted cards.
+  self_check:
+  - I put i low.
+  - I put u high.
+  - I listened.
+  paper: Draw three marks.
+checks:
+  a:
+    id: ar-g02.u4.ca
+    title: Check A
+    items:
+    - id: ar-g02.u4.ca.1
+      goal: ar-g02.u4.o1
+      kind: recall
+      rationale: Checks point under the letter.
+      type: choice
+      prompt: What is the line below?
+      options:
+      - id: a
+        text: Kasra
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Damma
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the mark names.
+    - id: ar-g02.u4.ca.2
+      goal: ar-g02.u4.o2
+      kind: meaning
+      rationale: Checks point above with the small curl.
+      type: choice
+      prompt: Where is damma?
+      options:
+      - id: a
+        text: Above
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Below
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the curl.
+    - id: ar-g02.u4.ca.3
+      goal: ar-g02.u4.o3
+      kind: source
+      rationale: Checks sort three marked letters.
+      show: q:1:1
+      type: choice
+      prompt: Which mark is under the first letter?
+      options:
+      - id: a
+        text: kasra
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: fatha
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u4.ca.4
+      goal: ar-g02.u4.o4
+      kind: apply
+      rationale: Checks choose the matching card.
+      type: choice
+      prompt: A card has a line below. What sound?
+      options:
+      - id: a
+        text: i
+        picture: ar-g02-letter-ta-i
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: u
+        picture: ar-g02-letter-ta-u
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which mark is that?
+    - id: ar-g02.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A ta card has a curl. It says?
+      options:
+      - id: a
+        text: tu
+        picture: ar-g02-letter-ta-u
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ti
+        picture: ar-g02-letter-ta-i
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which sound has a curl?
+  b:
+    id: ar-g02.u4.cb
+    title: Check B
+    items:
+    - id: ar-g02.u4.cb.1
+      goal: ar-g02.u4.o1
+      kind: recall
+      rationale: Checks point under the letter.
+      type: choice
+      prompt: Which marks sit above?
+      options:
+      - id: a
+        text: Fatha and damma
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only kasra
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the sorted cards.
+    - id: ar-g02.u4.cb.2
+      goal: ar-g02.u4.o2
+      kind: meaning
+      rationale: Checks point above with the small curl.
+      type: choice
+      prompt: What sound does kasra give?
+      options:
+      - id: a
+        text: A short i
+        picture: ar-g02-letter-ba-i
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A short u
+        picture: ar-g02-letter-ba-u
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Omar's game.
+    - id: ar-g02.u4.cb.3
+      goal: ar-g02.u4.o3
+      kind: source
+      rationale: Checks sort three marked letters.
+      show: q:1:1
+      type: choice
+      prompt: Which letter comes first in the first word?
+      options:
+      - id: a
+        text: ba
+        picture: ar-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ta
+        picture: ar-g02-letter-ta
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u4.cb.4
+      goal: ar-g02.u4.o4
+      kind: apply
+      rationale: Checks choose the matching card.
+      type: choice
+      prompt: A grown-up says bu. Which?
+      options:
+      - id: a
+        text: '{w:ba-u}'
+        picture: ar-g02-letter-ba-u
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ba-a}'
+        picture: ar-g02-letter-ba-a
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which mark says u?
+    - id: ar-g02.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: 'Three cards: which has the low mark?'
+      options:
+      - id: a
+        text: The kasra card
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The fatha card
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Remember the mark names.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

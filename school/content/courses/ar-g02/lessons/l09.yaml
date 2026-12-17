@@ -1,0 +1,196 @@
+id: ar-g02.u3.l9
+unit: ar-g02.u3
+number: 9
+slug: mark-above
+title: The mark above
+question: Where does the mark sit?
+outcome:
+  id: ar-g02.u3.o1
+  can: point above the letter
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: fatha
+  term: fatha
+  plain: the short mark a
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: The mark a sits where?
+    options:
+    - id: a
+      text: Above the letter
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Under the letter
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Remember where Sami pointed.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-letter-ba-a
+  - type: story
+    text: 'A tiny slanted line sits above a letter.
+
+
+      It is a short mark.
+
+
+      It is called fatha.
+
+
+      It gives the letter a short a sound.
+
+
+      A grown-up can say it for you.
+
+
+      Our school has no sound to play.
+
+
+      Ba with this mark says ba.
+
+
+      Sami points above.
+
+
+      He finds the tiny line.
+
+
+      He says the sound with Dad.
+
+
+      The mark is not a new letter.
+
+
+      It helps us say the letter.
+
+
+      Ta can carry the same mark.
+
+
+      Then it says ta.
+
+
+      The dots of ta stay above too.
+
+
+      Sami looks for dots and the line.
+
+
+      He takes a slow, careful look.'
+  - type: gloss
+    term: fatha
+  - type: words
+    title: Words to see
+    entries:
+    - ba-a
+    - ta-a
+    - ba
+  - type: example
+    title: Watch how
+    setup: Watch how Sami finds it.
+    moves:
+    - label: Look
+      text: Above the letter.
+    - label: See
+      text: A tiny line.
+    - label: Say
+      text: '{w:ba-a}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the marks.
+    categories:
+    - id: top
+      label: Mark above
+    - id: 'no'
+      label: No mark
+    items:
+    - id: i1
+      text: '{w:ba-a}'
+      category: top
+      feedback: Yes.
+      picture: ar-g02-letter-ba-a
+    - id: i2
+      text: '{w:ta-a}'
+      category: top
+      feedback: Yes.
+      picture: ar-g02-letter-ta-a
+    - id: i3
+      text: '{w:ba}'
+      category: 'no'
+      feedback: Yes. No mark.
+      picture: ar-g02-letter-ba
+    hint: Is there a line on top?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where does fatha sit?
+    options:
+    - id: a
+      text: Above
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Under
+      feedback: Look again.
+    - id: c
+      text: Beside
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Sami's finger.
+    retry:
+      prompt: Which letter has the mark a?
+      options:
+      - id: a
+        text: '{w:ta-a}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ta}'
+        feedback: Look again.
+      - id: c
+        text: '{w:ba}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point above each letter.
+recall:
+- id: ar-g02.u3.l9.r1
+  q: What is the top mark called?
+  a: Fatha.
+- id: ar-g02.u3.l9.r2
+  q: Where does it sit?
+  a: Above the letter.
+paper:
+  title: Little line
+  text: Draw a letter with a line above.
+adult_note: Say ba and ta slowly.

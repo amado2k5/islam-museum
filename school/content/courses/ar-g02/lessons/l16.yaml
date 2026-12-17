@@ -1,0 +1,195 @@
+id: ar-g02.u4.l16
+unit: ar-g02.u4
+number: 16
+slug: read-bi-bu
+title: Read bi and bu
+question: Can you read bi and bu?
+outcome:
+  id: ar-g02.u4.o4
+  can: choose the matching card
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A grown-up says bu. Which card?
+    options:
+    - id: a
+      text: '{w:ba-u}'
+      picture: ar-g02-letter-ba-u
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ba-i}'
+      picture: ar-g02-letter-ba-i
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which mark says u?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-letter-ba-i
+  - type: story
+    text: 'Ba can say bi or bu.
+
+
+      The mark tells which.
+
+
+      Look at the mark, then speak.
+
+
+      Omar plays a game.
+
+
+      Dad says bi.
+
+
+      Omar finds the card with the low line.
+
+
+      Dad says bu.
+
+
+      Omar finds the card with the curl.
+
+
+      He gets both right.
+
+
+      They cheer.
+
+
+      Then it is Dad''s turn to choose.
+
+
+      Omar asks a grown-up to check.
+
+
+      Both cards show the letter ba.
+
+
+      Both cards have one dot below.
+
+
+      Bi also has a small line below.
+
+
+      Bu has a curl on top.
+
+
+      Omar looks slowly before he picks.
+
+
+      A miss is just a new try.'
+  - type: words
+    title: Words to see
+    entries:
+    - ba-i
+    - ba-u
+    - ta-i
+  - type: example
+    title: Watch how
+    setup: Watch how Omar plays.
+    moves:
+    - label: Hear
+      text: bi
+    - label: Find
+      text: '{w:ba-i}'
+    - label: Hear
+      text: bu
+    - label: Find
+      text: '{w:ba-u}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Listen
+    - id: i2
+      text: Look at the mark
+    - id: i3
+      text: Pick the card
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Listen, look, pick.
+    hint: Listen first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which card says bi?
+    options:
+    - id: a
+      text: '{w:ba-i}'
+      picture: ar-g02-letter-ba-i
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ba-u}'
+      picture: ar-g02-letter-ba-u
+      feedback: Look again.
+    - id: c
+      text: '{w:ba-a}'
+      picture: ar-g02-letter-ba-a
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which mark says i?
+    retry:
+      prompt: Which card says ti?
+      options:
+      - id: a
+        text: '{w:ta-i}'
+        picture: ar-g02-letter-ta-i
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ta-u}'
+        picture: ar-g02-letter-ta-u
+        feedback: Look again.
+      - id: c
+        text: '{w:ta-a}'
+        picture: ar-g02-letter-ta-a
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Play the game with a grown-up.
+recall:
+- id: ar-g02.u4.l16.r1
+  q: How do you know bi from bu?
+  a: By the mark.
+- id: ar-g02.u4.l16.r2
+  q: Who says it first?
+  a: A grown-up.
+paper:
+  title: Two cards
+  text: Draw bi and bu cards.
+adult_note: Take turns calling a card.

@@ -1,0 +1,193 @@
+id: ar-g02.u8.l29
+unit: ar-g02.u8
+number: 29
+slug: label-door
+title: Label the door
+question: Which word goes with the door?
+outcome:
+  id: ar-g02.u8.o1
+  can: put the word on the door
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A room has a door. What word goes there?
+    options:
+    - id: a
+      text: '{w:bab}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:kub}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Sami's card.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'A label is a word beside a thing.
+
+
+      It helps us remember.
+
+
+      Put the door word next to the door.
+
+
+      Not next to the cup.
+
+
+      Sami holds the word card.
+
+
+      He walks to the door with Dad.
+
+
+      He puts it beside the door.
+
+
+      He says the word.
+
+
+      Dad claps.
+
+
+      One label done.
+
+
+      Dad asks him to read it again.
+
+
+      Sami starts on the right side.
+
+
+      He finds ba, alif and ba.
+
+
+      The card stays beside the door.
+
+
+      They check that it cannot fall.
+
+
+      Next time, Sami may label something new.
+
+
+      Dad will help him choose.'
+  - type: words
+    title: Words to see
+    entries:
+    - bab
+    - kub
+  - type: example
+    title: Watch how
+    setup: Watch how Sami labels.
+    moves:
+    - label: Thing
+      text: The door.
+    - label: Word
+      text: '{w:bab}'
+    - label: Place
+      text: Beside the door.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Where does each word go?
+    categories:
+    - id: door
+      label: By the door
+    - id: cup
+      label: By the cup
+    items:
+    - id: i1
+      text: '{w:bab}'
+      category: door
+      feedback: Yes.
+    - id: i2
+      text: '{w:kub}'
+      category: cup
+      feedback: Yes.
+    - id: i3
+      text: The door picture
+      category: door
+      feedback: Yes.
+    hint: Which thing?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where does {w:bab} go?
+    options:
+    - id: a
+      text: By the door
+      picture: is-g02-door
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: By the cup
+      picture: is-g02-cup-water
+      feedback: Look again.
+    - id: c
+      text: By the book
+      picture: hd-g02-closed-book
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what the word means.
+    retry:
+      prompt: A card says {w:bab}. Where do you put it?
+      options:
+      - id: a
+        text: By the door
+        picture: is-g02-door
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: By the cup
+        picture: is-g02-cup-water
+        feedback: Look again.
+      - id: c
+        text: By the book
+        picture: hd-g02-closed-book
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Label one door at home.
+recall:
+- id: ar-g02.u8.l29.r1
+  q: Where does the door word go?
+  a: By the door.
+- id: ar-g02.u8.l29.r2
+  q: What is a label?
+  a: A word beside a thing.
+paper:
+  title: Label
+  text: Draw a door with its word.
+adult_note: Put a word card on a door together.

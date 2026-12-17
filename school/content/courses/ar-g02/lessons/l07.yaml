@@ -1,0 +1,187 @@
+id: ar-g02.u2.l7
+unit: ar-g02.u2
+number: 7
+slug: find-the-break
+title: Find the break
+question: Where does the break happen?
+outcome:
+  id: ar-g02.u2.o3
+  can: find the gap after alif
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: The word for door has alif inside. Is there a gap?
+    options:
+    - id: a
+      text: Yes, after alif
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: No gap ever
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think how alif behaves.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'The word for door has three letters.
+
+
+      Its parts are ba, alif and ba.
+
+
+      The first ba holds hands with alif.
+
+
+      Alif does not join the next letter.
+
+
+      So there is a small gap.
+
+
+      Omar looks at the word.
+
+
+      He finds ba first on the right.
+
+
+      Then alif.
+
+
+      Then a gap.
+
+
+      Then the last ba.
+
+
+      He says the word with Mum.
+
+
+      Mum points to the gap with him.
+
+
+      The gap is inside one word.
+
+
+      It does not mean the word ended.
+
+
+      Omar puts his finger on each part.
+
+
+      He goes from right to left.
+
+
+      Then he finds the gap again.'
+  - type: words
+    title: Words to see
+    entries:
+    - bab
+    - ba-start
+    - alif
+    - ba
+  - type: example
+    title: Watch how
+    setup: Watch how Omar finds it.
+    moves:
+    - label: First
+      text: '{w:ba-start}'
+    - label: Then
+      text: '{w:alif}'
+    - label: Gap
+      text: A space.
+    - label: Last
+      text: '{w:ba}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the parts in order.
+    items:
+    - id: i1
+      text: Start ba
+    - id: i2
+      text: Alif
+    - id: i3
+      text: Last ba
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Ba, alif, ba.
+    hint: Right comes first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: In {w:bab}, what comes after alif?
+    options:
+    - id: a
+      text: A gap, then ba
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A joined ba
+      feedback: Look again.
+    - id: c
+      text: The word ends
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think how alif behaves.
+    retry:
+      prompt: Which part of the word comes first?
+      options:
+      - id: a
+        text: '{w:ba-start}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:alif}'
+        feedback: Look again.
+      - id: c
+        text: '{w:ba}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "{w:bab} means a door."
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: ar-g02.u2.l7.r1
+  q: What word is it?
+  a: '{w:bab} (a door).'
+- id: ar-g02.u2.l7.r2
+  q: Where is the gap?
+  a: After alif.
+paper:
+  title: Door word
+  text: Draw a door and two boats with a stick.
+adult_note: Say the word for door together.

@@ -1,0 +1,189 @@
+id: ar-g02.u2.l8
+unit: ar-g02.u2
+number: 8
+slug: join-two
+title: Join two letters
+question: Can you join two letters?
+outcome:
+  id: ar-g02.u2.o4
+  can: choose the joined pair
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Ba comes first, then ta. What happens?
+    options:
+    - id: a
+      text: They can join
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: They must stay apart
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Does ba leave a gap?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-pair-bt
+  - type: story
+    text: 'Two letters can join to make a pair.
+
+
+      Ba starts and ta ends.
+
+
+      The joined pair looks like one shape.
+
+
+      Its parts keep their dots.
+
+
+      Lina pairs two cards.
+
+
+      She lines them on the right.
+
+
+      Then she pushes them close.
+
+
+      Now they hold hands.
+
+
+      She counts three dots.
+
+
+      One below, two above.
+
+
+      Ta can go first and ba last.
+
+
+      Then the two dots sit on the right.
+
+
+      The one dot sits on the left.
+
+
+      She swaps the cards and looks again.
+
+
+      Grandpa asks which letter is first.
+
+
+      Lina points to the right side.
+
+
+      He nods and smiles at her.'
+  - type: words
+    title: Words to see
+    entries:
+    - ba-start
+    - ta-end
+  - type: example
+    title: Watch how
+    setup: Watch how Lina joins them.
+    moves:
+    - label: Right
+      text: '{w:ba-start}'
+    - label: Left
+      text: '{w:ta-end}'
+    - label: Join
+      text: Push them close.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the pairs.
+    categories:
+    - id: join
+      label: Joined
+    - id: apart
+      label: Apart
+    items:
+    - id: i1
+      text: Ba and ta close together
+      category: join
+      feedback: Yes.
+    - id: i2
+      text: A letter after alif
+      category: apart
+      feedback: Yes. A gap.
+    - id: i3
+      text: Ta and ba close together
+      category: join
+      feedback: Yes.
+    hint: Are they holding hands?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which pair starts with ba?
+    options:
+    - id: a
+      text: Ba then ta
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ta then ba
+      feedback: Look again.
+    - id: c
+      text: A lone alif
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Right side first.
+    retry:
+      prompt: Which pair starts with ta?
+      options:
+      - id: a
+        text: Ta then ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ba then ta
+        feedback: Look again.
+      - id: c
+        text: Alif only
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the two letter names.
+  - type: figure
+    asset: ar-g02-pair-bt
+recall:
+- id: ar-g02.u2.l8.r1
+  q: Can letters join?
+  a: Yes, many can.
+- id: ar-g02.u2.l8.r2
+  q: Which is first in a pair?
+  a: The one on the right.
+paper:
+  title: Pair
+  text: Draw two shapes touching.
+adult_note: Push paper shapes together.

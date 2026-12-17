@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: ar-g02.bridge.right
+  title: Right to left
+  minutes: 2
+  idea: Arabic is written from right to left.
+  question:
+    id: right
+    prompt: Where does Arabic start?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: It starts on the right.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the arrow.
+  example: Sami starts on the right.
+  used_in: All units
+- id: ar-g02.bridge.letter
+  title: A letter
+  minutes: 2
+  idea: Arabic has 28 letters. Each has a name.
+  question:
+    id: letter
+    prompt: What do we call ba?
+    options:
+    - id: a
+      text: A letter
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A mark
+      feedback: Ba is a letter.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the card.
+  example: Lina points to ba.
+  used_in: Units 1 to 4
+- id: ar-g02.bridge.dot
+  title: A dot
+  minutes: 2
+  idea: Dots help tell letters apart.
+  question:
+    id: dot
+    prompt: What tells ba from ta?
+    options:
+    - id: a
+      text: The dots
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The colour
+      feedback: Look at the dots.
+    unsure: That is fine. Read the idea again.
+    hint: Look closely.
+  example: Ba has one dot.
+  used_in: Units 1 to 4
+- id: ar-g02.bridge.word
+  title: A word
+  minutes: 2
+  idea: Letters join to make words.
+  question:
+    id: word
+    prompt: What do joined letters make?
+    options:
+    - id: a
+      text: A word
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A new letter
+      feedback: They make a word.
+    unsure: That is fine. Read the idea again.
+    hint: Think of reading.
+  example: A door word.
+  used_in: Units 5 to 8

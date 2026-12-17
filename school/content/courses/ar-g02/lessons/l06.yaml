@@ -1,0 +1,203 @@
+id: ar-g02.u2.l6
+unit: ar-g02.u2
+number: 6
+slug: stay-apart
+title: Letters that stay apart
+question: Which letters stay apart after?
+outcome:
+  id: ar-g02.u2.o2
+  can: sort alif, dal, ra, waw
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: gap
+  term: gap
+  plain: a little space
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Some letters do not hold the next hand. Is that right?
+    options:
+    - id: a
+      text: 'Yes'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: No, all join
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Did Lina find a gap?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-letter-alif
+  - type: story
+    text: 'Alif, dal, ra and waw are shy letters.
+
+
+      They can join the letter before them.
+
+
+      They do not join the next one.
+
+
+      A gap comes after them.
+
+
+      This is a rule to notice.
+
+
+      Lina finds alif.
+
+
+      It stands straight like a stick.
+
+
+      After it there is a space.
+
+
+      Then a new letter begins.
+
+
+      She points to the gap.
+
+
+      Next she finds dal and ra.
+
+
+      Neither one joins the letter after it.
+
+
+      Then she looks for waw.
+
+
+      Waw has a small round head.
+
+
+      It does not hold the next hand.
+
+
+      Lina draws each one in the air.
+
+
+      Mum watches and says their names.'
+  - type: gloss
+    term: gap
+  - type: words
+    title: Words to see
+    entries:
+    - alif
+    - dal
+    - ra
+    - waw
+  - type: example
+    title: Watch how
+    setup: Watch how Lina finds a gap.
+    moves:
+    - label: See
+      text: '{w:alif}'
+    - label: Then
+      text: A gap.
+    - label: Next
+      text: A new start.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the letters.
+    categories:
+    - id: join
+      label: Joins the next
+    - id: apart
+      label: Stays apart
+    items:
+    - id: i1
+      text: '{w:ba}'
+      category: join
+      feedback: Yes. Ba joins.
+      picture: ar-g02-letter-ba
+    - id: i2
+      text: '{w:dal}'
+      category: apart
+      feedback: Yes. A gap after.
+      picture: ar-g02-letter-dal
+    - id: i3
+      text: '{w:ra}'
+      category: apart
+      feedback: Yes. A gap after.
+      picture: ar-g02-letter-ra
+    hint: Does it hold the next hand?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which letter leaves a gap after it?
+    options:
+    - id: a
+      text: '{w:alif}'
+      picture: ar-g02-letter-alif
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ba}'
+      picture: ar-g02-letter-ba
+      feedback: Look again.
+    - id: c
+      text: '{w:ta}'
+      picture: ar-g02-letter-ta
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's gap.
+    retry:
+      prompt: Which of these joins the next letter?
+      options:
+      - id: a
+        text: '{w:mim}'
+        picture: ar-g02-letter-mim
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:alif}'
+        picture: ar-g02-letter-alif
+        feedback: Look again.
+      - id: c
+        text: '{w:waw}'
+        picture: ar-g02-letter-waw
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Alif stays apart."
+recall:
+- id: ar-g02.u2.l6.r1
+  q: Name a letter that stays apart.
+  a: alif, dal, ra or waw.
+- id: ar-g02.u2.l6.r2
+  q: What comes after it?
+  a: A gap.
+paper:
+  title: Gaps
+  text: Draw a stick and a gap.
+adult_note: Find a gap in a word together.

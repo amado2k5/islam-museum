@@ -1,0 +1,185 @@
+id: ar-g02.u5.l20
+unit: ar-g02.u5
+number: 20
+slug: word-house
+title: A word for house
+question: Can you read a word for house?
+outcome:
+  id: ar-g02.u5.o4
+  can: match the word to the house
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which picture shows a house?
+    options:
+    - id: a
+      text: The house
+      picture: is-g02-home
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The cup
+      picture: is-g02-cup-water
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think where people can live.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'The word for house is bayt.
+
+
+      A house can be big or small.
+
+
+      Some people live in flats.
+
+
+      Every home is welcome here.
+
+
+      Sami draws his home.
+
+
+      He puts the word card on it.
+
+
+      He says bayt.
+
+
+      His mum says well done.
+
+
+      A home is a warm place.
+
+
+      Sami feels safe.
+
+
+      It starts with ba and ends with ta.
+
+
+      In the middle there is a ya.
+
+
+      The three letters all join together.
+
+
+      Ba has a line above it.
+
+
+      Sami looks from right to left.
+
+
+      Mum says the word with him.
+
+
+      Then he shows her his drawing.'
+  - type: words
+    title: Words to see
+    entries:
+    - bayt
+    - kub
+    - kitab
+    - bab
+  - type: example
+    title: Watch how
+    setup: Watch how Sami matches.
+    moves:
+    - label: Word
+      text: '{w:bayt}'
+    - label: Picture
+      text: A house.
+    - label: Match
+      text: Card on the house.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Draw a home
+    - id: i2
+      text: Find the card
+    - id: i3
+      text: Put it on
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Draw, find, put.
+    hint: Draw first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means a house?
+    options:
+    - id: a
+      text: '{w:bayt}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:kub}'
+      feedback: Look again.
+    - id: c
+      text: '{w:kitab}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at the last letter.
+    retry:
+      prompt: A picture shows a home. Which word?
+      options:
+      - id: a
+        text: '{w:bayt}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:bab}'
+        feedback: Look again.
+      - id: c
+        text: '{w:kitab}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for home.
+recall:
+- id: ar-g02.u5.l20.r1
+  q: What is the word for house?
+  a: '{w:bayt}'
+- id: ar-g02.u5.l20.r2
+  q: Can homes differ?
+  a: Yes, many ways.
+paper:
+  title: Home card
+  text: Draw any home and its word.
+adult_note: Be kind about all kinds of homes.

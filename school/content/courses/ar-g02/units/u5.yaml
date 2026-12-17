@@ -1,0 +1,260 @@
+id: ar-g02.u5
+number: 5
+slug: unit-5
+title: Reading little words
+question: Can we read short words?
+intro: Words are made of letters and marks. We match them to things.
+lessons:
+- ar-g02.u5.l17
+- ar-g02.u5.l18
+- ar-g02.u5.l19
+- ar-g02.u5.l20
+likely_error: Thinking a word is read one letter apart.
+repair: Join the sounds smoothly.
+summary_points:
+- '{w:bab} is a door.'
+- '{w:kitab} is a book.'
+- '{w:kub} is a cup.'
+- '{w:bayt} is a house.'
+key_visual: is-g02-door
+handout:
+  title: Word cards
+  task: Make cards for four things at home.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ar-g02.u5.inv
+  title: Label hunt
+  minutes: 10
+  brief: Find four things to label.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina finds a door and a cup.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: Which word is door?
+      options:
+      - id: a
+        text: '{w:bab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:kub}'
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look for alif.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: She sticks a card up.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Find the thing
+      - id: i2
+        text: Pick the card
+      - id: i3
+        text: Stick it on
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Find, pick, stick.
+      hint: Find first.
+  product: Four labels.
+  self_check:
+  - I made four cards.
+  - I stuck them on.
+  - I said each word.
+  paper: Draw four cards.
+checks:
+  a:
+    id: ar-g02.u5.ca
+    title: Check A
+    items:
+    - id: ar-g02.u5.ca.1
+      goal: ar-g02.u5.o1
+      kind: recall
+      rationale: Checks match the word to the door.
+      type: choice
+      prompt: Which word means a book?
+      options:
+      - id: a
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:kub}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look for kaf and alif.
+    - id: ar-g02.u5.ca.2
+      goal: ar-g02.u5.o2
+      kind: meaning
+      rationale: Checks match the word to the book.
+      type: choice
+      prompt: What is {w:bayt}?
+      options:
+      - id: a
+        text: A house
+        picture: is-g02-home
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A cup
+        picture: is-g02-cup-water
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the word cards.
+    - id: ar-g02.u5.ca.3
+      goal: ar-g02.u5.o3
+      kind: source
+      rationale: Checks match the word to the cup.
+      show: q:2:2
+      type: choice
+      prompt: This verse speaks of which thing?
+      options:
+      - id: a
+        text: A book
+        picture: hd-g02-closed-book
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A house
+        picture: is-g02-home
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u5.ca.4
+      goal: ar-g02.u5.o4
+      kind: apply
+      rationale: Checks match the word to the house.
+      type: choice
+      prompt: A picture shows a cup. Which word?
+      options:
+      - id: a
+        text: '{w:kub}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:kitab}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look for waw.
+    - id: ar-g02.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: You see a door at home. Which word?
+      options:
+      - id: a
+        text: '{w:bab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:kub}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the door card.
+  b:
+    id: ar-g02.u5.cb
+    title: Check B
+    items:
+    - id: ar-g02.u5.cb.1
+      goal: ar-g02.u5.o1
+      kind: recall
+      rationale: Checks match the word to the door.
+      type: choice
+      prompt: Which word means a house?
+      options:
+      - id: a
+        text: '{w:bayt}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:bab}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the last letter.
+    - id: ar-g02.u5.cb.2
+      goal: ar-g02.u5.o2
+      kind: meaning
+      rationale: Checks match the word to the book.
+      type: choice
+      prompt: Do you read letters apart or together?
+      options:
+      - id: a
+        text: Together
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Apart
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think how Omar said his word.
+    - id: ar-g02.u5.cb.3
+      goal: ar-g02.u5.o3
+      kind: source
+      rationale: Checks match the word to the cup.
+      show: q:2:2
+      type: choice
+      prompt: This verse speaks of which thing?
+      options:
+      - id: a
+        text: A book
+        picture: hd-g02-closed-book
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A house
+        picture: is-g02-home
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u5.cb.4
+      goal: ar-g02.u5.o4
+      kind: apply
+      rationale: Checks match the word to the house.
+      type: choice
+      prompt: A shelf has a story book. Which word?
+      options:
+      - id: a
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:bab}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look for kaf and alif.
+    - id: ar-g02.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new house drawing. Which word?
+      options:
+      - id: a
+        text: '{w:bayt}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:kub}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what each word means.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

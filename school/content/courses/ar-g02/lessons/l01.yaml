@@ -1,0 +1,176 @@
+id: ar-g02.u1.l1
+unit: ar-g02.u1
+number: 1
+slug: which-way
+title: Right to left
+question: Which way does Arabic go?
+outcome:
+  id: ar-g02.u1.o1
+  can: follow Arabic from right to left
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: An Arabic line starts on which side?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think where Sami began.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-arrow-right-left
+  - type: story
+    text: 'Arabic is written from right to left.
+
+
+      English starts on the left.
+
+
+      Arabic starts on the right.
+
+
+      Sami puts a finger on the right.
+
+
+      Then he moves it to the left.
+
+
+      His mum reads slowly.
+
+
+      He follows the sound.
+
+
+      Arrows can help us remember.
+
+
+      The first letter is on the right.
+
+
+      Sami smiles.
+
+
+      Next he tries a new line.
+
+
+      Where will his finger begin?
+
+
+      It begins on the right side again.
+
+
+      Mum says, take your time.
+
+
+      There is no need to rush.
+
+
+      He tries the line once more.
+
+
+      Now both of them follow together.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami follows.
+    moves:
+    - label: Start
+      text: On the right.
+    - label: Move
+      text: To the left.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Start on the right
+    - id: i2
+      text: Move to the middle
+    - id: i3
+      text: End on the left
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Right, middle, left.
+    hint: Where did Sami begin?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A finger starts on the right. Where next?
+    options:
+    - id: a
+      text: To the left
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: To the right
+      feedback: Look again.
+    - id: c
+      text: Down the page
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Sami's finger.
+    retry:
+      prompt: A new Arabic word. Where do you begin?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On the left
+        feedback: Look again.
+      - id: c
+        text: In the middle
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Trace an arrow to the left.
+  - type: figure
+    asset: ar-g02-arrow-right-left
+recall:
+- id: ar-g02.u1.l1.r1
+  q: Which way does Arabic go?
+  a: Right to left.
+- id: ar-g02.u1.l1.r2
+  q: Where do we start?
+  a: On the right.
+paper:
+  title: Arrow
+  text: Draw an arrow that points left.
+adult_note: Move your child's finger from right to left.

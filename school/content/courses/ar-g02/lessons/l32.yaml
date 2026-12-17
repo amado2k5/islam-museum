@@ -1,0 +1,198 @@
+id: ar-g02.u8.l32
+unit: ar-g02.u8
+number: 32
+slug: label-whole
+title: Label a whole picture
+question: Can you label a whole picture?
+outcome:
+  id: ar-g02.u8.o4
+  can: put four words on a picture
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Label a door, book, cup and toy house. How many?
+    options:
+    - id: a
+      text: Four
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Two
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Count each thing.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'Now label a whole room.
+
+
+      Find the door, the book and the cup.
+
+
+      Find the little toy house.
+
+
+      Put a word card by each.
+
+
+      Say each word aloud.
+
+
+      Ask a grown-up to check.
+
+
+      Sami labels all four.
+
+
+      He points and reads.
+
+
+      His family claps.
+
+
+      He made a word room.
+
+
+      He starts with the door card.
+
+
+      Next he takes the book card.
+
+
+      Then come the cup and house cards.
+
+
+      He looks at each word slowly.
+
+
+      If one is in the wrong place, move it.
+
+
+      Trying again is part of learning.
+
+
+      A grown-up stays close to help.'
+  - type: words
+    title: Words to see
+    entries:
+    - bab
+    - kitab
+    - kub
+    - bayt
+  - type: example
+    title: Watch how
+    setup: Watch how Sami finishes.
+    moves:
+    - label: Door
+      text: '{w:bab}'
+    - label: Book
+      text: '{w:kitab}'
+    - label: Cup
+      text: '{w:kub}'
+    - label: House
+      text: '{w:bayt}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put them in Sami's order.
+    items:
+    - id: i1
+      text: Door
+      picture: is-g02-door
+    - id: i2
+      text: Book
+      picture: hd-g02-closed-book
+    - id: i3
+      text: Cup
+      picture: is-g02-cup-water
+    - id: i4
+      text: House
+      picture: is-g02-home
+    orders:
+    - - i1
+      - i2
+      - i3
+      - i4
+    why: Door, book, cup, house.
+    hint: Look back at what Sami did.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A word card says {w:kub}. What does it label?
+    options:
+    - id: a
+      text: The cup
+      picture: is-g02-cup-water
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The door
+      picture: is-g02-door
+      feedback: Look again.
+    - id: c
+      text: The book
+      picture: hd-g02-closed-book
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what the word means.
+    retry:
+      prompt: A card says {w:bab}. What does it label?
+      options:
+      - id: a
+        text: The door
+        picture: is-g02-door
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The cup
+        picture: is-g02-cup-water
+        feedback: Look again.
+      - id: c
+        text: The house
+        picture: is-g02-home
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Label four things with a grown-up.
+recall:
+- id: ar-g02.u8.l32.r1
+  q: How many labels did we add?
+  a: Four.
+- id: ar-g02.u8.l32.r2
+  q: Who can check?
+  a: A grown-up.
+paper:
+  title: My room
+  text: Draw a room with four labels.
+adult_note: Check the words together. No test.

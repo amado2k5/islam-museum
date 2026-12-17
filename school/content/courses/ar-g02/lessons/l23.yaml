@@ -1,0 +1,194 @@
+id: ar-g02.u6.l23
+unit: ar-g02.u6
+number: 23
+slug: word-brother
+title: The word for brother
+question: What is the word for brother?
+outcome:
+  id: ar-g02.u6.o3
+  can: choose the right box
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a brother?
+    options:
+    - id: a
+      text: '{w:akh}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:umm}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-brother
+  - type: story
+    text: 'The word for brother is akh.
+
+
+      A brother may be older or younger.
+
+
+      Some children have no brother.
+
+
+      That is fine too.
+
+
+      A cousin or friend can feel close.
+
+
+      Lina looks at the picture.
+
+
+      She sees a boy helping.
+
+
+      She says akh.
+
+
+      She matches the card.
+
+
+      She does well.
+
+
+      It starts with alif and a hamza.
+
+
+      A line sits on top of them.
+
+
+      Then comes the letter kha.
+
+
+      Kha has one dot above it.
+
+
+      A grown-up says the word first.
+
+
+      Lina says it after them.
+
+
+      She looks for the single dot.
+
+
+      Then she looks at the card again.'
+  - type: words
+    title: Words to see
+    entries:
+    - akh
+    - ukht
+    - umm
+    - ab
+  - type: example
+    title: Watch how
+    setup: Watch how Lina says it.
+    moves:
+    - label: Picture
+      text: A brother.
+    - label: Card
+      text: '{w:akh}'
+    - label: Say
+      text: akh
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: bro
+      label: Brother
+    - id: sis
+      label: Sister
+    items:
+    - id: i1
+      text: '{w:akh}'
+      category: bro
+      feedback: Yes.
+    - id: i2
+      text: '{w:ukht}'
+      category: sis
+      feedback: Yes.
+    - id: i3
+      text: A boy helping
+      category: bro
+      feedback: Yes.
+    hint: Boy or girl in the picture?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means brother?
+    options:
+    - id: a
+      text: '{w:akh}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ukht}'
+      feedback: Look again.
+    - id: c
+      text: '{w:ab}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's card.
+    retry:
+      prompt: A card shows a brother. Which word?
+      options:
+      - id: a
+        text: '{w:akh}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:umm}'
+        feedback: Look again.
+      - id: c
+        text: '{w:ukht}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for brother.
+  - type: figure
+    asset: ar-g02-story-family-brother
+recall:
+- id: ar-g02.u6.l23.r1
+  q: What is the word for brother?
+  a: '{w:akh}'
+- id: ar-g02.u6.l23.r2
+  q: Does every child have one?
+  a: No.
+paper:
+  title: Word box
+  text: Draw a box and the word.
+adult_note: Do not ask about your child's own family.

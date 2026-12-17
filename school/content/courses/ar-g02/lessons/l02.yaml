@@ -1,0 +1,185 @@
+id: ar-g02.u1.l2
+unit: ar-g02.u1
+number: 2
+slug: joined-shapes
+title: Letters change shape
+question: Can letters change shape when they join?
+outcome:
+  id: ar-g02.u1.o2
+  can: match a letter to its joined shape
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A letter joins a friend. Does its shape change a little?
+    options:
+    - id: a
+      text: Yes, a little
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: No, never
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Compare the two ba cards.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-letter-ba
+  - type: story
+    text: 'Many Arabic letters like to hold hands.
+
+
+      When they join, shapes change a bit.
+
+
+      The dots stay the same.
+
+
+      Ba alone looks like a boat.
+
+
+      At the start, it is a small bump.
+
+
+      The dot is still under it.
+
+
+      Lina matches the shapes.
+
+
+      She looks for the dot.
+
+
+      A grown-up names the letter.
+
+
+      Then she says it.
+
+
+      Next she picks the two ta cards.
+
+
+      Ta alone has two dots above.
+
+
+      Joined ta keeps both dots too.
+
+
+      The dots help her know each one.
+
+
+      Lina puts the pairs side by side.
+
+
+      She takes her time and looks.'
+  - type: words
+    title: Words to see
+    entries:
+    - ba
+    - ba-start
+    - ta
+  - type: example
+    title: Watch how
+    setup: Watch how Lina matches.
+    moves:
+    - label: Alone
+      text: '{w:ba}'
+    - label: Start
+      text: '{w:ba-start}'
+    - label: Same
+      text: Both have a dot below.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the shapes.
+    categories:
+    - id: alone
+      label: Alone
+    - id: join
+      label: Joined
+    items:
+    - id: i1
+      text: '{w:ba}'
+      category: alone
+      feedback: Yes. Alone.
+    - id: i2
+      text: '{w:ba-start}'
+      category: join
+      feedback: Yes. Joined.
+    - id: i3
+      text: '{w:ta}'
+      category: alone
+      feedback: Yes. Alone.
+    hint: Is it reaching out to a friend?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which shape is joined to a friend?
+    options:
+    - id: a
+      text: '{w:ba-start}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ba}'
+      feedback: Look again.
+    - id: c
+      text: '{w:ta}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look for a line that reaches out.
+    retry:
+      prompt: Ba joins another letter. What stays the same?
+      options:
+      - id: a
+        text: Its dot
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Its long boat shape
+        feedback: Look again.
+      - id: c
+        text: The space beside it
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say ba and point to its dot.
+recall:
+- id: ar-g02.u1.l2.r1
+  q: Do shapes change when letters join?
+  a: A little.
+- id: ar-g02.u1.l2.r2
+  q: What stays the same?
+  a: The dots.
+paper:
+  title: Join
+  text: Draw two letters holding hands.
+adult_note: Cut shapes from paper and join them.

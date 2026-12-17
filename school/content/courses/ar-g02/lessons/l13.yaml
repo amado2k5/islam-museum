@@ -1,0 +1,196 @@
+id: ar-g02.u4.l13
+unit: ar-g02.u4
+number: 13
+slug: mark-i-below
+title: The mark below
+question: Where does i sit?
+outcome:
+  id: ar-g02.u4.o1
+  can: point under the letter
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: kasra
+  term: kasra
+  plain: the short mark i
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: The mark i sits where?
+    options:
+    - id: a
+      text: Under the letter
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Above the letter
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Remember where Omar pointed.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-letter-ba-i
+  - type: story
+    text: 'A tiny line sits under a letter.
+
+
+      This mark is called kasra.
+
+
+      It gives the letter a short i sound.
+
+
+      A grown-up can say it first.
+
+
+      Ba with this mark says bi.
+
+
+      Omar points under the letter.
+
+
+      He sees the small line.
+
+
+      He says bi with Mum.
+
+
+      Now he knows two marks.
+
+
+      One above, one below.
+
+
+      Ta can carry this mark too.
+
+
+      Then it says ti.
+
+
+      The dots of ta stay on top.
+
+
+      The line sits below the letter.
+
+
+      Omar checks above and below with care.
+
+
+      Mum lets him take his time.
+
+
+      He tries it one more time.'
+  - type: gloss
+    term: kasra
+  - type: words
+    title: Words to see
+    entries:
+    - ba-i
+    - ta-i
+    - ba-a
+  - type: example
+    title: Watch how
+    setup: Watch how Omar finds it.
+    moves:
+    - label: Look
+      text: Under the letter.
+    - label: See
+      text: A small line.
+    - label: Say
+      text: '{w:ba-i}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort by place.
+    categories:
+    - id: top
+      label: Mark above
+    - id: under
+      label: Mark below
+    items:
+    - id: i1
+      text: '{w:ba-a}'
+      category: top
+      feedback: Yes.
+      picture: ar-g02-letter-ba-a
+    - id: i2
+      text: '{w:ba-i}'
+      category: under
+      feedback: Yes.
+      picture: ar-g02-letter-ba-i
+    - id: i3
+      text: '{w:ta-i}'
+      category: under
+      feedback: Yes.
+      picture: ar-g02-letter-ta-i
+    hint: Above or below?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where is kasra?
+    options:
+    - id: a
+      text: Under
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Above
+      feedback: Look again.
+    - id: c
+      text: In the middle
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Omar's finger.
+    retry:
+      prompt: Which letter has a line under it?
+      options:
+      - id: a
+        text: '{w:ta-i}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ta-a}'
+        feedback: Look again.
+      - id: c
+        text: '{w:ta}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point under each letter.
+recall:
+- id: ar-g02.u4.l13.r1
+  q: What is the bottom mark called?
+  a: Kasra.
+- id: ar-g02.u4.l13.r2
+  q: Where does it sit?
+  a: Under.
+paper:
+  title: Bottom line
+  text: Draw a letter with a line below.
+adult_note: Say bi and ti together.

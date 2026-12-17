@@ -1,0 +1,256 @@
+id: ar-g02.u6
+number: 6
+slug: unit-6
+title: Family words one
+question: What are the words for family?
+intro: The words ab, umm, akh and ukht name family members.
+lessons:
+- ar-g02.u6.l21
+- ar-g02.u6.l22
+- ar-g02.u6.l23
+- ar-g02.u6.l24
+likely_error: Thinking every family looks the same.
+repair: Families are different; all are welcome.
+summary_points:
+- '{w:ab} is father.'
+- '{w:umm} is mother.'
+- '{w:akh} is brother.'
+- '{w:ukht} is sister.'
+key_visual: ar-g02-story-family-mum
+handout:
+  title: Box tree
+  task: Draw boxes with family words.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ar-g02.u6.inv
+  title: Word boxes
+  minutes: 10
+  brief: Make a box for each word.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar draws four boxes.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: Which box is for father?
+      options:
+      - id: a
+        text: '{w:ab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:umm}'
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the father card.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He puts the cards in.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Draw boxes
+      - id: i2
+        text: Write words
+      - id: i3
+        text: Say them
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Draw, write, say.
+      hint: Draw first.
+  product: A tree of boxes.
+  self_check:
+  - I drew boxes.
+  - I said four words.
+  - I was kind about families.
+  paper: Draw four boxes.
+checks:
+  a:
+    id: ar-g02.u6.ca
+    title: Check A
+    items:
+    - id: ar-g02.u6.ca.1
+      goal: ar-g02.u6.o1
+      kind: recall
+      rationale: Checks match the word to a labelled box.
+      type: choice
+      prompt: Which word means mother?
+      options:
+      - id: a
+        text: '{w:umm}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:akh}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Sami's card.
+    - id: ar-g02.u6.ca.2
+      goal: ar-g02.u6.o2
+      kind: meaning
+      rationale: Checks match the word to a labelled box.
+      type: choice
+      prompt: What does {w:akh} mean?
+      options:
+      - id: a
+        text: Brother
+        picture: ar-g02-story-family-brother
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sister
+        picture: ar-g02-story-family-sister
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Lina's card.
+    - id: ar-g02.u6.ca.3
+      goal: ar-g02.u6.o3
+      kind: source
+      rationale: Checks choose the right box.
+      show: q:14:41
+      type: choice
+      prompt: Whom does this verse ask Allah to forgive?
+      options:
+      - id: a
+        text: Me, my parents and believers
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only my friends
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u6.ca.4
+      goal: ar-g02.u6.o4
+      kind: apply
+      rationale: Checks choose the right box.
+      type: choice
+      prompt: A picture shows a father. Which word?
+      options:
+      - id: a
+        text: '{w:ab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:umm}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the father card.
+    - id: ar-g02.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend has one parent. What is good?
+      options:
+      - id: a
+        text: Be kind and play together
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ask many questions about it
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: How would a friend feel?
+  b:
+    id: ar-g02.u6.cb
+    title: Check B
+    items:
+    - id: ar-g02.u6.cb.1
+      goal: ar-g02.u6.o1
+      kind: recall
+      rationale: Checks match the word to a labelled box.
+      type: choice
+      prompt: Which word means father?
+      options:
+      - id: a
+        text: '{w:ab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ukht}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Lina's card.
+    - id: ar-g02.u6.cb.2
+      goal: ar-g02.u6.o2
+      kind: meaning
+      rationale: Checks match the word to a labelled box.
+      type: choice
+      prompt: Do all families look alike?
+      options:
+      - id: a
+        text: 'No'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: 'Yes'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the homes we met.
+    - id: ar-g02.u6.cb.3
+      goal: ar-g02.u6.o3
+      kind: source
+      rationale: Checks choose the right box.
+      show: q:14:41
+      type: choice
+      prompt: Whom does this verse ask Allah to forgive?
+      options:
+      - id: a
+        text: Me, my parents and believers
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only my friends
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u6.cb.4
+      goal: ar-g02.u6.o4
+      kind: apply
+      rationale: Checks choose the right box.
+      type: choice
+      prompt: A picture shows a sister. Which word?
+      options:
+      - id: a
+        text: '{w:ukht}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ab}'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Girl.
+    - id: ar-g02.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A grown-up cares for a child. What is kind?
+      options:
+      - id: a
+        text: Be glad and kind
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ask why, again and again
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: How would the child feel?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

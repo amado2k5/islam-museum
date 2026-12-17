@@ -1,0 +1,271 @@
+id: ar-g02.u3
+number: 3
+slug: unit-3
+title: The mark a
+question: What does the mark a do?
+intro: A small line above gives the short a sound.
+lessons:
+- ar-g02.u3.l9
+- ar-g02.u3.l10
+- ar-g02.u3.l11
+- ar-g02.u3.l12
+likely_error: Thinking the mark is a new letter.
+repair: It is a sound mark.
+summary_points:
+- Fatha sits above.
+- It gives a short a.
+- Ba, ta, ma can carry it.
+- A grown-up says it first.
+key_visual: ar-g02-letter-ba-a
+handout:
+  title: Mark stickers
+  task: Put a small line on letter cards.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ar-g02.u3.inv
+  title: Mark cards
+  minutes: 10
+  brief: Add the mark to cards.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina has three letter cards.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the sounds in order.
+      items:
+      - id: i1
+        text: ba
+        picture: ar-g02-letter-ba-a
+      - id: i2
+        text: ta
+        picture: ar-g02-letter-ta-a
+      - id: i3
+        text: ma
+        picture: ar-g02-letter-mim-a
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Ba, ta, ma.
+      hint: Ba first.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Dad says one sound.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which card is ba?
+      options:
+      - id: a
+        text: '{w:ba-a}'
+        picture: ar-g02-letter-ba-a
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ta-a}'
+        picture: ar-g02-letter-ta-a
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the dots.
+  product: Cards with marks.
+  self_check:
+  - I drew a line above.
+  - I said three sounds.
+  - I listened first.
+  paper: Draw three cards.
+checks:
+  a:
+    id: ar-g02.u3.ca
+    title: Check A
+    items:
+    - id: ar-g02.u3.ca.1
+      goal: ar-g02.u3.o1
+      kind: recall
+      rationale: Checks point above the letter.
+      type: choice
+      prompt: What is the top line called?
+      options:
+      - id: a
+        text: Fatha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Kasra
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: It gives an a sound.
+    - id: ar-g02.u3.ca.2
+      goal: ar-g02.u3.o2
+      kind: meaning
+      rationale: Checks choose ba with a, said by the adult.
+      type: choice
+      prompt: Is the mark a new letter?
+      options:
+      - id: a
+        text: No, a sound mark
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Yes, a new letter
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what it sits on.
+    - id: ar-g02.u3.ca.3
+      goal: ar-g02.u3.o3
+      kind: source
+      rationale: Checks choose the pictured card.
+      show: q:1:1
+      type: choice
+      prompt: Which mark is under the first letter?
+      options:
+      - id: a
+        text: kasra
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: fatha
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u3.ca.4
+      goal: ar-g02.u3.o4
+      kind: apply
+      rationale: Checks find the mark in a word.
+      type: choice
+      prompt: A grown-up says ba. Which card?
+      options:
+      - id: a
+        text: '{w:ba-a}'
+        picture: ar-g02-letter-ba-a
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ta-a}'
+        picture: ar-g02-letter-ta-a
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the dots.
+    - id: ar-g02.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A mim card has a line above. It says?
+      options:
+      - id: a
+        text: ma
+        picture: ar-g02-letter-mim-a
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ba
+        picture: ar-g02-letter-ba-a
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which letter is it?
+  b:
+    id: ar-g02.u3.cb
+    title: Check B
+    items:
+    - id: ar-g02.u3.cb.1
+      goal: ar-g02.u3.o1
+      kind: recall
+      rationale: Checks point above the letter.
+      type: choice
+      prompt: Where does fatha sit?
+      options:
+      - id: a
+        text: Above
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Below
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Sami's finger.
+    - id: ar-g02.u3.cb.2
+      goal: ar-g02.u3.o2
+      kind: meaning
+      rationale: Checks choose ba with a, said by the adult.
+      type: choice
+      prompt: What sound does fatha give?
+      options:
+      - id: a
+        text: A short a
+        picture: ar-g02-letter-ba-a
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A short u
+        picture: ar-g02-letter-ba-u
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say ba with a grown-up.
+    - id: ar-g02.u3.cb.3
+      goal: ar-g02.u3.o3
+      kind: source
+      rationale: Checks choose the pictured card.
+      show: q:1:1
+      type: choice
+      prompt: This line starts with which letter?
+      options:
+      - id: a
+        text: ba
+        picture: ar-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: alif
+        picture: ar-g02-letter-alif
+        feedback: Look again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the verse.
+    - id: ar-g02.u3.cb.4
+      goal: ar-g02.u3.o4
+      kind: apply
+      rationale: Checks find the mark in a word.
+      type: choice
+      prompt: Which card is ta with a?
+      options:
+      - id: a
+        text: '{w:ta-a}'
+        picture: ar-g02-letter-ta-a
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:mim-a}'
+        picture: ar-g02-letter-mim-a
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which letter is ta?
+    - id: ar-g02.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: You see a line on top. What sound?
+      options:
+      - id: a
+        text: a
+        picture: ar-g02-letter-ta-a
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: u
+        picture: ar-g02-letter-ta-u
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Is it a line or a curl?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

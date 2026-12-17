@@ -1,0 +1,195 @@
+id: ar-g02.u4.l15
+unit: ar-g02.u4
+number: 15
+slug: sort-three
+title: Sort a, i and u
+question: Can you sort a, i and u?
+outcome:
+  id: ar-g02.u4.o3
+  can: sort three marked letters
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Three marks. Which one is under?
+    options:
+    - id: a
+      text: Kasra
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Fatha
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of kasra.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-letter-ba-a
+  - type: story
+    text: 'Fatha is above.
+
+
+      Damma is a curl above.
+
+
+      Kasra is below.
+
+
+      We can sort cards by place.
+
+
+      Sami has three cards.
+
+
+      He puts two high.
+
+
+      He puts one low.
+
+
+      He says ba, bu, bi.
+
+
+      Sorting helps him look closely.
+
+
+      He enjoys it.
+
+
+      His grandma asks him why.
+
+
+      He points to each little mark.
+
+
+      The mark tells him where cards go.
+
+
+      All three cards use the letter ba.
+
+
+      So the dot stays under each ba.
+
+
+      Only the mark is different each time.
+
+
+      Then Sami mixes them and starts again.
+
+
+      Grandma helps if he gets stuck.
+
+
+      He takes it one card at a time.'
+  - type: words
+    title: Words to see
+    entries:
+    - ba-a
+    - ba-i
+    - ba-u
+  - type: example
+    title: Watch how
+    setup: Watch how Sami sorts.
+    moves:
+    - label: Above
+      text: '{w:ba-a} and {w:ba-u}'
+    - label: Below
+      text: '{w:ba-i}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the cards.
+    categories:
+    - id: up
+      label: Above
+    - id: down
+      label: Below
+    items:
+    - id: i1
+      text: '{w:ba-a}'
+      category: up
+      feedback: Yes.
+      picture: ar-g02-letter-ba-a
+    - id: i2
+      text: '{w:ba-i}'
+      category: down
+      feedback: Yes.
+      picture: ar-g02-letter-ba-i
+    - id: i3
+      text: '{w:ba-u}'
+      category: up
+      feedback: Yes.
+      picture: ar-g02-letter-ba-u
+    hint: Where is the mark?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which mark is below?
+    options:
+    - id: a
+      text: Kasra
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Damma
+      feedback: Look again.
+    - id: c
+      text: Fatha
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think where each mark sits.
+    retry:
+      prompt: A new card has a mark below. What sound?
+      options:
+      - id: a
+        text: i
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: a
+        feedback: Look again.
+      - id: c
+        text: u
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Sort three cards with a grown-up.
+recall:
+- id: ar-g02.u4.l15.r1
+  q: Which marks sit above?
+  a: Fatha and damma.
+- id: ar-g02.u4.l15.r2
+  q: Which sits below?
+  a: Kasra.
+paper:
+  title: Three cards
+  text: Draw one card for each mark.
+adult_note: Play a sorting game.

@@ -1,0 +1,93 @@
+id: ar-g02.exhibition
+title: Label my room
+minutes: 20
+intro: Draw a room. Make word cards for door, book, cup and house. Place each one. Say each word with a grown-up.
+steps:
+- title: Draw
+  text: Draw a door, a book, a cup and a house.
+- title: Make cards
+  text: Copy the four words on cards.
+- title: Place
+  text: Put each card beside its thing.
+- title: Say
+  text: Say each word aloud.
+cards:
+  sources:
+  - id: s-ba
+    label: The first line
+    ref: q:1:1
+    prompt: Which letter starts it?
+  - id: s-praise
+    label: Praise
+    ref: q:1:2
+    prompt: Who reads it with you?
+  - id: s-book
+    label: The book
+    ref: q:2:2
+    prompt: What does it speak of?
+  - id: s-parents
+    label: Parents
+    ref: q:14:41
+    prompt: Whom do we pray for?
+  places:
+  - id: p-home
+    label: A home
+    prompt: What can you label?
+    caution: Every home is different.
+  - id: p-table
+    label: A table
+    prompt: What is on it?
+    caution: Ask before moving things.
+  - id: p-shelf
+    label: A shelf
+    prompt: What is on the shelf?
+    caution: Ask a grown-up to reach.
+  cases:
+  - id: c-door
+    label: A door
+    prompt: Which word goes here?
+  - id: c-cup
+    label: A cup
+    prompt: Which word goes here?
+  - id: c-fam
+    label: A family picture
+    prompt: Which words can you say?
+  - id: c-book
+    label: A story book
+    prompt: Which word goes here?
+example:
+  theme: Words around me
+  source: The book
+  place: A home
+  case: A door
+  link: At home, I put the door word by the door.
+models:
+- level: clear
+  label: I put the book word on my book.
+  comment: This labels one thing.
+- level: strong
+  label: I labelled the door, book, cup and house.
+  comment: This labels four things in the right place.
+rubric:
+- criterion: Cards
+  look: Words copied.
+  clear: Two words.
+  strong: Four words.
+- criterion: Placing
+  look: Beside the thing.
+  clear: Some in place.
+  strong: All in place.
+- criterion: Saying
+  look: Says aloud.
+  clear: With help.
+  strong: By themself, with a grown-up near.
+- criterion: Care
+  look: Kind about homes.
+  clear: Knows homes differ.
+  strong: Says so.
+paper: Draw a room with four things. Label each.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

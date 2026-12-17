@@ -1,0 +1,191 @@
+id: ar-g02.u5.l17
+unit: ar-g02.u5
+number: 17
+slug: word-door
+title: A word for door
+question: Can you read a word for door?
+outcome:
+  id: ar-g02.u5.o1
+  can: match the word to the door
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which picture is a door?
+    options:
+    - id: a
+      text: The wooden door
+      picture: is-g02-door
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The cup
+      picture: is-g02-cup-water
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which one can open?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'The word for door has ba, alif and ba.
+
+
+      We say it with a grown-up.
+
+
+      A door opens and closes.
+
+
+      Sami finds the door in the picture.
+
+
+      He finds the word card.
+
+
+      He puts it next to the door.
+
+
+      He says the word.
+
+
+      His mum says yes.
+
+
+      Now he has one word.
+
+
+      More come soon.
+
+
+      Ba comes first, on the right.
+
+
+      Alif comes next and holds its hand.
+
+
+      The last ba stands by itself.
+
+
+      The first ba has a line above.
+
+
+      Sami points to each part in turn.
+
+
+      Then he says the whole word smoothly.
+
+
+      A grown-up says it with him.'
+  - type: words
+    title: Words to see
+    entries:
+    - bab
+    - kitab
+    - kub
+    - bayt
+  - type: example
+    title: Watch how
+    setup: Watch how Sami matches.
+    moves:
+    - label: Word
+      text: '{w:bab}'
+    - label: Picture
+      text: A door.
+    - label: Match
+      text: Put them together.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: door
+      label: Door
+    - id: other
+      label: Other
+    items:
+    - id: i1
+      text: '{w:bab}'
+      category: door
+      feedback: Yes.
+    - id: i2
+      text: '{w:kitab}'
+      category: other
+      feedback: Yes. A book.
+    - id: i3
+      text: '{w:kub}'
+      category: other
+      feedback: Yes. A cup.
+    hint: What is in the picture?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means a door?
+    options:
+    - id: a
+      text: '{w:bab}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:kitab}'
+      feedback: Look again.
+    - id: c
+      text: '{w:kub}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look back at the door card.
+    retry:
+      prompt: A picture shows a door. Which word?
+      options:
+      - id: a
+        text: '{w:bab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:bayt}'
+        feedback: Look again.
+      - id: c
+        text: '{w:kub}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to a door and say the word.
+recall:
+- id: ar-g02.u5.l17.r1
+  q: What is the word for door?
+  a: '{w:bab}'
+- id: ar-g02.u5.l17.r2
+  q: Which letters are in {w:bab}?
+  a: Ba, alif and ba.
+paper:
+  title: Door card
+  text: Draw a door and put a word next to it.
+adult_note: Say the word with your child.

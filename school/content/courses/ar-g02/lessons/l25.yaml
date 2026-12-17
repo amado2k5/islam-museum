@@ -1,0 +1,194 @@
+id: ar-g02.u7.l25
+unit: ar-g02.u7
+number: 25
+slug: word-grandfather
+title: Grandfather
+question: What is the word for grandfather?
+outcome:
+  id: ar-g02.u7.o1
+  can: choose the box
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a grandfather?
+    options:
+    - id: a
+      text: '{w:jadd}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ab}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-grandpa
+  - type: story
+    text: 'The word for grandfather is jadd.
+
+
+      A grandfather is a parent''s father.
+
+
+      Some grandfathers tell stories.
+
+
+      Some live far away.
+
+
+      Some children never meet them.
+
+
+      That is all right.
+
+
+      Lina points to the older man in a picture.
+
+
+      She says jadd.
+
+
+      She matches the card.
+
+
+      She smiles.
+
+
+      It has two letters, jim and dal.
+
+
+      Here jim has one dot below it.
+
+
+      Dal has no dot at all.
+
+
+      A small sign doubles the d sound.
+
+
+      A grown-up says it first.
+
+
+      Lina says it after them.
+
+
+      She looks at the card again.
+
+
+      Then she draws a box for it.'
+  - type: words
+    title: Words to see
+    entries:
+    - jadd
+    - jaddah
+    - ibn
+    - bint
+  - type: example
+    title: Watch how
+    setup: Watch how Lina says it.
+    moves:
+    - label: Picture
+      text: An older man.
+    - label: Card
+      text: '{w:jadd}'
+    - label: Say
+      text: jadd
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: old
+      label: Grandparents
+    - id: young
+      label: Children
+    items:
+    - id: i1
+      text: '{w:jadd}'
+      category: old
+      feedback: Yes.
+    - id: i2
+      text: '{w:ibn}'
+      category: young
+      feedback: Yes.
+    - id: i3
+      text: '{w:jaddah}'
+      category: old
+      feedback: Yes.
+    hint: Older or younger?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means grandfather?
+    options:
+    - id: a
+      text: '{w:jadd}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:jaddah}'
+      feedback: Look again.
+    - id: c
+      text: '{w:ibn}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's card.
+    retry:
+      prompt: A card shows a grandfather. Which word?
+      options:
+      - id: a
+        text: '{w:jadd}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:umm}'
+        feedback: Look again.
+      - id: c
+        text: '{w:akh}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for grandfather.
+  - type: figure
+    asset: ar-g02-story-family-grandpa
+recall:
+- id: ar-g02.u7.l25.r1
+  q: What is the word for grandfather?
+  a: '{w:jadd}'
+- id: ar-g02.u7.l25.r2
+  q: Can a family be far away?
+  a: Yes.
+paper:
+  title: Word box
+  text: Draw a box and the word.
+adult_note: Do not ask about your child's own family.

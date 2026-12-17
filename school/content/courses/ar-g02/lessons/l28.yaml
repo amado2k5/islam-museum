@@ -1,0 +1,188 @@
+id: ar-g02.u7.l28
+unit: ar-g02.u7
+number: 28
+slug: word-daughter
+title: The word for daughter
+question: What is the word for daughter?
+outcome:
+  id: ar-g02.u7.o4
+  can: match the word to a small shoe
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a daughter?
+    options:
+    - id: a
+      text: '{w:bint}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ibn}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-grandpa
+  - type: story
+    text: 'The word for daughter is bint.
+
+
+      A daughter is a girl child in a family.
+
+
+      Some families have many girls.
+
+
+      Some have none.
+
+
+      Lina finds the girl in the picture.
+
+
+      She says bint.
+
+
+      She puts the card by the girl.
+
+
+      Her aunt claps.
+
+
+      Words can name any family.
+
+
+      Lina feels proud.
+
+
+      It starts with ba, then nun, then ta.
+
+
+      Ba has one dot below.
+
+
+      Nun has one dot above.
+
+
+      Ta at the end has two dots.
+
+
+      A grown-up says it first.
+
+
+      Lina says it after them.
+
+
+      She counts the dots slowly.
+
+
+      Then she draws a box.'
+  - type: words
+    title: Words to see
+    entries:
+    - bint
+    - ibn
+    - ukht
+    - jadd
+  - type: example
+    title: Watch how
+    setup: Watch how Lina says it.
+    moves:
+    - label: Picture
+      text: A girl.
+    - label: Card
+      text: '{w:bint}'
+    - label: Say
+      text: bint
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Picture
+    - id: i2
+      text: Card
+    - id: i3
+      text: Say bint
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Picture, card, say.
+    hint: Picture first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means daughter?
+    options:
+    - id: a
+      text: '{w:bint}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:ibn}'
+      feedback: Look again.
+    - id: c
+      text: '{w:ukht}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's card.
+    retry:
+      prompt: A card shows a daughter. Which word?
+      options:
+      - id: a
+        text: '{w:bint}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:jadd}'
+        feedback: Look again.
+      - id: c
+        text: '{w:ibn}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for daughter.
+  - type: figure
+    asset: ar-g02-story-family-grandpa
+recall:
+- id: ar-g02.u7.l28.r1
+  q: What is the word for daughter?
+  a: '{w:bint}'
+- id: ar-g02.u7.l28.r2
+  q: Name a word for a son.
+  a: '{w:ibn}'
+paper:
+  title: Word box
+  text: Draw a box and the word.
+adult_note: Keep it gentle.

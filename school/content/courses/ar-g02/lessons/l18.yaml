@@ -1,0 +1,184 @@
+id: ar-g02.u5.l18
+unit: ar-g02.u5
+number: 18
+slug: word-book
+title: A word for book
+question: Can you read a word for book?
+outcome:
+  id: ar-g02.u5.o2
+  can: match the word to the book
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which is a book?
+    options:
+    - id: a
+      text: The closed book
+      picture: hd-g02-closed-book
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The house
+      picture: is-g02-home
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which one has pages?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-closed-book
+  - type: story
+    text: 'The word for book is short and clear.
+
+
+      It starts with the letter kaf.
+
+
+      A book can tell stories.
+
+
+      Lina holds a story book.
+
+
+      She looks at the word card.
+
+
+      She puts it on the book.
+
+
+      She says the word with Gran.
+
+
+      Gran reads a page.
+
+
+      Books are lovely.
+
+
+      Lina reads with care.
+
+
+      Then come ta and alif.
+
+
+      The last letter is ba.
+
+
+      There is a small gap after alif.
+
+
+      Ta has a line above it.
+
+
+      Lina follows from right to left.
+
+
+      Gran says each part with her.
+
+
+      Then they say the whole word together.'
+  - type: words
+    title: Words to see
+    entries:
+    - kitab
+    - bab
+    - bayt
+  - type: example
+    title: Watch how
+    setup: Watch how Lina matches.
+    moves:
+    - label: Word
+      text: '{w:kitab}'
+    - label: Picture
+      text: A book.
+    - label: Match
+      text: Together.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Look at the word
+    - id: i2
+      text: Find the book
+    - id: i3
+      text: Say it
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Look, find, say.
+    hint: Look first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means a book?
+    options:
+    - id: a
+      text: '{w:kitab}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:bab}'
+      feedback: Look again.
+    - id: c
+      text: '{w:bayt}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look for kaf and alif.
+    retry:
+      prompt: A picture shows a book. Which word?
+      options:
+      - id: a
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:kub}'
+        feedback: Look again.
+      - id: c
+        text: '{w:bab}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for book.
+recall:
+- id: ar-g02.u5.l18.r1
+  q: What is the word for book?
+  a: '{w:kitab}'
+- id: ar-g02.u5.l18.r2
+  q: What can a book tell?
+  a: Stories.
+paper:
+  title: Book card
+  text: Draw a book and its word.
+adult_note: Read a book and say the word.

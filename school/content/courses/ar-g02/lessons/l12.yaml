@@ -1,0 +1,188 @@
+id: ar-g02.u3.l12
+unit: ar-g02.u3
+number: 12
+slug: mark-in-a-word
+title: Find the mark
+question: Which word has the mark a?
+outcome:
+  id: ar-g02.u3.o4
+  can: find the mark in a word
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A word has a tiny line on top. Which mark is it?
+    options:
+    - id: a
+      text: Fatha
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Kasra
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the two mark names.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'The word for door starts with ba.
+
+
+      It has a line on top.
+
+
+      So it says ba first.
+
+
+      The word for father starts with alif.
+
+
+      It has a small hamza and a line above.
+
+
+      Sami looks for the line on the door word.
+
+
+      He finds it on the first letter.
+
+
+      He says the sound.
+
+
+      His dad nods.
+
+
+      Now he can find it.
+
+
+      Then he looks at the book word.
+
+
+      Its first mark is below the letter.
+
+
+      So it does not start like door.
+
+
+      Dad asks him to point once more.
+
+
+      Sami points above the first ba.
+
+
+      A small line can tell us much.'
+  - type: words
+    title: Words to see
+    entries:
+    - bab
+    - ab
+    - kitab
+    - kub
+  - type: example
+    title: Watch how
+    setup: Watch how Sami finds it.
+    moves:
+    - label: Word
+      text: '{w:bab}'
+    - label: Look
+      text: At the first letter.
+    - label: Say
+      text: ba
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: top
+      label: Starts with a line on top
+    - id: other
+      label: Does not
+    items:
+    - id: i1
+      text: '{w:bab}'
+      category: top
+      feedback: Yes.
+    - id: i2
+      text: '{w:ab}'
+      category: top
+      feedback: Yes.
+    - id: i3
+      text: '{w:kitab}'
+      category: other
+      feedback: Yes. It has a mark below.
+    hint: Look at the first mark.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word starts with ba?
+    options:
+    - id: a
+      text: '{w:bab}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:kitab}'
+      feedback: Look again.
+    - id: c
+      text: '{w:kub}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at the first letter.
+    retry:
+      prompt: Which word is a book?
+      options:
+      - id: a
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:bab}'
+        feedback: Look again.
+      - id: c
+        text: '{w:kub}'
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Find the tiny line in {w:bab}.
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: ar-g02.u3.l12.r1
+  q: Which word means a door?
+  a: '{w:bab}'
+- id: ar-g02.u3.l12.r2
+  q: Where is the mark a?
+  a: Above.
+paper:
+  title: Mark hunt
+  text: Draw a door and write the line mark.
+adult_note: Point to the mark as you say the word.

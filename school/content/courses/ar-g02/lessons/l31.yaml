@@ -1,0 +1,194 @@
+id: ar-g02.u8.l31
+unit: ar-g02.u8
+number: 31
+slug: label-house
+title: Label the house
+question: Which word goes with the house?
+outcome:
+  id: ar-g02.u8.o3
+  can: put the word on the house
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A drawing has a house. Which word?
+    options:
+    - id: a
+      text: '{w:bayt}'
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: '{w:kitab}'
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what each word means.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'A drawing can have many things.
+
+
+      Look for a house, door, book and cup.
+
+
+      Each has its own word.
+
+
+      The house word goes on the house.
+
+
+      Omar colours a house.
+
+
+      He puts the house word on it.
+
+
+      He says bayt.
+
+
+      His dad nods.
+
+
+      The label is in the right place.
+
+
+      Well done.
+
+
+      The book word does not go there.
+
+
+      Omar looks at both cards first.
+
+
+      He reads each one with Dad.
+
+
+      The house word starts with ba.
+
+
+      It ends with ta and two dots.
+
+
+      Then Omar picks the right card.
+
+
+      He shows the picture to his family.'
+  - type: words
+    title: Words to see
+    entries:
+    - bayt
+    - kitab
+    - kub
+  - type: example
+    title: Watch how
+    setup: Watch how Omar labels.
+    moves:
+    - label: Thing
+      text: The house.
+    - label: Word
+      text: '{w:bayt}'
+    - label: Place
+      text: On the house.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Where does each word go?
+    categories:
+    - id: house
+      label: On the house
+    - id: book
+      label: On the book
+    items:
+    - id: i1
+      text: '{w:bayt}'
+      category: house
+      feedback: Yes.
+    - id: i2
+      text: '{w:kitab}'
+      category: book
+      feedback: Yes.
+    - id: i3
+      text: A house drawing
+      category: house
+      feedback: Yes.
+    hint: Which thing?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where does {w:bayt} go?
+    options:
+    - id: a
+      text: On the house
+      picture: is-g02-home
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the cup
+      picture: is-g02-cup-water
+      feedback: Look again.
+    - id: c
+      text: On the book
+      picture: hd-g02-closed-book
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what the word means.
+    retry:
+      prompt: A card says {w:bayt}. Where?
+      options:
+      - id: a
+        text: On the house
+        picture: is-g02-home
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On the cup
+        picture: is-g02-cup-water
+        feedback: Look again.
+      - id: c
+        text: On the book
+        picture: hd-g02-closed-book
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Label a drawing of a house.
+recall:
+- id: ar-g02.u8.l31.r1
+  q: Where does the house word go?
+  a: On the house.
+- id: ar-g02.u8.l31.r2
+  q: Say the house word.
+  a: '{w:bayt}'
+paper:
+  title: Label
+  text: Draw a house with its word.
+adult_note: Draw a house together and label it.
