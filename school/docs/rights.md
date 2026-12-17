@@ -323,3 +323,8 @@ exist); and that no picture resembles another person's work. This is not legal a
 
 - Pictures: SVG drawings made for the course (`assets/register.d/qr-g02.yaml`) and pictures of the other Grade 2 courses shown again. No third-party picture.
 - Qur'an text comes only from the frozen records, shown whole with Pickthall (1930); verses 41:37 and 72:11 were added to `sources/quran.refs.yaml`.
+
+## Arabic 2 (`ar-g02`), 17 December 2026
+
+- Pictures: SVG drawings made for the course and its family pictures made with ChatGPT (`assets/register.d/ar-g02.yaml`, each with its exact prompt and who looked at it), with pictures of the other Grade 2 courses shown again. Any people are made up and of today. No third-party picture.
+- Arabic words were compared with the Grade 1 vocabulary where it has them; no dictionary page was opened for the others.

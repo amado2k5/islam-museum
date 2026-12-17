@@ -6,13 +6,21 @@ title: Ba at the end
 question: What does it look like at the end?
 outcome:
   id: ar-g02.u1.o4
-  can: choose the end shape of ba
+  can: find ba joined at the end
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -31,11 +39,11 @@ steps:
       text: On the left
       picture: ar-g02-arrow-right-left
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is where the line ends.
     - id: b
       text: On the right
       picture: ar-g02-arrow-left-right
-      feedback: Look again.
+      feedback: Arabic starts on the right side.
     unsure: That is fine. Look at the pictures again.
     hint: Think which way we read.
 - id: story
@@ -45,52 +53,53 @@ steps:
   - type: figure
     asset: ar-g02-ba-end-card
   - type: story
-    text: 'At the end of a word, ba keeps its wide boat shape.
-
-
-      It has one dot below.
+    text: 'Ba at the end keeps one dot below.
 
 
       It sits on the left of the word.
 
 
-      Because Arabic goes right to left.
+      Sometimes the letter before can join it.
 
 
-      Lina reads right to left.
+      Then a line comes in from the right.
+
+
+      Look at ta and ba together.
+
+
+      Ba is joined at the end.
+
+
+      Now look at the word for door.
+
+
+      Alif comes before the last ba.
+
+
+      Alif never joins the next letter.
+
+
+      So that last ba stands alone.
+
+
+      It keeps its wide boat shape.
+
+
+      Lina reads from right to left.
 
 
       She stops at the last letter.
 
 
-      It has one dot below.
+      She looks for the joining line.
 
 
-      It is ba.
-
-
-      The word is done.
-
-
-      She claps.
-
-
-      A joining line comes in from the right.
-
-
-      That line holds the letter before it.
-
-
-      Lina looks at the dot again.
-
-
-      Ta at the end has two dots.
-
-
-      They sit above the wide shape.
-
-
-      She looks at both cards slowly.'
+      Ta at the end has two dots above.'
+  - type: figure
+    asset: ar-g02-pair-tb
+  - type: figure
+    asset: ar-g02-wc-bab
   - type: words
     title: Words to see
     entries:
@@ -121,22 +130,22 @@ steps:
     prompt: Sort the shapes.
     categories:
     - id: start
-      label: Start of a word
+      label: Line on the left
     - id: end
-      label: End of a word
+      label: Line on the right
     items:
     - id: i1
       text: '{w:ba-start}'
       category: start
-      feedback: Yes.
+      feedback: Yes. That is ba joining on its left.
     - id: i2
       text: '{w:ba-end}'
       category: end
-      feedback: Yes.
+      feedback: Yes. That is ba joined on its right.
     - id: i3
       text: '{w:ta-start}'
       category: start
-      feedback: Yes.
+      feedback: Yes. That is ta joining on its left.
     hint: Which side has the joining line?
   - type: choice
     id: own
@@ -146,13 +155,13 @@ steps:
     - id: a
       text: '{w:ba-end}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is ba joined on its right.
     - id: b
       text: '{w:ba-start}'
-      feedback: Look again.
+      feedback: That is ba joining on its left. Read the question again.
     - id: c
       text: '{w:ta-end}'
-      feedback: Look again.
+      feedback: That is ta joined on its right. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Count the dots. Find the boat.
     retry:
@@ -161,13 +170,13 @@ steps:
       - id: a
         text: '{w:ta-end}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ta joined on its right.
       - id: b
         text: '{w:ba-end}'
-        feedback: Look again.
+        feedback: That is ba joined on its right. Read the question again.
       - id: c
         text: '{w:ba}'
-        feedback: Look again.
+        feedback: That is ba alone, one dot below. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

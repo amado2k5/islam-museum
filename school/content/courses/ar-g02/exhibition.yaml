@@ -1,39 +1,39 @@
 id: ar-g02.exhibition
 title: Label my room
 minutes: 20
-intro: Draw a room. Make word cards for door, book, cup and house. Place each one. Say each word with a grown-up.
+intro: Label a picture of a room. Use door, book, cup and house. Start with two words if you like.
 steps:
-- title: Draw
-  text: Draw a door, a book, a cup and a house.
-- title: Make cards
-  text: Copy the four words on cards.
+- title: Picture
+  text: Draw a door, a book and a cup. Add a house picture on the wall.
+- title: Cards
+  text: Copy the words on cards, or use ready cards.
 - title: Place
-  text: Put each card beside its thing.
-- title: Say
-  text: Say each word aloud.
+  text: Put each card on or by its thing.
+- title: Say or point
+  text: Say each word with a grown-up, or point to it.
 cards:
   sources:
   - id: s-ba
-    label: The first line
+    label: A first line
     ref: q:1:1
-    prompt: Which letter starts it?
-  - id: s-praise
-    label: Praise
-    ref: q:1:2
-    prompt: Who reads it with you?
+    prompt: Look only. Which letter starts it?
+  - id: s-door
+    label: The door card
+    ref: w:school-course
+    prompt: Which thing does it name?
   - id: s-book
-    label: The book
-    ref: q:2:2
-    prompt: What does it speak of?
-  - id: s-parents
-    label: Parents
-    ref: q:14:41
-    prompt: Whom do we pray for?
+    label: The book card
+    ref: w:school-course
+    prompt: Which thing does it name?
+  - id: s-cup
+    label: The cup card
+    ref: w:school-course
+    prompt: Which thing does it name?
   places:
-  - id: p-home
-    label: A home
+  - id: p-room
+    label: A drawn room
     prompt: What can you label?
-    caution: Every home is different.
+    caution: Make up any room you like.
   - id: p-table
     label: A table
     prompt: What is on it?
@@ -49,45 +49,53 @@ cards:
   - id: c-cup
     label: A cup
     prompt: Which word goes here?
-  - id: c-fam
-    label: A family picture
-    prompt: Which words can you say?
+  - id: c-house
+    label: A house picture
+    prompt: Which word goes here?
   - id: c-book
     label: A story book
     prompt: Which word goes here?
 example:
   theme: Words around me
-  source: The book
-  place: A home
+  source: The book card
+  place: A drawn room
   case: A door
-  link: At home, I put the door word by the door.
+  link: In my picture, I put {w:bab} by the door.
 models:
 - level: clear
-  label: I put the book word on my book.
-  comment: This labels one thing.
+  label: I put {w:bab} by the door and {w:kitab} by the book.
+  comment: Two words are by the right things.
 - level: strong
-  label: I labelled the door, book, cup and house.
-  comment: This labels four things in the right place.
+  label: I put all four word cards by the right things.
+  comment: Four words are by the right things.
 rubric:
-- criterion: Cards
-  look: Words copied.
-  clear: Two words.
-  strong: Four words.
+- criterion: Matching
+  look: Card and thing agree.
+  clear: Two right.
+  strong: Four right.
 - criterion: Placing
-  look: Beside the thing.
+  look: On or by the thing.
   clear: Some in place.
   strong: All in place.
-- criterion: Saying
-  look: Says aloud.
+- criterion: Reading side
+  look: Starts on the right.
+  clear: With a reminder.
+  strong: Without a reminder.
+- criterion: Trying
+  look: Says or points.
   clear: With help.
-  strong: By themself, with a grown-up near.
-- criterion: Care
-  look: Kind about homes.
-  clear: Knows homes differ.
-  strong: Says so.
-paper: Draw a room with four things. Label each.
+  strong: Tries each card.
+paper: Draw a door, a book, a cup and a house picture. Label each.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json

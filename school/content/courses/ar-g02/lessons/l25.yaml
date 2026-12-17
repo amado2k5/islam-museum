@@ -6,13 +6,21 @@ title: Grandfather
 question: What is the word for grandfather?
 outcome:
   id: ar-g02.u7.o1
-  can: choose the box
+  can: match the word to the grandfather in a story
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: '{w:jadd}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the word for grandfather.
     - id: b
       text: '{w:ab}'
-      feedback: Look again.
+      feedback: That is the word for father. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Lina's word.
 - id: story
@@ -43,46 +51,31 @@ steps:
   - type: figure
     asset: ar-g02-story-family-grandpa
   - type: story
-    text: 'The word for grandfather is jadd.
+    text: 'This is a made-up story about Lina.
 
 
-      A grandfather is a parent''s father.
+      The older man watering plants is her grandfather.
 
 
-      Some grandfathers tell stories.
+      A grandfather is your father''s or mother''s father.
 
 
-      Some live far away.
-
-
-      Some children never meet them.
-
-
-      That is all right.
-
-
-      Lina points to the older man in a picture.
-
-
-      She says jadd.
-
-
-      She matches the card.
-
-
-      She smiles.
+      The word for grandfather is jadd.
 
 
       It has two letters, jim and dal.
 
 
-      Here jim has one dot below it.
+      Jim has one dot below it here.
 
 
       Dal has no dot at all.
 
 
-      A small sign doubles the d sound.
+      The word has one more small mark.
+
+
+      You will learn that mark later.
 
 
       A grown-up says it first.
@@ -91,10 +84,19 @@ steps:
       Lina says it after them.
 
 
-      She looks at the card again.
+      An old man is not always a grandfather.
 
 
-      Then she draws a box for it.'
+      Some grandfathers live far away.
+
+
+      Some children never meet them.
+
+
+      That is all right.
+
+
+      Lina draws a box for the word.'
   - type: figure
     asset: ar-g02-wc-jadd
   - type: figure
@@ -130,23 +132,23 @@ steps:
     prompt: Sort the words.
     categories:
     - id: old
-      label: Grandparents
+      label: Grandparent
     - id: young
-      label: Children
+      label: Son
     items:
     - id: i1
       text: '{w:jadd}'
       category: old
-      feedback: Yes.
+      feedback: Yes. That is the word for grandfather.
     - id: i2
       text: '{w:ibn}'
       category: young
-      feedback: Yes.
+      feedback: Yes. That is the word for son.
     - id: i3
       text: '{w:jaddah}'
       category: old
-      feedback: Yes.
-    hint: Older or younger?
+      feedback: Yes. That is the word for grandmother.
+    hint: Who is older?
   - type: choice
     id: own
     evidence: independent
@@ -155,28 +157,28 @@ steps:
     - id: a
       text: '{w:jadd}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the word for grandfather.
     - id: b
       text: '{w:jaddah}'
-      feedback: Look again.
+      feedback: That is the word for grandmother. Read the question again.
     - id: c
       text: '{w:ibn}'
-      feedback: Look again.
+      feedback: That is the word for son. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Lina's card.
     retry:
-      prompt: A card shows a grandfather. Which word?
+      prompt: A story shows a grandfather. Which word?
       options:
       - id: a
         text: '{w:jadd}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the word for grandfather.
       - id: b
         text: '{w:umm}'
-        feedback: Look again.
+        feedback: That is the word for mother. Read the question again.
       - id: c
         text: '{w:akh}'
-        feedback: Look again.
+        feedback: That is the word for brother. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

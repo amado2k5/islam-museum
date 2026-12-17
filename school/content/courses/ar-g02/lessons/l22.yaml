@@ -6,13 +6,21 @@ title: The word for mother
 question: What is the word for mother?
 outcome:
   id: ar-g02.u6.o2
-  can: match the word to a labelled box
+  can: match the word to the mother in a story
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: '{w:umm}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the word for mother.
     - id: b
       text: '{w:ab}'
-      feedback: Look again.
+      feedback: That is the word for father. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Sami's word.
 - id: story
@@ -43,34 +51,13 @@ steps:
   - type: figure
     asset: ar-g02-story-family-mum
   - type: story
-    text: 'The word for mother is umm.
+    text: 'This is a made-up story about Sami.
 
 
-      Umm has a mark that doubles the m sound.
+      The woman reading is his mother.
 
 
-      A mother can cook, fix and read.
-
-
-      Sami points to the mother in a picture.
-
-
-      He says umm.
-
-
-      Some children have one mum.
-
-
-      Some have a grown-up like a mum.
-
-
-      Every family is welcome.
-
-
-      A kind grown-up cares for you.
-
-
-      Sami smiles.
+      The word for mother is umm.
 
 
       It starts with alif and a hamza.
@@ -82,19 +69,34 @@ steps:
       Then comes mim on the left.
 
 
+      The word has one more small mark.
+
+
+      You will learn that mark later.
+
+
+      Sami points to his mother in the story.
+
+
+      He says umm.
+
+
       A grown-up says it slowly first.
 
 
       Sami says it after them.
 
 
-      He looks at the mim again.
+      Every family is different.
 
 
-      Mim has a small round loop.
+      Some children have a grown-up like a mum.
 
 
-      He takes his time.'
+      Every family is welcome.
+
+
+      Sami draws a box for the word.'
   - type: figure
     asset: ar-g02-wc-umm
   - type: figure
@@ -124,23 +126,29 @@ steps:
   title: Try
   minutes: 2
   blocks:
-  - type: order
+  - type: sort
     id: guided
     evidence: guided
-    prompt: Put the steps in order.
+    prompt: Sort the words.
+    categories:
+    - id: mum
+      label: Mother
+    - id: dad
+      label: Father
     items:
     - id: i1
-      text: Look at the picture
+      text: '{w:umm}'
+      category: mum
+      feedback: Yes. That is the word for mother.
     - id: i2
-      text: Find the card
+      text: '{w:ab}'
+      category: dad
+      feedback: Yes. That is the word for father.
     - id: i3
-      text: Say umm
-    orders:
-    - - i1
-      - i2
-      - i3
-    why: Look, find, say.
-    hint: Look first.
+      text: Sami's mother, who reads
+      category: mum
+      feedback: Yes. You matched it.
+    hint: Who is each word for?
   - type: choice
     id: own
     evidence: independent
@@ -149,28 +157,28 @@ steps:
     - id: a
       text: '{w:umm}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the word for mother.
     - id: b
       text: '{w:akh}'
-      feedback: Look again.
+      feedback: That is the word for brother. Read the question again.
     - id: c
       text: '{w:ab}'
-      feedback: Look again.
+      feedback: That is the word for father. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Sami's card.
     retry:
-      prompt: A card shows a mother. Which word?
+      prompt: A story shows Sami's mother. Which word?
       options:
       - id: a
         text: '{w:umm}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the word for mother.
       - id: b
         text: '{w:bint}'
-        feedback: Look again.
+        feedback: That is the word for daughter. Read the question again.
       - id: c
         text: '{w:ab}'
-        feedback: Look again.
+        feedback: That is the word for father. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

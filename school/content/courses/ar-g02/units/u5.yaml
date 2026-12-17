@@ -10,7 +10,7 @@ lessons:
 - ar-g02.u5.l19
 - ar-g02.u5.l20
 likely_error: Thinking a word is read one letter apart.
-repair: Join the sounds smoothly.
+repair: Say the whole word together.
 summary_points:
 - '{w:bab} is a door.'
 - '{w:kitab} is a book.'
@@ -19,7 +19,7 @@ summary_points:
 key_visual: is-g02-door
 handout:
   title: Word cards
-  task: Make cards for four things at home.
+  task: Make cards for four things. Use pictures if you like.
   needs: Paper and a pencil. A grown-up.
 investigation:
   id: ar-g02.u5.inv
@@ -41,10 +41,10 @@ investigation:
       - id: a
         text: '{w:bab}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the door word.
       - id: b
         text: '{w:kub}'
-        feedback: Read the lesson again and look closely.
+        feedback: That is the cup word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Look for alif.
   - id: step2
@@ -52,29 +52,28 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: She sticks a card up.
-    - type: order
+      text: She lays a card beside each thing.
+    - type: choice
       id: act2
       evidence: guided
-      prompt: Put these in order.
-      items:
-      - id: i1
-        text: Find the thing
-      - id: i2
-        text: Pick the card
-      - id: i3
-        text: Stick it on
-      orders:
-      - - i1
-        - i2
-        - i3
-      why: Find, pick, stick.
-      hint: Find first.
+      prompt: Where does the door card go?
+      options:
+      - id: a
+        text: By the door
+        picture: is-g02-door
+        correct: true
+        feedback: Yes. The word names the door.
+      - id: b
+        text: By the cup
+        picture: is-g02-cup-water
+        feedback: Read the card. It does not name the cup.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what the word means.
   product: Four labels.
   self_check:
   - I made four cards.
-  - I stuck them on.
-  - I said each word.
+  - I put each by its thing.
+  - I tried each word.
   paper: Draw four cards.
 checks:
   a:
@@ -91,10 +90,10 @@ checks:
       - id: a
         text: '{w:kitab}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the book word.
       - id: b
         text: '{w:kub}'
-        feedback: Think again.
+        feedback: That is the cup word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Look for kaf and alif.
     - id: ar-g02.u5.ca.2
@@ -108,32 +107,32 @@ checks:
         text: A house
         picture: is-g02-home
         correct: true
-        feedback: Yes.
+        feedback: Yes. The word names a house.
       - id: b
         text: A cup
         picture: is-g02-cup-water
-        feedback: Think again.
+        feedback: That is a different word. Look for the ya.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the word cards.
     - id: ar-g02.u5.ca.3
       goal: ar-g02.u5.o3
       kind: source
       rationale: Checks match the word to the cup.
-      show: q:2:2
+      show: q:1:1
       type: choice
-      prompt: This verse speaks of which thing?
+      prompt: Which letter comes first in this line?
       options:
       - id: a
-        text: A book
-        picture: hd-g02-closed-book
+        text: ba
+        picture: ar-g02-letter-ba
         correct: true
-        feedback: Yes.
+        feedback: Yes. You looked closely.
       - id: b
-        text: A house
-        picture: is-g02-home
-        feedback: Look again.
+        text: alif
+        picture: ar-g02-letter-alif
+        feedback: Look at the line again with your grown-up.
       unsure: That is fine. Look at the pictures again.
-      hint: Look at the verse.
+      hint: Start on the right.
     - id: ar-g02.u5.ca.4
       goal: ar-g02.u5.o4
       kind: apply
@@ -144,10 +143,10 @@ checks:
       - id: a
         text: '{w:kub}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the cup word.
       - id: b
         text: '{w:kitab}'
-        feedback: Think again.
+        feedback: That is the book word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Look for waw.
     - id: ar-g02.u5.ca.5
@@ -160,10 +159,10 @@ checks:
       - id: a
         text: '{w:bab}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the door word.
       - id: b
         text: '{w:kub}'
-        feedback: Think again.
+        feedback: That is the cup word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the door card.
   b:
@@ -180,10 +179,10 @@ checks:
       - id: a
         text: '{w:bayt}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the house word.
       - id: b
         text: '{w:bab}'
-        feedback: Think again.
+        feedback: That is the door word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Look at the last letter.
     - id: ar-g02.u5.cb.2
@@ -196,31 +195,29 @@ checks:
       - id: a
         text: Together
         correct: true
-        feedback: Yes.
+        feedback: Yes. Say the whole word smoothly.
       - id: b
         text: Apart
-        feedback: Think again.
+        feedback: Letters in one word are said together.
       unsure: That is fine. Look at the pictures again.
       hint: Think how Omar said his word.
     - id: ar-g02.u5.cb.3
       goal: ar-g02.u5.o3
       kind: source
       rationale: Checks match the word to the cup.
-      show: q:2:2
+      show: q:1:1
       type: choice
-      prompt: This verse speaks of which thing?
+      prompt: Spaces part the words. How many words?
       options:
       - id: a
-        text: A book
-        picture: hd-g02-closed-book
+        text: Four
         correct: true
-        feedback: Yes.
+        feedback: Yes. You looked closely.
       - id: b
-        text: A house
-        picture: is-g02-home
-        feedback: Look again.
+        text: Two
+        feedback: Look at the line again with your grown-up.
       unsure: That is fine. Look at the pictures again.
-      hint: Look at the verse.
+      hint: Count from the right.
     - id: ar-g02.u5.cb.4
       goal: ar-g02.u5.o4
       kind: apply
@@ -231,10 +228,10 @@ checks:
       - id: a
         text: '{w:kitab}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the book word.
       - id: b
         text: '{w:bab}'
-        feedback: Think again.
+        feedback: That is the door word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Look for kaf and alif.
     - id: ar-g02.u5.cb.5
@@ -247,14 +244,22 @@ checks:
       - id: a
         text: '{w:bayt}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the house word.
       - id: b
         text: '{w:kub}'
-        feedback: Think again.
+        feedback: That is the cup word. Read the question again.
       unsure: That is fine. Look at the pictures again.
       hint: Think what each word means.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json

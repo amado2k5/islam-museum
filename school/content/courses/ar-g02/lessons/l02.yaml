@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: Yes, a little
       correct: true
-      feedback: Yes.
+      feedback: Yes. The shape changes and the dots stay.
     - id: b
       text: No, never
-      feedback: Look again.
+      feedback: Ba alone and joined ba look a little different.
     unsure: That is fine. Look at the pictures again.
     hint: Compare the two ba cards.
 - id: story
@@ -43,7 +51,7 @@ steps:
   - type: figure
     asset: ar-g02-letter-ba
   - type: story
-    text: 'Many Arabic letters like to hold hands.
+    text: 'Many Arabic letters join their neighbours.
 
 
       When they join, shapes change a bit.
@@ -55,25 +63,28 @@ steps:
       Ba alone looks like a boat.
 
 
-      At the start, it is a small bump.
+      Joined at the start, it is a small bump.
 
 
       The dot is still under it.
 
 
-      Lina matches the shapes.
+      Lina looks at ba and ta together.
 
 
-      She looks for the dot.
+      Ba is on the right.
 
 
-      A grown-up names the letter.
+      Ta is on the left.
 
 
-      Then she says it.
+      One line joins them.
 
 
-      Next she picks the two ta cards.
+      A grown-up names each letter.
+
+
+      Lina says each name.
 
 
       Ta alone has two dots above.
@@ -85,14 +96,14 @@ steps:
       The dots help her know each one.
 
 
-      Lina puts the pairs side by side.
-
-
       She takes her time and looks.'
   - type: figure
     asset: ar-g02-ba-join
   - type: figure
+    asset: ar-g02-pair-bt
+  - type: figure
     asset: is-g02-boat
+    caption: The boat only helps with the wide shape. Ba also has a dot below.
   - type: words
     title: Words to see
     entries:
@@ -130,15 +141,15 @@ steps:
     - id: i1
       text: '{w:ba}'
       category: alone
-      feedback: Yes. Alone.
+      feedback: Yes. That is ba alone, one dot below.
     - id: i2
       text: '{w:ba-start}'
       category: join
-      feedback: Yes. Joined.
+      feedback: Yes. That is ba joining on its left.
     - id: i3
       text: '{w:ta}'
       category: alone
-      feedback: Yes. Alone.
+      feedback: Yes. That is ta alone, two dots above.
     hint: Is it reaching out to a friend?
   - type: choice
     id: own
@@ -148,13 +159,13 @@ steps:
     - id: a
       text: '{w:ba-start}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is ba joining on its left.
     - id: b
       text: '{w:ba}'
-      feedback: Look again.
+      feedback: That is ba alone, one dot below. Read the question again.
     - id: c
       text: '{w:ta}'
-      feedback: Look again.
+      feedback: That is ta alone, two dots above. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Look for a line that reaches out.
     retry:
@@ -163,13 +174,13 @@ steps:
       - id: a
         text: Its dot
         correct: true
-        feedback: Yes.
+        feedback: Yes. Ba keeps one dot below.
       - id: b
         text: Its long boat shape
-        feedback: Look again.
+        feedback: Joined ba becomes a small bump. Look for the dot.
       - id: c
         text: The space beside it
-        feedback: Look again.
+        feedback: The space goes when letters join. Look for the dot.
 - id: my-work
   title: My work
   minutes: 1

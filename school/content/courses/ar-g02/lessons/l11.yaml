@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -31,11 +39,11 @@ steps:
       text: '{w:mim-a}'
       picture: ar-g02-letter-mim-a
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is mim with a line above.
     - id: b
       text: '{w:ba-a}'
       picture: ar-g02-letter-ba-a
-      feedback: Look again.
+      feedback: That is ba with a line above. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think which letter is mim.
 - id: story
@@ -121,26 +129,34 @@ steps:
   title: Try
   minutes: 2
   blocks:
-  - type: order
+  - type: sort
     id: guided
     evidence: guided
-    prompt: Put the sounds in order.
+    prompt: Sort by the dots.
+    categories:
+    - id: below
+      label: Dot below
+    - id: above
+      label: Dots above
+    - id: none
+      label: No dots
     items:
     - id: i1
-      text: ba
+      text: '{w:ba-a}'
+      category: below
+      feedback: Yes. That is ba with a line above.
       picture: ar-g02-letter-ba-a
     - id: i2
-      text: ta
+      text: '{w:ta-a}'
+      category: above
+      feedback: Yes. That is ta with a line above.
       picture: ar-g02-letter-ta-a
     - id: i3
-      text: ma
+      text: '{w:mim-a}'
+      category: none
+      feedback: Yes. That is mim with a line above.
       picture: ar-g02-letter-mim-a
-    orders:
-    - - i1
-      - i2
-      - i3
-    why: Ba, ta, ma.
-    hint: Ba first.
+    hint: Count the dots. The line is not a dot.
   - type: choice
     id: own
     evidence: independent
@@ -150,15 +166,15 @@ steps:
       text: '{w:mim-a}'
       picture: ar-g02-letter-mim-a
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is mim with a line above.
     - id: b
       text: '{w:ta-a}'
       picture: ar-g02-letter-ta-a
-      feedback: Look again.
+      feedback: That is ta with a line above. Read the question again.
     - id: c
       text: '{w:ba-a}'
       picture: ar-g02-letter-ba-a
-      feedback: Look again.
+      feedback: That is ba with a line above. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think which letter is mim.
     retry:
@@ -168,15 +184,15 @@ steps:
         text: '{w:ta-a}'
         picture: ar-g02-letter-ta-a
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ta with a line above.
       - id: b
         text: '{w:mim-a}'
         picture: ar-g02-letter-mim-a
-        feedback: Look again.
+        feedback: That is mim with a line above. Read the question again.
       - id: c
         text: '{w:ba-a}'
         picture: ar-g02-letter-ba-a
-        feedback: Look again.
+        feedback: That is ba with a line above. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

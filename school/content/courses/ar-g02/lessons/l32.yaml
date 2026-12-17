@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: Four
       correct: true
-      feedback: Yes.
+      feedback: 'Yes. Count them: door, book, cup, house.'
     - id: b
       text: Two
-      feedback: Look again.
+      feedback: Count again, one thing at a time.
     unsure: That is fine. Look at the pictures again.
     hint: Count each thing.
 - id: story
@@ -43,7 +51,7 @@ steps:
   - type: figure
     asset: is-g02-door
   - type: story
-    text: 'Now label a whole room.
+    text: 'Now label a whole picture of a room.
 
 
       Find the door, the book and the cup.
@@ -119,30 +127,37 @@ steps:
   title: Try
   minutes: 2
   blocks:
-  - type: order
+  - type: sort
     id: guided
     evidence: guided
-    prompt: Put them in Sami's order.
+    prompt: Match each word to its thing.
+    categories:
+    - id: door
+      label: The door
+    - id: book
+      label: The book
+    - id: cup
+      label: The cup
+    - id: home
+      label: The toy house
     items:
     - id: i1
-      text: Door
-      picture: is-g02-door
+      text: '{w:bab}'
+      category: door
+      feedback: Yes. That is the door word.
     - id: i2
-      text: Book
-      picture: hd-g02-closed-book
+      text: '{w:kitab}'
+      category: book
+      feedback: Yes. That is the book word.
     - id: i3
-      text: Cup
-      picture: is-g02-cup-water
+      text: '{w:kub}'
+      category: cup
+      feedback: Yes. That is the cup word.
     - id: i4
-      text: House
-      picture: is-g02-home
-    orders:
-    - - i1
-      - i2
-      - i3
-      - i4
-    why: Door, book, cup, house.
-    hint: Look back at what Sami did.
+      text: '{w:bayt}'
+      category: home
+      feedback: Yes. That is the house word.
+    hint: Start with the word you know best.
   - type: choice
     id: own
     evidence: independent
@@ -152,15 +167,15 @@ steps:
       text: The cup
       picture: is-g02-cup-water
       correct: true
-      feedback: Yes.
+      feedback: Yes. A cup holds water.
     - id: b
       text: The door
       picture: is-g02-door
-      feedback: Look again.
+      feedback: Read the card. It does not name the door.
     - id: c
       text: The book
       picture: hd-g02-closed-book
-      feedback: Look again.
+      feedback: Read the card. It does not name the book.
     unsure: That is fine. Look at the pictures again.
     hint: Think what the word means.
     retry:
@@ -170,21 +185,23 @@ steps:
         text: The door
         picture: is-g02-door
         correct: true
-        feedback: Yes.
+        feedback: Yes. The word names the door.
       - id: b
         text: The cup
         picture: is-g02-cup-water
-        feedback: Look again.
+        feedback: A cup is for drinking. Look for the other thing.
       - id: c
         text: The house
         picture: is-g02-home
-        feedback: Look again.
+        feedback: Look for the other thing.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Label four things with a grown-up.
+  - type: figure
+    asset: ar-g02-room
 recall:
 - id: ar-g02.u8.l32.r1
   q: How many labels did we add?

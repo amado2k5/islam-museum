@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: Yes, after alif
       correct: true
-      feedback: Yes.
+      feedback: Yes. Alif never joins the next letter.
     - id: b
       text: No gap ever
-      feedback: Look again.
+      feedback: Alif leaves a small gap after it.
     unsure: That is fine. Look at the pictures again.
     hint: Think how alif behaves.
 - id: story
@@ -49,7 +57,7 @@ steps:
       Its parts are ba, alif and ba.
 
 
-      The first ba holds hands with alif.
+      The first ba joins alif.
 
 
       Alif does not join the next letter.
@@ -112,7 +120,7 @@ steps:
     - label: Then
       text: '{w:alif}'
     - label: Gap
-      text: A space.
+      text: A small gap.
     - label: Last
       text: '{w:ba}'
   - type: more
@@ -148,13 +156,13 @@ steps:
     - id: a
       text: A gap, then ba
       correct: true
-      feedback: Yes.
+      feedback: Yes. Alif does not join the last ba.
     - id: b
       text: A joined ba
-      feedback: Look again.
+      feedback: Alif never joins the next letter.
     - id: c
       text: The word ends
-      feedback: Look again.
+      feedback: 'There is one more letter: ba.'
     unsure: That is fine. Look at the pictures again.
     hint: Think how alif behaves.
     retry:
@@ -163,13 +171,13 @@ steps:
       - id: a
         text: '{w:ba-start}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ba joining on its left.
       - id: b
         text: '{w:alif}'
-        feedback: Look again.
+        feedback: That is alif, a tall stick. Read the question again.
       - id: c
         text: '{w:ba}'
-        feedback: Look again.
+        feedback: That is ba alone, one dot below. Read the question again.
 - id: my-work
   title: My work
   minutes: 1
@@ -185,5 +193,5 @@ recall:
   a: After alif.
 paper:
   title: Door word
-  text: Draw a door and two boats with a stick.
+  text: Draw a door. Copy the door word beside it.
 adult_note: Say the word for door together.

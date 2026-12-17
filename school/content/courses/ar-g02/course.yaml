@@ -6,16 +6,24 @@ title: 'Arabic 2: Joining letters and family words'
 short: Letters and family words
 status: published
 language: en
-edition: 2026.12-draft.1
+edition: 2026.12-ai.1
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 headline: Can you label a picture?
 lede: Join letters, meet three short marks and name family words.
-about: 'Eight small units for a child of seven or eight. A grown-up helps. The school plays no letter or word sounds. It cannot check speech.
+about: 'Eight small units for a child of seven or eight. Take them in order. New to Arabic letters? Start with Arabic 1. A grown-up helps. The school plays no letter or word sounds. It cannot check speech.
 
 
   Each lesson has four steps: Home, Story, Try and My work.'
@@ -30,5 +38,10 @@ units:
 - ar-g02.u6
 - ar-g02.u7
 - ar-g02.u8
-connections: []
+connections:
+- kind: builds-on
+  course: ar-g01
+  lesson: ar-g01.u8.l4
+  skill: Know letters standing alone and two greetings.
+  reason: This course joins those letters.
 licence: 'The school''s own text and pictures: CC BY-SA 4.0. Qur''an text: Tanzil Project, unchanged. English meaning: Pickthall, 1930. Some pictures were made with an AI tool. See Sources.'

@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: On the right
       correct: true
-      feedback: Yes.
+      feedback: Yes. Arabic starts on the right.
     - id: b
       text: On the left
-      feedback: Look again.
+      feedback: The left is not right for this one. Think which way we read.
     unsure: That is fine. Look at the pictures again.
     hint: Think where Sami began.
 - id: story
@@ -96,6 +104,8 @@ steps:
     asset: ar-g02-two-starts
   - type: figure
     asset: ar-g02-finger-end
+  - type: figure
+    asset: ar-g02-pair-bt
   - type: example
     title: Watch how
     setup: Watch how Sami follows.
@@ -137,13 +147,13 @@ steps:
     - id: a
       text: To the left
       correct: true
-      feedback: Yes.
+      feedback: Yes. The finger moves to the left.
     - id: b
       text: To the right
-      feedback: Look again.
+      feedback: The finger is already at the right. It moves left.
     - id: c
       text: Down the page
-      feedback: Look again.
+      feedback: A line runs across, from right to left.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Sami's finger.
     retry:
@@ -152,13 +162,13 @@ steps:
       - id: a
         text: On the right
         correct: true
-        feedback: Yes.
+        feedback: Yes. Arabic starts on the right.
       - id: b
         text: On the left
-        feedback: Look again.
+        feedback: The left is not right for this one. Think which way we read.
       - id: c
         text: In the middle
-        feedback: Look again.
+        feedback: We do not begin in the middle. Look right.
 - id: my-work
   title: My work
   minutes: 1

@@ -1,13 +1,13 @@
 id: ar-g02.podcast
 episode: AR-G02-EN-01
-course_edition: 2026.12-draft.1
+course_edition: 2026.12-ai.1
 title: Join, mark and name
 language: en
 target_minutes: 3
 question: What can you label today?
 summary: Two voices talk about joining letters, short marks and family words.
 key_ideas:
-- Arabic goes right to left and letters join.
+- Arabic goes right to left and many letters join.
 - Short marks give short sounds.
 - Words name things and family members.
 pause_questions:
@@ -36,7 +36,7 @@ chapters:
   - who: guide
     text: From right to left.
   - who: guide
-    text: When letters join, they change a little.
+    text: Many letters change a little when they join.
   - who: child
     text: Do the dots stay?
   - who: guide
@@ -46,11 +46,11 @@ chapters:
   - who: child
     text: Ba.
   - who: guide
-    text: Some letters stay apart after.
+    text: Six letters never join the next one.
   - who: child
     text: Like alif.
   - who: guide
-    text: Yes. Alif joins only to the letter before it.
+    text: Yes. Alif can join the one before, not after.
   - who: child
     text: What if I mix them up?
   - who: guide
@@ -95,7 +95,7 @@ chapters:
   - who: child
     text: What if I cannot hear the sound?
   - who: guide
-    text: You can point to the mark and watch a mouth.
+    text: Point to the mark with your grown-up.
   - who: child
     text: Where does the little line go?
   - who: guide
@@ -116,9 +116,13 @@ chapters:
   - ar-g02.u5.l17
   lines:
   - who: guide
-    text: Letters join to make words.
+    text: Letters make words.
   - who: guide
-    text: There are words for door, book, cup and house.
+    text: First say hello, as in Arabic 1.
+  - who: guide
+    text: Door is {w:bab}. Book is {w:kitab}.
+  - who: guide
+    text: Cup is {w:kub}. House is {w:bayt}.
   - who: child
     text: What about family?
   - who: guide
@@ -132,7 +136,7 @@ chapters:
   - who: child
     text: Must I label every person?
   - who: guide
-    text: No. Label things, or draw any people you like.
+    text: No. You can label things only.
   - who: child
     text: Can a grown-up help me copy?
   - who: guide
@@ -158,11 +162,18 @@ prohibited:
 - No ruling about the listener's own duty.
 sources:
 - q:1:1
-- q:2:2
 - w:school-course
 disclosure: An AI wrote this script. No teacher or scholar has reviewed it. No recording exists.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json

@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -25,17 +33,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A word has a tiny line on top. Which mark is it?
+    prompt: A letter has a tiny line on top. What is it?
     options:
     - id: a
       text: Fatha
       correct: true
-      feedback: Yes.
+      feedback: Yes. Fatha is the line above.
     - id: b
-      text: Kasra
-      feedback: Look again.
+      text: A dot
+      feedback: A dot is round and small. Sami saw a line.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the two mark names.
+    hint: Think what Sami saw above ba.
 - id: story
   title: Story
   minutes: 2
@@ -43,13 +51,16 @@ steps:
   - type: figure
     asset: is-g02-door
   - type: story
-    text: 'The word for door starts with ba.
+    text: 'Look at the word for door.
+
+
+      Its first letter is ba.
 
 
       It has a line on top.
 
 
-      So it says ba first.
+      So it starts with the sound ba.
 
 
       The word for father starts with alif.
@@ -70,13 +81,10 @@ steps:
       His dad nods.
 
 
-      Now he can find it.
-
-
       Then he looks at the book word.
 
 
-      Its first mark is below the letter.
+      Its first letter has no line on top.
 
 
       So it does not start like door.
@@ -131,15 +139,15 @@ steps:
     - id: i1
       text: '{w:bab}'
       category: top
-      feedback: Yes.
+      feedback: Yes. That is the door word.
     - id: i2
       text: '{w:ab}'
       category: top
-      feedback: Yes.
+      feedback: Yes. That is the word for father.
     - id: i3
       text: '{w:kitab}'
       category: other
-      feedback: Yes. It has a mark below.
+      feedback: Yes. That is the book word.
     hint: Look at the first mark.
   - type: choice
     id: own
@@ -149,13 +157,13 @@ steps:
     - id: a
       text: '{w:bab}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the door word.
     - id: b
       text: '{w:kitab}'
-      feedback: Look again.
+      feedback: That is the book word. Read the question again.
     - id: c
       text: '{w:kub}'
-      feedback: Look again.
+      feedback: That is the cup word. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Look at the first letter.
     retry:
@@ -164,13 +172,13 @@ steps:
       - id: a
         text: '{w:kitab}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the book word.
       - id: b
         text: '{w:bab}'
-        feedback: Look again.
+        feedback: That is the door word. Read the question again.
       - id: c
         text: '{w:kub}'
-        feedback: Look again.
+        feedback: That is the cup word. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

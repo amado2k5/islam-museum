@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms:
 - id: kasra
@@ -33,10 +41,10 @@ steps:
     - id: a
       text: Under the letter
       correct: true
-      feedback: Yes.
+      feedback: Yes. Kasra sits below.
     - id: b
       text: Above the letter
-      feedback: Look again.
+      feedback: Fatha is not there. Look over the letter.
     unsure: That is fine. Look at the pictures again.
     hint: Remember where Omar pointed.
 - id: story
@@ -47,6 +55,9 @@ steps:
     asset: ar-g02-letter-ba-i
   - type: story
     text: 'A tiny line sits under a letter.
+
+
+      The line is not the dot.
 
 
       This mark is called kasra.
@@ -134,17 +145,17 @@ steps:
     - id: i1
       text: '{w:ba-a}'
       category: top
-      feedback: Yes.
+      feedback: Yes. That is ba with a line above.
       picture: ar-g02-letter-ba-a
     - id: i2
       text: '{w:ba-i}'
       category: under
-      feedback: Yes.
+      feedback: Yes. That is ba with a line below.
       picture: ar-g02-letter-ba-i
     - id: i3
       text: '{w:ta-i}'
       category: under
-      feedback: Yes.
+      feedback: Yes. That is ta with a line below.
       picture: ar-g02-letter-ta-i
     hint: Above or below?
   - type: choice
@@ -155,13 +166,13 @@ steps:
     - id: a
       text: Under
       correct: true
-      feedback: Yes.
+      feedback: Yes. Kasra sits under the letter.
     - id: b
       text: Above
-      feedback: Look again.
+      feedback: Look again. It does not sit above.
     - id: c
       text: In the middle
-      feedback: Look again.
+      feedback: We do not begin in the middle. Look right.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Omar's finger.
     retry:
@@ -170,13 +181,13 @@ steps:
       - id: a
         text: '{w:ta-i}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ta with a line below.
       - id: b
         text: '{w:ta-a}'
-        feedback: Look again.
+        feedback: That is ta with a line above. Read the question again.
       - id: c
         text: '{w:ta}'
-        feedback: Look again.
+        feedback: That is ta alone, two dots above. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

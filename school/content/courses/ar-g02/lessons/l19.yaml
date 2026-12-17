@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -31,11 +39,11 @@ steps:
       text: A cup
       picture: is-g02-cup-water
       correct: true
-      feedback: Yes.
+      feedback: Yes. A cup holds water.
     - id: b
       text: A door
       picture: is-g02-door
-      feedback: Look again.
+      feedback: A door does not hold water.
     unsure: That is fine. Look at the pictures again.
     hint: Think of a drink.
 - id: story
@@ -51,7 +59,7 @@ steps:
       It has kaf, waw and ba.
 
 
-      Waw makes a long u sound here.
+      Waw sits in the middle.
 
 
       You drink from a cup.
@@ -69,13 +77,7 @@ steps:
       His dad smiles.
 
 
-      A cup is useful.
-
-
-      Omar enjoys his drink.
-
-
-      Kaf comes first, with a small curl.
+      Kaf comes first, on the right.
 
 
       Then comes waw, then ba.
@@ -84,7 +86,7 @@ steps:
       Waw does not join the next letter.
 
 
-      So ba stands by itself.
+      So ba stands alone.
 
 
       Omar looks for the little gap.
@@ -93,7 +95,10 @@ steps:
       Dad says the word slowly with him.
 
 
-      Then Omar tries it on his own.'
+      Then Omar tries it on his own.
+
+
+      It is fine to listen again.'
   - type: figure
     asset: ar-g02-wc-kub
   - type: words
@@ -134,15 +139,15 @@ steps:
     - id: i1
       text: '{w:kub}'
       category: cup
-      feedback: Yes.
+      feedback: Yes. That is the cup word.
     - id: i2
       text: '{w:bayt}'
       category: home
-      feedback: Yes.
+      feedback: Yes. That is the house word.
     - id: i3
       text: The picture of a cup
       category: cup
-      feedback: Yes.
+      feedback: Yes. You matched it.
     hint: What do you drink from?
   - type: choice
     id: own
@@ -152,13 +157,13 @@ steps:
     - id: a
       text: '{w:kub}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the cup word.
     - id: b
       text: '{w:bab}'
-      feedback: Look again.
+      feedback: That is the door word. Read the question again.
     - id: c
       text: '{w:kitab}'
-      feedback: Look again.
+      feedback: That is the book word. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Look for waw.
     retry:
@@ -167,13 +172,13 @@ steps:
       - id: a
         text: '{w:kub}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is the cup word.
       - id: b
         text: '{w:bayt}'
-        feedback: Look again.
+        feedback: That is the house word. Read the question again.
       - id: c
         text: '{w:bab}'
-        feedback: Look again.
+        feedback: That is the door word. Read the question again.
 - id: my-work
   title: My work
   minutes: 1
@@ -190,4 +195,4 @@ recall:
 paper:
   title: Cup card
   text: Draw a cup and its word.
-adult_note: Say the word at a meal.
+adult_note: A glass or a cup both fit. Say the word at a meal.

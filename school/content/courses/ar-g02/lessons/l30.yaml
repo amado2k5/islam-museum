@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: '{w:kitab}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the book word.
     - id: b
       text: '{w:bab}'
-      feedback: Look again.
+      feedback: That is the door word. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think what each word means.
 - id: story
@@ -46,7 +54,7 @@ steps:
     text: 'Books sit on tables and shelves.
 
 
-      The word for book goes beside it.
+      The word for book goes on or beside it.
 
 
       Lina has a word card.
@@ -108,7 +116,7 @@ steps:
     - label: Word
       text: '{w:kitab}'
     - label: Place
-      text: On the book.
+      text: On it or beside it.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -117,23 +125,29 @@ steps:
   title: Try
   minutes: 2
   blocks:
-  - type: order
+  - type: sort
     id: guided
     evidence: guided
-    prompt: Put the steps in order.
+    prompt: Which thing does each word name?
+    categories:
+    - id: book
+      label: The book
+    - id: door
+      label: The door
     items:
     - id: i1
-      text: Find the book
+      text: '{w:kitab}'
+      category: book
+      feedback: Yes. That is the book word.
     - id: i2
-      text: Take the card
+      text: '{w:bab}'
+      category: door
+      feedback: Yes. That is the door word.
     - id: i3
-      text: Set it on
-    orders:
-    - - i1
-      - i2
-      - i3
-    why: Find, take, set.
-    hint: Find first.
+      text: A picture of a book
+      category: book
+      feedback: Yes. You matched it.
+    hint: Think what each word means.
   - type: choice
     id: own
     evidence: independent
@@ -143,15 +157,15 @@ steps:
       text: By the book
       picture: hd-g02-closed-book
       correct: true
-      feedback: Yes.
+      feedback: Yes. The word names the book.
     - id: b
       text: By the door
       picture: is-g02-door
-      feedback: Look again.
+      feedback: The door word goes by the door. Check the card.
     - id: c
       text: By the house
       picture: is-g02-home
-      feedback: Look again.
+      feedback: Not this one. Think what the word means.
     unsure: That is fine. Look at the pictures again.
     hint: Think what the word means.
     retry:
@@ -161,29 +175,29 @@ steps:
         text: By the book
         picture: hd-g02-closed-book
         correct: true
-        feedback: Yes.
+        feedback: Yes. The word names the book.
       - id: b
         text: By the cup
         picture: is-g02-cup-water
-        feedback: Look again.
+        feedback: Read the card. It does not name the cup.
       - id: c
         text: By the door
         picture: is-g02-door
-        feedback: Look again.
+        feedback: The door word goes by the door. Check the card.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Label one book at home.
+    text: Label one book with a grown-up.
 recall:
 - id: ar-g02.u8.l30.r1
   q: Where does the book word go?
-  a: By the book.
+  a: On or by the book.
 - id: ar-g02.u8.l30.r2
   q: Can labels go anywhere?
-  a: No. Beside their thing.
+  a: No. With their thing.
 paper:
   title: Label
   text: Draw a book with its word.
-adult_note: Label a book together.
+adult_note: Label a book or a picture together.

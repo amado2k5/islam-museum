@@ -11,10 +11,10 @@ cards:
     - id: a
       text: On the right
       correct: true
-      feedback: Yes.
+      feedback: Yes. It starts on the right.
     - id: b
       text: On the left
-      feedback: It starts on the right.
+      feedback: Arabic starts on the right.
     unsure: That is fine. Read the idea again.
     hint: Think of the arrow.
   example: Sami starts on the right.
@@ -30,7 +30,7 @@ cards:
     - id: a
       text: A letter
       correct: true
-      feedback: Yes.
+      feedback: Yes. Ba is a letter.
     - id: b
       text: A mark
       feedback: Ba is a letter.
@@ -49,7 +49,7 @@ cards:
     - id: a
       text: The dots
       correct: true
-      feedback: Yes.
+      feedback: Yes. Ba has one, ta has two.
     - id: b
       text: The colour
       feedback: Look at the dots.
@@ -60,19 +60,19 @@ cards:
 - id: ar-g02.bridge.word
   title: A word
   minutes: 2
-  idea: Letters join to make words.
+  idea: Letters make words. Some join on. Some do not.
   question:
     id: word
-    prompt: What do joined letters make?
+    prompt: Does every letter join the next one?
     options:
     - id: a
-      text: A word
+      text: 'No'
       correct: true
-      feedback: Yes.
+      feedback: Yes. Some never join on.
     - id: b
-      text: A new letter
-      feedback: They make a word.
+      text: 'Yes'
+      feedback: Alif never joins the next letter.
     unsure: That is fine. Read the idea again.
-    hint: Think of reading.
-  example: A door word.
-  used_in: Units 5 to 8
+    hint: Think of alif.
+  example: The door word has a gap.
+  used_in: Units 2 to 8

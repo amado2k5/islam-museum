@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: '{w:bab}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the door word.
     - id: b
       text: '{w:kub}'
-      feedback: Look again.
+      feedback: That is the cup word. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Sami's card.
 - id: story
@@ -43,25 +51,25 @@ steps:
   - type: figure
     asset: is-g02-door
   - type: story
-    text: 'A label is a word beside a thing.
+    text: 'A label is a word that names a thing.
 
 
-      It helps us remember.
+      It goes on the thing or beside it.
 
 
-      Put the door word next to the door.
+      Sami has a picture of a room.
 
 
-      Not next to the cup.
+      The picture shows a door and a cup.
 
 
-      Sami holds the word card.
+      He holds the word card for door.
 
 
-      He walks to the door with Dad.
+      He puts it beside the door in the picture.
 
 
-      He puts it beside the door.
+      Not beside the cup.
 
 
       He says the word.
@@ -82,10 +90,7 @@ steps:
       He finds ba, alif and ba.
 
 
-      The card stays beside the door.
-
-
-      They check that it cannot fall.
+      The card stays by the door.
 
 
       Next time, Sami may label something new.
@@ -106,7 +111,7 @@ steps:
     - label: Word
       text: '{w:bab}'
     - label: Place
-      text: Beside the door.
+      text: On it or beside it.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -128,15 +133,15 @@ steps:
     - id: i1
       text: '{w:bab}'
       category: door
-      feedback: Yes.
+      feedback: Yes. That is the door word.
     - id: i2
       text: '{w:kub}'
       category: cup
-      feedback: Yes.
+      feedback: Yes. That is the cup word.
     - id: i3
       text: The door picture
       category: door
-      feedback: Yes.
+      feedback: Yes. You matched it.
     hint: Which thing?
   - type: choice
     id: own
@@ -147,15 +152,15 @@ steps:
       text: By the door
       picture: is-g02-door
       correct: true
-      feedback: Yes.
+      feedback: Yes. The word names the door.
     - id: b
       text: By the cup
       picture: is-g02-cup-water
-      feedback: Look again.
+      feedback: Read the card. It does not name the cup.
     - id: c
       text: By the book
       picture: hd-g02-closed-book
-      feedback: Look again.
+      feedback: Read the card. It does not name the book.
     unsure: That is fine. Look at the pictures again.
     hint: Think what the word means.
     retry:
@@ -165,29 +170,29 @@ steps:
         text: By the door
         picture: is-g02-door
         correct: true
-        feedback: Yes.
+        feedback: Yes. The word names the door.
       - id: b
         text: By the cup
         picture: is-g02-cup-water
-        feedback: Look again.
+        feedback: Read the card. It does not name the cup.
       - id: c
         text: By the book
         picture: hd-g02-closed-book
-        feedback: Look again.
+        feedback: Read the card. It does not name the book.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Label one door at home.
+    text: Label one door in a drawing.
 recall:
 - id: ar-g02.u8.l29.r1
   q: Where does the door word go?
-  a: By the door.
+  a: On or by the door.
 - id: ar-g02.u8.l29.r2
   q: What is a label?
-  a: A word beside a thing.
+  a: A word that names a thing.
 paper:
   title: Label
   text: Draw a door with its word.
-adult_note: Put a word card on a door together.
+adult_note: Use a picture or a safe door. A grown-up helps.

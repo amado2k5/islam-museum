@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: '{w:bayt}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is the house word.
     - id: b
       text: '{w:kitab}'
-      feedback: Look again.
+      feedback: That is the book word. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Think what each word means.
 - id: story
@@ -107,7 +115,7 @@ steps:
     - label: Word
       text: '{w:bayt}'
     - label: Place
-      text: On the house.
+      text: On it or beside it.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -129,15 +137,15 @@ steps:
     - id: i1
       text: '{w:bayt}'
       category: house
-      feedback: Yes.
+      feedback: Yes. That is the house word.
     - id: i2
       text: '{w:kitab}'
       category: book
-      feedback: Yes.
+      feedback: Yes. That is the book word.
     - id: i3
       text: A house drawing
       category: house
-      feedback: Yes.
+      feedback: Yes. You matched it.
     hint: Which thing?
   - type: choice
     id: own
@@ -148,15 +156,15 @@ steps:
       text: On the house
       picture: is-g02-home
       correct: true
-      feedback: Yes.
+      feedback: Yes. The word names the house.
     - id: b
       text: On the cup
       picture: is-g02-cup-water
-      feedback: Look again.
+      feedback: Read the card. It does not name the cup.
     - id: c
       text: On the book
       picture: hd-g02-closed-book
-      feedback: Look again.
+      feedback: Read the card. It does not name the book.
     unsure: That is fine. Look at the pictures again.
     hint: Think what the word means.
     retry:
@@ -166,15 +174,15 @@ steps:
         text: On the house
         picture: is-g02-home
         correct: true
-        feedback: Yes.
+        feedback: Yes. The word names the house.
       - id: b
         text: On the cup
         picture: is-g02-cup-water
-        feedback: Look again.
+        feedback: Read the card. It does not name the cup.
       - id: c
         text: On the book
         picture: hd-g02-closed-book
-        feedback: Look again.
+        feedback: Read the card. It does not name the book.
 - id: my-work
   title: My work
   minutes: 1
@@ -184,7 +192,7 @@ steps:
 recall:
 - id: ar-g02.u8.l31.r1
   q: Where does the house word go?
-  a: On the house.
+  a: On or by the house.
 - id: ar-g02.u8.l31.r2
   q: Say the house word.
   a: '{w:bayt}'

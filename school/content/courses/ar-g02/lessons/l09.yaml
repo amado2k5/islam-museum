@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms:
 - id: fatha
@@ -33,10 +41,10 @@ steps:
     - id: a
       text: Above the letter
       correct: true
-      feedback: Yes.
+      feedback: Yes. Fatha sits above.
     - id: b
       text: Under the letter
-      feedback: Look again.
+      feedback: Look for the line over the letter.
     unsure: That is fine. Look at the pictures again.
     hint: Remember where Sami pointed.
 - id: story
@@ -80,6 +88,9 @@ steps:
 
 
       It helps us say the letter.
+
+
+      You will meet more marks later.
 
 
       Ta can carry the same mark.
@@ -134,17 +145,17 @@ steps:
     - id: i1
       text: '{w:ba-a}'
       category: top
-      feedback: Yes.
+      feedback: Yes. That is ba with a line above.
       picture: ar-g02-letter-ba-a
     - id: i2
       text: '{w:ta-a}'
       category: top
-      feedback: Yes.
+      feedback: Yes. That is ta with a line above.
       picture: ar-g02-letter-ta-a
     - id: i3
       text: '{w:ba}'
       category: 'no'
-      feedback: Yes. No mark.
+      feedback: Yes. That is ba alone, one dot below.
       picture: ar-g02-letter-ba
     hint: Is there a line on top?
   - type: choice
@@ -155,13 +166,13 @@ steps:
     - id: a
       text: Above
       correct: true
-      feedback: Yes.
+      feedback: Yes. It sits over the letter.
     - id: b
       text: Under
-      feedback: Look again.
+      feedback: Fatha sits over the letter, not under.
     - id: c
       text: Beside
-      feedback: Look again.
+      feedback: The mark is not beside it. Look over the letter.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Sami's finger.
     retry:
@@ -170,13 +181,13 @@ steps:
       - id: a
         text: '{w:ta-a}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ta with a line above.
       - id: b
         text: '{w:ta}'
-        feedback: Look again.
+        feedback: That is ta alone, two dots above. Read the question again.
       - id: c
         text: '{w:ba}'
-        feedback: Look again.
+        feedback: That is ba alone, one dot below. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

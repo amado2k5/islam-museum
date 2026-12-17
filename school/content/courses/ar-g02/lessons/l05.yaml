@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -25,15 +33,15 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Ba sits between two letters. What does it do?
+    prompt: Ba joins a letter on each side. What shape?
     options:
     - id: a
-      text: It joins both sides
+      text: Lines on both sides
       correct: true
-      feedback: Yes.
+      feedback: Yes. A middle shape joins on both sides.
     - id: b
-      text: It stands alone
-      feedback: Look again.
+      text: No lines at all
+      feedback: That is a letter standing alone.
     unsure: That is fine. Look at the pictures again.
     hint: Think of two hands.
 - id: story
@@ -46,7 +54,7 @@ steps:
     text: 'Many letters can sit in the middle.
 
 
-      There they hold hands on both sides.
+      There they can join on both sides.
 
 
       Ba in the middle keeps its dot.
@@ -58,19 +66,19 @@ steps:
       They look a bit smaller.
 
 
-      Sami finds the middle letter.
+      See the three ba in a row.
 
 
-      He looks for two small hands.
+      It is for practice, not a word.
 
 
-      He sees one dot under.
+      The middle ba joins both sides.
 
 
-      It is ba in the middle.
+      Sami finds it.
 
 
-      He tells his grandma.
+      He sees one dot under it.
 
 
       One side joins the letter before.
@@ -79,10 +87,10 @@ steps:
       The other side joins the letter after.
 
 
-      In the middle, ba is a small bump.
+      Some letters before ba never join on.
 
 
-      The dot stays under the bump.
+      After alif, ba has no line on its right.
 
 
       Grandma asks him to count the dots.
@@ -90,9 +98,10 @@ steps:
 
       He counts one, and she smiles.'
   - type: figure
-    asset: ar-g02-ta-mid-card
+    asset: ar-g02-ba-row
+    caption: A practice row of ba shapes. It is not a word.
   - type: figure
-    asset: ar-g02-letter-ba
+    asset: ar-g02-ta-mid-card
   - type: words
     title: Words to see
     entries:
@@ -142,13 +151,13 @@ steps:
     - id: a
       text: '{w:ba-mid}'
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is ba joined on both sides.
     - id: b
       text: '{w:ba}'
-      feedback: Look again.
+      feedback: That is ba alone, one dot below. Read the question again.
     - id: c
       text: '{w:ba-end}'
-      feedback: Look again.
+      feedback: That is ba joined on its right. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Two hands and one dot.
     retry:
@@ -157,13 +166,13 @@ steps:
       - id: a
         text: '{w:ta-mid}'
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ta joined on both sides.
       - id: b
         text: '{w:ba-mid}'
-        feedback: Look again.
+        feedback: That is ba joined on both sides. Read the question again.
       - id: c
         text: '{w:ba-start}'
-        feedback: Look again.
+        feedback: That is ba joining on its left. Read the question again.
 - id: my-work
   title: My work
   minutes: 1

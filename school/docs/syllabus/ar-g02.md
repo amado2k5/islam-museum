@@ -15,7 +15,7 @@ to. Each lesson is 5 to 8 minutes in four steps (Home, Story, Try, My work), wit
 
 ## Anchors
 
-Words checked against Wright's grammar and Lane's lexicon, read on archive.org (registered when used). Letter forms are vocabulary entries or SVG drawings.
+Words are written in pause form. No dictionary page or grammar book was checked word by word; a few spellings match other Arabic courses of the school. No Arabic teacher has checked them. Letter forms are vocabulary entries or SVG drawings.
 
 ## Unit 1. Letters hold hands
 
@@ -115,8 +115,8 @@ Words checked against Wright's grammar and Lane's lexicon, read on archive.org (
 | --- | --- | --- | --- |
 | 25 | What is the word for grandfather? | Choose the picture | vocabulary |
 | 26 | What is the word for grandmother? | Choose the picture | vocabulary |
-| 27 | What is the word for son? | Match to a small shoe | vocabulary |
-| 28 | What is the word for daughter? | Match to a small shoe | vocabulary |
+| 27 | What is the word for son? | Match to the son in a story | vocabulary |
+| 28 | What is the word for daughter? | Match to the daughter in a story | vocabulary |
 
 **Investigation (with a grown-up, 10 minutes):** match things to word cards. **Check:** A and B, picture or short-phrase choices.
 **Likely error:** thinking a word is only for your own family.

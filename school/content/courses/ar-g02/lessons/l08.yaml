@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -30,10 +38,10 @@ steps:
     - id: a
       text: They can join
       correct: true
-      feedback: Yes.
+      feedback: Yes. Ba joins the letter after it.
     - id: b
       text: They must stay apart
-      feedback: Look again.
+      feedback: Only stop letters do that. Ba can join.
     unsure: That is fine. Look at the pictures again.
     hint: Does ba leave a gap?
 - id: story
@@ -55,16 +63,19 @@ steps:
       Its parts keep their dots.
 
 
-      Lina pairs two cards.
+      Lina has two paper cards.
 
 
-      She lines them on the right.
+      She puts ba on the right.
 
 
-      Then she pushes them close.
+      Ta goes on the left.
 
 
-      Now they hold hands.
+      Then she looks at the real joined pair.
+
+
+      The two letters share one line.
 
 
       She counts three dots.
@@ -82,18 +93,17 @@ steps:
       The one dot sits on the left.
 
 
-      She swaps the cards and looks again.
+      She looks at both pairs.
 
 
       Grandpa asks which letter is first.
 
 
-      Lina points to the right side.
-
-
-      He nods and smiles at her.'
+      Lina points to the right side.'
   - type: figure
-    asset: ar-g02-letter-ba
+    asset: ar-g02-pair-bt
+  - type: figure
+    asset: ar-g02-pair-tb
   - type: figure
     asset: ar-g02-letter-ta
   - type: words
@@ -110,7 +120,7 @@ steps:
     - label: Left
       text: '{w:ta-end}'
     - label: Join
-      text: Push them close.
+      text: Look at the real joined pair.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -132,7 +142,7 @@ steps:
     - id: i1
       text: Ba and ta close together
       category: join
-      feedback: Yes.
+      feedback: Yes. You matched it.
     - id: i2
       text: A letter after alif
       category: apart
@@ -140,7 +150,7 @@ steps:
     - id: i3
       text: Ta and ba close together
       category: join
-      feedback: Yes.
+      feedback: Yes. You matched it.
     hint: Are they holding hands?
   - type: choice
     id: own
@@ -150,13 +160,13 @@ steps:
     - id: a
       text: Ba then ta
       correct: true
-      feedback: Yes.
+      feedback: Yes. Ba is on the right, ta on the left.
     - id: b
       text: Ta then ba
-      feedback: Look again.
+      feedback: Read from the right. Count the dots.
     - id: c
       text: A lone alif
-      feedback: Look again.
+      feedback: That is one letter, not a pair.
     unsure: That is fine. Look at the pictures again.
     hint: Right side first.
     retry:
@@ -165,13 +175,13 @@ steps:
       - id: a
         text: Ta then ba
         correct: true
-        feedback: Yes.
+        feedback: Yes. Ta is on the right, ba on the left.
       - id: b
         text: Ba then ta
-        feedback: Look again.
+        feedback: Read from the right. Count the dots.
       - id: c
         text: Alif only
-        feedback: Look again.
+        feedback: That is one letter, not a pair.
 - id: my-work
   title: My work
   minutes: 1
@@ -187,5 +197,5 @@ recall:
   a: The one on the right.
 paper:
   title: Pair
-  text: Draw two shapes touching.
-adult_note: Push paper shapes together.
+  text: Copy the joined pair of ba and ta.
+adult_note: Push paper shapes together, then show the real joined pair.

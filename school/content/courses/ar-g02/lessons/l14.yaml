@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/ar-g02/review-log.json
 band: 1-2
 terms:
 - id: damma
@@ -34,11 +42,11 @@ steps:
       text: A small curl on top
       picture: ar-g02-letter-ba-u
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is damma.
     - id: b
       text: A line below
       picture: ar-g02-letter-ba-i
-      feedback: Look again.
+      feedback: That is kasra. Damma is a curl on top.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Lina's mark.
 - id: story
@@ -123,26 +131,32 @@ steps:
   title: Try
   minutes: 2
   blocks:
-  - type: order
+  - type: sort
     id: guided
     evidence: guided
-    prompt: Put the sounds in order.
+    prompt: Sort the marks.
+    categories:
+    - id: line
+      label: Straight line on top
+    - id: curl
+      label: Small curl on top
     items:
     - id: i1
-      text: ba
+      text: '{w:ba-a}'
+      category: line
+      feedback: Yes. That is ba with a line above.
       picture: ar-g02-letter-ba-a
     - id: i2
-      text: bi
-      picture: ar-g02-letter-ba-i
-    - id: i3
-      text: bu
+      text: '{w:ba-u}'
+      category: curl
+      feedback: Yes. That is ba with a curl above.
       picture: ar-g02-letter-ba-u
-    orders:
-    - - i1
-      - i2
-      - i3
-    why: Ba, bi, bu.
-    hint: Ba first.
+    - id: i3
+      text: '{w:ta-u}'
+      category: curl
+      feedback: Yes. That is ta with a curl above.
+      picture: ar-g02-letter-ta-u
+    hint: Is it straight or curled?
   - type: choice
     id: own
     evidence: independent
@@ -152,15 +166,15 @@ steps:
       text: '{w:ba-u}'
       picture: ar-g02-letter-ba-u
       correct: true
-      feedback: Yes.
+      feedback: Yes. That is ba with a curl above.
     - id: b
       text: '{w:ba-a}'
       picture: ar-g02-letter-ba-a
-      feedback: Look again.
+      feedback: That is ba with a line above. Read the question again.
     - id: c
       text: '{w:ba-i}'
       picture: ar-g02-letter-ba-i
-      feedback: Look again.
+      feedback: That is ba with a line below. Read the question again.
     unsure: That is fine. Look at the pictures again.
     hint: Which mark is damma?
     retry:
@@ -170,15 +184,15 @@ steps:
         text: '{w:ta-u}'
         picture: ar-g02-letter-ta-u
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is ta with a curl above.
       - id: b
         text: '{w:ta-i}'
         picture: ar-g02-letter-ta-i
-        feedback: Look again.
+        feedback: That is ta with a line below. Read the question again.
       - id: c
         text: '{w:ta-a}'
         picture: ar-g02-letter-ta-a
-        feedback: Look again.
+        feedback: That is ta with a line above. Read the question again.
 - id: my-work
   title: My work
   minutes: 1
