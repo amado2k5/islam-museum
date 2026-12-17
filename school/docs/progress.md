@@ -225,3 +225,5 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 ## Grade 4, is-g04 released, 16 December 2026
 
 - `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.
+
+- Note for `is-g04`: the two whole-site browser crawls did not finish on this machine under load; see `evidence/2026-12-16/checks-is-g04.md`.
