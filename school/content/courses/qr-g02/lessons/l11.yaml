@@ -1,0 +1,191 @@
+id: qr-g02.u3.l11
+unit: qr-g02.u3
+number: 11
+slug: little-teeth
+title: Little teeth
+question: Which letters have little teeth?
+outcome:
+  id: qr-g02.u3.o3
+  can: sort sin and shin
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:1:5
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Sin has teeth. What does shin add?
+    options:
+    - id: a
+      text: Three dots
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: One dot
+      feedback: Shin has more dots than one.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Look above shin.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-family-teeth
+  - type: story
+    text: 'Sin and shin have small teeth.
+
+
+      After the teeth comes a round bowl.
+
+
+      Sin has no dot.
+
+
+      Shin has three dots above.
+
+
+      The teeth sit on the line.
+
+
+      They join to the next letter.
+
+
+      Inside a word, the bowl can go.
+
+
+      Lina counts the teeth.
+
+
+      One, two, three little bumps.
+
+
+      Then she adds three dots.
+
+
+      Now it is shin.
+
+
+      Look at the teeth first.
+
+
+      A grown-up can say each sound.'
+  - type: figure
+    asset: qr-g02-letter-sin
+  - type: figure
+    asset: qr-g02-letter-shin
+  - type: words
+    title: Words to see
+    entries:
+    - sin
+    - shin
+  - type: verse
+    ref: q:1:5
+    numbered: true
+    teach: Word four has sin. Look for small teeth.
+  - type: example
+    title: Watch how
+    setup: Watch how to spot shin.
+    moves:
+    - label: Teeth
+      text: Find small bumps.
+    - label: Dots
+      text: Count three.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the teeth.
+    categories:
+    - id: none
+      label: No dots
+    - id: dots
+      label: Three dots
+    items:
+    - id: i1
+      text: sin
+      category: none
+      feedback: Yes.
+    - id: i2
+      text: shin
+      category: dots
+      feedback: Yes.
+    - id: i3
+      text: sin again
+      category: none
+      feedback: Yes.
+    hint: Look above the teeth.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which teeth letter has three dots?
+    options:
+    - id: a
+      text: shin
+      picture: qr-g02-letter-shin
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: sin
+      picture: qr-g02-letter-sin
+      feedback: 'That is sin: teeth and no dots.'
+    - id: c
+      text: ta
+      picture: qr-g02-letter-ta
+      feedback: 'That is ta: two dots above.'
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Find the teeth first.
+    retry:
+      prompt: Which of these has teeth and no dots?
+      options:
+      - id: a
+        text: sin
+        picture: qr-g02-letter-sin
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: shin
+        picture: qr-g02-letter-shin
+        feedback: 'That is shin: teeth and three dots.'
+      - id: c
+        text: tha
+        picture: qr-g02-letter-tha
+        feedback: 'That is tha: three dots above.'
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to sin and shin.
+recall:
+- id: qr-g02.u3.l11.r1
+  q: Which has three dots?
+  a: shin.
+- id: qr-g02.u3.l11.r2
+  q: Which has none?
+  a: sin.
+paper:
+  title: Teeth line
+  text: Draw little bumps and add dots.
+adult_note: Count the bumps together.

@@ -1,0 +1,78 @@
+intro: Four short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
+cards:
+- id: qr-g04.bridge.surah
+  title: Surah and verse
+  minutes: 2
+  idea: A *surah* is a chapter of the Qur'an. It is made of *verses*.
+  question:
+    id: surah
+    prompt: What is a surah made of?
+    options:
+    - id: a
+      text: Verses.
+      correct: true
+      feedback: Yes. Each surah has verses.
+    - id: b
+      text: Pages only.
+      feedback: Pages change in different books. A surah is made of verses.
+    unsure: Think of the little numbers by the text.
+    hint: The numbers count them.
+  example: Surah 105 has five verses.
+  used_in: Every unit.
+- id: qr-g04.bridge.listen
+  title: Listening well
+  minutes: 2
+  idea: When the Qur'an is recited, *listen* and pay attention.
+  question:
+    id: listen
+    prompt: What helps when the Qur'an is recited?
+    options:
+    - id: a
+      text: Listening quietly.
+      correct: true
+      feedback: Yes. Quiet listening helps you follow.
+    - id: b
+      text: Talking over it.
+      feedback: Talking makes it hard to hear.
+    unsure: Think about how you hear best.
+    hint: Your ears need quiet.
+  example: A child sits quietly while a helper recites.
+  used_in: Unit 1.
+- id: qr-g04.bridge.vowel
+  title: Short vowels
+  minutes: 2
+  idea: Three small marks are *short vowels*. They sound like a, i and u. Not every small mark is a vowel.
+  question:
+    id: vowel
+    prompt: What does a short vowel mark show?
+    options:
+    - id: a
+      text: The short sound after a letter.
+      correct: true
+      feedback: Yes. It tells the reader which short sound to say.
+    - id: b
+      text: That the surah is long.
+      feedback: A small mark belongs to one letter, not the whole surah.
+    unsure: Think about one letter with its mark.
+    hint: Look at just one letter.
+  example: A helper says ba, bi and bu for you.
+  used_in: Units 2 and 4.
+- id: qr-g04.bridge.helper
+  title: Asking a helper
+  minutes: 2
+  idea: Ask someone who recites well to say the words. You can wait until one is there.
+  question:
+    id: helper
+    prompt: Who can give you the sound?
+    options:
+    - id: a
+      text: A teacher or a reciter.
+      correct: true
+      feedback: Yes. They can show you.
+    - id: b
+      text: The page by itself.
+      feedback: A page shows signs. It does not make a sound.
+    unsure: Think about who can speak.
+    hint: The sound needs a voice.
+  example: You ask an aunt who recites.
+  used_in: Units 2 to 8.

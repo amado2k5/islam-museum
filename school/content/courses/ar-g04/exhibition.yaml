@@ -1,0 +1,90 @@
+id: ar-g04.exhibition
+title: My labelled tour
+minutes: 30
+intro: This is the last piece of the course. You draw a made-up school and guide a pretend visitor round it. Nobody collects your work.
+steps:
+- title: Draw your plan
+  text: Draw three places on one sheet. About 10 minutes.
+- title: Label each place
+  text: Write this is and the word, in Latin letters. About 10 minutes.
+- title: Say where things are
+  text: Add one thing that is in or on something. About 5 minutes.
+- title: Check and ask
+  text: Compare with a model. Ask a grown-up to say the words. About 5 minutes.
+cards:
+  sources:
+  - id: src-kind
+    label: The two kinds
+    ref: w:thatcher-arabic-grammar
+    prompt: Which word for this goes with your noun?
+  - id: src-ta
+    label: The round ta
+    ref: w:thatcher-arabic-grammar
+    prompt: Does your word end in the round ta?
+  - id: src-in
+    label: In and on
+    ref: w:thatcher-arabic-grammar
+    prompt: Is your thing inside or on top?
+  - id: src-except
+    label: Words without the ta
+    ref: w:thatcher-arabic-grammar
+    prompt: Is your word one of the exceptions you learned?
+  places:
+  - id: pl-class
+    label: A classroom
+    prompt: '{w:saff} with a board.'
+    caution: Draw what you see in your plan.
+  - id: pl-library
+    label: A library
+    prompt: '{w:maktabah} with a book.'
+    caution: A made-up library.
+  - id: pl-garden
+    label: A garden
+    prompt: '{w:hadiqah} with a tree.'
+    caution: A made-up garden.
+  cases:
+  - id: case-new
+    label: A new visitor
+    prompt: A pretend visitor does not know the school. Show the first place.
+  - id: case-find
+    label: Looking for a bag
+    prompt: A pretend visitor cannot find a bag. Say where it is.
+  - id: case-which
+    label: Which word for this
+    prompt: A pretend visitor points at a table. Choose the right word.
+  - id: case-inon
+    label: In or on
+    prompt: A pretend visitor asks about a cup. Say in or on.
+example:
+  theme: A short tour
+  source: The word for this follows the kind of the noun.
+  place: A library in a made-up school.
+  case: A visitor asks what a place is.
+  link: Which words do I need at this stop?
+models:
+- level: clear
+  label: '{w:s-hadha-madkhal}. {w:s-hadhihi-maktabah}. {w:s-hadhihi-hadiqah}. {w:s-al-kitab-ala-t-tawilah}.'
+  comment: Clear. Three places, the right word for this, and where one thing is.
+- level: strong
+  label: '{w:s-hadha-madkhal}. {w:s-hadha-saff}. {w:s-al-qalam-fi-l-haqibah}. {w:s-hadhihi-maktabah}. {w:s-al-kitab-ala-t-tawilah}.'
+  comment: Strong. Three places in order, and both in and on used correctly.
+rubric:
+- criterion: This
+  look: I used one word for everything.
+  clear: I choose this by the noun.
+  strong: I can say why.
+- criterion: Places
+  look: I named one place.
+  clear: I named three places.
+  strong: They are in a sensible order.
+- criterion: Where
+  look: I did not say where.
+  clear: I used in or on.
+  strong: I used both correctly.
+- criterion: Help
+  look: I guessed the sound.
+  clear: I will ask a helper.
+  strong: I say which words I will ask about.
+paper: Fold a sheet in two. Draw your made-up school on one side. Write your tour in Latin letters on the other.
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }

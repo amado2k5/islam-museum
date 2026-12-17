@@ -1,0 +1,181 @@
+id: qr-g02.u7.l26
+unit: qr-g02.u7
+number: 26
+slug: choose-good
+title: Choose good
+question: What can we do with a bad idea?
+outcome:
+  id: qr-g02.u7.o2
+  can: choose asking Allah and telling a grown-up
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:4
+- q:114:5
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You want to do something unkind. What helps?
+    options:
+    - id: a
+      text: Ask Allah and tell a grown-up
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Do it when nobody looks
+      feedback: Unkind is unkind, even unseen.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of people you trust.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: story
+    text: 'Verse five speaks of harmful whispering.
+
+
+      Sometimes we want to do unkind things.
+
+
+      We can stop and choose again.
+
+
+      We can ask Allah to help.
+
+
+      We can tell a grown-up we trust.
+
+
+      Sami wants to hit back.
+
+
+      He walks to his mum.
+
+
+      He tells her how he feels.
+
+
+      She listens to him.
+
+
+      Together they find a kind way.
+
+
+      A scary secret is different.
+
+
+      Tell a grown-up about it at once.'
+  - type: figure
+    asset: is-g02-home
+  - type: figure
+    asset: is-g02-door
+  - type: verse
+    ref: q:114:5
+    numbered: true
+    teach: Whispereth means whispers. Verse five says into hearts.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami chooses.
+    moves:
+    - label: Feel
+      text: He feels cross.
+    - label: Tell
+      text: He tells Mum.
+    - label: Choose
+      text: A kind way.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:114:4
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: A secret feels scary. Put these in order.
+    items:
+    - id: i1
+      text: Something feels wrong
+    - id: i2
+      text: Tell a grown-up
+    - id: i3
+      text: No help? Tell another
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Feel, tell, tell again.
+    hint: What do you notice first?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Whom can you tell?
+    options:
+    - id: a
+      text: A trusted grown-up
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Someone you do not know
+      feedback: Choose a grown-up you know and trust.
+    - id: c
+      text: Nobody at all
+      feedback: You can tell a grown-up you trust.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Who looks after you?
+    retry:
+      prompt: A secret makes you feel scared. What helps?
+      options:
+      - id: a
+        text: Tell a grown-up right away
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it for now
+        feedback: A scary secret is told at once.
+      - id: c
+        text: Wait many days
+        feedback: Tell right away.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Think of two grown-ups you can tell.
+  - type: safety
+    title: Stay safe
+    text: Never keep a scary secret. Tell a grown-up right away.
+recall:
+- id: qr-g02.u7.l26.r1
+  q: What helps with a bad idea?
+  a: Ask Allah and tell a grown-up.
+- id: qr-g02.u7.l26.r2
+  q: Can you ask for help fast?
+  a: Yes, at any time.
+paper:
+  title: Kind choice
+  text: Draw a door with a warm light.
+adult_note: Thank your child for telling. Agree on two safe adults.

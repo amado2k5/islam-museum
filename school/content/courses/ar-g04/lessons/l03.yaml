@@ -1,0 +1,123 @@
+id: ar-g04.u1.l3
+unit: ar-g04.u1
+number: 3
+slug: what-is-in-a-room
+title: Look around the room
+question: What is in a room?
+outcome:
+  id: ar-g04.u1.o3
+  can: match Arabic words to a door, a window, a table and a chair
+minutes: 10
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+  - { id: noun, term: noun, plain: "a word that names a person, place or thing" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A quiet room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up school has a quiet room. Four cards lie on the floor. One card says {w:bab}. The helper wants to put each card on the right thing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where do you guess the card {w:bab} belongs?
+        options:
+          - { id: door, text: "On the door.", correct: true, feedback: "Yes. This word means a door. The table will show it." }
+          - { id: window, text: "On the window.", feedback: "The window has a different word. Check the table soon." }
+          - { id: chair, text: "On the chair.", feedback: "The chair has a different word. Check the table soon." }
+        unsure: "Make a guess. The next step will show the meaning."
+        hint: "Guess first. You will check it."
+  - id: read
+    title: Four room words
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-room, caption: "Find the four things in this room." }
+      - type: text
+        text: |
+          Look around a room. You may see a door, a window, a table and a chair. Each of these words is a *noun*, because each one names a thing.
+
+          Read each word in the table. Then find the same thing in the drawing. Rooms are not all the same. This one is made up.
+
+          The numbers in the drawing help you point. They are not part of the Arabic words.
+      - type: more
+        title: Where this comes from
+        text: "Words that name are described in Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: gloss
+        term: noun
+      - type: words
+        title: Words in the room
+        entries: [bab, nafidhah, tawilah, kursi]
+      - type: figure
+        asset: ar-g04-u1-room
+        caption: "A made-up room with four numbered things."
+      - type: example
+        title: A worked example
+        setup: "Which word goes with number 2?"
+        moves:
+          - { label: Look, text: "Number 2 is a square frame with glass panes, high on the wall." }
+          - { label: Find, text: "In the table, a window is {w:nafidhah}." }
+          - { label: Match, text: "So number 2 gets {w:nafidhah}." }
+  - id: try
+    title: Place the cards
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now place the other cards. Take one card at a time. Read its meaning, then find the thing in the room. Say the number to yourself before you choose.
+      - type: sort
+        id: cards
+        evidence: guided
+        prompt: Which number gets each card?
+        categories:
+          - { id: one, label: "Number 1" }
+          - { id: three, label: "Number 3" }
+          - { id: four, label: "Number 4" }
+        items:
+          - { id: s1, text: "{w:kursi}", category: four, feedback: "This word means a chair. The chair is number 4." }
+          - { id: s2, text: "{w:bab}", category: one, feedback: "This word means a door. The door is number 1." }
+          - { id: s3, text: "{w:tawilah}", category: three, feedback: "This word means a table. The table is number 3." }
+        hint: "Read what each word means. Then look for that thing."
+  - id: new
+    title: A different room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Another room has a big board on the wall. It also has a desk. The new cards use two new words. The helper reads the meanings first. Then each card goes where it fits.
+      - type: words
+        title: Two new words
+        entries: [sabburah, maktab]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A teacher wants to write on a large flat thing on the wall. Which card goes there?
+        options:
+          - { id: sabburah, text: "{w:sabburah}", correct: true, feedback: "Yes. This word means a board to write on." }
+          - { id: maktab, text: "{w:maktab}", feedback: "This word means a desk or an office. It is not the board on the wall." }
+          - { id: nafidhah, text: "{w:nafidhah}", feedback: "This word means a window. A window is for light, not for writing." }
+        reason:
+          prompt: What told you which card to use?
+          options:
+            - { id: meaning, text: "The meaning of the word matched a board to write on.", correct: true, feedback: "Right. The meaning matches the thing." }
+            - { id: wall, text: "It was the only thing that can be on a wall.", feedback: "A window is on a wall too. The meaning settles it." }
+            - { id: teacher, text: "A teacher uses it, so any teacher word fits.", feedback: "A teacher uses a desk too. The meaning settles which word." }
+        unsure: "Which new word is about writing on a board?"
+        hint: "Read the meanings in the table of new words."
+        retry:
+          prompt: "Which card goes on the thing you sit on?"
+          options:
+            - { id: kursi, text: "{w:kursi}", correct: true, feedback: "Yes. This word means a chair." }
+            - { id: maktab, text: "{w:maktab}", feedback: "This word means a desk or an office, not a seat." }
+            - { id: bab, text: "{w:bab}", feedback: "This word means a door. You walk through it." }
+recall:
+  - { id: ar-g04.u1.l3.r1, q: "Name two things in a room that nouns can name.", a: "For example a door and a window, or a table and a chair." }
+  - { id: ar-g04.u1.l3.r2, q: "How do you choose the right card for a thing?", a: "Read the meaning of the word and match it to the thing." }
+paper:
+  title: Draw a room
+  text: |
+    Draw a simple room on paper. Add a door, a window, a table and a chair. Copy the Latin letters of the matching word next to each one.

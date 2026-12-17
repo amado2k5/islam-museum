@@ -549,3 +549,19 @@ No person has checked any of these.
 4. The sketch maps: directions only, not a surveyed route.
 5. The older summary `bukhari-3932` (used by another course) says the mosque was built on offered land; report 3906 says it was bought.
 6. The safety lines, for a safeguarding reader.
+
+## Qur'an 2 (`qr-g02`), 17 December 2026: for a teacher and a scholar
+
+1. Letter names, shapes and dot places, and the Latin spellings in the vocabulary: no Arabic teacher has checked them.
+2. The plain-words summaries of 1:1-7, 7:204, 41:37, 72:11, 113 and 114.
+3. 113:4 is now shown whole with Pickthall's words; whether a 7 year old should see that English line, and what an adult should say, for a scholar and a teacher.
+4. The safety lines, for a safeguarding reader.
+- `qr-g04` after review: the tajwid wording about sukun and shaddah (no reciter has checked it); the tribe, birth and Kaaba notes in unit 5; whether taming is explained well.
+
+## Arabic 2 (`ar-g02`), 17 December 2026: for an Arabic teacher
+
+1. Every word, its vowel marks, its pause form and its Latin spelling.
+2. The rules about which letters join, and the drawings of joined shapes.
+3. Whether the short-vowel sounds as described suit an adult who does not read Arabic.
+4. The family words and pictures, for a safeguarding reader.
+- `ar-g04` after review: every Arabic word, vowel mark and grammar note (no Arabic teacher has checked them); the rule that some feminine words lack the round ta; how sentences are spoken when a speaker stops.

@@ -1,0 +1,1195 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g02",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction. Low findings were not acted on except where noted as fixed.",
+ "how_it_was_settled": "The signing AI (Claude Sonnet 5.5) and one helper read both reviews, changed the course records and rechecked them.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 333,
+  "committed": false
+ },
+ "request": "Course ar-g02. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\nBackground. Islam Museum School is the free school of islam.museum. This is Arabic for Grade 2 (children of about 7 to 8), 'Joining letters and family words': 8 units, 32 lessons of about 6 minutes (Home, Story, Try, My work), checks, refreshers, a final exhibition, a podcast script and a guide for adults. The child meets joined letter shapes, the three short marks, words for door, book, cup, house and family members, and labels a picture. Modern Standard Arabic; the school plays no sounds. Qur'an verses, where shown, are whole from the frozen Tanzil Arabic with Pickthall's 1930 English, never edited. Drafted by an AI; no Arabic teacher or scholar has reviewed it and no child has tried it. Pictures are AI-made (any people are made up, present day only) or exact drawings; none may show a prophet, angel, Companion, or stand in for Allah or a prophet. The right option is marked [Correct answer].\nList every issue: (1) verses, reports or records that are wrong or said to say more than they do; (2) wrong Arabic: spelling, vowel marks, joined forms, letter names, word meanings, gender and reading direction; (3) positions misrepresented; (4) wrong answer keys, two defensible answers, unhelpful feedback, hints giving answers away; (5) inconsistencies. Then review as a teacher of children of 7 to 8, lesson by lesson: (a) words or ideas they cannot follow read aloud; (b) too long or needing skills they lack (dates, maps beyond a drawn picture map with three or four places); (c) anything frightening, shaming, unsafe or a ruling about the child; (d) every picture and map: does it help, could it mislead; (e) does it begin from Grade 1 Arabic (letter names and shapes, listening, a few greetings) and stop before Grade 3 (long vowels, sentences and reading in depth); (f) what a child would enjoy and where they would give up. For each finding give ID, severity (critical, high, medium, low), location (page heading and record id), words at fault, evidence, proposed fix. A finding about age, fear, shame or a picture is never low by default. Do not approve the course. State 'N of N pages' and, if not all, which remain. Put your full findings in one Markdown file as well.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g02/chatgpt-review-2026-12-17.md",
+   "passes": "One chat; it said 333 of 333 pages.",
+   "said_it_did_not": "test the live site, audio or children; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 79,
+    "medium": 29,
+    "low": 0
+   },
+   "decisions": {
+    "fixed": 100,
+    "rejected": 8,
+    "deferred-low": 0
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g02/gemini-review-2026-12-17.md",
+   "passes": "The PDF, then its last pages again as a second file in the same chat because the first answer had not reached them; it then said 333 of 333 pages.",
+   "said_it_did_not": "approve the course or confirm religious accuracy",
+   "findings": {
+    "critical": 3,
+    "high": 4,
+    "medium": 8,
+    "low": 3
+   },
+   "decisions": {
+    "fixed": 8,
+    "rejected": 7,
+    "deferred-low": 3
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G02-R1-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-001 in the review file",
+   "summary": "“Take them in any order”; “You can start here” and dependent concepts",
+   "decision": "fixed",
+   "change": "About text and adult guide now say to take lessons in order, and the course links to Arabic 1 as the course it builds on. The unit page line about any order is site template text."
+  },
+  {
+   "id": "AR-G02-R1-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-002 in the review file",
+   "summary": "Whole words such as bāb, kitāb, kūb, bayt, umm, ukht, jadd, jaddah, ibn, bint with full vocalization",
+   "decision": "fixed",
+   "change": "Nouns are now written and said in pause form without case endings, the long-vowel and doubled-consonant explanations were removed, and extra marks are flagged as taught later."
+  },
+  {
+   "id": "AR-G02-R1-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-003 in the review file",
+   "summary": "“babun”, “kitabun”, “kubun”",
+   "decision": "fixed",
+   "change": "Transliteration is now the pause form with long vowels marked (bab with a long a, kitab, kub) in the vocabulary and drawn word cards, matching what the child is told to say."
+  },
+  {
+   "id": "AR-G02-R1-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-004 in the review file",
+   "summary": "“ba”, “ta” both as names and as short sounds; repeated ending “-un”",
+   "decision": "fixed",
+   "change": "Letter entries now carry the letter names used in Arabic 1, marked syllables stay ba, bi, bu, and nouns use pause forms. The adult guide says words are written as said."
+  },
+  {
+   "id": "AR-G02-R1-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-005 in the review file",
+   "summary": "“at the end” therefore the left/end shape; “in the middle” therefore joins both sides",
+   "decision": "fixed",
+   "change": "Lessons 2 to 7 and unit 1 and 2 items now describe shapes by which side they join, lesson 4 contrasts a joined final ba with the lone ba after alif, and sorting labels name line sides."
+  },
+  {
+   "id": "AR-G02-R1-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-006 in the review file",
+   "summary": "“Alif, dal, ra and waw”; “a gap comes after them”",
+   "decision": "fixed",
+   "change": "All six letters that never join onward are now named (dhal and zay shown from the Arabic 1 entries), and the small gap is described as inside one word, not a word space."
+  },
+  {
+   "id": "AR-G02-R1-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-007 in the review file",
+   "summary": "“shy letters”",
+   "decision": "fixed",
+   "change": "The shy-letter wording was removed from lesson 6 and the unit 2 checks; the text now says these letters never join the next one and calls them stop letters in a hint."
+  },
+  {
+   "id": "AR-G02-R1-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-008 in the review file",
+   "summary": "“Say”, “read”, “Listen”; sound represented as Latin letters",
+   "decision": "fixed",
+   "change": "Checks no longer ask the child to pick what a grown-up says; they ask about visible marks. The adult guide states the school plays no Arabic sound, speech is never checked, and gives a visual route."
+  },
+  {
+   "id": "AR-G02-R1-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-009 in the review file",
+   "summary": "Correct choices visibly contain “(ba)”, “(ta)”, “(kitabun)”, “(kubun)” etc.",
+   "decision": "rejected",
+   "reason": "The school engine prints the transliteration beside every vocabulary token, so it cannot be hidden from this course; engine change is outside scope. Prompts that spoke the answer aloud were reworded."
+  },
+  {
+   "id": "AR-G02-R1-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-010 in the review file",
+   "summary": "Image descriptions/options name the target, e.g. “The wooden door”, “A boy ...”",
+   "decision": "rejected",
+   "reason": "The English prompt names the meaning the child matches to an Arabic word, which is the intended task for an English course; alternative text must stay for blind learners."
+  },
+  {
+   "id": "AR-G02-R1-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-011 in the review file",
+   "summary": "“Show me an order that works”; ordered lists of look, point, say, choose/draw, or three sound cards",
+   "decision": "fixed",
+   "change": "Arbitrary look, find and say ordering tasks were replaced with sorting or choice tasks in lessons and investigations; only spatial or spelling orders (right to left) remain."
+  },
+  {
+   "id": "AR-G02-R1-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-012 in the review file",
+   "summary": "“Yes.” / “Look again.” / “Think again.” / “I am not sure yet” → generic review",
+   "decision": "fixed",
+   "change": "Bare Yes and Look again feedback was replaced by sentences saying what the chosen card or answer is, and hints that named the answer were reworded."
+  },
+  {
+   "id": "AR-G02-R1-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-013 in the review file",
+   "summary": "6 min · 4 steps; five source/recall/use items in 5 min",
+   "decision": "rejected",
+   "reason": "Six minutes is the school design estimate, already labelled as unmeasured; no child has been timed. The adult guide now also says to stop whenever the child is tired."
+  },
+  {
+   "id": "AR-G02-R1-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-014 in the review file",
+   "summary": "Father/mother/brother/sister/grandfather/grandmother/son/daughter inferred from pictures of single persons",
+   "decision": "fixed",
+   "change": "Every family story now states whose relative the pictured made-up person is, and check items define the relation in words instead of inferring it from age or appearance."
+  },
+  {
+   "id": "AR-G02-R1-015",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-015 in the review file",
+   "summary": "Highlighted family boxes (English relationship names), same generic family tree",
+   "decision": "fixed",
+   "change": "Family trees were redrawn around one made-up child with clear links, the text alternative says which side the grandparents are on, and son and daughter use a parents-and-children tree."
+  },
+  {
+   "id": "AR-G02-R1-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-016 in the review file",
+   "summary": "“Be kind and play together”, “Be glad and kind”, “Be gentle and listen”; care rubric about homes",
+   "decision": "fixed",
+   "change": "The kindness, gladness and loss questions and the care rubric row were replaced with family-word recognition items and observable matching criteria."
+  },
+  {
+   "id": "AR-G02-R1-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-017 in the review file",
+   "summary": "References to home/parents and making own picture",
+   "decision": "fixed",
+   "change": "Stories are framed as made up, and the adult guide says a child never needs to tell anything about their own family or home; pictures can replace real things."
+  },
+  {
+   "id": "AR-G02-R1-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-018 in the review file",
+   "summary": "Cut/push letter shapes, paper chain and labels near objects",
+   "decision": "fixed",
+   "change": "Adult guide now says a grown-up handles scissors and pictures can replace real things; labelling tasks use drawings instead of sticking cards on real doors."
+  },
+  {
+   "id": "AR-G02-R1-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-019 in the review file",
+   "summary": "Long 333-page review export for 32 short lessons",
+   "decision": "rejected",
+   "reason": "Page layout and length of the review PDF come from the shared tools/review-pdf.mjs and templates, which this course must not change; it is not a child booklet."
+  },
+  {
+   "id": "AR-G02-R1-020",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-020 in the review file",
+   "summary": "“Listen” / audio expectations; adult recites or says sounds",
+   "decision": "fixed",
+   "change": "Adult guide now says Listen reads only the English words, never the Arabic, that no Arabic sound is played, and describes a route by eye for adults without Arabic."
+  },
+  {
+   "id": "AR-G02-R1-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-021 in the review file",
+   "summary": "“Islam Museum School: the lessons and their pictures”; “standard dictionary forms”; Thatcher (1911)",
+   "decision": "rejected",
+   "reason": "No dictionary or grammar page was opened in this pass, so none is cited. The verified notes and syllabus now say exactly that; a qualified teacher check is still outstanding."
+  },
+  {
+   "id": "AR-G02-R1-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-022 in the review file",
+   "summary": "“Where do you start?”; arrow left, start/end line.",
+   "decision": "fixed",
+   "change": "Lesson 1 gained a joined pair card to trace from the right and a redrawn line with clearly labelled Start and End so the marker is not mistaken for a letter dot."
+  },
+  {
+   "id": "AR-G02-R1-023",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-023 in the review file",
+   "summary": "“Which shape is joined to a friend?” ([Arabic text not kept]); “The dots stay the same”.",
+   "decision": "fixed",
+   "change": "Lesson 2 now shows a real joined ba and ta pair beside the single shape and the story says which letter is on which side and that the dots stay."
+  },
+  {
+   "id": "AR-G02-R1-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-024 in the review file",
+   "summary": "“Ba at the start”; looking right, then finding the dot, then saying ba.",
+   "decision": "fixed",
+   "change": "The look, find and say ordering was replaced with a sort by dots, the story describes joining on the left, and the boat picture has a caption saying the dot still counts."
+  },
+  {
+   "id": "AR-G02-R1-025",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-025 in the review file",
+   "summary": "“At the end of a word, ba keeps its wide boat shape”; “A joining line comes in from the right”.",
+   "decision": "fixed",
+   "change": "Lesson 4 now contrasts ba joined at the end of a pair with the lone final ba in the door word after alif, and the question asks which side the joining line is on."
+  },
+  {
+   "id": "AR-G02-R1-026",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-026 in the review file",
+   "summary": "“Ba sits between two letters”; “joins both sides”.",
+   "decision": "fixed",
+   "change": "Lesson 5 adds a drawn practice row of three ba showing a true middle shape, labelled as not a word, and says ba cannot join back after alif."
+  },
+  {
+   "id": "AR-G02-R1-027",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-027 in the review file",
+   "summary": "“Alif, dal, ra and waw ... shy letters”; “a gap comes after them”.",
+   "decision": "fixed",
+   "change": "Lesson 6 names all six non-joining letters, drops the shy wording, and explains that the next letter starts fresh inside the same word."
+  },
+  {
+   "id": "AR-G02-R1-028",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-028 in the review file",
+   "summary": "Door example [Arabic text not kept] and two boats with a stick; alif shape.",
+   "decision": "fixed",
+   "change": "The stick-and-boats drawing task was replaced by copying the door word, long vowel wording is gone, and the word card shows the pause form with the real break."
+  },
+  {
+   "id": "AR-G02-R1-029",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-029 in the review file",
+   "summary": "“Push ... close”; “Ba and ta close together”; joined ba then ta.",
+   "decision": "fixed",
+   "change": "Lesson 8 shows both real joined pairs as large cards without Latin names, and the worked example now says to look at the real pair instead of pushing cards together."
+  },
+  {
+   "id": "AR-G02-R1-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-030 in the review file",
+   "summary": "“The mark above”; fatḥa as a little line.",
+   "decision": "fixed",
+   "change": "Untaught kasra pictures and options were removed from lesson 9, the marked and unmarked ba cards are compared, and the story says more marks come later."
+  },
+  {
+   "id": "AR-G02-R1-031",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-031 in the review file",
+   "summary": "“ba” vs “bi” and “bu”; Latin sound labels; choose ba.",
+   "decision": "fixed",
+   "change": "Lesson 10 now contrasts only fatha with no mark using Arabic cards; the untaught kasra and damma options were removed."
+  },
+  {
+   "id": "AR-G02-R1-032",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-032 in the review file",
+   "summary": "“Read ba, ta, ma”; order three sounds; English choices.",
+   "decision": "fixed",
+   "change": "The fixed order of ba, ta, ma was replaced by a sort by dots, so no order of separate syllables is scored."
+  },
+  {
+   "id": "AR-G02-R1-033",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-033 in the review file",
+   "summary": "“Starts with ba” and “tiny line on top”; kasra exposure.",
+   "decision": "fixed",
+   "change": "Lesson 12 no longer brings in kasra before unit 4; it asks only whether a letter has a line above and offers a dot as the other choice."
+  },
+  {
+   "id": "AR-G02-R1-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-034 in the review file",
+   "summary": "“Kasra”; “i”; mark below.",
+   "decision": "fixed",
+   "change": "Lesson 13 now says the line under the letter is not the dot, alongside the existing paired cards with and without the lower mark."
+  },
+  {
+   "id": "AR-G02-R1-035",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-035 in the review file",
+   "summary": "“Damma”; Latin sound choice/order ba, bi, bu.",
+   "decision": "fixed",
+   "change": "The arbitrary ba, bi, bu ordering was replaced by sorting straight line against small curl using the three Arabic cards."
+  },
+  {
+   "id": "AR-G02-R1-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-036 in the review file",
+   "summary": "“Three marks. Which one is under?” with Fatha/Kasra; “Think of kasra”.",
+   "decision": "fixed",
+   "change": "Lesson 15 now offers all three mark names with their cards, and the hint says to look under the letter instead of naming kasra."
+  },
+  {
+   "id": "AR-G02-R1-037",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-037 in the review file",
+   "summary": "Bi/bu named in choices, “read”.",
+   "decision": "fixed",
+   "change": "Lesson 16 ordering was replaced with a visual sort by mark, and the spoken-answer prompt became a question about which card has the curl."
+  },
+  {
+   "id": "AR-G02-R1-038",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-038 in the review file",
+   "summary": "“babun”; two bāʾs, break; door label.",
+   "decision": "fixed",
+   "change": "The door word is shown in pause form and said by the grown-up, the story notes some marks come later, and the lone final ba is explained."
+  },
+  {
+   "id": "AR-G02-R1-039",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-039 in the review file",
+   "summary": "“kitabun”; look/say/find order; “a book” generic.",
+   "decision": "fixed",
+   "change": "Lesson 18 ordering was replaced by a word sort, the story flags kaf as new with adult help, and the Quran item about a book was removed."
+  },
+  {
+   "id": "AR-G02-R1-040",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-040 in the review file",
+   "summary": "“kubun”; long u.",
+   "decision": "fixed",
+   "change": "The long-u sentence was removed, the cup word is in pause form, and the adult note says a glass or a cup both fit the picture."
+  },
+  {
+   "id": "AR-G02-R1-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-041 in the review file",
+   "summary": "“A home is a warm place”; Sami feels safe; baytun; draw/find ordering.",
+   "decision": "fixed",
+   "change": "The story now speaks of a house Sami draws, not of safety in his own home, the ordering task became a word sort, and the word is in pause form."
+  },
+  {
+   "id": "AR-G02-R1-042",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-042 in the review file",
+   "summary": "“A father reading”; father identified in cooking picture; abun.",
+   "decision": "fixed",
+   "change": "Lesson 21 states that the cooking man in the made-up story is Lina's father, and the sort item now matches the cooking picture."
+  },
+  {
+   "id": "AR-G02-R1-043",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-043 in the review file",
+   "summary": "Mother label, ummun; picture of lone woman reading; steps look/say/place.",
+   "decision": "fixed",
+   "change": "Lesson 22 states the reading woman is Sami's mother, drops the doubling rule, and replaces the ordering task with a relation sort."
+  },
+  {
+   "id": "AR-G02-R1-044",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-044 in the review file",
+   "summary": "“A boy helping”; Brother/Sister; “Boy or girl”; akhun.",
+   "decision": "fixed",
+   "change": "Lesson 23 states the boy is Lina's brother, says a boy is not always a brother, and the hint no longer relies on guessing gender."
+  },
+  {
+   "id": "AR-G02-R1-045",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-045 in the review file",
+   "summary": "“A girl ...”; sister label, ukhtun; step ordering.",
+   "decision": "fixed",
+   "change": "Lesson 24 states the painting girl is Omar's sister, says a girl is not always a sister, and replaces the ordering task with a sort."
+  },
+  {
+   "id": "AR-G02-R1-046",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-046 in the review file",
+   "summary": "“An old man”; jaddun.",
+   "decision": "fixed",
+   "change": "Lesson 25 defines the man as Lina's grandfather, a father of a parent, says old men are not all grandfathers, and drops the doubling rule."
+  },
+  {
+   "id": "AR-G02-R1-047",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-047 in the review file",
+   "summary": "“Round ta”; jaddatun; elderly woman knitting.",
+   "decision": "fixed",
+   "change": "Lesson 26 defines the woman as Sami's grandmother, says older women are not all grandmothers, explains the soft ending, and uses a sort instead of an order."
+  },
+  {
+   "id": "AR-G02-R1-048",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-048 in the review file",
+   "summary": "Small shoe in goal/story cue; boy with blocks; boy with ball sort; ibnun.",
+   "decision": "fixed",
+   "change": "Lesson 27 matches the block-playing boy as the son of parents in the story, explains he can also be a brother, and the shoe and ball wording is gone."
+  },
+  {
+   "id": "AR-G02-R1-049",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-049 in the review file",
+   "summary": "Small shoe; girl drawing; bintun; step ordering.",
+   "decision": "fixed",
+   "change": "Lesson 28 matches the drawing girl as the daughter of parents, explains she can also be a sister, and the shoe wording and ordering task are gone."
+  },
+  {
+   "id": "AR-G02-R1-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-050 in the review file",
+   "summary": "“A label is a word beside a thing”; choose door label.",
+   "decision": "fixed",
+   "change": "Lesson 29 labels a picture of a room, says a label goes on or beside its thing, and no longer asks to stick a card on a real door."
+  },
+  {
+   "id": "AR-G02-R1-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-051 in the review file",
+   "summary": "Find/take/say sequence; book label.",
+   "decision": "fixed",
+   "change": "Lesson 30 ordering was replaced by matching words to things, and placing on or beside the book is accepted."
+  },
+  {
+   "id": "AR-G02-R1-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-052 in the review file",
+   "summary": "Label a house/own home; baytun.",
+   "decision": "fixed",
+   "change": "Lesson 31 accepts on or by the house and uses a coloured drawing, with no personal home needed."
+  },
+  {
+   "id": "AR-G02-R1-053",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-053 in the review file",
+   "summary": "Whole room/whole picture; separate door/book/house images; Sami's order.",
+   "decision": "fixed",
+   "change": "Lesson 32 has a new drawn room with door, book, cup and house picture, the final task uses the same four things, and the arbitrary story-order task became matching four words to things."
+  },
+  {
+   "id": "AR-G02-R1-054",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-054 in the review file",
+   "summary": "“Right, join, read”; “start and end shapes differ”; “The dots”",
+   "decision": "fixed",
+   "change": "Unit 1 investigation order became a question about which side the first letter goes, and the summary now says shapes change with who joins."
+  },
+  {
+   "id": "AR-G02-R1-055",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-055 in the review file",
+   "summary": "“I left a gap after alif”; “What does a middle letter do? It joins both sides”; “alif, dal, ra or waw”",
+   "decision": "fixed",
+   "change": "Unit 2 investigation and summary now name six non-joining letters, say a middle shape can join both sides, and replace the three-step order with a placement question."
+  },
+  {
+   "id": "AR-G02-R1-056",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-056 in the review file",
+   "summary": "“Put the sounds in order”; “Ba first”; “Which card is ba?”; door word before long vowels",
+   "decision": "fixed",
+   "change": "Unit 3 investigation now asks a visual dot question instead of ordering sounds, and the self-check no longer claims the child listened."
+  },
+  {
+   "id": "AR-G02-R1-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-057 in the review file",
+   "summary": "“Ba first”; which is bi? Latin labels; “I listened”",
+   "decision": "fixed",
+   "change": "Unit 4 investigation now asks which card has the curl instead of ordering sounds, and the handout is no longer called a song."
+  },
+  {
+   "id": "AR-G02-R1-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-058 in the review file",
+   "summary": "“Find, pick, stick”; “I stuck them on”; “Join the sounds smoothly”",
+   "decision": "fixed",
+   "change": "Unit 5 investigation now asks which thing a card goes by, lays cards beside things or pictures, and says to say the whole word."
+  },
+  {
+   "id": "AR-G02-R1-059",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-059 in the review file",
+   "summary": "“Draw, write, say”; “I was kind about families”",
+   "decision": "fixed",
+   "change": "Unit 6 investigation order became a story-based word choice and the self-check now lists matching and trying, not kindness."
+  },
+  {
+   "id": "AR-G02-R1-060",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-060 in the review file",
+   "summary": "“Look, find, say”; “I was kind”; objectives “match ... to a small shoe”; “Can a family be far away?” / “Can families differ?”",
+   "decision": "fixed",
+   "change": "Unit 7 investigation order became a word choice, objectives no longer mention a shoe, and the self-check no longer rates kindness."
+  },
+  {
+   "id": "AR-G02-R1-061",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-061 in the review file",
+   "summary": "“Draw, pick, place”; “A label is beside its thing”; four labels but only door, book, house listed in summary",
+   "decision": "fixed",
+   "change": "Unit 8 investigation order became a word choice, the summary now includes the cup, and on or by the thing is accepted."
+  },
+  {
+   "id": "AR-G02-R1-062",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-062 in the review file",
+   "summary": "“This line starts with which letter?” / “Which mark is under the first letter?”",
+   "decision": "fixed",
+   "change": "Only the first line of al-Fatihah remains, shown whole from the frozen record; questions are simple looking tasks and kasra is asked only from unit 4."
+  },
+  {
+   "id": "AR-G02-R1-063",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-063 in the review file",
+   "summary": "“This verse speaks of which thing?” → “A book” illustrated as ordinary story book",
+   "decision": "fixed",
+   "change": "Every check question on verse 2:2 was removed; the source item now uses only a visual observation on verse 1:1."
+  },
+  {
+   "id": "AR-G02-R1-064",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-064 in the review file",
+   "summary": "“Me, my parents and believers”; “Whom do we pray for?”",
+   "decision": "fixed",
+   "change": "Every check question and exhibition card on verse 14:41 was removed, so no prayer is used to assess a child."
+  },
+  {
+   "id": "AR-G02-R1-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-065 in the review file",
+   "summary": "Source list asserts unchanged Tanzil and AI readings; multiple disciplines and traditions",
+   "decision": "rejected",
+   "reason": "The source register pages are shared by the whole school and generated by shared tools; this course now cites only verse 1:1 and school-course, so no course-local list is needed."
+  },
+  {
+   "id": "AR-G02-R1-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-066 in the review file",
+   "summary": "Correct “On the right”, “A letter”, “The dots” followed by “That is fine. Read the idea again”; “What do joined letters make?”",
+   "decision": "fixed",
+   "change": "Refresher cards now confirm why the right answer is right and the word card teaches that some letters do not join. Greetings stay in Arabic 1, which is now linked."
+  },
+  {
+   "id": "AR-G02-R1-067",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-067 in the review file",
+   "summary": "“Draw a room”; then “draw ... a house”; “say each word”; 20 min",
+   "decision": "fixed",
+   "change": "The final task is now a room picture with door, book, cup and a house picture, starts with two words if wanted, and accepts pointing."
+  },
+  {
+   "id": "AR-G02-R1-068",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-068 in the review file",
+   "summary": "“Praise Qur’an 1:2 ... Who reads it with you?”; “The book”; “Parents ... Whom do we pray for?”",
+   "decision": "fixed",
+   "change": "The exhibition source cards were reduced to one looking task on verse 1:1 and three word cards, with no personal question."
+  },
+  {
+   "id": "AR-G02-R1-069",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-069 in the review file",
+   "summary": "“Clear” model labels one thing, rubric Clear “Two words”; “Needs another look ... Says aloud”; “Care ... Kind about homes ... Says so”",
+   "decision": "fixed",
+   "change": "The rubric now measures matching, placing, reading side and trying, and the models show real Arabic label words through vocabulary tokens."
+  },
+  {
+   "id": "AR-G02-R1-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-070 in the review file",
+   "summary": "“A shelf ... Ask a grown-up to reach”; “A family picture”; “Label my room”",
+   "decision": "fixed",
+   "change": "The family picture case was replaced by a house picture, the room is made up, and the shelf case keeps the ask-a-grown-up caution."
+  },
+  {
+   "id": "AR-G02-R1-071",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-071 in the review file",
+   "summary": "“Alif joins only to the letter before it”; “Letters join to make words”; “Point to the letter”; “Say ba”; “watch a mouth”",
+   "decision": "fixed",
+   "change": "Podcast lines now say six letters never join onward and alif joins only the one before, drop lip watching, and no recording is claimed."
+  },
+  {
+   "id": "AR-G02-R1-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-072 in the review file",
+   "summary": "“There are words for door, book, cup and house”; family words described in English; goodbye",
+   "decision": "fixed",
+   "change": "Podcast now opens the words part with the Arabic 1 greeting reminder and speaks the four label words, and asks nobody to draw people."
+  },
+  {
+   "id": "AR-G02-R1-073",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-073 in the review file",
+   "summary": "1 Right to left — valid; 2 A little — valid contextual shapes, vague; 3 ba — valid 1:1; 4 [Arabic text not kept] — **defective** “Which shape ends a word?” isolated [Arabic text not kept] can end it t",
+   "decision": "fixed",
+   "change": "Unit 1 check A now asks which ba joins the letter before it and names ba in the dot question; the verse item is a plain looking task."
+  },
+  {
+   "id": "AR-G02-R1-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-074 in the review file",
+   "summary": "1 On the right — valid; 2 No, same ones — valid; 3 ba — valid 1:1; 4 [Arabic text not kept] — valid two dots; 5 On right — valid. Q1 and Q5 duplicate direction.",
+   "decision": "fixed",
+   "change": "Unit 1 check B verse question differs from check A, and the duplicate direction item now asks which of two letters is first."
+  },
+  {
+   "id": "AR-G02-R1-075",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-075 in the review file",
+   "summary": "1 [Arabic text not kept] — valid for both connections; 2 alif and ra — valid examples but shown as single alif icon with pair text; 3 ba — valid; 4 Ba then ta — **defective** English sequence is answe",
+   "decision": "fixed",
+   "change": "Unit 2 check A uses dot positions for the pair question, removes the single-letter pictures for a pair answer, and asks about joining after ra."
+  },
+  {
+   "id": "AR-G02-R1-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-076 in the review file",
+   "summary": "1 [Arabic text not kept] — valid two dots, “middle letter” naming imprecise; 2 No — valid dal cannot join next; 3 ba — valid; 4 [Arabic text not kept] — valid when next letter can accept; 5 No starts ",
+   "decision": "fixed",
+   "change": "Unit 2 check B now asks whether dal and waw join the next letter in neutral words, with all six stop letters taught in lesson 6."
+  },
+  {
+   "id": "AR-G02-R1-077",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-077 in the review file",
+   "summary": "1 Fatha — valid for taught short marks; 2 No, sound mark — valid; 3 kasra — **defective sequence**, true in actual 1:1 but taught next unit; 4 [Arabic text not kept] (ba) — **leaked** adult says ba an",
+   "decision": "fixed",
+   "change": "Kasra was removed from unit 3, the untaught comparisons became dot or no-sound choices, and sound-named pictures were removed; transliteration beside tokens is engine behaviour."
+  },
+  {
+   "id": "AR-G02-R1-078",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-078 in the review file",
+   "summary": "1 Above — valid; 2 short a — correct but Roman ba/bu and untaught damma distractor; 3 ba — valid; 4 [Arabic text not kept] (ta) — **leaked** ta printed; 5 a — **leaked** printed a/ta with untaught dam",
+   "decision": "fixed",
+   "change": "Unit 3 check B drops the damma distractor and card pictures that printed the sound, and asks about marks already taught."
+  },
+  {
+   "id": "AR-G02-R1-079",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-079 in the review file",
+   "summary": "1 Kasra — valid; 2 Above — valid; 3 kasra — valid within sequence; 4 i — **leaked** ti already printed; 5 tu — **leaked** printed tu.",
+   "decision": "fixed",
+   "change": "Unit 4 check A no longer pairs sound answers with cards that print the same sound; the mark questions use taught marks only."
+  },
+  {
+   "id": "AR-G02-R1-080",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-080 in the review file",
+   "summary": "1 Fatha and damma — valid only among three taught marks; 2 short i — **leaked** bi printed; 3 ba — valid; 4 [Arabic text not kept] (bu) — **leaked** grown-up says bu, answer says bu; 5 kasra card — va",
+   "decision": "fixed",
+   "change": "Unit 4 check B replaces the grown-up says bu item with a curl question and removes the labelled card pictures from the sound answers."
+  },
+  {
+   "id": "AR-G02-R1-081",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-081 in the review file",
+   "summary": "1 [Arabic text not kept] — valid word, faulty Latin; 2 house — valid; 3 A book — **misleading** Scripture vs ordinary book; 4 [Arabic text not kept] — valid word, faulty Latin; 5 [Arabic text not kept",
+   "decision": "fixed",
+   "change": "Unit 5 check A uses pause-form transliteration and the verse item about a book was replaced by a looking task on verse 1:1."
+  },
+  {
+   "id": "AR-G02-R1-082",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-082 in the review file",
+   "summary": "1 [Arabic text not kept] — valid; 2 Together — valid if smooth whole word, not every letter joined; 3 A book — **misleading**; 4 [Arabic text not kept] — valid meaning; 5 [Arabic text not kept] — vali",
+   "decision": "fixed",
+   "change": "Unit 5 check B verse item was replaced by a looking task and words are in pause form."
+  },
+  {
+   "id": "AR-G02-R1-083",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-083 in the review file",
+   "summary": "1 [Arabic text not kept] — valid; 2 Brother — valid word but picture relation not established; 3 Me, my parents and believers — literal correct, age/context concern; 4 [Arabic text not kept] — **under",
+   "decision": "fixed",
+   "change": "Unit 6 check A names whose brother and father are meant, drops the parents verse, and replaces the kindness item with a word item."
+  },
+  {
+   "id": "AR-G02-R1-084",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-084 in the review file",
+   "summary": "1 [Arabic text not kept] — valid; 2 No — inclusive but not Arabic skill; 3 prayer — literal correct, see R1-064; 4 [Arabic text not kept] — **underdetermined**, hint “Girl” confuses girl with sister; ",
+   "decision": "fixed",
+   "change": "Unit 6 check B replaces the all-families question and the gladness item with word meaning and story-relation items."
+  },
+  {
+   "id": "AR-G02-R1-085",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-085 in the review file",
+   "summary": "1 [Arabic text not kept] — valid; 2 Son — valid; 3 prayer — literal correct, contextual concern; 4 [Arabic text not kept] — **underdetermined** older man can also be a son (and need not be grandfather",
+   "decision": "fixed",
+   "change": "Unit 7 check A defines grandfather and grandmother by parent-of-parent relations and replaces the loss question with a word item."
+  },
+  {
+   "id": "AR-G02-R1-086",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-086 in the review file",
+   "summary": "1 [Arabic text not kept] — valid; 2 Yes — inclusive intend, words apply based on relationships rather than arbitrarily to any family; 3 prayer — literal correct, contextual concern; 4 [Arabic text not",
+   "decision": "fixed",
+   "change": "Unit 7 check B replaces the any-family and point-and-say items with daughter and son meaning items tied to parents."
+  },
+  {
+   "id": "AR-G02-R1-087",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-087 in the review file",
+   "summary": "1 A word beside a thing — incomplete, can be on it or refer by line; 2 Next to its thing — best option but too categorical; 3 A book — **misleading** source; 4 [Arabic text not kept] — valid; 5 [Arabi",
+   "decision": "fixed",
+   "change": "Unit 8 check A defines a label as a word that names a thing, accepts on or by, and removes the Quran book item."
+  },
+  {
+   "id": "AR-G02-R1-088",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-088 in the review file",
+   "summary": "1 [Arabic text not kept] — valid; 2 No — valid; 3 A book — **misleading**; 4 [Arabic text not kept] — valid; 5 Two — best offered key if only cup and book count, table could also be labeled if prompt ",
+   "decision": "fixed",
+   "change": "Unit 8 check B removes the book verse item and the duplicate book label item now asks for the cup card."
+  },
+  {
+   "id": "AR-G02-R1-089",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-089 in the review file",
+   "summary": "Adult cooking, steam; image does not show parent relation; “father reading” inconsistent.",
+   "decision": "fixed",
+   "change": "Lesson 21 now says the cooking man is Lina's father and the sort item describes cooking, so picture and text agree."
+  },
+  {
+   "id": "AR-G02-R1-090",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-090 in the review file",
+   "summary": "Woman reading; calm and modest, but alone, not evidence of motherhood.",
+   "decision": "fixed",
+   "change": "Lesson 22 now says the reading woman is Sami's mother in a made-up story, so motherhood is stated, not inferred."
+  },
+  {
+   "id": "AR-G02-R1-091",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-091 in the review file",
+   "summary": "Boy tying ribbon on parcel; activity is understandable, relation is not visible.",
+   "decision": "fixed",
+   "change": "Lesson 23 now says the boy with the ribbon is Lina's brother and warns that a boy is not always a brother."
+  },
+  {
+   "id": "AR-G02-R1-092",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-092 in the review file",
+   "summary": "Girl painting, paint/brush/table; pleasant but “sister” not derivable.",
+   "decision": "fixed",
+   "change": "Lesson 24 now says the painting girl is Omar's sister and warns that a girl is not always a sister."
+  },
+  {
+   "id": "AR-G02-R1-093",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-093 in the review file",
+   "summary": "Elderly bearded man watering plants, clear action; age/beard not grandparent relation.",
+   "decision": "fixed",
+   "change": "Lesson 25 now says the man watering plants is Lina's grandfather and that age alone does not make a grandfather."
+  },
+  {
+   "id": "AR-G02-R1-094",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-094 in the review file",
+   "summary": "Elderly woman knitting, pleasant, not proof of relation.",
+   "decision": "fixed",
+   "change": "Lesson 26 now says the knitting woman is Sami's grandmother and that age alone does not make a grandmother."
+  },
+  {
+   "id": "AR-G02-R1-095",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-095 in the review file",
+   "summary": "Child in yellow jumper playing blocks; no shoe/ball, “son” inferred from child.",
+   "decision": "fixed",
+   "change": "Lesson 27 story is now aligned to the boy with blocks as the son of parents, with no shoe or ball."
+  },
+  {
+   "id": "AR-G02-R1-096",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-096 in the review file",
+   "summary": "Girl drawing, no shoe; “daughter” not established.",
+   "decision": "fixed",
+   "change": "Lesson 28 story is now aligned to the drawing girl as the daughter of parents, with no shoe."
+  },
+  {
+   "id": "AR-G02-R1-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-097 in the review file",
+   "summary": "Plain closed blue book; accurate everyday book, cannot represent Scripture specifically.",
+   "decision": "fixed",
+   "change": "The closed book picture is now used only for the everyday word for book; no verse question points at it any more."
+  },
+  {
+   "id": "AR-G02-R1-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-098 in the review file",
+   "summary": "Clear water tumbler; register calls a cup, plausible also “glass.”",
+   "decision": "fixed",
+   "change": "The adult note of the cup lesson says a glass or a cup both fit the picture; the adult guide says pictures can replace real things."
+  },
+  {
+   "id": "AR-G02-R1-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-099 in the review file",
+   "summary": "Detached house, helpful clear icon, not universal or evidence of safety.",
+   "decision": "fixed",
+   "change": "The house story says some people live in flats and every home is welcome, and no child is asked about their own home."
+  },
+  {
+   "id": "AR-G02-R1-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-100 in the review file",
+   "summary": "Clear closed door, handle; meaning obvious, useful. No visual defect itself. Check caption answer leak and physical labeling safety.",
+   "decision": "fixed",
+   "change": "Label tasks now use drawn pictures rather than a real door, keeping the clear door picture and matching Arabic cards."
+  },
+  {
+   "id": "AR-G02-R1-101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-101 in the review file",
+   "summary": "Small sailing boat; shape mnemonic boat hull but mast/sail and no dot could confuse outline.",
+   "decision": "fixed",
+   "change": "The boat picture now has a caption saying it only helps with the wide shape and that ba also has a dot below."
+  },
+  {
+   "id": "AR-G02-R1-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-102 in the review file",
+   "summary": "Rendered basic glyphs and vowel marks correct in representative cards. Main problem Roman labels and legibility of dots/marks at child size.",
+   "decision": "rejected",
+   "reason": "The sound cards are correct and legible in a rendered page; hiding transliteration is not possible because the engine prints it beside each token anyway."
+  },
+  {
+   "id": "AR-G02-R1-103",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-103 in the review file",
+   "summary": "Contextual pieces visually plausible, but isolated contextual fragments not actual joining, and position-only rule false.",
+   "decision": "fixed",
+   "change": "Real joined pairs without Latin names and a three-ba practice row were added, and fragments are described by which side joins."
+  },
+  {
+   "id": "AR-G02-R1-104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-104 in the review file",
+   "summary": "Left arrow and colored endpoint enable direction; marker may be confused as punctuation or left/right endpoint; English labels potentially disclose answer.",
+   "decision": "fixed",
+   "change": "The end-of-line drawing was redrawn with an arrow, a Start label and an End bar, and a joined Arabic pair was added to lesson 1."
+  },
+  {
+   "id": "AR-G02-R1-105",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-105 in the review file",
+   "summary": "Cards' Arabic is visually plausible and correct at checked instances; full marks beyond Grade 2 sequence, Latin lengths lost and labels leak answers.",
+   "decision": "fixed",
+   "change": "Word cards were regenerated in pause form with matching transliteration; the word stays adult-modelled and extra marks are flagged as later learning."
+  },
+  {
+   "id": "AR-G02-R1-106",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-106 in the review file",
+   "summary": "Repeated highlighted English boxes; no unambiguous perspective, limited branches. Highlight is useful as guided example, not scored answer.",
+   "decision": "fixed",
+   "change": "Family trees were redrawn around one made-up child with a parents-only tree for son and daughter, and text alternatives describe them."
+  },
+  {
+   "id": "AR-G02-R1-107",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding AR-G02-R1-107 in the review file",
+   "summary": "Arabic vocabulary of the course, pp. 325–327; record ar-g02.vocabulary.",
+   "decision": "fixed",
+   "change": "The vocabulary now separates letter names from marked syllables and gives pause-form transliteration for all twelve nouns."
+  },
+  {
+   "id": "AR-G02-R1-108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding AR-G02-R1-108 in the review file",
+   "summary": "source registers pp. 297–324, ar-g02.vocabulary pp. 325–327.",
+   "decision": "rejected",
+   "reason": "A qualified Arabic teacher sign-off cannot be obtained by an AI session; the course keeps saying none has checked it, and no per-mark source was opened."
+  },
+  {
+   "id": "AR-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "finding AR-001 in the review file",
+   "summary": "Broken bidirectional (BiDi) rendering scrambles Arabic words, letters, and vowel marks across the entire course",
+   "decision": "rejected",
+   "reason": "Checked in a Chrome rendering of lesson, print and check pages: words, joined shapes, vowel marks and the verse render correctly; the breakage is PDF text extraction."
+  },
+  {
+   "id": "AR-002",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "finding AR-002 in the review file",
+   "summary": "Qur'an 1:1 question in Unit 1, 2, 3, and 4 checks misstates the Arabic text or assumes unseen marks",
+   "decision": "rejected",
+   "reason": "The verse renders correctly in Chrome from the frozen record. Questions were simplified anyway, and a magnified callout would need an engine change."
+  },
+  {
+   "id": "AR-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding AR-003 in the review file",
+   "summary": "Unintroduced letters and diacritics (shaddah, sukun, hamza, tanwin, ta marbuta, kaf, jim, kha, nun, ya, lam) are used without being taught",
+   "decision": "fixed",
+   "change": "Case endings were dropped from all nouns, long vowel and doubling explanations removed, and extra marks and letters are flagged for the grown-up as taught later."
+  },
+  {
+   "id": "AR-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding AR-004 in the review file",
+   "summary": "Inconsistent Latin transliteration (babun vs. bab, abun vs. ab, jaddatun vs. jaddah)",
+   "decision": "fixed",
+   "change": "Vocabulary cards, stories and say prompts now all use the pause forms, with long vowels marked in the transliteration."
+  },
+  {
+   "id": "AR-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding AR-005 in the review file",
+   "summary": "Unit 1, Lesson 2 \"Story\" references alif / ta cards and Words to see table omits the joined-form label and drops Arabic characters",
+   "decision": "rejected",
+   "reason": "A rendered vocabulary table shows every joined form and alif correctly, so the blanks and the digit one are artifacts of the PDF text layer."
+  },
+  {
+   "id": "AR-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding AR-006 in the review file",
+   "summary": "Unit 2, Lesson 6 calls non-connecting letters \"shy letters\"—fine metaphor, but omits the other two standard non-connectors ([Arabic text not kept], [Arabic text not kept]) without saying so",
+   "decision": "fixed",
+   "change": "Lesson 6 and the unit 2 summary now name all six letters that never join onward, including dhal and zay."
+  },
+  {
+   "id": "AR-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding AR-007 in the review file",
+   "summary": "Minor typos in Show me the answer and Try another example labels",
+   "decision": "rejected",
+   "reason": "The rendered answer text shows the full letter names with their final mark; the shortened strings are PDF extraction losses, not record text."
+  },
+  {
+   "id": "AR-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding AR-008 in the review file",
+   "summary": "Unit 1–8 checks repeat the exact same Qur'an question verbatim in both Form A and Form B",
+   "decision": "fixed",
+   "change": "The source item of each unit now asks a different question in check A and check B, all on the first line of al-Fatihah."
+  },
+  {
+   "id": "AR-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding AR-009 in the review file",
+   "summary": "Hint/feedback quality is unhelpful across almost every multiple-choice item",
+   "decision": "fixed",
+   "change": "Generic feedback was replaced with sentences saying what each chosen card or answer is and why."
+  },
+  {
+   "id": "AR-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding AR-010 in the review file",
+   "summary": "Adults' guide contradicts course page on audio",
+   "decision": "fixed",
+   "change": "The adult guide now says Listen reads the English words only and never the Arabic."
+  },
+  {
+   "id": "AR-011",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding AR-011 in the review file",
+   "summary": "Unit 8, Lesson 30–31 wording inconsistency: \"on\" vs. \"beside\"",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "PED-001",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding PED-001 in the review file",
+   "summary": "Unit 6–7 \"Never ask about your child's family\" vs. Final exhibition and My work prompts",
+   "decision": "fixed",
+   "change": "The family picture case in the exhibition was replaced with a house picture and the room is made up, so objects alone are enough."
+  },
+  {
+   "id": "PIC-001",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding PIC-001 in the review file",
+   "summary": "Unit 5–8 checks show the AI object pictures after the answer/hint section rather than beside the question options",
+   "decision": "rejected",
+   "reason": "Where pictures sit in the PDF is decided by the shared review-pdf tool and page templates, which are outside this course."
+  },
+  {
+   "id": "AR-012",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "finding AR-012 in the review file",
+   "summary": "vocabulary.yaml table omits Arabic characters (alif, ta-a, ta-u, ab, umm, akh, ukht, jadd, jaddah) and drops vowel marks (harakat / tanwin) from ba-a, mim-a, ba-i, ba-u, ta-i, bayt, ibn, bint — p. 325",
+   "decision": "rejected",
+   "reason": "The rendered table shows all letters and vowel marks and the records hold them; the blank cells come from the PDF text layer. Case endings were removed by design."
+  },
+  {
+   "id": "AR-013",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding AR-013 in the review file",
+   "summary": "vocabulary.yaml table uses isolated [Arabic text not kept] / [Arabic text not kept] instead of joined positional forms ([Arabic text not kept], [Arabic text not kept], [Arabic text not kept], [Arabic ",
+   "decision": "rejected",
+   "reason": "A rendered table shows the start, middle and end forms as distinct joined shapes; the single glyph seen is a PDF extraction artifact."
+  },
+  {
+   "id": "AR-014",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding AR-014 in the review file",
+   "summary": "Inconsistent transliteration in vocabulary.yaml: ba-a is listed as ba instead of ba with vowel mark clarified, and bayt/ab/umm IDs use pausal forms while Latin columns use -un (tanwin) — p. 325–326: M",
+   "decision": "fixed",
+   "change": "Master vocabulary now gives letter names for letter entries, syllables for marked letters and pause forms for nouns, matching the Latin column."
+  },
+  {
+   "id": "AR-015",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding AR-015 in the review file",
+   "summary": "OCR/layout artifacts and garbled text in Sources and vocabulary.yaml (\"Al\" for \"AI\", scrambled \"Thatcher, Arabic teacher\" lines) — p. 322–326: Copy-editing / export formatting issue across the picture",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-016",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding AR-016 in the review file",
+   "summary": "Picture register (register.yaml) entries for A door and A boat are swapped/misaligned on p. 324, and is-g02-* / hd-g02-* asset IDs are reused across courses without noting ar-g02 usage — p. 324, 331–3",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred unless marked fixed. This is the sign-off of the AI that revised the course, under the founder’s instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

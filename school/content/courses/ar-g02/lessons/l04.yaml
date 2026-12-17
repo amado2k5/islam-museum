@@ -1,0 +1,196 @@
+id: ar-g02.u1.l4
+unit: ar-g02.u1
+number: 4
+slug: ba-at-end
+title: Ba at the end
+question: What does it look like at the end?
+outcome:
+  id: ar-g02.u1.o4
+  can: find ba joined at the end
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: The last letter of a word. Which side is it on?
+    options:
+    - id: a
+      text: On the left
+      picture: ar-g02-arrow-right-left
+      correct: true
+      feedback: Yes. That is where the line ends.
+    - id: b
+      text: On the right
+      picture: ar-g02-arrow-left-right
+      feedback: Arabic starts on the right side.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think which way we read.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-ba-end-card
+  - type: story
+    text: 'Ba at the end keeps one dot below.
+
+
+      It sits on the left of the word.
+
+
+      Sometimes the letter before can join it.
+
+
+      Then a line comes in from the right.
+
+
+      Look at ta and ba together.
+
+
+      Ba is joined at the end.
+
+
+      Now look at the word for door.
+
+
+      Alif comes before the last ba.
+
+
+      Alif never joins the next letter.
+
+
+      So that last ba stands alone.
+
+
+      It keeps its wide boat shape.
+
+
+      Lina reads from right to left.
+
+
+      She stops at the last letter.
+
+
+      She looks for the joining line.
+
+
+      Ta at the end has two dots above.'
+  - type: figure
+    asset: ar-g02-pair-tb
+  - type: figure
+    asset: ar-g02-wc-bab
+  - type: words
+    title: Words to see
+    entries:
+    - ba-end
+    - ba-start
+    - ta-end
+  - type: example
+    title: Watch how
+    setup: Watch how Lina finds the end.
+    moves:
+    - label: Start
+      text: Right.
+    - label: Move
+      text: Left.
+    - label: End
+      text: '{w:ba-end}'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the shapes.
+    categories:
+    - id: start
+      label: Line on the left
+    - id: end
+      label: Line on the right
+    items:
+    - id: i1
+      text: '{w:ba-start}'
+      category: start
+      feedback: Yes. That is ba joining on its left.
+    - id: i2
+      text: '{w:ba-end}'
+      category: end
+      feedback: Yes. That is ba joined on its right.
+    - id: i3
+      text: '{w:ta-start}'
+      category: start
+      feedback: Yes. That is ta joining on its left.
+    hint: Which side has the joining line?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is ba at the end?
+    options:
+    - id: a
+      text: '{w:ba-end}'
+      correct: true
+      feedback: Yes. That is ba joined on its right.
+    - id: b
+      text: '{w:ba-start}'
+      feedback: That is ba joining on its left. Read the question again.
+    - id: c
+      text: '{w:ta-end}'
+      feedback: That is ta joined on its right. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Count the dots. Find the boat.
+    retry:
+      prompt: Which end shape has two dots above?
+      options:
+      - id: a
+        text: '{w:ta-end}'
+        correct: true
+        feedback: Yes. That is ta joined on its right.
+      - id: b
+        text: '{w:ba-end}'
+        feedback: That is ba joined on its right. Read the question again.
+      - id: c
+        text: '{w:ba}'
+        feedback: That is ba alone, one dot below. Read the question again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "The last letter is on the left."
+recall:
+- id: ar-g02.u1.l4.r1
+  q: Where is the end of a word?
+  a: On the left.
+- id: ar-g02.u1.l4.r2
+  q: How many dots has ba?
+  a: One.
+paper:
+  title: End shape
+  text: Draw ba with a wide boat shape.
+adult_note: Read a short word and point to its last letter.

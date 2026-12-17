@@ -1,0 +1,101 @@
+id: qr-g02.exhibition
+title: Follow and tell
+minutes: 20
+intro: Choose one surah. Follow it with a grown-up who recites. Tell its message. You may do this on two days.
+steps:
+- title: Choose
+  text: Pick al-Fatihah, al-Falaq or al-Nas.
+- title: Follow
+  text: Put your finger on the line.
+- title: Tell
+  text: Say its message.
+- title: Draw
+  text: Draw a lamp, a sky or a path.
+cards:
+  sources:
+  - id: s-f
+    label: Al-Fatihah
+    ref: q:1:2
+    prompt: Whom does it praise?
+  - id: s-fa
+    label: Daybreak
+    ref: q:113:1
+    prompt: Whom do we ask?
+  - id: s-na
+    label: People
+    ref: q:114:1
+    prompt: Which word repeats?
+  - id: s-path
+    label: The path
+    ref: q:1:6
+    prompt: What do we ask for?
+  places:
+  - id: p-home
+    label: At home
+    prompt: Who can recite with you?
+    caution: Ask a grown-up.
+  - id: p-mosque
+    label: A mosque
+    prompt: Who listens there?
+    caution: Go with a grown-up.
+  - id: p-window
+    label: A window
+    prompt: Can you watch daybreak?
+    caution: Stay safe inside.
+  cases:
+  - id: c-loud
+    label: A noisy toy
+    prompt: Recitation starts. What helps?
+  - id: c-idea
+    label: Unkind words
+    prompt: What can you do?
+  - id: c-night
+    label: Bedtime
+    prompt: What can you ask?
+  - id: c-envy
+    label: A friend's bicycle
+    prompt: What can you say?
+example:
+  theme: Ask for safety
+  source: Daybreak
+  place: A window
+  case: Bedtime
+  link: At bedtime, we ask Allah to keep us safe.
+models:
+- level: clear
+  label: Al-Falaq asks to keep us safe.
+  comment: This gives the message.
+- level: strong
+  label: I followed al-Falaq. It asks the Lord of daybreak for safety.
+  comment: This shows following and meaning.
+rubric:
+- criterion: Following
+  look: Follows by finger, eyes or ear.
+  clear: Follows with help.
+  strong: Can show right to left.
+- criterion: Listening
+  look: Pays attention in any comfy way.
+  clear: Listens with help.
+  strong: Shows what was heard.
+- criterion: Message
+  look: Says, points or signs it.
+  clear: Tells it with help.
+  strong: Tells it alone.
+- criterion: Care
+  look: Kind and safe.
+  clear: Knows to ask a grown-up.
+  strong: Can say who to ask.
+paper: Draw a lamp, sky or path. Do not draw unseen things.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json

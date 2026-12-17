@@ -1,0 +1,198 @@
+id: ar-g02.u7.l27
+unit: ar-g02.u7
+number: 27
+slug: word-son
+title: The word for son
+question: What is the word for son?
+outcome:
+  id: ar-g02.u7.o3
+  can: match the word to the son in a story
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a son?
+    options:
+    - id: a
+      text: '{w:ibn}'
+      correct: true
+      feedback: Yes. That is the word for son.
+    - id: b
+      text: '{w:bint}'
+      feedback: That is the word for daughter. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Omar's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-boy
+  - type: story
+    text: 'This is a made-up story about a family.
+
+
+      The boy playing with blocks is their son.
+
+
+      The word for son is ibn.
+
+
+      A son is a boy child of parents.
+
+
+      Omar points to the boy in the story.
+
+
+      He says ibn.
+
+
+      It starts with alif, then ba and nun.
+
+
+      Ba has one dot below.
+
+
+      Nun has one dot above.
+
+
+      A grown-up says it first.
+
+
+      Omar says it after them.
+
+
+      He counts the two dots.
+
+
+      The same boy can be a brother too.
+
+
+      It depends on who is speaking.
+
+
+      Words can name any family.
+
+
+      Then he draws a box for it.'
+  - type: figure
+    asset: ar-g02-wc-ibn
+  - type: figure
+    asset: ar-g02-tree-son
+  - type: words
+    title: Words to see
+    entries:
+    - ibn
+    - bint
+    - ab
+    - jadd
+  - type: example
+    title: Watch how
+    setup: Watch how Omar says it.
+    moves:
+    - label: Picture
+      text: A boy.
+    - label: Card
+      text: '{w:ibn}'
+    - label: Say
+      text: ibn
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: boy
+      label: Son
+    - id: girl
+      label: Daughter
+    items:
+    - id: i1
+      text: '{w:ibn}'
+      category: boy
+      feedback: Yes. That is the word for son.
+    - id: i2
+      text: '{w:bint}'
+      category: girl
+      feedback: Yes. That is the word for daughter.
+    - id: i3
+      text: The son in our story
+      category: boy
+      feedback: Yes. You matched it.
+    hint: Who is each word for?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means son?
+    options:
+    - id: a
+      text: '{w:ibn}'
+      correct: true
+      feedback: Yes. That is the word for son.
+    - id: b
+      text: '{w:bint}'
+      feedback: That is the word for daughter. Read the question again.
+    - id: c
+      text: '{w:ab}'
+      feedback: That is the word for father. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Omar's card.
+    retry:
+      prompt: A story shows a son. Which word?
+      options:
+      - id: a
+        text: '{w:ibn}'
+        correct: true
+        feedback: Yes. That is the word for son.
+      - id: b
+        text: '{w:jaddah}'
+        feedback: That is the word for grandmother. Read the question again.
+      - id: c
+        text: '{w:umm}'
+        feedback: That is the word for mother. Read the question again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for son.
+recall:
+- id: ar-g02.u7.l27.r1
+  q: What is the word for son?
+  a: '{w:ibn}'
+- id: ar-g02.u7.l27.r2
+  q: Are all families alike?
+  a: No.
+paper:
+  title: Word box
+  text: Draw a box and the word.
+adult_note: Keep it gentle.
