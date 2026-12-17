@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: حصار غزنة سنة 1222م بين إمبراطورية المغول والدولة الخوارزمية; حصار تفليس سنة 1226م بين الدولة الخوارزمية ومملكة جورجيا; معركة آمد سنة 1231م بين سلاجقة الروم بقيادة كيقباد والأيوبيون بقيادة الكامل; معركة جرز سنة 1231م بين تاج قشتالة وطائفة مرسية. Record regions for geographic spread: persia-central-asia, anatolia-balkans, andalus-europe. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
