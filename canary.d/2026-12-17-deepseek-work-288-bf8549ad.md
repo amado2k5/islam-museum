@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: حصار أدرنة سنة 1913م بين قوات محمد الخامس رشاد وحامية أدرنة; معركة أم السويغ سنة 1915م بين الجمهورية الفرنسية الثالثة وتونسيون; معركة كوت الثانية سنة 1917م بين الجيش البريطاني والجيش العثماني; معركة غزة الثالثة سنة 1917م بين الدولة العثمانية والمملكة المتحدة لبريطانيا العظمى وأيرلندا. Record regions for geographic spread: anatolia-balkans, maghreb, levant-iraq. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

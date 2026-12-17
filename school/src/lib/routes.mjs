@@ -22,6 +22,7 @@ export function makeRoutes(site) {
     courseExplore: (c) => `${course(c)}explore/`,
     coursePractice: (c) => `${course(c)}practice/`,
     courseAdults: (c) => `${course(c)}parents-and-teachers/`,
+    courses: () => "/en/courses/",
     explore: () => "/en/explore/",
     practice: () => "/en/practice/",
     work: () => "/en/my-work/",

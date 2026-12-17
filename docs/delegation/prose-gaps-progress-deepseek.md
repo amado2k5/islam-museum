@@ -545,3 +545,21 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **13 Dec 2026, packet `deepseek-work-280` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
 - **17 Dec 2026, packet `deepseek-work-281` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.
 - **13 Dec 2026, packet `deepseek-work-282` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-283` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-284` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-285` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **17 Dec 2026, packet `deepseek-work-286` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.
+- **13 Dec 2026, packet `deepseek-work-287` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-288` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-289` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **17 Dec 2026, packet `deepseek-work-290` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.
+- **13 Dec 2026, packet `deepseek-work-291` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-292` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-293` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **17 Dec 2026, packet `deepseek-work-294` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.
+- **13 Dec 2026, packet `deepseek-work-295` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-296` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-297` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **17 Dec 2026, packet `deepseek-work-298` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.
+- **13 Dec 2026, packet `deepseek-work-299` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-300` (4 event pages).** Generated from the records' own sides and dates; gates run per train.

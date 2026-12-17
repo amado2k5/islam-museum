@@ -147,8 +147,8 @@ export async function buildSite(opts = {}) {
     pngIcons: [],
     words: vocabularyWords,
     latin: (s) => translitText(s, vocabularyWords),
-    // Where "Courses" leads: the grade's list while every course is of one grade, else the home page's cards.
-    coursesUrl: new Set(listed.map((c) => c.grade)).size === 1 ? routes.grade(primary) : routes.home(),
+    // Where "Courses" leads: the grade's list while every course is of one grade, else the list of every grade's.
+    coursesUrl: new Set(listed.map((c) => c.grade)).size === 1 ? routes.grade(primary) : routes.courses(),
     seq: () => ++ctx._n, _n: 0,
   };
   const search = hashed("search", "json", JSON.stringify({ items: searchIndex(ctx, courses, routes), aliases: ALIASES }));
@@ -208,6 +208,7 @@ export async function buildSite(opts = {}) {
   const newest = (...dates) => dates.flat().filter(Boolean).sort().pop();
   const siteDate = newest(courses.flatMap((c) => [c.updated, ...c.unitRecords.map((u) => u.updated), ...c.lessonRecords.map((l) => l.updated)]));
   page(P.homePage(ctx), siteDate);
+  if (ctx.coursesUrl === routes.courses()) page(P.coursesPage(ctx), siteDate);
   const byGrade = new Map();
   for (const c of courses) { if (!byGrade.has(c.grade)) byGrade.set(c.grade, []); byGrade.get(c.grade).push(c); }
   for (const [gid, list] of byGrade) page(P.gradePage(ctx, site.catalog.grades.find((g) => g.id === gid), list), newest(list.map((c) => c.updated)));
