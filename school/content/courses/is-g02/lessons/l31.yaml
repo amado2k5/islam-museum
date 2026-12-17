@@ -17,6 +17,7 @@ band: 1-2
 terms: []
 sources:
 - h:bukhari-1902
+- h:bukhari-2989
 steps:
 - id: home
   title: Home
@@ -91,7 +92,10 @@ steps:
       He shares time and a toy.
 
 
-      Give when you are able.'
+      Give when you are able.
+
+
+      A good word counts as charity too.'
   - type: example
     title: Watch how
     setup: Watch what Omar shares.
@@ -104,6 +108,10 @@ steps:
     title: Where this comes from
     text: A grown-up can open the source below.
     source: h:bukhari-1902
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-2989
 - id: try
   title: Try
   minutes: 2

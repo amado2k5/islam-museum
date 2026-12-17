@@ -28,9 +28,9 @@ steps:
     prompt: A seed is in the pot. What now?
     options:
     - id: a
-      text: Water it and wait.
+      text: Check the soil and wait.
       correct: true
-      feedback: Yes. Waiting is part of growing.
+      feedback: Yes. Water it when it needs it.
     - id: b
       text: Dig it up each hour.
       feedback: That stops it growing.

@@ -165,12 +165,10 @@ checks:
       options:
       - id: a
         text: Whisper or wait.
-        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
         text: Shout.
-        picture: is-g02-drum
         feedback: Too loud.
       unsure: That is fine. Look at the pictures again.
       hint: Think back to the story.

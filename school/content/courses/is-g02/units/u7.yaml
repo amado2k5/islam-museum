@@ -19,7 +19,7 @@ summary_points:
 key_visual: is-g02-moon-crescent
 handout:
   title: Moon drawing
-  task: Draw a thin, half and full moon.
+  task: Draw a thin, half and full moon. These show the first half of a month.
   needs: Paper and a pencil. A grown-up.
 investigation:
   id: is-g02.u7.inv
@@ -163,17 +163,17 @@ checks:
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A friend does not fast. What is kind?
+      prompt: A grown-up does not fast today. What is kind?
       options:
       - id: a
-        text: Be kind, do not judge.
+        text: Be kind, do not judge
         correct: true
         feedback: Yes.
       - id: b
-        text: Say they are bad.
-        feedback: Never.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think back to the story.
+        text: Say they are doing wrong
+        feedback: Some grown-ups are excused.
+      unsure: That is fine.
+      hint: Think about what the lesson said.
   b:
     id: is-g02.u7.cb
     title: Check B
