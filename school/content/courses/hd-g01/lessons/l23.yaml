@@ -1,0 +1,148 @@
+id: hd-g01.u6.l3
+unit: hd-g01.u6
+number: 23
+slug: stone-on-the-path
+title: A stone on the path
+question: What about a stone on the path?
+outcome:
+  id: hd-g01.u6.o3
+  can: move a small stone with a grown-up
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: path
+    term: path
+    plain: the way where people walk
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A stone lies in the path.
+      - type: figure
+        asset: hd-g01-path-stone
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might we move it?
+        options:
+          - id: so-no-one-trips
+            text: So no one trips
+            correct: true
+            feedback: Yes. It keeps people safe.
+            picture: hd-g01-clear-path
+          - id: to-make-a-noise
+            text: To make a noise
+            feedback: Moving it keeps people safe.
+            picture: is-g01-drum
+          - id: to-hide-it
+            text: To hide it
+            feedback: Moving it keeps people safe.
+            picture: is-g01-closed-door
+        unsure: What could happen?
+        hint: Who walks there?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor walks with her trusted grown-up. She sees a small stone. Someone might trip on it. Noor asks before she touches it. Her trusted grown-up says it is safe. Noor moves it to the side. Now the path is clear. People can walk happily.
+      - type: gloss
+        term: path
+      - type: source
+        ref: h:bukhari-2989
+        teach: A report says Prophet Muhammad taught this. Moving harm from the way is charity.
+      - type: example
+        title: Hear how Noor clears
+        setup: A stone is on the path.
+        moves:
+          - label: Ask
+            text: She asks her trusted grown-up.
+          - label: Move
+            text: She moves it to the side.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Where does the stone go?
+        options:
+          - id: to-the-side
+            text: To the side
+            correct: true
+            feedback: Yes. Out of the way.
+            picture: hd-g01-clear-path
+          - id: in-the-middle
+            text: In the middle
+            feedback: People could trip there.
+            picture: hd-g01-path-stone
+          - id: in-a-cup
+            text: In a cup
+            feedback: Cups are for drinks, not stones.
+            picture: is-g01-cup
+        unsure: What did Noor do?
+        hint: Keep the walking way clear.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A toy truck is by the door?
+        options:
+          - id: move-it-to-its-box
+            text: Move it to its box
+            correct: true
+            feedback: Yes. No one trips.
+            picture: is-g01-toys
+          - id: leave-it-there
+            text: Leave it there
+            feedback: Someone may trip.
+            picture: is-g01-closed-door
+          - id: stand-on-it
+            text: Stand on it
+            feedback: It could break.
+            picture: is-g01-broken-cup
+        unsure: What did Noor do?
+        hint: Who walks by?
+        retry:
+          prompt: You see something sharp. What now?
+          options:
+            - id: tell-a-trusted-grown-up
+              text: Tell a trusted grown-up
+              correct: true
+              feedback: Yes. Trusted grown-ups handle that.
+              picture: is-g01-heart-card
+            - id: pick-it-up
+              text: Pick it up
+              feedback: Sharp things are not for you.
+              picture: is-g01-broken-cup
+            - id: kick-it
+              text: Kick it
+              feedback: Ask a trusted grown-up instead.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Move one safe thing with a trusted grown-up.
+        criteria:
+          - I asked first.
+          - I cleared the way.
+recall:
+  - id: hd-g01.u6.l3.r1
+    q: Why move a stone?
+    a: So no one trips.
+  - id: hd-g01.u6.l3.r2
+    q: Who helps with sharp things?
+    a: A trusted grown-up.
+paper:
+  title: On paper
+  text: Draw a clear path. Or tell it.
+band: 1-2
+adult_note: Practise indoors with soft things. Outdoors, you decide what may be touched. Wash hands after.

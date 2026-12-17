@@ -1,0 +1,177 @@
+id: is-g04.u7.l27
+unit: is-g04.u7
+number: 27
+slug: in-your-care
+title: Who is looking after what?
+question: What is each person looking after?
+outcome:
+  id: is-g04.u7.o3
+  can: name something in your care, using the report about shepherds
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: shepherd
+  term: shepherd
+  plain: a person who looks after sheep and keeps them safe
+- id: care
+  term: care
+  plain: looking after someone or something well
+- id: servant
+  term: servant
+  plain: a person who works for someone
+sources:
+- h:bukhari-893
+steps:
+- id: open
+  title: The sheep picture
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-sheep-hill, caption: "A flock needs someone to watch over it." }
+  - type: story
+    text: |-
+      A picture shows a flock on a hill. Someone has to watch it and count the sheep.
+
+      Mina asks, Is a shepherd the only one who looks after things?
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think Mina will find?
+    options:
+    - id: many
+      text: Many people have something in their care.
+      correct: true
+      feedback: Yes. The report you will read names several people.
+    - id: one
+      text: Only people with sheep have something in their care.
+      feedback: Sheep are one kind of care. There are others.
+    - id: rich
+      text: Only people with money have something in their care.
+      feedback: Care is not about money. A job or a book can be in your care.
+    unsure: Think of jobs that have no sheep at all.
+    hint: Is a sheep the only thing that needs looking after?
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-893
+    teach_heading: What this report says
+    teach: A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says this. Each of you is like a shepherd. Each will be asked about those in their care.
+    applies: The report uses the picture of a shepherd. We use it to think about what is in our own care.
+  - type: gloss
+    term: shepherd
+  - type: gloss
+    term: care
+  - type: gloss
+    term: servant
+  - type: text
+    text: The report names a ruler and the people. It names a man and his household. It names a woman and her husband's home. It names a servant and what is trusted to them.
+
+      These are four examples, not a list of every job. The report speaks of people of its time. Women and men can have many kinds of care.
+  - type: figure
+    asset: is-g04-u7-carers
+  - type: text
+    text: The report uses the shepherd as a picture for people. Each one has a care of their own.
+- id: try
+  title: Match the care
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: A servant is given the keys to a store room.
+    moves:
+    - label: Who has care?
+      text: The servant does.
+    - label: What is in it?
+      text: The keys and the store room.
+    - label: What follows?
+      text: The servant looks after them, as something trusted to them.
+  - type: sort
+    id: match
+    evidence: guided
+    prompt: Who looks after what, in the report?
+    categories:
+    - id: ruler
+      label: A ruler
+    - id: man
+      label: A man
+    - id: servant
+      label: A servant
+    items:
+    - id: i1
+      text: The people.
+      category: ruler
+      feedback: The report names the ruler with the people.
+    - id: i2
+      text: His household.
+      category: man
+      feedback: The report names a man with his household.
+    - id: i3
+      text: What their master trusts to them.
+      category: servant
+      feedback: The report names this for a servant.
+    hint: Look back at the picture with four cards.
+  - type: text
+    text: A child is not a ruler. Still, the picture fits small things too. You might look after a borrowed book or a class job.
+
+      Children practise small, safe jobs. Grown-ups look after safety and carry the grown-up jobs.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Think about one job at a time. What was given to the child?
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Rania has the job of putting the art brushes back in their jar. What is in her care?
+    options:
+    - id: brushes
+      text: The brush job she agreed to do.
+      correct: true
+      feedback: Yes. The job was given to her, so it is in her care.
+    - id: school
+      text: Everything in the art room.
+      feedback: Her job is smaller. It is the brushes after art.
+    - id: nothing
+      text: Nothing, because she is a child.
+      feedback: A child can look after a small thing well.
+    unsure: What exactly was she asked to do?
+    hint: Care is for what has been given to you.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: given
+        text: It was given to her to look after.
+        correct: true
+        feedback: Yes. That is what puts a thing in your care.
+      - id: big
+        text: She used a brush in art.
+        feedback: Using a thing does not give you the job. She was asked to do it.
+      - id: own
+        text: She owns the brushes now.
+        feedback: She does not own them. She looks after them.
+    retry:
+      prompt: Ben holds the class book for the reading corner this week. What is in his care?
+      options:
+      - id: book
+        text: The class book and keeping it safe.
+        correct: true
+        feedback: Yes. It was given to him to look after.
+      - id: all
+        text: Every book in the reading corner, for ever.
+        feedback: His care is one class book, for this week.
+      - id: none
+        text: Nothing, because the book is not his.
+        feedback: Not owning it is why he looks after it carefully.
+recall:
+- id: is-g04.u7.l27.r1
+  q: Which report uses the picture of a shepherd?
+  a: A report in Sahih al-Bukhari, number 893, narrated by Abdullah ibn Umar.
+- id: is-g04.u7.l27.r2
+  q: What can a child have in their care?
+  a: Something given to them, such as a borrowed book or a small class job.
+paper:
+  title: My care circle
+  text: Draw one big circle. Write In my care inside it. Draw two or three small things a child might look after. Keep it for yourself.

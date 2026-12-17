@@ -1,0 +1,257 @@
+id: is-g01.u5
+number: 5
+slug: unit-5
+title: A journey and all five
+question: What are Hajj and all five?
+intro: We meet Hajj, a special journey. Then all five together.
+lessons:
+  - is-g01.u5.l1
+  - is-g01.u5.l2
+  - is-g01.u5.l3
+  - is-g01.u5.l4
+likely_error: Every Muslim must go to Makkah now.
+repair: Hajj is for grown-ups who are able.
+summary_points:
+  - Hajj is a special journey of worship.
+  - Makkah has the Kaaba.
+  - "The five: shahada, salah, zakat, fasting, Hajj."
+key_visual: is-g01-suitcase
+handout:
+  title: My five cards
+  task: Choose a card for each pillar.
+  needs: Five small papers, with help.
+investigation:
+  id: is-g01.u5.inv
+  title: The five card path
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: A grown-up draws five simple cards. Lay them in a path.
+        - type: figure
+          asset: is-g01-suitcase
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Point to each while you hear its name.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u5.ca
+    title: Check A
+    items:
+      - id: is-g01.u5.ca.1
+        goal: is-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which pillar is a special journey?"
+        type: choice
+        prompt: Which pillar is a special journey?
+        options:
+          - id: hajj
+            text: Hajj
+            correct: true
+            feedback: Yes. To Makkah.
+          - id: salah
+            text: Salah
+            feedback: Salah is prayer.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is giving.
+        unsure: Which one travels?
+        hint: Think of the packed bag.
+      - id: is-g01.u5.ca.2
+        goal: is-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Where do Muslims go for Hajj?"
+        type: choice
+        prompt: Where do Muslims go for Hajj?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes. The Kaaba is there.
+          - id: any-big-city
+            text: Any big city
+            feedback: Hajj is in Makkah.
+          - id: a-garden-at-home
+            text: A garden at home
+            feedback: Hajj is in Makkah.
+        unsure: Which city?
+        hint: Think of the Kaaba.
+      - id: is-g01.u5.ca.3
+        goal: is-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: How many main things does the report name?"
+        show: h:bukhari-8
+        type: choice
+        prompt: How many main things does the report name?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes. Five.
+          - id: four
+            text: Four
+            feedback: It names five.
+          - id: six
+            text: Six
+            feedback: It names five.
+        unsure: Count the cards.
+        hint: Think of the posts.
+      - id: is-g01.u5.ca.4
+        goal: is-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: In our row, which comes first?"
+        type: choice
+        prompt: In our row, which comes first?
+        options:
+          - id: the-shahada
+            text: The shahada
+            correct: true
+            feedback: Yes. Belief comes first.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is third.
+          - id: hajj
+            text: Hajj
+            feedback: Hajj is later.
+        unsure: Hear the list again.
+        hint: It is about belief.
+      - id: is-g01.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran cannot travel now. What is true?"
+        type: choice
+        prompt: Gran cannot travel now. What is true?
+        options:
+          - id: hajj-is-for-those-who-are-able
+            text: Hajj is for those who are able
+            correct: true
+            feedback: Yes. Not everyone can go.
+          - id: she-must-travel-today
+            text: She must travel today
+            feedback: It is for those able.
+          - id: hajj-is-not-a-pillar
+            text: Hajj is not a pillar
+            feedback: Hajj is a pillar.
+        unsure: Think of able.
+        hint: What word did we use?
+  b:
+    id: is-g01.u5.cb
+    title: Check B
+    items:
+      - id: is-g01.u5.cb.1
+        goal: is-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: How many pillars are there?"
+        type: choice
+        prompt: How many pillars are there?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes. Five.
+          - id: four
+            text: Four
+            feedback: There are five.
+          - id: six
+            text: Six
+            feedback: There are five.
+        unsure: Count the cards.
+        hint: Think of the roof posts.
+      - id: is-g01.u5.cb.2
+        goal: is-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: The mat card means what?"
+        type: choice
+        prompt: The mat card means what?
+        options:
+          - id: salah-the-prayer
+            text: Salah, the prayer
+            correct: true
+            feedback: Yes. Prayer to Allah.
+          - id: giving-coins
+            text: Giving coins
+            feedback: The jar means zakat.
+          - id: a-journey
+            text: A journey
+            feedback: The bag means Hajj.
+        unsure: Think of the mat.
+        hint: Where to pray?
+      - id: is-g01.u5.cb.3
+        goal: is-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which is named in the report?"
+        show: h:bukhari-8
+        type: choice
+        prompt: Which is named in the report?
+        options:
+          - id: fasting-in-ramadan
+            text: Fasting in Ramadan
+            correct: true
+            feedback: Yes. A pillar.
+          - id: sharing-toys
+            text: Sharing toys
+            feedback: That is not named.
+          - id: washing-hands
+            text: Washing hands
+            feedback: That is not named.
+        unsure: Which month?
+        hint: One of five.
+      - id: is-g01.u5.cb.4
+        goal: is-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: When a Ramadan fast ends, what happens?"
+        type: choice
+        prompt: When a Ramadan fast ends, what happens?
+        options:
+          - id: people-may-eat-and-drink
+            text: People may eat and drink
+            correct: true
+            feedback: Yes. It ends at sunset.
+          - id: people-stop-all-drinking
+            text: People stop all drinking
+            feedback: The fast has ended.
+          - id: hajj-begins-at-once
+            text: Hajj begins at once
+            feedback: Hajj is different.
+        unsure: What did they do at sunset?
+        hint: Think of dates and water.
+      - id: is-g01.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Lina gives a coin to help. Is that zakat?"
+        type: choice
+        prompt: Lina gives a coin to help. Is that zakat?
+        options:
+          - id: not-always-it-can-be-charity
+            text: Not always, it can be charity
+            correct: true
+            feedback: Yes. Zakat is a special giving.
+          - id: yes-every-coin-is-zakat
+            text: Yes, every coin is zakat
+            feedback: Not every coin given is zakat.
+          - id: no-a-coin-is-never-zakat
+            text: No, a coin is never zakat
+            feedback: Coins can be zakat too.
+        unsure: What is charity?
+        hint: Zakat is special.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

@@ -1,0 +1,148 @@
+id: hd-g01.u3.l3
+unit: hd-g01.u3
+number: 11
+slug: what-can-we-give
+title: What can we give?
+question: What can we give?
+outcome:
+  id: hd-g01.u3.o3
+  can: choose a food to share with a grown-up
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: give
+    term: give
+    plain: hand something to someone
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: There is bread and fruit on a table.
+      - type: figure
+        asset: is-g01-table-food
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could Hana share?
+        options:
+          - id: some-bread
+            text: Some bread
+            correct: true
+            feedback: Yes. Bread is good to share.
+            picture: is-g01-bread
+          - id: her-paints
+            text: Her paints
+            feedback: Paint is not food.
+            picture: is-g01-paint
+          - id: her-blanket
+            text: Her blanket
+            feedback: We cannot eat a blanket.
+            picture: is-g01-blanket
+        unsure: Look at the table.
+        hint: Which can we eat?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Some food is easy to share. Bread, dates or fruit. Hana asks her grown-up first. Some people cannot eat some foods. So we ask. Schools have food rules too. We follow them. A friend may say no, thank you.
+      - type: gloss
+        term: give
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Give food to others.
+      - type: example
+        title: Hear how Hana chooses
+        setup: A friend is visiting.
+        moves:
+          - label: Ask
+            text: Hana asks her grown-up first.
+          - label: Give
+            text: She shares some dates.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is food to share?
+        options:
+          - id: dates
+            text: Dates
+            correct: true
+            feedback: Yes. Dates are food.
+            picture: is-g01-dates
+          - id: paint
+            text: Paint
+            feedback: Paint is not food.
+            picture: is-g01-paint
+          - id: a-towel
+            text: A towel
+            feedback: We cannot eat a towel.
+            picture: is-g01-towel
+        unsure: Look at the table.
+        hint: Which can you eat?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What does Hana do first?
+        options:
+          - id: ask-a-grown-up
+            text: Ask a grown-up
+            correct: true
+            feedback: Yes. Asking is wise.
+            picture: is-g01-heart-card
+          - id: take-all-of-it
+            text: Take all of it
+            feedback: We ask first.
+            picture: is-g01-broken-cup
+          - id: hide-the-food
+            text: Hide the food
+            feedback: We ask first.
+            picture: is-g01-closed-door
+        unsure: Think of Hana.
+        hint: Who knows what is safe?
+        retry:
+          prompt: A guest comes. What can you offer?
+          options:
+            - id: an-apple
+              text: An apple
+              correct: true
+              feedback: Yes. A good food.
+              picture: is-g01-apple
+            - id: a-toy
+              text: A toy
+              feedback: A toy is not food.
+              picture: is-g01-toys
+            - id: a-book
+              text: A book
+              feedback: A book is not food.
+              picture: is-g01-book
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Choose one food to share, with help.
+        criteria:
+          - I asked a grown-up.
+          - I named a food.
+recall:
+  - id: hd-g01.u3.l3.r1
+    q: What can we share?
+    a: Bread, dates or fruit.
+  - id: hd-g01.u3.l3.r2
+    q: What do we do first?
+    a: Ask a grown-up.
+paper:
+  title: On paper
+  text: Draw a plate with two foods. Or tell it.
+band: 1-2
+adult_note: Check allergies, family rules and school rules first. Anyone may say no to food.

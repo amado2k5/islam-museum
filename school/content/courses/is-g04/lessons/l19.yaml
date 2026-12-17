@@ -1,0 +1,173 @@
+id: is-g04.u5.l19
+unit: is-g04.u5
+number: 19
+slug: the-gift-before-prayer
+title: A gift before the prayer
+question: What is the charity before the Eid prayer?
+outcome:
+  id: is-g04.u5.o3
+  can: say what Zakat al-Fitr is, who it can help and when it is given
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: measure
+  term: measure
+  plain: a set amount of something, such as food
+- id: barley
+  term: barley
+  plain: a grain that people cook and eat
+- id: zakat-fitr
+  term: Zakat al-Fitr
+  plain: a charity at the end of Ramadan that is a duty for Muslims
+sources:
+- h:bukhari-1503
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ramadan is almost over. A family is getting a charity of food ready. One person says they will give it next week. Another says it should be sooner. Who has the right time?
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: When do you think this charity is meant to be given?
+    options:
+    - id: before
+      text: Before people go out to the Eid prayer.
+      correct: true
+      feedback: You will test this with the report now.
+    - id: after
+      text: After the Eid meal is finished.
+      feedback: Read the report and check which side of the prayer it gives.
+    - id: later
+      text: On any day of the week after Eid.
+      feedback: This charity belongs to the end of Ramadan. Read on to see.
+    unsure: This charity is for the end of Ramadan. Think about which morning follows.
+    hint: Ask whether it should help with the festival day itself.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-food-sacks, caption: "The report names dates and barley." }
+  - type: source
+    ref: h:bukhari-1503
+    teach: A report in Sahih al-Bukhari (number 1503), narrated by Abdullah ibn Umar, is about Zakat al-Fitr. Prophet Muhammad made it a duty for Muslims, young and old. It is a measure of dates or barley. He said to give it before people go out to the Eid prayer.
+    applies: The report gives the food and the time. It does not say who receives it.
+  - type: gloss
+    term: zakat-fitr
+  - type: gloss
+    term: measure
+  - type: gloss
+    term: barley
+  - type: text
+    text: Zakat al-Fitr helps people in need have food for Eid. Adults arrange it for their families when its conditions are met. This course does not ask children to pay anything. It is a special charity for the end of Ramadan, not the yearly zakat. Scholars differ about how early it may be given. They also differ about whether money may be given instead. A parent or trusted adult can tell how your family does it.
+  - type: example
+    title: A worked example
+    setup: A pretend family has Zakat al-Fitr ready. When should it be handed on?
+    moves:
+    - label: Find the time
+      text: The report says before people go out to the prayer.
+    - label: Think why
+      text: Food given in time can be used on Eid day.
+    - label: Answer
+      text: Hand it on before the prayer, not the week after.
+- id: try
+  title: Choose with a reason
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u5-gift
+    caption: The charity is given before the Eid prayer. The line is not to scale.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Which family gives it before the prayer, as the report says?
+    options:
+    - id: night
+      text: The family that gives it on the night before Eid.
+      correct: true
+      feedback: Yes. That is before people go out to the prayer.
+    - id: noon
+      text: The family that gives it after lunch on Eid.
+      feedback: By lunch, the prayer is over. The report says before people go out.
+    - id: month
+      text: The family that gives it the day after Eid.
+      feedback: By then the Eid prayer has passed.
+    unsure: Look at where the prayer sits on the drawing.
+    hint: Ask when people go out to the prayer.
+    reason:
+      prompt: Which reason card fits?
+      options:
+      - id: report
+        text: The report says to give it before the Eid prayer.
+        correct: true
+        feedback: Yes. The time comes from the report.
+      - id: easy
+        text: The report says it must be given at night.
+        feedback: The report names no hour. It says before the prayer.
+      - id: big
+        text: Ramadan has ended, so any later day is fine.
+        feedback: The report gives a limit, which is the Eid prayer.
+  - type: choice
+    id: who
+    evidence: guided
+    prompt: Who could this food help most on Eid?
+    options:
+    - id: need
+      text: A home with little food for the day.
+      correct: true
+      feedback: Yes. Food can make Eid a better day for them.
+    - id: own
+      text: Only the family that is giving it, at their feast.
+      feedback: This is charity, so it goes to other people.
+    - id: friends
+      text: Only close friends, so they can swap presents.
+      feedback: It is not a swap of presents. It helps with a need.
+    unsure: Think about who might not have enough food.
+    hint: Ask who would be short of food on the day.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A class plans a pretend Zakat al-Fitr. Which plan follows the report best?
+    options:
+    - id: early
+      text: Collect dates and hand them out before the prayer.
+      correct: true
+      feedback: Yes. It is food, and it is given in time.
+    - id: late
+      text: Collect dates and hand them out the week after Eid.
+      feedback: The food is kind, but the time is wrong for this charity.
+    - id: toy
+      text: Hand out toys on the morning of Eid.
+      feedback: Toys may be kind, but this report names food.
+    unsure: 'Check two things: what is given, and when.'
+    hint: Ask what the report names, and by when.
+    retry:
+      prompt: 'Another plan: give barley on the morning after the Eid prayer. What should change?'
+      options:
+      - id: time
+        text: Give it before people go out to the prayer.
+        correct: true
+        feedback: Yes. The food fits. Only the time needs to move.
+      - id: food
+        text: Give more barley, on the same morning after.
+        feedback: More food does not change the time. Look at the prayer.
+      - id: nothing
+        text: Nothing needs to change.
+        feedback: The report gives a time before the prayer. This plan is after it.
+recall:
+- id: is-g04.u5.l19.r1
+  q: What food did the report name for Zakat al-Fitr?
+  a: A measure of dates or barley.
+- id: is-g04.u5.l19.r2
+  q: When is it to be given?
+  a: Before people go out to the Eid prayer.
+paper:
+  title: A food box
+  text: 'Draw a small box on paper. Draw dates or barley inside it. Write on the lid: before the Eid prayer.'

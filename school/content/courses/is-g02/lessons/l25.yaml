@@ -1,0 +1,178 @@
+id: is-g02.u7.l25
+unit: is-g02.u7
+number: 25
+slug: month-of-ramadan
+title: A special month
+question: What is Ramadan?
+outcome:
+  id: is-g02.u7.o1
+  can: say that Ramadan is a month Muslims honour
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:2:185
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: This family hangs a lantern. What are they welcoming?
+    options:
+    - id: a
+      text: Ramadan
+      picture: is-g02-lantern
+      correct: true
+      feedback: Yes. A special month.
+    - id: b
+      text: A new school bag
+      picture: is-g02-bag
+      feedback: No. It is a month.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-lantern
+  - type: story
+    text: 'A year has months.
+
+
+      One month is called Ramadan.
+
+
+      Muslims honour it.
+
+
+      The Qur''an was sent down in it.
+
+
+      Families greet each other.
+
+
+      It is a time to be kind.
+
+
+      The new month begins.
+
+
+      Sami''s family says, "Ramadan has come."
+
+
+      They hang a small lantern.
+
+
+      Some neighbours greet them.
+
+
+      Sami helps his mother cook.
+
+
+      He smells warm soup.
+
+
+      The house feels happy.
+
+
+      Some families hang a lantern.
+
+
+      Muslims follow months that go with the moon.'
+  - type: source
+    ref: q:2:185
+    teach_heading: What it says
+    teach: This verse says the Qur'an was sent down in Ramadan.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami names the month.
+    moves:
+    - label: Name
+      text: Sami says Ramadan.
+    - label: Think
+      text: It is special to Muslims.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What is Ramadan?
+    options:
+    - id: a
+      text: A month.
+      correct: true
+      feedback: Yes. A special month.
+    - id: b
+      text: A day.
+      feedback: It is longer than a day.
+    - id: c
+      text: A week.
+      feedback: Ramadan is a month.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks why Ramadan is special. What do you say?
+    options:
+    - id: a
+      text: The Qur'an was sent down then.
+      correct: true
+      feedback: Yes. The verse says so.
+    - id: b
+      text: It is when school ends.
+      feedback: That is not why.
+    - id: c
+      text: It has the most toys.
+      feedback: No. It is about the Qur'an.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+    retry:
+      prompt: A card says "Ramadan". What is it?
+      options:
+      - id: a
+        text: A month Muslims honour.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A kind of week.
+        feedback: Ramadan is a month.
+      - id: c
+        text: A kind of day.
+        feedback: Ramadan is a month.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Ramadan is a special month."
+recall:
+- id: is-g02.u7.l25.r1
+  q: What is Ramadan?
+  a: A month Muslims honour.
+- id: is-g02.u7.l25.r2
+  q: What was sent down in it?
+  a: The Qur'an.
+paper:
+  title: Lantern drawing
+  text: Draw a lantern and a thin moon.
+adult_note: Say the word Ramadan together. Ask nothing about your child's own fasting.

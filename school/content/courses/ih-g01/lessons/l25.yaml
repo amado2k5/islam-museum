@@ -1,0 +1,144 @@
+id: ih-g01.u7.l1
+unit: ih-g01.u7
+number: 25
+slug: a-warm-welcome
+title: A warm welcome
+question: Who welcomed the newcomers?
+outcome:
+  id: ih-g01.u7.o1
+  can: say helpers in Madinah welcomed them
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: welcome
+    term: welcome
+    plain: to greet someone gladly
+sources:
+  - h:bukhari-2325
+  - q:59:9
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A new child meets a friend.
+      - type: figure
+        asset: ih-g01-welcome-children
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A new classmate comes. The teacher is near.
+        options:
+          - id: say-hello
+            text: Say hello
+            correct: true
+            feedback: Yes. A kind hello can help.
+          - id: push-past
+            text: Push past
+            feedback: Pushing is not kind.
+          - id: call-them-names
+            text: Call them names
+            feedback: Names can hurt.
+        unsure: What can you say?
+        hint: What helps someone feel welcome?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Muslims moved to Madinah. Helpers there welcomed them. These helpers are called the Ansar. The Qur'an praises their giving. We can greet a new classmate too. You need not give your things. Keep your grown-up near. A kind hello is a good start.
+      - type: safety
+        title: Stay safe
+        text: Never open the door alone. Get your grown-up.
+      - type: gloss
+        term: welcome
+      - type: source
+        ref: h:bukhari-2325
+        teach: A report tells how helpers shared.
+      - type: example
+        title: Watch how Hana welcomes
+        setup: A new child joins her class.
+        moves:
+          - label: Ask
+            text: Her teacher stands with her.
+          - label: Say
+            text: Hana says welcome.
+      - type: more
+        title: For the grown-up
+        text: The verse praises the helpers in Madinah.
+        source: q:59:9
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who welcomed the newcomers?
+        options:
+          - id: helpers-in-madinah
+            text: Helpers in Madinah
+            correct: true
+            feedback: Yes. The Ansar welcomed them.
+          - id: the-camels
+            text: The camels
+            feedback: Camels do not welcome people.
+          - id: no-one
+            text: No one
+            feedback: Many helpers did.
+        unsure: Who lived in Madinah?
+        hint: Think of the new city.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What does welcome mean?
+        options:
+          - id: greet-someone-gladly
+            text: Greet someone gladly
+            correct: true
+            feedback: Yes. It is a glad greeting.
+          - id: send-them-away
+            text: Send them away
+            feedback: That is not welcome.
+          - id: go-to-sleep
+            text: Go to sleep
+            feedback: Sleep is not a greeting.
+        unsure: How do we meet a new friend?
+        hint: Think of hello.
+        retry:
+          prompt: Someone you do not know knocks. What do you do?
+          options:
+            - id: get-my-grown-up
+              text: Get my grown-up
+              correct: true
+              feedback: Yes. A grown-up opens the door.
+            - id: open-it-alone
+              text: Open it alone
+              feedback: Wait. Get your grown-up first.
+            - id: go-out-with-them
+              text: Go out with them
+              feedback: Never go. Get your grown-up.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Practise saying welcome with a grown-up.
+        criteria:
+          - I said welcome.
+          - I kept my grown-up near.
+recall:
+  - id: ih-g01.u7.l1.r1
+    q: Who welcomed the newcomers?
+    a: Helpers in Madinah.
+  - id: ih-g01.u7.l1.r2
+    q: Who opens the door?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw two children saying hello.
+band: 1-2
+adult_note: Say AN-sar for the Helpers. Practise greeting a new classmate with a trusted adult near.

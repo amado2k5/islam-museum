@@ -1,0 +1,257 @@
+id: is-g01.u6
+number: 6
+slug: unit-6
+title: Kind hands at home
+question: How can we be kind at home?
+intro: Small jobs help a home. We try them safely.
+lessons:
+  - is-g01.u6.l1
+  - is-g01.u6.l2
+  - is-g01.u6.l3
+  - is-g01.u6.l4
+likely_error: Helping is only for grown-ups.
+repair: A small safe job is a kind help.
+summary_points:
+  - A kind help can be small.
+  - We ask first and stay safe.
+  - A good act counts as charity.
+key_visual: is-g01-table
+handout:
+  title: My kind hands
+  task: Show one job you can do.
+  needs: Paper and crayons, or act it out.
+investigation:
+  id: is-g01.u6.inv
+  title: A table game
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: A grown-up sets out light props. Set two places together.
+        - type: figure
+          asset: is-g01-table
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Point to what you did.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u6.ca
+    title: Check A
+    items:
+      - id: is-g01.u6.ca.1
+        goal: is-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which job is safe for you?"
+        type: choice
+        prompt: Which job is safe for you?
+        options:
+          - id: fold-a-light-towel
+            text: Fold a light towel
+            correct: true
+            feedback: Yes. Light and safe.
+          - id: stir-a-hot-pan
+            text: Stir a hot pan
+            feedback: Hot pans are for grown-ups.
+          - id: stand-on-a-tall-stool
+            text: Stand on a tall stool
+            feedback: Tall places need grown-ups.
+        unsure: Think of small hands.
+        hint: No heat and no climbing.
+      - id: is-g01.u6.ca.2
+        goal: is-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Why is a tidy path good?"
+        type: choice
+        prompt: Why is a tidy path good?
+        options:
+          - id: people-are-less-likely-to-trip
+            text: People are less likely to trip
+            correct: true
+            feedback: Yes. It keeps feet safe.
+          - id: toys-never-break
+            text: Toys never break
+            feedback: The main thing is safe feet.
+          - id: the-floor-gets-warmer
+            text: The floor gets warmer
+            feedback: Tidying is for safety.
+        unsure: Could you trip?
+        hint: Think of walking.
+      - id: is-g01.u6.ca.3
+        goal: is-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report call charity here?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: What does the report call charity here?
+        options:
+          - id: moving-something-harmful-away
+            text: Moving something harmful away
+            correct: true
+            feedback: Yes. It clears the way.
+          - id: leaving-toys-on-the-path
+            text: Leaving toys on the path
+            feedback: That can trip people.
+          - id: hiding-a-toy-forever
+            text: Hiding a toy forever
+            feedback: The report speaks of the way.
+        unsure: What did he move?
+        hint: Think of Rami.
+      - id: is-g01.u6.ca.4
+        goal: is-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Cool water spills. What helps?"
+        type: choice
+        prompt: Cool water spills. What helps?
+        options:
+          - id: tell-a-grown-up-then-wipe
+            text: Tell a grown-up, then wipe
+            correct: true
+            feedback: Yes. Ask, then wipe.
+          - id: walk-on-through-it
+            text: Walk on through it
+            feedback: Wet floors can be slippery.
+          - id: pour-more-water
+            text: Pour more water
+            feedback: That makes it worse.
+        unsure: What did Lina do?
+        hint: Who do we tell?
+      - id: is-g01.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran is busy. What can you offer?"
+        type: choice
+        prompt: Gran is busy. What can you offer?
+        options:
+          - id: ask-if-a-small-job-helps
+            text: Ask if a small job helps
+            correct: true
+            feedback: Yes. Ask first.
+          - id: start-cooking-alone
+            text: Start cooking alone
+            feedback: Cooking needs a grown-up.
+          - id: move-her-things-without-asking
+            text: Move her things without asking
+            feedback: Ask first.
+        unsure: What is safe?
+        hint: Think of asking.
+  b:
+    id: is-g01.u6.cb
+    title: Check B
+    items:
+      - id: is-g01.u6.cb.1
+        goal: is-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What did Sami set out first?"
+        type: choice
+        prompt: What did Sami set out first?
+        options:
+          - id: bowls
+            text: Bowls
+            correct: true
+            feedback: Yes. Bowls first today.
+          - id: cups
+            text: Cups
+            feedback: Cups came later.
+          - id: spoons
+            text: Spoons
+            feedback: Spoons came next.
+        unsure: Say Sami's steps.
+        hint: Think of soup.
+      - id: is-g01.u6.cb.2
+        goal: is-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does a plant need?"
+        type: choice
+        prompt: What does a plant need?
+        options:
+          - id: water-and-light
+            text: Water and light
+            correct: true
+            feedback: Yes. Both.
+          - id: milk-and-sweets
+            text: Milk and sweets
+            feedback: Plants need water and light.
+          - id: only-a-dark-box
+            text: Only a dark box
+            feedback: Plants need light.
+        unsure: What grows plants?
+        hint: Think of a garden.
+      - id: is-g01.u6.cb.3
+        goal: is-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The report speaks of removing harm from where?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: The report speaks of removing harm from where?
+        options:
+          - id: from-the-way-people-walk
+            text: From the way people walk
+            correct: true
+            feedback: Yes. It helps walkers.
+          - id: from-a-high-shelf
+            text: From a high shelf
+            feedback: It speaks of the way.
+          - id: from-a-toy-box
+            text: From a toy box
+            feedback: It speaks of the way.
+        unsure: Think of the path.
+        hint: Where do feet go?
+      - id: is-g01.u6.cb.4
+        goal: is-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A toy is on the stairs. What first?"
+        type: choice
+        prompt: A toy is on the stairs. What first?
+        options:
+          - id: tell-a-grown-up
+            text: Tell a grown-up
+            correct: true
+            feedback: Yes. Stairs need care.
+          - id: leave-it-there
+            text: Leave it there
+            feedback: Someone may trip.
+          - id: add-more-toys
+            text: Add more toys
+            feedback: That is more risky.
+        unsure: Who helps?
+        hint: Think of safety.
+      - id: is-g01.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend carries many books. What can you do?"
+        type: choice
+        prompt: A friend carries many books. What can you do?
+        options:
+          - id: ask-if-they-want-help
+            text: Ask if they want help
+            correct: true
+            feedback: Yes. Ask first.
+          - id: pull-books-from-their-arms
+            text: Pull books from their arms
+            feedback: Ask first.
+          - id: walk-past-and-say-nothing
+            text: Walk past and say nothing
+            feedback: You can offer to help.
+        unsure: Is it wanted?
+        hint: Think of asking.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

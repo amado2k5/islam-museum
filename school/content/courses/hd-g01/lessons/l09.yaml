@@ -1,0 +1,148 @@
+id: hd-g01.u3.l1
+unit: hd-g01.u3
+number: 9
+slug: we-have-soup
+title: We have soup
+question: What if we have soup?
+outcome:
+  id: hd-g01.u3.o1
+  can: say how soup can be shared
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: broth
+    term: broth
+    plain: a thin soup
+sources:
+  - h:muslim-2625
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A warm pot of soup is ready.
+      - type: figure
+        asset: hd-g01-soup-pot
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who could enjoy it too?
+        options:
+          - id: a-neighbour
+            text: A neighbour
+            correct: true
+            feedback: Yes. A neighbour can share.
+            picture: hd-g01-two-houses
+          - id: nobody-else
+            text: Nobody else
+            feedback: There is enough to share.
+            picture: is-g01-closed-door
+          - id: only-the-cat
+            text: Only the cat
+            feedback: The soup is for people.
+            picture: is-g01-cat-bowl
+        unsure: Who can eat soup?
+        hint: Who lives near you?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Dad makes a pot of broth. He checks about food allergies. He adds more water. Now there is enough to share. Lina and Dad take a bowl next door. The soup is warm and simple. The neighbour may say no.
+      - type: gloss
+        term: broth
+      - type: source
+        ref: h:muslim-2625
+        teach: A report says Prophet Muhammad taught this. Add water to broth for neighbours.
+      - type: example
+        title: Hear how the pot grows
+        setup: The soup is for one home.
+        moves:
+          - label: Add
+            text: A grown-up adds some water.
+          - label: Share
+            text: They give a bowl next door.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Why does Dad make more soup?
+        options:
+          - id: to-share-it
+            text: To share it
+            correct: true
+            feedback: Yes. Sharing is kind.
+            picture: is-g01-water-glass
+          - id: to-keep-it-hidden
+            text: To keep it hidden
+            feedback: He wants to share it.
+            picture: is-g01-closed-door
+          - id: to-pour-it-away
+            text: To pour it away
+            feedback: He wants others to eat it.
+            picture: is-g01-spill
+        unsure: Who got a bowl?
+        hint: Remember the bowl next door.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who does the soup go to?
+        options:
+          - id: a-neighbour
+            text: A neighbour
+            correct: true
+            feedback: Yes. Next door.
+            picture: hd-g01-two-houses
+          - id: nobody-at-all
+            text: Nobody at all
+            feedback: Then nobody enjoys it.
+            picture: is-g01-broken-cup
+          - id: only-lina
+            text: Only Lina
+            feedback: Some goes next door too.
+            picture: is-g01-soup
+        unsure: Who did they visit?
+        hint: Picture the homes on a street.
+        retry:
+          prompt: Sami has a big pot. What can he ask?
+          options:
+            - id: can-we-share-some
+              text: Can we share some?
+              correct: true
+              feedback: Yes. He asks a grown-up.
+              picture: hd-g01-soup-pot
+            - id: can-i-spill-it
+              text: Can I spill it?
+              feedback: Soup is for eating.
+              picture: is-g01-spill
+            - id: can-i-hide-it
+              text: Can I hide it?
+              feedback: Sharing is kind.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Pretend to share soup with a grown-up.
+        criteria:
+          - I pretended to share.
+          - I said or showed who gets some.
+recall:
+  - id: hd-g01.u3.l1.r1
+    q: What did Dad add?
+    a: Water.
+  - id: hd-g01.u3.l1.r2
+    q: Who got soup?
+    a: The neighbour.
+paper:
+  title: On paper
+  text: Draw a pot and two bowls. Or tell it.
+band: 1-2
+adult_note: Only trusted grown-ups cook or carry hot soup. The report is about generosity, not a recipe.

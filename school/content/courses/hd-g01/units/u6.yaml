@@ -1,0 +1,287 @@
+id: hd-g01.u6
+number: 6
+slug: unit-6
+title: A kind word helps
+question: How can a word help?
+intro: Good words and helpful acts count as charity.
+lessons:
+  - hd-g01.u6.l1
+  - hd-g01.u6.l2
+  - hd-g01.u6.l3
+  - hd-g01.u6.l4
+likely_error: Some think charity is only money.
+repair: A good deed or word counts too.
+summary_points:
+  - A good word counts as charity.
+  - Helping with a load is charity.
+  - Moving harm away is charity.
+key_visual: hd-g01-path-stone
+handout:
+  title: My good deed strip
+  task: Show a kind word, help, clear path.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u6.inv
+  title: A tidy path walk
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Make a pretend path with a grown-up. Put a soft toy in the way.
+        - type: figure
+          asset: hd-g01-path-stone
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Move it, then tell why that helps.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u6.ca
+    title: Check A
+    items:
+      - id: hd-g01.u6.ca.1
+        goal: hd-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which counts as charity?"
+        type: choice
+        prompt: Which counts as charity?
+        options:
+          - id: a-kind-word
+            text: A kind word
+            correct: true
+            feedback: Yes. A kind word counts as charity.
+            picture: is-g01-speech-bubble
+          - id: a-shout
+            text: A shout
+            feedback: A shout does not help.
+            picture: is-g01-drum
+          - id: a-frown
+            text: A frown
+            feedback: A frown does not help.
+            picture: is-g01-rain-cloud
+        unsure: What did Lina give?
+        hint: Think of Gran.
+      - id: hd-g01.u6.ca.2
+        goal: hd-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a path?"
+        type: choice
+        prompt: What is a path?
+        options:
+          - id: a-way-to-walk
+            text: A way to walk
+            correct: true
+            feedback: Yes. A path is where people walk.
+            picture: hd-g01-clear-path
+          - id: a-place-to-sleep
+            text: A place to sleep
+            feedback: A path is for walking.
+            picture: is-g01-bed
+          - id: a-place-to-eat
+            text: A place to eat
+            feedback: A path is for walking.
+            picture: is-g01-table
+        unsure: Where did Noor walk?
+        hint: Picture Noor on her way.
+      - id: hd-g01.u6.ca.3
+        goal: hd-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report call moving harm?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: What does the report call moving harm?
+        options:
+          - id: charity
+            text: Charity
+            correct: true
+            feedback: Yes. The report counts it as charity.
+            picture: is-g01-gift
+          - id: nothing
+            text: Nothing
+            feedback: It counts as something good.
+            picture: is-g01-empty-plate
+          - id: a-bad-thing
+            text: A bad thing
+            feedback: It helps people, so it is good.
+            picture: is-g01-broken-cup
+        unsure: Why move a stone?
+        hint: It keeps people safe.
+      - id: hd-g01.u6.ca.4
+        goal: hd-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A friend carries many books. What now?"
+        type: choice
+        prompt: A friend carries many books. What now?
+        options:
+          - id: offer-to-help
+            text: Offer to help
+            correct: true
+            feedback: Yes. Helping makes the load easier.
+            picture: is-g01-book
+          - id: walk-away
+            text: Walk away
+            feedback: Help is kind.
+            picture: is-g01-shoes
+          - id: give-them-more
+            text: Give them more
+            feedback: That makes it heavier.
+            picture: is-g01-basket
+        unsure: What did Sami ask?
+        hint: What would your friend need?
+      - id: hd-g01.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A banana peel is on the floor. What now?"
+        type: choice
+        prompt: A banana peel is on the floor. What now?
+        options:
+          - id: tell-a-trusted-grown-up
+            text: Tell a trusted grown-up
+            correct: true
+            feedback: Yes. A trusted grown-up can clear it safely.
+            picture: hd-g01-clear-path
+          - id: leave-it
+            text: Leave it
+            feedback: Someone may slip.
+            picture: is-g01-closed-door
+          - id: kick-it-far
+            text: Kick it far
+            feedback: Ask a trusted grown-up to help.
+            picture: is-g01-ball
+        unsure: What did Noor do?
+        hint: Could someone slip?
+  b:
+    id: hd-g01.u6.cb
+    title: Check B
+    items:
+      - id: hd-g01.u6.cb.1
+        goal: hd-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which good deed needs no money?"
+        type: choice
+        prompt: Which good deed needs no money?
+        options:
+          - id: a-thank-you
+            text: A thank you
+            correct: true
+            feedback: Yes. Thanks are free and can cheer someone.
+            picture: is-g01-heart-card
+          - id: a-jar-of-coins
+            text: A jar of coins
+            feedback: That uses money.
+            picture: is-g01-coin-jar
+          - id: a-toy-shop-trip
+            text: A toy shop trip
+            feedback: That may cost money.
+            picture: is-g01-toys
+        unsure: What did Lina say?
+        hint: It is free.
+      - id: hd-g01.u6.cb.2
+        goal: hd-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does help mean?"
+        type: choice
+        prompt: What does help mean?
+        options:
+          - id: make-a-job-easier
+            text: Make a job easier
+            correct: true
+            feedback: Yes. Help makes a job easier.
+            picture: is-g01-basket
+          - id: make-more-mess
+            text: Make more mess
+            feedback: Help makes it easier.
+            picture: is-g01-spill
+          - id: go-to-sleep
+            text: Go to sleep
+            feedback: Help makes it easier.
+            picture: is-g01-bed
+        unsure: What did Sami do?
+        hint: Think of two holding bags.
+      - id: hd-g01.u6.cb.3
+        goal: hd-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which helps people on a path?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: Which helps people on a path?
+        options:
+          - id: moving-harm-away
+            text: Moving harm away
+            correct: true
+            feedback: Yes. A clear path helps people walk safely.
+            picture: hd-g01-clear-path
+          - id: leaving-stones-there
+            text: Leaving stones there
+            feedback: Someone could trip.
+            picture: hd-g01-path-stone
+          - id: dropping-toys
+            text: Dropping toys
+            feedback: Someone could trip.
+            picture: is-g01-toys
+        unsure: What did Noor move?
+        hint: Picture Noor on her way.
+      - id: hd-g01.u6.cb.4
+        goal: hd-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A stone is in the way. What now?"
+        type: choice
+        prompt: A stone is in the way. What now?
+        options:
+          - id: ask-a-trusted-grown-up-first
+            text: Ask a trusted grown-up first
+            correct: true
+            feedback: Yes. A trusted grown-up checks that it is safe.
+            picture: hd-g01-path-stone
+          - id: stand-on-it
+            text: Stand on it
+            feedback: Move it safely.
+            picture: is-g01-shoes
+          - id: throw-it
+            text: Throw it
+            feedback: Move it gently.
+            picture: is-g01-broken-cup
+        unsure: Who helps Noor?
+        hint: Keep people safe.
+      - id: hd-g01.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran looks busy. What good deed helps?"
+        type: choice
+        prompt: Gran looks busy. What good deed helps?
+        options:
+          - id: put-away-toys
+            text: Put away toys
+            correct: true
+            feedback: Yes. Tidying helps Gran with her jobs.
+            picture: is-g01-toys
+          - id: make-more-mess
+            text: Make more mess
+            feedback: Tidying helps.
+            picture: is-g01-spill
+          - id: shout-for-snacks
+            text: Shout for snacks
+            feedback: Tidying helps.
+            picture: is-g01-drum
+        unsure: What would help Gran?
+        hint: Which job helps her?
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }

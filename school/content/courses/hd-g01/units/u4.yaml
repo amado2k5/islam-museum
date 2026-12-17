@@ -1,0 +1,287 @@
+id: hd-g01.u4
+number: 4
+slug: unit-4
+title: Peace be on you
+question: How do Muslims greet?
+intro: Many Muslims greet with a wish for peace. We try it.
+lessons:
+  - hd-g01.u4.l1
+  - hd-g01.u4.l2
+  - hd-g01.u4.l3
+  - hd-g01.u4.l4
+likely_error: Some think we must greet everyone alone.
+repair: Greet new people with a trusted grown-up.
+summary_points:
+  - Muslims often greet with a wish for peace.
+  - We can reply with a kind greeting.
+  - We greet safely with a trusted grown-up.
+key_visual: hd-g01-two-houses
+handout:
+  title: My greeting door
+  task: Say hello at a real or drawn door.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u4.inv
+  title: A greeting walk
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Sit with a grown-up or a toy. Take turns to greet and reply.
+        - type: figure
+          asset: hd-g01-two-houses
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Show the greeting you like best.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u4.ca
+    title: Check A
+    items:
+      - id: hd-g01.u4.ca.1
+        goal: hd-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who do we greet, with a grown-up?"
+        type: choice
+        prompt: Who do we greet, with a grown-up?
+        options:
+          - id: known-and-new-people
+            text: Known and new people
+            correct: true
+            feedback: Yes. The greeting can welcome friends and newcomers.
+            picture: is-g01-heart-card
+          - id: only-old-friends
+            text: Only old friends
+            feedback: New people too, with help.
+            picture: is-g01-ball
+          - id: nobody
+            text: Nobody
+            feedback: Greetings are kind.
+            picture: is-g01-closed-door
+        unsure: Who did he meet?
+        hint: Think of Sami.
+      - id: hd-g01.u4.ca.2
+        goal: hd-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does the greeting wish?"
+        type: choice
+        prompt: What does the greeting wish?
+        options:
+          - id: peace
+            text: Peace
+            correct: true
+            feedback: Yes. The greeting wishes a person peace.
+            picture: is-g01-speech-bubble
+          - id: noise
+            text: Noise
+            feedback: Noise is not a wish.
+            picture: is-g01-drum
+          - id: goodbye
+            text: Goodbye
+            feedback: The greeting wishes peace.
+            picture: is-g01-shoes
+        unsure: What did Gran say?
+        hint: Remember what Gran said.
+      - id: hd-g01.u4.ca.3
+        goal: hd-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report say to return?"
+        show: h:bukhari-1240
+        type: choice
+        prompt: What does the report say to return?
+        options:
+          - id: a-greeting-of-peace
+            text: A greeting of peace
+            correct: true
+            feedback: Yes. The report speaks of returning it.
+            picture: is-g01-speech-bubble
+          - id: a-borrowed-toy
+            text: A borrowed toy
+            feedback: The report speaks of a greeting.
+            picture: is-g01-toys
+          - id: a-lost-shoe
+            text: A lost shoe
+            feedback: The report speaks of a greeting.
+            picture: is-g01-shoes
+        unsure: What did Noor give back?
+        hint: Think of the two turns.
+      - id: hd-g01.u4.ca.4
+        goal: hd-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A neighbour says hello. What now?"
+        type: choice
+        prompt: A neighbour says hello. What now?
+        options:
+          - id: reply-kindly
+            text: Reply kindly
+            correct: true
+            feedback: Yes. A kind reply answers their hello.
+            picture: is-g01-heart-card
+          - id: turn-your-back
+            text: Turn your back
+            feedback: A reply is kind.
+            picture: is-g01-closed-door
+          - id: shout
+            text: Shout
+            feedback: Gentle is kinder.
+            picture: is-g01-drum
+        unsure: What is a reply?
+        hint: They are waiting.
+      - id: hd-g01.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A new child waits at school. What now?"
+        type: choice
+        prompt: A new child waits at school. What now?
+        options:
+          - id: greet-with-a-trusted-grown-up
+            text: Greet with a trusted grown-up
+            correct: true
+            feedback: Yes. A trusted grown-up helps you welcome safely.
+            picture: is-g01-speech-bubble
+          - id: ignore-them
+            text: Ignore them
+            feedback: A greeting welcomes.
+            picture: is-g01-closed-door
+          - id: take-their-bag
+            text: Take their bag
+            feedback: A greeting welcomes.
+            picture: is-g01-basket
+        unsure: Who can help you?
+        hint: Make them welcome.
+  b:
+    id: hd-g01.u4.cb
+    title: Check B
+    items:
+      - id: hd-g01.u4.cb.1
+        goal: hd-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which is a kind greeting?"
+        type: choice
+        prompt: Which is a kind greeting?
+        options:
+          - id: peace-be-with-you
+            text: Peace be with you
+            correct: true
+            feedback: Yes. These words wish someone peace.
+            picture: is-g01-speech-bubble
+          - id: go-away
+            text: Go away
+            feedback: A greeting welcomes.
+            picture: is-g01-closed-door
+          - id: bang
+            text: Bang
+            feedback: Words are kinder.
+            picture: is-g01-drum
+        unsure: What did Gran say?
+        hint: Which welcomes?
+      - id: hd-g01.u4.cb.2
+        goal: hd-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is salam?"
+        type: choice
+        prompt: What is salam?
+        options:
+          - id: a-greeting-of-peace
+            text: A greeting of peace
+            correct: true
+            feedback: Yes. Salam wishes peace to a person.
+            picture: is-g01-heart-card
+          - id: a-goodbye
+            text: A goodbye
+            feedback: Salam greets with peace.
+            picture: is-g01-shoes
+          - id: a-thank-you
+            text: A thank you
+            feedback: Salam wishes peace.
+            picture: is-g01-gift
+        unsure: What did we wish?
+        hint: Think of saying hello.
+      - id: hd-g01.u4.cb.3
+        goal: hd-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: A Muslim greets you. What does the report ask?"
+        show: h:bukhari-1240
+        type: choice
+        prompt: A Muslim greets you. What does the report ask?
+        options:
+          - id: greet-them-back
+            text: Greet them back
+            correct: true
+            feedback: Yes. Return the greeting of peace.
+            picture: is-g01-heart-card
+          - id: walk-on-past
+            text: Walk on past
+            feedback: The report asks for a reply.
+            picture: is-g01-shoes
+          - id: hide-your-face
+            text: Hide your face
+            feedback: The report asks for a reply.
+            picture: is-g01-closed-door
+        unsure: What did Noor do?
+        hint: Think of the two turns.
+      - id: hd-g01.u4.cb.4
+        goal: hd-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A stranger says come with me."
+        type: choice
+        prompt: A stranger says come with me.
+        options:
+          - id: say-no-and-tell
+            text: Say no and tell
+            correct: true
+            feedback: Yes. Saying no and telling gets help.
+            picture: is-g01-heart-card
+          - id: go-with-them
+            text: Go with them
+            feedback: Never go off with a stranger.
+            picture: is-g01-shoes
+          - id: keep-it-secret
+            text: Keep it secret
+            feedback: Always tell a trusted grown-up.
+            picture: is-g01-closed-door
+        unsure: Who can you tell?
+        hint: Who looks after you?
+      - id: hd-g01.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran's friend greets you. What can you do?"
+        type: choice
+        prompt: Gran's friend greets you. What can you do?
+        options:
+          - id: wish-her-peace
+            text: Wish her peace
+            correct: true
+            feedback: Yes. Returning the wish is a kind reply.
+            picture: is-g01-speech-bubble
+          - id: turn-your-back
+            text: Turn your back
+            feedback: A reply is kind.
+            picture: is-g01-closed-door
+          - id: kick-a-ball
+            text: Kick a ball
+            feedback: A reply is kind.
+            picture: is-g01-ball
+        unsure: What is a reply?
+        hint: She greeted you.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
