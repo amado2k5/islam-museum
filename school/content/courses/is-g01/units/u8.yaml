@@ -68,11 +68,11 @@ checks:
             text: A bottle of water
             correct: true
             feedback: Yes. A big bottle.
-          - id: a-drum
-            text: A drum
+          - id: a-glass-of-milk
+            text: A glass of milk
             feedback: She had water.
-          - id: a-bus
-            text: A bus
+          - id: a-bowl-of-soup
+            text: A bowl of soup
             feedback: She had water.
         unsure: What did Sami need?
         hint: Think of the start.
@@ -90,8 +90,8 @@ checks:
           - id: sleepy-and-tired
             text: Sleepy and tired
             feedback: Glad means happy.
-          - id: lost-and-alone
-            text: Lost and alone
+          - id: shy-and-quiet
+            text: Shy and quiet
             feedback: Glad means happy.
         unsure: How did Sami feel?
         hint: Think of a smile.
@@ -126,9 +126,9 @@ checks:
             text: Offer one, if you wish
             correct: true
             feedback: Yes. Sharing is kind.
-          - id: laugh-at-them
-            text: Laugh at them
-            feedback: Kindness helps.
+          - id: keep-both-and-say-nothing
+            text: Keep both and say nothing
+            feedback: Offering one is kind.
           - id: snap-one-in-half
             text: Snap one in half
             feedback: It may break.
@@ -168,12 +168,12 @@ checks:
             text: Sami
             correct: true
             feedback: Yes. Sami.
-          - id: lina-s-bottle
-            text: Lina's bottle
-            feedback: A bottle is not thirsty.
-          - id: the-truck
-            text: The truck
-            feedback: Trucks do not drink.
+          - id: lina
+            text: Lina
+            feedback: Lina had the water.
+          - id: the-grown-up
+            text: The grown-up
+            feedback: The story says Sami.
         unsure: Think of the story.
         hint: Who had none?
       - id: is-g01.u8.cb.2
@@ -190,9 +190,9 @@ checks:
           - id: something-you-take
             text: Something you take
             feedback: A gift is given.
-          - id: something-broken-on-purpose
-            text: Something broken on purpose
-            feedback: A gift is good.
+          - id: something-you-must-pay-for
+            text: Something you must pay for
+            feedback: A gift is given.
         unsure: What did Lina do?
         hint: Think of giving.
       - id: is-g01.u8.cb.3
@@ -210,9 +210,9 @@ checks:
           - id: a-journey
             text: A journey
             feedback: It is kind help.
-          - id: a-rest-day
-            text: A rest day
-            feedback: It is kind help.
+          - id: a-fast
+            text: A fast
+            feedback: Fasting is about food times.
         unsure: Listen to the report line.
         hint: It is a good act.
       - id: is-g01.u8.cb.4
@@ -248,8 +248,8 @@ checks:
           - id: run-off-to-find-them
             text: Run off to find them
             feedback: Stay safe with adults.
-          - id: give-nothing-ever
-            text: Give nothing ever
+          - id: wait-and-never-give
+            text: Wait and never give
             feedback: Small gifts count.
         unsure: Ask them to help.
         hint: Stay safe with your grown-up.

@@ -38,14 +38,14 @@ steps:
             correct: true
             feedback: Yes. Water helps a thirsty child.
             picture: is-g01-water-glass
-          - id: a-coat
-            text: A coat
-            feedback: A coat is for cold days.
-            picture: is-g01-coat
-          - id: a-ball
-            text: A ball
-            feedback: A ball is for play.
-            picture: is-g01-ball
+          - id: a-bowl-of-rice
+            text: A bowl of rice
+            feedback: Rice is food. He is thirsty.
+            picture: is-g01-rice
+          - id: bread
+            text: Bread
+            feedback: Bread helps hunger. He is thirsty.
+            picture: is-g01-bread
         unsure: What do you drink on a hot day?
         hint: He is hot and thirsty.
   - id: story
@@ -81,14 +81,14 @@ steps:
             correct: true
             feedback: Yes. Plant roots take in water.
             picture: is-g01-plant
-          - id: a-book
-            text: A book
-            feedback: A book does not grow.
-            picture: is-g01-book
-          - id: a-pillow
-            text: A pillow
-            feedback: A pillow does not grow.
-            picture: is-g01-pillow
+          - id: a-stone
+            text: A stone
+            feedback: A stone does not grow.
+            picture: is-g01-stone
+          - id: a-wooden-spoon
+            text: A wooden spoon
+            feedback: A spoon does not grow.
+            picture: is-g01-spoon
         unsure: Think of a garden.
         hint: Which one is alive?
       - type: choice
@@ -115,12 +115,12 @@ steps:
               text: Drinking and growing plants
               correct: true
               feedback: Yes. Water does both.
-            - id: drying-and-burning
-              text: Drying and burning
-              feedback: Water makes things wet.
-            - id: reading-and-counting
-              text: Reading and counting
-              feedback: Water cannot read or count.
+            - id: drying-clothes-and-drinking
+              text: Drying clothes and drinking
+              feedback: Water makes clothes wet, not dry.
+            - id: growing-plants-and-making-fire
+              text: Growing plants and making fire
+              feedback: Water helps plants. It stops fire.
   - id: my-work
     title: My work
     minutes: 1

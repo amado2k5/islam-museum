@@ -97,11 +97,11 @@ steps:
             text: Time to sit and play
             correct: true
             feedback: Yes. That costs no money.
-          - id: a-grumpy-face
-            text: A grumpy face
-            feedback: That does not help.
-          - id: your-loudest-shout
-            text: Your loudest shout
+          - id: watching-from-far-away
+            text: Watching from far away
+            feedback: Coming close can help.
+          - id: taking-their-toy
+            text: Taking their toy
             feedback: That does not help.
         unsure: What would feel good?
         hint: Think of company.
@@ -112,8 +112,8 @@ steps:
               text: Offer quiet help if they want
               correct: true
               feedback: Yes. Ask first.
-            - id: bang-pots-to-cheer-them
-              text: Bang pots to cheer them
+            - id: sing-loudly-beside-them
+              text: Sing loudly beside them
               feedback: Rest needs quiet.
             - id: wake-them-for-a-game
               text: Wake them for a game
@@ -139,4 +139,4 @@ paper:
   title: On paper
   text: Draw your gift idea.
 band: 1-2
-adult_note: Praise any safe idea. No money needed.
+adult_note: Praise any safe idea. No money needed. Giving is a choice; never make a child give.

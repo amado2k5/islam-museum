@@ -40,12 +40,12 @@ steps:
             text: Sharing words
             correct: true
             feedback: Yes. Words can be shared.
-          - id: cooking-soup
-            text: Cooking soup
-            feedback: The picture shows speaking.
-          - id: packing-a-bag
-            text: Packing a bag
-            feedback: The picture shows speaking.
+          - id: sleeping
+            text: Sleeping
+            feedback: The bubble shows words.
+          - id: eating
+            text: Eating
+            feedback: The bubble shows words.
         unsure: What is in the bubble?
         hint: Look at the bubble.
   - id: story
@@ -120,9 +120,9 @@ steps:
             - id: someone-muslims-worship
               text: Someone Muslims worship
               feedback: Muslims worship only Allah.
-            - id: a-baker-in-makkah
-              text: A baker in Makkah
-              feedback: He is Allah's messenger.
+            - id: a-story-made-up
+              text: A story made up
+              feedback: Muslims say he is Allah's messenger.
   - id: my-work
     title: My work
     minutes: 1

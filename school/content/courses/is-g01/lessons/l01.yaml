@@ -40,12 +40,12 @@ steps:
             text: Allah
             correct: true
             feedback: Yes. Muslims believe Allah gives good things.
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon only helps us eat.
-          - id: the-table
-            text: The table
-            feedback: The table only holds the food.
+          - id: the-shop
+            text: The shop
+            feedback: A shop sells food. Muslims believe Allah gives it.
+          - id: the-cook-alone
+            text: The cook alone
+            feedback: We thank the cook too. Muslims also thank Allah.
         unsure: Think of the story.
         hint: Listen for the One who made everything.
   - id: story
@@ -83,16 +83,16 @@ steps:
             correct: true
             feedback: Yes. An apple is good food.
             picture: is-g01-apple
-          - id: a-shoe
-            text: A shoe
-            feedback: Shoes are for wearing.
-            picture: is-g01-shoes
-          - id: a-stone
-            text: A stone
-            feedback: A stone is not food.
-            picture: is-g01-stone
-        unsure: Think of a fruit bowl.
-        hint: Which grows on a tree?
+          - id: a-potted-plant
+            text: A potted plant
+            feedback: This pot plant is not for eating.
+            picture: is-g01-plant
+          - id: paint-pots
+            text: Paint pots
+            feedback: Paint is not for eating.
+            picture: is-g01-paint
+        unsure: Think of Lina's table.
+        hint: What could be in a lunch?
       - type: choice
         id: own
         evidence: independent
@@ -117,9 +117,9 @@ steps:
               text: Allah, and Gran too
               correct: true
               feedback: Yes. Thank Allah and the helper.
-            - id: only-the-bowl
-              text: Only the bowl
-              feedback: A bowl did not give or cook.
+            - id: only-gran
+              text: Only Gran
+              feedback: Thank Gran. Muslims also thank Allah.
             - id: nobody-it-is-just-rice
               text: Nobody, it is just rice
               feedback: Rice is a good thing to thank for.

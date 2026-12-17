@@ -37,12 +37,12 @@ steps:
             text: Someone could trip
             correct: true
             feedback: Yes. A clear path is safer.
-          - id: the-toys-grow-bigger
-            text: The toys grow bigger
-            feedback: Toys do not grow.
-          - id: the-room-gets-quieter
-            text: The room gets quieter
-            feedback: Toys do not change sound.
+          - id: nothing-can-happen
+            text: Nothing can happen
+            feedback: Feet may catch on them.
+          - id: the-toys-tidy-themselves
+            text: The toys tidy themselves
+            feedback: Someone needs to move them.
         unsure: What could happen?
         hint: Think about feet.
   - id: story
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. They lie on the floor.
             picture: is-g01-toys
-          - id: a-cloud
-            text: A cloud
-            feedback: A cloud is in the sky.
-            picture: is-g01-rain-cloud
-          - id: the-moon
-            text: The moon
-            feedback: The moon is far away.
-            picture: is-g01-moon-night
+          - id: a-shelf
+            text: A shelf
+            feedback: A shelf is up, out of the way.
+            picture: is-g01-shelf
+          - id: a-made-bed
+            text: A made bed
+            feedback: People do not walk on beds.
+            picture: is-g01-bed
         unsure: Think of feet.
         hint: Which one is on the floor?
       - type: choice

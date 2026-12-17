@@ -37,11 +37,11 @@ steps:
             text: Five
             correct: true
             feedback: Yes. There are five.
-          - id: two
-            text: Two
+          - id: four
+            text: Four
             feedback: Count again, one by one.
-          - id: ten
-            text: Ten
+          - id: six
+            text: Six
             feedback: Count again, slowly.
         unsure: Touch each post.
         hint: Start at one end.
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. A strong post can.
             picture: is-g01-pillars
-          - id: a-ball
-            text: A ball
-            feedback: A ball rolls away.
-            picture: is-g01-ball
-          - id: a-cloud
-            text: A cloud
-            feedback: A cloud floats in the sky.
-            picture: is-g01-rain-cloud
+          - id: a-stone
+            text: A stone
+            feedback: One small stone cannot hold it.
+            picture: is-g01-stone
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow is too soft.
+            picture: is-g01-pillow
         unsure: Think of a house.
         hint: Which one is strong and tall?
       - type: choice
@@ -100,8 +100,8 @@ steps:
           - id: five-real-roof-posts-only
             text: Five real roof posts only
             feedback: The posts are a picture to help.
-          - id: five-kinds-of-food
-            text: Five kinds of food
+          - id: five-days-of-the-week
+            text: Five days of the week
             feedback: They are parts of Islam.
         unsure: Listen to the story again.
         hint: Think why posts help a roof.
@@ -112,11 +112,11 @@ steps:
               text: Five
               correct: true
               feedback: Yes. Muslims speak of five.
-            - id: seven
-              text: Seven
+            - id: four
+              text: Four
               feedback: There are five.
-            - id: three
-              text: Three
+            - id: six
+              text: Six
               feedback: There are five.
   - id: my-work
     title: My work

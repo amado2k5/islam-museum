@@ -68,12 +68,12 @@ checks:
             text: Someone who washed them
             correct: true
             feedback: Yes. A person did it.
-          - id: the-socks-did-it
-            text: The socks did it
-            feedback: Socks cannot wash.
-          - id: the-floor-did-it
-            text: The floor did it
-            feedback: A floor cannot wash.
+          - id: noor-in-her-sleep
+            text: Noor, in her sleep
+            feedback: Someone else washed them.
+          - id: nobody-did
+            text: Nobody did
+            feedback: Clean socks need washing.
         unsure: Think of Noor.
         hint: Who does laundry?
       - id: is-g01.u2.ca.2
@@ -87,9 +87,9 @@ checks:
             text: Looking after someone
             correct: true
             feedback: Yes. Care looks after people.
-          - id: running-very-fast
-            text: Running very fast
-            feedback: Running fast is not care.
+          - id: only-saying-hello
+            text: Only saying hello
+            feedback: Care also looks after someone.
           - id: keeping-all-the-soup
             text: Keeping all the soup
             feedback: Care thinks of others.
@@ -107,11 +107,11 @@ checks:
             text: Allah and parents
             correct: true
             feedback: Yes. It names both.
-          - id: only-the-sun
-            text: Only the sun
-            feedback: It names Allah and parents.
-          - id: only-a-book
-            text: Only a book
+          - id: only-parents
+            text: Only parents
+            feedback: It names Allah first.
+          - id: only-neighbours
+            text: Only neighbours
             feedback: It names Allah and parents.
         unsure: Who is named first?
         hint: Listen for two names.
@@ -190,12 +190,12 @@ checks:
             text: Lives near us
             correct: true
             feedback: Yes. Near us.
-          - id: drives-a-faraway-train
-            text: Drives a faraway train
+          - id: lives-in-another-country
+            text: Lives in another country
             feedback: A neighbour is near.
-          - id: lives-on-the-moon
-            text: Lives on the moon
-            feedback: A neighbour is near.
+          - id: only-visits-once-a-year
+            text: Only visits once a year
+            feedback: A neighbour lives close.
         unsure: Is it near or far?
         hint: Think of next door.
       - id: is-g01.u2.cb.3
@@ -210,11 +210,11 @@ checks:
             text: Parents
             correct: true
             feedback: Yes. Parents are named.
-          - id: a-bus-driver
-            text: A bus driver
-            feedback: The verse names parents.
-          - id: a-shop
-            text: A shop
+          - id: a-neighbour
+            text: A neighbour
+            feedback: Thank neighbours too. It names parents.
+          - id: a-baker
+            text: A baker
             feedback: The verse names parents.
         unsure: Hear the line again.
         hint: Think of home.

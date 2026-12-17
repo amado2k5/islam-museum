@@ -37,11 +37,11 @@ steps:
             text: Share a meal
             correct: true
             feedback: Yes. He sets things out.
-          - id: go-to-sleep
-            text: Go to sleep
+          - id: wash-the-floor
+            text: Wash the floor
             feedback: Bowls and spoons are for eating.
-          - id: ride-a-bus
-            text: Ride a bus
+          - id: water-a-plant
+            text: Water a plant
             feedback: Bowls and spoons are for eating.
         unsure: Think of dinner.
         hint: What are bowls for?
@@ -78,12 +78,12 @@ steps:
             correct: true
             feedback: Yes. We eat soup with it.
             picture: is-g01-spoon
-          - id: a-shoe
-            text: A shoe
-            feedback: Shoes stay on the floor.
-            picture: is-g01-shoes
-          - id: a-book
-            text: A book
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-closed-book
+            text: A closed book
             feedback: A book is not for soup.
             picture: is-g01-book
         unsure: Think of dinner.
@@ -115,9 +115,9 @@ steps:
             - id: bowls-again
               text: Bowls again
               feedback: Bowls came first.
-            - id: bedtime
-              text: Bedtime
-              feedback: Meals come before bed.
+            - id: sit-and-eat
+              text: Sit and eat
+              feedback: Cups come before sitting.
   - id: my-work
     title: My work
     minutes: 1

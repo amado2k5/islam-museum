@@ -40,12 +40,12 @@ steps:
             text: Prayer
             correct: true
             feedback: Yes. Many Muslims pray on a mat.
-          - id: cooking
-            text: Cooking
-            feedback: Cooking is done in a kitchen.
-          - id: swimming
-            text: Swimming
-            feedback: A mat does not go in water.
+          - id: sleeping
+            text: Sleeping
+            feedback: A bed or mattress is for sleep.
+          - id: eating-lunch
+            text: Eating lunch
+            feedback: This mat is kept for prayer.
         unsure: Think of the word salah.
         hint: Many Muslims use it to worship.
   - id: story
@@ -53,7 +53,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Salah is a special prayer to Allah. It has words and movements. Many Muslims pray on a mat. A mat gives a clean place. Muslims can pray without one too. They also talk to Allah in dua.
+        text: Salah is a special prayer to Allah. It has words and movements. Many Muslims pray on a mat. A mat gives a clean place. Muslims can pray without one too.
       - type: gloss
         term: salah
       - type: gloss
@@ -83,16 +83,16 @@ steps:
             correct: true
             feedback: Yes. Many Muslims use one.
             picture: is-g01-prayer-mat
-          - id: a-plate
-            text: A plate
-            feedback: A plate is for food.
-            picture: is-g01-empty-plate
-          - id: a-shoe
-            text: A shoe
-            feedback: A shoe is for feet.
-            picture: is-g01-shoes
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket keeps us warm.
+            picture: is-g01-blanket
         unsure: Think of the story.
-        hint: Which one lies flat on the floor?
+        hint: Look for the border pattern.
       - type: choice
         id: own
         evidence: independent
@@ -105,9 +105,9 @@ steps:
           - id: only-the-mat-itself
             text: Only the mat itself
             feedback: The mat helps. Salah is prayer.
-          - id: a-kind-of-soup
-            text: A kind of soup
-            feedback: Salah is prayer.
+          - id: a-clean-floor
+            text: A clean floor
+            feedback: A floor is a place. Salah is prayer.
         unsure: Listen for the new word.
         hint: It uses words and movements.
         retry:

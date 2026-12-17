@@ -69,14 +69,14 @@ checks:
             correct: true
             feedback: Yes. Dates are a fruit we eat.
             picture: is-g01-dates
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp gives light.
-            picture: is-g01-lamp
-          - id: socks
-            text: Socks
-            feedback: Socks are for wearing.
-            picture: is-g01-socks
+          - id: a-glass-of-water
+            text: A glass of water
+            feedback: Water is a drink, not food.
+            picture: is-g01-water-glass
+          - id: a-potted-plant
+            text: A potted plant
+            feedback: This pot plant is not for eating.
+            picture: is-g01-plant
         unsure: Think of sweet fruit.
         hint: Which one can you eat?
       - id: is-g01.u1.ca.2
@@ -90,12 +90,12 @@ checks:
             text: It helps the plant grow
             correct: true
             feedback: Yes. Plants take in water.
-          - id: it-makes-the-plant-sleep
-            text: It makes the plant sleep
-            feedback: Water does not put plants to sleep.
-          - id: it-turns-the-plant-to-stone
-            text: It turns the plant to stone
-            feedback: Water helps plants live.
+          - id: it-gives-the-plant-light
+            text: It gives the plant light
+            feedback: Light comes from the sun.
+          - id: it-keeps-the-soil-dry
+            text: It keeps the soil dry
+            feedback: Water makes soil wet.
         unsure: What did Sami pour?
         hint: Think of dry soil.
       - id: is-g01.u1.ca.3
@@ -110,11 +110,11 @@ checks:
             text: Rest
             correct: true
             feedback: Yes. Night is given for rest.
-          - id: cooking
-            text: Cooking
-            feedback: The verse speaks of rest.
-          - id: running
-            text: Running
+          - id: seeing
+            text: Seeing
+            feedback: Day is for seeing.
+          - id: playing-outside
+            text: Playing outside
             feedback: The verse speaks of rest.
         unsure: Hear the line again.
         hint: Think of bedtime.

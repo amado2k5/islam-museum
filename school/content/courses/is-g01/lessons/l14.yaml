@@ -38,14 +38,14 @@ steps:
             correct: true
             feedback: Yes. Food helps a hungry person.
             picture: is-g01-bread
-          - id: a-drum
-            text: A drum
-            feedback: A drum does not feed him.
-            picture: is-g01-drum
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp does not feed him.
-            picture: is-g01-lamp
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket warms. It does not feed.
+            picture: is-g01-blanket
+          - id: a-closed-book
+            text: A closed book
+            feedback: A book does not feed him.
+            picture: is-g01-book
         unsure: What do we eat?
         hint: Think of his tummy.
   - id: story
@@ -81,14 +81,14 @@ steps:
             correct: true
             feedback: Yes. A blanket warms people.
             picture: is-g01-blanket
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon helps us eat.
-            picture: is-g01-spoon
-          - id: a-ball
-            text: A ball
-            feedback: A ball is for play.
-            picture: is-g01-ball
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow is for resting heads.
+            picture: is-g01-pillow
         unsure: Which is soft and warm?
         hint: Think of a cold night.
       - type: choice
@@ -100,12 +100,12 @@ steps:
             text: Someone feels cold
             correct: true
             feedback: Yes. It meets a need.
-          - id: she-wants-them-to-feel-cold
-            text: She wants them to feel cold
-            feedback: A blanket warms people.
-          - id: so-nobody-can-use-it
-            text: So nobody can use it
-            feedback: A gift is for using.
+          - id: they-are-hungry
+            text: They are hungry
+            feedback: Hunger needs food.
+          - id: she-wants-something-back
+            text: She wants something back
+            feedback: A kind gift asks nothing.
         unsure: Who might need it?
         hint: What does a blanket do?
         retry:
@@ -142,4 +142,4 @@ paper:
   title: On paper
   text: Draw a full bowl for a friend.
 band: 1-2
-adult_note: Praise the idea, not the amount.
+adult_note: "Praise the idea, not the amount. If asked: an orphan is a child whose parents have died. A prisoner is someone who cannot leave."

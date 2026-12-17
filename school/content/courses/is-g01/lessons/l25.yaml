@@ -21,7 +21,7 @@ terms:
     term: salam
     plain: a greeting that wishes peace
 sources:
-  - q:2:83
+  - h:bukhari-6018
 steps:
   - id: home
     title: Home
@@ -40,8 +40,8 @@ steps:
             text: Thank you for showing me
             correct: true
             feedback: Yes. It is kind and true.
-          - id: i-do-not-like-you
-            text: I do not like you
+          - id: mine-is-much-better
+            text: Mine is much better
             feedback: That can hurt.
           - id: give-it-here-now
             text: Give it here now
@@ -59,8 +59,8 @@ steps:
       - type: gloss
         term: salam
       - type: source
-        ref: q:2:83
-        teach: "A verse says: speak kindly to people."
+        ref: h:bukhari-6018
+        teach: "A report says: speak good or stay silent."
       - type: example
         title: Try it like Hana
         setup: A friend shows a drawing.
@@ -87,10 +87,10 @@ steps:
             text: A broken cup
             feedback: A broken cup may hurt.
             picture: is-g01-broken-cup
-          - id: an-old-shoe
-            text: An old shoe
-            feedback: Shoes do not show care here.
-            picture: is-g01-shoes
+          - id: a-spilled-cup
+            text: A spilled cup
+            feedback: A spill is not a kind gift.
+            picture: is-g01-spill
         unsure: Think of Hana's friend.
         hint: Which shows care?
       - type: choice
@@ -102,12 +102,12 @@ steps:
             text: Salam
             correct: true
             feedback: Yes. Salam wishes peace.
-          - id: go-quickly
-            text: Go quickly
-            feedback: That is not a greeting.
-          - id: no-more
-            text: No more
-            feedback: That is not a greeting.
+          - id: goodbye
+            text: Goodbye
+            feedback: Goodbye is for leaving.
+          - id: thank-you
+            text: Thank you
+            feedback: That gives thanks.
         unsure: Listen to the story.
         hint: It is one short word.
         retry:

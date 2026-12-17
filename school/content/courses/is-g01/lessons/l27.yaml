@@ -18,7 +18,7 @@ terms:
     term: turn
     plain: your time to have a go
 sources:
-  - q:2:83
+  - h:bukhari-2989
 steps:
   - id: home
     title: Home
@@ -54,8 +54,8 @@ steps:
       - type: gloss
         term: turn
       - type: source
-        ref: q:2:83
-        teach: "A verse says: speak kindly to people."
+        ref: h:bukhari-2989
+        teach: A report says being fair is charity.
       - type: example
         title: Try it like Lina
         setup: There is one shared ball.
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. Take turns rolling it.
             picture: is-g01-ball
-          - id: a-bed
-            text: A bed
-            feedback: A bed stays put.
-            picture: is-g01-bed
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp stays still.
-            picture: is-g01-lamp
+          - id: blocks-and-a-truck
+            text: Blocks and a truck
+            feedback: Blocks do not roll well.
+            picture: is-g01-toys
+          - id: a-wooden-spoon
+            text: A wooden spoon
+            feedback: A spoon does not roll well.
+            picture: is-g01-spoon
         unsure: Think of the game.
         hint: Which one rolls?
       - type: choice

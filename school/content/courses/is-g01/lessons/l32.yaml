@@ -18,7 +18,7 @@ terms:
     term: story
     plain: a tale with parts in order
 sources:
-  - q:2:83
+  - h:bukhari-6021
 steps:
   - id: home
     title: Home
@@ -37,12 +37,12 @@ steps:
             text: Sami is glad
             correct: true
             feedback: Yes. The heart means glad.
-          - id: sami-is-asleep
-            text: Sami is asleep
-            feedback: The heart means glad.
-          - id: lina-has-a-bus
-            text: Lina has a bus
-            feedback: The heart means glad.
+          - id: sami-is-thirsty
+            text: Sami is thirsty
+            feedback: That was at the start.
+          - id: lina-fills-the-cups
+            text: Lina fills the cups
+            feedback: That was in the middle.
         unsure: How did Sami feel?
         hint: A heart shows good feeling.
   - id: story
@@ -54,8 +54,8 @@ steps:
       - type: gloss
         term: story
       - type: source
-        ref: q:2:83
-        teach: "A verse says: speak kindly to people."
+        ref: h:bukhari-6021
+        teach: Prophet Muhammad said every good act is charity.
       - type: example
         title: Try telling it
         setup: Three cards lie in a row.
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. A full bottle.
             picture: is-g01-water-bottle
-          - id: a-drum
-            text: A drum
-            feedback: A drum holds no water.
-            picture: is-g01-drum
-          - id: a-shoe
-            text: A shoe
-            feedback: A shoe holds no water.
-            picture: is-g01-shoes
+          - id: a-lunchbox
+            text: A lunchbox
+            feedback: A lunchbox holds food.
+            picture: is-g01-lunchbox
+          - id: a-basket
+            text: A basket
+            feedback: A basket cannot hold water.
+            picture: is-g01-basket
         unsure: Think of the first card.
         hint: Which holds water?
       - type: choice
@@ -97,12 +97,12 @@ steps:
             text: Lina fills cups and gives one
             correct: true
             feedback: Yes. That is next.
-          - id: sami-goes-to-sleep
-            text: Sami goes to sleep
-            feedback: He drinks.
-          - id: lina-hides-the-bottle
-            text: Lina hides the bottle
-            feedback: She shares.
+          - id: sami-says-thank-you
+            text: Sami says thank you
+            feedback: That comes after he drinks.
+          - id: lina-drinks-it-all
+            text: Lina drinks it all
+            feedback: She shares it.
         unsure: Think of the two cups.
         hint: What came after the bottle?
         retry:

@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. A cloth soaks water.
             picture: is-g01-cloth
-          - id: a-ball
-            text: A ball
-            feedback: A ball does not soak.
-            picture: is-g01-ball
-          - id: a-drum
-            text: A drum
-            feedback: A drum does not soak.
-            picture: is-g01-drum
+          - id: a-closed-book
+            text: A closed book
+            feedback: Water would spoil a book.
+            picture: is-g01-book
+          - id: a-pillow
+            text: A pillow
+            feedback: We keep pillows dry.
+            picture: is-g01-pillow
         unsure: Think of Lina.
         hint: What soaks up water?
       - type: choice

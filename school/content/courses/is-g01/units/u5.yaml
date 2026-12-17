@@ -87,8 +87,8 @@ checks:
             text: Makkah
             correct: true
             feedback: Yes. The Kaaba is there.
-          - id: a-toy-shop
-            text: A toy shop
+          - id: any-big-city
+            text: Any big city
             feedback: Hajj is in Makkah.
           - id: a-garden-at-home
             text: A garden at home
@@ -107,11 +107,11 @@ checks:
             text: Five
             correct: true
             feedback: Yes. Five.
-          - id: one
-            text: One
+          - id: four
+            text: Four
             feedback: It names five.
-          - id: ten
-            text: Ten
+          - id: six
+            text: Six
             feedback: It names five.
         unsure: Count the cards.
         hint: Think of the posts.
@@ -168,11 +168,11 @@ checks:
             text: Five
             correct: true
             feedback: Yes. Five.
-          - id: two
-            text: Two
+          - id: four
+            text: Four
             feedback: There are five.
-          - id: nine
-            text: Nine
+          - id: six
+            text: Six
             feedback: There are five.
         unsure: Count the cards.
         hint: Think of the roof posts.
@@ -207,12 +207,12 @@ checks:
             text: Fasting in Ramadan
             correct: true
             feedback: Yes. A pillar.
-          - id: packing-shoes
-            text: Packing shoes
-            feedback: Packing is not named.
-          - id: counting-cards
-            text: Counting cards
-            feedback: Counting is not named.
+          - id: sharing-toys
+            text: Sharing toys
+            feedback: That is not named.
+          - id: washing-hands
+            text: Washing hands
+            feedback: That is not named.
         unsure: Which month?
         hint: One of five.
       - id: is-g01.u5.cb.4
@@ -244,13 +244,13 @@ checks:
           - id: not-always-it-can-be-charity
             text: Not always, it can be charity
             correct: true
-            feedback: Yes. Zakat has rules.
+            feedback: Yes. Zakat is a special giving.
           - id: yes-every-coin-is-zakat
             text: Yes, every coin is zakat
-            feedback: Zakat has special rules.
-          - id: no-giving-is-never-kind
-            text: No, giving is never kind
-            feedback: Giving is kind.
+            feedback: Not every coin given is zakat.
+          - id: no-a-coin-is-never-zakat
+            text: No, a coin is never zakat
+            feedback: Coins can be zakat too.
         unsure: What is charity?
         hint: Zakat is special.
 updated: 2026-12-16

@@ -87,11 +87,11 @@ checks:
             text: People are less likely to trip
             correct: true
             feedback: Yes. It keeps feet safe.
-          - id: toys-get-louder
-            text: Toys get louder
-            feedback: Tidying is for safety.
-          - id: feet-get-bigger
-            text: Feet get bigger
+          - id: toys-never-break
+            text: Toys never break
+            feedback: The main thing is safe feet.
+          - id: the-floor-gets-warmer
+            text: The floor gets warmer
             feedback: Tidying is for safety.
         unsure: Could you trip?
         hint: Think of walking.
@@ -171,9 +171,9 @@ checks:
           - id: cups
             text: Cups
             feedback: Cups came later.
-          - id: a-book
-            text: A book
-            feedback: He set out bowls.
+          - id: spoons
+            text: Spoons
+            feedback: Spoons came next.
         unsure: Say Sami's steps.
         hint: Think of soup.
       - id: is-g01.u6.cb.2
@@ -187,8 +187,8 @@ checks:
             text: Water and light
             correct: true
             feedback: Yes. Both.
-          - id: noise-and-socks
-            text: Noise and socks
+          - id: milk-and-sweets
+            text: Milk and sweets
             feedback: Plants need water and light.
           - id: only-a-dark-box
             text: Only a dark box
@@ -207,11 +207,11 @@ checks:
             text: From the way people walk
             correct: true
             feedback: Yes. It helps walkers.
-          - id: from-a-closed-box
-            text: From a closed box
+          - id: from-a-high-shelf
+            text: From a high shelf
             feedback: It speaks of the way.
-          - id: from-the-night-sky
-            text: From the night sky
+          - id: from-a-toy-box
+            text: From a toy box
             feedback: It speaks of the way.
         unsure: Think of the path.
         hint: Where do feet go?
@@ -248,9 +248,9 @@ checks:
           - id: pull-books-from-their-arms
             text: Pull books from their arms
             feedback: Ask first.
-          - id: laugh-as-they-struggle
-            text: Laugh as they struggle
-            feedback: Kind help is better.
+          - id: walk-past-and-say-nothing
+            text: Walk past and say nothing
+            feedback: You can offer to help.
         unsure: Is it wanted?
         hint: Think of asking.
 updated: 2026-12-16

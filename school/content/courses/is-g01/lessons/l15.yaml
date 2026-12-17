@@ -42,12 +42,12 @@ steps:
             text: Dates and water
             correct: true
             feedback: Yes. Some break a fast with them.
-          - id: shoes-and-a-ball
-            text: Shoes and a ball
-            feedback: Look for food and drink.
-          - id: a-book-and-socks
-            text: A book and socks
-            feedback: Look for food and drink.
+          - id: soup-and-a-spoon
+            text: Soup and a spoon
+            feedback: Look again at the plate.
+          - id: bread-and-milk
+            text: Bread and milk
+            feedback: Look again at the plate.
         unsure: What can you eat there?
         hint: Look for food and drink.
   - id: story
@@ -73,7 +73,7 @@ steps:
             text: They break the fast together.
       - type: more
         title: For the grown-up
-        text: Fasting starts at dawn.
+        text: Eating stops at dawn, at the call to prayer.
         source: h:bukhari-1919
       - type: more
         title: For the grown-up
@@ -93,14 +93,14 @@ steps:
             correct: true
             feedback: Yes. Many start with dates.
             picture: is-g01-dates
-          - id: a-shoe
-            text: A shoe
-            feedback: A shoe is not food.
-            picture: is-g01-shoes
-          - id: a-book
-            text: A book
-            feedback: A book is not food.
-            picture: is-g01-book
+          - id: a-potted-plant
+            text: A potted plant
+            feedback: This pot plant is not for eating.
+            picture: is-g01-plant
+          - id: paint-pots
+            text: Paint pots
+            feedback: Paint is not for eating.
+            picture: is-g01-paint
         unsure: Think of the sunset.
         hint: Which one is a fruit?
       - type: choice

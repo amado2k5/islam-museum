@@ -37,11 +37,11 @@ steps:
             text: A person who lives near us
             correct: true
             feedback: Yes. Neighbours live close by.
-          - id: a-kind-of-fruit
-            text: A kind of fruit
-            feedback: A neighbour is a person.
-          - id: a-faraway-star
-            text: A faraway star
+          - id: a-person-in-our-own-room
+            text: A person in our own room
+            feedback: That person lives with us.
+          - id: a-person-from-far-away
+            text: A person from far away
             feedback: A neighbour is near.
         unsure: Where do they live?
         hint: Think of next door.
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. A driver drives it.
             picture: is-g01-bus
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon helps us eat.
-            picture: is-g01-spoon
-          - id: a-blanket
-            text: A blanket
-            feedback: A blanket keeps us warm.
-            picture: is-g01-blanket
+          - id: a-packed-bag
+            text: A packed bag
+            feedback: A bag does not take us.
+            picture: is-g01-suitcase
+          - id: a-pair-of-shoes
+            text: A pair of shoes
+            feedback: Shoes help us walk. No driver.
+            picture: is-g01-shoes
         unsure: Think of a ride.
         hint: Which one has wheels?
       - type: choice
@@ -97,12 +97,12 @@ steps:
             text: A baker
             correct: true
             feedback: Yes. Farmers and others helped too.
-          - id: a-teacher-of-songs
-            text: A teacher of songs
-            feedback: Baking is the baker's work.
-          - id: the-bread-itself
-            text: The bread itself
-            feedback: Bread needs someone to bake it.
+          - id: a-bus-driver
+            text: A bus driver
+            feedback: A driver drives the bus.
+          - id: the-shop-shelf
+            text: The shop shelf
+            feedback: A shelf only holds the bread.
         unsure: Who works in a bakery?
         hint: Think of an oven.
         retry:

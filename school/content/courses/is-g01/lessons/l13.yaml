@@ -16,7 +16,7 @@ review:
 terms:
   - id: zakat
     term: zakat
-    plain: a special giving Muslims must give when rules apply
+    plain: a required giving from those with enough
   - id: charity
     term: charity
     plain: a kind gift or help to others
@@ -40,9 +40,9 @@ steps:
             text: Buying them some food
             correct: true
             feedback: Yes. That helps someone hungry.
-          - id: buying-a-new-toy-for-yourself
-            text: Buying a new toy for yourself
-            feedback: A toy does not feed them.
+          - id: buying-sweets-for-yourself
+            text: Buying sweets for yourself
+            feedback: That does not feed them.
           - id: saving-them-all-in-the-jar
             text: Saving them all in the jar
             feedback: Saving is fine, but does not feed yet.
@@ -53,7 +53,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Zakat is a special giving. It is one of the five pillars. Muslims must give it when rules apply. Grown-ups learn those rules. People also give extra help. That is called charity. Sharing is charity, not zakat.
+        text: Zakat is a special giving. It is one of the five pillars. Grown-ups who have enough give it. It helps people in need. Sharing a snack is kind too. We call that charity.
       - type: gloss
         term: zakat
       - type: gloss
@@ -69,6 +69,10 @@ steps:
             text: Ask a grown-up if you may share.
           - label: Give
             text: Put one on a second plate.
+      - type: more
+        title: For the grown-up
+        text: Zakat is taken from the rich for the poor.
+        source: h:bukhari-1395
   - id: try
     title: Try
     minutes: 2
@@ -83,14 +87,14 @@ steps:
             correct: true
             feedback: Yes. Bread can feed someone.
             picture: is-g01-bread
-          - id: a-drum
-            text: A drum
-            feedback: A drum is not food.
-            picture: is-g01-drum
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp is not food.
-            picture: is-g01-lamp
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket helps with cold, not hunger.
+            picture: is-g01-blanket
+          - id: a-book
+            text: A book
+            feedback: A book is not food.
+            picture: is-g01-book
         unsure: Think of a hungry friend.
         hint: Which one can you eat?
       - type: choice
@@ -105,9 +109,9 @@ steps:
           - id: zakat-the-pillar
             text: Zakat, the pillar
             feedback: Zakat is a special required giving.
-          - id: fasting
-            text: Fasting
-            feedback: Fasting is about food times.
+          - id: hajj
+            text: Hajj
+            feedback: Hajj is a journey.
         unsure: What is the word for kind help?
         hint: Is it a special required giving?
         retry:

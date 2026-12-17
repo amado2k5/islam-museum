@@ -37,11 +37,11 @@ steps:
             text: Someone shares water
             correct: true
             feedback: Yes. Let us find out.
-          - id: someone-buys-a-bus
-            text: Someone buys a bus
-            feedback: Look at the bottle.
-          - id: someone-sleeps-all-day
-            text: Someone sleeps all day
+          - id: someone-washes-socks
+            text: Someone washes socks
+            feedback: Sharing water comes next.
+          - id: someone-plants-a-seed
+            text: Someone plants a seed
             feedback: Look at the bottle.
         unsure: Think of thirst.
         hint: What is inside a bottle?
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. Lina has a bottle.
             picture: is-g01-water-bottle
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp is not in it.
-            picture: is-g01-lamp
-          - id: a-shoe
-            text: A shoe
-            feedback: A shoe is not in it.
-            picture: is-g01-shoes
+          - id: a-glass-of-milk
+            text: A glass of milk
+            feedback: The story has water.
+            picture: is-g01-milk
+          - id: a-bowl-of-soup
+            text: A bowl of soup
+            feedback: The story has water.
+            picture: is-g01-soup
         unsure: Think of the beginning.
         hint: What holds the water?
       - type: choice
@@ -100,9 +100,9 @@ steps:
           - id: a-used-cup-to-share
             text: A used cup to share
             feedback: A clean cup is safer.
-          - id: a-heavy-rock
-            text: A heavy rock
-            feedback: He was thirsty.
+          - id: the-whole-big-bottle
+            text: The whole big bottle
+            feedback: She filled a cup for him.
         unsure: What did she pour?
         hint: He was thirsty.
         retry:
@@ -112,12 +112,12 @@ steps:
               text: Sami drank the water
               correct: true
               feedback: Yes. Then he drank.
-            - id: lina-went-to-sleep
-              text: Lina went to sleep
-              feedback: She gave it to Sami.
-            - id: lina-packed-a-suitcase
-              text: Lina packed a suitcase
-              feedback: She gave the cup.
+            - id: lina-asked-a-grown-up
+              text: Lina asked a grown-up
+              feedback: She asked first, before filling.
+            - id: sami-became-thirsty
+              text: Sami became thirsty
+              feedback: He was thirsty at the start.
   - id: my-work
     title: My work
     minutes: 1

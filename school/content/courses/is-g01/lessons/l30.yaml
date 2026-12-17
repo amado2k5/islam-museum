@@ -18,7 +18,7 @@ terms:
     term: glad
     plain: happy and pleased
 sources:
-  - q:2:83
+  - h:bukhari-6018
 steps:
   - id: home
     title: Home
@@ -37,12 +37,12 @@ steps:
             text: Sami, who was thirsty
             correct: true
             feedback: Yes. It was a hot day.
-          - id: a-sleeping-cat
-            text: A sleeping cat
+          - id: lina-who-had-a-bottle
+            text: Lina, who had a bottle
+            feedback: Lina had water already.
+          - id: the-plant
+            text: The plant
             feedback: Our story is about Sami.
-          - id: a-truck
-            text: A truck
-            feedback: Trucks do not get thirsty.
         unsure: Think of the hot day.
         hint: Who had none?
   - id: story
@@ -54,8 +54,8 @@ steps:
       - type: gloss
         term: glad
       - type: source
-        ref: q:2:83
-        teach: "A verse says: speak kindly to people."
+        ref: h:bukhari-6018
+        teach: "A report says: speak good or stay silent."
       - type: example
         title: Ask why
         setup: Sami smiles.
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. Water helped.
             picture: is-g01-water-glass
-          - id: a-drum
-            text: A drum
-            feedback: A drum does not help.
-            picture: is-g01-drum
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp does not help.
-            picture: is-g01-lamp
+          - id: bread
+            text: Bread
+            feedback: Bread helps hunger, not thirst.
+            picture: is-g01-bread
+          - id: a-bowl-of-rice
+            text: A bowl of rice
+            feedback: Rice is food, not a drink.
+            picture: is-g01-rice
         unsure: Think of the cup.
         hint: Which one can you drink?
       - type: choice
@@ -97,12 +97,12 @@ steps:
             text: He got water when thirsty
             correct: true
             feedback: Yes. It met his need.
-          - id: he-lost-his-shoes
-            text: He lost his shoes
-            feedback: That would not help.
-          - id: it-started-to-snow
-            text: It started to snow
-            feedback: The story was hot.
+          - id: he-got-a-new-ball
+            text: He got a new ball
+            feedback: The story is about water.
+          - id: it-was-bedtime
+            text: It was bedtime
+            feedback: The story was a hot day.
         unsure: Think of before and after.
         hint: What did he need?
         retry:
@@ -112,12 +112,12 @@ steps:
               text: Thank you
               correct: true
               feedback: Yes. A kind word.
-            - id: give-me-yours
-              text: Give me yours
-              feedback: Kind words are better.
-            - id: too-slow
-              text: Too slow
-              feedback: Kind words are better.
+            - id: i-want-more-now
+              text: I want more now
+              feedback: Thanks can come first.
+            - id: nothing-at-all
+              text: Nothing at all
+              feedback: Kind words show he noticed.
   - id: my-work
     title: My work
     minutes: 1

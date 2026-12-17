@@ -37,11 +37,11 @@ steps:
             text: Remembering the five pillars
             correct: true
             feedback: Yes. They remind us.
-          - id: cooking-dinner
-            text: Cooking dinner
+          - id: counting-to-ten
+            text: Counting to ten
             feedback: They remind us of pillars.
-          - id: washing-socks
-            text: Washing socks
+          - id: choosing-a-toy
+            text: Choosing a toy
             feedback: They remind us of pillars.
         unsure: Why have cards?
         hint: Think of the word reminder.
@@ -115,9 +115,9 @@ steps:
             - id: zakat-the-giving
               text: Zakat, the giving
               feedback: The jar reminds us of zakat.
-            - id: bedtime
-              text: Bedtime
-              feedback: The mat reminds us of prayer.
+            - id: fasting
+              text: Fasting
+              feedback: The sunset card reminds us of fasting.
   - id: my-work
     title: My work
     minutes: 1

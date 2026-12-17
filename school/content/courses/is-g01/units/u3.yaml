@@ -71,8 +71,8 @@ checks:
           - id: two
             text: Two
             feedback: We met two. There are five.
-          - id: ten
-            text: Ten
+          - id: six
+            text: Six
             feedback: There are five.
         unsure: Count the posts again.
         hint: Think of the roof posts.
@@ -87,11 +87,11 @@ checks:
             text: Allah alone, and His messenger
             correct: true
             feedback: Yes. It is testimony.
-          - id: which-mat-is-best
-            text: Which mat is best
+          - id: how-to-use-a-mat
+            text: How to use a mat
             feedback: It is about belief.
-          - id: what-to-eat
-            text: What to eat
+          - id: when-to-fast
+            text: When to fast
             feedback: It is about belief.
         unsure: Who did we name?
         hint: It speaks of two things.
@@ -107,12 +107,12 @@ checks:
             text: Salah, the prayer
             correct: true
             feedback: Yes. Salah is prayer.
-          - id: counting-posts
-            text: Counting posts
-            feedback: Counting is not a pillar.
-          - id: a-coat
-            text: A coat
-            feedback: A coat is for warmth.
+          - id: zakat-the-giving
+            text: Zakat, the giving
+            feedback: Zakat is a special giving.
+          - id: shahada-the-testimony
+            text: Shahada, the testimony
+            feedback: Shahada is belief and testimony.
         unsure: What is salah?
         hint: Think of the mat.
       - id: is-g01.u3.ca.4
@@ -145,11 +145,11 @@ checks:
             text: A testimony of faith
             correct: true
             feedback: Yes. It is about belief.
-          - id: a-shopping-list
-            text: A shopping list
+          - id: a-greeting-at-the-door
+            text: A greeting at the door
             feedback: It is about belief.
-          - id: a-bedtime-game
-            text: A bedtime game
+          - id: a-song-for-bedtime
+            text: A song for bedtime
             feedback: It is about belief.
         unsure: What did we call the first pillar?
         hint: Think of belief.
@@ -207,33 +207,33 @@ checks:
             text: The testimony of faith
             correct: true
             feedback: Yes. It comes first.
-          - id: a-packed-bag
-            text: A packed bag
-            feedback: Bags are not named first.
-          - id: a-cup-of-water
-            text: A cup of water
-            feedback: Water is not a pillar.
+          - id: prayer
+            text: Prayer
+            feedback: Prayer is named after testimony.
+          - id: fasting
+            text: Fasting
+            feedback: Fasting is named later.
         unsure: Think of the words.
         hint: It is about belief.
       - id: is-g01.u3.cb.4
         goal: is-g01.u3.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which word means speaking to Allah too?"
+        rationale: "Lesson 4 of this unit: Lina holds the mat card. What is it for?"
         type: choice
-        prompt: Which word means speaking to Allah too?
+        prompt: Lina holds the mat card. What is it for?
         options:
-          - id: dua
-            text: Dua
+          - id: to-remind-us-of-salah
+            text: To remind us of salah
             correct: true
-            feedback: Yes. Muslims ask Allah in dua.
-          - id: pillow
-            text: Pillow
-            feedback: A pillow is for rest.
-          - id: lunchbox
-            text: Lunchbox
-            feedback: A lunchbox holds food.
-        unsure: Listen to the prayer story.
-        hint: It is a short word.
+            feedback: Yes. The mat means prayer.
+          - id: to-remind-us-of-shahada
+            text: To remind us of shahada
+            feedback: The bubble reminds us of shahada.
+          - id: to-remind-us-of-fasting
+            text: To remind us of fasting
+            feedback: Fasting has its own reminder.
+        unsure: Which two cards did we make?
+        hint: Think of where people pray.
       - id: is-g01.u3.cb.5
         goal: transfer
         kind: apply
@@ -245,12 +245,12 @@ checks:
             text: Shahada and salah
             correct: true
             feedback: Yes. The first two.
-          - id: toys-and-sleep
-            text: Toys and sleep
-            feedback: These are not pillars.
-          - id: soup-and-socks
-            text: Soup and socks
-            feedback: These are not pillars.
+          - id: shahada-and-hajj
+            text: Shahada and Hajj
+            feedback: Hajj is not one of the first two.
+          - id: salah-and-zakat
+            text: Salah and zakat
+            feedback: Shahada comes first.
         unsure: What did the two cards mean?
         hint: Belief and prayer.
 updated: 2026-12-16

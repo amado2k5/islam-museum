@@ -37,8 +37,8 @@ steps:
             text: Thank Gran
             correct: true
             feedback: Yes. Gran made it for him.
-          - id: stir-it-and-say-nothing
-            text: Stir it and say nothing
+          - id: eat-and-say-nothing
+            text: Eat and say nothing
             feedback: He could also tell Gran thanks.
           - id: ask-for-another-bowl-first
             text: Ask for another bowl first
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. Spoons go on the table.
             picture: is-g01-spoon
-          - id: a-ball
-            text: A ball
-            feedback: A ball is for play.
-            picture: is-g01-ball
-          - id: a-shoe
-            text: A shoe
-            feedback: Shoes stay off the table.
-            picture: is-g01-shoes
+          - id: a-closed-book
+            text: A closed book
+            feedback: A book does not go by soup.
+            picture: is-g01-book
+          - id: a-towel
+            text: A towel
+            feedback: A towel dries our hands.
+            picture: is-g01-towel
         unsure: Think of Gran's lunch.
         hint: What do we eat soup with?
       - type: choice

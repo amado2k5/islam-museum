@@ -51,12 +51,12 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Our cards show five pillars. First is the shahada. Next is salah. Then zakat. In our row, fasting comes next. Then Hajj. Another report lists Hajj before fasting. Both are among the five.
+        text: Our cards show five pillars. First is the shahada. Next is salah. Then zakat. In our row, fasting comes next. Then Hajj. These are all five. We can count them together.
       - type: gloss
         term: order
       - type: source
         ref: h:bukhari-8
-        teach: Reports list these five, in two orders.
+        teach: A report names these five main things.
       - type: example
         title: Try it together
         setup: Five cards are mixed up.
@@ -67,7 +67,7 @@ steps:
             text: Add the other four with help.
       - type: more
         title: For the grown-up
-        text: Another report lists Hajj before fasting.
+        text: Bukhari 8 puts Hajj before fasting. Muslim 16 does not.
         source: h:muslim-16
   - id: try
     title: Try
@@ -83,16 +83,16 @@ steps:
             correct: true
             feedback: Yes. The jar reminds us.
             picture: is-g01-coin-jar
-          - id: a-ball
-            text: A ball
-            feedback: A ball is a toy.
-            picture: is-g01-ball
-          - id: a-bed
-            text: A bed
-            feedback: A bed is for sleep.
-            picture: is-g01-bed
+          - id: a-packed-bag
+            text: A packed bag
+            feedback: The bag reminds us of Hajj.
+            picture: is-g01-suitcase
+          - id: a-prayer-mat
+            text: A prayer mat
+            feedback: The mat reminds us of salah.
+            picture: is-g01-prayer-mat
         unsure: Think of special giving.
-        hint: Which holds coins?
+        hint: Think of giving to others.
       - type: choice
         id: own
         evidence: independent
@@ -117,12 +117,12 @@ steps:
               text: Salah, the prayer
               correct: true
               feedback: Yes. Salah is one.
-            - id: packing-a-bag
-              text: Packing a bag
-              feedback: Packing only gets ready.
-            - id: eating-a-date
-              text: Eating a date
-              feedback: A date is just food.
+            - id: sharing-a-toy
+              text: Sharing a toy
+              feedback: That is kind. It is not a pillar.
+            - id: washing-hands
+              text: Washing hands
+              feedback: Washing is good. It is not named.
   - id: my-work
     title: My work
     minutes: 1

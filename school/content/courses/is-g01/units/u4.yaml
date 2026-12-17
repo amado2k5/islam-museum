@@ -74,8 +74,8 @@ checks:
           - id: giving-a-hug
             text: Giving a hug
             feedback: That is not the pillar.
-        unsure: Which has rules?
-        hint: Listen for the Z word.
+        unsure: Which giving is a pillar?
+        hint: Think of the jar card.
       - id: is-g01.u4.ca.2
         goal: is-g01.u4.o2
         kind: meaning
@@ -87,11 +87,11 @@ checks:
             text: They need food
             correct: true
             feedback: Yes. Feeding meets a need.
-          - id: they-need-noise
-            text: They need noise
+          - id: they-need-a-new-coat
+            text: They need a new coat
             feedback: Hunger needs food.
-          - id: they-need-a-drum
-            text: They need a drum
+          - id: they-want-to-play
+            text: They want to play
             feedback: Hunger needs food.
         unsure: Think of Sami's plate.
         hint: What does hunger ask for?
@@ -107,12 +107,12 @@ checks:
             text: Fasting in Ramadan
             correct: true
             feedback: Yes. That is a pillar.
-          - id: fasting-at-every-lunch
-            text: Fasting at every lunch
+          - id: fasting-every-single-day
+            text: Fasting every single day
             feedback: It names Ramadan.
-          - id: no-water-ever
-            text: No water ever
-            feedback: Water is needed.
+          - id: fasting-only-for-children
+            text: Fasting only for children
+            feedback: Children do not have to fast.
         unsure: Think of the special month.
         hint: Which month?
       - id: is-g01.u4.ca.4
@@ -167,13 +167,13 @@ checks:
           - id: a-special-required-giving
             text: A special required giving
             correct: true
-            feedback: Yes. It has rules.
-          - id: any-toy-game
-            text: Any toy game
-            feedback: It is a giving.
-          - id: a-bedtime
-            text: A bedtime
-            feedback: It is a giving.
+            feedback: Yes. It is one of the five.
+          - id: a-journey-to-makkah
+            text: A journey to Makkah
+            feedback: That journey is Hajj.
+          - id: a-fast-from-dawn
+            text: A fast from dawn
+            feedback: That is fasting.
         unsure: Think of the jar.
         hint: It is one of five.
       - id: is-g01.u4.cb.2
@@ -190,8 +190,8 @@ checks:
           - id: at-dawn
             text: At dawn
             feedback: At dawn it begins.
-          - id: at-midnight-only
-            text: At midnight only
+          - id: at-lunch-time
+            text: At lunch time
             feedback: It ends at sunset.
         unsure: Where does the sun go?
         hint: Think of the evening sky.
@@ -207,11 +207,11 @@ checks:
             text: Ramadan
             correct: true
             feedback: Yes. Ramadan.
-          - id: a-week-in-summer
-            text: A week in summer
+          - id: the-first-week-of-a-year
+            text: The first week of a year
             feedback: It names Ramadan.
-          - id: a-school-day
-            text: A school day
+          - id: every-friday
+            text: Every Friday
             feedback: It names Ramadan.
         unsure: Listen again.
         hint: A special month.
@@ -226,12 +226,12 @@ checks:
             text: It meets a need
             correct: true
             feedback: Yes. It helps them.
-          - id: it-makes-them-colder
-            text: It makes them colder
-            feedback: A coat warms.
-          - id: it-hides-them
-            text: It hides them
-            feedback: A coat warms.
+          - id: it-is-zakat-for-sure
+            text: It is zakat for sure
+            feedback: Not every gift is zakat.
+          - id: it-feeds-them
+            text: It feeds them
+            feedback: A coat warms. It does not feed.
         unsure: Is it cold?
         hint: What does a coat do?
       - id: is-g01.u4.cb.5

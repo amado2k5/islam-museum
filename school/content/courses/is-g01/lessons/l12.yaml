@@ -37,12 +37,12 @@ steps:
             text: The shahada
             correct: true
             feedback: Yes. It reminds us of testimony.
-          - id: a-bus-ride
-            text: A bus ride
-            feedback: A bus is not a pillar.
-          - id: breakfast
-            text: Breakfast
-            feedback: Breakfast is not a pillar.
+          - id: salah
+            text: Salah
+            feedback: The mat reminds us of salah.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is a special giving.
         unsure: Which pillar is words and belief?
         hint: Think of the words of belief.
   - id: story
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. The mat reminds us of prayer.
             picture: is-g01-prayer-mat
-          - id: a-bus
-            text: A bus
-            feedback: A bus carries people.
-            picture: is-g01-bus
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon is for eating.
-            picture: is-g01-spoon
+          - id: the-speech-bubble
+            text: The speech bubble
+            feedback: The bubble reminds us of shahada.
+            picture: is-g01-speech-bubble
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket is for warmth.
+            picture: is-g01-blanket
         unsure: Think of the mat story.
         hint: Where might someone pray?
       - type: choice
@@ -97,12 +97,12 @@ steps:
             text: Only Allah is worshipped
             correct: true
             feedback: Yes. And Prophet Muhammad is His messenger.
-          - id: mats-are-the-only-prayer
-            text: Mats are the only prayer
+          - id: always-pray-on-a-mat
+            text: Always pray on a mat
             feedback: That is not the shahada.
-          - id: food-comes-after-sleep
-            text: Food comes after sleep
-            feedback: That is not the shahada.
+          - id: fast-in-ramadan
+            text: Fast in Ramadan
+            feedback: Fasting is another pillar.
         unsure: Listen to lesson words again.
         hint: Think of the heart and words.
         retry:
@@ -115,9 +115,9 @@ steps:
             - id: shahada-the-testimony
               text: Shahada, the testimony
               feedback: Shahada comes first.
-            - id: a-bus-trip
-              text: A bus trip
-              feedback: A bus is not a pillar.
+            - id: zakat-the-giving
+              text: Zakat, the giving
+              feedback: Zakat comes later.
   - id: my-work
     title: My work
     minutes: 1

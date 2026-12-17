@@ -37,12 +37,12 @@ steps:
             text: Ask who washed them and thank them
             correct: true
             feedback: Yes. Someone helped her.
-          - id: think-they-washed-themselves
-            text: Think they washed themselves
-            feedback: A person washed them.
-          - id: wait-for-new-socks-instead
-            text: Wait for new socks instead
-            feedback: These socks were a help.
+          - id: put-them-on-and-say-nothing
+            text: Put them on and say nothing
+            feedback: She can thank the helper too.
+          - id: thank-the-washing-basket
+            text: Thank the washing basket
+            feedback: A basket holds socks. A person washed.
         unsure: Who might have helped?
         hint: Clothes do not wash themselves.
   - id: story
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. Shirts get washed.
             picture: is-g01-shirt
-          - id: a-stone
-            text: A stone
-            feedback: Stones are not laundry.
-            picture: is-g01-stone
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp is not washed with clothes.
-            picture: is-g01-lamp
+          - id: a-book
+            text: A book
+            feedback: A book is not washed.
+            picture: is-g01-book
+          - id: bread
+            text: Bread
+            feedback: We do not wash bread.
+            picture: is-g01-bread
         unsure: Think of laundry day.
         hint: Which one do you wear?
       - type: choice
@@ -112,9 +112,9 @@ steps:
               text: The person who made it
               correct: true
               feedback: Yes. They helped her.
-            - id: the-pillow
-              text: The pillow
-              feedback: A pillow did not make the bed.
+            - id: only-the-person-she-likes-most
+              text: Only the person she likes most
+              feedback: Thank the one who helped.
             - id: no-one-beds-are-easy
               text: No one, beds are easy
               feedback: Easy jobs still help.

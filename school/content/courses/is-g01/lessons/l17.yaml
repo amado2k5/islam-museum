@@ -38,12 +38,12 @@ steps:
             text: For a journey
             correct: true
             feedback: Yes. Travellers may pack a bag.
-          - id: to-cook-soup
-            text: To cook soup
-            feedback: Soup needs a pot.
-          - id: to-take-a-nap
-            text: To take a nap
-            feedback: A bed is for naps.
+          - id: for-washing-day
+            text: For washing day
+            feedback: Washing goes in a basket.
+          - id: for-bedtime
+            text: For bedtime
+            feedback: A bag by the door means going.
         unsure: Where could it go?
         hint: Look at the door.
   - id: story
@@ -83,10 +83,10 @@ steps:
             correct: true
             feedback: Yes. Travellers need clothes.
             picture: is-g01-shirt
-          - id: a-big-rock
-            text: A big rock
-            feedback: A rock is too heavy.
-            picture: is-g01-stone
+          - id: a-pillow
+            text: A pillow
+            feedback: A big pillow takes much room.
+            picture: is-g01-pillow
           - id: a-lamp
             text: A lamp
             feedback: A lamp is not needed.
@@ -117,12 +117,12 @@ steps:
               text: Grown-ups who are able
               correct: true
               feedback: Yes. Those who are able.
-            - id: every-baby-right-now
-              text: Every baby, right now
-              feedback: Babies are not asked.
-            - id: only-people-with-toys
-              text: Only people with toys
-              feedback: Toys do not matter.
+            - id: every-child-this-year
+              text: Every child, this year
+              feedback: It is for grown-ups who are able.
+            - id: only-people-who-live-there
+              text: Only people who live there
+              feedback: People travel there from many places.
   - id: my-work
     title: My work
     minutes: 1

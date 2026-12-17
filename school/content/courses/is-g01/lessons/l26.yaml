@@ -18,7 +18,7 @@ terms:
     term: sorry
     plain: what we say after an accidental hurt
 sources:
-  - q:2:83
+  - h:bukhari-6018
 steps:
   - id: home
     title: Home
@@ -54,8 +54,8 @@ steps:
       - type: gloss
         term: sorry
       - type: source
-        ref: q:2:83
-        teach: "A verse says: speak kindly to people."
+        ref: h:bukhari-6018
+        teach: "A report says: speak good or stay silent."
       - type: example
         title: Try it like Rami
         setup: The blocks fell down.
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. They can build again.
             picture: is-g01-toys
-          - id: the-moon
-            text: The moon
-            feedback: Nobody builds the moon.
-            picture: is-g01-moon-night
-          - id: the-sun
-            text: The sun
-            feedback: Nobody builds the sun.
-            picture: is-g01-sun
+          - id: a-table-set-for-two
+            text: A table set for two
+            feedback: The blocks fell, not the table.
+            picture: is-g01-table
+          - id: a-made-bed
+            text: A made bed
+            feedback: The blocks fell, not the bed.
+            picture: is-g01-bed
         unsure: Think of Rami.
         hint: What fell down?
       - type: choice
@@ -97,8 +97,8 @@ steps:
             text: Say sorry and help dry it
             correct: true
             feedback: Yes. That helps.
-          - id: blame-the-cat
-            text: Blame the cat
+          - id: say-it-was-not-her
+            text: Say it was not her
             feedback: Honest words are better.
           - id: hide-the-wet-page
             text: Hide the wet page
@@ -115,8 +115,8 @@ steps:
             - id: yes-very-bad
               text: Yes, very bad
               feedback: Everyone has accidents.
-            - id: only-on-mondays
-              text: Only on Mondays
+            - id: only-if-someone-saw
+              text: Only if someone saw
               feedback: Everyone has accidents.
   - id: my-work
     title: My work

@@ -37,12 +37,12 @@ steps:
             text: A grown-up you trust
             correct: true
             feedback: Yes. Ask them.
-          - id: the-moon-itself
-            text: The moon itself
-            feedback: The moon cannot talk.
-          - id: your-spoon
-            text: Your spoon
-            feedback: A spoon cannot talk.
+          - id: only-a-small-baby
+            text: Only a small baby
+            feedback: A baby cannot explain it yet.
+          - id: no-one-can
+            text: No one can
+            feedback: A grown-up can tell you.
         unsure: Think of someone kind.
         hint: Who can answer questions?
   - id: story

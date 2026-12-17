@@ -82,10 +82,10 @@ steps:
             text: A full soup bowl
             feedback: Hot soup is for grown-ups.
             picture: is-g01-soup
-          - id: a-big-rock
-            text: A big rock
-            feedback: A big rock is too heavy.
-            picture: is-g01-stone
+          - id: a-glass-of-water
+            text: A glass of water
+            feedback: A full glass can spill or break.
+            picture: is-g01-water-glass
         unsure: Think of setting the table.
         hint: Which one is small?
       - type: choice

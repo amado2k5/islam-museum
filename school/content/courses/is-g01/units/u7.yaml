@@ -71,9 +71,9 @@ checks:
           - id: your-card-is-silly
             text: Your card is silly
             feedback: That can hurt.
-          - id: move-i-am-first
-            text: Move, I am first
-            feedback: That is not kind.
+          - id: give-me-yours-now
+            text: Give me yours now
+            feedback: Asking is kinder.
         unsure: Think of Hana.
         hint: Which shows respect?
       - id: is-g01.u7.ca.2
@@ -87,9 +87,9 @@ checks:
             text: With care
             correct: true
             feedback: Yes. Soft and careful.
-          - id: with-a-loud-bang
-            text: With a loud bang
-            feedback: A bang is not gentle.
+          - id: in-a-hurry
+            text: In a hurry
+            feedback: Hurry can be rough.
           - id: very-fast-and-rough
             text: Very fast and rough
             feedback: Rough is not gentle.
@@ -98,23 +98,23 @@ checks:
       - id: is-g01.u7.ca.3
         goal: is-g01.u7.o3
         kind: source
-        rationale: "Lesson 3 of this unit: Allah says, in the verse: speak how?"
-        show: q:2:83
+        rationale: "Lesson 3 of this unit: Which does the report count as charity?"
+        show: h:bukhari-2989
         type: choice
-        prompt: "Allah says, in the verse: speak how?"
+        prompt: Which does the report count as charity?
         options:
-          - id: kindly-to-people
-            text: Kindly to people
+          - id: being-fair-between-two-people
+            text: Being fair between two people
             correct: true
-            feedback: Yes. Kindly.
-          - id: as-loudly-as-you-can
-            text: As loudly as you can
-            feedback: It says kindly.
-          - id: only-to-yourself
-            text: Only to yourself
-            feedback: It says to people.
-        unsure: Listen again.
-        hint: What does kindness sound like?
+            feedback: Yes. Fairness counts.
+          - id: keeping-the-ball-all-day
+            text: Keeping the ball all day
+            feedback: That is not fair.
+          - id: choosing-only-your-own-side
+            text: Choosing only your own side
+            feedback: Fair thinks of both.
+        unsure: Hear the line again.
+        hint: Think of two children and one ball.
       - id: is-g01.u7.ca.4
         goal: is-g01.u7.o4
         kind: apply
@@ -129,9 +129,9 @@ checks:
           - id: say-they-left-it-there
             text: Say they left it there
             feedback: Honest words are kinder.
-          - id: run-away
-            text: Run away
-            feedback: Stay and help.
+          - id: wait-and-say-nothing
+            text: Wait and say nothing
+            feedback: Speaking up helps.
         unsure: What did Rami do?
         hint: Who can help?
       - id: is-g01.u7.ca.5
@@ -187,34 +187,34 @@ checks:
             text: After we accidentally hurt someone
             correct: true
             feedback: Yes. Or damage things.
-          - id: only-when-it-rains
-            text: Only when it rains
-            feedback: Rain is not our doing.
-          - id: only-after-a-meal
-            text: Only after a meal
-            feedback: Sorry helps after a bump.
+          - id: only-if-a-grown-up-sees
+            text: Only if a grown-up sees
+            feedback: Sorry is good any time.
+          - id: only-when-we-meant-it
+            text: Only when we meant it
+            feedback: Accidents can need sorry too.
         unsure: When did Rami say it?
         hint: Think of the tower.
       - id: is-g01.u7.cb.3
         goal: is-g01.u7.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The verse says to speak kindly to whom?"
-        show: q:2:83
+        rationale: "Lesson 3 of this unit: Which does the report count as charity too?"
+        show: h:bukhari-2989
         type: choice
-        prompt: The verse says to speak kindly to whom?
+        prompt: Which does the report count as charity too?
         options:
-          - id: to-people
-            text: To people
+          - id: a-good-word
+            text: A good word
             correct: true
-            feedback: Yes. To people.
-          - id: only-to-toys
-            text: Only to toys
-            feedback: It says to people.
-          - id: only-to-ourselves
-            text: Only to ourselves
-            feedback: It says to people.
-        unsure: Listen to the line.
-        hint: Who can hear us?
+            feedback: Yes. A good word counts.
+          - id: a-rude-joke
+            text: A rude joke
+            feedback: That can hurt.
+          - id: a-loud-shout
+            text: A loud shout
+            feedback: It names a good word.
+        unsure: Hear the line again.
+        hint: Think of speaking.
       - id: is-g01.u7.cb.4
         goal: is-g01.u7.o4
         kind: apply
@@ -226,12 +226,12 @@ checks:
             text: Softly and slowly
             correct: true
             feedback: Yes. Quiet helps.
-          - id: stamping
-            text: Stamping
-            feedback: Stamping wakes.
-          - id: jumping-beside-the-cot
-            text: Jumping beside the cot
-            feedback: That wakes and may bump.
+          - id: running-to-look
+            text: Running to look
+            feedback: Running can wake them.
+          - id: calling-out-loudly
+            text: Calling out loudly
+            feedback: A loud voice wakes.
         unsure: Think of the cat.
         hint: Loud or soft?
       - id: is-g01.u7.cb.5

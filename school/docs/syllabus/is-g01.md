@@ -14,7 +14,7 @@ Nothing is typed. Every lesson shows at least three pictures. No person, prophet
 
 ## Anchors
 
-Verses (frozen snapshot, Pickthall 1930): 2:172, 16:114, 31:14, 2:83. Report: Sahih al-Bukhari 8 (the five), narrated by Abdullah ibn Umar. Museum records for the pillars.
+Verses (frozen snapshot, Pickthall 1930): 2:172, 2:185, 10:67, 16:114, 31:14, 76:8. Reports: see each lesson. The anchors below were revised after the AI reviews of 16 December 2026.
 
 ## Unit 1. Thank you for food
 
@@ -24,11 +24,11 @@ Verses (frozen snapshot, Pickthall 1930): 2:172, 16:114, 31:14, 2:83. Report: Sa
 | --- | --- | --- | --- |
 | 1 | Who gives us food? | Point to foods; say a thank-you | 2:172 |
 | 2 | Can we thank Allah for water? | Pick things water gives; say thank you | 16:114 |
-| 3 | What can we see in the day? | Sort day and night pictures; name one gift | 2:172 |
-| 4 | How do we say thank you? | Choose a thank-you: words or a kind act | 16:114 |
+| 3 | What can we see in the sky? | Sort day and night pictures; name one gift | 10:67 |
+| 4 | How can we show thanks? | Choose a thank-you: words or a kind act | 16:114 |
 
 **Investigation:** a thank-you picture strip of three things at home. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "Thank you is only for big presents." **Repair:** small everyday things can be thanked for too.
+**Likely error:** "Thank you is only for big presents." **Repair:** We can thank for small things too. A cup of water is one.
 
 ## Unit 2. People who help us
 
@@ -39,24 +39,24 @@ Verses (frozen snapshot, Pickthall 1930): 2:172, 16:114, 31:14, 2:83. Report: Sa
 | 5 | Who helps us at home? | Match a help to a thank-you | 31:14 |
 | 6 | Why do we thank a grown-up? | Pick the thankful reply | 31:14 |
 | 7 | Who else helps us? | Match helpers' things: a book, a bus, a loaf | 31:14 |
-| 8 | Can we help back? | Choose a small help a child can give | 31:14 |
+| 8 | Can we help back? | Choose a small help a child can give | h:bukhari-2989 |
 
 **Investigation:** a helping game with a cup, a cloth and a book. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "Only one kind of family can be thanked." **Repair:** any grown-up who cares for a child can be thanked.
+**Likely error:** "Only one kind of family can be thanked." **Repair:** Any safe grown-up who helps can be thanked.
 
 ## Unit 3. The first two of five
 
-**Unit question:** What do Muslims say and do first?
+**Unit question:** What are the first two pillars?
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 9 | What are the five pillars? | Count five picture cards | h:bukhari-8 |
-| 10 | What do Muslims say they believe? | Say the words with a grown-up | h:bukhari-8 |
-| 11 | What is the prayer mat for? | Point to the prayer mat among things | h:bukhari-8 |
-| 12 | Can I tell the first two? | Put the two picture cards with their names | h:bukhari-8 |
+| 10 | What is the shahada? | Say the words with a grown-up | h:bukhari-8 |
+| 11 | What is salah, and why a mat? | Point to the prayer mat among things | h:bukhari-8 |
+| 12 | Can I name the first two? | Put the two picture cards with their names | h:bukhari-8 |
 
 **Investigation:** a two-card matching game drawn on paper. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "The words are drawn as writing." **Repair:** the words are said aloud; we do not draw them.
+**Likely error:** "Praying is only about the mat." **Repair:** A mat keeps a clean place. Prayer is worship.
 
 ## Unit 4. Giving and fasting
 
@@ -65,26 +65,26 @@ Verses (frozen snapshot, Pickthall 1930): 2:172, 16:114, 31:14, 2:83. Report: Sa
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 13 | What is giving for others? | Point to the coin jar; share with a friend | h:bukhari-8 |
-| 14 | Why do some people give? | Choose a way giving helps | h:bukhari-8; 2:83 |
-| 15 | What is fasting? | Recognise the dates and water at sunset | h:bukhari-8 |
-| 16 | Who fasts? | Sort: many grown-ups fast; families differ | h:bukhari-8 |
+| 14 | Why do some people give? | Choose a way giving helps | 76:8 |
+| 15 | What is fasting in Ramadan? | Recognise the dates and water at sunset | h:bukhari-8; h:bukhari-1919; h:bukhari-1954 |
+| 16 | Who fasts in Ramadan? | Sort: many grown-ups fast; families differ | 2:185 |
 
 **Investigation:** a paper jar with drawn coins and a sunset picture. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "A little child must fast." **Repair:** a child asks a grown-up; this course gives no duty.
+**Likely error:** "A little child must fast." **Repair:** Children your age do not have to fast.
 
 ## Unit 5. A journey and all five
 
-**Unit question:** Where do many Muslims travel?
+**Unit question:** What are Hajj and all five?
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 17 | What is in the bag? | Choose things for a journey | h:bukhari-8 |
-| 18 | Where is the journey to? | Point to the drawn card of the place | h:bukhari-8 |
-| 19 | Can I count to five? | Order the five pictures with the adult | h:bukhari-8 |
-| 20 | Which picture goes with which? | Match five pictures to five names | h:bukhari-8 |
+| 17 | What is Hajj? | Choose things for a journey | h:bukhari-8; w:museum-records |
+| 18 | Where is Hajj? | Point to the drawn card of the place | h:bukhari-8; w:museum-records |
+| 19 | Can I hear all five? | Order the five pictures with the adult | h:bukhari-8; h:muslim-16 |
+| 20 | What does each card mean? | Match five pictures to five names | h:bukhari-8 |
 
 **Investigation:** a five-card path on paper, walked with a finger. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "Every Muslim must travel now." **Repair:** it is for those who are able; children go with families.
+**Likely error:** "Every Muslim must go to Makkah now." **Repair:** Hajj is for grown-ups who are able.
 
 ## Unit 6. Kind hands at home
 
@@ -92,27 +92,27 @@ Verses (frozen snapshot, Pickthall 1930): 2:172, 16:114, 31:14, 2:83. Report: Sa
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 21 | What can little hands do? | Choose a helpful job | 2:83 |
-| 22 | How do we help at the table? | Order table steps | 2:83 |
-| 23 | Why tidy toys? | Pick the tidy picture | 2:83 |
-| 24 | How do we care for a plant? | Water, sun, care | 2:83 |
+| 21 | What can little hands do? | Choose a helpful job | h:bukhari-6021 |
+| 22 | How do we help at the table? | Order table steps | h:bukhari-6021 |
+| 23 | Why tidy toys? | Pick the tidy picture | h:bukhari-2989 |
+| 24 | How do we care for a plant? | Water, sun, care | h:bukhari-2320 |
 
 **Investigation:** set a table with real or paper things. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "Helping is only for grown-ups." **Repair:** a small job is a kind help.
+**Likely error:** "Helping is only for grown-ups." **Repair:** A small safe job is a kind help.
 
 ## Unit 7. Kind words
 
-**Unit question:** What words make a home glad?
+**Unit question:** What makes words kind?
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 25 | What is a kind word? | Pick the kind words | 2:83 |
-| 26 | What can we say when we bump? | Choose sorry and help | 2:83 |
-| 27 | How can we share a toy? | Pick taking turns | 2:83 |
-| 28 | What is gentle? | Sort gentle and rough with things | 2:83 |
+| 25 | What is a kind word? | Pick the kind words | h:bukhari-6018 |
+| 26 | What can we do after a bump? | Choose sorry and help | h:bukhari-6018 |
+| 27 | How can we share a ball? | Pick taking turns | h:bukhari-2989 |
+| 28 | What is gentle? | Sort gentle and rough with things | h:bukhari-6024 |
 
 **Investigation:** a kind-words puppet made from a sock or a paper bag. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "Kind words are only for big days." **Repair:** kind words fit every ordinary day.
+**Likely error:** "Kind words are only for big days." **Repair:** Kind words fit every ordinary day.
 
 ## Unit 8. A giving story
 
@@ -120,10 +120,10 @@ Verses (frozen snapshot, Pickthall 1930): 2:172, 16:114, 31:14, 2:83. Report: Sa
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 29 | What did Lina give? | Order three story pictures | 2:83 |
-| 30 | Why did Sami smile? | Choose the reason from the story | 2:83 |
-| 31 | What could I give? | Pick a time, a turn or a bite | h:bukhari-8 |
-| 32 | Can I tell it myself? | Retell from three pictures to a grown-up | 2:83 |
+| 29 | What did Lina give? | Order three story pictures | h:bukhari-6021 |
+| 30 | Why is Sami glad? | Choose the reason from the story | h:bukhari-6018 |
+| 31 | What could I give? | Pick a time, a turn or a bite | h:bukhari-2989 |
+| 32 | Can I tell it myself? | Retell from three pictures to a grown-up | h:bukhari-6021 |
 
 **Investigation:** the child tells the story from three pictures. **Check:** two forms, five items each, answered with pictures.
-**Likely error:** "Only money can be given." **Repair:** a smile, a turn or a helping hand is a gift too.
+**Likely error:** "Only money can be given." **Repair:** Help, time or kind words can be gifts.

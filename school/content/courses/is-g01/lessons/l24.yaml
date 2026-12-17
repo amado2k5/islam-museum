@@ -37,12 +37,12 @@ steps:
             text: Water and light
             correct: true
             feedback: Yes. Both help plants.
-          - id: socks-and-a-drum
-            text: Socks and a drum
-            feedback: Plants cannot use those.
-          - id: noise-and-more-noise
-            text: Noise and more noise
+          - id: milk-and-a-blanket
+            text: Milk and a blanket
             feedback: Plants need water and light.
+          - id: only-a-dark-cupboard
+            text: Only a dark cupboard
+            feedback: Plants need light.
         unsure: What did we learn?
         hint: Think of rain and sun.
   - id: story
@@ -78,14 +78,14 @@ steps:
             correct: true
             feedback: Yes. Plants need sunlight.
             picture: is-g01-sun
-          - id: a-sock
-            text: A sock
-            feedback: A sock gives no light.
-            picture: is-g01-socks
-          - id: a-drum
-            text: A drum
-            feedback: A drum gives no light.
-            picture: is-g01-drum
+          - id: a-rain-cloud
+            text: A rain cloud
+            feedback: A cloud gives water.
+            picture: is-g01-rain-cloud
+          - id: a-tap
+            text: A tap
+            feedback: A tap gives water.
+            picture: is-g01-tap
         unsure: What shines?
         hint: Look up to the sky.
       - type: choice
