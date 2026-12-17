@@ -452,3 +452,11 @@ No person has checked any of these. Arabic works are cited only through the muse
 - **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
 - **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
 
+## Qur'an 8 (`qr-g08`), 16 December 2026: for a reciter and a scholar
+
+1. The three kinds of stop, the poor stop and going back, restated from Ibn al-Jazari (unit 3).
+2. "No stop is obligatory or forbidden except for a reason", and what the two marks in 49:1 to 13 allow.
+3. The word numbers of the stop marks and the plain restatements of 49:1 to 13, above all 49:9 and 49:12.
+4. The commentary attributed to Ibn Kathir, read in an English abridgement only.
+5. Al-Nawawi's chapter on speech about a person that is allowed (the start of the Arabic was read on Wikisource).
+6. The reports Muslim 2564 and 2589 and Bukhari 5269, 6018 and 6064, read in an open dataset only.

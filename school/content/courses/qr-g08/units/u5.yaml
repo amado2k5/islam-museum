@@ -1,0 +1,234 @@
+id: qr-g08.u5
+number: 5
+slug: unit-5
+title: Making peace
+question: What do verses 9 and 10 ask when believers fall out?
+intro: |
+  Verses 9 and 10 of al-Hujurat speak of believers who fight. You follow the steps in order, look at what justice adds to peace, see why the word "brothers" matters, and find the places where the printed text marks a pause. Verse 9 speaks of fighting a side that does wrong. This speaks to the believers as a community, about groups that fight. It is never a task for a pupil: do not join a fight or punish anyone; get away and tell a trusted adult.
+lessons: [qr-g08.u5.l17, qr-g08.u5.l18, qr-g08.u5.l19, qr-g08.u5.l20]
+likely_error: "Thinking making peace means saying both sides are equally right."
+repair: "Read the second step: verse 9 speaks of one side wronging the other, and asks for peace made justly. Ask what each side actually did."
+summary_points:
+  - "Verse 9 first asks for peace between two groups of believers who fight. If one wrongs the other, it says to fight that one until it returns to God's command."
+  - "That is for the believers as a community, about groups that fight. It is never a pupil's task: do not join a fight or punish anyone; get away and tell a trusted adult."
+  - "When that side returns, peace is to be made justly. God loves those who are fair."
+  - "Verse 10 says the believers are brothers, so asks them to make peace between their brothers and be mindful of God, that they may receive mercy."
+  - "Verses 9 and 10 have four stop marks. Sili allows a stop but prefers continuing; jim allows either. This course cannot check your recitation."
+key_visual: qr-g08-u5-peace-steps
+handout:
+  title: My map of verses 9 and 10
+  task: |
+    Draw the steps of verse 9 as boxes joined by arrows. Write "justly" on the box where it belongs, and beside the fighting box write that it is never a task for a pupil. Under the boxes, write what verse 10 calls the believers and what it asks next. Last, list the four stop marks by verse and word number.
+  needs: Paper, a pen and a printed copy of verses 49:9 and 49:10.
+investigation:
+  id: qr-g08.u5.inv
+  title: A map of two verses
+  minutes: 20
+  brief: "A study group wants one page that shows what verses 9 and 10 ask, in order, without adding anything the verses do not say."
+  steps:
+    - id: order
+      title: Lay out verse 9
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:49:9"
+          teach: |
+            If two groups of believers fight, make peace between them. If one wrongs the other, fight the one doing wrong until it returns to God's command. If it returns, make peace justly and be fair. God loves the fair.
+          applies: |
+            This speaks to the believers as a community, about groups that fight. It is never a task for a pupil: do not join a fight or punish anyone; get away and tell a trusted adult.
+        - type: order
+          id: map-order
+          evidence: guided
+          prompt: "Put the group's boxes in the order of the verse, then copy them onto your page."
+          items:
+            - { id: first, text: "Fighting between two groups: make peace." }
+            - { id: wrong, text: "One wrongs the other: fight the wrongdoing side." }
+            - { id: back, text: "It returns to God's command." }
+            - { id: just, text: "Make peace justly and be fair." }
+          orders: [[first, wrong, back, just]]
+          why: "This follows the verse from the first condition to the closing words about fairness."
+          hint: "Start with the fighting and follow each condition."
+    - id: fair
+      title: Mark where fairness belongs
+      minutes: 7
+      blocks:
+        - type: choice
+          id: map-fair
+          evidence: guided
+          prompt: "Which box should carry the word \"justly\"?"
+          options:
+            - { id: last, text: "The peace made after the return.", correct: true, feedback: "Yes. That is where the verse says it." }
+            - { id: first, text: "The first peace, as soon as they fight.", feedback: "The verse names justice at the later step, which does not mean the first peacemaking may be unfair. Look later in the verse." }
+            - { id: wrong, text: "The step against the wrongdoing side.", feedback: "Look for the words that come after it returns." }
+          unsure: "Search the meaning of the verse for the word."
+          hint: "Find the word in the meaning and see what comes just before it."
+        - type: teachback
+          id: map-say
+          prompt: "In two or three sentences, say why your page must not say that both sides are always equally right."
+          model: |
+            Verse 9 speaks of a case where one side does wrong to the other. It asks for that side to return to God's command, and then for peace made justly. So the verse does not treat every action of both sides as the same.
+          criteria:
+            - "It mentions that one side may wrong the other."
+            - "It mentions peace made justly."
+            - "It adds no detail about any real conflict."
+    - id: finish
+      title: Add verse 10 and the marks
+      minutes: 5
+      blocks:
+        - type: choice
+          id: map-ten
+          evidence: independent
+          prompt: "A member wants to write under the boxes: \"Verse 10: they are brothers, so nothing more is needed.\" What do you write instead?"
+          options:
+            - { id: make, text: "They are brothers, so make peace between them.", correct: true, feedback: "Yes. Add the rest of the verse too: be mindful of God, that you may receive mercy." }
+            - { id: skip, text: "They are brothers, so the quarrel does not matter.", feedback: "The verse asks for the split to be mended." }
+            - { id: one, text: "Only the side that was wronged counts as brothers.", feedback: "The verse does not limit the word to one side." }
+          unsure: "What comes after \"therefore\"?"
+          hint: "Ask what the verse does with the word brothers."
+          retry:
+            prompt: "A member wants to label all four marks in verses 9 and 10 \"must stop\". What do you write instead?"
+            options:
+              - { id: two, text: "Sili prefers continuing; jim allows either.", correct: true, feedback: "Yes. Neither mark orders a stop." }
+              - { id: all, text: "All four marks forbid any stop.", feedback: "Both kinds allow a stop." }
+              - { id: same, text: "All four marks mean exactly the same thing.", feedback: "There are two kinds, and they differ." }
+  product: "A one-page map showing the steps of verse 9, the statement and request of verse 10, and the four stop marks by word number."
+  self_check:
+    - "The steps follow the order of verse 9, with the note that fighting is never a pupil's task."
+    - "The word justly sits on the peace made after the return."
+    - "Verse 10 shows the statement, both requests and the hope of mercy."
+    - "The marks are after words 7, 20 and 26 of verse 9 and word 6 of verse 10."
+    - "No real group or conflict is named."
+  paper: "Use one sheet. Boxes for verse 9 across the top, verse 10 in the middle, and a list of the four marks with their meanings at the bottom."
+checks:
+  a:
+    id: qr-g08.u5.ca
+    title: Check A
+    items:
+      - id: qr-g08.u5.ca.1
+        goal: qr-g08.u5.o1
+        kind: recall
+        rationale: "Recall of the first request in verse 9, from lesson 17."
+        type: choice
+        prompt: "What does verse 9 ask first when two groups of believers fight?"
+        options:
+          - { id: peace, text: "Make peace between them.", correct: true, feedback: "Yes. That comes before anything about one side doing wrong." }
+          - { id: join, text: "Join the larger of the two.", feedback: "The verse does not speak of size." }
+          - { id: leave, text: "Leave them to finish it.", feedback: "The verse gives others a task." }
+        unsure: "Think of the first instruction after the fighting."
+        hint: "Ask what comes before the second condition."
+      - id: qr-g08.u5.ca.2
+        goal: qr-g08.u5.o2
+        kind: meaning
+        rationale: "Meaning of making peace justly, from lesson 18."
+        type: choice
+        prompt: "What does it mean to make peace justly?"
+        options:
+          - { id: fair, text: "To settle it in a fair way.", correct: true, feedback: "Yes. Fairness is part of the peace." }
+          - { id: quiet, text: "To stop the noise as fast as possible.", feedback: "Quiet alone may leave a wrong where it was." }
+          - { id: half, text: "To give each side an equal share of blame.", feedback: "Equal blame may not match what each side did." }
+        unsure: "Think of the word fair."
+        hint: "Ask what the peace must be like."
+      - id: qr-g08.u5.ca.3
+        goal: qr-g08.u5.o3
+        kind: source
+        show: "q:49:10"
+        rationale: "Reading the link in verse 10, from lesson 19."
+        type: choice
+        prompt: "In this verse, what follows the word \"therefore\"?"
+        options:
+          - { id: peace, text: "A request to make peace.", correct: true, feedback: "Yes. It rests on the statement that the believers are brothers." }
+          - { id: blame, text: "A request to blame one side.", feedback: "Look at the verb in the English meaning after that word." }
+          - { id: part, text: "A request to live apart.", feedback: "The verse asks for something to be mended." }
+        unsure: "Read the second sentence of the meaning."
+        hint: "Find the word and read on."
+      - id: qr-g08.u5.ca.4
+        goal: qr-g08.u5.o4
+        kind: apply
+        rationale: "Using the meaning of sili, from lesson 20."
+        type: choice
+        prompt: "A reader reaches the sili mark after word 26 of verse 9 with enough breath to go on. Which choice follows what the mark prefers?"
+        options:
+          - { id: go, text: "Continue without stopping.", correct: true, feedback: "Yes. Stopping is allowed, but continuing is preferred." }
+          - { id: stop, text: "Stop, as the mark orders it.", feedback: "Sili gives no order to stop." }
+          - { id: back, text: "Go back to the first word.", feedback: "The mark says nothing about going back." }
+        unsure: "Recall which of two things sili prefers."
+        hint: "Ask what sili prefers."
+      - id: qr-g08.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a small everyday setting."
+        type: choice
+        prompt: "Two pupils agree that one of them hid the other's ruler as a trick. A third says, \"To make peace, say you were both right.\" What is better?"
+        options:
+          - { id: give, text: "Return the ruler, then make up.", correct: true, feedback: "Yes. The peace deals with what was done. This is our use of the idea." }
+          - { id: both, text: "Agree that hiding it was fine.", feedback: "That calls the act right to end the argument." }
+          - { id: hide, text: "Hide the trickster's ruler too.", feedback: "That adds a second wrong." }
+        unsure: "What still needs putting right?"
+        hint: "Ask what each pupil actually did."
+  b:
+    id: qr-g08.u5.cb
+    title: Check B
+    items:
+      - id: qr-g08.u5.cb.1
+        goal: qr-g08.u5.o2
+        kind: recall
+        rationale: "Recall of the closing words of verse 9, from lesson 18."
+        type: choice
+        prompt: "Whom does verse 9 say that God loves, in its closing words?"
+        options:
+          - { id: fair, text: "Those who are fair.", correct: true, feedback: "Yes. The words follow the request to be fair." }
+          - { id: win, text: "Those who win.", feedback: "The verse says nothing about winning." }
+          - { id: quiet, text: "Those who are silent.", feedback: "Silence is not named there." }
+        unsure: "Think of the request just before those words."
+        hint: "Ask what the sentence before them requests."
+      - id: qr-g08.u5.cb.2
+        goal: qr-g08.u5.o3
+        kind: meaning
+        rationale: "Who the brothers are, from lesson 19."
+        type: choice
+        prompt: "Ibn Kathir explains \"your brothers\" in verse 10. Whom does it mean there?"
+        options:
+          - { id: groups, text: "The two groups that are fighting.", correct: true, feedback: "Yes. They are brothers in faith." }
+          - { id: good, text: "Only the group that did no wrong.", feedback: "The explanation includes both groups." }
+          - { id: family, text: "Only the sons of the same parents.", feedback: "The explanation speaks of faith, not of one household." }
+        unsure: "Think about who needs peace made between them."
+        hint: "Ask whom the peace is to be made between."
+      - id: qr-g08.u5.cb.3
+        goal: qr-g08.u5.o1
+        kind: source
+        show: "q:49:9"
+        rationale: "Reading the condition for the second step, from lesson 17."
+        type: choice
+        prompt: "In this verse, when does the step against one group apply?"
+        options:
+          - { id: wrong, text: "When one does wrong to the other.", correct: true, feedback: "Yes. It lasts until that group returns to God's command. This speaks to the believers as a community, about groups that fight. It is never a task for a pupil: do not join a fight or punish anyone; get away and tell a trusted adult." }
+          - { id: start, text: "As soon as any quarrel begins.", feedback: "The first request at the start is for peace." }
+          - { id: after, text: "After a just peace has been made.", feedback: "The verse places it before the return and the just peace." }
+        unsure: "Look for the second condition."
+        hint: "Read the words just before that step."
+      - id: qr-g08.u5.cb.4
+        goal: qr-g08.u5.o4
+        kind: apply
+        rationale: "Using the meaning of jim, from lesson 20."
+        type: choice
+        prompt: "Two readers reach the jim mark after word 6 of verse 10. One stops and one continues. Which comment fits the mark?"
+        options:
+          - { id: both, text: "Both did what the mark allows.", correct: true, feedback: "Yes. Jim allows stopping or continuing." }
+          - { id: stop, text: "Only the one who stopped did so.", feedback: "Jim also allows continuing." }
+          - { id: go, text: "Only the one who went on did so.", feedback: "Jim also allows stopping." }
+        unsure: "Recall what jim says."
+        hint: "Ask how many choices this mark leaves."
+      - id: qr-g08.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "Team mates agree that one of them left another off the list for a turn. The captain wants peace. Which ending is fair as well as peaceful?"
+        options:
+          - { id: turn, text: "Give the missed turn and settle it.", correct: true, feedback: "Yes. The wrong is put right and the quarrel ends." }
+          - { id: same, text: "Tell both they were equally wrong.", feedback: "The facts given do not show that both did wrong." }
+          - { id: drop, text: "Ask both to forget about the lost turn.", feedback: "That brings quiet and leaves the turn missing." }
+        unsure: "Look for what was lost."
+        hint: "Ask whether the ending gives anything back."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

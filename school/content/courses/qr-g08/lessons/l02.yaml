@@ -1,0 +1,153 @@
+id: qr-g08.u1.l2
+unit: qr-g08.u1
+number: 2
+slug: thirteen-verses-in-order
+title: "Thirteen verses in order"
+question: "What do verses 1 to 13 talk about, in order?"
+outcome:
+  id: qr-g08.u1.o2
+  can: put the main topics of al-Hujurat 1 to 13 in order with their verse numbers
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: passage, term: passage, plain: "a run of verses read together" }
+  - { id: backbite, term: backbite, plain: "to say about someone who is not there something they would dislike, when it is true; if it is not true, it is a false accusation" }
+sources: ["q:49:1-5", "q:49:6-8", "q:49:9-10", "q:49:11-12", "q:49:13", "w:nawawi-riyad-backbiting"]
+
+steps:
+  - id: open
+    title: A long page
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A boy wants to find the part of surah al-Hujurat about nicknames. He starts at verse 1 and reads line by line. His friend says, "If you knew the order of topics, you could go nearly straight there."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before reading: which of these do you think comes first in the passage?"
+        options:
+          - { id: manners, text: "Manners toward the messenger.", correct: true, feedback: "Yes. You will see this in verses 1 to 5." }
+          - { id: news, text: "What to do when someone brings news.", feedback: "News comes into the passage, but not first. Read on to find its place." }
+          - { id: all, text: "Words addressed to all people.", feedback: "The passage does speak to all people, but watch where." }
+        unsure: "Guess, then check as you read."
+        hint: "Think about who the first verse might be speaking about."
+
+  - id: read
+    title: Five stops along the passage
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          These thirteen verses are a **passage** in a surah of eighteen verses. The course splits it into five parts as our own aid, not a mark in the text.
+      - type: gloss
+        term: passage
+      - type: source
+        ref: "q:49:1-5"
+        teach_heading: Verses 1 to 5
+        teach: |
+          Manners toward the messenger. Believers are not to put themselves forward before Allah and His messenger, raise their voices above his, or shout to him. Those who lower their voices, whose hearts Allah has tested for righteousness, are promised forgiveness and a great reward. Most of those who called him from behind the private rooms had no sense; waiting would have been better, and Allah is Forgiving, Merciful.
+      - type: source
+        ref: "q:49:6-8"
+        teach_heading: Verses 6 to 8
+        teach: |
+          Believers are to check news that a wrongdoer brings, so as not to harm people in ignorance and regret it. The messenger is among them, and Allah has made faith dear to them.
+      - type: source
+        ref: "q:49:9-10"
+        teach_heading: Verses 9 and 10
+        teach: |
+          If two groups of believers fight, others are to make peace; if one wrongs the other, fight it until it returns to Allah's command, then make peace justly. Believers are brothers, so make peace and be mindful of Allah, that you may receive mercy.
+        applies: |
+          Verse 9 speaks to the believers as a community about groups that fight. It is never a task for a pupil: do not join a fight or punish anyone. Get away and tell a trusted adult.
+      - type: source
+        ref: "q:49:11-12"
+        teach_heading: Verses 11 and 12
+        teach: |
+          Speech and other people: no mocking, fault-finding or hurtful nicknames; avoid much suspicion; no spying or **backbiting**. Those who do not repent are wrongdoers.
+      - type: gloss
+        term: backbite
+      - type: source
+        ref: "q:49:13"
+        teach_heading: Verse 13
+        teach: |
+          Now the words are to all people. They were made into nations and tribes to know one another. The most honoured with Allah is the one most mindful of Him, which Pickthall writes as the best in conduct.
+      - type: figure
+        asset: qr-g08-u1-passage-map
+      - type: example
+        title: A worked example
+        setup: "You want the verse about checking news."
+        moves:
+          - { label: Recall, text: "Manners come first, then news." }
+          - { label: Look, text: "Go to verses 6 to 8 and read. Verse 6 is the one about news." }
+      - type: safety
+        title: If words are hurting someone
+        text: "If anyone is being mocked, called names or threatened, tell a trusted adult. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. You may report even one incident, without proof and without confronting anyone first."
+      - type: more
+        title: Is telling backbiting?
+        text: "Al-Nawawi, in Riyad al-Salihin, writes that speaking about a person is allowed for some proper purposes, such as complaining of a wrong to someone able to set it right, or asking for help to stop a wrong; at school that means a trusted adult."
+        source: "w:nawawi-riyad-backbiting"
+
+  - id: try
+    title: Put the parts in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: parts
+        evidence: guided
+        prompt: "Put these parts of the passage in the order they come."
+        items:
+          - { id: manners, text: "Manners toward the messenger" }
+          - { id: news, text: "Checking news" }
+          - { id: peace, text: "Making peace" }
+          - { id: speech, text: "Mocking, suspicion and backbiting" }
+          - { id: people, text: "Words to all people" }
+        orders:
+          - [manners, news, peace, speech, people]
+        why: "The verses run: 1 to 5, then 6 to 8, 9 and 10, 11 and 12, and last 13."
+        hint: "Go through the verse numbers in the headings above, from the smallest."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 1
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"All thirteen verses are about how to behave toward the messenger.\" Which reply fits the passage?"
+        options:
+          - { id: opening, text: "That fits the opening; later verses move on.", correct: true, feedback: "Yes. News, peace, speech and all people follow." }
+          - { id: yes, text: "That is right, as each verse names him again.", feedback: "Verses 9 to 13 are not about manners toward him. Look at what each part is about." }
+          - { id: none, text: "That is wrong: none of them speak of him.", feedback: "Verses 1 to 5 do, and verse 7 speaks of him too." }
+        unsure: "Check what verses 9 to 13 talk about."
+        hint: "Test the claim against a part near the end."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A girl is preparing a talk about treating people from other backgrounds. Which verse of this passage should she open first?"
+        options:
+          - { id: thirteen, text: "Verse 13", correct: true, feedback: "Yes. It speaks to all people about nations and tribes knowing one another." }
+          - { id: one, text: "Verse 1", feedback: "Verse 1 is about not putting yourself forward before Allah and His messenger." }
+          - { id: six, text: "Verse 6", feedback: "Verse 6 is about checking news before acting." }
+        unsure: "Which part is addressed to everyone?"
+        hint: "Ask which verse mentions different groups of people in the whole human family."
+        retry:
+          prompt: "A boy is preparing a note about name-calling in a team chat. Where should he look first?"
+          options:
+            - { id: eleven, text: "Verse 11", correct: true, feedback: "Yes. It speaks of mocking and hurtful nicknames." }
+            - { id: two, text: "Verse 2", feedback: "Verse 2 is about voices and the messenger." }
+            - { id: nine, text: "Verse 9", feedback: "Verse 9 is about two groups of believers who fight." }
+
+recall:
+  - { id: qr-g08.u1.l2.r1, q: "Name the five parts of the passage in order, as this course splits it.", a: "Manners toward the messenger (1 to 5), checking news (6 to 8), making peace (9 and 10), speech (11 and 12), and words to all people (13)." }
+  - { id: qr-g08.u1.l2.r2, q: "Who is verse 13 addressed to?", a: "All people, not only believers." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a path with five stops. At each stop write the verse numbers and a few words of your own for the topic. Fold the page, redraw the path from memory, then compare the two.

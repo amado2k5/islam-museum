@@ -1,0 +1,139 @@
+id: qr-g08.u6.l24
+unit: qr-g08.u6
+number: 24
+slug: pauses-in-verse-eleven
+title: Three marks in a long verse
+question: Where can you pause in verse 11?
+outcome:
+  id: qr-g08.u6.o4
+  can: find the three stop marks in verse 11 and say what each one says
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: mark, term: stop mark, plain: "a small sign in the printed text that guides where to pause" }
+  - { id: sili, term: sili, plain: "the mark that says you may stop, but continuing is preferred" }
+  - { id: jim, term: jim, plain: "the mark that says stopping and continuing are both allowed" }
+sources: ["q:49:11", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: A long verse
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil looks at verse 11 and sees that it is long: 39 words. "There are small marks in it," she says. "Do they mean I have to stop at each one?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the marks to be?
+        options:
+          - { id: guide, text: "Guides to where pausing is allowed.", correct: true, feedback: "Yes. They say different things, and none of the three here orders a stop." }
+          - { id: orders, text: "Orders to stop at each marked place.", feedback: "Some marks elsewhere say other things, but the ones in this verse do not order a stop." }
+          - { id: verses, text: "Signs that a new verse begins at that place.", feedback: "The end of a verse is shown by its number. These marks sit inside one verse." }
+        unsure: "Think about what a reader with a long verse needs."
+        hint: "Ask whether a small sign inside a verse could be advice as well as a command."
+
+  - id: read
+    title: Find the marks
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:49:11"
+        numbered: true
+        marks:
+          - { words: [22], label: "After this word: sili. Continuing is preferred." }
+          - { words: [28], label: "After this word: sili. Continuing is preferred." }
+          - { words: [33], label: "After this word: jim. Either is allowed." }
+        teach: |
+          Verse 11 tells believers not to mock one another, not to find fault with one another and not to use hurtful nicknames, and says that those who do not repent are wrongdoers. Words are numbered from 1, and the small marks are not counted. The first mark comes after the words about mocking. The second comes after the words about nicknames. The third comes after the words about the name of wrongdoing.
+      - type: gloss
+        term: mark
+      - type: gloss
+        term: sili
+      - type: gloss
+        term: jim
+      - type: figure
+        asset: qr-g08-u6-verse-parts
+      - type: text
+        text: |
+          At **sili** you may stop, but continuing is preferred. At **jim** you may stop or continue. The verse ends after word 39, and its number shows this.
+
+          A mark is something you can see. Note its place by the number of the word before it, so that you and a teacher can find the same spot. You might write: verse 11, after word 22, sili.
+
+          Plan before you read aloud. Look ahead for the next mark, and notice which kind it is. A plan made from the page is only a plan: a qualified teacher may help you change it.
+
+          The marks do not check your reading. This course has no recording, and nobody qualified has checked what it says about stopping. A qualified teacher, arranged with a parent or trusted adult, can judge your reading; never arrange this by private contact with strangers. A recording can show how the verse sounds but cannot check yours.
+      - type: more
+        title: Where these two meanings come from
+        text: "The meanings of sili and jim are restated from the Tanzil Project's page on pause marks."
+        source: "w:tanzil-pause-marks"
+      - type: more
+        title: A line from an old poem
+        text: "These marks come from the school's Tanzil text, not from the poem. Ibn al-Jazari's poem says that no stop in the Qur'an is obligatory or forbidden except for a reason; that line does not list the reasons, and a teacher can explain. The poem also describes kinds of stop. This course does not sort any place in this verse into those kinds: that needs a qualified teacher."
+        source: "w:muqaddima-jazariyya"
+      - type: example
+        title: A worked example
+        setup: "A reader reaches the mark after word 22 and still has breath."
+        moves:
+          - { label: Find, text: "The mark after word 22 is sili." }
+          - { label: Read it, text: "Stopping is allowed, and continuing is preferred." }
+          - { label: Plan, text: "The reader plans to carry on to word 23. Pausing there would still be allowed." }
+
+  - id: try
+    title: Match each place
+    minutes: 3
+    blocks:
+      - type: sort
+        id: places
+        evidence: guided
+        prompt: What does the printed text show after each word of verse 11?
+        categories:
+          - { id: sili, label: "Sili: continuing preferred" }
+          - { id: jim, label: "Jim: either" }
+          - { id: none, label: "No mark" }
+        items:
+          - { id: a, text: "After word 22", category: sili, feedback: "Word 22 is followed by sili." }
+          - { id: b, text: "After word 28", category: sili, feedback: "Word 28 is followed by sili." }
+          - { id: c, text: "After word 33", category: jim, feedback: "Word 33 is followed by jim." }
+          - { id: d, text: "After word 13", category: none, feedback: "No mark is printed after word 13. For a pause there, ask a teacher." }
+        hint: "Look at the numbered verse and find the word, then look just after it."
+
+  - id: repair
+    title: A mark is not an order
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Continuing is preferred" does not mean that stopping is wrong. "Either" does not mean that you must stop. Where no mark is printed, do not invent one: take the question to a teacher.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In verse 9, the printed text has jim after word 20. A reader asks what that says. Which answer is right?"
+        options:
+          - { id: either, text: "Stopping and continuing are both allowed.", correct: true, feedback: "Yes. A mark says the same thing in another verse of this text." }
+          - { id: must, text: "The reader has to stop there every time.", feedback: "Jim does not order a stop." }
+          - { id: pref, text: "Continuing is preferred, though stopping is allowed.", feedback: "That is what sili says. This mark is jim." }
+        unsure: "Which of the two marks is named in the question?"
+        hint: "Ask what the named mark says, not which verse it is in."
+        retry:
+          prompt: "In verse 12, the printed text has sili after word 11. A reader stops there. What can you say from the mark alone?"
+          options:
+            - { id: may, text: "Stopping is allowed; carrying on is preferred.", correct: true, feedback: "Yes. That is what sili says, and no more." }
+            - { id: wrong, text: "The reader has broken a rule by stopping there.", feedback: "Sili allows a stop. It only prefers continuing." }
+            - { id: same, text: "Stopping and carrying on are given equal weight.", feedback: "That describes jim. Sili prefers carrying on." }
+
+recall:
+  - { id: qr-g08.u6.l24.r1, q: "Which marks are in verse 11, and after which words?", a: "Sili after words 22 and 28, and jim after word 33." }
+  - { id: qr-g08.u6.l24.r2, q: "What is the difference between sili and jim?", a: "Both allow a stop. Sili prefers continuing; jim allows either without preferring one." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a long line and label one end 1 and the other 39. Mark the places 22, 28 and 33. Write sili or jim at each, and what it says. Under the line, write one question for a qualified teacher.

@@ -1,0 +1,154 @@
+id: qr-g08.u3.l12
+unit: qr-g08.u3
+number: 12
+slug: planning-stops-in-a-long-verse
+title: A plan for a long verse
+question: How do you plan your stops in a long verse?
+outcome:
+  id: qr-g08.u3.o4
+  can: make a stop plan for a long verse from its printed marks and say what the plan cannot settle
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: plan, term: stop plan, plain: "a note, made before reading, of the marked places where you may pause" }
+sources: ["q:49:11", "q:49:13", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Thirty-nine words
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Verse 49:11 has 39 words. A pupil knows she will not read it in one breath. She wants to look at it before she begins.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help her most before she starts?
+        options:
+          - { id: marks, text: "Find the printed marks and what each says.", correct: true, feedback: "Good. The marks show where guidance is given." }
+          - { id: equal, text: "Cut the verse into equal parts by counting.", feedback: "Equal numbers pay no attention to the meaning or the marks." }
+          - { id: wait, text: "Read until breath runs out, then decide.", feedback: "That leaves the choice to chance. She can look ahead first." }
+        unsure: "Think about what the page already offers."
+        hint: "Ask what is printed that speaks about pausing."
+
+  - id: read
+    title: Build the plan
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **stop plan** has four moves. Find each mark. Write its word number. Note what it says: sili, you may stop but continuing is preferred; jim, either is allowed. Then choose where you expect to need a breath.
+      - type: more
+        title: Where the meanings come from
+        text: "Tanzil, whose text the school uses, has a page on its pause marks. The school restates two entries from it. Other marks exist in other places and do not occur in these thirteen verses. An AI read the page."
+        source: "w:tanzil-pause-marks"
+      - type: more
+        title: About the poem
+        text: "Ibn al-Jazari's poem on recitation is restated here in plain words. An AI read it. No reciter or teacher has checked how the school restates it."
+        source: "w:muqaddima-jazariyya"
+      - type: gloss
+        term: plan
+      - type: verse
+        ref: "q:49:11"
+        numbered: true
+        marks:
+          - { words: [22], label: "A sili mark comes after this word." }
+          - { words: [28], label: "A sili mark comes after this word." }
+          - { words: [33], label: "A jim mark comes after this word." }
+        teach: |
+          This verse tells believers that one group should not mock another who may be better, nor women mock women who may be better. It tells them not to defame one another or use insulting nicknames, and speaks against wrongdoing after faith. Those who do not repent are wrongdoers.
+      - type: example
+        title: A worked example
+        setup: "A pupil expects to need one breath inside verse 49:11."
+        moves:
+          - { label: Find, text: "Marks follow words 22, 28 and 33." }
+          - { label: Compare, text: "Words 22 and 28 have sili. Word 33 has jim." }
+          - { label: Choose, text: "Word 33 is the only one with no preference to carry on, but it is late. If her breath ends near word 22, sili still allows a stop there." }
+      - type: text
+        text: |
+          A plan can change. Your breath may be shorter than you expect, or longer. A mark you planned to use may then be passed, and that is allowed at sili and jim. If you are forced to stop at a poor place, Ibn al-Jazari's poem says to go back and start from before; a teacher can say which places are poor. No plan tells you how you sound, so read it to a qualified listener.
+
+  - id: try
+    title: Order the moves
+    minutes: 3
+    blocks:
+      - type: order
+        id: moves
+        evidence: guided
+        prompt: Put the four moves of a stop plan in the order the lesson gives.
+        items:
+          - { id: find, text: "Find each printed mark." }
+          - { id: number, text: "Write the word number of each mark." }
+          - { id: say, text: "Note what each mark says." }
+          - { id: choose, text: "Choose where you expect to breathe." }
+        orders:
+          - [find, number, say, choose]
+        why: "You need to know where the marks are and what they say before you choose."
+        hint: "Ask which move needs the others to be done first."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mixup
+        evidence: guided
+        prompt: "A classmate plans three stops in verse 49:11 \"because there are three marks\". What is a good reply?"
+        options:
+          - { id: need, text: "\"Plan the breaths you need. Marks give guidance, not orders.\"", correct: true, feedback: "Yes. Sili even prefers carrying on." }
+          - { id: three, text: "\"Good, since each mark is a stop that the reader has to make.\"", feedback: "Neither sili nor jim orders a stop." }
+          - { id: zero, text: "\"Plan none, since marks in a long verse can be ignored.\"", feedback: "The marks are useful guidance for where to breathe." }
+        unsure: "What do sili and jim each say?"
+        hint: "Ask whether a mark tells you to stop or lets you."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:49:13"
+        numbered: true
+        marks:
+          - { words: [11], label: "A jim mark comes after this word." }
+          - { words: [16], label: "A jim mark comes after this word." }
+        teach: |
+          This verse speaks to all people. It says that they were created male and female and made into nations and tribes to know one another, and that the noblest of them in the sight of Allah is the best in conduct.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A boy expects to need one breath inside verse 49:13, at about the middle of its 20 words. Which plan fits the marks?"
+        options:
+          - { id: eleven, text: "Plan it after word 11, and stay ready to change.", correct: true, feedback: "Yes. It is near the middle and has a jim mark, so a stop is allowed." }
+          - { id: ten, text: "Plan it after word 10, which is exactly half of 20.", feedback: "No mark follows word 10. Counting half does not use the guidance on the page." }
+          - { id: both, text: "Plan two, since both marks require him to stop.", feedback: "Jim does not require a stop. He expects to need one breath." }
+        reason:
+          prompt: "Why does this plan fit?"
+          options:
+            - { id: jim, text: "A jim mark near the middle allows the stop.", correct: true, feedback: "Yes. It matches where he needs to breathe." }
+            - { id: order, text: "The first mark in a verse is always a must.", feedback: "No source says that. Jim leaves the choice open." }
+            - { id: sound, text: "A plan proves that his reading will be sound.", feedback: "Only a listener can judge how he reads." }
+        unsure: "Which marked word is nearer to the middle?"
+        hint: "Ask where he needs air and which mark is near there."
+        retry:
+          prompt: "A girl has breath for a long way and expects to need it only late in verse 49:13. Which plan fits?"
+          options:
+            - { id: sixteen, text: "Plan it after word 16, where jim allows a stop.", correct: true, feedback: "Yes. It is the later mark, and stopping is allowed." }
+            - { id: eleven, text: "Plan it after word 11, as the first mark must be used.", feedback: "Jim lets her carry on at word 11." }
+            - { id: eighteen, text: "Plan it after word 18, though it has no mark.", feedback: "A marked place is there to use. The page gives no guidance after word 18." }
+
+recall:
+  - { id: qr-g08.u3.l12.r1, q: "What are the four moves of a stop plan?", a: "Find each mark, write its word number, note what it says, then choose where to breathe." }
+  - { id: qr-g08.u3.l12.r2, q: "What can a stop plan not tell you?", a: "How your reading sounds. A qualified listener is needed." }
+
+explore:
+  - title: Plan another verse
+    text: "Verse 49:12 has a sili mark after word 11 and jim marks after words 17, 25 and 27. Make a plan for two breaths."
+    source: "q:49:12"
+    answer: "One sensible plan breathes after words 17 and 25, both jim. Other plans can be allowed too; check yours with a teacher."
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the word numbers of the marks in verse 49:11: 22 sili, 28 sili, 33 jim. Circle where you expect to breathe and write why. Then read the verse aloud to a qualified teacher, arranged with a parent or trusted adult, if you wish, and ask what to change.
