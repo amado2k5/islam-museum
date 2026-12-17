@@ -440,3 +440,15 @@ No person has checked any of these.
 4. Pickthall's "Him who is in the heaven" (67:16 and 17) may need a note so that a child does not picture Allah as
    inside a created place (ChatGPT's doubt).
 5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
+
+## Arabic 11 (`ar-g11`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Arabic:** every example sentence, vowel mark and transliteration was written by an AI and checked against two
+  old grammars by AI only.
+- **Register:** the formal and plainer labels and the four-part speech plan are course guidance, not rules.
+- **Rules:** the conditional rules come from Wright (vol. 2) and Harder-Thatcher as read by an AI.
+- **Known limitation:** the transliteration does not mark long vowels or emphatic letters (ChatGPT, medium); the fully
+  vowelled Arabic beside it does. Kept for a human Arabic teacher to decide.

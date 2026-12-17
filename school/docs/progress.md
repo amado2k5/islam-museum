@@ -153,3 +153,6 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 
 - Grade 11, 16 December 2026: Hadith 11 (`hd-g11`) **released in the repository** on its AI review; `reviews/hd-g11/`,
   `docs/evidence/2026-12-16/checks-hd-g11.md`. Next: Islamic History (`ih-g11`).
+
+- Grade 11, 16 December 2026: Arabic 11 (`ar-g11`) **released in the repository** on its AI review; `reviews/ar-g11/`,
+  `docs/evidence/2026-12-16/checks-ar-g11.md`. 
