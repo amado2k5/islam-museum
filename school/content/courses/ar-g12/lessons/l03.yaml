@@ -1,0 +1,152 @@
+id: ar-g12.u1.l3
+unit: ar-g12.u1
+number: 3
+slug: the-small-joining-words
+title: The small joining words
+question: How do small words hold a passage together?
+outcome:
+  id: ar-g12.u1.o3
+  can: follow wa, fa, thumma and laakinna to see how sentences connect
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: connector, term: connector, plain: "a small word that shows how one idea is linked to the next" }
+  - { id: attached, term: attached, plain: "written joined to the word beside it, with no space" }
+sources: ["q:96:1-5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar can translate each sentence of a passage on its own. When asked what happened first, and what surprised the writer, he cannot say. The sentences sit in his notes like separate cards.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is Omar most likely missing?
+        options:
+          - id: links
+            text: "The small words that show addition, order and contrast between ideas."
+            correct: true
+            feedback: "Yes. These words carry the thread from one idea to the next."
+          - id: nouns
+            text: "A longer list of nouns, so that each sentence becomes easier to translate."
+            feedback: "Nouns help, but he can already translate the sentences one by one."
+          - id: english
+            text: "A smoother English style, so that his translation sounds more like an essay."
+            feedback: "Smooth English cannot supply a link he has not seen in the Arabic."
+        unsure: "Think about what turns a list of sentences into a story."
+        hint: "Ask what tells a reader how two sentences relate."
+
+  - id: read
+    title: Connectors
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: What the verses say
+        teach: |
+          In Pickthall's English, these verses command reading in the name of the Lord who creates, who creates man from a clot, is most bounteous, teaches by the pen, and teaches man what he did not know.
+        applies: |
+          Read the English and notice that the ideas follow one another. This lesson does not analyse the Arabic of the verses.
+      - type: gloss
+        term: connector
+      - type: gloss
+        term: attached
+      - type: words
+        title: Connectors
+        entries: [wa, fa, thumma, lakinna, fa-ex]
+      - type: text
+        text: |
+          {w:wa} and {w:fa} are one letter long and attached to the next word. So look at the front of each word: a w or f there may be a connector, not part of the word.
+
+          {w:fa} can link an event to what follows it, or a result to its cause: "then", "so" or another word, by context. The last row above shows it. {w:wa} is often "and", but "but" can fit where context implies contrast.
+
+          {w:thumma} stands alone and often moves the story to a later step. {w:lakinna} marks a contrast, and can carry a pronoun: laakinnahu, "but he".
+
+          Cover the meanings below and hunt for the connectors.
+
+          Say each link in English as you go: "and", "and so", "then", "but". If you can say the link, you can say how two sentences belong together, even before you know every word in them. A link you miss can change the whole meaning.
+      - type: words
+        title: Passage 1
+        entries: [p1s1, p1s2, p1s3, p1s4, p1s5, p1s6, p1s7, p1s8]
+      - type: example
+        title: A worked example
+        setup: "Salma follows the links in passage 1."
+        moves:
+          - { label: Sentence 3, text: "wa- joins sitting near the window to reading quietly." }
+          - { label: Sentence 5, text: "thumma says the articles came later than the stories." }
+          - { label: Sentence 6, text: "laakinnahu turns from what he does not understand to what he does." }
+
+  - id: try
+    title: Match the link
+    minutes: 4
+    blocks:
+      - type: sort
+        id: link-sort
+        evidence: guided
+        prompt: Which kind of link does each sentence of passage 1 show?
+        categories:
+          - { id: add, label: Adds something (wa) }
+          - { id: later, label: Moves to a later step (thumma) }
+          - { id: contrast, label: Contrasts (laakinna) }
+        items:
+          - { id: s3, text: "{w:p1s3}", category: add, feedback: "wa- in wa-yaqra'u adds reading to sitting." }
+          - { id: s5, text: "{w:p1s5}", category: later, feedback: "It opens with thumma." }
+          - { id: s6, text: "{w:p1s6}", category: contrast, feedback: "laakinnahu turns the sentence round." }
+          - { id: s8, text: "{w:p1s8}", category: add, feedback: "It opens with wa-, adding the evening habit." }
+        hint: "Look at the front of each word as well as the separate words."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Passage 1 has no connecting {w:fa}; faqaṭ there is simply the word for only. {w:wa} also appears inside some words, where it is just a letter. Test it: take the w away and ask whether a word you recognise is left.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In {w:p2s6}, al-jawaabu means the answer, ṭawiilun means long, and mufiidun means useful. What does the whole sentence say?"
+        options:
+          - id: both
+            text: "The answer is long and useful."
+            correct: true
+            feedback: "Yes. wa- adds the second description to the first."
+          - id: but
+            text: "The answer is long, but it is useful."
+            feedback: "wa links the two directly, and nothing here implies a contrast. A translator may write but where context does; laakinna would mark it openly."
+          - id: then
+            text: "The answer is long, then it becomes useful."
+            feedback: "A later step would suit thumma, which is not here."
+        reason:
+          prompt: Which clue settles the link?
+          options:
+            - { id: wa, text: "The w at the front of the last word, which adds.", correct: true, feedback: "Yes. It is attached, so look at the front of the word." }
+            - { id: un, text: "The -un ending, which shows that two ideas clash.", feedback: "The ending does not show contrast. Look for a connector." }
+            - { id: al, text: "The al- at the start, which puts events in order.", feedback: "al- means the. It gives no order." }
+        unsure: "Which small word joins the two descriptions?"
+        hint: "Check the front of each word."
+        retry:
+          prompt: "Another one. In {w:p8s2}, qara'tu naṣṣan qaṣiiran means I read a short text, and tarjamtuhu means I translated it. What does wa- do?"
+          options:
+            - { id: and, text: "It adds the translating to the reading.", correct: true, feedback: "Yes. It joins two actions." }
+            - { id: not, text: "It says the text was read but not translated.", feedback: "Nothing here denies the translating." }
+            - { id: why, text: "It gives the reason why the text was short.", feedback: "wa adds; it gives no reason here." }
+
+recall:
+  - { id: ar-g12.u1.l3.r1, q: "Which two connectors in this lesson are written attached to the next word?", a: "wa and fa." }
+  - { id: ar-g12.u1.l3.r2, q: "What kind of link does thumma often show?", a: "A later step: something that comes afterwards." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a copy of passage 1, draw a box round every connector. In the margin write plus for adds, arrow for later, or a zigzag for contrast. Then tell the passage aloud using "and", "then" and "but" where your marks say.

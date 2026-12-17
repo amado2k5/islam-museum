@@ -1,0 +1,147 @@
+id: ar-g08.u4.l16
+unit: ar-g08.u4
+number: 16
+slug: fixing-the-shelf-labels
+title: "Fixing the shelf labels"
+question: "Can you fix plural phrases?"
+outcome:
+  id: ar-g08.u4.o4
+  can: correct a plural phrase about things and name the rule for each change
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: phrase, term: phrase, plain: "words that belong together but are not a full sentence" }
+  - { id: agree, term: agreement, plain: "the way an adjective matches its noun" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A draft label
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia, a made-up helper, has a draft label. It should say: old books. Something in it does not match. She must not only change it but also tell the team why.
+      - type: words
+        title: The draft, which has a mistake
+        entries: [x-books-masc]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which word in the draft do you think needs changing?"
+        options:
+          - { id: adj, text: "The second word, old.", correct: true, feedback: "Yes. The noun already means books. The adjective does not match it." }
+          - { id: noun, text: "The first word, books.", feedback: "The label is about books, and the plural is right. Look at the word that describes it." }
+          - { id: order, text: "The order of the two words.", feedback: "The noun is first and the adjective after it, which is right." }
+        unsure: "What does each word tell you: one, or many?"
+        hint: "Test each word against what the label should say."
+
+  - id: read
+    title: Four checks
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A **phrase** such as "old books" is not a full sentence. To fix one, check its **agreement** and order, one point at a time.
+
+          First, the noun comes before the adjective. Second, count: one thing or several? Third, a plural of things takes a feminine singular adjective. Fourth, the describing adjective matches the noun in being definite: if these nouns have al- ("the"), the adjective has al- too.
+
+          Write down which check failed. Then a teammate can look at the same words and test your reason. "It looks odd" is not a reason that someone else can check.
+      - type: gloss
+        term: phrase
+      - type: gloss
+        term: agree
+      - type: example
+        title: A worked example
+        setup: "A draft says the following and means old books: {w:x-books-plural}. It is wrong."
+        moves:
+          - { label: Order, text: "The noun is first. No change." }
+          - { label: Number and kind, text: "Several books, which are things. A plural of things takes the feminine singular, not a plural adjective." }
+          - { label: Change and explain, text: "Write {w:p-old-books}. Say: books are things, so old is feminine singular." }
+      - type: text
+        text: |
+          Change only what a rule asks you to change. Your own label may have other correct wording than a model. When you are unsure, ask an Arabic teacher.
+
+          Keep two things apart: what you can see in the draft, such as an ending, and what the writer meant, which you may need to ask. A sentence and a phrase can both be correct Arabic.
+      - type: more
+        title: Where the rules come from
+        text: "The plural rule is restated from Thatcher's grammar of 1911. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Matching the word the
+        text: "The rule that a describing adjective agrees in being definite is restated from Thornton's abridgement of Wright's grammar."
+        source: "w:thornton-elementary-arabic"
+
+  - id: try
+    title: Name the fault
+    minutes: 3
+    blocks:
+      - type: sort
+        id: faults
+        evidence: guided
+        prompt: "Each label should be a phrase about several things. Which are right, and which have a wrong adjective?"
+        categories:
+          - { id: ok, label: Right as it is }
+          - { id: bad, label: Wrong adjective form }
+        items:
+          - { id: a, text: "{w:p-big-doors}", category: ok, feedback: "Doors are things and big is feminine singular." }
+          - { id: b, text: "{w:x-books-plural}", category: bad, feedback: "Wrong: a plural adjective with a plural of things." }
+          - { id: c, text: "{w:p-old-lamps}", category: ok, feedback: "Lamps are things and old is feminine singular." }
+          - { id: d, text: "{w:sufun} {w:saghir}", category: bad, feedback: "Wrong: masculine singular with a plural of things. It should be feminine singular." }
+          - { id: e, text: "{w:p-big-cities}", category: ok, feedback: "Cities are things here and big is feminine singular." }
+        hint: "Look at the end of each adjective."
+
+  - id: repair
+    title: Do not lose "the"
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Nadia wants "the old books" and writes {w:al-kutub} {w:qadima}. These words make a sentence, the books are old. For the phrase, add al- to the adjective too.
+      - type: choice
+        id: the-books
+        evidence: guided
+        prompt: "Which is the phrase for: the old books?"
+        options:
+          - { id: right, text: "{w:p-the-old-books}", correct: true, feedback: "Yes. Both words have al-, and the adjective is feminine singular." }
+          - { id: sent, text: "{w:al-kutub} {w:qadima}", feedback: "This says the books are old. It is a sentence." }
+          - { id: masc, text: "{w:al-kutub} {w:al-qadim}", feedback: "Both have al-, but the masculine adjective is wrong for a plural of things." }
+        unsure: "Check al- on each word, then the form of the adjective."
+        hint: "A phrase with the needs a match in two ways."
+
+  - id: transfer
+    title: Fix a new label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A draft label meant to say clean houses reads {w:buyut} {w:nazif}. It is wrong. Which correction is right?"
+        options:
+          - { id: right, text: "{w:buyut} {w:nazifa}", correct: true, feedback: "Yes. Houses are a plural of things, so clean is feminine singular." }
+          - { id: order, text: "{w:nazifa} {w:buyut}", feedback: "This is wrong: the adjective has moved before its noun." }
+          - { id: al, text: "{w:buyut} {w:al-nazif-f}", feedback: "This is wrong: the adjective has al- but the noun does not." }
+        reason:
+          prompt: Which explanation goes with the correction?
+          options:
+            - { id: rule, text: "Plural things take a feminine singular adjective.", correct: true, feedback: "Yes. That names the rule you used." }
+            - { id: house, text: "The word for one house is feminine, so its plural is too.", feedback: "The word baytun is masculine. The plural rule is what matters." }
+            - { id: look, text: "The new form sounds more natural to someone reading labels.", feedback: "A correction needs a rule that another person can check." }
+        unsure: "Which of the four checks does the draft fail?"
+        hint: "Run the four checks in turn."
+        retry:
+          prompt: "A label about several doors, meant to say new doors, reads {w:abwab} {w:jadid}. It is wrong. Which correction is right?"
+          options:
+            - { id: right, text: "{w:abwab} {w:jadida}", correct: true, feedback: "Yes. Doors are things, so new is feminine singular." }
+            - { id: one, text: "{w:bab} {w:jadid}", feedback: "This is good Arabic for a new door, but the label is about several." }
+            - { id: order, text: "{w:jadida} {w:abwab}", feedback: "This is wrong: the adjective must come after its noun." }
+
+recall:
+  - { id: ar-g08.u4.l16.r1, q: "Name four checks for a plural phrase.", a: "Noun before adjective; one or several; feminine singular adjective for plural things; al- on the adjective if the noun has it." }
+  - { id: ar-g08.u4.l16.r2, q: "Why is it wrong to use a plural adjective for books?", a: "Books are things, and a plural of things takes a feminine singular adjective." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the draft {w:x-books-masc}, which has a mistake. Cross out the wrong word, write the correct phrase and add one line that gives the rule. Do the same with {w:x-books-plural}.

@@ -1,0 +1,79 @@
+# The companion episode for Arabic 11: a script only. No audio exists, and the page says so.
+# {w:id} shows as transliteration only in the script.
+id: ar-g11.podcast
+episode: AR-G11-EN-01
+course_edition: "2026.12-ai.1"
+title: "If, when and had it been"
+language: en
+target_minutes: 3
+question: How do you say "if" in Arabic, and how do you say it to the right listener?
+summary: |
+  Two voices walk through a selection of the course in about three minutes: the three kinds of "if", when the answer needs fa-, and how the same argument changes for adults and for classmates.
+key_ideas:
+  - In, idha and law carry different kinds of condition.
+  - Some answers need fa- at the front.
+  - The claim can stay the same while the register changes with the listener.
+pause_questions:
+  - Would you use in or idha for something you expect?
+  - What would you change for your classmates?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ar-g11.podcast.c1
+    start: "0:00"
+    title: Three kinds of if
+    action: Choose between in, idha and law.
+    lessons: [ar-g11.u1.l2, ar-g11.u2.l5, ar-g11.u3.l9]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Arabic 11, If, so, and to whom. It lasts about three minutes and covers a selection of the course. No Arabic teacher has checked the language.
+      - who: learner
+        text: English says if for almost everything. Does Arabic?
+      - who: guide
+        text: It has more than one word. {w:in} is for something possible. {w:idha} is for something you expect, and is often heard as when. {w:law} is for what did not happen or is unlikely. Listen. {w:s8} Is the bell something you expect?
+      - who: learner
+        text: Yes, so it takes idha.
+      - who: guide
+        text: Now one with law. {w:s11} Did they leave early? No. The sentence pictures what would have followed if they had. That is why law fits it, and why its answer often opens with la-.
+      - who: learner
+        text: And one with in?
+      - who: guide
+        text: Try {w:s1} It is possible that you read every day, and the sentence says what then follows. Notice that the two verbs are short forms after in. Pause, and say one sentence of your own in English that would take in.
+  - id: ar-g11.podcast.c2
+    start: "1:05"
+    title: The answer with fa
+    action: Say why an answer needs fa-.
+    lessons: [ar-g11.u4.l13, ar-g11.u4.l15]
+    lines:
+      - who: guide
+        text: Some answers open with fa-. A command is one. {w:s4} A nominal sentence, a statement about something with no opening verb, is another. {w:s5} With a plain past-form answer, there is no fa-.
+      - who: learner
+        text: So first I ask what kind of answer it is.
+      - who: guide
+        text: That is the habit to keep. Ask also whether the answer starts with sawfa, sa-, qad or lan, because those take fa- as well. When in doubt, say what kind of answer it is before you write it.
+  - id: ar-g11.podcast.c3
+    start: "2:00"
+    title: The same argument, two audiences
+    action: Name one change you would make for classmates.
+    lessons: [ar-g11.u6.l21, ar-g11.u8.l30]
+    lines:
+      - who: guide
+        text: To invited adults you might open with {w:sayyidat} and close with {w:khitam}. To classmates, {w:zumala} and {w:akhiran}. Keep your claim and your reason the same. The labels formal and plainer are this course's guidance. Pause, and say what you would change for classmates. Then keep your two versions somewhere private. Thank you for listening.
+pronunciation:
+  - { term: idha, say: I-thaa }
+  - { term: law, say: low }
+prohibited:
+  - Do not add, remove or change any rule of Arabic the script states.
+  - Do not use a machine voice for Arabic without review by a fluent speaker.
+  - Do not use a voice that imitates a real person.
+sources: ["w:wright-grammar-v2", "w:harder-thatcher-grammar"]
+disclosure: This episode was written by an AI system and checked by other AI systems. No Arabic teacher has reviewed it, and no recording exists yet.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }

@@ -1,0 +1,68 @@
+id: ar-g12.exhibition
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+title: An annotated bilingual essay or talk
+paper: "Write each sentence on a strip of paper, order the strips, write your English under each, put the glossary on the back and mark changes in a second colour."
+minutes: 90
+intro: |
+  This is the last piece of the course. You choose a subject close to the passages, set six to ten Arabic sentences from the course in a new order, give your English for each, add two renderings of one sentence with your reason, make a glossary of eight words, list what a teacher should check, and give a three-minute talk.
+
+  Use sentences from the course. They are AI drafts that no teacher has checked, so using one does not verify it. Change one only where you are sure of the change, and mark it "not checked". Take several sittings; 90 minutes is a minimum. Lesson 32 shows one complete model. Nobody collects your work.
+steps:
+  - title: Choose a subject and sentences.
+    text: "Pick a subject card. Choose six to ten sentences you understand and put them in an order that makes a point. About 15 minutes."
+  - title: Render and annotate.
+    text: "Write your English under each. Add a note to words that need one, and mark anything you changed. About 30 minutes."
+  - title: Compare two renderings.
+    text: "For one sentence, write two honest English renderings and say what each keeps and loses. About 10 minutes."
+  - title: Make the glossary.
+    text: "Eight words: the word, its root if you are sure, the meaning here, and where you found it. About 15 minutes."
+  - title: Present.
+    text: "Give your talk to a trusted adult, or aloud alone. Read the Arabic in short chunks, then the English. About 10 minutes."
+  - title: Revise and record.
+    text: "Note what you changed and why. Say if an AI assistant helped, how, and what you checked against a dictionary or a person. About 10 minutes."
+cards:
+  sources:
+    - { id: src-library, label: "The library", ref: "q:20:114", prompt: "What prayer for knowledge does the verse hold, as shown in Pickthall?" }
+    - { id: src-read, label: "Read", ref: "q:96:1", prompt: "Which word is the command, and how does the whole verse read?" }
+    - { id: src-pen, label: "The pen", ref: "q:96:4", prompt: "Which word is the pen?" }
+    - { id: src-know, label: "Knowing", ref: "q:96:5", prompt: "What was taught, as the verse says?" }
+  places:
+    - { id: place-club, label: "A library table", prompt: "Who could listen to you there, and what would they need?", caution: "Under 18, go only if a parent, carer or trusted adult agrees and supervises. You may say no or leave at any time. Tell a trusted adult about any worry; if they do not help, tell another." }
+    - { id: place-home, label: "At home", prompt: "Who could hear your talk and ask one question?", caution: "Choose a trusted adult." }
+    - { id: place-card, label: "A handout", prompt: "What fits on one page for a listener?", caution: "Do not print a verse where it may be thrown away carelessly; give the reference." }
+  cases:
+    - { id: case-ai, label: "A fluent answer", prompt: "An assistant gives a confident Arabic sentence that you cannot check." }
+    - { id: case-only, label: "Only one rendering", prompt: "Someone says their English is the only correct one." }
+    - { id: case-sound, label: "A listener", prompt: "Someone asks whether your pronunciation is right." }
+    - { id: case-guess, label: "A root guess", prompt: "You guessed a meaning from three letters." }
+example:
+  theme: "Reading a little every day."
+  source: "Qur'an 20:114, shown with Pickthall's 1930 English; used only as a source card, not translated by me."
+  place: "At home, with a trusted adult listening."
+  case: "A fluent answer. Seen: an assistant offers a sentence. My step: I keep the course's sentence, still marked unchecked."
+  link: "My sentences argue for a daily reading habit. Separately, my source card records the request for an increase in knowledge in Qur'an 20:114. Connecting the two is my own reflection."
+models:
+  - level: clear
+    label: "Excerpt. {w:p6s2} My English: First, reading gives me more words. Glossary: ḥaṣiila, store; here, with al-lughawiyya, vocabulary."
+    comment: "Clear. The sentence is from the course, the English is given and one word is glossed. To make it strong, add another rendering and the reason."
+  - level: strong
+    label: "Excerpt; the complete model is in lesson 32. {w:p6s2} My English: First, reading expands my vocabulary. Another: First, my vocabulary grows through reading. The first keeps reading as the grammatical subject; the second puts vocabulary growth first and gives reading as its means. I chose the first. Changed: nothing."
+    comment: "Strong. It states two renderings, the reason for the choice, a note and the record of changes."
+rubric:
+  - criterion: Accuracy
+    look: "English does not match the Arabic, or changes are not marked."
+    clear: "Each rendering fits its sentence, and changes are marked."
+    strong: "Doubtful places are named for a teacher to check."
+  - criterion: Choices
+    look: "One rendering only, with no reason."
+    clear: "Two renderings with a reason."
+    strong: "What each keeps and loses is said plainly."
+  - criterion: Glossary
+    look: "Words listed without meaning or source."
+    clear: "Eight words with meaning and source."
+    strong: "Roots are given only where sure, and doubts are marked."
+  - criterion: Presentation
+    look: "The talk has no opening or close."
+    clear: "Opening, reading in chunks, close."
+    strong: "A question is answered honestly, including \"I do not know yet\"."

@@ -1,0 +1,149 @@
+id: ar-g08.u3.l12
+unit: ar-g08.u3
+number: 12
+slug: repair-the-card
+title: "Repair the card"
+question: "Can you repair a phrase?"
+outcome:
+  id: ar-g08.u3.o4
+  can: repair a short phrase by checking meaning, word order, al- and gender, and say which rule you used
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: meant, term: intended meaning, plain: "what the writer wanted the words to say" }
+  - { id: repair, term: repair, plain: "a change that makes words correct and say what is meant" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A card that looks odd
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up school museum has a new card. A note beside it says the card should read *an old lamp*. A helper thinks something is wrong, but cannot say what. The card reads {w:x-order}.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The card should say an old lamp. Guess what is wrong with it."
+        options:
+          - { id: order, text: "The describing word is first.", correct: true, feedback: "Yes. The card is wrong because the adjective comes after its noun. The right form is {w:p-old-lamp}." }
+          - { id: fem, text: "The word for old has a feminine ending.", feedback: "Read its end: there is no feminine ending." }
+          - { id: al, text: "The two words both need al- added to them.", feedback: "Adding al- would mean the lamp. The card should say a lamp." }
+        unsure: "Say the two words in Latin letters. Which is the thing, and which describes it?"
+        hint: "Compare the order with English and with what you expect in Arabic."
+
+  - id: read
+    title: Four checks
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          To **repair** a phrase, first find the **intended meaning**. A card can be correct Arabic and still say the wrong thing.
+
+          Then check three things. Is the noun first and the adjective after it? Do the two agree in being definite (for these ordinary nouns, al- on both or neither)? Is a feminine noun, such as one ending in -atun, followed by a feminine adjective?
+
+          Change only what is wrong. Then read the result back and say which rule you used.
+      - type: gloss
+        term: meant
+      - type: gloss
+        term: repair
+      - type: example
+        title: A worked example
+        setup: "A card should say the old city. It reads {w:x-city-masc}."
+        moves:
+          - { label: Order, text: "The city is first and old comes after. This is fine." }
+          - { label: "al-", text: "Both words have al-. This fits the old city." }
+          - { label: Gender, text: "City ends in -atun, but old has no feminine ending. That is the mistake." }
+          - { label: Repair, text: "Give old the feminine ending: {w:p-the-old-city}." }
+      - type: text
+        text: |
+          The first card was wrong only in gender. Changing anything else would have made a new mistake. When you explain a repair, name the check that failed, so that another person can test it too.
+
+          Other correct ways to say a thing may exist. These checks cover the patterns in this unit, and no Arabic teacher has checked this course.
+
+      - type: text
+        text: |
+          Keep a short note of each repair: what you saw, which check failed and what you changed. A note saying only that the card looked strange gives another person nothing to test. A clear note names the rule.
+      - type: more
+        title: Where this comes from
+        text: "The checks rest on rules restated from Thatcher's grammar of 1911 and Thornton's shorter edition of another old grammar. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Name the fault
+    minutes: 3
+    blocks:
+      - type: sort
+        id: faults
+        evidence: guided
+        prompt: "Each card has one mistake. Which check does it fail?"
+        categories:
+          - { id: order, label: Word order }
+          - { id: al, label: "al-" }
+          - { id: gender, label: Gender }
+        items:
+          - { id: one, text: "{w:x-extra-al}", category: al, feedback: "Wrong because old has al- and lamp does not." }
+          - { id: two, text: "{w:x-sura-masc}", category: gender, feedback: "Wrong because the word for picture ends in -atun and old lacks the feminine ending." }
+          - { id: three, text: "{w:x-order}", category: order, feedback: "Wrong because the describing word comes first." }
+          - { id: four, text: "{w:x-lamp-fem}", category: gender, feedback: "Wrong because the lamp is masculine and old has a feminine ending." }
+          - { id: five, text: "{w:x-city-masc}", category: gender, feedback: "Wrong because city ends in -atun and old lacks the feminine ending." }
+        after: "Every one of these five cards is a mistake. Each breaks one rule."
+        hint: "Run the three checks in order: order, al-, then endings."
+
+  - id: repair
+    title: Correct, but not what was meant
+    minutes: 2
+    blocks:
+      - type: choice
+        id: meaning
+        evidence: guided
+        prompt: "A card should say the old house. It reads {w:s-house-old}. What should you do?"
+        options:
+          - { id: add, text: "Add al- to the word for old.", correct: true, feedback: "Yes. The card was correct Arabic but said the house is old. Now it reads {w:p-old-house}." }
+          - { id: keep, text: "Leave it alone, as the Arabic is correct.", feedback: "It is correct, but it says the house is old, which is not what was meant." }
+          - { id: off, text: "Take al- away from the word for house.", feedback: "The card needs the old house, so the house keeps al-." }
+        unsure: "What does the card say now, and what should it say?"
+        hint: "Translate the card before you change it."
+
+  - id: transfer
+    title: Your repair
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card meant to say a clean room reads: {w:ghurfa}, then {w:nazif}. Which word should replace the second one?"
+        options:
+          - { id: fem, text: "{w:nazifa}", correct: true, feedback: "Yes. The first card was wrong in gender: the word for room ends in -atun." }
+          - { id: alfem, text: "{w:al-nazif-f}", feedback: "The ending is right, but al- has no partner on the noun." }
+          - { id: al, text: "{w:al-nazif}", feedback: "This adds al- and still lacks the feminine ending." }
+        reason:
+          prompt: Which rule did you use?
+          options:
+            - { id: gender, text: "A feminine noun takes a feminine adjective.", correct: true, feedback: "Yes. The noun shows it with -atun." }
+            - { id: al, text: "A word for a place always makes its adjective take al-.", feedback: "al- depends on the noun having it, not on what kind of thing it is." }
+            - { id: order, text: "The describing word has to stand in front of the noun.", feedback: "It comes after the noun." }
+        unsure: "How does the word for room end?"
+        hint: "Run the checks in order and stop at the one that fails."
+        retry:
+          prompt: "A card meant to say the big museum reads: {w:al-mathaf}, then {w:kabir}. Which word should replace the second one?"
+          options:
+            - { id: al, text: "{w:al-kabir}", correct: true, feedback: "Yes. The first card was correct Arabic but said the museum is big. al- on big makes it the big museum." }
+            - { id: alfem, text: "{w:al-kabir-f}", feedback: "al- is right, but the word for museum here is masculine." }
+            - { id: fem, text: "{w:kabira}", feedback: "This is feminine and has no al-." }
+
+recall:
+  - { id: ar-g08.u3.l12.r1, q: "What do you find out before you change any words?", a: "The intended meaning. A correct form can still say the wrong thing." }
+  - { id: ar-g08.u3.l12.r2, q: "What three things do you then check in a noun and adjective phrase?", a: "Word order, whether both agree in being definite (al- on both or neither for ordinary nouns), and whether the gender matches." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the Latin spelling of {w:x-order} and mark it as a mistake. Under it, write the repair, {w:p-old-lamp}, and one sentence naming the rule.
+
+explore:
+  - title: Two right repairs
+    text: "A card reads {w:x-extra-al} and no note says what it should mean. Write two possible repairs and say what each means."
+    answer: "Take al- off old: {w:p-old-lamp}, an old lamp. Or add al- to lamp as well, which means the old lamp. Only the intended meaning can settle it."
+    source: "w:thornton-elementary-arabic"

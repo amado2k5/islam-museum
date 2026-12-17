@@ -1,0 +1,191 @@
+id: ar-g11.u5.l19
+unit: ar-g11.u5
+number: 19
+slug: whatever
+title: Whatever happens
+question: What does *mahma* do?
+outcome:
+  id: ar-g11.u5.o3
+  can: use mahma for "whatever" or "however" and explain how the answer stands firm
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: open-condition
+  term: open condition
+  plain: a condition that covers every case of its kind
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: A team's promise
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Huda leads a team that must finish a model of an old city by Friday. She tells them: "However hard the task is, we will try to finish it."'
+  - type: text
+    text: 'Huda could have said it differently: "If the task is hard, we will try." That would name only one case. Her words reach further.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is Huda promising?
+    options:
+    - id: any
+      text: To try, at every level of difficulty.
+      correct: true
+      feedback: Yes. No level of difficulty changes the promise to try.
+    - id: easy
+      text: To try only if the task turns out to be easy.
+      feedback: Her words cover hard cases too. The difficulty is not a reason to stop.
+    - id: finish
+      text: That the task will certainly be finished.
+      feedback: She says "try to finish". She does not promise success.
+    unsure: Read the sentence again. What exactly does she say she will do?
+    hint: Find the verb that says what the team will do.
+- id: read
+  title: Read mahma
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: open-condition
+  - type: text
+    text: '{w:mahma} means "whatever" or "however". It opens an *open condition*: the speaker covers every value of something. The answer says what stays true in all of them.'
+  - type: words
+    title: Sentences with mahma
+    entries:
+    - s18
+    - u5-mahma-read
+  - type: text
+    text: In the first sentence, the difficulty of the task can be anything. The answer begins with sa-, "will", so {w:fa} comes before it. In the second, both verbs are jussive and no {w:fa} is needed.
+  - type: example
+    title: A worked example
+    setup: 'Take the sentence: {w:s18}'
+    moves:
+    - label: Opening word
+      text: 'mahma: "however".'
+    - label: Condition
+      text: The task is hard, at any level.
+    - label: Answer
+      text: sa- shows a future, so fa stands before it.
+  - type: text
+    text: 'Compare the words. {w:man} picks a person: "whoever". {w:mahma} picks a thing or a degree: "whatever" or "however". {w:in} names one possible case, not every case. So choose {w:mahma} when the speaker means that no version of the case would change the answer.'
+  - type: more
+    title: Verb forms after mahma
+    text: Like man and in, mahma can stand before a jussive or a past form, and then the sense is present or future. The answer takes fa when it begins with sa-, sawfa, qad, ma, lan or laysa, when it is a command, or a nominal sentence.
+    source: w:wright-grammar-v2
+  - type: text
+    text: An open condition is useful when a speaker wants listeners to know that a decision will not change. A coach may promise to keep training whatever the weather is. A writer may say that, however long a report takes, the facts will be checked.
+- id: try
+  title: man or mahma?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: choose
+    evidence: guided
+    prompt: Which word fits each idea?
+    categories:
+    - id: man
+      label: 'man: a person'
+    - id: mahma
+      label: 'mahma: a thing or a degree'
+    items:
+    - id: x1
+      text: Whoever knocks, open the door.
+      category: man
+      feedback: It is about who knocks.
+    - id: x2
+      text: Whatever you choose, we will support you.
+      category: mahma
+      feedback: It is about what is chosen.
+    - id: x3
+      text: However long the road is, we will walk it.
+      category: mahma
+      feedback: It is about how long, a degree.
+    - id: x4
+      text: Whoever joins gets a badge.
+      category: man
+      feedback: It is about people who join.
+    hint: Ask whether the open place in the sentence is filled by a person or by something else.
+- id: repair
+  title: Do not shrink the claim
+  minutes: 3
+  blocks:
+  - type: text
+    text: A mistake is to read {w:mahma} as if it were {w:in}, so that the promise holds only in one case. The reader must keep every case. Mark the opening word, then check the verb form and the answer.
+  - type: text
+    text: Be careful with what you promise. A sentence with {w:mahma} covers every case, so a speaker should only use it for something they can stand behind in all of them. If there are cases where the answer would change, an ordinary condition with {w:in} is more honest.
+  - type: choice
+    id: repair-cold
+    evidence: guided
+    prompt: 'A club writes: "{w:u5-mahma-cold}" On a very cold day, what does the sentence say?'
+    options:
+    - id: meet
+      text: The club will still meet in the garden.
+      correct: true
+      feedback: Yes. Any level of cold is covered.
+    - id: cancel
+      text: The meeting is cancelled because it is very cold.
+      feedback: The sentence covers the cold case and keeps the meeting.
+    - id: maybe
+      text: The meeting depends on how cold it is.
+      feedback: mahma says the level of cold does not change the answer.
+    unsure: Does the word mahma leave any level of cold out?
+    hint: Ask which cases the first word covers.
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-debate
+    evidence: independent
+    prompt: A pupil preparing a talk wants to say that no matter which question the listeners ask, she will answer honestly. Which opening fits?
+    options:
+    - id: mahma
+      text: mahma, because the open place is the question.
+      correct: true
+      feedback: Yes. It covers every question she might get.
+    - id: man
+      text: man, because listeners are people.
+      feedback: The open place here is the question, not the person asking.
+    - id: law
+      text: law, because no question has been asked yet.
+      feedback: law is for what did not happen or is unlikely. Her talk is ahead.
+    unsure: 'What is left open in the sentence: who, or what?'
+    hint: Name the thing that can vary.
+    reason:
+      prompt: What does the answer do in a mahma sentence?
+      options:
+      - id: stays
+        text: It says what stays true whatever the case is.
+        correct: true
+        feedback: Right.
+      - id: only
+        text: It says what happens in one chosen case.
+        feedback: That would be an ordinary condition with in.
+      - id: past
+        text: It reports what has already happened.
+        feedback: The sense after mahma is present or future.
+    retry:
+      prompt: A runner says, "However far the path is, I will not give up." Which opening fits?
+      options:
+      - id: mahma
+        text: mahma, because the distance is left open.
+        correct: true
+        feedback: Yes.
+      - id: man
+        text: man, because the runner is a person.
+        feedback: The open part is how far, not who.
+      - id: lan
+        text: lan alone, because the runner says "not".
+        feedback: lan negates the answer. It does not open the condition.
+recall:
+- id: ar-g11.u5.l19.r1
+  q: What does mahma mean?
+  a: '"Whatever" or "however": it covers every case of its kind.'
+- id: ar-g11.u5.l19.r2
+  q: In the sentence about the hard task, why is there fa?
+  a: The answer begins with sa-, a future marker.
+paper:
+  title: Without a screen
+  text: Write three "whatever" or "however" sentences in English about a team project. Circle the open part of each one. Then write which of them you could promise honestly and which would be too big a promise.

@@ -1,0 +1,324 @@
+id: ar-g11.u6
+number: 6
+slug: unit-6
+title: One message, two listeners
+question: How does the listener change the words?
+intro: 'A speech is heard by someone. In this unit you compare a formal and a plainer layer of Standard Arabic: how you address listeners, open, link and close. These labels are the course''s guidance, not a rule of grammar.'
+lessons:
+- ar-g11.u6.l21
+- ar-g11.u6.l22
+- ar-g11.u6.l23
+- ar-g11.u6.l24
+likely_error: Thinking that formal language is always better.
+repair: Match the listener. Ask who is in the room and what the occasion is, then keep one layer from the first word to the last.
+summary_points:
+- Register is how formal or plain your language is, chosen for the listener.
+- Formal and plainer Standard Arabic differ in address forms and connectors; neither is a dialect.
+- Choose a connector by its job first (adding or contrasting) and then by its register.
+- A close keeps one layer and draws a result only from reasons already given.
+key_visual: ar-g11-u6-two-layers
+handout:
+  title: Two openings, one message
+  task: Choose a fictional school or museum message, such as longer library hours. Write it twice in English, once for adults at a formal meeting and once for your class. In each, mark the address, the opening, one connector and the close. Beside each, name the Arabic phrase from the unit that matches.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g11.u6.inv
+  title: Two openings for one message
+  minutes: 30
+  brief: A fictional school museum wants volunteers. Write one opening for visiting adults and one for classmates, and explain each choice.
+  steps:
+  - id: read
+    title: Read the pieces
+    minutes: 8
+    blocks:
+    - type: story
+      text: 'The museum corner of an imaginary school needs volunteers for Saturday. You will invite two groups: visiting parents and your own classmates.'
+    - type: words
+      title: Pieces you can use
+      entries:
+      - ayyuha
+      - zumala
+      - yasurruni
+      - sauhaddith
+    - type: sort
+      id: pieces
+      evidence: guided
+      prompt: Which group does each piece fit?
+      categories:
+      - id: adults
+        label: Visiting parents
+      - id: class
+        label: Classmates
+      items:
+      - id: x1
+        text: '"{w:ayyuha}"'
+        category: adults
+        feedback: A formal address.
+      - id: x2
+        text: '"{w:zumala}"'
+        category: class
+        feedback: It names classmates.
+      - id: x3
+        text: '"{w:yasurruni}"'
+        category: adults
+        feedback: A formal opening.
+      - id: x4
+        text: '"{w:sauhaddith}"'
+        category: class
+        feedback: A plainer opening.
+      hint: Ask who is addressed and how familiar they are.
+  - id: same
+    title: Keep the message the same
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Before you write, fix the message in one sentence that will not change: who is needed, when and why.'
+    - type: choice
+      id: same-msg
+      evidence: guided
+      prompt: Which of these may change between the two openings?
+      options:
+      - id: layer
+        text: The address and the way you begin.
+        correct: true
+        feedback: Yes. The register changes; the facts do not.
+      - id: day
+        text: The day volunteers are needed.
+        feedback: The day is a fact of the message and stays.
+      - id: need
+        text: The number of volunteers needed.
+        feedback: A fact should be the same for both groups.
+      unsure: Which part depends on the listener?
+      hint: Separate facts from manner.
+  - id: write
+    title: Write and compare
+    minutes: 14
+    blocks:
+    - type: example
+      title: A worked example
+      setup: 'The message: "We need helpers on Saturday."'
+      moves:
+      - label: For adults
+        text: A formal address and "I am pleased to speak to you", then the message.
+      - label: For classmates
+        text: The classmates address and "I will talk to you about", then the same message.
+      - label: Check
+        text: The day and the need are identical.
+    - type: teachback
+      id: two
+      prompt: Write the two openings in English and name the Arabic pieces you would use. Then give one sentence saying why each layer fits. Then write both openings in Arabic script.
+      model: 'Adults: honoured audience, I am pleased to speak to you about our museum corner; we need helpers on Saturday. Classmates: my classmates, I will talk to you about our museum corner; we need helpers on Saturday. The adults are guests; the classmates are familiar. In Arabic: {w:ayyuha}, {w:u6-open-formal} {w:zumala}, {w:u6-open-plain}'
+      criteria:
+      - The facts are the same in both.
+      - Each opening names the listeners and the topic.
+      - The reason for each layer is stated.
+  product: Two openings for one message, each with its Arabic pieces and a one-sentence reason.
+  self_check:
+  - My two openings give the same facts.
+  - Each opening names the topic.
+  - I matched each layer to its listeners and gave a reason.
+  - I did not treat the formal layer as automatically better.
+  paper: 'Do the whole task on one sheet: write the message at the top, then two columns headed Adults and Classmates.'
+checks:
+  a:
+    id: ar-g11.u6.ca
+    title: Check A
+    items:
+    - id: ar-g11.u6.ca.1
+      goal: ar-g11.u6.o1
+      kind: recall
+      rationale: Recall of the meaning of register, lesson 21.
+      type: choice
+      prompt: What is register?
+      options:
+      - id: a
+        text: How formal or plain your language is, chosen for the listener.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A dialect that is spoken in a particular place.
+        feedback: Both layers here are Standard Arabic. No dialect is meant.
+      - id: c
+        text: The number of words in a speech.
+        feedback: Register is about formality, not length.
+      unsure: Which answer is about the listener?
+      hint: Think about what changes when the listeners change.
+    - id: ar-g11.u6.ca.2
+      goal: ar-g11.u6.o2
+      kind: meaning
+      rationale: Openings, lesson 22.
+      type: choice
+      prompt: A speaker begins with "{w:yasurruni}". What does this opening do?
+      options:
+      - id: a
+        text: It opens formally by expressing pleasure at speaking.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It closes the speech with thanks.
+        feedback: A close comes at the end and uses other phrases.
+      - id: c
+        text: It adds a second reason.
+        feedback: Adding is the job of a connector.
+      unsure: Where in a speech would you meet it?
+      hint: Ask what the words say the speaker is about to do.
+    - id: ar-g11.u6.ca.3
+      goal: ar-g11.u6.o3
+      kind: source
+      rationale: Reading a verse about speech without stretching it, lessons 21 to 24.
+      show: q:16:125
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: a
+        text: It speaks of calling with wisdom and good advice and reasoning in a better way.
+        correct: true
+        feedback: Yes. That keeps to the verse.
+      - id: b
+        text: It orders every speaker to use formal Arabic.
+        feedback: The verse does not mention registers or formal language.
+      - id: c
+        text: It says that winning an argument is what matters most.
+        feedback: The verse speaks of a better way of reasoning, not of winning.
+      unsure: Which statement uses only what the verse names?
+      hint: Check each claim against the words of the verse.
+    - id: ar-g11.u6.ca.4
+      goal: ar-g11.u6.o4
+      kind: apply
+      rationale: Closing consistently, lesson 24.
+      type: choice
+      prompt: For a formal meeting a pupil wants an ending from the course's formal set. Which pair is it?
+      options:
+      - id: a
+        text: '{w:khitam} with {w:thamma}'
+        correct: true
+        feedback: Yes. Both are formal.
+      - id: b
+        text: '{w:akhiran} with {w:thamma}'
+        feedback: In the course's sorting this mixes a plainer signal with a formal "so".
+      - id: c
+        text: '{w:khitam} with {w:lidhalika}'
+        feedback: In the course's sorting this mixes a formal signal with a plainer "so".
+      unsure: Do both pieces belong to the same layer?
+      hint: Sort each piece into a layer first.
+    - id: ar-g11.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: formal is not always better.'
+      type: choice
+      prompt: A pupil explains a shared homework plan to one close friend, using the most formal phrases she knows. What is the fairest comment?
+      options:
+      - id: a
+        text: A plainer layer would suit one close friend better.
+        correct: true
+        feedback: Yes. The listener decides.
+      - id: b
+        text: It is the right choice, because formal language is always better.
+        feedback: Formal words can feel distant to a friend.
+      - id: c
+        text: It is wrong, because formal Arabic is never used at school.
+        feedback: Formal Arabic has its places, such as a formal meeting.
+      unsure: Who is the listener, and how familiar are they?
+      hint: Ask what the listener needs.
+  b:
+    id: ar-g11.u6.cb
+    title: Check B
+    items:
+    - id: ar-g11.u6.cb.1
+      goal: ar-g11.u6.o1
+      kind: recall
+      rationale: Recall of connector jobs, lesson 23.
+      type: choice
+      prompt: Which pair both add one more idea?
+      options:
+      - id: a
+        text: '{w:ilawa} and {w:aydan}'
+        correct: true
+        feedback: Yes. One is formal and one plainer.
+      - id: b
+        text: '{w:bayda} and {w:lakinna}'
+        feedback: These two contrast.
+      - id: c
+        text: '{w:khitam} and {w:akhiran}'
+        feedback: These two signal the end.
+      unsure: Which words mean "also" or "in addition"?
+      hint: Recall the job of each pair.
+    - id: ar-g11.u6.cb.2
+      goal: ar-g11.u6.o2
+      kind: meaning
+      rationale: Address forms, lesson 21.
+      type: choice
+      prompt: What does choosing "{w:zumala}" tell listeners?
+      options:
+      - id: a
+        text: The speaker is addressing classmates in a plainer way.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The speaker is addressing strangers at a formal evening.
+        feedback: It names classmates.
+      - id: c
+        text: The speaker is ending the talk.
+        feedback: This is an address, not a close.
+      unsure: Who do the words name?
+      hint: Look for who is addressed.
+    - id: ar-g11.u6.cb.3
+      goal: ar-g11.u6.o3
+      kind: source
+      rationale: Reading a verse about straight speech without stretching it, lesson 23.
+      show: q:33:70
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: a
+        text: It tells believers to guard their duty to Allah and speak straight to the point.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It gives a list of formal connectors.
+        feedback: The verse names no connectors.
+      - id: c
+        text: It tells believers to speak only at formal meetings.
+        feedback: The verse says nothing about where to speak.
+      unsure: Which statement repeats only what the verse says?
+      hint: Compare each claim with the verse, word by word.
+    - id: ar-g11.u6.cb.4
+      goal: ar-g11.u6.o4
+      kind: apply
+      rationale: Choosing an opening, lesson 22.
+      type: choice
+      prompt: A pupil speaks to a familiar team about the week's task. Which opening suits them?
+      options:
+      - id: a
+        text: '{w:sauhaddith}'
+        correct: true
+        feedback: Yes. It is plain and goes to the topic.
+      - id: b
+        text: '{w:yasurruni}'
+        feedback: It is courteous but formal for a familiar team.
+      - id: c
+        text: '{w:sayyidat}'
+        feedback: This is an address for a formal gathering, not an opening for a team.
+      unsure: How familiar is the group?
+      hint: Match the listener.
+    - id: ar-g11.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: formal is not automatically better.'
+      type: choice
+      prompt: Two drafts of an invitation give the same facts. One is very formal and one plainer. The invitation goes to classmates. Which judgement is best?
+      options:
+      - id: a
+        text: The plainer draft suits classmates, though both can be correct Arabic.
+        correct: true
+        feedback: Yes. Fit decides, not rank.
+      - id: b
+        text: The formal draft is better because it sounds more learned.
+        feedback: Sounding learned is not the same as fitting the listeners.
+      - id: c
+        text: The plainer draft is not Standard Arabic.
+        feedback: The plainer layer here is still Standard Arabic.
+      unsure: Who receives it?
+      hint: Ask about the readers, not the sound.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }

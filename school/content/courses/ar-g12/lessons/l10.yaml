@@ -1,0 +1,134 @@
+id: ar-g12.u3.l10
+unit: ar-g12.u3
+number: 10
+slug: places-and-doers
+title: Places and doers
+question: What patterns make places and doers?
+outcome:
+  id: ar-g12.u3.o2
+  can: spot the ma- shape and two doer shapes as clues and name a case where a clue does not hold
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: pattern, term: pattern, plain: "the shape of vowels and extra letters that a root is fitted into" }
+  - { id: doer, term: doer word, plain: "a word for someone who does the action" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: Three doors
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusuf is helping to label the doors of a fictional study centre. He has three Arabic words and three doors: one with desks, one with shelves of books, one with a teacher's chair.
+
+          Two of the words start with the same sound. He wonders whether that sound means a room.
+      - type: words
+        title: Three words for Yusuf
+        entries: [maktab, maktaba, muallim]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Cover the meaning column. Which word looks most like a name for a person rather than a place?
+        options:
+          - { id: muallim, text: "{w:muallim}", correct: true, feedback: "Yes. It begins mu- and means a teacher." }
+          - { id: maktab, text: "{w:maktab}", feedback: "It begins ma- and names an office or a desk." }
+          - { id: maktaba, text: "{w:maktaba}", feedback: "It begins ma- too and names a library or a bookshop." }
+        unsure: "Compare the first syllables of the three words."
+        hint: "Compare how each word begins."
+
+  - id: read
+    title: Shapes, not rules
+    minutes: 6
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [maktab, maktaba, madrasa, katib, alim, muallim, maktub]
+      - type: gloss
+        term: pattern
+      - type: gloss
+        term: doer
+      - type: text
+        text: |
+          A root is fitted into a **pattern**. Three patterns show up often.
+
+          First, *ma-* in front can name a place: *maktab*, *maktaba*, *madrasa*. Second, a long a after the first root letter can name a doer: *kaatib*, *ʿaalim*. Third, *mu-* in front can name a doer too: *muʿallim*.
+
+          These are clues, not promises. *Maktuub* starts with *ma-* and is no place at all: it means written. A teacher of Arabic has not checked this course, and grammar books set out many more patterns than these three.
+
+          Use a shape to make a question, not an answer. Ask: could this word be a place, or a person? Then let the meaning and the sentence reply.
+      - type: source
+        ref: "q:96:4"
+        teach_heading: A verse about teaching
+        teach: |
+          Pickthall's English of this verse speaks of one who teacheth by the pen.
+        applies: |
+          The course's word {w:muallim} belongs to the root ʿ, l, m, and so does a verb in this verse. The verse is not about the word for a human teacher. Do not carry the pattern's meaning into the verse.
+      - type: example
+        title: A worked example
+        setup: "You meet madrasatun on a sign."
+        moves:
+          - { label: Root, text: "d, r, s: the family of studying." }
+          - { label: Pattern, text: "ma- in front: perhaps a place." }
+          - { label: Check, text: "A place of study. The list says a school, so the clue held this time." }
+
+  - id: try
+    title: Sort the shapes
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-shapes
+        evidence: guided
+        prompt: "Sort by what the word means, then look at its shape."
+        categories:
+          - { id: place, label: A place or a thing there }
+          - { id: person, label: A doer }
+          - { id: other, label: Neither }
+        items:
+          - { id: madrasa, text: "{w:madrasa}", category: place, feedback: "A school: ma- and a place." }
+          - { id: katib, text: "{w:katib}", category: person, feedback: "A writer: long a after the k." }
+          - { id: maktub, text: "{w:maktub}", category: other, feedback: "Written. It begins ma- but names no place." }
+          - { id: alim, text: "{w:alim}", category: person, feedback: "A scholar, one who knows: the same long a shape." }
+          - { id: maktab, text: "{w:maktab}", category: place, feedback: "An office or a desk." }
+          - { id: ilm, text: "{w:ilm}", category: other, feedback: "Knowledge is neither a place nor a person." }
+        hint: "Read the meaning first, then check whether the shape helped."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Every word that begins with *ma-* is a place." This is the mistake of turning a clue into a law. {w:p3s4} has two words built with *ma-* (one of them after *al-*), and neither is a place. Read the whole sentence before you decide.
+
+  - id: transfer
+    title: Try a new sentence
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In {w:p3s4} you meet maʿluumatu. Its root is ʿ, l, m. What is the best first move?"
+        options:
+          - { id: check, text: "Treat ma- as a possible clue and test it against the sentence.", correct: true, feedback: "Yes. The sentence is about something written on a page, so a place does not fit." }
+          - { id: place, text: "Read it as a place of knowledge, because it begins with ma-.", feedback: "The sentence says this thing is written on the tenth page. A place does not fit." }
+          - { id: doer, text: "Read it as a teacher, because it shares a root with muʿallim.", feedback: "Same family, different pattern. This one does not begin mu-." }
+        unsure: "What does the sentence say happens to this thing?"
+        hint: "Let the rest of the sentence test your guess."
+        retry:
+          prompt: "Another one. You meet {w:maktub} beside a picture of a letter. What is fair?"
+          options:
+            - { id: fit, text: "Not a place; here it means written.", correct: true, feedback: "Yes. Meaning and context come before the shape." }
+            - { id: office, text: "It must be the office where the letter was sent from.", feedback: "The word for an office is maktab. The long u makes a different shape." }
+            - { id: writer, text: "It must be the person who wrote the letter.", feedback: "A writer is kaatib, with a long a after the k." }
+
+recall:
+  - { id: ar-g12.u3.l10.r1, q: "Name three patterns met in this lesson, with a word for each.", a: "ma- for places (maktab, madrasa); a long a after the first root letter for doers (kaatib); mu- for some doers (muʿallim)." }
+  - { id: ar-g12.u3.l10.r2, q: "Give a word that begins ma- and is not a place.", a: "maktuubun, written. So is maʿluuma, a piece of information." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes headed ma-, long a, and mu-. Put the words from this lesson where they belong by shape. Then mark with a star any word whose shape would have misled you about its meaning.

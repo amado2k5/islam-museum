@@ -108,6 +108,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D41. Arabic 6 shows every Arabic word with its Latin letters and claims no more than it checked (16 December 2026).** `ar-g06` teaches Modern Standard Arabic from a course word list: every word has Latin letters (long vowels and emphatic letters marked) and a meaning, forms rest on Thatcher (1911) and Hava (1899) with derived forms saying so, and the present-day sense of single words was checked in Wiktionary; conjugated forms and sentences have no independent check. Verbs are limited to the forms taught, and no lesson claims a learner's speaking is right. Two menu strings changed for every course, in all seven languages: the order advice now adds that a beginner follows the numbers, and the recitation note names a parent, a teacher or an adult the parent approves.
 
+**D42. Arabic 12 builds sustained reading from the existing word tables (16 December 2026).** A vocabulary sentence is limited to 160 characters (D28), so the course writes passages as six to eight sentences and shows them together in a `words` block. No engine rule was changed. The Arabic was written by an AI and no teacher of Arabic has checked it; the AI reviewers' text extraction of Arabic proved unreliable, so their spelling claims were tested against the source files and rendered pages.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

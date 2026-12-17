@@ -1,0 +1,127 @@
+id: ih-g10.u4.l14
+unit: ih-g10.u4
+number: 14
+slug: makers-of-the-shah-mosque
+title: Names on the walls
+question: Who made the Shah Mosque?
+outcome:
+  id: ih-g10.u4.o14
+  can: name the makers that the Shah Mosque's inscriptions record and keep their roles apart from the patron's
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: inscription, term: inscription, plain: "writing cut, painted or set into an object or a building" }
+  - { id: contractor, term: contractor, plain: "a person who takes charge of getting building work done" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Who made it?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim, an invented student, writes: "The Shah Mosque was made by Shah Abbas." His cousin asks whether a ruler drew the plans, worked out the structure and ran the building site too.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where might the names of the people who did the work be found?
+        options:
+          - { id: walls, text: "In writing on the building itself.", correct: true, feedback: "Keep that in mind and see what the record says about the walls." }
+          - { id: none, text: "Nowhere, since builders of that time were never named.", feedback: "That is a very wide claim. Check it against this building." }
+          - { id: coins, text: "Only on the coins issued by the ruler who paid.", feedback: "Coins carry rulers' matters. Read on to see where the names are here." }
+        unsure: "Where could a name stay with a building for a long time?"
+        hint: "Think about what travels with the building itself."
+
+  - id: read
+    title: Read the record
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: inscription
+      - type: text
+        text: |
+          The Shah Mosque stands on the south side of the great square of Isfahan. The museum's record, citing Archnet, calls it the largest monument of Shah Abbas I. Work began in 1611 under Abbas and was completed around 1630 under his successor, Shah Safi. Marble lower wall panels were added in 1638.
+
+          *Inscriptions* on the building name three makers. Badi' al-Zaman Tuni is named for the plans and site arrangement. Ali Akbar Isfahani is named as engineer. Muhibb Ali Beg is named as general contractor.
+      - type: gloss
+        term: contractor
+      - type: text
+        text: |
+          So the patron and the makers had different parts. The building is large: 100 by 130 metres, turned at an angle so that it faces toward Mecca. Its court has four iwans. Three named people cannot have been its only workers. Tile makers, masons and many others are not named in what the record reports.
+
+          The patron's name and the makers' names answer different questions. One asks who ordered and provided. The other asks who planned, worked out the structure and ran the work.
+
+          Sources can differ by a little. The museum's record of Isfahan, citing the Encyclopaedia of Islam, says the mosque was probably begun in 1612-13.
+      - type: more
+        title: Where this comes from
+        text: "The names and dates are from the museum's record of the Shah Mosque, which cites Archnet, an online archive of architecture. The record is a draft, and the school did not open Archnet or see the inscriptions. The record also says most of the tilework was replaced in the 1930s, following the old tiles still in place."
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "Turn one name into a sentence with its evidence."
+        moves:
+          - { label: Name and role, text: "Ali Akbar Isfahani, engineer." }
+          - { label: Evidence, text: "An inscription on the building, as the museum's record reports from Archnet." }
+          - { label: Sentence, text: "According to the record, an inscription names Ali Akbar Isfahani as engineer." }
+
+  - id: try
+    title: Match the roles
+    minutes: 5
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: Which role does each sentence describe?
+        categories:
+          - { id: patron, label: "Patron" }
+          - { id: plan, label: "Plans and site" }
+          - { id: eng, label: "Engineer" }
+          - { id: con, label: "Contractor" }
+        items:
+          - { id: abbas, text: "Abbas I, under whom work began.", category: patron, feedback: "The mosque is one of his monuments." }
+          - { id: tuni, text: "Badi' al-Zaman Tuni.", category: plan, feedback: "He is named for the plans and site arrangement." }
+          - { id: akbar, text: "Ali Akbar Isfahani.", category: eng, feedback: "He is named as engineer." }
+          - { id: muhibb, text: "Muhibb Ali Beg.", category: con, feedback: "He is named as general contractor." }
+        hint: "Go back to the three names and read what each is named for."
+      - type: choice
+        id: silent
+        evidence: guided
+        prompt: The record names no tile maker. What may you say about tile makers?
+        options:
+          - { id: unnamed, text: "The tiles had makers, but this record does not name them.", correct: true, feedback: "Yes. Someone made the tiles. Silence in one record is not proof that no name was ever written." }
+          - { id: nobody, text: "Nobody made the tiles apart from the three people named.", feedback: "The names are for plans, engineering and contracting. Others must have done other work." }
+          - { id: never, text: "No tile maker's name was ever written anywhere at all.", feedback: "One record not naming them cannot show what was never written elsewhere." }
+        unsure: "What is the difference between not named here and never existed?"
+        hint: "Ask what one record can and cannot show."
+
+  - id: transfer
+    title: A new building
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented gate carries writing: \"Ordered by the governor Nasir. Designed by Hasan.\" A guide says Nasir designed the gate. What is the best correction?"
+        options:
+          - { id: split, text: "The writing gives Nasir the order and Hasan the design.", correct: true, feedback: "Yes. It keeps patron and designer apart, as the writing does." }
+          - { id: both, text: "The writing shows that Nasir and Hasan designed it together.", feedback: "The writing gives design to Hasan only. Nothing shows they shared it." }
+          - { id: hasan, text: "The writing shows that Hasan both ordered and designed it.", feedback: "The order is given to Nasir, not to Hasan." }
+        unsure: "Read the writing again. Which verb goes with which name?"
+        hint: "Pair each name with its verb."
+        retry:
+          prompt: "Another one. An invented bridge carries: \"Paid for by Lady Amina. Work directed by Yusuf.\" A student says Yusuf paid. What is the best correction?"
+          options:
+            - { id: amina, text: "Amina paid for it, and Yusuf directed the work.", correct: true, feedback: "Yes. Each person keeps the role the writing gives." }
+            - { id: share, text: "Amina and Yusuf shared the cost between them.", feedback: "Only Amina is named for paying." }
+            - { id: labour, text: "Amina paid, and Yusuf did all the labour alone.", feedback: "Directing work is not doing all of it alone." }
+
+recall:
+  - { id: ih-g10.u4.l14.r1, q: "Which three makers do the Shah Mosque's inscriptions name, and for what?", a: "Badi' al-Zaman Tuni for plans and site arrangement, Ali Akbar Isfahani as engineer, and Muhibb Ali Beg as general contractor." }
+  - { id: ih-g10.u4.l14.r2, q: "When was the Shah Mosque begun and completed, according to the record citing Archnet?", a: "Begun in 1611 under Shah Abbas and completed around 1630 under Shah Safi." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a credits card with four lines: patron, plans and site, engineer, contractor. Fill each with the name from this lesson. Add a fifth line: "others who worked: not named in this record". Under the card write where the three names are said to come from.

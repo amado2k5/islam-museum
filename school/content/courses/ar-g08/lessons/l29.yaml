@@ -1,0 +1,150 @@
+id: ar-g08.u8.l29
+unit: ar-g08.u8
+number: 29
+slug: the-card-by-the-lamp
+title: "The card by the lamp"
+question: "What do you check first?"
+outcome:
+  id: ar-g08.u8.o1
+  can: check a short label in a fixed order, starting with the noun
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: label, term: label, plain: "a short text beside an object that names or describes it" }
+  - { id: noun, term: noun, plain: "a word that names a person, place or thing" }
+  - { id: describing, term: describing word, plain: "a word such as old or big that tells what the noun is like; also called an adjective" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A card to check
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami and Lina are two made-up pupils helping at a small made-up museum. A new card is waiting to go beside a lamp. It is meant to say that the object is an old lamp. Lina feels that something is off. Sami wants to start changing words at once. Lina asks him to stop and decide where to look first.
+      - type: words
+        title: The two words on the card
+        entries: [misbah, qadim]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The card has one word for the object and one that tells what it is like. Which should the checkers find first?"
+        options:
+          - { id: noun, text: "The word that names the object.", correct: true, feedback: "Yes. The other word has to follow it, so you need it first." }
+          - { id: adj, text: "The word that tells what it is like.", feedback: "You cannot say whether this word is right until you know which word it must follow." }
+          - { id: long, text: "The word with the most letters.", feedback: "Length tells nothing about the job a word does. Ask what each word means." }
+        unsure: "Which word would the other one have to match?"
+        hint: "Ask which word decides the shape of the other."
+
+  - id: read
+    title: Start from the noun
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **label** is short, but each word has a job. The **noun** names the thing. The **describing word** tells what the thing is like.
+
+          Start with the noun because Arabic makes the describing word follow it: it comes after the noun and agrees with it. So the noun is your measuring stick.
+      - type: gloss
+        term: label
+      - type: gloss
+        term: noun
+      - type: gloss
+        term: describing
+      - type: text
+        text: |
+          After the noun, look for the describing word and check its place. Next compare the two: gender, number, case, and whether they match in being definite, known ones. For an ordinary noun that means al-, *the*, on both or neither; a noun with a joined ending is already definite, so its describing word takes al- while the noun has none. Case is the form a word takes for its job: in {w:p-in-old-city} both words end in -i. Then look at any small endings. Last, write down each change and the rule behind it.
+
+          This order is our own way of working. Arabic does not require it. It helps you miss less.
+      - type: figure
+        asset: ar-g08-u8-check-steps
+      - type: example
+        title: A worked example
+        setup: "A card meant to say This is an old picture reads: {w:hadhihi} {w:x-sura-masc}."
+        moves:
+          - { label: Find the noun, text: "{w:sura} names the thing: a picture. It has a tied ta, a common clue, and this noun is feminine." }
+          - { label: Find the describing word, text: "{w:qadim} means old. It is after the noun, so its place is right." }
+          - { label: Compare, text: "The noun is feminine, but the describing word is masculine. That is the mistake." }
+          - { label: Write the note, text: "Change it to {w:qadima}, because a feminine noun takes a feminine describing word." }
+      - type: more
+        title: Where the rules come from
+        text: "The rules about place and agreement are restated from two old grammar books. No Arabic teacher has checked this course. To learn how the words sound, ask a parent, a teacher or an adult your parent or carer approves; never start private contact with strangers."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: One more rule of matching
+        text: "A describing word matches its noun in being definite, a known one. It also matches its case."
+        source: "w:thornton-elementary-arabic"
+
+  - id: try
+    title: Put the checks in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: order-checks
+        evidence: guided
+        prompt: "Using this lesson's routine, put the checker's jobs in order."
+        items:
+          - { id: noun, text: "Find the word that names the thing." }
+          - { id: place, text: "Find the describing word and see where it stands." }
+          - { id: gender, text: "Compare the gender of the two words." }
+          - { id: al, text: "See whether the two match in being definite." }
+          - { id: note, text: "Write each change with its rule." }
+        orders:
+          - [noun, place, gender, al, note]
+          - [noun, place, al, gender, note]
+        why: "The noun comes first because everything is compared with it. Gender and being definite may be compared in either order. The note records what you found."
+        hint: "Ask which job the others depend on."
+        unsure: "Which job can be done with no other job before it?"
+
+  - id: repair
+    title: Do not rush the change
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami wants to change the noun so that it suits the describing word. That would change what the card is about. The object stays a picture or a lamp. It is usually the describing word that must move or change its shape.
+
+          Also separate two things. What you see is the letters on the card. What the card is *meant* to say comes from whoever wrote it. If you do not know the meaning wanted, ask before you edit.
+
+  - id: transfer
+    title: Another card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card meant to say an old lamp reads {w:x-order}. You check the noun first, then its place. What do you find?"
+        options:
+          - { id: move, text: "The describing word stands before its noun.", correct: true, feedback: "Yes. {w:misbah} is the noun, so {w:qadim} belongs after it: {w:p-old-lamp}." }
+          - { id: gender, text: "The two words differ from each other in gender.", feedback: "Both words are masculine here. The fault is about where a word stands." }
+          - { id: al, text: "Only one of the two words has al-.", feedback: "Neither word begins with al-. Check the order of the two words." }
+        reason:
+          prompt: "Which rule asks for the change?"
+          options:
+            - { id: after, text: "A describing word follows its noun.", correct: true, feedback: "Yes. English puts old before lamp, but Arabic puts it after." }
+            - { id: short, text: "The shorter word must come first.", feedback: "Arabic has no such rule about length." }
+            - { id: eng, text: "The order copies the English order.", feedback: "English order is what produced this mistake. Arabic puts the noun first." }
+        unsure: "Which word names the object, and where is it?"
+        hint: "Say which word is the noun before you judge anything."
+        retry:
+          prompt: "Another card is meant to say old books: {w:x-books-masc}. Start with the noun. What do you notice that decides the next check?"
+          options:
+            - { id: things, text: "The noun is a plural of things.", correct: true, feedback: "Yes. Such a noun takes a feminine singular describing word: {w:p-old-books}." }
+            - { id: order, text: "The noun stands after the describing word.", feedback: "The noun comes first on this card. Look at what kind of noun it is." }
+            - { id: one, text: "The noun names one single thing.", feedback: "It means books, a plural. That changes the rule for the describing word." }
+
+recall:
+  - { id: ar-g08.u8.l29.r1, q: "Why does the checker find the noun first?", a: "The describing word must follow the noun, so the noun is what you compare it with." }
+  - { id: ar-g08.u8.l29.r2, q: "What four things do you compare between a noun and its describing word?", a: "Gender, number, case, and whether both are definite." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the five jobs on five small slips: find the noun, find the describing word, compare the pair, look at endings, write a note. Mix them and put them in order. Then use them on {w:x-sura-masc}, meant to say an old picture. Afterwards check: it is wrong because the noun is feminine and the describing word is not. It should be {w:p-old-picture}.
+
+explore:
+  - title: Two ways out
+    text: "The describing word on {w:x-extra-al} has al- and the noun has none. Write two different corrections and say what each one means."
+    answer: "For an old lamp, remove al-: {w:p-old-lamp}. For the old lamp, add al- to the noun: {w:al-misbah} {w:al-qadim}. Ask which meaning was wanted."

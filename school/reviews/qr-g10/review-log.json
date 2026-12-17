@@ -1,0 +1,906 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "qr-g10",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No scholar, teacher or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on.",
+  "how_it_was_settled": "The signing AI read both reviews, checked the tafsir points against al-Tabari and Ibn Kathir in Arabic, viewed the pages Gemini called garbled, had AI workers of the same model apply the fixes and sent the changed text back to both reviewers. ChatGPT left one high and several medium points open; these were fixed or rejected and were not sent back again. ChatGPT's remark that punctuation was never compared was also acted on. The checker and tests were then run.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 356,
+    "committed": false
+  },
+  "request": "Course qr-g10. You are reviewing an English course for learners aged about 15 to 16, Qur'an 10, on the questions of surah al-Kahf, written by an AI for a free school. The attached PDF is the whole course. Please read all of it, then report every problem you find, each with a severity (critical, high, medium or low), the lesson or item where it is, and a short explanation and fix. Look especially for: wrong or unsupported statements about the verses or about al-Tabari and Ibn Kathir (check page citations as far as you can), restatements that add to or soften a verse, Qur'an or translation errors, wrong or ambiguous answer keys, a marked Arabic word that does not match its label, unsafe or unsuitable content for this age, rulings or verdicts, and reading-level problems. Say honestly whether you read the whole PDF, how many pages it has, and anything you did not or could not check. Do not call your review an approval.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/qr-g10/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over the whole PDF (it said all 356 pages, text), then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course, or check the printed editions, the commentary pagination or a recording",
+      "findings": {
+        "critical": 0,
+        "high": 5,
+        "medium": 48,
+        "low": 10
+      },
+      "decisions": {
+        "fixed": 52,
+        "rejected": 1,
+        "deferred-low": 10
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "mode shown: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/qr-g10/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts (114, 117 and 129 pages), all of which it said it read, then the changed text as one file.",
+      "said_it_did_not": "approve the course, or check the printed editions, the commentary pagination or a recording",
+      "findings": {
+        "critical": 0,
+        "high": 6,
+        "medium": 15,
+        "low": 12
+      },
+      "decisions": {
+        "fixed": 3,
+        "rejected": 18,
+        "deferred-low": 12
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "QR10-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lessons 25–26, particularly pp. 250–255",
+      "summary": "The analogy of a coach telling a newcomer to watch first and ask afterwards risks normalising unquestioning obedience to an adult. Although Lesson 26 rejects a universal rule against questions, it does not explicitly protect children against unsafe instructions. Fix: State that learners may always q",
+      "decision": "fixed",
+      "change": "Lessons 25 and 26 now say a learner may question, refuse, leave and tell trusted adults; the watch-first example is gone."
+    },
+    {
+      "id": "QR10-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lessons 27–28, Unit 7 investigation and checks, pp. 259–284",
+      "summary": "Safeguarding instructions are inconsistent. The warning headed “Read this first” appears after the account of the killing. Emergency guidance appears elsewhere but is absent from important learner-facing pages. Fix: Put the warning before the sensitive passage; prohibit using the story to justify ha",
+      "decision": "fixed",
+      "change": "The safety block now comes before the killing is told, and unit 7's checks name a second adult and emergency services."
+    },
+    {
+      "id": "QR10-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Course guidance and recurring recitation and consultation notices",
+      "summary": "Advising a minor to consult a qualified reciter or scholar does not consistently require parental or carer consent and supervision. Fix: Require the involvement of a parent, carer or trusted responsible adult and prohibit private unsupervised contact with unknown adults.",
+      "decision": "fixed",
+      "change": "Referrals now go through a parent or carer and say not to meet or message an unknown adult; the parents' guide says the same."
+    },
+    {
+      "id": "QR10-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 28, pp. 266–268; Unit 7 investigation, p. 274",
+      "summary": "The restatement and model explanation of the killing omit 18:81, concerning the intended replacement who would be better in purity and affection. This removes a central part of the explanation in an exceptionally sensitive narrative. Fix: Include 18:80–81 together, carefully attribute the explanatio",
+      "decision": "fixed",
+      "change": "Lesson 28 and the unit 7 investigation now include 18:81, attributed to the servant, and say nothing permits harm."
+    },
+    {
+      "id": "QR10-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 29, pp. 287–288",
+      "summary": "The restatement of 18:86 repeats the muddy-spring wording without explaining that it describes the appearance of sunset from Dhu'l-Qarneyn's perspective. Learners could infer a physically incorrect account of the sun entering a spring. Ibn Kathir explicitly distinguishes the earthly western limit fr",
+      "decision": "fixed",
+      "change": "Lesson 29 now gives Ibn Kathir's explanation of the sunset as it appeared to an onlooker, with its page."
+    },
+    {
+      "id": "QR10-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 2, pp. 16–19; 18:6",
+      "summary": "The explanation reduces the force of bākhiʿun nafsaka to experiencing grief. Ibn Kathir explains it in terms of grief becoming self-destructive and understands the verse as consolation to the Prophet. Fix: Explain the intensity and consoling purpose in sensitive, age-appropriate language, without pr",
+      "decision": "fixed",
+      "change": "Lesson 2 adds Ibn Kathir's consolation reading calmly, with a safety block for a learner in distress."
+    },
+    {
+      "id": "QR10-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 2, p. 16",
+      "summary": "The definition of “statement” only repeats Pickthall's wording. It does not explain what hādhā al-ḥadīth refers to. Fix: Explain that Ibn Kathir understands it here as the Qur'an. Quran.com",
+      "decision": "fixed",
+      "change": "Lesson 2 says that Ibn Kathir understands 'this statement' as the Qur'an."
+    },
+    {
+      "id": "QR10-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 4, pp. 27–33; subsequent checks and refreshers",
+      "summary": "A rhetorical or “pressed” question is defined partly by the speaker not waiting for an answer. That is not a reliable defining feature: rhetorical questions can receive responses, as Lesson 26 itself acknowledges. Fix: Define them by their principal communicative purpose, using grammatical form and ",
+      "decision": "fixed",
+      "change": "Pressed questions are defined by main purpose, and punctuation is said not to settle what a question does."
+    },
+    {
+      "id": "QR10-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 4, p. 27",
+      "summary": "The introductory question-type exercise does not sufficiently distinguish a request phrased as a question from a question intended to press a complaint. Several examples could serve more than one function. Fix: Ask for the main function in a specified context, and acknowledge secondary functions whe",
+      "decision": "fixed",
+      "change": "Lesson 4's examples have settings and ask for the main job, allowing a second one."
+    },
+    {
+      "id": "QR10-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 5, pp. 51–56; 18:9",
+      "summary": "The lesson gives an overly tentative explanation of the opening question. Al-Tabari and Ibn Kathir explain it by comparison with greater signs of Allah's power, rather than merely inviting the listener to consider whether the story is wondrous. Fix: Attribute and teach that contextual interpretation",
+      "decision": "fixed",
+      "change": "Lesson 5 gives al-Tabari's and Ibn Kathir's explanation that there are greater signs."
+    },
+    {
+      "id": "QR10-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 5; 18:12",
+      "summary": "A restatement using “so that it might be known” obscures the original divine speaker in the verse. It also leaves unexplained how the wording relates to divine knowledge. Fix: Preserve the grammatical agency and add a short sourced explanation rather than implying that Allah previously lacked knowle",
+      "decision": "fixed",
+      "change": "Lesson 5 keeps Allah as speaker, cites 18:26 and adds al-Tabari's explanation of 18:12 with its page."
+    },
+    {
+      "id": "QR10-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 6–7; 18:10 and 18:16",
+      "summary": "Pickthall's expressions concerning right conduct and a “pillow” in their plight are insufficiently explained. The supplication concerns guidance through their circumstances, and mirfaqā concerns help, comfort or ease. Fix: Supply contextual glosses without changing the quoted translation.",
+      "decision": "fixed",
+      "change": "Right conduct and pillow are glossed in lessons 6, 7 and unit 2."
+    },
+    {
+      "id": "QR10-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 7; 18:15",
+      "summary": "The restatement mentions the absence of clear authority but does not adequately teach the rhetorical challenge asking why the people do not bring such authority. Fix: Identify this as another question-like challenge in a course specifically about the surah's questions.",
+      "decision": "fixed",
+      "change": "Lesson 7 teaches the challenge about bringing a clear authority as a second question-like move."
+    },
+    {
+      "id": "QR10-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 7; 18:15; also Lesson 24, 18:57",
+      "summary": "The rhetorical expression asking who is more unjust is weakened into a statement that the conduct is very wrong. Fix: Explain the stronger rhetorical force: nobody is more unjust in the respect described by the verse.",
+      "decision": "fixed",
+      "change": "Lesson 7, unit 2's check and lesson 24 now say that nobody does greater wrong in that respect."
+    },
+    {
+      "id": "QR10-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 8, pp. 71–75; Unit 2 investigation and assessments",
+      "summary": "The material combines the explanations of al-Raqim into a shared list but asks learners to identify who reported each interpretation. Its own examples do not adequately establish those attributions. Fix: Give a separate, sourced list for each commentator, including the differing reports attributed t",
+      "decision": "fixed",
+      "change": "Lesson 8 now gives each commentator's own list of views with pages, and tasks no longer ask for unsupplied attributions."
+    },
+    {
+      "id": "QR10-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 8, vocabulary and associated checks; 18:9",
+      "summary": "“The Inscription” is taught as the meaning of al-Raqim while the lesson simultaneously establishes that its interpretation is disputed. Fix: Consistently label “Inscription” as Pickthall's interpretive rendering and the written sense as the commentators' preferred explanation, not an undisputed lexi",
+      "decision": "fixed",
+      "change": "Inscription is labelled as Pickthall's rendering, in lessons, unit and vocabulary."
+    },
+    {
+      "id": "QR10-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 9, pp. 92–94; 18:17–20",
+      "summary": "The summary leaves out important material concerning divine guidance, the sleepers' appearance and the reason for their fear. It also risks treating instructions to send someone for food as already completed narrated actions. Fix: Distinguish commands from events and either give a fuller restatement",
+      "decision": "fixed",
+      "change": "Lesson 9 adds guidance, the sleepers' appearance, their fear, the turning over and the final words of 18:20."
+    },
+    {
+      "id": "QR10-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 9; 18:19–20",
+      "summary": "The instruction to remain undiscovered belongs to circumstances of persecution but is not sufficiently distinguished from ordinary advice to young people. Fix: Explain the stated threat and clarify that a learner facing threats should seek help rather than conceal danger from a safe adult.",
+      "decision": "fixed",
+      "change": "Lesson 9 states the threat of 18:20 and adds a safety block against hiding danger from protective adults."
+    },
+    {
+      "id": "QR10-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 11, pp. 103–108; 18:22",
+      "summary": "The treatment of the proposed numbers does not sufficiently distinguish the first two statements, characterised as guessing at the unseen, from the third, which is followed differently. Fix: Explain the textual distinction and, if discussing the seven-sleepers interpretation, attribute it to the rel",
+      "decision": "fixed",
+      "change": "Lesson 11 says 'guessing at random' follows the first two sayings only, without declaring seven the answer."
+    },
+    {
+      "id": "QR10-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 11; 18:23–24",
+      "summary": "The restatement of the instructions about future intentions omits the further prayer for the Lord to guide the speaker nearer to right guidance. Fix: Restore that part of 18:24.",
+      "decision": "fixed",
+      "change": "Lesson 11 restores the prayer at the end of 18:24."
+    },
+    {
+      "id": "QR10-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 12, p. 111; 18:25–26",
+      "summary": "Qatada's interpretation is described vaguely as a statement made by “others.” Al-Tabari's discussion identifies the People of the Scripture and explains how his own preferred reading relates to verse 26. Fix: Name the relevant reported speakers and provide al-Tabari's explanation of the relationship",
+      "decision": "fixed",
+      "change": "Lesson 12 and unit 3 name the speakers and give al-Tabari's two time spans for 18:25 and 18:26."
+    },
+    {
+      "id": "QR10-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 12 and Unit 3 checks; pp. 111–123",
+      "summary": "The wording that the lunar–solar explanation is Ibn Kathir's “own” is ambiguous and may suggest an established claim of originality. Fix: Say that Ibn Kathir gives this explanation in the cited passage. Distinguish it from the verse itself and describe the chronological equivalence as approximate. U",
+      "decision": "fixed",
+      "change": "Lesson 12 says Ibn Kathir gives the lunar and solar explanation, not in the verse, and calls the match approximate."
+    },
+    {
+      "id": "QR10-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 13, pp. 131–132; 18:28",
+      "summary": "Both the main restatement and worked example remove the divine agency in the clause about the heart being made heedless. The main restatement also omits the final description of the person's affairs. Fix: Preserve these clauses and explain difficult wording rather than deleting it.",
+      "decision": "fixed",
+      "change": "Lesson 13 restores Allah's agency in the heedless heart and the abandoned affair, with a gloss."
+    },
+    {
+      "id": "QR10-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 14, pp. 135–139; 18:29",
+      "summary": "Repeatedly saying that people “may” believe or disbelieve risks presenting the wording as permission or endorsement. The lesson does retain the warning, but does not adequately identify the force of the expression. Ibn Kathir reads it as a strong warning. Fix: Distinguish the grammatical expression ",
+      "decision": "fixed",
+      "change": "Lesson 14 separates the wording of choice from its warning, with Ibn Kathir's page."
+    },
+    {
+      "id": "QR10-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 14, p. 136; 18:29",
+      "summary": "Pickthall's “disbelievers” is an interpretive rendering of al-ẓālimīn, meaning wrongdoers or the unjust. His “showers” also obscures the people appealing for relief. The restatement omits the reference to burning faces. Fix: Keep Pickthall's quotation intact, explain the Arabic and give a complete b",
+      "decision": "fixed",
+      "change": "'Wrongdoers', the plea for relief and the burning of faces are explained and restored."
+    },
+    {
+      "id": "QR10-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 4 assessment material; 18:28–30",
+      "summary": "Some shortened answers omit conditions present in the verses, including seeking Allah's Countenance and the reward specifically described for believers doing righteous deeds. Fix: Ensure model answers preserve the conditions whenever the question asks what the whole passage says.",
+      "decision": "fixed",
+      "change": "Unit 4 and lesson answers keep the seeking of His Countenance and the believers' condition on the reward."
+    },
+    {
+      "id": "QR10-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 16, pp. 145–148",
+      "summary": "The comparison of the contrasting closing expressions is framed too narrowly as a difference between two words. More of the wording changes across both closing lines. Fix: Identify exactly which paired expressions are being compared and which words remain parallel. Unit 5 — The two men and the garde",
+      "decision": "fixed",
+      "change": "Lesson 16 compares all three paired expressions of the two closing lines."
+    },
+    {
+      "id": "QR10-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 5 introductory diagram, p. 166; 18:33",
+      "summary": "The river is drawn wholly outside and below both gardens, whereas the verse describes a river flowing within or between them. I confirmed this discrepancy visually in the PDF. Fix: Draw the river through the relevant garden area or use a non-spatial diagram.",
+      "decision": "fixed",
+      "change": "The unit 5 drawing now runs the river through both gardens, with its description updated."
+    },
+    {
+      "id": "QR10-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 17, pp. 168–172; 18:35",
+      "summary": "The initial restatement omits the explicit description that the man wronged himself, although a later worked example retains it. Fix: Restore that description to the main restatement.",
+      "decision": "fixed",
+      "change": "Lesson 17's main restatement says the man entered while he wronged himself."
+    },
+    {
+      "id": "QR10-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 17 and associated checks; 18:34",
+      "summary": "Greater strength or might through one's followers is sometimes treated as simply having more men. Those claims are not identical. Fix: Distinguish greater wealth from greater strength or support in people, following the wording of the verse.",
+      "decision": "fixed",
+      "change": "Lesson 17 and unit 5 now say stronger in men, not only more men."
+    },
+    {
+      "id": "QR10-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 19, pp. 180–183; 18:39",
+      "summary": "The model analysis treats the comparison concerning less wealth and children as an unconditional statement. The Arabic has a conditional construction, rendered concessively by Pickthall. Fix: Preserve the “if” or “though” relationship rather than classify it as a bare factual assertion.",
+      "decision": "fixed",
+      "change": "Lesson 19 says 18:39 is conditional in Arabic and replaces the sorting item."
+    },
+    {
+      "id": "QR10-M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 5 investigation, p. 191",
+      "summary": "The worked model does not fully demonstrate the requested minimum of three claims and their corresponding replies or consequences. Fix: Provide a complete model containing the required number of correctly referenced relationships. Unit 6 — The life of this world and the record",
+      "decision": "fixed",
+      "change": "Unit 5's model sets out three claims, each with its reply and verse numbers."
+    },
+    {
+      "id": "QR10-M28",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 22, pp. 212–215; 18:46",
+      "summary": "Four explanations are presented as a list of alternatives without adequately explaining that the narrower examples can fall within the broader category of righteous deeds. Al-Tabari explicitly gives a broad interpretation. Fix: Organise these as reported interpretations with overlapping scope, and a",
+      "decision": "fixed",
+      "change": "Lesson 22 shows the narrower views inside all good deeds and reports each commentator separately."
+    },
+    {
+      "id": "QR10-M29",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 23, pp. 218–219; 18:48–49",
+      "summary": "The restatement omits the reference to being brought as first created and the earlier denial of an appointed meeting. It also misses the cry of woe, yā waylatanā, in 18:49, which Pickthall does not render separately. This is particularly relevant to a lesson about expressions of alarm. Fix: Restore ",
+      "decision": "fixed",
+      "change": "Lesson 23 now includes the first creation, the denied meeting and the cry of woe."
+    },
+    {
+      "id": "QR10-M30",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 24, pp. 224–226; 18:50",
+      "summary": "Pickthall's wording connecting Iblis's membership of the jinn with his rebellion could be read as saying that being a jinn entails rebellion. Fix: Clarify that the verse identifies Iblis as belonging to the jinn and describes his disobedience; it does not attribute disobedience to every jinn.",
+      "decision": "fixed",
+      "change": "Lesson 24 says the verse does not say every jinn disobeys."
+    },
+    {
+      "id": "QR10-M31",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 24, pp. 226–227; 18:54–59",
+      "summary": "The restatement omits several material clauses, particularly the purpose of disputing against the truth in 18:56, divine agency and the further condition in 18:57, and elements of the warning and appointed time in 18:58. Fix: Give a more complete restatement or label it explicitly as a summary of se",
+      "decision": "fixed",
+      "change": "Lesson 24's restatement of 18:55-58 includes the missing clauses."
+    },
+    {
+      "id": "QR10-M32",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 6 investigation and summary",
+      "summary": "Learners are asked to report each commentator's treatment of the views on 18:46, but the examples predominantly give a combined list followed by the preferred interpretation. Fix: Provide a genuinely separate account of the reports and conclusions in each source. Unit 7 — Moses and the servant",
+      "decision": "fixed",
+      "change": "Lesson 22, unit 6's investigation, model and handout report each commentator separately."
+    },
+    {
+      "id": "QR10-M33",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 25, pp. 246–247; 18:60–65",
+      "summary": "The abbreviated account does not adequately explain the request for food, the companion's account of forgetting and the fish's unusual departure. These events explain why the two return to the earlier location. Fix: Restore the causal sequence, preserving who says what.",
+      "decision": "fixed",
+      "change": "Lesson 25 tells the fish, the request for breakfast and the companion's account."
+    },
+    {
+      "id": "QR10-M34",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 25, p. 247; identification of al-Khidr",
+      "summary": "The identification through reports is substantively supportable, but should include the underlying numbered hadith rather than depend only on Ibn Kathir's commentary citation. Fix: Add a direct reference, such as Sahih al-Bukhari 3401, and distinguish the Qur'anic designation from the hadith identif",
+      "decision": "rejected",
+      "reason": "No numbered hadith reference is added: the report is not among the course's checked reports. The lesson now says Ibn Kathir quotes al-Bukhari and that the course does not show it."
+    },
+    {
+      "id": "QR10-M35",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 27, p. 260; 18:76–77",
+      "summary": "The restatement changes Moses's instruction not to continue accompanying him into an optional arrangement. It also says the townspeople refused food, whereas the verse specifically reports their refusal to receive the pair as guests. Fix: Preserve both distinctions.",
+      "decision": "fixed",
+      "change": "Lesson 27 gives Moses's words as an instruction and says the townspeople refused them as guests."
+    },
+    {
+      "id": "QR10-M36",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28, pp. 268–270; 18:82; final exhibition",
+      "summary": "The two interpretations of the treasure are simplified to written knowledge versus buried wealth. Al-Tabari also records the interpretation of an inscribed gold tablet, combining features of both descriptions. Fix: Include that reported interpretation and keep attribution separate from the preferred",
+      "decision": "fixed",
+      "change": "Lesson 28 includes the gold-tablet view from al-Tabari and Ibn Kathir's remark that it does not contradict wealth."
+    },
+    {
+      "id": "QR10-M37",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 29, pp. 287–290",
+      "summary": "The lesson makes sabab sound exclusively like a physical road, and the ordering exercise treats the question addressed to the Prophet as the first chronological event in Dhu'l-Qarneyn's life. Fix: Explain the broader meaning of means or resources and distinguish the order of narration from the chron",
+      "decision": "fixed",
+      "change": "Lesson 29 separates the order of telling from the order of events and gives Ibn Kathir's note on the Arabic word."
+    },
+    {
+      "id": "QR10-M38",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 31, pp. 299–303; Unit 8 check and podcast, p. 333; 18:103–106",
+      "summary": "The full passage is accurately more specific than several of the shortened teaching answers. Isolating 18:104 risks making unsuccessful worldly effort, by itself, the criterion for being among the greatest losers. Fix: State that 18:104 begins the answer and that 18:105–106 supply essential qualific",
+      "decision": "fixed",
+      "change": "Lesson 31, unit 8 and the podcast treat 18:104 as only the start of the answer."
+    },
+    {
+      "id": "QR10-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "PDF contents, p. 1",
+      "summary": "The leading digits of several two-digit list numbers are clipped. This is visible in the rendered PDF. Increase the list-number margin.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Parents' guide, p. 6",
+      "summary": "The stated coverage includes 18:1–98 but the lessons omit 18:51–53 as well as 18:99–101. List both omissions explicitly.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Course page and parents' guide",
+      "summary": "Clarify that the estimated 17 hours includes one check form per unit. Completing both forms takes additional time.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lessons 4, 8, 18 and 27; vocabulary pages",
+      "summary": "Arabic glosses and transliterations mix full grammatical forms with shortened contextual forms. Establish a consistent convention and explain when endings are omitted.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 5; 18:9",
+      "summary": "The interrogative particle am here should not simply be taught as an ordinary alternative “or.” Explain its contextual rhetorical use.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Throughout",
+      "summary": "Archaic English expressions such as “the Hour,” “tryst,” “gainsay,” “aught,” “twain,” “pomp,” “portent” and “Countenance” are not consistently explained at the point of use. Add short modern-English glosses without altering the translation.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 12 and associated material",
+      "summary": "“Whose words is 18:25?” is grammatically awkward. Change it to “Whose statement is 18:25?”",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Podcast, pp. 330–333",
+      "summary": "The discussion of 18:19 refers to leaving the “number” to their Lord, which could be confused with the separate dispute about the number of sleepers. Specify the duration of their stay. The comparison of 18:72 and 18:75 should also say one added Arabic word, not “added words.”",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-L09",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Source register, p. 338",
+      "summary": "The OpenITI sources are identified by edition but lack precise digital text identifiers and sufficiently direct retrieval links. Separate the entries for both commentators clearly and provide reproducible version identifiers and page-marker references. 7. Independent tafsir verification",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR10-A01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 18",
+      "summary": "Claims that a speaker did not wait for a reply",
+      "decision": "fixed",
+      "change": "Now says no reply is recorded and the main purpose is not to ask for information."
+    },
+    {
+      "id": "QR10-A02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 20 and unit 5",
+      "summary": "Physical cause and moral meaning of the loss are blurred",
+      "decision": "fixed",
+      "change": "The unnamed physical cause is separated from the story's link between the loss and the man's conduct."
+    },
+    {
+      "id": "QR10-A03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 7 investigation",
+      "summary": "Incomplete explanations and too broad a ban on copying",
+      "decision": "fixed",
+      "change": "All three explanations are complete and the ban covers the harmful acts, not repairing a wall."
+    },
+    {
+      "id": "QR10-A04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 29",
+      "summary": "Authority in the story could be read as permission to punish",
+      "decision": "fixed",
+      "change": "A safety block says it gives no learner or private person leave to punish anyone for beliefs."
+    },
+    {
+      "id": "QR10-A05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 32",
+      "summary": "Permanence in 18:108 and the sense of inspireth",
+      "decision": "fixed",
+      "change": "Keeps for ever in 18:108 and explains inspireth as divine revelation."
+    },
+    {
+      "id": "QR10-A06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition",
+      "summary": "Strong model cites 18:68 for the warning",
+      "decision": "fixed",
+      "change": "The model now cites 18:67 and names who asks whom about the reminder."
+    },
+    {
+      "id": "QR10-A07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition",
+      "summary": "Rubric asks for reasons the sources do not give",
+      "decision": "fixed",
+      "change": "The rubric now asks for a reason only where the lesson's source gives one."
+    },
+    {
+      "id": "QR10-A08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition",
+      "summary": "A school-written question reads as a Qur'an question",
+      "decision": "fixed",
+      "change": "The example is labelled as the label's own question and adds a question of the surah."
+    },
+    {
+      "id": "QR10-R2-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition, clear model",
+      "summary": "The model no longer says that 18:72 presses a point",
+      "decision": "fixed",
+      "change": "The sentence saying that the question presses the point is restored in the clear model."
+    },
+    {
+      "id": "QR10-R2-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 8 investigation",
+      "summary": "Speaker and listener of 18:103 missing, one sentence on the ending",
+      "decision": "fixed",
+      "change": "The model names who is told to ask and whom, and gives two sentences on the ending."
+    },
+    {
+      "id": "QR10-R2-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Unit 7 investigation",
+      "summary": "Feedback cites 18:80-81 for a statement in 18:80",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G1-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Unit 3, PDF",
+      "summary": "Verses appear garbled",
+      "decision": "rejected",
+      "reason": "The Arabic is scrambled only in text extracted from the PDF. The rendered pages were viewed and show the verses, marks and word numbers correctly."
+    },
+    {
+      "id": "G1-02",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Units 1 and 3",
+      "summary": "Word index labels do not match the Arabic",
+      "decision": "rejected",
+      "reason": "The Arabic is scrambled only in text extracted from the PDF. The rendered pages were viewed and show the verses, marks and word numbers correctly. Every marked word was also listed by script against the snapshot and checked."
+    },
+    {
+      "id": "G1-03",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Lesson 12",
+      "summary": "Ibn Kathir's lunar and solar explanation called his own",
+      "decision": "fixed",
+      "change": "Now says Ibn Kathir gives the explanation and that it is not in the verse."
+    },
+    {
+      "id": "G1-04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 12",
+      "summary": "Pickthall's bracket 'it is said' is not marked as his",
+      "decision": "fixed",
+      "change": "The lesson says the Arabic of 18:25 has no words for the bracketed phrase."
+    },
+    {
+      "id": "G1-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Units 1 to 3 headers",
+      "summary": "Record ids and contents numbers look corrupted",
+      "decision": "rejected",
+      "reason": "The letter l and the digit 1 look alike in extracted text; the file names are correct in the repository."
+    },
+    {
+      "id": "G1-06",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 4 and unit 1",
+      "summary": "Sorting 18:37 allows only one bucket",
+      "decision": "fixed",
+      "change": "The learner is now told to choose the question's main job."
+    },
+    {
+      "id": "G1-07",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lessons 8 and 12",
+      "summary": "Volume and page citations need a human scholar",
+      "decision": "rejected",
+      "reason": "No person is available; the pages say nobody qualified has checked them. The passages were read by the AI in the OpenITI text."
+    },
+    {
+      "id": "G2-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Units 5 and 6, PDF",
+      "summary": "Verses appear garbled",
+      "decision": "rejected",
+      "reason": "The Arabic is scrambled only in text extracted from the PDF. The rendered pages were viewed and show the verses, marks and word numbers correctly."
+    },
+    {
+      "id": "G2-02",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Marked verses, PDF",
+      "summary": "Highlight brackets split apart",
+      "decision": "rejected",
+      "reason": "The Arabic is scrambled only in text extracted from the PDF. The rendered pages were viewed and show the verses, marks and word numbers correctly."
+    },
+    {
+      "id": "G2-03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 22",
+      "summary": "Citations need a human scholar",
+      "decision": "rejected",
+      "reason": "No person is available; the pages say nobody qualified has checked what the course says about tafsir."
+    },
+    {
+      "id": "G2-04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Contents and headers",
+      "summary": "Corrupted numbering and ids",
+      "decision": "rejected",
+      "reason": "Extraction artefact of the review copy; ids and numbering are correct in the records and on the pages."
+    },
+    {
+      "id": "G2-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lessons 23 and 24 headers",
+      "summary": "Replacement character in paths",
+      "decision": "rejected",
+      "reason": "Extraction artefact: the PDF text holds no replacement character and the paths are correct."
+    },
+    {
+      "id": "G2-06",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Unit 4 and 6 drawings",
+      "summary": "Split phrase and stray letters in drawings",
+      "decision": "rejected",
+      "reason": "The drawings were written as SVG with whole words; the stray letters are extraction noise in the review copy."
+    },
+    {
+      "id": "G3-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Lessons 27 and 28, PDF",
+      "summary": "Stray Arabic letters in 18:75 and 18:82",
+      "decision": "rejected",
+      "reason": "The Arabic is scrambled only in text extracted from the PDF. The rendered pages were viewed and show the verses, marks and word numbers correctly."
+    },
+    {
+      "id": "G3-02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lessons 25 and 28, exhibition",
+      "summary": "Citations and the 18:46 podcast claim need checking",
+      "decision": "rejected",
+      "reason": "The AI read al-Tabari's page on 18:46, which says no verse or report limits the words; no human scholar is available."
+    },
+    {
+      "id": "G3-03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Exhibition, podcast, vocabulary",
+      "summary": "Replacement characters inside words",
+      "decision": "rejected",
+      "reason": "The text of the PDF holds no replacement character; the hyphens are in the records as ordinary hyphens."
+    },
+    {
+      "id": "G3-04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Contents and ids",
+      "summary": "Corrupted numbering and ids",
+      "decision": "rejected",
+      "reason": "Extraction artefact of the review copy; the records and pages are correct."
+    },
+    {
+      "id": "G3-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Vocabulary table",
+      "summary": "No Arabic in the Arabic column",
+      "decision": "rejected",
+      "reason": "By design a word from a verse is listed by reference; lesson pages show the whole verse with the word marked."
+    },
+    {
+      "id": "G1-08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Duplicated label and lettering",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G1-09",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Clipped words in the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G1-10",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Tone and age check, small note",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G2-07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Clipped words in the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G2-08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Duplicated label and lettering",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G2-09",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Capital I looks like l",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G2-10",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Age and tone check passed",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Clipped words in the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Duplicated label and lettering",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Arabic line placement in the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-09",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Safeguarding check passed",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "New and old citations still unverified by a person",
+      "decision": "rejected",
+      "reason": "Each new page was read by the AI in the OpenITI text; no human scholar is available and the pages say so."
+    },
+    {
+      "id": "G-F02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "Arabic column still shows references",
+      "decision": "rejected",
+      "reason": "By design a word from a verse is listed by reference; lesson pages show the whole verse with the word marked."
+    },
+    {
+      "id": "G-F03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "Replacement characters not normalised",
+      "decision": "rejected",
+      "reason": "The text of the PDF holds no replacement character, so there is nothing to normalise in the records."
+    },
+    {
+      "id": "G-F04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast.yaml",
+      "summary": "A timestamp is no longer quoted",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

@@ -1,0 +1,170 @@
+id: qr-g11.u1.l3
+unit: qr-g11.u1
+number: 3
+slug: commentary-traditions
+title: A tradition of commentary
+question: What is a commentary tradition?
+outcome:
+  id: qr-g11.u1.o3
+  can: name commentators and how they approach a verse without ranking them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: tradition, term: commentary tradition, plain: "the long line of scholars who have written explanations of the Qur'an" }
+  - { id: approach, term: approach, plain: "the way a writer goes about explaining a text" }
+  - { id: attribute, term: attribute, plain: "say whose view it is" }
+sources: ["q:4:58", "w:tafsir-al-tabari", "w:tafsir-al-kashshaf", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: Many books, one verse
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional library of Cedarwell, Bilal finds five thick commentaries, all on the Qur'an. He asks, "Do I need only one, and which is the winner?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best first answer?
+        options:
+          - { id: compare, text: "Ask what each writer does with the verse before deciding how to use it.", correct: true, feedback: "Yes. Writers can explain the same verse in different ways, and each way can teach something." }
+          - { id: oldest, text: "Take the oldest one, because the first view is always right.", feedback: "Age helps place a writer in the line. It does not prove every view." }
+          - { id: shortest, text: "Take the shortest one, because short answers are the safest.", feedback: "Length does not show how good an explanation is." }
+        unsure: "What would you want to know about a writer before quoting him?"
+        hint: "Think about what differs between writers, not about who comes first."
+
+  - id: read
+    title: Meet the writers
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: The verse they are reading
+        teach: |
+          It tells people to give deposits back to their owners and, if they judge between people, to judge justly.
+      - type: gloss
+        term: tradition
+      - type: text
+        text: |
+          Later writers explain verses that earlier writers explained too. Some record views they know and then state a preference.
+
+          On 4:58, al-Tabari reports several views and prefers that it speaks to those in authority. al-Qurtubi finds it most evidently general, for officials and ordinary people. Ibn Kathir and al-Zamakhshari take it as all trusts, for everyone. al-Zamakhshari also records the view that it speaks to officials.
+      - type: more
+        title: al-Zamakhshari
+        source: "w:tafsir-al-kashshaf"
+        text: |
+          al-Zamakhshari (died 1144) was a scholar of the Mutazili school. This course names that before giving his view.
+      - type: more
+        title: al-Tabari and al-Qurtubi
+        source: "w:tafsir-al-tabari"
+        text: |
+          al-Tabari died in 923. al-Qurtubi died in 1273. Dates show their place in the line and do not rank them.
+      - type: more
+        title: al-Qurtubi's commentary
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          On 4:58, al-Qurtubi finds it most evidently general. This is restated by an AI and no scholar has checked it.
+      - type: more
+        title: Ibn Kathir
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir died in 1373. On 4:58 he reads all trusts, for everyone.
+      - type: gloss
+        term: approach
+      - type: gloss
+        term: attribute
+      - type: example
+        title: A worked example
+        setup: "A sentence to fix: \"The commentators say the verse is for officials.\""
+        moves:
+          - { label: Who exactly, text: "al-Tabari prefers this. Others take it more widely." }
+          - { label: Fixed, text: "\"al-Tabari prefers that it speaks to those in authority.\"" }
+          - { label: No ranking, text: "Say the difference and do not crown a winner." }
+
+  - id: try
+    title: Attribute the views
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Which commentator fits each sentence about 4:58?
+        categories:
+          - { id: tabari, label: "al-Tabari" }
+          - { id: qurtubi, label: "al-Qurtubi" }
+          - { id: zam, label: "al-Zamakhshari" }
+        items:
+          - { id: i1, text: "Reports several views and prefers the address to those in authority.", category: tabari, feedback: "This is how al-Tabari is described for this verse." }
+          - { id: i2, text: "Finds the verse most evidently general.", category: qurtubi, feedback: "al-Qurtubi's finding covers officials and ordinary people." }
+          - { id: i3, text: "Takes it as all trusts and also records the officials view.", category: zam, feedback: "al-Zamakhshari does both." }
+        hint: "Ask which writer weighs several views and which one records a view beside his own."
+
+  - id: repair
+    title: Avoid ranking
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Knowing who wrote, and roughly when, helps you follow the line. al-Tabari wrote early, al-Zamakhshari and al-Razi later, al-Qurtubi after them, and Ibn Kathir later still. A later writer is not automatically right, and neither is an earlier one.
+
+          Approaches differ in what you can see. On this verse, one writer sets out several views and then says which he prefers. Another says which reading seems most evident to him. Another takes it as all trusts and also records a view he does not put first. You can describe each of these without deciding between them.
+
+          When you write about a tradition, give each view its owner. Avoid phrases such as "everyone says" unless you can show it. Say where readers differ and say what they share. Here, all the readings described still have the verse asking for deposits to be given back and for just judging.
+      - type: choice
+        id: rank
+        evidence: guided
+        prompt: Which sentence reports a difference without ranking the writers?
+        options:
+          - { id: fair, text: "al-Tabari and al-Qurtubi read the address differently.", correct: true, feedback: "Yes. It states the difference and leaves the judging to reasons." }
+          - { id: win, text: "al-Qurtubi is right and al-Tabari got it wrong.", feedback: "This gives a verdict without showing any reason." }
+          - { id: one, text: "All commentators agree that only officials are addressed.", feedback: "They do not all agree. Some take it more widely." }
+        unsure: "Look for the sentence that neither picks a winner nor hides a difference."
+        hint: "Ask whether the sentence reports, judges or blurs."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On 5:8 a classmate's note says: "al-Razi prefers a general reading, not one tied to a single event."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: How should you use this sentence in your own work?
+        options:
+          - { id: attr, text: "Say it is al-Razi's preference, and keep other readings possible.", correct: true, feedback: "Yes. The name travels with the view." }
+          - { id: drop, text: "Drop al-Razi's name and write that the verse is general.", feedback: "Without the name, a reading looks like the verse itself." }
+          - { id: every, text: "Write that every commentator prefers this.", feedback: "The note speaks of one writer only." }
+        reason:
+          prompt: Why keep the name?
+          options:
+            - { id: check, text: "A reader can then look up whose view it is and see that it is a view.", correct: true, feedback: "Yes. Attribution lets a claim be checked." }
+            - { id: proof, text: "A famous name proves the view is correct.", feedback: "A name shows whose view it is. It does not prove it." }
+            - { id: long, text: "A name makes the sentence sound more learned.", feedback: "The reason is honesty, not style." }
+        unsure: "What happens to a view when its owner's name is removed?"
+        hint: "Think about what a reader can do with a name."
+        retry:
+          prompt: "Another one. A note says: \"al-Zamakhshari: justice is what is obligatory and excellence the extra.\" What is a fair use?"
+          options:
+            - { id: named, text: "Give it as al-Zamakhshari's definition, and say he was of the Mutazili school.", correct: true, feedback: "Yes. It is attributed and the writer is introduced." }
+            - { id: verse, text: "Quote it as the verse's own words.", feedback: "It is a commentator's definition, not the verse." }
+            - { id: only, text: "Present it as the only definition anyone holds.", feedback: "One writer's definition does not rule out others." }
+
+recall:
+  - { id: qr-g11.u1.l3.r1, q: "Name a difference between al-Tabari and al-Qurtubi on 4:58.", a: "al-Tabari prefers that it speaks to those in authority; al-Qurtubi finds it most evidently general." }
+  - { id: qr-g11.u1.l3.r2, q: "What does it mean to attribute a view?", a: "To say whose view it is, so that a reader does not mistake it for the verse." }
+
+explore:
+  - title: A small map
+    text: |
+      Draw a line with the death years 923, 1144, 1273 and 1373 and add the names. Under each, write one thing the lesson says he does with 4:58. Do not add a winner.
+    answer: "al-Tabari 923 (several views, prefers those in authority); al-Zamakhshari 1144 (all trusts, records officials view); al-Qurtubi 1273 (most evidently general); Ibn Kathir 1373 (all trusts)."
+
+paper:
+  title: Without a screen
+  text: |
+    Make four cards: al-Tabari, al-Qurtubi, al-Zamakhshari, Ibn Kathir. On each, write how the lesson describes his reading of 4:58. Shuffle them, match names to views, then write one sentence that reports a difference without choosing a winner.

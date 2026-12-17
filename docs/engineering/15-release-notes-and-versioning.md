@@ -38,10 +38,21 @@ one-line version.
   When a change warrants a version bump, its note says so (`bump:`), and the fold
   opens the new block on top (new version, the day of the fold) and puts the
   folded entries there. No agent opens a release block by hand any more.
-- The older way, appending straight to the current version block of `CANARY.md`,
-  is still accepted while the scripts that do so are moved over (the lander of
-  the packet pipeline and the harvest and translation scripts among them). New
-  work does not use it.
+- The programs that used to append to `CANARY.md` were moved over on 16 December
+  2026 (`docs/delegation/canary-writers-proposal.md`): the lander of the packet
+  pipeline (`scripts/research/land_train.py`) writes one note per packet,
+  `canary.d/<date>-<packet id>-<8 hex digits>.md`, and reads its notes back before
+  it copies a packet's files; `scripts/research/pr_land.py` checks the folder
+  before every push and stops on a note that cannot be read or is in no commit; the translation ship scripts (`scripts/local-mt/ship.sh`,
+  `ship_gt.sh`) write one note per shipment. The Python writer the landers share,
+  `scripts/research/canary_note.py`, is held to the format by
+  `scripts/canary-writers.test.ts` (the same bytes as `renderNote`, no problem
+  from `parseNote`). The fold is the only program in the repository that writes
+  `CANARY.md`.
+- The older way, a direct edit of `CANARY.md`, is still accepted by the checks: a
+  lander that runs from an older checkout still makes one, and the wording of
+  `AGENTS.md` and the union merge in `.gitattributes` are the founder's to
+  change. New work does not use it.
 
 ## Notes as separate files (`canary.d/`)
 
@@ -72,6 +83,20 @@ written stays byte for byte: older releases are never rewritten. The fold is run
 by one writer at a time, in a pull request of its own, before a release; it is
 not run inside the pull request of another change. `--dry-run` prints what it
 would do.
+
+**The fold from the Actions tab.** The founder can fold at any time without a
+checkout: Actions, "Fold release notes" (`.github/workflows/canary-fold.yml`),
+"Run workflow". The workflow checks the waiting notes, runs the same
+`npm run canary:fold`, runs the fold's tests on the result, commits `CANARY.md`
+and the removed notes to a new branch `chore/canary-fold-<date>-run-<id>` and
+opens the pull request against `main`. It never merges and publishes nothing:
+it is not a deploy. With no note waiting, or with a fold pull request already
+open, it changes nothing and says so; with "dry run" ticked it only reports.
+Opening the pull request needs the repository setting "Allow GitHub Actions to
+create and approve pull requests"; while that is off, the run still pushes the
+branch and its summary gives the link that opens the pull request with one
+click. GitHub starts no Validate run for a pull request that a workflow opened,
+which is why the checks run inside the workflow.
 
 **The version on the site.** The deploy still reads the version from the top
 block of `CANARY.md` in the deployed commit. A version step asked for by a note

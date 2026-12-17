@@ -1,0 +1,118 @@
+id: qr-g10.u3.l11
+unit: qr-g10.u3
+number: 11
+slug: the-dispute-over-the-number
+title: A dispute about a number
+question: How many were they?
+outcome:
+  id: qr-g10.u3.o11
+  can: show how 18:22 answers a dispute about number and keep reported guesses apart from the reply
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: guess, term: guessing at random, plain: "saying something with no sound ground for it" }
+  - { id: reply, term: reply, plain: "what the verse tells the listener to say or do" }
+sources: ["q:18:22-24"]
+
+steps:
+  - id: open
+    title: Three answers
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Three invented friends argue about how many steps a tower has. "Forty!" "No, fifty!" "Sixty!" A fourth says, "I have not counted. I will not pretend that I have."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: if people give three different numbers, how might a passage answer?"
+        options:
+          - { id: know, text: "By saying who knows, and how to talk about it.", correct: true, feedback: "A good guess to test against verse 22." }
+          - { id: pick, text: "By choosing the largest number.", feedback: "Size alone does not make a number right. Read the verse." }
+          - { id: average, text: "By taking a middle number.", feedback: "Averaging guesses does not give knowledge. See what the verse does." }
+        unsure: "If nobody in your example counted, what could an honest person say?"
+        hint: "Ask what would settle the matter."
+
+  - id: read
+    title: Verses 22 to 24
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:22-24"
+        teach: |
+          Verse 22 reports what some will say: three and their dog the fourth, and five and their dog the sixth, "guessing at random" (in Arabic, guessing at the unseen). Then: seven and their dog the eighth, without those words. Prophet Muhammad is told to say that his Lord is best aware of their number, that only a few know them, not to argue except outwardly, and not to ask any of them to rule. Verses 23 and 24 add: do not say you will do something tomorrow without "if Allah will", remember your Lord when you forget, and say that it may be that your Lord will guide you nearer to right guidance.
+      - type: gloss
+        term: guess
+      - type: gloss
+        term: reply
+      - type: verse
+        ref: "q:18:22"
+        marks:
+          - { words: [1, 2, 3, 4], label: "First saying, three and their dog the fourth." }
+          - { words: [5, 6, 7, 8], label: "Second saying, five and their dog the sixth." }
+          - { words: [11, 12, 13, 14], label: "Third saying, seven and their dog the eighth." }
+          - { words: [15, 16, 17, 18], label: "The reply, that my Lord is best aware of their number." }
+      - type: example
+        title: A worked example
+        setup: "Report the dispute without picking a side."
+        moves:
+          - { label: The sayings, text: "\"Some will say three, some five, and some seven.\"" }
+          - { label: The reply, text: "\"The listener is told to say that his Lord is best aware of their number.\"" }
+          - { label: The limit, text: "\"None knows them save a few, so do not press the argument.\"" }
+      - type: text
+        text: |
+          So the wording treats the first two sayings and the third differently. The reply still leaves the number to the Lord, so this lesson does not call seven the verse's stated answer. For how verses 23 and 24 apply to your speech, ask a parent or teacher.
+      - type: text
+        text: |
+          The verse answers the dispute by changing what is asked. The people are busy with a number. The listener is given words about who knows it, and is told how far to take the argument. You can use the same two steps when you report: first set out each saying, then say what the listener is told to do with them.
+      - type: figure
+        asset: qr-g10-u3-who-speaks
+
+  - id: try
+    title: Sort the speakers
+    minutes: 5
+    blocks:
+      - type: sort
+        id: speakers
+        evidence: guided
+        prompt: Is each sentence a reported saying or part of the reply the listener is told to give?
+        categories:
+          - { id: said, label: "What some will say" }
+          - { id: told, label: "What the listener is told" }
+        items:
+          - { id: i1, text: "They were five and their dog the sixth.", category: said, feedback: "This is one of the reported sayings." }
+          - { id: i2, text: "My Lord is best aware of their number.", category: told, feedback: "This is what the listener is told to say." }
+          - { id: i3, text: "They were three and their dog the fourth.", category: said, feedback: "This is the first reported saying." }
+          - { id: i4, text: "Contend not about them except with an outward contending.", category: told, feedback: "This is an instruction about how to argue." }
+        hint: "Ask who says the sentence: some people, or the listener as instructed."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented report says: \"Some say the old wall is 200 years old, others 300. The guide says the records do not tell us.\" What should you write?"
+        options:
+          - { id: honest, text: "People give 200 or 300, and the guide says the records do not tell.", correct: true, feedback: "Yes. It keeps each saying and the limit of what is known." }
+          - { id: mid, text: "The wall is about 250 years old, halfway between the two claims.", feedback: "Averaging the guesses adds a number that no one gave." }
+          - { id: big, text: "The wall is 300 years old, as the larger claim includes the smaller.", feedback: "The larger number is still only one saying." }
+        unsure: "Which parts of the report are sayings, and which part says what is known?"
+        hint: "Ask who is in a position to know."
+        retry:
+          prompt: "Another one. \"One person says the garden has six trees, another nine. The owner says only a few have counted.\" Which is safe to report?"
+          options:
+            - { id: honest, text: "Two counts are given, and the owner says few have counted.", correct: true, feedback: "Yes. You report both without choosing." }
+            - { id: nine, text: "The garden has nine trees, since nine was said after six.", feedback: "Being said later does not make a count right." }
+            - { id: none, text: "Nobody has ever counted the trees in the garden at all.", feedback: "The owner says only a few have counted. That is not the same as nobody." }
+
+recall:
+  - { id: qr-g10.u3.l11.r1, q: "What three sayings about number does 18:22 report?", a: "Three with their dog the fourth, five with their dog the sixth, and seven with their dog the eighth." }
+  - { id: qr-g10.u3.l11.r2, q: "What is the listener told to say about the number?", a: "That his Lord is best aware of their number." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three speech bubbles for the three sayings, then a box under them for the reply. Put "guessing at random" after the second bubble, where the verse places it.

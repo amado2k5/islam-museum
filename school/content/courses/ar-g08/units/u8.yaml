@@ -1,0 +1,218 @@
+id: ar-g08.u8
+number: 8
+slug: unit-8
+title: Edit a museum label
+question: "How do you correct a label and explain each change?"
+intro: |
+  Cards at a made-up museum have gone wrong. You check them in order, fix how describing words and endings match, and write a note that says which rule asks for each change. Then you add a sentence about Ibn Battuta that the museum record supports.
+lessons: [ar-g08.u8.l29, ar-g08.u8.l30, ar-g08.u8.l31, ar-g08.u8.l32]
+likely_error: "Changing words without saying which rule."
+repair: "For every change, write the old form, the new form and the rule. If you cannot name a rule, leave the word and ask."
+summary_points:
+  - "Start with the noun. The describing word follows it."
+  - "Match gender, number, case and being definite. In the Modern Standard Arabic taught here, a plural of things takes a feminine singular describing word."
+  - "With an attached pronoun: no al-, no n from the ending -un, an open ta, and -hi after an i sound or ay."
+  - "Each change needs a rule, and each added fact needs support in the record."
+key_visual: ar-g08-u8-check-steps
+handout:
+  title: A label editor's sheet
+  task: |
+    Draw three columns: old form, new form, rule. Edit these cards. Meant as the old city: {w:x-city-masc}. Meant as old books: {w:x-books-plural}. Meant as his book: {w:x-n-pronoun}. Then add one sentence about Ibn Battuta that the museum record supports, such as one about where he was born. Then check: the right forms are {w:p-the-old-city} (a feminine noun), {w:p-old-books} (a plural of things) and {w:kitab-hu} (the ending -un loses its n before an attached ending).
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u8.inv
+  title: The exhibit that is not ready
+  minutes: 20
+  brief: "A made-up museum has a set of draft cards. Check them, correct them and make a correction sheet another person could test."
+  steps:
+    - id: nouns
+      title: Find the noun
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Each card below was typed in a hurry. Before you change anything, find the word that names the thing.
+        - type: choice
+          id: noun-first
+          evidence: guided
+          prompt: "A card meant to say an old lamp reads {w:x-order}. Which is the noun, and where should it stand?"
+          options:
+            - { id: m, text: "{w:misbah}, before the word for old.", correct: true, feedback: "Yes. The describing word follows: {w:p-old-lamp}." }
+            - { id: q, text: "{w:qadim}, before the word for lamp.", feedback: "This word means old. It describes; it does not name the thing." }
+            - { id: e, text: "{w:misbah}, after the word for old.", feedback: "You found the noun, but the describing word goes after it, not before." }
+          unsure: "Which word names something you could point to?"
+          hint: "Decide the meaning of each word first."
+    - id: agreement
+      title: Match the pairs
+      minutes: 10
+      blocks:
+        - type: sort
+          id: pairs
+          evidence: guided
+          prompt: "Each card shows its meaning. Which change does it need?"
+          categories:
+            - { id: fem, label: Make the describing word feminine }
+            - { id: masc, label: Make the describing word masculine }
+            - { id: drop, label: Remove al- from the describing word }
+          items:
+            - { id: a, text: "An old picture: {w:x-sura-masc}", category: fem, feedback: "A feminine noun needs {w:qadima}." }
+            - { id: b, text: "The old city: {w:x-city-masc}", category: fem, feedback: "A feminine noun with al- needs {w:al-qadim-f}." }
+            - { id: c, text: "An old lamp: {w:x-lamp-fem}", category: masc, feedback: "A masculine noun needs {w:qadim}." }
+            - { id: d, text: "An old lamp: {w:x-extra-al}", category: drop, feedback: "The noun has no al-, so the describing word drops it." }
+            - { id: e, text: "Old books: {w:x-books-masc}", category: fem, feedback: "A plural of things needs the feminine singular: {w:qadima}." }
+          hint: "Look at the noun before you look at the describing word."
+    - id: endings
+      title: Endings and the sheet
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: sheet
+          prompt: "Write a correction note for each. Meant as his book: {w:x-al-pronoun}. Meant as in his book: {w:x-fi-hu}. Meant as an old picture: {w:x-sura-masc}."
+          model: |
+            {w:x-al-pronoun} to {w:kitab-hu}: no al- with an attached pronoun.
+            {w:x-fi-hu} to {w:fi-kitabihi}: -hu becomes -hi after i.
+            {w:x-sura-masc} to {w:p-old-picture}: a feminine noun takes a feminine describing word.
+          criteria:
+            - "Each note shows the old form and the new form."
+            - "Each note names a rule, not a feeling."
+            - "The new form keeps the meaning the card was meant to have."
+  product: "A correction sheet of at least three notes, each with old form, new form and rule."
+  self_check:
+    - "I found the noun before changing a describing word."
+    - "Every change has a rule written beside it."
+    - "Each new form keeps the meaning wanted."
+    - "I asked about anything I could not explain with a rule."
+  paper: "Copy the faulty cards on slips. On the back of each slip write the new form and the rule. Swap with a partner, or cover the backs and test yourself."
+checks:
+  a:
+    id: ar-g08.u8.ca
+    title: Check A
+    items:
+      - id: ar-g08.u8.ca.1
+        goal: ar-g08.u8.o1
+        kind: recall
+        rationale: "Recall of where checking starts, from lesson 29."
+        type: choice
+        prompt: "You are about to check a two-word card. What do you look for first?"
+        options:
+          - { id: noun, text: "The word that names the thing.", correct: true, feedback: "Yes. The other word is compared with it." }
+          - { id: adj, text: "The word that says what it is like.", feedback: "It cannot be judged until you know which noun it follows." }
+          - { id: end, text: "The last letter of the card.", feedback: "A single letter means little until you know the words' jobs." }
+        unsure: "Which word decides the other's shape?"
+        hint: "Think of the first box in the checking steps."
+      - id: ar-g08.u8.ca.2
+        goal: ar-g08.u8.o2
+        kind: meaning
+        rationale: "What a match of al- shows about meaning, from lesson 30."
+        type: choice
+        prompt: "What does {w:s-city-old} mean?"
+        options:
+          - { id: is, text: "The city is old.", correct: true, feedback: "Yes. In this two-word pattern, al- on the noun only makes a sentence." }
+          - { id: the, text: "The old city.", feedback: "That phrase has al- on both words." }
+          - { id: a, text: "An old city.", feedback: "That phrase has al- on neither word." }
+        unsure: "Which of the two words has al-?"
+        hint: "Look at al- on each word separately."
+      - id: ar-g08.u8.ca.3
+        goal: ar-g08.u8.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Reads the ending of one word of the verse shown, from lesson 31. It does not ask about the verse's teaching."
+        type: choice
+        prompt: "Look at {w:q-rizqihi}. The English shown has His providence, meaning what He provides. Which change to -hu do you see in the grammatical ending, and why? (Recitation has further rules that a qualified teacher can explain.)"
+        options:
+          - { id: hi, text: "It is -hi, because an i comes before it.", correct: true, feedback: "Yes. After an i sound, the grammatical ending -hu is -hi." }
+          - { id: ha, text: "It is -hā, because the word points to her.", feedback: "The marked word ends in -hi, and the English has His." }
+          - { id: him, text: "It is -him, because it means their.", feedback: "The marked word ends in -hi, with no m." }
+        unsure: "Read the last two sounds of the marked word."
+        hint: "Look at the sound just before the ending."
+      - id: ar-g08.u8.ca.4
+        goal: ar-g08.u8.o4
+        kind: apply
+        rationale: "Choosing a supported line, from lesson 32."
+        type: choice
+        prompt: "The record says Ibn Battuta was born at Tangier and that sources disagree on the year he died. Which line may the card carry?"
+        options:
+          - { id: born, text: "{w:b-born}", correct: true, feedback: "Yes. It says only that he was born in Tangier." }
+          - { id: died, text: "He died in Tangier.", feedback: "The record as stated here gives no place of death." }
+          - { id: year, text: "His year of death is certain.", feedback: "The record says the opposite: sources disagree." }
+        unsure: "Is every part of the line in the record?"
+        hint: "Check each fact in the line against the two facts given."
+      - id: ar-g08.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a change with no rule, on a card about a new object."
+        type: choice
+        prompt: "A shelf card meant to say big doors reads {w:abwab} {w:kabir}. A friend changes the second word to {w:kabira}. Which note explains it?"
+        options:
+          - { id: things, text: "Plural things take the feminine singular.", correct: true, feedback: "Yes. Doors are things in the plural." }
+          - { id: door, text: "The word for one door is a feminine word.", feedback: "The word for one door has no feminine ending. The plural is what decides." }
+          - { id: sound, text: "The new word simply sounds nicer on a card.", feedback: "That is not a rule, so no one can test it." }
+        unsure: "Is the noun one thing or several?"
+        hint: "Ask what kind of noun the card has."
+  b:
+    id: ar-g08.u8.cb
+    title: Check B
+    items:
+      - id: ar-g08.u8.cb.1
+        goal: ar-g08.u8.o2
+        kind: recall
+        rationale: "Recall of the rule for a plural of things, from lesson 30."
+        type: choice
+        prompt: "Which describing word does a plural of things take?"
+        options:
+          - { id: fs, text: "A feminine singular one.", correct: true, feedback: "Yes, as in {w:p-old-books}." }
+          - { id: ms, text: "A masculine singular one.", feedback: "Even when one of the things is a masculine word, the plural takes the feminine singular." }
+          - { id: pl, text: "A plural one ending -ūna.", feedback: "That ending is for people, and this unit does not use it for things." }
+        unsure: "Think of the card about old books."
+        hint: "Recall the third matching question."
+      - id: ar-g08.u8.cb.2
+        goal: ar-g08.u8.o3
+        kind: meaning
+        rationale: "Meaning and whose-ending, from lesson 31."
+        type: choice
+        prompt: "What does {w:p-her-old-city} mean?"
+        options:
+          - { id: her, text: "Her old city.", correct: true, feedback: "Yes. -hā means her, and al- on the describing word makes a phrase." }
+          - { id: is, text: "Her city is old.", feedback: "A sentence would have no al- on the describing word." }
+          - { id: his, text: "His old city.", feedback: "His would be shown with -hu." }
+        unsure: "Check the ending, then the al-."
+        hint: "Read the two words one at a time."
+      - id: ar-g08.u8.cb.3
+        goal: ar-g08.u8.o1
+        kind: source
+        show: "q:1:6"
+        rationale: "Uses two words of the verse shown to practise finding the noun first, from lesson 29. It does not ask about the verse's teaching."
+        type: choice
+        prompt: "The course reads {w:q-sirat} as the noun and {w:q-mustaqim} as its describing word. (The small upright stroke over the r marks a long ā in this spelling.) Which of them would you find first when checking?"
+        options:
+          - { id: noun, text: "The noun, the word for the path.", correct: true, feedback: "Yes. The describing word follows it and has al- like it." }
+          - { id: adj, text: "The describing word, the straight.", feedback: "It is compared with the noun, so the noun is found first." }
+          - { id: either, text: "Whichever word is longer.", feedback: "Length does not tell you a word's job." }
+        unsure: "Which word names something?"
+        hint: "Ask which word the other one depends on."
+      - id: ar-g08.u8.cb.4
+        goal: ar-g08.u8.o4
+        kind: apply
+        rationale: "Judging which correction note is complete, from lesson 32."
+        type: choice
+        prompt: "A card meant to say his city reads {w:x-tied-ta}. Which note can a partner test?"
+        options:
+          - { id: rule, text: "Use {w:madina-hu}: open the ta before -hu.", correct: true, feedback: "Yes. New form and rule are both given." }
+          - { id: feel, text: "Use {w:madina-hu}: the old one seemed strange.", feedback: "The form is right, but a feeling cannot be tested." }
+          - { id: al, text: "Use {w:al-madina}: al- can stand in for his.", feedback: "al- means the. It does not say whose city." }
+        unsure: "Which note has a rule in it?"
+        hint: "Look for a reason that would work on another feminine noun."
+      - id: ar-g08.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a change that no rule asks for."
+        type: choice
+        prompt: "A card meant to say the lamp is beautiful reads {w:l-lamp-beautiful}. A helper wants to add al- to the second word. What should you say?"
+        options:
+          - { id: keep, text: "No rule asks for it; the sentence is right.", correct: true, feedback: "Yes. al- would turn it into the phrase the beautiful lamp." }
+          - { id: add, text: "Add it, since the two words must always match.", feedback: "Matching al- is for a phrase. This card is a sentence with is." }
+          - { id: drop, text: "Remove al- from the noun so they match.", feedback: "Then it would no longer say the lamp." }
+        unsure: "Is the card meant to name a thing or to say something about it?"
+        hint: "Start from the meaning the card should have."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

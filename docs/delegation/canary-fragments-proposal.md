@@ -1,7 +1,8 @@
 # Proposal: release notes as separate files (`canary.d/`)
 
 Status: **approved by the founder on 16 December 2026, in chat ("Yes, build it"), and built in the pull request
-that adds this file. The wording of `AGENTS.md` (section 7) is not applied: it waits for the founder.**
+that adds this file (11711). The wording of `AGENTS.md` (section 7) and the daily fold were approved by the
+founder the same day, in chat ("Yes, do both"), and the wording is applied as written in section 7.**
 
 Risk rating: `non-impacting`. No submission document under `docs/outreach/` names `CANARY.md`; the public
 changelog page keeps its address and its content.
@@ -108,7 +109,7 @@ repository already uses it for stubs (`data/_stubs.d/`), for the school's pictur
 - The other shared files where agents met on 16 December 2026 (the school's decision numbers and catalogue). The
   same pattern would serve them; that is a separate proposal.
 
-## 7. Proposed wording for `AGENTS.md` (not applied; the founder's to approve)
+## 7. Wording for `AGENTS.md` (approved by the founder on 16 December 2026 and applied)
 
 In the rule **"Canary release notes"**, replace "appends its entry to `CANARY.md` in the same commit, under the
 current version block, grouped by kind and written for readers" with:
@@ -132,12 +133,41 @@ top with the new version and today's date." with:
 
 ## 8. Open points for the founder
 
-1. **Who runs the fold, and when.** The natural place is once a day, before the daily release, by whoever
-   prepares it; or the lander at the end of a train. Until someone runs it, notes wait in `canary.d/` and are
-   shown on the changelog page all the same.
-2. **The wording of section 7.**
-3. **Moving the lander and the scripts over**, so that `CANARY.md` has one writer, the fold. After that the
+1. **Who runs the fold, and when.** Decided by the founder on 16 December 2026 ("Yes, do both"): the session
+   that runs the school's course sessions folds once a day, in a pull request of its own, until the founder
+   names another writer. Since section 8a he can also fold himself, from the Actions tab. Until a fold, notes wait in `canary.d/` and are shown on the changelog page all the
+   same.
+2. **The wording of section 7.** Approved and applied on 16 December 2026.
+3. **Moving the lander and the scripts over** (still open), so that `CANARY.md` has one writer, the fold. After that the
    union merge can be removed from `.gitattributes`.
+   *16 December 2026: done for every program in the repository, in the change recorded in
+   `docs/delegation/canary-writers-proposal.md` (the founder started that task the same day). Removing the union
+   merge and the sentence of `AGENTS.md` that accepts direct edits is proposed there, section 7, and waits for the
+   founder.*
+
+## 8a. The fold as a workflow the founder starts (approved 16 December 2026)
+
+The founder asked in chat whether a workflow could open the fold's pull request, so that he can run the fold
+himself at any time, and approved it ("Yes, write it").
+
+- **File added:** `.github/workflows/canary-fold.yml`, started by hand only (`workflow_dispatch`), with one
+  input, "dry run".
+- **What it does:** checks the waiting notes, runs `npm run canary:fold`, runs `scripts/canary.test.ts` on the
+  result, commits `CANARY.md` and the removed notes to a new branch and opens the pull request against `main`.
+  It never merges, never pushes to `main` and publishes nothing; it is not a deploy.
+- **Why the checks are inside it:** GitHub starts no workflow for a pull request that a workflow opened, so the
+  Validate run does not check this one.
+- **The repository setting:** "Allow GitHub Actions to create and approve pull requests" was off on
+  16 December 2026 (read through the API) and is the founder's to change. While it is off the workflow still
+  pushes the branch and its summary gives the link that opens the pull request with one click.
+- **Files touched besides it:** `scripts/canary.test.ts` (four tests that hold the workflow's shape),
+  `docs/engineering/15-release-notes-and-versioning.md`, `canary.d/README.md`, this file.
+- **Risk:** `non-impacting`. It is the first workflow of this repository that commits and pushes, and it asks
+  for `contents: write` and `pull-requests: write` for that; it is started by hand, by someone with write
+  access, and writes only to a branch named `chore/canary-fold-...`.
+- **How it was tried:** each of its steps was run as written, in seven throw-away repositories with a stand-in
+  for `gh` (two notes with the pull request allowed and refused, no note, a dry run, a fold pull request already
+  open, a note that cannot be read, a note that asks for a version step).
 
 ## 9. Sources
 

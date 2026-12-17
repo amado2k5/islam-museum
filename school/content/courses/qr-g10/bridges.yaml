@@ -1,0 +1,103 @@
+intro: Four short cards for anyone who would like a quick reminder before a lesson or in the middle of
+  one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back
+  to it later. Nothing is marked.
+cards:
+- id: qr-g10.bridge.kinds
+  title: Three kinds of question
+  minutes: 2
+  idea: 'A question may ask to *learn* something, ask *permission or help*, or *press a point*. What matters
+    is its main purpose, shown by the words around it. A pressed question can still get a reply.
+
+    '
+  question:
+    id: kinds
+    prompt: A coach says to a player who has missed training again, "Do you think matches win themselves?"
+      What is the coach most likely doing?
+    options:
+    - id: press
+      text: Pressing a point about training.
+      correct: true
+      feedback: Yes. Its main purpose is not to learn anything; the point is that training matters.
+    - id: learn
+      text: Asking to learn how matches are won.
+      feedback: A coach already knows. Look at when it is said.
+    - id: request
+      text: Asking for permission to start the match.
+      feedback: No permission is asked for here.
+    unsure: Would the speaker be surprised by an answer?
+    hint: Ask what the speaker already knows.
+  example: 'In 18:19 the sleepers ask one another how long they have stayed: they do want to know.'
+  used_in: Every unit.
+- id: qr-g10.bridge.layers
+  title: Three layers
+  minutes: 2
+  idea: A *translation* gives the verse in another language; here it is Pickthall's English. A *restatement*
+    says the meaning in your own words. A *commentary* is a scholar's explanation, which may add things
+    the verse does not say.
+  question:
+    id: layers
+    prompt: 'A note says: al-Tabari prefers that the treasure under the wall was wealth. Which layer is
+      this?'
+    options:
+    - id: commentary
+      text: A commentary point.
+      correct: true
+      feedback: Yes. It names a commentator and reports his choice.
+    - id: translation
+      text: A translation of the verse.
+      feedback: A translation gives the verse itself in English.
+    - id: restatement
+      text: The note writer's own restatement.
+      feedback: The line reports what a named commentator holds, not the writer's new wording.
+    unsure: Whose view does the line report?
+    hint: Look for a name.
+  example: Pickthall's words are the translation. Your own shorter version is a restatement.
+  used_in: Units 2, 3, 6 and 7.
+- id: qr-g10.bridge.speaker
+  title: Who is speaking
+  minutes: 2
+  idea: Before you answer a question in a passage, find who asks it and whom they ask. A passage can report
+    what people say without agreeing with them.
+  question:
+    id: speaker
+    prompt: Verse 18:22 reports what some will say about the number of the youths. What does that show
+      on its own?
+    options:
+    - id: report
+      text: That people will say different numbers.
+      correct: true
+      feedback: Yes. A report of a saying is not yet the passage's own answer.
+    - id: verdict
+      text: That the first number given is correct.
+      feedback: The first number given is only the first report.
+    - id: none
+      text: That there was no one in the cave.
+      feedback: The verse argues about number, not about whether they were there.
+    unsure: Is it the passage answering, or people inside it talking?
+    hint: Find the words that introduce the saying.
+  example: '"Some say five" tells you what some say.'
+  used_in: Units 3 and 8.
+- id: qr-g10.bridge.notsaid
+  title: What is not said
+  minutes: 2
+  idea: A passage may leave out names, places or numbers of years. Writing "the passage does not say"
+    is a finding. Do not fill the gap with a guess or a story heard elsewhere.
+  question:
+    id: notsaid
+    prompt: A verse tells of two men and two gardens. You are asked in which country they were. What do
+      you write?
+    options:
+    - id: unsaid
+      text: The passage does not say.
+      correct: true
+      feedback: Yes. It gives gardens, vines, palms and a river, and no country.
+    - id: egypt
+      text: Egypt, because there is a river.
+      feedback: A river is not a country. This adds what the passage does not give.
+    - id: any
+      text: A country far from water.
+      feedback: The passage mentions a river in the gardens.
+    unsure: Is a country named anywhere in the words?
+    hint: Ask which words you could point to.
+  example: The passage gives the gardens, not their map.
+  used_in: Units 5, 7 and 8.

@@ -1,0 +1,245 @@
+id: ar-g08.u7
+number: 7
+slug: unit-7
+title: A short life
+question: "How do I write a short biography that a source supports?"
+intro: |
+  A museum club wants a few lines about the traveller Ibn Battuta. In this unit you read a record card, learn model Arabic words for what happened, make the describing words agree, and check that every sentence has support.
+lessons: [ar-g08.u7.l25, ar-g08.u7.l26, ar-g08.u7.l27, ar-g08.u7.l28]
+likely_error: "Adding a fact the record does not give."
+repair: "For every sentence, point to the card line that backs it, or show your working from it. If you cannot, cut the sentence back or leave it out."
+summary_points:
+  - "A record card states some facts. You may work out others, and say that it is your working."
+  - "wulida, sāfara, waṣala and amlā are model past words for one man."
+  - "-hu shows his. A describing word agrees with the noun it describes, not with the owner."
+  - "Correct Arabic does not show that a sentence is true. Check each one against a source."
+key_visual: ar-g08-u7-three-piles
+handout:
+  title: A card and three lines
+  task: |
+    Copy the record card: born at Tangier in 1304 CE (703 AH); set out from Tangier and travelled in stages from 1325 to 1354 CE (725 to 754 AH); reached India and the Maldives among other lands (his account also describes China, which historians dispute); dictated the Rihla to Ibn Juzayy at the order of Abu Inan; writing finished in 1355 CE (756 AH; the museum's page gives a different conversion for one date); no agreed year of death. Write three lines about him, each with the card line that backs it. Try one with {w:b-born}.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u7.inv
+  title: The club's label
+  minutes: 20
+  brief: "The museum club needs a three-line label about Ibn Battuta. Sort the draft ideas, choose the Arabic words and write lines that the card supports."
+  steps:
+    - id: sort
+      title: Sort the ideas
+      minutes: 5
+      blocks:
+        - type: sequence
+          title: The record card
+          note: "Restated from the museum's record on Ibn Battuta."
+          items:
+            - { label: Birth, text: "He was born at Tangier in 1304 CE (703 AH)." }
+            - { label: Travel, text: "He set out from Tangier and travelled in stages from 1325 to 1354 CE (725 to 754 AH)." }
+            - { label: Places, text: "He reached, among other lands, India and the Maldives. His account also describes a journey to China, but historians dispute whether he made it." }
+            - { label: The account, text: "At the order of the Moroccan ruler Abu Inan, he dictated the account of his travels, the Rihla, to Ibn Juzayy." }
+            - { label: Writing, text: "The writing was finished in 1355 CE (756 AH). The museum's page gives a different conversion for one date." }
+            - { label: Death, text: "The sources do not agree on the year he died." }
+        - type: sort
+          id: ideas
+          evidence: guided
+          prompt: Which ideas can the label use?
+          categories:
+            - { id: use, label: Backed by the card }
+            - { id: not, label: Not backed by it }
+          items:
+            - { id: a, text: "Born at Tangier.", category: use, feedback: "The birth line says so." }
+            - { id: b, text: "Loved by everyone he met.", category: not, feedback: "No line speaks of how people felt." }
+            - { id: c, text: "Reached the Maldives.", category: use, feedback: "The places line names them." }
+            - { id: d, text: "Carried a sword on each journey.", category: not, feedback: "No line mentions a sword." }
+          hint: "Look for the card line."
+    - id: words
+      title: Choose the words
+      minutes: 5
+      blocks:
+        - type: words
+          title: Model words
+          entries: [wulida, safara, wasala, amla]
+        - type: sort
+          id: verbs
+          evidence: guided
+          prompt: Which word does each label idea need?
+          categories:
+            - { id: born, label: "{w:wulida}" }
+            - { id: reach, label: "{w:wasala}" }
+            - { id: dictate, label: "{w:amla}" }
+          items:
+            - { id: a, text: "His birth at Tangier.", category: born, feedback: "This word is for being born." }
+            - { id: b, text: "His arrival in India.", category: reach, feedback: "This word means he arrived, he reached." }
+            - { id: c, text: "His speaking of the account for a writer.", category: dictate, feedback: "This word means he dictated." }
+          hint: "Match the English meaning in the table."
+    - id: check
+      title: Cut what is extra
+      minutes: 5
+      blocks:
+        - type: choice
+          id: trim
+          evidence: guided
+          prompt: "A draft line says: he was born at Tangier into a rich family. What should happen to it?"
+          options:
+            - { id: trim, text: "Keep the birthplace and cut the rest.", correct: true, feedback: "Yes. The card gives Tangier and says nothing about money." }
+            - { id: keep, text: "Keep it all, as part of it is true.", feedback: "A true part does not support the added part." }
+            - { id: drop, text: "Drop all of it, Tangier included.", feedback: "The birthplace is backed by the card, so it can stay." }
+          unsure: "Which part of the line is on the card?"
+          hint: "Check each part of the line separately."
+    - id: write
+      title: Write the label
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: label-lines
+          prompt: "Write three lines: his birth, one place he reached, and the account. Use the model Arabic sentences or your own, and name the card line for each."
+          model: |
+            {w:b-born} (birth line)
+            {w:b-india} (places line)
+            {w:b-dictated} (account line)
+          criteria:
+            - "Each line matches a line of the card."
+            - "No line adds a new fact."
+            - "No single year of death is given."
+  product: "A label of three short lines, each with the card line that backs it."
+  self_check:
+    - "I can point to a card line for every sentence."
+    - "I added no feeling, size or number the card does not give."
+    - "I used the word for born, reached or dictated where it fits."
+  paper: "Copy the card onto one half of a sheet and your three lines onto the other. Draw a line from each sentence to its card line. A line with nothing to join must be changed. A teacher may know other correct Arabic than the model."
+checks:
+  a:
+    id: ar-g08.u7.ca
+    title: Check A
+    items:
+      - id: ar-g08.u7.ca.1
+        goal: ar-g08.u7.o1
+        kind: recall
+        rationale: "Recall of inference, from lesson 25."
+        type: choice
+        prompt: "Which of these is an inference?"
+        options:
+          - { id: work, text: "An idea you work out from stated facts.", correct: true, feedback: "Yes. It is your working, not the source's words." }
+          - { id: state, text: "A fact written in the source in so many words.", feedback: "That is stated, not worked out." }
+          - { id: guess, text: "Any idea that seems likely to be so.", feedback: "Seeming likely is not working from facts." }
+        unsure: "Think of subtracting two years."
+        hint: "Ask where the idea comes from."
+      - id: ar-g08.u7.ca.2
+        goal: ar-g08.u7.o2
+        kind: meaning
+        rationale: "Meaning of a model past word, from lesson 26."
+        type: choice
+        prompt: "A label uses {w:wasala}. What does it say he did?"
+        options:
+          - { id: reach, text: "He arrived or reached.", correct: true, feedback: "Yes. Add ilā and a place to say where." }
+          - { id: born, text: "He was born there.", feedback: "That is the word wulida." }
+          - { id: dict, text: "He dictated a text.", feedback: "That is the word amla." }
+        unsure: "Recall the model sentence with India."
+        hint: "Think of the sentence with a place after ilā."
+      - id: ar-g08.u7.ca.3
+        goal: ar-g08.u7.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Finds the ending that shows His on a noun, using the English shown, from lesson 27. It asks only about the word."
+        type: choice
+        prompt: "The English says His providence. In {w:q-rizqihi}, which part shows His?"
+        options:
+          - { id: hi, text: "The -hi at the end.", correct: true, feedback: "Yes. It is -hu, heard as -hi after an i sound." }
+          - { id: riz, text: "The riz- at the start.", feedback: "That is the beginning of the noun itself." }
+          - { id: none, text: "None; it needs a separate word.", feedback: "Arabic joins this owner to the noun as an ending." }
+        unsure: "Think of the ending for his."
+        hint: "Ask where Arabic puts a word for his."
+      - id: ar-g08.u7.ca.4
+        goal: ar-g08.u7.o4
+        kind: apply
+        rationale: "Checks a line against a card, from lesson 28."
+        type: choice
+        prompt: "A made-up card says: Dina, a fictional painter, painted doors in 2001. Which line is supported?"
+        options:
+          - { id: doors, text: "Dina painted doors in 2001.", correct: true, feedback: "Yes. It says just what the card says." }
+          - { id: all, text: "Dina painted every door.", feedback: "Every is a new claim." }
+          - { id: blue, text: "Dina painted blue doors.", feedback: "The card gives no colour." }
+        unsure: "Which line adds nothing?"
+        hint: "Compare each word with the card."
+      - id: ar-g08.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: adding facts, in a new setting."
+        type: sort
+        prompt: "A made-up card: Karim, a fictional sailor, left port in 1990 and came back in 1993. Sort the lines."
+        categories:
+          - { id: ok, label: Supported or worked out }
+          - { id: no, label: Added }
+        items:
+          - { id: a, text: "He left port in 1990.", category: ok, feedback: "The card says it." }
+          - { id: b, text: "He was away for about three years.", category: ok, feedback: "Worked out from the two years." }
+          - { id: c, text: "He met great dangers.", category: no, feedback: "The card tells of no danger." }
+          - { id: d, text: "He brought home spices.", category: no, feedback: "The card names no goods." }
+        hint: "Point to the words that back each line."
+  b:
+    id: ar-g08.u7.cb
+    title: Check B
+    items:
+      - id: ar-g08.u7.cb.1
+        goal: ar-g08.u7.o1
+        kind: recall
+        rationale: "Recall of what silence in a record means, from lesson 25."
+        type: choice
+        prompt: "A record says nothing about a person's house. What can you say from that record?"
+        options:
+          - { id: not, text: "It does not show anything about a house.", correct: true, feedback: "Yes. Silence leaves the question open." }
+          - { id: none, text: "The person certainly never had any house.", feedback: "Silence is not proof that there was none." }
+          - { id: small, text: "The house must have been a plain one.", feedback: "Nothing gives its size." }
+        unsure: "Does silence prove anything?"
+        hint: "Separate not told from not so."
+      - id: ar-g08.u7.cb.2
+        goal: ar-g08.u7.o2
+        kind: meaning
+        rationale: "Meaning of a model sentence, from lesson 26."
+        type: choice
+        prompt: "What does {w:b-travelled} say?"
+        options:
+          - { id: from, text: "The traveller travelled from his city.", correct: true, feedback: "Yes. min means from, and the ending means his." }
+          - { id: to, text: "The traveller travelled to his city.", feedback: "To is ilā; this sentence has min, from." }
+          - { id: born, text: "The traveller was born in his city.", feedback: "Born is wulida, and this verb means travelled." }
+        unsure: "Look at the small word before the city."
+        hint: "Read the verb and the small word."
+      - id: ar-g08.u7.cb.3
+        goal: ar-g08.u7.o3
+        kind: source
+        show: "q:96:1"
+        rationale: "Uses the word thy, your, in the English shown to choose the ending for him in a biography, from lesson 27. It asks only about words."
+        type: choice
+        prompt: "The English says thy Lord, meaning your Lord. In a line about Ibn Battuta, which ending shows his, not your?"
+        options:
+          - { id: hu, text: "-hu", correct: true, feedback: "Yes. It means his. -ka speaks to a boy or man." }
+          - { id: ka, text: "-ka", feedback: "This means your, said to one man." }
+          - { id: ha, text: "-hā", feedback: "This means her." }
+        unsure: "Are you speaking to him or about him?"
+        hint: "Decide who is spoken to."
+      - id: ar-g08.u7.cb.4
+        goal: ar-g08.u7.o4
+        kind: apply
+        rationale: "Repairing a line that says too much, from lesson 28."
+        type: choice
+        prompt: "A label says: he reached only India. The card says he reached, among other lands, India and the Maldives. Which repair is best?"
+        options:
+          - { id: among, text: "Say that he reached lands including India and the Maldives.", correct: true, feedback: "Yes. It leaves room for the other lands." }
+          - { id: one, text: "Say that he reached only the Maldives.", feedback: "Only is still wrong, and it drops India." }
+          - { id: all, text: "Say that he reached every land there is.", feedback: "The card claims nothing like this." }
+        unsure: "What does among other lands tell you?"
+        hint: "Look at the word only."
+      - id: ar-g08.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a claim that sounds harmless."
+        type: choice
+        prompt: "A made-up card: Lina, a fictional weaver, made a rug in 2010. A friend wants to add: she enjoyed making it. What is the fair answer?"
+        options:
+          - { id: ask, text: "Leave it out unless a source says so.", correct: true, feedback: "Yes. A feeling needs support like any other claim." }
+          - { id: keep, text: "Keep it, since a kind line harms nobody.", feedback: "It still tells readers something nobody has shown." }
+          - { id: most, text: "Keep it, since most makers enjoy work.", feedback: "What is common does not show what Lina felt." }
+        unsure: "What on the card speaks of feelings?"
+        hint: "Ask what backs the added line."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

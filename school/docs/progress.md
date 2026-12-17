@@ -176,3 +176,22 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `qr-g08` **released in the repository** on its AI review; `reviews/qr-g08/`,
   `docs/evidence/2026-12-16/checks-qr-g08.md`. Next: `ar-g08`.
 
+- Grade 11, 16 December 2026: Qur'an 11 (`qr-g11`) **released in the repository** on its AI review; `reviews/qr-g11/`,
+  `docs/evidence/2026-12-16/checks-qr-g11.md`. 
+
+- `qr-g12` **released in the repository** on its AI review; `reviews/qr-g12/`, `docs/evidence/2026-12-16/checks-qr-g12.md`.
+
+
+- Islamic History 10 (`ih-g10`): **released in the repository** on its AI review; `reviews/ih-g10/`,
+  `docs/evidence/2026-12-16/checks-ih-g10.md`. Next: Qur'an (`qr-g10`).
+- Qur'an 10 (`qr-g10`): **released in the repository** on its AI review; `reviews/qr-g10/`,
+  `docs/evidence/2026-12-16/checks-qr-g10.md`. Next: Arabic (`ar-g10`).
+
+- Grade 11, 16 December 2026: Arabic 11 (`ar-g11`) **released in the repository** on its AI review; `reviews/ar-g11/`,
+  `docs/evidence/2026-12-16/checks-ar-g11.md`. 
+
+- `ar-g12` **released in the repository** on its AI review; `reviews/ar-g12/`, `docs/evidence/2026-12-16/checks-ar-g12.md`. All five Grade 12 courses are released.
+
+- Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
+  `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
+

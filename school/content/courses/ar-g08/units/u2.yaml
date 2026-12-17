@@ -1,0 +1,235 @@
+id: ar-g08.u2
+number: 2
+slug: unit-2
+title: He and she words
+question: "How does an adjective follow gender?"
+intro: |
+  Word trays, draft cards, two words for one house and a dropped box of labels. In this unit you find which Arabic nouns are feminine and give each describing word the form that matches.
+lessons: [ar-g08.u2.l5, ar-g08.u2.l6, ar-g08.u2.l7, ar-g08.u2.l8]
+likely_error: "Using a masculine adjective with a feminine noun."
+repair: "Find the noun's gender first: look for -atun, then think of the learned words, including the city and land names whose gender you have learned. Then give the describing word the matching form."
+summary_points:
+  - "A feminine noun usually ends in -atun in its dictionary form, written with a tied ta. It is a common clue, not a test that always works."
+  - "Some nouns are feminine without the ending, such as dārun, arḍun and shamsun. Many city and land names are feminine too, but learn the gender of each name."
+  - "A describing word after a feminine noun takes the feminine ending; after a masculine noun it does not."
+  - "With an ordinary noun that has al-, the describing word takes al- as well."
+key_visual: ar-g08-u2-matching-pairs
+handout:
+  title: A matching chart
+  task: |
+    Draw three columns: noun, gender, "old" form. Fill in {w:kitab}, {w:sura}, {w:dar}, {w:madina} and {w:misbah}. In the gender column, write how you know: the ending, or the learned list.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u2.inv
+  title: The new display case
+  minutes: 20
+  brief: "A made-up museum needs cards for a new case. Sort the nouns, pair them with describing words, mend a draft and write three cards."
+  steps:
+    - id: nouns
+      title: Sort the nouns
+      minutes: 5
+      blocks:
+        - type: sort
+          id: genders
+          evidence: guided
+          prompt: "None of these is a rare case. Which tray does each noun go in?"
+          categories:
+            - { id: f, label: Feminine }
+            - { id: m, label: Masculine }
+          items:
+            - { id: a, text: "{w:sura}", category: f, feedback: "It ends in -atun." }
+            - { id: b, text: "{w:misbah}", category: m, feedback: "There is no -atun ending." }
+            - { id: c, text: "{w:safina}", category: f, feedback: "It ends in -atun." }
+            - { id: d, text: "{w:sayf}", category: m, feedback: "There is no -atun ending." }
+          hint: "Look at the end."
+    - id: pair
+      title: Pair the words
+      minutes: 5
+      blocks:
+        - type: choice
+          id: pairing
+          evidence: guided
+          prompt: "A card says: a precious picture. Which pair?"
+          options:
+            - { id: f, text: "{w:sura} {w:nafisa}", correct: true, feedback: "Yes. Feminine noun, feminine form." }
+            - { id: m, text: "{w:sura} {w:nafis}", feedback: "This is wrong: the picture noun is feminine, so precious needs the ending." }
+            - { id: swap, text: "{w:nafisa} {w:sura}", feedback: "This is wrong: the noun comes first." }
+          unsure: "Which gender is the picture noun?"
+          hint: "Check the noun, then the order."
+    - id: mend
+      title: Mend a draft
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A draft card reads {w:x-city-masc}. It is a mistake, because the city noun is feminine.
+        - type: choice
+          id: mend-card
+          evidence: guided
+          prompt: "Which card mends it and still says: the old city?"
+          options:
+            - { id: ok, text: "{w:p-the-old-city}", correct: true, feedback: "Yes. al- on both, and the feminine ending." }
+            - { id: noal, text: "{w:p-old-city}", feedback: "This says an old city, so the meaning changed." }
+            - { id: sent, text: "{w:s-city-old}", feedback: "This says the city is old, a sentence rather than the label." }
+          unsure: "Does the card name a thing or state something about it?"
+          hint: "Keep al- on both words."
+    - id: write
+      title: Write three cards
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: three-cards
+          prompt: "Write three cards in Latin letters: one with a masculine noun, one with a feminine noun ending in -atun, and one with a noun that has al-."
+          model: |
+            {w:kitab} {w:jadid}: a new book.
+            {w:ghurfa} {w:kabira}: a big room.
+            {w:al-bab} {w:al-kabir}: the big door.
+          criteria:
+            - "Each noun comes before its describing word."
+            - "Each describing word matches the noun's gender."
+            - "The al- card has al- on both words."
+  product: "Three cards, each with its English meaning and the noun's gender."
+  self_check:
+    - "Each card puts the noun first."
+    - "My feminine card has the feminine ending on the describing word."
+    - "My al- card has al- on both words."
+  paper: "Write each card on a slip with the English meaning and the gender of the noun. Lay them out as a display."
+checks:
+  a:
+    id: ar-g08.u2.ca
+    title: Check A
+    items:
+      - id: ar-g08.u2.ca.1
+        goal: ar-g08.u2.o1
+        kind: recall
+        rationale: "Recall of the usual feminine ending, from lesson 5."
+        type: choice
+        prompt: "Which ending usually marks a feminine noun?"
+        options:
+          - { id: atun, text: "-atun, with a tied ta.", correct: true, feedback: "Yes. It is the usual sign." }
+          - { id: un, text: "-un after any letter.", feedback: "Many masculine nouns also end in -un." }
+          - { id: al, text: "al- at the front.", feedback: "al- means the, and either gender can take it." }
+        unsure: "Think of the nouns for picture and ship."
+        hint: "Think about which part of the word carries the sign."
+      - id: ar-g08.u2.ca.2
+        goal: ar-g08.u2.o2
+        kind: meaning
+        rationale: "Meaning of a matched phrase, from lesson 6."
+        type: choice
+        prompt: "What does {w:p-old-picture} mean?"
+        options:
+          - { id: a, text: "An old picture.", correct: true, feedback: "Yes. Neither word has al-, so it is an old picture." }
+          - { id: the, text: "The old picture.", feedback: "That would need al- on both words." }
+          - { id: is, text: "The picture is old.", feedback: "That needs al- on the noun and none on the describing word." }
+        unsure: "Is there any al- in the phrase?"
+        hint: "Look for al- on each word."
+      - id: ar-g08.u2.ca.3
+        goal: ar-g08.u2.o4
+        kind: source
+        show: "q:1:6"
+        rationale: "Applies matching to a form seen in the verse shown, from lesson 8. It does not ask what the verse means."
+        type: choice
+        prompt: "In this verse, the describing word {w:q-mustaqim} has no feminine ending. Which of these nouns could a describing word without that ending follow?"
+        options:
+          - { id: bab, text: "{w:al-bab}", correct: true, feedback: "Yes. The door noun is masculine, so its describing word has no feminine ending." }
+          - { id: city, text: "{w:al-madina}", feedback: "The city noun is feminine, so its describing word needs the ending." }
+          - { id: pic, text: "{w:al-sura}", feedback: "The picture noun is feminine, so its describing word needs the ending." }
+        unsure: "Which of the three nouns has no feminine ending?"
+        hint: "Find the gender of each noun."
+      - id: ar-g08.u2.ca.4
+        goal: ar-g08.u2.o3
+        kind: apply
+        rationale: "Using a noun that is feminine without the ending, from lesson 7."
+        type: choice
+        prompt: "A card must say: a small house, with {w:dar}. Which is correct?"
+        options:
+          - { id: f, text: "{w:dar} {w:saghira}", correct: true, feedback: "Yes. This noun is feminine without the ending." }
+          - { id: m, text: "{w:dar} {w:saghir}", feedback: "This is wrong: the noun is feminine even with no -atun." }
+          - { id: swap, text: "{w:saghira} {w:dar}", feedback: "This is wrong: the noun comes first." }
+        unsure: "Is this house noun on the learned list?"
+        hint: "The ending will not tell you this one."
+      - id: ar-g08.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting."
+        type: sort
+        prompt: "A shelf in a library needs labels. Which pairs are matched, and which are mistakes?"
+        categories:
+          - { id: ok, label: Matched }
+          - { id: bad, label: Mistake }
+        items:
+          - { id: a, text: "{w:ghurfa} {w:jadida}", category: ok, feedback: "Feminine noun, feminine form." }
+          - { id: b, text: "{w:madrasa} {w:kabir}", category: bad, feedback: "Wrong: the school noun is feminine, so big needs the ending." }
+          - { id: c, text: "{w:qalam} {w:jadid}", category: ok, feedback: "Masculine noun, masculine form." }
+          - { id: d, text: "{w:kharita} {w:qadim}", category: bad, feedback: "Wrong: the map noun is feminine, so old needs the ending." }
+        hint: "Name each noun's gender before reading the second word."
+  b:
+    id: ar-g08.u2.cb
+    title: Check B
+    items:
+      - id: ar-g08.u2.cb.1
+        goal: ar-g08.u2.o3
+        kind: recall
+        rationale: "Recall of a feminine noun without the ending, from lesson 7."
+        type: choice
+        prompt: "Which of these is feminine although it has no -atun?"
+        options:
+          - { id: ard, text: "{w:ard}", correct: true, feedback: "Yes. It is one of the learned words." }
+          - { id: kitab, text: "{w:kitab}", feedback: "This noun is masculine." }
+          - { id: bayt, text: "{w:bayt}", feedback: "This house noun is masculine." }
+        unsure: "Think of the three learned words."
+        hint: "Recall the short list."
+      - id: ar-g08.u2.cb.2
+        goal: ar-g08.u2.o4
+        kind: meaning
+        rationale: "Meaning of a matched phrase with al-, from lesson 8."
+        type: choice
+        prompt: "A label reads {w:al-madina} {w:al-kabir-f}. What does it say?"
+        options:
+          - { id: the, text: "The big city.", correct: true, feedback: "Yes. al- is on both words, so they make one phrase." }
+          - { id: is, text: "The city is big.", feedback: "That sentence has no al- on the describing word." }
+          - { id: a, text: "A big city.", feedback: "That phrase has no al-." }
+        unsure: "Where is al-?"
+        hint: "Check both words for al-."
+      - id: ar-g08.u2.cb.3
+        goal: ar-g08.u2.o1
+        kind: source
+        show: "q:67:15"
+        rationale: "Uses a word named in the English meaning shown to test the gender rule, from lessons 5 and 7. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning mentions the earth. The course word for earth is {w:ard}. How can you tell its gender?"
+        options:
+          - { id: learn, text: "It is a learned feminine word.", correct: true, feedback: "Yes. Its spelling has no -atun, so you learn it." }
+          - { id: atun, text: "Its spelling ends in -atun.", feedback: "Look again: it ends in -un after ḍ, not in -atun." }
+          - { id: meaning, text: "Large things are always feminine.", feedback: "Size does not decide grammar gender." }
+        unsure: "Does the spelling show a feminine ending?"
+        hint: "Check the ending, then the learned words."
+      - id: ar-g08.u2.cb.4
+        goal: ar-g08.u2.o2
+        kind: apply
+        rationale: "Choosing the adjective form after a feminine noun, from lesson 6."
+        type: choice
+        prompt: "A card must say: a long journey. The masculine word for long is {w:tawil}. What form does it need after {w:rihla}?"
+        options:
+          - { id: f, text: "ṭawīlatun, with the feminine ending.", correct: true, feedback: "Yes. The journey noun ends in -atun, so long follows it." }
+          - { id: m, text: "ṭawīlun, kept in its masculine form.", feedback: "That would leave a masculine word after a feminine noun." }
+          - { id: al, text: "aṭ-ṭawīlu, with al- added.", feedback: "The noun has no al-, and this form is masculine." }
+        unsure: "What is the journey noun's gender?"
+        hint: "Make the describing word follow the noun."
+      - id: ar-g08.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with both genders in a garden setting."
+        type: sort
+        prompt: "A made-up garden museum writes signs. Sort each noun by the form of clean it needs."
+        categories:
+          - { id: f, label: "naẓīfatun" }
+          - { id: m, label: "naẓīfun" }
+        items:
+          - { id: a, text: "{w:safina}", category: f, feedback: "It ends in -atun." }
+          - { id: b, text: "{w:bab}", category: m, feedback: "No feminine ending and not on the list." }
+          - { id: c, text: "{w:dar}", category: f, feedback: "Feminine without the ending." }
+          - { id: d, text: "{w:bisat}", category: m, feedback: "No feminine ending and not on the list." }
+        hint: "Decide each noun's gender first."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

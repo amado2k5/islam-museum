@@ -6,10 +6,17 @@ Run from the root of the checkout the train lands from (a fresh branch of origin
   python3 scripts/research/land_train.py <packet dir> [<packet dir> ...]
 
 For each packet: refuses it unless its manifest names a verifier and every prose file it carries has all seven
-languages; copies files/ into the checkout; then appends each packet's canary entry to CANARY.md (under the current
-version block, in the section of its kind), its claim to docs/library/enrichment/claims.yaml (state done, gap
-`prose`), and its ledger lines to the named ledger file. Prints the paths to stage. Writes nothing outside the checkout;
-moving the packets to landed/ is done after the merge (--mark-landed <packet dir>... <pr number>).
+languages; copies files/ into the checkout; writes the packet's canary entry as a release note of its own under
+canary.d/ (`<date>-<packet id>-<8 hex digits>.md`, the entry under the subhead of its kind; canary_note.py), its
+claim to docs/library/enrichment/claims.yaml (state done, gap `prose`), and its ledger lines to the named ledger
+file. Prints the paths to stage. Writes nothing outside the checkout; moving the packets to landed/ is done after
+the merge (--mark-landed <packet dir>... <pr number>).
+
+Release notes (docs/engineering/15-release-notes-and-versioning.md): this script never opens CANARY.md; the fold
+(`npm run canary:fold`) moves the notes there. The notes of the train are written first and read back by
+`scripts/canary.ts check`, the check that `npm run validate` runs, before any packet's files are copied: a packet
+whose kind is not a kind, or whose note cannot be read, is rejected and leaves no note behind. A packet thrown out
+of the train later (a validate error that names it) takes its note with it: delete that one file.
 
   python3 scripts/research/land_train.py --mark-landed <packet dir> [...] <pr number>
 """
@@ -21,6 +28,8 @@ import subprocess
 import sys
 
 import yaml
+
+import canary_note  # scripts/research/canary_note.py: release notes as files under canary.d/
 
 LANGS = ("ar", "en", "ur", "fr", "es", "tr", "id")
 DEBT = {"files": 0, "langs": 0}  # translation debt: prose files landed without every language (founder, 2 Dec 2026: translations are the last stage)
@@ -79,21 +88,6 @@ def check(pdir, m):
     return None
 
 
-def add_canary(entries):
-    lines = open("CANARY.md", encoding="utf8").read().split("\n")
-    v = [i for i, l in enumerate(lines) if l.startswith("## v")]
-    top, nxt = v[0], v[1] if len(v) > 1 else len(lines)
-    for kind, text in entries:
-        head = f"### {kind}"
-        sec = [i for i in range(top, nxt) if lines[i] == head]
-        if sec:
-            lines.insert(sec[0] + 1, f"- {text}")
-        else:
-            lines[top + 1:top + 1] = ["", head, f"- {text}"]
-        nxt += 1 if sec else 3
-    open("CANARY.md", "w", encoding="utf8").write("\n".join(lines))
-
-
 def add_claims(claims):
     path = "docs/library/enrichment/claims.yaml"
     text = open(path, encoding="utf8").read().rstrip("\n") + "\n"
@@ -129,15 +123,33 @@ def main(argv):
     if not argv:
         print(__doc__)
         return 2
-    if not os.path.exists("CANARY.md"):
-        print("run from the root of the checkout")
+    if not os.path.isdir(canary_note.NOTES_DIR):
+        print("run from the root of the checkout (the folder canary.d/ is not here)")
         return 2
-    staged, canary, claims, ledgers, rejected = set(), [], [], {}, []
+    staged, claims, ledgers, rejected, accepted = set(), [], {}, [], []
     for pdir in argv:
         m = yaml.safe_load(open(os.path.join(pdir, "manifest.yaml"), encoding="utf8"))
         why = check(pdir, m)
         if why:
             rejected.append((pdir, why))
+            continue
+        accepted.append((pdir, m))
+    # Release notes first: one file per packet under canary.d/, read back by the format's own reader before any
+    # packet's files are copied, so a packet whose note cannot stand is rejected whole.
+    wanted = []
+    for pdir, m in accepted:
+        c = m.get("canary") or {}
+        if isinstance(c, str):
+            c = {"text": c}
+        if str(c.get("text") or "").strip():
+            wanted.append((pdir, m.get("id") or os.path.basename(os.path.normpath(pdir)), c.get("kind") or "Data", c["text"]))
+    notes, refused, trouble = canary_note.write_packet_notes(".", wanted)
+    if notes is None:
+        print(trouble)
+        return 2
+    rejected.extend(refused.items())
+    for pdir, m in accepted:
+        if pdir in refused:
             continue
         for full, rel in packet_files(pdir):
             os.makedirs(os.path.dirname(rel) or ".", exist_ok=True)
@@ -145,9 +157,8 @@ def main(argv):
             if rel.endswith(".md") and isolate_frontmatter(rel):
                 print("wrapped Arabic parentheses in the frontmatter of", rel)
             staged.add(rel)
-        c = m.get("canary") or {}
-        if c.get("text"):
-            canary.append((c.get("kind") or "Data", c["text"].strip()))
+        if pdir in notes:
+            staged.add(notes[pdir])
         for cl in (m.get("registers") or {}).get("enrichment_claims") or []:
             cl = dict(cl)
             cl["gap"] = "prose"
@@ -157,9 +168,6 @@ def main(argv):
         led = m.get("ledger") or {}
         if led.get("file") and led.get("lines"):
             ledgers.setdefault(led["file"], []).extend(led["lines"])
-    if canary:
-        add_canary(canary)
-        staged.add("CANARY.md")
     if claims:
         add_claims(claims)
         staged.add("docs/library/enrichment/claims.yaml")
@@ -173,9 +181,13 @@ def main(argv):
     with open(".cache/land-train-paths", "w", encoding="utf8") as fh:
         fh.write("\n".join(sorted(staged)) + "\n")
     print(f"applied {len(argv) - len(rejected)} packets, {len(staged)} paths (list in .cache/land-train-paths)")
+    if notes:
+        print(f"release notes: {len(set(notes.values()))} file(s) under canary.d/, one per packet{'' if trouble else ', read back with no problem'}. Stage them with the train (they are in .cache/land-train-paths). CANARY.md is not changed any more and is not staged: only the fold writes it.")
+    if trouble:
+        print(trouble)
     if DEBT["langs"]:
         print(f"translation debt of this train: {DEBT['langs']} language files missing on prose files landed in fewer than seven languages (final-stage translation)")
-    return 1 if rejected else 0
+    return 1 if rejected or trouble else 0
 
 
 if __name__ == "__main__":

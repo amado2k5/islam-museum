@@ -1,0 +1,135 @@
+id: ar-g11.u3.l9
+unit: ar-g11.u3
+number: 9
+slug: what-did-not-happen
+title: What did not happen
+question: What does *law* suggest?
+outcome:
+  id: ar-g11.u3.o1
+  can: read a sentence with law as one about something that did not happen or is unlikely
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+  - { id: unreal, term: unreal condition, plain: "an 'if' about something that did not happen, or is unlikely to happen" }
+  - { id: answer, term: answer, plain: "the second part of a conditional sentence: what follows from the 'if'" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: Two messages
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional class planned a visit to a museum. Afterwards Hana wrote one line about the train. It did not say "if we leave early". It looked back at a morning that was already over, and it wondered how things could have gone.
+      - type: words
+        entries: [s11]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before any explanation, what does Hana's line suggest about the morning?"
+        options:
+          - { id: not, text: "They did not leave early, and they missed the train.", correct: true, feedback: "Yes. The line looks back at something that did not happen. You will see which word tells you so." }
+          - { id: did, text: "They left early, and they caught the train.", feedback: "Both verbs look past, so this is a natural first reading. Look at the first word of the line before you decide." }
+          - { id: plan, text: "They may leave early tomorrow, and then catch the train.", feedback: "That would be a plan about a possible day. Look at the opening word, which is not the one used for plans." }
+        unsure: "Look at the first word of the line. It is not the usual 'if' for a possible plan."
+        hint: "Which word opens the line, and what kind of 'if' could it be?"
+
+  - id: read
+    title: The word that opens the line
+    minutes: 6
+    blocks:
+      - type: figure
+        asset: ar-g11-u3-two-worlds
+      - type: gloss
+        term: unreal
+      - type: gloss
+        term: answer
+      - type: text
+        text: |
+          Arabic has more than one word for "if". *In* marks what is possible. *Idha* marks what is expected. *Law*, written {w:law}, marks what did not happen or is unlikely to happen.
+
+          After *law*, both verbs are usually in the past form. The past form here does not report that something happened. It helps to say that it did not.
+      - type: text
+        text: |
+          A conditional sentence has two halves. The first half, the condition, says "if". The second, the answer, says what follows. In a *law* sentence both halves stay in the imagination.
+
+          So when you meet *law*, do not ask "what did they do?" Ask "what is being imagined, and what was real?" The condition did not happen. Here the speaker means that the result did not happen either; the grammar alone does not always prove that, since a result can come about another way.
+      - type: example
+        title: A worked example
+        setup: "Read {w:s11} in three steps."
+        moves:
+          - { label: Find the opener, text: "The line begins with *law*, so think of something that did not happen." }
+          - { label: Split the two parts, text: "First the condition: leaving early. Then the answer: catching the train." }
+          - { label: Say what was real, text: "They did not leave early. Hana is saying that they missed the train." }
+      - type: text
+        text: |
+          English often marks this with "had" and "would have": "if we had left early, we would have caught the train". Those forms also point to what did not happen, so they are a handy check when you translate. Some *law* sentences are about something unlikely now, such as "if I were head of the club".
+      - type: more
+        title: Where this comes from
+        text: "The course checked this use of *law* in an old Arabic grammar, listed below. No Arabic teacher has checked these lessons."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Sort what was said
+    minutes: 5
+    blocks:
+      - type: sort
+        id: openers
+        evidence: guided
+        prompt: "Each note is about a fictional school. Which idea does its opening word carry?"
+        categories:
+          - { id: possible, label: "Still possible" }
+          - { id: unreal, label: "Did not happen" }
+        items:
+          - { id: i1, text: "{w:s2}", category: possible, feedback: "It opens with *in*. The past verbs after *in* can point forward: you may still study the map." }
+          - { id: i2, text: "{w:u3-notice}", category: unreal, feedback: "It opens with *law*. The person did not read the notice in time." }
+          - { id: i3, text: "{w:u3-ask}", category: unreal, feedback: "*Law* again. The speaker was not asked, so the speaker means that no answer was given." }
+          - { id: i4, text: "{w:s1}", category: possible, feedback: "*In* opens a condition that may well come true." }
+        after: "The past form alone did not decide this. The first word did."
+        hint: "Ignore the verbs for a moment and ask what each first word is for."
+
+  - id: repair
+    title: Repair a common mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common mistake is to read every past verb as news: "they left early". In a *law* sentence, turn the verbs round in your head. Ask what really happened. The condition tells you what did not happen; for the result, use what the speaker or the story tells you.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a fictional community garden, a volunteer, explaining why yesterday's games were not played in the yard, reads out a sentence:
+      - type: words
+        entries: [u3-rain]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What happened yesterday, as far as this sentence shows?"
+        options:
+          - { id: rain, text: "Rain fell, and they did not play in the yard.", correct: true, feedback: "Yes. *Law lam* turns the negative round: the imagined day has no rain, so the real day had rain." }
+          - { id: dry, text: "No rain fell, and they played in the yard.", feedback: "That reads the sentence as a report. After *law* it imagines the opposite of what happened." }
+          - { id: maybe, text: "It may rain tomorrow, so they may not play.", feedback: "The opener is *law*, which looks at what did not happen. It does not plan for tomorrow." }
+        unsure: "Start with the condition, then recall why the volunteer is speaking."
+        hint: "Ask what the opening word does to each half, including the word that means 'not'."
+        retry:
+          prompt: "Another one. Read {w:u3-ask} What is true about the past?"
+          options:
+            - { id: no, text: "The speaker was not asked, and did not answer.", correct: true, feedback: "Yes. The speaker means that neither happened." }
+            - { id: yes, text: "The speaker was asked and answered at once.", feedback: "*Law* says this did not happen. It imagines it." }
+            - { id: later, text: "The speaker will answer when somebody asks.", feedback: "That would fit a possible or expected condition. *Law* looks back at one that did not come true." }
+
+recall:
+  - { id: ar-g11.u3.l9.r1, q: "Which of in, idha and law marks what did not happen?", a: "Law. In marks what is possible and idha what is expected." }
+  - { id: ar-g11.u3.l9.r2, q: "What do the past verbs after law usually tell you?", a: "Not that something happened. The condition is an imagined case that did not happen, or is unlikely; the context usually shows whether the result happened." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "what the sentence imagines" and "what was real". Fill them in for this line: "If we had saved the file, it would not have been lost." Then do the same for one sentence of your own about a fictional school event. Check: here the two columns should be opposites, because the file was not saved and was lost.

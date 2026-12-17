@@ -1,0 +1,159 @@
+id: ar-g08.u7.l26
+unit: ar-g08.u7
+number: 26
+slug: he-was-born-and-he-travelled
+title: "Born, travelled, reached, dictated"
+question: "How do I say he was born and he travelled?"
+outcome:
+  id: ar-g08.u7.o2
+  can: choose the model Arabic words for he was born, he travelled, he arrived and he dictated, and match them to the record
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: past, term: past word, plain: "a word here for something he did or that happened to him" }
+sources: ["w:thatcher-arabic-grammar", "w:museum-ibn-battuta"]
+
+steps:
+  - id: open
+    title: Four actions
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nur, a made-up helper at a museum club, has four small cards. Each shows one Arabic word for something that happened to the traveller Ibn Battuta or that he did. The English has fallen off the cards. One card is for the start of his life.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before you look at the meanings. A short life of a person usually begins with which news?"
+        options:
+          - { id: born, text: "That he was born, and where.", correct: true, feedback: "Yes. A life story often starts there, and the record gives the place." }
+          - { id: died, text: "That he died, with the year.", feedback: "Our record gives no single year of death, so it cannot open the label." }
+          - { id: fame, text: "That people admired him.", feedback: "That is a judgment. Start with something the record states." }
+        unsure: "Think of the first line on a record card."
+        hint: "Ask which fact comes first in time and is on the record."
+
+  - id: read
+    title: The four words
+    minutes: 4
+    blocks:
+      - type: sequence
+        title: The record card
+        note: "Restated from the museum's record on Ibn Battuta. This card is all that this unit treats as given."
+        items:
+          - { label: Birth, text: "He was born at Tangier in 1304 CE (703 AH)." }
+          - { label: Travel, text: "He set out from Tangier and travelled in stages from 1325 to 1354 CE (725 to 754 AH)." }
+          - { label: Places, text: "He reached, among other lands, India and the Maldives. His account also describes a journey to China, but historians dispute whether he made it." }
+          - { label: The account, text: "At the order of the Moroccan ruler Abu Inan, he dictated the account of his travels, the Rihla, to Ibn Juzayy." }
+          - { label: Writing, text: "The writing was finished in 1355 CE (756 AH). The museum's page gives a different conversion for one date." }
+          - { label: Death, text: "The sources do not agree on the year he died, so the card gives none." }
+      - type: gloss
+        term: past
+      - type: words
+        title: Four past words
+        entries: [wulida, safara, wasala, amla]
+      - type: text
+        text: |
+          Each of these **past words** speaks about one man or boy, here Ibn Battuta. This course teaches them as whole words. It does not teach how to make new ones, so do not change their letters.
+
+          {w:wulida} is something that happened to him. The other three are things he did. The record gives the facts; the Arabic words only say them. In the model sentences below, the past word is written first.
+      - type: words
+        title: Model sentences
+        entries: [b-born, b-travelled, b-india, b-dictated]
+      - type: text
+        text: "His account also says {w:b-china} That is what the account says; historians dispute whether he made that journey, so a label should not state it as fact."
+      - type: text
+        text: |
+          Two small rules help. After a word such as *to*, the noun takes the genitive form. For the ordinary singular nouns practised here you hear that as **-i**, as in the word for India after {w:ila}. Tangier is an exception: it ends in -a after fī. Country names like al-Hindu and aṣ-Ṣīnu keep al- as part of the name. In {w:b-travelled}, the ending **-hu** (his) has become **-hi**, because it follows an i sound.
+      - type: text
+        text: |
+          Read a model sentence in parts. Find the past word first. Then find who or what it is about, and last the place or thing. In {w:b-dictated} the last word means the account of his travels, with his joined to the end of it.
+      - type: example
+        title: A worked example
+        setup: "You want the line: he reached India."
+        moves:
+          - { label: Find the action, text: "Reached is {w:wasala}." }
+          - { label: Add the direction, text: "Use {w:ila}, which means to." }
+          - { label: Name the place, text: "The model sentence is {w:b-india} The card lists India, so the line is supported." }
+      - type: more
+        title: A limit
+        text: "Arabic names of cities do not all show the same endings. Tangier in the first model sentence is one case, and this course does not teach why. The forms follow Thatcher's grammar of 1911, and no Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Where the facts come from
+        text: "The facts on the card are restated from the museum's record on Ibn Battuta. The school has not opened the works that record cites."
+        source: "w:museum-ibn-battuta"
+
+  - id: try
+    title: Match the news
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: "Which past word does each piece of news need?"
+        categories:
+          - { id: born, label: "{w:wulida}" }
+          - { id: travel, label: "{w:safara}" }
+          - { id: reach, label: "{w:wasala}" }
+          - { id: dictate, label: "{w:amla}" }
+        items:
+          - { id: a, text: "His life began at Tangier.", category: born, feedback: "This is about birth." }
+          - { id: b, text: "He set off and journeyed from his city.", category: travel, feedback: "This is about travelling." }
+          - { id: c, text: "He got as far as India.", category: reach, feedback: "Got as far as a place means arrived or reached." }
+          - { id: d, text: "He spoke his account aloud for it to be written.", category: dictate, feedback: "Speaking words for another to write is dictating." }
+        hint: "Ask whether the news is about birth, moving, arriving or speaking for a writer."
+
+  - id: repair
+    title: Keep to the record
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Knowing a word can tempt you to say more than you know. You can say that he dictated. The card does not say how long it took or in which room. Do not add it because you can find a word for it.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which sentence about the account is on the card and uses the right word?"
+        options:
+          - { id: right, text: "{w:b-dictated}", correct: true, feedback: "Yes. The card says he dictated the account of his travels." }
+          - { id: born, text: "{w:b-born}", feedback: "This is on the card, but it is about his birth, not the account." }
+          - { id: india, text: "{w:b-india}", feedback: "This is on the card, but it is about reaching India." }
+        unsure: "Look for the word for dictating."
+        hint: "Ask which sentence is about the account."
+
+  - id: transfer
+    title: A new request
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A second label needs one line saying that Ibn Battuta got to India. Which model sentence do you take?"
+        options:
+          - { id: india, text: "{w:b-india}", correct: true, feedback: "Yes. It uses the word for reached, and India is on the card." }
+          - { id: born, text: "{w:b-born}", feedback: "This says where he was born, not that he got to India." }
+          - { id: travel, text: "{w:b-travelled}", feedback: "This says that he travelled from his city. It names no India." }
+        reason:
+          prompt: Why is your line supported?
+          options:
+            - { id: card, text: "The places line of the card names India.", correct: true, feedback: "Yes. You can point to it." }
+            - { id: word, text: "Arabic has a word that means he reached.", feedback: "Having a word does not show that something happened." }
+            - { id: far, text: "A traveller would surely visit India.", feedback: "That is a guess. The card is what counts here." }
+        unsure: "Check two things: the place and the card."
+        hint: "Match the place first."
+        retry:
+          prompt: "Another one. A line must say that he journeyed from his own city. Which sentence?"
+          options:
+            - { id: travel, text: "{w:b-travelled}", correct: true, feedback: "Yes. It has he travelled and from his city." }
+            - { id: born, text: "{w:b-born}", feedback: "This says where he was born, not that he journeyed." }
+            - { id: dictated, text: "{w:b-dictated}", feedback: "This is about dictating the account." }
+
+recall:
+  - { id: ar-g08.u7.l26.r1, q: "How do you say: he was born?", a: "{w:wulida}" }
+  - { id: ar-g08.u7.l26.r2, q: "How do you say: he travelled?", a: "{w:safara}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the four past words in Latin letters on four strips: {w:wulida}, {w:safara}, {w:wasala}, {w:amla}. Write the English on the back. Mix them, then put them in the order of the card. Say which card line each one serves. For help with the sounds, ask a parent, a teacher or an adult your parent or carer approves; never start private contact with strangers.

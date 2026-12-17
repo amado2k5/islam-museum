@@ -1,0 +1,126 @@
+id: ar-g12.u4.l14
+unit: ar-g12.u4
+number: 14
+slug: has-the-train-arrived
+title: Has the train arrived?
+question: What does the small word qad add?
+outcome:
+  id: ar-g12.u4.o2
+  can: render qad, sa- and ma ... baʿdu so that the time and certainty in English match the Arabic sentence
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: tense, term: tense, plain: "the way a verb shows when something happens" }
+  - { id: aspect, term: aspect, plain: "the way a verb shows whether something is complete or still going" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: On the platform
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hadi is meeting a cousin off a train. A message gives him the course sentence {w:p4s3}. His first English is "The train arrived." His aunt asks, "Do you mean it is here now, or did it come and go?" Hadi looks again at the two small words before the noun.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which English best keeps the sense that the arrival has happened and matters now?
+        options:
+          - { id: has, text: "The train has arrived.", correct: true, feedback: "Yes. English uses \"has\" to tie a finished event to the present." }
+          - { id: will, text: "The train will arrive.", feedback: "The verb here is a past form, not a future one." }
+          - { id: was, text: "The train was arriving.", feedback: "That shows something still in progress, but the arrival is complete." }
+        unsure: "Think of what you would say while pointing at the train."
+        hint: "Ask whether the event is finished and whether it still matters."
+
+  - id: read
+    title: Small words and time
+    minutes: 6
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [qad, p4s3, p4s4, p4s5]
+      - type: gloss
+        term: tense
+      - type: gloss
+        term: aspect
+      - type: text
+        text: |
+          With a past verb, *qad* often confirms or stresses that something happened; English may use "has", or "did" as in "it did arrive yesterday". With a present verb it can express possibility, "may", among other meanings, as in {w:p6s4}. Choose from the whole sentence.
+
+          English often marks the difference with "has", "will" or "may", and sometimes with a word such as "already" or "yet".
+
+          *Sa-* joined to the front of a present verb points ahead: *sa-yabda'u*, will begin. *Maa* before a past verb denies it, and *baʿdu* at the end adds "yet".
+
+          These are choices about time and certainty. A reader of your English cannot see the small Arabic words, so your verb has to carry what they said. Check each sentence by asking: has it happened, is it coming, or is it only possible?
+      - type: source
+        ref: "q:96:4"
+        teach_heading: A translator's choice of time
+        teach: |
+          Pickthall wrote "teacheth", an old form of "teaches", in this verse.
+        applies: |
+          The Arabic verb for teaching here has the past shape, yet Pickthall chose an English present. A translator weighs more than the shape of one verb. Why he chose it is not something this lesson can show: a scholar explains such things.
+      - type: example
+        title: A worked example
+        setup: "Render maa qara'tu haadhaa l-kitaaba baʿdu."
+        moves:
+          - { label: Parts, text: "maa (not), qara'tu (I read, past), this book, baʿdu (yet)." }
+          - { label: First try, text: "I did not read this book." }
+          - { label: Better, text: "I have not read this book yet, so the door stays open." }
+
+  - id: try
+    title: Match the time
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-time
+        evidence: guided
+        prompt: "What time does each sentence point to?"
+        categories:
+          - { id: done, label: Confirms that an event happened }
+          - { id: ahead, label: States that an event will happen }
+          - { id: not, label: States it has not happened up to now }
+        items:
+          - { id: a, text: "{w:p4s3}", category: done, feedback: "qad and a past verb: it has arrived." }
+          - { id: b, text: "{w:p4s4}", category: ahead, feedback: "sa- on the verb: it will begin." }
+          - { id: c, text: "{w:p4s5}", category: not, feedback: "maa with a past verb, and baʿdu: not yet." }
+        hint: "Look at what stands before the verb."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Qad always means already." It does not. It depends on the verb and the context: with a present verb it can mean *may*. Read the whole sentence, then decide what *qad* is doing. Do not carry one English word into every sentence. A teacher of Arabic has not checked this course, so treat these as patterns seen in our sentences.
+
+  - id: transfer
+    title: A new message
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which rendering of {w:p6s4} keeps the force of qad before a present verb?"
+        options:
+          - { id: may, text: "Someone may say, \"I have no time.\"", correct: true, feedback: "Yes. Here qad with yaquulu expresses possibility." }
+          - { id: already, text: "Someone has already said, \"I have no time.\"", feedback: "yaquulu is a present form, so \"already said\" does not fit." }
+          - { id: will, text: "Someone will certainly say, \"I have no time.\"", feedback: "That adds certainty the sentence does not give." }
+        unsure: "Is yaquulu a past or a present form? Compare waṣala."
+        hint: "Check the shape of the verb after qad."
+        retry:
+          prompt: "Another one. In {w:p8s1} the second part is sa-ataḥaddathu. Which rendering fits that part?"
+          options:
+            - { id: will, text: "I will talk.", correct: true, feedback: "Yes. sa- points ahead." }
+            - { id: has, text: "I have talked.", feedback: "That would need a past verb. This one starts with sa-." }
+            - { id: may, text: "I may talk.", feedback: "Nothing here says may: sa- means it will happen." }
+
+recall:
+  - { id: ar-g12.u4.l14.r1, q: "What can qad add with a past verb, and with a present verb?", a: "With a past verb it often confirms that the thing happened. With a present verb it can express possibility, may. The context decides." }
+  - { id: ar-g12.u4.l14.r2, q: "How do sa- and baʿdu help you choose English time?", a: "sa- on a present verb gives will. baʿdu at the end of a negated past gives not yet." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with a mark for now. Place each sentence of this lesson before, after or around the mark. Write your English under each and underline the English word that carries the time.

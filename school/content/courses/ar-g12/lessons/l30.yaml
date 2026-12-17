@@ -1,0 +1,124 @@
+id: ar-g12.u8.l30
+unit: ar-g12.u8
+number: 30
+slug: one-breath-at-a-time
+title: One chunk at a time
+question: How do you read Arabic aloud to listeners?
+outcome:
+  id: ar-g12.u8.o2
+  can: split a sentence into short chunks, practise it and say what only a teacher can check
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: chunk, term: chunk, plain: "a few words that belong together and are read in one go" }
+  - { id: pause, term: pause, plain: "a short stop that lets a listener take in what was said" }
+sources: ["q:96:1"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq reads his Arabic as fast as he can, to get it over. He runs out of breath in the middle of a phrase, and his listeners cannot tell where one idea ends.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help his listeners most?
+        options:
+          - { id: loud, text: "Reading the whole of it much louder, at exactly the same speed as before.", feedback: "Volume helps hearing, but the ideas still run together." }
+          - { id: parts, text: "Reading small groups of words that belong together, with pauses.", correct: true, feedback: "Yes. The breaks show the shape of the sentence." }
+          - { id: single, text: "Stopping after every single word to be exact.", feedback: "Words that belong together are torn apart, and the sense is lost." }
+        unsure: "Where would you stop if you were reading English to a friend?"
+        hint: "Think about which words belong with each other."
+
+  - id: read
+    title: Mark the chunks
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: chunk
+      - type: gloss
+        term: pause
+      - type: words
+        title: Two sentences to practise
+        entries: [p8s3, p1s3]
+      - type: text
+        text: |
+          Cover the meaning column and read each sentence silently. Then mark the chunks. A new chunk often begins at a joining word such as *wa*, or at a small word such as *fii* or *li-*, which stays with the word after it. Say each chunk alone, then two together, then the whole.
+      - type: example
+        title: A worked example
+        setup: "Salma marks the first of the two sentences above."
+        moves:
+          - { label: Chunk 1, text: "ikhtartu tarjamatayni: I chose two translations. The ending -ayni shows two." }
+          - { label: Chunk 2, text: "li-jumlatin waaḥidatin: for one sentence." }
+          - { label: Join, text: "She reads both with one short pause between them." }
+      - type: source
+        ref: "q:96:1"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse is a command to read in the name of thy Lord who creates.
+        applies: |
+          Reciting the Qur'an is its own skill, learned from a qualified reciter. This lesson practises only the course's own sentences, and its chunking is not a guide to recitation.
+      - type: text
+        text: |
+          The school cannot hear you. You may notice where you stumble, but only a teacher of Arabic or another qualified listener can check your sounds.
+      - type: safety
+        title: Finding a listener
+        text: |
+          If you are under 18, meet or contact a new person only through a parent, carer or another adult you trust, who agrees and supervises. Do not privately message strangers or share personal details. You may say no or leave at any time. If something worries you, tell a trusted adult; if they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You can finish this course without meeting anyone.
+
+  - id: try
+    title: Choose the breaks
+    minutes: 4
+    blocks:
+      - type: choice
+        id: breaks
+        evidence: guided
+        prompt: "Which way of chunking keeps together the words that belong together in yajlisu qurba n-naafidhati wa-yaqra'u fii huduu'in?"
+        options:
+          - { id: a, text: "yajlisu qurba | n-naafidhati wa-yaqra'u | fii huduu'in", feedback: "The first break parts near from the window." }
+          - { id: b, text: "yajlisu | qurba n-naafidhati | wa-yaqra'u fii huduu'in", correct: true, feedback: "Yes. Sitting, then near the window, then and reads quietly." }
+          - { id: c, text: "yajlisu qurba n-naafidhati wa | yaqra'u fii | huduu'in", feedback: "wa- joins to the verb after it, and fii goes with huduu'in." }
+        unsure: "Find the joining word and the words for near the window."
+        hint: "Check where each small word belongs."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some readers practise from the Latin letters alone because it feels quicker. Latin letters are a support and cannot show every sound exactly. Practise from the Arabic script, look at the Latin only to check which word you are on, and keep a list of sounds to ask a teacher about.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Read this sentence. {w:p2s8} Latifa keeps stumbling in the middle. What is the soundest way to practise?"
+        options:
+          - { id: whole, text: "Repeat the whole sentence quickly many times.", feedback: "Speed tends to fix the stumble in place." }
+          - { id: split, text: "Split at wa-laakinna, practise each half, then join them.", correct: true, feedback: "Yes. The joining word marks a natural break." }
+          - { id: drop, text: "Leave out the middle words whenever she speaks to the group, so that she never stumbles.", feedback: "That changes the sentence and its meaning." }
+        unsure: "Where does the sentence turn from one idea to another?"
+        hint: "Look for the word that means but."
+        retry:
+          prompt: "Another one. After practising, Faris asks you whether he now says the sounds correctly, and you are a learner too. What can you honestly say?"
+          options:
+            - { id: teacher, text: "That I can hear where he paused, but a teacher should check the sounds.", correct: true, feedback: "Yes. It reports what you can judge and no more." }
+            - { id: yes, text: "That they are surely correct by now, since he has practised the sentence so many times.", feedback: "Practice does not show that a sound is right." }
+            - { id: no, text: "That they are wrong, as learners always make mistakes.", feedback: "You cannot know that either." }
+
+recall:
+  - { id: ar-g12.u8.l30.r1, q: "How do you practise a long sentence?", a: "Split it into chunks of words that belong together, say each, then join them." }
+  - { id: ar-g12.u8.l30.r2, q: "Who can check your pronunciation?", a: "A teacher of Arabic or another qualified listener. The school cannot." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the two sentences and draw a short upright line between chunks. Read each chunk quietly, then join them. Circle any sound you want a teacher to check.

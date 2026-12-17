@@ -1,0 +1,54 @@
+id: ar-g11.exhibition
+title: One argument, two audiences
+minutes: 45
+intro: |
+  This is the last piece of the course. You take one short argument about a made-up school library and give it twice: once for invited adults and once for classmates. Use conditional sentences in both.
+
+  Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people.
+steps:
+  - title: Write your claim and reason.
+    text: "In English, write one claim and one reason about the made-up library. About 5 minutes."
+  - title: Build two conditional sentences.
+    text: "Choose two examples from the cards and adapt their pattern: one with in or idha, and one with law. About 10 minutes."
+  - title: Write the formal version.
+    text: "Write it in Arabic, adapting the lines you have learned: a formal address, a connector and a close. About 10 minutes."
+  - title: Write the plainer version.
+    text: "Keep the claim and reason, again in Arabic. Change the address, connector and close. About 10 minutes."
+  - title: Check and revise.
+    text: "Read the two models and the checklist, fix one thing and keep your page somewhere private. About 10 minutes."
+cards:
+  sources:
+    - { id: src-in, label: "Possible: in", ref: "w:wright-grammar-v2", prompt: "Use in for something possible." }
+    - { id: src-law, label: "Unreal: law", ref: "w:wright-grammar-v2", prompt: "Use law for what did not or is unlikely to happen." }
+    - { id: src-fa, label: "The answer with fa-", ref: "w:wright-grammar-v2", prompt: "Does your answer need fa-?" }
+    - { id: src-if, label: "If not", ref: "w:harder-thatcher-grammar", prompt: "Use in lam, law lam or lawla for \"if not\"." }
+  places:
+    - { id: place-hall, label: "A school hall", prompt: "Where invited adults listen.", caution: "The room does not decide the words; the listeners and the occasion do." }
+    - { id: place-club, label: "A class club", prompt: "Where classmates meet.", caution: "Plain words are not careless words." }
+    - { id: place-library, label: "A library", prompt: "The thing you argue about.", caution: "Keep your claim to the made-up library." }
+  cases:
+    - { id: case-worry, label: "A worry about cost", prompt: "A made-up listener says the library costs too much." }
+    - { id: case-time, label: "A worry about time", prompt: "A made-up listener asks when pupils would use it." }
+    - { id: case-friend, label: "A friend who disagrees", prompt: "A made-up classmate prefers a sports room." }
+    - { id: case-adult, label: "A guest who doubts", prompt: "A made-up guest asks what happens if nobody comes." }
+example:
+  theme: A library in a made-up school
+  source: "A conditional with in and a conditional with law."
+  place: A made-up school hall.
+  case: A listener asks what happens without the library.
+  link: The claim and reason stay the same while the address and connectors change.
+models:
+  - level: clear
+    label: "Formal: {w:ayyuha}, {w:u6-open-formal} {w:s5} {w:u7-reason} Plainer: {w:zumala}, {w:u6-open-plain} {w:s5} {w:u7-reason}"
+    comment: "Clear. Formal: I am pleased to speak about our library. If you want my view, it helps us more than the new pitch. It is open to all at break; the pitch takes only two teams. Plainer: the same, opening with I will talk to you about our library."
+  - level: strong
+    label: "Formal: {w:sayyidat}, {w:u6-open-formal} {w:s5} {w:u7-reason} {w:ilawa}, {w:u8-law} {w:u8-but-formal} {w:khitam}, {w:u8-ask} Plainer: {w:zumala}, {w:u6-open-plain} {w:s5} {w:u7-reason} {w:aydan}, {w:u8-law} {w:u8-but-plain} {w:akhiran}, {w:u8-ask}"
+    comment: "Made-up school, with a library. Both: it helps more than the new pitch; open to all at break, the pitch only two teams; without it we would read less; we do not know the cost yet; please support it. Greeting, opening, links and close change."
+rubric:
+  - { criterion: Claim, look: Is it the same in both?, clear: "Same idea.", strong: "Same claim and reason." }
+  - { criterion: Conditionals, look: Are they formed well?, clear: "One works.", strong: "Both work and fit their meaning." }
+  - { criterion: Register, look: Does the audience change the words?, clear: "Address changes.", strong: "Address, connector and close change." }
+  - { criterion: Honesty, look: Are claims careful?, clear: "No invented fact.", strong: "Says what is not known." }
+paper: "Fold a sheet into two columns, Formal and Plainer. Write the claim at the top and check both columns against the cards."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }

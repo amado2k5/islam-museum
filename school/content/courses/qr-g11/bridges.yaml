@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: qr-g11.bridge.reference
+    title: Surah and ayah
+    minutes: 2
+    idea: |
+      The Qur'an has 114 *surahs* (chapters), and each is made of *ayahs* (verses). "Qur'an 4:58" means surah 4, ayah 58. A dash shows a run of verses: "Qur'an 83:1-3".
+    question:
+      id: ref
+      prompt: "A lesson cites Qur'an 16:90. Where is it?"
+      options:
+        - id: right
+          text: Surah 16, verse 90.
+          correct: true
+          feedback: "Yes. The surah comes first."
+        - id: swapped
+          text: Surah 90, verse 16.
+          feedback: "The number before the colon is the surah."
+        - id: page
+          text: Page 16, line 90.
+          feedback: "A reference uses surah and verse, not pages and lines."
+      unsure: "Which number comes first: the chapter or the verse?"
+      hint: "The bigger unit is named first."
+    example: |
+      "Qur'an 55:7-9" is surah 55, verses 7 to 9.
+    used_in: "Every lesson that shows a passage."
+  - id: qr-g11.bridge.translation
+    title: Text and translation
+    minutes: 2
+    idea: |
+      The Qur'an is in Arabic. An English version conveys its meaning and is a translator's work. This course uses Marmaduke Pickthall's 1930 translation, whose English is old-fashioned, and gives a plain restatement beside it.
+    question:
+      id: kind
+      prompt: What is the English shown under a verse?
+      options:
+        - id: meaning
+          text: A translator's rendering of the meaning.
+          correct: true
+          feedback: "Yes. It helps you understand, but the Arabic is the text of the Qur'an."
+        - id: same
+          text: The same thing as the Arabic text.
+          feedback: "A translation carries meaning across languages and makes choices."
+        - id: comment
+          text: A commentary by a scholar.
+          feedback: "A translation renders the words; a commentary explains them."
+      unsure: "Ask who made the English and why."
+      hint: "Think about what happens to a sentence when it moves between languages."
+    example: |
+      Two translators may choose different English words for the same Arabic word. That choice is part of their work.
+    used_in: "Every lesson."
+  - id: qr-g11.bridge.context
+    title: Context reports
+    minutes: 2
+    idea: |
+      A *context report* is something a commentator relates about the occasion on which a verse was revealed. Reports can differ, and this course does not judge how strong they are.
+    question:
+      id: occasion
+      prompt: What can a context report add to a verse?
+      options:
+        - id: setting
+          text: A possible setting, which may be disputed.
+          correct: true
+          feedback: "Yes. It helps a reader picture a setting without settling everything."
+        - id: replace
+          text: A replacement for the words of the verse.
+          feedback: "A report does not take the place of the verse."
+        - id: final
+          text: The only meaning the verse can have.
+          feedback: "An occasion does not by itself limit what a verse may mean; scholars discuss this."
+      unsure: "Think about what you would still have if the report were missing."
+      hint: "A setting is not the words."
+    example: |
+      A commentator may relate who asked about a verse. Another may relate a different story. A careful reader reports both as reports.
+    used_in: "Units 1, 2, 3 and 6."
+  - id: qr-g11.bridge.question
+    title: Rhetorical questions
+    minutes: 2
+    idea: |
+      A *rhetorical question* asks in order to make the listener think, not to get information. When you meet one, say what it invites the listener to notice.
+    question:
+      id: rq
+      prompt: A speaker asks, "Is that fair to anyone?" What may the question be doing?
+      options:
+        - id: invite
+          text: Inviting the listener to notice unfairness.
+          correct: true
+          feedback: "Yes. It prompts thought more than it asks for facts."
+        - id: info
+          text: Asking for a list of names.
+          feedback: "The speaker is not looking for names."
+        - id: stop
+          text: Ending the conversation.
+          feedback: "It opens thought more than it closes it."
+      unsure: "Does the speaker expect an answer, or a pause?"
+      hint: "Ask what the speaker wants you to see."
+    example: |
+      "Can a measure be honest if it is changed for friends?" invites you to think about one standard.
+    used_in: "Lessons that ask what a verse invites."

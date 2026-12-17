@@ -1,0 +1,164 @@
+id: ar-g08.u5.l20
+unit: ar-g08.u5
+number: 20
+slug: the-travellers-card
+title: "The traveller's card"
+question: "Which ending fits the person?"
+outcome:
+  id: ar-g08.u5.o4
+  can: choose an ending by finding who owns the thing and who is speaking or listening
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: about, term: spoken about, plain: "talked of, not talked to" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic", "w:museum-ibn-battuta"]
+
+steps:
+  - id: open
+    title: A card with a slip
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up museum is writing a card about Ibn Battuta, a traveller born at Tangier. A first draft says his journey is long. One letter of it looks wrong.
+      - type: words
+        title: The draft and another line
+        entries: [x-her-for-his, b-long]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which line fits a card about him?"
+        options:
+          - { id: hu, text: "{w:b-long}", correct: true, feedback: "Yes. It has the ending for his." }
+          - { id: ha, text: "{w:x-her-for-his}", feedback: "This has -hā, which means her. The traveller is a man, so this draft is wrong." }
+        unsure: "Look at the first word of each line."
+        hint: "Which ending goes with a man?"
+
+  - id: read
+    title: Three questions
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          An attached ending is a short piece joined to a noun to show whose it is. To choose one, ask in order.
+
+          **One: who owns it?** If it is the speaker, use my: -ī.
+
+          **Two: is the owner the listener?** Then say your: -ka to a boy or man, -ki to a girl or woman.
+
+          **Three: otherwise the owner is someone spoken about.** Use -hu for a man or boy, and -hā for a woman or girl.
+
+          The thing owned does not choose. {w:madina} is a she-word, yet his city is {w:madina-hu}. The city has -hu because its owner is a man.
+      - type: gloss
+        term: about
+      - type: example
+        title: A worked example
+        setup: "The museum record says Ibn Battuta was born at Tangier. The card calls Tangier his city."
+        moves:
+          - { label: Who owns it, text: "The traveller. He is spoken about, and he is a man." }
+          - { label: Build the word, text: "in madīnatun the ending -un loses its n, the tied ta opens, and -hu joins: {w:madina-hu}." }
+          - { label: Make the line, text: "{w:b-born-city}: Tangier is his city." }
+      - type: text
+        text: |
+          A describing word agrees with the noun, not with the owner. {w:p-her-old-city} means her old city: old is in the she-form because city is a she-word.
+
+          The same pattern holds on the draft. {w:b-long} means his journey is long. The word for long is in the she-form because journey is a she-word, while -hu is there because the traveller is a man.
+
+          Arabic can offer other correct ways to say a thing. This lesson practises one.
+      - type: more
+        title: Where these rules come from
+        text: "The endings follow Thatcher's grammar, a book from 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Describing words and definite nouns
+        text: "Thornton's short grammar, built on Wright's, is the source for treating a noun with an ending as definite."
+        source: "w:thornton-elementary-arabic"
+      - type: more
+        title: The facts on the card
+        text: "That Ibn Battuta was a traveller born at Tangier comes from the museum's record. The card itself is made up."
+        source: "w:museum-ibn-battuta"
+
+  - id: try
+    title: Choose the case
+    minutes: 4
+    blocks:
+      - type: case
+        id: who
+        evidence: guided
+        prompt: "A card is about a journey. Who is the sentence from?"
+        branches:
+          - id: self
+            label: "The traveller speaks of his own journey."
+            outcome: "He is the speaker, so the word is {w:rihla-i}: my journey."
+          - id: woman
+            label: "We speak about a woman traveller."
+            outcome: "She is spoken about, so the word is {w:rihla-ha}: her journey."
+          - id: man
+            label: "We speak about Ibn Battuta."
+            outcome: "He is spoken about, so the word is {w:rihla-hu}: his journey."
+      - type: sort
+        id: sort-people
+        evidence: guided
+        prompt: "Which ending does each need?"
+        categories:
+          - { id: i, label: "-ī" }
+          - { id: ki, label: "-ki" }
+          - { id: hu, label: "-hu" }
+        items:
+          - { id: a, text: "I show a friend a picture that is my own.", category: i, feedback: "The speaker owns it: -ī." }
+          - { id: b, text: "Telling a friend about a boy's picture.", category: hu, feedback: "A boy spoken about: -hu." }
+          - { id: c, text: "Asking a girl about the picture that is hers.", category: ki, feedback: "The listener is a girl: -ki." }
+          - { id: d, text: "A man says which room is his own.", category: i, feedback: "He is the speaker: -ī." }
+        hint: "Ask first whether the owner is speaking."
+
+  - id: repair
+    title: Mend the draft
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "The draft {w:x-her-for-his} is about Ibn Battuta. Why is it wrong?"
+        options:
+          - { id: owner, text: "-hā means her; he needs -hu.", correct: true, feedback: "Yes. The describing word stays, because the word for journey is a she-word." }
+          - { id: adj, text: "Long must be in the he-form.", feedback: "The describing word agrees with journey, which is a she-word." }
+          - { id: al, text: "Journey needs al- at the front.", feedback: "A noun with an ending does not take al-." }
+        unsure: "Which part of the line is about the man?"
+        hint: "Separate the noun, its ending and the describing word."
+
+  - id: transfer
+    title: A talk about a picture
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Nada tells a friend about a picture that belongs to Sami, who is not there. Which word does she use?"
+        options:
+          - { id: hu, text: "{w:sura-hu}", correct: true, feedback: "Yes. Sami is spoken about, and he is a boy." }
+          - { id: ha, text: "{w:sura-ha}", feedback: "This says her picture. The owner is Sami, not Nada." }
+          - { id: i, text: "{w:sura-i}", feedback: "This says my picture, so Nada would be claiming it." }
+        reason:
+          prompt: Why does that ending fit?
+          options:
+            - { id: own, text: "Sami owns it and is spoken about.", correct: true, feedback: "Yes. Owner first, then whether he is there to hear." }
+            - { id: she, text: "The word for picture is a she-word.", feedback: "The thing owned does not choose the ending." }
+            - { id: talk, text: "Nada is the one talking.", feedback: "Her voice would matter only if the picture were her own." }
+        unsure: "Who owns it? Is that person speaking or listening?"
+        hint: "Work through the three questions."
+        retry:
+          prompt: "Nada now shows a picture that is her own. Which word does she use?"
+          options:
+            - { id: i, text: "{w:sura-i}", correct: true, feedback: "Yes. The owner is the speaker." }
+            - { id: ha, text: "{w:sura-ha}", feedback: "This is how someone else would talk about her." }
+            - { id: hu, text: "{w:sura-hu}", feedback: "This says his picture." }
+
+recall:
+  - { id: ar-g08.u5.l20.r1, q: "What do you ask first when you choose an ending?", a: "Who owns the thing, and whether that person is speaking, listening or spoken about." }
+  - { id: ar-g08.u5.l20.r2, q: "How do you say his city?", a: "{w:madina-hu}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three made-up cases: an owner who speaks, one who listens and one spoken about. For each, write the Latin spelling with the right ending, using {w:kitab-i} as a pattern for my.

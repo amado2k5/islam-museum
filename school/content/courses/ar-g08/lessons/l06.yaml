@@ -1,0 +1,157 @@
+id: ar-g08.u2.l6
+unit: ar-g08.u2
+number: 6
+slug: the-card-with-half-a-match
+title: "The card with half a match"
+question: "What happens to the adjective?"
+outcome:
+  id: ar-g08.u2.o2
+  can: give a describing word the feminine ending after a feminine noun
+minutes: 15
+terms:
+  - { id: adjective, term: adjective, plain: "a describing word, such as old or big" }
+  - { id: agree, term: agree, plain: "to take a form that matches the noun" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A card that looks odd
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Karim, a made-up volunteer, has written a draft card for an old picture. He knows that the describing word comes after the noun. Still, his helper says one thing in the card is wrong. You can compare it with a card for an old book.
+      - type: words
+        title: Two draft cards
+        entries: [p-a-old-house, x-sura-masc]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The first card is correct. The second is Karim's draft about a picture, and it is wrong. Guess what needs to change."
+        options:
+          - { id: ending, text: "The describing word needs an ending.", correct: true, feedback: "Yes. The picture noun is feminine, and its describing word has not followed it." }
+          - { id: order, text: "The two words should swap places.", feedback: "The describing word comes after the noun, and here it already does." }
+          - { id: noun, text: "The noun should lose its ending.", feedback: "The noun is right: a picture is {w:sura}. Look at the second word." }
+        unsure: "Which of the two nouns ends in -atun?"
+        hint: "Compare the endings of both words on each card."
+
+  - id: read
+    title: The adjective follows
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          An **adjective** describes a noun. In Arabic it comes after the noun, and it has to **agree** with it. After a feminine noun it takes the feminine ending, so qadīmun (old) becomes qadīmatun.
+
+          So Karim's draft, {w:x-sura-masc}, is a mistake: a masculine describing word follows a feminine noun. The correct card is {w:p-old-picture}.
+      - type: gloss
+        term: adjective
+      - type: gloss
+        term: agree
+      - type: text
+        text: |
+          If the noun has **al-**, the adjective takes al- too. It also still agrees in gender. On both words the ending -un then loses its n.
+      - type: text
+        text: |
+          Read a phrase in two parts. The first word names the thing. The second word tells you something about it. Look at both endings before you decide that a card is right.
+
+          Two pairs show the change. The first pair describes an old city, and the second describes the old city. In each, the noun and the adjective both end the way a feminine pair should.
+      - type: words
+        title: With and without al-
+        entries: [p-old-city, p-the-old-city]
+      - type: text
+        text: A masculine noun keeps the describing word as it is. Do not add -atun just because a card looks more complete with it.
+      - type: example
+        title: A worked example
+        setup: "You want to say a new house and a new room."
+        moves:
+          - { label: Find the noun's gender, text: "{w:bayt} has no feminine ending; here it is masculine. {w:ghurfa} ends in -atun, so it is feminine." }
+          - { label: Choose the form, text: "Use {w:jadid} after the house and {w:jadida} after the room." }
+          - { label: Put the noun first, text: "The noun comes first, then its describing word." }
+      - type: more
+        title: Where this comes from
+        text: "The feminine describing word follows Thatcher's grammar of 1911. The course restates it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the describing words
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-forms
+        evidence: guided
+        prompt: "Which noun tray does each describing word fit? Look at the end of the describing word."
+        categories:
+          - { id: f, label: "Fits a feminine noun" }
+          - { id: m, label: "Fits a masculine noun" }
+        items:
+          - { id: a, text: "{w:kabira}", category: f, feedback: "It ends in -atun, the feminine form of big." }
+          - { id: b, text: "{w:saghir}", category: m, feedback: "No feminine ending: this is the masculine form." }
+          - { id: c, text: "{w:nazifa}", category: f, feedback: "The end is -atun." }
+          - { id: d, text: "{w:jadid}", category: m, feedback: "It has no feminine ending." }
+          - { id: e, text: "{w:hasana}", category: f, feedback: "The -atun ending makes it the feminine form." }
+          - { id: f, text: "{w:kabir}", category: m, feedback: "Without -atun it fits a masculine noun." }
+        hint: "Look for -atun."
+
+  - id: repair
+    title: Fix the city card
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Another draft reads {w:x-city-masc}. It is a mistake: the city noun is feminine, but the describing word is not.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which card repairs it?"
+        options:
+          - { id: right, text: "{w:p-the-old-city}", correct: true, feedback: "Yes. Both words have al- and both show the feminine ending." }
+          - { id: noal, text: "{w:p-old-city}", feedback: "The gender agrees, but al- has gone, so it now says an old city." }
+          - { id: house, text: "{w:p-old-house}", feedback: "This is about a house, and the card is about a city." }
+        unsure: "What must the repaired card keep, and what must it change?"
+        hint: "Keep \"the\" and the noun. Look again at the second word."
+
+  - id: transfer
+    title: A card for a ship
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A model ship needs a card that says: a big ship. Which is correct?"
+        options:
+          - { id: f, text: "{w:safina} {w:kabira}", correct: true, feedback: "Yes. A feminine noun, then the feminine form of big." }
+          - { id: m, text: "{w:safina} {w:kabir}", feedback: "This is wrong: the ship noun ends in -atun, so big needs the ending too." }
+          - { id: swap, text: "{w:kabira} {w:safina}", feedback: "This is wrong: the describing word comes after the noun." }
+        reason:
+          prompt: What did you check?
+          options:
+            - { id: both, text: "The noun's ending and the order.", correct: true, feedback: "Yes. Those two checks settle it." }
+            - { id: size, text: "Whether a ship is really large.", feedback: "The real size does not choose the form of the word." }
+            - { id: len, text: "Which phrase sounds longest.", feedback: "Length is not a rule. Check the noun and the order." }
+        unsure: "Is the ship noun feminine? Where does the describing word go?"
+        hint: "Start with the end of the noun."
+        retry:
+          prompt: "A card must say: a precious book. Which is correct?"
+          options:
+            - { id: m, text: "{w:kitab} {w:nafis}", correct: true, feedback: "Yes. The book noun is masculine here, so no feminine ending." }
+            - { id: f, text: "{w:kitab} {w:nafisa}", feedback: "This is wrong: the book noun has no feminine ending, so the adjective takes none." }
+            - { id: swap, text: "{w:nafis} {w:kitab}", feedback: "This is wrong: the noun must come first." }
+
+recall:
+  - { id: ar-g08.u2.l6.r1, q: "What happens to a describing word after a feminine noun?", a: "It takes the feminine ending, for example qadīmun becomes qadīmatun." }
+  - { id: ar-g08.u2.l6.r2, q: "If the noun has al-, what does the adjective take?", a: "al- as well, and it still agrees in gender." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write {w:madina}, {w:bayt} and {w:sura} in a column. Beside each write the form of old that fits: {w:qadim} or {w:qadima}. Circle each feminine ending.
+
+explore:
+  - title: Change the noun, change the word
+    text: "Start from {w:p-new-book}. Swap the book for a map, {w:kharita}. What else must change? Grammar books also say a describing word matches in being definite."
+    source: "w:thornton-elementary-arabic"
+    answer: "The adjective must become {w:jadida}. A map is feminine by its ending."
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

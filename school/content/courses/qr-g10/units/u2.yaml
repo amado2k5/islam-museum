@@ -1,0 +1,298 @@
+id: qr-g10.u2
+number: 2
+slug: unit-2
+title: The youths ask and take refuge
+question: What does the story ask us to notice?
+intro: 'The story of the People of the Cave opens with a question. You read what the youths ask and declare, weigh a pressed question, and set two commentators side by side on one word, al-Raqim.
+
+  '
+lessons:
+- qr-g10.u2.l5
+- qr-g10.u2.l6
+- qr-g10.u2.l7
+- qr-g10.u2.l8
+likely_error: Choosing one answer and hiding the others.
+repair: List every view, and say what each commentator prefers or calls apparent.
+summary_points:
+- "18:9 asks about the story; al-Tabari and Ibn Kathir explain that Allah has greater signs, such as creating the heavens and earth."
+- "In 18:10 the youths ask for mercy and right guidance through their situation; in 18:14 they declare their Lord."
+- "18:15 asks who does greater wrong, pressing that nobody does in this respect; this is the course's reading."
+- "Pickthall's Inscription renders al-Raqim. Al-Tabari prefers something written and Ibn Kathir calls that apparent; the verse does not define it."
+key_visual: qr-g10-u2-story
+handout:
+  title: Al-Raqim card
+  task: Write the views of al-Raqim, al-Tabari's preference (vol. 17, pp. 600-603), Ibn Kathir's note (vol. 5, pp. 137-138), and one line saying what the verse does not say.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g10.u2.inv
+  title: A two-explanation card
+  minutes: 30
+  brief: Make a card for the word al-Raqim in 18:9 that keeps every explanation, shows what each commentator prefers or calls apparent, and says what the verse does not say.
+  steps:
+  - id: read
+    title: Read the verse and gather
+    minutes: 8
+    blocks:
+    - type: source
+      ref: q:18:9
+      teach: The verse names the People of the Cave and al-Raqim, which Pickthall renders the Inscription. It does not explain the second name.
+    - type: text
+      text: Between them al-Tabari and Ibn Kathir discuss a valley, a town, the mountain, or a written tablet or book. Both carry a report that Ibn Abbas said he did not know what it was.
+  - id: sort
+    title: Sort who says what
+    minutes: 10
+    blocks:
+    - type: sort
+      id: who
+      evidence: guided
+      prompt: Where does each statement belong on the card?
+      categories:
+      - id: t
+        label: Al-Tabari's preference
+      - id: k
+        label: Ibn Kathir's note
+      - id: v
+        label: What the verse does not say
+      items:
+      - id: a
+        text: Something written, vol. 17, pp. 600-603
+        category: t
+        feedback: Al-Tabari prefers this.
+      - id: b
+        text: The apparent sense, and al-Tabari's choice, vol. 5, pp. 137-138
+        category: k
+        feedback: Ibn Kathir says so.
+      - id: c
+        text: What al-Raqim is
+        category: v
+        feedback: The verse names it without defining it.
+      hint: Ask which book gives each statement, and what neither the verse nor the card can settle.
+  - id: write
+    title: Write the card
+    minutes: 12
+    blocks:
+    - type: teachback
+      id: card
+      prompt: Write the card in full sentences, with both citations.
+      model: 'Verse 18:9 names al-Raqim and does not say what it is. Views discussed: a valley, a town, the mountain, or a written tablet or book. Al-Tabari prefers something written (Jami al-Bayan, vol. 17, pp. 600-603). Ibn Kathir calls that the apparent sense and notes it is al-Tabari''s choice (Tafsir al-Quran al-Azim, vol. 5, pp. 137-138). A report in both says Ibn Abbas did not know.'
+      criteria:
+      - Every view is kept, with a citation for each commentator.
+      - Each commentator's preference or note is stated.
+      - It says what the verse does not say.
+  product: A card for al-Raqim with views, preferences, citations and what the verse leaves unsaid.
+  self_check:
+  - I wrote every view and did not drop the ones I did not like.
+  - Both citations have volume and page.
+  - I gave no verdict of my own between the commentators.
+  paper: 'Draw a card with three parts: the verse, the views with who prefers what, and what the verse does not say. Fill it from the facts in this investigation.'
+checks:
+  a:
+    id: qr-g10.u2.ca
+    title: Check A
+    items:
+    - id: qr-g10.u2.ca.1
+      goal: qr-g10.u2.o5
+      kind: recall
+      rationale: Recall of what 18:11-12 tells, from lesson 5.
+      type: choice
+      prompt: In verses 11 and 12, what happens to the young men?
+      options:
+      - id: sealed
+        text: Their hearing is sealed for some years, and then they are raised up.
+        correct: true
+        feedback: Yes. The two verses tell these two things.
+      - id: fled
+        text: They leave the Cave at once and go to live in another town.
+        feedback: The verses speak of the sealing and the raising, not of a move.
+      - id: count
+        text: They count the years themselves and tell the people the number.
+        feedback: Verse 12 speaks of two parties reckoning, not of the youths counting.
+      unsure: Think of what happens to them after they reach the Cave.
+      hint: Ask which events verses 11 and 12 name, and in what order.
+    - id: qr-g10.u2.ca.2
+      goal: qr-g10.u2.o6
+      kind: meaning
+      rationale: Meaning of the request in 18:10, from lesson 6.
+      type: choice
+      prompt: In 18:10 the youths ask their Lord for two things. What are they?
+      options:
+      - id: two
+        text: Mercy from His presence and right guidance through their difficulty.
+        correct: true
+        feedback: Yes. Both are named in the verse.
+      - id: safe
+        text: A guarantee that nobody will ever find them and plenty of food.
+        feedback: The verse names neither.
+      - id: power
+        text: Strength to defeat their people and rule over the town.
+        feedback: The verse asks for mercy and right conduct, not for rule.
+      unsure: Recall what they asked for as they came to the Cave.
+      hint: Ask which words of the verse name what is asked.
+    - id: qr-g10.u2.ca.3
+      goal: qr-g10.u2.o7
+      kind: source
+      rationale: Reading the question of 18:15 as a pressed point, from lesson 7.
+      show: q:18:15
+      type: choice
+      prompt: Read the verse. What does its closing question chiefly do?
+      options:
+      - id: push
+        text: It presses that nobody does greater wrong than by inventing a lie about Allah.
+        correct: true
+        feedback: Yes. It follows the charge and is not after a name. This is a reading with good support.
+      - id: find
+        text: It asks the listeners to name the worst person in the town.
+        feedback: Its purpose is not to collect a name, and the verse gives no list.
+      - id: ask
+        text: It asks the people for permission to leave them behind.
+        feedback: Nothing in the words asks to be allowed.
+      unsure: Think about whether the speaker is trying to learn a name.
+      hint: Ask what the speaker wants the hearer to grasp.
+    - id: qr-g10.u2.ca.4
+      goal: qr-g10.u2.o8
+      kind: apply
+      rationale: Applying the two-explanation habit, from lesson 8.
+      type: choice
+      prompt: 'An invented notebook says only: al-Raqim is something written. Which addition makes it a fair record?'
+      options:
+      - id: who
+        text: Al-Tabari prefers this, vol. 17, pp. 600-603; other explanations are discussed; the verse does not define it.
+        correct: true
+        feedback: Yes. It names who holds the view and keeps the rest.
+      - id: sure
+        text: Every commentator who has written agrees, so no other view needs to be written down anywhere.
+        feedback: The commentaries discuss several views, so this claims too much.
+      - id: verse
+        text: The verse itself says plainly that it is something written and cannot mean anything else.
+        feedback: The verse names al-Raqim without defining it.
+      unsure: Who says this, and what else was said about the word?
+      hint: Ask what a reader would need in order to check it.
+    - id: qr-g10.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer against the likely error of choosing one answer and hiding the others.
+      type: choice
+      prompt: 'An invented guide says about an old word: One book says it means a harbour. I will tell visitors it is a harbour and skip the rest. What is the best reply?'
+      options:
+      - id: all
+        text: Give the other views too, and say who prefers which.
+        correct: true
+        feedback: Yes. Visitors can then weigh the matter.
+      - id: pick
+        text: Pick whichever view sounds nicest to visitors and give only that.
+        feedback: The sound of a view says nothing about its support.
+      - id: quiet
+        text: Say nothing about the word at all, since books disagree.
+        feedback: Disagreement is worth reporting, with names.
+      unsure: What does a visitor lose if only one view is given?
+      hint: Ask what a listener would need to know to judge for themselves.
+  b:
+    id: qr-g10.u2.cb
+    title: Check B
+    items:
+    - id: qr-g10.u2.cb.1
+      goal: qr-g10.u2.o5
+      kind: recall
+      rationale: Recall of the pairing in 18:9, from lesson 5.
+      type: choice
+      prompt: What does verse 9 name alongside the People of the Cave?
+      options:
+      - id: ins
+        text: Al-Raqim, which Pickthall renders the Inscription.
+        correct: true
+        feedback: Yes. The two are named together.
+      - id: two
+        text: The two parties who reckoned the time.
+        feedback: Those are mentioned in verse 12.
+      - id: dog
+        text: The dog that lay on the threshold.
+        feedback: The verse does not name a dog there.
+      unsure: Think of the word that commentators discuss.
+      hint: Ask which name the question joins to the People of the Cave.
+    - id: qr-g10.u2.cb.2
+      goal: qr-g10.u2.o6
+      kind: meaning
+      rationale: Meaning of 18:14, from lesson 6.
+      type: choice
+      prompt: 18:14 tells of the youths standing and speaking. What do they say?
+      options:
+      - id: lord
+        text: Their Lord is the Lord of the heavens and earth, and they call on no god beside Him.
+        correct: true
+        feedback: Yes. They state this plainly.
+      - id: ask
+        text: They ask their Lord to give them mercy and a right way out of their plight.
+        feedback: That is verse 10, the prayer in the Cave.
+      - id: count
+        text: They say how many years they will stay inside the Cave.
+        feedback: The verse says nothing about years.
+      unsure: Is this a request or a statement of what they hold?
+      hint: Ask whether the words ask for something or declare something.
+    - id: qr-g10.u2.cb.3
+      goal: qr-g10.u2.o7
+      kind: source
+      rationale: Reading what comes after the question of 18:15, from lesson 7.
+      show: q:18:15-16
+      type: choice
+      prompt: Read the two verses. Which detail best supports calling the question of verse 15 a pressed point?
+      options:
+      - id: charge
+        text: A complaint comes first, and no reply is recorded before the talk turns to refuge.
+        correct: true
+        feedback: Yes. What surrounds the question supports the reading.
+      - id: mark
+        text: The translator prints a question mark at the end of the sentence in English.
+        feedback: Every kind of question has that mark.
+      - id: cave
+        text: The next verse mentions a Cave, and the Cave is the answer to the question.
+        feedback: The Cave is a place to seek refuge, not an answer to who does greater wrong.
+      unsure: Look before the question and after it.
+      hint: Ask what the words near the question show it is for.
+    - id: qr-g10.u2.cb.4
+      goal: qr-g10.u2.o8
+      kind: apply
+      rationale: Comparing the two commentaries with citations, from lesson 8.
+      type: sort
+      prompt: Sort each statement.
+      categories:
+      - id: t
+        label: Al-Tabari
+      - id: k
+        label: Ibn Kathir
+      - id: v
+        label: The verse
+      items:
+      - id: i1
+        text: Prefers something written (vol. 17, pp. 600-603).
+        category: t
+        feedback: This is al-Tabari's preference.
+      - id: i2
+        text: Calls that the apparent sense (vol. 5, pp. 137-138).
+        category: k
+        feedback: Ibn Kathir says so.
+      - id: i3
+        text: Names al-Raqim without defining it.
+        category: v
+        feedback: The verse gives the name only.
+      hint: Ask whose words or choice each statement reports.
+    - id: qr-g10.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer against the likely error of choosing one answer and hiding the others.
+      type: choice
+      prompt: An invented card lists three views of a word and says which one a scholar prefers. A student deletes the other two to make it shorter. What is lost?
+      options:
+      - id: seen
+        text: The reader can no longer see that other explanations were offered.
+        correct: true
+        feedback: Yes. A preference only makes sense beside the alternatives.
+      - id: none
+        text: Nothing is lost, as the preferred view is the only one worth knowing.
+        feedback: The preference does not remove the other views.
+      - id: cite
+        text: The preference itself becomes false once the others are removed.
+        feedback: It stays the scholar's preference, but the picture is incomplete.
+      unsure: What is a preference a choice between?
+      hint: Ask what a reader can no longer find out.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

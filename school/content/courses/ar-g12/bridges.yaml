@@ -1,0 +1,70 @@
+intro: "Four short cards for a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. Skip a card or come back to it. Nothing is marked. In Latin letters aa, ii, uu are long; ḥ ṣ ḍ ṭ ẓ differ from h s d t z; ʿ is ayn and ' is hamza."
+cards:
+  - id: ar-g12.bridge.marks
+    title: The short vowel marks
+    minutes: 2
+    idea: |
+      Three small marks show the short vowels: one above for **a**, one below for **i**, one like a small loop above for **u**. A small circle means no vowel, and a small w-shaped mark doubles the letter.
+    question:
+      id: book
+      prompt: "In {w:kitab}, which sound does the first letter carry?"
+      options:
+        - { id: i, text: "i", correct: true, feedback: "Yes. The mark under the first letter gives i: ki-." }
+        - { id: a, text: "a", feedback: "An a mark sits above the letter. Look below." }
+        - { id: u, text: "u", feedback: "The u mark is a small loop above. The first letter's mark is below." }
+      unsure: "Where is the mark, above or below?"
+      hint: "Look under the first letter."
+    example: |
+      {w:kitab}: kitaabun. The ending -un is heard when the word is read with its final mark.
+    used_in: "Every unit."
+  - id: ar-g12.bridge.article
+    title: The word for "the"
+    minutes: 2
+    idea: |
+      Arabic puts **al-** on the front of a word to mean "the". Before some letters, called sun letters, the l is not sounded and the next letter is doubled: ash-shams. Before others it is heard: al-qamar.
+    question:
+      id: sun
+      prompt: "How is the Arabic for \"the sun\" said?"
+      options:
+        - { id: ash, text: "ash-shamsu", correct: true, feedback: "Yes. The l is taken into the sh sound." }
+        - { id: al, text: "al-shamsu", feedback: "The spelling keeps the l, but it is not sounded before sh." }
+        - { id: none, text: "shamsu", feedback: "That has no article: it is \"a sun\" or \"sun\"." }
+      unsure: "Is shin a letter that takes in the l?"
+      hint: "Think of the doubled sound."
+    example: |
+      {w:shams} is "a sun". With the article it is said ash-shamsu.
+    used_in: "Units 1, 2 and 5."
+  - id: ar-g12.bridge.order
+    title: Verb first or thing first
+    minutes: 2
+    idea: |
+      An Arabic sentence may start with a noun (the thing talked about) or with a verb (the action). English usually wants the subject first, so a rendering may change the order.
+    question:
+      id: first
+      prompt: "Which sentence opens with a verb?"
+      options:
+        - { id: verb, text: "{w:p2s2}", correct: true, feedback: "Yes. It opens with zaarat, visited." }
+        - { id: noun, text: "{w:p2s1}", feedback: "This one opens with al-matḥafu, the museum." }
+        - { id: adj, text: "{w:p2s6}", feedback: "This one opens with al-jawaabu, the answer." }
+      unsure: "Which first word is an action?"
+      hint: "Read only the first word of each."
+    example: |
+      "Huda visited the museum": Arabic can put "visited" first.
+    used_in: "Units 2 and 8."
+  - id: ar-g12.bridge.choice
+    title: A translation is a choice
+    minutes: 2
+    idea: |
+      A **rendering** carries meaning into another language. It is honest to say what you chose and what was lost. The English of the Qur'an in this course is Pickthall's 1930 rendering of the meaning, not the Qur'an's own words.
+    question:
+      id: honest
+      prompt: "Which note about a rendering is honest?"
+      options:
+        - { id: named, text: "\"I wrote 'loves reading'; 'likes to read' would also do, and is weaker.\"", correct: true, feedback: "Yes. It states the choice and another." }
+        - { id: only, text: "\"There is only one possible English for this.\"", feedback: "That claim is rarely true, and it is not checked." }
+        - { id: exact, text: "\"My English is exactly the same as the Arabic.\"", feedback: "Two languages do not match word for word." }
+      unsure: "Does the note admit another choice?"
+      hint: "Look for what else could be written."
+    example: |
+      {w:p4s2} "My brother loves reading."
+    used_in: "Units 4 and 8."

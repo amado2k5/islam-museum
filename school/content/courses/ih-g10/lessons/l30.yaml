@@ -1,0 +1,153 @@
+id: ih-g10.u8.l30
+unit: ih-g10.u8
+number: 30
+slug: observations-with-their-sources
+title: Set out what you see
+question: What does each object show?
+outcome:
+  id: ih-g10.u8.o2
+  can: set out direct and reported observations about two works, with sources, and keep interpretations apart
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: observation, term: observation, plain: "a statement of what is there, without saying what it means: direct if you see or measure it yourself, reported if a source says it" }
+  - { id: interpretation, term: interpretation, plain: "an idea about what the observations mean or why they are so" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One sentence, two things
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Daniel writes, "The huge courtyard shows how proud the ruler was." His study partner underlines "huge courtyard" in blue and "how proud the ruler was" in red.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why did the partner use two colours?
+        options:
+          - id: two
+            text: One part can be measured, the other is an idea.
+            correct: true
+            feedback: "Yes. The size could be checked against a record. The pride is a reading of it."
+          - id: grammar
+            text: One part is a noun and the other part is a verb.
+            feedback: "The colours are about evidence, not grammar."
+          - id: wrong
+            text: One part is true and the other part is certainly false.
+            feedback: "The red part is not shown to be false. It is simply not shown."
+        unsure: "Which part could two strangers check and agree about?"
+        hint: "Ask how you would test each underlined part."
+
+  - id: read
+    title: Two columns of observations
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Here the object is a building. An *observation* says what is there. It is direct when you see or measure it yourself, and reported when a source says it. You have not measured these two buildings, so what follows is reported. Give each observation its source, so that a reader can go and check it. Read the two below and ask what each could be used to answer.
+
+          Süleymaniye, from Freely in the museum's record: the mosque stands in a large outer courtyard measuring 216 by 144 metres. Around it are schools, a hospital, a kitchen for the poor, a caravanserai and a bathhouse.
+
+          Shah Mosque, from Archnet in the museum's record: the building is a rectangle of 100 by 130 metres. Its court has four iwans, and two arcaded courts served as madrasas. Inscriptions name the makers of its plans, its engineering and its contracting.
+      - type: gloss
+        term: observation
+      - type: gloss
+        term: interpretation
+      - type: text
+        text: |
+          Notice that the two measurements are not of the same thing: one is an outer courtyard, the other is a whole building. Putting them side by side as if they matched would mislead.
+      - type: more
+        title: Words from the plan
+        source: "w:museum-records"
+        text: |
+          An iwan is a hall open on one side under a high arch. A madrasa is a school. A caravanserai is a lodging for travellers. The two records are drafts in places and are translated in part by machine, so a number you rely on is worth checking against the named work.
+      - type: example
+        title: A worked example
+        setup: "Draft line: \"Abbas valued learning, since his mosque had madrasa courts.\""
+        moves:
+          - { label: Observation, text: "Two arcaded courts of the Shah Mosque served as madrasas (Archnet)." }
+          - { label: Interpretation, text: "This may suggest that study was meant to have a place there." }
+          - { label: Keep them apart, text: "Write the observation first, then mark the idea with may." }
+
+  - id: try
+    title: Sort your notes
+    minutes: 4
+    blocks:
+      - type: sort
+        id: notes
+        evidence: guided
+        prompt: Direct observation, reported observation or interpretation?
+        categories:
+          - { id: direct, label: Direct observation }
+          - { id: obs, label: Reported observation }
+          - { id: interp, label: Interpretation }
+        items:
+          - { id: own, text: "Standing in an invented hall, you count six windows.", category: direct, feedback: "You counted them yourself." }
+          - { id: yard, text: "The outer courtyard measures 216 by 144 metres.", category: obs, feedback: "A measurement reported by a named source." }
+          - { id: names, text: "Inscriptions on the Shah Mosque name an engineer.", category: obs, feedback: "It reports what the writing on the building says, through Archnet." }
+          - { id: care, text: "Süleyman cared about the sick more than other rulers did.", category: interp, feedback: "A claim about feeling and rank, which no listed observation shows." }
+          - { id: power, text: "The mosque's place on the square was meant to display the shah's power.", category: interp, feedback: "It is an idea about purpose. It could be argued, but it is not seen." }
+          - { id: hosp, text: "A hospital stands among the buildings of the Süleymaniye complex.", category: obs, feedback: "The source lists it." }
+        hint: "Could a plan, a count or a quoted source settle it? If it needs a reason or a feeling, it is an idea."
+
+  - id: repair
+    title: Attach the source
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          An observation without a source is hard to check. Write the source beside it: "216 by 144 metres (Freely, in the museum's record)". If you took it from a record that says it is a draft, say that too.
+
+  - id: somewhere
+    title: Two gateways
+    minutes: 4
+    blocks:
+      - type: choice
+        id: gateway
+        evidence: independent
+        prompt: "An invented survey says a gateway is 9 metres high and carries a patron's name. Which line is an observation with its source?"
+        options:
+          - id: obs
+            text: The gateway is 9 metres high, according to the survey.
+            correct: true
+            feedback: "Yes. It states something measurable and says where it came from."
+          - id: rich
+            text: The patron was very rich, as the 9 metre gateway shows.
+            feedback: "Wealth is an idea drawn from the height."
+          - id: bare
+            text: The gateway is very impressive and everyone can see it.
+            feedback: "\"Impressive\" is a reaction, and no source is given."
+        reason:
+          prompt: What makes it an observation with a source?
+          options:
+            - id: check
+              text: It can be checked, and it says where to look.
+              correct: true
+              feedback: "Both parts matter."
+            - id: sure
+              text: It is written firmly, so readers will trust it.
+              feedback: "A firm tone adds no evidence."
+        retry:
+          prompt: "An invented register says a hall has 20 columns. Which line is an observation with its source?"
+          options:
+            - { id: obs, text: "The hall has 20 columns, the register says.", correct: true, feedback: "Yes. A count and its source." }
+            - { id: idea, text: "The 20 columns were chosen to please visitors.", feedback: "This gives a purpose that the register does not report." }
+            - { id: praise, text: "The hall is the finest anyone has ever built.", feedback: "That is a ranking with no source." }
+        unsure: "Find the line that gives both a checkable thing and a place to check it."
+        hint: "Look for what could be counted or measured, then for who reported it."
+
+recall:
+  - id: ih-g10.u8.l30.r1
+    q: "What is the difference between a direct observation, a reported observation and an interpretation?"
+    a: "A direct observation is what you see or measure yourself. A reported one is what a source says is there. An interpretation says what it means or why."
+  - id: ih-g10.u8.l30.r2
+    q: "Why can the two measurements in this lesson not be compared directly?"
+    a: "One is the outer courtyard of the Süleymaniye; the other is the whole Shah Mosque building."
+
+paper:
+  title: Two columns
+  text: |
+    For each of your two works, list three observations with a source beside each, and mark each as direct or reported. Under a line, write one interpretation for each, beginning with "This may suggest". Check: could someone test every item above the line?

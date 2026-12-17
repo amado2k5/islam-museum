@@ -1,0 +1,131 @@
+id: ar-g12.u7.l25
+unit: ar-g12.u7
+number: 25
+slug: what-a-note-is-for
+title: The note a reader needs
+question: What should a note explain?
+outcome:
+  id: ar-g12.u7.o1
+  can: choose the words in a passage that need a note and say why
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: annotate, term: annotate, plain: "to add short notes beside a text to help a reader" }
+  - { id: note, term: note, plain: "a short explanation of one place in a text" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia is preparing a passage for Idris, an adult who has just begun Arabic. Her first draft has a note on every word. Idris reads two lines, loses the thread and stops.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which plan would help Idris most?
+        options:
+          - { id: every, text: "Keep every note, so that nothing at all is left out.", feedback: "Nothing is missed, but the text disappears under the notes." }
+          - { id: where, text: "Note only the places where he is likely to stumble or be misled.", correct: true, feedback: "Yes. A note earns its place when this reader needs it." }
+          - { id: hard, text: "Note only the words that Nadia herself found hard when she first read it.", feedback: "Her difficulty is a clue, but Idris may stumble on words she finds easy." }
+        unsure: "Think about who will read the notes, and what each one costs that reader."
+        hint: "Ask whom the note is for."
+
+  - id: read
+    title: Read the passage
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Cover the meaning column and read the six sentences first. Then check yourself.
+      - type: words
+        title: Passage 7
+        entries: [p7s1, p7s2, p7s3, p7s4, p7s5, p7s6]
+      - type: gloss
+        term: annotate
+      - type: gloss
+        term: note
+      - type: text
+        text: |
+          Four places often earn a note: a word that looks like another word; a small word that changes the sense, such as *lam* (not, about the past); a word ending that points back to something, such as *-haa* (it, or her); and an image that may not carry into English.
+
+          In the sixth sentence, the fourth word is *baʿḍa*, some. The word {w:bada} means after. The first ends in ḍaad, which has a dot, and the second in daal, which has none. They are different letters and different sounds.
+      - type: example
+        title: A worked example
+        setup: "Nadia writes one note for the second sentence."
+        moves:
+          - { label: The place, text: "The ending -haa on the first word." }
+          - { label: The note, text: "It means it, and points back to the lemon tree in sentence one." }
+          - { label: Why it helps, text: "A reader could think -haa means the mother, who is named just after." }
+      - type: source
+        ref: "q:96:4"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse speaks of the one who teaches by the pen.
+        applies: |
+          The verse says nothing about annotating. This lesson only takes up the pen as a tool of teaching. Explaining what the verse means is the work of scholars, not of a learner's margin note.
+
+  - id: try
+    title: Sort the places
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-places
+        evidence: guided
+        prompt: "Idris has studied passage 1 only. Sort these places in passage 7."
+        categories:
+          - { id: note, label: Worth a note for him }
+          - { id: skip, label: A plain meaning list is enough }
+        items:
+          - { id: lam, text: "lam afham in sentence five", category: note, feedback: "The verb has a present shape, yet lam makes it about the past. A reader can easily be misled." }
+          - { id: baad, text: "baʿḍa in sentence six, which means some", category: note, feedback: "It is easy to take it for baʿda, after, which differs by one letter." }
+          - { id: fii, text: "fii, in, in sentence one", category: skip, feedback: "Passage 1 already begins with this word, so he has met it." }
+          - { id: bidaaya, text: "fii l-bidaayati, at first, in sentence five", category: skip, feedback: "He met this exact phrase in passage 1." }
+        hint: "For each, ask: has he met it, and could it send him the wrong way?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A tempting note says only what a meaning list already says: *taḥta* means under. A better note explains what the list cannot: here the word carries *-haa*, so *taḥtahaa* is under it, under the tree. A note also says when it is unsure. The school's Arabic was written by an AI and no teacher has checked it, so "I have not checked this" is a proper thing to write.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Karim adds a note for a new reader on the third sentence. {w:p7s3} Which note adds the most to the meaning list?"
+        options:
+          - { id: we, text: "nasqiihaa and najlisu begin with na-, which here shows that we act.", correct: true, feedback: "Yes. It shows how to see who acts, which the English sentence alone does not teach." }
+          - { id: repeat, text: "nasqiihaa fii ṣ-ṣabaaḥi means that we water it in the morning.", feedback: "That repeats the meaning list and gives the reader nothing new to use." }
+          - { id: taste, text: "This is a lovely sentence, and in my view the best one in the whole passage.", feedback: "This is your own opinion. It explains no word." }
+        reason:
+          prompt: What makes that note useful?
+          options:
+            - { id: reuse, text: "It gives a clue the reader can use again on other verbs.", correct: true, feedback: "Yes. The note teaches a way of reading." }
+            - { id: long, text: "It uses more grammar words than any of the other notes on this page do.", feedback: "Grammar words do not make a note helpful." }
+            - { id: all, text: "It covers every word of the sentence in one place.", feedback: "It does not cover every word, and it does not need to." }
+        unsure: "Cover the notes and read the meaning list. Which note says something the list does not?"
+        hint: "Ask what the reader can do after reading the note."
+        retry:
+          prompt: "Another one. For the fourth sentence, which note adds most? {w:p7s4}"
+          options:
+            - { id: inna, text: "After taquulu, the word inna introduces what is said: that.", correct: true, feedback: "Yes. It explains a small word that joins the saying to its speaker." }
+            - { id: say, text: "taquulu jaddatii means that my grandmother says.", feedback: "The meaning list already gives this." }
+            - { id: wise, text: "The grandmother is surely the wisest person in this passage.", feedback: "The passage does not say this, and it explains no word." }
+
+recall:
+  - { id: ar-g12.u7.l25.r1, q: "Name two kinds of place that often earn a note.", a: "Any two of: a word easily mistaken for another, a small word that changes the sense, an ending that points back, an image that may not carry into English." }
+  - { id: ar-g12.u7.l25.r2, q: "What should you ask before adding a note?", a: "Who is reading, and does the note give that reader something the meaning list does not?" }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the transliteration of two sentences of passage 7 with wide spaces. Imagine a named fictional reader. Underline at most three places that reader needs, and write one line for each. Mark any line you have not checked.

@@ -1,0 +1,124 @@
+id: ih-g10.u3.l10
+unit: ih-g10.u3
+number: 10
+slug: parts-of-the-suleymaniye
+title: More than a mosque
+question: What does a sultan's mosque complex hold?
+outcome:
+  id: ih-g10.u3.o10
+  can: name parts of the Süleymaniye complex and group them by what they were for
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: complex, term: complex, plain: "a group of buildings planned together around a main one" }
+  - { id: madrasa, term: madrasa, plain: "a college for advanced study, especially of religious learning and law" }
+  - { id: minaret, term: minaret, plain: "a tall tower of a mosque, from which the call to prayer can be given" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: What stands around it?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar, an invented student, has a map of a city with one mark on a hill: "Süleymaniye Mosque". He plans to draw one large hall with a dome and call his drawing finished.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect to find beside a mosque that a sultan had built?
+        options:
+          - { id: services, text: "Places of study and care, as well as the hall for prayer.", correct: true, feedback: "Hold that guess and check it against the list in the record." }
+          - { id: alone, text: "Open land only, so that nothing distracts from the prayer hall.", feedback: "The mosque did have space round it. Read on to see what stood beyond." }
+          - { id: soldiers, text: "Barracks only, so that soldiers could guard the sultan's mosque.", feedback: "Keep this guess and test it. Look for barracks in the list." }
+        unsure: "Think of what a town needs. Which of those might a ruler put beside a mosque?"
+        hint: "Think about what people need besides a place to pray."
+
+  - id: read
+    title: Read the parts
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: complex
+      - type: text
+        text: |
+          The museum's record, which rests on the Encyclopaedia of Islam, says Sultan Süleyman commissioned this *complex* from the architect Sinan. It stands on a hill above the harbour of Istanbul. The mosque was begun in 1550 and completed in 1557.
+
+          Inside the court are the mosque, the tombs of Süleyman and of Khurrem Sultan, his wife, and the house of the keeper of the tombs. A garden sets the mosque apart from the buildings around it.
+      - type: gloss
+        term: madrasa
+      - type: text
+        text: |
+          Outside, on two sides of the mosque, are four *madrasas* and a dar al-hadith, a school for the study of reports about Prophet Muhammad. The other large buildings include a hospital and a house of hospitality. Smaller ones include a college for students preparing to enter a madrasa, a library, a pharmacy and a children's school. There are also houses for teachers and mosque servants, a khan (an inn for travellers), and shops that form a market.
+
+          The encyclopaedia's article on Istanbul counts at least 18 elements. Its article on Sinan speaks of some 14 buildings. The two articles need not count in the same way: one may treat as separate what the other counts together. That is normal, because a count depends on what a writer takes to be one building.
+      - type: more
+        title: Where this comes from
+        text: "The list is from the museum's record of the Süleymaniye Mosque, which cites the articles on Istanbul and on Sinan in the Encyclopaedia of Islam, second edition. The school did not open them. The museum's record is a draft."
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "Take one part: the pharmacy."
+        moves:
+          - { label: Which group, text: "Care for health, with the hospital." }
+          - { label: Why, text: "A pharmacy is where medicines are prepared and given out." }
+          - { label: What the list does not say, text: "Who was treated there, or what it cost them." }
+
+  - id: try
+    title: Group the parts
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Group each part of the complex by its main purpose.
+        categories:
+          - { id: learn, label: "Learning" }
+          - { id: care, label: "Health" }
+          - { id: dead, label: "Remembering the dead" }
+          - { id: trade, label: "Travel and trade" }
+        items:
+          - { id: mad, text: "The four madrasas.", category: learn, feedback: "They are colleges for advanced study." }
+          - { id: kids, text: "The children's school.", category: learn, feedback: "It is for teaching children." }
+          - { id: hosp, text: "The hospital.", category: care, feedback: "It is for the sick." }
+          - { id: pharm, text: "The pharmacy.", category: care, feedback: "It is for medicines." }
+          - { id: tombs, text: "The tombs of Süleyman and Khurrem Sultan.", category: dead, feedback: "Tombs keep the memory and the graves of the dead." }
+          - { id: khan, text: "The khan.", category: trade, feedback: "A khan lodges travellers and their goods." }
+          - { id: shops, text: "The shops.", category: trade, feedback: "Shops form the market named in the record." }
+        hint: "Ask who would go to each place, and what for."
+      - type: text
+        text: |
+          One sign of who the patron was is in the towers. The record's source on the *minaret* says that using them in twos, fours or sixes seems to have marked royal status.
+      - type: gloss
+        term: minaret
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented plan shows a mosque with a school, a clinic and a row of shops beside it. A visitor writes: \"The extra buildings have nothing to do with the mosque.\" What should you ask for before agreeing?"
+        options:
+          - { id: record, text: "A record showing whether they were founded together and how they were run.", correct: true, feedback: "Yes. Standing side by side is a clue. A record of the founding would show whether they belong to one complex." }
+          - { id: paint, text: "A picture showing whether the buildings are painted in the same colour now.", feedback: "Colour today may come from later repair. It does not show how they were founded." }
+          - { id: count, text: "A count showing whether there are more other buildings than mosque buildings.", feedback: "A number of buildings does not tell you whether they were planned together." }
+        unsure: "What would make buildings one complex, beyond being near each other?"
+        hint: "Ask what connects buildings: something you can see now, or something someone decided?"
+        retry:
+          prompt: "Another one. An invented tomb stands next to a fountain. A student says they were built as one project. What would test this?"
+          options:
+            - { id: doc, text: "A dated inscription or document that names both of them and their patron.", correct: true, feedback: "Yes. It would tie the two to one decision." }
+            - { id: near, text: "A measurement showing that only a few steps separate the two of them.", feedback: "Nearness can come from building much later beside an older work." }
+            - { id: like, text: "A visitor's opinion that the two look as if they belong together.", feedback: "A likeness in the eye of a visitor is not evidence of when or by whom." }
+
+recall:
+  - { id: ih-g10.u3.l10.r1, q: "Name four parts of the Süleymaniye complex besides the mosque.", a: "For example: tombs, four madrasas, a hadith school, a hospital, a house of hospitality, a library, a pharmacy, a children's school, a khan and shops." }
+  - { id: ih-g10.u3.l10.r2, q: "Who commissioned the complex, who built it, and when was the mosque begun and completed?", a: "Sultan Süleyman commissioned it, Sinan built it, and the mosque was begun in 1550 and completed in 1557." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a rectangle for the court. Write inside it: mosque, two tombs, tomb keeper's house. Outside the rectangle write: four madrasas, hadith school, hospital, house of hospitality, preparatory college, library, pharmacy, children's school, houses, khan, market. Do not try to place them as on the ground, since this lesson does not give positions. Circle the learning places and underline the health places.

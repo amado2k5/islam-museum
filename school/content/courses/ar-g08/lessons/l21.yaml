@@ -1,0 +1,151 @@
+id: ar-g08.u6.l21
+unit: ar-g08.u6
+number: 21
+slug: our-your-and-their
+title: "Our, your and their"
+question: "How do I say our, your (group) and their?"
+outcome:
+  id: ar-g08.u6.o1
+  can: choose -nā, -kum or -hum to show that something belongs to a group
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: attached, term: attached pronoun, plain: "a small ending joined to a word that means his, her, your, my, our or their" }
+  - { id: owner, term: owner, plain: "the person or people something belongs to" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Three tags
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up history club is setting up a small display. Three tags lie on the table. All three are about a house, but each house belongs to a different group. The pupil who wrote the tags has gone home, so the club has to read the ends of the words to sort them.
+      - type: words
+        title: The three tags
+        entries: [bayt-na, bayt-kum, bayt-hum]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "All three tags mean a house that belongs to a group. Guess: which part of the word tells you which group?"
+        options:
+          - { id: end, text: "The ending.", correct: true, feedback: "Yes. The words begin alike and finish differently, and the finish names the owner." }
+          - { id: start, text: "The first sounds.", feedback: "All three begin with the sounds of house. Compare where the spellings stop matching." }
+          - { id: word, text: "A separate word before it.", feedback: "Each tag is a single word. The owner is shown inside that word." }
+        unsure: "Write the three Latin spellings under one another. Where do they differ?"
+        hint: "Ask which letters all three share and which they do not."
+
+  - id: read
+    title: Endings for groups
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          An **attached pronoun** is a small ending joined to a noun. It tells you the **owner**. Three of these endings speak of a group.
+
+          **-nā** means *our*, for two or more: the speaker is one of the owners.
+
+          **-kum** means *your*, said to three or more boys or men, or to a mixed group: the listeners are the owners.
+
+          **-hum** means *their*, for three or more boys or men, or a mixed group: the owners are being talked about.
+
+          Two people have their own endings, called the dual, which this course does not teach. So a group here means three or more when we say your or their. A group of only women takes other endings, also not taught here.
+      - type: gloss
+        term: attached
+      - type: gloss
+        term: owner
+      - type: text
+        text: |
+          Before an ending is added, the ending -un loses its n. So {w:kitab} gives the start kitābu-, and the ending follows straight on. The noun also does not take al-, because the ending already tells you which one is meant.
+      - type: words
+        title: One book, three owners
+        entries: [kitab-na, kitab-kum, kitab-hum]
+      - type: example
+        title: A worked example
+        setup: "A guide is talking to one visitor about a family group across the room. She wants to say that the book is theirs."
+        moves:
+          - { label: Find the owners, text: "The family is being talked about. It is not speaking and it is not being spoken to." }
+          - { label: Pick the ending, text: "Owners who are talked about, in a mixed group, take -hum." }
+          - { label: Join it, text: "Take {w:kitab}, take the n off the ending -un and add -hum: {w:kitab-hum}." }
+
+      - type: more
+        title: Where this comes from
+        text: "The endings follow Thatcher's grammar, a book from 1911. The course restates the rule in its own words and builds its own examples with it."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Sort the tags
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-owners
+        evidence: guided
+        prompt: "Sort each word by what its ending says."
+        categories:
+          - { id: our, label: Our }
+          - { id: your, label: "Your (a group)" }
+          - { id: their, label: Their }
+        items:
+          - { id: a, text: "{w:kitab-hum}", category: their, feedback: "It ends in -hum: their book." }
+          - { id: b, text: "{w:bayt-na}", category: our, feedback: "It ends in -nā: our house." }
+          - { id: c, text: "{w:kitab-kum}", category: your, feedback: "It ends in -kum: your book, said to a group." }
+          - { id: d, text: "{w:bayt-hum}", category: their, feedback: "It ends in -hum: their house." }
+          - { id: e, text: "{w:kitab-na}", category: our, feedback: "It ends in -nā: our book." }
+          - { id: f, text: "{w:bayt-kum}", category: your, feedback: "It ends in -kum: your house, said to a group." }
+        after: "The same ending does the same job on a book and on a house."
+        hint: "Ask where the owners stand: with the speaker, with the listener, or apart from both."
+
+  - id: repair
+    title: Speaking to them or about them
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami is a made-up club member. He faces three classmates and wants to say that the house on the card is theirs. He says {w:bayt-hum}. They look round for some other group, because -hum speaks about people and not to them. To their faces, he needs -kum.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Sami speaks to the three classmates about their own book. Which word should he use?"
+        options:
+          - { id: kum, text: "{w:kitab-kum}", correct: true, feedback: "Yes. The classmates are listening, and they own it." }
+          - { id: hum, text: "{w:kitab-hum}", feedback: "This talks about other people. The owners are the ones Sami is speaking to." }
+          - { id: na, text: "{w:kitab-na}", feedback: "This would make Sami one of the owners, and the book is theirs." }
+        unsure: "Are the owners speaking, listening or being talked about?"
+        hint: "Ask who hears the sentence, and whether they own the thing."
+
+  - id: transfer
+    title: In a new place
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Three neighbours, two women and a man, show a visitor the home they share. They are speaking about their own home. Which word do they use?"
+        options:
+          - { id: na, text: "{w:bayt-na}", correct: true, feedback: "Yes. The speakers are the owners, so the ending is -nā." }
+          - { id: kum, text: "{w:bayt-kum}", feedback: "This would tell the visitor that the home belongs to the listeners." }
+          - { id: hum, text: "{w:bayt-hum}", feedback: "This talks about some other group. The speakers own this home." }
+        reason:
+          prompt: Why does that ending fit?
+          options:
+            - { id: speakers, text: "The speakers are among the owners.", correct: true, feedback: "Yes. That is what our means." }
+            - { id: mixed, text: "The group is made of women and a man.", feedback: "A mixed group can take -nā, -kum or -hum. Who is speaking decides which." }
+            - { id: visitor, text: "A visitor is the one who is listening.", feedback: "The visitor does not own the home, so the listener does not set the ending." }
+        unsure: "Who owns the home, and who is talking?"
+        hint: "Put yourself in the place of the person speaking, then ask who the owner is."
+        retry:
+          prompt: "A teacher talks to a whole class about a book that belongs to the class. Which word?"
+          options:
+            - { id: kum, text: "{w:kitab-kum}", correct: true, feedback: "Yes. The class owns it and the class is listening." }
+            - { id: hum, text: "{w:kitab-hum}", feedback: "This would be said to someone else about the class." }
+            - { id: na, text: "{w:kitab-na}", feedback: "This would include the teacher among the owners, and the book belongs to the class." }
+
+recall:
+  - { id: ar-g08.u6.l21.r1, q: "Which endings mean our, your (a group) and their?", a: "-nā is our, for two or more. -kum is your, to three or more boys or men or a mixed group. -hum is their, for three or more boys or men or a mixed group." }
+  - { id: ar-g08.u6.l21.r2, q: "How do you say: their house?", a: "{w:bayt-hum}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns headed our, your and their. Write the ending under each heading. Then write the word for a house and the word for a book with each ending: {w:bayt}, {w:kitab}. Say for each who is speaking and who is listening.

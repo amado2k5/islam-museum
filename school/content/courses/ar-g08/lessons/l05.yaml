@@ -1,0 +1,154 @@
+id: ar-g08.u2.l5
+unit: ar-g08.u2
+number: 5
+slug: the-two-card-trays
+title: "The two card trays"
+question: "How do I tell a feminine noun?"
+outcome:
+  id: ar-g08.u2.o1
+  can: tell from its ending that a noun is usually feminine
+minutes: 15
+terms:
+  - { id: feminine, term: feminine noun, plain: "a naming word that Arabic grammar treats as feminine" }
+  - { id: masculine, term: masculine noun, plain: "a naming word that Arabic grammar treats as masculine" }
+  - { id: tied-ta, term: tied ta, plain: "the end letter of the usual feminine ending, heard as t in -atun" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two trays
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Layla is a made-up volunteer in a made-up museum. She has word cards for the new display case. An older helper has begun to sort them into two trays, one for feminine nouns and one for masculine nouns. No rule is written on either tray. Layla has to find the rule by looking.
+      - type: words
+        title: The cards so far
+        entries: [sura, kharita, safina, kitab, qalam, misbah]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The picture, map and ship cards are in one tray. The book, pen and lamp cards are in the other. Guess: what clue separates them?"
+        options:
+          - { id: end, text: "The way the word ends.", correct: true, feedback: "Yes. The first three all end in -atun. The other three do not." }
+          - { id: size, text: "How big the thing is.", feedback: "A picture can be small and a lamp large. Compare the spellings instead." }
+          - { id: start, text: "The first sound of the word.", feedback: "The first sounds all differ, even inside one tray. Look further along." }
+        unsure: "Read all six Latin spellings aloud in your head. What repeats in one group?"
+        hint: "Compare the words, not the things they name."
+
+  - id: read
+    title: The usual ending
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Every Arabic noun is either **masculine** or **feminine**. This is grammar. A ship is not a woman, yet its Arabic noun is feminine.
+
+          A feminine noun usually ends in **-atun** in its dictionary form. It is a common clue, not a test that always works. The ending is written with a letter called the **tied ta**. In Arabic script, look at the last letter of the card: it carries two dots above it.
+      - type: gloss
+        term: feminine
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: tied-ta
+      - type: text
+        text: |
+          The word "usually" matters. A few feminine nouns have no such ending. So the ending is a strong clue, but a missing ending does not prove that a noun is masculine.
+
+          One more change to expect: with **al-** (the) in front, the ending -un loses its n. You then hear -atu, as in al-madīnatu, the city. It is still the same feminine noun.
+      - type: text
+        text: |
+          Work in two steps. First say what you can **see**: the last letters of the word. Then say what you **work out**: the gender. A label writer who only guesses from the object may pick the wrong form later.
+      - type: example
+        title: A worked example
+        setup: "A new card says {w:madrasa}. Which tray should it go in?"
+        moves:
+          - { label: Look at the end, text: "The Latin spelling ends in -atun." }
+          - { label: Apply the rule, text: "A noun with this ending is usually feminine." }
+          - { label: Place the card, text: "It goes in the feminine tray." }
+      - type: more
+        title: Where this comes from
+        text: "The rule about the feminine ending, and the words that are feminine without it, follow Thatcher's grammar of 1911. The course restates it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the new cards
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-trays
+        evidence: guided
+        prompt: "None of these is one of the rare feminine nouns without the ending. Sort each card by looking at how it ends."
+        categories:
+          - { id: f, label: Feminine tray }
+          - { id: m, label: Masculine tray }
+        items:
+          - { id: a, text: "{w:ghurfa}", category: f, feedback: "It ends in -atun, so it goes with the feminine nouns." }
+          - { id: b, text: "{w:bab}", category: m, feedback: "It has no -atun ending, and you were told it is not a rare case." }
+          - { id: c, text: "{w:tawila}", category: f, feedback: "The end is -atun." }
+          - { id: d, text: "{w:miftah}", category: m, feedback: "It ends in -un after h, not in -atun." }
+          - { id: e, text: "{w:rihla}", category: f, feedback: "It ends in -atun, the usual feminine ending." }
+          - { id: f, text: "{w:sayf}", category: m, feedback: "There is no -atun ending here." }
+        hint: "Read the last four letters of each Latin spelling."
+
+  - id: repair
+    title: Meaning is not the clue
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Yusuf, another made-up volunteer, says a room is a thing, so its noun must be masculine. He is mistaken. The meaning of a thing does not settle its tray.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What should Yusuf check for the card {w:hujra}?"
+        options:
+          - { id: end, text: "Its ending.", correct: true, feedback: "Yes. It ends in -atun, so the noun is feminine, although a room is not a female." }
+          - { id: thing, text: "Whether a room is alive.", feedback: "Things that are not alive can have feminine or masculine nouns." }
+          - { id: english, text: "What English calls a room.", feedback: "English says it. Arabic grammar does not follow that." }
+        unsure: "Which clue did the first six cards use?"
+        hint: "Look at the Arabic word rather than the object."
+
+  - id: transfer
+    title: In the display case
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A new label needs a feminine noun. None of these is a rare case. Which card can Layla use?"
+        options:
+          - { id: school, text: "{w:madrasa}", correct: true, feedback: "Yes. It ends in -atun." }
+          - { id: house, text: "{w:bayt}", feedback: "It has no -atun ending, so it is not the feminine card here." }
+          - { id: coin, text: "{w:dirham}", feedback: "It ends in -un after m, not in -atun." }
+        reason:
+          prompt: Why did you choose it?
+          options:
+            - { id: atun, text: "It has the usual feminine ending.", correct: true, feedback: "Yes. That ending is the clue you can see." }
+            - { id: place, text: "It names a place people go into.", feedback: "A house is also a place people go into, and its noun is masculine." }
+            - { id: un, text: "It ends in -un.", feedback: "Many masculine nouns end in -un too." }
+        unsure: "Which of the three Latin spellings ends in -atun?"
+        hint: "Check the ending of each card."
+        retry:
+          prompt: "Another label needs a feminine noun. Which card?"
+          options:
+            - { id: ship, text: "{w:safina}", correct: true, feedback: "Yes. It ends in -atun." }
+            - { id: man, text: "{w:rajul}", feedback: "It names a man, and it has no -atun ending." }
+            - { id: carpet, text: "{w:bisat}", feedback: "It ends in -āṭun. That ṭ is part of the word, not the feminine ending." }
+
+recall:
+  - { id: ar-g08.u2.l5.r1, q: "What ending is the usual sign of a feminine noun?", a: "-atun, written with a tied ta." }
+  - { id: ar-g08.u2.l5.r2, q: "Does a missing ending prove that a noun is masculine?", a: "No. A few feminine nouns have no such ending." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed "feminine" and "masculine". Copy the Latin spellings of {w:sura}, {w:kitab}, {w:kharita} and {w:qalam} into them. Underline the ending that guided you.
+
+explore:
+  - title: Hear the ending change
+    text: "Say {w:madina} and then {w:al-madina}. Write down what changed at the end."
+    answer: "The word gained al- and the ending -un lost its n, so -atun became -atu. It is still feminine."
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

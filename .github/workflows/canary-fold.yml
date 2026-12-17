@@ -1,0 +1,187 @@
+name: Fold release notes
+
+# Started by hand, at any time: Actions tab, "Fold release notes", "Run workflow". Nothing else starts it.
+#
+# It moves the release notes waiting in canary.d/ into CANARY.md with the repository's own tool
+# (`npm run canary:fold`, scripts/canary.ts), removes the folded files, commits both to a new branch and opens the
+# pull request against main. Nothing is written by hand, nothing is merged and nothing is published: this is not a
+# deploy, and the pull request is the founder's to merge. With no note waiting it stops and says so.
+# (docs/engineering/15-release-notes-and-versioning.md, "The fold"; docs/delegation/canary-fragments-proposal.md.)
+#
+# Opening the pull request needs the repository setting "Allow GitHub Actions to create and approve pull requests"
+# (Settings, Actions, General, Workflow permissions). While it is off, the run still folds and pushes the branch,
+# and its summary gives the link that opens the pull request with one click.
+#
+# GitHub starts no workflow for a pull request that a workflow opened, so the Validate run does not check this
+# one. The note check and the fold's own tests therefore run here, before anything is pushed.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only report what would be folded: no branch, no pull request"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+# One run at a time: a second start waits for the first to finish.
+concurrency:
+  group: canary-fold
+  cancel-in-progress: false
+
+jobs:
+  fold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      # Only tsx and vitest are needed, so no install scripts run. The site's packages are installed because the
+      # fold's tests read the changelog's own parser (site/src/lib/version.ts), whose tsconfig extends Astro's.
+      - name: Install
+        run: npm ci --ignore-scripts && npm ci --prefix site --ignore-scripts
+
+      # A note that cannot be read stops here, before anything is changed.
+      - name: Check the waiting notes
+        run: npx tsx scripts/canary.ts check
+
+      - name: See what there is to fold
+        id: plan
+        run: |
+          notes=$(find canary.d -maxdepth 1 -type f -name '*.md' ! -name 'README.md' | wc -l | tr -d ' ')
+          open=$(gh pr list --state open --limit 200 --json url,headRefName --jq '[.[] | select(.headRefName | startswith("chore/canary-fold-")) | .url] | join(" ")')
+          echo "notes=$notes" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Fold release notes"
+            echo
+            if [ "$notes" = "0" ]; then
+              echo "No note is waiting in \`canary.d/\`. Nothing to fold."
+            elif [ "$DRY_RUN" = "true" ]; then
+              echo "Dry run: $notes note(s) waiting. No branch and no pull request are made."
+              echo
+              echo '```'
+              npx tsx scripts/canary.ts fold --dry-run
+              echo '```'
+              if [ -n "$open" ]; then echo; echo "A fold pull request is already open: $open"; fi
+            elif [ -n "$open" ]; then
+              echo "A fold pull request is already open: $open"
+              echo
+              echo "Merge it or close it, then start this workflow again. Nothing was changed."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$notes" != "0" ] && [ -z "$open" ] && [ "$DRY_RUN" != "true" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            if [ "$notes" = "0" ]; then echo "::notice::No note is waiting in canary.d/. Nothing to fold."
+            elif [ "$DRY_RUN" = "true" ]; then echo "::notice::Dry run: $notes note(s) waiting. Nothing was changed; the run summary says what a fold would do."
+            else echo "::warning::A fold pull request is already open ($open). Nothing was changed."; fi
+          fi
+
+      - name: Fold
+        if: steps.plan.outputs.go == 'true'
+        id: fold
+        run: |
+          branch="chore/canary-fold-$(date -u +%Y-%m-%d)-run-$GITHUB_RUN_ID"
+          git switch -c "$branch"
+          npx tsx scripts/canary.ts fold | tee "$RUNNER_TEMP/fold.txt"
+          # The fold writes CANARY.md and removes files under canary.d/, and nothing else.
+          other=$(git status --porcelain | grep -vE '^( M|M ) CANARY\.md$|^( D|D ) canary\.d/' || true)
+          if [ -n "$other" ]; then echo "The fold changed something it should not have:"; echo "$other"; exit 1; fi
+          if git diff --quiet -- CANARY.md; then echo "The fold left CANARY.md unchanged although notes were waiting."; exit 1; fi
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      # After the fold: the folder is empty and well formed, and the tool's own tests pass on the folded file.
+      - name: Check and test the result
+        if: steps.plan.outputs.go == 'true'
+        run: |
+          npx tsx scripts/canary.ts check
+          npx vitest run scripts/canary.test.ts
+
+      - name: Commit, push and open the pull request
+        if: steps.plan.outputs.go == 'true'
+        env:
+          BRANCH: ${{ steps.fold.outputs.branch }}
+          NOTES: ${{ steps.plan.outputs.notes }}
+        run: |
+          day=$(date -u +%Y-%m-%d)
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          title="chore(canary): fold the waiting release notes into CANARY.md ($day)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "$title"
+            echo
+            echo "Made by the workflow \"Fold release notes\" (canary-fold.yml), started by hand by $GITHUB_ACTOR:"
+            echo "$run_url"
+            echo
+            cat "$RUNNER_TEMP/fold.txt"
+            echo
+            echo "\`npm run canary:fold\` did all of it; nothing is written by hand. This is not an agent's commit."
+          } > "$RUNNER_TEMP/commit.txt"
+          git add CANARY.md canary.d
+          git commit -q -F "$RUNNER_TEMP/commit.txt"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          {
+            echo "## What this is"
+            echo
+            echo "The $NOTES release note(s) that were waiting in \`canary.d/\`, moved into \`CANARY.md\` by the workflow \"Fold release notes\" ([this run]($run_url)), started by hand by \`$GITHUB_ACTOR\`. \`npm run canary:fold\` did all of it; nothing is written by hand."
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/fold.txt"
+            echo '```'
+            echo
+            echo "## Checked in the run"
+            echo
+            echo "- \`npm run canary:check\` before the fold and after it: no problems, and no note is left."
+            echo "- \`scripts/canary.test.ts\` on the folded file: passed."
+            echo "- Only \`CANARY.md\` and files under \`canary.d/\` are changed."
+            echo
+            echo "## Before you merge"
+            echo
+            echo "- GitHub starts no Validate run for a pull request that a workflow opened. The checks above are the ones that ran."
+            echo "- Merge it soon. If another change to \`CANARY.md\` lands first and GitHub shows a conflict, close this pull request and start the workflow again; do not settle \`CANARY.md\` by hand."
+            echo "- Nothing is published by this pull request. A version step opened by the fold shows on the site at the next deploy."
+          } > "$RUNNER_TEMP/body.md"
+          if url=$(gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/body.md" 2> "$RUNNER_TEMP/pr-error.txt"); then
+            {
+              echo "Folded $NOTES note(s). Pull request: $url"
+              echo
+              echo '```'
+              cat "$RUNNER_TEMP/fold.txt"
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            {
+              echo "Folded $NOTES note(s) and pushed the branch \`$BRANCH\`, but GitHub did not let the workflow open the pull request:"
+              echo
+              echo '```'
+              cat "$RUNNER_TEMP/pr-error.txt"
+              echo '```'
+              echo
+              echo "Open it yourself with one click: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
+              echo
+              echo "To let the workflow open it next time, tick \"Allow GitHub Actions to create and approve pull requests\" under Settings, Actions, General, Workflow permissions."
+              echo
+              echo '```'
+              cat "$RUNNER_TEMP/fold.txt"
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "::warning::The branch $BRANCH is pushed, but the pull request could not be opened. The run summary has the link."
+          fi

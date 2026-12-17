@@ -1,0 +1,134 @@
+id: ar-g12.u5.l17
+unit: ar-g12.u5
+number: 17
+slug: the-first-word-of-the-verse
+title: The first word
+question: What is the first word of 96:1?
+outcome:
+  id: ar-g12.u5.o1
+  can: find the first word of 96:1 and read it inside the whole verse, with Pickthall's English beside it
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: opening, term: opening line, plain: "the line that opens a surah, shown in front of its first verse here and not counted as words of this verse" }
+  - { id: command, term: command, plain: "a form of a verb that tells someone to do something" }
+  - { id: rendering, term: rendering, plain: "a way of carrying meaning into another language" }
+sources: ["q:96:1"]
+
+steps:
+  - id: open
+    title: Before you look
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yasmin opens a page with verse 96:1. In front of the verse stands the line that opens the surah. She points at the very first word she sees and says, "That is word one of verse 96:1."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect about Yasmin's claim?
+        options:
+          - { id: check, text: "It may be wrong, because a line shown before a verse need not be counted in it.", correct: true, feedback: "Yes. You have to see how the words of this verse are numbered before you can say." }
+          - { id: seen, text: "It must be right, because a reader always counts from the first word on the page.", feedback: "A page can show a line that is not counted as part of the verse. Check the numbering." }
+          - { id: english, text: "It cannot be checked, because English and Arabic never share any order.", feedback: "The numbering of the Arabic words can be checked on the page, whatever the English does." }
+        unsure: "Is everything shown in front of a verse part of that verse's count?"
+        hint: "Ask how the words are numbered."
+
+  - id: read
+    title: Read the verse
+    minutes: 6
+    blocks:
+      - type: verse
+        ref: "q:96:1"
+        marks:
+          - { words: [1], label: "Word 1: iqra', which the course's word list gives as read, a command." }
+          - { words: [2, 3], label: "Words 2 and 3: bi-smi, in the name of; rabbika, your Lord." }
+          - { words: [5], label: "Word 5: khalaq, created." }
+        teach: |
+          The opening line is shown first and is not numbered. Counting starts after it, so word 1 is iqra'. Pickthall's 1930 English also begins with Read, then speaks of the name of thy Lord and of creating. The English is a rendering of the meaning, not the verse itself.
+      - type: gloss
+        term: opening
+      - type: gloss
+        term: command
+      - type: gloss
+        term: rendering
+      - type: text
+        text: |
+          Two small clues help. The ending *-ka* in rabbika means *your*, said to one man; Pickthall's *thy* carries it. And bi-smi joins *bi*, in, to *ism*, name. The same word for name opens the sentence *ismii*, my name.
+
+          A word on its own tells you little. Inside the verse you can see that iqra' is the command and that the words after it say in whose name. What the command asks, and of whom, is for a scholar to explain.
+
+          Check it yourself. Read the Arabic from right to left and count the words after the opening line: one, two, three. Then look at the English, whose first word is Read.
+
+          When you note a verse, give the surah and verse, then the translator and year of the English: Qur'an 96:1, trans. Pickthall, 1930.
+      - type: example
+        title: A worked example
+        setup: "Omar writes a note on word 1."
+        moves:
+          - { label: Word, text: "iqra'" }
+          - { label: Where, text: "Qur'an 96:1, word 1, after the opening line." }
+          - { label: English beside it, text: "Pickthall, 1930: Read." }
+          - { label: Left open, text: "A scholar explains what the command means here." }
+
+  - id: try
+    title: Sort the statements
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-first
+        evidence: guided
+        prompt: "Sort each statement by what supports it."
+        categories:
+          - { id: page, label: The page shows it }
+          - { id: scholar, label: Needs a scholar }
+        items:
+          - { id: num, text: "iqra' is word 1 of verse 96:1.", category: page, feedback: "The numbering on the page shows this." }
+          - { id: pick, text: "Pickthall's English of the verse begins with Read.", category: page, feedback: "His English is shown beside the Arabic." }
+          - { id: why, text: "Why the verse begins with a command.", category: scholar, feedback: "Reasons and explanation are not in the words shown here." }
+          - { id: whom, text: "All that the command asks a person to read.", category: scholar, feedback: "The page does not settle this; a scholar explains." }
+        hint: "Could you point at it on the page?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to start counting at the opening line, or to give a word its everyday use and stop there. Read the word where it stands, then say which parts come from the page and which from a scholar.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Karim writes: \"Word 1 of 96:1 is bi-smi, because iqra' is only a heading.\" What is the best reply?"
+        options:
+          - { id: fix, text: "iqra' is word 1 and is part of the verse; bi-smi is word 2.", correct: true, feedback: "Yes. The command is inside the verse, and Pickthall's English begins with it." }
+          - { id: agree, text: "He is right, since a command at the start stands outside the verse.", feedback: "Nothing shows that. The numbering puts iqra' in the verse as word 1." }
+          - { id: open, text: "Word 1 is in the opening line, which comes before both of them.", feedback: "The opening line is shown but not numbered in this verse." }
+        reason:
+          prompt: What supports your reply?
+          options:
+            - { id: page, text: "The numbering on the page and Pickthall's opening word.", correct: true, feedback: "Yes. Both can be checked by anyone." }
+            - { id: sound, text: "The sound of iqra' when a person says it quickly.", feedback: "Sound does not decide which words are counted." }
+            - { id: habit, text: "The habit that a sentence in any language starts with a noun.", feedback: "Arabic sentences can start with a verb." }
+        unsure: "Which words of the verse have numbers?"
+        hint: "Check where the numbering starts."
+        retry:
+          prompt: "Another one. Lina says rabbika means \"a lord\", with nothing about whose. What helps her?"
+          options:
+            - { id: ka, text: "The ending -ka means your, so the word is your Lord.", correct: true, feedback: "Yes. The ending is part of the word and Pickthall's thy carries it." }
+            - { id: drop, text: "The ending is only a sound and can be left out in English.", feedback: "The ending carries meaning: it says whose." }
+            - { id: my, text: "The ending -ka means my, so the word is my Lord.", feedback: "My is shown by -ii in the course's sentences, as in ismii." }
+
+recall:
+  - { id: ar-g12.u5.l17.r1, q: "Which is word 1 of 96:1, and what comes before it on the page?", a: "iqra', read as a command. The opening line of the surah is shown before it and is not numbered." }
+  - { id: ar-g12.u5.l17.r2, q: "What does the ending -ka add in rabbika?", a: "It means your, said to one man." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cover any English you have written. On paper, write the numbers 1, 2, 3 and 5, and beside each write the word in Latin letters and its meaning as you remember it. Then write one line headed "a scholar explains".

@@ -1,0 +1,196 @@
+id: ar-g11.u7.l28
+unit: ar-g11.u7
+number: 28
+slug: honest-speeches
+title: What listeners are owed
+question: What does a speech owe its listeners?
+outcome:
+  id: ar-g11.u7.o4
+  can: make claims no stronger than what is known and say openly what is not known
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: honest
+  term: honest claim
+  plain: a claim that says no more than the speaker knows
+- id: limit
+  term: limit
+  plain: what the speaker does not know or cannot promise
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: A big promise
+  minutes: 3
+  blocks:
+  - type: story
+    text: At a fictional meeting, a pupil asks for money to repair a greenhouse. The pupil does not know the cost.
+      The draft says, "It will cost almost nothing."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is wrong with that sentence?
+    options:
+    - id: guess
+      text: It states a guess as if it were known.
+      correct: true
+      feedback: Yes. The pupil does not know the cost, so the sentence claims too much.
+    - id: short
+      text: It is too short for a speech about money.
+      feedback: Short sentences can be fine. The trouble is what it claims.
+    - id: formal
+      text: It is not formal enough for a meeting.
+      feedback: A formal version of the same guess would still be a guess.
+    unsure: What does the pupil actually know?
+    hint: Compare the sentence with what the pupil knows.
+- id: read
+  title: Say what you know
+  minutes: 7
+  blocks:
+  - type: text
+    text: 'A speech owes listeners an *honest claim*: it says no more than the speaker knows. It also owes them
+      the *limit*: what is still unknown. This is the course''s guidance about speaking, not a rule of grammar.'
+  - type: gloss
+    term: honest
+  - type: gloss
+    term: limit
+  - type: words
+    title: Words for this lesson
+    entries:
+    - s7
+    - s12
+    - u7-unknown
+  - type: example
+    title: Condition, then limit
+    setup: A speaker explains a plan for a fictional club.
+    moves:
+    - label: The condition
+      text: '{w:s7} The word if keeps the result tied to the start.'
+    - label: The limit
+      text: '{w:u7-unknown}'
+    - label: A wish, not a promise
+      text: '{w:s12} With law the speaker shows that this is not the case now.'
+  - type: text
+    text: A condition helps you stay honest. "If we start early" tells listeners what the result depends on. It is still a promise or forecast, but one that holds only on that condition. Remove it and you promise more. If you are unsure even then, say we hope or we may. The sentence with {w:law} speaks of being head of the club, which the
+      speaker is not, so listeners should not hear it as a plan.
+  - type: text
+    text: Listeners may make choices because of what you tell them. A cost, a date or a number sounds settled when
+      it comes from a speaker at the front. If you only hope, say that you hope. If you have not checked, say that
+      you have not checked. This lets listeners decide with care.
+  - type: more
+    title: Why law sounds unreal
+    text: The course's grammar says law marks what did not happen or is unlikely. A speaker who uses it is not saying
+      that the thing will happen.
+    source: w:wright-grammar-v2
+- id: try
+  title: Honest or too strong?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: claims
+    evidence: guided
+    prompt: Sort the claims of a fictional speaker who does not yet know the cost or the number of helpers.
+    categories:
+    - id: ok
+      label: Honest about what is known
+    - id: over
+      label: Claims too much
+    items:
+    - id: i1
+      text: If enough helpers join, we hope to finish by summer.
+      category: ok
+      feedback: It names the condition and does not promise.
+    - id: i2
+      text: We do not yet know the price of the glass.
+      category: ok
+      feedback: It states a limit openly.
+    - id: i3
+      text: The greenhouse will definitely be ready in June.
+      category: over
+      feedback: Nothing shown supports a certain date.
+    - id: i4
+      text: Everyone will want to help, I promise.
+      category: over
+      feedback: The speaker cannot know what everyone will want.
+    - id: i5
+      text: We can report the cost after we ask for a quote.
+      category: ok
+      feedback: It says what will be found out and when.
+    hint: Ask what the speaker could really know.
+- id: repair
+  title: Keeping the point strong
+  minutes: 3
+  blocks:
+  - type: text
+    text: Honesty does not make a speech weak. A speaker may still say clearly what they want. The point can be
+      firm while the unknowns stay open.
+  - type: text
+    text: A listener may ask how you know something. Be ready to say where it came from, or to say that it is your
+      own estimate and could be wrong.
+  - type: choice
+    id: firm
+    evidence: guided
+    prompt: Which close is both firm and honest?
+    options:
+    - id: firm
+      text: We ask you to support the plan, and we will share the cost when we know it.
+      correct: true
+      feedback: Yes. It asks clearly and keeps the unknown open.
+    - id: vague
+      text: Perhaps something might be good one day, who knows.
+      feedback: This says almost nothing, so listeners cannot respond.
+    - id: sure
+      text: Support us, because the plan cannot fail.
+      feedback: No speaker can know that a plan cannot fail.
+    unsure: Look for a clear request and an honest limit.
+    hint: Find the close that asks for something and claims no more than it knows.
+- id: new
+  title: A museum talk
+  minutes: 3
+  blocks:
+  - type: story
+    text: A speaker at a fictional museum wants a new evening opening. No one has counted how many visitors would
+      come.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which sentence should the speaker use?
+    options:
+    - id: if
+      text: If we try one evening, we can count how many visitors come.
+      correct: true
+      feedback: Yes. It turns the unknown into something to check.
+    - id: crowd
+      text: Crowds will fill the museum every evening.
+      feedback: Nobody has counted, so this claim has no support.
+    - id: none
+      text: No one will ever come in the evening.
+      feedback: This also claims knowledge the speaker does not have.
+    unsure: Which sentence admits that nobody has counted?
+    hint: Think about what a count would tell them.
+    retry:
+      prompt: Another one. Nobody knows whether pupils would use a new bike stand. Which sentence fits?
+      options:
+      - id: count
+        text: If we add one stand, we can see how often it is used.
+        correct: true
+        feedback: Yes. It does not guess; it plans to look.
+      - id: all
+        text: Every pupil will cycle to school.
+        feedback: No one knows this.
+      - id: never
+        text: Nobody will ever use it.
+        feedback: That is also an unsupported guess.
+recall:
+- id: ar-g11.u7.l28.r1
+  q: What makes a claim honest?
+  a: It says no more than the speaker knows.
+- id: ar-g11.u7.l28.r2
+  q: Why keep the condition in if we start early?
+  a: It shows what the result depends on, so the promise holds only on that condition.
+paper:
+  title: Known and unknown
+  text: Fold a sheet in half. On one side write three things a fictional speaker knows about a project. On the other
+    write two things they do not know. Then write one sentence with if that admits one of the unknowns.

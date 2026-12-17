@@ -1,0 +1,140 @@
+id: qr-g10.u2.l7
+unit: qr-g10.u2
+number: 7
+slug: who-does-greater-wrong
+title: Who does greater wrong?
+question: Who doth greater wrong?
+outcome:
+  id: qr-g10.u2.o7
+  can: read the question of 18:15 as a pressed point, giving the reason and saying how sure you are
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: warrant, term: warrant, plain: "proof or authority that gives you the right to say something" }
+  - { id: invent, term: invent, plain: "to make something up and present it as true" }
+  - { id: refuge, term: refuge, plain: "a safe place to go to" }
+sources: ["q:18:15-16"]
+
+steps:
+  - id: open
+    title: A question that already has its answer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented shopper says of a seller who knowingly gave a false weight: "What could be more unfair than that?" She does not expect a list of worse things.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the shopper most likely doing?
+        options:
+          - { id: push, text: "Saying strongly that this was very unfair.", correct: true, feedback: "Yes. The question states her judgement with force." }
+          - { id: list, text: "Asking for a ranking of all unfair acts.", feedback: "She does not wait for a list. Think about what she wants to say." }
+          - { id: ask, text: "Asking the seller what the weight was.", feedback: "Her words are about fairness, not a number." }
+        unsure: "Say her sentence as a statement. What would it become?"
+        hint: "Try turning the question into a sentence that states something."
+
+  - id: read
+    title: Verses 15 and 16
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:15-16"
+        teach: |
+          Verse 15 reports words about the youths' own people: they have chosen other gods beside Allah, though they bring no clear warrant for them. Then it asks who does greater wrong than one who invents a lie about Allah. Verse 16 speaks of withdrawing from them and what they worship, seeking refuge in the Cave, where their Lord will spread mercy and prepare a pillow for them in their plight. Pickthall's pillow renders a word for help, comfort or ease.
+      - type: gloss
+        term: warrant
+      - type: gloss
+        term: invent
+      - type: gloss
+        term: refuge
+      - type: words
+        title: The words of the question
+        entries: [faman, azlamu]
+      - type: verse
+        ref: "q:18:15"
+        marks:
+          - { words: [12, 13], label: "The opening of the question." }
+      - type: text
+        text: |
+          The verse has two question-like challenges. In Arabic, the words about warrant ask why these people do not bring a clear authority for their gods; Pickthall writes this as a statement. Then comes: who does greater wrong?
+
+          The force of that question is strong: in this respect, nobody does greater wrong than one who invents a lie about Allah. It is rhetorical, on this course's reading, because its main purpose is not to get a name.
+
+          The verse does not give a list of names to fit it. It speaks within this story. It is not a tool for judging anyone living around you.
+      - type: example
+        title: A worked example
+        setup: "Read verse 15 in three moves."
+        moves:
+          - { label: The charge, text: "Their people chose other gods with no clear warrant." }
+          - { label: The question, text: "Who does greater wrong than one who invents a lie about Allah?" }
+          - { label: The effect, text: "It presses that nobody does greater wrong in this way; no reply is recorded." }
+
+  - id: try
+    title: Weigh the reading
+    minutes: 4
+    blocks:
+      - type: choice
+        id: weigh
+        evidence: guided
+        prompt: Which is the best-supported reason for calling the question of verse 15 a pressed point?
+        options:
+          - { id: wait, text: "It follows a charge, and its purpose is not to learn a name.", correct: true, feedback: "Yes. The verses around it point that way." }
+          - { id: mark, text: "Its English ends with a question mark from the translator.", feedback: "Punctuation alone cannot show what a question is for. Look at the words around it." }
+          - { id: short, text: "It is shorter than the sentences that come before it.", feedback: "Length does not show what a question does." }
+        unsure: "Think of what surrounds the question. What would a listener expect next?"
+        hint: "Ask what comes just before the question and what follows it."
+
+  - id: repair
+    title: Sure, or a reading?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A reader might state flatly that no such question is ever answered. Better: say the reading and its support. Here the support is that the charge comes first and no reply is recorded.
+
+          Verse 16 moves on to what the youths do about it: withdraw and seek refuge. It tells of mercy from their Lord. The verse does not name who is speaking; it runs on from the youths' words.
+      - type: selfcheck
+        id: support
+        prompt: Say your reading of the question and check it.
+        criteria:
+          - "I named the charge that comes before it."
+          - "I said that no reply is recorded."
+          - "I called it a reading and said what supports it."
+
+  - id: transfer
+    title: A new question
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented parent looks at a broken promise and says: What is worse than saying you will help and then walking away? Nobody replies, and she goes to help herself. What is the question doing?"
+        options:
+          - { id: push, text: "Pressing the point that walking away was badly wrong.", correct: true, feedback: "Yes. She is not after a name, and her action follows." }
+          - { id: collect, text: "Collecting a list of worse deeds from the family.", feedback: "Her purpose is not to collect a list; she acts." }
+          - { id: permit, text: "Asking to be excused from helping.", feedback: "She goes to help, which is the opposite of being excused." }
+        reason:
+          prompt: Which support is strongest?
+          options:
+            - { id: act, text: "No reply is awaited and she acts at once.", correct: true, feedback: "Yes. What surrounds the words shows the job they do." }
+            - { id: word, text: "The word worse sounds negative and harsh.", feedback: "A word alone does not settle the job of a question." }
+            - { id: speaker, text: "The speaker is a parent of the child.", feedback: "Who speaks does not by itself decide what a question does." }
+        unsure: "Look at what happens straight after her words."
+        hint: "Ask whether the speaker leaves room for a reply."
+        retry:
+          prompt: "Another one. An invented driver asks a passenger: Which road goes to the station? and slows down to hear. What is the question doing?"
+          options:
+            - { id: find, text: "Asking to find the way.", correct: true, feedback: "Yes. The driver waits for a fact." }
+            - { id: push, text: "Pressing that the passenger chose a bad road.", feedback: "Nothing shows a complaint; the driver waits to be told." }
+            - { id: none, text: "Stating that there is no road to the station.", feedback: "The driver asks which road, so expects one." }
+
+recall:
+  - { id: qr-g10.u2.l7.r1, q: "What charge comes before the question of 18:15?", a: "That the youths' people have chosen other gods beside Allah though they bring no clear warrant for them." }
+  - { id: qr-g10.u2.l7.r2, q: "What does 18:16 say about seeking refuge in the Cave?", a: "That their Lord will spread for them of His mercy and prepare for them a pillow in their plight." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the charge in verse 15 on the left and the question on the right. Draw an arrow between them. Below, write one sentence: this reads as a pressed point because, and finish it from the verse.

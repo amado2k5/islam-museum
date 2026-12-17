@@ -1,0 +1,227 @@
+id: qr-g10.u4
+number: 4
+slug: unit-4
+title: Counsel and two ends
+question: What does the passage ask the listener to do?
+intro: |
+  After the story of the sleepers comes counsel: recite, stay with those who call on their Lord, and say that the truth is from the Lord. Then two outcomes are set side by side. In this unit you restate what is asked and compare the endings.
+lessons: [qr-g10.u4.l13, qr-g10.u4.l14, qr-g10.u4.l15, qr-g10.u4.l16]
+likely_error: "Turning verses on a person one knows."
+repair: "The passage speaks of its hearers. Say what it says, do not judge a person, and ask a trusted adult if a verse worries you."
+summary_points:
+  - "18:27-28 asks the listener to recite, to stay with those who call on their Lord seeking His Countenance, and not to obey one whose heart Allah made heedless, who follows lust and whose affairs are neglected."
+  - "18:29 states that the truth is from the Lord, then words of choice that Ibn Kathir reads as a stern warning, with Fire for wrongdoers."
+  - "18:30-31 says the reward of goodly work is not lost, for those who believe and do good works, and describes Gardens of Eden."
+  - "18:29 closes on a calamitous drink and ill resting-place; 18:31 on a blest reward and fair resting-place."
+key_visual: qr-g10-u4-two-endings
+handout:
+  title: Two columns
+  task: |
+    Make two columns headed "18:29" and "18:31". Write three details in each in your own words, then the closing phrase of each. Under the columns, write one sentence that says what the two share.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g10.u4.inv
+  title: A chart of two ends
+  minutes: 30
+  brief: "Build a two-column chart of 18:29 and 18:31. Report what each says, mark the shared wording, and keep every person you know out of it."
+  steps:
+    - id: read
+      title: Read the two verses
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:18:29"
+          teach: |
+            The truth is from the Lord; whoever will, let him believe or disbelieve, a stern warning. Fire is prepared for wrongdoers (Pickthall: disbelievers), and the verse calls the resting-place ill.
+        - type: source
+          ref: "q:18:31"
+          teach: |
+            The verse describes Gardens of Eden, rivers, gold armlets, green robes and thrones, and calls the resting-place fair.
+        - type: sort
+          id: sides
+          evidence: guided
+          prompt: Place each detail in the right column.
+          categories:
+            - { id: v29, label: "18:29" }
+            - { id: v31, label: "18:31" }
+          items:
+            - { id: i1, text: "Thrones to recline on.", category: v31, feedback: "This is part of the description of the Gardens." }
+            - { id: i2, text: "A tent of Fire.", category: v29, feedback: "This is part of the warning." }
+            - { id: i3, text: "A statement that the truth is from the Lord.", category: v29, feedback: "The verse opens with this." }
+            - { id: i4, text: "Rivers flowing beneath.", category: v31, feedback: "This is said of the Gardens." }
+          hint: "Ask whether the detail warns or promises, and check where the choice is named."
+    - id: bridge
+      title: The verse between
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:18:30"
+          teach: |
+            This verse says that the reward of one whose work is goodly is not lost, for those who believe and do good works.
+        - type: choice
+          id: why
+          evidence: guided
+          prompt: What does verse 30 add between the two columns?
+          options:
+            - { id: who, text: "It names who the Gardens in verse 31 are for.", correct: true, feedback: "Yes. Verse 31 begins with As for such, pointing back to these people." }
+            - { id: again, text: "It repeats the warning in verse 29.", feedback: "Verse 30 speaks of reward, not warning." }
+            - { id: names, text: "It gives the names of particular people.", feedback: "No names are given." }
+          unsure: "Look at the first words of verse 31. To whom do they point?"
+          hint: "Ask who is meant by such at the start of verse 31."
+    - id: chart
+      title: Finish your chart
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One row of the chart."
+          moves:
+            - { label: Feature, text: "Closing words about the place." }
+            - { label: 18:29, text: "Ill the resting-place." }
+            - { label: 18:31, text: "Fair the resting-place." }
+        - type: selfcheck
+          id: chartcheck
+          prompt: Check your chart.
+          criteria:
+            - "Each column has details from its own verse only."
+            - "The shared wording is marked."
+            - "No real person or group is placed in either column."
+  product: "A two-column chart of at least four rows, with the shared closing wording marked and one sentence on what the contrast shows."
+  self_check:
+    - "My details come from the verse named at the top of the column."
+    - "I kept the choice and the warning of 18:29 together."
+    - "I judged no living person."
+  paper: "Fold a sheet down the middle. Head each half with a verse number, list the details, and underline the word the two endings share."
+checks:
+  a:
+    id: qr-g10.u4.ca
+    title: Check A
+    items:
+      - id: qr-g10.u4.ca.1
+        goal: qr-g10.u4.o13
+        kind: recall
+        rationale: "Recall of the instruction of 18:28, lesson 13."
+        type: choice
+        prompt: "With whom is the listener told to keep himself in 18:28?"
+        options:
+          - { id: call, text: "Those who call on their Lord at morning and evening, seeking His face.", correct: true, feedback: "Yes, seeking His Countenance." }
+          - { id: rich, text: "Those who have the most of the pomp of this life.", feedback: "Desiring that pomp is what the verse warns against." }
+          - { id: own, text: "Those who follow their own lust and have no restraint.", feedback: "The verse says not to obey such a person." }
+        unsure: "Think of the group first named in the verse."
+        hint: "Ask which group the verse praises."
+      - id: qr-g10.u4.ca.2
+        goal: qr-g10.u4.o16
+        kind: meaning
+        rationale: "Meaning of the closing contrast, lesson 16."
+        type: choice
+        prompt: "What does the shared word at the end of 18:29 and 18:31 help the listener do?"
+        options:
+          - { id: set, text: "Set the two ends side by side and see how they differ.", correct: true, feedback: "Yes. The shared word gives a fixed point for the contrast." }
+          - { id: same, text: "Conclude that both verses promise the same kind of place.", feedback: "The words beside it are opposites, ill and fair." }
+          - { id: time, text: "Work out when each of the two places will be reached.", feedback: "The passage does not say when." }
+        unsure: "What stands beside the shared word in each verse?"
+        hint: "Ask what stays the same and what changes."
+      - id: qr-g10.u4.ca.3
+        goal: qr-g10.u4.o14
+        kind: source
+        show: "q:18:29"
+        rationale: "Keeping the parts of 18:29 together, lesson 14."
+        type: choice
+        prompt: "Which summary keeps to this verse?"
+        options:
+          - { id: full, text: "Truth is from the Lord; the choice is named; Fire is warned of.", correct: true, feedback: "Yes. All three parts are kept." }
+          - { id: half, text: "Truth is from the Lord; the choice is free and ends the matter.", feedback: "The warning that follows is left out." }
+          - { id: other, text: "Disbelievers are warned before anyone is offered any choice.", feedback: "The verse gives the choice before the warning." }
+        unsure: "Count the parts you can find before you pick."
+        hint: "Ask what comes before and after the words about choosing."
+      - id: qr-g10.u4.ca.4
+        goal: qr-g10.u4.o15
+        kind: apply
+        rationale: "Restating 18:30 accurately, lesson 15."
+        type: choice
+        prompt: "An invented pupil writes, \"Verse 30 says good work is noticed only if it is large.\" What is the right correction?"
+        options:
+          - { id: not, text: "The reward of goodly work by believers is not lost; no size is named.", correct: true, feedback: "Yes. The verse does not mention size." }
+          - { id: small, text: "The verse says only small good work is kept safe.", feedback: "No size is named at all." }
+          - { id: loss, text: "The verse says reward can be lost if work is small.", feedback: "The verse says the reward is not let go to waste." }
+        unsure: "Find the words about reward. Do they mention how big the work is?"
+        hint: "Ask whether the added condition appears in the verse."
+      - id: qr-g10.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Refusing to turn a verse on a person, the unit's likely error."
+        type: choice
+        prompt: "An invented character says, \"My neighbour is one of the people in verse 29.\" What is the best reply?"
+        options:
+          - { id: no, text: "The verse speaks to its hearers; it does not tell us about your neighbour.", correct: true, feedback: "Yes. A reader reports what a verse says and does not place a living person in it." }
+          - { id: check, text: "Watch your neighbour for a week and then decide which verse fits them.", feedback: "Watching someone to judge them goes beyond the passage." }
+          - { id: agree, text: "Verse 31 is the one that fits, since your neighbour is friendly.", feedback: "That also puts a living person into a verse." }
+        unsure: "Does the verse name anyone you know?"
+        hint: "Ask what the passage can and cannot tell you about a living person."
+  b:
+    id: qr-g10.u4.cb
+    title: Check B
+    items:
+      - id: qr-g10.u4.cb.1
+        goal: qr-g10.u4.o14
+        kind: recall
+        rationale: "Recall of the order in 18:29, lesson 14."
+        type: choice
+        prompt: "In 18:29, what comes straight after the words about believing and disbelieving?"
+        options:
+          - { id: warn, text: "A warning of Fire prepared for wrongdoers.", correct: true, feedback: "Yes. The warning follows at once." }
+          - { id: garden, text: "A description of Gardens with flowing rivers.", feedback: "The Gardens are in verse 31." }
+          - { id: recite, text: "A command to recite what was revealed.", feedback: "That is in verse 27." }
+        unsure: "Think about what the verse says after the choice."
+        hint: "Ask whether the next words promise or warn."
+      - id: qr-g10.u4.cb.2
+        goal: qr-g10.u4.o13
+        kind: meaning
+        rationale: "Meaning of 'none can change His words', lesson 13."
+        type: choice
+        prompt: "What does 18:27 say about the words of the listener's Lord?"
+        options:
+          - { id: change, text: "There is none who can change them.", correct: true, feedback: "Yes. It follows the command to recite." }
+          - { id: hide, text: "They are to be kept from other people.", feedback: "The verse tells him to recite them." }
+          - { id: new, text: "They may be altered when times require.", feedback: "The verse says the opposite." }
+        unsure: "Recall the sentence after the command to recite."
+        hint: "Ask what the verse says no one can do."
+      - id: qr-g10.u4.cb.3
+        goal: qr-g10.u4.o15
+        kind: source
+        show: "q:18:31"
+        rationale: "Naming details of the reward, lesson 15."
+        type: choice
+        prompt: "Which detail is in this verse?"
+        options:
+          - { id: robes, text: "Green robes of finest silk.", correct: true, feedback: "Yes. The verse names green robes of silk and gold embroidery." }
+          - { id: tent, text: "A tent that closes around them.", feedback: "The tent is in the warning of verse 29." }
+          - { id: coin, text: "A silver coin for buying food.", feedback: "The coin belongs to the sleepers' story." }
+        unsure: "Read the verse shown and look for each option."
+        hint: "Ask which option you can find in the words in front of you."
+      - id: qr-g10.u4.cb.4
+        goal: qr-g10.u4.o16
+        kind: apply
+        rationale: "Comparing closing words, lesson 16."
+        type: choice
+        prompt: "An invented chart puts \"fair resting-place\" under 18:29 and \"ill resting-place\" under 18:31. What should the pupil do?"
+        options:
+          - { id: swap, text: "Swap them, since 18:29 warns and 18:31 promises.", correct: true, feedback: "Yes. The ill resting-place belongs to the warning." }
+          - { id: keep, text: "Keep them, since both verses close with the same word.", feedback: "The shared word does not make the judgements interchangeable." }
+          - { id: drop, text: "Remove both, since neither verse judges the place.", feedback: "Both verses judge it, in opposite ways." }
+        unsure: "Which verse speaks of a warning?"
+        hint: "Ask which verse goes with which outcome."
+      - id: qr-g10.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Refusing to judge a person, the unit's likely error."
+        type: choice
+        prompt: "In an invented scene, a student says, \"Since Sam skipped our reading group, verse 28 says avoid him.\" How should you respond?"
+        options:
+          - { id: no, text: "The verse does not let us judge Sam's heart; speak to a trusted adult if worried.", correct: true, feedback: "Yes. You cannot see into a heart, and the verse gives no list of classmates." }
+          - { id: yes, text: "Avoid Sam at once, since the verse says not to obey the heedless.", feedback: "Missing a group is not shown to be heedlessness, and the verse does not name Sam." }
+          - { id: test, text: "Question Sam about his faith and then decide whether to avoid him.", feedback: "Questioning someone to judge their heart goes beyond the passage." }
+        unsure: "Can anyone see what is in another person's heart?"
+        hint: "Ask what the verse can tell you about one classmate."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
