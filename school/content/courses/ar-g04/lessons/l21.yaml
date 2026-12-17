@@ -1,0 +1,135 @@
+id: ar-g04.u6.l21
+unit: ar-g04.u6
+number: 21
+slug: rooms-of-a-home
+title: The house on the card
+question: What are the rooms of a home?
+outcome:
+  id: ar-g04.u6.o1
+  can: match the words for house, kitchen, room and garden to their places on a plan
+minutes: 10
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+  - { id: plan, term: plan, plain: "a drawing of a place, seen from above" }
+  - { id: made-up, term: made-up, plain: "invented for practice; it is not a real place" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card with a drawing
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-house, caption: "A small house." }
+      - type: story
+        text: |
+          A pupil finds a card on a table. It shows a made-up house, drawn from above. Two spaces are inside the walls. One green space is outside. Each space needs a word.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One card has the word {w:matbakh}. Which space do you guess it names?"
+        options:
+          - { id: cook, text: "The space where food is made ready.", correct: true, feedback: "Yes. It means a kitchen, where food is made ready." }
+          - { id: sleep, text: "The space with a bed in it.", feedback: "A good try. This word means a kitchen." }
+          - { id: grass, text: "The green space outside.", feedback: "A good try. This word means a kitchen. The garden has another word." }
+        unsure: "Any guess is fine. The next step shows the words."
+        hint: "Guess first, then look for this word in the list."
+
+  - id: read
+    title: Four words for places
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: made-up
+      - type: text
+        text: |
+          Here are four words. {w:bayt} means a house. It is the whole building where people live in our made-up drawing.
+
+          Inside it you see two spaces. {w:matbakh} is a kitchen. {w:ghurfah} is a room. Outside the walls is {w:hadiqah}, a garden.
+
+          Homes differ. Some have many rooms and some have one. Some have no garden. This card shows only one invented house.
+      - type: gloss
+        term: plan
+      - type: figure
+        asset: ar-g04-u6-home-plan
+      - type: text
+        text: |
+          Look at the card again. Put your finger on the wall around the house. Everything inside belongs to the house. The garden sits outside that wall.
+
+          Look at the Arabic letters you know. The Latin letters help you. Say each word slowly, or ask a grown-up who reads Arabic.
+      - type: words
+        title: Words for this lesson
+        entries: [bayt, matbakh, ghurfah, hadiqah]
+      - type: example
+        title: A worked example
+        setup: "Which word fits the green space on the plan?"
+        moves:
+          - { label: Look, text: "The space is outside the house walls. It has plants drawn in it." }
+          - { label: Think, text: "A space outside with plants is a garden." }
+          - { label: Name, text: "The word is {w:hadiqah}." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put the words on the plan
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now match each clue to a word. Read the clue first. Then look at the four words above.
+      - type: sort
+        id: clues
+        evidence: guided
+        prompt: "Which word fits each clue?"
+        categories:
+          - { id: bayt, label: "{w:bayt}" }
+          - { id: matbakh, label: "{w:matbakh}" }
+          - { id: ghurfah, label: "{w:ghurfah}" }
+          - { id: hadiqah, label: "{w:hadiqah}" }
+        items:
+          - { id: s1, text: "The whole building with walls around it.", category: bayt, feedback: "That is the house." }
+          - { id: s2, text: "The word that names a place for making food.", category: matbakh, feedback: "That is the kitchen." }
+          - { id: s3, text: "A space outside with plants.", category: hadiqah, feedback: "That is the garden." }
+          - { id: s4, text: "A walled space inside, with no cooker.", category: ghurfah, feedback: "That is a room." }
+        hint: "Is the clue about the whole home, a space for food, or plants outside?"
+
+  - id: use
+    title: A different plan
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-room, caption: "A room." }
+      - type: text
+        text: |
+          A second card has a new drawing. One space has walls and a door, but no cooker and no plants. It is inside the house.
+      - type: choice
+        id: fit
+        evidence: independent
+        prompt: "Which word best fits the space with walls and a door, inside the house?"
+        options:
+          - { id: room, text: "{w:ghurfah}", correct: true, feedback: "Yes. A walled space inside a house is a room." }
+          - { id: garden, text: "{w:hadiqah}", feedback: "A garden is outside and has plants. This space is inside." }
+          - { id: house, text: "{w:bayt}", feedback: "That word names the whole house, not one space inside it." }
+        unsure: "Is the space the whole home, a part of it, or outside?"
+        hint: "Ask two things. Is it inside? Does it have a cooker?"
+        reason:
+          prompt: "Why does that word fit?"
+          options:
+            - { id: part, text: "It is a room inside the house, and not the kitchen.", correct: true, feedback: "Yes. This word means a room. A kitchen is a room too, with its own word." }
+            - { id: door, text: "Any space with walls and a door is called a house.", feedback: "The house is the whole building. This is one part of it." }
+        retry:
+          prompt: "A new drawing shows a space outside with flowers and grass. Which word fits?"
+          options:
+            - { id: g, text: "{w:hadiqah}", correct: true, feedback: "Yes. It is outside and has plants." }
+            - { id: r, text: "{w:ghurfah}", feedback: "A room is inside walls. These flowers are outside." }
+            - { id: k, text: "{w:matbakh}", feedback: "A kitchen is for making food, not for flowers." }
+
+recall:
+  - { id: ar-g04.u6.l21.r1, q: "Which word means a house?", a: "{w:bayt} means a house." }
+  - { id: ar-g04.u6.l21.r2, q: "What do {w:matbakh} and {w:hadiqah} mean?", a: "{w:matbakh} is a kitchen. {w:hadiqah} is a garden." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a simple made-up house from above. Draw a kitchen and a room inside. Draw a garden outside. Copy the Latin letters shown for each word into its space.

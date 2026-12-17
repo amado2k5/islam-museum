@@ -1,0 +1,189 @@
+id: ar-g04.u7.l26
+unit: ar-g04.u7
+number: 26
+slug: what-does-ala-mean
+title: On top or inside?
+question: What does {w:ala} mean?
+outcome:
+  id: ar-g04.u7.o2
+  can: choose between {w:ala} and {w:fi} by looking at where a thing is
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+- id: ontop
+  term: on top
+  plain: resting on the upper side of something
+- id: choose
+  term: choose
+  plain: pick the one that fits
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: The book on the table
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ar-g04-pic-book-on-table, caption: "The book is on top of the table." }
+  - type: story
+    text: 'Lina puts her book down on the table. It lies flat on the top, and nothing covers it.
+
+
+      She wants to tell her brother where it is.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which English word tells where the book is?
+    options:
+    - id: 'on'
+      text: On the table.
+      correct: true
+      feedback: Yes. The book rests on the top of the table.
+    - id: in
+      text: In the table.
+      feedback: The book is not inside the table. It lies on the top.
+    - id: under
+      text: Under the table.
+      feedback: Lina put it on the top, not below.
+    unsure: Picture her hand setting the book down.
+    hint: Where does a book lie when you put it down on a table?
+- id: read
+  title: Meet the word for on
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The word {w:ala} means on. It comes before the thing that holds something up. We use {w:ala} for a thing on top. We use {w:fi} for a thing inside.
+  - type: more
+    title: Where this comes from
+    text: "This rule follows Thatcher's Arabic grammar of 1911."
+    source: "w:thatcher-arabic-grammar"
+  - type: gloss
+    term: ontop
+  - type: gloss
+    term: choose
+  - type: words
+    title: Words for this lesson
+    entries:
+    - ala
+    - fi
+    - al-kitab
+    - ala-t-tawilah
+    - ala-l-kursi
+    - ala-s-sarir
+  - type: text
+    text: '{w:ala-t-tawilah} means on the table. {w:ala-l-kursi} means on the chair.
+
+
+      {w:s-al-kitab-ala-t-tawilah} means the book is on the table.
+
+
+      To choose, look at the thing. Is it resting on top? Or is something all around it?
+
+
+      A book on a shelf rests on top. A book in a bag is inside.'
+  - type: text
+    text: 'In {w:ala-t-tawilah}, the l of al is written in Arabic. In speech it joins the next sound. That is why the Latin letters show the ṭ sound twice.'
+  - type: figure
+    asset: ar-g04-u7-in-on
+    caption: One thing is inside. One thing is on top.
+- id: try
+  title: Sort the places
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: A sheet of paper lies on a desk. Which little word fits?
+    moves:
+    - label: Look
+      text: The sheet rests on the top of the desk.
+    - label: Choose
+      text: On top takes {w:ala}.
+    - label: Say
+      text: '{w:s-al-waraqah-ala-l-maktab} means the sheet is on the desk.'
+  - type: sort
+    id: on-or-in
+    evidence: guided
+    prompt: Does each picture need {w:ala} or {w:fi}?
+    categories:
+    - id: 'on'
+      label: '{w:ala}'
+    - id: in
+      label: '{w:fi}'
+    items:
+    - id: i1
+      text: A cup standing on a table.
+      category: 'on'
+      feedback: The cup rests on the top.
+    - id: i2
+      text: A pen shut inside a bag.
+      category: in
+      feedback: The bag is all around the pen.
+    - id: i3
+      text: A bag resting on a chair seat.
+      category: 'on'
+      feedback: The chair holds the bag up on top.
+    - id: i4
+      text: A bed standing in a room.
+      category: in
+      feedback: The room is all around the bed.
+    hint: Is it sitting on top, or is something around it?
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: A new picture comes now. Look first, then choose. Ask where the thing rests, and what is around it.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Omar leaves his cup on his desk. Which words mean on the desk?
+    options:
+    - id: d
+      text: '{w:ala-l-maktab}'
+      correct: true
+      feedback: Yes. It means on the desk.
+    - id: r
+      text: '{w:fi-l-ghurfah}'
+      feedback: This means in the room. The question asks about the desk.
+    - id: c
+      text: '{w:ala-l-kursi}'
+      feedback: This means on the chair. The cup is on the desk.
+    unsure: Which phrase names a desk?
+    hint: Check both the little word and the place.
+    reason:
+      prompt: Why do we use this little word?
+      options:
+      - id: a
+        text: The cup rests on top of the desk.
+        correct: true
+        feedback: Yes. On top takes the word for on.
+      - id: b
+        text: The cup is small, so it takes on.
+        feedback: Size does not choose. Where the thing is does.
+      - id: c
+        text: A desk always takes this word, even for things inside it.
+        feedback: A thing inside a desk would be in, not on.
+    retry:
+      prompt: A cat sleeps on top of a bed. Which words mean on the bed?
+      options:
+      - id: s
+        text: '{w:ala-s-sarir}'
+        correct: true
+        feedback: Yes. It means on the bed.
+      - id: b
+        text: '{w:fi-l-bayt}'
+        feedback: This means in the house, not on the bed.
+      - id: k
+        text: '{w:ala-l-kursi}'
+        feedback: This means on the chair.
+recall:
+- id: ar-g04.u7.l26.r1
+  q: What does {w:ala} mean?
+  a: On.
+- id: ar-g04.u7.l26.r2
+  q: When do you use {w:fi} and not {w:ala}?
+  a: When the thing is inside something.
+paper:
+  title: On and in
+  text: Draw a box. Draw one thing inside it and one thing on top. Write in and on beside them.
