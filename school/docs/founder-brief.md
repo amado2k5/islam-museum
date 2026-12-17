@@ -304,3 +304,5 @@ page of `person/ibn-battuta-muhammad` converts a date of 756 AH to December 1357
 - Islamic History 4 is released on its AI review (17 December 2026). No teacher or historian has read it and no child has tried it. A historian should first check the succession wording and dates.
 
 - Qur'an 4 is released on its AI review (17 December 2026). No teacher or reciter has read it and no child has tried it. A Qur'an teacher should first check the sukun and shaddah lessons.
+
+- Arabic 4 is released on its AI review (17 December 2026). No Arabic teacher has read it and no child has tried it. An Arabic teacher should first check the word list and the gender notes.

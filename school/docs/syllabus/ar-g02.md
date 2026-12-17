@@ -11,11 +11,11 @@ to. Each lesson is 5 to 8 minutes in four steps (Home, Story, Try, My work), wit
 **The plan's cell:** joining letters; short vowels; family words. The learner labels a simple picture.
 **Retrieval from Grade 1:** sounds, isolated letters, greetings. **Left to Grade 3:** long vowels, pronouns, classroom phrases, a two-line introduction.
 
-**Care.** No recitation or letter sound is played, and no Arabic teacher has checked the language. Family words are shown with labelled boxes or belongings, never pictures of people. Letter names are those of the Grade 1 Arabic map (the second ta is "ta (emphatic)", the second ha is "ha (soft)").
+**Care.** No recitation or letter sound is played, and no Arabic teacher has checked the language. Family words are shown with labelled cards and with pictures of made-up people of today (allowed by the founder for Grade 2). Letter names are those of the Grade 1 Arabic map (the second ta is "ta (emphatic)", the second ha is "ha (soft)").
 
 ## Anchors
 
-Words checked against Wright's grammar and Lane's lexicon, read on archive.org (registered when used). Letter forms are vocabulary entries or SVG drawings.
+Words are written in pause form. No dictionary page or grammar book was checked word by word; a few spellings match other Arabic courses of the school. No Arabic teacher has checked them. Letter forms are vocabulary entries or SVG drawings.
 
 ## Unit 1. Letters hold hands
 
@@ -98,12 +98,12 @@ Words checked against Wright's grammar and Lane's lexicon, read on archive.org (
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 21 | What is the word for father? | Match to a labelled box | vocabulary |
-| 22 | What is the word for mother? | Match to a labelled box | vocabulary |
-| 23 | What is the word for brother? | Choose the right box | vocabulary |
-| 24 | What is the word for sister? | Choose the right box | vocabulary |
+| 21 | What is the word for father? | Match to a family picture | vocabulary |
+| 22 | What is the word for mother? | Match to a family picture | vocabulary |
+| 23 | What is the word for brother? | Choose the right picture | vocabulary |
+| 24 | What is the word for sister? | Choose the right picture | vocabulary |
 
-**Investigation (with a grown-up, 10 minutes):** draw a tree of boxes with names. **Check:** A and B, picture or short-phrase choices.
+**Investigation (with a grown-up, 10 minutes):** draw a tree of family cards. **Check:** A and B, picture or short-phrase choices.
 **Likely error:** thinking every family looks the same.
 **Repair:** families are different; all are welcome.
 
@@ -113,10 +113,10 @@ Words checked against Wright's grammar and Lane's lexicon, read on archive.org (
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 25 | What is the word for grandfather? | Choose the box | vocabulary |
-| 26 | What is the word for grandmother? | Choose the box | vocabulary |
-| 27 | What is the word for son? | Match to a small shoe | vocabulary |
-| 28 | What is the word for daughter? | Match to a small shoe | vocabulary |
+| 25 | What is the word for grandfather? | Choose the picture | vocabulary |
+| 26 | What is the word for grandmother? | Choose the picture | vocabulary |
+| 27 | What is the word for son? | Match to the son in a story | vocabulary |
+| 28 | What is the word for daughter? | Match to the daughter in a story | vocabulary |
 
 **Investigation (with a grown-up, 10 minutes):** match things to word cards. **Check:** A and B, picture or short-phrase choices.
 **Likely error:** thinking a word is only for your own family.

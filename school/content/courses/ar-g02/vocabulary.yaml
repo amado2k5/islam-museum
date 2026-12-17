@@ -1,0 +1,207 @@
+id: ar-g02.vocabulary
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+entries:
+- id: alif
+  letter: true
+  ar: ا
+  translit: alif
+  meaning: the first letter
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba
+  letter: true
+  ar: ب
+  translit: bāʾ
+  meaning: the letter ba
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba-start
+  letter: true
+  ar: بـ
+  translit: bāʾ
+  meaning: ba at the start of a word
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba-mid
+  letter: true
+  ar: ـبـ
+  translit: bāʾ
+  meaning: ba in the middle
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba-end
+  letter: true
+  ar: ـب
+  translit: bāʾ
+  meaning: ba at the end
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta
+  letter: true
+  ar: ت
+  translit: tāʾ
+  meaning: the letter ta
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta-start
+  letter: true
+  ar: تـ
+  translit: tāʾ
+  meaning: ta at the start
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta-mid
+  letter: true
+  ar: ـتـ
+  translit: tāʾ
+  meaning: ta in the middle
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta-end
+  letter: true
+  ar: ـت
+  translit: tāʾ
+  meaning: ta at the end
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: mim
+  letter: true
+  ar: م
+  translit: mīm
+  meaning: the letter mim
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: dal
+  letter: true
+  ar: د
+  translit: dāl
+  meaning: the letter dal
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ra
+  letter: true
+  ar: ر
+  translit: rāʾ
+  meaning: the letter ra
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: waw
+  letter: true
+  ar: و
+  translit: wāw
+  meaning: the letter waw
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba-a
+  letter: true
+  ar: بَ
+  translit: ba
+  meaning: ba with the mark a
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta-a
+  letter: true
+  ar: تَ
+  translit: ta
+  meaning: ta with the mark a
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: mim-a
+  letter: true
+  ar: مَ
+  translit: ma
+  meaning: mim with the mark a
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba-i
+  letter: true
+  ar: بِ
+  translit: bi
+  meaning: ba with the mark i
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ba-u
+  letter: true
+  ar: بُ
+  translit: bu
+  meaning: ba with the mark u
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta-i
+  letter: true
+  ar: تِ
+  translit: ti
+  meaning: ta with the mark i
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: ta-u
+  letter: true
+  ar: تُ
+  translit: tu
+  meaning: ta with the mark u
+  verified: Standard letter shape; compared with the alphabet table in Thatcher, Arabic Grammar of the Written Language (1911). No Arabic teacher has checked it.
+- id: bab
+  ar: بَاب
+  translit: bāb
+  meaning: a door
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it. Its letters and inner marks match the same word in ar-g03 and ar-g06.
+- id: kitab
+  ar: كِتَاب
+  translit: kitāb
+  meaning: a book
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it. Its letters and inner marks match the same word in ar-g03 and ar-g06.
+- id: kub
+  ar: كُوب
+  translit: kūb
+  meaning: a cup
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: bayt
+  ar: بَيْت
+  translit: bayt
+  meaning: a house
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it. Its letters and inner marks match the same word in ar-g08.
+- id: ab
+  ar: أَب
+  translit: ab
+  meaning: a father
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: umm
+  ar: أُمّ
+  translit: umm
+  meaning: a mother
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: akh
+  ar: أَخ
+  translit: akh
+  meaning: a brother
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: ukht
+  ar: أُخْت
+  translit: ukht
+  meaning: a sister
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: jadd
+  ar: جَدّ
+  translit: jadd
+  meaning: a grandfather
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: jaddah
+  ar: جَدَّة
+  translit: jaddah
+  meaning: a grandmother
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: ibn
+  ar: اِبْن
+  translit: ibn
+  meaning: a son
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: bint
+  ar: بِنْت
+  translit: bint
+  meaning: a daughter
+  verified: A common Modern Standard Arabic word, written in its pause form (without the case ending), as the child is asked to say it. No dictionary page was opened for it. No Arabic teacher has checked it.
+- id: dhal
+  letter: true
+  ar: ذ
+  translit: dhāl
+  meaning: the letter dhal
+  verified: Name and order read on 16 Dec 2026 in the text layer of the archive.org scan of Thatcher (1911), which is garbled; U+0630 ARABIC LETTER THAL checked by script. Shape description from the AI writer's general knowledge. No Arabic teacher has checked it.
+- id: zay
+  letter: true
+  ar: ز
+  translit: zāy
+  meaning: the letter zay
+  verified: Name and order read on 16 Dec 2026 in the text layer of the archive.org scan of Thatcher (1911), which is garbled; U+0632 ARABIC LETTER ZAIN checked by script. Shape description from the AI writer's general knowledge. No Arabic teacher has checked it.

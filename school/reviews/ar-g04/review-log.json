@@ -1,0 +1,892 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g04",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "ChatGPT and Gemini reviewed the whole draft. Findings were settled by AI workers of the same model as the signing AI; ChatGPT was sent the revised PDF to check its high findings, and the points it found still open and five new ones were then settled or explained.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": "365",
+  "committed": false
+ },
+ "request": "Course ar-g04. Please review the whole attached draft school course strictly, all 365 pages, before any human reviewer sees it. It is Arabic for Grade 4 (children of about 9 or 10, in English), \"This is my school\": Modern Standard Arabic nouns and their gender, hadha and hadhihi, fi and ala, places at school and home, a labelled tour. Arabic words are shown with Latin letters and a meaning; there is no recording. Drafted by an AI; no Arabic teacher or scholar has reviewed it and no child has tried it. Pictures were made with an AI tool; diagrams are drawn in code. The grey line above each page gives the record id. Find every issue: wrong Arabic spelling, vowel marks, transliteration, gender, meaning, case ending or phrase (look at the page image before reporting an Arabic fault, since PDF text extraction can reorder Arabic); grammar claims that are false or too broad; verses or translations shown in check questions that are wrong or confusing for this course; wrong answer keys, two defensible answers, giveaway hints, silly wrong options; contradictions; anything a child of 9 or 10 cannot follow alone; lessons too long or needing a missing skill; anything frightening, shaming or personal; every picture (does it show the word it teaches, could it be misread, any person or writing); does it start from Grade 3 (long vowels, pronouns, classroom phrases) and stop before Grade 5 (nominal sentences as a topic, past verbs, routines). Head each finding exactly like '### AR-G04-001 — High' (severities Critical, High, Medium, Low) with record id, quoted words, evidence and proposed fix. Write them in the chat. Start with a table of counts and say how many of the 365 pages you read; if not all, say which remain. Do not approve the course.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g04/chatgpt-review-2026-12-17.md",
+   "passes": "The whole PDF of 365 pages (it said it used text extraction and looked at chosen page images), then the revised PDF of 370 pages for its high findings.",
+   "said_it_did_not": "approve the course, verify every Arabic verse or test the website",
+   "findings": {
+    "critical": 0,
+    "high": 19,
+    "medium": 38,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 55,
+    "rejected": 2,
+    "deferred-low": 7
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g04/gemini-review-2026-12-17.md",
+   "passes": "The PDF in three parts, then pages 334 to 365; it said it had read 365 of 365.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 5,
+    "medium": 8,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 7,
+    "rejected": 6,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G04-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u7 check B",
+   "summary": "18:7 shows \"in the earth\" but the item asks for \"on\".",
+   "decision": "fixed",
+   "change": "Replaced with q:12:93 (\"on my father's face\"), with child gloss.",
+   "verified": "translation-corrections.yaml (18:7 printed reading) and snapshot 12:93 en/Arabic"
+  },
+  {
+   "id": "AR-G04-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u3 check B",
+   "summary": "2:2 used to teach 'this'.",
+   "decision": "fixed",
+   "change": "Replaced with 96:4 (pen); options are the pen, book and chair sentences; 'teacheth' glossed.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u8 check B",
+   "summary": "\"This House\" is not \"this is a house\".",
+   "decision": "fixed",
+   "change": "u8.cb.3 now asks only which course word means house; says it is the Sacred House.",
+   "verified": "snapshot 106:3"
+  },
+  {
+   "id": "AR-G04-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u7, u8",
+   "summary": "Model sentences shown as separate words.",
+   "decision": "fixed",
+   "change": "Model sentences in u7/u8 already use s- entries; remaining side-by-side tokens are wrong options only. Second pass: the question is now one right-to-left unit; long mixed lines may still wrap in the review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l21",
+   "summary": "Child told Arabic letters are not needed yet.",
+   "decision": "fixed",
+   "change": "Now: Look at the Arabic letters you know. The Latin letters help you. Second pass: one refresher now recalls long vowels from earlier reading.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l17",
+   "summary": "Transliteration marks unexplained.",
+   "decision": "fixed",
+   "change": "l17 note now covers long line, dotted s and the hamzah mark. A course-wide reference card is the lead's. Second pass: the adult guide now explains the letter pairs, the dotted letters and the two marks.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u7.l25-l28",
+   "summary": "Changing word endings not explained.",
+   "decision": "fixed",
+   "change": "l25 says Arabic sometimes changes the little sound at the end of a word. Second pass: lesson 19 and the adult guide say the last sound may drop when a speaker stops.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l17, u6.l22",
+   "summary": "Round ta taught as the Latin ending atun.",
+   "decision": "fixed",
+   "change": "l17 and l22 call it an Arabic letter and use {w:round-ta} for how it sounds here. Second pass: the word list needs a vowel mark on every entry, so the letter is shown with one; the text says the sound is not the letter.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5-u6",
+   "summary": "Ending treated as conclusive for gender.",
+   "decision": "fixed",
+   "change": "l17, l18, l20, l22 and u5 hints now say the ending is a clue and to check the word list. Second pass: the podcast now says the word list gives the kind.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5-u6 vocabulary",
+   "summary": "No gender column in the word list.",
+   "decision": "rejected",
+   "change": "The meaning of every noun in vocabulary.yaml already states masculine or feminine, so the list the child checks has it.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors.",
+   "reason": "The meaning of every noun in vocabulary.yaml already states masculine or feminine, so the list the child checks has it."
+  },
+  {
+   "id": "AR-G04-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u8",
+   "summary": "Demonstrative rule too broad.",
+   "decision": "fixed",
+   "change": "\"For one thing\" added in l30 and the u8 summary. Second pass: the podcast rule now says for one thing.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l12",
+   "summary": "Answer is not a simple replacement of 'what'.",
+   "decision": "fixed",
+   "change": "Rewritten: question starts with what; answer starts with hadha then the noun.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u7.l26",
+   "summary": "Lifting test for in/on is false.",
+   "decision": "fixed",
+   "change": "Removed. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u8.l31",
+   "summary": "Empty table shown for a book on a table.",
+   "decision": "fixed",
+   "change": "Figure is now pic-book-on-table. Checked in the revised record and the rebuilt review copy.",
+   "verified": "l31, pics register"
+  },
+  {
+   "id": "AR-G04-015",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u8.l31",
+   "summary": "Caption names a cup and chair that are not pictured.",
+   "decision": "fixed",
+   "change": "Figure is now pic-cup-on-table, caption \"The cup is on the table.\"",
+   "verified": "l31, pics register"
+  },
+  {
+   "id": "AR-G04-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u8.l32",
+   "summary": "Caption names a bag not pictured.",
+   "decision": "fixed",
+   "change": "Caption now describes the garden only. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-017",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.exhibition",
+   "summary": "Model answers did not meet their own rubric.",
+   "decision": "fixed",
+   "change": "The clear model now names three places and where one thing is; the strong model names three places in order and uses both in and on.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "AR-G04-018",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g04.u7.l28",
+   "summary": "Picture shows book on bed, model says table.",
+   "decision": "fixed",
+   "change": "Model sentence is s-al-kitab-ala-s-sarir; independent item now a cup in a kitchen so the picture does not answer it.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u7, u8 checks",
+   "summary": "Checks answerable without Arabic.",
+   "decision": "fixed",
+   "change": "Each u7/u8 form has at least two items needing Arabic without gloss; hints no longer give answers. Second pass: Latin letters stay beside Arabic words by the design of this school; checks use pictures and meaning options where they can.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u7.l25-l26",
+   "summary": "Article sound changes unexplained.",
+   "decision": "fixed",
+   "change": "l25: al drops the last n; l26: l of al joins the next sound.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8 check B",
+   "summary": "Sacred House used as an ordinary house.",
+   "decision": "fixed",
+   "change": "Prompt identifies the Sacred House in Makkah.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8 check A",
+   "summary": "Verse form differs from the list form.",
+   "decision": "fixed",
+   "change": "u8.ca.3 feedback says it is the same pen word in another form.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5 checks",
+   "summary": "Verse garden word differs, wording vague.",
+   "decision": "fixed",
+   "change": "u5 ca.3 and cb.3 say the verse uses a different or another word.",
+   "verified": "Read 18:32 and 18:33 in quran.snapshot.json."
+  },
+  {
+   "id": "AR-G04-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u7 check A",
+   "summary": "30:18 uses fi beyond containment.",
+   "decision": "fixed",
+   "change": "Feedback says the word has other uses; course practises place.",
+   "verified": "snapshot 30:18"
+  },
+  {
+   "id": "AR-G04-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7, u8 check Q3",
+   "summary": "Hard verse English.",
+   "decision": "fixed",
+   "change": "Added child glosses for 30:18 and 12:93; verse text unchanged.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l17",
+   "summary": "Noun definition treated as complete.",
+   "decision": "fixed",
+   "change": "Gloss now begins: in this course. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04 refreshers",
+   "summary": "Run can also be a noun.",
+   "decision": "fixed",
+   "change": "The card now offers a door and to run, and asks which names a thing.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "AR-G04-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21",
+   "summary": "Implies a kitchen is not a room.",
+   "decision": "fixed",
+   "change": "Feedback says a kitchen is a room too, with its own word.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8.l29",
+   "summary": "saff glossed only as a class.",
+   "decision": "fixed",
+   "change": "l29 says saff means the classroom in this tour; the vocabulary gloss is for the lead.",
+   "verified": "l29, vocabulary.yaml"
+  },
+  {
+   "id": "AR-G04-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u2.l7",
+   "summary": "dar and bayt overlap in meaning.",
+   "decision": "fixed",
+   "change": "l7 says both can name a place to live; their kinds differ.",
+   "verified": "Read lessons l01-l08, units u1-u2 and vocabulary.yaml; ran tools/check.mjs (0 errors, 0 warnings)."
+  },
+  {
+   "id": "AR-G04-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l14",
+   "summary": "Feminine question never introduced.",
+   "decision": "fixed",
+   "change": "l14 shows asking with ma then hadhihi about the bag.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "The title promised my school, which the course does not teach.",
+   "decision": "fixed",
+   "change": "The course is renamed A tour of a school.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "AR-G04-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u7.l27",
+   "summary": "Word order stated as the only one.",
+   "decision": "fixed",
+   "change": "Says Arabic has other orders; keep thing first in the practised sentence.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u7.l25",
+   "summary": "fi presented as new after unit 6.",
+   "decision": "fixed",
+   "change": "l25 says the child met these phrases at home.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8.l32",
+   "summary": "Desk may also be a table.",
+   "decision": "fixed",
+   "change": "Feedback refers to the course word, not to the object.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l10",
+   "summary": "Pointing counted as a grammatical step.",
+   "decision": "fixed",
+   "change": "Pointing step removed from the order; items are hadha, noun, stop.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8.l29, check A",
+   "summary": "Tour start stated universally.",
+   "decision": "fixed",
+   "change": "Scoped to the made-up school plan. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7, u8",
+   "summary": "Implausible distractors.",
+   "decision": "fixed",
+   "change": "Replaced \"longest choice\", \"longest word\", \"nicest place\", \"only pointing\" with plausible beginner errors.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6 check A",
+   "summary": "Answerable from English order alone.",
+   "decision": "fixed",
+   "change": "ca.4 now gives the row in Arabic words without gloss.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u2.cb.4",
+   "summary": "Guess-then-check order is presented as the only way.",
+   "decision": "fixed",
+   "change": "Prompt and reason now refer to lesson 8's guessing way.",
+   "verified": "Read lessons l01-l08, units u1-u2 and vocabulary.yaml; ran tools/check.mjs (0 errors, 0 warnings)."
+  },
+  {
+   "id": "AR-G04-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "all lessons",
+   "summary": "Durations untested.",
+   "decision": "rejected",
+   "change": "authoring.md 11.1 says the numbers are a design and no child has tried them; no basis for other figures.",
+   "verified": "docs/authoring.md",
+   "reason": "authoring.md 11.1 says the numbers are a design and no child has tried them; no basis for other figures."
+  },
+  {
+   "id": "AR-G04-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8.l29, inv",
+   "summary": "Order omits a stop; entrance not required.",
+   "decision": "fixed",
+   "change": "Order has all five stops; investigation asks for the entrance word at stop 1.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5 investigation",
+   "summary": "Space D missing from required labels.",
+   "decision": "fixed",
+   "change": "Prompt asks to copy the D label too; model includes D.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04-u1-bag.svg, ar-g04-u1-desk.svg",
+   "summary": "Drawn pen looks like a pencil.",
+   "decision": "fixed",
+   "change": "Redrew the pen with cap, clip and small tip.",
+   "verified": "Rendered both SVGs and looked at them."
+  },
+  {
+   "id": "AR-G04-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l16",
+   "summary": "Ruler picture has no marks.",
+   "decision": "fixed",
+   "change": "l16 figure changed to the school bag (a noun of that lesson). The ruler picture is still used outside my lessons.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l18",
+   "summary": "School picture looks like a house.",
+   "decision": "fixed",
+   "change": "Removed the figure from l18; classroom picture and diagram remain.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l11",
+   "summary": "Red notebook looks like a book.",
+   "decision": "fixed",
+   "change": "l11 figure changed to the cup. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l15",
+   "summary": "Sun picture is abstract.",
+   "decision": "fixed",
+   "change": "Picture kept (cannot redraw); caption says a simple drawing, a yellow circle.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.podcast",
+   "summary": "In my bag was given for in the bag.",
+   "decision": "fixed",
+   "change": "The learner now says in the bag. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "AR-G04-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.podcast",
+   "summary": "The podcast used a second, plain spelling of Arabic sounds.",
+   "decision": "fixed",
+   "change": "The script now uses the same marked Latin letters as the word list; say-it guides remain in the pronunciation list.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "AR-G04-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources register",
+   "summary": "The register did not name Grade 4 for its sources.",
+   "decision": "fixed",
+   "change": "Both entries now name Arabic 4 and say what was checked and when.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "AR-G04-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8 stop cards",
+   "summary": "Colour convention inconsistent.",
+   "decision": "fixed",
+   "change": "Masculine cards teal, feminine gold, written labels kept; l30 text and alt updated.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-053",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l14",
+   "summary": "Bag is not on a hook.",
+   "decision": "deferred-low",
+   "change": "Low finding, not required for release; a change was made all the same: Caption and story changed (shared decision on captions).",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-054",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ar-g04.u7.l25",
+   "summary": "Story closes the bag, picture shows it open.",
+   "decision": "deferred-low",
+   "change": "Low finding, not required for release; a change was made all the same: Sami leaves the bag open (shared brief).",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-055",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ar-g04.u8.l30",
+   "summary": "Door picture for entrance.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-056",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ar-g04.u2.l7",
+   "summary": "'a sun' is unnatural English.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read lessons l01-l08, units u1-u2 and vocabulary.yaml; ran tools/check.mjs (0 errors, 0 warnings)."
+  },
+  {
+   "id": "AR-G04-057",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u4 investigation",
+   "summary": "Two coloured pencils required.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "AR-G04-058",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u6 lessons",
+   "summary": "Duplicated Without a screen heading.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "AR-G04-059",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "review PDF",
+   "summary": "PDF headers and layout.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "AR-G04-R2-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u8",
+   "summary": "The model answer lacked the entrance the task asks for.",
+   "decision": "fixed",
+   "change": "The model now begins with this is an entrance.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "AR-G04-R2-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u2",
+   "summary": "The verse word differs by more than the article.",
+   "decision": "fixed",
+   "change": "The question now says the word is in another form with the added.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "AR-G04-R2-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04 adults, u7.l26",
+   "summary": "The pronunciation note was inaccurate about two sounds.",
+   "decision": "fixed",
+   "change": "The catch mark is now explained as in uh-oh and the doubled letter is the dotted t.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "AR-G04-R2-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u6.l21",
+   "summary": "A kitchen is also a room, so two answers fitted.",
+   "decision": "fixed",
+   "change": "The clue now asks for the word that names a place for making food.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "AR-G04-R2-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g04.u7",
+   "summary": "Unfamiliar English in the verse question.",
+   "decision": "fixed",
+   "change": "The question now explains seer. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "G-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g04",
+   "summary": "The round ta taught by the sound atun alone.",
+   "decision": "fixed",
+   "change": "l25 says the round ta is still there although the sound changes.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "G-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g04",
+   "summary": "Verse 18:7 says in the earth, not on.",
+   "decision": "fixed",
+   "change": "Same fix as AR-G04-001. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "G-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g04",
+   "summary": "Endings and the article change without explanation.",
+   "decision": "fixed",
+   "change": "Short notes in l25 and l26. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "G-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g04",
+   "summary": "Arabic marks must be checked in the source files.",
+   "decision": "rejected",
+   "change": "Based on PDF extraction; vocalised text lives only in vocabulary.yaml (lead) and human review is already declared as none.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors.",
+   "reason": "Based on PDF extraction; vocalised text lives only in vocabulary.yaml (lead) and human review is already declared as none."
+  },
+  {
+   "id": "G-005",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "Latin letters are written in more than one way.",
+   "decision": "rejected",
+   "change": "Lessons use vocabulary tokens, so they are consistent; the podcast is the lead's.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors.",
+   "reason": "Lessons use vocabulary tokens, so they are consistent; the podcast is the lead's."
+  },
+  {
+   "id": "G-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04.u5",
+   "summary": "Saff may mean a row or class rather than a room.",
+   "decision": "fixed",
+   "change": "l29 says it means the classroom in this tour; vocabulary gloss is for the lead.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "G-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "Long a in hadha is heard but not written.",
+   "decision": "fixed",
+   "change": "One sentence added in each. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "G-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "The same verses are reused in checks.",
+   "decision": "rejected",
+   "change": "Both fit their items; the finding makes the swap optional. u7 now uses 12:93.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs",
+   "reason": "Both fit their items; the finding makes the swap optional. u7 now uses 12:93."
+  },
+  {
+   "id": "G-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "Home and house may confuse.",
+   "decision": "fixed",
+   "change": "Added a memory tip: remember dar with sun and earth.",
+   "verified": "Read lessons l01-l08, units u1-u2 and vocabulary.yaml; ran tools/check.mjs (0 errors, 0 warnings)."
+  },
+  {
+   "id": "G-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "Picture register not yet read.",
+   "decision": "rejected",
+   "change": "Answered by its second pass, which read all 365 pages; nothing in it asks for a change.",
+   "verified": "Read in the revised course records.",
+   "reason": "Answered by its second pass, which read all 365 pages; nothing in it asks for a change."
+  },
+  {
+   "id": "G-011",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g04",
+   "summary": "Guessing before teaching may feel like failing.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Opened the u5/u6 lessons, unit files, SVGs, vocabulary.yaml and the findings; check.mjs has 0 errors."
+  },
+  {
+   "id": "G-012",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g04.u4.l16",
+   "summary": "The ruler picture had no marks.",
+   "decision": "deferred-low",
+   "change": "Low finding, not required for release; a change was made all the same: The ruler was redrawn with measuring lines and no numbers.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "G-013",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g04",
+   "summary": "Lengths and level are suitable.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u7/u8 lessons, units, SVGs, registers; node tools/check.mjs"
+  },
+  {
+   "id": "G-014",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g04",
+   "summary": "Vowel marks in the vocabulary looked wrong.",
+   "decision": "rejected",
+   "change": "The word list file was read by script: al-maktabah and ala-l-maktab carry a fatha on the mim; the fault is in PDF text extraction.",
+   "verified": "Read in the revised course records.",
+   "reason": "The word list file was read by script: al-maktabah and ala-l-maktab carry a fatha on the mim; the fault is in PDF text extraction."
+  },
+  {
+   "id": "G-015",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04",
+   "summary": "Latin letter marks looked inconsistent.",
+   "decision": "rejected",
+   "change": "The word list spells these with the right macrons and dots; comma and cedilla shapes come from PDF text extraction.",
+   "verified": "Read in the revised course records.",
+   "reason": "The word list spells these with the right macrons and dots; comma and cedilla shapes come from PDF text extraction."
+  },
+  {
+   "id": "G-016",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g04 pictures",
+   "summary": "The ruler picture conflicts with its word.",
+   "decision": "fixed",
+   "change": "The ruler was redrawn with measuring lines and no numbers.",
+   "verified": "Read lessons l09-l16, units u3-u4, their SVGs, vocabulary.yaml, quran.snapshot.json; check.mjs: 0 errors, 0 warnings"
+  },
+  {
+   "id": "G-017",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g04",
+   "summary": "Sources list holds other courses.",
+   "decision": "deferred-low",
+   "change": "Low finding; it is the school's one shared Sources page.",
+   "verified": "Read in the revised course records."
+  },
+  {
+   "id": "G-018",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g04",
+   "summary": "Picture checks pending.",
+   "decision": "deferred-low",
+   "change": "Low finding; the pending check is true and stays stated.",
+   "verified": "Read in the revised course records."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

@@ -1,0 +1,141 @@
+id: ih-g05.u1.l3
+unit: ih-g05.u1
+number: 3
+slug: how-we-know
+title: Clues from long ago
+question: How do we know about a time long ago?
+outcome:
+  id: ih-g05.u1.o3
+  can: sort kinds of evidence and say one thing a piece can and cannot show
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+  - { id: evidence, term: evidence, plain: "something left or passed on that helps us find out what happened" }
+  - { id: inscription, term: inscription, plain: "writing cut or set on a hard surface, such as stone or a wall" }
+  - { id: archaeology, term: archaeology, plain: "the study of things left in the ground and old sites" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A question at the table
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Amina asks, "How can anyone know what happened in the Umayyad time? It was long ago."
+
+          Her uncle puts a few things on the table. "Clues like these are still here," he says. These are stand-ins, not real old things.
+      - type: figure
+        asset: ih-g05-pic-clue-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which could be a clue about a time long ago?
+        options:
+          - { id: all, text: "A coin, a wall with writing, or a later book.", correct: true, feedback: "Yes. Historians use several kinds of clue." }
+          - { id: book, text: "Only a book, because books hold all the facts.", feedback: "Books help, but coins and writing on walls help too." }
+          - { id: none, text: "Nothing, because no one alive saw it.", feedback: "No one saw it, but clues can still be read." }
+        unsure: "Think about what stays behind when people are gone."
+        hint: "Which things can last a very long time?"
+  - id: read
+    title: Kinds of clue
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Something that helps us find out what happened is called *evidence*. For the Umayyad time, historians use several kinds.
+
+          One kind is coins. Another is an *inscription*, writing set on a wall or stone. *Archaeology* studies things found in the ground. Writers who were not Muslims also wrote about the time. And there are reports written down later.
+
+          Much of the written history was made after the Umayyad time. Some scholars doubt that every detail can be rebuilt from it. Coins, inscriptions and non-Muslim writings usually confirm the basic points.
+
+          Any clue can be wrong. When two separate clues agree, we can trust that point more.
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: inscription
+      - type: gloss
+        term: archaeology
+      - type: figure
+        asset: ih-g05-u1-clue-kinds
+      - type: text
+        text: |
+          Here are some real clues. Inside the Dome of the Rock, long writing in gold mosaic gives the year 72 AH. A gold coin in a museum is listed as 79 AH. At Kufa, a site studied since 1938, people have found pottery, glass and coins.
+
+          A clue has limits. A coin cannot tell us what one person bought with it.
+      - type: example
+        title: A worked example
+        setup: "You see a gold coin in a museum case."
+        moves:
+          - { label: What kind, text: "A coin." }
+          - { label: What it can show, text: "The writing on it and the year the museum lists." }
+          - { label: What it cannot show, text: "What one person bought with it." }
+      - type: more
+        title: The oldest kind is not always the best
+        source: "w:museum-records"
+        text: |
+          A papyrus receipt dated 643 CE is one small clue. It shows the Hijri year 22. A small clue can still be very useful.
+  - id: try
+    title: Sort the clues
+    minutes: 3
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Which kind of evidence is each one?
+        categories:
+          - { id: coin, label: "Coin" }
+          - { id: wall, label: "Inscription" }
+          - { id: ground, label: "Found at a site" }
+        items:
+          - { id: i1, text: "A gold dinar listed as 79 AH.", category: coin, feedback: "A dinar is a gold coin." }
+          - { id: i2, text: "A long writing inside the Dome of the Rock.", category: wall, feedback: "Writing on a building is an inscription." }
+          - { id: i3, text: "Pottery found at the site of Kufa.", category: ground, feedback: "Archaeology studies it. A coin found at a site would fit two groups." }
+          - { id: i4, text: "Glass found at the site of Kufa.", category: ground, feedback: "This is another find from the site." }
+        hint: "Ask what each clue is, or where it was found."
+      - type: choice
+        id: check-two
+        evidence: guided
+        prompt: A later book gives a year, and a coin gives the same year. Why does that help?
+        options:
+          - { id: two, text: "Two different kinds of clue agree.", correct: true, feedback: "Yes. If neither copied the other, we can trust that point more." }
+          - { id: prove, text: "It proves every other detail in the book is true.", feedback: "It supports that year only. Other details need their own clues." }
+          - { id: coin, text: "Coins are always right and books are always wrong.", feedback: "Both can help. Each has limits." }
+        unsure: "Is it better to have one clue or two that agree?"
+        hint: "Think about the word agree."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf finds a label that says a bowl was dug up at an old town site. He wants to say who drank from it.
+      - type: choice
+        id: bowl
+        evidence: independent
+        prompt: What can Yusuf honestly say?
+        options:
+          - { id: find, text: "The bowl was found at the site. We cannot tell who used it.", correct: true, feedback: "Yes. He keeps to what the find can show." }
+          - { id: who, text: "A rich family used it for every meal.", feedback: "Nothing here says who used it or how often." }
+          - { id: nothing, text: "A bowl is not evidence of anything at all.", feedback: "A find is a clue. It just has limits." }
+        reason:
+          prompt: Why is that the fair answer?
+          options:
+            - { id: limit, text: "A clue shows some things and not others.", correct: true, feedback: "Yes. Each clue has a limit." }
+            - { id: old, text: "Old things never tell the truth.", feedback: "Old things can tell a lot. Just not everything." }
+            - { id: book, text: "Only written words are real clues.", feedback: "Objects are clues too." }
+        unsure: "What would you need to know to say who used it?"
+        hint: "Separate what was found from what is guessed."
+        retry:
+          prompt: "Another one. A coin has a ruler's name on it. Which is fair to say?"
+          options:
+            - { id: name, text: "The coin carries that name.", correct: true, feedback: "Yes. That is what the coin shows." }
+            - { id: kind, text: "The ruler was kind to everyone.", feedback: "A name on a coin says nothing about kindness." }
+            - { id: made, text: "The ruler made the coin with his own hands.", feedback: "A name does not show who made it." }
+recall:
+  - { id: ih-g05.u1.l3.r1, q: "Name three kinds of evidence from the lesson.", a: "Any three: coins, inscriptions, archaeology, writings by non-Muslims, and reports written down later." }
+  - { id: ih-g05.u1.l3.r2, q: "What can a coin not tell us?", a: "For example, what one person bought with it." }
+paper:
+  title: A clue card
+  text: |
+    Fold a sheet into three parts. Write at the top: Coin, Inscription and Archaeology. Under each, write one example from the lesson. Then add one thing each clue cannot show. Show your card to a grown-up you trust and explain one part.

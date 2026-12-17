@@ -1,0 +1,134 @@
+id: ar-g04.u8.l29
+unit: ar-g04.u8
+number: 29
+slug: where-a-tour-starts
+title: "Start at the door in"
+question: "Where does our tour start?"
+outcome:
+  id: ar-g04.u8.o1
+  can: "put the stops of a school tour in order, starting at the entrance"
+minutes: 10
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+  - { id: tour, term: tour, plain: "a walk that shows places one at a time" }
+  - { id: stop, term: stop, plain: "a place where the tour pauses" }
+  - { id: plan, term: plan, plain: "a drawing of places seen from above" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A visitor arrives
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-school-building, caption: "A made-up school." }
+      - type: story
+        text: |
+          A visitor comes to a made-up school. A pupil wants to show the places. The school has a classroom, a library, a yard and a garden. Which place should come first?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "A visitor comes to the door of this made-up school. Where do you guess the tour should start?"
+        options:
+          - { id: door, text: "At the entrance, where the visitor comes in.", correct: true, feedback: "Yes. The visitor is already there, so the walk begins there." }
+          - { id: far, text: "At the far garden, because it is pretty.", feedback: "A pretty place is a nice stop. The visitor would have to walk there before the tour began." }
+          - { id: any, text: "In the middle of the school, at any door.", feedback: "The visitor has not reached the middle yet. Think about where the visitor stands now." }
+        unsure: "Think about where the visitor is standing."
+        hint: "Which place does the visitor reach first?"
+  - id: read
+    title: Read the plan
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-library, caption: "One stop on the tour." }
+      - type: text
+        text: |
+          A tour is a walk that shows places one at a time. Each place where you pause is a stop.
+
+          In this tour, the word {w:saff} means the classroom.
+
+          A plan is a drawing seen from above. This plan has five stops. The arrows show which way to walk.
+
+          The first stop is the entrance. Its word is {w:madkhal}. Then follow the arrows, one stop at a time.
+      - type: text
+        text: |
+          A guide wants the visitor to feel at ease. So the guide does not jump about the school. The walk goes in one order, from a clear start.
+
+          The plan helps in two ways. It shows where each stop is. It also shows which stop comes next. You do not need to remember it all. You only follow the next arrow.
+      - type: gloss
+        term: tour
+      - type: gloss
+        term: stop
+      - type: gloss
+        term: plan
+      - type: figure
+        asset: ar-g04-u8-plan
+      - type: words
+        title: The five stops
+        entries: [madkhal, saff, maktabah, fina, hadiqah]
+      - type: example
+        title: A worked example
+        setup: "Where does the tour go after stop 1?"
+        moves:
+          - { label: Find it, text: "Find stop 1. It is the entrance, {w:madkhal}." }
+          - { label: Follow, text: "Put your finger on the arrow that leaves it." }
+          - { label: Name it, text: "The arrow reaches stop 2. It is the class, {w:saff}." }
+      - type: more
+        title: Where this comes from
+        text: "The words and forms used here are checked against Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Order the stops
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Before you start a tour, look at the whole plan once. Then put your finger on stop 1. Keep your finger moving along the arrows as you talk.
+      - type: order
+        id: route
+        evidence: guided
+        prompt: "Put the stops in the order of the arrows."
+        items:
+          - { id: yard, text: "{w:fina}" }
+          - { id: entrance, text: "{w:madkhal}" }
+          - { id: library, text: "{w:maktabah}" }
+          - { id: class, text: "{w:saff}" }
+          - { id: garden, text: "{w:hadiqah}" }
+        orders:
+          - [entrance, class, library, yard, garden]
+        why: "The arrows go from the entrance to the class, then the library, the yard and then the garden."
+        hint: "Start at stop 1 and follow one arrow at a time."
+  - id: own
+    title: Give a reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: next
+        evidence: independent
+        prompt: "The visitor is at the library. Which stop comes next?"
+        options:
+          - { id: yard, text: "{w:fina}", correct: true, feedback: "Yes. The arrow from the library goes to the yard, stop 4." }
+          - { id: class, text: "{w:saff}", feedback: "That is the stop before the library. Look at the arrow that leaves it." }
+          - { id: garden, text: "{w:hadiqah}", feedback: "The garden is later. One stop comes between." }
+        unsure: "Find the library. Then follow its arrow."
+        hint: "Which arrow starts at stop 3?"
+        reason:
+          prompt: "Pick the reason card for your answer."
+          options:
+            - { id: arrow, text: "The arrow from stop 3 ends there.", correct: true, feedback: "Yes. The plan gives the order." }
+            - { id: pretty, text: "Every school puts the yard beside the library.", feedback: "Schools differ. Follow the arrows on this plan." }
+            - { id: big, text: "The yard is outside, and outside stops come next.", feedback: "Being outside does not set the order. The arrows do." }
+        retry:
+          prompt: "Now the visitor is at the yard. Which stop comes next?"
+          options:
+            - { id: garden, text: "{w:hadiqah}", correct: true, feedback: "Yes. Stop 5 follows stop 4." }
+            - { id: library, text: "{w:maktabah}", feedback: "The visitor has just left that stop. Follow the arrow forward." }
+            - { id: entrance, text: "{w:madkhal}", feedback: "That is the start. The arrow from the yard goes elsewhere." }
+
+recall:
+  - { id: ar-g04.u8.l29.r1, q: "Where does our made-up school tour start?", a: "At the entrance, {w:madkhal}." }
+  - { id: ar-g04.u8.l29.r2, q: "What shows the order of the stops?", a: "The arrows on the plan." }
+
+paper:
+  title: Draw a plan
+  text: |
+    Draw five boxes for a made-up school. Number them 1 to 5. Join them with arrows. Write entrance in box 1. Trace the walk with your finger.

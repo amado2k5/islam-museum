@@ -1,0 +1,191 @@
+id: ih-g05.u7.l25
+unit: ih-g05.u7
+number: 25
+slug: what-is-kalila-and-dimna
+title: A book of animal tales
+question: What is Kalila and Dimna?
+outcome:
+  id: ih-g05.u7.o25
+  can: say that Kalila and Dimna began as stories and was translated into Arabic
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: fable
+  term: fable
+  plain: a short story, often with animals, that teaches something
+- id: translate
+  term: translate
+  plain: to express the meaning of words in another language
+sources:
+- w:museum-records
+- w:iis-kalila-wa-dimna
+steps:
+- id: open
+  title: A plain book
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Noor sees a book on a friend's table. The title says Kalila and Dimna.
+
+      "Is it about two children?" she wonders. Her aunt says the two names belong to jackals. A jackal is a wild animal, a bit like a fox.
+  - type: figure
+    asset: ih-g05-pic-story-book
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What kind of book do you think this is?
+    options:
+    - id: tales
+      text: A book of animal stories that teach something.
+      correct: true
+      feedback: Yes. It is a book of animal tales about choices and advice.
+    - id: science
+      text: A science book about how jackals live in the wild.
+      feedback: The jackals are characters in stories. It is not a book of facts about wild animals.
+    - id: diary
+      text: A diary that two children wrote about their pets.
+      feedback: Kalila and Dimna are the names of two jackals. They are not children.
+    unsure: Think about why a story might use animals that can talk.
+    hint: Her aunt said the two names belong to jackals. What could talking jackals do?
+- id: read
+  title: Read about the book
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: fable
+  - type: text
+    text: |-
+      Kalila and Dimna is a book of animal tales and *fables*. The title names two jackals, who are important characters in some tales.
+
+      The stories explore choices and advice. Some are about raising children. Others are about how leaders make plans.
+  - type: gloss
+    term: translate
+  - type: text
+    text: |-
+      Many of its stories come from India. Later the book came into Arabic from a Persian book written in Pahlavi, an older form of Persian.
+
+      A writer called Ibn al-Muqaffa *translated* it into Arabic. He was born in Fars, in Persia, about the year 724. He worked as a secretary in government offices.
+  - type: figure
+    asset: ih-g05-u7-book-card
+  - type: text
+    text: |-
+      Who first made the book? A writer of the 10th century, Ibn al-Nadim, reports that people disagreed. Some said Indians. Some said Persians. Some said others. Some named a wise man called Barzawayh.
+
+      Many tales have roots in the Panchatantra, from India. Writers changed the book by translating and adding stories. Old writers disagreed about who first made the book.
+  - type: example
+    title: A worked example
+    setup: A card says, "Ibn al-Muqaffa made up every story himself." Is that right?
+    moves:
+    - label: Look
+      text: The book card says he translated it into Arabic.
+    - label: Check
+      text: The stories began before his Arabic book.
+    - label: Say
+      text: He translated the book. The record does not say he made up the stories.
+  - type: more
+    title: Where this comes from
+    text: The museum's records describe the book and its translator. They give the Persian step using the Oxford Dictionary of Islam.
+    source: w:museum-records
+  - type: more
+    title: About Burzoy
+    text: The Institute of Ismaili Studies writes about the Panchatantra, the two jackals and Burzoy.
+    source: w:iis-kalila-wa-dimna
+- id: try
+  title: Sort the cards
+  minutes: 2
+  blocks:
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Which sentence does the book card support?
+    categories:
+    - id: 'yes'
+      label: The card says it
+    - id: 'no'
+      label: The card does not say it
+    items:
+    - id: i1
+      text: The title names two jackals.
+      category: 'yes'
+      feedback: The card says this.
+    - id: i2
+      text: The book was translated into Arabic.
+      category: 'yes'
+      feedback: The card names Ibn al-Muqaffa and Arabic.
+    - id: i3
+      text: The book has pictures of every animal.
+      category: 'no'
+      feedback: Nothing here says anything about pictures.
+    - id: i4
+      text: Everyone agrees on who first made it.
+      category: 'no'
+      feedback: Old writers disagreed about this.
+    hint: Look for the line on the card that says it.
+- id: new
+  title: A new book
+  minutes: 2
+  blocks:
+  - type: story
+    text: Bilal finds a different old book. Its card says, "Stories from one land. Later put into another language."
+  - type: choice
+    id: same
+    evidence: independent
+    prompt: Which sentence tells the story of Kalila and Dimna in the same way?
+    options:
+    - id: moved
+      text: Many tales from India were later put into Arabic, and more were added.
+      correct: true
+      feedback: 'Yes. This keeps both steps: where it began and that it was translated.'
+    - id: stay
+      text: Stories began in Arabic and never moved to another language.
+      feedback: The book did move. It was translated into Arabic from a Persian book.
+    - id: one
+      text: One person invented the book and wrote it only in Arabic.
+      feedback: Old writers disagreed about who made it, and it was translated.
+    unsure: 'Think of the two steps: where the stories began, and what happened next.'
+    hint: The stories began somewhere. Then somebody changed their language.
+    reason:
+      prompt: Why is that the best sentence?
+      options:
+      - id: two
+        text: It says where the stories began and that they were translated.
+        correct: true
+        feedback: Right. Both parts come from the record.
+      - id: long
+        text: It is the longest sentence of the three.
+        feedback: Length does not make a sentence true.
+      - id: animal
+        text: It talks about jackals.
+        feedback: Talking about jackals does not show the journey.
+    retry:
+      prompt: Another card says, "These tales were first told in Arabic by Ibn al-Muqaffa." What would you fix?
+      options:
+      - id: tr
+        text: He translated them into Arabic from a Persian book.
+        correct: true
+        feedback: Yes. He was the translator into Arabic.
+      - id: ind
+        text: He wrote them first in India.
+        feedback: He was born in Fars. The record says he translated the book into Arabic.
+      - id: none
+        text: Nothing needs fixing.
+        feedback: The stories began before the Arabic book, so the card needs a fix.
+  - type: selfcheck
+    id: card
+    prompt: On paper, make a card for the book. Write what it is, who translated it and one thing people disagreed about.
+    criteria:
+    - My card says it is a book of animal tales.
+    - My card names Ibn al-Muqaffa as the translator into Arabic.
+    - My card says who first made it was disputed.
+recall:
+- id: ih-g05.u7.l25.r1
+  q: What is Kalila and Dimna?
+  a: A book of animal tales and fables, named after two jackals, about choices and advice.
+- id: ih-g05.u7.l25.r2
+  q: Who translated it into Arabic?
+  a: Ibn al-Muqaffa, from a Persian book in Pahlavi.
+paper:
+  title: Without a screen
+  text: Fold a sheet in half. On one side write "Many tales have Indian roots". On the other write "Ibn al-Muqaffa put the book into Arabic". Draw an arrow between them.

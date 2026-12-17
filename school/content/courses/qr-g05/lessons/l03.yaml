@@ -1,0 +1,132 @@
+id: qr-g05.u1.l3
+unit: qr-g05.u1
+number: 3
+slug: begin-at-the-next-word
+title: Start again here
+question: How do you begin again after a stop?
+outcome:
+  id: qr-g05.u1.o3
+  can: start at the next word after stopping at a verse end
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
+terms:
+  - { id: next-word, term: next word, plain: "the word that comes right after the last one you read" }
+  - { id: place, term: place, plain: "the spot in the text where you are" }
+sources: ["q:94:2", "q:94:3", "q:94:5-8"]
+
+steps:
+  - id: open
+    title: Where was I?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra stops at the end of a verse for a drink of water. When she comes back, she looks at the page. "Where do I start again?"
+      - type: figure
+        asset: qr-g05-pic-stepping-stones
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Yusra knows she finished a whole verse. Which word is next to read?
+        options:
+          - { id: next, text: "At the first word of the next verse.", correct: true, feedback: "Yes. It is the next word after the one she read." }
+          - { id: top, text: "At the very top of the page every time.", feedback: "That repeats a lot of reading she has done already." }
+          - { id: skip, text: "Two verses further on.", feedback: "That would leave words out." }
+        unsure: "Think of crossing stepping stones one at a time."
+        hint: "Ask which word follows the last one she read."
+      - type: text
+        text: |
+          Stopping is easy. Finding the way back takes a moment of care.
+          The verse numbers can guide you, like signposts along a path.
+
+  - id: read
+    title: Find your place
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: place
+      - type: gloss
+        term: next-word
+      - type: text
+        text: |
+          After a stop at a verse end, find your place. Find the number above the verse you finished. The next word starts the next verse.
+
+          Surah 94 tells of a heavy load. Allah speaks to Prophet Muhammad. Verse 2 says the load was taken off him. Verse 3 says it weighed on his back.
+      - type: verse
+        ref: "q:94:2"
+        numbered: true
+        teach: |
+          Verse 2 has three words. A reader who stops here has finished word 3.
+      - type: verse
+        ref: "q:94:3"
+        numbered: true
+        teach: |
+          Now the reader starts at word 1 of verse 3. It is on the right.
+      - type: figure
+        asset: qr-g05-u1-next-word
+      - type: example
+        title: A worked example
+        setup: "You stopped after the last word of verse 2."
+        moves:
+          - { label: Find, text: "Find verse 94:2, the one you finished." }
+          - { label: Move, text: "Look for the next verse, 94:3." }
+          - { label: Begin, text: "Start at word 1 of verse 3." }
+
+  - id: try
+    title: Pick the start
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:94:5-8"
+        teach_heading: Four more verses
+        teach: |
+          Verses 5 and 6 say that with hardship comes ease. Verse 7 asks Prophet Muhammad to keep working hard when a task is done. Verse 8 asks him to turn to his Lord with hope.
+      - type: order
+        id: restart
+        evidence: guided
+        prompt: Put the steps for starting again in order.
+        items:
+          - { id: find, text: "Find the number of the verse you finished." }
+          - { id: after, text: "Look for the next verse." }
+          - { id: begin, text: "Read word 1 of the next verse." }
+        orders: [[find, after, begin]]
+        why: "You find your place first, then move forward to the next word."
+        hint: "Which step must come before the others can happen?"
+      - type: text
+        text: |
+          Sometimes a teacher asks a reader to go back a few words. Ask your teacher when that helps.
+      - type: text
+        text: |
+          Not sure where you stopped? Stay calm. You may read a little again.
+          A teacher can help you choose where to start.
+
+  - id: use
+    title: A new place
+    minutes: 2
+    blocks:
+      - type: choice
+        id: after-six
+        evidence: independent
+        prompt: A reader stops at the end of verse 6 of surah 94. Where does the reader begin?
+        options:
+          - { id: seven, text: "Word 1 of verse 7.", correct: true, feedback: "Yes. Verse 7 is the next one after verse 6." }
+          - { id: six, text: "Word 1 of verse 1.", feedback: "That goes back to the start of the surah." }
+          - { id: eight, text: "Word 1 of verse 8.", feedback: "That skips verse 7." }
+        unsure: "Count upward from 6."
+        hint: "Ask which number comes right after the one you finished."
+        retry:
+          prompt: "Another one. A reader stops at the end of verse 3. Where is the next word?"
+          options:
+            - { id: a, text: "Word 1 of verse 4.", correct: true, feedback: "Yes. Verse 4 follows verse 3." }
+            - { id: b, text: "The last word of verse 3 again.", feedback: "That word has been read." }
+            - { id: c, text: "Word 1 of verse 5.", feedback: "That skips verse 4." }
+
+recall:
+  - { id: qr-g05.u1.l3.r1, q: "After stopping at a verse end, where do you begin?", a: "Usually at the next verse. A teacher may ask you to go back a few words." }
+  - { id: qr-g05.u1.l3.r2, q: "What helps you find your place?", a: "The verse number you have just passed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three stones in a row. Write 1, 2 and 3 on them, starting on the right. Put a finger on stone 2 and say which stone comes next.

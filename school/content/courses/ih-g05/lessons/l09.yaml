@@ -1,0 +1,193 @@
+id: ih-g05.u3.l9
+unit: ih-g05.u3
+number: 9
+slug: town-or-city
+title: Town or city?
+question: What makes a town into a city?
+outcome:
+  id: ih-g05.u3.o9
+  can: sort things a city may have and say one meaning al-Muqaddasi gave for a great city
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: misr
+  term: misr
+  plain: an Arabic word for a great city
+- id: governor
+  term: governor
+  plain: a person in charge of a town or a region
+- id: geographer
+  term: geographer
+  plain: a person who studies places
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Sami builds a model town on the floor. It has three houses and one tree.
+
+
+      His sister asks, "Is it a city yet?" Sami is not sure. What would it need?'
+  - type: figure
+    asset: ih-g05-pic-model-town
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help a town to be called a city?
+    options:
+    - id: many
+      text: It has places that serve many people.
+      correct: true
+      feedback: Good thinking. Now see what one writer from long ago said.
+    - id: name
+      text: It has a very long name.
+      feedback: A name helps you find a place. It does not tell you what happens there.
+    - id: pretty
+      text: Its houses are painted bright colours.
+      feedback: Colour can be lovely. It does not show how a town serves people.
+    unsure: Think about what people go to town for.
+    hint: What would people from the countryside come to do?
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: Al-Muqaddasi was a *geographer* who lived about a thousand years ago. He wrote that people used the word *misr*, a great city, in different ways. That means one word could have more than one meaning.
+  - type: figure
+    asset: ih-g05-u3-three-meanings
+  - type: text
+    text: 'Here are the three meanings. Read each one and ask what it looks for in a town.
+
+
+      Some legal scholars meant a town with a Friday mosque, a *governor* and justice. It also had enough to support itself and the land around it.
+
+
+      In everyday talk, a misr was a big and important town. Al-Muqaddasi himself meant the place where the chief ruler lives and government offices are gathered.'
+  - type: gloss
+    term: geographer
+  - type: gloss
+    term: misr
+  - type: gloss
+    term: governor
+  - type: text
+    text: A town may fit one meaning and not another. So before you call a place a great city, say which meaning you are using. That keeps your answer clear.
+  - type: more
+    title: How sure are we?
+    text: This part of al-Muqaddasi's book is found in one handwritten copy, as an addition. So we hold it with care.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: 'A card says: "This town has a Friday mosque and a governor."'
+    moves:
+    - label: Find the clue
+      text: The card names a mosque and a governor.
+    - label: Match it
+      text: These fit what some legal scholars said.
+    - label: Stay careful
+      text: The card says nothing about justice or food. We do not add them.
+  - type: text
+    text: Museum records show many things in old cities. Kufa had a mosque, a governor's house, open ground, markets, homes, streets and baths. No record gives one list for every city. So your sorting is your own thinking.
+  - type: sort
+    id: needs
+    evidence: guided
+    prompt: What is the main thing each one is for?
+    categories:
+    - id: trade
+      label: Buying and selling
+    - id: pray
+      label: Praying together
+    - id: live
+      label: Living at home
+    - id: wash
+      label: Drinking and washing
+    items:
+    - id: i1
+      text: A congregational mosque
+      category: pray
+      feedback: This is its main use in our sorting.
+    - id: i2
+      text: A market
+      category: trade
+      feedback: People go there to buy and sell.
+    - id: i3
+      text: Water
+      category: wash
+      feedback: Homes need water every day.
+    - id: i4
+      text: Homes
+      category: live
+      feedback: Families live in them.
+    hint: Think of the main thing people do with each.
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Leila reads a card. It says: "The chief ruler lives here. Government offices are gathered here."'
+  - type: choice
+    id: whose
+    evidence: independent
+    prompt: Whose meaning of a great city does the card match?
+    options:
+    - id: muq
+      text: Al-Muqaddasi's own meaning
+      correct: true
+      feedback: Yes. He said it is where the chief ruler lives and offices are gathered.
+    - id: everyday
+      text: The meaning in everyday talk
+      feedback: Everyday talk meant a big, important town. It did not mention offices.
+    - id: every
+      text: A rule that every writer agreed on
+      feedback: He showed that people used the word in different ways.
+    unsure: Look again at the three boxes in the picture.
+    hint: Which box talks about a ruler?
+    reason:
+      prompt: Which reason supports your answer?
+      options:
+      - id: same
+        text: The card names the ruler and offices, and so did he.
+        correct: true
+        feedback: Right. Both clues match.
+      - id: old
+        text: The card must be right because it is old.
+        feedback: Age does not show whose meaning it is.
+      - id: big
+        text: All big towns have offices.
+        feedback: The record does not say that. Keep to the card.
+    retry:
+      prompt: 'Another card says: "People call it a great city because it is big and important." Whose meaning is this?'
+      options:
+      - id: talk
+        text: The meaning in everyday talk
+        correct: true
+        feedback: Yes. Big and important is how people spoke of it.
+      - id: law
+        text: What some legal scholars said
+        feedback: They spoke of a Friday mosque, a governor and justice.
+      - id: own
+        text: Al-Muqaddasi's own meaning
+        feedback: His own meaning was about the ruler and the offices.
+  - type: selfcheck
+    id: draw
+    prompt: On paper, draw three things for an imagined town. Label your map "imagined".
+    criteria:
+    - My map has three things with names.
+    - I wrote the word imagined on it.
+recall:
+- id: ih-g05.u3.l9.r1
+  q: What did al-Muqaddasi mean by a great city?
+  a: A place where the chief ruler lives and government offices are gathered.
+- id: ih-g05.u3.l9.r2
+  q: Did everyone use the word misr in one way?
+  a: No. People used it in different ways.
+paper:
+  title: Without a screen
+  text: 'Cut four slips: mosque, market, water, homes. Beside each, write its main use. Then say why for one slip.'

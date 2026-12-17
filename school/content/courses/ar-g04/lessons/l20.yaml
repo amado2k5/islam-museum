@@ -1,0 +1,129 @@
+id: ar-g04.u5.l20
+unit: ar-g04.u5
+number: 20
+slug: name-the-rooms
+title: Name the spaces
+question: Can I name the rooms?
+outcome:
+  id: ar-g04.u5.o4
+  can: label a plan with place words and say the kind of each word
+minutes: 11
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+  - { id: label, term: label, plain: "a small card or word that names something" }
+  - { id: clue, term: clue, plain: "something you see that helps you find the answer" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: The empty plan
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up school has a new plan. It has letters but no names. A tree stands in one space. Books fill another.
+      - type: figure
+        asset: ar-g04-u5-plan-blank
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess will help most to name each space?"
+        options:
+          - { id: inside, text: "What is drawn inside each space.", correct: true, feedback: "Yes. Desks, books and trees are clues." }
+          - { id: order, text: "The order of the letters.", feedback: "Letters only mark the spaces. They do not name them." }
+          - { id: size, text: "The size of each space alone.", feedback: "Sizes can be alike. Look inside." }
+        unsure: "Look at one space and ask what you see."
+        hint: "What can you see in space A?"
+  - id: read
+    title: Words for labels
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-garden, caption: "A garden." }
+      - { type: figure, asset: ar-g04-pic-yard, caption: "A yard." }
+      - type: text
+        text: |
+          Thatcher's grammar says every Arabic noun has a kind. Place words have a kind too. For one place, {w:hadha} goes with a masculine noun and {w:hadhihi} with a feminine one.
+      - type: gloss
+        term: label
+      - type: gloss
+        term: clue
+      - type: words
+        title: Label words
+        entries: [saff, maktabah, fina, hadiqah, madkhal]
+      - type: text
+        text: |
+          A label is a short sentence that names a space. To write one, take three small steps.
+
+          First, look for the clue in the space. Next, find the noun for that place. Last, choose the word for this from the noun's kind.
+
+          A tree and flowers show a garden. Its word is {w:hadiqah}. The list shows it is feminine. The ending is a clue. Open ground with a ball shows a yard.
+      - type: example
+        title: A worked example
+        setup: "Name space B, which has a board and desks."
+        moves:
+          - { label: Clue, text: "A board and desks show a classroom." }
+          - { label: Word, text: "A classroom is {w:saff}." }
+          - { label: Sentence, text: "It is masculine: {w:s-hadha-saff}." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Label A and C
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Take one space at a time. Say the clue aloud or in your head. Then choose the Arabic word with the same meaning. The letters A to E only help you point.
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: "Which label goes on each space of the plan?"
+        categories:
+          - { id: hadiqah, label: "{w:hadiqah}" }
+          - { id: maktabah, label: "{w:maktabah}" }
+          - { id: fina, label: "{w:fina}" }
+        items:
+          - { id: a, text: "Space A, with a tree and flowers.", category: hadiqah, feedback: "A tree and flowers show a garden." }
+          - { id: c, text: "Space C, with shelves of books.", category: maktabah, feedback: "Shelves of books show a library." }
+          - { id: d, text: "Space D, open ground with a ball.", category: fina, feedback: "Open ground shows a yard." }
+        hint: "Name the clue in English first."
+  - id: transfer
+    title: A full sentence
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now join the two parts into a sentence. The word for this comes first. The place noun comes after it. Both parts must fit.
+
+          Check the clue once more before you decide.
+      - type: choice
+        id: garden
+        evidence: independent
+        prompt: "Which sentence should label space A?"
+        options:
+          - { id: f, text: "{w:s-hadhihi-hadiqah}", correct: true, feedback: "Yes. A garden fits the clue, and the noun is feminine." }
+          - { id: m, text: "{w:hadha} {w:hadiqah}", feedback: "Look at the ending, then check the word list. Which kind is it?" }
+          - { id: lib, text: "{w:s-hadhihi-maktabah}", feedback: "The kind fits, but space A has no books." }
+        unsure: "Find the noun first, then its kind."
+        hint: "A tree and flowers: which place is this?"
+        reason:
+          prompt: "Why that word for this?"
+          options:
+            - { id: fem, text: "The noun for garden is feminine.", correct: true, feedback: "Yes. The noun decides." }
+            - { id: tree, text: "The space has a tree in it.", feedback: "The tree tells you the place, not the kind of word." }
+            - { id: out, text: "Places outside always take that word.", feedback: "A yard is outside, but its noun is masculine." }
+        retry:
+          prompt: "Space E is the way in. Which sentence should label it?"
+          options:
+            - { id: m, text: "{w:s-hadha-madkhal}", correct: true, feedback: "Yes. An entrance is a masculine noun." }
+            - { id: f, text: "{w:hadhihi} {w:madkhal}", feedback: "This noun is masculine. The word list shows it." }
+            - { id: yard, text: "{w:s-hadha-fina}", feedback: "That names a yard. E is the way in." }
+recall:
+  - { id: ar-g04.u5.l20.r1, q: "What does {w:madkhal} mean?", a: "An entrance." }
+  - { id: ar-g04.u5.l20.r2, q: "Does a place word have a kind?", a: "Yes. It is masculine or feminine, and that chooses the word for this." }
+paper:
+  title: Label a plan
+  text: |
+    Draw a made-up plan with a tree, shelves and a way in. Write a sentence with the word for this beside each one. Use Latin letters.

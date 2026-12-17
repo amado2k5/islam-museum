@@ -1,0 +1,199 @@
+id: ih-g05.u4.l13
+unit: ih-g05.u4
+number: 13
+slug: after-the-umayyads
+title: After the Umayyads
+question: What was the Abbasid period?
+outcome:
+  id: ih-g05.u4.o13
+  can: place the Abbasid period after the Umayyad period on a line
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: caliph
+  term: caliph
+  plain: a leader of a Muslim state after Prophet Muhammad
+- id: period
+  term: period
+  plain: a stretch of time
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Zayd lines up wooden blocks on the table. Each block stands for a time.
+
+
+      He holds two blocks: Umayyad and Abbasid. Which goes first?
+
+
+      Zayd also has a paper strip with years on it. He wants each block to sit beside the right years.'
+  - type: figure
+    asset: ih-g05-pic-time-blocks
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where should the Abbasid block go?
+    options:
+    - id: after
+      text: After the Umayyad block
+      correct: true
+      feedback: Good. Now read the dates that show it.
+    - id: before
+      text: Before the Umayyad block
+      feedback: Check this with the dates below.
+    - id: same
+      text: On top of it, at the same time
+      feedback: Read on. See whether the dates overlap.
+    unsure: Look for dates as you read.
+    hint: A line of time has a first and a next.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: A *period* is a stretch of time. The Umayyad period ran from 41 to 132 AH, or 661 to 750 CE. Its centre was in Syria.
+  - type: gloss
+    term: period
+  - type: text
+    text: The Abbasid *caliphs* came after. Their period ran from 132 to 656 AH, or 750 to 1258 CE. The centre moved from Syria to Iraq.
+  - type: gloss
+    term: caliph
+  - type: figure
+    asset: ih-g05-u4-period-strip
+  - type: text
+    text: 'The name Abbasid comes from al-Abbas, an uncle of Prophet Muhammad.
+
+
+      Their power changed over this long time.
+
+
+      Historians use 750 CE as the turning point between the two periods. Change did not reach every place on one day. Other places had their own timelines.'
+  - type: more
+    title: Two kinds of year
+    text: AH counts Hijri years. CE is the other calendar. Both pairs here are the ones the museum record gives.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: 'A card says: "750 CE."'
+    moves:
+    - label: Find the Umayyads
+      text: Their period ends in 750 CE.
+    - label: Find the Abbasids
+      text: Their period starts in 750 CE.
+    - label: Say it
+      text: One ends and the other follows. They are in a row.
+  - type: text
+    text: 'Picture a long line from left to right. Earlier years sit on the left. Later years sit on the right.
+
+
+      The year 750 CE is where the two periods meet on the line.'
+  - type: sort
+    id: which
+    evidence: guided
+    prompt: Which period does each clue belong to?
+    categories:
+    - id: um
+      label: Umayyad
+    - id: ab
+      label: Abbasid
+    items:
+    - id: i1
+      text: 661 to 750 CE
+      category: um
+      feedback: These are the Umayyad years.
+    - id: i2
+      text: 750 to 1258 CE
+      category: ab
+      feedback: These are the Abbasid years.
+    - id: i3
+      text: Centre in Syria
+      category: um
+      feedback: Syria was the Umayyad centre.
+    - id: i4
+      text: Centre in Iraq
+      category: ab
+      feedback: The centre moved to Iraq.
+    - id: i5
+      text: Name from al-Abbas
+      category: ab
+      feedback: The name comes from al-Abbas.
+    hint: Compare each clue with the strip.
+  - type: text
+    text: 'Here is a common mix-up. Both periods had caliphs. That does not mean they happened together.
+
+
+      One period ended, and then the next one began. Use the years to show the order.'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: Amina finds a card with the year 800 CE.
+  - type: choice
+    id: year
+    evidence: independent
+    prompt: Which caliphate ruled from Baghdad in 800 CE?
+    options:
+    - id: ab
+      text: The Abbasid caliphate
+      correct: true
+      feedback: Yes. 800 is between 750 and 1258.
+    - id: um
+      text: The Umayyad caliphate
+      feedback: Its capital was Damascus, and its line here ends in 750.
+    - id: both
+      text: A Damascus and a Baghdad caliphate together
+      feedback: In this course, the Damascus period ends when the Baghdad one begins.
+    unsure: Find 800 on a line. Which side of 750 is it?
+    hint: Compare 800 with the year the Umayyad period ended.
+    reason:
+      prompt: Why?
+      options:
+      - id: later
+        text: 800 is later than 750.
+        correct: true
+        feedback: Right. The Abbasid period had begun.
+      - id: big
+        text: Bigger years are always Umayyad.
+        feedback: A bigger CE year is later, and the Umayyads came first.
+      - id: round
+        text: 800 is a round number.
+        feedback: A round number does not tell the period.
+    retry:
+      prompt: Another card says 700 CE. Which period is it in?
+      options:
+      - id: um
+        text: The Umayyad period
+        correct: true
+        feedback: Yes. 700 is between 661 and 750.
+      - id: ab
+        text: The Abbasid period
+        feedback: That period began in 750, which is later.
+      - id: none
+        text: Before either period began
+        feedback: The Umayyad period began in 661.
+  - type: selfcheck
+    id: line
+    prompt: Draw a line. Mark 661, 750 and 1258. Label the two periods.
+    criteria:
+    - My Umayyad part comes first.
+    - My Abbasid part starts where the other ends.
+recall:
+- id: ih-g05.u4.l13.r1
+  q: Which period came after the Umayyad period?
+  a: The Abbasid period.
+- id: ih-g05.u4.l13.r2
+  q: Where does the name Abbasid come from?
+  a: From al-Abbas, an uncle of Prophet Muhammad.
+paper:
+  title: Without a screen
+  text: Cut two paper strips. Write Umayyad, 661 to 750, on one and Abbasid, 750 to 1258, on the other. Lay them end to end.

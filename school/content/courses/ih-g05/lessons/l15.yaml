@@ -1,0 +1,198 @@
+id: ih-g05.u4.l15
+unit: ih-g05.u4
+number: 15
+slug: beside-the-river
+title: Beside the river
+question: Why was Baghdad beside a river useful?
+outcome:
+  id: ih-g05.u4.o15
+  can: give one recorded reason why the place by the Tigris was chosen for Baghdad
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: fertile
+  term: fertile
+  plain: good for growing plants and food
+- id: caravan
+  term: caravan
+  plain: a group of travellers moving together with their animals
+- id: climate
+  term: climate
+  plain: the usual weather of a place
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Sara''s family looks for a spot for a picnic. They want shade, soft grass and water nearby.
+
+
+      How would you choose a spot for a whole city?
+
+
+      Sara asks her family what they need most. Then they compare two places before they choose.'
+  - type: figure
+    asset: ih-g05-pic-imagined-river
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might a river be useful to a city?
+    options:
+    - id: food
+      text: It can help with water for farms and homes
+      correct: true
+      feedback: Good thinking. Now see what the records say.
+    - id: loud
+      text: It makes the city noisy and busy
+      feedback: Noise is not a good reason. Think about what people need.
+    - id: flag
+      text: It gives the city a colour
+      feedback: A river's colour does not feed anyone.
+    unsure: What do people need every day?
+    hint: Think about plants and drinking.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: Baghdad is on the Tigris river. Records give reasons for choosing the place. There was a *fertile* plain on both sides of the river. There were canals. Roads and *caravan* routes met there, with fairs each month.
+  - type: gloss
+    term: fertile
+  - type: gloss
+    term: caravan
+  - type: text
+    text: The records also call the spot central, with a mild *climate*. One report says al-Mansur had people sleep there through the seasons, to learn about its air and weather. That is one report.
+  - type: gloss
+    term: climate
+  - type: figure
+    asset: ih-g05-u4-why-here
+  - type: text
+    text: Water from canals served the city. Later, Baghdad spread to both banks of the river.
+  - type: more
+    title: Other reasons
+    text: The records give military reasons too. We leave those for older learners.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: 'A card says: "Fertile land on both sides."'
+    moves:
+    - label: Ask
+      text: How does this help a city?
+    - label: Think
+      text: Fertile land is good for growing food.
+    - label: Say
+      text: So food could grow near the city.
+  - type: text
+    text: 'Choosing a place is like making a list. A city needs land, water and ways to travel.
+
+
+      A caravan is a group of travellers. Caravan routes bring people and goods past a place.'
+  - type: sort
+    id: reason
+    evidence: guided
+    prompt: Is it a recorded reason for the choice, or not?
+    categories:
+    - id: 'yes'
+      label: A recorded reason
+    - id: 'no'
+      label: Not in the lesson
+    items:
+    - id: i1
+      text: A fertile plain
+      category: 'yes'
+      feedback: The records give this.
+    - id: i2
+      text: Caravan routes and fairs
+      category: 'yes'
+      feedback: The records give this.
+    - id: i3
+      text: A mild climate
+      category: 'yes'
+      feedback: The records give this.
+    - id: i4
+      text: The river was blue
+      category: 'no'
+      feedback: No record gives the colour as a reason.
+    - id: i5
+      text: High snowy mountains in the city
+      category: 'no'
+      feedback: The lesson tells of a plain.
+    hint: Look back at the picture of reasons.
+  - type: text
+    text: 'A careful answer starts with "The records give this reason." It does not add reasons that nobody wrote down.
+
+
+      The records we used do not say that boats brought goods. So we leave that out.'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ziad's friend asks, "Why build a city beside the Tigris?"
+  - type: choice
+    id: give
+    evidence: independent
+    prompt: Which answer gives a recorded reason?
+    options:
+    - id: plain
+      text: There was fertile land on both sides of it.
+      correct: true
+      feedback: Yes. This is one of the recorded reasons.
+    - id: boat
+      text: Every good city must have a harbour.
+      feedback: The lesson does not say that.
+    - id: old
+      text: It was the oldest river ever known.
+      feedback: The records do not give this as a reason.
+    unsure: Which answer matches a box in the picture?
+    hint: One box is about the land.
+    reason:
+      prompt: How do you know it is a reason?
+      options:
+      - id: rec
+        text: The records list it for the choice.
+        correct: true
+        feedback: Right. The records list it as a reason.
+      - id: nice
+        text: It sounds pleasant to me.
+        feedback: Liking an idea does not show it was a reason.
+      - id: all
+        text: All cities are built for the same reason.
+        feedback: Cities can be chosen for different reasons.
+    retry:
+      prompt: Another friend asks about weather. Which answer is recorded?
+      options:
+      - id: mild
+        text: The place had a mild climate.
+        correct: true
+        feedback: Yes. That is recorded.
+      - id: rain
+        text: It rained every single day.
+        feedback: No record in the lesson says that.
+      - id: cold
+        text: It was covered in ice all year.
+        feedback: That does not match the lesson.
+  - type: selfcheck
+    id: one
+    prompt: Draw an imagined river with fields. Write one reason under it.
+    criteria:
+    - My reason is from the lesson.
+    - I wrote the word imagined.
+recall:
+- id: ih-g05.u4.l15.r1
+  q: Which river is Baghdad on?
+  a: The Tigris.
+- id: ih-g05.u4.l15.r2
+  q: Give one reason for choosing the place.
+  a: For example, a fertile plain on both sides of the river.
+paper:
+  title: Without a screen
+  text: Fold paper in half and draw a river down the fold. On each side, write one recorded reason for choosing Baghdad's place.

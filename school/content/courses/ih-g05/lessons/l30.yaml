@@ -1,0 +1,187 @@
+id: ih-g05.u8.l30
+unit: ih-g05.u8
+number: 30
+slug: what-goes-on-a-stop-card
+title: What goes on a stop card
+question: What belongs on each stop card?
+outcome:
+  id: ih-g05.u8.o30
+  can: make stop cards that say the place, what happened and how sure we are
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: record
+  term: record
+  plain: a page of facts the museum keeps, with where they come from
+sources:
+- w:museum-records
+- w:folkerts-early-texts
+steps:
+- id: open
+  title: A crowded card
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Layla's card for the Latin stop says, "Latin book. Very important. Great place."
+
+      Her friend asks, "Where was it? What happened? How do you know?"
+
+      Layla reads her card again. It does not answer any of those questions. She decides to start over with a new plan.
+  - type: figure
+    asset: ih-g05-pic-four-cards
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should be on a good stop card?
+    options:
+    - id: three
+      text: The place, what happened, and how sure we are.
+      correct: true
+      feedback: Yes. These three help a reader check the card.
+    - id: praise
+      text: Words that say how great the book is.
+      feedback: Praise does not tell the reader what happened.
+    - id: long
+      text: As many words as will fit.
+      feedback: A long card can hide what is not known.
+    unsure: What would a reader want to ask?
+    hint: Her friend's questions give you a clue.
+- id: read
+  title: Read the three lines
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: record
+  - type: text
+    text: |-
+      Each card has three lines. Line one is the place. Line two is what happened, and when. Line three is how sure: the source, and one limit.
+
+      Say who tells us, and one thing the source does not show. A named source is not always certain.
+
+      Name the source on the card. A reader can then go and check it. Use "we do not know" when nothing says.
+  - type: figure
+    asset: ih-g05-u8-stop-card
+  - type: text
+    text: |-
+      For the Latin stop, the place line says Segovia. Line two says Robert of Chester put the first part into Latin, in 1145. Line three says Folkerts, page 15; it shows no copy's journey.
+
+      Some things our sources do not show, such as how a copy got there. Say so.
+  - type: example
+    title: A worked example
+    setup: Make the card for London.
+    moves:
+    - label: Place
+      text: London.
+    - label: Happened
+      text: In 1831 the Arabic text was printed with an English translation by Frederic Rosen.
+    - label: How sure
+      text: A museum record on the book. It gives no day.
+  - type: more
+    title: Where this comes from
+    text: The museum's records give the stops. Menso Folkerts, a historian, gives Segovia and 1145.
+    source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
+- id: try
+  title: Fill the line
+  minutes: 2
+  blocks:
+  - type: sort
+    id: lines
+    evidence: guided
+    prompt: Which line of the card does each sentence belong on?
+    categories:
+    - id: place
+      label: Place
+    - id: happened
+      label: What happened
+    - id: sure
+      label: How sure
+    items:
+    - id: i1
+      text: Cairo
+      category: place
+      feedback: A city name goes on the place line.
+    - id: i2
+      text: In 1939 a new Arabic edition was made.
+      category: happened
+      feedback: This tells what took place.
+    - id: i3
+      text: A museum record; it gives no day.
+      category: sure
+      feedback: This gives the source and a limit.
+    - id: i4
+      text: Segovia
+      category: place
+      feedback: This is where the Latin stop was.
+    hint: 'Ask: is it where, what, or how we know?'
+- id: new
+  title: The hard card
+  minutes: 2
+  blocks:
+  - type: story
+    text: Omar wants to add how a copy reached Segovia. He wants to write a town it passed.
+  - type: choice
+    id: latin
+    evidence: independent
+    prompt: What can Omar say about a link between these copies?
+    options:
+    - id: unknown
+      text: Our sources do not show how a copy got there.
+      correct: true
+      feedback: Yes. They show a Latin version, not its journey.
+    - id: rome
+      text: It went through Rome.
+      feedback: No source used here shows that route.
+    - id: london
+      text: It went through London.
+      feedback: No source used here shows that route.
+    unsure: Does any source name a town on the way?
+    hint: Think about what stays unknown in the text.
+    reason:
+      prompt: Why is this a good answer?
+      options:
+      - id: 'true'
+        text: It tells the reader the truth about what is missing.
+        correct: true
+        feedback: Right. A gap is also something to report.
+      - id: neat
+        text: Short words look tidy on a card.
+        feedback: Tidiness is not the reason.
+      - id: skip
+        text: It lets him skip the card.
+        feedback: The card still stays, with its other lines.
+    retry:
+      prompt: Omar's card for Baghdad says "written in 820 for sure". What should the third line say?
+      options:
+      - id: reign
+        text: A record gives al-Mamun's reign, 813 to 833. The year is not given.
+        correct: true
+        feedback: Yes. Say the stretch of time the record gives.
+      - id: 'yes'
+        text: Keep 820, because it is in the middle of the reign.
+        feedback: A middle number is still a guess.
+      - id: blank
+        text: Leave the third line empty.
+        feedback: Readers need to know how sure we are.
+  - type: selfcheck
+    id: cards
+    prompt: On paper, make three stop cards with three lines each.
+    criteria:
+    - Each card has a place or says it is not known.
+    - Each card says what happened, and when.
+    - Each card names its source and one limit.
+recall:
+- id: ih-g05.u8.l30.r1
+  q: What are the three lines of a stop card?
+  a: Place, what happened, and how sure, with source and limit.
+- id: ih-g05.u8.l30.r2
+  q: What goes on the place line for the Latin translation?
+  a: Segovia.
+paper:
+  title: Without a screen
+  text: 'Cut three cards. On each write three lines: Place, Happened and when, Source and limit. Fill them for Baghdad, the Latin translation and London.'

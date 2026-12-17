@@ -1,0 +1,195 @@
+id: ih-g05.u3.l12
+unit: ih-g05.u3
+number: 12
+slug: who-met-in-the-market
+title: Who met in the market?
+question: Who and what met in a market?
+outcome:
+  id: ih-g05.u3.o12
+  can: say what goods and which people a Baghdad market brought together
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: arcade
+  term: arcade
+  plain: a covered walkway with arches and space for shops
+- id: trade
+  term: trade
+  plain: a kind of work, such as selling bread or books
+- id: inspector
+  term: market inspector
+  plain: a person whose job is to watch the market
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Today Maryam visits a market with a grown-up she trusts. She sees fruit, cloth and a stall of books.
+
+
+      She asks, "Who would I have met in a market long ago?"'
+  - type: figure
+    asset: ih-g05-pic-market-today
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could a market bring together?
+    options:
+    - id: mix
+      text: Goods and people from different places
+      correct: true
+      feedback: Good thinking. Read what the records tell about Baghdad.
+    - id: one
+      text: One seller and one thing only
+      feedback: A market usually has many stalls. Think of more.
+    - id: none
+      text: Goods, but never any people
+      feedback: Someone must buy and sell them. Think again.
+    unsure: Picture a busy market.
+    hint: Who brings the goods, and who takes them home?
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: Baghdad had shops in *arcades* along the four roads from its gates. There were other markets outside. In 773 CE, Caliph al-Mansur had the markets moved to al-Karkh, south of the Round City.
+  - type: gloss
+    term: arcade
+  - type: text
+    text: In al-Karkh, different *trades* had their own bazaars, or market streets. There were fruit and vegetable sellers, grocers, money changers and booksellers. As Baghdad grew, merchants from different cities had their own quarters. A market *inspector* watched the markets. Think of a long street where one stall follows another.
+  - type: gloss
+    term: trade
+  - type: gloss
+    term: inspector
+  - type: figure
+    asset: ih-g05-u3-market-meets
+  - type: more
+    title: About the dates
+    text: The bazaars by trade are not all dated to 773. They describe the city as it grew.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: One account counts over a hundred booksellers' shops in Baghdad.
+    moves:
+    - label: Goods
+      text: These shops sold books.
+    - label: People
+      text: People who read and studied met there.
+    - label: Careful
+      text: It is one account's count, so we say "one account".
+  - type: text
+    text: Baghdad sent out cotton and silk cloth. It was also known for leather and paper.
+  - type: text
+    text: 'A market is a meeting place. Goods arrive, and people come to buy, sell and talk.
+
+
+      In Baghdad, some goods were sent out to other places. Merchants from other cities also lived there, in their own quarters.'
+  - type: sort
+    id: meet
+    evidence: guided
+    prompt: Is it goods or people?
+    categories:
+    - id: goods
+      label: Goods
+    - id: people
+      label: People
+    items:
+    - id: i1
+      text: Silk cloth
+      category: goods
+      feedback: Cloth is something sold.
+    - id: i2
+      text: A grocer
+      category: people
+      feedback: A grocer is a person with a trade.
+    - id: i3
+      text: Paper
+      category: goods
+      feedback: Paper is something made and sold.
+    - id: i4
+      text: A market inspector
+      category: people
+      feedback: This person watched the market.
+    - id: i5
+      text: A merchant from another city
+      category: people
+      feedback: Merchants travelled and traded.
+    hint: 'Ask: is it someone, or something?'
+  - type: text
+    text: 'Be careful with one idea. The records do not say how news moved through these markets. So we do not add it.
+
+
+      We can say what was sold and who was there.'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Idris reads a card: "Here readers looked at books and talked together."'
+  - type: choice
+    id: shop
+    evidence: independent
+    prompt: Where was this most likely to happen?
+    options:
+    - id: book
+      text: At a bookseller's shop
+      correct: true
+      feedback: Yes. Booksellers' shops were places where readers met.
+    - id: money
+      text: At a money changer's table
+      feedback: Money changers dealt with coins. The clue is books.
+    - id: cloth
+      text: At a cloth stall
+      feedback: Cloth was sold there. The clue is about books.
+    unsure: Look for the word about books.
+    hint: Which seller has books?
+    reason:
+      prompt: Why?
+      options:
+      - id: met
+        text: Booksellers' shops were meeting places.
+        correct: true
+        feedback: Right. The record says so.
+      - id: quiet
+        text: Every market shop was silent.
+        feedback: The record does not say that.
+      - id: only
+        text: Books were sold nowhere else in the world.
+        feedback: The record does not say that.
+    retry:
+      prompt: 'A card says: "This person watched the markets." Who is it?'
+      options:
+      - id: insp
+        text: The market inspector
+        correct: true
+        feedback: Yes. That was the inspector's job.
+      - id: gro
+        text: A grocer
+        feedback: A grocer sold food.
+      - id: mer
+        text: A merchant from another city
+        feedback: A merchant traded goods.
+  - type: selfcheck
+    id: stall
+    prompt: Draw an imagined market stall. Add one kind of goods and one trade name.
+    criteria:
+    - My stall has goods I can name.
+    - I labelled my drawing imagined.
+recall:
+- id: ih-g05.u3.l12.r1
+  q: Where did the markets of Baghdad move in 773?
+  a: To al-Karkh, south of the Round City.
+- id: ih-g05.u3.l12.r2
+  q: Name one way people met at a bookseller's shop.
+  a: People who read and studied met and talked there.
+paper:
+  title: Without a screen
+  text: 'Make four small cards: fruit, cloth, paper, books. On the back, write who might sell each one. Lay them out as a market.'

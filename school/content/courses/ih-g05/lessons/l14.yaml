@@ -1,0 +1,183 @@
+id: ih-g05.u4.l14
+unit: ih-g05.u4
+number: 14
+slug: who-founded-baghdad
+title: Who founded Baghdad?
+question: Who founded Baghdad, and when?
+outcome:
+  id: ih-g05.u4.o14
+  can: say that Caliph al-Mansur founded Baghdad and that work began in 762 CE
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: founder
+  term: founder
+  plain: the person who begins a town or other new thing
+- id: gate
+  term: gate
+  plain: a door in a wall that people pass through
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Lina draws a big circle with a string and a pencil. "My city is round," she says.
+
+
+      Her dad says, "There was once a Round City. Do you know whose idea it was?"
+
+
+      Lina wants a real name and a real date for her drawing''s story. She does not want to guess.'
+  - type: figure
+    asset: ih-g05-pic-drawing-circle
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help you find out who began a city?
+    options:
+    - id: rec
+      text: A record that names the person and year
+      correct: true
+      feedback: Yes. A record is a good place to look.
+    - id: guess
+      text: A guess about who sounds important
+      feedback: A guess does not show who did it.
+    - id: shape
+      text: The shape of the city alone
+      feedback: A shape cannot name a person.
+    unsure: Where do we find names and dates?
+    hint: Think about where facts are written down.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: The *founder* of Baghdad was Caliph al-Mansur. He had a new city built there. Work began in 145 AH, or 762 CE. He moved in by 146 AH, or 763. The Round City was finished in 149 AH, or 766.
+  - type: gloss
+    term: founder
+  - type: figure
+    asset: ih-g05-u4-baghdad-strip
+  - type: text
+    text: A village called Baghdad was there before. The new city's official name was Madinat al-Salam, which means City of Peace. Today we still call the city Baghdad.
+  - type: text
+    text: The Round City had a ditch, walls and four *gates*. The gates were named for Kufa, Basra, Khurasan and Syria. The palace and the great mosque were in the middle.
+  - type: gloss
+    term: gate
+  - type: more
+    title: Good to know
+    text: It was not the first round city. One account says 100,000 workers and craftspeople were gathered. That is a reported number.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: 'A card says: "City of Peace."'
+    moves:
+    - label: Ask
+      text: Is this a name of a place or of a person?
+    - label: Answer
+      text: It is the official name of al-Mansur's city.
+    - label: Add
+      text: People also call it Baghdad.
+  - type: text
+    text: 'Dates help us put events in order. The record gives two calendars for Baghdad: AH and CE.
+
+
+      The year 145 AH and the year 762 CE mean the same start.'
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: village
+      text: A village called Baghdad is there.
+    - id: begin
+      text: Work on the new city begins.
+    - id: move
+      text: Al-Mansur moves in.
+    - id: done
+      text: The Round City is finished.
+    orders:
+    - - village
+      - begin
+      - move
+      - done
+    why: The village was first. Work began in 762, al-Mansur moved in by 763, and the city was finished in 766.
+    hint: What was there before the builders came?
+  - type: text
+    text: 'Here is a careful point. The record names al-Mansur as the founder. He did not build the walls by himself.
+
+
+      Many workers and craftspeople did the building.'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Omar writes: "Baghdad was begun in 762 CE."'
+  - type: choice
+    id: who
+    evidence: independent
+    prompt: 'Which name completes his card: "Baghdad was founded by Caliph ..."?'
+    options:
+    - id: man
+      text: al-Mansur
+      correct: true
+      feedback: Yes. Al-Mansur founded it.
+    - id: rash
+      text: Harun al-Rashid
+      feedback: He was a later caliph. Another name belongs to the founding.
+    - id: umar
+      text: Umar
+      feedback: Umar's time saw Kufa and Basra built. Baghdad came later.
+    unsure: Look back at the date strip.
+    hint: Find the word founder in the reading.
+    reason:
+      prompt: Why?
+      options:
+      - id: record
+        text: The record names him as the founder.
+        correct: true
+        feedback: Right. That is your source.
+      - id: famous
+        text: He is the only caliph.
+        feedback: There were many caliphs.
+      - id: village
+        text: The village was named after him.
+        feedback: The village had its name before the work began.
+    retry:
+      prompt: 'A card says: "Official name: City of Peace." Which city is it?'
+      options:
+      - id: bag
+        text: Baghdad
+        correct: true
+        feedback: Yes. Its official name was Madinat al-Salam.
+      - id: kufa
+        text: Kufa
+        feedback: Kufa was founded earlier, in 638.
+      - id: dam
+        text: Damascus
+        feedback: Damascus was the Umayyad capital and much older.
+  - type: selfcheck
+    id: card
+    prompt: Make a card with the founder, the year and the other name of Baghdad.
+    criteria:
+    - My card names al-Mansur.
+    - My card shows 762 CE.
+    - My card says City of Peace.
+recall:
+- id: ih-g05.u4.l14.r1
+  q: Who founded Baghdad?
+  a: Caliph al-Mansur.
+- id: ih-g05.u4.l14.r2
+  q: When did the work begin?
+  a: In 145 AH, or 762 CE.
+paper:
+  title: Without a screen
+  text: Fold a page into a card. Outside, write Baghdad. Inside, write the founder, the year 762 and the name City of Peace.

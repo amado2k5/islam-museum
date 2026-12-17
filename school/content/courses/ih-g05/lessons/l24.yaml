@@ -1,0 +1,168 @@
+id: ih-g05.u6.l24
+unit: ih-g05.u6
+number: 24
+slug: library-keeper
+title: Keeper of the books
+question: How did a library keeper look after books?
+outcome:
+  id: ih-g05.u6.o24
+  can: choose good ways to care for a book, using a later Ottoman record
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: keeper
+  term: library keeper
+  plain: a person who looks after the books of a library
+- id: pledge
+  term: pledge
+  plain: something of value left until the borrowed thing comes back
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A torn corner
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina borrows a book from a shelf in her reading corner. A corner of one page is bent. She wants to take care of it.
+  - type: figure
+    asset: ih-g05-pic-library-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help a shared book last?
+    options:
+    - id: care
+      text: Handle it gently and tell someone about damage.
+      correct: true
+      feedback: Yes. Care and honest telling help others too.
+    - id: fold
+      text: Fold page corners to mark every place.
+      feedback: Folding can tear paper over time.
+    - id: hide
+      text: Hide the damage so nobody is told about it.
+      feedback: If nobody knows, nobody can mend it.
+    unsure: Think about the next person who opens it.
+    hint: What helps the next reader?
+- id: read
+  title: A later record
+  minutes: 4
+  blocks:
+  - type: text
+    text: No record we use says how readers used a library in Abbasid times. We do know al-Ma'mun's library had a bookbinder working in it.
+  - type: gloss
+    term: keeper
+  - type: text
+    text: A record about much later times says Ottoman libraries had a *library keeper*. The Ottomans ruled many centuries after the Abbasid time we study.
+  - type: text
+    text: The keeper guarded books and fetched them for readers. He lent a book for a short time and wrote down who borrowed it.
+  - type: gloss
+    term: pledge
+  - type: text
+    text: The borrower left a *pledge*. The keeper also watched that pages were not cut or dirtied. He reported broken covers.
+  - type: figure
+    asset: ih-g05-u6-keeper-jobs
+  - type: text
+    text: 'Why might a keeper do so much? A book that many people use can get lost or damaged. Writing down the borrower helps you find the book. A pledge gives the borrower a reason to bring it back. Checking pages and covers can find damage early. These are our ideas about why. The record itself lists what the keeper did.
+
+
+      A shared book today needs care too. You can turn its pages slowly and keep it dry.'
+  - type: example
+    title: A worked example
+    setup: A reader asks to take a book home.
+    moves:
+    - label: Ottoman keeper
+      text: He lends it for a short time against a pledge.
+    - label: Write it
+      text: He writes down who borrowed it.
+    - label: Careful words
+      text: This is from Ottoman times, not Abbasid times.
+  - type: more
+    title: Where these facts come from
+    text: The museum's record on the job of librarian gives the Ottoman duties. Its record on bookbinders gives the binder at al-Ma'mun's library. No historian has checked them for this course.
+    source: w:museum-records
+- id: try
+  title: Which time?
+  minutes: 2
+  blocks:
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Which time does each sentence belong to?
+    categories:
+    - id: abb
+      label: Abbasid time
+    - id: ott
+      label: Much later, Ottoman time
+    items:
+    - id: s1
+      text: A bookbinder worked at al-Ma'mun's library.
+      category: abb
+      feedback: Al-Ma'mun was an Abbasid caliph.
+    - id: s2
+      text: A keeper wrote down who borrowed a book.
+      category: ott
+      feedback: This is from the Ottoman record.
+    - id: s3
+      text: A keeper lent a book against a pledge.
+      category: ott
+      feedback: This is from the Ottoman record.
+    hint: Only one sentence names al-Ma'mun.
+- id: use
+  title: Choose good care
+  minutes: 2
+  blocks:
+  - type: choice
+    id: care
+    evidence: independent
+    prompt: A class shelf has one book with a broken cover. Which choice is like the keeper's care?
+    options:
+    - id: tell
+      text: Tell the person who looks after the shelf, so it can be mended.
+      correct: true
+      feedback: Yes. Reporting broken covers was part of the keeper's work.
+    - id: back
+      text: Put it back quietly and say nothing about it.
+      feedback: The keeper reported broken covers. Silence leaves it broken.
+    - id: cut
+      text: Cut off the loose cover and throw it away.
+      feedback: Cutting can harm a book more. Let a grown-up help.
+    unsure: Which choice helps the book get mended?
+    hint: The keeper did something when a cover broke.
+    reason:
+      prompt: Why does this match the record?
+      options:
+      - id: report
+        text: The keeper reported broken covers.
+        correct: true
+        feedback: Yes. That is in the Ottoman record.
+      - id: sell
+        text: The keeper sold every old book.
+        feedback: The record does not say that.
+      - id: never
+        text: The keeper never let anyone touch a book.
+        feedback: The keeper lent books to readers.
+    retry:
+      prompt: In a pretend classroom, a child borrows a class book. What is like the keeper's way?
+      options:
+      - id: note
+        text: Note a made-up borrower name, so the book can come back.
+        correct: true
+        feedback: Yes. The keeper wrote down who borrowed. For a real class book, ask the grown-up in charge.
+      - id: forget
+        text: Give it away and forget who has it.
+        feedback: Then nobody can find it again.
+      - id: page
+        text: Tear out one page to keep as a reminder.
+        feedback: The keeper watched that pages were not cut.
+recall:
+- id: ih-g05.u6.l24.r1
+  q: How did an Ottoman library keeper lend a book?
+  a: For a short time, against a pledge, writing down who borrowed it.
+- id: ih-g05.u6.l24.r2
+  q: Why do we say this is from Ottoman times?
+  a: The record is from much later. No record we use tells how Abbasid readers used a library.
+paper:
+  title: A book care card
+  text: 'Make a card with three good ways to care for a shared book. Draw one small sign for each. At the bottom, write "Keeper''s duties: from a later Ottoman record".'

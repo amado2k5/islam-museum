@@ -1,0 +1,296 @@
+id: ih-g05.u1
+number: 1
+slug: unit-1
+title: Long ago on a line
+question: How do we place events in time?
+intro: A date is a place on a long line. In this unit you count centuries and read two year numbers for one event. You sort clues. You learn which time followed the first four caliphs.
+lessons:
+- ih-g05.u1.l1
+- ih-g05.u1.l2
+- ih-g05.u1.l3
+- ih-g05.u1.l4
+likely_error: Thinking a century number is the same as its years.
+repair: The first century is years 1 to 100.
+summary_points:
+- A century is one hundred years. The 8th century is years 701 to 800.
+- AH counts years from the Hijrah. CE is the everyday count. One event can carry both.
+- Coins, inscriptions, archaeology and later reports are clues. Each has limits.
+- After the first four caliphs came the Umayyad time, 661 to 750 CE, with its capital at Damascus.
+key_visual: ih-g05-u1-key
+handout:
+  title: A strip of three times
+  task: 'Draw a long line on paper and mark it into three parts. Label them 601 to 700, 701 to 800 and 801 to 900. Place these: the start of the Umayyad time in 661, its end in 750, and Baghdad''s start in 762. Under each, write the AH year if you know it.'
+  needs: Paper, a pen and a ruler.
+investigation:
+  id: ih-g05.u1.inv
+  title: A paper strip of three times
+  minutes: 20
+  brief: Make a strip that shows three moments from long ago, with their centuries and their two year numbers.
+  steps:
+  - id: strip
+    title: Cut the strip
+    minutes: 5
+    blocks:
+    - type: text
+      text: Draw a long line and mark it into three equal parts. Write 601 to 700, 701 to 800 and 801 to 900 on them.
+    - type: choice
+      id: where
+      evidence: guided
+      prompt: Where does the year 661 go?
+      options:
+      - id: f
+        text: In the first part.
+        correct: true
+        feedback: Yes. 661 is between 601 and 700.
+      - id: s
+        text: In the second part.
+        feedback: The second part starts at 701.
+      - id: t
+        text: In the third part.
+        feedback: The third part starts at 801.
+      unsure: Which part has numbers around 661?
+      hint: Read the two ends of each part.
+  - id: moments
+    title: Add three moments
+    minutes: 10
+    blocks:
+    - type: text
+      text: 'Add these cards: the Umayyad time begins, 661 CE or 41 AH. Baghdad''s work begins, 762 CE or 145 AH. The Umayyad time ends, 750 CE or 132 AH.'
+    - type: order
+      id: sequence
+      evidence: guided
+      prompt: Put the three moments in time order.
+      items:
+      - id: start
+        text: The Umayyad time begins.
+      - id: end
+        text: The Umayyad time ends.
+      - id: bag
+        text: Work on Baghdad begins.
+      orders:
+      - - start
+        - end
+        - bag
+      why: The years are 661, 750 and 762.
+      hint: Compare the CE years.
+  - id: tell
+    title: Tell what you made
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: explain
+      prompt: Say or write two sentences about your strip.
+      model: The Umayyad time began in 661 CE, or 41 AH. That is the 7th century CE. Work on Baghdad began in 762 CE, or 145 AH. That is the 8th century CE.
+      criteria:
+      - It names at least one century.
+      - It gives at least one year with its CE or AH letters.
+      - It puts the moments in time order.
+  product: A paper strip with three centuries and three moments.
+  self_check:
+  - My strip has three centuries in order.
+  - Each moment has a CE year.
+  - Each moment has its AH year too.
+  paper: Do all the steps on one sheet of paper. Draw the strip, add three cards, and write two sentences underneath.
+checks:
+  a:
+    id: ih-g05.u1.ca
+    title: Check A
+    items:
+    - id: ih-g05.u1.ca.1
+      goal: ih-g05.u1.o1
+      kind: recall
+      rationale: 'Recall of lesson 1: the length of a century.'
+      type: choice
+      prompt: How long is a century?
+      options:
+      - id: h
+        text: One hundred years.
+        correct: true
+        feedback: Yes. A century is a block of one hundred years.
+      - id: t
+        text: Ten years.
+        feedback: Ten years is much shorter than a century.
+      - id: k
+        text: One thousand years.
+        feedback: That is ten centuries.
+      unsure: Think about how the line of centuries was cut.
+      hint: The first century runs from year 1 to which year?
+    - id: ih-g05.u1.ca.2
+      goal: ih-g05.u1.o2
+      kind: meaning
+      rationale: Meaning of AH from lesson 2.
+      type: choice
+      prompt: A card shows the letters AH beside a year. What do they tell you?
+      options:
+      - id: h
+        text: The year is counted from the Hijrah.
+        correct: true
+        feedback: Yes. AH marks a Hijri year.
+      - id: c
+        text: The year is counted in the everyday way.
+        feedback: That is what CE marks.
+      - id: a
+        text: The year is only a guess.
+        feedback: AH names a calendar. It does not mean guess.
+      unsure: Which calendar uses these two letters?
+      hint: Think about where this count starts.
+    - id: ih-g05.u1.ca.3
+      goal: ih-g05.u1.o4
+      kind: source
+      rationale: 'Source use: what the verse says new moons are for, linked to the calendar of lesson 2.'
+      show: q:2:189
+      type: choice
+      prompt: Read the verse. Here, fixed seasons means set times. What does it say new moons are?
+      options:
+      - id: s
+        text: Fixed seasons for people and for the pilgrimage.
+        correct: true
+        feedback: Yes. These words are in the verse shown.
+      - id: d
+        text: Signs of the year a city was built.
+        feedback: The verse does not speak of any city.
+      - id: n
+        text: A count of the days of each century.
+        feedback: The verse does not speak of centuries.
+      unsure: Find the words after new moons in the verse.
+      hint: Read the sentence that answers the question about new moons.
+    - id: ih-g05.u1.ca.4
+      goal: ih-g05.u1.o3
+      kind: apply
+      rationale: 'Application of lesson 3: what a clue can show.'
+      type: choice
+      prompt: A museum label says a coin was made in a certain year. Which claim is fair?
+      options:
+      - id: y
+        text: The museum lists the coin for that year.
+        correct: true
+        feedback: Yes. That is what the label shows.
+      - id: p
+        text: The coin shows what its owner bought.
+        feedback: A coin cannot tell us that.
+      - id: g
+        text: The coin shows that the ruler was kind.
+        feedback: A coin's year says nothing about kindness.
+      unsure: What does a label tell, and what does it leave out?
+      hint: Keep to what the label says.
+    - id: ih-g05.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer aimed at the unit''s likely error: a century number is not its years.'
+      type: choice
+      prompt: A game card says, "This event was in 1204." Which century is that?
+      options:
+      - id: h
+        text: The 13th century.
+        correct: true
+        feedback: Yes. The years 1201 to 1300 are the 13th century.
+      - id: t
+        text: The 12th century.
+        feedback: The 12th century ended at the year 1200.
+      - id: v
+        text: The 14th century.
+        feedback: The 14th century starts at 1301.
+      unsure: Which hundred years hold 1204?
+      hint: The first digits are 12. Is the century 12, or one more?
+  b:
+    id: ih-g05.u1.cb
+    title: Check B
+    items:
+    - id: ih-g05.u1.cb.1
+      goal: ih-g05.u1.o1
+      kind: recall
+      rationale: 'Recall of lesson 1: the years of the 8th century.'
+      type: choice
+      prompt: Which years make the 8th century?
+      options:
+      - id: h
+        text: 701 to 800.
+        correct: true
+        feedback: Yes. These years are the 8th century.
+      - id: s
+        text: 801 to 900.
+        feedback: Those are the 9th century.
+      - id: e
+        text: 800 to 899.
+        feedback: A century starts at a year ending in 01.
+      unsure: Count the hundreds from year 1.
+      hint: The 8th century starts just after the year 700.
+    - id: ih-g05.u1.cb.2
+      goal: ih-g05.u1.o2
+      kind: meaning
+      rationale: Meaning of 'lunar' from lesson 2.
+      type: choice
+      prompt: What does it mean that the Hijri calendar is lunar?
+      options:
+      - id: m
+        text: It follows the moon.
+        correct: true
+        feedback: Yes. Lunar means following the moon.
+      - id: s
+        text: It follows the sun only.
+        feedback: The Hijri calendar follows the moon.
+      - id: k
+        text: It counts the kings.
+        feedback: It counts months and years.
+      unsure: Think about what shows in the night sky.
+      hint: The Hijri year is shorter than a sun year.
+    - id: ih-g05.u1.cb.3
+      goal: ih-g05.u1.o4
+      kind: source
+      rationale: 'Source use: the verse shown about new moons, without adding to it.'
+      show: q:2:189
+      type: choice
+      prompt: Read the verse. Which claim goes too far?
+      options:
+      - id: f
+        text: The verse tells which year the Umayyad time began.
+        correct: true
+        feedback: Yes. The verse gives no such year.
+      - id: s
+        text: The verse speaks of new moons.
+        feedback: The verse does speak of them.
+      - id: p
+        text: The verse links new moons with the pilgrimage.
+        feedback: The verse names the pilgrimage.
+      unsure: Look for years in the verse. Are any there?
+      hint: Two claims match the words. One adds something.
+    - id: ih-g05.u1.cb.4
+      goal: ih-g05.u1.o3
+      kind: apply
+      rationale: 'Application of lesson 3: sorting a new clue.'
+      type: choice
+      prompt: Workers find broken pots at an old town site. What kind of evidence is this?
+      options:
+      - id: a
+        text: Archaeology.
+        correct: true
+        feedback: Yes. It studies things found at sites.
+      - id: i
+        text: An inscription.
+        feedback: An inscription is writing on a hard surface.
+      - id: c
+        text: A coin.
+        feedback: A pot is not money.
+      unsure: Where were the pots found?
+      hint: Think of the word for studying things in the ground.
+    - id: ih-g05.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the unit's likely error with a different year.
+      type: choice
+      prompt: A pupil writes, "The year 900 is in the 10th century." What is right?
+      options:
+      - id: n
+        text: It is in the 9th century, which closes at 900.
+        correct: true
+        feedback: Yes. A year ending in 00 closes its century.
+      - id: y
+        text: The pupil is right, because 9 plus 1 is 10.
+        feedback: That rule fails for years ending in 00.
+      - id: e
+        text: It is in the 8th century.
+        feedback: The 8th century closed at 800.
+      unsure: Which block of one hundred years ends at 900?
+      hint: Think about the last year of each block.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

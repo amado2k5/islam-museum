@@ -1,0 +1,310 @@
+id: ih-g05.u6
+number: 6
+slug: unit-6
+title: Translators and libraries
+question: Who turned old books into Arabic?
+intro: 'Old books were written in many languages. In this unit you meet the translators and visit what we know of the House of Wisdom. You follow a book being copied. You see how a later keeper cared for books.
+
+  '
+lessons:
+- ih-g05.u6.l21
+- ih-g05.u6.l22
+- ih-g05.u6.l23
+- ih-g05.u6.l24
+likely_error: Saying we know exactly where the House of Wisdom stood.
+repair: Say that it is not known.
+summary_points:
+- Translators carried Greek, Syriac, Persian and Sanskrit books into Arabic. Translators included Muslims and people of other faiths.
+- The House of Wisdom was a library in Baghdad. Its exact place and organisation are not known. Historians disagree about its part in translating Greek books.
+- A copyist copied books by hand. A binder joined the sheets, often by sewing, and added a cover.
+- A much later Ottoman record says a library keeper lent books, noted borrowers and watched over pages.
+key_visual: ih-g05-u6-book-path
+handout:
+  title: A book's helpers
+  task: 'Draw four boxes in a row: translator, copyist, binder, library. Under each box write one job that person or place did. Join the boxes with arrows. Then add one question mark and write what you do not know about the House of Wisdom.
+
+    '
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g05.u6.inv
+  title: Plan a tiny library shelf
+  minutes: 20
+  brief: A tiny shelf needs three cards. One is about translators, one about the House of Wisdom, and one about care for books.
+  steps:
+  - id: translators
+    title: The translator card
+    minutes: 8
+    blocks:
+    - type: story
+      text: Idris is planning a shelf. His first card is about translators. His notes are mixed up.
+    - type: sort
+      id: notes
+      evidence: guided
+      prompt: Which note belongs on the translator card?
+      categories:
+      - id: card
+        label: On the translator card
+      - id: other
+        label: Not on this card
+      items:
+      - id: s1
+        text: Translators carried books into Arabic.
+        category: card
+        feedback: This is about translators.
+      - id: s2
+        text: They needed to know two languages well.
+        category: card
+        feedback: This is al-Jahiz's advice.
+      - id: s3
+        text: A keeper reports broken covers.
+        category: other
+        feedback: This is about keepers in later times.
+      hint: Ask what a translator does.
+  - id: house
+    title: The House of Wisdom card
+    minutes: 7
+    blocks:
+    - type: text
+      text: The second card must be honest. It has to say what the records tell and what is not known.
+    - type: choice
+      id: house-card
+      evidence: guided
+      prompt: Which card is fair?
+      options:
+      - id: fair
+        text: A library in Baghdad. Its exact place is not known.
+        correct: true
+        feedback: Yes. It says the fact and the gap.
+      - id: tower
+        text: A library in Baghdad with a tall tower.
+        feedback: No record here mentions a tower.
+      - id: street
+        text: A library on a known street in Baghdad.
+        feedback: The exact place is not known.
+      unsure: Which card adds nothing?
+      hint: Look for the card with a gap in it.
+  - id: plan
+    title: Draw your shelf
+    minutes: 5
+    blocks:
+    - type: text
+      text: Draw a tiny shelf on paper with three spaces. Put your translator card and House of Wisdom card in two spaces. In the third, write two ways to care for a book. Label the care card "from a later record".
+    - type: selfcheck
+      id: shelf
+      prompt: Check your shelf.
+      criteria:
+      - My translator card names two languages or says why two matter.
+      - My House of Wisdom card says what is not known.
+      - My care card says it is from a later record.
+  product: A drawn shelf with three cards.
+  self_check:
+  - My cards use only what the lessons showed.
+  - One card says what is not known.
+  - The care card says it comes from a later record.
+  paper: Fold a sheet into three parts. Label them translators, House of Wisdom and care. Write two short lines in each, then draw a shelf under them.
+checks:
+  a:
+    id: ih-g05.u6.ca
+    title: Check A
+    items:
+    - id: ih-g05.u6.ca.1
+      goal: ih-g05.u6.o21
+      kind: recall
+      rationale: Recall of what a translator does, from lesson 21.
+      type: choice
+      prompt: What does a translator do?
+      options:
+      - id: carry
+        text: Puts the meaning of one language into another.
+        correct: true
+        feedback: Yes. That is the job.
+      - id: glue
+        text: Glues sheets and adds a cover to them.
+        feedback: That is a binder's work.
+      - id: guard
+        text: Guards a shelf and lends books to readers.
+        feedback: That is like a library keeper.
+      unsure: Think about two languages.
+      hint: Which job needs two languages?
+    - id: ih-g05.u6.ca.2
+      goal: ih-g05.u6.o23
+      kind: meaning
+      rationale: Meaning of copyist from lesson 23.
+      type: choice
+      prompt: In this unit, what was a copyist's main work?
+      options:
+      - id: copy
+        text: Copying books by hand.
+        correct: true
+        feedback: Yes. A copyist wrote books out by hand.
+      - id: print
+        text: Printing books with a machine.
+        feedback: This unit speaks of copying by hand.
+      - id: paint
+        text: Painting the walls of a library.
+        feedback: No record here says that.
+      unsure: Think about the word copy.
+      hint: How were more books made without a printer?
+    - id: ih-g05.u6.ca.3
+      goal: ih-g05.u6.o22
+      kind: source
+      rationale: 'Source reading: a verse about languages, shown with the question.'
+      show: q:30:22
+      type: choice
+      prompt: The verse shown names signs of Allah. Which difference does it name?
+      options:
+      - id: lang
+        text: The difference of your languages and colours.
+        correct: true
+        feedback: Yes. The verse names languages and colours as signs. It does not rank any people.
+      - id: homes
+        text: The difference of your homes and streets.
+        feedback: The verse does not name these.
+      - id: books
+        text: The difference of your books and pens.
+        feedback: The verse does not name these.
+      unsure: Read the English again, the first sentence.
+      hint: Find the word after "difference of your".
+    - id: ih-g05.u6.ca.4
+      goal: ih-g05.u6.o24
+      kind: apply
+      rationale: Using the Ottoman record from lesson 24 in a new case.
+      type: choice
+      prompt: A keeper in the later record lends a book. What else does he do?
+      options:
+      - id: write
+        text: Writes down who borrowed it.
+        correct: true
+        feedback: Yes. That is in the record.
+      - id: burn
+        text: Throws it away after it comes back.
+        feedback: The record says nothing like that.
+      - id: copy
+        text: Copies it for each borrower before lending.
+        feedback: The record does not say this.
+      unsure: Think about how to get the book back.
+      hint: What helps you know who has it?
+    - id: ih-g05.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer aimed at the unit''s likely error: a place that is not known.'
+      type: choice
+      prompt: A new picture book shows the exact street of the House of Wisdom. What is fair to say?
+      options:
+      - id: unknown
+        text: Records do not say exactly where it stood.
+        correct: true
+        feedback: Yes. The picture adds a detail we do not know.
+      - id: 'true'
+        text: It must be right, because it is in a book.
+        feedback: A book can add a guess. Check the record.
+      - id: gone
+        text: So there was no such library.
+        feedback: The records say it was a library in Baghdad.
+      unsure: Which part is known and which part is not?
+      hint: Is the exact street in the records?
+  b:
+    id: ih-g05.u6.cb
+    title: Check B
+    items:
+    - id: ih-g05.u6.cb.1
+      goal: ih-g05.u6.o21
+      kind: recall
+      rationale: Recall of the writer's advice to translators, from lesson 21.
+      type: choice
+      prompt: What did al-Jahiz say a translator must do?
+      options:
+      - id: know
+        text: Know both languages well.
+        correct: true
+        feedback: Yes. He said both.
+      - id: fast
+        text: Write as fast as anyone can.
+        feedback: That is not what he said.
+      - id: own
+        text: Own every book that is translated.
+        feedback: That is not what he said.
+      unsure: The job uses two languages.
+      hint: How many languages are in the job?
+    - id: ih-g05.u6.cb.2
+      goal: ih-g05.u6.o24
+      kind: meaning
+      rationale: Meaning of pledge from lesson 24.
+      type: choice
+      prompt: What is a pledge?
+      options:
+      - id: value
+        text: Something of value left until the borrowed thing comes back.
+        correct: true
+        feedback: Yes. It helps the thing return.
+      - id: price
+        text: The price paid to buy a book for good.
+        feedback: Buying is not borrowing.
+      - id: cover
+        text: The leather cover of a book.
+        feedback: That is a cover, not a pledge.
+      unsure: Think about borrowing and returning.
+      hint: What might make you bring a thing back?
+    - id: ih-g05.u6.cb.3
+      goal: ih-g05.u6.o22
+      kind: source
+      rationale: 'Source reading: not claiming what you do not know, linked to lesson 22.'
+      show: q:17:36
+      type: choice
+      prompt: The verse shown tells a person not to follow something. What?
+      options:
+      - id: know
+        text: What they have no knowledge of.
+        correct: true
+        feedback: Yes. The verse begins with this. A separate history skill is to write a possible answer as a question.
+      - id: book
+        text: Anything written in a book.
+        feedback: The verse does not say this.
+      - id: library
+        text: The words of any library.
+        feedback: The verse does not speak of libraries.
+      unsure: Read the first sentence of the English again.
+      hint: Look for the word knowledge.
+    - id: ih-g05.u6.cb.4
+      goal: ih-g05.u6.o23
+      kind: apply
+      rationale: Ordering the steps from lesson 23 in a new setting.
+      type: order
+      prompt: Put these steps for a small handmade book in order.
+      items:
+      - id: a
+        text: Get paper and ink.
+      - id: b
+        text: Write the words.
+      - id: c
+        text: Join the sheets.
+      - id: d
+        text: Add the cover.
+      orders:
+      - - a
+        - b
+        - c
+        - d
+      why: Materials come first, then writing, then joining, then the cover.
+      hint: What do you need before you write?
+    - id: ih-g05.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the unit's likely error, with a new claim.
+      type: choice
+      prompt: A film shows readers in an Abbasid library signing a lending list. No record says this. What is fair?
+      options:
+      - id: later
+        text: Lending lists are recorded much later, for Ottoman keepers.
+        correct: true
+        feedback: Yes. We cannot move that to Abbasid times without a record.
+      - id: same
+        text: All libraries always work the same way.
+        feedback: Libraries differed. No record shows this one.
+      - id: never
+        text: Nobody has ever written down who borrowed a book.
+        feedback: The later record says Ottoman keepers did.
+      unsure: Which time does the lending record come from?
+      hint: Is that the Abbasid time?
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

@@ -1,0 +1,186 @@
+id: ih-g05.u8.l31
+unit: ih-g05.u8
+number: 31
+slug: draw-the-route
+title: Draw the route sketch
+question: How do you draw the route?
+outcome:
+  id: ih-g05.u8.o31
+  can: draw a sketch of the versions with a key that shows what is unsure
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: scale
+  term: scale
+  plain: how size or space on a drawing matches real distance or time
+- id: dashed
+  term: dashed line
+  plain: a line made of short separate marks
+sources:
+- w:museum-records
+- w:folkerts-early-texts
+steps:
+- id: open
+  title: A blank page
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Aisha has three stop cards and a blank page. She does not know how far apart the places are. She also has no road to draw.
+
+      She wants her friends to understand the journey without being misled.
+  - type: figure
+    asset: ih-g05-pic-sketch-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How can Aisha draw a route she is not sure of?
+    options:
+    - id: sketch
+      text: Draw a simple sketch, say it is not to scale, and mark unsure things.
+      correct: true
+      feedback: Yes. A sketch can be honest about its limits.
+    - id: perfect
+      text: Draw exact roads so it looks like a real map.
+      feedback: She has no road to draw.
+    - id: nothing
+      text: Draw nothing until every fact is known.
+      feedback: She can draw what is known and mark the rest.
+    unsure: Think about how a sketch can tell the truth.
+    hint: A sketch does not have to show everything.
+- id: read
+  title: Read the sketch
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: scale
+  - type: gloss
+    term: dashed
+  - type: text
+    text: |-
+      Draw each stop as a box. Join them with arrows in time order. Write *not to scale* on the page. Here the spacing shows no years and no distance.
+
+      Each arrow means "later in time". It does not mean a journey. Make the Baghdad box a *dashed line*, because the exact year is not known.
+
+      A *dashed line* is made of short separate marks. Add a key for the arrows and the dashes.
+  - type: figure
+    asset: ih-g05-u8-route-sketch
+  - type: text
+    text: |-
+      These are separate versions. Our sources do not show one copy moving from stop to stop.
+
+      The boxes are set out to be easy to read. Their places on the page are only a rough guide.
+
+      A reader should see what is known and what is not, just by looking.
+  - type: example
+    title: A worked example
+    setup: Aisha draws the step to the Latin stop.
+    moves:
+    - label: Box
+      text: A box that says Latin, Segovia, 1145.
+    - label: Mark
+      text: A plain arrow from Baghdad, meaning later in time.
+    - label: Key
+      text: Arrow means later in time. Dashed means year not exact.
+  - type: more
+    title: Where this comes from
+    text: The stops come from the museum's records. A historian, Menso Folkerts, gives Segovia and 1145. Neither shows a link between these versions.
+    source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
+- id: try
+  title: Build the sketch
+  minutes: 2
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the drawing steps in a sensible order.
+    items:
+    - id: boxes
+      text: Draw a box for each stop.
+    - id: arrows
+      text: Join the boxes with arrows in time order.
+    - id: key
+      text: Add a key and write "not to scale".
+    orders:
+    - - boxes
+      - arrows
+      - key
+    - - boxes
+      - key
+      - arrows
+    - - key
+      - boxes
+      - arrows
+    why: Boxes come before the arrows that join them. The key can be written at any point.
+    hint: You cannot join boxes that are not there yet.
+- id: new
+  title: Check a sketch
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf draws arrows between stops. He writes "road of the copy" on them. There is no key.
+  - type: choice
+    id: fix
+    evidence: independent
+    prompt: What is the best fix?
+    options:
+    - id: dash
+      text: Take off the road words, and add a key saying "later in time".
+      correct: true
+      feedback: Yes. Our sources show versions, not a road.
+    - id: colour
+      text: Colour the road words bright, so they stand out.
+      feedback: Colour makes a guess look more certain.
+    - id: erase
+      text: Rub out every box.
+      feedback: The versions and their dates are still known.
+    unsure: Do our sources show a copy moving?
+    hint: Keep what is known. Drop what is not.
+    reason:
+      prompt: Why keep arrows at all?
+      options:
+      - id: rec
+        text: They show which version came later.
+        correct: true
+        feedback: Right. The dates give the order, not a journey.
+      - id: pretty
+        text: The sketch looks fuller with more lines.
+        feedback: Looks are not a reason to draw a line.
+      - id: town
+        text: They show the road a copy took.
+        feedback: No source used here gives a road.
+    retry:
+      prompt: A sketch shows a thick road from Baghdad to London. What should change?
+      options:
+      - id: arrow
+        text: Use a plain arrow and say it means later in time.
+        correct: true
+        feedback: Yes. No source here shows that journey.
+      - id: thick
+        text: Make the road thicker so it is clear.
+        feedback: That makes a guess look more certain.
+      - id: date
+        text: Add more dates along the road.
+        feedback: No record gives dates along a road.
+  - type: selfcheck
+    id: draw
+    prompt: On paper, draw your route sketch with three stops.
+    criteria:
+    - My arrows go in time order.
+    - A date that is not exact has a dashed box.
+    - I wrote a key and "not to scale".
+recall:
+- id: ih-g05.u8.l31.r1
+  q: What does a dashed box mean on your sketch?
+  a: The year is not exact.
+- id: ih-g05.u8.l31.r2
+  q: What do the arrows show?
+  a: Later in time, not a journey or a road.
+paper:
+  title: Without a screen
+  text: Draw three boxes on a page. Join them with arrows. Dash the Baghdad box. Add a key and write "not to scale".

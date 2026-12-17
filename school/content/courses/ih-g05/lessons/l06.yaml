@@ -1,0 +1,138 @@
+id: ih-g05.u2.l6
+unit: ih-g05.u2
+number: 6
+slug: damascus
+title: The river city
+question: Why was Damascus important?
+outcome:
+  id: ih-g05.u2.o6
+  can: describe Damascus simply as a capital with water and roads
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+  - { id: oasis, term: oasis, plain: "a green place with water in a dry land" }
+  - { id: caravan, term: caravan, plain: "a group of travellers and animals moving together" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: Green beside dry
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor looks at a made-up picture of a stream coming out of mountains. Below it are green orchards. She asks, "Why would a city grow in a place like that?"
+      - type: figure
+        asset: ih-g05-pic-river-gardens
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help a city grow near a river?
+        options:
+          - { id: water, text: "Water for gardens and fields.", correct: true, feedback: "Yes. Water helps people grow food." }
+          - { id: noise, text: "The sound of the river only.", feedback: "The sound is nice, but food and water matter more." }
+          - { id: none, text: "Rivers never help cities.", feedback: "Rivers can help with water and farming." }
+        unsure: "What do gardens need?"
+        hint: "Think about what plants need."
+  - id: read
+    title: Water and roads
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Damascus is very old, much older than Islam. It was the Umayyad capital from 661 to 750 CE.
+
+          It lies where the Barada river leaves the mountains. Water was led through channels to the fields. This made a green *oasis* called the Ghuta.
+
+          It was also on a road that ran north to south across Syria. Nomads came to its market. A *caravan* could stop there on a long journey.
+
+          Water helped people grow food. Water, roads and leaders all mattered. Think of each as one reason. A city can have more than one reason to be important.
+
+          A sketch helps you hold them in your mind together.
+      - type: gloss
+        term: oasis
+      - type: gloss
+        term: caravan
+      - type: figure
+        asset: ih-g05-u2-damascus
+      - type: text
+        text: |
+          Why did Syria become the centre? Here are reasons the record gives. Muawiya had led Syria for over twenty years before he became caliph. Many Arabs lived there.
+
+          Under the Umayyads, Yazid I rebuilt an old canal, still called the Nahr Yazid. Al-Walid I built the Great Mosque.
+      - type: example
+        title: A worked example
+        setup: "Someone asks, \"What made Damascus useful?\""
+        moves:
+          - { label: Water, text: "The Barada river and channels fed a green oasis." }
+          - { label: Road, text: "A north-south road brought traders and caravans." }
+          - { label: Leaders, text: "Muawiya already led Syria, with many Arabs there." }
+      - type: more
+        title: A sketch is not a map
+        source: "w:museum-records"
+        text: |
+          The drawing shows the river, the oasis and the road. It does not show true distances. It is a simple sketch.
+  - id: try
+    title: Sort the reasons
+    minutes: 3
+    blocks:
+      - type: sort
+        id: reasons
+        evidence: guided
+        prompt: Is each fact about water, travel or leading?
+        categories:
+          - { id: water, label: "Water" }
+          - { id: travel, label: "Travel" }
+          - { id: lead, label: "Leading" }
+        items:
+          - { id: i1, text: "The Barada river leaves the mountains there.", category: water, feedback: "A river brings water." }
+          - { id: i2, text: "A canal called the Nahr Yazid was rebuilt.", category: water, feedback: "A canal carries water." }
+          - { id: i3, text: "It was on a north-south road.", category: travel, feedback: "Roads help people move." }
+          - { id: i4, text: "Muawiya had led Syria for over twenty years.", category: lead, feedback: "This is about who led and where." }
+        hint: "Ask what each fact helps: drinking and growing, moving, or ruling."
+      - type: choice
+        id: main
+        evidence: guided
+        prompt: Which reason does the record give for Syria being the centre?
+        options:
+          - { id: muawiya, text: "Muawiya had led Syria for years, with many Arabs there.", correct: true, feedback: "Yes. The record gives this reason." }
+          - { id: sea, text: "Syria had the biggest sea port.", feedback: "The lesson does not say this." }
+          - { id: cold, text: "Syria had the coolest weather.", feedback: "The lesson says nothing about the weather." }
+        unsure: "Who had led Syria before becoming caliph?"
+        hint: "Think of a person and his earlier work."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class invents a town. It has a stream from the hills and a road through the middle.
+      - type: choice
+        id: town
+        evidence: independent
+        prompt: Which idea about Damascus helps explain why the town might grow?
+        options:
+          - { id: both, text: "Water helps farming, and a road brings travellers.", correct: true, feedback: "Yes. Damascus had water and a road." }
+          - { id: walls, text: "Only tall walls make a town grow.", feedback: "Walls are not the reason given for Damascus." }
+          - { id: age, text: "A town grows only if it is very old.", feedback: "Being old is not why it grows. Water and roads help." }
+        reason:
+          prompt: Why does this fit Damascus?
+          options:
+            - { id: fits, text: "Damascus had a river oasis and a road.", correct: true, feedback: "Yes. These are two things the record names." }
+            - { id: snow, text: "Damascus was made of snow.", feedback: "No. It grew where a river left the mountains." }
+            - { id: island, text: "Damascus stood on an island in the sea.", feedback: "It is inland, where a river leaves the mountains." }
+        unsure: "Which two things did the lesson name?"
+        hint: "Think about water and travel."
+        retry:
+          prompt: "Another one. A town has a road but no water. What might be hard?"
+          options:
+            - { id: food, text: "Growing food and finding drinking water.", correct: true, feedback: "Yes. Water matters for people and fields." }
+            - { id: walk, text: "Walking on the road.", feedback: "The road helps walking. Water is missing." }
+            - { id: names, text: "Giving the town a name.", feedback: "A town can have a name without water." }
+recall:
+  - { id: ih-g05.u2.l6.r1, q: "Which river is by Damascus?", a: "The Barada river." }
+  - { id: ih-g05.u2.l6.r2, q: "What is an oasis?", a: "A green place with water in a dry land." }
+paper:
+  title: Draw the oasis
+  text: |
+    On paper, draw mountains, a river leaving them, and a green patch. Add one road running north and south. Write Barada, Ghuta and road. Write "a sketch, not to scale" below it.

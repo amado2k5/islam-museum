@@ -1,0 +1,136 @@
+id: qr-g05.u8.l29
+unit: qr-g05.u8
+number: 29
+slug: choose-an-idea
+title: Pick your path
+question: How do you choose an idea that returns?
+outcome:
+  id: qr-g05.u8.o29
+  can: choose ease or care and say where it returns
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
+terms:
+  - { id: returns, term: return, plain: "to come again, so that you meet it more than once" }
+sources: ["q:94:5-6", "q:93:6", "q:93:9"]
+
+steps:
+  - id: open
+    title: A path that splits
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zara stands where a garden path splits. Each way is pleasant. She chooses one and looks for what she can see along it.
+      - type: figure
+        asset: qr-g05-pic-garden-fork
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you choose an idea, what should you check?
+        options:
+          - { id: twice, text: "That the idea really comes more than once.", correct: true, feedback: "Yes. A returning idea must be found again." }
+          - { id: like, text: "That you like the sound of it.", feedback: "Liking it is nice, but it does not show it returns." }
+          - { id: long, text: "That it is a long word.", feedback: "Length does not show that an idea returns." }
+        unsure: Think about the word return.
+        hint: Look for a second place.
+
+  - id: read
+    title: Two ideas to choose from
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: returns
+      - type: source
+        ref: "q:94:5-6"
+        teach: |
+          These two verses both say that with hardship comes ease. Ease *returns* inside al-Sharh.
+      - type: source
+        ref: "q:93:6"
+        teach: |
+          Allah reminds Prophet Muhammad that he was an orphan and was given shelter.
+      - type: source
+        ref: "q:93:9"
+        teach: |
+          Allah tells him not to treat an orphan harshly. Care for an orphan returns inside al-Duha.
+      - type: text
+        text: |
+          Be exact about where each one returns. The word ease is in al-Sharh, not in al-Duha. The word orphan is in al-Duha, not in al-Sharh.
+
+          So neither word repeats across both surahs. Say that plainly. You may pick either idea, ease or care.
+      - type: figure
+        asset: qr-g05-u8-two-ideas
+      - type: text
+        text: |
+          Choosing is the first job. Pick the idea you can show clearly. You do not need to pick the biggest one.
+
+          Ask yourself two questions. Where do I meet it first? Where do I meet it again? If you can answer both, you have found a returning idea.
+
+          Keep the two places written down. A reader can then look for them too. Care for an orphan and ease with hardship are both good choices. Neither is better than the other.
+
+          Once you choose, stay with that idea. Mixing the two can make your explanation hard to follow.
+      - type: example
+        title: A worked example
+        setup: "Bilal chooses care."
+        moves:
+          - { label: Idea, text: "Care for an orphan." }
+          - { label: First place, text: "93:6, shelter was given." }
+          - { label: Second place, text: "93:9, do not be harsh." }
+
+  - id: try
+    title: Where does it return?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: where
+        evidence: guided
+        prompt: Where does the word ease return? Use the diagram.
+        options:
+          - { id: sharh, text: "In al-Sharh, verses 5 and 6.", correct: true, feedback: "Yes. It is said in both verses." }
+          - { id: duha, text: "In al-Duha, verses 6 and 9.", feedback: "Those verses speak of an orphan." }
+          - { id: both, text: "Once in each of the two surahs.", feedback: "The word ease is only in al-Sharh." }
+        unsure: Look at the left box of the diagram.
+        hint: Check which surah has those words.
+      - type: sort
+        id: idea
+        evidence: guided
+        prompt: Put each verse under ease or care.
+        categories:
+          - { id: ease, label: Ease }
+          - { id: care, label: Care }
+        items:
+          - { id: i1, text: "94:5", category: ease, feedback: "With hardship comes ease." }
+          - { id: i2, text: "93:6", category: care, feedback: "Shelter for an orphan." }
+          - { id: i3, text: "94:6", category: ease, feedback: "Ease again." }
+          - { id: i4, text: "93:9", category: care, feedback: "Do not treat an orphan harshly." }
+        hint: Surah 94 holds the ease verses.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: pick-new
+        evidence: independent
+        prompt: "A poem says rain fed the field. Later it says water helped the crops grow. Which idea returns?"
+        options:
+          - { id: water, text: "Water helps things grow.", correct: true, feedback: "Yes. Both lines say it, in different words." }
+          - { id: field, text: "Fields are large.", feedback: "No line says how large a field is." }
+          - { id: none, text: "None, because the words differ.", feedback: "An idea can return in different words." }
+        unsure: What happens in both lines?
+        hint: Look for the meaning, not only the same word.
+        retry:
+          prompt: "A new one. A story says Ben held the door. Later, Ana carried a friend's books. Which idea returns?"
+          options:
+            - { id: help, text: "Helping someone.", correct: true, feedback: "Yes. Both acts help, in different ways." }
+            - { id: door, text: "Doors.", feedback: "Only one line has a door." }
+            - { id: none, text: "No idea returns.", feedback: "Think about what both people did." }
+
+recall:
+  - { id: qr-g05.u8.l29.r1, q: "Where does ease return?", a: "In al-Sharh, verses 5 and 6." }
+  - { id: qr-g05.u8.l29.r2, q: "Where does care for an orphan return?", a: "In al-Duha, verses 6 and 9." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a path that splits. Label one side Ease and one side Care. Circle your choice and write its two references beside it.

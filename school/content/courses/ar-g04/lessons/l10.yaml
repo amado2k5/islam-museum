@@ -1,0 +1,185 @@
+id: ar-g04.u3.l10
+unit: ar-g04.u3
+number: 10
+slug: this-is-a-book
+title: This is a book
+question: Can I say this is a book?
+outcome:
+  id: ar-g04.u3.o2
+  can: build {w:hadha} and a masculine noun to say this is a book
+minutes: 11
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+- id: noun
+  term: noun
+  plain: in this course, a word that names a person, place or thing
+- id: order
+  term: word order
+  plain: which word comes first and which comes next
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A book on the stand
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
+  - type: story
+    text: Maryam has a book in a made-up library. She wants to tell a visitor, this is a book.
+  - type: text
+    text: The visitor does not know Arabic yet. Maryam wants a short sentence that is clear and correct.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How many Arabic words do you think she needs?
+    options:
+    - id: two
+      text: Two words.
+      correct: true
+      feedback: Yes. A pointing word and a naming word are enough.
+    - id: three
+      text: Three, with a word for is.
+      feedback: English needs is. Arabic here does not.
+    - id: one
+      text: One word for the whole idea.
+      feedback: One word names the book. Another one points.
+    unsure: 'Count the ideas: this, and a book.'
+    hint: Does Arabic need every English word?
+- id: read
+  title: Two words
+  minutes: 4
+  blocks:
+  - type: text
+    text: To say this is a book, say {w:s-hadha-kitab}. Arabic needs no word for is here.
+  - type: text
+    text: The word for a book is a noun. It is masculine, so the pointing word fits it.
+  - type: gloss
+    term: noun
+  - type: text
+    text: The pointing word comes first. The noun comes second. Keep this word order.
+  - type: gloss
+    term: order
+  - type: text
+    text: 'Look at the two words in the table. The first one points. The second one names. In English we add is between them. In Arabic the two words stand side by side, and the meaning is complete. You can check yourself: point first, then name. If you only say {w:kitab}, you name a book, but you do not say this is.'
+  - type: words
+    title: Words for this lesson
+    entries:
+    - hadha
+    - kitab
+    - madrasah
+  - type: figure
+    asset: ar-g04-u3-build
+  - type: example
+    title: A worked example
+    setup: 'You want to say: this is a book.'
+    moves:
+    - label: First
+      text: Say {w:hadha} and point.
+    - label: Second
+      text: Say {w:kitab}.
+    - label: Check
+      text: 'Read {w:s-hadha-kitab} from the right. It means: this is a book.'
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 shows sentences like this is so and so. They need no word for is.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Build it
+  minutes: 3
+  blocks:
+  - type: text
+    text: Now put the two words in order. You may point at a book while you say them.
+  - type: order
+    id: build
+    evidence: guided
+    prompt: 'Make the Arabic for: this is a book. Put the steps in order.'
+    items:
+    - id: this
+      text: Say {w:hadha}.
+    - id: book
+      text: Say {w:kitab}.
+    - id: stop
+      text: Stop, with no extra word for is.
+    orders:
+    - - this
+      - book
+      - stop
+    why: The pointing word comes first, then the noun.
+    hint: Which word points, and which one names?
+  - type: choice
+    id: meaning
+    evidence: guided
+    prompt: A card reads {w:hadha} and then {w:kitab}. What does it say?
+    options:
+    - id: 'yes'
+      text: This is a book.
+      correct: true
+      feedback: Yes. The pointing word and the noun make the whole idea.
+    - id: the
+      text: The book is here.
+      feedback: There is no word for the or here on the card.
+    - id: my
+      text: This is my book.
+      feedback: No word on the card means my.
+    unsure: Say each word's meaning one at a time.
+    hint: Look only at the two words on the card.
+- id: transfer
+  title: A new card
+  minutes: 2
+  blocks:
+  - type: text
+    text: A card with only a noun names a thing. It does not say this is.
+  - type: choice
+    id: pick
+    evidence: independent
+    prompt: 'A visitor asks you to label a book with: this is a book. Which card is right?'
+    options:
+    - id: 'yes'
+      text: '{w:hadha}, then {w:kitab}.'
+      correct: true
+      feedback: Yes. Pointing word first, noun second.
+    - id: swap
+      text: '{w:kitab}, then {w:hadha}.'
+      feedback: The order is swapped. The pointing word starts.
+    - id: school
+      text: '{w:hadha}, then {w:madrasah}.'
+      feedback: That word means a school, and it is feminine.
+    unsure: Which word means book, and which points?
+    hint: Check the meaning of each word and its place.
+    reason:
+      prompt: Why is there no word for is?
+      options:
+      - id: 'yes'
+        text: Arabic puts the two words together, and that says it.
+        correct: true
+        feedback: Yes. No extra word is needed here.
+      - id: lost
+        text: The writer forgot a word.
+        feedback: Nothing is missing. This is how Arabic says it.
+      - id: small
+        text: Arabic never uses small words.
+        feedback: Arabic has small words. This sentence just needs none for is.
+    retry:
+      prompt: 'Now label a pen. Which card says: this is a pen?'
+      options:
+      - id: ok
+        text: '{w:hadha}, then {w:qalam}.'
+        correct: true
+        feedback: Yes. The same frame works with a masculine noun.
+      - id: swap
+        text: '{w:qalam}, then {w:hadha}.'
+        feedback: The pointing word comes first.
+      - id: book
+        text: '{w:hadha}, then {w:kitab}.'
+        feedback: That card says a book, not a pen.
+recall:
+- id: ar-g04.u3.l10.r1
+  q: How do you say this is a book?
+  a: Say {w:hadha}, then {w:kitab}.
+- id: ar-g04.u3.l10.r2
+  q: Which word comes first?
+  a: The pointing word comes first, then the noun.
+paper:
+  title: Two-card sentence
+  text: Tear paper into two small cards. Copy the Latin letters of {w:hadha} on one and {w:kitab} on the other. Put them in order beside a drawn book.
