@@ -1,0 +1,884 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g06",
+ "scope": "en",
+ "human_review": "none",
+ "note": "Two AI systems reviewed the whole course from a PDF. No teacher or specialist of Arabic has reviewed it. ChatGPT's doubts (C-D01 to C-D06) are not counted as findings; they are in the review file and passed to the founder.",
+ "how_it_was_settled": "Claude Sonnet 5.5 and a helper agent made the changes. Findings about wrong letters or vowel marks were checked against the rendered pages and the word list before being rejected. Low findings are deferred.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "request": "Course ar-g06 review. You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum. This course is Arabic for Grade 6 (ages 11 to 12), \"Guide a visitor\": 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition (guide a visitor through a paper museum), a podcast script and a guide for adults. It covers reading a word, the present tense, three-letter roots, place patterns, directions, museum words and a short guided tour, in Modern Standard Arabic with a small labelled Qur'anic vocabulary strand. Every Arabic word comes from a checked vocabulary list with transliteration and meaning; forms were checked against Thatcher's Arabic Grammar (1911) and Hava's dictionary (1899), and some are derived from their rules. There is no recording. The course teaches from within mainstream Sunni Islam. It was drafted by an AI model; no teacher or Arabic specialist has reviewed it. The attached PDF is the whole course as a learner can read it (357 pages); hints, answers and feedback are shown open and the right option is marked [Correct answer]. Arabic may look scrambled in the PDF's extracted text: judge it from the rendered page. Read every page in full (not by searching), in as many passes as you need, and list every issue: (1) Arabic: every spelling, vowel mark, grammatical form, agreement, case ending, verb conjugation, imperative, root and pattern statement, and the line between Standard and Qur'anic usage; (2) transliteration and meanings against the Arabic; (3) statements about grammar that are too broad or wrong; (4) suitability for ages 11 to 12 and safeguarding; (5) teaching and assessment: wrong or unsettled answer keys, two defensible answers or none, questions that need hearing, wrong feedback, give-away options; (6) internal consistency. For each finding give an ID (C-H01, C-M01, C-L01), severity (critical; high = substantial error of Arabic, fact or safeguarding or a wrong key; medium = meaningful defect of accuracy, age-fit or pedagogy; low), location (page and record id), words at fault, evidence (say when unsure) and a proposed fix. Separate confirmed problems from doubts. Do not approve the course or certify its accuracy. Start with a table of counts by severity and end with the plain statement \"N of 357 pages read in full\"; if you cannot finish in one answer, say exactly which pages are unread.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g06/chatgpt-review-2026-12-16.md",
+   "passes": "Two passes over the first copy (pages 1 to 120, then 121 to 357; it said 357 of 357 were read in full), then two checks of revised copies in the same chat (364 and 366 pages).",
+   "said_it_did_not": "reread every unchanged page of the revised copies, verify every dictionary citation or conjugated form, approve the course or certify its accuracy",
+   "verdict_on_the_draft_it_read": "It did not approve the draft.",
+   "findings": {
+    "critical": 0,
+    "high": 6,
+    "medium": 42,
+    "low": 13
+   },
+   "decisions": {
+    "fixed": 48,
+    "rejected": 0,
+    "deferred-low": 13
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g06/gemini-review-2026-12-16.md",
+   "passes": "One copy of 366 pages in three parts in one chat (pages 1 to 122, 123 to 244, 245 to 366); it said 366 of 366 pages were read. It was not asked to look again.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 7,
+    "medium": 12,
+    "low": 14
+   },
+   "decisions": {
+    "fixed": 9,
+    "rejected": 10,
+    "deferred-low": 14
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Page 73, ar-g06.u2 check A, Question 5.",
+   "summary": "High: Incorrect explanation of a verb ending",
+   "decision": "fixed",
+   "change": "The feedback now says that changing only the last vowel does not make a verb past, and that to say 'I enter' the beginning changes."
+  },
+  {
+   "id": "C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Pages 75–76, ar-g06.u2 check B.",
+   "summary": "High: Incorrect restriction of future meaning to verbs beginning with sa-",
+   "decision": "fixed",
+   "change": "Sa- is now taught as one way to mark the future, a present verb with a word such as ghadan can also mean later, and the questions ask which form uses sa-."
+  },
+  {
+   "id": "C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 46–48, ar-g06.u2.l5; page 68, ar-g06.u2 investigation; pages 79–80, ar-g06.u2 summary.",
+   "summary": "Medium: Overgeneralisation of past and present verb formation",
+   "decision": "fixed",
+   "change": "Past and present rules are limited to the regular verbs studied, and a present verb is no longer defined as only about now."
+  },
+  {
+   "id": "C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 15–19, ar-g06.u1.l2; pages 26–34, ar-g06.u1.l4 and investigation; subsequent lessons and summaries through page 120.",
+   "summary": "Medium: Transliteration systematically conceals long vowels",
+   "decision": "fixed",
+   "change": "Long vowels are now marked in the Latin spelling throughout, with a short key."
+  },
+  {
+   "id": "C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 22, ar-g06.u1.l3; pages 27–33, ar-g06.u1.l4 and investigation; pages 37–38, ar-g06.u1 check A; pages 53–54, ar-g06.u2.l6; subsequent examples.",
+   "summary": "Medium: Transliteration merges distinct Arabic consonants",
+   "decision": "fixed",
+   "change": "Emphatic letters, ha, ayn and hamza are now told apart in the Latin spelling, with a short key."
+  },
+  {
+   "id": "C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 11, ar-g06.u1.l1; pages 22–24, ar-g06.u1.l3; pages 27–34, ar-g06.u1.l4 and investigation; pages 53–54 and 68–70, Unit 2.",
+   "summary": "Medium: Case endings are used extensively without adequate explanation",
+   "decision": "fixed",
+   "change": "A short explanation of the endings the course uses was added and then limited to the ordinary singular nouns studied."
+  },
+  {
+   "id": "C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 22–24, ar-g06.u1.l3; pages 35–36, ar-g06.u1 check A; pages 53–54, ar-g06.u2.l6; page 83, ar-g06.u3.l9.",
+   "summary": "Medium: Pronunciation of the definite article in connected speech",
+   "decision": "fixed",
+   "change": "The article's vowel is explained: left out when joined without a pause, said after a pause."
+  },
+  {
+   "id": "C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 27–30, ar-g06.u1.l4; page 39, ar-g06.u1 check B; pages 43–44, ar-g06.u1 summary.",
+   "summary": "Medium: Demonstrative rules omit the singular limitation",
+   "decision": "fixed",
+   "change": "Hadha and hadhihi are presented as the two forms learned here for one near thing, not as a definition of gender."
+  },
+  {
+   "id": "C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 45, ar-g06.u2; pages 52, 58 and 63, Lessons 6–8; pages 79–80, ar-g06.u2 summary.",
+   "summary": "Medium: The association between verb prefixes and persons is insufficiently qualified",
+   "decision": "fixed",
+   "change": "The beginning and ending are now called clues, with the two meanings of a ta- form stated, in lessons, glossary, refresher and podcast."
+  },
+  {
+   "id": "C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 81, ar-g06.u3; pages 82–87, ar-g06.u3.l9; pages 88–93, ar-g06.u3.l10; page 111, ar-g06.u3 check A; pages 119–120, summary.",
+   "summary": "Medium: Plural verb teaching omits the Arabic dual",
+   "decision": "fixed",
+   "change": "The plural forms are said to be for three or more, male or mixed, and two people are said to have their own forms."
+  },
+  {
+   "id": "C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 57–59, ar-g06.u2.l7; pages 82–85, ar-g06.u3.l9.",
+   "summary": "Medium: Unclear instructions for constructing verb endings",
+   "decision": "fixed",
+   "change": "The change is now shown as replacing the last -u."
+  },
+  {
+   "id": "C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 3 and 6, ar-g06 and adults' guide; pages 8–14, ar-g06.u1 and ar-g06.u1.l1.",
+   "summary": "Medium: Insufficient Arabic-script prerequisites",
+   "decision": "fixed",
+   "change": "The course now says that the Arabic alphabet is needed, from lesson 2."
+  },
+  {
+   "id": "C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 3, ar-g06; pages 8, 45 and 81, unit introductions.",
+   "summary": "Medium: Unrestricted learning order conflicts with lesson dependencies",
+   "decision": "fixed",
+   "change": "The course advises the numbered order to beginners; the two menu strings that said 'any order' now add the same advice in all seven languages."
+  },
+  {
+   "id": "C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 29–34, Unit 1 Lesson 4 and investigation; pages 39–44, check B and summary; pages 60–70, Unit 2 lessons and investigation; pages 71–80, checks and summary.",
+   "summary": "Medium: Reading assessments can be completed without reading Arabic",
+   "decision": "fixed",
+   "change": "By the school's design every Arabic word keeps its Latin letters; lessons now ask the learner to cover them and try the Arabic first, and each investigation asks to copy or point to the Arabic."
+  },
+  {
+   "id": "C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 54, ar-g06.u2.l6, Step 4.",
+   "summary": "Medium: Formatting gives away a correct answer",
+   "decision": "fixed",
+   "change": "Options in one question are now shown the same way."
+  },
+  {
+   "id": "C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 15–19, ar-g06.u1.l2; pages 21–25, ar-g06.u1.l3; pages 53–56, ar-g06.u2.l6; pages 82–99, Unit 3.",
+   "summary": "Medium: Pronunciation objectives cannot be independently verified",
+   "decision": "fixed",
+   "change": "Speaking tasks now say that the course cannot check them and who can."
+  },
+  {
+   "id": "C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 3, ar-g06; pages 25, 30, 32, 56, 61, 67, 83, 87, 93 and 99, lesson activities; Qur'anic source blocks on pages 36, 40, 72, 76, 112 and 116.",
+   "summary": "Medium: Insufficient child-facing safeguarding around fluent speakers",
+   "decision": "fixed",
+   "change": "Children are now told to ask a parent, carer, teacher or another adult their parent or carer approves, and not to send recordings or details to strangers; the recitation note on verse cards says the same in all seven menu languages."
+  },
+  {
+   "id": "C-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 68–70, ar-g06.u2 investigation.",
+   "summary": "Medium: Inconsistent diary investigation requirements",
+   "decision": "fixed",
+   "change": "The diary is now five 'I' lines and one 'he or she' line everywhere."
+  },
+  {
+   "id": "C-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 102, ar-g06.u3.l12, Step 3.",
+   "summary": "Medium: Assessment introduces an untaught past-tense ending",
+   "decision": "fixed",
+   "change": "The untaught form was taken out of that item and 'I wrote' is introduced in a later lesson."
+  },
+  {
+   "id": "C-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 72, ar-g06.u2 check A; page 76, ar-g06.u2 check B; page 112, ar-g06.u3 check A; page 116, ar-g06.u3 check B.",
+   "summary": "Medium: Some questions labelled as source reading do not assess reading the source",
+   "decision": "fixed",
+   "change": "Questions that show a verse now need a word found in the verse."
+  },
+  {
+   "id": "C-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 99, ar-g06.u3.l11, offline activity.",
+   "summary": "Medium: Weak-verb construction activity omits essential vowel information",
+   "decision": "fixed",
+   "change": "The card activity now has the letter and vowel cards needed to build each word."
+  },
+  {
+   "id": "C-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 36 and 72, Qur'an 96:4; pages 76 and 112, Qur'an 2:2; page 116, Qur'an 96:4; respective unit check records.",
+   "summary": "Medium: Qur'anic and modern standard orthography need clearer differentiation",
+   "decision": "fixed",
+   "change": "Verse cards used for a word now say that the Qur'an has its own spelling and give the everyday form as a vocabulary word."
+  },
+  {
+   "id": "C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 243–258, ar-g06.u7.l25, ar-g06.u7.l27; pp. 349, 356, ar-g06.vocabulary.",
+   "summary": "The transliteration of carpet contradicts the grammatical gender rule",
+   "decision": "fixed",
+   "change": "The test on the letters 'atun' was removed. The round ta is taught as a clue to gender, each noun's gender is given where needed, and emphatic letters are marked in the Latin spelling."
+  },
+  {
+   "id": "C-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 282–286, ar-g06.u8.l29; p. 314, ar-g06.u8 check B; p. 319, ar-g06.u8 summary; p. 356, ar-g06.vocabulary.",
+   "summary": "Incorrect generalisation of the plural welcome",
+   "decision": "fixed",
+   "change": "The plural welcome is now limited to three or more boys or men, or a mixed group of three or more, in the lessons, questions and word list."
+  },
+  {
+   "id": "C-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 324–325, ar-g06 exhibition.",
+   "summary": "The final exhibition models do not demonstrate a complete Arabic tour",
+   "decision": "fixed",
+   "change": "Both exhibition models are now complete Arabic tours made of checked word-list sentences, with meanings, and the worked example uses the right ending after ila."
+  },
+  {
+   "id": "C-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 351, ar-g06.vocabulary, particularly u2-adkhulu-al-mathaf, u2-nadkhulu-al-mathaf, u2-arsumu-al-bab, u2-aqrau-al-kitab, u2-naqrau-al-kitab, u2-yaqrau-al-kitab; related teaching on p. 294, ar-g06.u8.l31.",
+   "summary": "The vocabulary register gives an incorrect rule for the accusative",
+   "decision": "fixed",
+   "change": "The wrong rule was removed from every word-list note: the noun is said to be the direct object in these sentences, and a noun after a verb can instead be its subject."
+  },
+  {
+   "id": "C-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 123–126, ar-g06.u4.l13; p. 137, ar-g06.u4.l15; p. 147, ar-g06.u4 investigation; pp. 155–156, ar-g06.u4 check B; pp. 165–166, ar-g06.u5.l17.",
+   "summary": "Root identification is presented as an unreliable universal procedure",
+   "decision": "fixed",
+   "change": "Root-finding is limited to the regular examples; some root letters drop or change."
+  },
+  {
+   "id": "C-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 161–163, ar-g06.u5, ar-g06.u5.l17; p. 169, ar-g06.u5.l18; p. 175, ar-g06.u5.l19; p. 352, ar-g06.vocabulary.",
+   "summary": "Case endings are incorrectly incorporated into derivational patterns",
+   "decision": "fixed",
+   "change": "Patterns are shown without case endings."
+  },
+  {
+   "id": "C-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 163, ar-g06.u5.l17; p. 352, ar-g06.vocabulary, u5-mould-doer.",
+   "summary": "The Arabic letter [Arabic script removed] is described as a mark",
+   "decision": "fixed",
+   "change": "Ayn is named as a letter. Fixed wherever it occurs in the course."
+  },
+  {
+   "id": "C-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 163–164, ar-g06.u5.l17.",
+   "summary": "The active participle rule is insufficiently qualified",
+   "decision": "fixed",
+   "change": "The doer words taught are limited to masculine singular ones from basic verbs."
+  },
+  {
+   "id": "C-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 175–178, ar-g06.u5.l19; p. 182, ar-g06.u5.l20; p. 197, ar-g06.u5 check B; pp. 267–268, ar-g06.u7 investigation.",
+   "summary": "Absence of a feminine ending is treated as proof of masculine gender",
+   "decision": "fixed",
+   "change": "No explanation now takes the lack of an ending as proof that a noun is masculine."
+  },
+  {
+   "id": "C-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 186–190, ar-g06.u5 investigation.",
+   "summary": "Unit 5 investigation does not fully model its required output",
+   "decision": "fixed",
+   "change": "The unit 5 investigation now models five signs and two doer-word cards."
+  },
+  {
+   "id": "C-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 203, ar-g06.u6.l21; p. 210, ar-g06.u6.l22; p. 216, ar-g06.u6.l23; pp. 228–229, ar-g06.u6 investigation; pp. 239–240, ar-g06.u6 summary; pp. 353–355, ar-g06.vocabulary.",
+   "summary": "Genitive endings are incorrectly reduced to -i",
+   "decision": "fixed",
+   "change": "The wording now says genitive, with the endings these particular nouns show."
+  },
+  {
+   "id": "C-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 209–213, ar-g06.u6.l22; pp. 231–232, ar-g06.u6 check A; pp. 239–240, ar-g06.u6 summary.",
+   "summary": "The construction with [Arabic script removed] is too narrowly described",
+   "decision": "fixed",
+   "change": "The rule for bayna now speaks of two things named one by one."
+  },
+  {
+   "id": "C-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 216, ar-g06.u6.l23; p. 222, ar-g06.u6.l24; p. 289, ar-g06.u8.l30; p. 301, ar-g06.u8.l32; p. 357, ar-g06.vocabulary.",
+   "summary": "The imperative pronunciation guidance omits connected speech",
+   "decision": "fixed",
+   "change": "The helping vowel of a command is explained for joined speech and after a pause."
+  },
+  {
+   "id": "C-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 241, 243, 246–247, ar-g06.u7, ar-g06.u7.l25; pp. 266, 278, ar-g06.u7 investigation, ar-g06.u7 summary.",
+   "summary": "A dirham is treated as the general word for a coin",
+   "decision": "fixed",
+   "change": "The coin is now called a dirham throughout."
+  },
+  {
+   "id": "C-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 266–268, ar-g06.u7 investigation.",
+   "summary": "The Unit 7 investigation changes its chosen objects",
+   "decision": "fixed",
+   "change": "The unit 7 investigation keeps the same three objects."
+  },
+  {
+   "id": "C-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 294, ar-g06.u8.l31.",
+   "summary": "The first-person plural is given an unnecessarily narrow meaning",
+   "decision": "fixed",
+   "change": "'We' is explained as guide and visitor in this museum example."
+  },
+  {
+   "id": "C-M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 307, ar-g06.u8 investigation.",
+   "summary": "The Unit 8 route model is partly in English",
+   "decision": "fixed",
+   "change": "The unit 8 route model is now wholly in Arabic with meanings."
+  },
+  {
+   "id": "C-M34",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 325, ar-g06 exhibition.",
+   "summary": "The exhibition rubric demands skills that have not been taught",
+   "decision": "fixed",
+   "change": "The rubric asks only for taught forms and lists every part of the tour."
+  },
+  {
+   "id": "C-M35",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 323, ar-g06 refreshers.",
+   "summary": "The refresher gives an incomplete Arabic example",
+   "decision": "fixed",
+   "change": "The refresher example is now a whole Arabic sentence with its meaning."
+  },
+  {
+   "id": "C-M36",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 349, ar-g06.vocabulary, murshid; related source statements on pp. 244 and 334.",
+   "summary": "Contemporary vocabulary verification remains incomplete",
+   "decision": "fixed",
+   "change": "Modern senses of the single words were checked in Wiktionary, which is registered as a source; the note on shubbak says what differs and what was not opened."
+  },
+  {
+   "id": "C-M37",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 261–264, ar-g06.u7.l28; pp. 275, 315, relevant unit checks.",
+   "summary": "The Qur’anic vocabulary strand needs clearer age-appropriate English support",
+   "decision": "fixed",
+   "change": "Plain 'In today's words' lines were added under the old English used in questions, with the quotation unchanged."
+  },
+  {
+   "id": "C-M38",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 242–244, ar-g06.u7.l25; pp. 266–269, ar-g06.u7 investigation; p. 279, ar-g06.u7 summary.",
+   "summary": "The object-label requirements are inconsistent",
+   "decision": "fixed",
+   "change": "Object labels now ask for the Arabic word, Latin letters and meaning, with Latin only as a helper."
+  },
+  {
+   "id": "C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L09",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L10",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L11",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L12",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L13",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G06-R2-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "The round ta and its case ending were still conflated",
+   "decision": "fixed",
+   "change": "The round ta is now called the letter, and -atun is explained as vowel, t sound and ending."
+  },
+  {
+   "id": "AR-G06-R2-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "The worked example did not match its description",
+   "decision": "fixed",
+   "change": "The worked example now names two objects."
+  },
+  {
+   "id": "AR-G06-R2-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "The completed tours did not reach the exit",
+   "decision": "fixed",
+   "change": "The models, the unit 8 route and lesson 32 now end with the way to the exit, and the checklists include it."
+  },
+  {
+   "id": "R3-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "An added sentence interrupted the explanation of a doubled letter",
+   "decision": "fixed",
+   "change": "The sentence on the literary word for window now comes after the syllables."
+  },
+  {
+   "id": "G-H01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 22–23 (ar-g06.u1.l3, Unit 1, Lesson 3: Sun letters, moon letters, Step 2 \"The rule\")",
+   "summary": "Substantial error of Arabic grammar / incomplete rule presented as complete",
+   "decision": "fixed",
+   "change": "Lesson 3 now shows all fourteen sun letters in Arabic as word-list entries and says the others are moon letters."
+  },
+  {
+   "id": "G-H02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 60 (ar-g06.u2.l7, Unit 2, Lesson 7: You, boy or girl, Step 2 \"ta- and -īna\")",
+   "summary": "Substantial error of Arabic / inaccurate lexical & diacritical claim",
+   "decision": "fixed",
+   "change": "The note to the learner about an unchecked form was replaced by a plain one; the Arabic word was rendered and is complete in the page."
+  },
+  {
+   "id": "G-H03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 103 (ar-g06.u3.l12, Unit 3, Lesson 12: What you will do, Step 2 \"sa- and the present\") and Page 117 (ar-g06.u3 check B, Q2)",
+   "summary": "Substantial error of Arabic / wrong verb-form explanation for hamza & alif",
+   "decision": "fixed",
+   "change": "Lesson 12 now says that the hamza in sa-'adkhulu is the one that starts adkhulu."
+  },
+  {
+   "id": "G-M01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 44 (ar-g06.u1 summary, Unit 1 summary, \"The main ideas\")",
+   "summary": "Raw LaTeX / markup leak visible to learners",
+   "decision": "rejected",
+   "reason": "The built pages were searched and hold no markup of that kind; it comes from reading the PDF's text layer."
+  },
+  {
+   "id": "G-M02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 104 (ar-g06.u3.l12, Unit 3, Lesson 12: What you will do, Step 2) and Page 107 (Step 5)",
+   "summary": "Over-broad / misleading phrasing on sa- + ghadan and future tense",
+   "decision": "fixed",
+   "change": "A plan for later today with al-yawma was added and the weak option replaced."
+  },
+  {
+   "id": "G-M03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 36 (ar-g06.u1 check A, Q2), Page 40 (ar-g06.u1 check B, Q1), Page 100 (ar-g06.u3.l11, Step 5)",
+   "summary": "Give-away / implausible distractors in multiple-choice checks",
+   "decision": "fixed",
+   "change": "The trivial options were replaced with likely mistakes."
+  },
+  {
+   "id": "G-M04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 17 (ar-g06.u1.l2, Step 3 sorting), Page 23 (ar-g06.u1.l3, Step 2 worked example), Page 65 (ar-g06.u2.l8, Step 2 table)",
+   "summary": "Missing / inconsistent diacritics in Arabic and Latin tables",
+   "decision": "rejected",
+   "reason": "The page was rendered and the word list read: the page shows the correct letters and vowel marks. What the finding quotes comes from the PDF's hidden text layer, not from the course."
+  },
+  {
+   "id": "G-M05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 37 (ar-g06.u1 check A, Q3), Page 41 (ar-g06.u1 check B, Q3), Page 74 (ar-g06.u2 check A, Q3), Page 78 (ar-g06.u2 check B, Q3), Page 114 (ar-g06.u3 check A, Q3), Page 118 (ar-g06.u3 check B, Q3)",
+   "summary": "Incomplete/ambiguous wording in \"Read a source\" Qur'an counting questions",
+   "decision": "fixed",
+   "change": "Every question that counts words of a verse now says that small attached words count as part of the word they join."
+  },
+  {
+   "id": "G-L01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 6 (ar-g06 adults' guide) and Page 10 (ar-g06.u1.l1, Step 2)",
+   "summary": "Missing Arabic letters / punctuation in Latin-letter guide",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 85 (ar-g06.u3.l9, Step 2 table)",
+   "summary": "Minor typo in Unit 3 Lesson 9 table",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 10 (ar-g06.u1.l1, Step 2 \"One letter, three sounds\")",
+   "summary": "Duplicate/corrupted table row label in Lesson 1",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 6 (adults' guide), Page 54 (l6), Page 104 (l12)",
+   "summary": "Inconsistent naming of the course's source dictionary",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 13, 19, 25, 30, 51, 57, 62, 67, 89, 95, 101, 107",
+   "summary": "Minor phrasing repetition in \"Without a screen\"",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 97 (ar-g06.u3.l11), Page 111–112 (ar-g06.u3 investigation)",
+   "summary": "Editorial typo in Unit 3 Lesson 11 & 12 headers/text",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H04",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 178 (ar-g06.u5.119, Unit 5, Lesson 19: Ma- with an ending, Step 2 \"The longer mould\")",
+   "summary": "Substantial error of Arabic grammar / wrong pattern formula",
+   "decision": "rejected",
+   "reason": "Page 178 was rendered and the pattern entry read: the lesson shows the pattern with its ayn and round ta (mafʿala). The dropped letters came from the PDF's hidden text layer."
+  },
+  {
+   "id": "G-H05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 166 (ar-g06.u5.117, Unit 5, Lesson 17: The word mould, Step 2 \"Meet the mould\")",
+   "summary": "Substantial error of Arabic / corrupted Arabic text & missing ḥarakāt on key example",
+   "decision": "rejected",
+   "reason": "Page 166 and the built page were checked: the model word is the ordinary Arabic word with its Latin letters. No markup is on the page; the reported symbols come from reading the PDF's text layer."
+  },
+  {
+   "id": "G-H06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 220 (ar-g06.u6.123, Unit 6, Lesson 23: Go, enter, look, Step 2 \"Three commands\") and Page 221–222 (Step 3 & 4)",
+   "summary": "Substantial error of Arabic / wrong waṣl vowel teaching on [Arabic script removed]",
+   "decision": "rejected",
+   "reason": "The page was rendered and the word list read: the page shows the correct letters and vowel marks. What the finding quotes comes from the PDF's hidden text layer, not from the course. The imperative entries are spelled with a plain alif and damma or kasra."
+  },
+  {
+   "id": "G-M06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 139 (ar-g06.u4.115), Page 161 (ar-g06.u4 check B, Q5), Page 163 (ar-g06.u4 summary), Page 214 (ar-g06.u6.122, Step 2)",
+   "summary": "Raw LaTeX / markup leaks visible to learners",
+   "decision": "rejected",
+   "reason": "The built pages were searched and hold no markup of that kind; it comes from reading the PDF's text layer."
+  },
+  {
+   "id": "G-M07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 134 (ar-g06.u4.114, Unit 4, Lesson 14: The k-t-b family, Step 4 \"Fix a slip\")",
+   "summary": "Wrong Arabic word / extra letter typo in Unit 4 Lesson 14 Step 4",
+   "decision": "rejected",
+   "reason": "The page was rendered and the word list read: the page shows the correct letters and vowel marks. What the finding quotes comes from the PDF's hidden text layer, not from the course."
+  },
+  {
+   "id": "G-M08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 200 (ar-g06.u5 check B, Q3)",
+   "summary": "Inconsistent Qur'an word-counting rule in Unit 5 Check B",
+   "decision": "fixed",
+   "change": "Every question that counts words of a verse now says that small attached words count as part of the word they join."
+  },
+  {
+   "id": "G-M09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 172 (ar-g06.u5.118, Unit 5, Lesson 18) and Page 185 (ar-g06.u5.120, Unit 5, Lesson 20)",
+   "summary": "Editorial placeholder / hedging in learner-facing source box",
+   "decision": "fixed",
+   "change": "The note now says the two words were built from the rule and then found in Wiktionary."
+  },
+  {
+   "id": "G-M10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 185 (ar-g06.u5.120, Step 2), Page 187 (Step 4)",
+   "summary": "Typo in Arabic word [Arabic script removed] vowel mark",
+   "decision": "rejected",
+   "reason": "The page was rendered and the word list read: the page shows the correct letters and vowel marks. What the finding quotes comes from the PDF's hidden text layer, not from the course."
+  },
+  {
+   "id": "G-L07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 141, 142, 147, 152, 156, 160, 187, 195, 197, 209, 210, 215, 216, 217, 221, 222, 223, 228, 229, 233, 234, 241",
+   "summary": "Bracket reversal on [Correct answer] tags",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 197 (ar-g06.u5 check A, Q4) and Page 202 (ar-g06.u5 check B, Q5)",
+   "summary": "Minor Latin typo in qā'atun",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 199 (ar-g06.u5 check B, Q1)",
+   "summary": "Minor Latin typo in maṭbakhun",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 126 (ar-g06.u4.113, Step 2), Page 132 (ar-g06.u4.114, Step 2), Page 172 (ar-g06.u5.118, Step 2), Page 184 (ar-g06.u5.120, Step 2)",
+   "summary": "Missing Arabic letters / dropped diacritics in table cells",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 130, 136, 143, 149, 170, 176, 182, 188, 211, 218, 224, 230",
+   "summary": "Duplicate Without a screen: Without a screen label",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 232 (ar-g06.u6 investigation, Step 2)",
+   "summary": "Reversed Arabic/Latin parenthetical ordering in Unit 6 Investigation",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H07",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "see the review file",
+   "summary": "Wrong verb prefix in Unit 8, Lesson 31 table (p. 300, ar-g06.u8.l31)",
+   "decision": "rejected",
+   "reason": "Page 300 was rendered and the word entry read: the word for 'we will look' begins with sin and nun, as the Latin letters say."
+  },
+  {
+   "id": "G-M11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "Awkward code-switching in Unit 8 Check B, Question 3 (p. 321–322, ar-g06.u8 check B)",
+   "decision": "fixed",
+   "change": "The options are now whole Arabic sentences."
+  },
+  {
+   "id": "G-M12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "Site-wide Sources page included without ar-g06 scoping (pp. 337–346, /en/sources/)",
+   "decision": "rejected",
+   "reason": "The Sources page is one page for the whole school and lists every course's sources; entries that belong to one course name it."
+  },
+  {
+   "id": "G-L13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "kabīrun / kabīratun omitted from Unit 7, Lesson 27 vocabulary table (pp. 260–263, ar-g06.u7.l27)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Duplicated speaker labels in Podcast draft script (pp. 333–335, ar-g06 podcast)",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

@@ -48,6 +48,13 @@ label "Final exhibition: three things I can explain" is from the Grade 6 course 
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
 
+## Arabic 6, 16 December 2026
+
+`ar-g06` ("Guide a visitor", 32 lessons) is released in the repository: reviewed by ChatGPT (357 of 357 pages) and
+Gemini (three parts), 94 findings fixed, rejected or deferred; signed off by the AI. **No Arabic teacher has checked
+the language.** A teacher should look first at the verb forms and commands, the word-list sentences and the endings
+explanation in unit 1. With this, all five Grade 6 courses are released in the repository; deployment is yours.
+
 ## Qur'an 6, 16 December 2026
 
 `qr-g06` ("Listen, follow, understand", 32 lessons: al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns)
@@ -57,6 +64,9 @@ A qualified reciter should look first at unit 2 (lam and ghunnah), unit 3 lesson
 No recording exists. The page layout now puts a surah's opening line on its own line in every course.
 
 ## Hadith 7, 16 December 2026
+
+`ar-g07` ("Ask the way", 32 lessons) is released in the repository on the same route, so all five Grade 7 courses
+are. An Arabic teacher should read it before anyone relies on its forms. Deployment is yours.
 
 `qr-g07` ("Tag and explain", 32 lessons) is released in the repository on the same route. A reciter should read it
 before anyone relies on its tajwid statements.

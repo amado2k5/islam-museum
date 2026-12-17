@@ -1,0 +1,135 @@
+id: ar-g07.u7.l28
+unit: ar-g07.u7
+number: 28
+slug: following-a-route-from-the-museum-door
+title: Follow the route
+question: Can you follow a short route?
+outcome:
+  id: ar-g07.u7.o4
+  can: follow a short set of directions on a map and name where it ends
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: route, term: route, plain: "the way from a start to an end, step by step" }
+  - { id: crossing, term: crossing, plain: "the place where paths meet and you choose which way to go" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Out of the museum door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Here is a made-up map for a paper game. A walker stands at the museum door, facing up the page.
+      - type: figure
+        asset: ar-g07-u7-route-map
+      - type: choice
+        id: predict-route
+        evidence: predict
+        prompt: "Before you read any Arabic: the walker goes up to the crossing and turns to the walker's own left. Which place does that path reach?"
+        options:
+          - { id: library, text: "The library.", correct: true, feedback: "Yes. Facing up, the walker's left is the left of the page." }
+          - { id: garden, text: "The garden.", feedback: "The garden is straight ahead. The walker turns at the crossing." }
+          - { id: mosque, text: "The mosque.", feedback: "The mosque is on the right side of the map, past a corner." }
+        unsure: "Put your finger on the door and move it up to the crossing."
+        hint: "Point your own left hand and compare it with the map."
+
+  - id: read
+    title: Read one line at a time
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: route
+      - type: gloss
+        term: crossing
+      - type: words
+        title: The commands on the map
+        entries: [go-forward, turn-right, turn-left]
+      - type: text
+        text: |
+          In this map game, {w:go-forward} means walk on until the next crossing or corner, or to the end of the path. A turn changes the way the walker faces, but does not move the walker far.
+
+          Read the lines in order and finish one before you start the next.
+
+          After each turn, work out the new facing before you read the next line. That is where most mistakes happen.
+
+          Draw a small arrow at your new spot to record which way the walker now faces.
+      - type: example
+        title: A worked example
+        setup: "The walker starts at the door, facing up."
+        moves:
+          - { label: Line 1, text: "{w:go-forward}: walk to the crossing, still facing up." }
+          - { label: Line 2, text: "{w:turn-right}: facing up, the walker's right is the right of the page." }
+          - { label: Line 3, text: "{w:go-forward}: walk to the corner, now facing right." }
+          - { label: Line 4, text: "{w:turn-left}: facing right, the walker's left is up the page." }
+          - { label: Line 5, text: "{w:go-forward}: walk up to the mosque." }
+      - type: more
+        title: Where this comes from
+        text: "The command forms follow Thatcher's grammar, restated in simple words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Choose a turn
+    minutes: 3
+    blocks:
+      - type: case
+        id: corner-case
+        evidence: guided
+        prompt: "The walker has gone to the crossing, turned to the walker's right, and walked to the corner. Now choose the next line."
+        branches:
+          - { id: left, label: "{w:turn-left}", outcome: "Facing right on the page, the walker's left points up. The path leads to the mosque." }
+          - { id: right, label: "{w:turn-right}", outcome: "Facing right on the page, the walker's right points down. The path leads to the school." }
+          - { id: ahead, label: "{w:go-forward}", outcome: "At this corner there is no path straight on, so the walker must turn first. Choose a turn." }
+      - type: text
+        text: |
+          Notice what you saw and what you worked out. You can see the paths and the walker's arrow. The walker's right is something you work out from the facing.
+
+  - id: repair
+    title: Find the wrong turn
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A friend followed the lines and ended at the school, but wanted the mosque. At the corner the friend turned by the sides of the page, not by the sides of the walker. Go back to the corner, find which way the walker faces, then name the walker's own right or left.
+      - type: safety
+        title: A paper game
+        text: |
+          This map is made up. In a real place, ask a staff member or go with a trusted adult, and never go off with a stranger. If anything makes you feel unsafe, tell a trusted adult straight away. If that person does not help, ask another; in immediate danger, contact emergency services.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: end-place
+        evidence: independent
+        prompt: "Start at the door again. Follow these lines: {w:go-forward}, then {w:turn-right}, then {w:go-forward}, then {w:turn-right}, then {w:go-forward}. Where does the walk end?"
+        options:
+          - { id: school, text: "At the school.", correct: true, feedback: "Yes. At the corner the walker faces right, so the walker's right is down the page." }
+          - { id: mosque, text: "At the mosque.", feedback: "This is where the walker's left would lead from the corner. Check the last turn." }
+          - { id: library, text: "At the library.", feedback: "The library is on the left of the map. The first turn here is to the right." }
+        reason:
+          prompt: Why is the last turn down the page?
+          options:
+            - { id: facing, text: "The walker faces right by then, so the walker's right points down.", correct: true, feedback: "Yes. The facing decides it." }
+            - { id: page, text: "The word for right always means down on a map of this kind.", feedback: "Right depends on the walker's facing, not on the kind of map." }
+            - { id: two, text: "Two right turns in a row always bring the walker back to the door.", feedback: "Count the walking between them: the walker goes on before the second turn." }
+        unsure: "Draw a small arrow at each step to show the facing."
+        hint: "Redraw the arrow after every turn."
+        retry:
+          prompt: "Another one. Start at the door and follow: {w:go-forward}, then {w:turn-left}, then {w:go-forward}. Where does it end?"
+          options:
+            - { id: library, text: "At the library.", correct: true, feedback: "Yes. Facing up, the walker's left is the left of the page." }
+            - { id: garden, text: "At the garden.", feedback: "Going straight on past the crossing reaches the garden, but this route turns." }
+            - { id: school, text: "At the school.", feedback: "The school is down from the corner on the right side. The turn here is to the left." }
+
+recall:
+  - { id: ar-g07.u7.l28.r1, q: "What do you work out after every turn?", a: "The walker's new facing, so you know where right and left are." }
+  - { id: ar-g07.u7.l28.r2, q: "Which command tells one boy to go straight on?", a: "{w:go-forward}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the map: a door at the bottom, a crossing above it, a library to the left, a garden straight ahead, and on the right a path to a corner with a mosque up from it and a school down from it. Use a coin as the walker. Follow {w:go-forward}, {w:turn-right}, {w:go-forward}, {w:turn-left}, {w:go-forward}. Draw an arrow on the sheet after each turn.

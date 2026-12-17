@@ -1,0 +1,19 @@
+# Arabic 7, unit 3 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g07-u3-two-orders
+    kind: diagram
+    file: ar-g07-u3-two-orders.svg
+    status: original
+    title: Two word orders
+    concept: "A verb that leads stays singular; a verb that follows its subject agrees with it in number."
+    alt_before: "A diagram with two rows. Top row, headed Verb first: a box reading dhahaba, verb, one, then a box reading at-tullabu, subject, many. Bottom row, headed Subject first: a box reading at-tullabu, subject, many, then a box reading dhahabu, verb, many."
+    text_equivalent:
+      - "Verb first: dhahaba (the verb, singular), then at-tullabu (the students, plural)."
+      - "Subject first: at-tullabu (the students, plural), then dhahabu (the verb, plural)."
+      - "Both rows mean that the students went."
+    caption: "A teaching diagram. The Latin spelling is read from left to right; Arabic script runs from right to left."
+    misconception: "That the number of students is different in the two rows."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: an Arabic teacher to confirm the two sentences and labels; a teacher to confirm they read at phone width."
+    used_in: [ar-g07.u3, ar-g07.u3.l9, ar-g07.u3.l12]
