@@ -1,0 +1,138 @@
+id: qr-g12.u1.l3
+unit: qr-g12.u1
+number: 3
+slug: who-said-that
+title: Who said that
+question: "How do you keep verse, commentary and comment apart?"
+outcome:
+  id: qr-g12.u1.o3
+  can: make notes in three columns that keep the verse, a named commentator and your own comment apart
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: commentary, term: commentary, plain: "a scholar's work explaining passages of the Qur'an, called tafsir in Arabic" }
+  - { id: comment, term: comment, plain: "your own question, thought or use, marked as yours" }
+sources: ["q:16:43", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-qurtubi", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: A blurred note
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra's notes on 16:43 hold one line: "The Qur'an says to ask scholars about anything you do not know." A week later she cannot tell which words came from the verse, which from a commentary and which from herself.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main problem with her line?
+        options:
+          - { id: mixed, text: "It joins several voices into one and puts all of them in the Qur'an's mouth.", correct: true, feedback: "Yes. The reader cannot check any part, because no part is marked." }
+          - { id: asking, text: "It recommends asking people, which is not a safe thing for study notes to put on record.", feedback: "Asking people who know is sensible. The trouble is who is said to have said what." }
+          - { id: short, text: "It is brief, and study notes should repeat every word of a passage.", feedback: "Notes can be short. They need to show whose words and whose ideas they are." }
+        unsure: "Try to underline the part that is certainly from the verse."
+        hint: "Ask whether a reader could check each part of the line."
+
+  - id: read
+    title: Three voices
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          God says that the messengers sent before Prophet Muhammad were men whom He inspired. Then come the words to ask the followers of the Remembrance if you do not know.
+        applies: |
+          The verse does not say the word scholars. Who the followers of the Remembrance are is a question for explanation.
+      - type: gloss
+        term: commentary
+      - type: gloss
+        term: comment
+      - type: text
+        text: |
+          The Arabic phrase is *ahl al-dhikr*. Al-Tabari and Ibn Kathir explain it here as people of the earlier scriptures, who could confirm that messengers had been human beings. Al-Qurtubi also records other explanations: people of the Qur'an, or people of knowledge. Al-Sa'di says that in this setting it means the earlier scriptures, and that the general wording also praises scholars and tells those who do not know to ask them.
+
+          So "ask scholars" is a wider reading with a name attached. It should not be written as if it were the only meaning, or the first one in this setting.
+      - type: text
+        text: |
+          The verse also has a setting. Ibn Kathir, al-Qurtubi and al-Tabari say it answered people in Mecca who denied that God would send a human messenger. That setting is why the question of earlier scriptures arises: those who had them could say what messengers before had been. A reader who drops the setting will find the wider reading easy, and may not notice that a step has been taken.
+      - type: more
+        title: "The setting, as reported"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir says the verse answers Meccans who denied that God would send a human messenger.
+      - type: more
+        title: "Al-Tabari on the same phrase"
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari explains the followers of the Remembrance here as people of the earlier scriptures.
+      - type: more
+        title: "Other explanations"
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi also records people of the Qur'an and people of knowledge.
+      - type: more
+        title: "The wider praise"
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di reads the general wording as praising scholars, above all people of the Qur'an, and telling those who do not know to ask them.
+      - type: figure
+        asset: qr-g12-u1-three-columns
+      - type: example
+        title: A worked example
+        setup: "Yusra rewrites her one line as three columns."
+        moves:
+          - { label: Verse, text: "16:43, Pickthall 1930: ask the followers of the Remembrance if you do not know." }
+          - { label: Commentary, text: "Al-Sa'di: in context, earlier scriptures; the general wording also covers asking scholars." }
+          - { label: My comment, text: "When I am stuck on a verse, whom could I ask? (my question)" }
+
+  - id: try
+    title: Put each note in its column
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-columns
+        evidence: guided
+        prompt: "Sort these notes on 16:43."
+        categories:
+          - { id: verse, label: Verse }
+          - { id: comm, label: Commentary }
+          - { id: own, label: My comment }
+        items:
+          - { id: men, text: "Earlier messengers were men who received inspiration.", category: verse, feedback: "This restates the verse." }
+          - { id: ask, text: "Ask the followers of the Remembrance if you do not know.", category: verse, feedback: "These are Pickthall's words of meaning." }
+          - { id: tabari, text: "Al-Tabari: the people meant are those of earlier scriptures.", category: comm, feedback: "A named commentator's explanation." }
+          - { id: qurtubi, text: "Al-Qurtubi also records: people of knowledge.", category: comm, feedback: "He records it as one explanation among others." }
+          - { id: me, text: "This reminds me to check before I repeat something.", category: own, feedback: "A personal use, rightly marked as yours." }
+        hint: "Look for a name, and ask who is speaking."
+
+  - id: transfer
+    title: A note to repair
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up classmate writes: \"Verse 16:43 means that everyone must take every question to a religious scholar.\" Which rewrite keeps the voices apart?"
+        options:
+          - { id: apart, text: "16:43 says ask those of the Remembrance; al-Sa'di draws from it asking scholars.", correct: true, feedback: "Yes. The verse and the commentator's wider point each have their owner." }
+          - { id: merged, text: "16:43 says ask scholars, and every one of the commentators reads it in just that one way.", feedback: "The verse does not use that word, and the commentators here differ in emphasis." }
+          - { id: mine, text: "I think scholars should be asked, so that must be what 16:43 is saying.", feedback: "This lets a personal view decide the meaning of the verse." }
+        unsure: "Which words are in the verse itself?"
+        hint: "Check which statements carry a name and which claim too much."
+        retry:
+          prompt: "Another one. A note reads: \"The verse was answering people who doubted a human messenger.\" In which column does it belong, if Ibn Kathir reports this setting?"
+          options:
+            - { id: comm, text: "Commentary, with Ibn Kathir named as the one who reports it.", correct: true, feedback: "Yes. It is information about the setting that comes from a commentary." }
+            - { id: verse, text: "Verse, because it helps a reader to explain what the verse itself is about.", feedback: "Helpful explanation is still not the words of the verse." }
+            - { id: own, text: "My comment, because I am the one who wrote it down today.", feedback: "Writing it down does not make it your idea. Name its source." }
+
+recall:
+  - { id: qr-g12.u1.l3.r1, q: "What are the three columns in this lesson's notes?", a: "The verse, a named commentator's explanation and my own comment." }
+  - { id: qr-g12.u1.l3.r2, q: "How do al-Tabari and Ibn Kathir explain ahl al-dhikr in 16:43?", a: "As people of the earlier scriptures, who could confirm that messengers were human." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule three columns: verse, commentary, my comment. Fill them for 16:43 from memory, then check against the lesson. Correct any place where an explanation has slipped into the verse column.

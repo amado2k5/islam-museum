@@ -203,3 +203,7 @@ Same rules as above. Reports are restated in the school's own words with collect
 ## Islamic History 12 (`ih-g12`), 16 December 2026
 
 Same rules as above. Facts are restated from the public pages listed in `sources/register.yaml` with their publisher; no text is copied from them. Verses are shown from the frozen snapshot. Drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Qur'an 12 (`qr-g12`), 16 December 2026
+
+Same rules as above. Verses are shown from the frozen snapshot with Pickthall's 1930 meaning. Commentary statements are restated in the school's words from the pages listed in `sources/register.yaml`; nothing is quoted. Drawings were written as SVG code by an AI system. No recitation or recording exists. This is not legal advice.
