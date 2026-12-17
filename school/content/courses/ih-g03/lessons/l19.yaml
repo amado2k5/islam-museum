@@ -1,0 +1,156 @@
+id: ih-g03.u5.l19
+unit: ih-g03.u5
+number: 19
+slug: food-on-one-cloth
+title: Food on one cloth
+question: How did a group share food?
+outcome:
+  id: ih-g03.u5.o3
+  can: retell how some families shared food equally on one cloth
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: equal
+  term: equal
+  plain: the same amount for each
+- id: run-short
+  term: run short
+  plain: not have enough left
+sources:
+- h:bukhari-2486-g03
+steps:
+- id: open
+  title: One big cloth
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zain sees a new picture of many bowls on a cloth. "They make me think of sharing," he says. His aunt says, "I know a report about sharing food. This picture was made today, so let us check the report."
+  - type: figure
+    asset: hd-g03-sharing-cloth
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is your guess? Why did the people in the report put food together?
+    options:
+    - id: share
+      text: So it can be shared fairly
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: hide
+      text: So one person can keep it
+      feedback: Food on a shared cloth is for more than one.
+    - id: waste
+      text: So each person could take any amount
+      feedback: Then some might get very little. Read on.
+    unsure: Think about a shared meal.
+    hint: Think about how everyone can get some.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Food can *run short*. That means there is not enough left. A report tells about the Ash'ari people. Sometimes their food ran short away from home. Sometimes it ran short for their families in Madinah.
+
+      Then they put the food they had left on one cloth. They used a bowl to measure it into *equal* shares. Prophet Muhammad praised them for this.
+
+      The report does not say when this happened. It does not say how many people there were.
+
+      In the report, equal means the same measured amount. At other times, fair can mean more for someone who needs more.
+  - type: gloss
+    term: equal
+  - type: gloss
+    term: run-short
+  - type: source
+    ref: h:bukhari-2486-g03
+    teach_heading: What the report tells us
+    teach: The Ash'ari people shared food when it ran short. They put it on one cloth. They measured it equally with a bowl. Prophet Muhammad praised them.
+  - type: example
+    title: Watch how
+    setup: Three children have six dates on one plate.
+    moves:
+    - label: Put together
+      text: All six dates are on one plate.
+    - label: Share equally
+      text: Each child gets two.
+- id: picture
+  title: Put the steps in order
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show three parts of the report. They are not yet in order.
+  - type: figure
+    asset: ih-g03-u5-cloth
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the report in order.
+    items:
+    - id: cloth
+      text: They put it on one cloth.
+    - id: short
+      text: The food runs short.
+    - id: share
+      text: They measure out equal shares.
+    orders:
+    - - short
+      - cloth
+      - share
+    why: First there is a need. Then the food is gathered. Then it is shared.
+    hint: What happened before the sharing?
+    unsure: 'Which comes first: the need or the sharing?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Four children have eight crackers together. What is an equal share?
+    options:
+    - id: two
+      text: Two crackers each
+      correct: true
+      feedback: Yes. Each child gets the same.
+    - id: one
+      text: Four crackers each
+      feedback: There are only eight. Four each needs sixteen.
+    - id: mix
+      text: Three, three, one and one
+      feedback: Those amounts are not the same.
+    unsure: Share them out one at a time.
+    hint: Equal means the same for each.
+    reason:
+      prompt: Why is it equal?
+      options:
+      - id: same
+        text: Each child gets the same number.
+        correct: true
+        feedback: Yes. That is what equal means.
+      - id: big
+        text: The biggest child gets the most.
+        feedback: Then the shares would not be the same.
+    retry:
+      prompt: Two friends have four pieces of fruit. What is an equal share?
+      options:
+      - id: two
+        text: Two pieces each
+        correct: true
+        feedback: Yes. Both get the same.
+      - id: three
+        text: Three for one, one for the other
+        feedback: One friend gets more. That is not equal.
+      - id: none
+        text: Four pieces each
+        feedback: There are only four pieces altogether.
+recall:
+- id: ih-g03.u5.l19.r1
+  q: What did the Ash'ari people put their food on?
+  a: One cloth.
+- id: ih-g03.u5.l19.r2
+  q: How was the food shared out?
+  a: In equal shares.
+paper:
+  title: Draw the cloth
+  text: Draw one cloth with food on it. Share the food into equal groups. Write one sentence about your drawing.

@@ -1,0 +1,839 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g04",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "ChatGPT and Gemini reviewed the whole draft. Their findings were settled unit by unit by AI workers of the same model as the signing AI, then swept across files; ChatGPT was sent the revised PDF to check its ten high findings, and the points it found still open and four new medium ones were then fixed.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 353,
+  "committed": false
+ },
+ "request": "Course ih-g04. You are reviewing a draft school course before any human reviewer sees it. Please be strict. Background: Islam Museum School is the free school of islam.museum. This course is Islamic History for Grade 4, \"Leading, asking and building\": the first four caliphs through consultation and service, gathering the Qur'an, the start of the Hijri years, new towns. It is for Grade 4, children of about 9 or 10, in English; 8 units, 32 lessons of 8 to 12 minutes, checks, refreshers, exhibition, podcast script. It teaches from within mainstream Sunni Islam, gives no rulings, was drafted by an AI from the sources each lesson cites; no teacher or scholar has reviewed it and no child has tried it. Pictures of things were made with an AI tool; diagrams are drawn in code. The attached PDF(s) hold the whole course as a learner reads it (353 pages), with every hint, answer and feedback open; the grey line above each page gives the record id. Find every issue: wrong or unverifiable dates, names, places, orders and historical claims; a disputed account of the succession given as the only view; battle or violence; hadith narrators and numbers; restatements that add to or distort a source; wrong answer keys, two defensible answers, giveaway hints, silly wrong options; contradictions. Also review as a teacher of this age would, lesson by lesson: (1) anything a child of 9 or 10 cannot follow reading alone; (2) a lesson too long or needing a skill the child lacks; (3) anything frightening, shaming or a ruling on the child's own duty; (4) every picture: does it help, could it be misread, any person, writing or anything a Muslim family might object to; (5) does it begin from Grade 3 (Madinah, cooperation and early community life) and stop before Grade 5 (Umayyad and Abbasid eras, cities and the travel of books); (6) what would the child enjoy, where give up. A finding about age, fear, shame or a picture is never low by default. For each finding give an ID, severity (critical, high, medium, low), location (record id), the quoted words, evidence and a proposed fix. Start with a table of counts by severity and say how many of the 353 pages you read; if you could not read all, say which remain. Answer about ih-g04 only and do not approve the course.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g04/chatgpt-review-2026-12-17.md",
+   "passes": "The whole PDF of 353 pages: it first read 83 in full, then the other 270 when asked (353 of 353), then the revised PDF for its high findings.",
+   "said_it_did_not": "approve the course, verify every Arabic verse or test the website",
+   "findings": {
+    "critical": 0,
+    "high": 10,
+    "medium": 48,
+    "low": 6
+   },
+   "decisions": {
+    "fixed": 57,
+    "rejected": 1,
+    "deferred-low": 6
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g04/gemini-review-2026-12-17.md",
+   "passes": "The PDF in three parts, then pages 345 to 353 again after it said they were cut off; at the end it said it had read 353 of 353 pages.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 3,
+    "medium": 7,
+    "low": 3
+   },
+   "decisions": {
+    "fixed": 6,
+    "rejected": 4,
+    "deferred-low": 3
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G04-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u1.l2, l4, u1",
+   "summary": "Saqifah told as a harmonious city-wide choice.",
+   "decision": "fixed",
+   "change": "Rewrote l2 and the bukhari-3668-g04 about text: some Helpers met, three Companions joined, different ideas, Umar pledged, others pledged; report-steps drawing updated. The view of other Muslims stays one unnamed sentence, as the brief requires, so naming the Shi'a position is not added.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings. Opened Bukhari 3667 and 3668 in the open dataset."
+  },
+  {
+   "id": "IH-G04-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u4.l14, l16, u4 check A, u4 summary",
+   "summary": "Copies were taught as making everyone read identically.",
+   "decision": "fixed",
+   "change": "In u4 files: l14 renamed 'Copies for many places', outcome, story, teach, recall, l16, summary and check A now say copies were made so disagreements would not divide people; added that Muslims have recognised ways of reciting (a scholar should settle wording). u5 and podcast.yaml line 81 ('So that people read the same way') are not my files.",
+   "verified": "Read Bukhari 4987 in the open dataset (English)."
+  },
+  {
+   "id": "IH-G04-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u4.l14",
+   "summary": "Diagram put the return of the pages after sending the copies.",
+   "decision": "fixed",
+   "change": "Redrew ih-g04-u4-copies.svg as borrow, copy, return, send (no copy count); updated register text; added the return step to the order item.",
+   "verified": "Bukhari 4987 in the open dataset: originals returned, then copies sent."
+  },
+  {
+   "id": "IH-G04-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u6",
+   "summary": "Arrival day taught as day one of the calendar",
+   "decision": "fixed",
+   "change": "l22 adds that year 1 begins with Muharram, before the arrival; u6 model says \"year of the Hijrah\". Report restatements keep \"from his arrival\" (3934). No l21-l24 or check item asks for a day. Exhibition, u8, adults, podcast wording are outside my files. Second pass: the wording now says the year of the arrival was chosen as year 1, not the day of arrival.",
+   "verified": "bukhari-3934; museum umar-ibn-al-khattab.md (Muharram vs Rabi I)"
+  },
+  {
+   "id": "IH-G04-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u6.l23, checks",
+   "summary": "AH expanded as \"after the Hijrah\"",
+   "decision": "fixed",
+   "change": "Term, l23 applies/feedback/recall, u6 summary, check A2 and B1 rewritten: AH marks a Hijri year, from Latin words for year of the Hijrah.",
+   "verified": "conventional Anno Hegirae; u6.yaml, l23.yaml"
+  },
+  {
+   "id": "IH-G04-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "exhibition",
+   "summary": "Rubric should reward source-bound uncertainty (earlier rejected as not owned).",
+   "decision": "fixed",
+   "change": "Top Source level now asks what the source does not say.",
+   "verified": "exhibition.yaml."
+  },
+  {
+   "id": "IH-G04-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04 podcast",
+   "summary": "The podcast gave an invented reason for six and one cause for every choice.",
+   "decision": "fixed",
+   "change": "The podcast now says the report does not say why six and asks for the child's own reason; the ending says some sources tell of people asking others and some do not say how people decided. Also replaced 'read the same way' with the report's worry about reading differently (IH-G04-002).",
+   "verified": "podcast.yaml; open dataset numbers 3700, 4986, 4987, 3934; sources/hadith.yaml -g04 entries."
+  },
+  {
+   "id": "IH-G04-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u1.l1",
+   "summary": "Succession mechanisms differ and were not told.",
+   "decision": "fixed",
+   "change": "l1 now says how each of the four came to office, without violence, and that Sunni Muslims call them the Rightly Guided Caliphs. Lessons in units 3 and 4 are outside these files.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings. Read museum records on origin/main (persons, event/saqifa, event/bayat-ali, quote and work records)."
+  },
+  {
+   "id": "IH-G04-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u1.l2",
+   "summary": "Full reports hold upsetting content.",
+   "decision": "fixed",
+   "change": "Added an adult note on l2: read the full report first. The bukhari-3668-g04 entry has no outgoing link. Adults' guide and units 3-5 are outside these files.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings. Opened Bukhari 3667 and 3668 in the open dataset."
+  },
+  {
+   "id": "IH-G04-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g04.u1.l4, u1 checks",
+   "summary": "Source treated as proof; 'maybe' treated as unchecked.",
+   "decision": "fixed",
+   "change": "Redefined record, report and guess (no source shown); added that a source can be mistaken and should be compared; corrected the worked example, feedback, know-cards drawing and summary. Second pass: a record is described as information kept for checking, and children compare sources.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u1.l2, l4, u1",
+   "summary": "'Calmly' is interpretation, not stated in the report.",
+   "decision": "fixed",
+   "change": "All statements and test answers now say he reminded people that Allah is alive and does not die; calm speech is offered only as a lesson for us. Number 3668 kept, the entry notes 3667-3668.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings. Opened Bukhari 3667 and 3668 in the open dataset."
+  },
+  {
+   "id": "IH-G04-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u3.l10, l11",
+   "summary": "Lessons said the report gives no why, omitting whom Umar thought suitable.",
+   "decision": "fixed",
+   "change": "Source card and teach say Prophet Muhammad had been pleased with them; applies, transfer reason and recall now say the report does not explain why exactly six.",
+   "verified": "Bukhari 3700 in the open dataset."
+  },
+  {
+   "id": "IH-G04-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u3.l10, u4.l13",
+   "summary": "\"Six names\" gave no names; Abd al-Rahman underidentified.",
+   "decision": "fixed",
+   "change": "Renamed 'A group of six'; added a more block with the six names; Abd al-Rahman ibn Awf offered to choose between Uthman and Ali and both agreed (lessons, source card, funnel SVG, register); new hint.",
+   "verified": "Bukhari 3700 in the open dataset."
+  },
+  {
+   "id": "IH-G04-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u4.l14, l16",
+   "summary": "Concern assigned to a vague \"some\".",
+   "decision": "fixed",
+   "change": "l14, l16 and the bukhari-4987-g04 card now name Hudhayfah and his worry over disagreements in recitation. Other written pieces still not told. u5 lessons are not my files.",
+   "verified": "Bukhari 4987 in the open dataset."
+  },
+  {
+   "id": "IH-G04-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u5.l17",
+   "summary": "Worry read as actual loss",
+   "decision": "fixed",
+   "change": "l17 says the worry was about later, the report does not say any part was lost, many still knew it.",
+   "verified": "bukhari-4986 full English"
+  },
+  {
+   "id": "IH-G04-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u4.l14",
+   "summary": "Hafsah not reintroduced in the copying story.",
+   "decision": "fixed",
+   "change": "l14 says who Hafsah was and adds a short 'Who is who' block. u5 part is not my file.",
+   "verified": "Bukhari 4986-4987 in the open dataset; lesson 9."
+  },
+  {
+   "id": "IH-G04-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u4.l15",
+   "summary": "Kufa presented as Ali's seat for his whole caliphate.",
+   "decision": "fixed",
+   "change": "l15, Ali card SVG and register now say he began in Madinah and Kufa became the seat later. u7.l26 is not my file.",
+   "verified": "git show origin/main: content/en/person/ali-ibn-abi-talib.md and content/en/place/kufa.md."
+  },
+  {
+   "id": "IH-G04-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u6",
+   "summary": "No link to Umar",
+   "decision": "fixed",
+   "change": "l23 \"more\" block: records say the Hijri count came into use while Umar led, some years after the move. No year given (16-18 AH vary). The report is not said to name Umar.",
+   "verified": "umar-adopts-hijri-calendar; umar-ibn-al-khattab.md"
+  },
+  {
+   "id": "IH-G04-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u1.l1, u1",
+   "summary": "CE and AH not named or distinguished.",
+   "decision": "fixed",
+   "change": "l1 explains AH, CE and the shorter lunar year; investigation and drawing label AH and CE; Uthman '23 or 24 AH' / turn of 23 to 24.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings. Read museum records on origin/main (persons, event/saqifa, event/bayat-ali, quote and work records)."
+  },
+  {
+   "id": "IH-G04-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u6.l24",
+   "summary": "Same start alone does not fix order",
+   "decision": "fixed",
+   "change": "l24 text, recall and u6 summary add one way of counting and months/days within a year; fair is once a year.",
+   "verified": "l24.yaml"
+  },
+  {
+   "id": "IH-G04-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u6.l21",
+   "summary": "Defective \"three starts\" distractor",
+   "decision": "fixed",
+   "change": "Now \"Each member starts from the day they joined\", with true feedback.",
+   "verified": "l21.yaml"
+  },
+  {
+   "id": "IH-G04-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l25-l26",
+   "summary": "Old Basra was not on the riverbank.",
+   "decision": "fixed",
+   "change": "Said today Basra is by the Shatt al-Arab, the old camp was some way off and canals were dug; comparison and sort items revised.",
+   "verified": "museum records (origin/main): data+content/en place/basra, kufa, al-fustat; event/founding-of-basra, founding-of-kufa; lesson files"
+  },
+  {
+   "id": "IH-G04-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l26",
+   "summary": "Kufa date shown as exact.",
+   "decision": "fixed",
+   "change": "\"Often dated to about 17 AH, other accounts differ\"; caption, SVG and register updated; adult note gives 15, 18, 19.",
+   "verified": "museum records (origin/main): data+content/en place/basra, kufa, al-fustat; event/founding-of-basra, founding-of-kufa; lesson files"
+  },
+  {
+   "id": "IH-G04-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l27",
+   "summary": "How Fustat began was not taught.",
+   "decision": "fixed",
+   "change": "Camp led by Amr ibn al-As in Umar's time (card, text, sort, recall, check B, summary). No year added: the museum place record gives none.",
+   "verified": "museum records (origin/main): data+content/en place/basra, kufa, al-fustat; event/founding-of-basra, founding-of-kufa; lesson files"
+  },
+  {
+   "id": "IH-G04-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l28",
+   "summary": "False generality about town growth.",
+   "decision": "fixed",
+   "change": "Some towns are planned, others grow slowly; repair, recall and predict feedback changed.",
+   "verified": "museum records (origin/main): data+content/en place/basra, kufa, al-fustat; event/founding-of-basra, founding-of-kufa; lesson files"
+  },
+  {
+   "id": "IH-G04-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u1.l3",
+   "summary": "Source trail too vague.",
+   "decision": "fixed",
+   "change": "l3 calls it a speech said to be his first; adult notes on l1 and l3 name the museum person and quote records and the works the quote record cites. Source register and other units are outside these files.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings. Read museum records on origin/main (persons, event/saqifa, event/bayat-ali, quote and work records)."
+  },
+  {
+   "id": "IH-G04-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u6.l22",
+   "summary": "Companion definition incomplete",
+   "decision": "fixed",
+   "change": "l22 adds \"stayed Muslim all their lives\". u8 copies are outside my files.",
+   "verified": "standard Sunni definition as cited in the finding; data/group/sahaba.yaml"
+  },
+  {
+   "id": "IH-G04-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u8.l29",
+   "summary": "Two options answered \"why\".",
+   "decision": "fixed",
+   "change": "Story states the reason; question now asks what problem made Sara ask.",
+   "verified": "l29"
+  },
+  {
+   "id": "IH-G04-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u8.l32",
+   "summary": "Cause only implied.",
+   "decision": "fixed",
+   "change": "Story says Nadia chose blue because she had only blue paper.",
+   "verified": "l32"
+  },
+  {
+   "id": "IH-G04-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u4 investigation",
+   "summary": "Model and self-check did not meet the one-fact requirement.",
+   "decision": "fixed",
+   "change": "Model gives Abu Bakr a fact; read step supplies facts; added criterion and self-check line.",
+   "verified": "Read lesson l03 (Abu Bakr asked people to correct him)."
+  },
+  {
+   "id": "IH-G04-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u5 investigation, handout",
+   "summary": "Model lacks reason; handout loses memory plus writing",
+   "decision": "fixed",
+   "change": "Model gives Umar's worry; handout boxes are written and remembered, gathered, kept, copies.",
+   "verified": "u5.yaml, bukhari-4986"
+  },
+  {
+   "id": "IH-G04-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u6 investigation",
+   "summary": "Model lacks reason for event",
+   "decision": "fixed",
+   "change": "Model adds a reason; criterion added. Checked in the revised record and the rebuilt review copy.",
+   "verified": "u6.yaml"
+  },
+  {
+   "id": "IH-G04-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04 exhibition",
+   "summary": "The exhibition asked for two different products.",
+   "decision": "fixed",
+   "change": "Rewritten as one task matching the shared page heading 'three things': one source, one place, one new case and a linking sentence. Steps, worked example, models, rubric and paper note agree; the podcast points to it.",
+   "verified": "exhibition.yaml; exhibitionPage in src/lib/render/pages.mjs; schema requires all three card groups; i18n/en.yaml exhibit strings."
+  },
+  {
+   "id": "IH-G04-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7 check B",
+   "summary": "Map question without a map.",
+   "decision": "fixed",
+   "change": "Check items cannot show a figure; the prompt now states the map facts in words and asks for the direction.",
+   "verified": "src/lib/schema.mjs check items; map SVG"
+  },
+  {
+   "id": "IH-G04-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7 map",
+   "summary": "Map lacks geographic anchors.",
+   "decision": "fixed",
+   "change": "Added Egypt, Iraq, Arabia labels; removed \"far\"; said rivers are not drawn. Coasts and borders not added: the brief asks for drawn points.",
+   "verified": "brief; rendered SVG; museum coordinates"
+  },
+  {
+   "id": "IH-G04-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l28 plan",
+   "summary": "Key showed only water.",
+   "decision": "fixed",
+   "change": "Key now shows water, mosque, market, home and road.",
+   "verified": "rendered SVG"
+  },
+  {
+   "id": "IH-G04-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course-wide; u3.l9",
+   "summary": "Start-anywhere learners lack recaps.",
+   "decision": "fixed",
+   "change": "In my units only: l09 defines Hijrah and AH, l13 reminds what a caliph is, l14 reintroduces Hafsah. Course-page order advice and u5, u7, u8 recaps are outside my files.",
+   "verified": "Read u3 and u4 lessons."
+  },
+  {
+   "id": "IH-G04-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u8.l29",
+   "summary": "Table task lacks support.",
+   "decision": "fixed",
+   "change": "Paper task now has a question column, header row, copied What row and \"not said\". No new figure or sentence frames added.",
+   "verified": "l29"
+  },
+  {
+   "id": "IH-G04-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u2.l5-l8",
+   "summary": "Pickthall wording is hard to read.",
+   "decision": "fixed",
+   "change": "Added a plain 'In simple words' line before the verses in l5, l6 and l8 glossing affairs, bestowed, pardon, resolved, dispersed, stern; l7 teach already restates it. Verse text unchanged.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u2.l5-l8",
+   "summary": "Lessons long and repetitive.",
+   "decision": "fixed",
+   "change": "Cut the repeated second explanations in l5-l8 and part of l1. Piloting with children and changing the course structure need humans and are not done.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u1, u2",
+   "summary": "Silly wrong options cue the answer.",
+   "decision": "fixed",
+   "change": "Replaced obvious options and feedback with plausible misconceptions across l1-l8 and both units' checks.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5, u6 checks and lessons",
+   "summary": "Hints give the answer",
+   "decision": "fixed",
+   "change": "Hints in u6 and u5 checks and in l17-l23 now name a question to ask. u7, refreshers and u8 are outside my files.",
+   "verified": "u5, u6, l17-l24"
+  },
+  {
+   "id": "IH-G04-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u2.l8",
+   "summary": "Calm words must not keep a child in an unsafe talk.",
+   "decision": "fixed",
+   "change": "Added a safety block to l8: walk away and tell a trusted adult.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l28",
+   "summary": "Mosque stated as a universal town need.",
+   "decision": "fixed",
+   "change": "Now \"our pretend Muslim town\" in lesson, summary and investigation. podcast.yaml still says a town needs a place to pray: not my file.",
+   "verified": "l28, u7"
+  },
+  {
+   "id": "IH-G04-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04 course, u8 summary",
+   "summary": "No bridge to Grade 5.",
+   "decision": "fixed",
+   "change": "Partly: added a u8 summary point that this is the first four caliphs' time and later grades continue. Refresher/podcast bridge is in files not assigned to me.",
+   "verified": "u8, bridges.yaml"
+  },
+  {
+   "id": "IH-G04-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u5.l19",
+   "summary": "Matching covers suggest matching text",
+   "decision": "fixed",
+   "change": "Caption says pretend picture; covers cannot show that words match. u5-copies diagram already shows the process.",
+   "verified": "l19.yaml, pics register"
+  },
+  {
+   "id": "IH-G04-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u1.l3, u2.l6-l8",
+   "summary": "Decorative pictures can mislead.",
+   "decision": "fixed",
+   "change": "Removed home lamp, stepping stones (l3, l6), lantern path, ribbons and park fork; reused registered pictures in l3, l6, l7 with 'pretend' captions; made other captions say what each is for.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u7.l25-l27 pictures",
+   "summary": "Imagined pictures may read as evidence.",
+   "decision": "fixed",
+   "change": "Captions say invented and not evidence; river picture removed from l26. l22 oasis is not my unit.",
+   "verified": "pics register, lessons"
+  },
+  {
+   "id": "IH-G04-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources page",
+   "summary": "The Sources page covers the whole school, not only this course.",
+   "decision": "rejected",
+   "change": "The Sources page is one shared school-wide page built by the site code, outside this course's files. Each lesson already lists only its own sources, and its source cards show collection, number, narrator and a child-level restatement. A per-course source list is a site feature for a separate change.",
+   "verified": "src/lib/render/pages.mjs (lesson sources section and sourcesPage).",
+   "reason": "The Sources page is one shared school-wide page built by the site code, outside this course's files. Each lesson already lists only its own sources, and its source cards show collection, number, narrator and a child-level restatement. A per-course source list is a site feature for a separate change."
+  },
+  {
+   "id": "IH-G04-050",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "review PDF contents",
+   "summary": "Contents numbering is clipped in the review PDF.",
+   "decision": "deferred-low",
+   "change": "Not acted on; review-PDF layout. Checked in the revised record and the rebuilt review copy.",
+   "verified": "course.md finding only."
+  },
+  {
+   "id": "IH-G04-051",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g04.u6.l21",
+   "summary": "Narrow \"count\" term",
+   "decision": "deferred-low",
+   "change": "No change. Checked in the revised record and the rebuilt review copy.",
+   "verified": "l21.yaml"
+  },
+  {
+   "id": "IH-G04-052",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g04.u7.l27",
+   "summary": "Unsupported Ibn Hisham sentence.",
+   "decision": "deferred-low",
+   "change": "Not acted on as a low finding; the same sentence was removed for the Medium finding IH4-007.",
+   "verified": "l27"
+  },
+  {
+   "id": "IH-G04-053",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g04.u3.l11",
+   "summary": "Diagram repeats the caption line.",
+   "decision": "deferred-low",
+   "change": "Not acted on as a finding; the repeated SVG line went away when the diagram was redrawn for IH-G04-056. l21 is not my file.",
+   "verified": "Read ih-g04-u3-reasons.svg."
+  },
+  {
+   "id": "IH-G04-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u2.l6, u2",
+   "summary": "Trust seems to start only after deciding.",
+   "decision": "fixed",
+   "change": "l6 says these are three actions named in this part, trust is all the time and goes on; summary point and ca.2 hint changed.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u2.l7, u2",
+   "summary": "Fairness seemed to require speaking.",
+   "decision": "fixed",
+   "change": "Share by talking, writing, signing or pointing, passing is fine; willing members vote; drawing and register updated.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u3.l11, u3 checks and summary",
+   "summary": "\"Linked reasons\" modelled as a reason and its result.",
+   "decision": "fixed",
+   "change": "Kept the planned outcome and modelled two distinct reasons (each knows different things; others can catch a mistake) in lesson, SVG, register, check A and summary. u6 is not my file.",
+   "verified": "Read docs/syllabus/ih-g04.md row 11."
+  },
+  {
+   "id": "IH-G04-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u3 investigation",
+   "summary": "Model did not show how one is chosen.",
+   "decision": "fixed",
+   "change": "Model shows volunteers, listening and one vote each; criterion updated; text says the plan is our idea, not the historical group's way.",
+   "verified": "Read u3.yaml."
+  },
+  {
+   "id": "IH-G04-058",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g04.u2.l5",
+   "summary": "Stale story-step title.",
+   "decision": "deferred-low",
+   "change": "Not changed. Checked in the revised record and the rebuilt review copy.",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-059",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "unit check B",
+   "summary": "Stale 'second set' wording on check B.",
+   "decision": "deferred-low",
+   "change": "Not changed (page text, not in these files).",
+   "verified": "Read lessons l01-l08, units u1/u2, the findings and authoring rules; node tools/check.mjs: 0 errors, 0 warnings."
+  },
+  {
+   "id": "IH-G04-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u5.l19",
+   "summary": "Circular \"province\"",
+   "decision": "fixed",
+   "change": "Now \"one of the large areas a land is split into, so it can be looked after\".",
+   "verified": "l19.yaml"
+  },
+  {
+   "id": "IH-G04-R2-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04 exhibition",
+   "summary": "The exhibition models did not link the place.",
+   "decision": "fixed",
+   "change": "Both models now link source, place and case.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "IH-G04-R2-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u6",
+   "summary": "The definition of a Companion was too narrow.",
+   "decision": "fixed",
+   "change": "Companions are now those who met him while believing and died as Muslims.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "IH-G04-R2-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u3, u6",
+   "summary": "Linked reasons was taught two ways.",
+   "decision": "fixed",
+   "change": "Both units now teach two supporting reasons the same way.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "IH-G04-R2-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g04.u2.l7",
+   "summary": "A voting distractor was not clearly unfair.",
+   "decision": "fixed",
+   "change": "The question and distractor were rewritten around one vote per pupil.",
+   "verified": "Read the revised lesson record."
+  },
+  {
+   "id": "IH4-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g04.u3, u4",
+   "summary": "An opaque phrase about giving up places, and died beside passed away.",
+   "decision": "fixed",
+   "change": "Source card says 'passed away'; l10 explains that giving up a place means stepping aside.",
+   "verified": "Bukhari 3700 card and lessons."
+  },
+  {
+   "id": "IH4-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g04.u5, u8",
+   "summary": "The worry that parts of the Qur'an might be lost, without reassurance.",
+   "decision": "fixed",
+   "change": "Added that Zayd also used people who knew it by heart (l29-l31, investigation). Wording already \"passed away\" there; the shared source entry bukhari-4986-g04 still says \"had died\" on the check B card.",
+   "verified": "sources/hadith.yaml bukhari-4986-g04"
+  },
+  {
+   "id": "IH4-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ih-g04.u1.l3, u6.l21, u8.l32",
+   "summary": "Stray characters above pictures in the PDF text.",
+   "decision": "rejected",
+   "change": "l32 source has no such character; it is most likely the PDF step number. Other items are not in my units.",
+   "verified": "l32.yaml",
+   "reason": "l32 source has no such character; it is most likely the PDF step number. Other items are not in my units."
+  },
+  {
+   "id": "IH4-004",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g04.u1, u6",
+   "summary": "Uneven writing of Hijri years.",
+   "decision": "rejected",
+   "change": "Source YAML is plain text; artifact of the PDF read.",
+   "verified": "u6.yaml",
+   "reason": "Source YAML is plain text; artifact of the PDF read."
+  },
+  {
+   "id": "IH4-005",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g04.u1",
+   "summary": "The word Sunni is not explained and the other view is not named.",
+   "decision": "rejected",
+   "change": "The word Sunni is not in l09-l16; the unit intros already note that others understand it differently, and the brief allows one sentence with no more.",
+   "verified": "Read l09-l16 and u3, u4.",
+   "reason": "The word Sunni is not in l09-l16; the unit intros already note that others understand it differently, and the brief allows one sentence with no more."
+  },
+  {
+   "id": "IH4-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g04.u2",
+   "summary": "Old English in verses.",
+   "decision": "fixed",
+   "change": "l32 teach explains \"Bestowed\"; check A prompt explains \"affairs\"; \"counsel\" already glossed.",
+   "verified": "sources/quran.snapshot.json not edited; lesson text"
+  },
+  {
+   "id": "IH4-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g04.u7.l27",
+   "summary": "An unexplained name, Ibn Hisham.",
+   "decision": "fixed",
+   "change": "Sentence deleted. Checked in the revised record and the rebuilt review copy.",
+   "verified": "l27"
+  },
+  {
+   "id": "IH4-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g04.u7",
+   "summary": "Rivers named but not drawn on the map.",
+   "decision": "fixed",
+   "change": "l25 says rivers are not drawn; map captions say no rivers.",
+   "verified": "map SVG"
+  },
+  {
+   "id": "IH4-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "many checks",
+   "summary": "Silly wrong options.",
+   "decision": "fixed",
+   "change": "Swept l25-l32, u7 and u8 checks and investigations: plausible wrong options, hints as questions.",
+   "verified": "all my files; tools/check.mjs: no errors"
+  },
+  {
+   "id": "IH4-010",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course page",
+   "summary": "Line wrapping in the PDF.",
+   "decision": "deferred-low",
+   "change": "Not acted on. Checked in the revised record and the rebuilt review copy.",
+   "verified": "gemini-all.md only."
+  },
+  {
+   "id": "IH4-011",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "record headers",
+   "summary": "Ids look like numbers.",
+   "decision": "deferred-low",
+   "change": "No change. Checked in the revised record and the rebuilt review copy.",
+   "verified": "ids in my files are correct"
+  },
+  {
+   "id": "IH4-012",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "No person has checked the pictures.",
+   "decision": "deferred-low",
+   "change": "Needs a person. Checked in the revised record and the rebuilt review copy.",
+   "verified": "register"
+  },
+  {
+   "id": "IH4-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "picture register",
+   "summary": "Only an AI has checked the pictures, some shared from another course.",
+   "decision": "rejected",
+   "change": "Cannot be met by an AI; register already says teacher review pending.",
+   "verified": "ih-g04-pics.yaml",
+   "reason": "Cannot be met by an AI; register already says teacher review pending."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

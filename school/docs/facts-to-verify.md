@@ -539,3 +539,4 @@ No person has checked any of these.
 1. Sahih al-Bukhari 95, 5049, 6232, 6247, read in an English dataset only; whether the door clause of 95 and 6245 are kept apart enough.
 2. The salam phrases and their meaning.
 3. The safety lines, for a safeguarding reader.
+- `ih-g04` after review: the Sunni and other accounts of the succession; dates of the first caliphs, approximate; map positions from museum records; the meaning of Companion.

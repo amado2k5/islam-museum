@@ -1,0 +1,157 @@
+id: ih-g03.u8.l29
+unit: ih-g03.u8
+number: 29
+slug: reading-an-event-strip
+title: Read the strip
+question: What is an event strip?
+outcome:
+  id: ih-g03.u8.o1
+  can: read an event strip from left to right
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: event-strip
+  term: event strip
+  plain: pictures or words in the order things happened
+- id: hijrah
+  term: Hijrah
+  plain: the move from Makkah to Madinah
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Cards in a row
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yara finds a drawing of a resting camel. It is an imagined camel, but it makes her think of a journey. She lays out three cards in a row. Each card tells one moment of a journey. "Which side do I start from?" she asks. Her teacher says, "In English we read from left to right." Each card has a short label.
+  - type: figure
+    asset: ih-g03-camel
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where should you start reading a strip?
+    options:
+    - id: left
+      text: At the left
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: middle
+      text: In the middle
+      feedback: Starting in the middle would skip a moment.
+    - id: right
+      text: At the right
+      feedback: In this strip we begin on the other side.
+    unsure: Think about reading a line of words.
+    hint: Think where your eyes start on a page.
+- id: read
+  title: Read about the journey
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      An *event strip* shows things in the order they happened. Read it from left to right.
+
+      The move from Makkah to Madinah is called the *Hijrah*. Prophet Muhammad travelled with Abu Bakr and others who helped. They left a cave. Later they reached Quba. Then they went into Madinah.
+
+      Muslims count their calendar years from the Hijrah. Our strip has the label Year 1, Hijri calendar. It shows three places, not every stop.
+
+      Each card is one moment. The first card comes first in time. The last card comes last.
+
+      Do not mix the cards. If you mix them, the story changes. Read one card, then move your eyes right.
+  - type: gloss
+    term: event-strip
+  - type: gloss
+    term: hijrah
+  - type: more
+    title: What the museum's records say
+    text: Prophet Muhammad and Abu Bakr left a cave called Thawr. They reached Quba, and then entered Madinah.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: 'A strip shows: wake up, eat, go out.'
+    moves:
+    - label: First card
+      text: Wake up is on the left.
+    - label: Last card
+      text: Go out is on the right.
+- id: picture
+  title: Follow the arrows
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the strip. The arrows show what came next.
+  - type: figure
+    asset: ih-g03-u8-strip
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card comes just after the cave card?
+    options:
+    - id: quba
+      text: Reach Quba
+      correct: true
+      feedback: Yes. It is the next card.
+    - id: madinah
+      text: Enter Madinah
+      feedback: That card comes later. Look at the next arrow.
+    - id: makkah
+      text: Leave the cave again
+      feedback: That card comes first, not next.
+    unsure: Put your finger on the first card.
+    hint: Follow the arrow from the first card.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: 'A strip shows: seed, sprout, flower. Which comes last?'
+    options:
+    - id: flower
+      text: Flower
+      correct: true
+      feedback: Yes. It is on the far right.
+    - id: seed
+      text: Seed
+      feedback: The seed starts the strip.
+    - id: sprout
+      text: Sprout
+      feedback: The sprout is in the middle.
+    unsure: Read from left to right.
+    hint: Which end do you read last?
+    reason:
+      prompt: Why is it last?
+      options:
+      - id: right
+        text: It is furthest along the strip.
+        correct: true
+        feedback: Yes. The order shows what happened.
+      - id: pretty
+        text: It is the nicest card.
+        feedback: Liking a card does not set the order.
+    retry:
+      prompt: 'A strip shows: pack, travel, arrive. Which comes first?'
+      options:
+      - id: pack
+        text: Pack
+        correct: true
+        feedback: Yes. It is on the far left.
+      - id: travel
+        text: Travel
+        feedback: Travel is the middle card.
+      - id: arrive
+        text: Arrive
+        feedback: Arrive is the last card.
+recall:
+- id: ih-g03.u8.l29.r1
+  q: What is the Hijrah?
+  a: The move from Makkah to Madinah.
+- id: ih-g03.u8.l29.r2
+  q: Which way do you read this strip?
+  a: From left to right.
+paper:
+  title: My day strip
+  text: Draw three boxes in a row. Draw morning, noon and evening. Draw an arrow between the boxes.

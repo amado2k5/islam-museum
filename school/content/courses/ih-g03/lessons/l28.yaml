@@ -1,0 +1,159 @@
+id: ih-g03.u7.l28
+unit: ih-g03.u7
+number: 28
+slug: why-promises-help
+title: Why promises help
+question: Why are promises useful?
+outcome:
+  id: ih-g03.u7.o4
+  can: give one reason why a kept promise is useful
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: promise
+  term: promise
+  plain: saying you will do something
+- id: trust
+  term: trust
+  plain: believing someone will do what they say
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: The morning window
+  minutes: 2
+  blocks:
+  - type: story
+    text: Kian promises to open the class shutters at sunrise. Zoe will come a little later. She does not worry about the dark room. "Kian said he will," she says. When she arrives, the shutters are open. Warm light fills the room.
+  - type: figure
+    asset: is-g03-sunrise-window
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why did Zoe not worry?
+    options:
+    - id: trust
+      text: She trusted Kian's promise.
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: forgot
+      text: She forgot about the plant.
+      feedback: The story says she knew Kian would do it.
+    - id: none
+      text: The shutters open by themselves.
+      feedback: The story says Kian promised to open them.
+    unsure: Think about what Kian said.
+    hint: Kian gave his word.
+- id: read
+  title: Read why promises matter
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *promise* is saying you will do something. When people keep promises, we *trust* them. To trust is to believe someone will do it.
+
+      In Madinah, neighbours made an agreement. They would live together and help each other.
+
+      Never keep a promise that is unsafe or hides harm. Tell a grown-up you trust.
+
+      A kept promise can help people know what to do. It can help them feel they are not alone.
+
+      Think about a team with a promise. Each person knows their job. Nobody has to guess who will do what.
+
+      When someone forgets, they can say sorry and try again. Keeping your word takes care. Think before you make a promise.
+  - type: gloss
+    term: promise
+  - type: gloss
+    term: trust
+  - type: more
+    title: What the museum's records say
+    text: Muslims and Jewish neighbours agreed to live together and help each other.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Noah says, "I will bring the chalk."
+    moves:
+    - label: The promise
+      text: He will bring the chalk.
+    - label: Why useful
+      text: Others can plan to draw.
+- id: picture
+  title: Ways a promise helps
+  minutes: 3
+  blocks:
+  - type: text
+    text: The circle shows ways a kept promise can help.
+  - type: figure
+    asset: ih-g03-u7-useful
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which is one way it helps?
+    options:
+    - id: trust
+      text: Trust can grow.
+      correct: true
+      feedback: Yes. Keeping a promise can grow trust.
+    - id: sleep
+      text: Everyone falls asleep.
+      feedback: A promise does not put people to sleep.
+    - id: rain
+      text: Nobody ever forgets anything.
+      feedback: People can still forget. Keeping a promise takes care.
+    unsure: Look at the small circles.
+    hint: One small circle is about relying on others.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Two neighbours promise to water each other's plants. Why is this useful?
+    options:
+    - id: plan
+      text: Each can rely on help when away.
+      correct: true
+      feedback: Yes. Someone can look after the plants.
+    - id: tree
+      text: Each can stop watering their own.
+      feedback: The promise is about helping when one is away.
+    - id: quiet
+      text: Neighbours never need to talk.
+      feedback: Promises often need people to talk.
+    unsure: What happens when one neighbour is away?
+    hint: Think about who looks after the plants.
+    reason:
+      prompt: Why does that help?
+      options:
+      - id: rely
+        text: They can trust each other to help.
+        correct: true
+        feedback: Yes. Trust is a good reason.
+      - id: show
+        text: They can show off.
+        feedback: Showing off is not why it helps.
+    retry:
+      prompt: A team agrees who brings each thing. Why does it help?
+      options:
+      - id: know
+        text: Everyone knows what to do.
+        correct: true
+        feedback: Yes. That is one way promises help.
+      - id: lazy
+        text: Nobody needs to bring anything.
+        feedback: Each person still has a job.
+      - id: fly
+        text: Only one person needs to know.
+        feedback: Each person needs to know their job.
+recall:
+- id: ih-g03.u7.l28.r1
+  q: What is a promise?
+  a: Saying you will do something.
+- id: ih-g03.u7.l28.r2
+  q: Give one reason a promise helps.
+  a: Others can trust and rely on it.
+paper:
+  title: A made-up promise
+  text: Write one small, safe promise for a made-up team. Draw a star beside it. Say why it helps.

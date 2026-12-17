@@ -1,0 +1,171 @@
+id: ih-g04.u8.l29
+unit: ih-g04.u8
+number: 29
+slug: the-two-decisions
+title: Two decisions in a table
+question: What were the two decisions?
+outcome:
+  id: ih-g04.u8.o1
+  can: fill a table that shows who, why and what for two decisions
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: decision
+  term: decision
+  plain: a choice about what to do
+- id: companion
+  term: Companion
+  plain: a person who met Prophet Muhammad and believed in him
+sources:
+- h:bukhari-3934
+- h:bukhari-4986-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
+steps:
+- id: open
+  title: Two cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend club, Maryam has two cards about long ago. She wants to set them side by side.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which questions would help her set out each card?
+    options:
+    - id: wwq
+      text: Who chose, why, and what was done?
+      correct: true
+      feedback: Yes. The same questions for both cards make them easy to compare.
+    - id: long
+      text: When was each, and nothing else?
+      feedback: A time helps, but we also need who, why and what.
+    - id: fav
+      text: Which choice was the better one?
+      feedback: First find out what happened in each.
+    unsure: Think about what you would want to know about any choice.
+    hint: "Ask: could I answer this for each card?"
+- id: read
+  title: Read two reports
+  minutes: 3
+  blocks:
+  - { type: figure, asset: is-g04-pic-writing-tools, caption: "Writing things. They help keep words safe." }
+  - type: gloss
+    term: decision
+  - type: gloss
+    term: companion
+  - type: text
+    text: A report passes on what was said or done. These two reports are in the same collection. Each tells about a choice. We only say what each one tells.
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it. Zayd used writings and people who knew it by heart.
+    applies: 'This is the first decision: to gather the Qur''an into pages.'
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from the year Prophet Muhammad arrived in Madinah. They did not choose when he was sent or passed away.
+    applies: 'This is the second decision. Year 1 begins with Muharram, before the arrival. The report does not say why.'
+  - type: figure
+    asset: ih-g04-u8-table
+    caption: An empty table with three questions for two decisions.
+  - type: example
+    title: Fill one row
+    setup: Maryam fills the row called What.
+    moves:
+    - label: Gathering
+      text: Zayd collected the Qur'an into pages.
+    - label: Counting
+      text: Year 1 is the year of the arrival in Madinah.
+    - label: Check
+      text: Each box comes from its own report.
+- id: try
+  title: Put facts in their column
+  minutes: 3
+  blocks:
+  - type: sort
+    id: facts
+    evidence: guided
+    prompt: Which decision is each fact about?
+    categories:
+    - id: book
+      label: Gathering the Qur'an
+    - id: count
+      label: Starting the count
+    items:
+    - id: i1
+      text: Umar was worried that parts might be lost.
+      category: book
+      feedback: This comes from report 4986.
+    - id: i2
+      text: Year 1 is the year of the arrival in Madinah.
+      category: count
+      feedback: This comes from report 3934.
+    - id: i3
+      text: Abu Bakr asked Zayd to do the work.
+      category: book
+      feedback: This comes from report 4986.
+    - id: i4
+      text: The Companions did not count from when Prophet Muhammad passed away.
+      category: count
+      feedback: This comes from report 3934.
+    hint: Ask whether the fact is about pages or about years.
+- id: new
+  title: A new small decision
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend garden club, Ben made one list of plant names. Sara had asked him to, because the old labels were fading.
+  - type: choice
+    id: why
+    evidence: independent
+    prompt: What problem made Sara ask for a new list?
+    options:
+    - id: labels
+      text: The old labels were fading.
+      correct: true
+      feedback: Yes. That is the problem she wanted to solve.
+    - id: who
+      text: Sara asked Ben to do it.
+      feedback: That tells who asked Ben, not what was wrong.
+    - id: what
+      text: Ben made one list of names.
+      feedback: That tells what was done, not the problem.
+    unsure: Say the question Why, then find the answer.
+    hint: "Ask: what was wrong before the new list?"
+    reason:
+      prompt: How do you know it is the why?
+      options:
+      - id: led
+        text: It says what led Sara to ask.
+        correct: true
+        feedback: Yes. A why is what leads to a choice.
+      - id: name
+        text: It tells what Ben did.
+        feedback: Fading labels are not something Ben did.
+      - id: last
+        text: It tells who wanted the list.
+        feedback: That is Sara. The why is the problem.
+    retry:
+      prompt: Ali moved the class chairs into a ring, because some pupils could not see. Which words tell WHAT he did?
+      options:
+      - id: ring
+        text: He moved the chairs into a ring.
+        correct: true
+        feedback: Yes. That is the action.
+      - id: see
+        text: Some pupils could not see.
+        feedback: That is why he did it.
+      - id: ali
+        text: Ali
+        feedback: That is who did it.
+recall:
+- id: ih-g04.u8.l29.r1
+  q: Who asked Zayd to gather the Qur'an, in report 4986?
+  a: Abu Bakr.
+- id: ih-g04.u8.l29.r2
+  q: Where does the count of years start, in report 3934?
+  a: Prophet Muhammad's arrival in Madinah. Year 1 is that year.
+paper:
+  title: Your own table
+  text: Draw three columns headed Question, Gathering and Counting. Add rows for who, why and what. Copy the What row from the example. Fill the others. Where a report gives no answer, write not said.

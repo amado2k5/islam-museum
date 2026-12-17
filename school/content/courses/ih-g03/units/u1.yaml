@@ -1,0 +1,287 @@
+id: ih-g03.u1
+number: 1
+slug: unit-1
+title: Arriving in Madinah
+question: What did the travellers find in Madinah?
+intro: Some Muslims moved from Makkah to Madinah. People already lived there. Meet the helpers and those who moved.
+lessons:
+- ih-g03.u1.l1
+- ih-g03.u1.l2
+- ih-g03.u1.l3
+- ih-g03.u1.l4
+likely_error: Thinking all the people in Madinah were newcomers.
+repair: Some lived there already. Some had just arrived.
+summary_points:
+- The travellers went from Makkah to Madinah.
+- The Ansar were Muslims of Madinah who helped the newcomers.
+- The Muhajirun were Muslims who moved from Makkah to Madinah.
+- A kind welcome helps a newcomer.
+key_visual: ih-g03-u1-town
+handout:
+  title: Seats and bags
+  task: Draw two empty seats and some bags. Do not draw people. Write Ansar by the seats. Write Muhajirun by the bags. Say what each word means.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g03.u1.inv
+  title: A welcome for travellers
+  minutes: 15
+  brief: Draw two empty seats and some travel bags. Then say who welcomes and who arrives.
+  steps:
+  - id: sort
+    title: Who is who?
+    minutes: 6
+    blocks:
+    - type: figure
+      asset: ih-g03-bags
+    - type: sort
+      id: who
+      evidence: guided
+      prompt: Who does each line tell about?
+      categories:
+      - id: a
+        label: Ansar
+      - id: m
+        label: Muhajirun
+      items:
+      - id: ia
+        text: Lived in Madinah already
+        category: a
+        feedback: Yes. The helpers lived there.
+      - id: ib
+        text: Moved from Makkah
+        category: m
+        feedback: Yes. They made the move.
+      - id: ic
+        text: Carried bags on the road
+        category: m
+        feedback: The people who moved travelled the road.
+      - id: id
+        text: Welcomed the newcomers
+        category: a
+        feedback: The helpers welcomed them.
+      hint: Ask who made the journey.
+  - id: draw
+    title: Draw and say
+    minutes: 9
+    blocks:
+    - type: figure
+      asset: is-g03-shade-tree
+      caption: A place to sit. It is not a picture of old Madinah.
+    - type: teachback
+      id: tell
+      prompt: Draw two seats and some bags, but no people. Then say who welcomed whom.
+      model: The Ansar were Muslims of Madinah. They welcomed the Muhajirun, who moved from Makkah to Madinah.
+      criteria:
+      - I drew two seats and some bags.
+      - I named the Ansar as helpers.
+      - I named the Muhajirun as those who moved.
+  product: A drawing of two seats and some bags, with two labels.
+  self_check:
+  - My drawing has two seats.
+  - My drawing has travel bags.
+  - I can say who the Ansar were.
+  - I can say who the Muhajirun were.
+  paper: Draw two seats and some bags, but no people. Write Ansar by the seats. Write Muhajirun by the bags.
+checks:
+  a:
+    id: ih-g03.u1.ca
+    title: Check A
+    items:
+    - id: ih-g03.u1.ca.1
+      goal: ih-g03.u1.o1
+      kind: recall
+      rationale: Order of the two cities.
+      type: choice
+      prompt: Which order is right for the journey?
+      options:
+      - id: a
+        text: Makkah, then Madinah
+        correct: true
+        feedback: Yes. They left Makkah first.
+      - id: b
+        text: Madinah, then Makkah
+        feedback: That goes the other way.
+      - id: c
+        text: Quba, then Makkah
+        feedback: Quba is near Madinah. The travellers did not start there.
+      unsure: Which city did they leave?
+      hint: Start where they began.
+    - id: ih-g03.u1.ca.2
+      goal: ih-g03.u1.o2
+      kind: meaning
+      rationale: Meaning of Ansar.
+      type: choice
+      prompt: What does Ansar mean here?
+      options:
+      - id: a
+        text: The Muslim helpers in Madinah
+        correct: true
+        feedback: Yes. They helped the newcomers.
+      - id: b
+        text: The people who moved
+        feedback: Those are the Muhajirun.
+      - id: c
+        text: The road to the city
+        feedback: Ansar is a name for people.
+      unsure: Think of who was there first.
+      hint: They gave help.
+    - id: ih-g03.u1.ca.3
+      goal: ih-g03.u1.o4
+      kind: source
+      rationale: Using verse 59:9.
+      show: q:59:9
+      type: choice
+      prompt: Refuge means a safe place. What did the people already in the city do?
+      options:
+      - id: a
+        text: They loved those who came to them.
+        correct: true
+        feedback: Yes. The verse says they loved them.
+      - id: b
+        text: They asked the newcomers to leave.
+        feedback: Read the verse again. They did not turn them away.
+      - id: c
+        text: They kept everything for themselves.
+        feedback: The verse says they put others first.
+      unsure: Find how they felt about the newcomers.
+      hint: Look for a kind feeling.
+    - id: ih-g03.u1.ca.4
+      goal: ih-g03.u1.o3
+      kind: apply
+      rationale: Who moved.
+      type: choice
+      prompt: Lina is made up. She moved to a new town. What did the Muhajirun also do?
+      options:
+      - id: a
+        text: They moved to a new place.
+        correct: true
+        feedback: Yes. The Muhajirun moved from Makkah to Madinah.
+      - id: b
+        text: They were in Madinah first.
+        feedback: That tells about the Ansar.
+      - id: c
+        text: They stayed in Makkah.
+        feedback: The word Muhajirun means those who moved.
+      unsure: Did Lina move or stay?
+      hint: Think of those who moved.
+    - id: ih-g03.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Some were there, some had just come.
+      type: choice
+      prompt: A club has old members and one new child. Which is true?
+      options:
+      - id: a
+        text: Some were there already, and one has just come.
+        correct: true
+        feedback: Yes. Like Madinah, the group had both.
+      - id: b
+        text: Every child is new today.
+        feedback: Only one child has just come.
+      - id: c
+        text: No child was there before.
+        feedback: The old members were there before.
+      unsure: Look at the words old and new.
+      hint: Both kinds of people are in the club.
+  b:
+    id: ih-g03.u1.cb
+    title: Check B
+    items:
+    - id: ih-g03.u1.cb.1
+      goal: ih-g03.u1.o3
+      kind: recall
+      rationale: Who the Muhajirun were.
+      type: choice
+      prompt: Who were the Muhajirun?
+      options:
+      - id: a
+        text: Muslims who moved from Makkah to Madinah
+        correct: true
+        feedback: Yes. Their name means those who moved.
+      - id: b
+        text: People who always lived in Madinah
+        feedback: Those people did not make the move.
+      - id: c
+        text: People who stayed in Makkah
+        feedback: The word Muhajirun is for people who moved.
+      unsure: The word is about moving.
+      hint: Think of the bags.
+    - id: ih-g03.u1.cb.2
+      goal: ih-g03.u1.o4
+      kind: meaning
+      rationale: Meaning of welcome.
+      type: choice
+      prompt: What is a welcome?
+      options:
+      - id: a
+        text: A friendly way to greet someone who arrives
+        correct: true
+        feedback: Yes. It helps a newcomer.
+      - id: b
+        text: A goodbye when someone leaves
+        feedback: A welcome is for someone who arrives.
+      - id: c
+        text: A way to keep people out
+        feedback: A welcome helps people feel included.
+      unsure: Think of a friendly hello.
+      hint: It is for someone who arrives.
+    - id: ih-g03.u1.cb.3
+      goal: ih-g03.u1.o2
+      kind: source
+      rationale: Verse speaks of people there first.
+      show: q:59:9
+      type: choice
+      prompt: Which believers does this verse say were already in the city?
+      options:
+      - id: a
+        text: Those living there when the newcomers came
+        correct: true
+        feedback: Yes. They were there before the newcomers arrived.
+      - id: b
+        text: Those who had just arrived for safety
+        feedback: Those are the newcomers in the verse.
+      - id: c
+        text: Those still living in Makkah
+        feedback: The verse speaks of people in the city they came to.
+      unsure: Read the start of the verse.
+      hint: Who was there before?
+    - id: ih-g03.u1.cb.4
+      goal: ih-g03.u1.o1
+      kind: apply
+      rationale: Order of a move.
+      type: order
+      prompt: Put the move in order.
+      items:
+      - id: sa
+        text: Leave Makkah
+      - id: sb
+        text: Travel the road
+      - id: sc
+        text: Reach Madinah
+      orders:
+      - - sa
+        - sb
+        - sc
+      why: Leaving comes first. Arriving comes last.
+      hint: What happens before travelling?
+    - id: ih-g03.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Welcome in a new place.
+      type: choice
+      prompt: A new classmate asks where lunch is. The teacher says you may help. What helps?
+      options:
+      - id: a
+        text: Walk there together and show the way.
+        correct: true
+        feedback: Yes. That is a welcome with help.
+      - id: b
+        text: Point away and say nothing.
+        feedback: The child may still feel lost.
+      - id: c
+        text: Eat first and forget about it.
+        feedback: That gives no help.
+      unsure: What does the child not know?
+      hint: Choose help that shows the way.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }

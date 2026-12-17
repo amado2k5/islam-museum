@@ -1,0 +1,94 @@
+id: ih-g04.exhibition
+title: Three things I can explain
+minutes: 30
+intro: This is the last piece of the course. You choose a source, a place and a new case. Then you say how they connect. Nobody collects your work.
+steps:
+- title: Choose three things
+  text: Choose one source, one place and one new case. About 5 minutes.
+- title: Write three labels
+  text: Say what the source says, what the place is and what happens in the case. About 15 minutes.
+- title: Say how they connect
+  text: Write one or two sentences that link all three. Write one thing your source does not say. About 5 minutes.
+- title: Check and keep
+  text: Compare with the two models. Change one sentence that says too much. Keep your sheet. About 5 minutes.
+cards:
+  sources:
+  - id: src-consult
+    label: Deciding together
+    ref: q:42:38
+    prompt: What does this verse say believers do with their affairs?
+  - id: src-plan
+    label: Six to choose
+    ref: h:bukhari-3700-g04
+    prompt: Whom did Umar name to choose?
+  - id: src-book
+    label: One book
+    ref: h:bukhari-4986-g04
+    prompt: Why did they gather the Qur'an?
+  - id: src-copies
+    label: Copies
+    ref: h:bukhari-4987-g04
+    prompt: Why were copies sent?
+  - id: src-year
+    label: A start for years
+    ref: h:bukhari-3934
+    prompt: Which event's year was chosen as year 1?
+  places:
+  - id: pl-madinah
+    label: Madinah
+    prompt: A town where the community lived.
+    caution: The dot shows only a place.
+  - id: pl-kufa
+    label: Kufa
+    prompt: A town by a river.
+    caution: The map is not to scale.
+  - id: pl-basra
+    label: Basra
+    prompt: A town in the south of Iraq.
+    caution: The map shows no borders.
+  cases:
+  - id: case-club
+    label: Choosing a club leader
+    prompt: A pretend club has to choose who leads.
+  - id: case-trip
+    label: Picking a day
+    prompt: A pretend class must choose a day to plant seeds.
+  - id: case-rules
+    label: New rules
+    prompt: A pretend team wants new rules for a game.
+  - id: case-book
+    label: A shared list
+    prompt: A family keeps recipes on many loose pages.
+example:
+  theme: Who should be heard before we decide?
+  source: Qur'an 42:38 speaks of believers whose affairs are a matter of counsel.
+  place: Madinah, where the early Muslim community lived together.
+  case: A pretend club has to choose who leads, so it asks its members first.
+  link: Madinah's early community lived together, and the verse speaks of counsel. A pretend club can practise counsel too. The verse does not speak of clubs.
+models:
+- level: clear
+  label: 'Source: report 4986 says Abu Bakr asked Zayd to gather the Qur''an. Place: Madinah. Case: a family puts loose recipes in one book. Link: Madinah''s community kept the Qur''an together, and a family keeps recipes together.'
+  comment: Clear. The source, the place and the case are linked.
+- level: strong
+  label: Abu Bakr led from Madinah. The report and the family both bring loose pieces together. But recipes are not the Qur'an. The report does not say what Zayd felt.
+  comment: Strong. It names a likeness, a difference and something the source does not say.
+rubric:
+- criterion: Source
+  look: I say more than it says.
+  clear: I say what it says.
+  strong: I name it and say what it does not say.
+- criterion: Place
+  look: I guess what it looked like.
+  clear: I say one known fact.
+  strong: I say what the map does not show.
+- criterion: New case
+  look: I only copy the old story.
+  clear: I tell my own pretend case.
+  strong: I name a likeness and a difference.
+- criterion: Link
+  look: My three things stay apart.
+  clear: I link all three in one or two sentences.
+  strong: I say where the link stops.
+paper: Draw three boxes called source, place and new case. Write in each. Add your linking sentence below.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }

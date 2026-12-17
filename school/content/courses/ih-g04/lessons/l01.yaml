@@ -1,0 +1,174 @@
+id: ih-g04.u1.l1
+unit: ih-g04.u1
+number: 1
+slug: what-is-a-caliph
+title: A leader after Prophet Muhammad
+question: What is a caliph?
+outcome:
+  id: ih-g04.u1.o1
+  can: say what a caliph is and choose jobs a community leader has to do
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: community
+  term: community
+  plain: people who belong together and share their life
+- id: caliph
+  term: caliph
+  plain: a leader of the Muslim community after Prophet Muhammad
+- id: sunni
+  term: Sunni
+  plain: the way most Muslims follow; this course teaches from within it
+sources:
+- w:ih04-caliphs
+adult_note: "Museum records used, on islam.museum: the person pages for Abu Bakr, Umar, Uthman and Ali. The school did not open the older works they cite."
+steps:
+- id: open
+  title: A club needs a leader
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g04-pic-garden-club
+    caption: A pretend garden that still needs care.
+  - type: story
+    text: 'Here is a pretend story. A garden club has many members. Their leader moves to another town. The plants still need water. Members have different ideas about what to do next.
+
+      '
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does the club most need from a new leader?
+    options:
+    - id: care
+      text: To look after the club and help it work together.
+      correct: true
+      feedback: Yes. A leader serves the whole group and helps it carry on.
+    - id: best
+      text: To do every job alone, so members need not help.
+      feedback: A leader serves the group, and members can help too.
+    - id: quiet
+      text: To do everything the old way, without asking members.
+      feedback: Old ways can help, but a leader still needs to hear members.
+    unsure: Think about the plants and the members. Who needs help?
+    hint: Ask who a leader is there for.
+- id: read
+  title: Who led next?
+  minutes: 3
+  blocks:
+  - type: text
+    text: Muslims formed a community around Prophet Muhammad. After he passed away, the community needed a leader. Abu Bakr became that leader. He is called the first caliph. Then came Umar, Uthman and Ali, one after another. Sunni Muslims call these four the Rightly Guided Caliphs.
+  - type: more
+    title: Where this comes from
+    text: These facts are from the Islam Museum records, told in simple words.
+    source: w:ih04-caliphs
+  - type: gloss
+    term: community
+  - type: gloss
+    term: caliph
+  - type: gloss
+    term: sunni
+
+  - type: text
+    text: 'This course tells the Sunni account. Other Muslims understand who should have led differently, and older grades explain it.
+
+
+      A caliph was not a new prophet. He was a leader who looked after the community. The office passed in different ways. Abu Bakr received a pledge, a promise to follow him. Before he passed away, Abu Bakr named Umar. Umar named six men, and Uthman was chosen from them. Ali accepted the leadership in a hard time, when Muslims disagreed.
+
+
+      AH counts years from the Hijrah. CE, the Common Era, is used on many calendars. A Muslim year follows the moon and is shorter. So the two counts do not move together. The CE years here are about right.
+
+      '
+  - type: figure
+    asset: ih-g04-u1-four-leaders
+  - type: text
+    text: 'A leader looks after people, listens and helps fix problems. Leading is a job of service, not a prize.
+
+      '
+- id: think
+  title: Think like a leader
+  minutes: 2
+  blocks:
+  - type: example
+    title: A worked example
+    setup: In a pretend village, the shared well has a broken bucket.
+    moves:
+    - label: Notice
+      text: The whole village needs water, so this matters to everyone.
+    - label: Ask
+      text: The leader asks people who know how to fix buckets.
+    - label: Act
+      text: The leader makes sure the bucket is mended for all.
+  - type: choice
+    id: job
+    evidence: guided
+    prompt: A pretend village path is blocked. What is the leader's job?
+    options:
+    - id: help
+      text: Get people to help clear the path for everyone.
+      correct: true
+      feedback: Yes. The path belongs to all, so the leader helps all.
+    - id: own
+      text: Ask only close friends which part to clear.
+      feedback: Others use the path too. A leader thinks of everyone.
+    - id: wait
+      text: Leave each person to clear their own part.
+      feedback: Some may not manage alone. A leader helps people work together.
+    reason:
+      prompt: Why is that the leader's job?
+      options:
+      - id: all
+        text: A leader looks after the whole community.
+        correct: true
+        feedback: Yes. That is what the role is for.
+      - id: praise
+        text: A leader has to do every job alone.
+        feedback: A leader can ask others to help.
+    unsure: Who uses the path? Think about all of them.
+    hint: Look back at the three moves in the example.
+- id: try
+  title: Your turn
+  minutes: 3
+  blocks:
+  - type: choice
+    id: apply
+    evidence: independent
+    prompt: Which sentence about a caliph is right?
+    options:
+    - id: lead
+      text: A caliph led the Muslim community after Prophet Muhammad.
+      correct: true
+      feedback: Yes. That is what the word means here.
+    - id: prophet
+      text: A caliph was a new prophet who came next.
+      feedback: A caliph was a leader, not a new prophet.
+    - id: same
+      text: A caliph was one of four leaders ruling together.
+      feedback: The four led one after another, not together.
+    unsure: Look at the glossary word and the time line.
+    hint: What is the job, and when did it happen?
+    retry:
+      prompt: Another one. Which list shows the first four caliphs in order?
+      options:
+      - id: right
+        text: Abu Bakr, Umar, Uthman, Ali.
+        correct: true
+        feedback: Yes. That is the order on the line.
+      - id: two
+        text: Umar, Abu Bakr, Uthman, Ali.
+        feedback: Abu Bakr was first. Check dot number one.
+      - id: three
+        text: Abu Bakr, Ali, Umar, Uthman.
+        feedback: Ali is the fourth dot on the line.
+recall:
+- id: ih-g04.u1.l1.r1
+  q: What is a caliph?
+  a: A leader of the Muslim community after Prophet Muhammad. A caliph was not a new prophet.
+- id: ih-g04.u1.l1.r2
+  q: Who were the first four caliphs, in order?
+  a: Abu Bakr, then Umar, then Uthman, then Ali.
+paper:
+  title: My leader's card
+  text: 'Draw a card with three boxes: Notice, Ask, Act. Choose a pretend club. Write or draw one thing its leader does in each box. Do not draw a person.
+
+    '

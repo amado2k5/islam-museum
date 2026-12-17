@@ -1,0 +1,159 @@
+id: ih-g03.u6.l23
+unit: ih-g03.u6
+number: 23
+slug: a-new-start
+title: A new start
+question: How did a newcomer start work?
+outcome:
+  id: ih-g03.u6.o3
+  can: order the steps of a newcomer asking for the market
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: newcomer
+  term: newcomer
+  plain: someone who has just arrived
+- id: offer
+  term: offer
+  plain: say you are willing to give something
+sources:
+- h:bukhari-2049-g03
+steps:
+- id: open
+  title: A road into town
+  minutes: 2
+  blocks:
+  - type: story
+    text: Layla looks at a drawing of an imagined sandy road. "Someone new may come along a road," she says. "What would a newcomer do first?" Her teacher says, "There is a report about one. Let us hear it."
+  - type: figure
+    asset: ih-g03-road
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: In this report, what do you think the newcomer will ask?
+    options:
+    - id: market
+      text: To be shown where to trade
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: hide
+      text: To be shown where to rest
+      feedback: That is a fair guess. This report names another place.
+    - id: nothing
+      text: To be given a bigger present
+      feedback: Read what this report says he asked.
+    unsure: Think about the first days somewhere new.
+    hint: A new person may want to find out where things happen.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *newcomer* is someone who has just arrived. The newcomer here was Abd al-Rahman ibn Awf. Prophet Muhammad made him a brother to Sa'd ibn al-Rabi'. They were to look out for each other.
+
+      Sa'd made an *offer*. He offered half of what he owned. Abd al-Rahman asked Allah to bless Sa'd, his family and belongings.
+
+      Then he asked where the market was. He traded there and brought home food.
+
+      This was his choice. It is also good to accept safe help when you need it.
+  - type: gloss
+    term: newcomer
+  - type: gloss
+    term: offer
+  - type: source
+    ref: h:bukhari-2049-g03
+    teach_heading: What the report tells us
+    teach: Sa'd offered half of what he owned. Abd al-Rahman asked Allah to bless him. Then he asked for the market. He traded and brought home food.
+  - type: example
+    title: Watch how
+    setup: A friend offers to do all of Ali's puzzle. Ali wants to try it.
+    moves:
+    - label: Ali says
+      text: Thank you.
+    - label: Then Ali asks
+      text: Show me where to start.
+- id: picture
+  title: Put the start in order
+  minutes: 3
+  blocks:
+  - type: text
+    text: The four cards are mixed up. Think about which came first.
+  - type: figure
+    asset: ih-g03-u6-start
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: offer
+      text: Sa'd offers half.
+    - id: ask
+      text: Abd al-Rahman asks for the market.
+    - id: new
+      text: Abd al-Rahman is new in Madinah.
+    - id: thank
+      text: He asks Allah to bless Sa'd.
+    orders:
+    - - new
+      - offer
+      - thank
+      - ask
+    why: He arrives. Sa'd makes an offer. He asks a blessing for Sa'd. Then he asks for the market.
+    hint: Think about which steps answer someone else.
+    unsure: Which step must happen before he can reply?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend offers to carry all Omar's things. Omar can carry some and wants to. What fits the report?
+    options:
+    - id: ask
+      text: Say thank you, and ask where they go
+      correct: true
+      feedback: Yes. He is kind and asks what he needs.
+    - id: grab
+      text: Say nothing and walk away
+      feedback: The newcomer in the report said thank you.
+    - id: all
+      text: Say that help is always bad
+      feedback: Help can be very good.
+    unsure: What did Abd al-Rahman say and ask?
+    hint: He spoke kindly, and he asked about a place.
+    reason:
+      prompt: Why does it fit?
+      options:
+      - id: both
+        text: It is kind, and he can try.
+        correct: true
+        feedback: Yes. Both happen in this choice.
+      - id: rude
+        text: He thinks help is bad.
+        feedback: Help is not bad. Sa'd's offer was generous.
+    retry:
+      prompt: A neighbour offers Nora a finished drawing. She wants to draw. What fits?
+      options:
+      - id: learn
+        text: Thank them and ask how to start
+        correct: true
+        feedback: Yes. Nora is kind and still tries.
+      - id: tear
+        text: Tear up the drawing
+        feedback: That would be unkind to the neighbour.
+      - id: copy
+        text: Take it and say she drew it
+        feedback: That would not be true.
+recall:
+- id: ih-g03.u6.l23.r1
+  q: What did Sa'd offer?
+  a: Half of what he owned.
+- id: ih-g03.u6.l23.r2
+  q: What did Abd al-Rahman ask to be shown?
+  a: The market.
+paper:
+  title: Four boxes
+  text: Fold paper into four boxes. Show each step with simple shapes and things, not people. Number the boxes from one to four.

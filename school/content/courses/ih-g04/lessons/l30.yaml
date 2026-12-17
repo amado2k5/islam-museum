@@ -1,0 +1,171 @@
+id: ih-g04.u8.l30
+unit: ih-g04.u8
+number: 30
+slug: what-the-two-shared
+title: What both shared
+question: What did they have in common?
+outcome:
+  id: ih-g04.u8.o2
+  can: choose a feature both decisions share and say why it is shared
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: common
+  term: in common
+  plain: something that both of two things have
+- id: companion
+  term: Companion
+  plain: a person who met Prophet Muhammad and believed in him
+sources:
+- h:bukhari-3934
+- h:bukhari-4986-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
+steps:
+- id: open
+  title: Two boxes
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend club, Idris has a box for each decision. He wants to find something that fits in both boxes.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How can Idris tell that something is in common?
+    options:
+    - id: both
+      text: It is true of each decision.
+      correct: true
+      feedback: Yes. It must fit both, not only one.
+    - id: one
+      text: It is true of the first decision.
+      feedback: Then we do not yet know about the second.
+    - id: new
+      text: It is true of one or the other.
+      feedback: One is not enough. It must fit both.
+    unsure: Test the idea on one box, then on the other.
+    hint: "Ask: what would you check in each box?"
+- id: read
+  title: Read both again
+  minutes: 3
+  blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A closed book on a stand." }
+  - type: gloss
+    term: common
+  - type: gloss
+    term: companion
+  - type: text
+    text: First, test an idea on one decision. Then test it on the other. Keep the idea only if it fits both.
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it. Zayd used writings and people who knew it by heart.
+    applies: Umar, Abu Bakr and Zayd were all Companions.
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from the year Prophet Muhammad arrived in Madinah. They did not choose when he was sent or passed away.
+    applies: This report speaks of the Companions too.
+  - type: figure
+    asset: ih-g04-u8-overlap
+    caption: Two rings. The shared part is in the middle.
+  - type: example
+    title: Test one idea
+    setup: 'Idris tests the idea: a Companion took part.'
+    moves:
+    - label: First decision
+      text: Abu Bakr asked Zayd. Both were Companions.
+    - label: Second decision
+      text: The Companions chose the start.
+    - label: Result
+      text: It fits both, so it is in common.
+- id: try
+  title: Common or not?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: common
+    evidence: guided
+    prompt: Is each idea true of both decisions?
+    categories:
+    - id: both
+      label: True of both
+    - id: not
+      label: Not true of both
+    items:
+    - id: i1
+      text: Companions took part.
+      category: both
+      feedback: Each report names Companions.
+    - id: i2
+      text: It was about pages of writing.
+      category: not
+      feedback: Only the gathering was about pages.
+    - id: i3
+      text: It was about counting years.
+      category: not
+      feedback: Only the calendar was about years.
+    - id: i4
+      text: Something was settled about what to do.
+      category: both
+      feedback: Each one was a decision.
+    hint: Try each idea on the Qur'an report, then on the calendar report.
+- id: new
+  title: Two new choices
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend team chose a snack day. Later it chose a game. Each time, the whole team talked first.
+  - type: choice
+    id: team
+    evidence: independent
+    prompt: What do the two choices have in common?
+    options:
+    - id: talk
+      text: The whole team talked first.
+      correct: true
+      feedback: Yes. The story says this happened each time.
+    - id: snack
+      text: Both were about food.
+      feedback: Only the first was about food.
+    - id: coach
+      text: One person chose alone.
+      feedback: The story says the whole team talked.
+    unsure: Read the last sentence of the story.
+    hint: "Ask: what does the story say about each choice?"
+    reason:
+      prompt: Why does it count as in common?
+      options:
+      - id: each
+        text: It happened for both choices.
+        correct: true
+        feedback: Yes. Shared means it is true of each.
+      - id: nice
+        text: It was an important thing to do.
+        feedback: Important things are not always shared.
+      - id: once
+        text: It happened for the snack day.
+        feedback: One choice is not enough. It must fit both.
+    retry:
+      prompt: A pupil painted a box red and a chair red. What do the two have in common?
+      options:
+      - id: red
+        text: Both were painted red.
+        correct: true
+        feedback: Yes. It is true of each.
+      - id: sit
+        text: Both are for sitting on.
+        feedback: A box is not named as a seat.
+      - id: lid
+        text: Both have a lid.
+        feedback: A chair has no lid.
+recall:
+- id: ih-g04.u8.l30.r1
+  q: What does in common mean?
+  a: Something that both of two things have.
+- id: ih-g04.u8.l30.r2
+  q: Name one thing the two decisions share.
+  a: Companions took part in both.
+paper:
+  title: Two rings
+  text: Draw two rings that overlap. Name one ring Gathering and one ring Counting. Write one shared thing in the middle. Say why it fits both.

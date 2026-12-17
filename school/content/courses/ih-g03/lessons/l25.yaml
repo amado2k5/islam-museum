@@ -1,0 +1,157 @@
+id: ih-g03.u7.l25
+unit: ih-g03.u7
+number: 25
+slug: what-is-an-agreement
+title: A promise both keep
+question: What is an agreement?
+outcome:
+  id: ih-g03.u7.o1
+  can: say that an agreement is a promise two sides make together
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: agreement
+  term: agreement
+  plain: a promise that two sides make together
+- id: side
+  term: side
+  plain: one of the groups who agree
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A rolled sheet
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ben finds a picture of a rolled sheet tied with cord. It sits on a low table. "Is it a letter?" he asks. His teacher says, "It is a drawing. It helps us think about writing down promises." He looks at the cord around it.
+  - type: figure
+    asset: ih-g03-scroll
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might people write a promise down?
+    options:
+    - id: remember
+      text: So they can remember it
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: forget
+      text: So they can forget it
+      feedback: Writing helps people keep things in mind.
+    - id: paint
+      text: So nobody else needs to agree
+      feedback: Writing does not replace the other person saying yes.
+    unsure: Think about what writing helps with.
+    hint: Writing can help memory.
+- id: read
+  title: Read about agreements
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      An *agreement* is a promise that two sides make together. A *side* is one of the groups who agree.
+
+      After the move to Madinah, an agreement was made there. It is often called the Constitution of Madinah. Muslims and Jewish groups were in it. They agreed to live together and help each other. Reports differ about some details.
+
+      The drawing of a sheet is not the real agreement. It is only an AI picture to help you think. We do not know how the real one looked.
+
+      An agreement is different from one person's wish. Each side gives its word. Then each side tries to keep it.
+
+      Writing it down can help people remember. Say no to a promise that is unsafe. Never keep a secret that worries you. Tell a grown-up you trust.
+  - type: gloss
+    term: agreement
+  - type: gloss
+    term: side
+  - type: more
+    title: What the museum's records say
+    text: Prophet Muhammad made an agreement in Madinah. Muslims and Jewish groups were in it. They would live together and help each other.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Two classes share one playground.
+    moves:
+    - label: The promise
+      text: Each class takes turns.
+    - label: Both sides
+      text: Both classes keep it.
+- id: picture
+  title: Both sides promise
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show what an agreement needs.
+  - type: figure
+    asset: ih-g03-u7-agreement
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which one is an agreement?
+    options:
+    - id: turns
+      text: Two friends promise each other to take turns.
+      correct: true
+      feedback: Yes. Both sides make the promise. Then they try to keep it.
+    - id: one
+      text: One child makes a rule and tells nobody.
+      feedback: Only one side knows. That is not a shared promise.
+    - id: wish
+      text: A child wishes for a sunny day.
+      feedback: A wish is not a promise between sides.
+    unsure: Count the sides in each sentence.
+    hint: Both sides must promise.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A teacher asks Sara and Tom to feed the class fish. Sara takes Monday. Tom takes Tuesday. They both say yes. What is this?
+    options:
+    - id: agree
+      text: An agreement
+      correct: true
+      feedback: Yes. Both promise, and both have a part.
+    - id: secret
+      text: A secret
+      feedback: This story is about who does a job, not hiding something.
+    - id: game
+      text: A guessing game
+      feedback: They are not guessing anything.
+    unsure: Who has promised?
+    hint: Look for two people who say yes.
+    reason:
+      prompt: Why?
+      options:
+      - id: both
+        text: Both sides promise to do their part.
+        correct: true
+        feedback: Yes. That makes it an agreement.
+      - id: fish
+        text: It is about a fish.
+        feedback: The topic does not make it an agreement.
+    retry:
+      prompt: Lina says she will share a pencil. Max never heard it. Is this an agreement?
+      options:
+      - id: 'no'
+        text: Not yet, because Max has not agreed
+        correct: true
+        feedback: Yes. An agreement needs both sides.
+      - id: 'yes'
+        text: Yes, because one person said it
+        feedback: Only Lina has spoken. Max must agree too.
+      - id: paper
+        text: Yes, if Lina writes it down
+        feedback: Writing does not add Max's yes.
+recall:
+- id: ih-g03.u7.l25.r1
+  q: What is an agreement?
+  a: A promise two sides make together.
+- id: ih-g03.u7.l25.r2
+  q: Who was in the town's agreement?
+  a: Muslims and Jewish groups, their neighbours.
+paper:
+  title: Two cups
+  text: Draw two cups side by side. Write one safe promise that two friends can keep. Read it aloud.
