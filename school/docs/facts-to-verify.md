@@ -490,3 +490,9 @@ No person has checked any of these.
 5. Al-Nawawi's chapter on speech about a person that is allowed (the start of the Arabic was read on Wikisource).
 6. The reports Muslim 2564 and 2589 and Bukhari 5269, 6018 and 6064, read in an open dataset only.
 
+## Arabic 8 (`ar-g08`), 16 December 2026: for an Arabic teacher and a historian
+
+1. Every typed word, sentence and deliberate mistake form in `vocabulary.yaml`; many were worked out from rules.
+2. The rules on definiteness, case after prepositions, plural agreement and attached endings.
+3. The forms checked in Wiktionary only (Tangier, India, China, "he dictated").
+4. Ibn Battuta: the dates, the departure from Tangier, and the wording on China.

@@ -1,0 +1,241 @@
+id: ar-g08.u5
+number: 5
+slug: unit-5
+title: Whose is it?
+question: "How do endings show whose?"
+intro: |
+  Two pens, a question at a desk, a card with too much and a slip on a traveller's card. In this unit you join short endings to nouns to say his, her, your and my, and you choose the ending that fits the person.
+lessons: [ar-g08.u5.l17, ar-g08.u5.l18, ar-g08.u5.l19, ar-g08.u5.l20]
+likely_error: "Keeping al- or the n of the ending -un on a noun that has an attached ending."
+repair: "Take the n off the ending -un, leave al- out, then join the ending that fits the owner. A describing word after it takes al-."
+summary_points:
+  - "-hu is his and -hā is her. -ka and -ki are your, to a boy or man and to a girl or woman. -ī is my."
+  - "Before the ending, the ending -un loses its n, and the noun takes no al-."
+  - "A noun with an ending is definite, so its describing word takes al- in a phrase."
+  - "The owner chooses the ending. The noun still chooses the form of its describing word."
+key_visual: ar-g08-u5-endings
+handout:
+  title: Five owners
+  task: |
+    Draw five rows: his, her, your (to a boy), your (to a girl), my. Write each with the word book in Latin letters: {w:kitab-hu}, {w:kitab-ha}, {w:kitab-ka}, {w:kitab-ki}, {w:kitab-i}. Circle each ending. Under the chart, write why none of them begins with al-.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u5.inv
+  title: The lost-things shelf
+  minutes: 20
+  brief: "A made-up club has a shelf of lost things. Work out whose each thing is, then write labels for the shelf."
+  steps:
+    - id: about
+      title: Labels about others
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Adam and Layla are two made-up members. These labels are about them. Before an ending, the ending -un loses its n, and the noun takes no al-.
+        - type: sort
+          id: who
+          evidence: guided
+          prompt: "Which things are Adam's, and which are Layla's?"
+          categories:
+            - { id: adam, label: "Adam's" }
+            - { id: layla, label: "Layla's" }
+          items:
+            - { id: a, text: "{w:kitab-hu}", category: adam, feedback: "-hu is his." }
+            - { id: b, text: "{w:qalam-ha}", category: layla, feedback: "-hā is her." }
+            - { id: c, text: "{w:qalam-hu}", category: adam, feedback: "-hu is his." }
+            - { id: d, text: "{w:kitab-ha}", category: layla, feedback: "-hā is her." }
+          hint: "Read the end of each word."
+    - id: ask
+      title: Questions at the shelf
+      minutes: 5
+      blocks:
+        - type: sort
+          id: your-my
+          evidence: guided
+          prompt: "A helper and the members talk at the shelf. Who is meant?"
+          categories:
+            - { id: adam, label: "The helper asks Adam" }
+            - { id: layla, label: "The helper asks Layla" }
+            - { id: own, label: "A member speaks of their own" }
+          items:
+            - { id: a, text: "{w:qalam-ka}", category: adam, feedback: "-ka is your, to a boy." }
+            - { id: b, text: "{w:qalam-ki}", category: layla, feedback: "-ki is your, to a girl." }
+            - { id: c, text: "{w:qalam-i}", category: own, feedback: "-ī is my." }
+            - { id: d, text: "{w:kitab-i}", category: own, feedback: "-ī is my." }
+          hint: "Look at the vowel at the very end."
+    - id: check
+      title: Check a draft
+      minutes: 5
+      blocks:
+        - type: choice
+          id: draft
+          evidence: guided
+          prompt: "A draft label for Adam's book reads {w:x-al-pronoun}. It is wrong. What fixes it?"
+          options:
+            - { id: drop, text: "Remove al-.", correct: true, feedback: "Yes. The ending already makes the noun definite." }
+            - { id: swap, text: "Change -hu to -hā.", feedback: "That would say her, and it would still have al-." }
+            - { id: cut, text: "Remove -hu.", feedback: "Then nothing shows that the book is his." }
+          unsure: "What already shows which book is meant?"
+          hint: "Look at the front of the word."
+    - id: write
+      title: Write the labels
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: labels
+          prompt: "Write four labels: one saying his, one her, one your to a girl, and one my. Use any of the words book, pen, house or name."
+          model: |
+            {w:ism-hu}: his name.
+            {w:bayt-ha}: her house.
+            {w:qalam-ki}: your pen (to a girl).
+            {w:kitab-i}: my book.
+            Other choices of noun are also correct.
+          criteria:
+            - "Each label has the ending that fits its owner."
+            - "No noun has al-, and none keeps the n of the ending -un."
+            - "Beside each label, the English says who the owner is."
+  product: "Four short labels in Latin letters, each with its English meaning and its owner."
+  self_check:
+    - "My his label ends in -hu and my her label in -hā."
+    - "My your label to a girl ends in -ki."
+    - "No label has al- or a leftover n from the ending -un."
+    - "I wrote who owns each thing."
+  paper: "Write each label on a slip with its meaning. Lay the slips out as a shelf and circle the endings."
+checks:
+  a:
+    id: ar-g08.u5.ca
+    title: Check A
+    items:
+      - id: ar-g08.u5.ca.1
+        goal: ar-g08.u5.o1
+        kind: recall
+        rationale: "Recall of the endings for his and her, from lesson 17."
+        type: choice
+        prompt: "Which pair of endings says his and her, in that order?"
+        options:
+          - { id: right, text: "-hu, then -hā", correct: true, feedback: "Yes. -hu is his and -hā is her." }
+          - { id: swap, text: "-hā, then -hu", feedback: "The two endings are right but swapped." }
+          - { id: you, text: "-ka, then -ki", feedback: "These say your, to a boy and to a girl." }
+        unsure: "Think of the two pens on the shelf."
+        hint: "Which endings did you meet for someone spoken about?"
+      - id: ar-g08.u5.ca.2
+        goal: ar-g08.u5.o3
+        kind: meaning
+        rationale: "Meaning of a phrase with an ending and a describing word, from lesson 19."
+        type: choice
+        prompt: "What does {w:p-his-new-book} mean?"
+        options:
+          - { id: phrase, text: "his new book", correct: true, feedback: "Yes. The describing word has al-, so it belongs to the phrase." }
+          - { id: sent, text: "His book is new.", feedback: "That sentence would leave al- off the word for new." }
+          - { id: her, text: "her new book", feedback: "The ending here is -hu, which is his." }
+        unsure: "Look at the ending, and then at the front of the second word."
+        hint: "Is this a naming phrase or a whole sentence?"
+      - id: ar-g08.u5.ca.3
+        goal: ar-g08.u5.o2
+        kind: source
+        show: "q:96:1"
+        rationale: "Matches the ending on a word of a verse with a course word, from lesson 18. It does not ask what the verse means."
+        type: choice
+        prompt: "The word rabbika in this verse means your Lord. Which course word ends in the same way for your?"
+        options:
+          - { id: ka, text: "{w:kitab-ka}", correct: true, feedback: "Yes. Both end in -ka, your to one." }
+          - { id: hu, text: "{w:kitab-hu}", feedback: "-hu says his." }
+          - { id: i, text: "{w:kitab-i}", feedback: "-ī says my." }
+        unsure: "What are the last two letters of rabbika?"
+        hint: "Match the sounds at the end."
+      - id: ar-g08.u5.ca.4
+        goal: ar-g08.u5.o4
+        kind: apply
+        rationale: "Choosing by owner and listener, from lesson 20."
+        type: choice
+        prompt: "A teacher asks a girl, face to face, for the name that is hers. Which word?"
+        options:
+          - { id: ki, text: "{w:ism-ki}", correct: true, feedback: "Yes. The owner is the listener, and she is a girl." }
+          - { id: ha, text: "{w:ism-ha}", feedback: "This talks about her to someone else." }
+          - { id: ka, text: "{w:ism-ka}", feedback: "This speaks to a boy or man." }
+        unsure: "Is the owner being spoken to or spoken about?"
+        hint: "Ask who hears the question."
+      - id: ar-g08.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error on new cards."
+        type: sort
+        prompt: "A helper checks cards for a display. Which are built correctly, and which need fixing?"
+        categories:
+          - { id: ok, label: Built correctly }
+          - { id: fix, label: Needs fixing }
+        items:
+          - { id: a, text: "{w:qalam-hu}", category: ok, feedback: "No n from -un and no al-." }
+          - { id: b, text: "{w:x-al-pronoun}", category: fix, feedback: "Wrong: it has al- and an ending together." }
+          - { id: c, text: "{w:x-n-pronoun}", category: fix, feedback: "Wrong: the ending -un must lose its n before the ending is joined." }
+          - { id: d, text: "{w:bayt-ha}", category: ok, feedback: "No n from -un and no al-." }
+        hint: "Check the front of the word and what comes just before the ending."
+  b:
+    id: ar-g08.u5.cb
+    title: Check B
+    items:
+      - id: ar-g08.u5.cb.1
+        goal: ar-g08.u5.o2
+        kind: recall
+        rationale: "Recall of my, from lesson 18."
+        type: choice
+        prompt: "Which ending says my?"
+        options:
+          - { id: i, text: "-ī", correct: true, feedback: "Yes. -ī is my." }
+          - { id: ki, text: "-ki", feedback: "-ki says your, to a girl or woman." }
+          - { id: hu, text: "-hu", feedback: "-hu says his." }
+        unsure: "Think of how a speaker claims a pen."
+        hint: "Which ending is for the speaker's own things?"
+      - id: ar-g08.u5.cb.2
+        goal: ar-g08.u5.o4
+        kind: meaning
+        rationale: "Reading who the owner is from the ending, from lesson 20."
+        type: choice
+        prompt: "What does {w:madina-hu} tell you about the owner?"
+        options:
+          - { id: man, text: "A he is spoken about.", correct: true, feedback: "Yes. -hu gives a man or boy, though city is a she-word." }
+          - { id: she, text: "A she is spoken about.", feedback: "The noun is a she-word, but the ending belongs to the owner." }
+          - { id: me, text: "The speaker owns it.", feedback: "My would end in -ī." }
+        unsure: "Which part of the word is about the owner?"
+        hint: "Read the ending, not the noun."
+      - id: ar-g08.u5.cb.3
+        goal: ar-g08.u5.o1
+        kind: source
+        show: "q:67:15"
+        rationale: "Matches the ending of a word of a verse with a course word, from lesson 17. It does not ask what the verse means."
+        type: choice
+        prompt: "The word manākibihā here means its paths. Which course word ends in the same ending?"
+        options:
+          - { id: ha, text: "{w:bayt-ha}", correct: true, feedback: "Yes. Both end in -hā." }
+          - { id: hu, text: "{w:bayt-hu}", feedback: "-hu is the ending for his." }
+          - { id: ka, text: "{w:bayt-ka}", feedback: "-ka says your." }
+        unsure: "What are the last two letters of manākibihā?"
+        hint: "Match the sounds at the end."
+      - id: ar-g08.u5.cb.4
+        goal: ar-g08.u5.o3
+        kind: apply
+        rationale: "Building a noun with an ending, from lesson 19."
+        type: order
+        prompt: "Put the stages in order, from a name to his name."
+        items:
+          - { id: whole, text: "ismun: a name" }
+          - { id: cut, text: "ismu-: the ending -un has lost its n" }
+          - { id: done, text: "ismuhu: the ending has joined" }
+        orders: [[whole, cut, done]]
+        why: "The ending -un loses its n before the new ending joins."
+        hint: "Which stage is the plain word?"
+      - id: ar-g08.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error in a phrase."
+        type: choice
+        prompt: "A card for a made-up display must say his new book as a phrase. Which is right?"
+        options:
+          - { id: right, text: "{w:p-his-new-book}", correct: true, feedback: "Yes. No al- on book, and al- on new." }
+          - { id: lost, text: "{w:x-his-new-book}", feedback: "Wrong: the word for new has lost its al-." }
+          - { id: sent, text: "{w:s-his-book-new}", feedback: "This is a sentence, his book is new, not a phrase." }
+          - { id: city, text: "{w:p-her-old-city}", feedback: "This is a correct phrase, but it means her old city." }
+        unsure: "Is the noun definite? What must its describing word do?"
+        hint: "Is this a phrase or a whole sentence?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

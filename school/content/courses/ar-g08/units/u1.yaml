@@ -1,0 +1,240 @@
+id: ar-g08.u1
+number: 1
+slug: unit-1
+title: Reading a label
+question: "What are the parts of a short label?"
+intro: |
+  A class display has short Arabic cards. In this unit you find the noun and the describing word, see what al- changes, place the adjective after its noun, and tell a label from a sentence.
+lessons: [ar-g08.u1.l1, ar-g08.u1.l2, ar-g08.u1.l3, ar-g08.u1.l4]
+likely_error: "Putting the adjective before the noun as in English."
+repair: "Name the thing first, then describe it. Check the order, then check al- on both words before you decide whether you have written a label or a sentence."
+summary_points:
+  - "The noun names a thing; the adjective says what it is like and comes after it."
+  - "al- means the. The ending -un loses its n; before a sun letter the l is not heard."
+  - "A describing word matches its noun in being definite; with an ordinary noun, al- goes on both or on neither."
+  - "In the two-word patterns practised here, a noun with al- and an adjective without it make a sentence: no word for is is written."
+key_visual: ar-g08-u1-phrase-or-sentence
+handout:
+  title: Label cards
+  task: |
+    Cut six cards. On three, write a noun with al-: {w:al-bayt}, {w:al-kitab}, {w:al-misbah}. On three, write an adjective without al-: {w:qadim}, {w:jadid}, {w:kabir}. Join them into three sentences. Then add al- to each adjective and read the three labels.
+  needs: Paper, a pen and scissors.
+investigation:
+  id: ar-g08.u1.inv
+  title: The shelf of labels
+  minutes: 20
+  brief: "A made-up class display needs cards for a house, a book and a door. Work out which words name things, what al- does, and then write the cards."
+  steps:
+    - id: kinds
+      title: Names and descriptions
+      minutes: 5
+      blocks:
+        - type: words
+          title: The word box
+          entries: [bayt, kitab, bab, qadim, jadid, saghir]
+        - type: sort
+          id: inv-kinds
+          evidence: guided
+          prompt: "Sort the word box."
+          categories:
+            - { id: noun, label: Names a thing }
+            - { id: desc, label: Describes }
+          items:
+            - { id: a, text: "{w:bayt}", category: noun, feedback: "A house is a thing." }
+            - { id: b, text: "{w:qadim}", category: desc, feedback: "Old says what a thing is like." }
+            - { id: c, text: "{w:kitab}", category: noun, feedback: "A book is a thing." }
+            - { id: d, text: "{w:jadid}", category: desc, feedback: "New describes." }
+            - { id: e, text: "{w:bab}", category: noun, feedback: "A door is a thing." }
+            - { id: f, text: "{w:saghir}", category: desc, feedback: "Small describes." }
+          hint: "Ask whether you can point to it as a thing."
+    - id: the
+      title: Adding the
+      minutes: 5
+      blocks:
+        - type: text
+          text: "al- means the. It joins the front of a noun, and the ending -un loses its n."
+        - type: choice
+          id: inv-al
+          evidence: guided
+          prompt: "Which spelling says the door?"
+          options:
+            - { id: good, text: "al-bābu", correct: true, feedback: "Yes. al- is added and the ending -un has lost its n." }
+            - { id: n, text: "al-bābun", feedback: "The ending -un should lose its n." }
+            - { id: none, text: "bābun", feedback: "This says a door." }
+          unsure: "Do two things: add in front, remove at the end."
+          hint: "Check both ends of the word."
+    - id: order
+      title: Put them in order
+      minutes: 5
+      blocks:
+        - type: choice
+          id: inv-order
+          evidence: guided
+          prompt: "A card should mean an old house. In a short label the thing is named first. Which line goes on the card?"
+          options:
+            - { id: good, text: "{w:bayt} then {w:qadim}", correct: true, feedback: "Yes. The noun is first." }
+            - { id: order, text: "{w:qadim} then {w:bayt}", feedback: "This follows the English order." }
+            - { id: other, text: "{w:bayt} then {w:jadid}", feedback: "The order is right, but this says new." }
+          unsure: "Find the thing and put it first."
+          hint: "Name the thing before you describe it."
+    - id: cards
+      title: Write the cards
+      minutes: 5
+      blocks:
+        - type: text
+          text: "A label such as the old house gives the adjective al-. A fact such as the house is old leaves al- off the adjective."
+        - type: teachback
+          id: inv-cards
+          prompt: "Write three cards in Latin letters: a label for a new book, a label for the old house and a fact that the door is small."
+          model: |
+            {w:p-new-book}: a new book.
+            {w:p-old-house}: the old house.
+            {w:al-bab} {w:saghir}: the door is small.
+          criteria:
+            - "Each card puts the noun first and the adjective after it."
+            - "The label with the has al- on both words; the label with a has none."
+            - "The fact has al- on the noun only."
+  product: "Three cards with their English meanings and a mark under every al-."
+  self_check:
+    - "My noun comes before my adjective on every card."
+    - "In the label with the, both words have al-."
+    - "In my fact, only the noun has al-."
+    - "I wrote the English meaning under each card."
+  paper: "Write each card on a strip. Underline every al- and write under it whether the card names something or tells a fact."
+checks:
+  a:
+    id: ar-g08.u1.ca
+    title: Check A
+    items:
+      - id: ar-g08.u1.ca.1
+        goal: ar-g08.u1.o1
+        kind: recall
+        rationale: "Recall of the jobs of noun and adjective, from lesson 1."
+        type: choice
+        prompt: "In a short label, a word that says what a thing is like is called what, and where does it stand?"
+        options:
+          - { id: after, text: "Describing word, after the noun.", correct: true, feedback: "Yes. It describes and follows." }
+          - { id: before, text: "Describing word, before the noun.", feedback: "That is the English habit, not the Arabic pattern here." }
+          - { id: noun, text: "Noun, at the start of the line.", feedback: "A noun names a thing; it does not say what a thing is like." }
+        unsure: "Which word names the thing, and which tells about it?"
+        hint: "Think of the label for a wide river."
+      - id: ar-g08.u1.ca.2
+        goal: ar-g08.u1.o2
+        kind: meaning
+        rationale: "Meaning of al- with a sun letter, from lesson 2."
+        type: choice
+        prompt: "What does {w:ash-shams} mean?"
+        options:
+          - { id: the, text: "The sun.", correct: true, feedback: "Yes. al- is there, though its l is not heard." }
+          - { id: a, text: "A sun.", feedback: "Without al- the word is shamsun. Here al- has joined it." }
+          - { id: many, text: "Many suns.", feedback: "The doubled sh comes from the sun letter rule, not from more than one." }
+        unsure: "Is al- hidden in this word?"
+        hint: "Ask what a doubled first letter after a and a dash can signal."
+      - id: ar-g08.u1.ca.3
+        goal: ar-g08.u1.o3
+        kind: source
+        show: "q:1:6"
+        rationale: "Uses the noun and adjective with al- in the verse shown to choose a course phrase, from lesson 3. It does not ask what the verse means."
+        type: choice
+        prompt: "The verse shows a noun and then its describing word, both with al-. Which of these course phrases has the same pattern?"
+        options:
+          - { id: same, text: "{w:p-the-river-wide}", correct: true, feedback: "Yes. Noun first, al- on both." }
+          - { id: none, text: "{w:p-river-wide}", feedback: "The order matches, but neither word has al-." }
+          - { id: sent, text: "{w:s-river-wide}", feedback: "Only the noun has al-, so it says the river is wide." }
+          - { id: adj, text: "{w:x-extra-al}", feedback: "This is wrong Arabic: only the adjective has al-, so it does not match its noun." }
+        unsure: "Look at which words have al-."
+        hint: "Compare al- on each word."
+      - id: ar-g08.u1.ca.4
+        goal: ar-g08.u1.o4
+        kind: apply
+        rationale: "Choosing a sentence, from lesson 4."
+        type: choice
+        prompt: "A card must state that the book is new. Which line does it?"
+        options:
+          - { id: se, text: "{w:s-book-new}", correct: true, feedback: "Yes. al- on the noun only makes the sentence." }
+          - { id: ph, text: "{w:al-kitab} then {w:al-jadid}", feedback: "This is the label the new book, not a statement." }
+          - { id: a, text: "{w:p-new-book}", feedback: "This says a new book, not that the book is new." }
+        unsure: "Which line says something about a known book?"
+        hint: "Ask which word should have al-."
+      - id: ar-g08.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: English order."
+        type: sort
+        prompt: "A pupil wrote cards in a new museum case. Sort them."
+        categories:
+          - { id: ok, label: Noun then adjective }
+          - { id: no, label: Adjective then noun (wrong) }
+        items:
+          - { id: a, text: "{w:sayf} (sword) then {w:tawil} (long)", category: ok, feedback: "Sword, then long: noun first." }
+          - { id: b, text: "{w:tawil} (long) then {w:sayf} (sword)", category: no, feedback: "Long comes before sword, as in English. It should follow." }
+          - { id: c, text: "{w:miftah} (key) then {w:saghir} (small)", category: ok, feedback: "Key, then small: noun first." }
+          - { id: d, text: "{w:kabir} (big) then {w:miftah} (key)", category: no, feedback: "Big is in front of key. Swap them." }
+        hint: "Ask which word in each pair names a thing."
+  b:
+    id: ar-g08.u1.cb
+    title: Check B
+    items:
+      - id: ar-g08.u1.cb.1
+        goal: ar-g08.u1.o3
+        kind: recall
+        rationale: "Recall of the matching rule, from lesson 3."
+        type: choice
+        prompt: "A noun has al- and an adjective describes it inside a phrase. What does the adjective need?"
+        options:
+          - { id: al, text: "al-, and a place after the noun.", correct: true, feedback: "Yes. It follows and matches." }
+          - { id: none, text: "No al-, and a place after the noun.", feedback: "That makes a sentence, not a phrase." }
+          - { id: front, text: "al-, and a place before the noun.", feedback: "The adjective does not go in front." }
+        unsure: "Think of the label the wide river."
+        hint: "Ask about al- and about place."
+      - id: ar-g08.u1.cb.2
+        goal: ar-g08.u1.o4
+        kind: meaning
+        rationale: "Meaning of a present sentence, from lesson 4."
+        type: choice
+        prompt: "What does {w:l-pottery-old} mean?"
+        options:
+          - { id: se, text: "The pottery is old.", correct: true, feedback: "Yes. al- on the noun only makes a sentence." }
+          - { id: ph, text: "The old pottery.", feedback: "For that the adjective would need al- too." }
+          - { id: a, text: "An old pottery piece.", feedback: "The noun has al-, so it is the pottery." }
+        unsure: "Which word has al-?"
+        hint: "Count the al- words and see where they are."
+      - id: ar-g08.u1.cb.3
+        goal: ar-g08.u1.o1
+        kind: source
+        show: "q:1:6"
+        rationale: "Uses the English meaning to identify which word describes, from lesson 1. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning has the words straight path. Which of those two English words is the describing word?"
+        options:
+          - { id: straight, text: "straight", correct: true, feedback: "Yes. It says what kind of path." }
+          - { id: path, text: "path", feedback: "Path names a thing, so it is the noun." }
+          - { id: both, text: "both of them", feedback: "One names a thing and one says what it is like." }
+        unsure: "Which word can you point to as a thing?"
+        hint: "Ask what kind of thing is named."
+      - id: ar-g08.u1.cb.4
+        goal: ar-g08.u1.o2
+        kind: apply
+        rationale: "Applying al- to a new word, from lesson 2."
+        type: choice
+        prompt: "A card must say the ship, using {w:safina}. Which spelling is right?"
+        options:
+          - { id: good, text: "as-safīnatu", correct: true, feedback: "Yes. s is a sun letter here, so it is doubled and the ending -un loses its n." }
+          - { id: n, text: "as-safīnatun", feedback: "After al- the ending -un loses its n." }
+          - { id: a, text: "safīnatu", feedback: "This has no al-, so it does not say the." }
+        unsure: "Add the and then check the end."
+        hint: "Ask what happens at both ends."
+      - id: ar-g08.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error in a new setting: English order."
+        type: choice
+        prompt: "A sign in a made-up exhibit room must say a clean key, with {w:miftah} (key) and {w:nazif} (clean). Which line is built correctly?"
+        options:
+          - { id: good, text: "{w:miftah} then {w:nazif}", correct: true, feedback: "Yes. The key is named first and clean follows." }
+          - { id: order, text: "{w:nazif} then {w:miftah}", feedback: "This copies English order. The adjective should follow the noun." }
+          - { id: al, text: "{w:miftah} then {w:al-nazif}", feedback: "The noun has no al-, so the adjective has none." }
+        unsure: "Order first, then al-."
+        hint: "Name the thing, then check al- on both words."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

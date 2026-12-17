@@ -1,0 +1,161 @@
+id: ar-g08.u5.l18
+unit: ar-g08.u5
+number: 18
+slug: a-question-at-the-desk
+title: "A question at the desk"
+question: "How do I say your and my?"
+outcome:
+  id: ar-g08.u5.o2
+  can: say your to a boy or a girl and my, using -ka, -ki and -ī
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: listener, term: listener, plain: "the person who is being spoken to" }
+  - { id: speaker, term: speaker, plain: "the person who is talking" }
+sources: ["w:thatcher-arabic-grammar", "q:96:1"]
+
+steps:
+  - id: open
+    title: At the desk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a library desk, a made-up helper named Huda holds up a book. She asks a boy, Karim, if it is his. Later she holds up another book and asks a girl, Lina. She uses two different words for your book.
+      - type: words
+        title: Huda's two words
+        entries: [kitab-ka, kitab-ki]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: why are the two words different?"
+        options:
+          - { id: who, text: "A boy hears one and a girl the other.", correct: true, feedback: "Yes. The ending changes with the person spoken to." }
+          - { id: size, text: "The first book is larger than the second one.", feedback: "Nothing in the story or the words tells you about size." }
+          - { id: time, text: "The first question was asked before the second.", feedback: "The time of a question does not change these endings." }
+        unsure: "Think about who is listening each time."
+        hint: "What is different about the two people?"
+
+  - id: read
+    title: Your and my
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          An ending joined to a noun shows **whose** it is. The ending -un first loses its n: kitābun becomes kitābu-.
+
+          One English word, your, is used for anyone who is listening. Arabic has more than one ending for it, so you first have to notice who is being addressed.
+
+          When you say *your* to one **listener**, choose by who hears it. To a boy or man, add **-ka**. To a girl or woman, add **-ki**. The two differ only in the last vowel, so say and read it with care.
+
+          When the **speaker** says *my*, the noun ends in **-ī**: kitābī. Here the u sound before the ending goes too. The word is the same whether a boy or a girl says it.
+
+          A noun with a tied ta writes it as an open ta first: {w:rihla-i}, my journey.
+      - type: text
+        text: |
+          Reading a card, ask two things. Who is speaking? Who is meant to hear it? Without that, you may not be able to tell which your is right.
+      - type: gloss
+        term: listener
+      - type: gloss
+        term: speaker
+      - type: example
+        title: A worked example
+        setup: "Karim has the word {w:qalam}. He talks about pens at the desk."
+        moves:
+          - { label: About his own, text: "{w:qalam-i}: my pen." }
+          - { label: To a boy, text: "{w:qalam-ka}: your pen." }
+          - { label: To a girl, text: "{w:qalam-ki}: your pen." }
+      - type: source
+        ref: "q:96:1"
+        teach_heading: One word from the Qur'an
+        teach: "The word {w:q-rabbika} means your Lord. The English here says thy Lord: thy is an old word for your, said to one. The Arabic word ends in -ka."
+        applies: "We look only at this word and its ending, not at the rest of the verse."
+      - type: text
+        text: "No recording comes with this course. To check your sounds, ask a parent, a teacher or an adult your parent or carer approves; never start private contact with strangers."
+
+      - type: more
+        title: Where this comes from
+        text: "These endings follow Thatcher's grammar, a book from 1911. The course restates it and builds the forms by its rules. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Who says it, to whom?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-your-my
+        evidence: guided
+        prompt: "Sort each word by what it says."
+        categories:
+          - { id: boy, label: "Your, to a boy" }
+          - { id: girl, label: "Your, to a girl" }
+          - { id: mine, label: My }
+        items:
+          - { id: a, text: "{w:bayt-ka}", category: boy, feedback: "-ka is said to a boy or man: your house." }
+          - { id: b, text: "{w:ism-ki}", category: girl, feedback: "-ki is said to a girl or woman: your name." }
+          - { id: c, text: "{w:bayt-i}", category: mine, feedback: "-ī is my: my house." }
+          - { id: d, text: "{w:ism-ka}", category: boy, feedback: "-ka: your name, to a boy or man." }
+          - { id: e, text: "{w:bayt-ki}", category: girl, feedback: "-ki: your house, to a girl or woman." }
+          - { id: f, text: "{w:ism-i}", category: mine, feedback: "-ī: my name." }
+        after: "For your, look at the vowel after k."
+        hint: "Read the last letters of each Latin spelling."
+
+  - id: repair
+    title: One vowel
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Karim uses {w:kitab-ka} for everyone. Said to Lina, it is the form for a boy. Only one vowel needs to change.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Karim asks Lina about her book. Which word should he use?"
+        options:
+          - { id: ki, text: "{w:kitab-ki}", correct: true, feedback: "Yes. -ki is your, said to a girl." }
+          - { id: ka, text: "{w:kitab-ka}", feedback: "This is your, said to a boy. Lina is the listener." }
+          - { id: mine, text: "{w:kitab-i}", feedback: "This says my book, so Karim would be calling it his own." }
+        unsure: "Is Karim speaking to Lina, or about himself?"
+        hint: "Choose by the listener."
+
+  - id: transfer
+    title: A guide and a visitor
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A guide asks a woman visitor for her name, speaking straight to her. Which word means your name here?"
+        options:
+          - { id: ki, text: "{w:ism-ki}", correct: true, feedback: "Yes. The listener is a woman, so -ki." }
+          - { id: ka, text: "{w:ism-ka}", feedback: "This speaks to a man." }
+          - { id: ha, text: "{w:ism-ha}", feedback: "This says her name, as if the guide were talking about her to someone else." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: listener, text: "The listener is a woman.", correct: true, feedback: "Yes. For your, look at who hears the words." }
+            - { id: speaker, text: "The speaker is a museum guide.", feedback: "The speaker's job does not choose the ending." }
+            - { id: noun, text: "The noun is for a name.", feedback: "The noun stays the same for a man or a woman listening." }
+        unsure: "Who is the guide speaking to?"
+        hint: "Separate speaking to someone from speaking about someone."
+        retry:
+          prompt: "A visitor says that a pen on the desk is his own. Which word means my pen?"
+          options:
+            - { id: i, text: "{w:qalam-i}", correct: true, feedback: "Yes. -ī is my." }
+            - { id: ka, text: "{w:qalam-ka}", feedback: "This says your pen, to a boy or man." }
+            - { id: hu, text: "{w:qalam-hu}", feedback: "This says his pen, as someone else would say about him." }
+
+recall:
+  - { id: ar-g08.u5.l18.r1, q: "What are the endings for your (to a boy), your (to a girl) and my?", a: "-ka, -ki and -ī." }
+  - { id: ar-g08.u5.l18.r2, q: "How do you say my book?", a: "{w:kitab-i}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes headed "to a boy", "to a girl" and "my". In each, write the Latin spelling for your pen or my pen. Underline the ending.
+
+explore:
+  - title: Change the listener
+    text: "Start with {w:bayt-ka}. Rewrite it for a girl, then for the speaker's own house."
+    answer: "For a girl: baytuki. For your own house: baytī."

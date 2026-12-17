@@ -1,0 +1,153 @@
+id: ar-g08.u2.l7
+unit: ar-g08.u2
+number: 7
+slug: two-words-for-house
+title: "Two words for house"
+question: "Which nouns are feminine without the ending?"
+outcome:
+  id: ar-g08.u2.o3
+  can: name some feminine nouns that have no feminine ending
+minutes: 15
+terms:
+  - { id: unmarked, term: feminine without the ending, plain: "a feminine noun with no -atun to show it" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card that seems wrong
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Huda, a made-up volunteer, checks two cards for a model of a house. Both say "a big house", but the describing words differ. She wants to cross one out. Before she does, you should find out whether both nouns behave the same way.
+      - type: words
+        title: Two words for a house
+        entries: [bayt, dar]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One card says {w:bayt} {w:kabir}. The other says {w:dar} {w:kabira}. Guess: can both be right?"
+        options:
+          - { id: yes, text: "Yes, if the two nouns differ in gender.", correct: true, feedback: "Good guess. Read on to find the reason." }
+          - { id: no, text: "No, since both nouns mean a house.", feedback: "Two nouns can share a meaning and still differ in grammar. Read on." }
+          - { id: end, text: "No, since neither noun ends in -atun.", feedback: "The missing ending is a clue, but it does not settle everything. Read on." }
+        unsure: "Does the meaning decide the gender, or does the word?"
+        hint: "Think about the word \"usually\" in any rule about endings."
+
+  - id: read
+    title: The short list
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Most feminine nouns end in -atun. Some are **feminine without the ending**. You cannot see this from the spelling, so you learn them.
+
+          Three to learn: {w:dar}, {w:ard} and {w:shams}. Thatcher's grammar counts many city and land names as feminine. Learn the gender of each name: being a place name is not enough to decide. The two used here, {w:al-hind} and {w:al-sin}, are learned as feminine. In these two names, al- is part of the name.
+      - type: gloss
+        term: unmarked
+      - type: words
+        title: To learn
+        entries: [dar, ard, shams, al-hind, al-sin]
+      - type: text
+        text: |
+          Such a noun takes the feminine describing word: {w:dar} {w:kabira}. Both cards in Huda's hand are right. The noun {w:bayt} is masculine, and {w:dar} is feminine.
+
+          This course keeps the list short. Other books give more words.
+      - type: text
+        text: |
+          Keep two things apart. The **ending** is something you see on the card. The **gender** is a fact about the word, which the ending usually shows but not always.
+
+          When a new noun has no -atun, do not guess from the object. Ask whether it is one of the learned words, including a city or land name whose gender you have learned. If you are still unsure, check a dictionary or ask a teacher. A good label writer says when they are not sure.
+      - type: example
+        title: A worked example
+        setup: "You want to say a wide land."
+        moves:
+          - { label: Check the ending, text: "{w:ard} has no -atun." }
+          - { label: Check the list, text: "It is on the short list, so it is feminine." }
+          - { label: Choose the form, text: "Say {w:ard} {w:arida}." }
+      - type: more
+        title: Where this comes from
+        text: "These feminine words, and the point about names of cities and lands, follow Thatcher's grammar of 1911. The course restates it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort by what you know
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-list
+        evidence: guided
+        prompt: "Each noun below has no -atun. Use the short list and the two land names you have learned. Which are feminine?"
+        categories:
+          - { id: f, label: Feminine without the ending }
+          - { id: m, label: Not learned as feminine (masculine here) }
+        items:
+          - { id: a, text: "{w:dar}", category: f, feedback: "It is on the short list." }
+          - { id: b, text: "{w:kitab}", category: m, feedback: "It is not on the list and is not one of the learned names." }
+          - { id: c, text: "{w:al-hind}", category: f, feedback: "It is one of the two land names learned as feminine." }
+          - { id: d, text: "{w:bayt}", category: m, feedback: "A house, but this word is masculine." }
+          - { id: e, text: "{w:shams}", category: f, feedback: "It is on the short list." }
+          - { id: f, text: "{w:qalam}", category: m, feedback: "Neither a listed word nor a learned name." }
+        hint: "Ask: is it on the list, or one of the names you have learned as feminine?"
+
+  - id: repair
+    title: Not every bare noun
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Adam now thinks that any noun without -atun might be feminine, so he writes {w:qalam} {w:kabira}. That is a mistake: a pen is not on the list, so it takes {w:kabir}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What is the sound way to decide for a noun with no ending?"
+        options:
+          - { id: list, text: "Ask if it is learned as feminine.", correct: true, feedback: "Yes. Otherwise, in this course, treat it as masculine, and check a dictionary when unsure." }
+          - { id: all, text: "Treat every noun without -atun as feminine.", feedback: "Then {w:kitab} would be feminine, and it is not." }
+          - { id: sound, text: "Pick whichever of the two forms sounds nicer.", feedback: "Sound preference is not a rule. Use the list or look the word up." }
+        unsure: "What did the short list add to the ending rule?"
+        hint: "Think of what you can check and where."
+
+  - id: transfer
+    title: A card about the sun
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card in a display about the sky says: a big sun. Which is correct?"
+        options:
+          - { id: f, text: "{w:shams} {w:kabira}", correct: true, feedback: "Yes. The sun noun is on the list, so big takes the feminine ending." }
+          - { id: m, text: "{w:shams} {w:kabir}", feedback: "This is wrong: the sun noun is feminine even with no ending." }
+          - { id: swap, text: "{w:kabira} {w:shams}", feedback: "This is wrong: the describing word comes after the noun." }
+        reason:
+          prompt: How did you know the gender?
+          options:
+            - { id: list, text: "It is a learned feminine word.", correct: true, feedback: "Yes. You know it from the list, not from its spelling." }
+            - { id: atun, text: "Its ending is -atun.", feedback: "Read it again: the sun noun has no -atun." }
+            - { id: size, text: "The sun is very large.", feedback: "Size has no part in grammar gender." }
+        unsure: "Is the sun noun on the short list?"
+        hint: "The spelling will not tell you. What else can?"
+        retry:
+          prompt: "A card says: an old house, using {w:dar}. Which is correct?"
+          options:
+            - { id: f, text: "{w:dar} {w:qadima}", correct: true, feedback: "Yes. This house noun is feminine." }
+            - { id: m, text: "{w:dar} {w:qadim}", feedback: "This is wrong: this noun is on the feminine list." }
+            - { id: swap, text: "{w:qadima} {w:dar}", feedback: "This is wrong: the noun comes first." }
+
+recall:
+  - { id: ar-g08.u2.l7.r1, q: "Name three nouns that are feminine without the ending.", a: "{w:dar}, {w:ard} and {w:shams}." }
+  - { id: ar-g08.u2.l7.r2, q: "Is being a city or land name enough to show that a noun is feminine?", a: "No. Many such names are feminine, but you learn the gender of each name." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:dar}, {w:ard} and {w:shams} on one card and write "feminine" on the back. Test yourself: turn the card and say the gender of each.
+
+explore:
+  - title: Two houses, two forms
+    text: "Write a phrase for a small house with {w:bayt} and another with {w:dar}. Say why they differ."
+    answer: "{w:bayt} {w:saghir} and {w:dar} {w:saghira}. The nouns mean a house but differ in gender."
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

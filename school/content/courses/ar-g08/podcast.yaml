@@ -1,0 +1,234 @@
+# The companion episode for Arabic 8: a script only; no audio exists.
+id: ar-g08.podcast
+episode: AR-G08-EN-01
+course_edition: "2026.12-ai.1"
+title: "Fix the label"
+language: en
+target_minutes: 8
+question: How does a short Arabic label show which words belong together, and whose things are?
+summary: |
+  Two voices walk through the course: describing words and agreement, endings that show whose, a short life and editing a label.
+key_ideas:
+  - The describing word follows its noun and agrees with it.
+  - A joined ending shows whose and makes the noun definite.
+  - A label should say only what a source supports.
+pause_questions:
+  - When does a describing word take al?
+  - What can this script not check?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or with a licensed synthetic voice disclosed as such. Nothing is cleared until the founder records the licences.
+chapters:
+  - id: ar-g08.podcast.c1
+    start: "0:00"
+    title: "Reading a label"
+    action: "Say where the describing word goes."
+    lessons: [ar-g08.u1.l1, ar-g08.u1.l2, ar-g08.u1.l3, ar-g08.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome. In this course we repair short museum labels in Arabic. First we find the noun, the thing named, and the word that describes it."
+      - who: learner
+        text: "In English the describing word comes first. Is it the same?"
+      - who: guide
+        text: "No. In Arabic it comes after the noun. So a label says house, then old."
+      - who: learner
+        text: "And how do I say the old house?"
+      - who: guide
+        text: "Put al on the noun and on the describing word: {w:p-old-house}."
+      - who: learner
+        text: "What if only the noun has al?"
+      - who: guide
+        text: "Then it is a sentence: {w:s-house-old}. Arabic does not write the word is here."
+      - who: learner
+        text: "Can you read me that phrase part by part?"
+      - who: guide
+        text: "Start on the right with the noun. It says house, with al joined to its front. Then comes the second word, also with al, which says old. Together they name one known house."
+  - id: ar-g08.podcast.c2
+    start: "1:11"
+    title: "He and she words"
+    action: "Make the describing word match a feminine noun."
+    lessons: [ar-g08.u2.l5, ar-g08.u2.l6, ar-g08.u2.l7, ar-g08.u2.l8]
+    lines:
+      - who: guide
+        text: "Many feminine nouns end with a tied ta, heard as atun in the dictionary form. It is a common clue, not a sure test. A city is one: {w:madina}."
+      - who: learner
+        text: "Then what happens to the describing word?"
+      - who: guide
+        text: "It takes the feminine ending too: {w:p-old-city}."
+      - who: learner
+        text: "Are all feminine words marked?"
+      - who: guide
+        text: "No. Some have no such ending, such as the sun. A grammar book or a teacher can tell you."
+      - who: learner
+        text: "So I check the noun first, then the describing word."
+      - who: guide
+        text: "Yes. Start with the noun."
+      - who: learner
+        text: "Is there a quick test I can use?"
+      - who: guide
+        text: "Yes. Find the noun and ask whether it is masculine or feminine. Then look at the end of the describing word. If the two do not match, the label needs a repair."
+  - id: ar-g08.podcast.c3
+    start: "2:09"
+    title: "The or a"
+    action: "Say when the describing word takes al."
+    lessons: [ar-g08.u3.l9, ar-g08.u3.l10, ar-g08.u3.l11, ar-g08.u3.l12]
+    lines:
+      - who: guide
+        text: "The describing word agrees in being definite. Definite means a known one, the one."
+      - who: learner
+        text: "So the old city needs al twice?"
+      - who: guide
+        text: "Yes: {w:p-the-old-city}."
+      - who: learner
+        text: "And the city is old?"
+      - who: guide
+        text: "Then only the noun has al: {w:s-city-old}. One is a phrase. The other is a whole sentence."
+      - who: learner
+        text: "How do I tell them apart on a label?"
+      - who: guide
+        text: "In the two-word patterns we practise, look at the second word. With al it describes. Without al, after a definite noun, it tells you something."
+      - who: learner
+        text: "Could a label use either one?"
+      - who: guide
+        text: "It could, but they do different jobs. A name under an object usually points to it with a phrase. A full sentence says something about it, such as its age or its size."
+  - id: ar-g08.podcast.c4
+    start: "3:08"
+    title: "More than one"
+    action: "Choose the describing word for plural things."
+    lessons: [ar-g08.u4.l13, ar-g08.u4.l14, ar-g08.u4.l15, ar-g08.u4.l16]
+    lines:
+      - who: guide
+        text: "Some plurals add an ending. Others change inside the word. We call those broken plurals."
+      - who: learner
+        text: "What about books?"
+      - who: guide
+        text: "The plural of book changes inside. It is a plural of things."
+      - who: learner
+        text: "So the describing word is plural too?"
+      - who: guide
+        text: "Not for things. In the Modern Standard Arabic taught here, use the feminine singular: {w:p-old-books}."
+      - who: learner
+        text: "That is surprising."
+      - who: guide
+        text: "It is one of the rules worth practising. People can follow other patterns, which this course does not all teach."
+      - who: learner
+        text: "How do I remember the rule for things?"
+      - who: guide
+        text: "Picture the whole group of books on a shelf as one feminine thing for the describing word. That is only a memory aid. The rule itself comes from the grammar books named in the course."
+  - id: ar-g08.podcast.c5
+    start: "4:07"
+    title: "Whose is it?"
+    action: "Add an ending that says whose."
+    lessons: [ar-g08.u5.l17, ar-g08.u5.l18, ar-g08.u5.l19, ar-g08.u5.l20]
+    lines:
+      - who: guide
+        text: "A joined ending can show whose. {w:kitab-hu} is his book. {w:kitab-ha} is her book."
+      - who: learner
+        text: "What happens to the end of the noun?"
+      - who: guide
+        text: "The ending un loses its n before the new ending is added."
+      - who: learner
+        text: "Can I also put al on it?"
+      - who: guide
+        text: "No. The ending already makes the noun definite."
+      - who: learner
+        text: "So how do I say his new book?"
+      - who: guide
+        text: "{w:p-his-new-book}. The noun has an ending, so the describing word takes al."
+      - who: learner
+        text: "Which endings should I practise first?"
+      - who: guide
+        text: "Practise his, her, my and your. Say the noun alone, then add the ending, and check that al has gone. Then change the person and do it again with another noun."
+  - id: ar-g08.podcast.c6
+    start: "5:02"
+    title: "More endings"
+    action: "Join endings to feminine words and small words."
+    lessons: [ar-g08.u6.l21, ar-g08.u6.l22, ar-g08.u6.l23, ar-g08.u6.l24]
+    lines:
+      - who: guide
+        text: "There are endings for our, your and their as well. Your and their here are for three or more boys or men, or a mixed group. Two people have their own endings, which we do not teach."
+      - who: learner
+        text: "What happens to the tied ta?"
+      - who: guide
+        text: "Before an ending it is written as an open ta, and you hear it: {w:madina-hu}."
+      - who: learner
+        text: "Why do I sometimes hear hi instead of hu?"
+      - who: guide
+        text: "After an i sound, short or long, or ay, hu becomes hi: {w:fi-kitabihi}."
+      - who: learner
+        text: "Do the small words take endings too?"
+      - who: guide
+        text: "Yes. For example {w:lahu}, to him or for him."
+      - who: learner
+        text: "How can I check an ending on a label?"
+      - who: guide
+        text: "Ask two questions. Who owns the thing, or whom does it belong with? And what letter or sound comes just before the ending? The first gives you the ending and the second its shape."
+  - id: ar-g08.podcast.c7
+    start: "5:59"
+    title: "A short life"
+    action: "Write one sentence that a record supports."
+    lessons: [ar-g08.u7.l25, ar-g08.u7.l26, ar-g08.u7.l27, ar-g08.u7.l28]
+    lines:
+      - who: guide
+        text: "The label is about Ibn Battuta, a traveller born in Tangier in 1304 CE, 703 AH."
+      - who: learner
+        text: "How do I say the traveller was born there?"
+      - who: guide
+        text: "{w:b-born}."
+      - who: learner
+        text: "What did he do with his journeys?"
+      - who: guide
+        text: "He dictated the account, and Ibn Juzayy wrote it down at the order of the ruler Abu Inan."
+      - who: learner
+        text: "When did he die?"
+      - who: guide
+        text: "The sources do not agree, so our label leaves it out."
+      - who: learner
+        text: "Why not add more about his life?"
+      - who: guide
+        text: "A short label has little room, and every sentence should rest on a record you can name. A guess may sound interesting, but a visitor cannot tell it from a fact. Leave it out, or look for a source."
+  - id: ar-g08.podcast.c8
+    start: "6:57"
+    title: "Edit a label"
+    action: "Give the rule for each correction."
+    lessons: [ar-g08.u8.l29, ar-g08.u8.l30, ar-g08.u8.l31, ar-g08.u8.l32]
+    lines:
+      - who: guide
+        text: "Now edit. Take a line, find the noun, then check the other word for gender, being definite, number and case."
+      - who: learner
+        text: "Then the endings?"
+      - who: guide
+        text: "Yes. Check who is meant, and check the change after an i sound or ay."
+      - who: learner
+        text: "What if my answer differs from the model?"
+      - who: guide
+        text: "It may still be correct. Say which rule you used. A teacher can check it."
+      - who: learner
+        text: "And how it sounds?"
+      - who: guide
+        text: "This script cannot do that. Ask a parent, a teacher or an adult your parent or carer approves. Never start private contact with strangers."
+      - who: learner
+        text: "What should I hand to the person who reads my label?"
+      - who: guide
+        text: "Give the corrected lines, the rule beside each change, the source of your one new sentence and a question for a teacher. That shows what you know and what you have not been able to check."
+pronunciation:
+  - { term: "Ibn Battuta", say: "IB-n bat-TOO-tah" }
+  - { term: "Ibn Juzayy", say: "IB-n joo-ZAY" }
+  - { term: "Tangier", say: "tan-JEER" }
+prohibited:
+  - No voice recites the Qur'an in this script.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+  - No invented quotation from Ibn Battuta.
+sources:
+  - "w:thatcher-arabic-grammar"
+  - "w:thornton-elementary-arabic"
+  - "w:museum-ibn-battuta"
+disclosure: This script was drafted with AI help and has not been reviewed by an Arabic teacher or a scholar. No recording exists yet.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

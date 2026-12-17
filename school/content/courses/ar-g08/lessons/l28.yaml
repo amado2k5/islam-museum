@@ -1,0 +1,156 @@
+id: ar-g08.u7.l28
+unit: ar-g08.u7
+number: 28
+slug: which-sentences-are-supported
+title: "Check each sentence"
+question: "Which sentences are supported?"
+outcome:
+  id: ar-g08.u7.o4
+  can: check each sentence of a short life against the record card and repair an unsupported one
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: supported, term: supported, plain: "backed by a line you can point to, or by working you can show" }
+sources: ["w:thatcher-arabic-grammar", "w:museum-ibn-battuta"]
+
+steps:
+  - id: open
+    title: A draft on the desk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami, a made-up helper, hands Nur a draft of four lines. Every line has correct Arabic. Three of the lines are listed below. The fourth line reads {w:bayt-hu} {w:kabir}, his house is big. Sami says correct Arabic means the draft is ready. Nur wants to check one more thing.
+      - type: words
+        title: The draft
+        entries: [b-born, b-india, b-long]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What can correct Arabic on its own tell you about a line?"
+        options:
+          - { id: form, text: "That its words fit together, not that it happened.", correct: true, feedback: "Yes. Grammar and truth are two separate checks." }
+          - { id: true, text: "That the thing it says really did happen.", feedback: "You can write a correct sentence about something nobody has shown." }
+          - { id: source, text: "That someone has found a source for it.", feedback: "The words do not show where the news came from." }
+        unsure: "Could you make a correct English sentence that is false?"
+        hint: "Think of grammar and facts as two questions."
+
+  - id: read
+    title: The check
+    minutes: 4
+    blocks:
+      - type: sequence
+        title: The record card
+        note: "Restated from the museum's record on Ibn Battuta. This card is all that this unit treats as given."
+        items:
+          - { label: Birth, text: "He was born at Tangier in 1304 CE (703 AH)." }
+          - { label: Travel, text: "He set out from Tangier and travelled in stages from 1325 to 1354 CE (725 to 754 AH)." }
+          - { label: Places, text: "He reached, among other lands, India and the Maldives. His account also describes a journey to China, but historians dispute whether he made it." }
+          - { label: The account, text: "At the order of the Moroccan ruler Abu Inan, he dictated the account of his travels, the Rihla, to Ibn Juzayy." }
+          - { label: Writing, text: "The writing was finished in 1355 CE (756 AH). The museum's page gives a different conversion for one date." }
+          - { label: Death, text: "The sources do not agree on the year he died, so the card gives none." }
+      - type: gloss
+        term: supported
+      - type: text
+        text: |
+          Take one line at a time and ask three questions.
+
+          First, **what does it claim?** Say it in English. Second, **which card line backs it?** Point to it, or show your working. Third, **does it say more than that line?** A word like *great*, *first* or *every* can add a claim on its own.
+
+          If nothing backs a line, do not call it false. Say that our card does not show it. Then leave it out, or look for a source and name it before you use it.
+      - type: text
+        text: |
+          Grammar is a separate check. A line can have the right ending and the right describing word and still say something nobody has shown. Check the words, then check the support, and do not let one stand in for the other.
+
+          Working out is allowed when you can show it. About thirty years of travel comes from two dates on the card. A happy journey does not come from any date.
+      - type: example
+        title: A worked example
+        setup: "The draft line about the house: {w:bayt-hu} {w:kabir}"
+        moves:
+          - { label: Claim, text: "His house is big." }
+          - { label: Look for support, text: "No card line speaks of a house." }
+          - { label: Decide, text: "Unsupported here. Leave it out." }
+          - { label: Keep what is good, text: "The grammar is fine: -hu for him, and a masculine describing word for house." }
+      - type: more
+        title: What the card cannot settle
+        text: "The card restates one museum record. It may not hold everything that other works say, and the school has not opened the works the record cites. So unsupported here means unsupported by this card. The grammar follows Thatcher's book of 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Where the card comes from
+        text: "The card restates the museum's record on Ibn Battuta. It lists its sources, and no historian has checked the school's use of it."
+        source: "w:museum-ibn-battuta"
+
+  - id: try
+    title: Mark the draft
+    minutes: 4
+    blocks:
+      - type: sort
+        id: draft
+        evidence: guided
+        prompt: "Check each line against the record card."
+        categories:
+          - { id: yes, label: Supported }
+          - { id: no, label: Not on the card }
+        items:
+          - { id: a, text: "{w:b-born}", category: yes, feedback: "The birth line says so." }
+          - { id: b, text: "{w:b-india}", category: yes, feedback: "India is named in the places line." }
+          - { id: c, text: "{w:b-long}", category: yes, feedback: "Supported by working: the travel years run from 1325 to 1354 CE." }
+          - { id: d, text: "{w:bayt-hu} {w:kabir}", category: no, feedback: "No line speaks of a house." }
+          - { id: e, text: "{w:b-dictated}", category: yes, feedback: "The account line says he dictated it." }
+          - { id: f, text: "He wrote the whole book with his own hand.", category: no, feedback: "The card says he dictated it to Ibn Juzayy, which is not writing it himself." }
+        hint: "For each line, try to name the card line."
+
+  - id: repair
+    title: Repair, do not just delete
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some lines can be saved. If a line says a little too much, cut it back to what the card says.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A draft says: he travelled without stopping from 1325 to 1354 CE. Which repair fits the card?"
+        options:
+          - { id: stages, text: "He travelled in stages from 1325 to 1354 CE.", correct: true, feedback: "Yes. It keeps the card's own limit, in stages." }
+          - { id: always, text: "He travelled every day from 1325 to 1354 CE.", feedback: "This still claims unbroken travel, which the card does not show." }
+          - { id: short, text: "He travelled only during the year 1325.", feedback: "This drops most of the span the card gives." }
+        unsure: "Compare without stopping with in stages."
+        hint: "Ask which words the card itself uses about the travel."
+
+  - id: transfer
+    title: Someone else's label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up card on a fictional weaver, Salma, says: she lived in a river town and sold cloth. Which label line is supported?"
+        options:
+          - { id: cloth, text: "Salma sold cloth.", correct: true, feedback: "Yes. It says just what the card says." }
+          - { id: rich, text: "Salma grew rich.", feedback: "Selling does not show how much she earned." }
+          - { id: wove, text: "Salma wove all of it.", feedback: "The line adds that every piece was her own work." }
+        reason:
+          prompt: How did you decide?
+          options:
+            - { id: point, text: "I could point to the words that back it.", correct: true, feedback: "Yes. That is the test." }
+            - { id: fits, text: "It suits what weavers are usually like.", feedback: "Habits of weavers are not on this card." }
+            - { id: kind, text: "It gives a good picture of her work.", feedback: "A good picture is no support." }
+        unsure: "Which line needs nothing extra?"
+        hint: "Look for added words that the card never gave."
+        retry:
+          prompt: "Another card: Yunus, a fictional baker, opened a shop in 1980. Which line is supported?"
+          options:
+            - { id: open, text: "Yunus opened a shop in 1980.", correct: true, feedback: "Yes. It matches the card." }
+            - { id: first, text: "Yunus opened the first shop.", feedback: "First is a new claim about every other shop." }
+            - { id: still, text: "Yunus still runs the shop.", feedback: "The card says when it opened, not what happened later." }
+
+recall:
+  - { id: ar-g08.u7.l28.r1, q: "What three questions check a line?", a: "What does it claim, what backs it, and does it say more than that?" }
+  - { id: ar-g08.u7.l28.r2, q: "If the card is silent about a line, is the line false?", a: "Not for that reason. It is unsupported here, so leave it out or find a source." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy three lines about Ibn Battuta on paper. Beside each, write the card line that backs it, or write not on the card. Cross out what cannot be backed and write a repaired line underneath.

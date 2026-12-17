@@ -1,0 +1,155 @@
+id: ar-g08.u1.l3
+unit: ar-g08.u1
+number: 3
+slug: where-does-it-go
+title: "Where does it go?"
+question: "Where does the adjective go?"
+outcome:
+  id: ar-g08.u1.o3
+  can: "put the adjective after its noun and give it al- when the noun has al-"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: phrase, term: phrase, plain: "a few words that belong together but do not yet make a full sentence" }
+  - { id: match, term: matching, plain: "making a describing word agree with its noun in being definite (a known one)" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic", "q:1:6"]
+
+steps:
+  - id: open
+    title: A label with two parts
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rami has a card that names the river and calls it wide. He knows that the noun comes first. The noun already has al-, and he wonders what the describing word needs.
+      - type: words
+        title: Two labels
+        entries: [p-river-wide, p-the-river-wide]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Look at the two labels. When the noun gets al-, what happens to the describing word?"
+        options:
+          - { id: gets, text: "It gets al- as well.", correct: true, feedback: "Yes. Both words now show the." }
+          - { id: same, text: "It stays exactly as it was.", feedback: "Compare the second word in each label. Its start changes." }
+          - { id: move, text: "It moves in front of the noun.", feedback: "The noun stays first in both labels." }
+        unsure: "Compare the second words of the two labels."
+        hint: "Read the second word in each label."
+
+  - id: read
+    title: After, and matching
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          An adjective that describes a noun comes **after** it. A describing word matches its noun in being definite (a known one). For an ordinary noun, if the noun has al-, the adjective takes al- too. We call this **matching**. A **phrase** such as *the wide river* is built this way.
+
+          No al- on the noun: none on the adjective. {w:p-river-wide} means a wide river. al- on the noun: al- on the adjective. {w:p-the-river-wide} means the wide river.
+
+          A noun with a joined ending, such as his, is already definite, so its describing word takes al- while the noun has none. You will meet those endings later.
+
+          To check a phrase built on an ordinary noun, ask two questions in order. Does the noun stand first? Is al- on both words, or on neither?
+      - type: gloss
+        term: phrase
+      - type: gloss
+        term: match
+      - type: text
+        text: "When the two words are said together, the second al- loses its a sound, so the Latin spelling shows l- there. It is still al- in the writing."
+      - type: example
+        title: A worked example
+        setup: "Make a label for the old house."
+        moves:
+          - { label: Noun first, text: "House with the: {w:al-bayt}." }
+          - { label: Adjective after, text: "Old is {w:qadim}." }
+          - { label: Match, text: "The noun has al-, so write {w:al-qadim}. Together: {w:p-old-house}." }
+      - type: verse
+        ref: "q:1:6"
+        marks:
+          - { words: [2], label: "The noun, path, with al-." }
+          - { words: [3], label: "The describing word, straight, with al-, after its noun." }
+        teach: "Look only at the two marked words. The noun comes first and the describing word follows, and both have al-. This lesson explains only that. The small upright stroke over the r marks a long ā in this spelling. The vowel at the end differs from our labels, and this course does not teach that ending here."
+      - type: more
+        title: Where this comes from
+        text: "The rule is restated from two older grammar books: Thatcher's of 1911 and Thornton's shorter version of Wright's grammar."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: More than position
+        text: "An adjective also matches its noun in other ways, such as gender, number and case (the ending that shows a noun's job). Later units take those one at a time."
+        source: "w:thornton-elementary-arabic"
+
+  - id: try
+    title: Sort the labels
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words in these labels
+        entries: [misbah, qadim, bayt, kitab, jadid]
+      - type: sort
+        id: sort-match
+        evidence: guided
+        prompt: "Which labels are built correctly and which are not? Each is meant as a phrase about a thing."
+        categories:
+          - { id: ok, label: Built correctly }
+          - { id: no, label: Needs a fix }
+        items:
+          - { id: a, text: "{w:p-old-lamp}", category: ok, feedback: "Noun first, then adjective; neither has al-." }
+          - { id: b, text: "{w:x-extra-al}", category: no, feedback: "Wrong: the adjective has al- but the noun does not. For the old lamp give both al-." }
+          - { id: c, text: "{w:p-old-house}", category: ok, feedback: "Both have al- and the noun is first." }
+          - { id: d, text: "{w:x-order}", category: no, feedback: "Wrong: the adjective is in front of the noun." }
+          - { id: e, text: "{w:p-new-book}", category: ok, feedback: "Noun first; neither has al-." }
+        hint: "Check the order first, then al- on each word."
+
+  - id: repair
+    title: Only half a match
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Dana writes {w:al-bab} followed by {w:saghir} and means the small door. That is not a matching phrase: the noun has al- and the adjective has none. She needs {w:al-saghir} after {w:al-bab}.
+
+          When you fix a label, say the rule too: the adjective takes al- because its noun has it. A change with no reason cannot be checked by anyone else.
+
+  - id: transfer
+    title: A museum case
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for the cards
+        entries: [al-mathaf, jadid, al-jadid, kitab, nafi, al-nafi]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A label must name the new museum, as a phrase. Which pair is right?"
+        options:
+          - { id: good, text: "{w:al-mathaf} then {w:al-jadid}", correct: true, feedback: "Yes. Noun first, and al- on both." }
+          - { id: half, text: "{w:al-mathaf} then {w:jadid}", feedback: "The adjective is missing al-, so this is not the phrase wanted." }
+          - { id: order, text: "{w:al-jadid} then {w:al-mathaf}", feedback: "The describing word must follow its noun." }
+        reason:
+          prompt: Which rule did you use?
+          options:
+            - { id: both, text: "Order, then copying al-.", correct: true, feedback: "Yes. Order and matching together." }
+            - { id: one, text: "Only the noun takes al- in a phrase.", feedback: "In a phrase with the, both words take al-." }
+            - { id: eng, text: "Keep the English order, then add al-.", feedback: "English order puts new first. Arabic does not." }
+        unsure: "First put the two words in order. Then ask whether the noun has al-."
+        hint: "Order first, matching second."
+        retry:
+          prompt: "A label must name a useful book, with no the. Which pair is right?"
+          options:
+            - { id: good, text: "{w:kitab} then {w:nafi}", correct: true, feedback: "Yes. Noun first, and no al- on either word." }
+            - { id: al, text: "{w:kitab} then {w:al-nafi}", feedback: "The noun has no al-, so the adjective has none." }
+            - { id: order, text: "{w:nafi} then {w:kitab}", feedback: "The adjective must come after the noun." }
+
+recall:
+  - { id: ar-g08.u1.l3.r1, q: "Where does an adjective that describes a noun go?", a: "After the noun." }
+  - { id: ar-g08.u1.l3.r2, q: "How do you say the wide river?", a: "{w:p-the-river-wide}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two columns, "no the" and "the". In each, build two phrases from {w:bayt}, {w:kitab}, {w:qadim} and {w:jadid}. Draw a box round every al-.
+
+explore:
+  - title: Build a pair
+    text: "Choose a noun and an adjective from this unit. Write them once with no al- and once with al- on both. Give both English meanings."
+    answer: "One example is baytun and kabīrun: baytun kabīrun, a big house, and al-baytu l-kabīru, the big house. Other choices can be right."

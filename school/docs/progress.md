@@ -175,3 +175,5 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `qr-g08` **released in the repository** on its AI review; `reviews/qr-g08/`,
   `docs/evidence/2026-12-16/checks-qr-g08.md`. Next: `ar-g08`.
 
+- Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
+  `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.

@@ -1,0 +1,145 @@
+id: ar-g08.u1.l2
+unit: ar-g08.u1
+number: 2
+slug: two-letters-in-front
+title: "Two letters in front"
+question: "What does \"al-\" change?"
+outcome:
+  id: ar-g08.u1.o2
+  can: "say what al- changes in the meaning and sound of a noun"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: article, term: "al-", plain: "the Arabic word for the, joined to the front of a noun" }
+  - { id: sun, term: sun letter, plain: "a first letter before which the l of al- is not heard" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A or the
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Dana has two cards for a shelf. One speaks of a house, any house. The other speaks of the house, one the visitor already has in view. The two Arabic words look almost the same.
+      - type: words
+        title: The two cards
+        entries: [bayt, al-bayt]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Compare the two Latin spellings. Which change do you notice?"
+        options:
+          - { id: both, text: "al- added; -un loses n.", correct: true, feedback: "Yes. al- is added and baytun becomes al-baytu." }
+          - { id: front, text: "Only something is added in front.", feedback: "Look at the last letters too. baytun ends in n and al-baytu does not." }
+          - { id: end, text: "Only the ending changes.", feedback: "Look at the start of the second word." }
+        unsure: "Write one spelling above the other and compare both ends."
+        hint: "Compare the start of the two words, then the end."
+
+  - id: read
+    title: The word for the
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          **al-** means *the*. It joins the front of the noun as one written word. Arabic has no separate word for *a*: a noun without al- can be read as *a house*.
+
+          When al- is added, the ending -un loses its n. So {w:bayt} becomes {w:al-bayt}.
+
+          This gives you two things to look for on any card: the letters at the front and the sound at the end. Together they tell you whether the card speaks of a thing or of the thing.
+      - type: gloss
+        term: article
+      - type: text
+        text: |
+          Before some first letters, called **sun letters**, the l of al- is not heard. The next letter is doubled instead. You still see al- in the Arabic writing, but the sound changes. This course has no recording. To hear it, ask a parent, a teacher or an adult your parent or carer approves who knows Arabic. Never start private contact with strangers.
+      - type: gloss
+        term: sun
+      - type: words
+        title: Heard and not heard
+        entries: [kitab, al-kitab, nahr, an-nahr, shams, ash-shams]
+      - type: example
+        title: A worked example
+        setup: "You know {w:misbah}, a lamp, and want to say the lamp."
+        moves:
+          - { label: Add the front, text: "Put al- in front of the word." }
+          - { label: Drop the n, text: "The ending -un loses its n: {w:al-misbah}." }
+          - { label: Check the start, text: "Here the l is heard. The first letter of this word is not treated as a sun letter." }
+      - type: more
+        title: Where this comes from
+        text: "These rules about al- are restated from Thatcher's Arabic grammar of 1911. The course shows a few sun letter words and does not list every sun letter."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: A or the
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-al
+        evidence: guided
+        prompt: "Read each word. Which mean a something, and which mean the something?"
+        categories:
+          - { id: a, label: A thing }
+          - { id: the, label: The thing }
+        items:
+          - { id: a, text: "{w:bab}", category: a, feedback: "No al-, and it ends in n: a door." }
+          - { id: b, text: "{w:al-bab}", category: the, feedback: "al- is there: the door." }
+          - { id: c, text: "{w:al-sura}", category: the, feedback: "This is the picture. The l of al- is not heard, but al- is written." }
+          - { id: d, text: "{w:qalam}", category: a, feedback: "No al-: a pen." }
+          - { id: e, text: "{w:al-mathaf}", category: the, feedback: "al- is in front: the museum." }
+          - { id: f, text: "{w:madrasa}", category: a, feedback: "No al- and it ends in n: a school." }
+        hint: "Look for al-, or for a doubled first letter after a and a dash."
+
+  - id: repair
+    title: A sound that fools the ear
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Rami hears {w:an-nahr} and says there is no al- in it. That is a mistake. It does begin with al- in the writing. The l is not heard because n is a sun letter here, so the n is doubled. Listen for the doubled letter, and look at the writing.
+
+          When you check a card, trust the written al- more than what your ear expects. If you are unsure how a word sounds, ask a parent, a teacher or an adult your parent or carer approves. Never start private contact with strangers.
+
+  - id: transfer
+    title: In the museum
+    minutes: 3
+    blocks:
+      - type: words
+        title: A new word
+        entries: [khazaf]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card must say the pottery, meaning the pieces in one case. Which spelling is right, using {w:khazaf}?"
+        options:
+          - { id: good, text: "al-khazafu", correct: true, feedback: "Yes. al- in front, and the ending -un has lost its n." }
+          - { id: keep, text: "al-khazafun", feedback: "The n of the ending -un stays here. With al- it goes." }
+          - { id: none, text: "khazafu", feedback: "Without al- the card does not say the." }
+        reason:
+          prompt: What did al- do?
+          options:
+            - { id: two, text: "It added the and took the n off -un.", correct: true, feedback: "Yes. Both changes happen together." }
+            - { id: a, text: "It added a and kept the -un.", feedback: "Arabic has no word for a, and al- means the." }
+            - { id: size, text: "It made the word mean a bigger thing.", feedback: "al- does not change size." }
+        unsure: "Ask what you must add in front and what you must remove at the end."
+        hint: "Do the two steps from the worked example."
+        retry:
+          prompt: "A card must say the pen, using {w:qalam}. Which spelling is right?"
+          options:
+            - { id: good, text: "al-qalamu", correct: true, feedback: "Yes. al- in front, and -un has lost its n." }
+            - { id: keep, text: "al-qalamun", feedback: "The ending -un should lose its n after adding al-." }
+            - { id: none, text: "qalamu", feedback: "This has no al-, so it does not say the." }
+
+recall:
+  - { id: ar-g08.u1.l2.r1, q: "What two changes happen when al- joins a noun such as baytun?", a: "It gains al- (the) and the ending -un loses its n: al-baytu." }
+  - { id: ar-g08.u1.l2.r2, q: "What happens to the sound before a sun letter?", a: "The l of al- is not heard and the next letter is doubled, as in an-nahru." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:bayt}, {w:kitab}, {w:nahr} in Latin letters. Under each write the form with al-. Circle the word where the l is not heard.
+
+explore:
+  - title: Spot the sun letters
+    text: "Look at {w:al-sura}, {w:al-rihla} and {w:ash-shams}. Write down the doubled letter in each Latin spelling. What happened to the l?"
+    answer: "The doubled letters are ṣ, r and sh, shown as aṣ-ṣ, ar-r and ash-sh. In each the l of al- is not heard."

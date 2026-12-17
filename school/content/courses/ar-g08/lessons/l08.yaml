@@ -1,0 +1,153 @@
+id: ar-g08.u2.l8
+unit: ar-g08.u2
+number: 8
+slug: labels-for-the-new-case
+title: "Labels for the new case"
+question: "Can you match nouns and adjectives?"
+outcome:
+  id: ar-g08.u2.o4
+  can: build a noun and describing word that match in gender
+minutes: 15
+terms:
+  - { id: gender, term: gender, plain: "in grammar, whether a word is masculine or feminine" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: Loose cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Layla and Karim, two made-up volunteers, have dropped a box of cards. Nouns lie on one side and describing words on the other. They must pair them for the new case without guessing. Each pair needs a reason they can say aloud.
+      - type: words
+        title: Some loose cards
+        entries: [bab, kharita, maftuh, maftuha]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which should Karim check first when pairing a noun with a describing word?"
+        options:
+          - { id: noun, text: "The gender of the noun.", correct: true, feedback: "Yes. The noun leads, and the describing word follows it." }
+          - { id: adj, text: "The length of the describing word.", feedback: "Length tells nothing about which forms match." }
+          - { id: any, text: "Which card he picked up first.", feedback: "The order of picking up does not choose a grammar form." }
+        unsure: "Which word does the other one have to match?"
+        hint: "Ask which word describes and which is described."
+
+  - id: read
+    title: Three checks
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          To pair two cards, ask three things.
+
+          **One:** what is the noun's **gender**? Look for -atun. If there is none, ask whether the noun is one you have learned as feminine, including a city or land name whose gender you know.
+
+          **Two:** give the describing word the matching form.
+
+          **Three:** put the noun first. The describing word matches it in being definite: with an ordinary noun that has **al-**, it takes al- too.
+      - type: gloss
+        term: gender
+      - type: figure
+        asset: ar-g08-u2-matching-pairs
+      - type: example
+        title: A worked example
+        setup: "Make: the open door, and an open map."
+        moves:
+          - { label: Gender, text: "{w:bab} is masculine here. {w:kharita} is feminine by its ending." }
+          - { label: Form, text: "Use {w:maftuh} or {w:maftuha}, and add al- when the noun has it." }
+          - { label: Order, text: "{w:al-bab} {w:al-maftuh}, then {w:kharita} {w:maftuha}." }
+      - type: text
+        text: |
+          Say your reason aloud as you pair: the noun is feminine because it ends in -atun, or because it is on the learned list. If you cannot give a reason, stop and check before the card goes into the case.
+
+          Remember that **al-** changes what the phrase means. A big room is one of many possible rooms. The big room points to a room already in mind. With an ordinary noun like these, match al- on both words, or leave it off both, so that the two words stay one phrase.
+
+          These checks cover one thing at a time. Words for more than one are a different matter.
+      - type: more
+        title: Where this comes from
+        text: "The matching rules follow Thatcher's grammar of 1911 and, for al-, Thornton's abridgement of Wright's grammar. The course restates them."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the pairs
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-pairs
+        evidence: guided
+        prompt: "Some pairs match in gender. Others are mistakes made on purpose for you to catch. Sort them."
+        categories:
+          - { id: ok, label: Matches }
+          - { id: bad, label: Mistake }
+        items:
+          - { id: a, text: "{w:misbah} {w:jadid}", category: ok, feedback: "Both masculine forms: a new lamp." }
+          - { id: b, text: "{w:x-lamp-fem}", category: bad, feedback: "Wrong: the lamp noun is masculine, so the feminine ending does not belong. It should be {w:p-old-lamp}." }
+          - { id: c, text: "{w:ghurfa} {w:nazifa}", category: ok, feedback: "Both feminine: a clean room." }
+          - { id: d, text: "{w:x-sura-masc}", category: bad, feedback: "Wrong: the picture noun is feminine, so old needs the ending. It should be {w:p-old-picture}." }
+          - { id: e, text: "{w:dar} {w:saghira}", category: ok, feedback: "This house noun is feminine without the ending." }
+        hint: "For each pair, name the noun's gender before you read the second word."
+
+  - id: repair
+    title: Not an ending on everything
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Karim has learned that describing words can end in -atun, so he adds it to every card. That is a mistake: the ending belongs only after a feminine noun.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which pair says: a useful book?"
+        options:
+          - { id: m, text: "{w:kitab} {w:nafi}", correct: true, feedback: "Yes. The book noun is masculine, so no feminine ending." }
+          - { id: f, text: "{w:kitab} {w:nafia}", feedback: "This is wrong: the book noun has no feminine ending and is not on the feminine list." }
+          - { id: swap, text: "{w:nafi} {w:kitab}", feedback: "This is wrong: the noun comes first." }
+        unsure: "Is the book noun masculine or feminine?"
+        hint: "Check the noun before the ending."
+
+  - id: transfer
+    title: The finished label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A label must say: the famous school. Which is correct?"
+        options:
+          - { id: ok, text: "al-madrasatu l-mashhūratu", correct: true, feedback: "Yes. Both words take al-, and famous has the feminine ending." }
+          - { id: masc, text: "al-madrasatu l-mashhūru", feedback: "This is wrong: the school noun is feminine, but famous here is masculine." }
+          - { id: noal, text: "al-madrasatu mashhūratun", feedback: "This says the school is famous. It is a sentence, not the phrase the label needs." }
+        reason:
+          prompt: Which checks did your choice pass?
+          options:
+            - { id: two, text: "Feminine form and al- on both.", correct: true, feedback: "Yes. It matches the noun in two ways." }
+            - { id: one, text: "Only al- on the first word.", feedback: "The describing word needs al- as well." }
+            - { id: atun, text: "Ending in -un on both.", feedback: "With al- the ending -un loses its n." }
+        unsure: "Check the gender and then al-."
+        hint: "The label names one thing with a describing word; it does not state a fact about it."
+        retry:
+          prompt: "A label must say: the small map. Which is correct?"
+          options:
+            - { id: ok, text: "al-kharīṭatu ṣ-ṣaghīratu", correct: true, feedback: "Yes. al- on both, and the feminine form of small." }
+            - { id: masc, text: "al-kharīṭatu ṣ-ṣaghīru", feedback: "This is wrong: the map noun is feminine, so small needs the ending." }
+            - { id: noal, text: "kharīṭatun ṣaghīratun", feedback: "This matches in gender but says a small map, without the." }
+
+recall:
+  - { id: ar-g08.u2.l8.r1, q: "What are the three checks when you pair a noun and a describing word?", a: "The noun's gender, the matching form, and the order, with the two words agreeing in being definite (for an ordinary noun, al- on both or neither)." }
+  - { id: ar-g08.u2.l8.r2, q: "Should every describing word end in -atun?", a: "No. Only after a feminine noun." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these nouns on strips: {w:bab}, {w:kharita}, {w:dar}. Write {w:kabir} and {w:kabira} on two more. Pair each noun with the right form and say which check decided it.
+
+explore:
+  - title: Turn a phrase into "the"
+    text: "Take {w:kharita} {w:jadida} and make it say the new map. Check that both words changed."
+    source: "w:thornton-elementary-arabic"
+    answer: "al-kharīṭatu l-jadīdatu. Both words take al- and keep the feminine ending."
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

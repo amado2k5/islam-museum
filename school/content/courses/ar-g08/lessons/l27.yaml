@@ -1,0 +1,162 @@
+id: ar-g08.u7.l27
+unit: ar-g08.u7
+number: 27
+slug: his-book-and-his-journey
+title: "His book and his journey"
+question: "How do I describe him and his book with agreement?"
+outcome:
+  id: ar-g08.u7.o3
+  can: give the ending for him and a describing word that agrees with his book or his journey
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: agree, term: agree, plain: "to take the form that matches the word described" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic", "w:museum-ibn-battuta"]
+
+steps:
+  - id: open
+    title: One owner, two things
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami, a made-up helper, is writing about Ibn Battuta's journey and book. He says: the owner is a man, so every describing word on the label should be masculine. Nur is not sure.
+      - type: words
+        title: Two things that are his
+        entries: [kitab-hu, rihla-hu]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: what decides the form of a describing word after his journey?"
+        options:
+          - { id: noun, text: "The noun it describes, here journey.", correct: true, feedback: "Yes. You will test this below." }
+          - { id: owner, text: "The owner, because the thing is his.", feedback: "The ending -hu already tells you about the owner. The describing word looks elsewhere." }
+          - { id: length, text: "How long the Latin spelling is.", feedback: "Length does not choose a form." }
+        unsure: "Which word is being described: the man or the journey?"
+        hint: "Ask what the describing word tells you about."
+
+  - id: read
+    title: Two checks
+    minutes: 4
+    blocks:
+      - type: sequence
+        title: The record card
+        note: "Restated from the museum's record on Ibn Battuta. This card is all that this unit treats as given."
+        items:
+          - { label: Birth, text: "He was born at Tangier in 1304 CE (703 AH)." }
+          - { label: Travel, text: "He set out from Tangier and travelled in stages from 1325 to 1354 CE (725 to 754 AH)." }
+          - { label: Places, text: "He reached, among other lands, India and the Maldives. His account also describes a journey to China, but historians dispute whether he made it." }
+          - { label: The account, text: "At the order of the Moroccan ruler Abu Inan, he dictated the account of his travels, the Rihla, to Ibn Juzayy." }
+          - { label: Writing, text: "The writing was finished in 1355 CE (756 AH). The museum's page gives a different conversion for one date." }
+          - { label: Death, text: "The sources do not agree on the year he died, so the card gives none." }
+      - type: text
+        text: |
+          Make two checks. **First, whose?** The ending **-hu** means *his*. Ibn Battuta is a man, so his things take -hu.
+
+          **Second, which noun is described?** {w:kitab} is a masculine noun. {w:rihla} is a feminine noun; its tied ta, heard -atun in the dictionary form, is a common clue. A describing word must **agree** with that noun, not with the owner. Before an ending, the tied letter of a feminine noun is written open and heard as t.
+
+          A noun with an attached ending is already *the* something. So a describing word inside the same phrase takes **al-**. In the two-word patterns practised here, leaving al- off gives a whole sentence with *is*.
+      - type: gloss
+        term: agree
+      - type: text
+        text: |
+          Why does this matter on a label? A visitor reads the describing word to learn about the thing beside it. If the form points at the wrong noun, the line looks wrong, even when the fact is right. Say the English first: whose is it, which thing is described, and do you want a phrase or a whole sentence?
+      - type: compare
+        title: Phrase and sentence
+        columns: [Phrase, Sentence]
+        rows:
+          - { label: Book, cells: ["{w:kitab-hu} {w:al-qadim}: his old book", "{w:kitab-hu} {w:qadim}: his book is old"] }
+          - { label: Journey, cells: ["{w:rihla-hu} {w:al-tawil-f}: his long journey", "{w:b-long}: his journey is long"] }
+      - type: example
+        title: A worked example
+        setup: "You want to say: his journey is long."
+        moves:
+          - { label: Whose, text: "His, so the noun takes -hu: {w:rihla-hu}." }
+          - { label: Which noun, text: "Journey is feminine, so the describing word is feminine too." }
+          - { label: Sentence or phrase, text: "A sentence, so no al-: {w:b-long}." }
+          - { label: Is it supported, text: "Long is our working from 1325 to 1354 CE, not a word on the card." }
+      - type: more
+        title: Where the rules come from
+        text: "The course restates rules from Thatcher's grammar and from Thornton's shortened edition of Wright's grammar. Old, for a book whose writing ended in 1355 CE (756 AH), is our own judgment from the date."
+        source: "w:thornton-elementary-arabic"
+      - type: more
+        title: About the grammar
+        text: "That a feminine noun takes a feminine describing word follows Thatcher's grammar of 1911. No Arabic teacher has checked the lines."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: About the facts
+        text: "The man, his travels and his account come from the museum's record on Ibn Battuta. The describing words old and long are our own working from its dates."
+        source: "w:museum-ibn-battuta"
+
+  - id: try
+    title: Sort by noun
+    minutes: 4
+    blocks:
+      - type: sort
+        id: nouns
+        evidence: guided
+        prompt: "Each line needs a describing word. Which form does its noun ask for?"
+        categories:
+          - { id: m, label: Masculine form }
+          - { id: f, label: Feminine form }
+        items:
+          - { id: a, text: "{w:kitab-hu}", category: m, feedback: "Book is masculine." }
+          - { id: b, text: "{w:rihla-hu}", category: f, feedback: "Journey is feminine, even when it is his." }
+          - { id: c, text: "{w:madina-hu}", category: f, feedback: "City is feminine: before the ending, the letter is written open." }
+          - { id: d, text: "{w:bayt-hu}", category: m, feedback: "House is masculine." }
+        hint: "Cover the ending -hu and ask what kind of noun is left."
+
+  - id: repair
+    title: Two slips
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Here are two lines with mistakes. {w:x-her-for-his} is wrong for Ibn Battuta: -hā means *her*, so it should be -hu. {w:x-his-new-book} is wrong for the phrase *his new book*: the describing word has lost al-. Correct it to {w:p-his-new-book}. Neither slip changes a date or a place, yet each changes what the line says or how it is built.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A label about Ibn Battuta should say: his long journey. Which line is right?"
+        options:
+          - { id: right, text: "{w:rihla-hu} {w:al-tawil-f}", correct: true, feedback: "Yes. -hu for him, a feminine describing word, and al- in the phrase." }
+          - { id: sentence, text: "{w:b-long}", feedback: "This is a whole sentence, his journey is long. The label asked for a phrase." }
+          - { id: her, text: "{w:x-her-for-his}", feedback: "This is wrong for him: -hā means her." }
+        unsure: "Check the owner, then the noun, then whether it is a phrase."
+        hint: "A phrase inside a longer line keeps both words marked as the."
+
+  - id: transfer
+    title: A new owner
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Now write about Huda, a made-up girl, and her city, which is old. You want the phrase: her old city. Which is it?"
+        options:
+          - { id: right, text: "{w:p-her-old-city}", correct: true, feedback: "Yes. -hā for her, a feminine describing word with al-." }
+          - { id: his, text: "{w:madina-hu} {w:al-qadim-f}", feedback: "The describing word fits, but -hu means his. Huda is a girl." }
+          - { id: sent, text: "{w:madina-ha} {w:qadima}", feedback: "Without al- this says that her city is old." }
+        reason:
+          prompt: Why is the describing word feminine?
+          options:
+            - { id: city, text: "Because city is a feminine noun.", correct: true, feedback: "Yes. It follows the noun described." }
+            - { id: owner, text: "Because the owner of the city is a girl.", feedback: "His city would take the feminine form too." }
+            - { id: old, text: "Because the thing described is very old.", feedback: "Age does not choose the form." }
+        unsure: "Do the three checks: owner, noun, phrase."
+        hint: "Take one check at a time."
+        retry:
+          prompt: "Another one. A man has a house that is new. You want the sentence: his house is new. Which?"
+          options:
+            - { id: right, text: "{w:bayt-hu} {w:jadid}", correct: true, feedback: "Yes. -hu, masculine, and no al- in a sentence." }
+            - { id: phrase, text: "{w:bayt-hu} {w:al-jadid}", feedback: "With al- this is the phrase his new house." }
+            - { id: fem, text: "{w:bayt-hu} {w:jadida}", feedback: "House is masculine, so the feminine form does not fit." }
+
+recall:
+  - { id: ar-g08.u7.l27.r1, q: "In his journey, what does the describing word agree with?", a: "With the noun journey, which is feminine, not with the man who owns it." }
+  - { id: ar-g08.u7.l27.r2, q: "How do the phrase his old book and the sentence his book is old differ?", a: "The phrase has al- on the describing word; the sentence does not." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, his book and his journey. Under each write one phrase and one sentence in Latin letters. Circle -hu, underline al-, and mark the feminine ending. Other correct describing words may exist, so ask a teacher about your own lines.

@@ -243,3 +243,9 @@ route. ChatGPT reported 352 of 352 pages read; Gemini first reported 305 and the
 again, 352 of 352. No person has reviewed it. There is no recording and nobody qualified has checked what it says
 about stopping. Please have a reciter or tajwid teacher look at unit 3 first.
 
+## Arabic 8, 16 December 2026
+
+`ar-g08` ("Fix the label", adjective agreement, attached pronouns, a short life of Ibn Battuta, 32 lessons) is released
+in the repository on the AI-review route. ChatGPT reported 377 of 377 pages read; Gemini first reported 325 and,
+after the other 52 were sent, 377 of 377. No Arabic teacher has seen it. One museum record needs a correction: the
+page of `person/ibn-battuta-muhammad` converts a date of 756 AH to December 1357, which should be 1355.
