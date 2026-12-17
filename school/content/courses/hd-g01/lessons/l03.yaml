@@ -1,0 +1,148 @@
+id: hd-g01.u1.l3
+unit: hd-g01.u1
+number: 3
+slug: the-message-game
+title: The message game
+question: What is the pass-the-message game?
+outcome:
+  id: hd-g01.u1.o3
+  can: play pass the message with a grown-up
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: message
+    term: message
+    plain: words you pass to someone else
+sources:
+  - h:bukhari-67
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: "A grown-up whispers: the cat is soft."
+      - type: figure
+        asset: is-g01-cat-bowl
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should we pass on?
+        options:
+          - id: the-same-words
+            text: The same words
+            correct: true
+            feedback: Yes. Keep the words the same.
+            picture: is-g01-speech-bubble
+          - id: a-new-story
+            text: A new story
+            feedback: Keep the message as it was.
+            picture: is-g01-book
+          - id: nothing
+            text: Nothing
+            feedback: Then nobody can hear it.
+            picture: is-g01-empty-plate
+        unsure: What did the grown-up say?
+        hint: Think about the first words.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: We play a game. A trusted grown-up says a short message. You say it back. Then you take turns. Are the words still the same? Some things are private. Never hide a worrying secret. Tell a trusted grown-up you trust.
+      - type: gloss
+        term: message
+      - type: source
+        ref: h:bukhari-67
+        teach: A report says Prophet Muhammad taught this. Tell those who were not there.
+      - type: example
+        title: Hear the game
+        setup: "The message is: the sun is warm."
+        moves:
+          - label: Listen
+            text: Lina listens to every word.
+          - label: Pass
+            text: She says the same words again.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What helps in the game?
+        options:
+          - id: listen-well
+            text: Listen well
+            correct: true
+            feedback: Yes. Good listening helps.
+            picture: is-g01-speech-bubble
+          - id: shout-loudly
+            text: Shout loudly
+            feedback: Shouting can muddle words.
+            picture: is-g01-drum
+          - id: cover-your-ears
+            text: Cover your ears
+            feedback: Then you cannot hear.
+            picture: is-g01-pillow
+        unsure: What did Lina do first?
+        hint: How do you catch the words?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami was away. What can we do?
+        options:
+          - id: tell-him-kindly
+            text: Tell him kindly
+            correct: true
+            feedback: Yes. Tell those not there.
+            picture: hd-g01-news-steps
+          - id: keep-it-secret
+            text: Keep it secret
+            feedback: He could hear it too.
+            picture: is-g01-closed-door
+          - id: laugh-at-him
+            text: Laugh at him
+            feedback: A kind word is better.
+            picture: is-g01-drum
+        unsure: Who missed the message?
+        hint: He did not hear it.
+        retry:
+          prompt: You are not sure of a word. What now?
+          options:
+            - id: ask-again
+              text: Ask again
+              correct: true
+              feedback: Yes. Asking is wise.
+              picture: is-g01-speech-bubble
+            - id: make-one-up
+              text: Make one up
+              feedback: Better to ask.
+              picture: is-g01-paint
+            - id: run-away
+              text: Run away
+              feedback: Stay and ask.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Play the message game once.
+        criteria:
+          - I played with a grown-up.
+          - I checked the words.
+recall:
+  - id: hd-g01.u1.l3.r1
+    q: What do we do first?
+    a: Listen.
+  - id: hd-g01.u1.l3.r2
+    q: Whom do we tell?
+    a: Those not there.
+paper:
+  title: On paper
+  text: Say one short sentence. Your grown-up repeats it.
+band: 1-2
+adult_note: Take turns with your child. This report ends a speech about respecting people. Private things are not for passing on.

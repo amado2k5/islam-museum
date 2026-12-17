@@ -9,7 +9,7 @@ outcome:
   can: say why a good guide helps, and name the Qur'an as guidance for Muslims
 minutes: 9
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: guide, term: guide, plain: "someone or something that shows a good way" }
   - { id: guidance, term: guidance, plain: "help to find the good way" }
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Sami walks in a garden. The path splits into two paths. He wants to reach the bench. He does not know which way to go. He could guess, but he stops to think. A gardener who works there points and says, "Take the path by the flowers." Sami smiles. Now he knows.
+          Sami walks with his uncle in a garden. The path splits into two ways. Flowers grow beside one way. Sami does not know which way to take. He could guess, but he stops to think. His uncle knows the garden. He says, "Take the way beside the flowers." Now Sami knows.
       - type: figure
         asset: is-g03-garden-paths
       - type: choice
@@ -30,11 +30,11 @@ steps:
         evidence: predict
         prompt: What helps Sami choose a path?
         options:
-          - { id: gardener, text: The gardener who knows the garden., correct: true, feedback: "Yes. Someone who knows the way can guide him." }
+          - { id: gardener, text: His uncle who knows the garden., correct: true, feedback: "Yes. Someone who knows the way can guide him." }
           - { id: guess, text: A quick guess., feedback: "A guess may work, but Sami would not know." }
-          - { id: colour, text: His favourite colour., feedback: "A colour he likes does not tell him where the bench is." }
+          - { id: colour, text: His favourite colour., feedback: "A colour he likes does not tell him which way to take." }
         unsure: "Who in the story knows the way?"
-        hint: "Think about who points."
+        hint: "Think about who knows the garden."
 
   - id: read
     title: Read about guidance
@@ -43,6 +43,7 @@ steps:
       - type: text
         text: |
           A *guide* shows a good way. *Guidance* is help to find the good way. A map, a teacher or a friend can guide. A good guide knows the way. A good guide helps us choose. We can ask and listen.
+          On a real walk, stay with a grown-up you trust. Do not follow a stranger.
 
           People also want to know how to live well. Muslims believe Allah gave guidance to help them.
       - type: gloss
@@ -53,8 +54,10 @@ steps:
         ref: "q:2:2"
         teach_heading: What the verse tells us
         teach: |
-          This verse is about a book, the Qur'an. It calls the book a guidance. Muslims read it to learn good ways.
-          They want help with how to live.
+          This verse is about the Qur'an. It says there is no doubt in it.
+          It calls it a guide for people who are mindful of Allah.
+          Mindful means they remember Him and take care to do right.
+          Here we look at guidance.
       - type: example
         title: Watch how
         setup: "Lina wants to know how to treat a new classmate."
@@ -97,7 +100,7 @@ steps:
           options:
             - { id: know, text: A guide knows a good way and shows it., correct: true, feedback: "Yes. Knowing the way is what helps." }
             - { id: loud, text: A guide always speaks loudly., feedback: "A loud voice does not show the way." }
-        unsure: "Think about Sami and the gardener."
+        unsure: "Think about Sami and his uncle."
         hint: "Who has something Nora does not know yet?"
         retry:
           prompt: A new pupil cannot find the library. What helps most?
@@ -113,4 +116,4 @@ recall:
 paper:
   title: Draw two paths
   text: |
-    Draw two paths. Put a guide where they split. Write one sentence that says why a guide helps.
+    Draw two paths. Draw an arrow to show the way to take. Write one sentence that says why a guide helps.

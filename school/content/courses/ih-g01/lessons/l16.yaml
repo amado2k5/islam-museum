@@ -1,0 +1,151 @@
+id: ih-g01.u4.l4
+unit: ih-g01.u4
+number: 16
+slug: what-people-did
+title: People at work
+question: What did people do in Makkah?
+outcome:
+  id: ih-g01.u4.o4
+  can: name trade as work in Makkah
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: trade
+    term: trade
+    plain: to buy, sell or swap things
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Bags of goods sit on sand.
+      - type: figure
+        asset: ih-g01-goods
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could carry the bags far?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes. Camels could carry bags.
+            picture: ih-g01-camel
+          - id: a-car
+            text: A car
+            feedback: There were no cars then.
+            picture: ih-g01-car
+          - id: a-cat
+            text: A cat
+            feedback: A cat is too small.
+            picture: is-g01-cat-bowl
+        unsure: Which is big and strong?
+        hint: Think of a long, dry road.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Many people in Makkah traded. To trade is to buy, sell or swap. Traders made long trips. Camels carried their goods. Then they came home again. Point to the bags. A camel could carry bags like these.
+      - type: gloss
+        term: trade
+      - type: text
+        text: Museum records call Makkah a town of trade.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Lina trades
+        setup: Lina plays a shop game.
+        moves:
+          - label: Give
+            text: She gives a pretend coin.
+          - label: Get
+            text: She gets pretend bread.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What work did many in Makkah do?
+        options:
+          - id: trade
+            text: Trade
+            correct: true
+            feedback: Yes. Many of them traded.
+            picture: ih-g01-goods
+          - id: grow-big-fields
+            text: Grow big fields
+            feedback: Crops did not grow in that valley.
+            picture: ih-g01-farm
+          - id: build-boats
+            text: Build boats
+            feedback: The lesson did not tell of boats.
+            picture: ih-g01-boat
+        unsure: What did Lina play?
+        hint: Think of buying and selling.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which carried goods on long trips?
+        options:
+          - id: camels
+            text: Camels
+            correct: true
+            feedback: Yes. Camels carried goods.
+            picture: ih-g01-camel
+          - id: buses
+            text: Buses
+            feedback: Buses came much later.
+            picture: is-g01-bus
+          - id: fish
+            text: Fish
+            feedback: Fish stay in water.
+            picture: is-g01-water-glass
+        unsure: Which animal did we meet?
+        hint: Which walks on sand?
+        retry:
+          prompt: Hana swaps her book for Sami's ball. What is it?
+          options:
+            - id: a-trade
+              text: A trade
+              correct: true
+              feedback: Yes. A swap is a trade.
+              picture: ih-g01-goods
+            - id: a-sleep
+              text: A sleep
+              feedback: Sleeping is not swapping.
+              picture: is-g01-bed
+            - id: a-wash
+              text: A wash
+              feedback: Washing is not swapping.
+              picture: is-g01-tap
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Play a pretend shop with a grown-up.
+        criteria:
+          - I pretended to trade.
+          - I said trade.
+recall:
+  - id: ih-g01.u4.l4.r1
+    q: What does trade mean?
+    a: To buy, sell or swap.
+  - id: ih-g01.u4.l4.r2
+    q: What carried goods?
+    a: Camels.
+paper:
+  title: On paper
+  text: Draw a camel with bags.
+band: 1-2
+adult_note: Play shop with pretend coins. Nobody gives anything away.

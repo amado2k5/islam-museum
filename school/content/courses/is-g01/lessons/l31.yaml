@@ -1,0 +1,139 @@
+id: is-g01.u8.l3
+unit: is-g01.u8
+number: 31
+slug: my-own-gift
+title: My own gift
+question: What could I give?
+outcome:
+  id: is-g01.u8.o3
+  can: choose help, time or kind words
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: gift
+    term: gift
+    plain: something good that is given
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A box with a ribbon sits there.
+      - type: figure
+        asset: is-g01-gift
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do all gifts come in boxes?
+        options:
+          - id: no-help-can-be-a-gift
+            text: No, help can be a gift
+            correct: true
+            feedback: Yes. Gifts can be acts.
+          - id: yes-only-boxes
+            text: Yes, only boxes
+            feedback: Gifts can be acts too.
+          - id: yes-only-new-toys
+            text: Yes, only new toys
+            feedback: Gifts can be acts too.
+        unsure: Was it in a box?
+        hint: Think of Lina's water.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A gift need not cost money. Helping can be a gift. A good word can be a gift. Time can be a gift. That means sitting or playing with someone. Lina gave water and help.
+      - type: gloss
+        term: gift
+      - type: source
+        ref: h:bukhari-2989
+        teach: Prophet Muhammad counted a good word as charity.
+      - type: example
+        title: Try it like Maya
+        setup: A friend looks lonely.
+        moves:
+          - label: Think
+            text: What can I give for free?
+          - label: Do
+            text: I sit and play with them.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a gift in a box?
+        options:
+          - id: a-wrapped-box
+            text: A wrapped box
+            correct: true
+            feedback: Yes. It can be one kind.
+            picture: is-g01-gift
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: That is damaged.
+            picture: is-g01-broken-cup
+          - id: a-puddle
+            text: A puddle
+            feedback: A puddle is not a gift.
+            picture: is-g01-spill
+        unsure: Look at the bow.
+        hint: Which has a ribbon?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A friend is alone. What can you give?
+        options:
+          - id: time-to-sit-and-play
+            text: Time to sit and play
+            correct: true
+            feedback: Yes. That costs no money.
+          - id: watching-from-far-away
+            text: Watching from far away
+            feedback: Coming close can help.
+          - id: taking-their-toy
+            text: Taking their toy
+            feedback: That does not help.
+        unsure: What would feel good?
+        hint: Think of company.
+        retry:
+          prompt: A grown-up you trust is resting. What helps?
+          options:
+            - id: offer-quiet-help-if-they-want
+              text: Offer quiet help if they want
+              correct: true
+              feedback: Yes. Ask first.
+            - id: sing-loudly-beside-them
+              text: Sing loudly beside them
+              feedback: Rest needs quiet.
+            - id: wake-them-for-a-game
+              text: Wake them for a game
+              feedback: Let them rest.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Choose one gift and tell a grown-up.
+        criteria:
+          - I chose a gift.
+          - I said who it helps.
+recall:
+  - id: is-g01.u8.l3.r1
+    q: Can help be a gift?
+    a: Yes.
+  - id: is-g01.u8.l3.r2
+    q: Name a gift with no money.
+    a: Sitting or playing together.
+paper:
+  title: On paper
+  text: Draw your gift idea.
+band: 1-2
+adult_note: Praise any safe idea. No money needed. Giving is a choice; never make a child give.

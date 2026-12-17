@@ -1,0 +1,193 @@
+id: is-g02.u5.l19
+unit: is-g02.u5
+number: 19
+slug: midday-afternoon
+title: Midday and afternoon
+question: What comes in the middle of the day?
+outcome:
+  id: is-g02.u5.o3
+  can: place the midday and afternoon cards
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:30:17-18
+- h:muslim-612
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where is the sun at lunch?
+    options:
+    - id: a
+      text: High in the sky.
+      correct: true
+      feedback: Yes. High and bright.
+    - id: b
+      text: Gone away.
+      feedback: Lunch is in daytime.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-midday
+  - type: story
+    text: 'The sun climbs high.
+
+
+      It is time for lunch.
+
+
+      After the sun passes its highest point, they pray Dhuhr.
+
+
+      Later the sun sinks a bit.
+
+
+      Then they pray Asr.
+
+
+      Asr is in the afternoon.
+
+
+      At midday the sun is very bright.
+
+
+      Shadows get short.
+
+
+      Lina finds shade by the wall.
+
+
+      Her grandfather prays Dhuhr indoors.
+
+
+      Later the shadows grow long.
+
+
+      He prays Asr.
+
+
+      Lina waits quietly nearby.
+
+
+      Lina looks at the long shadows.
+
+
+      Her mother calls her in.'
+  - type: example
+    title: Watch how
+    setup: Watch the two cards.
+    moves:
+    - label: High sun
+      text: Dhuhr goes here.
+    - label: Lower sun
+      text: Asr goes here.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:30:17-18
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-612
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: 'Dawn: Fajr'
+      picture: is-g02-dawn
+    - id: i2
+      text: 'High sun: Dhuhr'
+      picture: is-g02-midday
+    - id: i3
+      text: 'Lower sun: Asr'
+      picture: is-g02-afternoon
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Dawn comes first, then midday, then afternoon.
+    hint: Think about what the lesson said.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: The sun has passed its highest point. Which prayer?
+    options:
+    - id: a
+      text: Dhuhr.
+      picture: is-g02-midday
+      correct: true
+      feedback: Yes. Dhuhr is after noon.
+    - id: b
+      text: Fajr.
+      picture: is-g02-dawn
+      feedback: Fajr is at dawn.
+    - id: c
+      text: Isha.
+      picture: is-g02-night
+      feedback: Isha is at night.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: Later that afternoon the sun is lower. Which prayer?
+      options:
+      - id: a
+        text: Asr.
+        picture: is-g02-afternoon
+        correct: true
+        feedback: Yes. Asr is in the afternoon.
+      - id: b
+        text: Fajr.
+        picture: is-g02-dawn
+        feedback: Fajr is at dawn.
+      - id: c
+        text: Isha.
+        picture: is-g02-night
+        feedback: Isha is at night.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Dhuhr, then Asr."
+  - type: safety
+    title: Stay safe
+    text: Never look straight at the sun.
+recall:
+- id: is-g02.u5.l19.r1
+  q: Which prayer comes after noon?
+  a: Dhuhr.
+- id: is-g02.u5.l19.r2
+  q: Which comes in the afternoon?
+  a: Asr.
+paper:
+  title: Sun drawings
+  text: Draw a high sun and a lower sun.
+adult_note: Stand outside safely. Notice where the sun is. Never look at it.

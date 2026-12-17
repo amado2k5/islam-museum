@@ -6,13 +6,13 @@ title: A welcome at the door
 question: Why do Muslims respect all the messengers?
 outcome:
   id: is-g03.u2.o4
-  can: give the reason Muslims respect all messengers, and say Prophet Muhammad is the last
+  can: say why Muslims respect all messengers, and that Prophet Muhammad is last
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: respect, term: respect, plain: "to treat someone as important and good" }
-  - { id: last, term: last messenger, plain: "no new messenger comes after him" }
+  - { id: last, term: last prophet, plain: "no new prophet comes after him" }
 sources: ["q:2:285", "q:33:40"]
 
 steps:
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          There are many pairs of shoes by the door. Guests have come to share a meal. Hana stands near the door with her aunt. Hana greets the first guest kindly. She greets the next one kindly too. She does not skip anyone. "Each guest matters," says her aunt. "Muslims respect all of Allah's messengers."
+          There are many pairs of shoes by the door. Guests have come to share a meal. Hana stands near the door with her aunt. Hana greets the first guest kindly. She greets the next one kindly too. She does not skip anyone. "Each guest is welcome," says her aunt. "Muslims respect all of Allah's messengers."
       - type: figure
         asset: is-g03-shoes-door
       - type: choice
@@ -47,16 +47,18 @@ steps:
         term: respect
       - type: source
         ref: "q:2:285"
-        teach_heading: No difference in belief
+        teach_heading: Accept them all
         teach: |
-          The verse says the believers believe in His messengers. It says they make no difference between them in belief.
-          Muslims accept them all as messengers.
-          That is why respect goes to each of them.
+          The verse says the believers believe in His messengers. It says they make no difference between them.
+          Muslims believe Allah truly sent them all.
+          They do not reject any of them.
       - type: source
         ref: "q:33:40"
-        teach_heading: The last messenger
+        teach_heading: The last prophet
         teach: |
-          This verse calls Muhammad the messenger of Allah. It calls him the seal of all prophets. A seal closes something. Muslims understand that he is the last.
+          This verse calls Muhammad the messenger of Allah. It calls him the seal of the prophets. A seal closes something.
+          Muslims believe Prophet Muhammad is the last prophet and messenger.
+          No new prophet will come after him.
       - type: gloss
         term: last
       - type: example
@@ -75,13 +77,13 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Who is the last messenger on the strip?
+        prompt: Sam says Prophet Musa came after Prophet Muhammad. What does the strip show?
         options:
-          - { id: muhammad, text: Prophet Muhammad, correct: true, feedback: "Yes. Muslims believe he is the last." }
-          - { id: musa, text: Prophet Musa, feedback: "Prophet Musa is an earlier messenger. Muslims respect him too." }
-          - { id: isa, text: Prophet Isa, feedback: "Prophet Isa is an earlier messenger. Muslims respect him too." }
+          - { id: muhammad, text: Prophet Muhammad comes last., correct: true, feedback: "Yes. The strip shows him after the earlier messengers." }
+          - { id: musa, text: Prophet Musa comes last., feedback: "Read the strip in order. Prophet Musa is earlier." }
+          - { id: isa, text: The strip shows no order., feedback: "A strip goes from left to right. It shows an order." }
         unsure: "Look at the card at the end of the strip."
-        hint: "Read the second card."
+        hint: "Think about what all the messengers came to do."
 
   - id: try
     title: A kind answer
@@ -111,7 +113,7 @@ steps:
 
 recall:
   - { id: is-g03.u2.l8.r1, q: "Why do Muslims respect all the messengers?", a: "Each one taught people about Allah." }
-  - { id: is-g03.u2.l8.r2, q: "Who is the last messenger?", a: "Prophet Muhammad." }
+  - { id: is-g03.u2.l8.r2, q: "Who is the last prophet and messenger?", a: "Prophet Muhammad." }
 
 paper:
   title: A welcome page

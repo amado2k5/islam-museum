@@ -1,0 +1,176 @@
+id: is-g02.u7.l28
+unit: is-g02.u7
+number: 28
+slug: what-is-fasting
+title: What fasting means
+question: What does fasting mean?
+outcome:
+  id: is-g02.u7.o4
+  can: say that many grown-ups fast, and children do not have to
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms:
+- id: fasting
+  term: fasting
+  plain: not eating or drinking for a time
+sources:
+- q:2:185
+- h:abudawud-4398
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: When do we usually eat lunch?
+    options:
+    - id: a
+      text: In the daytime
+      picture: is-g02-midday
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only at night
+      picture: is-g02-night
+      feedback: Lunch is in the day.
+    unsure: That is fine.
+    hint: Think of lunch.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-midday
+  - type: story
+    text: 'Many grown-up Muslims fast in Ramadan.
+
+
+      For grown-ups who are able, it is a duty.
+
+
+      They do not eat or drink from dawn until sunset.
+
+
+      Children do not have to fast.
+
+
+      Some grown-ups who are sick or travelling are excused.
+
+
+      Sami eats his lunch as usual.
+
+
+      His aunt is fasting today.
+
+
+      They are kind to each other.
+
+
+      At sunset she will eat.
+
+
+      Kindness matters in Ramadan.
+
+
+      Grown-ups can explain more.'
+  - type: source
+    ref: q:2:185
+    teach_heading: What it says
+    teach: This verse tells of fasting in Ramadan. It excuses some people.
+  - type: gloss
+    term: fasting
+  - type: example
+    title: Watch how
+    setup: Watch how to say it.
+    moves:
+    - label: Fast
+      text: No food in daylight.
+    - label: Evening
+      text: Then eat at sunset.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:abudawud-4398
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: When does the aunt finish her fast?
+    options:
+    - id: a
+      text: After sunset
+      picture: is-g02-sunset
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: At midday
+      picture: is-g02-midday
+      feedback: Not yet then.
+    - id: c
+      text: At dawn
+      picture: is-g02-dawn
+      feedback: The fast starts then.
+    unsure: That is fine.
+    hint: Think back.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A grown-up cannot fast because they are ill. What is kind?
+    options:
+    - id: a
+      text: Be kind and do not judge
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Say they are doing wrong
+      feedback: Some people are excused.
+    unsure: That is fine.
+    hint: Think back.
+    retry:
+      prompt: A friend your age eats lunch. What do you think?
+      options:
+      - id: a
+        text: That is normal and fine.
+        correct: true
+        feedback: Yes. Children do not have to fast.
+      - id: b
+        text: They should stop eating.
+        feedback: Children do not have to fast.
+      - id: c
+        text: Tell them off.
+        feedback: Be kind.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Some people fast. Some do not."
+recall:
+- id: is-g02.u7.l28.r1
+  q: Do children have to fast?
+  a: No.
+- id: is-g02.u7.l28.r2
+  q: When do fasting adults eat?
+  a: After sunset.
+paper:
+  title: Sunset meal
+  text: Draw a table and a low sun.
+adult_note: Qur'an 2:187 gives dawn and night as the times. Children need not fast.

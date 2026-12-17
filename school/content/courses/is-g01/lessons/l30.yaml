@@ -1,0 +1,139 @@
+id: is-g01.u8.l2
+unit: is-g01.u8
+number: 30
+slug: sami-is-glad
+title: Sami is glad
+question: Why is Sami glad?
+outcome:
+  id: is-g01.u8.o2
+  can: give a reason from the story
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: glad
+    term: glad
+    plain: happy and pleased
+sources:
+  - h:bukhari-6018
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A clean cup of water is ready.
+      - type: figure
+        asset: is-g01-water-glass
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who in our story needed water?
+        options:
+          - id: sami-who-was-thirsty
+            text: Sami, who was thirsty
+            correct: true
+            feedback: Yes. It was a hot day.
+          - id: lina-who-had-a-bottle
+            text: Lina, who had a bottle
+            feedback: Lina had water already.
+          - id: the-plant
+            text: The plant
+            feedback: Our story is about Sami.
+        unsure: Think of the hot day.
+        hint: Who had none?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Here is our made-up story again. Sami was hot and thirsty. Lina gave him a clean cup. He drank it. Now he is glad. His thirst is less. He says thank you, Lina. Lina sees her help mattered.
+      - type: gloss
+        term: glad
+      - type: source
+        ref: h:bukhari-6018
+        teach: "A report says: speak good or stay silent."
+      - type: example
+        title: Ask why
+        setup: Sami smiles.
+        moves:
+          - label: Before
+            text: He was thirsty.
+          - label: After
+            text: He drank and felt better.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one helped Sami's thirst?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes. Water helped.
+            picture: is-g01-water-glass
+          - id: bread
+            text: Bread
+            feedback: Bread helps hunger, not thirst.
+            picture: is-g01-bread
+          - id: a-bowl-of-rice
+            text: A bowl of rice
+            feedback: Rice is food, not a drink.
+            picture: is-g01-rice
+        unsure: Think of the cup.
+        hint: Which one can you drink?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Why is Sami glad?
+        options:
+          - id: he-got-water-when-thirsty
+            text: He got water when thirsty
+            correct: true
+            feedback: Yes. It met his need.
+          - id: he-got-a-new-ball
+            text: He got a new ball
+            feedback: The story is about water.
+          - id: it-was-bedtime
+            text: It was bedtime
+            feedback: The story was a hot day.
+        unsure: Think of before and after.
+        hint: What did he need?
+        retry:
+          prompt: What could Sami say to Lina?
+          options:
+            - id: thank-you
+              text: Thank you
+              correct: true
+              feedback: Yes. A kind word.
+            - id: i-want-more-now
+              text: I want more now
+              feedback: Thanks can come first.
+            - id: nothing-at-all
+              text: Nothing at all
+              feedback: Kind words show he noticed.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say why Sami was glad.
+        criteria:
+          - I gave a reason.
+          - I used the story.
+recall:
+  - id: is-g01.u8.l2.r1
+    q: Why was Sami glad?
+    a: He got water when thirsty.
+  - id: is-g01.u8.l2.r2
+    q: What is glad?
+    a: Happy and pleased.
+paper:
+  title: On paper
+  text: Draw a cup and a sun.
+band: 1-2
+adult_note: Read the story again before asking why.

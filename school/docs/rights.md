@@ -270,3 +270,33 @@ be asked for, never a real person (D44, `docs/authoring.md` section 11).
 generated picture at all (in some countries it may not, so the school's CC BY-SA licence covers only whatever rights
 exist); and that no picture resembles another person's work. This is not legal advice.
 
+## Islamic Studies 1 (`is-g01`), 17 December 2026
+
+49 pictures made with ChatGPT's image tool (WebP, `assets/register.d/is-g01.yaml`, each with its exact prompt) on the terms recorded above; the other pictures are drawings written as code by an AI. No person, writing, logo or real building is shown, except one drawing of the Ka'bah made as code from the museum's records and labelled a drawing. No third-party picture or recording.
+
+## Hadith 1: Good words (`hd-g01`), 17 December 2026
+
+4 pictures made with ChatGPT's image tool and 4 drawings written as code by an AI, each recorded in `assets/register.d/hd-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Islamic History 1: First, then next (`ih-g01`), 17 December 2026
+
+21 pictures made with ChatGPT's image tool and 15 drawings written as code by an AI, each recorded in `assets/register.d/ih-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Qur'an 1: Listen and learn (`qr-g01`), 17 December 2026
+
+7 pictures made with ChatGPT's image tool and 14 drawings written as code by an AI, each recorded in `assets/register.d/qr-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Arabic 1: My first letters (`ar-g01`), 17 December 2026
+
+1 pictures made with ChatGPT's image tool and 44 drawings written as code by an AI, each recorded in `assets/register.d/ar-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Islamic Studies 2 (`is-g02`), 17 December 2026
+
+- Pictures: 69 WebP pictures made with ChatGPT's image tool from the school's prompts (recorded word for word in `assets/register.d/is-g02.yaml`), on the terms of D43, converted by `tools/picture.mjs` settings; made-up children and adults appear only in present-day story scenes. 18 SVG drawings written by the AI as code. No third-party picture.
+- Text: written by AI. Qur'an text from the snapshot; Pickthall 1930 English with the corrections file (20:14 and 64:13 added after reading the page images of the 1930 printing).
+- Reports: cited by collection and number from the open dataset `fawazahmed0/hadith-api`; no translation is reproduced; no scholar has checked them.
+## Islamic Studies 4 (`is-g04`)
+
+- 27 pictures made with ChatGPT on 16 December 2026 (WebP, `assets/register.d/is-g04-pics.yaml`, each with its exact prompt and who looked at it) and 31 SVG drawings written as code. Terms of the tool as recorded under D43. The pictures show no person, writing or real named place.
+- Verses added to the snapshot: 2:189, 3:97, 10:5, 14:1, 15:9, 17:106, 23:8, 97:1-5, with three corrections of the digital Pickthall (17:106, 97:1, 97:5) read on the page image.
+- Reports from the two Sahihs, numbers checked in the open dataset on 16 December 2026, restated, never quoted.

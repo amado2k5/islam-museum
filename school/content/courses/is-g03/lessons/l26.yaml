@@ -9,10 +9,7 @@ outcome:
   can: choose kind words with a gift and avoid words that hurt
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: hurting-words
   term: hurting words
@@ -26,7 +23,7 @@ steps:
   blocks:
   - type: story
     text: |-
-      Sara pours water from her bottle into Ali's empty cup. Then she says, "You always forget yours!" Ali has water now. His face falls.
+      Sara's cup is full. Ali's cup is empty. Sara shares some of her water with him. Then she says, "You always forget yours!" Ali's face falls.
   - type: figure
     asset: is-g03-two-cups
   - type: choice
@@ -42,8 +39,8 @@ steps:
       text: He dislikes water.
       feedback: The story does not say that. Read what Sara said.
     - id: cup
-      text: His cup is now full.
-      feedback: A full cup is helpful. Look at what came after.
+      text: He got only a little water.
+      feedback: The story does not say that. Look at what Sara said.
     unsure: Read the last three sentences again.
     hint: Something came with the water.
 - id: read
@@ -61,9 +58,11 @@ steps:
     ref: q:2:263
     teach_heading: What the verse tells us
     teach: |-
-      The verse says a kind word with forgiveness is better than charity followed by hurt.
+      The verse says a kind word with forgiveness is better than charity followed by hurt. Absolute means Allah needs nothing. Clement means gentle.
     applies: |-
-      Forgiveness means letting go of a wrong. So kind words matter. A smile and a calm voice can help too.
+      Forgiveness means letting go of a wrong. It does not mean putting up with unsafe things.
+
+      A gift never means you must obey or keep a secret. You can say no. Tell a grown-up you trust.
   - type: gloss
     term: hurting-words
   - type: example
@@ -91,7 +90,7 @@ steps:
     - id: kind
       label: Kind words with a gift
     - id: hurt
-      label: Hurting words after it
+      label: Words that hurt or push
     items:
     - id: s1
       text: '"Take some. I am happy to share."'

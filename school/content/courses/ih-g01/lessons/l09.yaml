@@ -1,0 +1,151 @@
+id: ih-g01.u3.l1
+unit: ih-g01.u3
+number: 9
+slug: what-makes-a-place
+title: What makes a place
+question: What makes a place?
+outcome:
+  id: ih-g01.u3.o1
+  can: name a place and something in it
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: place
+    term: place
+    plain: somewhere we can be
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A house, a tree and a road.
+      - type: figure
+        asset: ih-g01-place-scene
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which is a place we can be in?
+        options:
+          - id: a-garden
+            text: A garden
+            correct: true
+            feedback: Yes. We can be in a garden.
+            picture: ih-g01-place-garden
+          - id: a-table
+            text: A table
+            feedback: A table is a thing.
+            picture: is-g01-table
+          - id: a-basket
+            text: A basket
+            feedback: A basket is a thing.
+            picture: is-g01-basket
+        unsure: Can you walk into it?
+        hint: Where can you stand?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A place is somewhere we can be. A home is a place. A garden is a place. Places have things in them. A garden may have trees. A street may have houses. Name one place you like.
+      - type: gloss
+        term: place
+      - type: text
+        text: People write about places where others lived.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Lina looks
+        setup: Lina looks outside.
+        moves:
+          - label: See
+            text: She sees a tree.
+          - label: Name
+            text: She says it is a garden.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which can you find in a garden?
+        options:
+          - id: a-tree
+            text: A tree
+            correct: true
+            feedback: Yes. Trees can grow in gardens.
+            picture: ih-g01-tree
+          - id: a-bus
+            text: A bus
+            feedback: A bus drives on streets.
+            picture: is-g01-bus
+          - id: a-tap-inside
+            text: A tap inside
+            feedback: That tap is in a house.
+            picture: is-g01-tap
+        unsure: Which one has leaves?
+        hint: What grows?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is a place to live in?
+        options:
+          - id: a-house
+            text: A house
+            correct: true
+            feedback: Yes. People can live in a house.
+            picture: ih-g01-house
+          - id: a-tree
+            text: A tree
+            feedback: This tree is not a home.
+            picture: ih-g01-tree
+          - id: a-road
+            text: A road
+            feedback: A road takes us somewhere.
+            picture: ih-g01-road
+        unsure: Where do people sleep?
+        hint: Which has a door?
+        retry:
+          prompt: Which one is a place?
+          options:
+            - id: a-garden
+              text: A garden
+              correct: true
+              feedback: Yes. It is somewhere to be.
+              picture: ih-g01-place-garden
+            - id: a-bench-or-table
+              text: A bench or table
+              feedback: That is a thing in a place.
+              picture: is-g01-table
+            - id: a-ball
+              text: A ball
+              feedback: A ball is a thing to play with.
+              picture: is-g01-ball
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one place and one thing in it.
+        criteria:
+          - I named a place.
+          - I named a thing in it.
+recall:
+  - id: ih-g01.u3.l1.r1
+    q: What is a place?
+    a: Somewhere we can be.
+  - id: ih-g01.u3.l1.r2
+    q: Name a place with trees.
+    a: A garden.
+paper:
+  title: On paper
+  text: Draw a house, a tree and a road.
+band: 1-2
+adult_note: Look out of a window and name things together.

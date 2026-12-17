@@ -1,0 +1,172 @@
+id: is-g04.u8.l32
+unit: is-g04.u8
+number: 32
+slug: explain-my-calendar
+title: Explain my calendar
+question: Can I explain my calendar to someone?
+outcome:
+  id: is-g04.u8.o4
+  can: give a reason from a source for each of two marks on a lunar calendar
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: linked
+  term: linked reason
+  plain: a reason that joins a mark to what a source says
+- id: season
+  term: fixed season
+  plain: a set time that comes round
+- id: pilgrimage
+  term: pilgrimage
+  plain: a journey made to worship, such as Hajj
+sources:
+- q:2:189
+- q:2:185
+- h:muslim-1218
+steps:
+- id: open
+  title: The question at the wall
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-wall-calendar, caption: "A calendar waiting for marks and reasons." }
+  - type: story
+    text: Zaynab shows her wall calendar. Her friend points at Ramadan and asks, Why did you mark this?
+  - type: text
+    text: Zaynab wants her answer to be fair and clear. Her friend should be able to check it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help her answer well?
+    options:
+    - id: why
+      text: Say what the mark is, and give a reason from a source.
+      correct: true
+      feedback: Yes. A reason shows why the mark is there.
+    - id: pretty
+      text: Say that many calendars have this mark.
+      feedback: That others mark it does not say why.
+    - id: guess
+      text: Say a grown-up told her, and stop there.
+      feedback: That is a start, but her friend cannot check a source yet.
+    unsure: What would you want to hear if you asked why?
+    hint: Think about an answer that can be checked.
+- id: read
+  title: Read two verses
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:2:189
+    teach_heading: What this can teach us
+    teach: This verse says new moons mark set times for people and for the pilgrimage.
+    applies: So a new moon helps mark times, including the time of pilgrimage.
+  - type: source
+    ref: q:2:185
+    teach_heading: What this can teach us
+    teach: This verse says the Qur'an was revealed in the month of Ramadan, as guidance. It also speaks of fasting that month.
+    applies: So Ramadan is marked, and one reason is that the Qur'an came in it.
+  - type: gloss
+    term: linked
+  - type: gloss
+    term: season
+  - type: gloss
+    term: pilgrimage
+  - type: figure
+    asset: is-g04-u8-two-reasons
+  - type: text
+    text: Remember that a new crescent begins a lunar month. A linked reason joins your mark to a source with a word such as because. Say only what the source says.
+- id: try
+  title: One reason each
+  minutes: 3
+  blocks:
+  - type: example
+    title: Two marks
+    setup: Zaynab explains two marks.
+    moves:
+    - label: Ramadan
+      text: I marked it because Surah 2, verse 185, says the Qur'an was revealed in it.
+    - label: Hajj
+      text: I marked it because new moons mark pilgrimage times, and Hajj is in Dhul-Hijjah.
+  - type: source
+    ref: h:muslim-1218
+    teach_heading: What this report says
+    teach: A report in Sahih Muslim (number 1218), narrated by Jabir, speaks of the pilgrimage. Pilgrims went to Mina on 8 Dhul-Hijjah.
+    applies: Surah 2, verse 189, names no month. This report helps place Hajj days in Dhul-Hijjah.
+  - type: text
+    text: Say your reason aloud in a calm voice. First name the mark. Then say because, and tell what the source says.
+  - type: choice
+    id: pair
+    evidence: guided
+    prompt: Which reason from the verse explains the Ramadan mark?
+    options:
+    - id: two
+      text: The verse says the Qur'an was revealed in it, and speaks of fasting.
+      correct: true
+      feedback: Yes. Both points are in the verse.
+    - id: order
+      text: It comes just before Shawwal, the month of Eid al-Fitr.
+      feedback: That is true, but it is not what this verse says.
+    - id: wrong
+      text: The verse says pilgrimage is in it, and that it has no new moon.
+      feedback: The verse does not say that. Ramadan has its own new moon.
+    unsure: Which one comes from the verse about Ramadan?
+    hint: Check each part against what you read.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: If you do not know a reason, it is fine to say so. You can look again at your source.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A cousin points at the Hajj mark and asks why it is there. What is best?
+    options:
+    - id: moon
+      text: New moons mark pilgrimage times, and Hajj is in Dhul-Hijjah.
+      correct: true
+      feedback: Yes. The verse gives the moons, and the Hajj calendar gives the month.
+    - id: day
+      text: The verse says Hajj begins on day 8 of Dhul-Hijjah.
+      feedback: The verse names no month or day. A report speaks of day 8.
+    - id: memo
+      text: I wrote it, so it must be right.
+      feedback: That does not give a reason.
+    unsure: Which verse speaks of the pilgrimage?
+    hint: What does the verse say the sky helps people with?
+    reason:
+      prompt: Why is this a good answer?
+      options:
+      - id: link
+        text: It keeps to the verse and then adds the Hajj month.
+        correct: true
+        feedback: Yes. Each part says where it fits.
+      - id: all
+        text: The verse gives every Hajj day its number.
+        feedback: The verse names no day numbers.
+      - id: moon
+        text: It uses the word moon, and that is enough.
+        feedback: One word is not enough. It must join to the mark.
+    retry:
+      prompt: A neighbour asks why Ramadan is marked. What is best?
+      options:
+      - id: quran
+        text: The verse says the Qur'an was revealed in it.
+        correct: true
+        feedback: Yes. That is a reason from the verse.
+      - id: pil
+        text: It is the pilgrimage month.
+        feedback: The pilgrimage mark is in another month.
+      - id: adha
+        text: Eid al-Adha is in it.
+        feedback: Eid al-Adha is in Dhul-Hijjah.
+recall:
+- id: is-g04.u8.l32.r1
+  q: What does Surah 2, verse 189, give the new moons for?
+  a: They are fixed seasons for people and for the pilgrimage.
+- id: is-g04.u8.l32.r2
+  q: Give one reason from Surah 2, verse 185, to mark Ramadan.
+  a: The Qur'an was revealed in that month.
+paper:
+  title: Two reasons
+  text: Draw two boxes on your calendar paper. In each, write one mark, the word because, and one reason from a source.

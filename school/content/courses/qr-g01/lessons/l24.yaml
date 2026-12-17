@@ -1,0 +1,154 @@
+id: qr-g01.u6.l4
+unit: qr-g01.u6
+number: 24
+slug: allah-is-one-surah
+title: The whole surah
+question: What is al-Ikhlas about?
+outcome:
+  id: qr-g01.u6.o4
+  can: tell what al-Ikhlas teaches
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:112:1
+  - q:112:2
+  - q:112:3
+  - q:112:4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor has four paper circles ready.
+      - type: figure
+        asset: qr-g01-beads-4
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. How many ayahs will she hear?
+        options:
+          - id: two
+            text: Two
+            feedback: There are more.
+            picture: qr-g01-beads-2
+          - id: four
+            text: Four
+            correct: true
+            feedback: Yes. There are four.
+            picture: qr-g01-beads-4
+          - id: seven
+            text: Seven
+            feedback: That is al-Fatihah.
+            picture: qr-g01-beads-7
+        unsure: It is okay not to know yet.
+        hint: Think of Lina's beads.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran reads the four meanings. Allah is One. He needs nothing, and all need Him. He has no child and was not born. Nothing is like Him. Noor moves one circle each time. Then she tells one idea.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:112:1
+        teach: The first line here is the opening. It is not counted in al-Ikhlas. Ayah one says He is Allah, the One.
+      - type: source
+        ref: q:112:2
+        teach: Allah needs nothing. All He made needs Him.
+      - type: source
+        ref: q:112:3
+        teach: He has no child. He was not born.
+      - type: source
+        ref: q:112:4
+        teach: Nothing and no one is like Him.
+      - type: example
+        title: Watch how Noor listens
+        setup: Gran reads the whole surah.
+        moves:
+          - label: Hear
+            text: Noor hears four meanings.
+          - label: Tell
+            text: She tells one of them.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What is al-Ikhlas about?
+        options:
+          - id: asking-for-the-straight-path
+            text: Asking for the straight path
+            feedback: That is al-Fatihah.
+          - id: a-long-trip
+            text: A long trip
+            feedback: It is about Allah.
+          - id: allah-and-how-he-is-one
+            text: Allah and how He is One
+            correct: true
+            feedback: Yes.
+        unsure: Which word did Sami hear?
+        hint: Listen for who it speaks of.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which idea is in al-Ikhlas?
+        options:
+          - id: nothing-is-like-him
+            text: Nothing is like Him
+            correct: true
+            feedback: Yes.
+          - id: guide-us
+            text: Guide us
+            feedback: That is in al-Fatihah.
+          - id: please-give-us-bread
+            text: Please give us bread
+            feedback: That is not in it.
+        unsure: Hear the four again.
+        hint: Think of the last meaning.
+        retry:
+          prompt: How many ayahs does al-Ikhlas have?
+          options:
+            - id: five
+              text: Five
+              feedback: Our copy counts four ayahs. Some other recognised traditions count five. The words are the same.
+              picture: qr-g01-beads-5
+            - id: four
+              text: Four
+              correct: true
+              feedback: Yes.
+              picture: qr-g01-beads-4
+            - id: seven
+              text: Seven
+              feedback: That is al-Fatihah.
+              picture: qr-g01-beads-7
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up one thing al-Ikhlas teaches.
+        criteria:
+          - I heard the four meanings.
+          - I told one idea.
+recall:
+  - id: qr-g01.u6.l4.r1
+    q: What does it teach?
+    a: Allah is One.
+  - id: qr-g01.u6.l4.r2
+    q: How many ayahs?
+    a: Four.
+paper:
+  title: On paper
+  text: Draw four circles.
+band: 1-2
+adult_note: Read the four plain meanings slowly. They are explanations, not the Arabic text.

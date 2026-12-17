@@ -1,0 +1,139 @@
+id: is-g01.u4.l4
+unit: is-g01.u4
+number: 16
+slug: who-fasts
+title: Who fasts
+question: Who fasts in Ramadan?
+outcome:
+  id: is-g01.u4.o4
+  can: say children do not have to fast
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: excused
+    term: excused
+    plain: allowed not to do it now
+sources:
+  - q:2:185
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A moon shines in the night sky.
+      - type: figure
+        asset: is-g01-moon-night
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who can tell you more about Ramadan?
+        options:
+          - id: a-grown-up-you-trust
+            text: A grown-up you trust
+            correct: true
+            feedback: Yes. Ask them.
+          - id: only-a-small-baby
+            text: Only a small baby
+            feedback: A baby cannot explain it yet.
+          - id: no-one-can
+            text: No one can
+            feedback: A grown-up can tell you.
+        unsure: Think of someone kind.
+        hint: Who can answer questions?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Some grown-ups fast in Ramadan. Sick people may be excused. Some travellers may be excused too. Children your age do not have to fast. Everyone can still be part of Ramadan. You can help set a sunset table.
+      - type: gloss
+        term: excused
+      - type: source
+        ref: q:2:185
+        teach: A verse says sick people may fast later.
+      - type: example
+        title: Join in a safe way
+        setup: Rami helps at sunset.
+        moves:
+          - label: Ask
+            text: He asks what job is safe.
+          - label: Help
+            text: He puts out light napkins.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which can Rami help set out?
+        options:
+          - id: dates
+            text: Dates
+            correct: true
+            feedback: Yes. A light, safe job.
+            picture: is-g01-dates
+          - id: a-hot-soup-pot
+            text: A hot soup pot
+            feedback: Hot things are for grown-ups.
+            picture: is-g01-soup
+          - id: a-big-rock
+            text: A big rock
+            feedback: A rock is not on the table.
+            picture: is-g01-stone
+        unsure: Think of the sunset table.
+        hint: Which is light and safe?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Gran is ill in Ramadan. Must she fast now?
+        options:
+          - id: no-she-may-be-excused
+            text: No, she may be excused
+            correct: true
+            feedback: Yes. The verse makes it easy.
+          - id: yes-always-even-when-ill
+            text: Yes, always, even when ill
+            feedback: Sick people may be excused.
+          - id: only-children-may-skip
+            text: Only children may skip
+            feedback: Ill people may be excused too.
+        unsure: Is Gran well?
+        hint: Think of what the verse says.
+        retry:
+          prompt: Do children your age have to fast?
+          options:
+            - id: no-they-do-not
+              text: No, they do not
+              correct: true
+              feedback: Yes. Eat and drink when needed.
+            - id: yes-all-day
+              text: Yes, all day
+              feedback: Children do not have to.
+            - id: yes-only-at-night
+              text: Yes, only at night
+              feedback: Children do not have to.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one safe way to join in.
+        criteria:
+          - I named a safe way.
+          - I know I may eat.
+recall:
+  - id: is-g01.u4.l4.r1
+    q: Who may be excused?
+    a: Sick people, for example.
+  - id: is-g01.u4.l4.r2
+    q: Do children your age have to fast?
+    a: No.
+paper:
+  title: On paper
+  text: Draw a lantern or a sunset.
+band: 1-2
+adult_note: No fasting task here. Food and water stay free.

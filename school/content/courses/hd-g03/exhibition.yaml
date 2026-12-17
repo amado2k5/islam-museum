@@ -21,12 +21,12 @@ steps:
 cards:
   sources:
     - { id: src-faith, label: "What you want for yourself", ref: "h:bukhari-13-g03", prompt: "Who told it? What does full faith include wanting for your brother?" }
-    - { id: src-load, label: "Small good acts", ref: "h:bukhari-2989-g03", prompt: "Who told it? Which small acts count as charity?" }
-    - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03", prompt: "Who told it? What is every good deed?" }
+    - { id: src-load, label: "Small good acts", ref: "h:bukhari-2989-g03-hd", prompt: "Who told it? Which small acts count as charity?" }
+    - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03-hd", prompt: "Who told it? What is every good deed?" }
     - { id: src-brother, label: "Like a brother", ref: "h:bukhari-2442-g03", prompt: "Who told it? What is a Muslim to a Muslim?" }
     - { id: src-body, label: "Like one body", ref: "h:bukhari-6011-g03", prompt: "Who told it? How do believers care?" }
     - { id: src-guest, label: "Neighbour and guest", ref: "h:bukhari-6019-g03", prompt: "Who told it? Whom should a believer honour?" }
-    - { id: src-give, label: "Giving without money", ref: "h:bukhari-1445-g03", prompt: "Who told it? How can someone with no money give?" }
+    - { id: src-give, label: "Giving without money", ref: "h:bukhari-1445-g03-hd", prompt: "Who told it? How can someone with no money give?" }
     - { id: src-words, label: "Good words or quiet", ref: "h:bukhari-6018-g03", prompt: "Who told it? What does a believer say? Speak up if someone is hurt." }
   places:
     - { id: place-cloth, label: "A cloth for sharing", prompt: "A cloth where food can be put together.", caution: "The cloth is only a thing. The teaching is in the report." }

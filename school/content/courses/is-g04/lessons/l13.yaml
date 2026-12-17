@@ -1,0 +1,164 @@
+id: is-g04.u4.l13
+unit: is-g04.u4
+number: 13
+slug: ramadan-begins
+title: Looking for the crescent
+question: When does Ramadan begin?
+outcome:
+  id: is-g04.u4.o1
+  can: say how a report tells people to begin Ramadan when the sky is clear or cloudy
+minutes: 11
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: ramadan
+  term: Ramadan
+  plain: the ninth month of the lunar year, a month of fasting
+- id: fast
+  term: fast
+  plain: to go without food and drink for a set time, as worship
+- id: sighting
+  term: sighting
+  plain: seeing the new crescent; a community may accept what others saw
+sources:
+- h:bukhari-1909
+steps:
+- id: open
+  title: A grey evening
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-cloudy-evening, caption: "A drawing of clouds that could hide a crescent." }
+  - type: story
+    text: Maryam's family watches the sky for the new crescent. Thick clouds cover the west. No one can see a thing.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a person can do when the clouds hide the sky?
+    options:
+    - id: rule
+      text: Follow a set rule for counting the days.
+      correct: true
+      feedback: Good thought. Now see what a report says.
+    - id: guess
+      text: 'Start on the same date as last year.'
+      feedback: 'The moon year is shorter than the sun year, so dates move.'
+    - id: never
+      text: 'Start at once, because the month must have begun.'
+      feedback: 'A hidden crescent does not show that yet.'
+    unsure: Can a month be counted even if the moon is hidden?
+    hint: Think about counting days.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: text
+    text: You learned that a moon month has 29 or 30 days. A report in Sahih al-Bukhari (number 1909), narrated by Abu Hurayrah, is about this. It says to begin fasting when the new crescent of Ramadan is seen. It says to stop when the next crescent is seen. If clouds hide it, complete thirty days of Shaban, the month before Ramadan.
+  - type: gloss
+    term: ramadan
+  - type: gloss
+    term: fast
+  - type: source
+    ref: h:bukhari-1909
+    teach: This report ties the start of Ramadan to seeing the crescent. When clouds hide it, Shaban is completed to thirty days.
+    applies: Many communities look for the crescent. Some use calculation. They may begin on different days.
+  - type: gloss
+    term: sighting
+  - type: figure
+    asset: is-g04-u4-crescent-path
+    caption: A teaching sketch of the report. Communities today may also use calculation.
+  - type: text
+    text: 'Remember that a crescent is a thin, curved moon. It can be very faint, low in the evening sky. That makes it hard to see, even on some clear evenings.
+
+
+      The report speaks of clouds. A clear evening with no sighting is something to ask about.
+
+
+      Different communities may still begin on different days. This is because they may look, or calculate, in different ways. Be calm and kind about it. Many Muslims follow what their own community decides.'
+  - type: example
+    title: A worked example
+    setup: It is the end of Shaban and the sky is cloudy.
+    moves:
+    - label: Look
+      text: No crescent can be seen.
+    - label: Use the report
+      text: Complete thirty days of Shaban.
+    - label: Answer
+      text: Then Ramadan begins.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Clouds hide the crescent of Ramadan. What does the report say to do?
+    options:
+    - id: thirty
+      text: Complete thirty days of Shaban.
+      correct: true
+      feedback: Yes. Then Ramadan begins.
+    - id: start
+      text: Start Ramadan at once, because clouds came.
+      feedback: Clouds do not show that the new month has begun.
+    - id: wait
+      text: Wait until a clear sky, however long it takes.
+      feedback: The report gives a number so that nobody waits without end.
+    unsure: Follow the cloud path in the drawing.
+    hint: Look at what the report says to do when clouds hide the moon.
+    reason:
+      prompt: Why does the number thirty help?
+      options:
+      - id: clear
+        text: It gives a clear next step when the moon cannot be seen.
+        correct: true
+        feedback: Yes. People can act without guessing.
+      - id: moon
+        text: 'Every moon month has thirty days.'
+        feedback: 'A moon month can have 29 or 30 days.'
+      - id: pick
+        text: 'It tells people when the clouds will clear.'
+        feedback: 'A number cannot tell the weather. It helps people count.'
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: clear
+    evidence: independent
+    prompt: On another year the sky is clear and the new crescent is seen. What does the report point to?
+    options:
+    - id: begin
+      text: Ramadan begins.
+      correct: true
+      feedback: Yes. The crescent has been seen.
+    - id: thirty
+      text: Still complete thirty days first.
+      feedback: Thirty days is for when clouds hide the crescent.
+    - id: end
+      text: Ramadan has ended.
+      feedback: This is the crescent of Ramadan, so the month starts.
+    unsure: Was the crescent hidden or seen this time?
+    hint: Which part of the report speaks of seeing it?
+    retry:
+      prompt: Clouds hide the crescent of Ramadan. Which month is completed to thirty days?
+      options:
+      - id: finish
+        text: Shaban, the month before Ramadan.
+        correct: true
+        feedback: Yes. The report names Shaban.
+      - id: stop
+        text: Ramadan, the month that is waiting to start.
+        feedback: Ramadan has not begun yet. The count is for the month before it.
+      - id: forever
+        text: Shawwal, the month after Ramadan.
+        feedback: Shawwal comes later. Think about the month before Ramadan.
+recall:
+- id: is-g04.u4.l13.r1
+  q: What does the report say to do when clouds hide the crescent?
+  a: Complete thirty days of Shaban, the month before Ramadan.
+- id: is-g04.u4.l13.r2
+  q: Why might communities begin Ramadan on different days?
+  a: Some look for the crescent and some use calculation.
+paper:
+  title: A crescent path
+  text: Draw two arrows from the words Is it seen. Draw where each arrow leads. Use the pictures of a moon and a cloud.

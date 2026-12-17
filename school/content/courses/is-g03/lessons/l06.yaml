@@ -9,11 +9,11 @@ outcome:
   can: name the Qur'an and say it is one of the books Muslims believe in
 minutes: 9
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: holybook, term: holy book, plain: "a book Muslims believe Allah sent" }
-  - { id: quran, term: Qur'an, plain: "the holy book Muslims read today" }
-sources: ["h:muslim-8-g03", "q:3:3"]
+  - { id: quran, term: Qur'an, plain: "Allah's last book, which Muslims follow" }
+sources: ["h:muslim-8-g03", "q:3:3", "q:2:136", "q:5:48"]
 
 steps:
   - id: open
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Hana sees a closed book on a wooden stand. Her grandpa washes his hands before he picks it up. "This is the Qur'an," he says. Hana asks, "Is it the only holy book?" Grandpa says, "Muslims believe Allah sent other books too."
+          Hana sees a closed book on a wooden stand. Her grandpa treats the book carefully and keeps it clean. "This is the Qur'an," he says. Hana asks, "Is it the only holy book?" Grandpa says, "Muslims believe Allah sent other books too."
       - type: figure
         asset: is-g03-book-stand
       - type: choice
@@ -32,7 +32,7 @@ steps:
         options:
           - { id: books, text: The holy books., correct: true, feedback: "Yes. She asks about holy books." }
           - { id: stand, text: How to build a stand., feedback: "The stand holds the book. Her question is about books." }
-          - { id: water, text: Where water comes from., feedback: "Grandpa washes his hands, but Hana asks about books." }
+          - { id: wood, text: Where the wood comes from., feedback: "The stand is wooden, but Hana asks about books." }
         unsure: "Think about the question Hana asks."
         hint: "It is about what is on the stand."
 
@@ -55,10 +55,26 @@ steps:
         ref: "q:3:3"
         teach_heading: What the verse names
         teach: |
-          The verse speaks to Prophet Muhammad. It names the Qur'an as the Scripture sent to him. It also names the Torah and the Gospel.
+          The verse speaks to Prophet Muhammad. It says Allah sent him the Scripture.
+          That is the Qur'an. The verse also names the Torah and the Gospel.
+      - type: source
+        ref: "q:2:136"
+        teach_heading: Earlier messengers
+        teach: |
+          This verse speaks of what Moses and Jesus received.
+          Muslims call them Musa and Isa.
+          Muslims believe Allah gave the Tawrat, or Torah, to Musa.
+          They believe He gave the Injil, or Gospel, to Isa.
+      - type: more
+        title: The Qur'an and earlier books
+        source: "q:5:48"
+        text: This verse says the Qur'an confirms the Scripture before it. It also says the Qur'an watches over it.
       - type: text
         text: |
-          The *Qur'an* is the holy book Muslims read today. Muslims believe it is one of Allah's books. They treat it with great care. Grandpa keeps it on a clean stand. He reads it calmly. Hana sits close and listens.
+          Muslims believe the *Qur'an* is Allah's last book. They follow it.
+          Tawrat and Injil mean the books Allah first gave.
+          Jews and Christians have their own beliefs about their books.
+          We speak of them with respect.
       - type: gloss
         term: quran
       - type: example
@@ -66,7 +82,7 @@ steps:
         setup: "Hana wants to name one holy book."
         moves:
           - { label: What she says, text: "The Qur'an is a holy book." }
-          - { label: What she adds, text: "Muslims believe in other books from Allah too." }
+          - { label: What she adds, text: "Muslims believe Allah sent earlier books too." }
 
   - id: picture
     title: Three names
@@ -83,8 +99,8 @@ steps:
           - { id: no, label: "Not a book in the verse" }
         items:
           - { id: q, text: "The Qur'an", category: yes, feedback: "The verse speaks of the Scripture sent to Prophet Muhammad." }
-          - { id: t, text: "The Torah", category: yes, feedback: "The verse names the Torah." }
-          - { id: g, text: "The Gospel", category: yes, feedback: "The verse names the Gospel." }
+          - { id: t, text: "The Tawrat (Torah)", category: yes, feedback: "The verse names the Torah." }
+          - { id: g, text: "The Injil (Gospel)", category: yes, feedback: "The verse names the Gospel." }
           - { id: story, text: "A story book at bedtime", category: no, feedback: "A story book can be lovely. The verse does not name it." }
         hint: "Look at the three cards in the picture."
 
@@ -97,7 +113,7 @@ steps:
         evidence: independent
         prompt: A friend says Muslims believe in only one book. What can you say?
         options:
-          - { id: more, text: The Qur'an is one of several books they believe in., correct: true, feedback: "Yes. Muslims believe in the Qur'an and the other books." }
+          - { id: more, text: Muslims believe Allah sent earlier books too., correct: true, feedback: "Yes. They follow the Qur'an, Allah's last book." }
           - { id: none, text: Muslims do not believe in any books., feedback: "Books are one of the six beliefs." }
           - { id: stand, text: The stand is the holy book., feedback: "The stand holds the book. It is not the book." }
         reason:
@@ -108,17 +124,17 @@ steps:
         unsure: "Remember the word in the six beliefs. Is it book or books?"
         hint: "Think about the verse and its three names."
         retry:
-          prompt: Which book do Muslims read today?
+          prompt: Which book do Muslims follow?
           options:
-            - { id: q, text: The Qur'an., correct: true, feedback: "Yes. It is the holy book Muslims read today." }
+            - { id: q, text: The Qur'an., correct: true, feedback: "Yes. Muslims follow it as Allah's last book." }
             - { id: map, text: A map., feedback: "A map shows places. It is not a holy book." }
             - { id: note, text: A school notebook., feedback: "A notebook is for your own writing." }
 
 recall:
-  - { id: is-g03.u2.l6.r1, q: "What is the holy book Muslims read today?", a: "The Qur'an." }
-  - { id: is-g03.u2.l6.r2, q: "Name one other holy book in Qur'an 3:3.", a: "The Torah or the Gospel." }
+  - { id: is-g03.u2.l6.r1, q: "Which holy book do Muslims follow?", a: "The Qur'an." }
+  - { id: is-g03.u2.l6.r2, q: "Name one earlier book in Qur'an 3:3.", a: "The Torah (Tawrat) or the Gospel (Injil)." }
 
 paper:
   title: Three book covers
   text: |
-    Draw three plain book covers. Write one name under each: Qur'an, Torah, Gospel. Do not draw writing inside.
+    Draw three plain book covers. Write one name under each: Qur'an, Tawrat, Injil. Do not draw writing inside.

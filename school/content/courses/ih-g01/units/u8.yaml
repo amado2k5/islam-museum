@@ -1,0 +1,272 @@
+id: ih-g01.u8
+number: 8
+slug: unit-8
+title: Three story cards
+question: Can I tell the story in order?
+intro: "Three story cards: two places and a journey."
+lessons:
+  - ih-g01.u8.l1
+  - ih-g01.u8.l2
+  - ih-g01.u8.l3
+  - ih-g01.u8.l4
+likely_error: The order does not matter.
+repair: The story goes first, next, last.
+summary_points:
+  - First Makkah, the start.
+  - Next the journey.
+  - Last Madinah, where we stop.
+key_visual: ih-g01-three-cards
+handout:
+  title: Three story cards
+  task: Put three story cards in order.
+  needs: Cards, or just point.
+investigation:
+  id: ih-g01.u8.inv
+  title: Tell the three cards
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: A grown-up makes three mixed cards. Cards show hills, a path and palms.
+        - type: figure
+          asset: ih-g01-three-cards
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Put them in order and tell each.
+        - type: selfcheck
+          id: made
+          prompt: Show or tell a grown-up.
+          criteria:
+            - I showed the start.
+            - I showed the journey and arrival.
+  product: Something you show, say or point to.
+  self_check:
+    - I did it with a grown-up.
+    - I showed the start.
+    - I showed the journey and arrival.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u8.ca
+    title: Check A
+    items:
+      - id: ih-g01.u8.ca.1
+        goal: ih-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Where does our story begin?"
+        type: choice
+        prompt: Where does our story begin?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes. It begins in Makkah.
+            picture: ih-g01-card-makkah
+          - id: madinah
+            text: Madinah
+            feedback: That is where we stop.
+            picture: ih-g01-card-madinah
+          - id: the-sea
+            text: The sea
+            feedback: Our story has no sea city.
+            picture: ih-g01-boat
+        unsure: Which card has hills?
+        hint: Where was he born?
+      - id: ih-g01.u8.ca.2
+        goal: ih-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a journey?"
+        type: choice
+        prompt: What is a journey?
+        options:
+          - id: a-trip-between-places
+            text: A trip between places
+            correct: true
+            feedback: Yes. It goes from place to place.
+            picture: ih-g01-card-journey
+          - id: a-place-to-live
+            text: A place to live
+            feedback: That is a home.
+            picture: ih-g01-house
+          - id: a-city-among-hills
+            text: A city among hills
+            feedback: That is a place, not a trip.
+            picture: ih-g01-card-makkah
+        unsure: Do you go somewhere?
+        hint: Think of the path.
+      - id: ih-g01.u8.ca.3
+        goal: ih-g01.u8.o3
+        kind: source
+        rationale: "Reads the source shown: This report tells of arriving. What was built?"
+        show: h:bukhari-3906
+        type: choice
+        prompt: This report tells of arriving. What was built?
+        options:
+          - id: o1
+            text: A mosque
+            correct: true
+            feedback: Yes. A mosque was built.
+          - id: o2
+            text: A market
+            feedback: The report tells of a mosque.
+          - id: o3
+            text: A farm
+            feedback: The report tells of a mosque.
+        unsure: Think of bricks and prayer.
+        hint: It is a place to pray.
+      - id: ih-g01.u8.ca.4
+        goal: ih-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: What came right after the journey began in Makkah?"
+        type: choice
+        prompt: What came right after the journey began in Makkah?
+        options:
+          - id: they-rested-in-a-cave
+            text: They rested in a cave
+            correct: true
+            feedback: Yes. They stayed in a cave.
+          - id: a-mosque-was-built
+            text: A mosque was built
+            feedback: That was later, in Madinah.
+          - id: he-was-born
+            text: He was born
+            feedback: His birth was long before.
+        unsure: Where did they hide and rest?
+        hint: Think of the two friends.
+      - id: ih-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You made a sandwich. How do you tell it?"
+        type: choice
+        prompt: You made a sandwich. How do you tell it?
+        options:
+          - id: first-next-last
+            text: First, next, last
+            correct: true
+            feedback: Yes. In order.
+          - id: only-the-last-part
+            text: Only the last part
+            feedback: Tell the start too.
+          - id: mixed-up
+            text: Mixed up
+            feedback: Order helps a story.
+        unsure: How did we tell it?
+        hint: Think of our three cards.
+  b:
+    id: ih-g01.u8.cb
+    title: Check B
+    items:
+      - id: ih-g01.u8.cb.1
+        goal: ih-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which city is last in our story?"
+        type: choice
+        prompt: Which city is last in our story?
+        options:
+          - id: madinah
+            text: Madinah
+            correct: true
+            feedback: Yes. We stop in Madinah.
+            picture: ih-g01-card-madinah
+          - id: makkah
+            text: Makkah
+            feedback: Makkah was first.
+            picture: ih-g01-card-makkah
+          - id: the-sea
+            text: The sea
+            feedback: Our story has no sea city.
+            picture: ih-g01-boat
+        unsure: Where did he move?
+        hint: Think of palm trees.
+      - id: ih-g01.u8.cb.2
+        goal: ih-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does retell mean?"
+        type: choice
+        prompt: What does retell mean?
+        options:
+          - id: tell-it-again
+            text: Tell it again
+            correct: true
+            feedback: Yes. To tell it again.
+          - id: hear-it-once
+            text: Hear it once
+            feedback: Hearing is not telling it.
+          - id: make-a-new-one
+            text: Make a new one
+            feedback: We tell the same story again.
+        unsure: What did she do with cards?
+        hint: Think of Hana.
+      - id: ih-g01.u8.cb.3
+        goal: ih-g01.u8.o3
+        kind: source
+        rationale: "Reads the source shown: Who carried bricks to build the mosque?"
+        show: h:bukhari-3906
+        type: choice
+        prompt: Who carried bricks to build the mosque?
+        options:
+          - id: o1
+            text: Prophet Muhammad
+            correct: true
+            feedback: Yes. He helped carry them.
+          - id: o2
+            text: Nobody
+            feedback: The report says bricks were carried.
+          - id: o3
+            text: Only the camels
+            feedback: The report tells that he carried them.
+        unsure: Think of who helped.
+        hint: Who led the people there?
+      - id: ih-g01.u8.cb.4
+        goal: ih-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: What is between Makkah and Madinah here?"
+        type: choice
+        prompt: What is between Makkah and Madinah here?
+        options:
+          - id: the-journey
+            text: The journey
+            correct: true
+            feedback: Yes. The journey is between.
+            picture: ih-g01-card-journey
+          - id: a-snow-hill
+            text: A snow hill
+            feedback: Our story has no snow.
+            picture: ih-g01-snow-hill
+          - id: a-shop
+            text: A shop
+            feedback: Our story has no shop.
+            picture: is-g01-coin-jar
+        unsure: Think of the path card.
+        hint: What joins the cities?
+      - id: ih-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Lina woke, ate, then played. What came last?"
+        type: choice
+        prompt: Lina woke, ate, then played. What came last?
+        options:
+          - id: playing
+            text: Playing
+            correct: true
+            feedback: Yes. Play came at the end.
+            picture: is-g01-ball
+          - id: waking
+            text: Waking
+            feedback: Waking was first.
+            picture: is-g01-window-morning
+          - id: eating
+            text: Eating
+            feedback: Eating was in the middle.
+            picture: is-g01-table-food
+        unsure: What did she do at the end?
+        hint: Say all three again.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }

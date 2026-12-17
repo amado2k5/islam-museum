@@ -1,0 +1,150 @@
+id: ih-g01.u8.l2
+unit: ih-g01.u8
+number: 30
+slug: the-journey
+title: The journey
+question: Which card shows the journey?
+outcome:
+  id: ih-g01.u8.o2
+  can: put the journey card in the middle
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: journey
+    term: journey
+    plain: a trip from one place to another
+sources:
+  - h:bukhari-3905
+  - q:9:40
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A card shows a sandy path.
+      - type: figure
+        asset: ih-g01-card-journey
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does this card show?
+        options:
+          - id: a-path-between-places
+            text: A path between places
+            correct: true
+            feedback: Yes. It stands for the journey.
+            picture: ih-g01-card-journey
+          - id: a-city-among-hills
+            text: A city among hills
+            feedback: That is our Makkah card.
+            picture: ih-g01-card-makkah
+          - id: a-city-with-palms
+            text: A city with palms
+            feedback: That is our Madinah card.
+            picture: ih-g01-card-madinah
+        unsure: Where could feet go?
+        hint: Look for the line.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The middle card is the journey. Prophet Muhammad travelled with Abu Bakr. They went from Makkah to Madinah. He knew Allah would help them. Put the path card next. Trace the path with one finger. It leads to Madinah, the city with palms. Feeling sad or scared is not wrong.
+      - type: gloss
+        term: journey
+      - type: source
+        ref: h:bukhari-3905
+        teach: A verse tells that Allah helped him.
+      - type: example
+        title: Watch how Sami builds
+        setup: Sami has the first card.
+        moves:
+          - label: First
+            text: The Makkah card.
+          - label: Next
+            text: The path card.
+      - type: more
+        title: For the grown-up
+        text: The verse tells of the two in a cave.
+        source: q:9:40
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card goes after Makkah?
+        options:
+          - id: the-path-card
+            text: The path card
+            correct: true
+            feedback: Yes. The journey is next.
+            picture: ih-g01-card-journey
+          - id: the-hills-card
+            text: The hills card
+            feedback: That was first.
+            picture: ih-g01-card-makkah
+          - id: the-snow-card
+            text: The snow card
+            feedback: Our story has no snow card.
+            picture: ih-g01-snow-hill
+        unsure: How did he get there?
+        hint: What joins the two cities?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where did the journey go?
+        options:
+          - id: to-madinah
+            text: To Madinah
+            correct: true
+            feedback: Yes. It went to Madinah.
+            picture: ih-g01-card-madinah
+          - id: to-the-sea
+            text: To the sea
+            feedback: It went to a city.
+            picture: ih-g01-boat
+          - id: to-a-shop
+            text: To a shop
+            feedback: It went to a city.
+            picture: is-g01-coin-jar
+        unsure: Which card comes last?
+        hint: Think of palms.
+        retry:
+          prompt: Who travelled with Prophet Muhammad?
+          options:
+            - id: abu-bakr
+              text: Abu Bakr
+              correct: true
+              feedback: Yes. Abu Bakr travelled with him.
+            - id: nobody
+              text: Nobody
+              feedback: A friend went with him.
+            - id: all-the-people-at-once
+              text: All the people at once
+              feedback: Many went at other times.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace the path and say journey.
+        criteria:
+          - I named the journey.
+          - I put it in the middle.
+recall:
+  - id: ih-g01.u8.l2.r1
+    q: What card is in the middle?
+    a: The journey.
+  - id: ih-g01.u8.l2.r2
+    q: Who travelled with him?
+    a: Abu Bakr.
+paper:
+  title: On paper
+  text: Draw a path with small footprints.
+band: 1-2
+adult_note: Report 3905 is long. Abu Bakr went along. They hired a guide. They stayed three nights in a cave.

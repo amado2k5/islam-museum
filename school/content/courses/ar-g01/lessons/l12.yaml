@@ -1,0 +1,153 @@
+id: ar-g01.u3.l4
+unit: ar-g01.u3
+number: 12
+slug: meet-seen
+title: Meet seen
+question: What does seen look like?
+outcome:
+  id: ar-g01.u3.o4
+  can: find seen and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: seen
+    term: seen
+    plain: "the letter: little bumps and a bowl, no dots"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya has a card in a basket.
+      - type: figure
+        asset: ar-g01-letter-sin
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Look again. There is no separate mark.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look again. There is no separate mark.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-sin}. Little bumps sit beside one big bowl. It has no dots at all. A grown-up says its name aloud. Its sound is like s in sun. Draw its shape in the air.
+      - type: gloss
+        term: seen
+      - type: text
+        text: A grammar book lists seen as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Maya listens and finds
+        setup: A grown-up says one name.
+        moves:
+          - label: Listen
+            text: Maya listens for seen.
+          - label: Find
+            text: Maya looks across the cards.
+          - label: Point
+            text: Maya points to seen.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows seen?
+        options:
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            correct: true
+            feedback: Yes. That is {w:letter-sin}.
+            picture: ar-g01-letter-sin
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Look back at the first card.
+        hint: Think of bumps and a bowl.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which card has no dots?
+        options:
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            correct: true
+            feedback: Yes. That is {w:letter-sin}.
+            picture: ar-g01-letter-sin
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
+        retry:
+          prompt: Rami wants a card without dots. Which?
+          options:
+            - id: little-bumps-and-a-bowl-no-dot
+              text: Little bumps and a bowl, no dots
+              correct: true
+              feedback: Yes. That is {w:letter-sin}.
+              picture: ar-g01-letter-sin
+            - id: a-bent-corner-with-a-dot
+              text: A bent corner with a dot
+              feedback: That is dhal. A bent corner with a dot.
+              picture: ar-g01-letter-dhal
+            - id: a-hook-with-a-dot-above
+              text: A hook with a dot above
+              feedback: That is kha. A hook with a dot above.
+              picture: ar-g01-letter-kha
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Find seen among your letter cards.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u3.l4.r1
+    q: What does seen look like?
+    a: Little bumps and a bowl, no dots.
+  - id: ar-g01.u3.l4.r2
+    q: How does seen sound?
+    a: Like s in sun.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-sin}. Use any colour.
+band: 1-2
+adult_note: The bumps are on the right. A wide bowl is on the left.

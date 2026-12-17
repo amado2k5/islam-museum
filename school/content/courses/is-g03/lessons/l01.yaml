@@ -9,10 +9,10 @@ outcome:
   can: say that believing is trusting something is true, and name one thing Muslims believe
 minutes: 9
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: belief, term: belief, plain: "something you trust is true" }
-  - { id: trust, term: trust, plain: "to rely on someone or something" }
+  - { id: trust, term: trust, plain: "to feel sure you can count on someone or something" }
 sources: ["h:muslim-8-g03"]
 
 steps:
@@ -22,13 +22,14 @@ steps:
     blocks:
       - type: story
         text: |
-          Leaves dance in the garden. Nora watches from a bench under a tall tree. She cannot see the wind. She can see what it does. The leaves shake and turn. Grandma smiles. "Some things we trust, even when we cannot see them," she says.
+          Nora sits on a bench under a big leafy tree. The wind blows in the garden. She cannot see the wind. She can see what it does. The leaves shake and turn. Grandma smiles. "Some things we trust, even when we cannot see them," she says.
       - type: figure
         asset: is-g03-shade-tree
+        caption: "Nora's bench under a leafy tree."
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Nora see?
+        prompt: In the story, what can Nora see?
         options:
           - { id: leaves, text: The leaves moving., correct: true, feedback: "Yes. She sees the leaves move. That is her clue about the wind." }
           - { id: wind, text: The wind itself., feedback: "Nobody can see the air moving. Nora sees what it does to the leaves." }
@@ -42,11 +43,13 @@ steps:
     blocks:
       - type: text
         text: |
-          A *belief* is something you trust is true. To *trust* is to rely on someone or something. You trust a chair to hold you.
+          A *belief* is something you trust is true. To *trust* is to feel sure you can count on someone. You trust a chair to hold you.
 
-          Muslims believe in Allah. They cannot see Allah. They trust what Allah has told them.
+          A clue can help us know something. Nora's clue is the moving leaves. We may also believe what someone tells us.
 
-          Belief is more than a guess. A guess can change in a moment. A belief is something a person holds on to.
+          Muslims believe Allah tells the truth. They cannot see Allah in this life. They trust what Allah has told them.
+
+          You can ask questions. If something seems wrong, tell a grown-up you trust.
       - type: source
         ref: "h:muslim-8-g03"
         teach_heading: What the report tells us
@@ -75,13 +78,13 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which word is in the middle of the picture?
+        prompt: Which of these is one of the six things around Belief?
         options:
-          - { id: belief, text: Belief, correct: true, feedback: "Yes. The six things are all joined to belief." }
-          - { id: books, text: Books, feedback: "Books is one of the six. Look at the centre circle." }
-          - { id: angels, text: Angels, feedback: "Angels is one of the six. Look at the centre circle." }
-        unsure: "Find the circle in the middle. Read its word."
-        hint: "It is the word that links all six."
+          - { id: belief, text: Books, correct: true, feedback: "Yes. Books is one of the six circles." }
+          - { id: books, text: Trees, feedback: "Look at the six circles. Trees are not among them." }
+          - { id: angels, text: Shoes, feedback: "Look at the six circles. Shoes are not among them." }
+        unsure: "Read each circle around the middle one."
+        hint: "Look at the circles, not only the middle."
 
   - id: try
     title: Try a new one
@@ -93,20 +96,20 @@ steps:
         prompt: Lina's aunt says, "I will bring your book." Lina waits happily. Why?
         options:
           - { id: trusts, text: She trusts her aunt., correct: true, feedback: "Yes. Lina trusts her aunt's words, so she can wait calmly." }
-          - { id: sees, text: She can already see the book., feedback: "The book is not here yet. Lina relies on what her aunt said." }
+          - { id: sees, text: She can already see the book., feedback: "The book is not here yet. Lina counts on what her aunt said." }
           - { id: forgot, text: She forgot about the book., feedback: "Lina is waiting for it, so she has not forgotten." }
         reason:
-          prompt: Why can trust come before seeing?
+          prompt: Why can Lina trust before she sees the book?
           options:
-            - { id: word, text: We can rely on a word from someone we trust., correct: true, feedback: "Yes. A good word can be enough to trust." }
+            - { id: word, text: She can count on someone she trusts., correct: true, feedback: "Yes. Lina trusts her aunt, and she may still ask questions." }
             - { id: eyes, text: We only believe what our eyes show us., feedback: "Then Lina could not wait calmly. She does not see the book yet." }
         unsure: "Think about what Lina is waiting for. Can she see it now?"
         hint: "What made Lina happy to wait?"
         retry:
           prompt: A friend says the class will start at nine. You believe them. Why?
           options:
-            - { id: rely, text: You rely on your friend's word., correct: true, feedback: "Yes. You trust the person who told you." }
-            - { id: clock, text: You have already seen the class start., feedback: "It has not started yet. You rely on the word you were given." }
+            - { id: rely, text: You count on your friend's word., correct: true, feedback: "Yes. You trust the person who told you." }
+            - { id: clock, text: You have already seen the class start., feedback: "It has not started yet. You trust what you were told." }
 
 recall:
   - { id: is-g03.u1.l1.r1, q: "What is a belief?", a: "Something you trust is true." }

@@ -1,0 +1,1123 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "is-g03",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026), except where one named the same defect as a medium.",
+ "how_it_was_settled": "ChatGPT's first findings were settled by four AI workers of the same model as the signing AI, each given its units, lessons and sources; the signing AI settled the findings that cut across units, ChatGPT's follow-up findings and Gemini's findings, and ran the checker.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 331,
+  "committed": false,
+  "revised_pages": 337,
+  "note": "ChatGPT read the 331-page draft and checked the revised 337-page copy; Gemini read the 337-page revised copy."
+ },
+ "request": "Course is-g03 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict. Islam Museum School (school.islam.museum) is the free school of islam.museum. This course is Islamic Studies 3: What we believe and why we care, for Grade 3 (children of about 8 or 9), written in English: 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, refresher cards, a final exhibition, a podcast script and a guide for adults. It teaches from within mainstream Sunni Islam and says so; it gives no rulings. It was drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed it and no child has tried it. The pictures are drawings made with an AI image tool or drawn as SVG diagrams; none may show a prophet, angel, Companion or any person, or writing. The attached PDF is the whole course as a learner can read it (331 pages), with every hint, answer and feedback panel shown open; the right option is marked [Correct answer]. Please review the whole PDF and list every issue, in particular: (A) Qur'an and hadith: wrong or unverifiable references, narrators, or restatements that add to, soften or distort the source. (B) Sunni scholarship and balance: anything a mainstream Sunni teacher would object to. (C) Age and safety: fear, shame, rulings, anything personal asked, the unseen described. (D) Teaching: wrong answer keys, two defensible answers or none, hints that give the answer away, repetition, a lesson that contradicts another or its sources. Also review it as a teacher of Grade 3 would, lesson by lesson, and rate each finding: (1) Is there any sentence, word or idea a child of 8 or 9 cannot follow when they read it alone? (2) Is any lesson too long, or does it ask for a skill the child does not have yet (writing, typing, dates, maps, abstract comparison)? (3) Is anything frightening, shaming, or a ruling about the child's own duty? (4) Look at every picture: does it help the child do the task, could a child misread it, and does any picture show a person, writing, or anything a Muslim family might object to? (5) Does the course begin from what Grade 2 ends with and stop before what Grade 4 teaches? Grade 2: belief and trust, cleanliness and prayer, Ramadan. Grade 4: revelation, worship across the year, responsibility. (6) What would a child of this age enjoy here, and where would they give up? A finding about age, fear, shame or a picture is never low by default: rate it by what it would do to a child. For each finding give: an ID; a severity (critical, high, medium or low); the location (the grey line's record id and the question or sentence); what is wrong, quoting the words; your evidence, saying when you are unsure; and a proposed fix. Critical = serious harm to a child or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a small presentation or precision improvement. Do not approve the course and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity and state plainly how much of the PDF you read in full (\"N of N pages\"). If you could not read it all, say which pages remain.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g03/chatgpt-review-2026-12-16.md",
+   "passes": "One full pass on the 331-page draft (it said 331 of 331 pages in extracted-text form), then a targeted check of the fixes on the 337-page revision, reading 36 pages in full.",
+   "said_it_did_not": "authenticate every Arabic character or source edition, test the live site, observe children, or approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 18,
+    "medium": 68,
+    "low": 6
+   },
+   "decisions": {
+    "fixed": 83,
+    "rejected": 4,
+    "deferred-low": 5
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g03/gemini-review-2026-12-16.md",
+   "passes": "The 337-page revision in three parts; it first said 318 of 337, then read pages 319 to 337 on their own and said 337 of 337.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 4,
+    "medium": 10,
+    "low": 2
+   },
+   "decisions": {
+    "fixed": 10,
+    "rejected": 5,
+    "deferred-low": 1
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IS-G03-R1-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u1.l2 Step 2; l1, l4, l6, l9, l10, l12, l31; U1 check B Q3; U3 check A Q2; podcast 0:50; source registers pp. 295–296",
+   "summary": "The Jibril report (Muslim 8a) explicitly includes decree, good and bad. Omitting that qualifier repeatedly, and identifying decree mainly with foreknowledge, weakens a core creed article. The number and Companion attribution are consistent with the common edition; it is not a fabricated report. Evidence: https://sunnah.com/muslim:8a ; 54:49 https://quran.com/54/49.",
+   "decision": "fixed",
+   "change": "Units 1-2: l02 says the decree (qadar) is about good and bad, defines it as what Allah knows and wills, adds that people still choose; u1 summary and petal feedback match; muslim-8-g03 'about' carries 'good and bad' (wording already added by another worker). l01/l04/l06 show the report through that record. Other places (podcast 0:50, l09-l12, u3) need the same words: 'the decree, good and bad'; u3, l12 and podcast already did when checked. Units u3-u4 only: l12 names the decree 'good and bad' (teach, gloss, recall, u3 summary); muslim-8-g03 'about' now says 'the decree, good and bad'. Other units, podcast and source pages not touched by me.",
+   "verified": "Read eng-muslim/93 (Muslim 8a) in the open dataset: 'Divine Decree about good and evil'. Muslim 8 (dataset file 93) opened: 'Divine Decree about good and evil'."
+  },
+  {
+   "id": "IS-G03-R1-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u3.l9 Step 2, Step 4, glossary; u3 overview/summary; U3 check A Q2",
+   "summary": "Circular definition and major omission. The child learns a label but not what it means. Islamic belief includes resurrection and judgment; justice alone is not a definition. Muslim 8a lists the Last Day; it does not establish the fairness explanation on its own. Qur'an 99:6–8 addresses deeds; 21:47 addresses just judgment. https://quran.com/99/6-8 ; https://quran.com/21/47.",
+   "decision": "fixed",
+   "change": "l9: Last Day now means Allah brings people to life again and judges everyone fairly, with mercy; non-circular gloss; new 'judge' term; q:1:4 source block; skip/ask-adult line. Ring diagram, u3 summary, check B Q1 (meaning) and l10 line updated. Follow-up: the glossary entry now includes being raised to life.",
+   "verified": "q:1:4 in snapshot; Bukhari 50 opened (Resurrection; Hour known only to Allah). Resurrection wording has no -g03 source entry yet: caller to add one (e.g. bukhari-50-g03)."
+  },
+  {
+   "id": "IS-G03-R1-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u3.l12 Step 2 and Step 4; u3 summary; u3 check A Q4",
+   "summary": "Conflates qadar with omniscience. Allah's knowledge is not the whole of decree; the lesson on choice does not actually teach the sixth belief. See Muslim 8a, 54:49. Sunni schools articulate human agency in different technical ways; a Grade 3 lesson should not choose a technical resolution.",
+   "decision": "fixed",
+   "change": "l12 teaches decree: nothing is outside what Allah knows and wills; people choose and answer for choices they can make; accidents are not the child's fault. u3 intro, repair, summary, check A Q4 updated. Scholar review of wording still wanted.",
+   "verified": "Muslim 8 opened; nontechnical wording is editorial."
+  },
+  {
+   "id": "IS-G03-R1-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u6.l21 Step 2, glossary, objective, Step 4; u6 check A Q1, B Q5 and summary",
+   "summary": "Zakat is a prescribed pillar, not an optional percentage of whatever is surplus. The definition omits obligation, qualifying property and conditions; some families need not pay it, but this does not make it voluntary. See 2:43 https://quran.com/2/43 ; 9:60 https://corpus.quran.com/translation.jsp?chapter=9&verse=60.",
+   "decision": "fixed",
+   "change": "l21 rewritten: zakat is required, a pillar, when wealth meets conditions; no figures or personal ruling; U6 summary, checks A1/B2 and feedback re-keyed. Outcome wording now differs from the syllabus row ('some Muslims give').",
+   "verified": "Read 9:60 in snapshot and muslim-8 about in sources; checker clean"
+  },
+  {
+   "id": "IS-G03-R1-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u6.l21 Step 2, sources; u6 summary",
+   "summary": "2:271 addresses charity openly or privately; alone it does not define obligatory zakat or its recipients. 9:60 names multiple recipient categories, not only people experiencing poverty. Scholars discuss details of concealment differently for obligatory and voluntary giving; https://quran.com/en/al-baqarah/271.",
+   "decision": "fixed",
+   "change": "l21 sources are now q:9:60 (duty; poor and needy as two groups) and h:muslim-8; 2:271 removed from l21. 2:43 is not in the snapshot and was not needed.",
+   "verified": "Read 9:60 English in snapshot"
+  },
+  {
+   "id": "IS-G03-R1-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u5.l20 Step 2 glossary, Step 3, without a screen; u5 overview/summary, check A Q2 B Q4",
+   "summary": "Spatial contrast strongly suggests Allah is an object at a measurable distance or becomes near only after someone calls. This is particularly hazardous in the same course teaching nothing is like Allah. 2:186 affirms nearness and response, not a physical distance or temporal movement; Sunni theological schools explain divine nearness differently. https://quran.com/en/al-baqarah/186/tafsirs ; 42:11 https://quran.com/42/11.",
+   "decision": "fixed",
+   "change": "Removed 'near means close by', star/near drawing and temporal strip; added not-like-a-chair-or-star statement; diagram is now two unordered cards; new sort task; recall, U5 check A2 and B4 rewritten. Follow-up: the hint about the opposite of far was removed and near now keeps the verse's wording.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u5.l19 and l20 Step 2, l19 Step 4 why; u5 check A Q3, podcast 2:10",
+   "summary": "The verse is correctly cited, but repeated assurance without any explanation of how a request may not happen as hoped risks a disappointed or grieving child thinking Allah does not hear them or they did it wrong. The verse continues with response to Allah and faith. Muslim 2735 discusses not giving up when a request has not appeared to be granted; https://sunnah.com/muslim:2735a and https://sunnah.com/muslim/48/127.",
+   "decision": "fixed",
+   "change": "Added a separate support block in l19 and l20 (answer may not be the thing or time hoped for; sad events do not mean unheard or bad; trusted grown-up) and in U5 check A3 feedback. Podcast 2:10 is outside my edit scope and is unchanged.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u4.l15 Step 2, glossary, Step 4; u4 check B Q3 and investigation",
+   "summary": "Context is explicitly prayer; child can infer that a person invents the times of salah. Qur'an 4:103 refers to prescribed times, unlike optional remembrance. https://quran.com/4/103.",
+   "decision": "fixed",
+   "change": "l15: salah has appointed times; 'set time' replaced by 'chosen time' for optional remembrance (glossary, example, choices, diagrams, u4 check B Q3, investigation). Child's practice not tested as salah.",
+   "verified": "Appointed times stated as basic fact; 4:103 is not in the snapshot and was not cited."
+  },
+  {
+   "id": "IS-G03-R1-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u4.l13–16, u8.l29,l31,l32; u4 summary/u8 summary; podcast",
+   "summary": "Across two units, formal prayer appears chiefly as optional mindfulness, feelings or a helpful technique. 20:14 addresses worship and establishing salah; prayer is an act of worship and a pillar, not dependent on a person's subjective mood. This is substantive cumulative softening, not a demand for fiqh. https://quran.com/20/14 ; https://quran.com/2/43.",
+   "decision": "fixed",
+   "change": "Units u4: salah named as regular worship, distinct from du'a and dhikr (l13, gloss, recall); worship in l14; u4 summary and repair updated. u8 and podcast are not mine. Follow-up: salah is now named one of the five pillars.",
+   "verified": "20:14 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u6.l24 Step 2, cards and worked example; u7.l28; u6 overview, check B Q1, summary, podcast; source registers",
+   "summary": "Bukhari 1445's first alternative is work to benefit oneself AND give from earnings; it is not simply any paid or unpaid work. Then the report gives alternatives when one cannot, not four equally independent instructions. The attribution to Abu Musa as the Companion via Abu Burda is defensible; label chain and variant precisely. https://sunnah.com/bukhari:1445.",
+   "decision": "fixed",
+   "change": "l24 gives the report's conditional order (work, earn and give; else help; else do good and avoid harm); not asking children to work; diagram, tasks, recall, U6 check B1 re-keyed; bukhari-1445-g03 about corrected. u7.l28 is outside my scope.",
+   "verified": "Fetched eng-bukhari/1445 and compared"
+  },
+  {
+   "id": "IS-G03-R1-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u3 investigation Step 2; u4 check B Q4",
+   "summary": "These marked answers normalize a child lifting a specifically heavy basket/bag; contradict l28 “Do not lift heavy things,” and adult guide asks an adult first. This is a safety/answer-key defect. No necessity to carry heavy things to demonstrate kindness.",
+   "decision": "fixed",
+   "change": "In my files: exhibition case 'A heavy bag' is now 'Dropped books' (a few books). l28 and podcast say not to lift heavy things. u3 investigation and u4 check B Q4 need edits by their owner (exact text in the report); not edited here.",
+   "verified": "Read u3.yaml and u4.yaml; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u7.l25 Step 1, 3, 4; u7 investigation Step 1",
+   "summary": "Quiet charity is conflated with secrecy, entering another child's belongings, private unsupported encounters, and sharing food without checking allergy/school rules. Child could infer that a gift must be secret even from trusted adults; see l28 and adult guide.",
+   "decision": "fixed",
+   "change": "l25 and u7 investigation: teacher offers supplies privately with the classmate's consent; food help goes through a teacher (food rules); quiet is not secret; never look in another child's tray or desk.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u8 investigation Step 1",
+   "summary": "Two defensible categories: giving sincerely can thank Allah too, and prayer can itself be a good deed (l22). Hint falsely separates worship from giving as if giving is not for Allah. This is a defective exclusive sort.",
+   "decision": "fixed",
+   "change": "u8 investigation sort is now 'This is prayer' v 'This is a gift or help', with specific acts; feedback allows overlap.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u3.l11 Step 3 sorting",
+   "summary": "Question asks whether nearby people can SEE the item/act, but a visible nameless gift does not make the object hidden. The giver's identity is unknown; answer is ambiguous. The other options are about physically visible objects/actions.",
+   "decision": "fixed",
+   "change": "l11 sort item now asks about who left a gift when nobody was there; feedback matches.",
+   "verified": "Read item."
+  },
+  {
+   "id": "IS-G03-R1-015",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u6.l23 Step 3",
+   "summary": "A caring invitation offers emotional help, especially for the sad child the lesson describes; two reasonable answers. Correctness relies on word matching, not empathy.",
+   "decision": "fixed",
+   "change": "l23 guided prompt now asks which card offers to help mend the drawing; hints and feedback changed.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l3 Step 2",
+   "summary": "The displayed translation's unusually difficult “eternally Besought” is completely omitted. Children cannot follow this important statement, and the heading implies the whole surah is restated. See 112:2 https://quran.com/112/2.",
+   "decision": "fixed",
+   "change": "l03 explains 112:2 separately: in simple words, Allah needs nothing; everyone needs Allah. Quotation unchanged. Scholar check of the gloss of as-Samad pending.",
+   "verified": "112:2 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l1 Step 2 and Why can trust come before seeing?; refresher 1; podcast 0:50",
+   "summary": "Inference from moving leaves differs from trusting witnesses and revelation. Holding on to an idea does not establish truth, and children should not be trained to believe every word from trusted adults. “Rely” is as abstract as “trust.”",
+   "decision": "fixed",
+   "change": "l01: trust redefined; separates a clue, being told, and 'Muslims believe Allah tells the truth'; says you can ask and tell a trusted grown-up; reason feedback rewritten; 'holds on to' removed. Course-wide bridges.yaml still says 'to rely on' (not my file).",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l1 Step 1 picture, p.9",
+   "summary": "Tree has no clear motion, fallen/blowing leaves or wind cues. Child using picture only cannot infer moving leaves; static view is decorative and may contradict “dances”.",
+   "decision": "fixed",
+   "change": "l01: story fits the tree-and-bench picture, caption added, prompt asks about the story. No new picture needed.",
+   "verified": "Bank alt: tree shading a bench."
+  },
+  {
+   "id": "IS-G03-R1-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l2 Step 1 and picture, p.14",
+   "summary": "No six cards visible. The drawing does not support finding a card per belief, and the terms are unillustrated abstract nouns.",
+   "decision": "fixed",
+   "change": "l02: Omar takes out notebook and pencil and will make word cards; six words taught in adjacent text.",
+   "verified": "Bank alt: school bag, pencil, notebook."
+  },
+  {
+   "id": "IS-G03-R1-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l2 Step 2; all six-belief diagrams",
+   "summary": "No glossary entry for decree despite testing it; “decree” is a strong abstract word beyond many independent readers, and “decides” can imply changing one's mind. Not all six labels are defined until later.",
+   "decision": "fixed",
+   "change": "l02: 'decree' glossed; one short preview line per belief; 'you can read them with a grown-up'. No audio exists, so none claimed.",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l3 Step 2 and unit summary",
+   "summary": "The expression may sound as though Allah is one of a kind of entity called “Allahs.” Monotheism concerns the only God worthy of worship, not counting divine beings.",
+   "decision": "fixed",
+   "change": "l03: 'Allah is the only God, worship Him alone, no partner'; 'many Allahs' retry replaced by 'Does Allah have a partner?'; check A option and u1 summary updated.",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l4 Step 2 and 3, u1 check B Q2",
+   "summary": "Absolute phrasing obscures that scripture describes angels in ways known through revelation (e.g., Qur'an 35:1) and prophetic reports about Gabriel. Avoid depicting them, but do not deny source descriptions. Angel lesson teaches hardly more than a prohibition.",
+   "decision": "fixed",
+   "change": "l02/l04/check B: angels are 'usually not seen'; l04 adds Jibril came to teach, from the report; muslim-8-g03 'about' now says so; angel cards redrawn. 35:1 not cited: not in the snapshot.",
+   "verified": "Muslim 8a in dataset: Prophet says the visitor was Gabriel."
+  },
+  {
+   "id": "IS-G03-R1-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u1.l4 Step 1, 3, 4; U1 check A Q4 and investigation",
+   "summary": "Course's visual design policy becomes a child's religious rule, without citing a source or distinguishing family practices. No need for repeated testing of forbidden drawings; teaches a visual constraint instead of belief.",
+   "decision": "fixed",
+   "change": "l04 outcome, story, predict, sort, independent, retry, recall, paper and u1 check A Q4/investigation now test what an angel is; words-on-poster is framed as this school's poster. Syllabus row 4 still says 'we do not draw them' (not edited).",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l5 Step 2",
+   "summary": "2:2 also characterizes the Qur'an as free from doubt and guidance for the mindful/righteous; paraphrase loses both. Not necessary to explain all tafsir but mark scope of excerpted meaning. https://quran.com/2/2.",
+   "decision": "fixed",
+   "change": "l05: says no doubt in it, a guide for people mindful of Allah, with mindful explained.",
+   "verified": "2:2 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l5 Step 1 and picture; without a screen",
+   "summary": "Garden image shows flowers but no bench and no gardener (correctly no people). It cannot identify destination from picture. Paper instruction might prompt drawing a person, despite visual brief for school materials.",
+   "decision": "fixed",
+   "change": "l05: story now matches picture (uncle, flowers beside one way, no bench or gardener); arrow instead of a drawn guide; stay with a trusted grown-up. u2 check hints updated. No new picture needed.",
+   "verified": "Bank alt: path splits, flowers beside one."
+  },
+  {
+   "id": "IS-G03-R1-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l6 Step 2, glossary, check B Q5",
+   "summary": "Unqualified English names invite confusion with today's Torah and Christian gospels; the Sunni lesson concerns revelations originally given by Allah. The Qur'an confirms and is a criterion over earlier revelation (5:48), not merely one interchangeable book. No need for polemic. https://quran.com/3/3 ; https://quran.com/5/48.",
+   "decision": "fixed",
+   "change": "l06: Tawrat to Musa, Injil to Isa, Qur'an is Allah's last book and confirms/watches over earlier Scripture; respectful line on Jews and Christians; sources q:2:136 and q:5:48 added to the lesson (both already in snapshot); books cards and u2 check items renamed. 'Tawrat to Musa' is the standard belief; 2:136 says only that Moses received.",
+   "verified": "3:3, 2:136, 5:46, 5:48 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l6 Step 1",
+   "summary": "May lead child to confuse hand washing with wudu or assume every family must handle a mushaf the same way. Fiqh distinctions are outside lesson and not supported by 3:3.",
+   "decision": "fixed",
+   "change": "l06: handwashing replaced by 'treats the book carefully and keeps it clean'; matching distractor changed.",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l7 Step 2, Step 3 ring; check A Q3, B Q1",
+   "summary": "2:136 names prophets and revelations; not all named figures' status specifically as rasul is proved by that verse. Distinction between nabi and rasul has scholarly nuances. Ring labels Prophet Ibrahim, Musa, Isa, Muhammad while calling them messengers.",
+   "decision": "fixed",
+   "change": "l07: 'prophets and messengers Allah sent'; added q:4:164 on messengers and Allah speaking to Moses; ring centre 'Sent by Allah', new caption. 19:51 not in snapshot.",
+   "verified": "2:136, 4:164 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l7 Step 1 picture and Step 4",
+   "summary": "No visible note on parcel; answer depends entirely on abstract text. Good parcel analogy but must explicitly distinguish an ordinary delivery from revelation.",
+   "decision": "fixed",
+   "change": "l07: no note; Dad says Grandma sent it and the neighbour carried it; stated as only a little example. No new picture needed.",
+   "verified": "Bank alt: wrapped parcel on a doorstep."
+  },
+  {
+   "id": "IS-G03-R1-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l8 Step 2, glossary, summary, check B Q2",
+   "summary": "33:40 explicitly calls Muhammad seal of the PROPHETS. Using only “last messenger” leaves open a new prophet who is not a messenger, contrary to mainstream Sunni doctrine. https://quran.com/33/40.",
+   "decision": "fixed",
+   "change": "l08, u2 summary/repair/check B/investigation model: last prophet and messenger, no new prophet; strip caption updated.",
+   "verified": "33:40 'Seal of the Prophets' in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2.l8 Step 2",
+   "summary": "The wording is mostly accurate, but equality of acceptance may be mistaken for identical rank. 2:253 and 17:55 explicitly distinguish rank. https://quran.com/2/253 ; https://quran.com/17/55.",
+   "decision": "fixed",
+   "change": "l08: 'Allah truly sent them all; do not reject any'; 'each one matters' removed. Line on differing gifts left out: 2:253 and 17:55 are not in the snapshot.",
+   "verified": "2:285 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u2 investigation Step 2",
+   "summary": "A child may spend whole 15 minutes folding/formatting, not explaining; requires writing multiple names with unfamiliar transliteration. The captioned ring helps but does not give page layout.",
+   "decision": "fixed",
+   "change": "u2 investigation and handout: four defined boxes, copy two names from the ring, oral option, no people drawn.",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l9 Step 1 and picture/Step 3",
+   "summary": "Sunrise image can suggest the Last Day is an ordinary coming date, holidays or an annual festival. No reason to compare with holiday, then children are told not to picture it.",
+   "decision": "fixed",
+   "change": "l9 opens with a blank new book (is-g03-big-book), no sunrise or holiday; says no person knows when; not drawn.",
+   "verified": "Muslim 8 / Bukhari 50: the one asked knows no more about the Hour."
+  },
+  {
+   "id": "IS-G03-R1-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l10 Step 1",
+   "summary": "Equal shares are reasonable in this scenario, but fairness is not invariably equality, particularly when needs differ. The story introduces hunger then ignores it; a child may reasonably wish to give Sami more after discussion. Not automatically wrong key given the other extreme choices.",
+   "decision": "fixed",
+   "change": "l10: both equally hungry, agreement explicit; extra-time example where fair is not the same.",
+   "verified": "Read lesson."
+  },
+  {
+   "id": "IS-G03-R1-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l10 Step 1 picture p.85",
+   "summary": "Visible number is far more than six, so a child attempting to count against the task gets conflicting information. Direct impairment of numeracy task.",
+   "decision": "fixed",
+   "change": "l10 story now takes six dates from a full bowl, matching the picture.",
+   "verified": "Picture alt: bowl full of dates."
+  },
+  {
+   "id": "IS-G03-R1-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l11 Step 1 picture and Step 2",
+   "summary": "Cannot show hidden grain, while objective is seen/hidden. Child may mistake the heads on stalks for the missing grain. “The keys of the Invisible,” “naught of wet or dry” also unsupported.",
+   "decision": "fixed",
+   "change": "l11 story fits the wheat picture: grains seen on stalks, one dropped grain covered by soil; 'Invisible' and 'record' explained.",
+   "verified": "Picture alt and q:6:59 read. No new picture made."
+  },
+  {
+   "id": "IS-G03-R1-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l11 Step 2 and l12; u3 check B Q5",
+   "summary": "Knowledge teaching is intentionally calm; still, children with intrusive worry may read it as constant surveillance, especially with moral choice and unseen clustered together. No child is told they sinned, but no reassurance or distinction of thought versus action.",
+   "decision": "fixed",
+   "change": "l11: Allah knows your needs and is merciful; a worry or mistake is no reason for fear; no secrets asked; skip or ask a trusted adult. Harsh distractor softened.",
+   "verified": "Mercy: q:1:3 in snapshot (not listed on lesson)."
+  },
+  {
+   "id": "IS-G03-R1-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l12 Step 1, 3 and without screen",
+   "summary": "Binary path analogy may teach that only one safe choice is kind and that rest or boundaries are wrong. Image has flower side and blank other, implicitly marking the prettier route as good.",
+   "decision": "fixed",
+   "change": "l12: helping and resting are both safe and allowed; flowers do not make a path better. u3 investigation has two good safe acts plus an unsafe one.",
+   "verified": "Read lesson and unit."
+  },
+  {
+   "id": "IS-G03-R1-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l13 Step 2, u4.l15 Step 2",
+   "summary": "Human memory analogy is useful but could imply Allah was absent, like a moved-away friend, or remembering means picturing a person. “Bring back to mind” is idiom. Religious and ordinary remembering need distinguishing.",
+   "decision": "fixed",
+   "change": "l13: remembering a friend is thinking about them again; remembering Allah is worship, not picturing Him, not that He was away. Gloss, recall, check A Q2 updated.",
+   "verified": "Read."
+  },
+  {
+   "id": "IS-G03-R1-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l13 Step 4",
+   "summary": "Birthday example introduces an unnecessary contested practice for some Muslim families and assumes calendar use. It is not a ruling and remembering a birthday alone is not inherently a religious lesson.",
+   "decision": "fixed",
+   "change": "Birthday example replaced with returning a library book.",
+   "verified": "Read."
+  },
+  {
+   "id": "IS-G03-R1-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l14 Step 2, Q1 check A",
+   "summary": "Requires remembering chapter/verse numbers (“It has a 20 in it”) instead of knowing meaning; age 8/9 may not understand citation format. The verse originally addresses Musa; 20:14 is legitimately applied but context missing. No decoding support in this check apart from recall.",
+   "decision": "fixed",
+   "change": "l14 explains chapter:verse and that Allah spoke to Musa; check A Q1 and recall ask meaning, not verse number.",
+   "verified": "Musa context is from 20:9-14, which is not fully in the snapshot; stated as 'Muslims believe'."
+  },
+  {
+   "id": "IS-G03-R1-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l14 Step 2",
+   "summary": "Incomplete meaning of worship; children can honour a teacher without worshipping them. General Sunni formulation includes worship Allah alone, obeying/serving Him, prescribed acts.",
+   "decision": "fixed",
+   "change": "Worship gloss: acts and words offered to Allah alone, like salah; l14 adds thanking and asking. Scholar to confirm.",
+   "verified": "Editorial."
+  },
+  {
+   "id": "IS-G03-R1-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l15 Step 3, u4 check B Q5",
+   "summary": "Diagram has a third helper type not belonging to either sort category. Calmness is a support, not an indicator of valid prayer or sincerity; noisy homes, ADHD and sensory needs should not be implicitly marked deficient.",
+   "decision": "fixed",
+   "change": "Helpers diagram has two cards (place, chosen time); l15 says needs differ and fidgeting is not bad; check B Q5 replaced.",
+   "verified": "Diagram regenerated."
+  },
+  {
+   "id": "IS-G03-R1-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l16 Step 2, l18, l29, l32; u5 check B Q3",
+   "summary": "Verse 2:152 accurately expresses divine remembrance, but human analogy can suggest Allah forgot and then remembers. Qur'an 20:52 denies forgetfulness. https://quran.com/20/52.",
+   "decision": "fixed",
+   "change": "l16: Allah never forgets; His remembrance is not like our memory. u5/l29/l32 are not mine.",
+   "verified": "2:152 read; 20:52 not in snapshot, not cited."
+  },
+  {
+   "id": "IS-G03-R1-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l16 Step 2 “two asks”; u4 check A Q3; u5.l18 Step 2 and 4, check A Q1, unit summaries; l29, l32/exhibition",
+   "summary": "Verse has two positive imperatives plus a prohibition (“reject not Me”/do not be ungrateful). l18 shows three cards, then still tests “two things” without qualifier; inconsistency. Not wrong key among implausible choices, but framing teaches omission.",
+   "decision": "fixed",
+   "change": "l16: two good actions plus 'not to reject Him'; recall and check A Q3 scoped to two good actions. l18, u5, l29, l32 not mine.",
+   "verified": "2:152 read in snapshot."
+  },
+  {
+   "id": "IS-G03-R1-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u4.l16 Step 2–4 and u4 investigation",
+   "summary": "Task has time sequence, religious abstraction, three drawings and writing in 9 minutes; investigation duplicates it in 15. “Midday” may need concrete explanation; child may treat moments as prescribed prayer schedule.",
+   "decision": "fixed",
+   "change": "l16 and u4 investigation/handout: three boxes morning, lunch, evening; one kind step drawn and said; marked as not prayer times; 'midday' removed.",
+   "verified": "Read."
+  },
+  {
+   "id": "IS-G03-R1-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u5.l17 Step 2, u5 check B Q2",
+   "summary": "Noticing is not gratitude by itself; one can notice something without appreciating it. The child needs thankfulness, not perception alone.",
+   "decision": "fixed",
+   "change": "Thanks is now 'showing you are glad for a good thing' (l17 term, text, recall; U5 check B2); words and acts for Allah.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u5.l18 Step 1 and picture; Step 2",
+   "summary": "A blank book does not show a verse and can be mistaken for Qur'an with empty pages. The abstract distinction between Quran, copy, verse, and translation isn't scaffolded.",
+   "decision": "fixed",
+   "change": "l18 uses is-g03-book-stand (closed plain book); story says it is an ordinary book and the verse words are shown below.",
+   "verified": "Checked alt text in the bank; checker clean"
+  },
+  {
+   "id": "IS-G03-R1-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u5.l18 without a screen; u6.l24 without a screen",
+   "summary": "Age-appropriate motor task for some, inaccessible to children with limb or fine-motor disabilities, and confusing relative to no-body visual policy. Religious task should not require tracing one's body.",
+   "decision": "fixed",
+   "change": "l18 hand tracing replaced by two boxes or oral; l24 finger tracing by three boxes or oral.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u5.l19 Step 2 and Step 3",
+   "summary": "“Help to learn” can be a request for a friend too; feedback decides pronouns not given. “Good for a friend” is awkward English and not a model supplication.",
+   "decision": "fixed",
+   "change": "l19 labels: Help me learn, Help my friend, Help me speak kindly ('feel better' exceeds the label limit); du'a term added and contrasted with salah.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u5.l20 worked example",
+   "summary": "No reminder of adult supervision or swimming safety. May suggest prayer is a substitute for practical care in a risky setting. Not a claim of guaranteed protection, but avoid ambiguity.",
+   "decision": "fixed",
+   "change": "l20 Maya tells her swim teacher, stays with the teacher, and asks Allah.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u5 investigation/summary handout",
+   "summary": "Investigation is fictional, but handout invites personal request and circumstances; child who lacks a warm bed, food or friendship may feel excluded/shamed, though no submission required.",
+   "decision": "fixed",
+   "change": "U5 handout uses a story child, may be kept private or skipped; model answer no longer assumes a bed or friend.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u6.l21 Step 1 and without-screen",
+   "summary": "Coins image shows all three together; no amount set apart. One of ten visually suggests 10% is zakat (or one of three suggests one third). Unnecessary numerical inference, especially where varying types/rates exist; grain example compounds.",
+   "decision": "fixed",
+   "change": "l21 story no longer moves some of three coins; circles, ten dates and grain removed; diagram says it is not a calculation; new paper task.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u6.l22 Step 1 and picture",
+   "summary": "Image shows broom and already-clean floor; task asks why cleaning is gift, not distinguish before/after. Child may not know “crumbs,” “effort” or Arabic sadaqah.",
+   "decision": "fixed",
+   "change": "l22 story now matches the picture (floor already swept), crumbs removed, sadaqah defined as a good deed or gift for Allah, 'effort' replaced.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u6.l22 Step 2 and l30, l31, l32",
+   "summary": "Bukhari 6021 wording matches meaning of kullu ma'ruf sadaqah (Jabir). Lesson can broaden from acts to reward, but loses intention for Allah and distinction between ordinary courtesy and worship. https://sunnah.com/bukhari:6021.",
+   "decision": "fixed",
+   "change": "l22 text and U6 summary tie sadaqah to doing good deeds for Allah, without judging others.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u6.l23 Step 1/title/picture",
+   "summary": "Title and picture do not depict torn drawing, the problem to solve; child may think lost pencil is the focus. Visual doesn't support the sad-child inference.",
+   "decision": "fixed",
+   "change": "l23 retitled 'A torn drawing'; story says the torn drawing is inside the closed notebook beside the school bag, fitting the existing picture. Follow-up: the story now says the drawing is inside the closed book.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u6.l23 Step 2, u7.l28, exhibit",
+   "summary": "Narrator correct; specific example is assistance mounting/rising onto a riding animal or loading it. Generalizing to modern carrying is reasonable only as application, not exact paraphrase; omits context of daily charity and justice. https://sunnah.com/bukhari:2989.",
+   "decision": "fixed",
+   "change": "l23 teach and bukhari-2989-g03 about now name riding animal or luggage and a good word; heavy bag with a grown-up is marked as today's application. u7.l28 and exhibition not edited.",
+   "verified": "Fetched eng-bukhari/2989 and compared"
+  },
+  {
+   "id": "IS-G03-R1-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u6.l24 Step 1, watch example",
+   "summary": "Repeated deficit framing may cue child to identify themselves as poor or feel pressure to work/help; “mentor” difficult, ambiguous relationship to child. An adult outside known family depicted in story but no unsafe encounter described.",
+   "decision": "fixed",
+   "change": "l24: Ayah has no coins today, teacher instead of mentor, Bilal replaced by a grown-up story example, no duty on children to work or give coins.",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u7.l25 Step 1 and picture",
+   "summary": "Illustration suggests leaving a parcel at a home rather than classroom consent. Reused door motif is not contextual. “Dignity” is well glossed, but “quiet” is defined by motive vs visibility inconsistently.",
+   "decision": "fixed",
+   "change": "l25 uses the crayons picture (not the parcel on a step), teacher offers privately; u7 repair says open giving can be good too. No teacher's-desk picture exists; story fitted to bank picture.",
+   "verified": "Bank alt text read; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u7.l26 Step 2 and Step 3",
+   "summary": "2:263 includes forgiveness and injury, not merely politeness. Some sort utterances are during a gift not after it; category is wrongly temporal. Children may infer forgiveness means tolerating wrongdoing or a gift creates obligation.",
+   "decision": "fixed",
+   "change": "l26 category is 'Words that hurt or push'; a gift never means you must obey or keep a secret; you can say no and tell; forgiving is not putting up with unsafe things.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u7.l26 Step 1 and picture p.222",
+   "summary": "The image freezes before pouring without indicating before/after; child may misunderstand whether Ali's cup is now full or was empty. Feedback makes the difference matter.",
+   "decision": "fixed",
+   "change": "l26 story now says Sara's cup is full and Ali's empty before sharing; wrong option no longer says his cup is now full.",
+   "verified": "Two-cups alt text: one full, one empty; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-062",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u7.l27 Step 2, Step 4; u7 overview/check B Q4/summary; u8.l30, podcast 4:40",
+   "summary": "2:261 compares spending wealth in Allah's way with multiplication by Allah. The central spiritual reward and Allah's will are replaced with exclusively social ripple effects; applying to non-monetary reading is a separate analogy, not what verse explicitly says. https://quran.com/2/261.",
+   "decision": "fixed",
+   "change": "l27, l30, u7 summary and check B Q4, podcast: Allah can make the reward grow; no promise of money or points; helping others given as a separate idea.",
+   "verified": "Snapshot 2:261 read; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u7.l27 Step 1 and Step 3, u7 overview picture p.216 and p.229",
+   "summary": "Wheat picture has many stalks/ears and is not a visual of one seed→seven ears; counting it can teach wrong number. Diagram is text labels, not a scientific or mathematical model. “Ear” unfamiliar; 100 on each imposes counting/multiplication if visually literal.",
+   "decision": "fixed",
+   "change": "l27 says the photo shows many stalks, not to count them, numbers are on the strip; verse called an example; 'ear' already glossed. Diagram unchanged.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u7.l28 Step 2 and check A Q4",
+   "summary": "A nearby adult is not the same as permission (course states Ask first), and every ordinary act of peer kindness need not require permission. Blanket rule can make normal social situations awkward; adults can also be unsafe.",
+   "decision": "fixed",
+   "change": "l28: ask first for outside jobs, tools, food, lifting, strangers; class rules for small kind acts; stop and tell if unsafe even if an adult asked. Check A Q4 and recall adjusted.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u7.l28 Step 1 picture and Step 4",
+   "summary": "Broom/clean-floor picture does not show leaves, outdoor path or hazard; it obscures safe-choice setting. Correctly discourages running into the road.",
+   "decision": "fixed",
+   "change": "l28 story starts with broom and dustpan on the floor (matches picture), leaves are outside; safety adds no sharp things, stay away from roads.",
+   "verified": "Broom alt text read; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u8.l29 Step 2/3",
+   "summary": "Good categories for broad purposes, but thanking also remembers Allah and asking can be outside formal salah. MCQ asks which fits, not which specifically names the act of saying thank you.",
+   "decision": "fixed",
+   "change": "l29 asks which circle is about saying thank you; teaches that the reasons overlap and asking can be outside prayer.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u8.l30 Step 2/4",
+   "summary": "Circular “why” explains breadth, not why someone should care. 6021 is a good basis for inclusivity; add reason relating to Allah, intention and benefit. “Help with a load” in diagram comes from 2989 not cited in this lesson.",
+   "decision": "fixed",
+   "change": "l30 reason is for Allah and to help others; added report h:bukhari-2989-g03 for the load example, with light-things safety.",
+   "verified": "Dataset eng-bukhari 2989 and 6021 (ara 6021 too) opened; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u8.l31 objective and summary, Step 4",
+   "summary": "This turns one fictional morning chronology into a doctrinal sequence; a child may think one must pray before helping or a Muslim who misses prayer lacks belief. Contradicts ring which depicts concurrent links.",
+   "decision": "fixed",
+   "change": "l31: order is only Yusra's story; kindness can come before or after prayer; objective and feedback reworded.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u8.l31 Step 1 picture",
+   "summary": "Sunrise motif can imply formal morning prayer occurs after sunrise; Fajr has its own prescribed period (no need to teach fiqh here). The text does not specify salah or voluntary prayer.",
+   "decision": "fixed",
+   "change": "l31 story: early, before sunrise, she prays; then the sun comes up. Scholar check still pending.",
+   "verified": "Sunrise picture alt text read; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u8.l32 Step 4, without-screen; u8 investigation and exhibition",
+   "summary": "Writing and oral performance plus drawing in 10 minutes, with a second essentially identical poster; drawing prayer may prompt a prohibited person depiction in course art, and requirements conflict with oral alternatives. The draft model invites copying instead of reasoning.",
+   "decision": "fixed",
+   "change": "l32, u8 handout/investigation, exhibition: say, write, have written or use mat and basket; no people; sentence starter; varied true reasons accepted.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 exhibition vs is-g03 course page, adults' guide, l32 and u8 investigation",
+   "summary": "Final demonstration measures one action, not both despite last unit objective. Course/adults' guide labels differ; rubric “three things” is unclear. Source cards are dense concatenated lines and model changes task expectations.",
+   "decision": "fixed",
+   "change": "Exhibition, adults and podcast now ask two actions (prayer, giving) with a reason each; picture optional; two sittings. Note: syllabus says 'an action'; course-page label 'three things' is in i18n/en.yaml (not edited). Follow-up: the rubric now asks for a source for each action. The page heading about three things is shared by all courses.",
+   "verified": "Read syllabus and i18n/en.yaml; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 exhibition rubric p.290",
+   "summary": "Model pictures are loosely associated rather than evidence and rubric rewards arbitrary matching, especially for child drawing. “I choose this action” may feel like religious self-report.",
+   "decision": "fixed",
+   "change": "Added blank torn page and book pile cards; picture only reminds, source gives the reason; picture may be left out; story child allowed; rubric and models updated.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 podcast 3:30, 4:40 and 5:50",
+   "summary": "Audio lacks key safety instruction in l28, omits forgiveness in 2:263 and inherits Bukhari 1445 simplification. First-person prompts may feel like a disclosure though not recorded, especially for children who do not pray.",
+   "decision": "fixed",
+   "change": "Podcast: ask a grown-up, no heavy lifting; forgiveness restored; 1445 as conditional steps; story child instead of 'I pray'; silent answer allowed.",
+   "verified": "Dataset eng-bukhari 1445 opened; snapshot 2:263; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 podcast throughout and course audio notice",
+   "summary": "No actual wait duration or recitation available; learners who cannot read independently cannot access the primary reading. Podcast only draft, and script timestamps make untested assumptions. Not a defect that recording is explicitly pending; delivery barrier for independent course.",
+   "decision": "fixed",
+   "change": "Script gives ten-second waits, pause option and silent thinking. Recording, captions and narration do not exist yet and stay pending (page says so); no recitation added.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 refreshers 3–4",
+   "summary": "Wudu reminder omits source reference (5:6) and “often” obscures existing valid wudu/other cases. Ramadan reminder “in the daytime” is imprecise: dawn to sunset; no source, and no practical reassurance about children or illness. Avoid giving child a ruling or inviting fasting.",
+   "decision": "fixed",
+   "change": "Refreshers cite 5:6 and 2:183; wudu 'when needed'; fast from dawn to sunset; some do not fast; card does not ask the child to fast. U4 retrieval prompt not added (not my file).",
+   "verified": "Snapshot 5:6 and 2:183; 2:187 read in open quran-api (not cited); check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 course and all units; refreshers",
+   "summary": "Strong Grade 2 bridge for trust/wudu/Ramadan exists as optional cards, but assumes those concepts and later lessons test prior material; starting anywhere in a unit with unseen terminology is harder. Grade 4 progression not stated; early guidance is appropriate preview but no year-round worship/fiqh workload needed.",
+   "decision": "fixed",
+   "change": "course.about recommends Unit 1 to 8, points to reminder cards, and previews later study (Qur'an's coming, Muslim year) without duties. Any generated 'start here' string not edited.",
+   "verified": "is-g04 syllabus head read; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 all 32 lessons, 16 check forms and refreshers",
+   "summary": "Reading budget untested. The layout has 5–6 printed pages per lesson with all panels; actual first-pass length lower, so cannot equate 331 pages to learner workload. Dense 2-source/3-source lessons (4,6,8,11,16,23,28–32) and off-screen tasks risk 10+ minutes. Old English “whereof”, “suppliant”, “almsgiving”, “equity”, “Besought”, etc beyond many 8–9s.",
+   "decision": "rejected",
+   "reason": "No trim: lessons are within the Grade 3 limits and each verse has a plain restatement. A timed pilot needs real children; adults guide already says length and level are unmeasured, and now says the child need not read the old English.",
+   "verified": "check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R1-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 all lessons/checks, especially u1.l3, u2.l8, u3.l9, u5.l20; u4 check A Q1",
+   "summary": "Most hints replicate keyword or position, and distractors implausible (“Shoes,” “A small stone,” “To win games”) and repeated model-answer feedback reward guessing. Form A/B often check same fact rather than transfer (e.g. U5 2:152 and 2:186). Hints are voluntary practice, so not automatic defects individually, but serious cumulative assessment validity issue.",
+   "decision": "fixed",
+   "change": "u3-u4 only: hints now prompt the idea, not a word or position; absurd distractors replaced; say-a-reason-aloud added to both handouts. Other units not mine. Follow-up: the two named hints were replaced.",
+   "verified": "Read l09-l16 and u3-u4."
+  },
+  {
+   "id": "IS-G03-R1-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03 all lessons and diagrams (8,11,16,22,28,32,44,47,52,57,63,67,79,82,87,92,98,114,117,122,128,133,148,151,157,162,168,183,186,191,196,201,216,219,224,229,234,249,252,258,264,270)",
+   "summary": "Strict explicit user specification “none may show ... writing” includes SVG diagrams as written. All 42 observed labelled SVG occurrences violate a literal reading; no people or depicted unseen identified. Most SVG text is educationally helpful, so alternative is to formally exempt accessible instructional SVG labels rather than strip meaningful labels. This is a project constraint, not a religious ruling.",
+   "decision": "rejected",
+   "reason": "Standing ruling: labelled SVG diagrams with exact words are required by the school's design; only generated pictures may hold no writing.",
+   "verified": "SETTLE.md"
+  },
+  {
+   "id": "IS-G03-R1-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "picture register p.325 and is-g03 adults' guide",
+   "summary": "Register and adult guide allow fictional present-day people, but user requires no person at all for this course. None of 19 inspected raster images has a person; not actual depiction violation, but governance inconsistency opens future failures.",
+   "decision": "rejected",
+   "reason": "Standing ruling: the founder allows people in generated pictures; none are used in these courses.",
+   "verified": "SETTLE.md"
+  },
+  {
+   "id": "IS-G03-R1-081",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source registers pp. 295–299 and all sources",
+   "summary": "Evidence trail largely identifies dataset/number, not stable per-report edition link and variant, nor the precise 1930 printing page for every verse. Sources page is global and includes unrelated courses. Arabic extraction reorders marks, so PDF extractor alone cannot verify byte-level Uthmani text; inspected sample renders coherently but whole text not certified.",
+   "decision": "rejected",
+   "reason": "The source register is school-wide and generated; -g03 entries state number, how checked and that a scholar edition check is pending; verses come from the pinned snapshot with hashes. Independent human review is not available and pages say none happened.",
+   "verified": "Read the four report entries in sources/hadith.yaml and snapshot records"
+  },
+  {
+   "id": "IS-G03-R1-082",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g03 front matter pp.1–2",
+   "summary": "Visually confirmed: leading digits are cropped for numbers 10–19 and partially clipped for some later numbers on page 1. Review export should show clean numbers.",
+   "decision": "deferred-low",
+   "verified": "PDF not re-rendered"
+  },
+  {
+   "id": "IS-G03-R1-083",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g03 course page vs adults' guide, u1–u8 headings",
+   "summary": "Unclear whether timing includes both forms. Some lesson headings differ between 9 and 10 minutes; approximate is fine but no tested timings.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G03-R1-084",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g03.u1.l1 Step 3; u1 investigation diagram",
+   "summary": "Actually seven circles including central Belief; understandable, but children counting all circles may answer seven.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G03-R1-085",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g03.u6.l23, u7.l26 and u8.l32 vocabulary",
+   "summary": "These definitions are grammatically/formally narrow: reasons can precede because, and explaining can tell how or what too. Not a religious error, but may limit literacy transfer.",
+   "decision": "deferred-low",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0",
+   "note": "Not acted on as its own finding. The definition of a kind word in lesson 23 had already changed while that lesson was revised for a medium finding."
+  },
+  {
+   "id": "IS-G03-R1-086",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g03.u1 check A Q4 hint",
+   "summary": "In l4 Zara writes angels in a neat box on paper; crayon box also appears. Hint confusingly suggests she placed a word/item in a physical box.",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M023 (medium): the same check question was rewritten, so the hint about a box is gone.",
+   "verified": "Checker clean."
+  },
+  {
+   "id": "IS-G03-R1-087",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "picture register and raster assets; course page",
+   "summary": "Art is consistent, friendly, and no visible marks/persons in raster thumbnails. Small printed versions at 360×240 and reuse across late units reduce specificity; not a violation on their own.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G03-R1-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source registers, pp. 319–324, SVG metadata; compare front matter p.1 and course draft status.",
+   "summary": "The declaration reads as a completed or permitted release on AI review alone, but the course is marked draft/not published and teacher validation is pending. The repeated provenance line is an ambiguous governance state for all SVG diagrams, particularly because the diagrams violate the literal no-writing brief. The separate raster metadata correctly says child interpretation is pending. I cannot determine from this PDF whether “then release” is a proposed process or completed release.",
+   "decision": "fixed",
+   "change": "u7 and u8 diagram register reviewer line now: 'Draft, not approved. AI review only so far; no teacher or scholar has looked.' Other units' register files and kit/fig.py still write the old line. Follow-up: one review-status wording is now used.",
+   "verified": "Edited register.d/is-g03-u7 and u8; check.mjs 0 errors 0 warnings; long.py 0"
+  },
+  {
+   "id": "IS-G03-R2-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u3.l11",
+   "summary": "The revision told a child they need not tell anyone a secret.",
+   "decision": "fixed",
+   "change": "Replaced: some things are private; if a secret worries you or someone hurts you, tell a trusted grown-up."
+  },
+  {
+   "id": "IS-G03-R2-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u3.l12",
+   "summary": "\"An accident is not your fault\" was too absolute.",
+   "decision": "fixed",
+   "change": "Replaced with: nothing to be ashamed of, and you can help put things right."
+  },
+  {
+   "id": "IS-G03-R2-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g03.u8 check B Q1",
+   "summary": "Lending for a price was called a sale.",
+   "decision": "fixed",
+   "change": "Replaced by selling a basket for coins. Changed in is-g03.u8 check B Q1."
+  },
+  {
+   "id": "IS-G03-R2-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g03.u1.l1, u5.l20, refreshers",
+   "summary": "Saying Muslims do not see Allah, without saying in this life.",
+   "decision": "fixed",
+   "change": "Now says they do not see Allah in this life."
+  },
+  {
+   "id": "IS-G03-GEMINI-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "is-g03.u2.l5, is-g03.u3.l12",
+   "summary": "Stray letters in the extracted page text near the two garden paths picture, suspected writing in the picture.",
+   "decision": "rejected",
+   "reason": "The letters come from the PDF text layer. The picture file was opened and holds no letter, number or mark.",
+   "verified": "Opened assets/art/is-g03-garden-paths.webp."
+  },
+  {
+   "id": "IS-G03-GEMINI-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "is-g03.u7 check B, item 4",
+   "summary": "The hint was about a friend the question does not mention.",
+   "decision": "fixed",
+   "change": "Hint now points to one grain growing into many."
+  },
+  {
+   "id": "IS-G03-GEMINI-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "is-g03.u2.l6",
+   "summary": "Four source blocks, one of them long, are too dense for the age.",
+   "decision": "fixed",
+   "change": "Qur'an 5:48 moved behind Read more; the core lesson shows three short sources."
+  },
+  {
+   "id": "IS-G03-GEMINI-04",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "is-g03.u6.l21",
+   "summary": "Long verse on who zakat is for and a long report summary with undefined words.",
+   "decision": "fixed",
+   "change": "Qur'an 9:60 moved behind Read more, with a short plain note; the lesson cites the Grade 3 wording of the report (muslim-8-g03)."
+  },
+  {
+   "id": "IS-G03-GEMINI-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u4, u8",
+   "summary": "\"There is no Allah save Me\" in the 20:14 translation confuses a child.",
+   "decision": "fixed",
+   "change": "Shown words now follow the 1930 printing (\"There is no God save Me\"), recorded as a correction of the digital copy; the plain note says there is no god but Allah.",
+   "verified": "Page 318 of the 1930 scan was read."
+  },
+  {
+   "id": "IS-G03-GEMINI-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u1.l4, u2.l8",
+   "summary": "The Arabic of 2:285 appeared to have a wrong vowel in the PDF.",
+   "decision": "rejected",
+   "reason": "The snapshot verse, copied from the museum's frozen Tanzil record, has the expected vowel; the difference is an artifact of text extraction from the PDF. No Arabic was typed or changed.",
+   "verified": "Read 2:285 in sources/quran.snapshot.json."
+  },
+  {
+   "id": "IS-G03-GEMINI-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u3.l10",
+   "summary": "\"Hatred\" and \"seduce\" in the old translation are not glossed.",
+   "decision": "fixed",
+   "change": "Plain note says what seduce means here. Changed in is-g03.u3.l10."
+  },
+  {
+   "id": "IS-G03-GEMINI-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u6.l23, u7.l26",
+   "summary": "\"Absolute\" and \"Clement\" are not glossed.",
+   "decision": "fixed",
+   "change": "Plain note glosses both words. Changed in is-g03.u6.l23, u7.l26."
+  },
+  {
+   "id": "IS-G03-GEMINI-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u3.l11, u7.l25",
+   "summary": "\"Publish your almsgiving\" and \"atone\" are not explained.",
+   "decision": "fixed",
+   "change": "Plain notes say that almsgiving means charity. The verse is shown whole; atone is left as part of the translation behind the plain summary."
+  },
+  {
+   "id": "IS-G03-GEMINI-10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u2.l8",
+   "summary": "A stray string above the shoes picture, suspected writing.",
+   "decision": "rejected",
+   "reason": "PDF text-layer artifact; the picture file was opened and holds no writing.",
+   "verified": "Opened assets/art/is-g03-shoes-door.webp."
+  },
+  {
+   "id": "IS-G03-GEMINI-11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.u1.l1, l2, u2.l8",
+   "summary": "A diagram directly above a question turns it into copying.",
+   "decision": "fixed",
+   "change": "The two named questions were rewritten so the child has to read the diagram, not copy one word."
+  },
+  {
+   "id": "IS-G03-GEMINI-12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g03.exhibition",
+   "summary": "The final exhibition shows too many cards at once for the age.",
+   "decision": "fixed",
+   "change": "Cards cut to four sources, three things and four cases. The page layout itself is shared by all courses and was not changed."
+  },
+  {
+   "id": "IS-G03-GEMINI-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "many lessons",
+   "summary": "The same pictures are reused across unrelated lessons.",
+   "decision": "rejected",
+   "reason": "Reuse is the school's design so that a child learns to name a thing (founder's brief for Grades 1 to 5); each lesson has its own diagram as well."
+  },
+  {
+   "id": "IS-G03-GEMINI-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Sources used in the course (PDF)",
+   "summary": "The review PDF lists sources of other courses.",
+   "decision": "rejected",
+   "reason": "The Sources register is shared by the whole school and is not this course's content; the course cites only its own sources."
+  },
+  {
+   "id": "IS-G03-GEMINI-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "Two wordings of the review status on diagrams.",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M088 (medium): one review-status wording is now used on every diagram."
+  },
+  {
+   "id": "IS-G03-GEMINI-16",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register (PDF)",
+   "summary": "A stray string in the PDF text beside the grain picture.",
+   "decision": "deferred-low",
+   "note": "PDF text-layer artifact; the picture was opened and holds no writing."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that wrote and revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

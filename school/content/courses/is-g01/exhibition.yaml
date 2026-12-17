@@ -1,0 +1,88 @@
+id: is-g01.exhibition
+title: My thank-you museum
+minutes: 20
+intro: Three little stations, over one or more short sittings. One for thanks. One for help. One for a giving story. Point, say or sign one sentence at each.
+steps:
+  - title: Thanks station.
+    text: Choose one thing to thank Allah for.
+  - title: Help station.
+    text: Choose one safe help. Act it or point.
+  - title: Story station.
+    text: Tell how Lina shared water, with objects.
+cards:
+  sources:
+    - id: src-good-food
+      label: Good food
+      ref: q:2:172
+      prompt: Who do we thank for good food?
+    - id: src-thanks
+      label: Thank Him
+      ref: q:16:114
+      prompt: Name one good food to thank for.
+    - id: src-parents
+      label: Parents
+      ref: q:31:14
+      prompt: Who does this verse ask us to thank?
+    - id: src-five
+      label: Five things
+      ref: h:bukhari-8
+      prompt: Name or point to one of the five.
+  places:
+    - id: place-table
+      label: A table
+      prompt: A place for sharing food.
+      caution: The table is only a place. The kind act is sharing.
+    - id: place-garden
+      label: A garden
+      prompt: A place where plants grow.
+      caution: The garden is a place. Care is what we do there.
+    - id: place-mat
+      label: A clean mat
+      prompt: A clean place for prayer.
+      caution: The mat is a thing. Prayer is what people do.
+  cases:
+    - id: case-water
+      label: A thirsty friend
+      prompt: A friend is hot and has no water.
+    - id: case-spill
+      label: A spilled cup
+      prompt: Cool water is on the table.
+    - id: case-toy
+      label: One ball
+      prompt: Two children want one shared ball.
+    - id: case-help
+      label: A heavy bag
+      prompt: Someone has a heavy bag and wants help.
+example:
+  theme: Thank you
+  source: Qur'an 16:114 asks us to thank Allah.
+  place: A table where food is shared.
+  case: A thirsty friend.
+  link: We thank Allah. We help our friend drink.
+models:
+  - level: clear
+    label: I thank Allah for water. My friend is thirsty.
+    comment: It names a gift and a need.
+  - level: strong
+    label: I thank Allah for water. I ask for a clean cup. My friend can drink too.
+    comment: It shows how the help makes a difference.
+rubric:
+  - criterion: Thanks
+    look: We can think of a gift together.
+    clear: I named or pointed to a gift.
+    strong: I said who I thank for it.
+  - criterion: Kind act
+    look: We can try one with help.
+    clear: I showed one kind act.
+    strong: I said how it helps someone.
+  - criterion: Telling
+    look: We can tell it together.
+    clear: I told one part.
+    strong: I told it first, next, last.
+  - criterion: Trying
+    look: We can try another day.
+    clear: I had a go.
+    strong: I tried again in my way.
+paper: Draw, point or act out. Show thanks, help and the story. Writing is not needed.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

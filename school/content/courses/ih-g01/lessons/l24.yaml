@@ -1,0 +1,144 @@
+id: ih-g01.u6.l4
+unit: ih-g01.u6
+number: 24
+slug: others-went-too
+title: Others went too
+question: Did other people go too?
+outcome:
+  id: ih-g01.u6.o4
+  can: say many Muslims moved
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: together
+    term: together
+    plain: with each other
+sources:
+  - h:bukhari-3905
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Camels walk along a path.
+      - type: figure
+        asset: ih-g01-camels-path
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Did only one person move?
+        options:
+          - id: no-many-moved
+            text: No, many moved
+            correct: true
+            feedback: Yes. Many Muslims moved.
+          - id: yes-only-one
+            text: Yes, only one
+            feedback: Others moved too.
+          - id: no-one-moved
+            text: No one moved
+            feedback: People did move.
+        unsure: Was he the only Muslim?
+        hint: Think of many families.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Many Muslims moved to Madinah. They did not all go at once. Some went first. Later Prophet Muhammad went with Abu Bakr. They started life in a new home. They left old homes behind. It was a big change.
+      - type: gloss
+        term: together
+      - type: source
+        ref: h:bukhari-3905
+        teach: Museum records say many companions moved.
+      - type: example
+        title: Watch how Sami shows it
+        setup: Sami uses three buttons.
+        moves:
+          - label: First
+            text: One button moves.
+          - label: Later
+            text: Two more buttons move.
+      - type: more
+        title: For the grown-up
+        text: Museum records support the history in this lesson.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Where did many Muslims go?
+        options:
+          - id: to-madinah
+            text: To Madinah
+            correct: true
+            feedback: Yes. They went to Madinah.
+            picture: ih-g01-card-madinah
+          - id: to-the-sea
+            text: To the sea
+            feedback: They went to a city.
+            picture: ih-g01-boat
+          - id: to-bed
+            text: To bed
+            feedback: They made a long move.
+            picture: is-g01-bed
+        unsure: Where did he go?
+        hint: Think of palms.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Did they all go at once?
+        options:
+          - id: no-at-different-times
+            text: No, at different times
+            correct: true
+            feedback: Yes. Some went before others.
+          - id: yes-all-on-one-day
+            text: Yes, all on one day
+            feedback: Some went before others.
+          - id: no-one-went-early
+            text: No one went early
+            feedback: Some went before him.
+        unsure: Did some go before?
+        hint: Listen for the word first.
+        retry:
+          prompt: Which happened first?
+          options:
+            - id: some-muslims-moved
+              text: Some Muslims moved
+              correct: true
+              feedback: Yes. Some went before him.
+            - id: all-came-back-home
+              text: All came back home
+              feedback: The story does not say that.
+            - id: the-story-ended
+              text: The story ended
+              feedback: The journey came after.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Move buttons from one card to another.
+        criteria:
+          - I moved some first.
+          - I moved more later.
+recall:
+  - id: ih-g01.u6.l4.r1
+    q: Did others go too?
+    a: Yes, many Muslims.
+  - id: ih-g01.u6.l4.r2
+    q: Where did they go?
+    a: To Madinah.
+paper:
+  title: On paper
+  text: Draw two cities and a path.
+band: 1-2
+adult_note: Many went at different times, before and after him.

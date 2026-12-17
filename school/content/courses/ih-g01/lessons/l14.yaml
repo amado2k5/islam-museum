@@ -1,0 +1,155 @@
+id: ih-g01.u4.l2
+unit: ih-g01.u4
+number: 14
+slug: the-kaabah
+title: The Ka'bah
+question: What is the Ka'bah?
+outcome:
+  id: ih-g01.u4.o2
+  can: say that the Ka'bah is in Makkah
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: kaabah
+    term: Ka'bah
+    plain: a sacred building in Makkah
+sources:
+  - w:museum-records
+  - q:2:125
+  - q:2:144
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A card shows the Ka'bah.
+      - type: figure
+        asset: ih-g01-card-kaaba
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where is the Ka'bah?
+        options:
+          - id: in-makkah
+            text: In Makkah
+            correct: true
+            feedback: Yes. It is in Makkah.
+            picture: ih-g01-card-makkah
+          - id: in-madinah
+            text: In Madinah
+            feedback: It is in Makkah.
+            picture: ih-g01-card-madinah
+          - id: in-a-garden
+            text: In a garden
+            feedback: It is in the city of Makkah.
+            picture: ih-g01-place-garden
+        unsure: Which city did we meet first?
+        hint: Think of the hills card.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The Ka'bah is a sacred building in Makkah. Muslims worship Allah, not the building. In prayer, they face the Ka'bah. Many Muslims visit it. A verse calls this House a safe place. Museum records say it stands in the Sacred Mosque.
+      - type: gloss
+        term: kaabah
+      - type: text
+        text: A verse tells of the House for worship.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Hana tells
+        setup: Hana sees the drawing.
+        moves:
+          - label: Where
+            text: She says it is in Makkah.
+          - label: Who
+            text: She says Muslims worship Allah.
+      - type: more
+        title: For the grown-up
+        text: The verse tells of the House and worship.
+        source: q:2:125
+      - type: more
+        title: For the grown-up
+        text: The verse tells Muslims where to face in prayer.
+        source: q:2:144
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who do Muslims worship?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. Muslims worship Allah alone.
+          - id: the-building
+            text: The building
+            feedback: They face it, and worship Allah.
+          - id: the-hills
+            text: The hills
+            feedback: Muslims worship Allah, not hills.
+        unsure: Who do Muslims pray to?
+        hint: Think of what we heard.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: When Muslims pray, what do they face?
+        options:
+          - id: towards-the-ka-bah
+            text: Towards the Ka'bah
+            correct: true
+            feedback: Yes. They face it to pray.
+          - id: towards-the-sea
+            text: Towards the sea
+            feedback: They face the Ka'bah.
+          - id: towards-the-hills
+            text: Towards the hills
+            feedback: They face the Ka'bah.
+        unsure: Which building did we meet?
+        hint: Think of Hana's drawing.
+        retry:
+          prompt: Which card is in the same city as the Ka'bah?
+          options:
+            - id: the-hills-card
+              text: The hills card
+              correct: true
+              feedback: Yes. That is our Makkah card.
+              picture: ih-g01-card-makkah
+            - id: the-palm-card
+              text: The palm card
+              feedback: That is our Madinah card.
+              picture: ih-g01-card-madinah
+            - id: the-path-card
+              text: The path card
+              feedback: That shows travelling.
+              picture: ih-g01-card-journey
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say where the Ka'bah is.
+        criteria:
+          - I named the Ka'bah.
+          - I named Makkah.
+recall:
+  - id: ih-g01.u4.l2.r1
+    q: Where is the Ka'bah?
+    a: In Makkah.
+  - id: ih-g01.u4.l2.r2
+    q: Who do Muslims worship?
+    a: Allah.
+paper:
+  title: On paper
+  text: Draw hills. Say Ka'bah and Makkah.
+band: 1-2
+adult_note: Say KAA-bah. Muslims worship Allah alone. They face the Ka'bah (2:144). The verse's word sanctuary means a safe place. The Sacred Mosque detail is from museum records.

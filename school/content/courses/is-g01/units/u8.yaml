@@ -1,0 +1,257 @@
+id: is-g01.u8
+number: 8
+slug: unit-8
+title: A giving story
+question: Can I tell a giving story?
+intro: Here is a made-up story. Then you tell it.
+lessons:
+  - is-g01.u8.l1
+  - is-g01.u8.l2
+  - is-g01.u8.l3
+  - is-g01.u8.l4
+likely_error: Only money can be given.
+repair: Help, time or kind words can be gifts.
+summary_points:
+  - A gift can be water, time or help.
+  - A good word is a kind act.
+  - We can tell the story in three parts.
+key_visual: is-g01-story-three
+handout:
+  title: My story cards
+  task: Show what happened first, next and last.
+  needs: Three small cards, or objects.
+investigation:
+  id: is-g01.u8.inv
+  title: Act the story
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: A grown-up sets out a bottle and cups. Act the story with them.
+        - type: figure
+          asset: is-g01-story-three
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Tell what happened first, next, last.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u8.ca
+    title: Check A
+    items:
+      - id: is-g01.u8.ca.1
+        goal: is-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What did Lina have at first?"
+        type: choice
+        prompt: What did Lina have at first?
+        options:
+          - id: a-bottle-of-water
+            text: A bottle of water
+            correct: true
+            feedback: Yes. A big bottle.
+          - id: a-glass-of-milk
+            text: A glass of milk
+            feedback: She had water.
+          - id: a-bowl-of-soup
+            text: A bowl of soup
+            feedback: She had water.
+        unsure: What did Sami need?
+        hint: Think of the start.
+      - id: is-g01.u8.ca.2
+        goal: is-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Glad means what?"
+        type: choice
+        prompt: Glad means what?
+        options:
+          - id: happy-and-pleased
+            text: Happy and pleased
+            correct: true
+            feedback: Yes. Glad is happy.
+          - id: sleepy-and-tired
+            text: Sleepy and tired
+            feedback: Glad means happy.
+          - id: shy-and-quiet
+            text: Shy and quiet
+            feedback: Glad means happy.
+        unsure: How did Sami feel?
+        hint: Think of a smile.
+      - id: is-g01.u8.ca.3
+        goal: is-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which does the report count as charity?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: Which does the report count as charity?
+        options:
+          - id: a-good-word
+            text: A good word
+            correct: true
+            feedback: Yes. A good word.
+          - id: a-loud-shout
+            text: A loud shout
+            feedback: It names a good word.
+          - id: grabbing-a-thing
+            text: Grabbing a thing
+            feedback: It names kind acts.
+        unsure: Hear the line again.
+        hint: Think of speaking.
+      - id: is-g01.u8.ca.4
+        goal: is-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A friend has no crayon. You have two."
+        type: choice
+        prompt: A friend has no crayon. You have two.
+        options:
+          - id: offer-one-if-you-wish
+            text: Offer one, if you wish
+            correct: true
+            feedback: Yes. Sharing is kind.
+          - id: keep-both-and-say-nothing
+            text: Keep both and say nothing
+            feedback: Offering one is kind.
+          - id: snap-one-in-half
+            text: Snap one in half
+            feedback: It may break.
+        unsure: What did Lina do?
+        hint: What helps them?
+      - id: is-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You have no money. Can you still give?"
+        type: choice
+        prompt: You have no money. Can you still give?
+        options:
+          - id: yes-help-or-time
+            text: Yes, help or time
+            correct: true
+            feedback: Yes. Both are gifts.
+          - id: no-only-money-counts
+            text: No, only money counts
+            feedback: Help is a gift.
+          - id: no-only-toys-count
+            text: No, only toys count
+            feedback: Help is a gift.
+        unsure: Think of Lina.
+        hint: What can hands do?
+  b:
+    id: is-g01.u8.cb
+    title: Check B
+    items:
+      - id: is-g01.u8.cb.1
+        goal: is-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who was thirsty in the story?"
+        type: choice
+        prompt: Who was thirsty in the story?
+        options:
+          - id: sami
+            text: Sami
+            correct: true
+            feedback: Yes. Sami.
+          - id: lina
+            text: Lina
+            feedback: Lina had the water.
+          - id: the-grown-up
+            text: The grown-up
+            feedback: The story says Sami.
+        unsure: Think of the story.
+        hint: Who had none?
+      - id: is-g01.u8.cb.2
+        goal: is-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: A gift is what?"
+        type: choice
+        prompt: A gift is what?
+        options:
+          - id: something-good-given
+            text: Something good given
+            correct: true
+            feedback: Yes. It is given.
+          - id: something-you-take
+            text: Something you take
+            feedback: A gift is given.
+          - id: something-you-must-pay-for
+            text: Something you must pay for
+            feedback: A gift is given.
+        unsure: What did Lina do?
+        hint: Think of giving.
+      - id: is-g01.u8.cb.3
+        goal: is-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Helping lift luggage is called what?"
+        show: h:bukhari-2989
+        type: choice
+        prompt: Helping lift luggage is called what?
+        options:
+          - id: charity
+            text: Charity
+            correct: true
+            feedback: Yes. A kind help.
+          - id: a-journey
+            text: A journey
+            feedback: It is kind help.
+          - id: a-fast
+            text: A fast
+            feedback: Fasting is about food times.
+        unsure: Listen to the report line.
+        hint: It is a good act.
+      - id: is-g01.u8.cb.4
+        goal: is-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which comes last in our story?"
+        type: choice
+        prompt: Which comes last in our story?
+        options:
+          - id: sami-is-glad
+            text: Sami is glad
+            correct: true
+            feedback: Yes. The end.
+          - id: lina-fills-a-cup
+            text: Lina fills a cup
+            feedback: That is the middle.
+          - id: lina-has-a-bottle
+            text: Lina has a bottle
+            feedback: That is first.
+        unsure: Look at the heart.
+        hint: How did it end?
+      - id: is-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A grown-up is away. How can you give?"
+        type: choice
+        prompt: A grown-up is away. How can you give?
+        options:
+          - id: call-with-help-or-draw
+            text: Call with help, or draw
+            correct: true
+            feedback: Yes. A kind thought.
+          - id: run-off-to-find-them
+            text: Run off to find them
+            feedback: Stay safe with adults.
+          - id: wait-and-never-give
+            text: Wait and never give
+            feedback: Small gifts count.
+        unsure: Ask them to help.
+        hint: Stay safe with your grown-up.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

@@ -9,10 +9,7 @@ outcome:
   can: choose a safe way to help with a grown-up
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: safe-help
   term: safe help
@@ -27,7 +24,7 @@ steps:
   blocks:
   - type: story
     text: |-
-      Leaves cover the path by the door. Rayan sees them and picks up a broom. He calls to a grown-up first. "May I sweep the path?"
+      A broom and a dustpan stand on the floor. Outside, leaves cover the path by the door. Rayan calls to a grown-up first. "May I sweep the path?"
   - type: figure
     asset: is-g03-broom
   - type: choice
@@ -41,7 +38,7 @@ steps:
       feedback: Yes. Asking helps keep him safe.
     - id: stop
       text: He hopes he will not have to help.
-      feedback: He has already picked up the broom. He wants to help.
+      feedback: He is asking to sweep. He wants to help.
     - id: loud
       text: He wants to make noise.
       feedback: Asking is calm. Think about why grown-ups can help.
@@ -55,7 +52,9 @@ steps:
     text: |-
       Helping is a way to give. You do not need money. You can give time, a hand or a kind word.
 
-      *Safe help* keeps everyone out of harm. Ask a grown-up you trust before you help.
+      *Safe help* keeps everyone out of harm. Ask a grown-up first for jobs outside or with tools. Ask first for food, lifting or strangers too.
+
+      In class, small kind acts follow the class rules.
 
       First, look and notice. Then think about what you can do.
   - type: source
@@ -67,12 +66,14 @@ steps:
     ref: h:bukhari-1445-g03
     teach_heading: Another report
     teach: |-
-      Prophet Muhammad said every Muslim has charity to give. A person with no money can still work. They can help someone in need. They can do good and keep from harm.
+      Prophet Muhammad said every Muslim has charity to give. A person who can work may earn and share. If not, they can help someone in need. If not, they can do good and avoid harm.
+
+        This does not ask children to work for money.
   - type: gloss
     term: safe-help
   - type: safety
     title: Help safely
-    text: Ask a grown-up you trust first. Do not lift heavy things. Do not go off with someone you do not know.
+    text: Do not lift heavy things or touch sharp things. Stay away from roads. Do not go off with strangers. If something feels unsafe, stop. Tell a trusted grown-up, even if another adult asked.
   - type: example
     title: Watch how
     setup: A neighbour has two light bags and a door to open.
@@ -93,7 +94,7 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Tariq notices that a classroom is messy. What comes next on the strip?
+    prompt: Tariq notices leaves on the path outside. What comes next on the strip?
     options:
     - id: ask
       text: Ask a grown-up.
@@ -106,7 +107,7 @@ steps:
       text: Notice a need.
       feedback: He has noticed already. Look at what follows.
     unsure: Which step has he done? Find the next one.
-    hint: Read the second card.
+    hint: Who should know before he starts?
 - id: try
   title: Try a new one
   minutes: 3
@@ -153,8 +154,8 @@ recall:
   q: Can someone give without money?
   a: Yes, by helping, working or saying a good word.
 - id: is-g03.u7.l28.r2
-  q: What should you do before helping?
-  a: Ask a grown-up you trust.
+  q: What should you do before sweeping a path?
+  a: Ask a grown-up first for jobs like sweeping or lifting.
 paper:
   title: My helping plan
   text: |-

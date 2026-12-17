@@ -1,0 +1,148 @@
+id: hd-g01.u8.l3
+unit: hd-g01.u8
+number: 31
+slug: no-snack
+title: No snack
+question: Someone has no snack. What can you do?
+outcome:
+  id: hd-g01.u8.o3
+  can: pick sharing and say why
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: kindness
+    term: kindness
+    plain: doing good with a gentle heart
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana has a snack. Sami has none.
+      - type: figure
+        asset: is-g01-lunchbox
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Hana do?
+        options:
+          - id: share-with-help
+            text: Share with help
+            correct: true
+            feedback: Yes. A kind act.
+            picture: is-g01-bread
+          - id: eat-behind-a-door
+            text: Eat behind a door
+            feedback: Then Sami is not asked.
+            picture: is-g01-closed-door
+          - id: play-ball-first
+            text: Play ball first
+            feedback: That does not help with snack.
+            picture: is-g01-ball
+        unsure: What would a friend do?
+        hint: Sami has no snack.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana has a snack. Sami has none. Hana asks her teacher quietly. The teacher checks allergies and school rules. Sami would like some. Hana shares half. Sami could also say no.
+      - type: gloss
+        term: kindness
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Give food to others.
+      - type: example
+        title: Hear how Hana shares
+        setup: Sami has no snack.
+        moves:
+          - label: Ask
+            text: She asks a grown-up first.
+          - label: Share
+            text: She gives half to Sami.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Why share?
+        options:
+          - id: so-sami-has-food
+            text: So Sami has food
+            correct: true
+            feedback: Yes. A kind reason.
+            picture: is-g01-table-food
+          - id: so-the-box-breaks
+            text: So the box breaks
+            feedback: A broken box helps nobody.
+            picture: is-g01-broken-cup
+          - id: to-show-off
+            text: To show off
+            feedback: We share to help, not boast.
+            picture: is-g01-drum
+        unsure: What did Sami lack?
+        hint: Who has no snack?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What can Hana say kindly?
+        options:
+          - id: would-you-like-some
+            text: Would you like some?
+            correct: true
+            feedback: Yes. A gentle offer.
+            picture: is-g01-speech-bubble
+          - id: you-forgot-again
+            text: You forgot again!
+            feedback: That may hurt.
+            picture: is-g01-clock-face
+          - id: look-at-mine
+            text: Look at mine
+            feedback: A gentle offer helps.
+            picture: is-g01-lunchbox
+        unsure: What did we learn?
+        hint: Offer it softly.
+        retry:
+          prompt: A friend has no cup. What helps?
+          options:
+            - id: ask-for-a-second-cup
+              text: Ask for a second cup
+              correct: true
+              feedback: Yes. That helps.
+              picture: is-g01-two-cups
+            - id: drink-it-all-fast
+              text: Drink it all fast
+              feedback: Share kindly.
+              picture: is-g01-cup
+            - id: hide-the-cup
+              text: Hide the cup
+              feedback: Share kindly.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Act sharing with a toy.
+        criteria:
+          - I asked a grown-up.
+          - I said or showed why.
+recall:
+  - id: hd-g01.u8.l3.r1
+    q: What do we do first?
+    a: Ask a grown-up.
+  - id: hd-g01.u8.l3.r2
+    q: Why share?
+    a: So others have food.
+paper:
+  title: On paper
+  text: Draw two halves of a snack. Or tell it.
+band: 1-2
+adult_note: Speak privately. Do not assume hunger. Check food rules. This report is about feeding people.
