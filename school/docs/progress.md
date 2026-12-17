@@ -204,6 +204,8 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 
 - Grade 2, 16 December 2026: grade map (`docs/syllabus/g02-overview.md`) and syllabi for `is-g02`, `hd-g02`, `ih-g02`, `qr-g02`, `ar-g02` written (documents only, AI, no teacher or scholar review). Baseline at `1bb20b3e0ef`: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Next: `is-g02` records.
 
+**Grade 3, 16 December 2026.** The grade map (`docs/syllabus/g03-overview.md`) and the five syllabi (`is-g03`, `hd-g03`, `ih-g03`, `qr-g03`, `ar-g03`) are written. Next: `is-g03` lessons; pictures wait for the engine for Grades 1 to 5.
+
 ## Grade 4, 16 December 2026
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
