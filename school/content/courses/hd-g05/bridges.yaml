@@ -1,0 +1,70 @@
+intro: "Four short cards for a quick reminder before a lesson. Each takes about two minutes. Nothing is marked."
+cards:
+  - id: hd-g05.bridge.reference
+    title: How to find a report
+    minutes: 2
+    idea: |
+      A *report*, or *hadith*, tells what Prophet Muhammad said, did or approved. Scholars wrote reports into books. A reference names the book and a number.
+    question:
+      id: reference
+      prompt: "Which tells you where a report is?"
+      options:
+        - { id: right, text: "Sahih al-Bukhari, number 5997.", correct: true, feedback: "Yes. A book name and a number lead a reader to it." }
+        - { id: friend, text: "My friend told me at lunch.", feedback: "A friend can be kind and still not know where it is written." }
+        - { id: colour, text: "The blue book on the shelf.", feedback: "Many books are blue. A name and number point to one report." }
+      unsure: "Think of finding a house. What two things help?"
+      hint: "One thing is a name. The other is a number."
+    example: |
+      al-Bukhari 6013 means report number 6013 in Sahih al-Bukhari.
+    used_in: "Lessons that cite a report."
+  - id: hd-g05.bridge.roles
+    title: Speaker, narrator, collector
+    minutes: 2
+    idea: |
+      The *speaker* is the person whose words or actions are told. The *narrator* told others what they heard or saw. The *collector* put reports in a book. They are different jobs, and one person can sometimes do two. Our cards name one Companion as narrator. Others passed reports on too.
+    question:
+      id: roles
+      prompt: "Who wrote a report down in a book called a collection?"
+      options:
+        - { id: right, text: "The collector.", correct: true, feedback: "Yes. The collector gathers reports into a book." }
+        - { id: speaker, text: "The speaker.", feedback: "The speaker said the words. Another person gathered them into the book." }
+        - { id: reader, text: "The person reading it today.", feedback: "A reader meets the report long after it was gathered." }
+      unsure: "Think about who made the book."
+      hint: "It is the person who gathers."
+    example: |
+      al-Bukhari gathered reports into Sahih al-Bukhari. He is a collector.
+    used_in: "Units 1 to 3."
+  - id: hd-g05.bridge.own-words
+    title: In your own words
+    minutes: 2
+    idea: |
+      To *paraphrase* is to say something in your own words. Keep every main part. Add nothing new. Do not use quotation marks, because the words are yours.
+    question:
+      id: own-words
+      prompt: "A report says a person who shows no mercy will not be shown mercy. Which is a fair paraphrase?"
+      options:
+        - { id: right, text: "Someone who gives no mercy will not receive it.", correct: true, feedback: "Yes. It keeps both parts and adds nothing." }
+        - { id: add, text: "Someone who gives no mercy gets no presents.", feedback: "Presents are not in the report. That adds something new." }
+        - { id: cut, text: "People should be quiet.", feedback: "Mercy is missing, so both parts are lost." }
+      unsure: "Check for the main words and for new ideas."
+      hint: "Check each part of the report, then look for extras."
+    example: |
+      Report 6013 can be said as: Whoever is not merciful will not receive mercy. It asks us to be kind. We do not use it to judge a person. One unkind moment does not mean you are shut out of Allah's mercy. You can say sorry, make amends and ask Allah to forgive you.
+    used_in: "Units 7 and 8."
+  - id: hd-g05.bridge.qref
+    title: How to read a Qur'an reference
+    minutes: 2
+    idea: |
+      The Qur'an has chapters called *surahs*. A verse is called an *ayah*. A reference gives the surah, a colon, then the ayah.
+    question:
+      id: qref
+      prompt: "Where is Qur'an 17:34?"
+      options:
+        - { id: right, text: "Surah 17, ayah 34.", correct: true, feedback: "Yes. The surah comes first." }
+        - { id: swap, text: "Surah 34, ayah 17.", feedback: "The surah comes first. Swapping sends you elsewhere." }
+        - { id: page, text: "Page 17, line 34.", feedback: "A Qur'an reference names a surah and an ayah, not a page." }
+      unsure: "Look at the colon. Which number comes first?"
+      hint: "The surah number comes first, then the ayah number."
+    example: |
+      16:91 is surah 16, ayah 91.
+    used_in: "Lessons with verses."

@@ -1,0 +1,155 @@
+id: hd-g05.u6.l24
+unit: hd-g05.u6
+number: 24
+slug: an-honest-message
+title: An honest message
+question: What can you do when you cannot keep a promise in time?
+outcome:
+  id: hd-g05.u6.o24
+  can: choose an honest message when a promise cannot be kept in time
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- {id: honest, term: honest, plain: telling what is true}
+- {id: delay, term: delay, plain: when something happens later than planned}
+sources:
+- q:17:34
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up boy, Faris, said he would return a book on Monday. On Sunday he finds that he left it at his cousin's home. His cousin can bring it on Tuesday.
+  - type: figure
+    asset: hd-g05-pic-book-by-door
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think Faris could do first?
+    options:
+    - id: tell
+      text: Tell the owner before Monday.
+      correct: true
+      feedback: Yes. Read on to see how to say it.
+    - id: hide
+      text: Stay out of the owner's way all week.
+      feedback: Hiding leaves the owner waiting and not knowing.
+    - id: story
+      text: Say that he returned it already.
+      feedback: That is not true, and the owner would still lack the book.
+    unsure: Think about the person who is waiting.
+    hint: Who needs to know what has happened?
+- id: read
+  title: Read the verse
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:17:34
+    teach: Part of this verse says to keep the covenant, which is a serious promise. It says people will be asked about it.
+    applies: The verse does not give the words to use when you are late. The steps below are our own advice, for honest messages.
+  - type: gloss
+    term: honest
+  - type: gloss
+    term: delay
+  - type: figure
+    asset: hd-g05-u6-three-steps
+  - type: text
+    text: |-
+      A promise matters, so try hard to keep it. Sometimes a delay still happens.
+
+      Then an honest message can help. Tell the person early. Say what is true. Give a new time that you can keep.
+
+      If you are not sure of a new time, say so. Do not promise again just to sound nice. It also helps to promise only what you are able to do.
+  - type: example
+    title: A worked example
+    setup: Faris writes a note.
+    moves:
+    - label: Tell early
+      text: I am writing before Monday.
+    - label: Say what is true
+      text: Your book is at my cousin's home.
+    - label: New time
+      text: I can bring it on Wednesday.
+  - type: safety
+    title: Some secrets are not for keeping
+    text: A person may ask you to promise to hide something that makes you feel unsafe or worried. Tell a grown-up you trust. You do not need proof.
+- id: try
+  title: Build the message
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at what Faris wrote. He did not make up a story, and he did not stay away. The owner now knows where the book is and when it may come back. The owner can plan, and can say if Wednesday does not work.
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the parts of an honest message in one helpful order.
+    items:
+    - {id: 'true', text: 'I cannot bring the game on Friday, as it is broken.'}
+    - {id: new, text: I will ask at home and tell you a day on Sunday.}
+    - {id: early, text: I am telling you before the day comes.}
+    orders:
+    - - early
+      - 'true'
+      - new
+    - - 'true'
+      - early
+      - new
+    why: Either of the first two parts can come first. What matters is to send it early, then say what happens next.
+    hint: Which part looks ahead to later?
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up girl, Reem, promised to draw a poster by today. It is half done. She knows she can finish by Thursday.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which message is honest and helpful?
+    options:
+    - id: 'true'
+      text: My poster is half done. I can finish it by Thursday. Will that work?
+      correct: true
+      feedback: Yes. It tells the truth and offers a time.
+    - id: done
+      text: My poster is done. I just forgot to bring it with me today.
+      feedback: It is not done. This message is not true.
+    - id: soon
+      text: Do not worry about the poster. It will turn up at some point.
+      feedback: The other person learns nothing clear, and has no time to plan.
+    unsure: Check each message for what is true and what comes next.
+    hint: Which one could the other person plan with?
+    reason:
+      prompt: What makes it a good message?
+      options:
+      - id: two
+        text: It says what is true and gives a time Reem can keep.
+        correct: true
+        feedback: Yes. Both help the person waiting.
+      - id: long
+        text: It is long, so it shows that Reem cares.
+        feedback: Length does not show that it is true.
+      - id: soft
+        text: It hides the bad news so that nobody is upset.
+        feedback: Hiding the news leaves the other person unready.
+    retry:
+      prompt: Another one. Sam said he would help tidy at three. Now he has a lesson then, and is free at four.
+      options:
+      - id: tell
+        text: 'Tell them now: I have a lesson at three. I can come at four.'
+        correct: true
+        feedback: Yes. It is early, true and clear.
+      - id: go
+        text: Stay silent, and arrive whenever the lesson ends.
+        feedback: The others wait and do not know why.
+      - id: 'yes'
+        text: Say again that he will be there at three.
+        feedback: He cannot keep that, so it should not be promised.
+recall:
+- {id: hd-g05.u6.l24.r1, q: 'What are three parts of an honest message about a late promise?', a: 'Tell early, say what is true, and give a time you can keep.'}
+- {id: hd-g05.u6.l24.r2, q: 'What does verse 34 of surah 17 say about a covenant?', a: 'To keep it, and that people will be asked about it.'}
+paper:
+  title: Without a screen
+  text: Make up a promise that cannot be kept in time. Write a message in three short lines. Start the lines with Early, True and Next.
