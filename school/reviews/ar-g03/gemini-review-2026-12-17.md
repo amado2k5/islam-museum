@@ -6,8 +6,8 @@ An AI review, not a review by a person. Gemini was asked not to approve the cour
 - One chat in the founder's account (its address is private and is not recorded here).
 - Review copy: the course as one PDF of 323 pages, sent in three parts (`school/tools/review-pdf.mjs`; never
   committed). Gemini said it had read 323 of 323 pages.
-- The text below is its answer as it stood on the page, copied by the AI that maintains the course. Arabic words it
-  quoted are kept as it wrote them; they are not Qur'an quotations supplied by this school.
+- The text below is its answer as it stood on the page, copied by the AI that maintains the course. Arabic script it
+  quoted is shown as [Arabic text not kept].
 
 ---
 
@@ -41,16 +41,16 @@ Severity: Critical
 
 Record ID: ar-g03.vocabulary (also appears in ar-g03.u6.l21, ar-g03.u6.l24, ar-g03.u6 summary)
 
-Words at fault: اقْرَنِي / اِقْرَبِّي / أَقْرَبِّي (intended: اِقْرَئِي, iqraʾī, "read, to a girl")
+Words at fault: [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (intended: [Arabic text not kept], iqraʾī, "read, to a girl")
 
-Evidence: On page 316, the vocabulary table lists the feminine imperative of qaraʾa ("read") as اقْرَنِي (iqranī) instead of اِقْرَئِي (iqraʾī)
-. Elsewhere in the PDF text/rendering (e.g., pages 178, 179, 181, 196, 207), it frequently appears corrupted as اقْرَبِّي / اِقْرَبِّي / أَقْرَبِّي (a bāʾ with shadda instead of a hamza on a yāʾ seat ئ)
-. On page 205 (ar-g03.u6 check B), it correctly appears as اِقْرَئِي
+Evidence: On page 316, the vocabulary table lists the feminine imperative of qaraʾa ("read") as [Arabic text not kept] (iqranī) instead of [Arabic text not kept] (iqraʾī)
+. Elsewhere in the PDF text/rendering (e.g., pages 178, 179, 181, 196, 207), it frequently appears corrupted as [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (a bāʾ with shadda instead of a hamza on a yāʾ seat [Arabic text not kept])
+. On page 205 (ar-g03.u6 check B), it correctly appears as [Arabic text not kept]
 . Teaching the wrong consonant (nūn or bāʾ instead of hamza) changes the word completely.   
 ar-g03-gemini-part3.pdf
 + 1
 
-Proposed fix: Standardize every instance of iqraʾī across vocabulary.yaml, l21.yaml, l24.yaml, and u6.yaml to the correct hamza-on-ya form: اِقْرَئِي (or اقْرَئِي with consistent initial hamzat al-waṣl policy).
+Proposed fix: Standardize every instance of iqraʾī across vocabulary.yaml, l21.yaml, l24.yaml, and u6.yaml to the correct hamza-on-ya form: [Arabic text not kept] (or [Arabic text not kept] with consistent initial hamzat al-waṣl policy).
 
 AR-G03-GEM-002
 
@@ -58,25 +58,25 @@ Severity: Critical
 
 Record ID: ar-g03.vocabulary, ar-g03.u7.l26, ar-g03.u7.l27, ar-g03.u7.l28, ar-g03.u7 check A, ar-g03.u7 check B
 
-Words at fault: مُعَلِّمْ (intended: مُعَلِّمٌ / مُعَلِّم), مُعَلِّمَةً (intended: مُعَلِّمَةٌ / مُعَلِّمَة), طَالِبْ (intended: طَالِبٌ / طَالِب)
+Words at fault: [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept]), [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept]), [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept])
 
 Evidence: Throughout Unit 7 and the vocabulary table (pages 211, 217–225, 229, 236, 239, 316–317), nominative singular nouns carry incorrect final diacritics:
 
-مُعَلِّمْ (muʿallim) has a sukūn (ْ) on the final mīm, and in ar-g03.u7.l26 (p. 217) it even shows a fatḥa (مُعَلَّمْ, turning "teacher" into the passive participle "taught/marked")
+[Arabic text not kept] (muʿallim) has a sukūn ([Arabic text not kept]) on the final mīm, and in ar-g03.u7.l26 (p. 217) it even shows a fatḥa ([Arabic text not kept], turning "teacher" into the passive participle "taught/marked")
 .   
 ar-g03-gemini-part3.pdf
 
-مُعَلِّمَةً (muʿallima) carries tanwīn fatḥ (ً, accusative case!) instead of tanwīn ḍamm (ٌ, nominative) or a pausal/unmarked ending (ة). This happens repeatedly in sentences like هِيَ مُعَلِّمَةً ("she is a teacher", e.g., pp. 219, 222, 223, 224, 225, 229, 231, 236, 239)
+[Arabic text not kept] (muʿallima) carries tanwīn fatḥ ([Arabic text not kept], accusative case!) instead of tanwīn ḍamm ([Arabic text not kept], nominative) or a pausal/unmarked ending ([Arabic text not kept]). This happens repeatedly in sentences like [Arabic text not kept] ("she is a teacher", e.g., pp. 219, 222, 223, 224, 225, 229, 231, 236, 239)
 .   
 ar-g03-gemini-part3.pdf
 
-طَالِبْ (ṭālib) carries a sukūn in the Unit 7 text (e.g., p. 211)
- while طَالِبٌ has tanwīn ḍamm in Unit 1 (p. 26)
+[Arabic text not kept] (ṭālib) carries a sukūn in the Unit 7 text (e.g., p. 211)
+ while [Arabic text not kept] has tanwīn ḍamm in Unit 1 (p. 26)
 .   
 ar-g03-gemini-part2.pdf
 + 1
 
-Proposed fix: Pick one consistent policy for Grade 3 nouns—either pausal forms with no case ending/sukūn on the final letter (e.g., طَالِب, طَالِبَة, مُعَلِّم, مُعَلِّمَة) or full nominative tanwīn (طَالِبٌ, طَالِبَةٌ, مُعَلِّمٌ, مُعَلِّمَةٌ). Remove all accusative ً on مُعَلِّمَةً and fix مُعَلَّمْ to مُعَلِّم.
+Proposed fix: Pick one consistent policy for Grade 3 nouns—either pausal forms with no case ending/sukūn on the final letter (e.g., [Arabic text not kept], [Arabic text not kept], [Arabic text not kept], [Arabic text not kept]) or full nominative tanwīn ([Arabic text not kept], [Arabic text not kept], [Arabic text not kept], [Arabic text not kept]). Remove all accusative [Arabic text not kept] on [Arabic text not kept] and fix [Arabic text not kept] to [Arabic text not kept].
 
 High
 
@@ -86,15 +86,15 @@ Severity: High
 
 Record ID: ar-g03.u1.l1, ar-g03.u1.l2, ar-g03.u1.l3, ar-g03.u2.l5, ar-g03.u2.l6, ar-g03.vocabulary
 
-Words at fault: Missing short vowel diacritics (ب, ب, ب) and inconsistent ba / bi / bu labels
+Words at fault: Missing short vowel diacritics ([Arabic text not kept], [Arabic text not kept], [Arabic text not kept]) and inconsistent ba / bi / bu labels
 
-Evidence: In ar-g03.u1.l1 (pp. 11–13), ar-g03.u1.l2 (p. 16), ar-g03.u2.l5 (p. 45), ar-g03.u2.l6 (p. 50), and ar-g03.vocabulary (p. 315), the example letters بَ, بِ, بُ lose their vowel signs in the text tables, leaving identical bare ب characters next to ba, bi, and bu
-. In ar-g03.u1.l1 Step 3 (p. 12), the learner is asked "Which sign gives each sound?" with bare ب shown for all three
+Evidence: In ar-g03.u1.l1 (pp. 11–13), ar-g03.u1.l2 (p. 16), ar-g03.u2.l5 (p. 45), ar-g03.u2.l6 (p. 50), and ar-g03.vocabulary (p. 315), the example letters [Arabic text not kept], [Arabic text not kept], [Arabic text not kept] lose their vowel signs in the text tables, leaving identical bare [Arabic text not kept] characters next to ba, bi, and bu
+. In ar-g03.u1.l1 Step 3 (p. 12), the learner is asked "Which sign gives each sound?" with bare [Arabic text not kept] shown for all three
 .   
 ar-g03-gemini-part1.pdf
 + 1
 
-Proposed fix: Verify that the font/CSS rendering and YAML source files explicitly include Unicode fatḥa (\u064E), kasra (\u0650), and ḍamma (\u064F) on every بَ, بِ, and بُ and ensure PDF export does not strip combining marks.
+Proposed fix: Verify that the font/CSS rendering and YAML source files explicitly include Unicode fatḥa (\u064E), kasra (\u0650), and ḍamma (\u064F) on every [Arabic text not kept], [Arabic text not kept], and [Arabic text not kept] and ensure PDF export does not strip combining marks.
 
 AR-G03-GEM-004
 
@@ -102,13 +102,13 @@ Severity: High
 
 Record ID: ar-g03.u6.l21, ar-g03.u6.l22, ar-g03.u6.l23, ar-g03.u6.l24, ar-g03.u6 check A, ar-g03.u6 check B
 
-Words at fault: إقرأ / أكتب / أَنْظُرْ / أَنظُرِي (incorrect hamzat al-qaṭʿ on imperatives)
+Words at fault: [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (incorrect hamzat al-qaṭʿ on imperatives)
 
-Evidence: Form I imperatives in Arabic begin with hamzat al-waṣl (ا with no hamza above or below: اِقْرَأْ, اُكْتُبْ, اِسْمَعْ, اُنْظُرْ). While vocabulary.yaml (pp. 316–317) mostly omits the hamza, the lesson bodies repeatedly print a hamza on the initial alif: إقرأ (p. 179, 201), أكتب (p. 183, 184, 193, 203, 206, 208), أكتبي (p. 186), أَنْظُرْ (p. 188, 189, 197, 201), أَنْظُرِي (p. 188, 191, 193, 208)
-. A native Arabic teacher will immediately flag أكتب (aktub, "I write") and أنظر (anẓur, "I look") as first-person present-tense verbs rather than commands!   
+Evidence: Form I imperatives in Arabic begin with hamzat al-waṣl ([Arabic text not kept] with no hamza above or below: [Arabic text not kept], [Arabic text not kept], [Arabic text not kept], [Arabic text not kept]). While vocabulary.yaml (pp. 316–317) mostly omits the hamza, the lesson bodies repeatedly print a hamza on the initial alif: [Arabic text not kept] (p. 179, 201), [Arabic text not kept] (p. 183, 184, 193, 203, 206, 208), [Arabic text not kept] (p. 186), [Arabic text not kept] (p. 188, 189, 197, 201), [Arabic text not kept] (p. 188, 191, 193, 208)
+. A native Arabic teacher will immediately flag [Arabic text not kept] (aktub, "I write") and [Arabic text not kept] (anẓur, "I look") as first-person present-tense verbs rather than commands!   
 ar-g03-gemini-part2.pdf
 
-Proposed fix: Remove all hamza signs from the initial alif of اقْرَأْ, اكْتُبْ, اسْمَعْ, and انْظُرْ (and their feminine forms) throughout the course.
+Proposed fix: Remove all hamza signs from the initial alif of [Arabic text not kept], [Arabic text not kept], [Arabic text not kept], and [Arabic text not kept] (and their feminine forms) throughout the course.
 
 AR-G03-GEM-005
 
@@ -116,13 +116,13 @@ Severity: High
 
 Record ID: ar-g03.u8.l32
 
-Words at fault: لِينًا (līnan, accusative with tanwīn fatḥ)
+Words at fault: [Arabic text not kept] (līnan, accusative with tanwīn fatḥ)
 
-Evidence: On page 262 (ar-g03.u8.l32, Step 4), the correct answer card reads: السَّلَامُ عَلَيْكُمْ ... أَنَا لِينًا
-. Adding tanwīn fatḥ to the proper name Lina turns it into لِينًا ("softness/flexibility" in the accusative case, e.g. Qur'an 20:44) instead of لِينَا (Līnā).   
+Evidence: On page 262 (ar-g03.u8.l32, Step 4), the correct answer card reads: [Arabic text not kept] ... [Arabic text not kept]
+. Adding tanwīn fatḥ to the proper name Lina turns it into [Arabic text not kept] ("softness/flexibility" in the accusative case, e.g. Qur'an 20:44) instead of [Arabic text not kept] (Līnā).   
 ar-g03-gemini-part3.pdf
 
-Proposed fix: Replace لِينًا with لِينَا (or لينا without tanwīn).
+Proposed fix: Replace [Arabic text not kept] with [Arabic text not kept] (or [Arabic text not kept] without tanwīn).
 
 AR-G03-GEM-006
 
@@ -130,10 +130,10 @@ Severity: High
 
 Record ID: ar-g03.u5.l17, ar-g03.u5 check A, ar-g03.u5 summary, ar-g03.refreshers
 
-Words at fault: Inconsistent transliteration of وَعَلَيْكُمُ السَّلَامُ (wa-alaykumu s-salam vs. wa-alaykumus-salam) and omission of ʿayn / long vowels in naam, as-salamu alaykum, iqra, isma
+Words at fault: Inconsistent transliteration of [Arabic text not kept] (wa-alaykumu s-salam vs. wa-alaykumus-salam) and omission of ʿayn / long vowels in naam, as-salamu alaykum, iqra, isma
 
 Evidence: On page 166 (ar-g03.u5 check A) and page 279 (ar-g03.refreshers), the correct option writes wa-alaykumus-salam, while the "Show me the answer" feedback directly below writes wa-alaykumu s-salam
-. More broadly, the course omits any mark for the Arabic letter ʿayn (ع) in naam (naʿam), alaykum (ʿalaykum), muallim (muʿallim), isma (ismaʿ), and hamza in iqra (iqraʾ)—which is acceptable for Grade 3 if stated explicitly, but the adults' guide only says "Latin letters only approximate the sounds" without noting that aa in naam is two syllables (na-ʿam) rather than a long alif like baa! Teaching aa for both long alif (Unit 1) and a-ʿa (Unit 5 naam) directly contradicts Unit 1's core rule.   
+. More broadly, the course omits any mark for the Arabic letter ʿayn ([Arabic text not kept]) in naam (naʿam), alaykum (ʿalaykum), muallim (muʿallim), isma (ismaʿ), and hamza in iqra (iqraʾ)—which is acceptable for Grade 3 if stated explicitly, but the adults' guide only says "Latin letters only approximate the sounds" without noting that aa in naam is two syllables (na-ʿam) rather than a long alif like baa! Teaching aa for both long alif (Unit 1) and a-ʿa (Unit 5 naam) directly contradicts Unit 1's core rule.   
 ar-g03-gemini-part2.pdf
 + 1
 
@@ -149,13 +149,13 @@ Words at fault: Unexplained Qur'an verse choices for 8–9-year-olds (especially
 
 Evidence: The "Read a source" question in every Unit Check shows a full Uthmani Qur'an verse with Pickthall's 1930 archaic English ("thou art", "ye worship", "Subtile", "Jumbled dreams!"), then asks the child to match a single English word back to the course word—for example:
 
-In ar-g03.u3 check A (p. 100), the hint says "It starts with ana." when the answer itself is أَنَا (ana)—a complete giveaway
+In ar-g03.u3 check A (p. 100), the hint says "It starts with ana." when the answer itself is [Arabic text not kept] (ana)—a complete giveaway
 .   
 ar-g03-gemini-part1.pdf
 
-In ar-g03.u3 check B (p. 104), the question explains "thou is an old word for you" and asks about أَنْتَ, which in Q.88:21 is addressed to the Prophet [honorific sign], without any context for a Grade 3 child.
+In ar-g03.u3 check B (p. 104), the question explains "thou is an old word for you" and asks about [Arabic text not kept], which in Q.88:21 is addressed to the Prophet [honorific sign], without any context for a Grade 3 child.
 
-In ar-g03.u5 check A (p. 167), the child is asked to match "Give thanks" ([Arabic text not kept]) to شُكْرًا (shukran), though the verse uses a verb form (ushkurū) rather than the noun shukran.
+In ar-g03.u5 check A (p. 167), the child is asked to match "Give thanks" ([Arabic text not kept]) to [Arabic text not kept] (shukran), though the verse uses a verb form (ushkurū) rather than the noun shukran.
 
 Proposed fix: Keep Qur'an citations aligned strictly to exact taught word forms where possible, provide a brief 1-sentence plain-English gloss beside archaic Pickthall words (thou, ye, thy, Subtile), and remove giveaway hints like "It starts with ana."
 
@@ -165,13 +165,13 @@ Severity: High
 
 Record ID: ar-g03.vocabulary
 
-Words at fault: kursi / kursiyy (كُرْسِي)
+Words at fault: kursi / kursiyy ([Arabic text not kept])
 
-Evidence: On page 316, the vocabulary table lists kursi (Id), كُرْسِي (Arabic, missing shadda on final yāʾ), and kursiyy (Latin letters)
+Evidence: On page 316, the vocabulary table lists kursi (Id), [Arabic text not kept] (Arabic, missing shadda on final yāʾ), and kursiyy (Latin letters)
 . The word kursi / kursiyy is never taught in any lesson in the course—only referenced as a chair picture in Lesson 9 and Lesson 26.   
 ar-g03-gemini-part3.pdf
 
-Proposed fix: Either remove kursi from the vocabulary table or add a note marking it as optional/untaught, and align the transliteration with the Arabic (كُرْسِيّ / kursiyy or kursi).
+Proposed fix: Either remove kursi from the vocabulary table or add a note marking it as optional/untaught, and align the transliteration with the Arabic ([Arabic text not kept] / kursiyy or kursi).
 
 AR-G03-GEM-009
 
@@ -181,7 +181,7 @@ Record ID: ar-g03.u1.l2 (p. 18), ar-g03.u2.l5 (p. 47), ar-g03.u2.l6 (p. 52), ar-
 
 Words at fault: Answer-key formatting / bracket corruption in PDF review copy
 
-Evidence: Several [Correct answer] markers appear reversed or corrupted in the review copy (e.g., ]Correct answer[ كتاب )kitab on p. 19, ]Correct answer[ هو on p. 112, ]Correct answer[ أَنْتَ on p. 105, ]Correct answer[ شُكْرًا on p. 151) due to bidirectional (RTL/LTR) text rendering when Arabic precedes or follows [Correct answer]
+Evidence: Several [Correct answer] markers appear reversed or corrupted in the review copy (e.g., ]Correct answer[ [Arabic text not kept] )kitab on p. 19, ]Correct answer[ [Arabic text not kept] on p. 112, ]Correct answer[ [Arabic text not kept] on p. 105, ]Correct answer[ [Arabic text not kept] on p. 151) due to bidirectional (RTL/LTR) text rendering when Arabic precedes or follows [Correct answer]
 . While this is a review-copy display artifact, it also indicates that the site's HTML/CSS bidi isolation (dir="rtl" / <bdi>) should be verified so children do not see flipped parentheses like )bab( or )ana(.   
 ar-g03-gemini-part1.pdf
 + 1
@@ -196,9 +196,9 @@ Severity: Medium
 
 Record ID: ar-g03.u1.l4 (p. 25), ar-g03.u1.l3 (p. 21)
 
-Words at fault: طَالِب (talib) introduced in Lesson 3 before being taught in Lesson 4; نَحْنُ and هُوَ used in Unit 1 before being taught in Units 3–4
+Words at fault: [Arabic text not kept] (talib) introduced in Lesson 3 before being taught in Lesson 4; [Arabic text not kept] and [Arabic text not kept] used in Unit 1 before being taught in Units 3–4
 
-Evidence: In Unit 1 Lesson 2 (p. 18) and Lesson 3 (pp. 21–23), the course tests learners on نَحْنُ (nahnu), هُوَ (huwa), and طَالِب (talib) as distractors/sorting items before they are formally introduced in Unit 3/4/Lesson 4
+Evidence: In Unit 1 Lesson 2 (p. 18) and Lesson 3 (pp. 21–23), the course tests learners on [Arabic text not kept] (nahnu), [Arabic text not kept] (huwa), and [Arabic text not kept] (talib) as distractors/sorting items before they are formally introduced in Unit 3/4/Lesson 4
 .   
 ar-g03-gemini-part1.pdf
 
@@ -261,9 +261,9 @@ Severity: Medium
 
 Record ID: ar-g03.u5.l19 (pp. 155–158)
 
-Words at fault: مِنْ فَضْلِكَ (min faḍlika) and مِنْ فَضْلِكِ (min faḍliki)
+Words at fault: [Arabic text not kept] (min faḍlika) and [Arabic text not kept] (min faḍliki)
 
-Evidence: The course does not note that in everyday speech the final short vowel is often dropped or shifted, or that faḍl has the emphatic ḍād (ض). For Grade 3 with a grown-up helper this is fine, as long as the grown-up knows to model the standard form shown.
+Evidence: The course does not note that in everyday speech the final short vowel is often dropped or shifted, or that faḍl has the emphatic ḍād ([Arabic text not kept]). For Grade 3 with a grown-up helper this is fine, as long as the grown-up knows to model the standard form shown.
 
 Proposed fix: Add a short note for the grown-up helper in the Read more box confirming that min faḍlika / min faḍliki is the standard written form.
 
@@ -275,9 +275,9 @@ Record ID: ar-g03.u6.l23 (p. 189)
 
 Words at fault: Hint: "Listen words start with is. Look words start with un."
 
-Evidence: On page 189 (ar-g03.u6.l23, Step 3) and page 201 (ar-g03.u6 check A), this hint works for the Latin transliteration, not for the Arabic script (both اسْمَعْ and انْظُرْ begin with bare ا). A child trying to read the Arabic directly gets no cue from that hint.
+Evidence: On page 189 (ar-g03.u6.l23, Step 3) and page 201 (ar-g03.u6 check A), this hint works for the Latin transliteration, not for the Arabic script (both [Arabic text not kept] and [Arabic text not kept] begin with bare [Arabic text not kept]). A child trying to read the Arabic directly gets no cue from that hint.
 
-Proposed fix: Update the hint to mention both the sound (is- vs. un-) and a visual cue in the Arabic (e.g., look for the م in isma or the dot on ظ in unzur).
+Proposed fix: Update the hint to mention both the sound (is- vs. un-) and a visual cue in the Arabic (e.g., look for the [Arabic text not kept] in isma or the dot on [Arabic text not kept] in unzur).
 
 AR-G03-GEM-017
 
@@ -287,9 +287,9 @@ Record ID: ar-g03.u7.l25 (p. 211), ar-g03.u7.l26 (p. 217), ar-g03.u7.l27 (p. 222
 
 Words at fault: Scope creep vs. Grade 4 boundary (noun gender)
 
-Evidence: The brief notes: "Grade 4 gets noun gender as a topic, this/that and places." Unit 7 teaches talib/taliba and muallim/muallima as paired boy/girl words. It handles this well by not introducing grammatical terms like "masculine," "feminine," or tāʾ marbūṭa (ة). However, in ar-g03.u7.l25 (p. 211), it says "The end of the pupil word changes" without visually highlighting ة.
+Evidence: The brief notes: "Grade 4 gets noun gender as a topic, this/that and places." Unit 7 teaches talib/taliba and muallim/muallima as paired boy/girl words. It handles this well by not introducing grammatical terms like "masculine," "feminine," or tāʾ marbūṭa ([Arabic text not kept]). However, in ar-g03.u7.l25 (p. 211), it says "The end of the pupil word changes" without visually highlighting [Arabic text not kept].
 
-Proposed fix: Keep grammatical gender theory out (as planned for Grade 4), and add a simple visual callout pointing to the little rounded ة at the end of طالبة and معلمة.
+Proposed fix: Keep grammatical gender theory out (as planned for Grade 4), and add a simple visual callout pointing to the little rounded [Arabic text not kept] at the end of [Arabic text not kept] and [Arabic text not kept].
 
 AR-G03-GEM-018
 
@@ -335,7 +335,7 @@ Evidence: "Writing Arabic goes from right to left" is first mentioned in Lesson 
 .   
 ar-g03-gemini-part2.pdf
 
-Proposed fix: Mention right-to-left direction briefly in Unit 1 Lesson 2 (ar-g03.u1.l2) when children first see بَا and بَاب.
+Proposed fix: Mention right-to-left direction briefly in Unit 1 Lesson 2 (ar-g03.u1.l2) when children first see [Arabic text not kept] and [Arabic text not kept].
 
 AR-G03-GEM-021
 
@@ -365,7 +365,7 @@ Evidence: The 18 AI-generated pictures contain no writing, no logos, and no peop
 ar-g03-gemini-part3.pdf
 + 2
 
-Proposed fix: Where budget/time allows, generate distinct images for Unit 2's mulberries (توت), rooster (ديك), and elephant (فيل) so children associate the word directly with the picture.
+Proposed fix: Where budget/time allows, generate distinct images for Unit 2's mulberries ([Arabic text not kept]), rooster ([Arabic text not kept]), and elephant ([Arabic text not kept]) so children associate the word directly with the picture.
 
 AR-G03-GEM-023
 
@@ -375,7 +375,7 @@ Record ID: ar-g03.adults (p. 8)
 
 Words at fault: Missing explicit note on shadda and sukūn
 
-Evidence: The course uses words containing sukūn (أَنْتَ, نَحْنُ, اسْمَعْ) and shadda (مُعَلِّم, السَّلَامُ) without naming those signs (which is appropriate for Grade 3). A one-line note in the adults' guide will help parents know not to over-explain them yet.
+Evidence: The course uses words containing sukūn ([Arabic text not kept], [Arabic text not kept], [Arabic text not kept]) and shadda ([Arabic text not kept], [Arabic text not kept]) without naming those signs (which is appropriate for Grade 3). A one-line note in the adults' guide will help parents know not to over-explain them yet.
 
 Proposed fix: Add a sentence under "Ways to use it together" in adults.yaml: "If a child asks about the tiny circle (sukūn) or the tiny w-shape (shadda), just say they help the grown-up pronounce the word smoothly—they will learn them in a later grade."
 

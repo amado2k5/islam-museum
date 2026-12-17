@@ -6,8 +6,8 @@ An AI review, not a review by a person. ChatGPT was asked not to approve the cou
 - One chat in the founder's account (its address is private and is not recorded here).
 - Review copy: the whole course as one PDF of 323 pages (`school/tools/review-pdf.mjs`; never committed). It said it
   reviewed 323 of 323 pages through the text layer, with visual checks of parts, not of every page.
-- The text below is its report as downloaded from that chat as a Markdown file. Longer Arabic quotations and any in
-  Qur'an script are shown as [Arabic text not kept]; single course words are kept.
+- The text below is its report as downloaded from that chat as a Markdown file. Arabic script it quoted is shown as
+  [Arabic text not kept].
 
 ---
 
@@ -79,7 +79,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.vocabulary; ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.u5.l17/l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32; ar-g03 refreshers; ar-g03 exhibition; ar-g03 podcast; all corresponding checks, summaries, investigations and SVGs
 - **PDF pages:** 16–74, 145–175, 178–208, 211–242, 245–282, 283–286, 315–317
 - **Words at fault:** “two a letters show it: baa” versus bab, kitab, talib, tut, dik, fil, la, uktubi, etc.
-- **Evidence / consequence:** Core course objective is distinguishing vowel duration. The model spells بَا /bā/ baa but بَابْ /bāb/ bab, كِتَابْ /kitāb/ kitab, طَالِبْ /ṭālib/ talib, تُوتْ /tūt/ tut, دِيكْ /dīk/ dik, فِيلْ /fīl/ fil. In the other direction it calls نَعَمْ naam, which misleadingly looks like a long vowel. The conflict is visible on the rendered vocabulary pages, not an extraction artefact. As there is no audio, the written scaffold will actively teach inconsistent pronunciation.
+- **Evidence / consequence:** Core course objective is distinguishing vowel duration. The model spells [Arabic text not kept] /bā/ baa but [Arabic text not kept] /bāb/ bab, [Arabic text not kept] /kitāb/ kitab, [Arabic text not kept] /ṭālib/ talib, [Arabic text not kept] /tūt/ tut, [Arabic text not kept] /dīk/ dik, [Arabic text not kept] /fīl/ fil. In the other direction it calls [Arabic text not kept] naam, which misleadingly looks like a long vowel. The conflict is visible on the rendered vocabulary pages, not an extraction artefact. As there is no audio, the written scaffold will actively teach inconsistent pronunciation.
 - **Proposed fix:** Choose one child-friendly phonemic convention everywhere (e.g. aa/ii/uu for long vowels, or ā/ī/ū with a key; never mix without explanation). Update the source vocabulary, all inline strings, SVG labels/alt text, feedback, handouts, checks, podcast and exhibition. Examples with double letters: baab, kitaab, ṭaalib, tuut, diik, fiil, laa, uktubii. Build a linter comparing every display token to the canonical reading. Do not release until a qualified Arabic teacher tests it.
 
 ### AR-G03-002 — HIGH
@@ -95,7 +95,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.vocabulary; ar-g03.u3.l9–l12; ar-g03.u4.l15; ar-g03.u5.l17/l19/l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32; ar-g03 podcast
 - **PDF pages:** 78–321
 - **Words at fault:** ana, nahnu, alaykum, fadlika, naam, iqra, iqrai, isma, ismai, unzur, unzuri, talib, muallim
-- **Evidence / consequence:** Transliteration erases Arabic consonants or contrasts: hamza ء in أَنَا/أَنْتَ and especially final اِقْرَأْ /iqraʾ/; ع in نَعَمْ, عَلَيْكُمْ, اِسْمَعْ and مُعَلِّمْ; ح in نَحْنُ; ط in طَالِبْ; ض in فَضْل; ظ in اُنْظُرْ. English h/t/d/z cannot teach these distinct sounds. “iqrai” can be read as a diphthong; “isma” omits its final consonant.
+- **Evidence / consequence:** Transliteration erases Arabic consonants or contrasts: hamza [Arabic text not kept] in [Arabic text not kept]/[Arabic text not kept] and especially final [Arabic text not kept] /iqraʾ/; [Arabic text not kept] in [Arabic text not kept], [Arabic text not kept], [Arabic text not kept] and [Arabic text not kept]; [Arabic text not kept] in [Arabic text not kept]; [Arabic text not kept] in [Arabic text not kept]; [Arabic text not kept] in [Arabic text not kept]; [Arabic text not kept] in [Arabic text not kept]. English h/t/d/z cannot teach these distinct sounds. “iqrai” can be read as a diphthong; “isma” omits its final consonant.
 - **Proposed fix:** Add a one-card reading key with ʾ = little catch, ʿ = separate Arabic sound modelled by teacher (do not imply a second a), ḥ/ṭ/ḍ/ẓ as separate letters. Offer teacher notes and a child-friendly double-vowel version. Use naʿam, naḥnu, ʿalaykum, faḍlika/faḍliki, iqraʾ/iqraʾii, ismaʿ/ismaʿii, unẓur/unẓurii, ṭaalib, muʿallim. Never ask a child to approximate these based solely on English.
 
 ### AR-G03-004 — HIGH
@@ -103,16 +103,16 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.u1.l1; ar-g03.vocabulary
 - **PDF pages:** 11–14, 315
 - **Words at fault:** “A letter shows one sound, like b”; “A small sign adds a short vowel sound”; “Only kasra sits below the letter”
-- **Evidence / consequence:** Works for the three signs under review but is false as a general statement: letters can bear sukūn/shadda, and ا/و/ي have multiple functions; other signs can be below. The table also calls bi and bu “ba with [sign]”, not the letter bāʾ with a vowel.
-- **Proposed fix:** Say 'In today's three examples the letter ب stands for b. These three marks tell which short vowel follows. Of these three, only kasra is below.' Use بَ ba, بِ bi, بُ bu, then show a tiny mark on each exact form in a larger graphic. Reserve general rules for later.
+- **Evidence / consequence:** Works for the three signs under review but is false as a general statement: letters can bear sukūn/shadda, and [Arabic text not kept]/[Arabic text not kept]/[Arabic text not kept] have multiple functions; other signs can be below. The table also calls bi and bu “ba with [sign]”, not the letter bāʾ with a vowel.
+- **Proposed fix:** Say 'In today's three examples the letter [Arabic text not kept] stands for b. These three marks tell which short vowel follows. Of these three, only kasra is below.' Use [Arabic text not kept] ba, [Arabic text not kept] bi, [Arabic text not kept] bu, then show a tiny mark on each exact form in a larger graphic. Reserve general rules for later.
 
 ### AR-G03-005 — MEDIUM
 
 - **Record ID(s):** ar-g03.u1.l1; ar-g03.u1.l2; ar-g03.vocabulary
 - **PDF pages:** 11, 16, 315, 317
 - **Words at fault:** “ba with the small sign above/below/round sign”; “ba then alif”
-- **Evidence / consequence:** The Arabic examples are visually correct, but the base letter is bāʾ ب, not the syllable ba when combined with kasra/damma. A learner may try adding i/u to ba.
-- **Proposed fix:** Label the letter bāʾ (ب), not ba, and say b + a/i/u. For the long a example, say بَ followed by ا gives بَا (bā).
+- **Evidence / consequence:** The Arabic examples are visually correct, but the base letter is bāʾ [Arabic text not kept], not the syllable ba when combined with kasra/damma. A learner may try adding i/u to ba.
+- **Proposed fix:** Label the letter bāʾ ([Arabic text not kept]), not ba, and say b + a/i/u. For the long a example, say [Arabic text not kept] followed by [Arabic text not kept] gives [Arabic text not kept] (bā).
 
 ### AR-G03-006 — HIGH
 
@@ -120,14 +120,14 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 15–24, 43–75, 8, 284
 - **Words at fault:** “a quick ba. Then comes a slow baa”; “say ba and baa slowly”; “quick sound” versus “slow”
 - **Evidence / consequence:** Vowel quantity is a contrast, not an instruction to slow the whole utterance, speak louder or elongate every segment. English learners can produce separate a sounds (ba-a) rather than one continuous vowel.
-- **Proposed fix:** Model a steady short beat versus about two beats for the vowel while keeping the consonant constant. Add paired minimal examples e.g. بَ/بَا, بُ/بُو, بِ/بِي. Label short/long, not fast/slow; teacher model only for speech.
+- **Proposed fix:** Model a steady short beat versus about two beats for the vowel while keeping the consonant constant. Add paired minimal examples e.g. [Arabic text not kept]/[Arabic text not kept], [Arabic text not kept]/[Arabic text not kept], [Arabic text not kept]/[Arabic text not kept]. Label short/long, not fast/slow; teacher model only for speech.
 
 ### AR-G03-007 — MEDIUM
 
 - **Record ID(s):** ar-g03.u1.l3
 - **PDF pages:** 20–24
 - **Words at fault:** Lesson question “Which word is longer?”; graphic “short: quick a”; sorting “Long a / Only short sounds”
-- **Evidence / consequence:** The task is about long /aː/, not overall word length. The short category includes نَحْنُ and هُوَ with short u, so the graphic's 'quick a' is too narrow.
+- **Evidence / consequence:** The task is about long /aː/, not overall word length. The short category includes [Arabic text not kept] and [Arabic text not kept] with short u, so the graphic's 'quick a' is too narrow.
 - **Proposed fix:** Change question to 'Which word contains a long a?' Label other category 'No long vowel in these examples' or 'only short vowels'; include matching short/long a examples.
 
 ### AR-G03-008 — HIGH
@@ -135,38 +135,38 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.u2.l7; ar-g03.u2 summary; ar-g03 adults' guide; ar-g03 podcast
 - **PDF pages:** 8, 45–58, 74, 284
 - **Words at fault:** “If it has no sign, it stretches the u”; “With a sign, they say w or y”
-- **Evidence / consequence:** An unvowelled و/ي in ordinary unvowelled text need not be a long vowel. The relevant immediate preceding short vowel matters; waw/ya after fatḥa may make aw/ay, often marked with sukūn. 'With a sign' also includes sukūn and is not simply a short vowel on a consonant. The given huwa/hiya contrasts are correct.
-- **Proposed fix:** Qualify to 'In these fully marked practice words, an unmarked و after ُ shows ū; an unmarked ي after ِ shows ī. A waw/ya with a vowel of its own may be w/y. Other patterns exist; later grades.' Briefly demonstrate the given هُوَ/هِيَ visually; do not imply no sign alone is sufficient.
+- **Evidence / consequence:** An unvowelled [Arabic text not kept]/[Arabic text not kept] in ordinary unvowelled text need not be a long vowel. The relevant immediate preceding short vowel matters; waw/ya after fatḥa may make aw/ay, often marked with sukūn. 'With a sign' also includes sukūn and is not simply a short vowel on a consonant. The given huwa/hiya contrasts are correct.
+- **Proposed fix:** Qualify to 'In these fully marked practice words, an unmarked [Arabic text not kept] after [Arabic text not kept] shows ū; an unmarked [Arabic text not kept] after [Arabic text not kept] shows ī. A waw/ya with a vowel of its own may be w/y. Other patterns exist; later grades.' Briefly demonstrate the given [Arabic text not kept]/[Arabic text not kept] visually; do not imply no sign alone is sufficient.
 
 ### AR-G03-009 — MEDIUM
 
 - **Record ID(s):** ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.vocabulary
 - **PDF pages:** 45, 50, 317
 - **Words at fault:** “buu ba then waw”; “bii ba then ya”
-- **Evidence / consequence:** These descriptions imply adding waw/ya to the short-a syllable. بَا, بُو and بِي visibly have different preceding marks; ba is not the base syllable of buu or bii.
-- **Proposed fix:** Replace by 'بُ (bu) + و = بُو (buu)' and 'بِ (bi) + ي = بِي (bii)' in diagrams, tables and descriptions.
+- **Evidence / consequence:** These descriptions imply adding waw/ya to the short-a syllable. [Arabic text not kept], [Arabic text not kept] and [Arabic text not kept] visibly have different preceding marks; ba is not the base syllable of buu or bii.
+- **Proposed fix:** Replace by '[Arabic text not kept] (bu) + [Arabic text not kept] = [Arabic text not kept] (buu)' and '[Arabic text not kept] (bi) + [Arabic text not kept] = [Arabic text not kept] (bii)' in diagrams, tables and descriptions.
 
 ### AR-G03-010 — HIGH
 
 - **Record ID(s):** ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.u7.l25–l28; ar-g03.vocabulary
 - **PDF pages:** 16–74, 211–242, 315–317
 - **Words at fault:** [Arabic text not kept]
-- **Evidence / consequence:** The displayed final sukūn is a pausal teaching convention, not inherently a spelling error; it is not explained. A learner who is promised vowel-sign mastery may think sukūn is always part of those nouns, or later read a connected nominative predicate with the final sukūn. The rendered register confirms sukūn, not a missing letter. Feminine ة at pause differs from ت in connected speech.
-- **Proposed fix:** State 'We read these word cards at a stop, so we do not say case endings. In connected fully marked Arabic you may see different endings.' Keep pausal forms consistently or use nominative dictionary forms with explicit pause note (e.g. بَابٌ, أَنَا طَالِبٌ / أَنَا طَالِبَةٌ). Show ة vs ت and a teacher-led pause model (ṭāliba(h), muʿallima(h)); do not teach case declension in Grade 3.
+- **Evidence / consequence:** The displayed final sukūn is a pausal teaching convention, not inherently a spelling error; it is not explained. A learner who is promised vowel-sign mastery may think sukūn is always part of those nouns, or later read a connected nominative predicate with the final sukūn. The rendered register confirms sukūn, not a missing letter. Feminine [Arabic text not kept] at pause differs from [Arabic text not kept] in connected speech.
+- **Proposed fix:** State 'We read these word cards at a stop, so we do not say case endings. In connected fully marked Arabic you may see different endings.' Keep pausal forms consistently or use nominative dictionary forms with explicit pause note (e.g. [Arabic text not kept], [Arabic text not kept] / [Arabic text not kept]). Show [Arabic text not kept] vs [Arabic text not kept] and a teacher-led pause model (ṭāliba(h), muʿallima(h)); do not teach case declension in Grade 3.
 
 ### AR-G03-011 — MEDIUM
 
 - **Record ID(s):** ar-g03.u3.l9; ar-g03.u8.l30; ar-g03.vocabulary; ar-g03 podcast
 - **PDF pages:** 78, 250, 315, 284
-- **Words at fault:** أَنَا ana; “an alif after a fatha makes the a long”
-- **Evidence / consequence:** أَنَا has a final alif. MSA teaching commonly uses ana/anā with pausal/connected variation; an unqualified statement about all alifs makes this look like a contradiction to the learner.
+- **Words at fault:** [Arabic text not kept] ana; “an alif after a fatha makes the a long”
+- **Evidence / consequence:** [Arabic text not kept] has a final alif. MSA teaching commonly uses ana/anā with pausal/connected variation; an unqualified statement about all alifs makes this look like a contradiction to the learner.
 - **Proposed fix:** Give the teacher note 'ana is a special common word; often ana in connected speech and anā at a stop. Follow your teacher's MSA model.' Do not force a false universal rule or introduce Qur'anic pause rules in this grade.
 
 ### AR-G03-012 — MEDIUM
 
 - **Record ID(s):** ar-g03.u4.l13; ar-g03.u4.l14; ar-g03.u8.l30/l32; ar-g03.vocabulary
 - **PDF pages:** 111, 116, 250, 260, 316
-- **Words at fault:** سَامِي sami; لِينَـا lina
+- **Words at fault:** [Arabic text not kept] sami; [Arabic text not kept] lina
 - **Evidence / consequence:** Both common Arabic names are correctly scripted and refer to fictional children here. The Latin forms obscure two long vowels in each: Sāmī and Līnā; the tables use lowercase names.
 - **Proposed fix:** Keep the ordinary display names Sami and Lina in English prose, but mark the Arabic reading Sāmī/Līnā or Saamii/Liinaa in pronunciation and capitalize proper names. Distinguish 'invented character' from 'invented name.'
 
@@ -174,31 +174,31 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u5.l17; ar-g03.u5 summary/check A/check B; ar-g03.u8.l29–l32; ar-g03 refreshers; ar-g03 exhibition; ar-g03 podcast; ar-g03.vocabulary
 - **PDF pages:** 143–175, 243–286, 316
-- **Words at fault:** السَّلَامُ عَلَيْكُمْ / وَعَلَيْكُمُ السَّلَامُ; as-salamu alaykum / wa-alaykumu s-salam
-- **Evidence / consequence:** Arabic printed greeting/reply are standard; the Latin hides ā and ʿ. Reply Arabic has final damma, while Latin correctly intends a pause on salām but never states why. The connected /u/ in عَلَيْكُمُ before the sun-letter article is useful to explain, not an error. Greeting is grammatically plural yet conventionally used even to one person; children who learned gender-specific singular forms may expect ka/ki here.
+- **Words at fault:** [Arabic text not kept] / [Arabic text not kept]; as-salamu alaykum / wa-alaykumu s-salam
+- **Evidence / consequence:** Arabic printed greeting/reply are standard; the Latin hides ā and ʿ. Reply Arabic has final damma, while Latin correctly intends a pause on salām but never states why. The connected /u/ in [Arabic text not kept] before the sun-letter article is useful to explain, not an error. Greeting is grammatically plural yet conventionally used even to one person; children who learned gender-specific singular forms may expect ka/ki here.
 - **Proposed fix:** Teacher-approved paired complete expressions as-salāmu ʿalaykum / wa-ʿalaykumu s-salām (pause at end; full case ending salāmu in connected reading). Explain 'a set greeting, used to one person or a group; these are the conventional forms we're learning.' Provide one visual of two speakers/doors with actual Arabic, stacked and RTL.
 
 ### AR-G03-014 — HIGH
 
 - **Record ID(s):** ar-g03.u5.l20; ar-g03.u5 checks/summary/investigation; ar-g03 podcast; ar-g03.vocabulary
 - **PDF pages:** 159–175, 285, 316
-- **Words at fault:** نَعَمْ naam; لَا la
-- **Evidence / consequence:** Both Arabic spellings render correctly. Yes contains short vowels divided by the consonant ع (naʿam), not /naːm/; no contains the long ā (lā). Latin notation reverses the course's own aa rule. This is a particularly conspicuous risk for pronunciation and meaning.
+- **Words at fault:** [Arabic text not kept] naam; [Arabic text not kept] la
+- **Evidence / consequence:** Both Arabic spellings render correctly. Yes contains short vowels divided by the consonant [Arabic text not kept] (naʿam), not /naːm/; no contains the long ā (lā). Latin notation reverses the course's own aa rule. This is a particularly conspicuous risk for pronunciation and meaning.
 - **Proposed fix:** Use naʿam and lā (or naʿam, laa), with adult model and separated syllables na–ʿam. Include a visual comparison of the vowel marks/alif; update all occurrences, answers and feedback.
 
 ### AR-G03-015 — MEDIUM
 
 - **Record ID(s):** ar-g03.u5.l19; ar-g03.u5 investigation/checks/summary; ar-g03.vocabulary
 - **PDF pages:** 155–175, 316
-- **Words at fault:** مِنْ فَضْلِكَ / مِنْ فَضْلِكِ, min fadlika/fadliki; “look at the end of each word”; “a please”
-- **Evidence / consequence:** The Arabic gender forms and the selected keys are correct. It is a two-word phrase, not one word, and the k-vowel ending on فَضْل is the sole difference; Latin d misses emphatic ض. English 'a please' is awkward.
-- **Proposed fix:** Use 'the phrase please' and highlight the final كَ / كِ. In transliteration use faḍlika/faḍliki. Teach the form changes with one addressee, not the speaker.
+- **Words at fault:** [Arabic text not kept] / [Arabic text not kept], min fadlika/fadliki; “look at the end of each word”; “a please”
+- **Evidence / consequence:** The Arabic gender forms and the selected keys are correct. It is a two-word phrase, not one word, and the k-vowel ending on [Arabic text not kept] is the sole difference; Latin d misses emphatic [Arabic text not kept]. English 'a please' is awkward.
+- **Proposed fix:** Use 'the phrase please' and highlight the final [Arabic text not kept] / [Arabic text not kept]. In transliteration use faḍlika/faḍliki. Teach the form changes with one addressee, not the speaker.
 
 ### AR-G03-016 — MEDIUM
 
 - **Record ID(s):** ar-g03.u5.l18; ar-g03.vocabulary
 - **PDF pages:** 150, 316
-- **Words at fault:** شُكْرًا shukran; “thanks are words that show you are glad”
+- **Words at fault:** [Arabic text not kept] shukran; “thanks are words that show you are glad”
 - **Evidence / consequence:** Spelling and conventional spoken shukran are correct. Tanwīn fatḥ and the supporting alif look unlike the Grade 3 fatha+alif pattern; no explanation. Thanks express gratitude, which is possible without feeling glad or accepting a gift.
 - **Proposed fix:** Keep shukran; give a tiny recognition note 'This is a special ending called tanween; here we say shukran, not shukraa. We will learn it later.' Define thanks as showing appreciation for help/kindness.
 
@@ -206,71 +206,71 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u6.l21; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03 refreshers; ar-g03.vocabulary; ar-g03 podcast
 - **PDF pages:** 178–181, 193–208, 279–280, 285, 316
-- **Words at fault:** اِقْرَأْ iqra / اِقْرَئِي iqrai; 'girl form ends with a long i'
+- **Words at fault:** [Arabic text not kept] iqra / [Arabic text not kept] iqrai; 'girl form ends with a long i'
 - **Evidence / consequence:** Arabic forms are correct on the page image (hamza on alif vs hamza on a chair). Latin removes the final hamza in both forms and hides the long ī; iqrai is likely to be misread 'iq-ray'. Particularly serious for the famous Qur'anic form.
-- **Proposed fix:** Use iqraʾ / iqraʾī (or iqraʾii). Mark ء and final ي in the card. Teacher models two distinct sounds, explains the letter seat changes; initial alif here has hamzat al-waṣl, vowel pronounced when beginning at the word. Do not change Qur'an spelling.
+- **Proposed fix:** Use iqraʾ / iqraʾī (or iqraʾii). Mark [Arabic text not kept] and final [Arabic text not kept] in the card. Teacher models two distinct sounds, explains the letter seat changes; initial alif here has hamzat al-waṣl, vowel pronounced when beginning at the word. Do not change Qur'an spelling.
 
 ### AR-G03-018 — HIGH
 
 - **Record ID(s):** ar-g03.u6.l22; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast
 - **PDF pages:** 183–208, 285, 317
-- **Words at fault:** اُكْتُبْ uktub / اُكْتُبِي uktubi
+- **Words at fault:** [Arabic text not kept] uktub / [Arabic text not kept] uktubi
 - **Evidence / consequence:** Arabic forms are correct; the Latin does not distinguish short/long i although the lesson explicitly says the feminine ending is long. One of the course's central cross-unit opportunities is squandered.
-- **Proposed fix:** Use uktub / uktubī (uktubii), point at final بِي versus بْ. In teacher notes distinguish initial hamzat al-waṣl; model independently before any audio-free quiz.
+- **Proposed fix:** Use uktub / uktubī (uktubii), point at final [Arabic text not kept] versus [Arabic text not kept]. In teacher notes distinguish initial hamzat al-waṣl; model independently before any audio-free quiz.
 
 ### AR-G03-019 — HIGH
 
 - **Record ID(s):** ar-g03.u6.l23; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast
 - **PDF pages:** 188–208, 285, 317
-- **Words at fault:** اِسْمَعْ isma / اِسْمَعِي ismai
-- **Evidence / consequence:** Both Arabic forms are correct, but ع is omitted from both Latin forms, and ī is not marked. Child may literally pronounce 'isma' with no final consonant. ismai is potentially misread as a diphthong.
-- **Proposed fix:** Use ismaʿ / ismaʿī (ismaʿii), explicitly point to ع in both. Teacher demonstrates; avoid pretending a Latin substitute is equivalent.
+- **Words at fault:** [Arabic text not kept] isma / [Arabic text not kept] ismai
+- **Evidence / consequence:** Both Arabic forms are correct, but [Arabic text not kept] is omitted from both Latin forms, and ī is not marked. Child may literally pronounce 'isma' with no final consonant. ismai is potentially misread as a diphthong.
+- **Proposed fix:** Use ismaʿ / ismaʿī (ismaʿii), explicitly point to [Arabic text not kept] in both. Teacher demonstrates; avoid pretending a Latin substitute is equivalent.
 
 ### AR-G03-020 — HIGH
 
 - **Record ID(s):** ar-g03.u6.l23; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast
 - **PDF pages:** 188–208, 285, 317
-- **Words at fault:** اُنْظُرْ unzur / اُنْظُرِي unzuri
-- **Evidence / consequence:** Arabic forms are correct, but z is not ظ and the feminine ī is hidden. The course must not model z as equivalent pronunciation when no sound is available.
-- **Proposed fix:** Use unẓur / unẓurī (unẓurii), mark the distinct emphatic/interdental sound for the adult, and highlight final رِي.
+- **Words at fault:** [Arabic text not kept] unzur / [Arabic text not kept] unzuri
+- **Evidence / consequence:** Arabic forms are correct, but z is not [Arabic text not kept] and the feminine ī is hidden. The course must not model z as equivalent pronunciation when no sound is available.
+- **Proposed fix:** Use unẓur / unẓurī (unẓurii), mark the distinct emphatic/interdental sound for the adult, and highlight final [Arabic text not kept].
 
 ### AR-G03-021 — HIGH
 
 - **Record ID(s):** ar-g03.u6.l24
 - **PDF pages:** 192–193
-- **Words at fault:** “Sami says read in Arabic” to Lina; “Sami says اُكْتُبْ (uktub). Lina hears ... She moves a pretend pencil.”
-- **Evidence / consequence:** Explicit masculine singular imperative addressed to the girl Lina directly after p193 teaches the two gender-specific forms. Rendered p193 confirms اُكْتُبْ, not extraction corruption. The opening also fails to model which form Sami should use when giving Lina a reading command.
-- **Proposed fix:** Change to Sami says اُكْتُبِي (uktubī) to Lina. On p192 explicitly give اِقْرَئِي (iqraʾī) or switch listener to Sami/Omar if masculine is intended. Re-audit every speaker/listener/action combination in role-play and checks.
+- **Words at fault:** “Sami says read in Arabic” to Lina; “Sami says [Arabic text not kept] (uktub). Lina hears ... She moves a pretend pencil.”
+- **Evidence / consequence:** Explicit masculine singular imperative addressed to the girl Lina directly after p193 teaches the two gender-specific forms. Rendered p193 confirms [Arabic text not kept], not extraction corruption. The opening also fails to model which form Sami should use when giving Lina a reading command.
+- **Proposed fix:** Change to Sami says [Arabic text not kept] (uktubī) to Lina. On p192 explicitly give [Arabic text not kept] (iqraʾī) or switch listener to Sami/Omar if masculine is intended. Re-audit every speaker/listener/action combination in role-play and checks.
 
 ### AR-G03-022 — HIGH
 
 - **Record ID(s):** ar-g03.u6.l21/l22/l23/l24; ar-g03.u6 summary; ar-g03 adults' guide; ar-g03.vocabulary
 - **PDF pages:** 178–208, 8, 316–317
 - **Words at fault:** “Learn the form your teacher uses with you”; “girl form adds the long i ending”
-- **Evidence / consequence:** For these four singular commands the morphology is not mechanically adding a Latin i to the masculine written form: sukūn becomes kasra + yāʾ; the hamza seat changes for اقرأ/اقرئي. The wording can also imply a child must choose based on their own gender even while they are the speaker giving commands.
+- **Evidence / consequence:** For these four singular commands the morphology is not mechanically adding a Latin i to the masculine written form: sukūn becomes kasra + yāʾ; the hamza seat changes for [Arabic text not kept]/[Arabic text not kept]. The wording can also imply a child must choose based on their own gender even while they are the speaker giving commands.
 - **Proposed fix:** Say 'Choose according to the made-up person being spoken to. In these four verbs the feminine singular form ends in ī. We learn both so we can speak to other people.' Show actual paired forms; use fictional roles and teacher guidance. Plural/dual later.
 
 ### AR-G03-023 — HIGH
 
 - **Record ID(s):** ar-g03.u6 check B
 - **PDF pages:** 204
-- **Words at fault:** Q3, Qur’an 96:3: “The verse says Read. A girl is asked to do that. Which word is for her?” [Correct answer] اِقْرَئِي
+- **Words at fault:** Q3, Qur’an 96:3: “The verse says Read. A girl is asked to do that. Which word is for her?” [Correct answer] [Arabic text not kept]
 - **Evidence / consequence:** The verse actually has masculine singular [Arabic text not kept], not the feminine imperative. Wording without an explicit switch of context risks a child thinking a girl is being addressed in the verse or that the verse has/should have the feminine form. The selected feminine form is right only in a separate hypothetical classroom.
-- **Proposed fix:** Separate: 'The verse has [Arabic text not kept], the male singular command. Now leave the verse unchanged. In our separate imaginary classroom, a teacher speaks to Lina. Which form would the teacher use?' Key اِقْرَئِي. Reciter/scholar review required.
+- **Proposed fix:** Separate: 'The verse has [Arabic text not kept], the male singular command. Now leave the verse unchanged. In our separate imaginary classroom, a teacher speaks to Lina. Which form would the teacher use?' Key [Arabic text not kept]. Reciter/scholar review required.
 
 ### AR-G03-024 — MEDIUM
 
 - **Record ID(s):** ar-g03.u6 check A
 - **PDF pages:** 200–201
 - **Words at fault:** Q3 Qur’an 96:1 “This verse begins with the word Read ... to a boy?”
-- **Evidence / consequence:** Form [Arabic text not kept] is masculine singular, and Arabic lesson spelling اِقْرَأْ is standard. The verse is not a teacher addressing a boy; in traditional Islamic reading it addresses the Prophet. The text presents a basmala before the verse, so an early reader may not see 'Read' first.
+- **Evidence / consequence:** Form [Arabic text not kept] is masculine singular, and Arabic lesson spelling [Arabic text not kept] is standard. The verse is not a teacher addressing a boy; in traditional Islamic reading it addresses the Prophet. The text presents a basmala before the verse, so an early reader may not see 'Read' first.
 - **Proposed fix:** Say 'After the opening basmala, find the first word of verse 1 (not the opening line). It is a masculine singular command. In ordinary classroom Arabic, which form matches it?' Use adult reciter and avoid character depiction.
 
 ### AR-G03-025 — MEDIUM
 
 - **Record ID(s):** ar-g03.u6.l21
 - **PDF pages:** 177–180
-- **Words at fault:** “A teacher says اِقْرَأْ. Which thing should Sami pick up?”; book/pencil/cup
+- **Words at fault:** “A teacher says [Arabic text not kept]. Which thing should Sami pick up?”; book/pencil/cup
 - **Evidence / consequence:** Reading is an action, not a command to pick something up, and one can read a page on a desk or screen. The picture shows a book already open on a table. The key book is only pragmatically likely.
 - **Proposed fix:** Ask 'Which action should Sami do?' options read, write, drink; or 'Which of these objects is for reading in our story?' Do not imply picking up a book is required.
 
@@ -280,7 +280,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 182–185
 - **Words at fault:** “What will Lina do with the pencil?”; “Writing needs something that makes marks.”
 - **Evidence / consequence:** A pencil can also be used to draw, as the feedback itself admits; the story never gives the Arabic command in Step 1. This is English-world guessing, not Arabic comprehension.
-- **Proposed fix:** State that teacher actually says اُكْتُبِي to Lina (with approved reading), then ask what it means. Use 'In this story Lina writes,' not a universal claim.
+- **Proposed fix:** State that teacher actually says [Arabic text not kept] to Lina (with approved reading), then ask what it means. Use 'In this story Lina writes,' not a universal claim.
 
 ### AR-G03-027 — MEDIUM
 
@@ -304,7 +304,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 8, 76–108, 284–285
 - **Words at fault:** “Arabic has one word for you to a boy, and one for a girl”; “Arabic has two words for you”; “One word does not fit both.”
 - **Evidence / consequence:** Correct for addressing one person in MSA but false as a complete inventory (dual and plural forms exist); singular male/female forms don't apply to all discourse. Some colloquial varieties differ.
-- **Proposed fix:** Qualify every statement: 'For one person in Standard Arabic, أَنْتَ to a male and أَنْتِ to a female. We learn these two now; Arabic also has forms for more than one.' No need to teach the remaining paradigm this grade.
+- **Proposed fix:** Qualify every statement: 'For one person in Standard Arabic, [Arabic text not kept] to a male and [Arabic text not kept] to a female. We learn these two now; Arabic also has forms for more than one.' No need to teach the remaining paradigm this grade.
 
 ### AR-G03-030 — MEDIUM
 
@@ -327,7 +327,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.u3.l9
 - **PDF pages:** 79
 - **Words at fault:** “Lina points to herself and says hello. Which word fits?”
-- **Evidence / consequence:** Greeting does not require أَنَا; she could say a greeting instead. The intended pronoun is right among the provided choices, but the story and language function conflict.
+- **Evidence / consequence:** Greeting does not require [Arabic text not kept]; she could say a greeting instead. The intended pronoun is right among the provided choices, but the story and language function conflict.
 - **Proposed fix:** Change to 'Lina points to herself and wants to say “I”. Which word fits?'
 
 ### AR-G03-033 — MEDIUM
@@ -351,7 +351,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.u4.l14
 - **PDF pages:** 115–119
 - **Words at fault:** “The word sounds like hiya”; “Arabic hiya sounds like an English hello”
-- **Evidence / consequence:** The English interjection 'hiya' is commonly /ˈhaɪə/, whereas هِيَ is /hiya/ (two short vowels); the resemblance is mainly visual/English romanization, not exact. Story teaches misleading English sound when audio unavailable.
+- **Evidence / consequence:** The English interjection 'hiya' is commonly /ˈhaɪə/, whereas [Arabic text not kept] is /hiya/ (two short vowels); the resemblance is mainly visual/English romanization, not exact. Story teaches misleading English sound when audio unavailable.
 - **Proposed fix:** Say 'The Latin spelling hiya may remind English readers of hi/hiya, but the Arabic word is hi-ya with short i and a, as modelled by your helper, and means she.' Use 'hi-ya (short i)' versus English hiya, not an imitation of English greeting.
 
 ### AR-G03-036 — MEDIUM
@@ -374,8 +374,8 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u4.l13/l14/l16; ar-g03.u4 check A; ar-g03.u7 check A/check B
 - **PDF pages:** 110–130, 134, 234, 238
-- **Words at fault:** “Use it to talk about a boy or man”; “Huwa is for a he”; Qur'an 112:1, 18:38, 67:14 use هُوَ for Allah
-- **Evidence / consequence:** The classroom gloss 'he' is correct but hu(wa) is also grammatically masculine for nonhuman nouns and Arabic uses هُوَ of Allah without implying male biological sex or a human. The juxtaposition of boy/man-only teaching and Qur'anic examples can produce a serious misconception in an Islamic school.
+- **Words at fault:** “Use it to talk about a boy or man”; “Huwa is for a he”; Qur'an 112:1, 18:38, 67:14 use [Arabic text not kept] for Allah
+- **Evidence / consequence:** The classroom gloss 'he' is correct but hu(wa) is also grammatically masculine for nonhuman nouns and Arabic uses [Arabic text not kept] of Allah without implying male biological sex or a human. The juxtaposition of boy/man-only teaching and Qur'anic examples can produce a serious misconception in an Islamic school.
 - **Proposed fix:** Qualify 'In our people examples huwa refers to a boy/man; it also has other grammatical uses. In the Qur'an the pronoun refers to Allah; this does not mean Allah is a man or a boy.' Use teacher/scholar-reviewed explanatory note. If not age-appropriate, replace source task with a secular classroom sentence and leave verse as optional supervised enrichment.
 
 ### AR-G03-039 — MEDIUM
@@ -390,9 +390,9 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u7.l25/l26/l27/l28; ar-g03.vocabulary
 - **PDF pages:** 211, 217, 222, 227, 316–317
-- **Words at fault:** طَالِبْ talib / طَالِبَةْ taliba; مُعَلِّمْ muallim / مُعَلِّمَةْ muallima
-- **Evidence / consequence:** Arabic forms/agreements are correct in the intended pausal readings. In English طالب/طالبة are student/pupil (not only child); معلّم and معلمة are male/female teacher. Transliteration misses ṭ and ā and ʿ; feminine ending needs recognition, not a blanket rule for all feminine nouns.
-- **Proposed fix:** Use ṭālib / ṭāliba(h); muʿallim / muʿallima(h), preserving doubled l for shadda. Explain specifically these pairs show ة; Grade 4 can teach grammatical gender in more detail. Use natural English 'I am a student/pupil' with a separate note that the Arabic form indicates male/female.
+- **Words at fault:** [Arabic text not kept] talib / [Arabic text not kept] taliba; [Arabic text not kept] muallim / [Arabic text not kept] muallima
+- **Evidence / consequence:** Arabic forms/agreements are correct in the intended pausal readings. In English [Arabic text not kept]/[Arabic text not kept] are student/pupil (not only child); [Arabic text not kept] and [Arabic text not kept] are male/female teacher. Transliteration misses ṭ and ā and ʿ; feminine ending needs recognition, not a blanket rule for all feminine nouns.
+- **Proposed fix:** Use ṭālib / ṭāliba(h); muʿallim / muʿallima(h), preserving doubled l for shadda. Explain specifically these pairs show [Arabic text not kept]; Grade 4 can teach grammatical gender in more detail. Use natural English 'I am a student/pupil' with a separate note that the Arabic form indicates male/female.
 
 ### AR-G03-041 — MEDIUM
 
@@ -406,9 +406,9 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u7.l25
 - **PDF pages:** 212
-- **Words at fault:** “Who might say each sentence?” sorting includes طَالِبَةْ alone, with “Lina, a girl”
+- **Words at fault:** “Who might say each sentence?” sorting includes [Arabic text not kept] alone, with “Lina, a girl”
 - **Evidence / consequence:** The lone noun is not a sentence, and anyone can say a word about a female pupil; the speaker identity cannot be inferred from an isolated noun. Correct category only works if the item is a label for the pupil.
-- **Proposed fix:** Split items: 'Which word describes each pupil?' for nouns; 'Which sentence would each pupil say about themself?' for full أَنَا ... statements. Or make all items complete sentences.
+- **Proposed fix:** Split items: 'Which word describes each pupil?' for nouns; 'Which sentence would each pupil say about themself?' for full [Arabic text not kept] ... statements. Or make all items complete sentences.
 
 ### AR-G03-043 — MEDIUM
 
@@ -416,7 +416,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 218
 - **Words at fault:** Step 3 ordering: 1 The sentence is done, 2 muallim, 3 huwa
 - **Evidence / consequence:** Third item is a meta-comment rather than part of the target sentence; the task can be solved without reading Arabic. “The sentence is done” can be said before or after as an English procedural step, while the goal is actual word order.
-- **Proposed fix:** Use two actual Arabic cards هُوَ and مُعَلِّمْ; arrange in Arabic reading order, then provide meaning separately. Label start on the right.
+- **Proposed fix:** Use two actual Arabic cards [Arabic text not kept] and [Arabic text not kept]; arrange in Arabic reading order, then provide meaning separately. Label start on the right.
 
 ### AR-G03-044 — HIGH
 
@@ -424,14 +424,14 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 218–242, 250–282
 - **Words at fault:** “Draw two boxes”; “Read them from your first box”; separately printed Arabic+Latin cards; “write two lines”
 - **Evidence / consequence:** Card tasks and visual arrows are left-to-right English while Arabic is right-to-left. Rendered p228–229 and p250 show separately embedded Arabic tokens with Latin glosses in LTR sequence; the child is never consistently shown a full Arabic-script model in a single RTL line for the final card. They may copy the words in reverse spatial order.
-- **Proposed fix:** Always render each complete Arabic sentence as one RTL span (أَنَا سَامِي; أَنَا لِينَا; هُوَ طَالِبْ; هِيَ طَالِبَةْ) with phonetic line below. In manipulatives label 'start here' on the right, use right-to-left arrangement for the Arabic strip and distinguish from English reading-order instructions. Test actual site and print layout.
+- **Proposed fix:** Always render each complete Arabic sentence as one RTL span ([Arabic text not kept]; [Arabic text not kept]; [Arabic text not kept]; [Arabic text not kept]) with phonetic line below. In manipulatives label 'start here' on the right, use right-to-left arrangement for the Arabic strip and distinguish from English reading-order instructions. Test actual site and print layout.
 
 ### AR-G03-045 — MEDIUM
 
 - **Record ID(s):** ar-g03.u7.l28; ar-g03.u7 investigation
 - **PDF pages:** 227–232
 - **Words at fault:** “Then swap one card and read the new sentence.”
-- **Evidence / consequence:** Swapping just one card can create a gender mismatch (هِيَ طَالِبْ or هُوَ طَالِبَةْ) despite the rule 'words must fit'; an unsupported learner may copy an incorrect sentence.
+- **Evidence / consequence:** Swapping just one card can create a gender mismatch ([Arabic text not kept] or [Arabic text not kept]) despite the rule 'words must fit'; an unsupported learner may copy an incorrect sentence.
 - **Proposed fix:** Give two matching pairs, then ask child to swap both or identify and repair a mismatch with teacher-led feedback. Use explicit correct and deliberately wrong models marked as such.
 
 ### AR-G03-046 — MEDIUM
@@ -464,7 +464,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 251–253
 - **Words at fault:** Wrong-option feedback: “That greets Sami” for as-salamu alaykum Sami; “That thanks Lina” for shukran Lina
 - **Evidence / consequence:** These strings are awkward mixtures rather than fully modelled direct address, and learners might copy them. The conventional greeting can be addressed to Sami, but vocative yā with punctuation would be clearer; the task is not teaching vocative grammar.
-- **Proposed fix:** Use feedback 'This begins with a greeting, not I; line two must begin with أَنَا.' For the thank-you distractor say 'That is thanks, not an introduction.' Do not teach accidental Arabic syntax.
+- **Proposed fix:** Use feedback 'This begins with a greeting, not I; line two must begin with [Arabic text not kept].' For the thank-you distractor say 'That is thanks, not an introduction.' Do not teach accidental Arabic syntax.
 
 ### AR-G03-050 — MEDIUM
 
@@ -535,7 +535,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03 refreshers
 - **PDF pages:** 278
 - **Words at fault:** Hint for 'Which word means I?' — “It is the shortest of the three.”
-- **Evidence / consequence:** In Latin 'ana' is shorter than anta/anti, but all three Arabic words (أنا، أنتَ، أنتِ) have three base letters, and length in this course has a phonological meaning. Gives away instead of supporting meaning.
+- **Evidence / consequence:** In Latin 'ana' is shorter than anta/anti, but all three Arabic words ([Arabic text not kept]) have three base letters, and length in this course has a phonological meaning. Gives away instead of supporting meaning.
 - **Proposed fix:** Hint 'Point to the pretend speaker's chest; which word means I?' Let Arabic be primary, not count Latin letters.
 
 ### AR-G03-059 — HIGH
@@ -550,7 +550,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u1 check A/check B; ar-g03.u2 check A/check B
 - **PDF pages:** 34, 38, 67, 71
-- **Words at fault:** Q3 18:64 قَالَ; 55:7 الْمِيزَانَ; 2:5 الْمُفْلِحُونَ; 1:2 الْعَالَمِينَ (Uthmani spellings)
+- **Words at fault:** Q3 18:64 [Arabic text not kept]; 55:7 [Arabic text not kept]; 2:5 [Arabic text not kept]; 1:2 [Arabic text not kept] (Uthmani spellings)
 - **Evidence / consequence:** The four keyed vowel answers (a, a, u, i) are sound for the target words; visual inspection confirms script, despite extraction fragmenting lam-alif and marks. However 55:7 and 1:2 include other long sounds; 1:2 Uthmani dagger-alif differs from ordinary school spelling. The tiny text asks child to locate an unhighlighted leftmost word among unfamiliar forms.
 - **Proposed fix:** Provide a teacher-led pointer and a large separate ordinary Arabic practice word with the target pattern; label it as ordinary spelling, not a modified Qur’an quotation. Avoid 'long letter always obvious' rule. Ask which particular letter the teacher points to.
 
@@ -558,7 +558,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u3 check A/check B; ar-g03.u4 check B
 - **PDF pages:** 100, 104, 138
-- **Words at fault:** Q3 109:4 وَلَا أَنَا ...; 88:21 ... أَنْتَ ...; 12:44 ... نَحْنُ ...; prompts use Pickthall “thou art”, “ye worship”, “Jumbled dreams”
+- **Words at fault:** Q3 109:4 [Arabic text not kept] ...; 88:21 ... [Arabic text not kept] ...; 12:44 ... [Arabic text not kept] ...; prompts use Pickthall “thou art”, “ye worship”, “Jumbled dreams”
 - **Evidence / consequence:** Selected pronouns are correct; but the archaic/abstract context is not child-ready. Q3 asks English equivalence and doesn't require finding/reading the Arabic, and 109:4 can be a sensitive religious-context text to use as a pronoun drill. No depiction problem.
 - **Proposed fix:** Optional teacher-supervised word hunt, gently explain what pronoun means in the passage; use friendly classroom examples for checks and use the modern child-friendly meaning separately without editing Pickthall. For 88:21 clarify thou refers to one addressee and context is religious, not role-play with a boy.
 
@@ -567,15 +567,15 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.u5 check A; ar-g03.u8 check A
 - **PDF pages:** 167, 268
 - **Words at fault:** Qur’an 2:152 [Arabic text not kept] ... ; 16:114 [Arabic text not kept] ...; “Give thanks/thank ... Which course word means thank you?”
-- **Evidence / consequence:** The verses contain a plural imperative of the root ش ك ر (wa-shkurū), not the formula شُكْرًا. Answer shukran is the correct course expression but source label can imply it is literally in the verse or means exactly 'give thanks' as a verb.
+- **Evidence / consequence:** The verses contain a plural imperative of the root [Arabic text not kept] (wa-shkurū), not the formula [Arabic text not kept]. Answer shukran is the correct course expression but source label can imply it is literally in the verse or means exactly 'give thanks' as a verb.
 - **Proposed fix:** Say 'The verse has a different word from the same root about giving thanks. In our everyday pretend scene, what do we say to thank a person?' Do not present a lexical match. If roots are out of scope, use a secular practice item instead.
 
 ### AR-G03-063 — MEDIUM
 
 - **Record ID(s):** ar-g03.u5 check B; ar-g03.u8 check B
 - **PDF pages:** 171–172, 272
-- **Words at fault:** Q3 Qur’an 97:5 سَلَامٌ ...; “Which greeting wishes peace?”
-- **Evidence / consequence:** Verse contains salāmun (peace) but not the greeting السَّلَامُ عَلَيْكُمْ. The key is correct among offered answers; the item checks a semantic association from translation, not Arabic source reading.
+- **Words at fault:** Q3 Qur’an 97:5 [Arabic text not kept] ...; “Which greeting wishes peace?”
+- **Evidence / consequence:** Verse contains salāmun (peace) but not the greeting [Arabic text not kept]. The key is correct among offered answers; the item checks a semantic association from translation, not Arabic source reading.
 - **Proposed fix:** Label as a connection, not quotation: 'In the verse the word is salām, peace. Our greeting uses the same idea; which of our everyday phrases wishes peace?' Make optional; add an ordinary Arabic match in the check.
 
 ### AR-G03-064 — MEDIUM
@@ -583,16 +583,16 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03.u7 check A/check B
 - **PDF pages:** 234, 238
 - **Words at fault:** Q3 Qur’an 18:38 and 67:14 'Which word in the meaning matches it?'
-- **Evidence / consequence:** The Arabic target huwa is correct; in 67:14 translation contains more than one 'He', but the one corresponding to وَهُوَ is after 'And'. 'Subtile' is obscure to Grade 3. The translation gives the answer outright and source-reading is untested.
-- **Proposed fix:** Ask adult to point to وَهُوَ and the second He. Keep quoted translation intact, add child's gloss outside quote, and use a classroom pronoun item for actual assessment. See also AR-G03 finding on referring to Allah.
+- **Evidence / consequence:** The Arabic target huwa is correct; in 67:14 translation contains more than one 'He', but the one corresponding to [Arabic text not kept] is after 'And'. 'Subtile' is obscure to Grade 3. The translation gives the answer outright and source-reading is untested.
+- **Proposed fix:** Ask adult to point to [Arabic text not kept] and the second He. Keep quoted translation intact, add child's gloss outside quote, and use a classroom pronoun item for actual assessment. See also AR-G03 finding on referring to Allah.
 
 ### AR-G03-065 — HIGH
 
 - **Record ID(s):** ar-g03.u1.l1–l4; ar-g03.u2.l5–l8; ar-g03 refreshers; ar-g03.vocabulary
 - **PDF pages:** 9–75, 277, 315–317
 - **Words at fault:** Course promise to revisit joining letters; “this is how ya joins”; “move left to the next letter”
-- **Evidence / consequence:** Actual letter-joining practice is effectively absent: the SVGs render English labels, not Arabic joining shapes; no explicit right/left-joining examples, no contrast that alif/waw/dal don't join onward to the left, no initial/medial/final form revisit. Rendered دِيكْ correctly has a break after د and a connected يـك, but a learner may think it is a spacing error.
-- **Proposed fix:** Add a 2–3 minute prerequisite refresh or optional mini-lesson with exact Arabic SVG/LTR-isolated RTL text: ب / بـ / ـبـ / ـب; ا/و/د connect from the right only; بَ + ا versus بِ + ي; demonstrate دِيكْ, فِيلْ, كِتَابْ with arrows and visible joins. Use tracing/copying only when teacher-checked.
+- **Evidence / consequence:** Actual letter-joining practice is effectively absent: the SVGs render English labels, not Arabic joining shapes; no explicit right/left-joining examples, no contrast that alif/waw/dal don't join onward to the left, no initial/medial/final form revisit. Rendered [Arabic text not kept] correctly has a break after [Arabic text not kept] and a connected [Arabic text not kept], but a learner may think it is a spacing error.
+- **Proposed fix:** Add a 2–3 minute prerequisite refresh or optional mini-lesson with exact Arabic SVG/LTR-isolated RTL text: [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept]; [Arabic text not kept]/[Arabic text not kept]/[Arabic text not kept] connect from the right only; [Arabic text not kept] + [Arabic text not kept] versus [Arabic text not kept] + [Arabic text not kept]; demonstrate [Arabic text not kept], [Arabic text not kept], [Arabic text not kept] with arrows and visible joins. Use tracing/copying only when teacher-checked.
 
 ### AR-G03-066 — HIGH
 
@@ -678,7 +678,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.u2.l7; ar-g03.u2.l8; picture register
 - **PDF pages:** 44, 49, 54, 59, 322–323
-- **Words at fault:** Basket of fruit/food for تُوتْ; sunrise window for دِيكْ; crayons for long-letter sorting; desk for fil/tut/bab
+- **Words at fault:** Basket of fruit/food for [Arabic text not kept]; sunrise window for [Arabic text not kept]; crayons for long-letter sorting; desk for fil/tut/bab
 - **Evidence / consequence:** Rendered food basket contains pear/apple/bread/jar, no identifiable mulberry; no rooster or elephant is shown in the relevant long-i lesson, only a sunrise. Attractive illustrations fit the story objects but do not anchor word meanings, so young child must read a gloss rather than match a concrete thing.
 - **Proposed fix:** Use three separate no-writing/no-person images: door, mulberries (distinct cluster), elephant; add rooster and book images for additional words. Keep sunrise and basket only as optional scene setting if useful. Alt text should accurately describe picture. Have children identify them without captions.
 
@@ -736,7 +736,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **PDF pages:** 64–65
 - **Words at fault:** “Draw something for a, u and i.”; “Each card shows one long sound. I used alif, waw and ya.”
 - **Evidence / consequence:** No explicit object mapping or model of a complete card. Children may draw arbitrary English a/u/i things or write a lone alif/waw/ya, which does not show the target sound pattern.
-- **Proposed fix:** Model three cards with بَا, بُو, بِي plus door/mulberries/elephant words (with accurate length), or choose bā/bū/bī and trace one long line under the vowel. State the initial short sign must be included.
+- **Proposed fix:** Model three cards with [Arabic text not kept], [Arabic text not kept], [Arabic text not kept] plus door/mulberries/elephant words (with accurate length), or choose bā/bū/bī and trace one long line under the vowel. State the initial short sign must be included.
 
 ### AR-G03-084 — MEDIUM
 
@@ -775,7 +775,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 - **Record ID(s):** ar-g03 podcast
 - **PDF pages:** 284
 - **Words at fault:** “baa, buu and bii. These are practice sounds, not words.”; “bab means a door. fil means an elephant.”
-- **Evidence / consequence:** The practice syllables are used here as phonics, but بِـي/بِي can be an actual written form meaning 'by/in/with me' in context; saying these can never be words is too broad. Real examples hide long vowels.
+- **Evidence / consequence:** The practice syllables are used here as phonics, but [Arabic text not kept]/[Arabic text not kept] can be an actual written form meaning 'by/in/with me' in context; saying these can never be words is too broad. Real examples hide long vowels.
 - **Proposed fix:** Say 'Here we use bā, bū, bī as practice syllables.' Contrast bāb, fīl and tūt in a teacher-recorded model. Avoid blanket lexical claim.
 
 ### AR-G03-089 — MEDIUM
@@ -806,7 +806,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.vocabulary; source registers
 - **PDF pages:** 315–317, 288, 291, 306
-- **Words at fault:** kursi — كُرْسِيّ kursiyy 'a chair'; no explicit corresponding teaching episode
+- **Words at fault:** kursi — [Arabic text not kept] kursiyy 'a chair'; no explicit corresponding teaching episode
 - **Evidence / consequence:** Arabic and meaning are correct; this standalone lexical entry uses the long yāʾ/doubled consonant convention (kursiyy) without explanation and the course chair pictures are not named in Arabic. Hidden vocabulary adds burden and can be mistaken for assessed material.
 - **Proposed fix:** Either remove unused word from Grade 3 core glossary or label as optional with teacher model kursiyy and explanation of shadda; otherwise add a concrete chair match. Do not assess unseen vocabulary.
 
@@ -854,7 +854,7 @@ Each finding includes the record, evidence in the attached review copy, affected
 
 - **Record ID(s):** ar-g03.u1.l1; ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.vocabulary
 - **PDF pages:** 11–63, 315–317
-- **Words at fault:** Small inline marks and Arabic table cells, especially adjacent to Latin text; extraction produces strings with artificial gaps (e.g. د يْك, [Arabic text not kept])
+- **Words at fault:** Small inline marks and Arabic table cells, especially adjacent to Latin text; extraction produces strings with artificial gaps (e.g. [Arabic text not kept], [Arabic text not kept])
 - **Evidence / consequence:** Rendered vocabulary and targeted page images show correct joins/lam-alif; extraction issues are NOT Arabic spelling defects. Nevertheless minute marks and tightly packed paired text are challenging to novice eyes. PDF does not show live-site mobile sizing/readability.
 - **Proposed fix:** Increase Arabic practice glyphs/words substantially, isolated lines with adequate leading and contrast, clear RTL spans, target marks emphasized with accessible color+shape. Run visual regression on mobile/print including correct shaping, no clipping, and keyboard-accessible sort interaction. Do not auto-correct Arabic based on pdftotext.
 
@@ -896,54 +896,54 @@ The Arabic column below is normalized to readable Unicode, from the **rendered**
 
 | ID in vocabulary.yaml | Arabic as printed (normalised) | Printed Latin / meaning | Review and proposed reading |
 |---|---|---|---|
-| alif | ا | alif / letter | Correct isolated form; explain letter's function in specific examples, not universal lengthening. |
-| waw | و | waw / letter | Correct isolated form; wāw as letter name; w or ū depending on context (also aw). Does not join leftward. |
-| ya | ي | ya / letter | Correct isolated form; yāʾ as letter name; y or ī (also ay). Include joining forms. |
-| ba-a | بَ | ba / ba with fatha | Correct; bāʾ + fatḥa, short ba. |
-| ba-i | بِ | bi / ba with kasra | Correct form/reading; label bāʾ + kasra, short bi. |
-| ba-u | بُ | bu / ba with damma | Correct form/reading; label bāʾ + ḍamma, short bu. |
-| ana | أَنَا | ana / I | Correct; ʾana/ʾanā depending on connected/pausal convention; explain exception to introductory alif rule. |
-| anta | أَنْتَ | anta / you to a boy/man | Correct; ʾanta, singular masculine, final short a. |
-| anti | أَنْتِ | anti / you to a girl/woman | Correct; ʾanti, singular feminine, final short i. |
-| huwa | هُوَ | huwa / he | Correct; short u/a, w consonant, grammar not necessarily biological male in all contexts. |
-| hiya | هِيَ | hiya / she | Correct; short i/a, y consonant; not English hiya pronunciation. |
-| nahnu | نَحْنُ | nahnu / we | Correct Arabic/meaning; naḥnu, distinguish ح. |
-| bab | بَابْ | bab / door | Correct isolated stop-form; bāb (baab). |
-| kitab | كِتَابْ | kitab / book | Correct isolated stop-form; kitāb (kitaab). |
-| dik | دِيكْ | dik / rooster | Correct isolated stop-form and break after د; dīk (diik). |
-| fil | فِيلْ | fil / elephant | Correct isolated stop-form; fīl (fiil). |
-| tut | تُوتْ | tut / mulberries | Correct isolated stop-form; tūt (tuut); berry/mulberry in this context; show actual fruit. |
-| kursi | كُرْسِيّ | kursiyy / chair | Correct with shadda; optional/unused, needs teaching note if retained. |
-| talib | طَالِبْ | talib / boy pupil | Correct isolated stop-form; ṭālib (ṭaalib). Student/pupil, male form. |
-| taliba | طَالِبَةْ | taliba / girl pupil | Correct isolated stop-form; ṭāliba(h), long first vowel; ة at pause. |
-| muallim | مُعَلِّمْ | muallim / man teacher | Correct isolated stop-form and doubled l; muʿallim. |
-| muallima | مُعَلِّمَةْ | muallima / woman teacher | Correct isolated stop-form; muʿallima(h). |
-| sami | سَامِي | sami / fictional Sami | Correct script; Sāmī, two long vowels. Common real-world name for a fictional character. |
-| lina | لِينَا | lina / fictional Lina | Correct script; Līnā, two long vowels. |
-| salam | السَّلَامُ عَلَيْكُمْ | as-salamu alaykum / hello, peace be on you | Correct conventional greeting; as-salāmu ʿalaykum. |
-| salam-reply | وَعَلَيْكُمُ السَّلَامُ | wa-alaykumu s-salam / and peace be on you | Correct conventional reply; wa-ʿalaykumu s-salām at stop (salāmu if connected). |
-| shukran | شُكْرًا | shukran / thank you | Correct common formula; explain tanwīn separately, not long ā. |
-| fadlak | مِنْ فَضْلِكَ | min fadlika / please to a boy | Correct singular masculine; min faḍlika. |
-| fadlik | مِنْ فَضْلِكِ | min fadliki / please to a girl | Correct singular feminine; min faḍliki. |
-| naam | نَعَمْ | naam / yes | **Pronunciation aid wrong/misleading; naʿam**, short vowels separated by ع. |
-| la | لَا | la / no | Correct Arabic; **lā (laa)**, long a. |
-| iqra | اِقْرَأْ | iqra / read to a boy | Correct Arabic; iqraʾ, final hamza. |
-| iqrai | اِقْرَئِي | iqrai / read to a girl | Correct Arabic; iqraʾī, final long ī, medial hamza on chair. |
-| uktub | اُكْتُبْ | uktub / write to a boy | Correct. |
-| uktubi | اُكْتُبِي | uktubi / write to a girl | Correct Arabic; uktubī. |
-| isma | اِسْمَعْ | isma / listen to a boy | Correct Arabic; ismaʿ. |
-| ismai | اِسْمَعِي | ismai / listen to a girl | Correct Arabic; ismaʿī. |
-| unzur | اُنْظُرْ | unzur / look to a boy | Correct Arabic; unẓur. |
-| unzuri | اُنْظُرِي | unzuri / look to a girl | Correct Arabic; unẓurī. |
-| s-ana-talib | أَنَا طَالِبْ | ana talib / I am a boy pupil | Correct agreement in this present-tense isolated stop-form; ʾana ṭālib. |
-| s-ana-taliba | أَنَا طَالِبَةْ | ana taliba / I am a girl pupil | Correct agreement; ʾana ṭāliba(h). |
-| s-huwa-muallim | هُوَ مُعَلِّمْ | huwa muallim / he is a teacher | Correct matching masculine forms; huwa muʿallim. |
-| s-hiya-muallima | هِيَ مُعَلِّمَةْ | hiya muallima / she is a teacher | Correct matching feminine forms; hiya muʿallima(h). |
-| long-a | بَا | baa / ba then alif | Correct sound; bā, b + fatha + alif. |
-| long-u | بُو | buu / ba then waw | Correct sound; bū, bu + waw, not ba + waw. |
-| long-i | بِي | bii / ba then ya | Correct sound; bī, bi + ya, not ba + ya. |
+| alif | [Arabic text not kept] | alif / letter | Correct isolated form; explain letter's function in specific examples, not universal lengthening. |
+| waw | [Arabic text not kept] | waw / letter | Correct isolated form; wāw as letter name; w or ū depending on context (also aw). Does not join leftward. |
+| ya | [Arabic text not kept] | ya / letter | Correct isolated form; yāʾ as letter name; y or ī (also ay). Include joining forms. |
+| ba-a | [Arabic text not kept] | ba / ba with fatha | Correct; bāʾ + fatḥa, short ba. |
+| ba-i | [Arabic text not kept] | bi / ba with kasra | Correct form/reading; label bāʾ + kasra, short bi. |
+| ba-u | [Arabic text not kept] | bu / ba with damma | Correct form/reading; label bāʾ + ḍamma, short bu. |
+| ana | [Arabic text not kept] | ana / I | Correct; ʾana/ʾanā depending on connected/pausal convention; explain exception to introductory alif rule. |
+| anta | [Arabic text not kept] | anta / you to a boy/man | Correct; ʾanta, singular masculine, final short a. |
+| anti | [Arabic text not kept] | anti / you to a girl/woman | Correct; ʾanti, singular feminine, final short i. |
+| huwa | [Arabic text not kept] | huwa / he | Correct; short u/a, w consonant, grammar not necessarily biological male in all contexts. |
+| hiya | [Arabic text not kept] | hiya / she | Correct; short i/a, y consonant; not English hiya pronunciation. |
+| nahnu | [Arabic text not kept] | nahnu / we | Correct Arabic/meaning; naḥnu, distinguish [Arabic text not kept]. |
+| bab | [Arabic text not kept] | bab / door | Correct isolated stop-form; bāb (baab). |
+| kitab | [Arabic text not kept] | kitab / book | Correct isolated stop-form; kitāb (kitaab). |
+| dik | [Arabic text not kept] | dik / rooster | Correct isolated stop-form and break after [Arabic text not kept]; dīk (diik). |
+| fil | [Arabic text not kept] | fil / elephant | Correct isolated stop-form; fīl (fiil). |
+| tut | [Arabic text not kept] | tut / mulberries | Correct isolated stop-form; tūt (tuut); berry/mulberry in this context; show actual fruit. |
+| kursi | [Arabic text not kept] | kursiyy / chair | Correct with shadda; optional/unused, needs teaching note if retained. |
+| talib | [Arabic text not kept] | talib / boy pupil | Correct isolated stop-form; ṭālib (ṭaalib). Student/pupil, male form. |
+| taliba | [Arabic text not kept] | taliba / girl pupil | Correct isolated stop-form; ṭāliba(h), long first vowel; [Arabic text not kept] at pause. |
+| muallim | [Arabic text not kept] | muallim / man teacher | Correct isolated stop-form and doubled l; muʿallim. |
+| muallima | [Arabic text not kept] | muallima / woman teacher | Correct isolated stop-form; muʿallima(h). |
+| sami | [Arabic text not kept] | sami / fictional Sami | Correct script; Sāmī, two long vowels. Common real-world name for a fictional character. |
+| lina | [Arabic text not kept] | lina / fictional Lina | Correct script; Līnā, two long vowels. |
+| salam | [Arabic text not kept] | as-salamu alaykum / hello, peace be on you | Correct conventional greeting; as-salāmu ʿalaykum. |
+| salam-reply | [Arabic text not kept] | wa-alaykumu s-salam / and peace be on you | Correct conventional reply; wa-ʿalaykumu s-salām at stop (salāmu if connected). |
+| shukran | [Arabic text not kept] | shukran / thank you | Correct common formula; explain tanwīn separately, not long ā. |
+| fadlak | [Arabic text not kept] | min fadlika / please to a boy | Correct singular masculine; min faḍlika. |
+| fadlik | [Arabic text not kept] | min fadliki / please to a girl | Correct singular feminine; min faḍliki. |
+| naam | [Arabic text not kept] | naam / yes | **Pronunciation aid wrong/misleading; naʿam**, short vowels separated by [Arabic text not kept]. |
+| la | [Arabic text not kept] | la / no | Correct Arabic; **lā (laa)**, long a. |
+| iqra | [Arabic text not kept] | iqra / read to a boy | Correct Arabic; iqraʾ, final hamza. |
+| iqrai | [Arabic text not kept] | iqrai / read to a girl | Correct Arabic; iqraʾī, final long ī, medial hamza on chair. |
+| uktub | [Arabic text not kept] | uktub / write to a boy | Correct. |
+| uktubi | [Arabic text not kept] | uktubi / write to a girl | Correct Arabic; uktubī. |
+| isma | [Arabic text not kept] | isma / listen to a boy | Correct Arabic; ismaʿ. |
+| ismai | [Arabic text not kept] | ismai / listen to a girl | Correct Arabic; ismaʿī. |
+| unzur | [Arabic text not kept] | unzur / look to a boy | Correct Arabic; unẓur. |
+| unzuri | [Arabic text not kept] | unzuri / look to a girl | Correct Arabic; unẓurī. |
+| s-ana-talib | [Arabic text not kept] | ana talib / I am a boy pupil | Correct agreement in this present-tense isolated stop-form; ʾana ṭālib. |
+| s-ana-taliba | [Arabic text not kept] | ana taliba / I am a girl pupil | Correct agreement; ʾana ṭāliba(h). |
+| s-huwa-muallim | [Arabic text not kept] | huwa muallim / he is a teacher | Correct matching masculine forms; huwa muʿallim. |
+| s-hiya-muallima | [Arabic text not kept] | hiya muallima / she is a teacher | Correct matching feminine forms; hiya muʿallima(h). |
+| long-a | [Arabic text not kept] | baa / ba then alif | Correct sound; bā, b + fatha + alif. |
+| long-u | [Arabic text not kept] | buu / ba then waw | Correct sound; bū, bu + waw, not ba + waw. |
+| long-i | [Arabic text not kept] | bii / ba then ya | Correct sound; bī, bi + ya, not ba + ya. |
 
-The additional combinations in lessons/checks are also grammatically valid when their fictional subject matches the noun: هُوَ طَالِبْ (huwa ṭālib), هِيَ طَالِبَةْ (hiya ṭāliba(h)), أَنَا سَامِي (ʾana Sāmī), أَنَا لِينَا (ʾana Līnā), لَا، شُكْرًا (lā, shukran). Wrong-gender strings printed as *distractors* (e.g. هِيَ مُعَلِّمْ) are intended to be wrong; they are not erroneous keys provided the feedback explains the mismatch. The erroneous worked example is the masculine command to Lina, not the Arabic conjugation inventory itself. Latin-only fictional names beyond Sami/Lina are not new Arabic spellings and are not independently assessed; if printed in Arabic, validate them before use, especially names chosen by learners.
+The additional combinations in lessons/checks are also grammatically valid when their fictional subject matches the noun: [Arabic text not kept] (huwa ṭālib), [Arabic text not kept] (hiya ṭāliba(h)), [Arabic text not kept] (ʾana Sāmī), [Arabic text not kept] (ʾana Līnā), [Arabic text not kept] (lā, shukran). Wrong-gender strings printed as *distractors* (e.g. [Arabic text not kept]) are intended to be wrong; they are not erroneous keys provided the feedback explains the mismatch. The erroneous worked example is the masculine command to Lina, not the Arabic conjugation inventory itself. Latin-only fictional names beyond Sami/Lina are not new Arabic spellings and are not independently assessed; if printed in Arabic, validate them before use, especially names chosen by learners.
 
 ## Unit check audit — selected keys and model answers
 
@@ -1011,7 +1011,7 @@ The principal evidence is the supplied PDF. The following were consulted as corr
 - Library of Congress, *Arabic Romanization Table* (2011), pp. 1–2: distinction of long vowels, hamza/ʿayn and contexts of wāw/yāʾ — https://www.loc.gov/catdir/cpso/romanization/arabic-2011.pdf
 - University of California, Davis, *Arabic Without Walls — Alif Baa Unit 4–5: Language Highlights*, singular pronouns and the present-tense lack of a separate copula — https://arabicwithoutwalls.ucdavis.edu/alifbaa_unit5/Alif_Ba_4_5_lang_highlights.pdf . Note dialect-oriented variants in the example resource; retain the course's MSA huwa/hiya.
 - University of Montana Arabic Section, *Classroom Commands*, explicitly separates male/female/plural forms of 'write' and 'read' — https://www.umt.edu/world-languages-culture/arabic/resources/classroom_commands.pdf
-- Al Jazeera Learning Arabic, *The verbal tenses* (elementary), examples of اِقْرَأْ and اُكْتُبْ imperative forms — https://learning.aljazeera.net/en/generallanguage/مبادئ-نحوية-17
+- Al Jazeera Learning Arabic, *The verbal tenses* (elementary), examples of [Arabic text not kept] and [Arabic text not kept] imperative forms — https://learning.aljazeera.net/en/generallanguage/[Arabic text not kept]-[Arabic text not kept]-17
 - Course's stated sources: Thatcher, *Arabic Grammar of the Written Language* (1911), pp. 31, 84 per the vocabulary; Wiktionary (individual entries not pinned in the PDF); Tanzil Uthmani v1.1 and Pickthall 1930 (as identified in the course). The underlying frozen files or printed source scans were not supplied here.
 
 ## Human release gates (not passed)

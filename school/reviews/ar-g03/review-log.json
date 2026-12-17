@@ -158,17 +158,17 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u3.l9; ar-g03.u8.l30; ar-g03.vocabulary; ar-g03 podcast",
-   "summary": "أَنَا ana; “an alif after a fatha makes the a long”",
+   "summary": "[Arabic text not kept] ana; “an alif after a fatha makes the a long”",
    "decision": "fixed",
    "change": "l9 says ana ends with an alif; say its end as your teacher does. Note on ana: last alif often said short.",
-   "verified": "en.wiktionary أنا: pronunciation ʾana, ʾanā in pause (read today). Read in vocabulary.yaml."
+   "verified": "en.wiktionary [Arabic text not kept]: pronunciation ʾana, ʾanā in pause (read today). Read in vocabulary.yaml."
   },
   {
    "id": "AR-G03-012",
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u4.l13; ar-g03.u4.l14; ar-g03.u8.l30/l32; ar-g03.vocabulary",
-   "summary": "سَامِي sami; لِينَـا lina",
+   "summary": "[Arabic text not kept] sami; [Arabic text not kept] lina",
    "decision": "fixed",
    "change": "No change needed to English prose names. Long vowels for sami/lina and capitals belong in vocabulary.yaml (worker C). Translit Saamii, Liinaa; prose keeps Sami and Lina.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
@@ -178,7 +178,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u5.l17; ar-g03.u5 summary/check A/check B; ar-g03.u8.l29–l32; ar-g03 refreshers; ar-g03 exhibition; ar-g03 podcast; ar-g03.vocabulary",
-   "summary": "السَّلَامُ عَلَيْكُمْ / وَعَلَيْكُمُ السَّلَامُ; as-salamu alaykum / wa-alaykumu s-salam",
+   "summary": "[Arabic text not kept] / [Arabic text not kept]; as-salamu alaykum / wa-alaykumu s-salam",
    "decision": "fixed",
    "change": "l17 says it is a set greeting for one person or more; diagram and paper use as-salaamu ʿalaykum / wa-ʿalaykumu s-salaam. Arabic stays in {w:} tokens (diagrams are Latin only). Translit as-salaamu ʿalaykum / wa-ʿalaykumu s-salaam; note: one person or many; reply has no final case vowel.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Code points printed from vocabulary.yaml."
@@ -188,7 +188,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u5.l20; ar-g03.u5 checks/summary/investigation; ar-g03 podcast; ar-g03.vocabulary",
-   "summary": "نَعَمْ naam; لَا la",
+   "summary": "[Arabic text not kept] naam; [Arabic text not kept] la",
    "decision": "fixed",
    "change": "naʿam and laa in u5 labels, paper, diagram, outcome; l20 explains naʿam. naʿam and laa in vocabulary and podcast pronunciation.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read in files."
@@ -198,7 +198,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u5.l19; ar-g03.u5 investigation/checks/summary; ar-g03.vocabulary",
-   "summary": "مِنْ فَضْلِكَ / مِنْ فَضْلِكِ, min fadlika/fadliki; “look at the end of each word”; “a please”",
+   "summary": "[Arabic text not kept] / [Arabic text not kept], min fadlika/fadliki; “look at the end of each word”; “a please”",
    "decision": "fixed",
    "change": "l19 says please is a phrase of two words and that the end changes; transliteration follows the policy (no dotted d).",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Spelling policy in SETTLE-ar.md."
@@ -208,7 +208,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u5.l18; ar-g03.vocabulary",
-   "summary": "شُكْرًا shukran; “thanks are words that show you are glad”",
+   "summary": "[Arabic text not kept] shukran; “thanks are words that show you are glad”",
    "decision": "fixed",
    "change": "l18 defines thanks as showing value, and notes the end mark gives an n sound, to be learned later. shukran note: special ending, sign learned later.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read in vocabulary.yaml."
@@ -218,7 +218,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u6.l21; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03 refreshers; ar-g03.vocabulary; ar-g03 podcast",
-   "summary": "اِقْرَأْ iqra / اِقْرَئِي iqrai; 'girl form ends with a long i'",
+   "summary": "[Arabic text not kept] iqra / [Arabic text not kept] iqrai; 'girl form ends with a long i'",
    "decision": "fixed",
    "change": "iqraʾ / iqraʾii in u6 literal text, question, diagram. Vocabulary readings: worker C. Course-wide part: translit iqraʾ, iqraʾii.",
    "verified": "Code points of iqra/iqrai in vocabulary.yaml printed: final hamza and yeh-hamza present. Arabic code points unchanged and checked."
@@ -228,7 +228,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u6.l22; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast",
-   "summary": "اُكْتُبْ uktub / اُكْتُبِي uktubi",
+   "summary": "[Arabic text not kept] uktub / [Arabic text not kept] uktubi",
    "decision": "fixed",
    "change": "uktubii in u6 literal text, paper and diagram. Course-wide part: translit uktub, uktubii.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Arabic code points unchanged and checked."
@@ -238,7 +238,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u6.l23; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast",
-   "summary": "اِسْمَعْ isma / اِسْمَعِي ismai",
+   "summary": "[Arabic text not kept] isma / [Arabic text not kept] ismai",
    "decision": "fixed",
    "change": "ismaʿ in u6 literal text; token readings (ismaʿii) depend on worker C. Course-wide part: translit ismaʿ, ismaʿii.",
    "verified": "Code points show ayn in isma/ismai. Arabic code points unchanged and checked."
@@ -248,7 +248,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u6.l23; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast",
-   "summary": "اُنْظُرْ unzur / اُنْظُرِي unzuri",
+   "summary": "[Arabic text not kept] unzur / [Arabic text not kept] unzuri",
    "decision": "fixed",
    "change": "unzur/unzurii per policy (no dotted z); feminine long ii shown. Adults guide note on heavy sounds is worker C. Translit unzur, unzurii; the heavy sound is left to the helper (no dotted letters).",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Code points checked."
@@ -258,7 +258,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u6.l24",
-   "summary": "“Sami says read in Arabic” to Lina; “Sami says اُكْتُبْ (uktub). Lina hears ... She moves a pretend pencil.”",
+   "summary": "“Sami says read in Arabic” to Lina; “Sami says [Arabic text not kept] (uktub). Lina hears ... She moves a pretend pencil.”",
    "decision": "fixed",
    "change": "l24: Sami now says {w:iqrai} to Lina in the opening and {w:uktubi} to her in the example; listeners named in the guided task, try step and checks.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
@@ -278,7 +278,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u6 check B",
-   "summary": "Q3, Qur’an 96:3: “The verse says Read. A girl is asked to do that. Which word is for her?” [Correct answer] اِقْرَئِي",
+   "summary": "Q3, Qur’an 96:3: “The verse says Read. A girl is asked to do that. Which word is for her?” [Correct answer] [Arabic text not kept]",
    "decision": "fixed",
    "change": "u6 check B item 3: says the verse uses the man form, then moves to a separate classroom where a teacher tells Lina. Verse unchanged.",
    "verified": "Snapshot 96:3 has the masculine command."
@@ -298,7 +298,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u6.l21",
-   "summary": "“A teacher says اِقْرَأْ. Which thing should Sami pick up?”; book/pencil/cup",
+   "summary": "“A teacher says [Arabic text not kept]. Which thing should Sami pick up?”; book/pencil/cup",
    "decision": "fixed",
    "change": "l21 try step asks which action Sami should do: read, write or drink.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
@@ -428,7 +428,7 @@
    "by": "ChatGPT",
    "severity": "high",
    "location": "ar-g03.u4.l13/l14/l16; ar-g03.u4 check A; ar-g03.u7 check A/check B",
-   "summary": "“Use it to talk about a boy or man”; “Huwa is for a he”; Qur'an 112:1, 18:38, 67:14 use هُوَ for Allah",
+   "summary": "“Use it to talk about a boy or man”; “Huwa is for a he”; Qur'an 112:1, 18:38, 67:14 use [Arabic text not kept] for Allah",
    "decision": "fixed",
    "change": "l13 adds that Arabic uses huwa in other ways, including of Allah, who Muslims believe is not a man or boy; u4 check A verse item says the same. Needs teacher/scholar look. u7 checks say the verse He is about Allah, who is not a man; l26 limits huwa gloss to our examples.",
    "verified": "Snapshot 112:1. Snapshot 18:38 and 67:14 read."
@@ -448,7 +448,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u7.l25/l26/l27/l28; ar-g03.vocabulary",
-   "summary": "طَالِبْ talib / طَالِبَةْ taliba; مُعَلِّمْ muallim / مُعَلِّمَةْ muallima",
+   "summary": "[Arabic text not kept] talib / [Arabic text not kept] taliba; [Arabic text not kept] muallim / [Arabic text not kept] muallima",
    "decision": "fixed",
    "change": "Final sukun removed, new translit, meanings \"pupil/teacher (a boy/girl, man/woman)\", round-letter note.",
    "verified": "Code points printed from vocabulary.yaml."
@@ -468,7 +468,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u7.l25",
-   "summary": "“Who might say each sentence?” sorting includes طَالِبَةْ alone, with “Lina, a girl”",
+   "summary": "“Who might say each sentence?” sorting includes [Arabic text not kept] alone, with “Lina, a girl”",
    "decision": "fixed",
    "change": "l25 sort now asks which pupil each card is about, so lone words fit.",
    "verified": "Read l25.yaml."
@@ -648,7 +648,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u1 check A/check B; ar-g03.u2 check A/check B",
-   "summary": "Q3 18:64 قَالَ; 55:7 الْمِيزَانَ; 2:5 الْمُفْلِحُونَ; 1:2 الْعَالَمِينَ (Uthmani spellings)",
+   "summary": "Q3 18:64 [Arabic text not kept]; 55:7 [Arabic text not kept]; 2:5 [Arabic text not kept]; 1:2 [Arabic text not kept] (Uthmani spellings)",
    "decision": "fixed",
    "change": "u1-u2 source prompts now ask a grown-up to point and name the letter (alif, waw, ya).",
    "verified": "Target words read in the snapshot."
@@ -658,7 +658,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u3 check A/check B; ar-g03.u4 check B",
-   "summary": "Q3 109:4 وَلَا أَنَا ...; 88:21 ... أَنْتَ ...; 12:44 ... نَحْنُ ...; prompts use Pickthall “thou art”, “ye worship”, “Jumbled dreams”",
+   "summary": "Q3 109:4 [Arabic text not kept] ...; 88:21 ... [Arabic text not kept] ...; 12:44 ... [Arabic text not kept] ...; prompts use Pickthall “thou art”, “ye worship”, “Jumbled dreams”",
    "decision": "fixed",
    "change": "109:4 prompt points only to \"And I\" and the giveaway hint is gone; 88:21 prompt explains thou. Verses kept (no other ref added). u4 check B verse item: plain gloss (people answering about dreams say we), child need not read the Arabic; hint no longer spells the word. (u3 part: worker A.)",
    "verified": "Snapshot English read. Snapshot 12:44."
@@ -678,7 +678,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u5 check B; ar-g03.u8 check B",
-   "summary": "Q3 Qur’an 97:5 سَلَامٌ ...; “Which greeting wishes peace?”",
+   "summary": "Q3 Qur’an 97:5 [Arabic text not kept] ...; “Which greeting wishes peace?”",
    "decision": "fixed",
    "change": "u5 check B: the verse speaks of peace and our greeting uses the same idea; not presented as the greeting. u8 check B says the verse is not our greeting.",
    "verified": "Snapshot 97:5. Snapshot 97:5 read."
@@ -808,7 +808,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.u2.l7; ar-g03.u2.l8; picture register",
-   "summary": "Basket of fruit/food for تُوتْ; sunrise window for دِيكْ; crayons for long-letter sorting; desk for fil/tut/bab",
+   "summary": "Basket of fruit/food for [Arabic text not kept]; sunrise window for [Arabic text not kept]; crayons for long-letter sorting; desk for fil/tut/bab",
    "decision": "fixed",
    "change": "l5 says the mulberries are not in the picture; l6 says we cannot see a rooster here. A truly new picture (mulberries, rooster, elephant) would help; the banks have none found by name search.",
    "verified": "Searched bank registers for rooster, elephant, mulberry: no match. Alt texts read."
@@ -968,7 +968,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.vocabulary; source registers",
-   "summary": "kursi — كُرْسِيّ kursiyy 'a chair'; no explicit corresponding teaching episode",
+   "summary": "kursi — [Arabic text not kept] kursiyy 'a chair'; no explicit corresponding teaching episode",
    "decision": "fixed",
    "change": "kursi removed from vocabulary; no lesson used it.",
    "verified": "grep of content."
@@ -1028,7 +1028,7 @@
    "by": "ChatGPT",
    "severity": "medium",
    "location": "ar-g03.u1.l1; ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.vocabulary",
-   "summary": "Small inline marks and Arabic table cells, especially adjacent to Latin text; extraction produces strings with artificial gaps (e.g. د يْك, [Arabic text not kept])",
+   "summary": "Small inline marks and Arabic table cells, especially adjacent to Latin text; extraction produces strings with artificial gaps (e.g. [Arabic text not kept], [Arabic text not kept])",
    "decision": "rejected",
    "reason": "Arabic glyph size, spacing and mobile layout are shared CSS/engine; not editable here. New diagrams use large shapes. Glyph size and spacing are engine CSS.",
    "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Not editable here."
@@ -1078,7 +1078,7 @@
    "by": "Gemini",
    "severity": "critical",
    "location": "ar-g03.vocabulary (also appears in ar-g03.u6.l21, ar-g03.u6.l24, ar-g03.u6 summary)",
-   "summary": "اقْرَنِي / اِقْرَبِّي / أَقْرَبِّي (intended: اِقْرَئِي, iqraʾī, \"read, to a girl\")",
+   "summary": "[Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (intended: [Arabic text not kept], iqraʾī, \"read, to a girl\")",
    "decision": "rejected",
    "reason": "For u6: vocabulary.yaml holds the correct iqraʾii (bare alif, yeh-hamza); u6 uses only tokens. The nun/ba forms are PDF extraction garble. vocabulary iqraʾii is already hamza on ya (U+0626 U+0650 U+064A); PDF extraction garbled it.",
    "verified": "Code points printed: 0627 0650 0642 0652 0631 064E 0626 0650 064A. Code points printed from vocabulary.yaml."
@@ -1088,7 +1088,7 @@
    "by": "Gemini",
    "severity": "critical",
    "location": "ar-g03.vocabulary, ar-g03.u7.l26, ar-g03.u7.l27, ar-g03.u7.l28, ar-g03.u7 check A, ar-g03.u7 check B",
-   "summary": "مُعَلِّمْ (intended: مُعَلِّمٌ / مُعَلِّم), مُعَلِّمَةً (intended: مُعَلِّمَةٌ / مُعَلِّمَة), طَالِبْ (intended: طَالِبٌ / طَالِب)",
+   "summary": "[Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept]), [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept]), [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept])",
    "decision": "fixed",
    "change": "Final sukun removed from nouns. No tanwin fath on muallima and no fatha on the mim in YAML.",
    "verified": "Code points printed from vocabulary.yaml."
@@ -1098,7 +1098,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "ar-g03.u1.l1, ar-g03.u1.l2, ar-g03.u1.l3, ar-g03.u2.l5, ar-g03.u2.l6, ar-g03.vocabulary",
-   "summary": "Missing short vowel diacritics (ب, ب, ب) and inconsistent ba / bi / bu labels",
+   "summary": "Missing short vowel diacritics ([Arabic text not kept], [Arabic text not kept], [Arabic text not kept]) and inconsistent ba / bi / bu labels",
    "decision": "rejected",
    "reason": "Not in the source: vocabulary ba-a, ba-i, ba-u hold U+0628 with U+064E, U+0650, U+064F. PDF extraction or layout. Course-wide part: ba entries already carry U+064E, U+0650, U+064F. Unit part is A's.",
    "verified": "Printed code points. Code points printed from vocabulary.yaml."
@@ -1108,7 +1108,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "ar-g03.u6.l21, ar-g03.u6.l22, ar-g03.u6.l23, ar-g03.u6.l24, ar-g03.u6 check A, ar-g03.u6 check B",
-   "summary": "إقرأ / أكتب / أَنْظُرْ / أَنظُرِي (incorrect hamzat al-qaṭʿ on imperatives)",
+   "summary": "[Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (incorrect hamzat al-qaṭʿ on imperatives)",
    "decision": "rejected",
    "reason": "All eight commands already begin with bare alif and no hamza; u4-u6 files hold no typed Arabic. Course-wide part: command entries already use bare alif U+0627. Unit part is B's.",
    "verified": "Code points printed; grep for Arabic in u4-u6 files empty. Code points printed from vocabulary.yaml."
@@ -1118,7 +1118,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "ar-g03.u8.l32",
-   "summary": "لِينًا (līnan, accusative with tanwīn fatḥ)",
+   "summary": "[Arabic text not kept] (līnan, accusative with tanwīn fatḥ)",
    "decision": "rejected",
    "reason": "lina is U+0644 0650 064A 0646 064E 0627: no tanwin.",
    "verified": "Code points printed from vocabulary.yaml."
@@ -1128,7 +1128,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "ar-g03.u5.l17, ar-g03.u5 check A, ar-g03.u5 summary, ar-g03.refreshers",
-   "summary": "Inconsistent transliteration of وَعَلَيْكُمُ السَّلَامُ (wa-alaykumu s-salam vs. wa-alaykumus-salam) and omission of ʿayn / long vowels in naam, as-salamu alaykum, iqra, isma",
+   "summary": "Inconsistent transliteration of [Arabic text not kept] (wa-alaykumu s-salam vs. wa-alaykumus-salam) and omission of ʿayn / long vowels in naam, as-salamu alaykum, iqra, isma",
    "decision": "fixed",
    "change": "wa-ʿalaykumu s-salaam and naʿam everywhere literal in u5; l20 says naʿam has a throat sound, not a long a. Tokens: worker C. One policy translit (s-salaam, naʿam) and adults guide key. Unit 5 lesson text is B's.",
    "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
@@ -1148,7 +1148,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "ar-g03.vocabulary",
-   "summary": "kursi / kursiyy (كُرْسِي)",
+   "summary": "kursi / kursiyy ([Arabic text not kept])",
    "decision": "fixed",
    "change": "kursi removed.. The lesson records named in the finding were rewritten.",
    "verified": "grep of content."
@@ -1168,7 +1168,7 @@
    "by": "Gemini",
    "severity": "medium",
    "location": "ar-g03.u1.l4 (p. 25), ar-g03.u1.l3 (p. 21)",
-   "summary": "طَالِب (talib) introduced in Lesson 3 before being taught in Lesson 4; نَحْنُ and هُوَ used in Unit 1 before being taught in Units 3–4",
+   "summary": "[Arabic text not kept] (talib) introduced in Lesson 3 before being taught in Lesson 4; [Arabic text not kept] and [Arabic text not kept] used in Unit 1 before being taught in Units 3–4",
    "decision": "fixed",
    "change": "l3 adds: you do not need every word's meaning yet.",
    "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
@@ -1218,7 +1218,7 @@
    "by": "Gemini",
    "severity": "medium",
    "location": "ar-g03.u5.l19 (pp. 155–158)",
-   "summary": "مِنْ فَضْلِكَ (min faḍlika) and مِنْ فَضْلِكِ (min faḍliki)",
+   "summary": "[Arabic text not kept] (min faḍlika) and [Arabic text not kept] (min faḍliki)",
    "decision": "fixed",
    "change": "l19 adds a grown-up line: say the full form shown; daily talk may drop the last short sound.",
    "verified": "Common knowledge of spoken Arabic; no source opened."
