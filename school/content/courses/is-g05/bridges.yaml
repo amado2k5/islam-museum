@@ -1,0 +1,73 @@
+intro: "Four short cards for a quick reminder before a lesson. Each takes about two minutes. Nothing is marked."
+cards:
+  - id: is-g05.bridge.reference
+    title: How to read a reference
+    minutes: 2
+    idea: |
+      The Qur'an has 114 chapters. A chapter is called a *surah*. Each surah is made of verses. A verse is called an *ayah*.
+
+      A reference gives two numbers with a colon. The surah comes first, then the ayah. So 21:107 means surah 21, ayah 107.
+    question:
+      id: reference
+      prompt: "A card says Qur'an 4:58. Where is that?"
+      options:
+        - { id: right, text: "Surah 4, ayah 58.", correct: true, feedback: "Yes. The surah comes first, then the ayah." }
+        - { id: swapped, text: "Surah 58, ayah 4.", feedback: "The surah comes first. Swapping the numbers sends you somewhere else." }
+        - { id: page, text: "Page 4, line 58.", feedback: "A reference does not use pages. Pages change from one printed book to another." }
+      unsure: "Look at the colon. Which number comes before it, and what does it name?"
+      hint: "A surah holds verses. The reference names the surah first."
+    example: |
+      Take 16:36. The first number is the surah. The second number is the ayah.
+    used_in: "Every lesson that shows a verse."
+  - id: is-g05.bridge.report
+    title: What is a report?
+    minutes: 2
+    idea: |
+      A *report*, or *hadith*, tells about Prophet Muhammad, such as what he said or did. Scholars gathered reports into books. Two famous books are Sahih al-Bukhari and Sahih Muslim. The books number their reports. Numbers can differ between printings.
+    question:
+      id: report
+      prompt: "What tells you where to find a report?"
+      options:
+        - { id: right, text: "The name of the book and a number.", correct: true, feedback: "Yes. The book and the number help another reader find it." }
+        - { id: friend, text: "The name of a friend who told you.", feedback: "A friend can be honest and still not know. A book and number can be checked." }
+        - { id: colour, text: "The colour of the book cover.", feedback: "Covers differ from copy to copy. A book name and number help another reader search." }
+      unsure: "Think of finding a page in a library. What would you need to know?"
+      hint: "Two things: one is a name, one is a number."
+    example: |
+      "Al-Bukhari 6021" means report number 6021 in Sahih al-Bukhari.
+    used_in: "Lessons that cite a report."
+  - id: is-g05.bridge.lunar
+    title: The month of Ramadan
+    minutes: 2
+    idea: |
+      Muslims count months by the moon. There are twelve months in the year. *Ramadan* is one of them. In Ramadan, many Muslims fast from dawn to sunset. Fasting is a duty only after religious maturity, if its conditions are met. Before that it is not required. Nobody should press a child. Families can ask someone knowledgeable.
+    question:
+      id: lunar
+      prompt: "What is Ramadan?"
+      options:
+        - { id: month, text: "A month in which many Muslims fast.", correct: true, feedback: "Yes. Ramadan is a month of the moon calendar." }
+        - { id: day, text: "A single day of the week.", feedback: "Ramadan lasts a whole month, not one day." }
+        - { id: meal, text: "The meal eaten at sunset.", feedback: "The sunset meal is called iftar. Ramadan is the month." }
+      unsure: "Is it a day, a meal or a month?"
+      hint: "It lasts many days."
+    example: |
+      The moon marks the start and end of Ramadan. Communities may start on different days. In Sahih Muslim 1087, two cities did.
+      Grade 4 showed this lunar year: Ramadan, Eid al-Fitr, Hajj and Eid al-Adha.
+    used_in: "The lessons on fasting."
+  - id: is-g05.bridge.zakat
+    title: Two words for giving
+    minutes: 2
+    idea: |
+      *Zakat* is a set share of wealth. It is a duty for Muslims who have enough wealth. Here, *sadaqah* means voluntary giving. It can be a gift or a kind act.
+    question:
+      id: words
+      prompt: "A boy helps a neighbour carry bags. Which word fits best?"
+      options:
+        - { id: sadaqah, text: "Sadaqah, a free good deed.", correct: true, feedback: "Yes. A report, Sahih al-Bukhari 6021, says every good deed is sadaqah." }
+        - { id: zakat, text: "Zakat, a set share of wealth.", feedback: "Zakat is a duty paid from enough wealth. Carrying bags is not that." }
+        - { id: sale, text: "A sale, paid with money.", feedback: "No money changes hands here." }
+      unsure: "Is it a set share, or a free kindness?"
+      hint: "Nothing had to be paid or measured."
+    example: |
+      A girl shares her pencils. No money moves. Her kindness is still a good deed.
+    used_in: "The lessons on giving."

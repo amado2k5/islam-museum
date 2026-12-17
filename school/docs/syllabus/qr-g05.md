@@ -10,7 +10,7 @@ No teacher or scholar has reviewed it and no child has tried the lessons.
 **Who it is for:** a child of ten or eleven who reads alone. Lessons take 8 to 12 minutes, with 200 to 340 core
 words, no sentence over 20 words, at most 3 new terms, and at least two pictures each.
 
-**Retrieval from Grade 4:** sukun and shaddah, al-Fil and Quraysh, connected reading.
+**Retrieval from Grade 4:** sukun and shaddah, al-Fil and Quraysh, reading words together.
 
 **Not pre-empted (Grade 6, released):** al-'Asr, al-Humazah, al-Mulk 1 to 14 and the three sound patterns. No
 tajwid sound rule is taught here.

@@ -1,0 +1,179 @@
+id: hd-g02.u8.l29
+unit: hd-g02.u8
+number: 29
+slug: scene-listening
+title: Which scene listens?
+question: Which scene shows careful listening?
+outcome:
+  id: hd-g02.u8.o1
+  can: match a teaching to a reminder picture and say why
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A quiet window seat, or a busy game. Where is listening easier?
+    options:
+    - id: a
+      text: The quiet window seat.
+      correct: true
+      feedback: Yes. Quiet helps listening.
+    - id: b
+      text: The busy game.
+      feedback: A busy game can pull your ears away.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-three-cups
+  - type: story
+    text: 'We look at scenes without people.
+
+
+      A scene is one picture of a moment.
+
+
+      Some pictures can remind us of a teaching.
+
+
+      Prophet Muhammad often said things three times.
+
+
+      Three cups can remind us of three times.
+
+
+      A cup cannot listen. It only reminds us.
+
+
+      A quiet corner can show a good place to listen.
+
+
+      Lina picks the quiet corner.
+
+
+      Omar picks the three cups.
+
+
+      Both can remind us of listening.
+
+
+      Your choice may differ from a friend''s.
+
+
+      Say why, and your grown-up can listen.'
+  - type: example
+    title: Watch how
+    setup: Watch how to match.
+    moves:
+    - label: Teaching
+      text: He said things three times.
+    - label: Reminder
+      text: Three cups for three times.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the pictures.
+    categories:
+    - id: 'yes'
+      label: Reminds us of listening
+    - id: 'no'
+      label: Reminds us of something else
+    items:
+    - id: i1
+      text: Three cups in a row
+      category: 'yes'
+      feedback: Yes. Three times.
+      picture: hd-g02-three-cups
+    - id: i2
+      text: A pot of soup
+      category: 'no'
+      feedback: This reminds us of sharing.
+      picture: hd-g02-soup-pot
+    - id: i3
+      text: A quiet corner by a window
+      category: 'yes'
+      feedback: Yes. A place to listen.
+      picture: is-g02-window-light
+    hint: Which lesson does each one remind you of?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which picture reminds us of "say it again"?
+    options:
+    - id: a
+      text: Two speech bubbles, one after the other.
+      picture: hd-g02-chat-bubbles
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A pot of soup.
+      picture: hd-g02-soup-pot
+      feedback: This reminds us of sharing.
+    - id: c
+      text: A bicycle beside two shoes.
+      picture: hd-g02-bicycle
+      feedback: This reminds us of who greets first.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: A toy is switched off beside a book. Which teaching?
+      options:
+      - id: a
+        text: Listening carefully.
+        correct: true
+        feedback: Yes. Quiet helps listening.
+      - id: b
+        text: Sharing soup.
+        feedback: There is no food here.
+      - id: c
+        text: Greeting first.
+        feedback: This shows quiet, not hello.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to two pictures that remind you of listening.
+recall:
+- id: hd-g02.u8.l29.r1
+  q: What helps listening?
+  a: Quiet and waiting.
+- id: hd-g02.u8.l29.r2
+  q: Can a cup listen?
+  a: No. It only reminds us.
+paper:
+  title: Two scenes
+  text: Draw two quiet scenes without people.
+adult_note: Say first, "We use an object to remind us of the story."

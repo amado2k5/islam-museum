@@ -1,0 +1,913 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "hd-g02",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction. Low findings were not acted on except where noted as fixed.",
+ "how_it_was_settled": "The signing AI (Claude Sonnet 5.5) and one helper read both reviews, changed the course records and rechecked them.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 311,
+  "committed": false
+ },
+ "request": "Course hd-g02. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Hadith for Grade 2 (children of about 7 to 8), \"Listen, greet and share\": 8 units, 32 lessons of about 6 minutes (four steps: Home, Story, Try, My work), an investigation and two check forms per unit, four refresher cards, a final exhibition (\"One teaching, two scenes\"), a podcast script and a guide for adults. It is free, self-paced, has no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised practice differs it is meant to say so and give no ruling. It was drafted by an AI from the sources each lesson cites. No teacher or scholar has reviewed it and no child has tried it. Pictures are made with an AI image tool (any people in them are made up, present day only) or drawn as exact SVG; no picture may show a prophet, an angel, a Companion, anything of the unseen, or anything that stands in for Allah or a prophet.\n\nThe attached PDF is the whole course. Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback for choosing it. Each AI picture is shown small beside the words that say what it shows; on the site the answer options also show these pictures. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue, in particular:\n1. Qur'an and hadith: wrong or unverifiable references; verses or reports that do not say what the lesson says; restatements that add to, soften or distort the source; misattributions.\n2. Facts, narrators and report numbers that are wrong or unverifiable; any report said to say more than it does (reports are cited from Sahih al-Bukhari and Sahih Muslim, told in the school's words, never quoted).\n3. Sunni scholarship: positions misrepresented; a recognised difference presented as the only view ; rulings in the school's own voice.\n4. Teaching and assessment: wrong answer keys; questions with two defensible answers or none; feedback that is wrong or unhelpful; hints that give the answer away.\n5. Internal consistency.\n\nThen review it as a teacher of children of 7 to 8 would, lesson by lesson, and rate each finding:\n(1) Is there any sentence, word or idea a child of that age cannot follow when it is read aloud to them?\n(2) Is any lesson too long, or does it ask for a skill the child does not have yet (reading alone, writing, typing, dates, maps, abstract comparison)?\n(3) Is anything frightening, shaming, or a ruling about the child's own duty?\n(4) Look at every picture: does it help the child do the task, could a child misread it, and does any picture show a person, writing, or anything a Muslim family might object to?\n(5) Does the course begin from what Grade 1 ends with and stop before what Grade 3 teaches? Grade 1 Hadith taught: what a reported teaching is, kindness, good words (including passing news on, sharing food, a cheerful face). Grade 3 will teach: the narrator and the words apart, intention, helping, and marking who reported.\n(6) What would a child of this age enjoy here, and where would they give up?\n\nFor each finding give: an ID; severity (critical, high, medium or low); location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence; and a proposed fix. A finding about age, fear, shame or a picture is never low by default: rate it by what it would do to a child.\nSeverity: critical = serious harm to a child or a fundamental misrepresentation of Islam; high = substantial error of fact, doctrine or safeguarding, or a wrong answer key; medium = meaningful defect of accuracy, attribution, balance, age-fit or pedagogy; low = local precision or presentation improvement.\nDo not approve the course or confirm religious accuracy on anyone's behalf. Read every page in full and tell me how many pages you read in detail (\"N of N pages\"). If you could not read all of it, say which pages remain.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g02/chatgpt-review-2026-12-17.md",
+   "passes": "One chat; it said 311 of 311 pages.",
+   "said_it_did_not": "test the live site, audio or children; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 21,
+    "medium": 52,
+    "low": 1
+   },
+   "decisions": {
+    "fixed": 69,
+    "rejected": 4,
+    "deferred-low": 1
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g02/gemini-review-2026-12-17.md",
+   "passes": "The PDF in three parts in one chat; it said 311 of 311 pages.",
+   "said_it_did_not": "approve the course or confirm religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 3,
+    "medium": 11,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 15,
+    "rejected": 1,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "HDG02-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-001 in the review file",
+   "summary": "Conflicting picture policy",
+   "decision": "fixed",
+   "change": "The shared adults' guide now says some pictures are AI-made, any people are made up in scenes of today, none shows a prophet, angel or Companion, and other pictures are exact drawings."
+  },
+  {
+   "id": "HDG02-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-002 in the review file",
+   "summary": "Sequencing and prerequisite contradiction",
+   "decision": "fixed",
+   "change": "The course About text now says lessons build on each other and to start with Lesson 1, safety lines repeat in each relevant lesson, and the unit-page wording itself belongs to the engine."
+  },
+  {
+   "id": "HDG02-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-003 in the review file",
+   "summary": "Age/time/load overpromise and passive completion",
+   "decision": "rejected",
+   "reason": "Step layout, timings shown by the engine and its \"You reached the end\" wording cannot be changed here, and the adults' guide already says lengths are a design, not a measurement."
+  },
+  {
+   "id": "HDG02-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-004 in the review file",
+   "summary": "Repetition presented mechanically",
+   "decision": "fixed",
+   "change": "Lesson 1, the unit summary and checks now say he often said things three times so people understood, questions ask about Anas's report, and the story says we may repeat as often as needed."
+  },
+  {
+   "id": "HDG02-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-005 in the review file",
+   "summary": "The exact instructor–learner distinction is missing",
+   "decision": "fixed",
+   "change": "The report gloss, Lesson 5 story and refresher card now say a hadith is a report of what Prophet Muhammad said or did, passed on with care, contrasted with everyday messages."
+  },
+  {
+   "id": "HDG02-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-006 in the review file",
+   "summary": "Premature Grade 3 objective and contradiction about exact words",
+   "decision": "fixed",
+   "change": "Lesson 6 no longer has a narrator card task, Lesson 7 and Unit 2 now teach keeping the meaning true in our own words rather than identical wording, and Anas is only named naturally."
+  },
+  {
+   "id": "HDG02-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-007 in the review file",
+   "summary": "Assessment feedback is generic or gives no diagnostic support",
+   "decision": "fixed",
+   "change": "Every \"not sure\" reply now points to the story, step or grown-up instead of absent pictures, and Home hints in Lessons 6, 13, 14 and 32 no longer refer to a story not yet read."
+  },
+  {
+   "id": "HDG02-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-008 in the review file",
+   "summary": "Assessment validity: source answers are preprinted; many wrong answers are implausible",
+   "decision": "rejected",
+   "reason": "The \"Read a source\" item is the engine's deliberate open-book source question, not a mastery claim, and the absurd distractors named elsewhere were replaced under their own findings."
+  },
+  {
+   "id": "HDG02-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-009 in the review file",
+   "summary": "Investigation product/checklist not actually scaffolded",
+   "decision": "fixed",
+   "change": "Investigation self-checks now match what was practised (listening in my own way, the one sitting, a calm pause, choosing whether to give, two pictures) and no real guest or delivery is required."
+  },
+  {
+   "id": "HDG02-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-010 in the review file",
+   "summary": "Global safeguarding rule is too stranger-centred",
+   "decision": "fixed",
+   "change": "All safety lines now speak of anyone who asks you to go somewhere or keep a secret, say this holds even for people you know, and say to tell another grown-up or a shop worker if needed."
+  },
+  {
+   "id": "HDG02-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-011 in the review file",
+   "summary": "Listening treated as visual contact and stillness despite accommodation",
+   "decision": "fixed",
+   "change": "Lesson 2, Unit 1 checks, summary, investigation and podcast no longer equate listening with looking; correct answers now reward pausing, waiting and following the words in any way that works."
+  },
+  {
+   "id": "HDG02-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-012 in the review file",
+   "summary": "Unclear instructional language and person inconsistency",
+   "decision": "fixed",
+   "change": "Lesson 2 now says Omar follows Grandma's story and does not talk over her, and listening is defined as following and remembering the words, including by lips or signs."
+  },
+  {
+   "id": "HDG02-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-013 in the review file",
+   "summary": "Listening task demands recall without a defined input; irrelevant My work pictures",
+   "decision": "fixed",
+   "change": "Lessons 1 and 2 My work now ask the child to say back or show a short message the grown-up gives, and the three-circles and animal-ears drawings were replaced."
+  },
+  {
+   "id": "HDG02-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-014 in the review file",
+   "summary": "English-dependent mix-up and weak scope",
+   "decision": "fixed",
+   "change": "Lesson 3 now uses a missed word (red ball heard as just ball, so the blue ball comes) instead of red/bread sound play, and says nobody is to blame instead of laughing."
+  },
+  {
+   "id": "HDG02-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-015 in the review file",
+   "summary": "Source question promises a reason not supplied",
+   "decision": "fixed",
+   "change": "The Lesson 4 question changed minimally from \"Why\" to \"How did Prophet Muhammad like to hear the Qur'an?\", and the story says Abdullah asked about it rather than that he was surprised."
+  },
+  {
+   "id": "HDG02-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-016 in the review file",
+   "summary": "Unexplained Islamic vocabulary and inaccessible recitation distinction",
+   "decision": "fixed",
+   "change": "Lesson 4 now explains Companion and recite in the story and glossary, says Allah sent the Qur'an to Prophet Muhammad, and says a family story is not the Qur'an."
+  },
+  {
+   "id": "HDG02-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-017 in the review file",
+   "summary": "Report practice risks gossip or forwarding every message",
+   "decision": "fixed",
+   "change": "Lesson 5 now uses a harmless \"Dinner is ready\" message, says some things are private and are not passed on, and the secret option's feedback says a rule from Mum is not a secret."
+  },
+  {
+   "id": "HDG02-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-018 in the review file",
+   "summary": "Ambiguous story-card name and missing actual card",
+   "decision": "fixed",
+   "change": "The name-card Home question and star drawing were removed from Lesson 6; the child now asks \"Who told you this?\" and Dad and Lina simply say \"Anas told us.\""
+  },
+  {
+   "id": "HDG02-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-019 in the review file",
+   "summary": "Model of accurate telling uses mismatch in image and uncontextualized time/animal instructions",
+   "decision": "fixed",
+   "change": "Lesson 7 now shows apples for the apples message, replaces the sunset and cat items with two cups and a toy car, and Unit 2 Check B uses the two-cups message."
+  },
+  {
+   "id": "HDG02-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-020 in the review file",
+   "summary": "Asking again is taught well but not tested in My work",
+   "decision": "fixed",
+   "change": "Lesson 8 My work now has the grown-up leave a word out so the child asks for it, and the question-mark card drawing became two speech bubbles for a question and an answer."
+  },
+  {
+   "id": "HDG02-021",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-021 in the review file",
+   "summary": "Salam not taught, generic hello substituted for source",
+   "decision": "fixed",
+   "change": "Lessons 9 to 11, Unit 3, the refresher card and podcast now teach As-salamu alaykum, its meaning and the reply Wa alaykum as-salam, with ordinary hellos as extra kind words."
+  },
+  {
+   "id": "HDG02-022",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-022 in the review file",
+   "summary": "Declining a greeting socially penalized; stranger greeting made conditional duty",
+   "decision": "fixed",
+   "change": "Greeting lessons and checks now say a wave is fine and a worried child need not greet, and every key that marked silence, smiling or a wave as wrong was replaced with non-shaming options."
+  },
+  {
+   "id": "HDG02-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-023 in the review file",
+   "summary": "L9 character mismatch and irrelevant images",
+   "decision": "fixed",
+   "change": "Lesson 9 now says the neighbour smiles and waves back while Sami stays by his mum, and the waving-flags drawing became a hand waving hello."
+  },
+  {
+   "id": "HDG02-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-024 in the review file",
+   "summary": "L10 report detail and imagined scene cue",
+   "decision": "fixed",
+   "change": "Lesson 10 now labels Lina and her cousin as a made-up story, the example and hint no longer ask the child to picture Anas, and the small child scene has the child's aunt present."
+  },
+  {
+   "id": "HDG02-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-025 in the review file",
+   "summary": "Qur'an passage is accurate but child-facing scope unclear",
+   "decision": "fixed",
+   "change": "Lesson 11 now gives the verse's plain meaning first (better greeting or the same, Allah keeps count of all things) and explains that ye means you, without \"even kinder\" wording."
+  },
+  {
+   "id": "HDG02-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-026 in the review file",
+   "summary": "L11 sorting asks for a reply without establishing the first greeting",
+   "decision": "fixed",
+   "change": "The Lesson 11 sort now starts with Grandpa saying good morning, so each reply can be judged as the same, better, or not an answer."
+  },
+  {
+   "id": "HDG02-027",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-027 in the review file",
+   "summary": "L12 immediate safety lacks options and generalization to known adults",
+   "decision": "fixed",
+   "change": "Lesson 12 now uses a calm \"come with me\" request instead of a car, says it applies even to people you know, adds a shop worker fallback, and its adult note asks for a calm voice."
+  },
+  {
+   "id": "HDG02-028",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-028 in the review file",
+   "summary": "Recommended etiquette misrepresented as sole allowable precedence",
+   "decision": "fixed",
+   "change": "Unit 4 questions now ask who greets first \"in the report\", wrong-answer feedback says the other person may greet too, and the unit and lessons say anyone may start a kind hello."
+  },
+  {
+   "id": "HDG02-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-029 in the review file",
+   "summary": "L13 real bike/scooter action and ambiguous sorting",
+   "decision": "fixed",
+   "change": "The Lesson 13 sort now asks what you ride and what you walk in, the story keeps the safe stop, and Unit 4 Check B now says the friend is walking."
+  },
+  {
+   "id": "HDG02-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-030 in the review file",
+   "summary": "L14 vague “sitter,” sequencing and rest boundary",
+   "decision": "fixed",
+   "change": "Lesson 14 now explains that a sitter is someone sitting down, Grandma and Grandpa are said to be awake, and the order and investigation name a person sitting rather than a chair."
+  },
+  {
+   "id": "HDG02-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-031 in the review file",
+   "summary": "L15 mathematically under-specified examples and drawing labels",
+   "decision": "fixed",
+   "change": "Lesson 15 now counts the two children plus Mum as three against six, defines few and fewer, uses three cups for three friends, and the one-cup caption reads \"There is one cup.\""
+  },
+  {
+   "id": "HDG02-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-032 in the review file",
+   "summary": "L16 unnecessarily invites personal introduction",
+   "decision": "fixed",
+   "change": "Lesson 16 no longer models \"Hello, I am Lina\" or a game that must follow; Lina asks Mum first, Mum asks if she wants to play, and the adult note says no one must share a name."
+  },
+  {
+   "id": "HDG02-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-033 in the review file",
+   "summary": "Bukhari 95 greeting clause made into an explicit door/knock report",
+   "decision": "fixed",
+   "change": "Lesson 17 now gives the Bukhari 95 greeting only as the registry states it, puts the go-back rule on the other report, and labels knocking as what we may do today."
+  },
+  {
+   "id": "HDG02-034",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-034 in the review file",
+   "summary": "Three attempts without permission confused with three knocks/no answer; refusal ignored",
+   "decision": "fixed",
+   "change": "Unit 5 now teaches asking up to three times, going back if no yes comes and at once if told no, always with your grown-up, and \"Not now\" now means go away and try another time."
+  },
+  {
+   "id": "HDG02-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-035 in the review file",
+   "summary": "L17 character drift and missing permission request",
+   "decision": "fixed",
+   "change": "Lesson 17 now keeps Lina throughout, she greets and asks \"May we come in?\" with Dad beside her, and she enters only after Grandma says yes."
+  },
+  {
+   "id": "HDG02-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-036 in the review file",
+   "summary": "L18 prompt has missing condition and My work too mechanical",
+   "decision": "fixed",
+   "change": "Lesson 18 now starts with knocking and asking with no yes, every visit has Dad or a grown-up, a refusal means going back at once, and My work practises going back."
+  },
+  {
+   "id": "HDG02-037",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-037 in the review file",
+   "summary": "L19 waiting granted permission from someone else insufficient for child safety",
+   "decision": "fixed",
+   "change": "The Lesson 19 friend visit now has Dad present and the feedback says go in when invited and Dad agrees, and \"Not now\" means go away and try another time."
+  },
+  {
+   "id": "HDG02-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-038 in the review file",
+   "summary": "L20 child safety-rule overgeneralization and fallback missing",
+   "decision": "fixed",
+   "change": "Lesson 20 now says your own grown-up opens the outside door, the door stays shut if no grown-up is near, and the adult note asks for a calm rehearsal and a family plan."
+  },
+  {
+   "id": "HDG02-039",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-039 in the review file",
+   "summary": "Faith language may shame a child or imply loss of faith",
+   "decision": "fixed",
+   "change": "Lesson 21 now says the report speaks to people who believe in Allah, adds that everyone makes mistakes and can try again, and moves the Last Day to the adult note."
+  },
+  {
+   "id": "HDG02-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-040 in the review file",
+   "summary": "L21 negative question reverses visible correct label and potential safety risk for helping",
+   "decision": "fixed",
+   "change": "Lesson 21 and Unit 6 Check A now ask \"Which is careful?\" with a ball-away-from-the-window answer, and the carrying-a-bag item was removed."
+  },
+  {
+   "id": "HDG02-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-041 in the review file",
+   "summary": "L22 retrieval and summary make silence the response to uncertainty",
+   "decision": "fixed",
+   "change": "The Lesson 22 recall, Unit 6 summary and self-check now say to pause instead of a hurtful word, and Lessons 22 and 23 say to speak up and get help when hurt."
+  },
+  {
+   "id": "HDG02-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-042 in the review file",
+   "summary": "L22 words cannot be classified without context; kindness need not be praise",
+   "decision": "fixed",
+   "change": "Lesson 22 now says \"Stop, I do not like that\" can be good, replaces the boundary option with a real insult, and uses \"hurt feelings\" instead of sting and warm a heart."
+  },
+  {
+   "id": "HDG02-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-043 in the review file",
+   "summary": "L23 coping tool not a guaranteed sequence; safety message should travel across course",
+   "decision": "fixed",
+   "change": "Lesson 23 now says counting does not help everyone, you can step away or ask a grown-up, get help at once if hurt, and the five stones now match counting to five."
+  },
+  {
+   "id": "HDG02-044",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-044 in the review file",
+   "summary": "L24 pressures a child to share their own food or serve a guest",
+   "decision": "fixed",
+   "change": "Lesson 24 now has Dad pour the water and grown-ups handle food, removes the snack-sharing and no-cake options, and lets a shy child just wave."
+  },
+  {
+   "id": "HDG02-045",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-045 in the review file",
+   "summary": "Specific preference converted into absolute gifting duty/ranking",
+   "decision": "fixed",
+   "change": "Lesson 25, Unit 7, the exhibition and podcast now ask what the report said about Aisha's two neighbours, and add that your family chooses if and when to give."
+  },
+  {
+   "id": "HDG02-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-046 in the review file",
+   "summary": "L25 nearest-door geography and unsafe out-of-home task",
+   "decision": "fixed",
+   "change": "Lesson 25 now compares pretend doors two and six steps away, and the home-route walk and \"point to the nearest door to your home\" tasks were removed."
+  },
+  {
+   "id": "HDG02-047",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-047 in the review file",
+   "summary": "Gift acceptance, refusal and food allergy",
+   "decision": "fixed",
+   "change": "Lesson 26 now has Mum agree before the gift is taken, says you can say no kindly, and its safety line says to ask your grown-up before taking any gift or eating food."
+  },
+  {
+   "id": "HDG02-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-048 in the review file",
+   "summary": "Small-gift question misstates agency and uses unexplained language",
+   "decision": "fixed",
+   "change": "Lesson 26 and Unit 7 no longer say \"look down on\", the story explains the sheep's foot as a little food, and the flower item now names a flower instead of a date."
+  },
+  {
+   "id": "HDG02-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-049 in the review file",
+   "summary": "Muslim 2625 variant ambiguous and source/application mixed",
+   "decision": "fixed",
+   "change": "Lesson 27 now says the broth report is not about every food and the juice item was removed; the citation stays muslim-2625 because the registry already names variants b and c."
+  },
+  {
+   "id": "HDG02-050",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-050 in the review file",
+   "summary": "L27 hot-food image/alt and child-facing text conflict",
+   "decision": "fixed",
+   "change": "The soup picture's alt text now says the mother carries the covered pot and her daughter walks beside her with empty hands, and the story now matches with Lina and a covered pot."
+  },
+  {
+   "id": "HDG02-051",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-051 in the review file",
+   "summary": "L28 sharp-object example wording contradicts adult-only cutting",
+   "decision": "fixed",
+   "change": "Lesson 28 now has Dad cut the apple while Omar keeps away from the knife, the right option says ask a grown-up to cut it, and the picture's alt and title say the father cuts."
+  },
+  {
+   "id": "HDG02-052",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-052 in the review file",
+   "summary": "Sharing framed as compulsory even for a child with little",
+   "decision": "fixed",
+   "change": "Lesson 28 and Unit 7 now share only a spare, approved item, say it is fine to keep what you need, offer asking for spare crayons, and the investigation no longer requires delivery."
+  },
+  {
+   "id": "HDG02-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-053 in the review file",
+   "summary": "L27/28 assumptions about others and sorting under-specified",
+   "decision": "fixed",
+   "change": "Lessons 27 and 28 now say Mum knows the neighbour would like soup, the new-neighbour item offers a hello, and the ambiguous soup bowl sort item became \"Saying welcome\"."
+  },
+  {
+   "id": "HDG02-054",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-054 in the review file",
+   "summary": "Object symbolism scored as proof of listening; multiple defensible answers",
+   "decision": "fixed",
+   "change": "Unit 8 now teaches pictures as reminders only (a cup cannot listen), asks which picture reminds us of a teaching, and invites the child's own reasons."
+  },
+  {
+   "id": "HDG02-055",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-055 in the review file",
+   "summary": "Open door versus shut door teaches exactly the opposite of safeguarding",
+   "decision": "fixed",
+   "change": "The open door versus shut door contrast was removed from Lesson 30, Unit 8 checks and summary, and Lesson 30 now says a shut door can belong to a kind home."
+  },
+  {
+   "id": "HDG02-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-056 in the review file",
+   "summary": "L30 unlabeled bubbles, flags and rest imagery not a greeting",
+   "decision": "fixed",
+   "change": "Flags, the night street and the open door were removed from Lesson 30, and greeting bubbles are now described as one greeting and one answering."
+  },
+  {
+   "id": "HDG02-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-057 in the review file",
+   "summary": "Unattended food on doorstep is taught as inherently safe care",
+   "decision": "fixed",
+   "change": "The plate-on-the-doorstep picture is no longer used anywhere; care is now shown by Mum handing over a covered soup pot or a small present."
+  },
+  {
+   "id": "HDG02-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-058 in the review file",
+   "summary": "L31 night street is an ambiguous symbol; ordinary children must not be made responsible for all noise",
+   "decision": "fixed",
+   "change": "Lesson 31 now says everyday sounds are fine and only shouting by a window on purpose is not, and uses a quiet game rather than a night street as the rest example."
+  },
+  {
+   "id": "HDG02-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-059 in the review file",
+   "summary": "L32 source choice doesn't establish the teaching scored",
+   "decision": "fixed",
+   "change": "Lesson 32 now cites the broth and small-gift reports for sharing, with a soup pot and a small present, plus Bukhari 95 for listening."
+  },
+  {
+   "id": "HDG02-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-060 in the review file",
+   "summary": "U8 investigation is not a real scene hunt; pictures/choices fail stated objective",
+   "decision": "fixed",
+   "change": "The Unit 8 investigation now picks two pictures from the lessons or draws them, and the cushion check now says Dad puts it on a chair for a guest."
+  },
+  {
+   "id": "HDG02-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-061 in the review file",
+   "summary": "Refreshers presume already-taught material and irrelevant pictures",
+   "decision": "fixed",
+   "change": "Refresher cards now have concrete hints, the hadith card defines a hadith, the greeting card teaches As-salamu alaykum, and Lina and Sami are named as made-up children."
+  },
+  {
+   "id": "HDG02-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-062 in the review file",
+   "summary": "Exhibition instructions, title and rubric disagree and reward form not understanding",
+   "decision": "fixed",
+   "change": "The exhibition intro now joins source card and two scenes into one task, models give reasons, and the rubric now rises from help to clear to strong; card spacing is PDF layout."
+  },
+  {
+   "id": "HDG02-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-063 in the review file",
+   "summary": "Exhibition's safety rule and actual product not adequately specific",
+   "decision": "fixed",
+   "change": "Exhibition cautions now say only your grown-up opens the outside door and go outside only with your grown-up, and the door card asks when we go back."
+  },
+  {
+   "id": "HDG02-064",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding HDG02-064 in the review file",
+   "summary": "Podcast repeats unsafe and doctrinally oversimplified answer habits; missing cited basis",
+   "decision": "fixed",
+   "change": "The podcast now says each way of listening is fine, lets eyes stay open, teaches the salam and reply, drops \"nearest door first\", and lists every report and the verse it uses."
+  },
+  {
+   "id": "HDG02-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-065 in the review file",
+   "summary": "PDF visible pictures do not answer many description prompts and alt text is over-generic",
+   "decision": "rejected",
+   "reason": "Alt text should describe what a picture shows, which it does, while the story supplies the context; the alt texts that were wrong were corrected under findings 031, 050 and 051."
+  },
+  {
+   "id": "HDG02-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-066 in the review file",
+   "summary": "Visual convention inconsistencies and apparently missing picture references",
+   "decision": "fixed",
+   "change": "No feedback now mentions pictures, unrelated thumbnails were removed from lesson picture lists, and the empty-bubble \"same words\" option was dropped."
+  },
+  {
+   "id": "HDG02-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-067 in the review file",
+   "summary": "Family sensitivities to animate imagery, musical instrument and cultural specificity",
+   "decision": "fixed",
+   "change": "The drum, the cat and the animal-ears drawing were removed; the made-up family scenes stay because they meet the school's picture policy for present-day people."
+  },
+  {
+   "id": "HDG02-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-068 in the review file",
+   "summary": "Clock, sunset, cups and stones are not aligned to learning",
+   "decision": "fixed",
+   "change": "Clock and sunset cues were removed from the message lessons, the five stones now match counting to five, and the cups are only used as counts or reminders."
+  },
+  {
+   "id": "HDG02-069",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding HDG02-069 in the review file",
+   "summary": "Editorial omissions and recurring grammar",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HDG02-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-070 in the review file",
+   "summary": "Source register scope and verification transparency",
+   "decision": "rejected",
+   "reason": "The shared Sources register is outside this course's files, and each report entry already states its pending scholar check and whether the Arabic was read."
+  },
+  {
+   "id": "HDG02-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-071 in the review file",
+   "summary": "L5 assertions about Anas and non-report alternatives go beyond the evidence",
+   "decision": "fixed",
+   "change": "Lesson 5 now says Anas knew what Prophet Muhammad did and told others, and the wish and pretend options now say they do not tell what really happened."
+  },
+  {
+   "id": "HDG02-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-072 in the review file",
+   "summary": "L26 gift feedback confuses private giving with having something to hide",
+   "decision": "fixed",
+   "change": "The Lesson 26 gift question now has \"Yes, if you want to\" as the answer, and the \"only if nobody sees it\" option became \"only if it cost a lot\"."
+  },
+  {
+   "id": "HDG02-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-073 in the review file",
+   "summary": "Global read-aloud vocabulary and repetitive abstract labels",
+   "decision": "fixed",
+   "change": "Recite, Companion, source, cross and generous are now explained when first used, \"look down on\" and the sting metaphor are gone, and report numbers stay in adult panels."
+  },
+  {
+   "id": "HDG02-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding HDG02-074 in the review file",
+   "summary": "Unit 1 investigation sequencing treats listening as happening only after speaking",
+   "decision": "fixed",
+   "change": "The Unit 1 investigation order is now: Lina asks Omar to listen, says the rule, then Omar says it back or shows it, and \"I looked\" became \"I listened in my own way\"."
+  },
+  {
+   "id": "HD02-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding HD02-01 in the review file",
+   "summary": "Unit 7, Lesson 26: A tiny gift (hd-g02.u7.l26, p. 204)",
+   "decision": "rejected",
+   "reason": "The data has no typed honorific (the rule forbids typing one), and the mark seen in the PDF is added by the site's renderer, which is engine behaviour."
+  },
+  {
+   "id": "HD02-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-02 in the review file",
+   "summary": "Unit 1 Check A, Q3 (hd-g02.u1 check A, p. 32); Unit 2 Check A, Q3 (p. 63); Unit 2 Check B, Q3 (p. 66); Unit 5 Check A, Q3 (p. 158); Unit 8 Check B, Q3 (p. 256); Sources (p. 269)",
+   "decision": "fixed",
+   "change": "Lessons now give Bukhari 95 only as the registry states it (he greeted three times when asking to come in) and put the go-back limit on 6245; the registry already flags the scholar check."
+  },
+  {
+   "id": "HD02-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-03 in the review file",
+   "summary": "Unit 3, Lesson 11: Answer kindly (hd-g02.u3.l11, p. 82–83)",
+   "decision": "fixed",
+   "change": "The Lesson 11 verse panel now gives the plain meaning and explains that ye means you and that taketh count means Allah keeps count of all things."
+  },
+  {
+   "id": "HD02-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-04 in the review file",
+   "summary": "Unit 6, Lesson 21: Do not hurt (hd-g02.u6.l21, p. 167)",
+   "decision": "fixed",
+   "change": "Lesson 21 no longer gives children the Last Day unexplained; the story says the report speaks to people who believe in Allah, and the adult note covers the Last Day."
+  },
+  {
+   "id": "HD02-05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-05 in the review file",
+   "summary": "Unit 7, Lesson 26: A tiny gift (hd-g02.u7.l26, p. 204) & Check B, Q3 (p. 224)",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M048 (medium): the Lesson 26 story now explains that the report names even a sheep's foot, a little food, before the check shows the source."
+  },
+  {
+   "id": "HD02-06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding HD02-06 in the review file",
+   "summary": "For parents and teachers (hd-g02 adults' guide, p. 6)",
+   "decision": "fixed",
+   "change": "The shared adults' guide no longer says no picture shows a person or that drawings show letters; it now says any people are made up and shown in scenes of today."
+  },
+  {
+   "id": "HD02-07",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding HD02-07 in the review file",
+   "summary": "Unit 1, Lesson 2 (hd-g02.u1.l2, p. 15) & Unit 5, Lesson 17 (hd-g02.u5.l17, p. 136)",
+   "decision": "fixed",
+   "change": "Lesson 2 now says Omar does not talk over her, and Lesson 17 keeps Lina and she throughout with Dad beside her."
+  },
+  {
+   "id": "HD02-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-08 in the review file",
+   "summary": "Unit 1, Lesson 1 (hd-g02.u1.l1, p. 8) & Unit 6, Lesson 22 (hd-g02.u6.l22, p. 175)",
+   "decision": "fixed",
+   "change": "All \"Look at the pictures again\" replies were replaced with story or grown-up support, and the Lesson 22 recall now asks what to do instead of a hurtful word."
+  },
+  {
+   "id": "HD02-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-09 in the review file",
+   "summary": "Unit 4, Lesson 15 (hd-g02.u4.l15, p. 117) & Picture register (p. 292)",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M031 (medium): the one-cup drawing's caption and title now read \"There is one cup\" and \"one cup\" in the shared picture library."
+  },
+  {
+   "id": "HD02-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-10 in the review file",
+   "summary": "PDF Contents (pp. 1–2)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD02-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-11 in the review file",
+   "summary": "Unit 4, Lesson 13 (hd-g02.u4.l13, p. 103) vs. Unit 1–8 Lesson Record IDs",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD02-12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-12 in the review file",
+   "summary": "Unit 1, Lesson 3 (hd-g02.u1.l3, p. 20)",
+   "decision": "fixed",
+   "change": "Lesson 3 now uses a missed word, so Sami hears only \"Bring the ball\" and brings the blue one, which needs no sound-alike words."
+  },
+  {
+   "id": "HD02-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-13 in the review file",
+   "summary": "Unit 2, Lesson 5 (hd-g02.u2.l5, p. 43)",
+   "decision": "fixed",
+   "change": "The Lesson 5 secret option's feedback now says a rule from Mum is for sharing, not a secret, and Lesson 12 keeps the unsafe-secret rule."
+  },
+  {
+   "id": "HD02-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-14 in the review file",
+   "summary": "Unit 6, Lesson 21 (hd-g02.u6.l21, p. 168)",
+   "decision": "fixed",
+   "change": "Lesson 21's question is now \"Which is careful?\" about playing ball away from the window, and its \"not sure\" reply points back to the story."
+  },
+  {
+   "id": "HD02-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-15 in the review file",
+   "summary": "Course-wide \"Show me the answer\" & \"Give me a hint\"",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD02-16",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-16 in the review file",
+   "summary": "Picture-to-Lesson Mismatch (Multiple Lessons)",
+   "decision": "fixed",
+   "change": "The drum, flatbread, toy box, sunset, closed book and towel were removed or replaced with matching pictures; Lesson 25 keeps one door because no two-door picture exists."
+  },
+  {
+   "id": "HD02-17",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-17 in the review file",
+   "summary": "Unit 4, Lesson 13 (hd-g02.u4.l13, p. 104)",
+   "decision": "fixed",
+   "change": "Lesson 13 now says long ago people rode horses and camels, and today a rider may be on a bike, before Omar's bike story."
+  },
+  {
+   "id": "HD02-18",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-18 in the review file",
+   "summary": "Safety Framing Check — Unit 3, Lesson 12 (hd-g02.u3.l12, p. 86–89) & Unit 5, Lesson 20 (hd-g02.u5.l20, p. 151–154)",
+   "decision": "fixed",
+   "change": "The adult notes of Lessons 12 and 20 now ask the grown-up to keep a calm voice so the child feels ready, not scared."
+  },
+  {
+   "id": "HD02-19",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding HD02-19 in the review file",
+   "summary": "Unit 8 (hd-g02.u8, pp. 228–259) & Final Exhibition (hd-g02 exhibition, pp. 263–264)",
+   "decision": "fixed",
+   "change": "The Lesson 29 adult note now says to start with \"We use an object to remind us of the story\", and the Unit 8 intro says pictures can remind us of a teaching."
+  },
+  {
+   "id": "HD02-20",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-20 in the review file",
+   "summary": "Grade 1 → Grade 2 → Grade 3 Scope Alignment",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD02-21",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding HD02-21 in the review file",
+   "summary": "Child Engagement & Pacing (Lessons 1–32)",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred unless marked fixed. This is the sign-off of the AI that revised the course, under the founder’s instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

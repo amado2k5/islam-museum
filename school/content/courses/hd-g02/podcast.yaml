@@ -1,0 +1,170 @@
+id: hd-g02.podcast
+episode: HD-G02-EN-01
+course_edition: 2026.12-ai.1
+title: Listen, greet and share
+language: en
+target_minutes: 3
+question: How can we be kind to people near us?
+summary: Two voices talk about listening, greeting and neighbours.
+key_ideas:
+- A good listener waits, follows the words and asks again.
+- Greet kindly with your grown-up near. You need not greet if worried.
+- Do not hurt neighbours. Share a little, if your family chooses.
+pause_questions:
+- What does a good listener do?
+- What is the answer to As-salamu alaykum?
+rights: This script is original text by the school, CC BY-SA 4.0. No recording exists.
+voices:
+- id: guide
+  role: Guide
+- id: child
+  role: Young learner
+audio:
+  status: not-recorded
+chapters:
+- id: hd-g02.podcast.c1
+  start: 0:00
+  title: Listening
+  action: Say it with the guide
+  lessons:
+  - hd-g02.u1.l1
+  lines:
+  - who: guide
+    text: Hello. Today we are good listeners.
+  - who: child
+    text: What does a good listener do?
+  - who: guide
+    text: A good listener waits and follows the words.
+  - who: guide
+    text: Prophet Muhammad often said things three times.
+  - who: child
+    text: So people could understand.
+  - who: guide
+    text: Yes. Some people look at the speaker.
+  - who: guide
+    text: Some listen with busy hands. Each way is fine.
+  - who: guide
+    text: If you are sitting safely, listen for a moment.
+  - who: guide
+    text: Keep your eyes open or closed. What do you notice?
+  - who: child
+    text: I can hear a car outside.
+  - who: guide
+    text: Now say what you heard.
+  - who: child
+    text: I heard a car.
+  - who: guide
+    text: If you did not hear, ask again.
+  - who: child
+    text: Can you say it again, please?
+- id: hd-g02.podcast.c2
+  start: 0:50
+  title: Greetings
+  action: Practise a greeting
+  lessons:
+  - hd-g02.u3.l9
+  lines:
+  - who: guide
+    text: A greeting is a kind hello.
+  - who: guide
+    text: Muslims say, "As-salamu alaykum."
+  - who: guide
+    text: It means, "Peace be upon you."
+  - who: child
+    text: And the answer?
+  - who: guide
+    text: '"Wa alaykum as-salam." And peace be upon you.'
+  - who: guide
+    text: Prophet Muhammad spoke of greeting people you know and do not know.
+  - who: child
+    text: What about someone I do not know?
+  - who: guide
+    text: Stay beside your grown-up. They can answer.
+  - who: guide
+    text: If you feel worried, you do not have to greet.
+  - who: guide
+    text: A verse says to answer with a better greeting, or the same.
+  - who: child
+    text: Hello, good morning to you.
+  - who: guide
+    text: That was lovely.
+- id: hd-g02.podcast.c3
+  start: '1:45'
+  title: Neighbours
+  action: Think of the house next door
+  lessons:
+  - hd-g02.u6.l21
+  lines:
+  - who: guide
+    text: A neighbour lives near you.
+  - who: child
+    text: What can I do for a neighbour?
+  - who: guide
+    text: A report says do not hurt a neighbour.
+  - who: guide
+    text: Speak good words, or pause instead of hurtful ones.
+  - who: guide
+    text: Another report tells of adding water to broth to share.
+  - who: guide
+    text: A grown-up cooks and carries the hot soup.
+  - who: child
+    text: Which neighbour did Aisha ask about?
+  - who: guide
+    text: She asked about two. He said the nearer door.
+  - who: guide
+    text: Your family chooses if and when to give.
+  - who: guide
+    text: A small gift counts too.
+  - who: child
+    text: I will ask my grown-up.
+  - who: guide
+    text: Now think of two pictures. Which remind you of sharing?
+  - who: child
+    text: A soup pot and a small present.
+  - who: guide
+    text: Well done. Let us say what we learned.
+  - who: child
+    text: Listen carefully. Say hello kindly.
+  - who: child
+    text: Be gentle with our neighbours.
+  - who: guide
+    text: Ask your grown-up to help you try one kind thing.
+  - who: child
+    text: I will.
+  - who: guide
+    text: That is lovely. Goodbye.
+  - who: child
+    text: Goodbye.
+pronunciation:
+- term: Anas
+  say: a-NAS
+- term: As-salamu alaykum
+  say: as-sa-LAA-mu a-LAI-kum
+- term: Wa alaykum as-salam
+  say: wa a-LAI-kum as-sa-LAAM
+prohibited:
+- No music over the words.
+- No machine voice reciting the Qur'an.
+- No ruling about the listener's own duty.
+sources:
+- h:bukhari-95
+- h:bukhari-12
+- q:4:86
+- h:bukhari-6018
+- h:muslim-2625
+- h:bukhari-6020
+- h:bukhari-6017
+disclosure: An AI wrote this script. No teacher or scholar has reviewed it. No recording exists.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json

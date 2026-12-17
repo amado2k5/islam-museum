@@ -1,0 +1,183 @@
+id: is-g05.u6.l22
+unit: is-g05.u6
+number: 22
+slug: what-is-sadaqah
+title: A free gift
+question: What is sadaqah?
+outcome:
+  id: is-g05.u6.o22
+  can: say that sadaqah is giving a person chooses, and that kind acts count
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+- id: sadaqah
+  term: sadaqah
+  plain: here, a gift or good act that a person chooses to do
+- id: deed
+  term: deed
+  plain: something a person does
+- id: charity
+  term: charity
+  plain: giving or helping for the sake of good
+sources:
+- h:bukhari-6021
+steps:
+- id: open
+  title: No coins today
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Adam's class collects for a food bank, a place that gives food to people who need it. Adam has no coins today. He feels he has nothing to give.
+
+      Later he waters the plants by the door with his grandmother.
+  - type: figure
+    asset: is-g05-pic-watering-can
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Did Adam give anything?
+    options:
+    - id: 'yes'
+      text: Yes. Helping is a kind of giving too.
+      correct: true
+      feedback: That is where the lesson is going. Read to see what the report says.
+    - id: 'no'
+      text: No. Only money counts as giving.
+      feedback: Many people think so at first. Read on and check.
+    - id: later
+      text: Only if she pays back the coins later.
+      feedback: His help stands on its own. Read what the report says.
+    unsure: Did Adam's actions help anyone?
+    hint: Look at what he did by the door.
+- id: read
+  title: Read about sadaqah
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-6021
+    teach: A report in Sahih al-Bukhari, number 6021, comes from Jabir ibn Abdullah. It says that every good deed is charity, and charity here means sadaqah.
+    applies: So a good deed can be a gift, even with no money in it.
+  - type: gloss
+    term: sadaqah
+  - type: gloss
+    term: deed
+  - type: gloss
+    term: charity
+  - type: text
+    text: |-
+      Zakat is a duty for Muslims who have enough wealth. Here, sadaqah means giving that a person chooses. It has no set share or day. The verse about who receives zakat uses this word for zakat too.
+
+      It can be money or food. It can also be time, help or a kind word. A smile that welcomes someone can be a good deed too.
+
+      Doing a job for fair pay is good too. Here we mean a free kindness. You do not need to wait until you are grown up. Kindness can start at home. A small act, done with care, still helps someone. You can start with one thing today, such as tidying up without being asked to do it.
+  - type: figure
+    asset: is-g05-u6-sadaqah-ways
+  - type: example
+    title: A worked example
+    setup: Harun writes three good things he could do without coins.
+    moves:
+    - label: Time
+      text: He reads a story to his small cousin.
+    - label: Help
+      text: He carries cups to the table.
+    - label: Kindness
+      text: He says welcome to a new pupil.
+- id: try
+  title: Sort the gifts
+  minutes: 3
+  blocks:
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: Sort each one.
+    categories:
+    - id: good
+      label: A good deed
+    - id: not
+      label: Not a good deed
+    items:
+    - id: g1
+      text: Holding a door for someone with full arms.
+      category: good
+      feedback: That helps a person. It is a good deed.
+    - id: g2
+      text: Sharing a ruler with a classmate.
+      category: good
+      feedback: A small help is still a good deed.
+    - id: g3
+      text: Laughing at someone's mistake.
+      category: not
+      feedback: That can hurt. It is not a good deed.
+    - id: g4
+      text: Giving a few coins to a food bank.
+      category: good
+      feedback: Money can be sadaqah too.
+    - id: g5
+      text: Taking the biggest piece and leaving none.
+      category: not
+      feedback: That keeps good things from others.
+    after: A good deed needs no price tag.
+    hint: Ask whether the act helps someone or hurts.
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. Why can watering the plants count?
+    options:
+    - id: report
+      text: The report says every good deed is charity.
+      correct: true
+      feedback: Yes. That is the reason the report gives.
+    - id: heavy
+      text: Only heavy jobs count.
+      feedback: The report says every good deed. Small ones count too.
+    - id: paid
+      text: It counts only if the neighbour pays.
+      feedback: A free gift does not ask to be paid back.
+    unsure: Look for the word every in the report.
+    hint: Which deeds does the report include?
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Ali has no pocket money this week. Which plan shows sadaqah?
+    options:
+    - id: help
+      text: Help his grandfather find his glasses and tidy the books.
+      correct: true
+      feedback: Yes. Time and help are good deeds.
+    - id: wait
+      text: Do nothing until he has money again.
+      feedback: Money is only one way. Good deeds count now.
+    - id: ask
+      text: Ask a friend to pay him for helping.
+      feedback: Fair pay for a job is fine, but then it is not a free gift.
+    unsure: What can Ali give that is not money?
+    hint: Think of time, help and kind words.
+    retry:
+      prompt: Another one. Salma has one flower from the garden. Which plan shows sadaqah?
+      options:
+      - id: share
+        text: Give it to a sad friend with kind words.
+        correct: true
+        feedback: Yes. Kindness is a good deed.
+      - id: hide
+        text: Hide it so nobody else can see it.
+        feedback: Hiding it gives nothing to anyone.
+      - id: trade
+        text: Sell it to the friend for a high price.
+        feedback: That is selling, not giving.
+recall:
+- id: is-g05.u6.l22.r1
+  q: How is sadaqah different from zakat?
+  a: Zakat is a duty for Muslims with enough wealth. Sadaqah here is a chosen gift, at any time.
+- id: is-g05.u6.l22.r2
+  q: What does the report say about good deeds?
+  a: Every good deed is charity, or sadaqah.
+paper:
+  title: A list with no money
+  text: Write three good deeds you could do with no money. Draw a small picture of an object beside each, such as a cup or a book. Show the list only if you want to.

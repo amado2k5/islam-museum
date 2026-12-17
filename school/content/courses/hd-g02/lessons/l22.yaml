@@ -1,0 +1,181 @@
+id: hd-g02.u6.l22
+unit: hd-g02.u6
+number: 22
+slug: good-words
+title: Good words
+question: What words are good words?
+outcome:
+  id: hd-g02.u6.o2
+  can: sort kind and hurtful words
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend shows you a drawing. What is a good word?
+    options:
+    - id: a
+      text: I like your colours.
+      correct: true
+      feedback: Yes. A kind word.
+    - id: b
+      text: Mine is much better.
+      feedback: That can make your friend sad.
+    unsure: That is fine. The story will help you.
+    hint: How would you feel, hearing each one?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'A report says to speak good or stay silent.
+
+
+      Good words can help people.
+
+
+      Thank you is a good word.
+
+
+      Please is a good word.
+
+
+      Well done is a good word.
+
+
+      "Stop, I do not like that" can be good too.
+
+
+      Omar gets soup from his mum.
+
+
+      He says, "Thank you, Mum."
+
+
+      His mum smiles.
+
+
+      Kind words can make people glad.
+
+
+      Unkind words can hurt feelings.
+
+
+      If a hurtful word comes, we can pause.
+
+
+      Everyone says a wrong word sometimes.
+
+
+      Then we can say sorry.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar chooses.
+    moves:
+    - label: Think
+      text: Is it kind?
+    - label: Say
+      text: Thank you, Mum.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: good
+      label: Good words
+    - id: 'no'
+      label: Hurtful words
+    items:
+    - id: i1
+      text: Thank you
+      category: good
+      feedback: Yes.
+    - id: i2
+      text: Go away, you are slow
+      category: 'no'
+      feedback: That can make someone sad.
+    - id: i3
+      text: Please
+      category: good
+      feedback: Yes.
+    hint: Imagine hearing each one yourself.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is a good word?
+    options:
+    - id: a
+      text: Well done.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: I told you so.
+      feedback: That can make someone feel small.
+    - id: c
+      text: You always get it wrong.
+      feedback: That can hurt feelings.
+    unsure: That is fine. Listen to the story again.
+    hint: How would each one feel to hear?
+    retry:
+      prompt: A friend spills paint. What is good to say?
+      options:
+      - id: a
+        text: It is all right. I can get a towel.
+        correct: true
+        feedback: Yes. Kind.
+      - id: b
+        text: Look what you did!
+        feedback: Your friend may feel upset.
+      - id: c
+        text: You are so messy!
+        feedback: That can hurt. Try a kind word.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one good word to a grown-up.
+  - type: figure
+    asset: hd-g02-chat-bubbles
+recall:
+- id: hd-g02.u6.l22.r1
+  q: Name a good word.
+  a: Thank you, please or well done.
+- id: hd-g02.u6.l22.r2
+  q: What can we do instead of a hurtful word?
+  a: Pause, or say something kind.
+paper:
+  title: Word jar
+  text: Draw a jar with three hearts.
+adult_note: Make a kind-word jar together. Saying no kindly is good too.

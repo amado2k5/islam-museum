@@ -1,0 +1,188 @@
+id: hd-g02.u7.l28
+unit: hd-g02.u7
+number: 28
+slug: share-little
+title: Share a little
+question: What can we share when we have little?
+outcome:
+  id: hd-g02.u7.o4
+  can: choose a small share, if it is spare
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6017
+- h:muslim-2625
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You have a spare apple. Your grown-up says you may share. What can you do?
+    options:
+    - id: a
+      text: Ask a grown-up to cut it, then share.
+      correct: true
+      feedback: Yes. Share a little.
+    - id: b
+      text: Wait until you have a full bag.
+      feedback: Half an apple can be shared now.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-share
+  - type: story
+    text: 'Not every home has much.
+
+
+      Some days there is nothing extra, and that is fine.
+
+
+      One report says not to think a small gift too small.
+
+
+      Another says to add water to broth and share.
+
+
+      Omar has a spare apple.
+
+
+      Dad says they may share.
+
+
+      Dad cuts it in half with a knife.
+
+
+      Omar keeps away from the knife.
+
+
+      Omar and Dad give one half next door.
+
+
+      The neighbour beams.
+
+
+      A warm smile can be shared too.
+
+
+      Your own family needs food too.
+
+
+      It is fine to keep what you need.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar shares.
+    moves:
+    - label: Cut
+      text: Dad cuts the apple.
+    - label: Go
+      text: Omar goes with Dad.
+    - label: Share
+      text: They give half.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6017
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-2625
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the shares.
+    categories:
+    - id: thing
+      label: Something you can hold
+    - id: heart
+      label: Something you do
+    items:
+    - id: i1
+      text: Half an apple
+      category: thing
+      feedback: Yes.
+    - id: i2
+      text: A warm smile
+      category: heart
+      feedback: Yes.
+    - id: i3
+      text: Saying welcome
+      category: heart
+      feedback: Yes.
+    hint: Could you put it in your hands?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You have many crayons. A friend has none. What could help?
+    options:
+    - id: a
+      text: Lend a crayon, or ask for spare ones.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Let your friend just watch you draw.
+      feedback: Your friend would like to draw too.
+    - id: c
+      text: Hide all your crayons.
+      feedback: Your friend still has none.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Your family welcomes a new neighbour. What can you offer?
+      options:
+      - id: a
+        text: A smile and a hello.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Nothing until you can give a lot.
+        feedback: A little can help now.
+      - id: c
+        text: Only a big dinner will do.
+        feedback: A small welcome is lovely.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name something small you could share.
+  - type: safety
+    title: Stay safe
+    text: A grown-up does the cutting. Share only what is spare.
+  - type: figure
+    asset: hd-g02-story-share
+recall:
+- id: hd-g02.u7.l28.r1
+  q: Do we need a lot to share?
+  a: No.
+- id: hd-g02.u7.l28.r2
+  q: Must you share what you need?
+  a: No.
+paper:
+  title: Half apple
+  text: Draw two halves of an apple.
+adult_note: You cut the fruit. Your child may offer a piece, if they wish.
