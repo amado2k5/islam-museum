@@ -16,7 +16,7 @@ not studied or shown, and nothing is said about when or how anything will happen
 **The thread:** what a question does. A question may ask for information ("How long have ye tarried?", 18:19), make a
 request ("May I follow thee", 18:66), or press a point without expecting an answer ("Disbelievest thou...?", 18:37).
 The learner says which, from the verses around it, and says when it is a judgement rather than a certainty. The
-question marks in the English are Pickthall's punctuation, and reading a question as rhetorical is this course's
+question marks are those of the English as shown (punctuation was not compared with the 1930 printing), and reading a question as rhetorical is this course's
 reading of the passage.
 
 **Two explanations (read for this course, restated, never quoted):** al-Tabari, Jami al-Bayan, in the Arabic of the
