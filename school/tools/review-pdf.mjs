@@ -4,13 +4,19 @@
 //
 //   node tools/review-pdf.mjs [course id] --out <folder outside the repository>
 //
-// The course id defaults to the first in the catalogue.
+// The course id defaults to the first in the catalogue. `--root <folder>` reads another school folder than this
+// one (a temporary school, for a test or a measurement).
 //
 // It builds a preview of the school into a temporary folder, takes the content of every page of the course in
 // teaching order (course page, adults' guide, each unit with its four lessons, investigation, two checks and
 // summary, then the refreshers, the exhibition, the podcast script and the source list), opens every hint, answer
 // and feedback panel, marks the correct options in words, and prints the lot to <id>-review.pdf with the Chrome
 // that Playwright drives. It also writes <id>-review.html beside it.
+//
+// A picture made with an AI image tool (decision D44) is shown small beside the words that say what it shows, and
+// a last section lists every such picture of the course with its tool, date, prompt and who looked at it, so a
+// reviewer sees what a child sees. Each is put into the copy as a small JPEG: a full-size WebP is stored in a
+// PDF without its compression, and sixty of them would make a file too large to upload.
 //
 // The review copy is what a learner can read, plus a locator line above each page (record id and file) so that a
 // finding can be traced to its record. It is never committed and never published: --out must be outside the
@@ -25,16 +31,21 @@ import { loadSite } from "../src/lib/load.mjs";
 import { makeRoutes } from "../src/lib/routes.mjs";
 import { buildSite } from "../src/build.mjs";
 import { lessonLength } from "../src/lib/times.mjs";
+import { encode } from "./picture.mjs";
+
+/** A picture in the review copy: at most this many pixels on its long side, as JPEG of this quality. */
+const THUMB = { type: "image/jpeg", side: 360, quality: 0.72 };
 
 const args = process.argv.slice(2);
-const oi = args.indexOf("--out");
+const oi = args.indexOf("--out"), ri = args.indexOf("--root");
 const out = oi >= 0 ? resolve(args[oi + 1] || "") : "";
-const asked = args.find((a, i) => !a.startsWith("--") && i !== oi + 1);
-if (!out) { console.error("usage: node tools/review-pdf.mjs [course id] --out <folder outside the repository>"); process.exit(1); }
+const ROOT = ri >= 0 ? resolve(args[ri + 1] || "") : SCHOOL;
+const asked = args.find((a, i) => !a.startsWith("--") && i !== oi + 1 && (ri < 0 || i !== ri + 1));
+if (!out) { console.error("usage: node tools/review-pdf.mjs [course id] --out <folder outside the repository> [--root <school folder>]"); process.exit(1); }
 const rel = relative(REPO, out);
 if (!rel.startsWith("..") && !isAbsolute(rel)) { console.error("--out must be outside the repository: a review copy is never committed"); process.exit(1); }
 
-const site = loadSite({ root: SCHOOL });
+const site = loadSite({ root: ROOT });
 const course = site.courses.find((c) => !c.fixture && (!asked || c.id === asked));
 if (!course) { console.error(`no course "${asked}" in content/catalog.yaml`); process.exit(1); }
 const routes = makeRoutes(site);
@@ -42,7 +53,7 @@ const many = site.courses.filter((c) => !c.fixture).length > 1;
 const grade = site.catalog.grades.find((g) => g.id === course.grade).number;
 
 const built = mkdtempSync(join(tmpdir(), "school-review-"));
-const result = await buildSite({ root: SCHOOL, out: built, target: "preview", quiet: true, sourcesFor: course.id });
+const result = await buildSite({ root: ROOT, out: built, target: "preview", quiet: true, sourcesFor: course.id });
 if (!result.ok) { console.error("the preview did not build:\n" + (result.errors ?? []).join("\n")); process.exit(1); }
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
@@ -109,6 +120,20 @@ if (course.vocabulary) {
   toc += `<li><a href="#p${pages.length}">Arabic vocabulary of the course</a></li>`;
 }
 
+// Every picture of the course made with an AI image tool, with what its register entry records about it.
+const used = JSON.stringify([course.unitRecords, course.lessonRecords, course.bridges ?? null, course.exhibition ?? null]);
+const generated = site.assets.assets.filter((a) => a.generated && used.includes(JSON.stringify(a.id)));
+if (generated.length) {
+  const art = pathToFileURL(built).href + "/";
+  const rows = generated.map((a) => {
+    const file = result.files.find((f) => f.startsWith(`assets/art/${a.file.replace(/\.webp$/, "")}.`) && f.endsWith(".webp"));
+    return `<tr><td>${file ? `<img class="pic" src="${art}${file}" alt="">` : ""}</td><td><strong>${esc(a.id)}</strong>: ${esc(a.title)}<br><em>Alternative text:</em> ${esc(a.alt_before)}<br><em>Text equivalent:</em> ${a.text_equivalent.map(esc).join(" ")}<br><em>Made with:</em> ${esc(a.generated.tool)}, ${esc(a.generated.date)}. <em>Looked at by:</em> ${esc(a.generated.checked_by)}<br><em>Prompt:</em> ${esc(a.generated.prompt)}</td></tr>`;
+  }).join("");
+  const n = pages.length + (course.vocabulary ? 1 : 0);
+  body += `<section class="page" id="p${n}"><p class="loc"><strong>Pictures made with an AI image tool</strong><br>Record: picture register | File: school/assets/register.yaml and school/assets/register.d/</p><p>Each picture is shown small. Check that it shows what its words say. Made-up, drawn people of today may be part of a present-day scene, fully and modestly dressed. A picture must not show a prophet, an angel, a Companion or anything of the unseen; a real person, a portrait or a likeness; any person in a scene of the past; a body showing how to pray or wash; a real named place or building; or letters, numbers, writing, a logo, a flag, a map or a watermark.</p><table class="pics"><tbody>${rows}</tbody></table></section>`;
+  toc += `<li><a href="#p${n}">Pictures made with an AI image tool</a></li>`;
+}
+
 const lessons = course.lessonRecords.length, units = course.unitRecords.length;
 const cover = `<section class="cover"><h1>${esc(course.title)}</h1>
 <p><strong>Review copy, built ${today}. Not published.</strong> Islam Museum School (school.islam.museum), the free school of islam.museum.
@@ -119,7 +144,9 @@ open. In a multiple-choice question the right option is marked "[Correct answer]
 learner gets for choosing it. Sorting and ordering tasks show their model answer. Qur'an verses are shown from the frozen Tanzil
 text with the Pickthall (1930) translation; reports are cited by collection and number.</p>
 <p>The lessons were drafted by an AI model (Claude) and have had an AI pre-review only. No teacher, scholar or other person has
-reviewed them. The line above each page gives its address, its record id and its file, so a finding can name its place exactly.</p>
+reviewed them. The line above each page gives its address, its record id and its file, so a finding can name its place exactly.</p>${generated.length ? `
+<p>${generated.length} picture(s) of this course were made with an AI image tool. Each is shown here small, beside the words that say what it
+shows; on the site it is larger. The last section lists every one with its tool, date, prompt and who looked at it.</p>` : ""}
 <h2>Contents</h2><ol>${toc}</ol></section>`;
 
 const css = `@page{size:A4;margin:1.4cm}
@@ -137,23 +164,35 @@ mark.qw{background:none;color:inherit;text-decoration:underline;text-underline-o
 .q-numbered .qw[data-tag]::after{content:attr(data-w) " [" attr(data-tag) "]"}
 [lang=ar]{font-family:"Geeza Pro","Al Bayan","Traditional Arabic",serif;font-size:13pt;line-height:1.9}
 img,svg{max-width:11cm;max-height:8cm;height:auto}figure{margin:.5em 0}figcaption{font-size:9pt;color:#333}
-.vh,.js-only,[hidden],nav,.pager,.next-choices,.step-go,.lesson-steps{display:none}a{color:inherit;text-decoration:none}
+img.pic{max-width:4.5cm;max-height:4.5cm;width:auto;vertical-align:middle;border:1px solid #bbb}.pic-svg svg{max-width:2.5cm;max-height:2.5cm;vertical-align:middle}
+.opt img.pic,.sort-item img.pic,.order-item img.pic,.boxes img.pic{max-width:2.5cm;max-height:2.5cm;margin-right:.5em}
+.fig-pic{display:grid;grid-template-columns:4.7cm 1fr;column-gap:.7em;align-items:start;break-inside:avoid}.fig-pic .fig-art{grid-row:1 / span 5}
+table.pics td{break-inside:avoid}table.pics tr{break-inside:avoid}
+.vh,.js-only,[hidden],nav,.pager,.next-choices,.step-go,.lesson-steps{display:none}.pic-alt{display:block}a{color:inherit;text-decoration:none}
 li a>*{margin-right:.5em}
 ul,ol{margin:.3em 0 .3em 1.3em;padding:0}`;
-const doc = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(course.id)} review copy</title><style>${css}</style></head><body>${cover}${body}</body></html>`;
-
-mkdirSync(out, { recursive: true });
-const htmlFile = join(out, `${course.id}-review.html`), pdfFile = join(out, `${course.id}-review.pdf`);
-writeFileSync(htmlFile, doc);
+let doc = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(course.id)} review copy</title><style>${css}</style></head><body>${cover}${body}</body></html>`;
 
 const channel = process.env.SCHOOL_E2E_CHANNEL || undefined;
 const browser = await chromium.launch({ channel });
 const page = await browser.newPage();
+
+// Every WebP picture becomes one small JPEG inside the copy, whatever the number of places that show it.
+const prefix = pathToFileURL(built).href + "/";
+const shown = [...new Set([...doc.matchAll(/<img class="pic" src="([^"]+\.webp)"/g)].map((m) => m[1]))];
+for (const src of shown) {
+  const small = await encode(page, readFileSync(join(built, decodeURIComponent(src.slice(prefix.length)))), "image/webp", THUMB);
+  doc = doc.replaceAll(`src="${src}"`, `src="data:image/jpeg;base64,${small.data.toString("base64")}"`);
+}
+
+mkdirSync(out, { recursive: true });
+const htmlFile = join(out, `${course.id}-review.html`), pdfFile = join(out, `${course.id}-review.pdf`);
+writeFileSync(htmlFile, doc);
 await page.goto(pathToFileURL(htmlFile).href, { waitUntil: "load" });
 await page.pdf({ path: pdfFile, format: "A4", printBackground: true });
 const pageCount = await page.evaluate(() => document.querySelectorAll("section.page").length);
 await browser.close();
 
 const words = doc.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<svg[\s\S]*?<\/svg>/g, "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
-console.log(`${course.id}: ${pageCount} site pages (${units} units, ${lessons} lessons), about ${words} words`);
+console.log(`${course.id}: ${pageCount} site pages (${units} units, ${lessons} lessons), about ${words} words${shown.length ? `, ${shown.length} picture(s) shown small` : ""}`);
 console.log(`wrote ${pdfFile} (${(statSync(pdfFile).size / 1048576).toFixed(1)} MB) and ${htmlFile}`);

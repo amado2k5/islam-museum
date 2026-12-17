@@ -1,6 +1,7 @@
 # Writing a unit: the authors' guide
 
-This is the working guide for anyone, human or AI, who writes lessons for the Grade 6 course. The
+This is the working guide for anyone, human or AI, who writes lessons for the school. It was written for the
+Grade 6 course; Grades 7 to 12 follow it, and **section 11 says what is different for Grades 1 to 5**. The
 checker (`tools/check.mjs`) enforces the mechanical rules. The judgement rules here are yours.
 
 Two finished records show the pattern. Read both before you write:
@@ -263,3 +264,134 @@ words. The line that opens a surah (in front of verse 1 in Tanzil's text) is sho
 surah 1, where it is verse 1. Words that Uthmani spelling joins count as one (for example the call "ya ayyuha"
 is one word). Look at the preview after numbering: a number past the end is an error, but a wrong number
 inside the verse is not.
+
+## 11. Grades 1 to 5
+
+Decision D44. Everything above applies unless this section says otherwise. Grades 6 to 12 are unchanged.
+
+### 11.1 Limits by grade
+
+The table lives in `src/lib/grades.mjs`; a test holds this copy to it. The numbers are a design from the founder's
+plan and general knowledge of these ages. No child has tried them.
+
+| Grade | Lesson minutes | Core words, target | Core words, hard limits | Longest sentence | New terms in a lesson |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 5 to 8 | 60 to 140 | 40 to 180 | 10 words | 2 |
+| 2 | 5 to 8 | 90 to 200 | 60 to 240 | 12 words | 2 |
+| 3 | 8 to 12 | 140 to 260 | 100 to 320 | 15 words | 3 |
+| 4 | 8 to 12 | 180 to 300 | 120 to 360 | 18 words | 3 |
+| 5 | 8 to 12 | 200 to 340 | 140 to 400 | 20 words | 3 |
+
+- Outside the target the checker warns; outside the hard limits it stops.
+- The sentence limit covers what the child reads or hears: lessons, units, checks, refresher cards, the
+  exhibition and the spoken and title parts of the podcast script. It does not cover the adult note, a check
+  item's `rationale`, the `review` block or the adults' guide.
+- It does **not** count the Pickthall English of a verse or a report's `about` line in `sources/hadith.yaml`.
+  Keep those short for a young course yourself: add your own entry with your course id rather than editing
+  another course's.
+- Lesson step minutes and the rest of the shape (section 3) are checked as before.
+- Unit investigation: 5 to 15 minutes in Grades 1 and 2, 8 to 20 in Grades 3 to 5. A check is said to take 5
+  minutes (Grades 1 and 2) or 8 (Grades 3 to 5). Final exhibition: 10 to 30, or 15 to 45 minutes.
+
+### 11.2 The page of a young learner
+
+A course of Grades 1 to 5 needs nothing extra: from its grade, its pages carry `data-band="1-2"` or `"3-5"` and
+`src/styles/young.css` (larger type, bigger buttons, a marked "Listen", first in the bar in Grades 1 and 2).
+
+### 11.3 A note for the adult
+
+Optional, on a lesson, at most 240 characters. It is shown closed, apart from the child's text, and printed.
+
+```yaml
+adult_note: "Read the story aloud. Have a cup of water ready."
+```
+
+### 11.4 Pictures on options and items
+
+`picture` takes the id of a registered picture (SVG or WebP) on an option of `choice` and an item of `sort` or
+`order`. The words stay and are the picture's name, so they must say what it shows.
+
+```yaml
+- type: choice
+  id: predict
+  evidence: predict
+  prompt: "What did Sami see?"
+  options:
+    - { id: table, text: "An empty table.", picture: is-g01-u1-empty-table, correct: true, feedback: "Yes." }
+    - { id: box, text: "A full box.", picture: is-g01-u1-full-box, feedback: "Look at the table again." }
+  unsure: "What was in the hall?"
+  hint: "Think about what Sami saw."
+```
+
+### 11.5 Pictures made with an AI image tool
+
+A generated picture is a WebP file in `assets/art/`, at most 120 KB and 1024 pixels on its long side. Anything
+a child must read exactly (a letter, a number, an order of steps, a clock, a calendar, a map) is an SVG drawing.
+The terms of the tool are recorded in `docs/rights.md` (D43).
+
+**People.** The founder was asked on 16 December 2026, "May the generated pictures show drawn, made-up children
+and adults in present-day scenes?" He answered: "Yes, allow people". The limits that follow are **not his
+words**: the session that coordinates these grades set them from section 8 of his plan and from rules he has
+not lifted.
+
+- Made-up, drawn people of today, as part of a scene. Never a portrait or a likeness of a real person.
+- Present-day places only. No person in any scene of the past.
+- Never a prophet, an angel, a Companion or anything of the unseen, in any form.
+- Variety across a course's pictures: disability, varied skin tones, family circumstances, regions.
+- Everyone modestly dressed, in ordinary clothes.
+- No picture teaches prayer or washing on a body.
+- Every picture is opened and looked at before it is kept, and the register says who looked.
+
+This changes nothing for SVG drawings or for Grades 6 to 12: "Objects, places and diagrams only. No people or
+animals." (section 8).
+
+**Make one.** Save the downloaded PNG outside the repository; only the WebP is committed.
+
+```sh
+cd school
+SCHOOL_E2E_CHANNEL=chrome node tools/picture.mjs ~/scratch/three-dates.png is-g01-u1-three-dates
+```
+
+`SCHOOL_E2E_CHANNEL=chrome` uses the Chrome of the machine; leave it out where Playwright's own browser is
+installed. `--replace` writes a picture again. The tool prints the entry to fill in. Put it under `assets:` in a
+file of `assets/register.d/`:
+
+```yaml
+assets:
+  - id: is-g01-u1-three-dates
+    kind: illustration
+    file: is-g01-u1-three-dates.webp
+    status: original
+    title: "Three dates on a plate"
+    concept: "Three dates to count."
+    alt_before: "Three brown dates on a white plate."
+    text_equivalent:
+      - "There is a plate."
+      - "Three dates are on it."
+    rights: "Made for this course with an AI image tool, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Made with ChatGPT on 2026-12-16 from the prompt recorded here; converted to WebP by tools/picture.mjs."
+    reviewer: "Pending: a teacher to confirm a child of this grade reads the picture as intended."
+    generated:
+      tool: "ChatGPT image tool"
+      date: "2026-12-16"
+      prompt: "Three brown dates on a white plate, soft flat illustration. No prophet, angel or real person. No letters, numbers, writing, logo, flag, map or watermark."
+      checked_by: "AI (model name): opened the picture; three dates, nothing else"
+```
+
+- The prompt is the exact one used, and **ends word for word** with: "No prophet, angel or real person. No
+  letters, numbers, writing, logo, flag, map or watermark."
+- `checked_by` says who opened the finished picture and what was seen.
+- The checker also reads the words that describe the picture and stops on a prophet, angel or Companion, a
+  portrait or likeness, a named holy place, or a clock, map, letters or numbers. It cannot see the picture.
+- Show it with the `figure` block, a unit's `key_visual`, or `picture` on an option or item. The page credits it
+  as made with an AI tool and not a photograph; it is in the print pack, the offline pack and the review PDF
+  (`tools/review-pdf.mjs`). With "Use less data" on, its description is shown instead.
+
+### 11.6 Arabic letters
+
+A vocabulary entry with `letter: true` holds one Arabic letter, alone or joined (`ـبـ`), with at most one vowel
+mark; `translit` holds the letter's name.
+
+```yaml
+- { id: ba, letter: true, ar: "ب", translit: ba, meaning: "the second letter", verified: "How it was checked." }
+```
