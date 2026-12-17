@@ -3,10 +3,10 @@ unit: ih-g01.u6
 number: 24
 slug: others-went-too
 title: Others went too
-question: Did some people go too?
+question: Did other people go too?
 outcome:
   id: ih-g01.u6.o4
-  can: say many went to Madinah
+  can: say many Muslims moved
 minutes: 6
 updated: 2026-12-16
 review:
@@ -18,6 +18,7 @@ terms:
     term: together
     plain: with each other
 sources:
+  - h:bukhari-3905
   - w:museum-records
 steps:
   - id: home
@@ -33,43 +34,41 @@ steps:
         evidence: predict
         prompt: Did only one person move?
         options:
-          - id: no-many-went
-            text: No, many went
+          - id: no-many-moved
+            text: No, many moved
             correct: true
-            feedback: Yes. Many went.
-            picture: ih-g01-camels-path
+            feedback: Yes. Many Muslims moved.
           - id: yes-only-one
             text: Yes, only one
-            feedback: Others went too.
-            picture: is-g01-stone
+            feedback: Others moved too.
           - id: no-one-moved
             text: No one moved
             feedback: People did move.
-            picture: is-g01-closed-door
-        unsure: Think of the small groups.
-        hint: Look at the camels.
+        unsure: Was he the only Muslim?
+        hint: Think of many families.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Many Muslims moved to Madinah. They went in small groups. Some left before Prophet Muhammad did. They left their old homes behind. Together they started a new home. Count the camels on the path.
+        text: Many Muslims moved to Madinah. They did not all go at once. Some went first. Later Prophet Muhammad went with Abu Bakr. They started life in a new home. They left old homes behind. It was a big change.
       - type: gloss
         term: together
-      - type: text
-        text: Museum records say his companions began to leave.
+      - type: source
+        ref: h:bukhari-3905
+        teach: Museum records say many companions moved.
+      - type: example
+        title: Watch how Sami shows it
+        setup: Sami uses three buttons.
+        moves:
+          - label: First
+            text: One button moves.
+          - label: Later
+            text: Two more buttons move.
       - type: more
         title: For the grown-up
-        text: This comes from the museum records.
+        text: Museum records support the history in this lesson.
         source: w:museum-records
-      - type: example
-        title: Watch how Sami counts
-        setup: Sami looks at the path.
-        moves:
-          - label: See
-            text: One small group goes.
-          - label: See
-            text: Then another small group goes.
   - id: try
     title: Try
     minutes: 2
@@ -82,73 +81,67 @@ steps:
           - id: to-madinah
             text: To Madinah
             correct: true
-            feedback: Yes. To Madinah.
+            feedback: Yes. They went to Madinah.
             picture: ih-g01-card-madinah
           - id: to-the-sea
             text: To the sea
-            feedback: They went to Madinah.
+            feedback: They went to a city.
             picture: ih-g01-boat
           - id: to-bed
             text: To bed
             feedback: They made a long move.
             picture: is-g01-bed
-        unsure: Where did he move?
+        unsure: Where did he go?
         hint: Think of palms.
       - type: choice
         id: own
         evidence: independent
-        prompt: How did they travel?
+        prompt: Did they all go at once?
         options:
-          - id: in-small-groups
-            text: In small groups
+          - id: no-at-different-times
+            text: No, at different times
             correct: true
-            feedback: Yes. Small groups.
-            picture: ih-g01-camels-path
-          - id: all-in-one-bus
-            text: All in one bus
-            feedback: There were no buses.
-            picture: is-g01-bus
-          - id: on-a-train
-            text: On a train
-            feedback: There were no trains.
-            picture: ih-g01-car
-        unsure: What did the story say?
-        hint: Think of long ago.
+            feedback: Yes. Some went before others.
+          - id: all-on-one-bus
+            text: All on one bus
+            feedback: There were no buses then.
+          - id: all-on-one-train
+            text: All on one train
+            feedback: There were no trains then.
+        unsure: Did some go before?
+        hint: Listen for the word first.
         retry:
-          prompt: What helps when people move?
+          prompt: Which happened first?
           options:
-            - id: going-together
-              text: Going together
+            - id: some-muslims-moved
+              text: Some Muslims moved
               correct: true
-              feedback: Yes. Together helps.
-              picture: ih-g01-camels-path
-            - id: losing-the-bags
-              text: Losing the bags
-              feedback: That makes it harder.
-              picture: is-g01-broken-cup
-            - id: closing-the-door
-              text: Closing the door
-              feedback: Help is better.
-              picture: is-g01-closed-door
+              feedback: Yes. Some went before him.
+            - id: all-came-back-home
+              text: All came back home
+              feedback: The story does not say that.
+            - id: the-story-ended
+              text: The story ended
+              feedback: The journey came after.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Line up toys and walk them along.
+        prompt: Move buttons from one card to another.
         criteria:
-          - I showed a group.
-          - I said Madinah.
+          - I moved some first.
+          - I moved more later.
 recall:
   - id: ih-g01.u6.l4.r1
     q: Did others go too?
-    a: Yes, many went.
+    a: Yes, many Muslims.
   - id: ih-g01.u6.l4.r2
     q: Where did they go?
     a: To Madinah.
 paper:
   title: On paper
-  text: Draw three camels on a path.
+  text: Draw two cities and a path.
 band: 1-2
-adult_note: Say that many travelled in small groups.
+adult_note: Many went at different times, before and after him.

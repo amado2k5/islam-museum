@@ -3,26 +3,26 @@ number: 4
 slug: unit-4
 title: "Al-Fatihah: we ask"
 question: What do we ask Allah?
-intro: Al-Fatihah also asks. We say whom we worship. We ask for a good path.
+intro: Al-Fatihah also asks. We say whom we worship. We ask for guidance.
 lessons:
   - qr-g01.u4.l1
   - qr-g01.u4.l2
   - qr-g01.u4.l3
   - qr-g01.u4.l4
-likely_error: We can only ask for toys.
-repair: We ask to be guided to what is good.
+likely_error: Asking Allah means I cannot ask people.
+repair: We ask Allah, and helpers can help.
 summary_points:
-  - We worship Allah alone.
+  - Muslims worship Allah alone.
   - We ask Allah for help.
-  - We ask to be shown the straight path.
+  - We ask Him to guide us.
 key_visual: qr-g01-path-straight
 handout:
-  title: My straight path
-  task: Draw a straight path. Put good things beside it.
-  needs: Paper and crayons.
+  title: A guidance reminder
+  task: Draw or trace one straight path.
+  needs: Paper and a crayon, if you like.
 investigation:
   id: qr-g01.u4.inv
-  title: Walk a line
+  title: Trace the path
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Put a line of tape on the floor. Walk along it slowly with a grown-up.
+          text: A grown-up draws a path on paper. Trace it with a finger or eyes.
         - type: figure
           asset: qr-g01-path-straight
     - id: make
@@ -39,19 +39,19 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: "Say: show us the straight path."
+          text: "Say or point: guide us."
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up what you did.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I joined in my own way.
+            - I showed or told one idea.
+  product: Something you made, said, signed or pointed to.
   self_check:
     - I did it with a grown-up.
     - I named what I found.
     - I told it in my own words.
-  paper: No screen is needed. Use paper, or just talk and point.
+  paper: No screen is needed. Talk, point or draw if you like.
 checks:
   a:
     id: qr-g01.u4.ca
@@ -64,110 +64,95 @@ checks:
         type: choice
         prompt: Whom do Muslims worship?
         options:
-          - id: a-drum
-            text: A drum
-            feedback: A drum is a thing.
-            picture: is-g01-drum
+          - id: kind-people
+            text: Kind people
+            feedback: We thank them, not worship.
           - id: allah-alone
             text: Allah alone
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-one
-          - id: the-moon
-            text: The moon
-            feedback: The moon is a thing.
-            picture: qr-g01-night-sky
-        unsure: Who is praised?
-        hint: Think of only.
+          - id: allah-and-the-sun
+            text: Allah and the sun
+            feedback: Only Allah.
+        unsure: It is okay to look back.
+        hint: Think of alone.
       - id: qr-g01.u4.ca.2
         goal: qr-g01.u4.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What does worship mean?"
+        rationale: "Lesson 2 of this unit: Which words make a request?"
         type: choice
-        prompt: What does worship mean?
+        prompt: Which words make a request?
         options:
-          - id: run-and-jump
-            text: Run and jump
-            feedback: That is play.
-            picture: is-g01-ball
-          - id: spill-a-cup
-            text: Spill a cup
-            feedback: That is a mess.
-            picture: is-g01-spill
-          - id: pray-to-and-obey-allah
-            text: Pray to and obey Allah
+          - id: it-is-sunny
+            text: It is sunny
+            feedback: That tells.
+          - id: i-have-a-cup
+            text: I have a cup
+            feedback: That tells.
+          - id: please-help-me
+            text: Please help me
             correct: true
-            feedback: Yes.
-            picture: is-g01-prayer-mat
-        unsure: What is the mat for?
-        hint: Think of prayer.
+            feedback: Yes. They ask.
+        unsure: What did Hana say?
+        hint: Which words ask?
       - id: qr-g01.u4.ca.3
         goal: qr-g01.u4.o3
         kind: source
-        rationale: "Lesson 3 of this unit: This meaning asks Allah for what?"
+        rationale: "Lesson 3 of this unit: This meaning asks Allah to do what?"
         show: q:1:6
         type: choice
-        prompt: This meaning asks Allah for what?
+        prompt: This meaning asks Allah to do what?
         options:
-          - id: the-straight-path
-            text: The straight path
+          - id: guide-us
+            text: Guide us
             correct: true
             feedback: Yes.
-            picture: qr-g01-path-straight
-          - id: a-new-toy
-            text: A new toy
-            feedback: It asks for a path.
-            picture: is-g01-toys
-          - id: a-soft-pillow
-            text: A soft pillow
-            feedback: It asks for a path.
-            picture: is-g01-pillow
-        unsure: What can we walk?
-        hint: Listen for a way.
+          - id: give-us-toys
+            text: Give us toys
+            feedback: It asks for guidance.
+          - id: build-a-road
+            text: Build a road
+            feedback: It is not a real road.
+        unsure: Read it once more.
+        hint: Listen for the first word.
       - id: qr-g01.u4.ca.4
         goal: qr-g01.u4.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Hana feels unsure. What fits al-Fatihah?"
+        rationale: "Lesson 4 of this unit: Which act fits a good way?"
         type: choice
-        prompt: Hana feels unsure. What fits al-Fatihah?
+        prompt: Which act fits a good way?
         options:
-          - id: a-shut-door
-            text: A shut door
-            feedback: A shut door does not help.
-            picture: is-g01-closed-door
-          - id: ask-allah-for-help
-            text: Ask Allah for help
+          - id: hiding-the-crayons
+            text: Hiding the crayons
+            feedback: Hiding is not sharing.
+          - id: taking-turns-with-crayons
+            text: Taking turns with crayons
             correct: true
-            feedback: Yes.
-            picture: qr-g01-card-ask
-          - id: stamp-her-feet
-            text: Stamp her feet
-            feedback: Stamping will not help.
-            picture: is-g01-shoes
-        unsure: Think of the meaning.
-        hint: What did we learn to ask?
+            feedback: Yes. That is kind.
+          - id: grabbing-the-crayons
+            text: Grabbing the crayons
+            feedback: Grabbing is not kind.
+        unsure: Think of friends.
+        hint: Which is kind and fair?
       - id: qr-g01.u4.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A friend can share or grab. Which is a good way?"
+        rationale: "Lesson mixed of this unit: A friend says asking Gran is wrong. What is true?"
         type: choice
-        prompt: A friend can share or grab. Which is a good way?
+        prompt: A friend says asking Gran is wrong. What is true?
         options:
-          - id: grab
-            text: Grab
-            feedback: Grabbing is not kind.
-            picture: is-g01-basket
-          - id: hide-all
-            text: Hide all
-            feedback: Hiding does not share.
-            picture: is-g01-closed-door
-          - id: share
-            text: Share
+          - id: never-ask-anyone
+            text: Never ask anyone
+            feedback: Helpers are good.
+          - id: only-ask-toys
+            text: Only ask toys
+            feedback: Toys cannot help.
+          - id: gran-can-help-too
+            text: Gran can help too
             correct: true
-            feedback: Yes. Sharing is good.
-            picture: is-g01-two-cups
-        unsure: Think of the good path.
-        hint: Which is kind?
+            feedback: Yes. We may ask people.
+        unsure: Think of the strap.
+        hint: Who showed Hana?
   b:
     id: qr-g01.u4.cb
     title: Check B
@@ -175,114 +160,99 @@ checks:
       - id: qr-g01.u4.cb.1
         goal: qr-g01.u4.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Whom does al-Fatihah ask for help?"
+        rationale: "Lesson 1 of this unit: We worship whom alone?"
         type: choice
-        prompt: Whom does al-Fatihah ask for help?
+        prompt: We worship whom alone?
         options:
           - id: allah
             text: Allah
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-ask
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon cannot help.
-            picture: is-g01-spoon
-          - id: a-stone
-            text: A stone
-            feedback: A stone cannot help.
-            picture: is-g01-stone
-        unsure: Who do we speak to?
-        hint: Think of worship.
+          - id: the-moon
+            text: The moon
+            feedback: The moon is created.
+          - id: the-sea
+            text: The sea
+            feedback: The sea is created.
+        unsure: What did Sami hear?
+        hint: Think of the meaning line.
       - id: qr-g01.u4.cb.2
         goal: qr-g01.u4.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: A straight path means what?"
+        rationale: "Lesson 2 of this unit: Why is a path drawn for this surah?"
         type: choice
-        prompt: A straight path means what?
+        prompt: Why is a path drawn for this surah?
         options:
-          - id: a-wall
-            text: A wall
-            feedback: It means a good way.
-            picture: qr-g01-path-blocked
-          - id: a-good-way-to-live
-            text: A good way to live
+          - id: it-shows-a-shop
+            text: It shows a shop
+            feedback: It is about guidance.
+          - id: it-reminds-us-of-guidance
+            text: It reminds us of guidance
             correct: true
             feedback: Yes.
-            picture: qr-g01-path-straight
-          - id: a-twisty-game
-            text: A twisty game
-            feedback: It means a good way.
-            picture: qr-g01-path-twisty
-        unsure: Is it about goodness?
-        hint: Think of living well.
+          - id: it-shows-a-race
+            text: It shows a race
+            feedback: It is about guidance.
+        unsure: It is not a real road.
+        hint: We ask to be guided.
       - id: qr-g01.u4.cb.3
         goal: qr-g01.u4.o3
         kind: source
-        rationale: "Lesson 3 of this unit: This meaning speaks of which kind of way?"
-        show: q:1:6
+        rationale: "Lesson 3 of this unit: This line speaks of whose way?"
+        show: q:1:7
         type: choice
-        prompt: This meaning speaks of which kind of way?
+        prompt: This line speaks of whose way?
         options:
-          - id: a-twisty-path
-            text: A twisty path
-            feedback: That path twists about.
-            picture: qr-g01-path-twisty
-          - id: a-blocked-path
-            text: A blocked path
-            feedback: That path cannot go on.
-            picture: qr-g01-path-blocked
-          - id: a-straight-path
-            text: A straight path
+          - id: people-with-many-things
+            text: People with many things
+            feedback: Things are not the point.
+          - id: people-who-run
+            text: People who run
+            feedback: It is not a race.
+          - id: people-allah-blessed
+            text: People Allah blessed
             correct: true
-            feedback: Yes. It goes straight ahead.
-            picture: qr-g01-path-straight
-        unsure: What did Noor pick?
-        hint: Listen for one describing word.
+            feedback: Yes.
+        unsure: A grown-up can read it.
+        hint: Who did He guide?
       - id: qr-g01.u4.cb.4
         goal: qr-g01.u4.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which is a blessing?"
+        rationale: "Lesson 4 of this unit: Lina starts a hard job. What may she do?"
         type: choice
-        prompt: Which is a blessing?
+        prompt: Lina starts a hard job. What may she do?
         options:
-          - id: a-warm-blanket
-            text: A warm blanket
+          - id: ask-allah-and-a-helper
+            text: Ask Allah and a helper
             correct: true
-            feedback: Yes.
-            picture: is-g01-blanket
-          - id: a-broken-cup
-            text: A broken cup
-            feedback: A break is not a gift.
-            picture: is-g01-broken-cup
-          - id: mud-on-a-mat
-            text: Mud on a mat
-            feedback: Mud is a mess.
-            picture: qr-g01-puddle
-        unsure: What keeps you warm?
-        hint: A good gift.
+            feedback: Yes. Both are good.
+          - id: give-up-at-once
+            text: Give up at once
+            feedback: She can ask for help.
+          - id: break-the-job-box
+            text: Break the job box
+            feedback: That will not help.
+        unsure: What did Hana do?
+        hint: Think of asking.
       - id: qr-g01.u4.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Lina starts a hard job. What can she say?"
+        rationale: "Lesson mixed of this unit: Sami broke a cup by mistake. What fits?"
         type: choice
-        prompt: Lina starts a hard job. What can she say?
+        prompt: Sami broke a cup by mistake. What fits?
         options:
-          - id: be-quiet-job
-            text: Be quiet, job
-            feedback: Asking is better.
-            picture: is-g01-closed-door
-          - id: allah-help-me
-            text: Allah, help me
+          - id: blame-his-sister
+            text: Blame his sister
+            feedback: That is not honest.
+          - id: tell-the-truth-and-get-help
+            text: Tell the truth and get help
             correct: true
-            feedback: Yes. That asks for help.
-            picture: qr-g01-card-ask
-          - id: no-one-can-help
-            text: No one can help
-            feedback: She can ask for help.
-            picture: is-g01-empty-plate
-        unsure: What did Hana do?
-        hint: Think of asking.
+            feedback: Yes. Honest and safe.
+          - id: hide-the-pieces
+            text: Hide the pieces
+            feedback: Truth is better.
+        unsure: Ask a grown-up to help.
+        hint: Which is honest?
 updated: 2026-12-16
 review:
   status: draft

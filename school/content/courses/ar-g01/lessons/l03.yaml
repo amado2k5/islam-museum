@@ -16,9 +16,10 @@ review:
 terms:
   - id: ta
     term: ta
-    plain: one of the Arabic letters
+    plain: "the letter: a flat boat, two dots above"
 sources:
   - q:96:1
+  - w:thatcher-arabic-grammar
 steps:
   - id: home
     title: Home
@@ -40,35 +41,39 @@ steps:
             picture: ar-g01-dots-two
           - id: no-dots
             text: No dots
-            feedback: Touch each dot and count again.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Look once more, nice and slowly.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-one
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ta}. It is the flat boat again. Two dots sit above it. A grown-up says its name aloud. It sounds close to the t in top. Draw its shape in the air with one finger. Letters help us read words. The verse here is about that.
+        text: Look at this new letter. It is {w:letter-ta}. It is the flat boat again. Two dots sit above it. A grown-up says its name aloud. Its sound is close to t in top. Draw its shape in the air.
       - type: gloss
         term: ta
       - type: source
         ref: q:96:1
-        teach: This verse begins with the word read.
+        teach: "For your grown-up: this verse says read."
       - type: example
-        title: Watch how Noor finds ta
-        setup: Some cards lie in a row.
+        title: Noor traces
+        setup: A big card lies flat.
         moves:
-          - label: Look
-            text: Noor looks at each shape.
-          - label: Count
-            text: Noor counts the dots. Two dots sit above it.
+          - label: Trace
+            text: Noor follows the shape slowly.
+          - label: Check
+            text: Two dots sit above it.
           - label: Say
-            text: Noor says ta with a grown-up.
+            text: Noor says ta once.
+      - type: more
+        title: Where the letter comes from
+        text: A grammar book lists this letter.
+        source: w:thatcher-arabic-grammar
   - id: try
     title: Try
     minutes: 2
@@ -85,60 +90,60 @@ steps:
             picture: ar-g01-letter-ta
           - id: a-flat-boat-one-dot-below
             text: A flat boat, one dot below
-            feedback: That shape is a different letter.
+            feedback: That is ba. A flat boat, one dot below.
             picture: ar-g01-letter-ba
-          - id: a-deep-cup-one-dot-above
-            text: A deep cup, one dot above
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-nun
-        unsure: Say what ta looks like.
-        hint: Think about the dots and the shape.
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That is tha. A flat boat, three dots above.
+            picture: ar-g01-letter-tha
+        unsure: Look back at the first card.
+        hint: Think of a flat boat. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Omar needs ta. Which card?
+        prompt: Where are the dots on ta?
         options:
-          - id: a-flat-boat-two-dots-above
-            text: A flat boat, two dots above
+          - id: above-the-shape
+            text: Above the shape
             correct: true
-            feedback: Yes. That is {w:letter-ta}.
-            picture: ar-g01-letter-ta
-          - id: a-flat-boat-three-dots-above
-            text: A flat boat, three dots above
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-tha
-          - id: a-curvy-shape-two-dots-below
-            text: A curvy shape, two dots below
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ya
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+            feedback: Yes. You saw the place.
+            picture: ar-g01-letter-kha
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at ta again.
+            picture: ar-g01-letter-ba
+          - id: inside-the-hook
+            text: Inside the hook
+            feedback: Look at ta again.
+            picture: ar-g01-letter-jim
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
         retry:
-          prompt: A card fell down. Which one is ta?
+          prompt: Which card has two dots above?
           options:
             - id: a-flat-boat-two-dots-above
               text: A flat boat, two dots above
               correct: true
               feedback: Yes. That is {w:letter-ta}.
               picture: ar-g01-letter-ta
-            - id: a-deep-cup-one-dot-above
-              text: A deep cup, one dot above
-              feedback: That shape is a different letter.
+            - id: a-deep-round-cup-one-dot-above
+              text: A deep round cup, one dot above
+              feedback: That is nun. A deep round cup, one dot above.
               picture: ar-g01-letter-nun
-            - id: a-flat-boat-three-dots-above
-              text: A flat boat, three dots above
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-tha
+            - id: a-swan-shape-two-dots-below
+              text: A swan shape, two dots below
+              feedback: That is ya. A swan shape, two dots below.
+              picture: ar-g01-letter-ya
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace ta with your finger. Say its name aloud.
+        prompt: Draw ta in the air. Then point.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u1.l3.r1
     q: What does ta look like?
@@ -148,6 +153,6 @@ recall:
     a: Close to t in top.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ta}. Colour the dots gold.
+  text: Draw a big {w:letter-ta}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Ta is the name. The sound is a light t.

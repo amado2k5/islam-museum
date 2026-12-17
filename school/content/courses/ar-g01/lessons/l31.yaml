@@ -6,7 +6,7 @@ title: Good morning
 question: How do we say good morning?
 outcome:
   id: ar-g01.u8.o3
-  can: say good morning in Arabic with a grown-up
+  can: say good morning and the reply
 minutes: 6
 updated: 2026-12-16
 review:
@@ -19,56 +19,61 @@ terms:
     plain: the first part of the day
 sources:
   - q:24:27
+  - w:wiktionary-arabic
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: The sun is up outside Hana's window.
+        text: Hana has just woken up for breakfast.
       - type: figure
         asset: is-g01-window-morning
       - type: choice
         id: predict
         evidence: predict
-        prompt: What time is it?
+        prompt: It is morning. What can Hana say?
         options:
-          - id: morning
-            text: Morning
+          - id: w-sabah-al-khayr
+            text: "{w:sabah-al-khayr}"
             correct: true
-            feedback: Yes. The day has begun.
-            picture: is-g01-window-morning
-          - id: night
-            text: Night
-            feedback: The sun is up.
-            picture: ar-g01-moon
-          - id: bedtime
-            text: Bedtime
-            feedback: Hana is waking up.
-            picture: is-g01-bed
-        unsure: When do we wake?
-        hint: Look for the sun.
+            feedback: Yes. A morning greeting.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of morning words.
+        hint: Her day is just starting.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Hana wakes. She says {w:sabah-al-khayr}. Dad answers {w:sabah-an-nur}. That means a morning of light. The verse here is about visiting homes. It asks people to greet those inside. First they ask before going in. Say good morning with your grown-up.
+        text: Hana says {w:sabah-al-khayr}. That means good morning. Dad says {w:sabah-an-nur} back. That means a morning of light. These are everyday greetings. Say one, then your grown-up replies. Swap and try the other one.
       - type: gloss
         term: morning
       - type: source
         ref: q:24:27
-        teach: Before entering another home, ask first and greet.
+        teach: "For your grown-up: this verse is about visiting."
       - type: example
-        title: Watch how Hana visits
-        setup: Hana and Dad visit a neighbour.
+        title: How Hana and Dad greet
+        setup: Hana comes to breakfast.
         moves:
-          - label: Knock
-            text: Dad knocks and they wait.
+          - label: Wake
+            text: Hana sits down with Dad.
           - label: Greet
-            text: Hana says good morning.
-          - label: Enter
-            text: They go in when asked.
+            text: She says good morning.
+          - label: Reply
+            text: Dad answers her.
+      - type: more
+        title: Where the greetings were checked
+        text: An online word book was read for them.
+        source: w:wiktionary-arabic
   - id: try
     title: Try
     minutes: 2
@@ -82,53 +87,53 @@ steps:
             text: "{w:sabah-al-khayr}"
             correct: true
             feedback: Yes. A morning greeting.
-            picture: is-g01-window-morning
+            picture: ar-g01-speech-bubbles
           - id: w-wa-alaykum
             text: "{w:wa-alaykum}"
-            feedback: That answers the peace greeting.
+            feedback: That replies to the peace greeting.
             picture: ar-g01-speech-bubbles
           - id: good-night
             text: Good night
-            feedback: Night is for sleep.
-            picture: ar-g01-moon
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
         unsure: What did Hana say?
-        hint: Think of the sun.
+        hint: Think of the start of the day.
       - type: choice
         id: own
         evidence: independent
-        prompt: Dad hears {w:sabah-al-khayr}. What can he say?
+        prompt: Dad says {w:sabah-al-khayr}. What can Hana say back?
         options:
           - id: w-sabah-an-nur
             text: "{w:sabah-an-nur}"
             correct: true
             feedback: Yes. A morning of light.
-            picture: is-g01-window-morning
-          - id: go-to-bed
-            text: Go to bed
-            feedback: The day has just begun.
-            picture: is-g01-bed
-          - id: it-is-dark
-            text: It is dark
-            feedback: The sun is up.
-            picture: ar-g01-moon
+            picture: ar-g01-speech-bubbles
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            feedback: That replies to the peace greeting.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
         unsure: How did Dad answer Hana?
         hint: Think of light.
         retry:
-          prompt: Sami is at a friend's door. What first?
+          prompt: Mum says {w:sabah-al-khayr}. Which is the reply?
           options:
-            - id: knock-and-greet
-              text: Knock and greet
+            - id: w-sabah-an-nur
+              text: "{w:sabah-an-nur}"
               correct: true
-              feedback: Yes. Then wait to be asked.
-              picture: ar-g01-open-door
-            - id: run-inside
-              text: Run inside
-              feedback: Ask before going in.
-              picture: is-g01-shoes
-            - id: take-a-toy
-              text: Take a toy
-              feedback: Greet and ask first.
-              picture: is-g01-toys
+              feedback: Yes. A morning of light.
+              picture: ar-g01-speech-bubbles
+            - id: w-salam
+              text: "{w:salam}"
+              feedback: That greets with peace.
+              picture: ar-g01-speech-bubbles
+            - id: goodbye
+              text: Goodbye
+              feedback: We say goodbye when we leave.
+              picture: ar-g01-speech-bubbles
   - id: my-work
     title: My work
     minutes: 1
@@ -137,17 +142,17 @@ steps:
         id: did
         prompt: Say good morning to a grown-up.
         criteria:
-          - I tried good morning.
-          - I know to ask before entering.
+          - I listened or tried it.
+          - I know the reply.
 recall:
   - id: ar-g01.u8.l3.r1
     q: When do we say good morning?
     a: In the morning.
   - id: ar-g01.u8.l3.r2
-    q: What do we do at another home?
-    a: Ask first and greet.
+    q: What can we say back?
+    a: A morning of light.
 paper:
   title: On paper
-  text: Draw a sun and a door. Say good morning.
+  text: Draw a sun. Say good morning.
 band: 1-2
-adult_note: Practise at breakfast. The old English verse is for you.
+adult_note: Practise at breakfast. The verse is for you, not your child.

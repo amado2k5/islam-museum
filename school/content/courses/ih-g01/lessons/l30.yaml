@@ -18,7 +18,7 @@ terms:
     term: journey
     plain: a trip from one place to another
 sources:
-  - w:museum-records
+  - h:bukhari-3905
   - q:9:40
 steps:
   - id: home
@@ -37,32 +37,29 @@ steps:
           - id: a-path-between-places
             text: A path between places
             correct: true
-            feedback: Yes. A path to travel.
+            feedback: Yes. It stands for the journey.
             picture: ih-g01-card-journey
           - id: a-bowl-of-soup
             text: A bowl of soup
-            feedback: There is no soup.
+            feedback: This card shows a path.
             picture: is-g01-soup
-          - id: a-sleeping-bed
-            text: A sleeping bed
-            feedback: There is no bed.
+          - id: a-bed
+            text: A bed
+            feedback: This card shows a path.
             picture: is-g01-bed
-        unsure: Where do feet go?
+        unsure: Where could feet go?
         hint: Look for the line.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: The middle card is the journey. Prophet Muhammad travelled with Abu Bakr. They went from Makkah to Madinah. Allah was with them. Put the path card next. Trace the path with one finger. It goes to palms.
+        text: The middle card is the journey. Prophet Muhammad travelled with Abu Bakr. They went from Makkah to Madinah. He knew Allah would help them. Put the path card next. Trace the path with one finger. It leads to Madinah, the city with palms.
       - type: gloss
         term: journey
-      - type: text
-        text: A verse tells that Allah helped him.
-      - type: more
-        title: For the grown-up
-        text: This comes from the museum records.
-        source: w:museum-records
+      - type: source
+        ref: h:bukhari-3905
+        teach: A verse tells that Allah helped him.
       - type: example
         title: Watch how Sami builds
         setup: Sami has the first card.
@@ -73,7 +70,7 @@ steps:
             text: The path card.
       - type: more
         title: For the grown-up
-        text: This fact rests on this source.
+        text: The verse tells of the two in a cave.
         source: q:9:40
   - id: try
     title: Try
@@ -84,21 +81,21 @@ steps:
         evidence: guided
         prompt: Which card goes after Makkah?
         options:
-          - id: the-journey-card
-            text: The journey card
+          - id: the-path-card
+            text: The path card
             correct: true
             feedback: Yes. The journey is next.
             picture: ih-g01-card-journey
-          - id: the-makkah-card
-            text: The Makkah card
+          - id: the-hills-card
+            text: The hills card
             feedback: That was first.
             picture: ih-g01-card-makkah
           - id: the-snow-card
             text: The snow card
-            feedback: No snow in this story.
+            feedback: Our story has no snow card.
             picture: ih-g01-snow-hill
-        unsure: Think of the path.
-        hint: What comes between the cities?
+        unsure: How did he get there?
+        hint: What joins the two cities?
       - type: choice
         id: own
         evidence: independent
@@ -107,17 +104,17 @@ steps:
           - id: to-madinah
             text: To Madinah
             correct: true
-            feedback: Yes. To Madinah.
+            feedback: Yes. It went to Madinah.
             picture: ih-g01-card-madinah
           - id: to-the-sea
             text: To the sea
-            feedback: It went to Madinah.
+            feedback: It went to a city.
             picture: ih-g01-boat
           - id: to-a-shop
             text: To a shop
-            feedback: It went to Madinah.
+            feedback: It went to a city.
             picture: is-g01-coin-jar
-        unsure: Where is the end card?
+        unsure: Which card comes last?
         hint: Think of palms.
         retry:
           prompt: Who travelled with Prophet Muhammad?
@@ -125,23 +122,20 @@ steps:
             - id: abu-bakr
               text: Abu Bakr
               correct: true
-              feedback: Yes. Abu Bakr.
-              picture: ih-g01-path-sand
+              feedback: Yes. Abu Bakr travelled with him.
             - id: nobody
               text: Nobody
-              feedback: A friend was with him.
-              picture: is-g01-closed-door
-            - id: a-toy
-              text: A toy
-              feedback: A friend went.
-              picture: is-g01-toys
+              feedback: A friend went with him.
+            - id: only-camels
+              text: Only camels
+              feedback: His friend went with him.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Walk your finger along the path.
+        prompt: Trace the path and say journey.
         criteria:
           - I named the journey.
           - I put it in the middle.
@@ -156,4 +150,4 @@ paper:
   title: On paper
   text: Draw a path with small footprints.
 band: 1-2
-adult_note: Walk your finger along a ribbon.
+adult_note: The report names Abu Bakr. The verse tells of the cave.

@@ -6,7 +6,7 @@ title: Born in Makkah
 question: Who was born in Makkah?
 outcome:
   id: ih-g01.u4.o3
-  can: say that Prophet Muhammad was born there
+  can: say Prophet Muhammad was born there
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: born
     term: born
-    plain: when a baby's life begins
+    plain: came into the world as a baby
 sources:
   - w:museum-records
 steps:
@@ -31,29 +31,29 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which city is on the card?
+        prompt: Which city is on this card?
         options:
           - id: makkah
             text: Makkah
             correct: true
-            feedback: Yes. These hills show Makkah.
+            feedback: Yes. Our hills card is Makkah.
             picture: ih-g01-card-makkah
           - id: madinah
             text: Madinah
-            feedback: Madinah has palms.
+            feedback: Our palm card is Madinah.
             picture: ih-g01-card-madinah
           - id: the-sea
             text: The sea
-            feedback: No sea is on this card.
+            feedback: This card shows hills.
             picture: ih-g01-boat
-        unsure: Which city has hills?
+        unsure: Which city sits in a valley?
         hint: Look for the hills.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "Prophet Muhammad was born in Makkah. He grew up there. Muslims love Prophet Muhammad very much. We do not draw him. We show the place instead. Say: born in Makkah. His life began among those hills."
+        text: "Prophet Muhammad was born in Makkah. He lived there for many years. Muslims love Prophet Muhammad very much. They believe he is Allah's messenger. Our hills card reminds us of Makkah. We show the place, and listen. Say: Makkah."
       - type: gloss
         term: born
       - type: text
@@ -69,7 +69,7 @@ steps:
           - label: Point
             text: He points to the hills.
           - label: Say
-            text: Born in Makkah.
+            text: He says, born in Makkah.
   - id: try
     title: Try
     minutes: 2
@@ -82,54 +82,51 @@ steps:
           - id: in-makkah
             text: In Makkah
             correct: true
-            feedback: Yes. He was born there.
+            feedback: Yes. He was born in Makkah.
             picture: ih-g01-card-makkah
           - id: in-madinah
             text: In Madinah
             feedback: He moved there later.
             picture: ih-g01-card-madinah
-          - id: on-a-boat
-            text: On a boat
-            feedback: He was born in Makkah.
+          - id: at-sea
+            text: At sea
+            feedback: He was born in a city.
             picture: ih-g01-boat
         unsure: Which city came first?
         hint: Think of the hills card.
       - type: choice
         id: own
         evidence: independent
-        prompt: What do we show for him?
+        prompt: What do Muslims believe about Prophet Muhammad?
         options:
-          - id: the-place-not-him
-            text: The place, not him
+          - id: he-is-allah-s-messenger
+            text: He is Allah's messenger
             correct: true
-            feedback: Yes. We show the place.
-            picture: ih-g01-card-makkah
-          - id: a-picture-of-him
-            text: A picture of him
-            feedback: We do not draw him.
-            picture: is-g01-paint
-          - id: a-toy-of-him
-            text: A toy of him
-            feedback: We do not make a toy.
-            picture: is-g01-toys
-        unsure: What is on the card?
-        hint: Do we draw him?
+            feedback: Yes. Muslims believe this.
+          - id: he-built-boats
+            text: He built boats
+            feedback: Our story does not say that.
+          - id: he-grew-palms-only
+            text: He grew palms only
+            feedback: Muslims believe he is a messenger.
+        unsure: Who sent him with a message?
+        hint: Think of the word messenger.
         retry:
-          prompt: Which card shows where he was born?
+          prompt: Which card shows the city of his birth?
           options:
-            - id: hills-card
-              text: Hills card
+            - id: the-hills-card
+              text: The hills card
               correct: true
-              feedback: Yes. Makkah.
+              feedback: Yes. That is Makkah.
               picture: ih-g01-card-makkah
-            - id: palm-card
-              text: Palm card
+            - id: the-palm-card
+              text: The palm card
               feedback: That is Madinah.
               picture: ih-g01-card-madinah
-            - id: snow-card
-              text: Snow card
-              feedback: That is not our story.
-              picture: ih-g01-snow-hill
+            - id: the-path-card
+              text: The path card
+              feedback: That shows travelling.
+              picture: ih-g01-card-journey
   - id: my-work
     title: My work
     minutes: 1
@@ -145,10 +142,10 @@ recall:
     q: Who was born in Makkah?
     a: Prophet Muhammad.
   - id: ih-g01.u4.l3.r2
-    q: Do we draw him?
-    a: No, we show the place.
+    q: What does born mean?
+    a: Came into the world.
 paper:
   title: On paper
   text: Draw hills and a town for Makkah.
 band: 1-2
-adult_note: Say Prophet Muhammad gently. Draw no people.
+adult_note: These lessons use place cards, never his picture.

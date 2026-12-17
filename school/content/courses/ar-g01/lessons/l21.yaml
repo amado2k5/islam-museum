@@ -16,7 +16,7 @@ review:
 terms:
   - id: qaf
     term: qaf
-    plain: one of the Arabic letters
+    plain: "the letter: a round head, deep bowl, two dots"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,20 +40,20 @@ steps:
             picture: ar-g01-dots-two
           - id: no-dots
             text: No dots
-            feedback: Touch each dot and count again.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Look once more, nice and slowly.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-one
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-qaf}. It has a round head and deep bowl. Two dots sit above it. A grown-up says its name aloud. It is a k said far back. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-qaf}. It has a round head and deep bowl. Two dots sit above it. A grown-up says its name aloud. It is like k, but farther back. Draw its shape in the air.
       - type: gloss
         term: qaf
       - type: text
@@ -63,13 +63,13 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Hana finds qaf
+        title: Try it like Hana
         setup: Some cards lie in a row.
         moves:
           - label: Look
             text: Hana looks at each shape.
           - label: Count
-            text: Hana counts the dots. Two dots sit above it.
+            text: Hana checks the dots. Two dots sit above it.
           - label: Say
             text: Hana says qaf with a grown-up.
   - id: try
@@ -81,76 +81,76 @@ steps:
         evidence: guided
         prompt: Which card shows qaf?
         options:
-          - id: a-round-head-with-two-dots
-            text: A round head with two dots
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
             correct: true
             feedback: Yes. That is {w:letter-qaf}.
             picture: ar-g01-letter-qaf
-          - id: a-round-head-with-one-dot
-            text: A round head with one dot
-            feedback: That shape is a different letter.
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
             picture: ar-g01-letter-fa
-          - id: a-flat-boat-two-dots-above
-            text: A flat boat, two dots above
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ta
-        unsure: Say what qaf looks like.
-        hint: Think about the dots and the shape.
+          - id: a-round-head-tail-curling-left
+            text: A round head, tail curling left
+            feedback: That is waw. A round head, tail curling left.
+            picture: ar-g01-letter-waw
+        unsure: Look back at the first card.
+        hint: Think of a deep bowl. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Lina needs qaf. Which card?
+        prompt: Where are the dots on qaf?
         options:
-          - id: a-round-head-with-two-dots
-            text: A round head with two dots
+          - id: above-the-shape
+            text: Above the shape
             correct: true
-            feedback: Yes. That is {w:letter-qaf}.
-            picture: ar-g01-letter-qaf
-          - id: a-round-head-with-a-tail
-            text: A round head with a tail
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-waw
-          - id: a-deep-cup-one-dot-above
-            text: A deep cup, one dot above
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-nun
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+            feedback: Yes. You saw the place.
+            picture: ar-g01-letter-kha
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at qaf again.
+            picture: ar-g01-letter-ba
+          - id: inside-the-hook
+            text: Inside the hook
+            feedback: Look at qaf again.
+            picture: ar-g01-letter-jim
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
         retry:
-          prompt: A card fell down. Which one is qaf?
+          prompt: Which card has two dots above?
           options:
-            - id: a-round-head-with-two-dots
-              text: A round head with two dots
+            - id: a-round-head-deep-bowl-two-dot
+              text: A round head, deep bowl, two dots
               correct: true
               feedback: Yes. That is {w:letter-qaf}.
               picture: ar-g01-letter-qaf
-            - id: a-flat-boat-two-dots-above
-              text: A flat boat, two dots above
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-ta
-            - id: a-round-head-with-a-tail
-              text: A round head with a tail
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-waw
+            - id: a-deep-round-cup-one-dot-above
+              text: A deep round cup, one dot above
+              feedback: That is nun. A deep round cup, one dot above.
+              picture: ar-g01-letter-nun
+            - id: a-round-head-flat-base-one-dot
+              text: A round head, flat base, one dot
+              feedback: That is fa. A round head, flat base, one dot.
+              picture: ar-g01-letter-fa
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace qaf with your finger. Say its name aloud.
+        prompt: Trace a big qaf with your finger.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u6.l1.r1
     q: What does qaf look like?
-    a: A round head with two dots.
+    a: A round head, deep bowl, two dots.
   - id: ar-g01.u6.l1.r2
     q: How does qaf sound?
-    a: A k said far back.
+    a: Like k, but farther back.
 paper:
   title: On paper
-  text: Draw a big {w:letter-qaf}. Colour the dots gold.
+  text: Draw a big {w:letter-qaf}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Further back than k. Family accents differ, and that is fine.

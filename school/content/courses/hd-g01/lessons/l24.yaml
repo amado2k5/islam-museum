@@ -3,7 +3,7 @@ unit: hd-g01.u6
 number: 24
 slug: every-good-deed
 title: Every good deed
-question: Is every good deed a gift?
+question: Is every good deed charity?
 outcome:
   id: hd-g01.u6.o4
   can: sort good deeds
@@ -31,20 +31,20 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Is this a gift too?
+        prompt: Is this charity too?
         options:
           - id: yes-a-good-deed
             text: Yes, a good deed
             correct: true
-            feedback: Yes. Good deeds are gifts.
+            feedback: Yes. Good deeds count.
             picture: is-g01-table
           - id: no-only-money
             text: No, only money
-            feedback: Gifts can be deeds.
+            feedback: Deeds count without money.
             picture: is-g01-coin-jar
           - id: only-toys-count
             text: Only toys count
-            feedback: Deeds count too.
+            feedback: Helping counts too.
             picture: is-g01-toys
         unsure: What does Hana do?
         hint: Does it help someone?
@@ -53,20 +53,20 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Hana sets the table. Sami waters a plant. Noor says thank you. Rami holds a door. These cost no money. Each one is a good deed. Each one is a kind of gift.
+        text: Hana sets the table. Sami waters a plant. Noor says thank you. Rami holds a door. These cost no money. Each one is a good deed. Each good deed counts as charity.
       - type: gloss
         term: good-deed
       - type: source
         ref: h:bukhari-6021
-        teach: A report says Prophet Muhammad taught this. Every good deed is a gift.
+        teach: A report says Prophet Muhammad taught this. Every good deed is charity.
       - type: example
-        title: Watch how Hana sorts
+        title: Hear how Hana sorts
         setup: She has two cards.
         moves:
           - label: Good
             text: "Watering a plant: a good deed."
-          - label: Not
-            text: "Tearing a book: not good."
+          - label: Kind
+            text: "Holding a door: a good deed."
   - id: try
     title: Try
     minutes: 2
@@ -94,7 +94,7 @@ steps:
       - type: choice
         id: own
         evidence: independent
-        prompt: Which one is a gift too?
+        prompt: Which one counts too?
         options:
           - id: folding-a-towel
             text: Folding a towel
@@ -103,29 +103,29 @@ steps:
             picture: is-g01-towel
           - id: hiding-socks
             text: Hiding socks
-            feedback: That does not help.
+            feedback: Then nobody can find them.
             picture: is-g01-socks
-          - id: breaking-a-cup
-            text: Breaking a cup
-            feedback: That does not help.
+          - id: kicking-a-cup
+            text: Kicking a cup
+            feedback: It could break and cut someone.
             picture: is-g01-broken-cup
         unsure: What makes a room tidy?
         hint: Which one helps at home?
         retry:
-          prompt: Is kindness to a cat good?
+          prompt: The cat sleeps. What helps it?
           options:
-            - id: yes-fill-its-bowl
-              text: Yes, fill its bowl
+            - id: fill-its-water-bowl
+              text: Fill its water bowl
               correct: true
-              feedback: Yes. Kind care.
+              feedback: Yes. Water is ready when it wakes.
               picture: is-g01-cat-bowl
-            - id: no-pull-it
-              text: No, pull it
-              feedback: Be gentle with animals.
+            - id: shut-it-outside
+              text: Shut it outside
+              feedback: It was resting safely.
               picture: is-g01-closed-door
-            - id: scare-it
-              text: Scare it
-              feedback: Be gentle with animals.
+            - id: wake-it-with-drumming
+              text: Wake it with drumming
+              feedback: Let the cat rest.
               picture: is-g01-drum
   - id: my-work
     title: My work
@@ -139,13 +139,13 @@ steps:
           - I told what it was.
 recall:
   - id: hd-g01.u6.l4.r1
-    q: Is a good deed a gift?
+    q: Is a good deed charity?
     a: Yes.
   - id: hd-g01.u6.l4.r2
     q: Name one.
     a: Watering a plant.
 paper:
   title: On paper
-  text: Draw three good deed pictures.
+  text: Act out one good deed.
 band: 1-2
-adult_note: Make a list of good deeds together.
+adult_note: Accidents are not bad deeds. Never wake or touch an animal without asking.

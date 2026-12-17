@@ -1,9 +1,9 @@
 id: ih-g01.u8
 number: 8
 slug: unit-8
-title: Three place cards
+title: Three story cards
 question: Can I tell the story in order?
-intro: We put three cards in order. Then we tell the story.
+intro: "Three story cards: two places and a journey."
 lessons:
   - ih-g01.u8.l1
   - ih-g01.u8.l2
@@ -14,12 +14,12 @@ repair: The story goes first, next, last.
 summary_points:
   - First Makkah, the start.
   - Next the journey.
-  - Last Madinah, a new home.
+  - Last Madinah, where we stop.
 key_visual: ih-g01-three-cards
 handout:
-  title: Three cards
-  task: Draw three cards and lay them in order.
-  needs: Paper and crayons.
+  title: Three story cards
+  task: Put three story cards in order.
+  needs: Cards, or just point.
 investigation:
   id: ih-g01.u8.inv
   title: Tell the three cards
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: With a grown-up, make three paper cards. Talk about which comes first.
+          text: A grown-up makes three mixed cards. Cards show hills, a path and palms.
         - type: figure
           asset: ih-g01-three-cards
     - id: make
@@ -39,18 +39,18 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Lay them in order and tell the story.
+          text: Put them in order and tell each.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I showed the start.
+            - I showed the journey and arrival.
+  product: Something you show, say or point to.
   self_check:
     - I did it with a grown-up.
-    - I named what I found.
-    - I told it in my own words.
+    - I showed the start.
+    - I showed the journey and arrival.
   paper: No screen is needed. Use paper, or just talk and point.
 checks:
   a:
@@ -60,24 +60,24 @@ checks:
       - id: ih-g01.u8.ca.1
         goal: ih-g01.u8.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which card is first?"
+        rationale: "Lesson 1 of this unit: Where does our story begin?"
         type: choice
-        prompt: Which card is first?
+        prompt: Where does our story begin?
         options:
           - id: makkah
             text: Makkah
             correct: true
-            feedback: Yes.
+            feedback: Yes. It begins in Makkah.
             picture: ih-g01-card-makkah
           - id: madinah
             text: Madinah
-            feedback: Madinah is last.
+            feedback: That is where we stop.
             picture: ih-g01-card-madinah
-          - id: journey
-            text: Journey
-            feedback: The journey is next.
-            picture: ih-g01-card-journey
-        unsure: Which has hills?
+          - id: the-sea
+            text: The sea
+            feedback: Our story has no sea city.
+            picture: ih-g01-boat
+        unsure: Which card has hills?
         hint: Where was he born?
       - id: ih-g01.u8.ca.2
         goal: ih-g01.u8.o2
@@ -89,7 +89,7 @@ checks:
           - id: a-trip-between-places
             text: A trip between places
             correct: true
-            feedback: Yes.
+            feedback: Yes. It goes from place to place.
             picture: ih-g01-card-journey
           - id: a-bowl-of-food
             text: A bowl of food
@@ -100,74 +100,65 @@ checks:
             feedback: That is rest.
             picture: is-g01-bed
         unsure: Do you go somewhere?
-        hint: Think of a path.
+        hint: Think of the path.
       - id: ih-g01.u8.ca.3
         goal: ih-g01.u8.o3
         kind: source
-        rationale: "Checks the source the unit reads: Who helped the two travellers?"
-        show: q:9:40
+        rationale: "Reads the source shown: This report tells of arriving. What was built?"
+        show: h:bukhari-3906
         type: choice
-        prompt: Who helped the two travellers?
+        prompt: This report tells of arriving. What was built?
         options:
           - id: o1
-            text: Allah
+            text: A mosque
             correct: true
-            feedback: Yes. The verse says Allah helped.
-            picture: is-g01-heart-card
+            feedback: Yes. A mosque was built.
           - id: o2
-            text: A toy drum
-            feedback: The verse speaks of Allah.
-            picture: is-g01-drum
+            text: A boat
+            feedback: The report tells of a mosque.
           - id: o3
-            text: A big boat
-            feedback: The verse speaks of Allah.
-            picture: is-g01-bus
-        unsure: Listen again.
-        hint: Who does the verse name?
+            text: A bus stop
+            feedback: The report tells of a mosque.
+        unsure: Think of bricks and prayer.
+        hint: It is a place to pray.
       - id: ih-g01.u8.ca.4
         goal: ih-g01.u8.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which card is last?"
+        rationale: "Lesson 4 of this unit: What came right after the journey began in Makkah?"
         type: choice
-        prompt: Which card is last?
+        prompt: What came right after the journey began in Makkah?
         options:
-          - id: madinah
-            text: Madinah
+          - id: they-rested-in-a-cave
+            text: They rested in a cave
             correct: true
-            feedback: Yes.
-            picture: ih-g01-card-madinah
-          - id: makkah
-            text: Makkah
-            feedback: That was first.
-            picture: ih-g01-card-makkah
-          - id: snow
-            text: Snow
-            feedback: Not in this story.
-            picture: ih-g01-snow-hill
-        unsure: Think of palms.
-        hint: Where did he move?
+            feedback: Yes. They stayed in a cave.
+          - id: a-mosque-was-built
+            text: A mosque was built
+            feedback: That was later, in Madinah.
+          - id: he-was-born
+            text: He was born
+            feedback: His birth was long before.
+        unsure: Where did they hide and rest?
+        hint: Think of the two friends.
       - id: ih-g01.u8.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: You tell how you made a sandwich. What helps?"
+        rationale: "Lesson mixed of this unit: You made a sandwich. How do you tell it?"
         type: choice
-        prompt: You tell how you made a sandwich. What helps?
+        prompt: You made a sandwich. How do you tell it?
         options:
           - id: first-next-last
             text: First, next, last
             correct: true
-            feedback: Yes.
-            picture: ih-g01-order-three
-          - id: only-last
-            text: Only last
-            feedback: All three help.
-            picture: ih-g01-card-last
-          - id: no-order
-            text: No order
+            feedback: Yes. In order.
+          - id: only-the-last-part
+            text: Only the last part
+            feedback: Tell the start too.
+          - id: mixed-up
+            text: Mixed up
             feedback: Order helps a story.
-            picture: is-g01-toys
-        unsure: How do we tell it?
-        hint: Think of three cards.
+        unsure: How did we tell it?
+        hint: Think of our three cards.
   b:
     id: ih-g01.u8.cb
     title: Check B
@@ -175,114 +166,108 @@ checks:
       - id: ih-g01.u8.cb.1
         goal: ih-g01.u8.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Where does our story begin?"
+        rationale: "Lesson 1 of this unit: Which city is last in our story?"
         type: choice
-        prompt: Where does our story begin?
+        prompt: Which city is last in our story?
         options:
-          - id: makkah
-            text: Makkah
-            correct: true
-            feedback: Yes.
-            picture: ih-g01-card-makkah
           - id: madinah
             text: Madinah
-            feedback: That is the end.
+            correct: true
+            feedback: Yes. We stop in Madinah.
             picture: ih-g01-card-madinah
+          - id: makkah
+            text: Makkah
+            feedback: Makkah was first.
+            picture: ih-g01-card-makkah
           - id: the-sea
             text: The sea
-            feedback: No sea in this story.
+            feedback: Our story has no sea city.
             picture: ih-g01-boat
-        unsure: Think of hills.
-        hint: Which city was first?
+        unsure: Where did he move?
+        hint: Think of palm trees.
       - id: ih-g01.u8.cb.2
         goal: ih-g01.u8.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: To retell is to what?"
+        rationale: "Lesson 2 of this unit: What does retell mean?"
         type: choice
-        prompt: To retell is to what?
+        prompt: What does retell mean?
         options:
           - id: tell-it-again
             text: Tell it again
             correct: true
-            feedback: Yes.
-            picture: ih-g01-three-cards
+            feedback: Yes. To tell it again.
           - id: sleep-on-it
             text: Sleep on it
             feedback: That is not telling.
-            picture: is-g01-bed
-          - id: break-it
-            text: Break it
+          - id: tear-it
+            text: Tear it
             feedback: That is not telling.
-            picture: is-g01-broken-cup
-        unsure: What did she do?
+        unsure: What did she do with cards?
         hint: Think of Hana.
       - id: ih-g01.u8.cb.3
         goal: ih-g01.u8.o3
         kind: source
-        rationale: "Checks the source the unit reads: Who helped the two travellers?"
-        show: q:9:40
+        rationale: "Reads the source shown: Who carried bricks to build the mosque?"
+        show: h:bukhari-3906
         type: choice
-        prompt: Who helped the two travellers?
+        prompt: Who carried bricks to build the mosque?
         options:
           - id: o1
-            text: Allah
+            text: Prophet Muhammad
             correct: true
-            feedback: Yes. The verse says Allah helped.
-            picture: is-g01-heart-card
+            feedback: Yes. He helped carry them.
           - id: o2
-            text: A toy drum
-            feedback: The verse speaks of Allah.
-            picture: is-g01-drum
+            text: Nobody
+            feedback: The report says bricks were carried.
           - id: o3
-            text: A big boat
-            feedback: The verse speaks of Allah.
-            picture: is-g01-bus
-        unsure: Listen again.
-        hint: Who does the verse name?
+            text: A toy
+            feedback: A toy cannot carry bricks.
+        unsure: Think of who helped.
+        hint: Who led the people there?
       - id: ih-g01.u8.cb.4
         goal: ih-g01.u8.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which is the middle card?"
+        rationale: "Lesson 4 of this unit: What is between Makkah and Madinah here?"
         type: choice
-        prompt: Which is the middle card?
+        prompt: What is between Makkah and Madinah here?
         options:
-          - id: journey
-            text: Journey
+          - id: the-journey
+            text: The journey
             correct: true
-            feedback: Yes.
+            feedback: Yes. The journey is between.
             picture: ih-g01-card-journey
-          - id: makkah
-            text: Makkah
-            feedback: That is first.
-            picture: ih-g01-card-makkah
-          - id: madinah
-            text: Madinah
-            feedback: That is last.
-            picture: ih-g01-card-madinah
-        unsure: Think of a path.
-        hint: What is between the cities?
+          - id: a-snow-hill
+            text: A snow hill
+            feedback: Our story has no snow.
+            picture: ih-g01-snow-hill
+          - id: a-shop
+            text: A shop
+            feedback: Our story has no shop.
+            picture: is-g01-coin-jar
+        unsure: Think of the path card.
+        hint: What joins the cities?
       - id: ih-g01.u8.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: You tell a day in order. Which word is last?"
+        rationale: "Lesson mixed of this unit: Lina woke, ate, then played. What came last?"
         type: choice
-        prompt: You tell a day in order. Which word is last?
+        prompt: Lina woke, ate, then played. What came last?
         options:
-          - id: last
-            text: Last
+          - id: playing
+            text: Playing
             correct: true
-            feedback: Yes.
-            picture: ih-g01-card-last
-          - id: first
-            text: First
-            feedback: First starts it.
-            picture: ih-g01-card-first
-          - id: next
-            text: Next
-            feedback: Next is in the middle.
-            picture: ih-g01-card-next
-        unsure: Count the dots.
-        hint: Which ends it?
+            feedback: Yes. Play came at the end.
+            picture: is-g01-ball
+          - id: waking
+            text: Waking
+            feedback: Waking was first.
+            picture: is-g01-window-morning
+          - id: eating
+            text: Eating
+            feedback: Eating was in the middle.
+            picture: is-g01-table-food
+        unsure: What did she do at the end?
+        hint: Say all three again.
 updated: 2026-12-16
 review:
   status: draft

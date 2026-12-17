@@ -6,7 +6,7 @@ title: People at work
 question: What did people do in Makkah?
 outcome:
   id: ih-g01.u4.o4
-  can: name trading as one job in Makkah
+  can: name trade as work in Makkah
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: trade
     term: trade
-    plain: to swap or sell things
+    plain: to buy, sell or swap things
 sources:
   - w:museum-records
 steps:
@@ -31,33 +31,33 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What might carry the bags?
+        prompt: What could carry the bags far?
         options:
-          - id: camels
-            text: Camels
+          - id: a-camel
+            text: A camel
             correct: true
-            feedback: Yes. Camels carried loads.
+            feedback: Yes. Camels could carry bags.
             picture: ih-g01-camel
-          - id: a-toy-car
-            text: A toy car
-            feedback: Long ago there were no cars.
+          - id: a-car
+            text: A car
+            feedback: There were no cars then.
             picture: ih-g01-car
           - id: a-cat
             text: A cat
             feedback: A cat is too small.
             picture: is-g01-cat-bowl
-        unsure: What is big and strong?
-        hint: Think of the desert.
+        unsure: Which is big and strong?
+        hint: Think of a long, dry road.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Many people in Makkah traded. To trade is to swap or sell. Camels carried goods on long trips. Traders went to other lands. They brought food back home. Point to the bags a camel could carry.
+        text: Many people in Makkah traded. To trade is to buy, sell or swap. Traders made long trips. Camels carried their goods. Then they came home again. Point to the bags. A camel could carry bags like these.
       - type: gloss
         term: trade
       - type: text
-        text: Museum records say Makkah was a trade town.
+        text: Museum records call Makkah a town of trade.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
@@ -67,9 +67,9 @@ steps:
         setup: Lina plays a shop game.
         moves:
           - label: Give
-            text: She gives a cup.
+            text: She gives a pretend coin.
           - label: Get
-            text: She gets some bread.
+            text: She gets pretend bread.
   - id: try
     title: Try
     minutes: 2
@@ -77,23 +77,23 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What did many people do there?
+        prompt: What work did many in Makkah do?
         options:
-          - id: trade-goods
-            text: Trade goods
+          - id: trade
+            text: Trade
             correct: true
-            feedback: Yes. They traded.
+            feedback: Yes. Many of them traded.
             picture: ih-g01-goods
-          - id: grow-big-farms
-            text: Grow big farms
-            feedback: The land was too dry.
-            picture: ih-g01-farm
           - id: catch-snow
             text: Catch snow
-            feedback: There was no snow.
+            feedback: That was not their work.
             picture: ih-g01-snow-hill
-        unsure: How did food come in?
-        hint: The land was dry.
+          - id: drive-buses
+            text: Drive buses
+            feedback: There were no buses then.
+            picture: is-g01-bus
+        unsure: What did Lina play?
+        hint: Think of bags and camels.
       - type: choice
         id: own
         evidence: independent
@@ -102,7 +102,7 @@ steps:
           - id: camels
             text: Camels
             correct: true
-            feedback: Yes. Camels carried them.
+            feedback: Yes. Camels carried goods.
             picture: ih-g01-camel
           - id: buses
             text: Buses
@@ -110,17 +110,17 @@ steps:
             picture: is-g01-bus
           - id: fish
             text: Fish
-            feedback: Fish cannot carry bags.
+            feedback: Fish stay in water.
             picture: is-g01-water-glass
-        unsure: What did we meet before?
-        hint: Which lives in dry land?
+        unsure: Which animal did we meet?
+        hint: Which walks on sand?
         retry:
-          prompt: Hana swaps a book for a ball. What is it?
+          prompt: Hana swaps her book for Sami's ball. What is it?
           options:
             - id: a-trade
               text: A trade
               correct: true
-              feedback: Yes. That is trading.
+              feedback: Yes. A swap is a trade.
               picture: ih-g01-goods
             - id: a-sleep
               text: A sleep
@@ -136,14 +136,14 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Play a trade game with a grown-up.
+        prompt: Play a pretend shop with a grown-up.
         criteria:
-          - I swapped something.
+          - I pretended to trade.
           - I said trade.
 recall:
   - id: ih-g01.u4.l4.r1
     q: What does trade mean?
-    a: To swap or sell things.
+    a: To buy, sell or swap.
   - id: ih-g01.u4.l4.r2
     q: What carried goods?
     a: Camels.
@@ -151,4 +151,4 @@ paper:
   title: On paper
   text: Draw a camel with bags.
 band: 1-2
-adult_note: Play shop with two spoons and a cup.
+adult_note: Play shop with pretend coins. Nobody gives anything away.

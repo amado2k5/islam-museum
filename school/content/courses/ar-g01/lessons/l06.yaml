@@ -1,12 +1,12 @@
 id: ar-g01.u2.l2
 unit: ar-g01.u2
 number: 6
-slug: meet-strong-ha
-title: Meet strong ha
-question: What does strong ha look like?
+slug: meet-hook-ha
+title: Meet hook ha
+question: What does hook ha look like?
 outcome:
   id: ar-g01.u2.o2
-  can: find strong ha and say its name
+  can: find hook ha and say its name
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: strong-ha
-    term: strong ha
-    plain: one of the Arabic letters
+  - id: hook-ha
+    term: hook ha
+    plain: "the letter: a hook with no dot"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,38 +40,38 @@ steps:
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Touch each dot and count again.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-one
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ha}. It is the big hook with nothing added. It has no dots at all. A grown-up says its name aloud. English has no sound like this one. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-ha}. It is the big hook with nothing added. It has no dots at all. A grown-up says its name aloud. English has no sound quite like it. Just listen. You need not force it. Draw its shape in the air.
       - type: gloss
-        term: strong-ha
+        term: hook-ha
       - type: text
-        text: A grammar book lists strong ha as a letter.
+        text: A grammar book lists hook ha as a letter.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Rami finds strong ha
-        setup: Some cards lie in a row.
+        title: Rami plays match
+        setup: Two cards show the same letter.
         moves:
-          - label: Look
-            text: Rami looks at each shape.
-          - label: Count
-            text: Rami counts the dots. It has no dots at all.
+          - label: Pick
+            text: Rami picks one card.
+          - label: Match
+            text: Rami finds its twin.
           - label: Say
-            text: Rami says strong ha with a grown-up.
+            text: They say hook ha together.
   - id: try
     title: Try
     minutes: 2
@@ -79,7 +79,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card shows strong ha?
+        prompt: Which card shows hook ha?
         options:
           - id: a-hook-with-no-dot
             text: A hook with no dot
@@ -88,69 +88,69 @@ steps:
             picture: ar-g01-letter-ha
           - id: a-hook-with-a-dot-inside
             text: A hook with a dot inside
-            feedback: That shape is a different letter.
+            feedback: That is jim. A hook with a dot inside.
             picture: ar-g01-letter-jim
-          - id: an-open-curl-no-dot
-            text: An open curl, no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ayn
-        unsure: Say what strong ha looks like.
-        hint: Think about the dots and the shape.
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That is kha. A hook with a dot above.
+            picture: ar-g01-letter-kha
+        unsure: Look back at the first card.
+        hint: Think of a hook. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Hana needs strong ha. Which card?
+        prompt: Which card has no dots?
         options:
           - id: a-hook-with-no-dot
             text: A hook with no dot
             correct: true
             feedback: Yes. That is {w:letter-ha}.
             picture: ar-g01-letter-ha
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
           - id: a-hook-with-a-dot-above
             text: A hook with a dot above
-            feedback: That shape is a different letter.
+            feedback: That is kha. A hook with a dot above.
             picture: ar-g01-letter-kha
-          - id: a-small-bent-corner
-            text: A small bent corner
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-dal
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
         retry:
-          prompt: A card fell down. Which one is strong ha?
+          prompt: Hana wants a card without dots. Which?
           options:
             - id: a-hook-with-no-dot
               text: A hook with no dot
               correct: true
               feedback: Yes. That is {w:letter-ha}.
               picture: ar-g01-letter-ha
-            - id: an-open-curl-no-dot
-              text: An open curl, no dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-ayn
-            - id: a-hook-with-a-dot-above
-              text: A hook with a dot above
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-kha
+            - id: a-flat-boat-one-dot-below
+              text: A flat boat, one dot below
+              feedback: That is ba. A flat boat, one dot below.
+              picture: ar-g01-letter-ba
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace strong ha with your finger. Say its name aloud.
+        prompt: Make hook ha with string or dough.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u2.l2.r1
-    q: What does strong ha look like?
+    q: What does hook ha look like?
     a: A hook with no dot.
   - id: ar-g01.u2.l2.r2
-    q: How does strong ha sound?
+    q: How does hook ha sound?
     a: No English sound is like it.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ha}. Colour it teal.
+  text: Draw a big {w:letter-ha}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: A breathy sound from the middle of the throat. Never force it. Ask someone who knows Arabic.

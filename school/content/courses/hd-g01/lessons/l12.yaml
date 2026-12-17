@@ -25,7 +25,7 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Maya has two dates.
+        text: Maya has four dates.
       - type: figure
         asset: is-g01-dates
       - type: choice
@@ -33,13 +33,13 @@ steps:
         evidence: predict
         prompt: What can Maya do with them?
         options:
-          - id: share-one
-            text: Share one
+          - id: offer-some
+            text: Offer some
             correct: true
-            feedback: Yes. One for each.
+            feedback: Yes. Her friend can have some.
             picture: is-g01-dates
-          - id: throw-both
-            text: Throw both
+          - id: throw-them
+            text: Throw them
             feedback: Food is for eating.
             picture: is-g01-broken-cup
           - id: bury-them
@@ -53,20 +53,20 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Maya has two dates. Her friend has none. Maya gives one to her friend. Now both have one. Sharing can make friends glad. Maya feels glad too. That is a warm reason to share.
+        text: Maya has four dates. Her friend has none. Maya asks a grown-up first. She gives two to her friend. Now both have two. Sharing can make friends glad. We share to help, not for praise.
       - type: gloss
         term: share
       - type: source
         ref: h:bukhari-12
         teach: A report says Prophet Muhammad taught this. Give food to others.
       - type: example
-        title: Watch how Maya shares
-        setup: There are two dates.
+        title: Hear how Maya shares
+        setup: There are four dates.
         moves:
           - label: Count
-            text: One for Maya, one more.
+            text: Count four dates together.
           - label: Give
-            text: Her friend gets one date.
+            text: Her friend gets two dates.
   - id: try
     title: Try
     minutes: 2
@@ -85,9 +85,9 @@ steps:
             text: So food is lost
             feedback: Sharing is not losing.
             picture: is-g01-spill
-          - id: to-make-noise
-            text: To make noise
-            feedback: Sharing is quiet kindness.
+          - id: to-make-a-noise
+            text: To make a noise
+            feedback: Sharing is to help a friend.
             picture: is-g01-drum
         unsure: How did her friend feel?
         hint: Her friend had none.
@@ -96,26 +96,26 @@ steps:
         evidence: independent
         prompt: How many dates does each get?
         options:
-          - id: one-each
-            text: One each
+          - id: two-each
+            text: Two each
             correct: true
-            feedback: Yes. One and one.
+            feedback: Yes. Two and two.
             picture: hd-g01-fair-plates
           - id: none
             text: None
-            feedback: Both get one.
+            feedback: Both get two.
             picture: is-g01-empty-plate
           - id: all-for-maya
             text: All for Maya
-            feedback: She shared one.
+            feedback: She gave two away.
             picture: is-g01-lunchbox
-        unsure: Maya had two.
+        unsure: Maya had four.
         hint: Count them slowly.
         retry:
-          prompt: Sami has two apples. Friend has none?
+          prompt: Sami has apples to spare. What now?
           options:
-            - id: give-one-apple
-              text: Give one apple
+            - id: offer-an-apple
+              text: Offer an apple
               correct: true
               feedback: Yes. That is sharing.
               picture: is-g01-apple
@@ -133,10 +133,10 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Share something small with a grown-up.
+        prompt: Pretend to share, with a grown-up.
         criteria:
-          - I shared something.
-          - I said a glad reason.
+          - I showed sharing.
+          - I said a reason.
 recall:
   - id: hd-g01.u3.l4.r1
     q: Why share?
@@ -146,6 +146,6 @@ recall:
     a: Let others have some.
 paper:
   title: On paper
-  text: Draw two dates, one for each friend.
+  text: Put counters in two equal groups.
 band: 1-2
-adult_note: Let your child choose a reason freely.
+adult_note: Use pretend or real safe food. Ask first. Sharing is only from what is yours.

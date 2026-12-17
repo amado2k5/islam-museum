@@ -3,7 +3,7 @@ unit: ih-g01.u6
 number: 23
 slug: who-went-with-him
 title: Who went with him
-question: Who went with him?
+question: Who went with Prophet Muhammad?
 outcome:
   id: ih-g01.u6.o3
   can: say Abu Bakr went with him
@@ -16,10 +16,10 @@ review:
 terms:
   - id: friend
     term: friend
-    plain: someone who cares and stays near
+    plain: someone who cares about you
 sources:
   - q:9:40
-  - w:museum-records
+  - h:bukhari-3905
 steps:
   - id: home
     title: Home
@@ -32,46 +32,43 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can a friend do on a trip?
+        prompt: What can a kind friend do?
         options:
-          - id: stay-close
-            text: Stay close
+          - id: help-and-listen
+            text: Help and listen
             correct: true
-            feedback: Yes. A friend stays close.
-            picture: is-g01-two-cups
-          - id: run-away
-            text: Run away
-            feedback: A friend stays near.
-            picture: is-g01-closed-door
-          - id: take-the-bags-and-hide
-            text: Take the bags and hide
-            feedback: A friend helps.
-            picture: is-g01-broken-cup
-        unsure: What would you like a friend to do?
+            feedback: Yes. A friend can help and listen.
+          - id: take-your-bags
+            text: Take your bags
+            feedback: A friend does not take your things.
+          - id: be-unkind
+            text: Be unkind
+            feedback: A friend is kind.
+        unsure: What do you like friends to do?
         hint: Think of a good friend.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Abu Bakr went with Prophet Muhammad. Abu Bakr was a close friend. They travelled together. A guide showed them the way. Prophet Muhammad told his friend not to be sad. Allah was with them.
+        text: Abu Bakr went with Prophet Muhammad. He was a close friend. A guide showed them the way. They rested in a cave. Prophet Muhammad told his friend Allah would help. It is fine to feel sad or scared.
       - type: gloss
         term: friend
       - type: source
         ref: q:9:40
-        teach: A verse tells of the two travelling together.
+        teach: A verse tells of two in a cave.
       - type: example
         title: Watch how Noor tells
-        setup: Noor thinks of the trip.
+        setup: Noor tells of the journey.
         moves:
           - label: Who
-            text: Abu Bakr was with him.
+            text: Abu Bakr went with him.
           - label: Where
             text: They went to Madinah.
       - type: more
         title: For the grown-up
-        text: This fact rests on this source.
-        source: w:museum-records
+        text: This report tells the journey and names Abu Bakr.
+        source: h:bukhari-3905
   - id: try
     title: Try
     minutes: 2
@@ -84,73 +81,64 @@ steps:
           - id: abu-bakr
             text: Abu Bakr
             correct: true
-            feedback: Yes. Abu Bakr went.
-            picture: ih-g01-path-sand
-          - id: a-toy-camel
-            text: A toy camel
+            feedback: Yes. His friend Abu Bakr went.
+          - id: nobody
+            text: Nobody
             feedback: A friend went with him.
-            picture: is-g01-toys
-          - id: no-one
-            text: No one
-            feedback: A friend was with him.
-            picture: is-g01-closed-door
+          - id: the-whole-city
+            text: The whole city
+            feedback: He travelled with a friend.
         unsure: Whose name did we hear?
         hint: Think of the close friend.
       - type: choice
         id: own
         evidence: independent
-        prompt: What did Prophet Muhammad tell his friend?
+        prompt: What did he remind his friend?
         options:
-          - id: do-not-be-sad
-            text: Do not be sad
+          - id: allah-would-help-them
+            text: Allah would help them
             correct: true
-            feedback: Yes. He comforted him.
-            picture: ih-g01-path-sand
-          - id: go-away
-            text: Go away
-            feedback: He was kind to him.
-            picture: is-g01-closed-door
-          - id: eat-the-sand
-            text: Eat the sand
-            feedback: That is not in the story.
-            picture: is-g01-sand
-        unsure: What helps a sad friend?
-        hint: Think of being kind.
+            feedback: Yes. He gave his friend courage.
+          - id: to-go-back
+            text: To go back
+            feedback: They went on to Madinah.
+          - id: to-sell-the-cave
+            text: To sell the cave
+            feedback: The story does not say that.
+        unsure: Who would help them?
+        hint: Think of courage.
         retry:
-          prompt: What might a good friend do?
+          prompt: Who showed them the way?
           options:
-            - id: walk-with-you
-              text: Walk with you
+            - id: a-guide
+              text: A guide
               correct: true
-              feedback: Yes. Friends walk together.
-              picture: ih-g01-sandals-path
-            - id: break-your-cup
-              text: Break your cup
-              feedback: That is not friendly.
-              picture: is-g01-broken-cup
-            - id: hide-your-shoes
-              text: Hide your shoes
-              feedback: That is not friendly.
-              picture: is-g01-shoes
+              feedback: Yes. A guide knew the way.
+            - id: a-palm-tree
+              text: A palm tree
+              feedback: A tree cannot lead a journey.
+            - id: a-boat
+              text: A boat
+              feedback: A boat did not show them.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Think of a kind thing for a friend.
+        prompt: Say who went with him.
         criteria:
           - I named Abu Bakr.
-          - I named one kind thing.
+          - I named a way friends help.
 recall:
   - id: ih-g01.u6.l3.r1
     q: Who went with him?
     a: Abu Bakr.
   - id: ih-g01.u6.l3.r2
-    q: What was Abu Bakr told?
-    a: Do not be sad.
+    q: Who showed the way?
+    a: A guide.
 paper:
   title: On paper
   text: Draw a path with two sets of prints.
 band: 1-2
-adult_note: Do not draw people. Show the path only.
+adult_note: The verse does not name the friend. The report names Abu Bakr.

@@ -16,7 +16,7 @@ review:
 terms:
   - id: friend
     term: friend
-    plain: someone you care about
+    plain: someone you know and like
 sources:
   - h:bukhari-13
 steps:
@@ -31,10 +31,10 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What might Noor give?
+        prompt: What might Noor do?
         options:
-          - id: some-paint-time
-            text: Some paint time
+          - id: paint-together
+            text: Paint together
             correct: true
             feedback: Yes. It suits her friend.
             picture: is-g01-paint
@@ -42,9 +42,9 @@ steps:
             text: A loud drum
             feedback: Her friend loves painting.
             picture: is-g01-drum
-          - id: a-dirty-sock
-            text: A dirty sock
-            feedback: That is not a gift.
+          - id: give-old-socks
+            text: Give old socks
+            feedback: Her friend loves to paint.
             picture: is-g01-socks
         unsure: Think of colours.
         hint: What does the friend love?
@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Noor likes painting. Her friend likes it too. Noor shares the paints. Not every friend likes the same things. So Noor asks: what do you like? Then she gives that."
+        text: "Noor likes painting. Her friend likes it too. Noor shares the paints. Not every friend likes the same things. So Noor asks: what do you like? Then they do that together."
       - type: gloss
         term: friend
       - type: source
         ref: h:bukhari-13
-        teach: A report says Prophet Muhammad taught this. Wish good for your friends.
+        teach: A report says Prophet Muhammad taught this. Want good for others, as yourself.
       - type: example
-        title: Watch how Noor asks
+        title: Hear how Noor asks
         setup: A new friend comes to play.
         moves:
           - label: Ask
@@ -114,14 +114,14 @@ steps:
         retry:
           prompt: A friend likes plants. What fits?
           options:
-            - id: water-one-together
-              text: Water one together
+            - id: look-after-one-together
+              text: Look after one together
               correct: true
-              feedback: Yes. A shared care.
+              feedback: Yes. They can care for it.
               picture: is-g01-plant
-            - id: pull-it-out
-              text: Pull it out
-              feedback: Care for plants.
+            - id: kick-the-pot
+              text: Kick the pot
+              feedback: The plant could break.
               picture: is-g01-broken-cup
             - id: give-paint
               text: Give paint
@@ -133,19 +133,19 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Ask a friend what they like.
+        prompt: Ask someone what they like.
         criteria:
-          - I asked a friend.
-          - I chose something for them.
+          - I asked someone.
+          - I listened to the answer.
 recall:
   - id: hd-g01.u7.l2.r1
     q: How can we find out?
     a: Ask them.
   - id: hd-g01.u7.l2.r2
     q: What is a friend?
-    a: Someone you care about.
+    a: Someone you know and like.
 paper:
   title: On paper
   text: Draw a friend's favourite thing.
 band: 1-2
-adult_note: "Ask: what would your friend enjoy?"
+adult_note: A toy or grown-up can play the friend. We can also care for non-friends.

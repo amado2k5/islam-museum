@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: We play a game. A grown-up says a short message. You say it to a toy. Then say it to the grown-up. Are the words still the same? Try a new one. Listen well each time.
+        text: We play a game. A grown-up says a short message. You say it to a toy. Then say it to the grown-up. Are the words still the same? Some things are private. Never hide a worrying secret. Tell a grown-up you trust.
       - type: gloss
         term: message
       - type: source
         ref: h:bukhari-67
         teach: A report says Prophet Muhammad taught this. Tell those who were not there.
       - type: example
-        title: Watch the game
+        title: Hear the game
         setup: "The message is: the sun is warm."
         moves:
           - label: Listen
@@ -136,7 +136,7 @@ steps:
         prompt: Play the message game once.
         criteria:
           - I played with a grown-up.
-          - I passed the words on.
+          - I checked the words.
 recall:
   - id: hd-g01.u1.l3.r1
     q: What do we do first?
@@ -146,6 +146,6 @@ recall:
     a: Those not there.
 paper:
   title: On paper
-  text: Draw a mouthful of words as a bubble.
+  text: Say one short sentence. Your grown-up repeats it.
 band: 1-2
-adult_note: Play the game at a table. Keep it short.
+adult_note: Take turns with your child. This report ends a speech about respecting people. Private things are not for passing on.

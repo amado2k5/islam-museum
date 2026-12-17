@@ -9,8 +9,8 @@ lessons:
   - hd-g01.u2.l2
   - hd-g01.u2.l3
   - hd-g01.u2.l4
-likely_error: A smile is too small to matter.
-repair: The report says not to think any good is small.
+likely_error: Some think small good does not matter.
+repair: Do not look down on small good deeds.
 summary_points:
   - A cheerful face is a good thing.
   - We can greet people kindly.
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw a big warm sun. Give it to a grown-up you trust.
+          text: Choose one small helpful thing to do. Do it with a grown-up you trust.
         - type: figure
           asset: is-g01-sun
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Tell them one kind thing.
+          text: Tell them whom it helped.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,14 +60,14 @@ checks:
       - id: hd-g01.u2.ca.1
         goal: hd-g01.u2.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What is a good thing to give?"
+        rationale: "Lesson 1 of this unit: Gran arrives. What can you give?"
         type: choice
-        prompt: What is a good thing to give?
+        prompt: Gran arrives. What can you give?
         options:
           - id: a-warm-hello
             text: A warm hello
             correct: true
-            feedback: Yes.
+            feedback: Yes. A warm hello helps Gran feel welcome.
             picture: is-g01-speech-bubble
           - id: a-shove
             text: A shove
@@ -89,7 +89,7 @@ checks:
           - id: say-a-kind-hello
             text: Say a kind hello
             correct: true
-            feedback: Yes.
+            feedback: Yes. Greet means a kind hello.
             picture: is-g01-speech-bubble
           - id: run-away
             text: Run away
@@ -112,7 +112,7 @@ checks:
           - id: it-still-counts
             text: It still counts
             correct: true
-            feedback: Yes.
+            feedback: Yes. A small good deed still matters.
             picture: is-g01-heart-card
           - id: it-is-nothing
             text: It is nothing
@@ -134,7 +134,7 @@ checks:
           - id: welcome-them-warmly
             text: Welcome them warmly
             correct: true
-            feedback: Yes.
+            feedback: Yes. A warm welcome helps a new friend.
             picture: is-g01-sun
           - id: hide-the-toys
             text: Hide the toys
@@ -153,10 +153,10 @@ checks:
         type: choice
         prompt: You only have a small kind word. What now?
         options:
-          - id: say-it-anyway
-            text: Say it anyway
+          - id: say-the-small-word
+            text: Say the small word
             correct: true
-            feedback: Yes.
+            feedback: Yes. A small word can still be kind.
             picture: is-g01-speech-bubble
           - id: keep-it-in
             text: Keep it in
@@ -175,22 +175,22 @@ checks:
       - id: hd-g01.u2.cb.1
         goal: hd-g01.u2.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which face is cheerful?"
+        rationale: "Lesson 1 of this unit: Which greeting is cheerful?"
         type: choice
-        prompt: Which face is cheerful?
+        prompt: Which greeting is cheerful?
         options:
-          - id: a-glad-one
-            text: A glad one
+          - id: a-glad-hello
+            text: A glad hello
             correct: true
-            feedback: Yes.
+            feedback: Yes. A glad hello sounds friendly.
             picture: is-g01-sun
-          - id: a-stormy-one
-            text: A stormy one
-            feedback: Not cheerful.
+          - id: a-cross-shout
+            text: A cross shout
+            feedback: A shout may upset someone.
             picture: is-g01-rain-cloud
-          - id: a-sleepy-one
-            text: A sleepy one
-            feedback: Sleepy is not cheerful.
+          - id: no-answer-at-all
+            text: No answer at all
+            feedback: A hello is warmer.
             picture: is-g01-bed
         unsure: What feels friendly?
         hint: Think of sunshine.
@@ -204,7 +204,7 @@ checks:
           - id: a-grown-up-nearby
             text: A grown-up nearby
             correct: true
-            feedback: Yes.
+            feedback: Yes. A trusted grown-up can help you.
             picture: hd-g01-two-houses
           - id: going-alone
             text: Going alone
@@ -227,7 +227,7 @@ checks:
           - id: a-cheerful-face
             text: A cheerful face
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of a cheerful face.
             picture: is-g01-sun
           - id: a-slammed-door
             text: A slammed door
@@ -249,7 +249,7 @@ checks:
           - id: say-come-and-sit
             text: Say come and sit
             correct: true
-            feedback: Yes.
+            feedback: Yes. An invitation helps a guest join.
             picture: is-g01-speech-bubble
           - id: say-go-home
             text: Say go home
@@ -268,10 +268,10 @@ checks:
         type: choice
         prompt: Gran looks tired. What small good helps?
         options:
-          - id: bring-her-a-cushion
-            text: Bring her a cushion
+          - id: offer-her-a-cushion
+            text: Offer her a cushion
             correct: true
-            feedback: Yes.
+            feedback: Yes. A cushion may help Gran rest.
             picture: is-g01-pillow
           - id: make-loud-noise
             text: Make loud noise

@@ -3,10 +3,10 @@ cards:
   - id: hd-g01.bridge.report
     title: What is a report?
     minutes: 2
-    idea: A report tells what Prophet Muhammad said or did. People heard it, remembered it and told others.
+    idea: Muslims learn from Prophet Muhammad, the Messenger of Allah. A report, or hadith, tells what he said. It tells what he did or agreed to. People heard it, remembered it and told others.
     question:
       id: report
-      prompt: Who passed reports on?
+      prompt: "Who passed reports on: people, stones or toys?"
       options:
         - id: people
           text: People who remembered
@@ -28,7 +28,7 @@ cards:
     idea: We say what we heard. If we are not sure, we ask.
     question:
       id: care
-      prompt: What if you are not sure?
+      prompt: Not sure? Ask, make it up, or shout?
       options:
         - id: ask
           text: Ask
@@ -50,7 +50,7 @@ cards:
     idea: A neighbour is someone who lives near you.
     question:
       id: neighbour
-      prompt: Who is a neighbour?
+      prompt: Who is a neighbour? Someone near, the moon, or a spoon?
       options:
         - id: near
           text: Someone near
@@ -69,10 +69,10 @@ cards:
   - id: hd-g01.bridge.greeting
     title: Peace be with you
     minutes: 2
-    idea: Many Muslims greet by wishing peace. Some say it in Arabic.
+    idea: The Muslim greeting is called salam. It wishes peace. A grown-up can say it and the reply.
     question:
       id: greeting
-      prompt: What does the greeting wish?
+      prompt: "What does the greeting wish: peace, noise or rain?"
       options:
         - id: peace
           text: Peace

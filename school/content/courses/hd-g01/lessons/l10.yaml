@@ -60,7 +60,7 @@ steps:
         ref: h:muslim-2625
         teach: A report says Prophet Muhammad taught this. Share your broth with neighbours.
       - type: example
-        title: Watch how Noor visits
+        title: Hear how Noor visits
         setup: Noor has soup to share.
         moves:
           - label: Go
@@ -135,8 +135,8 @@ steps:
         id: did
         prompt: Point to a door near yours.
         criteria:
-          - I named who lives near.
-          - I went with a grown-up.
+          - I showed who lives near.
+          - I know a grown-up comes too.
 recall:
   - id: hd-g01.u3.l2.r1
     q: Who is a neighbour?
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw your home and one beside it.
 band: 1-2
-adult_note: "Any home works: a flat, tent or house."
+adult_note: "Any home works: a flat, tent or house. Nobody needs to visit for this lesson."

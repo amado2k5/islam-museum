@@ -3,10 +3,10 @@ unit: qr-g01.u4
 number: 15
 slug: a-good-path
 title: The straight path
-question: What is a good path?
+question: What is the straight path?
 outcome:
   id: qr-g01.u4.o3
-  can: choose the straight path picture
+  can: say we ask Allah to guide us
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: path
-    term: path
-    plain: a way you walk along
+  - id: guide
+    term: guide
+    plain: show and help with the right way
 sources:
   - q:1:6
 steps:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Noor sees three paths on a card.
+        text: Noor looks at a drawing of a path.
       - type: figure
         asset: qr-g01-path-straight
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which path goes straight ahead?
+        prompt: Guess. Why draw a path here?
         options:
-          - id: a-twisty-path
-            text: A twisty path
-            feedback: That path twists about.
-            picture: qr-g01-path-twisty
-          - id: a-blocked-path
-            text: A blocked path
-            feedback: That path cannot go on.
-            picture: qr-g01-path-blocked
-          - id: a-straight-path
-            text: A straight path
+          - id: to-show-a-road-trip
+            text: To show a road trip
+            feedback: This line is not a road trip.
+          - id: to-show-a-race
+            text: To show a race
+            feedback: This line is not a race.
+          - id: to-remind-us-about-guidance
+            text: To remind us about guidance
             correct: true
-            feedback: Yes. It goes straight ahead.
-            picture: qr-g01-path-straight
-        unsure: Which one has no twists?
-        hint: Follow each with your eyes.
+            feedback: Yes. It is a picture idea.
+        unsure: It is okay not to know yet.
+        hint: We ask for a way.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Noor traces a path with her eyes. One twists round and round. One stops at a rock. One goes straight ahead. Al-Fatihah asks Allah to show us the straight path. It means the good way to live. A good way is kind and true. Sharing is part of it.
+        text: Al-Fatihah asks Allah to guide us. The straight path is His way. It is to believe and worship Him. It is doing what is right. It is not a real road. Real roads can bend safely. Noor tells the truth today.
       - type: gloss
-        term: path
+        term: guide
       - type: source
         ref: q:1:6
-        teach: Show us the straight path.
+        teach: Guide us along the straight path.
       - type: example
-        title: Watch how Noor picks
-        setup: Three paths lie on the table.
+        title: Watch how Noor thinks
+        setup: A cup broke by mistake.
         moves:
-          - label: Look
-            text: She follows each path.
-          - label: Choose
-            text: She picks the straight one.
+          - label: Truth
+            text: Noor says what happened.
+          - label: Kind
+            text: She asks how to help.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: We ask Allah to show us what?
+        prompt: What do we ask Allah to do?
         options:
-          - id: the-straight-path
-            text: The straight path
+          - id: guide-us
+            text: Guide us
             correct: true
-            feedback: Yes.
-            picture: qr-g01-path-straight
-          - id: a-new-drum
-            text: A new drum
-            feedback: The meaning is about a path.
-            picture: is-g01-drum
-          - id: a-muddy-puddle
-            text: A muddy puddle
-            feedback: The meaning is about a path.
-            picture: qr-g01-puddle
+            feedback: Yes. We ask for guidance.
+          - id: give-us-a-race
+            text: Give us a race
+            feedback: The line asks for guidance.
+          - id: make-a-new-road
+            text: Make a new road
+            feedback: It is not a real road.
         unsure: What did Noor trace?
-        hint: Listen to the meaning.
+        hint: Listen for the first word.
       - type: choice
         id: own
         evidence: independent
-        prompt: What can a good path mean?
+        prompt: Which act follows a good way?
         options:
-          - id: a-wall-with-no-door
-            text: A wall with no door
-            feedback: A good path goes on.
-            picture: qr-g01-path-blocked
-          - id: a-good-way-to-live
-            text: A good way to live
+          - id: laughing-at-someone
+            text: Laughing at someone
+            feedback: Kindness is the good way.
+          - id: telling-the-truth-kindly
+            text: Telling the truth kindly
             correct: true
-            feedback: Yes. Kind and true.
-            picture: qr-g01-path-straight
-          - id: a-road-to-toys
-            text: A road to toys
-            feedback: It is about living well.
-            picture: is-g01-toys
-        unsure: How should we live?
-        hint: Think of kindness and truth.
+            feedback: Yes. That is one example.
+          - id: hiding-what-happened
+            text: Hiding what happened
+            feedback: Truth is the good way.
+        unsure: Which one is honest and kind?
+        hint: Think of Noor and the cup.
         retry:
-          prompt: Sami wants to share. Is that part of a good way?
+          prompt: Is the straight path a real street?
           options:
-            - id: no-it-is-noisy
-              text: No, it is noisy
-              feedback: Sharing is a good act.
-              picture: is-g01-drum
-            - id: no-it-stops
-              text: No, it stops
-              feedback: Sharing is a good act.
-              picture: qr-g01-path-blocked
-            - id: yes-it-is
-              text: Yes, it is
+            - id: yes-it-is-by-a-shop
+              text: Yes, it is by a shop
+              feedback: It is not a street.
+            - id: yes-it-has-no-bends
+              text: Yes, it has no bends
+              feedback: It is not a real road.
+            - id: no-it-means-allah-s-guidance
+              text: No, it means Allah's guidance
               correct: true
-              feedback: Yes. Sharing is good.
-              picture: qr-g01-path-straight
+              feedback: Yes. It means His way.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Walk a straight line with a grown-up.
+        prompt: "Trace a path with your finger. Say: guide us."
         criteria:
-          - I chose the straight path.
-          - I said what we ask.
+          - I heard the request.
+          - I named one good act.
 recall:
   - id: qr-g01.u4.l3.r1
-    q: What path do we ask for?
-    a: The straight path.
+    q: What do we ask?
+    a: Guide us.
   - id: qr-g01.u4.l3.r2
-    q: What does it mean?
-    a: The good way to live.
+    q: Name one good act.
+    a: Telling the truth.
 paper:
   title: On paper
-  text: Draw a straight path.
+  text: Draw a path and one kind act.
 band: 1-2
-adult_note: Walk a straight line with tape if you can.
+adult_note: The straight path is guidance, not a real road. Honesty and kindness are examples.

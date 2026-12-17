@@ -9,7 +9,7 @@ lessons:
   - hd-g01.u1.l2
   - hd-g01.u1.l3
   - hd-g01.u1.l4
-likely_error: I can change it when I tell it.
+likely_error: Some think a changed message is the same.
 repair: Say what you heard. Ask if you are not sure.
 summary_points:
   - People heard Prophet Muhammad teach.
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Sit with a grown-up and three toys. Whisper a short message to each toy.
+          text: Sit with a grown-up. Take turns saying one short, happy sentence.
         - type: figure
           asset: hd-g01-news-steps
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Say the message again. Did it stay the same?
+          text: Check together. Did any word change?
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -67,7 +67,7 @@ checks:
           - id: hearing
             text: Hearing
             correct: true
-            feedback: Yes.
+            feedback: Yes. Hearing comes before we can tell.
             picture: is-g01-speech-bubble
           - id: sleeping
             text: Sleeping
@@ -89,7 +89,7 @@ checks:
           - id: someone-living-near
             text: Someone living near
             correct: true
-            feedback: Yes.
+            feedback: Yes. A neighbour is a person living near.
             picture: hd-g01-two-houses
           - id: a-spoon
             text: A spoon
@@ -112,7 +112,7 @@ checks:
           - id: those-not-there
             text: Those not there
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report asks listeners to pass it on.
             picture: hd-g01-news-steps
           - id: only-toys
             text: Only toys
@@ -134,7 +134,7 @@ checks:
           - id: with-care
             text: With care
             correct: true
-            feedback: Yes.
+            feedback: Yes. Care helps the rule stay the same.
             picture: is-g01-heart-card
           - id: with-shouting
             text: With shouting
@@ -149,14 +149,14 @@ checks:
       - id: hd-g01.u1.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Sami missed story time. What can Lina do?"
+        rationale: "Lesson mixed of this unit: Sami missed a happy story. What can Lina do?"
         type: choice
-        prompt: Sami missed story time. What can Lina do?
+        prompt: Sami missed a happy story. What can Lina do?
         options:
           - id: tell-him-kindly
             text: Tell him kindly
             correct: true
-            feedback: Yes.
+            feedback: Yes. Telling him shares the happy story.
             picture: is-g01-speech-bubble
           - id: keep-it-hidden
             text: Keep it hidden
@@ -182,7 +182,7 @@ checks:
           - id: remember
             text: Remember
             correct: true
-            feedback: Yes.
+            feedback: Yes. Remembering keeps the words for telling.
             picture: hd-g01-news-steps
           - id: forget
             text: Forget
@@ -204,7 +204,7 @@ checks:
           - id: news-they-heard
             text: News they heard
             correct: true
-            feedback: Yes.
+            feedback: Yes. The neighbours brought back news they learned.
             picture: is-g01-speech-bubble
           - id: old-shoes
             text: Old shoes
@@ -227,7 +227,7 @@ checks:
           - id: pass-words-on
             text: Pass words on
             correct: true
-            feedback: Yes.
+            feedback: Yes. The speech asked listeners to pass it on.
             picture: hd-g01-news-steps
           - id: kicking-balls
             text: Kicking balls
@@ -249,7 +249,7 @@ checks:
           - id: ask
             text: Ask
             correct: true
-            feedback: Yes.
+            feedback: Yes. Asking helps him get it right.
             picture: is-g01-speech-bubble
           - id: make-it-up
             text: Make it up
@@ -264,22 +264,22 @@ checks:
       - id: hd-g01.u1.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Gran says: feed the cat. What now?"
+        rationale: "Lesson mixed of this unit: Gran says: tell Dad the cat ate."
         type: choice
-        prompt: "Gran says: feed the cat. What now?"
+        prompt: "Gran says: tell Dad the cat ate."
         options:
-          - id: pass-on-the-words
-            text: Pass on the words
+          - id: say-the-cat-ate
+            text: "Say: the cat ate"
             correct: true
-            feedback: Yes.
+            feedback: Yes. Those are the words Gran said.
             picture: is-g01-cat-bowl
-          - id: change-the-words
-            text: Change the words
-            feedback: Keep her words.
-            picture: is-g01-paint
+          - id: say-the-cat-slept
+            text: "Say: the cat slept"
+            feedback: Gran said the cat ate.
+            picture: is-g01-bed
           - id: say-nothing
             text: Say nothing
-            feedback: Others need to hear.
+            feedback: Dad would not hear the news.
             picture: is-g01-closed-door
         unsure: How do we tell carefully?
         hint: Keep her words.

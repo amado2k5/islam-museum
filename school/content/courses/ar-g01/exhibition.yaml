@@ -1,44 +1,44 @@
 id: ar-g01.exhibition
 title: My letter museum
-minutes: 20
-intro: Make three small things to show. A letter, a place and a greeting. Tell a grown-up about each.
+minutes: 10
+intro: Choose one letter and one greeting. Show them to a grown-up.
 steps:
-  - title: Choose three cards.
-    text: Pick a letter card. Pick a place card. Pick a story card.
-  - title: Draw them.
-    text: Draw a big letter. Add its dots.
+  - title: Choose a letter.
+    text: Pick one letter card you know.
+  - title: Draw it.
+    text: Draw your letter. Add dots only if it has them.
   - title: Show and greet.
-    text: Show your picture. Greet your visitor and say the letter.
+    text: Point to your letter. Say or show hello.
 cards:
   sources:
     - id: src-letters
       label: The letters
       ref: w:thatcher-arabic-grammar
       prompt: Which letter will you show?
-    - id: src-greet
-      label: The greeting
+    - id: src-peace
+      label: Peace greeting
       ref: w:thatcher-arabic-grammar
-      prompt: Which greeting will you say?
-    - id: src-read
-      label: Read
-      ref: q:96:1
-      prompt: What does this verse ask us to do?
-    - id: src-door
-      label: At the door
-      ref: q:24:27
-      prompt: Who do we greet at a home?
+      prompt: Will you say or show hello?
+    - id: src-morning
+      label: Morning greeting
+      ref: w:wiktionary-arabic
+      prompt: Would you like to try good morning?
+    - id: src-reply
+      label: The reply
+      ref: w:wiktionary-arabic
+      prompt: Would you like to reply?
   places:
     - id: place-table
       label: A table
-      prompt: Lay your letter cards here.
+      prompt: Lay your letter card here.
       caution: Any clean flat place will do.
-    - id: place-door
-      label: A door
-      prompt: Greet a visitor here.
-      caution: Only open a door with your grown-up.
+    - id: place-floor
+      label: A rug
+      prompt: Sit and show your card.
+      caution: Sit near your grown-up.
     - id: place-shelf
       label: A shelf
-      prompt: Show your letter picture here.
+      prompt: Stand your letter picture here.
       caution: A grown-up helps if it is high.
   cases:
     - id: case-boat
@@ -52,7 +52,7 @@ cards:
       prompt: You wake and see a grown-up.
     - id: case-hard
       label: A hard sound
-      prompt: One letter is hard to say.
+      prompt: You would rather listen today.
 example:
   theme: Hello letters
   source: The grammar book lists the letter ba.
@@ -61,29 +61,29 @@ example:
   link: I show my letter and then greet.
 models:
   - level: clear
-    label: This is ba. It has one dot below. Hello!
-    comment: It names the letter and its dot.
+    label: Point to {w:letter-ba}. Say ba with help.
+    comment: It shows one letter.
   - level: strong
-    label: This is ba, not ta. Its one dot is below. Peace be on you.
-    comment: It tells two letters apart and greets.
+    label: Show its dot below. Then say {w:salam}.
+    comment: It shows where the dot sits and greets.
 rubric:
   - criterion: Letter
-    look: I named no letter.
-    clear: I named one letter.
-    strong: I said how it differs from another.
+    look: I looked at the cards.
+    clear: I showed a letter.
+    strong: I showed how two letters differ.
   - criterion: Dots
-    look: I missed the dots.
-    clear: I counted the dots.
-    strong: I said where the dots sit.
+    look: I looked with help.
+    clear: I counted dots, or said none.
+    strong: I showed where the dots sit.
   - criterion: Greeting
-    look: I did not greet.
-    clear: I tried a greeting.
-    strong: I greeted and answered.
+    look: I listened to a greeting.
+    clear: I said or showed hello.
+    strong: I greeted and replied.
   - criterion: Care
-    look: I rushed.
-    clear: I took care.
-    strong: I tried one hard sound again.
-paper: Fold a paper in three. Draw a letter, a door and a sun.
+    look: I took a break.
+    clear: I chose how to practise.
+    strong: I asked for help when stuck.
+paper: Use one sheet. Draw your letter. Draw two speech bubbles.
 updated: 2026-12-16
 review:
   status: draft

@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "A friend has a full basket. Sami asks: can I help? They hold it together. Now it is easier. Long ago, riding animals carried bags. Helping lift a bag was a gift. It still is today."
+        text: "A friend has a full basket. Sami asks: can I help? They hold it together. Now it is easier. Heavy or hot? He calls a grown-up. Long ago, people helped load riding animals. Helping like that counts as charity."
       - type: gloss
         term: help
       - type: source
         ref: h:bukhari-2989
-        teach: A report says Prophet Muhammad taught this. Helping someone lift is a gift.
+        teach: A report says Prophet Muhammad taught this. Helping with a load is charity.
       - type: example
-        title: Watch how Sami helps
+        title: Hear how Sami helps
         setup: A friend has two bags.
         moves:
           - label: Ask
@@ -114,8 +114,8 @@ steps:
         retry:
           prompt: Gran carries shopping. What can you do?
           options:
-            - id: carry-a-light-item
-              text: Carry a light item
+            - id: carry-one-apple
+              text: Carry one apple
               correct: true
               feedback: Yes. A kind help.
               picture: is-g01-apple
@@ -146,6 +146,6 @@ recall:
     a: Can I help?
 paper:
   title: On paper
-  text: Draw two friends' basket.
+  text: Show two friends carrying one basket.
 band: 1-2
-adult_note: Only let your child lift light things.
+adult_note: Only light, cool things chosen by you. Asking a grown-up to help also counts.

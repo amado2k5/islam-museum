@@ -60,7 +60,7 @@ steps:
         ref: h:bukhari-89
         teach: A report says two neighbours shared news. They heard Prophet Muhammad.
       - type: example
-        title: Watch how they take turns
+        title: Hear how they take turns
         setup: Two neighbours want to learn.
         moves:
           - label: One day
@@ -114,8 +114,8 @@ steps:
         retry:
           prompt: Maya learns a song. Who can she tell?
           options:
-            - id: a-friend-nearby
-              text: A friend nearby
+            - id: a-friend-beside-her
+              text: A friend beside her
               correct: true
               feedback: Yes. A friend can hear it.
               picture: hd-g01-two-houses
@@ -133,9 +133,9 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Point to a home near you. Or draw one.
+        prompt: Point to a door in the picture.
         criteria:
-          - I named a neighbour or drew one.
+          - I showed who lives near.
           - I said how news is shared.
 recall:
   - id: hd-g01.u1.l2.r1
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw two homes side by side.
 band: 1-2
-adult_note: Talk about someone who lives near you.
+adult_note: Umar and his neighbour took turns. They shared what they learned and saw. No real names or homes are needed.

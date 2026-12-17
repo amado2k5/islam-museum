@@ -2,8 +2,8 @@ id: ih-g01.u1.l4
 unit: ih-g01.u1
 number: 4
 slug: my-own-day
-title: My own day
-question: Can I tell my own day?
+title: Noor's day
+question: Can I tell a day in order?
 outcome:
   id: ih-g01.u1.o4
   can: say first and then about a day
@@ -25,42 +25,39 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Noor draws her day in small boxes.
+        text: Noor tells her day.
       - type: figure
         asset: ih-g01-my-day
       - type: choice
         id: predict
         evidence: predict
-        prompt: What comes first in a day?
+        prompt: Noor wakes, eats, then plays. What was first?
         options:
-          - id: morning-light
-            text: Morning light
+          - id: she-woke-up
+            text: She woke up
             correct: true
-            feedback: Yes. Morning comes first.
-            picture: is-g01-window-morning
-          - id: a-dark-sky
-            text: A dark sky
-            feedback: Dark sky comes at night.
-            picture: ih-g01-night-sky
-          - id: a-soft-pillow
-            text: A soft pillow
-            feedback: Pillows come at bedtime.
-            picture: is-g01-pillow
-        unsure: Think of the sun.
-        hint: When do we wake?
+            feedback: Yes. Noor's day began with waking.
+          - id: she-ate
+            text: She ate
+            feedback: Eating came second.
+          - id: she-played
+            text: She played
+            feedback: Play came third.
+        unsure: What did Noor do first?
+        hint: Listen to the start.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Noor wakes up first. Then she eats breakfast. Then she plays in the garden. After that she rests. Last she sleeps. You can tell a day like that. Use first and then. Count her parts on your fingers.
+        text: Noor wakes up first. Then she eats breakfast. Then she plays in the garden. Last, she goes to sleep. This is Noor's day. Your day may be different. Use first and then. Then tell one part of yours.
       - type: gloss
         term: then
       - type: text
         text: A story is easier with first and then.
       - type: more
         title: For the grown-up
-        text: This comes from the museum records.
+        text: The children and scene here are made up.
         source: w:museum-records
       - type: example
         title: Watch how Noor tells
@@ -77,78 +74,75 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which comes at the end of a day?
+        prompt: What did Noor do at the end?
         options:
           - id: sleep
             text: Sleep
             correct: true
-            feedback: Yes. Sleep comes at the end.
+            feedback: Yes. Noor's day ended with sleep.
             picture: is-g01-bed
-          - id: breakfast
-            text: Breakfast
-            feedback: Breakfast is near the start.
+          - id: eat-breakfast
+            text: Eat breakfast
+            feedback: Breakfast was near the start.
             picture: is-g01-table-food
-          - id: waking-up
-            text: Waking up
-            feedback: Waking is at the start.
+          - id: wake-up
+            text: Wake up
+            feedback: Waking was at the start.
             picture: is-g01-window-morning
-        unsure: What do you do at night?
-        hint: The sky is dark.
+        unsure: What did she do last?
+        hint: Think of the end.
       - type: choice
         id: own
         evidence: independent
-        prompt: First Rami wakes. Then what?
+        prompt: After Noor woke up, what did she do?
         options:
-          - id: he-eats
-            text: He eats
+          - id: she-ate-breakfast
+            text: She ate breakfast
             correct: true
-            feedback: Yes. Eating can come next.
+            feedback: Yes. She ate after waking.
             picture: is-g01-table-food
-          - id: he-sleeps
-            text: He sleeps
-            feedback: He just woke up.
+          - id: she-went-to-sleep
+            text: She went to sleep
+            feedback: Sleep came at the end.
             picture: is-g01-bed
-          - id: it-is-night
-            text: It is night
-            feedback: It is morning.
-            picture: ih-g01-night-sky
-        unsure: What did Noor do next?
-        hint: He is hungry.
+          - id: she-played-ball
+            text: She played ball
+            feedback: Play came after breakfast.
+            picture: is-g01-ball
+        unsure: What came second?
+        hint: Say the start again.
         retry:
-          prompt: Which sentence has the right order?
+          prompt: Which tells Noor's day in order?
           options:
-            - id: wake-then-eat-then-play
-              text: Wake, then eat, then play
+            - id: wake-eat-play
+              text: Wake, eat, play
               correct: true
-              feedback: Yes. That is a good order.
-              picture: ih-g01-order-morning
-            - id: sleep-then-wake-then-night
-              text: Sleep, then wake, then night
-              feedback: Try saying it again slowly.
-              picture: is-g01-bed
-            - id: play-then-wake-up
-              text: Play, then wake up
-              feedback: We wake before we play.
-              picture: is-g01-toys
+              feedback: Yes. That is how she told it.
+            - id: eat-play-wake
+              text: Eat, play, wake
+              feedback: Noor woke up before eating.
+            - id: play-wake-eat
+              text: Play, wake, eat
+              feedback: Noor woke up before playing.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell a grown-up your day with first and then.
+        prompt: Tell a short day with first and then.
         criteria:
           - I said first.
           - I said then.
 recall:
   - id: ih-g01.u1.l4.r1
-    q: Which word starts a story?
+    q: Which word shows the first thing?
     a: First.
   - id: ih-g01.u1.l4.r2
-    q: Which word comes next?
+    q: Which word shows what comes next?
     a: Then.
 paper:
   title: On paper
   text: Draw two boxes. Show first and then.
 band: 1-2
-adult_note: Let your child choose a made-up or real day.
+adult_note: Let your child tell any day. No answer is wrong.

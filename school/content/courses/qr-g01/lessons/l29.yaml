@@ -2,11 +2,11 @@ id: qr-g01.u8.l1
 unit: qr-g01.u8
 number: 29
 slug: hear-praise
-title: I hear praise
-question: I hear praise. Which card?
+title: Praise or asking?
+question: Is it praise or asking?
 outcome:
   id: qr-g01.u8.o1
-  can: match heard praise to the praise card
+  can: tell praise from asking in new lines
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,57 +16,58 @@ review:
 terms:
   - id: praise
     term: praise
-    plain: saying how great and good someone is
+    plain: saying how wonderful and great Allah is
 sources:
   - q:1:2
+  - q:1:4
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: Lina has three cards in front.
+        text: Lina has three theme cards.
       - type: figure
         asset: qr-g01-card-praise
       - type: choice
         id: predict
         evidence: predict
-        prompt: Lina hears praise. Which card?
+        prompt: Guess. Allah cares for everything. Which card?
         options:
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-          - id: the-one-card
-            text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
+            feedback: Nothing is asked.
+          - id: no-card
+            text: No card
+            feedback: It praises Him.
           - id: the-praise-card
             text: The praise card
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
-        unsure: Is something being asked?
-        hint: Think of a glad sunrise.
+            feedback: Yes. It praises.
+        unsure: It is okay not to know yet.
+        hint: Does it ask for something?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Gran reads in a calm voice. All praise is for Allah. Lina listens to every word. Nothing is asked here. It tells how great Allah is. She taps the praise card. Gran smiles. Gran can read it again. Listening twice is good.
+        text: Gran reads mixed lines. Some are from al-Fatihah. Some are our own words. Lina listens to each to the end. She asks herself a question. Is something wanted? If not, it may be praise.
       - type: gloss
         term: praise
       - type: source
         ref: q:1:2
         teach: All praise is for Allah, Lord of all worlds.
+      - type: source
+        ref: q:1:4
+        teach: He is in charge of the Day of Judgement.
       - type: example
         title: Watch how Lina matches
         setup: Three cards lie down.
         moves:
           - label: Hear
-            text: Praise words.
-          - label: Tap
-            text: The praise card.
+            text: Lina hears the whole line.
+          - label: Think
+            text: Is anything wanted here?
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +75,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: All praise is for Allah. Which card?
+        prompt: "Gran says: how great Allah is! Which card?"
         options:
           - id: the-praise-card
             text: The praise card
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
+            feedback: Yes. Our own praise words.
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-        unsure: Is it a request?
-        hint: Listen for praise.
+            feedback: Nothing is asked.
+          - id: the-one-card
+            text: The One card
+            feedback: It is mostly praise.
+        unsure: It says how great.
+        hint: Is it a request?
       - type: choice
         id: own
         evidence: independent
-        prompt: How great Allah is! Which card?
+        prompt: "Gran says: please keep us safe. Which card?"
         options:
+          - id: the-one-card
+            text: The One card
+            feedback: This line asks.
+            picture: qr-g01-card-one
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
+            correct: true
+            feedback: Yes. It asks.
             picture: qr-g01-card-ask
           - id: the-praise-card
             text: The praise card
-            correct: true
-            feedback: Yes. That card shows praise.
+            feedback: This line asks.
             picture: qr-g01-card-praise
-          - id: the-one-card
-            text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
-        unsure: Does it ask for anything?
-        hint: It tells something good.
+        unsure: Listen for please.
+        hint: Is something wanted?
         retry:
-          prompt: Lord of all the worlds. Which card?
+          prompt: He is in charge of Judgement Day. Which card?
           options:
             - id: the-asking-card
               text: The asking card
-              feedback: That card is for asking.
-              picture: qr-g01-card-ask
-            - id: a-card-of-many-dots
-              text: A card of many dots
-              feedback: Many dots do not match this.
-              picture: qr-g01-card-many
+              feedback: Nothing is asked.
+            - id: a-toy-card
+              text: A toy card
+              feedback: It is about Allah.
             - id: the-praise-card
               text: The praise card
               correct: true
-              feedback: Yes. That card shows praise.
-              picture: qr-g01-card-praise
+              feedback: Yes. It tells of Him.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tap your praise card when you hear praise.
+        prompt: Point to a card after each line.
         criteria:
-          - I listened.
-          - I chose the praise card.
+          - I listened to the end.
+          - I chose or asked.
 recall:
   - id: qr-g01.u8.l1.r1
-    q: Which card for praise?
-    a: The praise card.
+    q: How do you know a request?
+    a: Something is wanted.
   - id: qr-g01.u8.l1.r2
     q: Whom do we praise?
     a: Allah.
 paper:
   title: On paper
-  text: Draw a sunrise.
+  text: Draw or tell a praise.
 band: 1-2
-adult_note: Read the line, wait, then let them point.
+adult_note: Mix praise and request lines. Do not read the source name first.

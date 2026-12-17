@@ -3,10 +3,10 @@ unit: ih-g01.u7
 number: 28
 slug: why-welcome-is-kind
 title: Welcome is kind
-question: Why is welcome kind?
+question: How can a welcome help?
 outcome:
   id: ih-g01.u7.o4
-  can: pick a welcome and say why
+  can: pick a safe way to welcome
 minutes: 6
 updated: 2026-12-16
 review:
@@ -19,13 +19,14 @@ terms:
     plain: gentle and helpful to others
 sources:
   - q:59:9
+  - w:museum-records
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: A new child stands at a door.
+        text: A new child joins the class.
       - type: figure
         asset: ih-g01-welcome-children
       - type: choice
@@ -33,27 +34,27 @@ steps:
         evidence: predict
         prompt: How might a new child feel?
         options:
-          - id: a-bit-shy
-            text: A bit shy
+          - id: many-ways-are-possible
+            text: Many ways are possible
             correct: true
-            feedback: Yes. New places can feel strange.
-            picture: is-g01-closed-door
-          - id: like-a-stone
-            text: Like a stone
-            feedback: A child is not a stone.
-            picture: is-g01-stone
-          - id: very-hungry-for-toys
-            text: Very hungry for toys
-            feedback: Think of how new feels.
-            picture: is-g01-toys
-        unsure: Think of a first day.
-        hint: Have you been new somewhere?
+            feedback: Yes. Shy, glad or something else.
+          - id: always-shy
+            text: Always shy
+            feedback: Some feel glad or calm.
+          - id: never-anything
+            text: Never anything
+            feedback: Everyone can have feelings.
+        unsure: Think of your first day.
+        hint: Do all people feel alike?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Being new can feel shy. A welcome helps. A smile can help. A turn to play can help. A welcome is a kind gift. People new to us need it. Point to the open door. Smile as you point.
+        text: Being new can feel many ways. A welcome can help. You can wave or say hello. You can show where to sit. Your teacher or grown-up can help. A new child may want quiet.
+      - type: safety
+        title: Stay safe
+        text: Never go with someone you do not know.
       - type: gloss
         term: kind
       - type: source
@@ -61,12 +62,16 @@ steps:
         teach: The verse praises love for those who came.
       - type: example
         title: Watch how Sami welcomes
-        setup: A new neighbour arrives.
+        setup: A new child joins his class.
         moves:
           - label: See
-            text: Sami sees someone new.
-          - label: Give
-            text: He offers a smile.
+            text: Sami asks his teacher.
+          - label: Help
+            text: He shows where to sit.
+      - type: more
+        title: For the grown-up
+        text: Museum records support the history in this lesson.
+        source: w:museum-records
   - id: try
     title: Try
     minutes: 2
@@ -76,76 +81,70 @@ steps:
         evidence: guided
         prompt: Which is a welcome?
         options:
-          - id: a-smile-and-hello
-            text: A smile and hello
+          - id: a-friendly-wave
+            text: A friendly wave
             correct: true
-            feedback: Yes. That welcomes.
-            picture: ih-g01-welcome-children
+            feedback: Yes. A wave can say welcome.
+          - id: taking-their-bag
+            text: Taking their bag
+            feedback: We do not take their things.
           - id: turning-away
             text: Turning away
-            feedback: That is not welcome.
-            picture: is-g01-closed-door
-          - id: grabbing-their-bag
-            text: Grabbing their bag
-            feedback: That is not welcome.
-            picture: is-g01-broken-cup
-        unsure: What would you like?
-        hint: Think of being kind.
+            feedback: That may feel lonely.
+        unsure: What would help you?
+        hint: Which is friendly?
       - type: choice
         id: own
         evidence: independent
-        prompt: Who can get a welcome?
+        prompt: A new child cannot find a seat. What helps?
         options:
-          - id: people-new-to-us-too
-            text: People new to us too
+          - id: show-them-a-seat
+            text: Show them a seat
             correct: true
-            feedback: Yes. New people too.
-            picture: ih-g01-open-door
-          - id: only-old-friends
-            text: Only old friends
-            feedback: New people can be welcomed.
-            picture: is-g01-two-cups
-          - id: only-toys
-            text: Only toys
-            feedback: Welcome is for people.
-            picture: is-g01-toys
-        unsure: Were they new?
-        hint: Think of the travellers.
+            feedback: Yes. That helps them join.
+            picture: is-g01-table
+          - id: take-all-the-seats
+            text: Take all the seats
+            feedback: Then there is no room.
+            picture: is-g01-shelf
+          - id: bang-a-drum
+            text: Bang a drum
+            feedback: Noise does not find a seat.
+            picture: is-g01-drum
+        unsure: Think of Sami.
+        hint: What do they need?
         retry:
-          prompt: A new child cannot find a chair. What helps?
+          prompt: The new child wants quiet. What is kind?
           options:
-            - id: offer-a-seat
-              text: Offer a seat
+            - id: give-them-some-space
+              text: Give them some space
               correct: true
-              feedback: Yes. That is kind.
-              picture: is-g01-table
-            - id: sit-on-two
-              text: Sit on two
-              feedback: That does not help.
-              picture: is-g01-shelf
-            - id: laugh
-              text: Laugh
-              feedback: Laughing is not kind.
-              picture: is-g01-drum
+              feedback: Yes. Space can be kind too.
+            - id: shout-hello
+              text: Shout hello
+              feedback: Shouting may upset them.
+            - id: pull-them-to-play
+              text: Pull them to play
+              feedback: We do not pull people.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell one way to welcome someone.
+        prompt: Show one way to welcome a classmate.
         criteria:
           - I picked a welcome.
-          - I said why it helps.
+          - I said how it helps.
 recall:
   - id: ih-g01.u7.l4.r1
-    q: Why is welcome kind?
-    a: It helps new people.
-  - id: ih-g01.u7.l4.r2
     q: Name one welcome.
-    a: A smile and a hello.
+    a: A wave or a hello.
+  - id: ih-g01.u7.l4.r2
+    q: Who can help you welcome?
+    a: A teacher or grown-up.
 paper:
   title: On paper
-  text: Draw a smile and an open door.
+  text: Draw a wave.
 band: 1-2
-adult_note: Ask what helps when someone is new.
+adult_note: All feelings are fine. A wave or nod is a welcome too.

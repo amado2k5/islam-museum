@@ -6,7 +6,7 @@ title: Where can we greet?
 question: Where can we greet?
 outcome:
   id: hd-g01.u4.o4
-  can: sort safe places to greet
+  can: choose who helps us greet
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: safe
-    term: safe
-    plain: free from harm
+  - id: trusted
+    term: trusted
+    plain: someone your family says can help
 sources:
   - h:bukhari-12
 steps:
@@ -36,7 +36,7 @@ steps:
           - id: at-school
             text: At school
             correct: true
-            feedback: Yes. With a grown-up near.
+            feedback: Yes. With a teacher near.
             picture: is-g01-book
           - id: alone-in-the-road
             text: Alone in the road
@@ -53,20 +53,20 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: We can greet at home. We can greet at school. We can greet at a shop. A grown-up is with us. In the road, we hold hands. We do not go off alone.
+        text: We can greet at home or school. We can greet at a shop. A trusted grown-up is near. Feel unsure? You need not greet. Step away and tell your grown-up. We do not go off with strangers.
       - type: gloss
-        term: safe
+        term: trusted
       - type: source
         ref: h:bukhari-12
         teach: A report says Prophet Muhammad taught this. Greet those you know and others.
       - type: example
-        title: Watch how Maya sorts
-        setup: She thinks about places.
+        title: Hear how Maya chooses
+        setup: A new person says hello.
         moves:
-          - label: Home
-            text: "Home, with Gran near: yes."
-          - label: Alone
-            text: "Alone in the road: no."
+          - label: Look
+            text: She looks for her teacher.
+          - label: Choose
+            text: She waves beside her teacher.
   - id: try
     title: Try
     minutes: 2
@@ -74,23 +74,23 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which place is safe?
+        prompt: Who helps Maya with someone new?
         options:
-          - id: home-with-gran
-            text: Home with Gran
+          - id: her-trusted-grown-up
+            text: Her trusted grown-up
             correct: true
-            feedback: Yes. Gran is there.
+            feedback: Yes. She can ask them.
             picture: hd-g01-two-houses
-          - id: alone-far-away
-            text: Alone far away
-            feedback: Stay near a grown-up.
+          - id: a-toy-bus
+            text: A toy bus
+            feedback: A toy cannot help her.
             picture: is-g01-bus
-          - id: alone-at-night
-            text: Alone at night
-            feedback: Stay near a grown-up.
+          - id: the-moon
+            text: The moon
+            feedback: The moon cannot help her.
             picture: is-g01-moon-night
-        unsure: Where is Gran?
-        hint: Who is beside you?
+        unsure: Who came with her?
+        hint: Think of who cares for her.
       - type: choice
         id: own
         evidence: independent
@@ -133,19 +133,19 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Name one safe place to greet.
+        prompt: Show who helps you greet.
         criteria:
-          - I named a safe place.
-          - I said who is with me.
+          - I showed who can help.
+          - I know I can say no.
 recall:
   - id: hd-g01.u4.l4.r1
-    q: Where can we greet?
-    a: At home or school, safely.
+    q: Who can help?
+    a: A trusted grown-up.
   - id: hd-g01.u4.l4.r2
-    q: Who stays near?
-    a: A grown-up.
+    q: Feel unsure?
+    a: Step away and tell.
 paper:
   title: On paper
-  text: Draw a safe place and a greeting.
+  text: Point to a helper in a picture.
 band: 1-2
-adult_note: Always greet new people together.
+adult_note: No place is always safe. Agree who to go to. Your child may say no or step away.

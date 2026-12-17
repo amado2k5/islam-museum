@@ -2,11 +2,11 @@ id: qr-g01.u1.l2
 unit: qr-g01.u1
 number: 2
 slug: ears-listen
-title: Ears first
-question: What do our ears do?
+title: Paying attention
+question: How do we pay attention?
 outcome:
   id: qr-g01.u1.o2
-  can: choose listening over talking
+  can: show how I pay attention
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: listen
     term: listen
-    plain: use your ears and stay quiet
+    plain: pay attention to words or sounds
 sources:
   - q:7:204
 steps:
@@ -27,33 +27,30 @@ steps:
       - type: story
         text: Grandpa begins to read. Rami wants to chat.
       - type: figure
-        asset: qr-g01-talk-bubbles
+        asset: qr-g01-book-stand
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Rami do?
+        prompt: Guess. What could Rami do with his story?
         options:
-          - id: bounce-a-ball
-            text: Bounce a ball
-            feedback: Ball play can wait.
-            picture: is-g01-ball
-          - id: stay-quiet-and-listen
-            text: Stay quiet and listen
+          - id: sing-a-loud-song
+            text: Sing a loud song
+            feedback: Then nobody can hear well.
+          - id: save-it-for-a-pause
+            text: Save it for a pause
             correct: true
-            feedback: Yes. Quiet ears catch the words.
-            picture: qr-g01-quiet-corner
-          - id: talking-a-lot
-            text: Talking a lot
-            feedback: Talking covers the words.
-            picture: qr-g01-talk-bubbles
-        unsure: What helps us catch every word?
-        hint: Think about Grandpa's voice.
+            feedback: Yes. He can tell it soon.
+          - id: tell-it-over-the-reading
+            text: Tell it over the reading
+            feedback: Then the words are hard to hear.
+        unsure: It is okay not to know yet.
+        hint: Grandpa is reading now.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Rami has a lot to say. Grandpa opens his mouth to read. Rami waits. He does not talk over him. His ears are busy. He hears each word. After the reading, he can talk. Then Grandpa asks for his story. Now it is Rami's turn.
+        text: Grandpa reads. Rami pays attention. He keeps his funny story for later. He holds his soft toy. That helps him. If he needed help, he would say so. Safety and the toilet never wait.
       - type: gloss
         term: listen
       - type: source
@@ -64,9 +61,9 @@ steps:
         setup: Rami has a funny story.
         moves:
           - label: Wait
-            text: He keeps it for later.
-          - label: Hear
-            text: His ears take in the reading.
+            text: He saves it for a pause.
+          - label: Attend
+            text: He pays attention to Grandpa.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: While the Qur'an is read, what helps?
+        prompt: What helps Rami hear the reading?
         options:
-          - id: talking-a-lot
-            text: Talking a lot
-            feedback: Talking covers the words.
-            picture: qr-g01-talk-bubbles
-          - id: beat-a-drum
-            text: Beat a drum
-            feedback: A drum is too noisy here.
-            picture: is-g01-drum
-          - id: stay-quiet-and-listen
-            text: Stay quiet and listen
+          - id: talking-at-the-same-time
+            text: Talking at the same time
+            feedback: Talk covers the words.
+          - id: banging-a-drum
+            text: Banging a drum
+            feedback: A drum is too loud.
+          - id: saving-his-chat-for-later
+            text: Saving his chat for later
             correct: true
-            feedback: Yes. Quiet ears catch the words.
-            picture: qr-g01-quiet-corner
-        unsure: Think of Rami.
-        hint: Which one lets the reading be heard?
+            feedback: Yes. His story can wait.
+        unsure: Who is speaking now?
+        hint: Think of Grandpa's voice.
       - type: choice
         id: own
         evidence: independent
-        prompt: Maya has a question during the reading. What now?
+        prompt: Maya feels unwell during a reading. What now?
         options:
-          - id: wait-then-ask
-            text: Wait, then ask
+          - id: tell-a-grown-up-right-away
+            text: Tell a grown-up right away
             correct: true
-            feedback: Yes. Her question can wait.
-            picture: qr-g01-quiet-corner
-          - id: shout-it-now
-            text: Shout it now
-            feedback: Shouting covers the reading.
-            picture: qr-g01-loud-radio
-          - id: leave-with-a-ball
-            text: Leave with a ball
-            feedback: She would miss the words.
-            picture: is-g01-ball
-        unsure: What did Rami do?
-        hint: Can a question wait?
+            feedback: Yes. Help never waits.
+          - id: stay-silent-until-the-end
+            text: Stay silent until the end
+            feedback: No. Tell someone at once.
+          - id: hide-and-say-nothing
+            text: Hide and say nothing
+            feedback: A grown-up wants to help you.
+        unsure: Think of safety first.
+        hint: Is this an urgent need?
         retry:
-          prompt: Noor hears reading begin. What can she do?
+          prompt: Noor has a question about the story. When?
           options:
-            - id: talking-a-lot
-              text: Talking a lot
-              feedback: Talking covers the words.
-              picture: qr-g01-talk-bubbles
-            - id: stay-quiet-and-listen
-              text: Stay quiet and listen
+            - id: never-at-all
+              text: Never at all
+              feedback: Questions are welcome at a pause.
+            - id: at-a-pause
+              text: At a pause
               correct: true
-              feedback: Yes. Quiet ears catch the words.
-              picture: qr-g01-quiet-corner
-            - id: bounce-a-ball
-              text: Bounce a ball
-              feedback: Ball play can wait.
-              picture: is-g01-ball
+              feedback: Yes. A pause is a good time.
+            - id: right-over-the-reading
+              text: Right over the reading
+              feedback: The reader may not be heard.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Close your lips. Count three sounds you hear.
+        prompt: Notice one sound or one thing you see. Tell or point.
         criteria:
-          - I stayed quiet.
-          - I named what I heard.
+          - I paid attention in my way.
+          - I know help never waits.
 recall:
   - id: qr-g01.u1.l2.r1
-    q: What do we do while it is read?
-    a: We stay quiet and listen.
+    q: When can a story question come?
+    a: At a pause.
   - id: qr-g01.u1.l2.r2
-    q: When can we talk?
-    a: After the reading.
+    q: What never waits?
+    a: Help with safety or pain.
 paper:
   title: On paper
-  text: Draw three things you heard.
+  text: Draw one thing you noticed, if you like.
 band: 1-2
-adult_note: "Play a game: talk, then stop and listen."
+adult_note: Urgent needs never wait. Questions about pain, safety or the toilet come first.

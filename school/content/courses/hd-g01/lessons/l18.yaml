@@ -53,15 +53,15 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Feeling cross happens to everyone. It is all right. Rami can be quiet a moment. He breathes slowly. In and out. Then he can find good words. Or he can stay quiet longer. A grown-up can help.
+        text: Feeling cross happens to everyone. It is all right. Rami can be quiet a moment. He breathes slowly. In and out. Then he can find good words. A grown-up can help. If someone hurts him, he tells.
       - type: gloss
         term: cross
       - type: source
         ref: h:bukhari-6018
         teach: A report says Prophet Muhammad taught this. Say good things or keep quiet.
       - type: example
-        title: Watch how Rami pauses
-        setup: His tower fell down.
+        title: Hear how Rami pauses
+        setup: His drawing tore.
         moves:
           - label: Stop
             text: Rami closes his lips.
@@ -94,10 +94,10 @@ steps:
       - type: choice
         id: own
         evidence: independent
-        prompt: Is feeling cross all right?
+        prompt: Is it all right to feel cross?
         options:
-          - id: yes-we-can-pause
-            text: Yes, we can pause
+          - id: yes-then-pause
+            text: Yes, then pause
             correct: true
             feedback: Yes. Feelings are all right.
             picture: is-g01-heart-card
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a quiet breath as a cloud.
 band: 1-2
-adult_note: Breathe together. Never scold a cross feeling.
+adult_note: Breathe together. Never scold a feeling. Quiet never means hiding hurt or worry.

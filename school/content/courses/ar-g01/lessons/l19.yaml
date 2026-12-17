@@ -16,9 +16,10 @@ review:
 terms:
   - id: ghayn
     term: ghayn
-    plain: one of the Arabic letters
+    plain: "the letter: an open curl and bowl, one dot"
 sources:
   - q:12:2
+  - w:thatcher-arabic-grammar
 steps:
   - id: home
     title: Home
@@ -40,35 +41,39 @@ steps:
             picture: ar-g01-dots-one
           - id: no-dots
             text: No dots
-            feedback: Touch each dot and count again.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-none
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ghayn}. The open curl now has a dot. One dot sits above it. A grown-up says its name aloud. English has no sound like this one. Draw its shape in the air with one finger. The Qur'an is written with Arabic letters.
+        text: Look at this new letter. It is {w:letter-ghayn}. The open curl now has a dot. One dot sits above it. A grown-up says its name aloud. It is a soft sound, far back. Just listen. You need not force it. Draw its shape in the air.
       - type: gloss
         term: ghayn
       - type: source
         ref: q:12:2
-        teach: The verse says the Qur'an is in Arabic.
+        teach: "For your grown-up: this verse names Arabic."
       - type: example
-        title: Watch how Maya finds ghayn
-        setup: Some cards lie in a row.
+        title: Maya traces
+        setup: A big card lies flat.
         moves:
-          - label: Look
-            text: Maya looks at each shape.
-          - label: Count
-            text: Maya counts the dots. One dot sits above it.
+          - label: Trace
+            text: Maya follows the shape slowly.
+          - label: Check
+            text: One dot sits above it.
           - label: Say
-            text: Maya says ghayn with a grown-up.
+            text: Maya says ghayn once.
+      - type: more
+        title: Where the letter comes from
+        text: A grammar book lists this letter.
+        source: w:thatcher-arabic-grammar
   - id: try
     title: Try
     minutes: 2
@@ -78,76 +83,76 @@ steps:
         evidence: guided
         prompt: Which card shows ghayn?
         options:
-          - id: an-open-curl-with-a-dot
-            text: An open curl with a dot
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
             correct: true
             feedback: Yes. That is {w:letter-ghayn}.
             picture: ar-g01-letter-ghayn
-          - id: an-open-curl-no-dot
-            text: An open curl, no dot
-            feedback: That shape is a different letter.
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            feedback: That is ayn. An open curl and bowl, no dot.
             picture: ar-g01-letter-ayn
-          - id: a-round-head-with-one-dot
-            text: A round head with one dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-fa
-        unsure: Say what ghayn looks like.
-        hint: Think about the dots and the shape.
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That is kha. A hook with a dot above.
+            picture: ar-g01-letter-kha
+        unsure: Look back at the first card.
+        hint: Think of an open curl. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Rami needs ghayn. Which card?
+        prompt: Where is the dot on ghayn?
         options:
-          - id: an-open-curl-with-a-dot
-            text: An open curl with a dot
+          - id: above-the-shape
+            text: Above the shape
             correct: true
-            feedback: Yes. That is {w:letter-ghayn}.
-            picture: ar-g01-letter-ghayn
-          - id: a-hook-with-a-dot-above
-            text: A hook with a dot above
-            feedback: That shape is a different letter.
+            feedback: Yes. You saw the place.
             picture: ar-g01-letter-kha
-          - id: a-loop-a-stick-and-a-dot
-            text: A loop, a stick and a dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-za-heavy
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at ghayn again.
+            picture: ar-g01-letter-ba
+          - id: inside-the-hook
+            text: Inside the hook
+            feedback: Look at ghayn again.
+            picture: ar-g01-letter-jim
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
         retry:
-          prompt: A card fell down. Which one is ghayn?
+          prompt: Which card has one dot above?
           options:
-            - id: an-open-curl-with-a-dot
-              text: An open curl with a dot
+            - id: an-open-curl-and-bowl-one-dot
+              text: An open curl and bowl, one dot
               correct: true
               feedback: Yes. That is {w:letter-ghayn}.
               picture: ar-g01-letter-ghayn
-            - id: a-round-head-with-one-dot
-              text: A round head with one dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-fa
-            - id: a-hook-with-a-dot-above
-              text: A hook with a dot above
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-kha
+            - id: an-open-curl-and-bowl-no-dot
+              text: An open curl and bowl, no dot
+              feedback: That is ayn. An open curl and bowl, no dot.
+              picture: ar-g01-letter-ayn
+            - id: a-tall-straight-line
+              text: A tall straight line
+              feedback: That is alif. A tall straight line.
+              picture: ar-g01-letter-alif
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace ghayn with your finger. Say its name aloud.
+        prompt: Draw ghayn in the air. Then point.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u5.l3.r1
     q: What does ghayn look like?
-    a: An open curl with a dot.
+    a: An open curl and bowl, one dot.
   - id: ar-g01.u5.l3.r2
     q: How does ghayn sound?
-    a: No English sound is like it.
+    a: A soft sound, far back.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ghayn}. Colour the dot gold.
+  text: Draw a big {w:letter-ghayn}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Like a soft gargle. It is the voiced partner of kha. Listening is enough.

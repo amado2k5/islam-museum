@@ -6,7 +6,7 @@ title: What makes a place
 question: What makes a place?
 outcome:
   id: ih-g01.u3.o1
-  can: point to a house, tree and road
+  can: name a place and something in it
 minutes: 6
 updated: 2026-12-16
 review:
@@ -31,36 +31,36 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which one is a house?
+        prompt: Which is a place we can be in?
         options:
-          - id: the-home-with-a-door
-            text: The home with a door
+          - id: a-garden
+            text: A garden
             correct: true
-            feedback: Yes. A house has a door.
-            picture: ih-g01-house
-          - id: the-tree
-            text: The tree
-            feedback: A tree has leaves.
-            picture: ih-g01-tree
-          - id: the-road
-            text: The road
-            feedback: A road is for walking.
-            picture: ih-g01-road
-        unsure: What has a door?
-        hint: Where do people sleep?
+            feedback: Yes. We can be in a garden.
+            picture: ih-g01-place-garden
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon is a thing.
+            picture: is-g01-spoon
+          - id: a-sock
+            text: A sock
+            feedback: A sock is a thing.
+            picture: is-g01-socks
+        unsure: Can you go inside it?
+        hint: Where can you stand?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: A place is somewhere you can be. A home is a place. A garden is a place. Places have things in them. We see houses, trees and roads. We can draw a place. Point to one place near you.
+        text: A place is somewhere we can be. A home is a place. A garden is a place. Places have things in them. A garden may have trees. A street may have houses. Name one place you like.
       - type: gloss
         term: place
       - type: text
-        text: A museum writes down places people lived.
+        text: People write about places where others lived.
       - type: more
         title: For the grown-up
-        text: This comes from the museum records.
+        text: The children and scene here are made up.
         source: w:museum-records
       - type: example
         title: Watch how Lina looks
@@ -69,7 +69,7 @@ steps:
           - label: See
             text: She sees a tree.
           - label: Name
-            text: She sees a road.
+            text: She says it is a garden.
   - id: try
     title: Try
     minutes: 2
@@ -77,78 +77,78 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which one can you walk on?
+        prompt: Which can you find in a garden?
         options:
-          - id: the-road
-            text: The road
+          - id: a-tree
+            text: A tree
             correct: true
-            feedback: Yes. A road is for going.
-            picture: ih-g01-road
-          - id: the-tree
-            text: The tree
-            feedback: We do not walk on trees.
+            feedback: Yes. Trees can grow in gardens.
             picture: ih-g01-tree
-          - id: the-house-roof
-            text: The house roof
-            feedback: Roofs are not for walking.
-            picture: ih-g01-house
-        unsure: What leads to a shop?
-        hint: Think of your feet.
+          - id: a-bus
+            text: A bus
+            feedback: A bus drives on streets.
+            picture: is-g01-bus
+          - id: a-tap-inside
+            text: A tap inside
+            feedback: That tap is in a house.
+            picture: is-g01-tap
+        unsure: Which one has leaves?
+        hint: What grows?
       - type: choice
         id: own
         evidence: independent
-        prompt: Which one has leaves?
+        prompt: Which is a place to live in?
         options:
-          - id: the-tree
-            text: The tree
+          - id: a-house
+            text: A house
             correct: true
-            feedback: Yes. A tree has leaves.
-            picture: ih-g01-tree
-          - id: the-road
-            text: The road
-            feedback: A road has no leaves.
-            picture: ih-g01-road
-          - id: the-house
-            text: The house
-            feedback: A house has walls.
+            feedback: Yes. People can live in a house.
             picture: ih-g01-house
-        unsure: What gives shade?
-        hint: Which is alive and green?
+          - id: a-tree
+            text: A tree
+            feedback: This tree is not a home.
+            picture: ih-g01-tree
+          - id: a-road
+            text: A road
+            feedback: A road takes us somewhere.
+            picture: ih-g01-road
+        unsure: Where do people sleep?
+        hint: Which has a door?
         retry:
           prompt: Which one is a place?
           options:
             - id: a-garden
               text: A garden
               correct: true
-              feedback: Yes. We can be in a garden.
+              feedback: Yes. It is somewhere to be.
               picture: ih-g01-place-garden
-            - id: a-spoon
-              text: A spoon
-              feedback: A spoon is a thing.
-              picture: is-g01-spoon
-            - id: a-sock
-              text: A sock
-              feedback: A sock is a thing.
-              picture: is-g01-socks
+            - id: a-cup
+              text: A cup
+              feedback: A cup is a thing.
+              picture: is-g01-cup
+            - id: a-shoe
+              text: A shoe
+              feedback: A shoe is a thing.
+              picture: is-g01-shoes
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Point to two places you know.
+        prompt: Name one place and one thing in it.
         criteria:
-          - I pointed to a place.
-          - I named things in it.
+          - I named a place.
+          - I named a thing in it.
 recall:
   - id: ih-g01.u3.l1.r1
     q: What is a place?
     a: Somewhere we can be.
   - id: ih-g01.u3.l1.r2
-    q: Name three things in a place.
-    a: A house, a tree, a road.
+    q: Name a place with trees.
+    a: A garden.
 paper:
   title: On paper
   text: Draw a house, a tree and a road.
 band: 1-2
-adult_note: Look out of a window and name things.
+adult_note: Look out of a window and name things together.

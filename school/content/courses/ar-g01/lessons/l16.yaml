@@ -1,12 +1,12 @@
 id: ar-g01.u4.l4
 unit: ar-g01.u4
 number: 16
-slug: meet-ta-heavy
-title: Meet heavy ta
-question: What does heavy ta look like?
+slug: meet-loop-ta
+title: Meet loop ta
+question: What does loop ta look like?
 outcome:
   id: ar-g01.u4.o4
-  can: find heavy ta and say its name
+  can: find loop ta and say its name
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: heavy-ta
-    term: heavy ta
-    plain: one of the Arabic letters
+  - id: loop-ta
+    term: loop ta
+    plain: "the letter: a loop with a tall stick"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,38 +40,38 @@ steps:
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Touch each dot and count again.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-one
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ta-heavy}. It is a loop with a tall stick. It has no dots at all. A grown-up says its name aloud. It is a heavy t, unlike English t. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-ta-heavy}. It is a loop with a tall stick. It has no dots at all. A grown-up says its name aloud. It is a deeper t sound. Draw its shape in the air.
       - type: gloss
-        term: heavy-ta
+        term: loop-ta
       - type: text
-        text: A grammar book lists heavy ta as a letter.
+        text: A grammar book lists loop ta as a letter.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Sami finds heavy ta
-        setup: Some cards lie in a row.
+        title: Sami listens and finds
+        setup: A grown-up says one name.
         moves:
-          - label: Look
-            text: Sami looks at each shape.
-          - label: Count
-            text: Sami counts the dots. It has no dots at all.
-          - label: Say
-            text: Sami says heavy ta with a grown-up.
+          - label: Listen
+            text: Sami listens for loop ta.
+          - label: Find
+            text: Sami looks across the cards.
+          - label: Point
+            text: Sami points to loop ta.
   - id: try
     title: Try
     minutes: 2
@@ -79,7 +79,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card shows heavy ta?
+        prompt: Which card shows loop ta?
         options:
           - id: a-loop-with-a-tall-stick
             text: A loop with a tall stick
@@ -88,69 +88,69 @@ steps:
             picture: ar-g01-letter-ta-heavy
           - id: a-loop-a-stick-and-a-dot
             text: A loop, a stick and a dot
-            feedback: That shape is a different letter.
+            feedback: That is loop za. A loop, a stick and a dot.
             picture: ar-g01-letter-za-heavy
-          - id: a-tall-straight-line
-            text: A tall straight line
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-alif
-        unsure: Say what heavy ta looks like.
-        hint: Think about the dots and the shape.
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That is saad. A loop and bowl, no dot.
+            picture: ar-g01-letter-sad
+        unsure: Look back at the first card.
+        hint: Think of a loop and stick. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Noor needs heavy ta. Which card?
+        prompt: Which card has no dots?
         options:
           - id: a-loop-with-a-tall-stick
             text: A loop with a tall stick
             correct: true
             feedback: Yes. That is {w:letter-ta-heavy}.
             picture: ar-g01-letter-ta-heavy
-          - id: a-loop-and-bowl-no-dot
-            text: A loop and bowl, no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-sad
-          - id: a-round-knot-with-a-tail
-            text: A round knot with a tail
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-mim
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            feedback: That is loop za. A loop, a stick and a dot.
+            picture: ar-g01-letter-za-heavy
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
         retry:
-          prompt: A card fell down. Which one is heavy ta?
+          prompt: Noor wants a card without dots. Which?
           options:
             - id: a-loop-with-a-tall-stick
               text: A loop with a tall stick
               correct: true
               feedback: Yes. That is {w:letter-ta-heavy}.
               picture: ar-g01-letter-ta-heavy
-            - id: a-tall-straight-line
-              text: A tall straight line
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-alif
-            - id: a-loop-and-bowl-no-dot
-              text: A loop and bowl, no dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-sad
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
+            - id: a-flat-boat-three-dots-above
+              text: A flat boat, three dots above
+              feedback: That is tha. A flat boat, three dots above.
+              picture: ar-g01-letter-tha
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace heavy ta with your finger. Say its name aloud.
+        prompt: Find loop ta among your letter cards.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u4.l4.r1
-    q: What does heavy ta look like?
+    q: What does loop ta look like?
     a: A loop with a tall stick.
   - id: ar-g01.u4.l4.r2
-    q: How does heavy ta sound?
-    a: A heavy t.
+    q: How does loop ta sound?
+    a: A deeper t sound.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ta-heavy}. Colour it teal.
+  text: Draw a big {w:letter-ta-heavy}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: A deep t, not a loud one. Compare it with ta by listening.

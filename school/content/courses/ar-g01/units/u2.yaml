@@ -1,24 +1,24 @@
 id: ar-g01.u2
 number: 2
 slug: unit-2
-title: "Letters 2: jim, strong ha, kha, dal"
+title: "Letters 2: jim, hook ha, kha, dal"
 question: Which letter is this?
-intro: "We meet four letters: jim, strong ha, kha, dal. We look and trace."
+intro: We meet jim and hook ha. Then kha and dal.
 lessons:
   - ar-g01.u2.l1
   - ar-g01.u2.l2
   - ar-g01.u2.l3
   - ar-g01.u2.l4
-likely_error: All letters with the same shape are the same.
-repair: Count the dots. Where they sit matters.
+likely_error: Jim, hook ha and kha are the same.
+repair: Jim's dot is inside. Kha's dot is above.
 summary_points:
-  - I can find jim and strong ha.
+  - I can find jim and hook ha.
   - I can find kha and dal.
-  - Dots help tell letters apart.
+  - I check the shape and the dots.
 key_visual: ar-g01-row-u2
 handout:
   title: My letter row
-  task: Trace the four letters. Say each name.
+  task: Trace the cards from right to left. Say each name.
   needs: Paper and crayons.
 investigation:
   id: ar-g01.u2.inv
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Copy four letters onto cards with a grown-up. Mix them and match shape and dots.
+          text: Make two sets of the four letter cards. Mix them. Match pairs by shape and dots.
         - type: figure
           asset: ar-g01-row-u2
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Say each name as you pick it.
+          text: Say each name as you pick it. Then add ba and ta.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,121 +60,6 @@ checks:
       - id: ar-g01.u2.ca.1
         goal: ar-g01.u2.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which card is jim?"
-        type: choice
-        prompt: Which card is jim?
-        options:
-          - id: a-hook-with-a-dot-inside
-            text: A hook with a dot inside
-            correct: true
-            feedback: Yes. That is {w:letter-jim}.
-            picture: ar-g01-letter-jim
-          - id: a-hook-with-no-dot
-            text: A hook with no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ha
-          - id: an-open-curl-no-dot
-            text: An open curl, no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ayn
-        unsure: Picture its card.
-        hint: Think of its shape.
-      - id: ar-g01.u2.ca.2
-        goal: ar-g01.u2.o2
-        kind: meaning
-        rationale: "Lesson 2 of this unit: How many dots does strong ha have?"
-        type: choice
-        prompt: How many dots does strong ha have?
-        options:
-          - id: no-dots
-            text: No dots
-            correct: true
-            feedback: Yes.
-            picture: ar-g01-dots-none
-          - id: one-dot
-            text: One dot
-            feedback: Picture the letter and count again.
-            picture: ar-g01-dots-one
-          - id: two-dots
-            text: Two dots
-            feedback: Trace it and count again.
-            picture: ar-g01-dots-two
-        unsure: Think of its card.
-        hint: Trace it in the air first.
-      - id: ar-g01.u2.ca.3
-        goal: ar-g01.u2.o3
-        kind: source
-        rationale: "Lesson 3 of this unit: What tool does the verse name?"
-        show: q:96:4
-        type: choice
-        prompt: What tool does the verse name?
-        options:
-          - id: a-pen
-            text: A pen
-            correct: true
-            feedback: Yes. A pen.
-            picture: ar-g01-pen
-          - id: a-spoon
-            text: A spoon
-            feedback: Listen for the writing tool.
-            picture: is-g01-spoon
-          - id: a-drum
-            text: A drum
-            feedback: Listen for the writing tool.
-            picture: is-g01-drum
-        unsure: Hear the plain words again.
-        hint: Listen to the meaning once more.
-      - id: ar-g01.u2.ca.4
-        goal: ar-g01.u2.o4
-        kind: apply
-        rationale: "Lesson 4 of this unit: A block shows dal. Which is it?"
-        type: choice
-        prompt: A block shows dal. Which is it?
-        options:
-          - id: a-small-bent-corner
-            text: A small bent corner
-            correct: true
-            feedback: Yes. That is {w:letter-dal}.
-            picture: ar-g01-letter-dal
-          - id: a-bent-corner-with-a-dot
-            text: A bent corner with a dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-dhal
-          - id: a-curved-tail-going-down
-            text: A curved tail going down
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ra
-        unsure: Remember its card.
-        hint: Think of shape and dots.
-      - id: ar-g01.u2.ca.5
-        goal: transfer
-        kind: apply
-        rationale: "Lesson mixed of this unit: Two shapes look alike. What helps?"
-        type: choice
-        prompt: Two shapes look alike. What helps?
-        options:
-          - id: count-the-dots
-            text: Count the dots
-            correct: true
-            feedback: Yes. Dots and their place matter.
-            picture: ar-g01-dots-two
-          - id: pick-either-card
-            text: Pick either card
-            feedback: Look closer. They may differ.
-            picture: is-g01-basket
-          - id: shut-the-box
-            text: Shut the box
-            feedback: Looking closely helps.
-            picture: is-g01-closed-door
-        unsure: What did you count on each card?
-        hint: Look for small marks.
-  b:
-    id: ar-g01.u2.cb
-    title: Check B
-    items:
-      - id: ar-g01.u2.cb.1
-        goal: ar-g01.u2.o1
-        kind: recall
         rationale: "Lesson 1 of this unit: Point to jim. Which card?"
         type: choice
         prompt: Point to jim. Which card?
@@ -184,105 +69,220 @@ checks:
             correct: true
             feedback: Yes. That is {w:letter-jim}.
             picture: ar-g01-letter-jim
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That is hook ha. A hook with no dot.
+            picture: ar-g01-letter-ha
           - id: a-hook-with-a-dot-above
             text: A hook with a dot above
-            feedback: That shape is a different letter.
+            feedback: That is kha. A hook with a dot above.
             picture: ar-g01-letter-kha
-          - id: a-flat-boat-one-dot-below
-            text: A flat boat, one dot below
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ba
-        unsure: Picture its card.
-        hint: Think of its shape.
-      - id: ar-g01.u2.cb.2
+        unsure: Look at your letter cards again.
+        hint: Think of a hook. Check the dots.
+      - id: ar-g01.u2.ca.2
         goal: ar-g01.u2.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Count for strong ha. How many dots?"
+        rationale: "Lesson 2 of this unit: Which card has no dots?"
         type: choice
-        prompt: Count for strong ha. How many dots?
+        prompt: Which card has no dots?
         options:
-          - id: no-dots
-            text: No dots
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
             correct: true
-            feedback: Yes.
-            picture: ar-g01-dots-none
-          - id: one-dot
-            text: One dot
-            feedback: Picture the letter and count again.
-            picture: ar-g01-dots-one
-          - id: two-dots
-            text: Two dots
-            feedback: Trace it and count again.
-            picture: ar-g01-dots-two
-        unsure: Think of its card.
-        hint: Trace it in the air first.
-      - id: ar-g01.u2.cb.3
+            feedback: Yes. That is {w:letter-ha}.
+            picture: ar-g01-letter-ha
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That is kha. A hook with a dot above.
+            picture: ar-g01-letter-kha
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u2.ca.3
         goal: ar-g01.u2.o3
         kind: source
-        rationale: "Lesson 3 of this unit: Which thing can we write with?"
+        rationale: "Lesson 3 of this unit: Which writing tool does the verse name?"
         show: q:96:4
         type: choice
-        prompt: Which thing can we write with?
+        prompt: Which writing tool does the verse name?
         options:
           - id: a-pen
             text: A pen
             correct: true
-            feedback: Yes. A pen writes.
-            picture: ar-g01-pen
-          - id: a-sock
-            text: A sock
-            feedback: A sock does not write.
-            picture: is-g01-socks
-          - id: a-cup
-            text: A cup
-            feedback: A cup does not write.
-            picture: is-g01-cup
-        unsure: Hear the plain words again.
-        hint: Listen to the meaning once more.
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: a-brush
+            text: A brush
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: a-chalk-stick
+            text: A chalk stick
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u2.ca.4
+        goal: ar-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina needs dal. Which card?"
+        type: choice
+        prompt: Lina needs dal. Which card?
+        options:
+          - id: a-small-bent-corner
+            text: A small bent corner
+            correct: true
+            feedback: Yes. That is {w:letter-dal}.
+            picture: ar-g01-letter-dal
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That is dhal. A bent corner with a dot.
+            picture: ar-g01-letter-dhal
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That is ra. A curved tail going down.
+            picture: ar-g01-letter-ra
+        unsure: Look at your letter cards again.
+        hint: Think of a small corner. Check the dots.
+      - id: ar-g01.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is kha?"
+        type: choice
+        prompt: Look closely. Which card is kha?
+        options:
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            correct: true
+            feedback: Yes. That is {w:letter-kha}.
+            picture: ar-g01-letter-kha
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That is hook ha. A hook with no dot.
+            picture: ar-g01-letter-ha
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
+        unsure: Look at your letter cards again.
+        hint: Think of a hook. Check the dots.
+  b:
+    id: ar-g01.u2.cb
+    title: Check B
+    items:
+      - id: ar-g01.u2.cb.1
+        goal: ar-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card has one dot inside?"
+        type: choice
+        prompt: Which card has one dot inside?
+        options:
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            correct: true
+            feedback: Yes. That is {w:letter-jim}.
+            picture: ar-g01-letter-jim
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
+            feedback: That is ayn. An open curl and bowl, no dot.
+            picture: ar-g01-letter-ayn
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u2.cb.2
+        goal: ar-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card is hook ha?"
+        type: choice
+        prompt: Which card is hook ha?
+        options:
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            correct: true
+            feedback: Yes. That is {w:letter-ha}.
+            picture: ar-g01-letter-ha
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That is kha. A hook with a dot above.
+            picture: ar-g01-letter-kha
+        unsure: Look at your letter cards again.
+        hint: Think of a hook. Check the dots.
+      - id: ar-g01.u2.cb.3
+        goal: ar-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What is the pen used for here?"
+        show: q:96:4
+        type: choice
+        prompt: What is the pen used for here?
+        options:
+          - id: teaching
+            text: Teaching
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: cooking
+            text: Cooking
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: sweeping
+            text: Sweeping
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
       - id: ar-g01.u2.cb.4
         goal: ar-g01.u2.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which food starts like dal?"
+        rationale: "Lesson 4 of this unit: Which card has no dots?"
         type: choice
-        prompt: Which food starts like dal?
+        prompt: Which card has no dots?
         options:
-          - id: dates
-            text: Dates
+          - id: a-small-bent-corner
+            text: A small bent corner
             correct: true
-            feedback: Yes. Dates starts with d.
-            picture: is-g01-dates
-          - id: rice
-            text: Rice
-            feedback: Rice starts with r.
-            picture: is-g01-rice
-          - id: milk
-            text: Milk
-            feedback: Milk starts with m.
-            picture: is-g01-milk
-        unsure: Say each word aloud.
-        hint: Say the letter's name slowly.
+            feedback: Yes. That is {w:letter-dal}.
+            picture: ar-g01-letter-dal
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That is kha. A hook with a dot above.
+            picture: ar-g01-letter-kha
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
       - id: ar-g01.u2.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Sami mixes up two cards. What now?"
+        rationale: "Lesson mixed of this unit: Look closely. Which card is kha?"
         type: choice
-        prompt: Sami mixes up two cards. What now?
+        prompt: Look closely. Which card is kha?
         options:
-          - id: count-the-dots
-            text: Count the dots
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
             correct: true
-            feedback: Yes. Dots and their place matter.
-            picture: ar-g01-dots-two
-          - id: pick-either-card
-            text: Pick either card
-            feedback: Look closer. They may differ.
-            picture: is-g01-basket
-          - id: shut-the-box
-            text: Shut the box
-            feedback: Looking closely helps.
-            picture: is-g01-closed-door
-        unsure: What did you count on each card?
-        hint: Look for small marks.
+            feedback: Yes. That is {w:letter-kha}.
+            picture: ar-g01-letter-kha
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            feedback: That is ghayn. An open curl and bowl, one dot.
+            picture: ar-g01-letter-ghayn
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That is dhal. A bent corner with a dot.
+            picture: ar-g01-letter-dhal
+        unsure: Look at your letter cards again.
+        hint: Think of a hook. Check the dots.
 updated: 2026-12-16
 review:
   status: draft

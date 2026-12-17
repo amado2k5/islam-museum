@@ -3,10 +3,10 @@ unit: ih-g01.u8
 number: 32
 slug: tell-all-three
 title: Tell all three
-question: Can I say all three?
+question: Can I tell all three parts?
 outcome:
   id: ih-g01.u8.o4
-  can: retell first, next and last
+  can: retell the story in order
 minutes: 6
 updated: 2026-12-16
 review:
@@ -31,29 +31,26 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which word goes with card one?
+        prompt: Which word fits the start of a story?
         options:
           - id: first
             text: First
             correct: true
-            feedback: Yes. First.
-            picture: ih-g01-card-first
+            feedback: Yes. First begins it.
           - id: last
             text: Last
-            feedback: Last is card three.
-            picture: ih-g01-card-last
+            feedback: Last ends it.
           - id: next
             text: Next
-            feedback: Next is card two.
-            picture: ih-g01-card-next
-        unsure: Which is at the start?
-        hint: Count the dots.
+            feedback: Next is in the middle.
+        unsure: What do we say at the start?
+        hint: Think of the start.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: First, Makkah. Prophet Muhammad was born there. Next, the journey with Abu Bakr. Last, Madinah. People welcomed them there. That is our whole story. Now you can tell it. Point to each card as you speak. Take your time.
+        text: First, Makkah, where he was born. Next, the journey with Abu Bakr. Last, Madinah, where helpers welcomed them. Now you can retell it. Point as you speak. Take your time. It is fine to ask for help. You can try again.
       - type: gloss
         term: retell
       - type: text
@@ -79,23 +76,23 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What do we say after first?
+        prompt: After Makkah, what comes in the story?
         options:
-          - id: next
-            text: Next
+          - id: the-journey
+            text: The journey
             correct: true
-            feedback: Yes. Next.
-            picture: ih-g01-card-next
-          - id: last
-            text: Last
-            feedback: Last comes at the end.
-            picture: ih-g01-card-last
-          - id: never
-            text: Never
-            feedback: Never is not order.
-            picture: is-g01-closed-door
-        unsure: First, then...
-        hint: Think of three words.
+            feedback: Yes. The journey comes next.
+            picture: ih-g01-card-journey
+          - id: the-birth
+            text: The birth
+            feedback: The birth was in Makkah.
+            picture: ih-g01-card-makkah
+          - id: a-snow-trip
+            text: A snow trip
+            feedback: Our story has no snow.
+            picture: ih-g01-snow-hill
+        unsure: What is in the middle?
+        hint: How did he get to Madinah?
       - type: choice
         id: own
         evidence: independent
@@ -104,44 +101,38 @@ steps:
           - id: makkah-journey-madinah
             text: Makkah, journey, Madinah
             correct: true
-            feedback: Yes. That is right.
-            picture: ih-g01-three-cards
+            feedback: Yes. That is the order.
           - id: madinah-journey-makkah
             text: Madinah, journey, Makkah
             feedback: The story starts in Makkah.
-            picture: ih-g01-card-madinah
           - id: journey-makkah-madinah
             text: Journey, Makkah, Madinah
-            feedback: First came Makkah.
-            picture: ih-g01-card-journey
-        unsure: Say each card slowly.
+            feedback: He started in Makkah.
+        unsure: Say each one slowly.
         hint: Where was he born?
         retry:
-          prompt: You want to tell the story again. What helps?
+          prompt: What can help you retell it?
           options:
             - id: the-three-cards
               text: The three cards
               correct: true
-              feedback: Yes. They help you.
-              picture: ih-g01-three-cards
-            - id: a-spoon
-              text: A spoon
-              feedback: A spoon tells no story.
-              picture: is-g01-spoon
-            - id: a-shoe
-              text: A shoe
-              feedback: A shoe tells no story.
-              picture: is-g01-shoes
+              feedback: Yes. They remind you.
+            - id: closing-your-ears
+              text: Closing your ears
+              feedback: Listening helps you remember.
+            - id: mixing-up-the-order
+              text: Mixing up the order
+              feedback: Order helps a story.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell the story to a grown-up with cards.
+        prompt: Retell the story to a grown-up.
         criteria:
-          - I said first, next, last.
-          - I told it in order.
+          - I told the start.
+          - I told the journey and arrival.
 recall:
   - id: ih-g01.u8.l4.r1
     q: What are the three cards?
@@ -153,4 +144,4 @@ paper:
   title: On paper
   text: Draw the three cards and tell them.
 band: 1-2
-adult_note: Let the child tell it in any simple words.
+adult_note: Words, pointing, signs or a talking device all count.

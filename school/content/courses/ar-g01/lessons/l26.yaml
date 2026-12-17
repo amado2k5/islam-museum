@@ -1,12 +1,12 @@
 id: ar-g01.u7.l2
 unit: ar-g01.u7
 number: 26
-slug: meet-light-ha
-title: Meet light ha
-question: What does light ha look like?
+slug: meet-round-ha
+title: Meet round ha
+question: What does round ha look like?
 outcome:
   id: ar-g01.u7.o2
-  can: find light ha and say its name
+  can: find round ha and say its name
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: light-ha
-    term: light ha
-    plain: one of the Arabic letters
+  - id: round-ha
+    term: round ha
+    plain: "the letter: a small closed loop, no dot"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,38 +40,38 @@ steps:
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Touch each dot and count again.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-one
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ha-soft}. It is a small closed round shape. It has no dots at all. A grown-up says its name aloud. It sounds like the h in hat. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-ha-soft}. It is a small closed round shape. It has no dots at all. A grown-up says its name aloud. Its sound is like h in hat. Draw its shape in the air.
       - type: gloss
-        term: light-ha
+        term: round-ha
       - type: text
-        text: A grammar book lists light ha as a letter.
+        text: A grammar book lists round ha as a letter.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Maya finds light ha
-        setup: Some cards lie in a row.
+        title: Maya plays match
+        setup: Two cards show the same letter.
         moves:
-          - label: Look
-            text: Maya looks at each shape.
-          - label: Count
-            text: Maya counts the dots. It has no dots at all.
+          - label: Pick
+            text: Maya picks one card.
+          - label: Match
+            text: Maya finds its twin.
           - label: Say
-            text: Maya says light ha with a grown-up.
+            text: They say round ha together.
   - id: try
     title: Try
     minutes: 2
@@ -79,78 +79,78 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card shows light ha?
+        prompt: Which card shows round ha?
         options:
-          - id: a-small-closed-round-shape
-            text: A small closed round shape
+          - id: a-small-closed-loop-no-dot
+            text: A small closed loop, no dot
             correct: true
             feedback: Yes. That is {w:letter-ha-soft}.
             picture: ar-g01-letter-ha-soft
-          - id: a-round-knot-with-a-tail
-            text: A round knot with a tail
-            feedback: That shape is a different letter.
+          - id: a-round-knot-tail-straight-dow
+            text: A round knot, tail straight down
+            feedback: That is mim. A round knot, tail straight down.
             picture: ar-g01-letter-mim
-          - id: a-hook-with-no-dot
-            text: A hook with no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ha
-        unsure: Say what light ha looks like.
-        hint: Think about the dots and the shape.
+          - id: a-round-head-tail-curling-left
+            text: A round head, tail curling left
+            feedback: That is waw. A round head, tail curling left.
+            picture: ar-g01-letter-waw
+        unsure: Look back at the first card.
+        hint: Think of a closed loop. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Rami needs light ha. Which card?
+        prompt: Which card has no dots?
         options:
-          - id: a-small-closed-round-shape
-            text: A small closed round shape
+          - id: a-small-closed-loop-no-dot
+            text: A small closed loop, no dot
             correct: true
             feedback: Yes. That is {w:letter-ha-soft}.
             picture: ar-g01-letter-ha-soft
-          - id: a-round-head-with-a-tail
-            text: A round head with a tail
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-waw
-          - id: a-round-head-with-one-dot
-            text: A round head with one dot
-            feedback: That shape is a different letter.
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
             picture: ar-g01-letter-fa
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
         retry:
-          prompt: A card fell down. Which one is light ha?
+          prompt: Rami wants a card without dots. Which?
           options:
-            - id: a-small-closed-round-shape
-              text: A small closed round shape
+            - id: a-small-closed-loop-no-dot
+              text: A small closed loop, no dot
               correct: true
               feedback: Yes. That is {w:letter-ha-soft}.
               picture: ar-g01-letter-ha-soft
-            - id: a-hook-with-no-dot
-              text: A hook with no dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-ha
-            - id: a-round-head-with-a-tail
-              text: A round head with a tail
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-waw
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
+            - id: a-flat-boat-three-dots-above
+              text: A flat boat, three dots above
+              feedback: That is tha. A flat boat, three dots above.
+              picture: ar-g01-letter-tha
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace light ha with your finger. Say its name aloud.
+        prompt: Make round ha with string or dough.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u7.l2.r1
-    q: What does light ha look like?
-    a: A small closed round shape.
+    q: What does round ha look like?
+    a: A small closed loop, no dot.
   - id: ar-g01.u7.l2.r2
-    q: How does light ha sound?
+    q: How does round ha sound?
     a: Like h in hat.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ha-soft}. Colour it teal.
+  text: Draw a big {w:letter-ha-soft}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Round ha and hook ha are two different letters.

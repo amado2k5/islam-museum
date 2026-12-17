@@ -3,10 +3,10 @@ unit: ih-g01.u7
 number: 25
 slug: a-warm-welcome
 title: A warm welcome
-question: Who welcomed the travellers?
+question: Who welcomed the newcomers?
 outcome:
   id: ih-g01.u7.o1
-  can: say people in Madinah welcomed them
+  can: say helpers in Madinah welcomed them
 minutes: 6
 updated: 2026-12-16
 review:
@@ -19,41 +19,42 @@ terms:
     plain: to greet someone gladly
 sources:
   - q:59:9
+  - h:bukhari-2325
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: A door stands open.
+        text: A new child meets a friend.
       - type: figure
-        asset: ih-g01-open-door
+        asset: ih-g01-welcome-children
       - type: choice
         id: predict
         evidence: predict
-        prompt: What does an open door say?
+        prompt: A new classmate comes. The teacher is near.
         options:
-          - id: come-in
-            text: Come in
+          - id: say-hello
+            text: Say hello
             correct: true
-            feedback: Yes. It says welcome.
-            picture: ih-g01-open-door
-          - id: go-away
-            text: Go away
-            feedback: A closed door says that.
-            picture: is-g01-closed-door
-          - id: go-to-sleep
-            text: Go to sleep
-            feedback: A door does not say that.
-            picture: is-g01-bed
-        unsure: What do you say to a guest?
-        hint: Is it open or closed?
+            feedback: Yes. A kind hello can help.
+          - id: push-past
+            text: Push past
+            feedback: Pushing is not kind.
+          - id: call-them-names
+            text: Call them names
+            feedback: Names can hurt.
+        unsure: What can you say?
+        hint: What helps someone feel welcome?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "New people came to Madinah. People there welcomed them. They gave homes and food. They were glad to help. We can welcome people too. Say: come in, welcome. A warm welcome can start with a smile. Try one now."
+        text: Muslims moved to Madinah. Helpers there welcomed them. These helpers are called the Ansar. The Qur'an praises their giving. We can greet a new classmate too. Keep your grown-up near. A kind hello is a good start.
+      - type: safety
+        title: Stay safe
+        text: Never open the door alone. Get your grown-up.
       - type: gloss
         term: welcome
       - type: source
@@ -61,12 +62,16 @@ steps:
         teach: A verse praises people who welcomed newcomers.
       - type: example
         title: Watch how Hana welcomes
-        setup: A new child comes to play.
+        setup: A new child joins her class.
         moves:
-          - label: Smile
-            text: Hana smiles.
+          - label: Ask
+            text: Her teacher stands with her.
           - label: Say
-            text: She says welcome.
+            text: Hana says welcome.
+      - type: more
+        title: For the grown-up
+        text: This report tells of sharing fruit from palms.
+        source: h:bukhari-2325
   - id: try
     title: Try
     minutes: 2
@@ -74,59 +79,50 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Who welcomed the travellers?
+        prompt: Who welcomed the newcomers?
         options:
-          - id: people-in-madinah
-            text: People in Madinah
+          - id: helpers-in-madinah
+            text: Helpers in Madinah
             correct: true
-            feedback: Yes. They welcomed them.
-            picture: ih-g01-open-door
+            feedback: Yes. The Ansar welcomed them.
           - id: the-camels
             text: The camels
-            feedback: Camels do not welcome.
-            picture: ih-g01-camel
+            feedback: Camels do not welcome people.
           - id: no-one
             text: No one
-            feedback: People welcomed them.
-            picture: is-g01-closed-door
-        unsure: Whose home had doors?
+            feedback: Many helpers did.
+        unsure: Who lived in Madinah?
         hint: Think of the new city.
       - type: choice
         id: own
         evidence: independent
-        prompt: Which shows welcome?
+        prompt: What does welcome mean?
         options:
-          - id: an-open-door
-            text: An open door
+          - id: greet-someone-gladly
+            text: Greet someone gladly
             correct: true
-            feedback: Yes. It welcomes.
-            picture: ih-g01-open-door
-          - id: a-shut-door
-            text: A shut door
-            feedback: A shut door does not.
-            picture: is-g01-closed-door
-          - id: a-broken-cup
-            text: A broken cup
-            feedback: That does not welcome.
-            picture: is-g01-broken-cup
-        unsure: Which lets you in?
-        hint: Look at the doors.
+            feedback: Yes. It is a glad greeting.
+          - id: send-them-away
+            text: Send them away
+            feedback: That is not welcome.
+          - id: go-to-sleep
+            text: Go to sleep
+            feedback: Sleep is not a greeting.
+        unsure: How do we meet a new friend?
+        hint: Think of hello.
         retry:
-          prompt: A new child arrives. What can you say?
+          prompt: Someone you do not know knocks. What do you do?
           options:
-            - id: come-and-play
-              text: Come and play
+            - id: get-my-grown-up
+              text: Get my grown-up
               correct: true
-              feedback: Yes. That is welcoming.
-              picture: is-g01-toys
-            - id: go-away
-              text: Go away
-              feedback: Welcome is kinder.
-              picture: is-g01-closed-door
-            - id: say-nothing
-              text: Say nothing
-              feedback: A kind word helps.
-              picture: is-g01-stone
+              feedback: Yes. A grown-up opens the door.
+            - id: open-it-alone
+              text: Open it alone
+              feedback: Wait. Get your grown-up first.
+            - id: go-out-with-them
+              text: Go out with them
+              feedback: Never go. Get your grown-up.
   - id: my-work
     title: My work
     minutes: 1
@@ -136,16 +132,16 @@ steps:
         prompt: Practise saying welcome with a grown-up.
         criteria:
           - I said welcome.
-          - I showed an open door.
+          - I kept my grown-up near.
 recall:
   - id: ih-g01.u7.l1.r1
-    q: Who welcomed the travellers?
-    a: People in Madinah.
+    q: Who welcomed the newcomers?
+    a: Helpers in Madinah.
   - id: ih-g01.u7.l1.r2
-    q: What is welcome?
-    a: Greeting someone gladly.
+    q: Who opens the door?
+    a: A grown-up.
 paper:
   title: On paper
-  text: Draw an open door.
+  text: Draw two children saying hello.
 band: 1-2
-adult_note: Act out opening a door with a smile.
+adult_note: Practise greeting a new classmate with a trusted adult near.

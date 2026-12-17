@@ -9,8 +9,8 @@ lessons:
   - hd-g01.u3.l2
   - hd-g01.u3.l3
   - hd-g01.u3.l4
-likely_error: I give food alone to anyone.
-repair: Children share food with a grown-up's help.
+likely_error: Some think any food suits everyone.
+repair: Ask a grown-up before sharing food.
 summary_points:
   - We can add water and share soup.
   - A neighbour lives near us.
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Use a pot and bowls with a grown-up. Pretend to pour soup in each bowl.
+          text: Use an empty pot and bowls together. Pretend to pour soup in each bowl.
         - type: figure
           asset: hd-g01-soup-pot
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Say who you would share with.
+          text: Say or show who gets some.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -67,7 +67,7 @@ checks:
           - id: water
             text: Water
             correct: true
-            feedback: Yes.
+            feedback: Yes. Water made enough broth to share.
             picture: is-g01-water-glass
           - id: sand
             text: Sand
@@ -89,7 +89,7 @@ checks:
           - id: someone-living-near
             text: Someone living near
             correct: true
-            feedback: Yes.
+            feedback: Yes. A neighbour lives close to you.
             picture: hd-g01-two-houses
           - id: a-toy
             text: A toy
@@ -112,7 +112,7 @@ checks:
           - id: food
             text: Food
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of giving food.
             picture: is-g01-bread
           - id: stones
             text: Stones
@@ -127,14 +127,14 @@ checks:
       - id: hd-g01.u3.ca.4
         goal: hd-g01.u3.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Lina has one snack and two friends?"
+        rationale: "Lesson 4 of this unit: Lina has plenty of bread. Friends visit."
         type: choice
-        prompt: Lina has one snack and two friends?
+        prompt: Lina has plenty of bread. Friends visit.
         options:
-          - id: break-it-and-share
-            text: Break it and share
+          - id: ask-then-offer-some
+            text: Ask, then offer some
             correct: true
-            feedback: Yes.
+            feedback: Yes. Asking keeps sharing safe and fair.
             picture: is-g01-bread
           - id: hide-it
             text: Hide it
@@ -156,7 +156,7 @@ checks:
           - id: share-with-neighbours
             text: Share with neighbours
             correct: true
-            feedback: Yes.
+            feedback: Yes. Extra soup can feed neighbours.
             picture: hd-g01-soup-pot
           - id: pour-it-away
             text: Pour it away
@@ -182,7 +182,7 @@ checks:
           - id: a-neighbour
             text: A neighbour
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of sharing with neighbours.
             picture: hd-g01-two-houses
           - id: a-shoe
             text: A shoe
@@ -201,13 +201,13 @@ checks:
         type: choice
         prompt: What is broth?
         options:
-          - id: a-thin-warm-soup
-            text: A thin warm soup
+          - id: a-thin-soup
+            text: A thin soup
             correct: true
-            feedback: Yes.
+            feedback: Yes. Broth is a soup we can share.
             picture: hd-g01-soup-pot
-          - id: a-kind-of-hat
-            text: A kind of hat
+          - id: a-kind-of-coat
+            text: A kind of coat
             feedback: Broth is food.
             picture: is-g01-coat
           - id: a-toy
@@ -227,7 +227,7 @@ checks:
           - id: food
             text: Food
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of giving food.
             picture: is-g01-table-food
           - id: stones
             text: Stones
@@ -246,14 +246,14 @@ checks:
         type: choice
         prompt: A friend visits at snack time. What now?
         options:
-          - id: share-some-fruit
-            text: Share some fruit
+          - id: ask-then-offer-fruit
+            text: Ask, then offer fruit
             correct: true
-            feedback: Yes.
+            feedback: Yes. Offering fruit shares with your friend.
             picture: is-g01-apple
-          - id: eat-alone-behind-doors
-            text: Eat alone behind doors
-            feedback: Sharing is kind.
+          - id: say-nothing-at-all
+            text: Say nothing at all
+            feedback: Your friend may like some.
             picture: is-g01-closed-door
           - id: give-a-stone
             text: Give a stone
@@ -271,7 +271,7 @@ checks:
           - id: your-grown-up
             text: Your grown-up
             correct: true
-            feedback: Yes.
+            feedback: Yes. A grown-up helps choose safe food.
             picture: is-g01-heart-card
           - id: no-one
             text: No one

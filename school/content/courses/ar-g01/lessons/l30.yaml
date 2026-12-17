@@ -25,35 +25,35 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Omar hears a greeting from his mum.
+        text: Mum greets Omar in the kitchen.
       - type: figure
         asset: ar-g01-speech-bubbles
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Omar do?
+        prompt: Mum says {w:salam}. What can Omar say back?
         options:
-          - id: answer-kindly
-            text: Answer kindly
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
             correct: true
-            feedback: Yes. He can reply.
+            feedback: Yes. That answers the greeting.
             picture: ar-g01-speech-bubbles
-          - id: turn-away
-            text: Turn away
-            feedback: A reply is kind.
-            picture: is-g01-closed-door
-          - id: bang-a-drum
-            text: Bang a drum
-            feedback: Words make a better answer.
-            picture: is-g01-drum
-        unsure: What do you do after hello?
-        hint: Someone spoke to him.
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of a reply.
+        hint: Omar sends peace back.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Mum says {w:salam}. Omar says {w:wa-alaykum}. It means, and on you be peace. Now both have wished peace. It is like passing a ball. One sends it, one sends it back. Say the answer with your grown-up.
+        text: Mum says {w:salam}. Omar says {w:wa-alaykum}. It means, and on you be peace. Now both have wished peace. It is like passing a ball. One sends it, one sends it back. Listen, then try it with your grown-up.
       - type: gloss
         term: reply
       - type: text
@@ -63,8 +63,8 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Omar replies
-        setup: Mum greets Omar in the kitchen.
+        title: How Omar replies
+        setup: Mum greets Omar.
         moves:
           - label: Hear
             text: Omar hears the greeting.
@@ -79,59 +79,59 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which is the answer?
+        prompt: Mum says {w:salam}. Which is the reply?
         options:
           - id: w-wa-alaykum
             text: "{w:wa-alaykum}"
             correct: true
             feedback: Yes. That answers the greeting.
             picture: ar-g01-speech-bubbles
-          - id: w-sabah-al-khayr
-            text: "{w:sabah-al-khayr}"
-            feedback: That is about the morning.
-            picture: is-g01-window-morning
-          - id: good-night
-            text: Good night
-            feedback: We want the peace answer.
-            picture: ar-g01-moon
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
         unsure: What did Omar say?
         hint: It also wishes peace.
       - type: choice
         id: own
         evidence: independent
-        prompt: Hana hears {w:salam} at the door. What now?
+        prompt: Gran says {w:salam}. What can Rami say back?
         options:
           - id: w-wa-alaykum
             text: "{w:wa-alaykum}"
             correct: true
-            feedback: Yes. She answers.
+            feedback: Yes. That answers the greeting.
             picture: ar-g01-speech-bubbles
-          - id: say-nothing
-            text: Say nothing
-            feedback: An answer is kind.
-            picture: is-g01-closed-door
-          - id: ask-for-dates
-            text: Ask for dates
-            feedback: Answer the greeting first.
-            picture: is-g01-dates
-        unsure: How did Omar answer?
-        hint: Someone wished her peace.
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of the ball game.
+        hint: Send peace back to Gran.
         retry:
-          prompt: Rami is greeted by Gran. What can he say?
+          prompt: Hana hears {w:salam}. What can she say?
           options:
             - id: w-wa-alaykum
               text: "{w:wa-alaykum}"
               correct: true
-              feedback: Yes. Peace goes back to her.
+              feedback: Yes. That answers the greeting.
               picture: ar-g01-speech-bubbles
-            - id: that-is-my-cup
-              text: That is my cup
-              feedback: That does not answer her.
-              picture: is-g01-cup
-            - id: no-soup
-              text: No soup
-              feedback: That does not answer her.
-              picture: is-g01-soup
+            - id: goodbye
+              text: Goodbye
+              feedback: We say goodbye when we leave.
+              picture: ar-g01-speech-bubbles
+            - id: good-night
+              text: Good night
+              feedback: We say good night at bedtime.
+              picture: ar-g01-speech-bubbles
   - id: my-work
     title: My work
     minutes: 1
@@ -140,8 +140,8 @@ steps:
         id: did
         prompt: A grown-up greets you. You answer.
         criteria:
-          - I tried the answer.
-          - I answered kindly.
+          - I listened or tried it.
+          - I know it is a reply.
 recall:
   - id: ar-g01.u8.l2.r1
     q: What does the reply wish?
@@ -153,4 +153,4 @@ paper:
   title: On paper
   text: Draw two speech bubbles. Say what goes in each.
 band: 1-2
-adult_note: Greet your child. Help them answer you.
+adult_note: Greet your child. Help them answer, or just listen together.

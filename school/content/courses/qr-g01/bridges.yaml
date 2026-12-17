@@ -1,67 +1,67 @@
-intro: Four short cards to read with a grown-up. Nothing is marked.
+intro: Read four short cards with a grown-up first. Nothing is marked.
 cards:
   - id: qr-g01.bridge.allah
     title: Who is Allah?
     minutes: 2
-    idea: Muslims believe in Allah, the One who made everything. Muslims do not draw Allah. We talk about Him with words.
+    idea: Muslims believe in Allah, the One God who made everything. Only Allah is worshipped. We speak about Allah with words. No picture shows Him.
     question:
       id: allah
-      prompt: Who do Muslims say is One?
+      prompt: Whom do Muslims worship?
       options:
         - id: allah
-          text: Allah
-          feedback: Yes. Muslims say Allah is One.
+          text: Allah alone
+          feedback: Yes. Muslims worship only Allah.
           correct: true
         - id: sun
           text: The sun
-          feedback: The sun is a thing in the sky.
-        - id: ball
-          text: A ball
-          feedback: A ball is a toy.
-      unsure: Listen to the card again.
-      hint: Think of the words we said.
+          feedback: Muslims believe Allah made the sun.
+        - id: helper
+          text: A kind helper
+          feedback: We thank helpers. Worship is for Allah.
+      unsure: Read the card again.
+      hint: Think of who made everything.
     example: A grown-up says thank you to Allah for bread.
     used_in: Every unit.
   - id: qr-g01.bridge.quran
     title: What is the Qur'an?
     minutes: 2
-    idea: The Qur'an is the holy book of Muslims. Muslims believe it is Allah's word. Many Muslims keep it clean and safe.
+    idea: Muslims believe the Qur'an is Allah's words. He sent them to Prophet Muhammad. A printed copy is called a mushaf. A grown-up can show one.
     question:
       id: quran
-      prompt: How do many Muslims keep it?
+      prompt: What is a mushaf?
       options:
-        - id: clean
-          text: Clean and safe
-          feedback: Yes. With care.
+        - id: copy
+          text: A printed copy of the Qur'an
+          feedback: Yes.
           correct: true
-        - id: mud
-          text: In the mud
-          feedback: Mud would spoil it.
-        - id: toys
-          text: Under toys
-          feedback: It could get torn there.
-      unsure: Where do special books go?
-      hint: Think of care.
-    example: A closed book rests on a clean shelf.
+        - id: radio
+          text: A radio
+          feedback: A radio plays sounds.
+        - id: room
+          text: A quiet room
+          feedback: A room is a place.
+      unsure: Read the card again.
+      hint: It has pages.
+    example: Gran shows her copy to Hana.
     used_in: Units 1 and 2.
   - id: qr-g01.bridge.surah
     title: Surah and ayah
     minutes: 2
-    idea: A surah is a part of the Qur'an. An ayah is a small part of a surah.
+    idea: The Qur'an has chapters. Each chapter is a surah. Each numbered verse is an ayah. Al-Ikhlas is one surah with four ayahs.
     question:
       id: surah
       prompt: What is an ayah?
       options:
         - id: part
-          text: A small part of a surah
+          text: A numbered verse in a surah
           feedback: Yes.
           correct: true
-        - id: cup
-          text: A cup
-          feedback: A cup is for drinking.
-        - id: shoe
-          text: A shoe
-          feedback: A shoe is for feet.
+        - id: whole
+          text: The whole Qur'an
+          feedback: The Qur'an has many ayahs.
+        - id: stand
+          text: A book stand
+          feedback: A stand holds a copy.
       unsure: Think of one bead.
       hint: It is small.
     example: Four beads stand for the four ayahs of al-Ikhlas.
@@ -69,22 +69,22 @@ cards:
   - id: qr-g01.bridge.listen
     title: How to listen
     minutes: 2
-    idea: We sit somewhere calm. We stay quiet. We let the reader finish.
+    idea: Listening means paying attention. You may move quietly or ask for a pause. Need help or feel unsafe? Say so at once.
     question:
       id: listen
-      prompt: What helps us listen?
+      prompt: You feel unwell during a reading. What now?
       options:
-        - id: quiet
-          text: Being quiet
-          feedback: Yes. Quiet helps.
+        - id: tell
+          text: Tell a grown-up at once
+          feedback: Yes. Help never waits.
           correct: true
-        - id: talk
-          text: Talking over it
-          feedback: Talk hides the words.
-        - id: drum
-          text: A drum
-          feedback: A drum is noisy.
-      unsure: What makes it hard to hear?
-      hint: Use your ears.
-    example: Lina turns the radio off before Gran reads.
+        - id: wait
+          text: Wait until the end
+          feedback: Do not wait to get help.
+        - id: hide
+          text: Keep it a secret
+          feedback: A grown-up wants to help.
+      unsure: Read the card again.
+      hint: Does help wait?
+    example: Lina asks Gran to turn the radio down.
     used_in: Every unit.

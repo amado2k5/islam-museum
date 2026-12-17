@@ -2,8 +2,8 @@ id: ih-g01.u8.l3
 unit: ih-g01.u8
 number: 31
 slug: the-end
-title: The end
-question: Which card shows the end?
+title: Where we stop
+question: Which card ends our story?
 outcome:
   id: ih-g01.u8.o3
   can: put the Madinah card last
@@ -25,35 +25,32 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Two cards are in place.
+        text: Two cards are down. One waits.
       - type: figure
-        asset: ih-g01-two-cards
+        asset: ih-g01-three-cards-mixed
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which card is left?
+        prompt: Makkah and the path are down. What waits?
         options:
           - id: the-madinah-card
             text: The Madinah card
             correct: true
-            feedback: Yes. It comes last.
-            picture: ih-g01-card-madinah
+            feedback: Yes. Madinah has not been put down.
           - id: the-makkah-card
             text: The Makkah card
-            feedback: Makkah is already first.
-            picture: ih-g01-card-makkah
-          - id: the-boat-card
-            text: The boat card
-            feedback: No boat in this story.
-            picture: ih-g01-boat
-        unsure: Think of palms.
-        hint: Which city is new?
+            feedback: Makkah is already down.
+          - id: the-path-card
+            text: The path card
+            feedback: The path is already down.
+        unsure: Where did the journey go?
+        hint: Which city is still missing?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "The last card is Madinah. Prophet Muhammad came there. People welcomed him. A mosque was built. This card ends our story. Say: last, Madinah. Find the palm card. Put it after the path. Say all three cards aloud."
+        text: "The last card is Madinah. Prophet Muhammad came there. Helpers welcomed him. A mosque was built. We stop our story here. There is much more to learn later. Say: last, Madinah. Find the palm card."
       - type: gloss
         term: end
       - type: text
@@ -79,57 +76,51 @@ steps:
         evidence: guided
         prompt: Which card goes at the end?
         options:
-          - id: palms-of-madinah
-            text: Palms of Madinah
+          - id: the-palm-card
+            text: The palm card
             correct: true
-            feedback: Yes. That is the end.
+            feedback: Yes. That is Madinah.
             picture: ih-g01-card-madinah
-          - id: hills-of-makkah
-            text: Hills of Makkah
+          - id: the-hills-card
+            text: The hills card
             feedback: That is the start.
             picture: ih-g01-card-makkah
-          - id: the-path
-            text: The path
+          - id: the-path-card
+            text: The path card
             feedback: That is the middle.
             picture: ih-g01-card-journey
-        unsure: Which has palms?
+        unsure: Which city was the new home?
         hint: Where did the trip end?
       - type: choice
         id: own
         evidence: independent
-        prompt: What happened in Madinah?
+        prompt: What happened after he reached Madinah?
         options:
-          - id: people-welcomed-him
-            text: People welcomed him
+          - id: helpers-welcomed-him
+            text: Helpers welcomed him
             correct: true
             feedback: Yes. They welcomed him.
-            picture: ih-g01-open-door
-          - id: nothing-at-all
-            text: Nothing at all
-            feedback: Much happened there.
-            picture: is-g01-closed-door
-          - id: a-boat-came
-            text: A boat came
-            feedback: No boat in this story.
-            picture: ih-g01-boat
-        unsure: How did people greet him?
-        hint: Think of the doors.
+          - id: he-was-born
+            text: He was born
+            feedback: He was born in Makkah, earlier.
+          - id: he-set-out-from-makkah
+            text: He set out from Makkah
+            feedback: That came before.
+        unsure: Who was waiting there?
+        hint: Think of the new city.
         retry:
-          prompt: Which is the right last card?
+          prompt: Where does our Grade 1 story stop?
           options:
-            - id: madinah
-              text: Madinah
+            - id: in-madinah
+              text: In Madinah
               correct: true
-              feedback: Yes.
-              picture: ih-g01-card-madinah
-            - id: makkah
-              text: Makkah
-              feedback: Makkah comes first.
-              picture: ih-g01-card-makkah
-            - id: journey
-              text: Journey
-              feedback: The journey is in the middle.
-              picture: ih-g01-card-journey
+              feedback: Yes. We stop there for now.
+            - id: on-the-path
+              text: On the path
+              feedback: The path leads to the city.
+            - id: in-makkah
+              text: In Makkah
+              feedback: Makkah is where we began.
   - id: my-work
     title: My work
     minutes: 1
@@ -151,4 +142,4 @@ paper:
   title: On paper
   text: Draw three cards in a row.
 band: 1-2
-adult_note: Praise the order, not speed.
+adult_note: Our story stops here. Later grades tell much more.

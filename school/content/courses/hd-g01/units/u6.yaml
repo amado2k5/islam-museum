@@ -3,22 +3,22 @@ number: 6
 slug: unit-6
 title: A kind word helps
 question: How can a word help?
-intro: Kind words and helpful hands are gifts. We try both.
+intro: Good words and helpful acts count as charity.
 lessons:
   - hd-g01.u6.l1
   - hd-g01.u6.l2
   - hd-g01.u6.l3
   - hd-g01.u6.l4
-likely_error: Only money is a gift.
-repair: A good deed or word is a gift too.
+likely_error: Some think charity is only money.
+repair: A good deed or word counts too.
 summary_points:
-  - A good word is a gift.
-  - Helping someone lift is a gift.
-  - Moving a harmful thing is a gift.
+  - A good word counts as charity.
+  - Helping with a load is charity.
+  - Moving harm away is charity.
 key_visual: hd-g01-path-stone
 handout:
-  title: My gift strip
-  task: Draw a kind word, a help, a clear path.
+  title: My good deed strip
+  task: Show a kind word, help, clear path.
   needs: Paper and crayons.
 investigation:
   id: hd-g01.u6.inv
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Walk a path with a grown-up. Look for things that may trip someone.
+          text: Make a pretend path with a grown-up. Put a soft toy in the way.
         - type: figure
           asset: hd-g01-path-stone
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: A grown-up helps move small safe things.
+          text: Move it, then tell why that helps.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,22 +60,22 @@ checks:
       - id: hd-g01.u6.ca.1
         goal: hd-g01.u6.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which is a kind gift?"
+        rationale: "Lesson 1 of this unit: Which counts as charity?"
         type: choice
-        prompt: Which is a kind gift?
+        prompt: Which counts as charity?
         options:
           - id: a-kind-word
             text: A kind word
             correct: true
-            feedback: Yes.
+            feedback: Yes. A kind word counts as charity.
             picture: is-g01-speech-bubble
           - id: a-shout
             text: A shout
-            feedback: Gifts are kind.
+            feedback: A shout does not help.
             picture: is-g01-drum
           - id: a-frown
             text: A frown
-            feedback: Gifts are kind.
+            feedback: A frown does not help.
             picture: is-g01-rain-cloud
         unsure: What did Lina give?
         hint: Think of Gran.
@@ -89,7 +89,7 @@ checks:
           - id: a-way-to-walk
             text: A way to walk
             correct: true
-            feedback: Yes.
+            feedback: Yes. A path is where people walk.
             picture: hd-g01-clear-path
           - id: a-kind-of-soup
             text: A kind of soup
@@ -109,18 +109,18 @@ checks:
         type: choice
         prompt: What does the report call moving harm?
         options:
-          - id: a-good-gift
-            text: A good gift
+          - id: charity
+            text: Charity
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report counts it as charity.
             picture: is-g01-gift
           - id: nothing
             text: Nothing
-            feedback: It is good.
+            feedback: It counts as something good.
             picture: is-g01-empty-plate
           - id: a-bad-thing
             text: A bad thing
-            feedback: It is good.
+            feedback: It helps people, so it is good.
             picture: is-g01-broken-cup
         unsure: Why move a stone?
         hint: It keeps people safe.
@@ -134,16 +134,16 @@ checks:
           - id: offer-to-help
             text: Offer to help
             correct: true
-            feedback: Yes.
+            feedback: Yes. Helping makes the load easier.
             picture: is-g01-book
           - id: walk-away
             text: Walk away
             feedback: Help is kind.
             picture: is-g01-shoes
-          - id: pile-more
-            text: Pile more
-            feedback: That makes it harder.
-            picture: is-g01-broken-cup
+          - id: add-more-books
+            text: Add more books
+            feedback: That makes it heavier.
+            picture: is-g01-book
         unsure: What did Sami ask?
         hint: Make it easier.
       - id: hd-g01.u6.ca.5
@@ -153,10 +153,10 @@ checks:
         type: choice
         prompt: A banana peel is on the floor. What now?
         options:
-          - id: tell-or-move-safely
-            text: Tell or move safely
+          - id: tell-a-grown-up
+            text: Tell a grown-up
             correct: true
-            feedback: Yes.
+            feedback: Yes. A grown-up can clear it safely.
             picture: hd-g01-clear-path
           - id: leave-it
             text: Leave it
@@ -175,21 +175,21 @@ checks:
       - id: hd-g01.u6.cb.1
         goal: hd-g01.u6.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which is a kind gift with no money?"
+        rationale: "Lesson 1 of this unit: Which good deed needs no money?"
         type: choice
-        prompt: Which is a kind gift with no money?
+        prompt: Which good deed needs no money?
         options:
           - id: a-thank-you
             text: A thank you
             correct: true
-            feedback: Yes.
+            feedback: Yes. Thanks are free and can cheer someone.
             picture: is-g01-heart-card
           - id: a-jar-of-coins
             text: A jar of coins
             feedback: That uses money.
             picture: is-g01-coin-jar
-          - id: a-new-bike
-            text: A new bike
+          - id: a-new-bus
+            text: A new bus
             feedback: That uses money.
             picture: is-g01-bus
         unsure: What did Lina say?
@@ -204,7 +204,7 @@ checks:
           - id: make-a-job-easier
             text: Make a job easier
             correct: true
-            feedback: Yes.
+            feedback: Yes. Help makes a job easier.
             picture: is-g01-basket
           - id: make-more-mess
             text: Make more mess
@@ -227,7 +227,7 @@ checks:
           - id: moving-harm-away
             text: Moving harm away
             correct: true
-            feedback: Yes.
+            feedback: Yes. A clear path helps people walk safely.
             picture: hd-g01-clear-path
           - id: leaving-stones-there
             text: Leaving stones there
@@ -246,10 +246,10 @@ checks:
         type: choice
         prompt: A stone is in the way. What now?
         options:
-          - id: move-it-with-help
-            text: Move it with help
+          - id: ask-a-grown-up-first
+            text: Ask a grown-up first
             correct: true
-            feedback: Yes.
+            feedback: Yes. A grown-up checks that it is safe.
             picture: hd-g01-path-stone
           - id: stand-on-it
             text: Stand on it
@@ -271,7 +271,7 @@ checks:
           - id: put-away-toys
             text: Put away toys
             correct: true
-            feedback: Yes.
+            feedback: Yes. Tidying helps Gran with her jobs.
             picture: is-g01-toys
           - id: make-more-mess
             text: Make more mess

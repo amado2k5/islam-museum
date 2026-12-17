@@ -53,20 +53,20 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Maya picks one teaching. She says: a good word is a gift. Or: share food. Or: say good or hush. She tells it to her grown-up. Neighbours once told each other too. Now you can tell one."
+        text: "Maya picks one teaching. She says: a good word is charity. Or: give food. Or: say good or pause. She tells it to her grown-up. Neighbours once told each other too. Say it in your own words."
       - type: gloss
         term: teaching
       - type: source
         ref: h:bukhari-89
         teach: A report says two neighbours took turns learning. Then they told each other.
       - type: example
-        title: Watch how Maya retells
+        title: Hear how Maya retells
         setup: She chooses one.
         moves:
           - label: Pick
             text: A cheerful face is good.
           - label: Tell
-            text: She tells it in her words.
+            text: She says it in her words.
   - id: try
     title: Try
     minutes: 2
@@ -146,6 +146,6 @@ recall:
     a: A grown-up.
 paper:
   title: On paper
-  text: Draw your teaching.
+  text: Tell it to a toy first.
 band: 1-2
-adult_note: Let your child choose any report to retell.
+adult_note: Check the meaning against the lesson. Retelling is not quoting. Signs and pointing count.

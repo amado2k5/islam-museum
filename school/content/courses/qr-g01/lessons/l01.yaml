@@ -3,7 +3,7 @@ unit: qr-g01.u1
 number: 1
 slug: where-we-sit
 title: A calm spot
-question: Where do we sit?
+question: Where can we listen?
 outcome:
   id: qr-g01.u1.o1
   can: pick a calm spot for listening
@@ -16,7 +16,7 @@ review:
 terms:
   - id: listen
     term: listen
-    plain: use your ears and stay quiet
+    plain: pay attention to words or sounds
 sources:
   - q:7:204
 steps:
@@ -31,29 +31,29 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Where can Lina sit?
+        prompt: Guess. Where could Lina listen well?
         options:
           - id: a-quiet-corner
             text: A quiet corner
             correct: true
-            feedback: Yes. A calm spot helps us hear.
+            feedback: Yes. A calm place helps us hear.
             picture: qr-g01-quiet-corner
-          - id: by-loud-music
-            text: By loud music
-            feedback: Loud sounds make hearing hard.
+          - id: next-to-a-loud-radio
+            text: Next to a loud radio
+            feedback: Loud sound makes words hard to hear.
             picture: qr-g01-loud-radio
-          - id: a-heap-of-toys
-            text: A heap of toys
-            feedback: Toys can pull our eyes away.
-            picture: is-g01-toys
-        unsure: Think of a place with no noise.
-        hint: Which spot lets her hear well?
+          - id: in-the-middle-of-a-chat
+            text: In the middle of a chat
+            feedback: Talk can cover the words.
+            picture: qr-g01-talk-bubbles
+        unsure: It is okay not to know yet.
+        hint: Think of a place with little noise.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Gran will read to Lina soon. A radio is playing in the kitchen. The toys are all over the floor. Lina turns the radio off. She takes a cushion to a corner. It is calm there. Now she can listen well. Gran sits down beside her. They smile and wait.
+        text: Gran will read to Lina soon. A radio is playing loudly. Lina asks Gran to turn it down. Gran turns it off. Lina takes a cushion to a corner. It is calm there. She can move a little if she needs.
       - type: gloss
         term: listen
       - type: source
@@ -63,10 +63,10 @@ steps:
         title: Watch how Lina gets ready
         setup: The room is noisy.
         moves:
-          - label: Hush
-            text: Lina turns the radio off.
+          - label: Ask
+            text: Lina asks Gran about the radio.
           - label: Sit
-            text: She sits on her cushion.
+            text: She finds a calm place.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +74,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which sound should stop first?
+        prompt: What is making the loud sound?
         options:
-          - id: a-soft-pillow
-            text: A soft pillow
-            feedback: A pillow makes no noise.
-            picture: is-g01-pillow
-          - id: the-loud-radio
-            text: The loud radio
+          - id: the-shelf
+            text: The shelf
+            feedback: A shelf makes no sound.
+            picture: is-g01-shelf
+          - id: the-radio
+            text: The radio
             correct: true
-            feedback: Yes. Then Lina can hear.
+            feedback: Yes. A grown-up can turn it down.
             picture: qr-g01-loud-radio
-          - id: a-quiet-corner
-            text: A quiet corner
-            feedback: The corner makes no sound.
-            picture: qr-g01-quiet-corner
-        unsure: Listen for what is loud.
-        hint: Which thing is making noise?
+          - id: the-cushion
+            text: The cushion
+            feedback: A cushion makes no sound.
+            picture: is-g01-pillow
+        unsure: Listen in your mind. What is loud?
+        hint: Which thing plays songs?
       - type: choice
         id: own
         evidence: independent
-        prompt: Sami wants to listen. Where can he go?
+        prompt: Sami hears a loud television. What can he do?
         options:
-          - id: by-loud-music
-            text: By loud music
-            feedback: Loud sounds make hearing hard.
-            picture: qr-g01-loud-radio
-          - id: talking-a-lot
-            text: Talking a lot
-            feedback: Talking covers the words.
-            picture: qr-g01-talk-bubbles
-          - id: a-quiet-corner
-            text: A quiet corner
+          - id: talk-louder-than-it
+            text: Talk louder than it
+            feedback: More noise makes listening harder.
+          - id: sit-right-next-to-it
+            text: Sit right next to it
+            feedback: It is loudest there.
+          - id: ask-a-grown-up-to-turn-it-down
+            text: Ask a grown-up to turn it down
             correct: true
-            feedback: Yes. A calm spot helps us hear.
-            picture: qr-g01-quiet-corner
-        unsure: Where did Lina go?
-        hint: Pick the calm choice.
+            feedback: Yes. Then words are easier to hear.
+        unsure: Think of what Lina did.
+        hint: Who can help with a loud sound?
         retry:
-          prompt: Hana is ready to hear. What spot helps?
+          prompt: Hana has no quiet corner. What can she do?
           options:
-            - id: a-calm-cushion
-              text: A calm cushion
+            - id: ask-for-a-calmer-time
+              text: Ask for a calmer time
               correct: true
-              feedback: Yes. She can sit and hear.
-              picture: is-g01-pillow
-            - id: beat-a-drum
-              text: Beat a drum
-              feedback: A drum is too noisy here.
-              picture: is-g01-drum
-            - id: by-loud-music
-              text: By loud music
-              feedback: Loud sounds make hearing hard.
-              picture: qr-g01-loud-radio
+              feedback: Yes. A calm time helps too.
+            - id: give-up-for-ever
+              text: Give up for ever
+              feedback: There is another way. Try a calm time.
+            - id: make-more-noise
+              text: Make more noise
+              feedback: More noise makes it harder.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Find your calm spot. Sit there with a grown-up.
+        prompt: Find a calm place or time with a grown-up.
         criteria:
-          - I found a calm spot.
-          - I sat still for a moment.
+          - I found what helps me.
+          - I showed or told it.
 recall:
   - id: qr-g01.u1.l1.r1
-    q: Where can we sit to listen?
-    a: In a calm, quiet spot.
+    q: Where can we listen?
+    a: Somewhere calm.
   - id: qr-g01.u1.l1.r2
-    q: What can we turn off?
-    a: Loud sounds, like a radio.
+    q: Who can turn a loud sound down?
+    a: A grown-up can help.
 paper:
   title: On paper
-  text: Draw your calm spot.
+  text: Draw or tell about your calm place.
 band: 1-2
-adult_note: Sit together somewhere calm before you begin.
+adult_note: Sit together somewhere calm. Any comfortable position is fine.

@@ -3,10 +3,10 @@ unit: ih-g01.u6
 number: 21
 slug: where-first
 title: Where he was first
-question: Where was Prophet Muhammad first?
+question: Why did he need a new home?
 outcome:
   id: ih-g01.u6.o1
-  can: choose Makkah as the first place
+  can: say he lived in Makkah first
 minutes: 6
 updated: 2026-12-16
 review:
@@ -42,9 +42,9 @@ steps:
             text: In Madinah
             feedback: Madinah comes later.
             picture: ih-g01-card-madinah
-          - id: at-the-sea
-            text: At the sea
-            feedback: The story is not at sea.
+          - id: at-sea
+            text: At sea
+            feedback: The story starts in a city.
             picture: ih-g01-boat
         unsure: Where was he born?
         hint: Look for the hills.
@@ -53,7 +53,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Prophet Muhammad lived in Makkah first. Makkah was his home city. Some people there were unkind to him. Later it was time for a new home. His home was among the hills. Point to the Makkah card.
+        text: Prophet Muhammad lived in Makkah first. Some people there treated Muslims badly. Not everyone there did that. In Madinah, Muslims could be safer. If someone hurts you, tell a trusted grown-up. You are not to blame.
       - type: gloss
         term: city
       - type: text
@@ -63,13 +63,13 @@ steps:
         text: This comes from the museum records.
         source: w:museum-records
       - type: example
-        title: Watch how Lina starts
+        title: Watch how Lina tells
         setup: Lina tells the story.
         moves:
           - label: First
             text: Prophet Muhammad lived in Makkah.
-          - label: Next
-            text: A move would come.
+          - label: Why
+            text: Muslims needed a safer home.
   - id: try
     title: Try
     minutes: 2
@@ -77,7 +77,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which city was first?
+        prompt: Which city did he live in first?
         options:
           - id: makkah
             text: Makkah
@@ -88,67 +88,61 @@ steps:
             text: Madinah
             feedback: Madinah came after.
             picture: ih-g01-card-madinah
-          - id: both-at-once
-            text: Both at once
-            feedback: One place was first.
-            picture: ih-g01-two-cards
+          - id: no-city
+            text: No city
+            feedback: He lived in a city.
+            picture: ih-g01-boat
         unsure: Which card has hills?
         hint: Think of where he was born.
       - type: choice
         id: own
         evidence: independent
-        prompt: How did some people act there?
+        prompt: Why did Muslims move?
         options:
-          - id: some-were-unkind
-            text: Some were unkind
+          - id: to-be-safer
+            text: To be safer
             correct: true
-            feedback: Yes. Some were unkind.
-            picture: is-g01-closed-door
-          - id: they-gave-him-toys
-            text: They gave him toys
-            feedback: The story does not say so.
-            picture: is-g01-toys
-          - id: they-built-a-boat
-            text: They built a boat
-            feedback: There is no boat.
-            picture: ih-g01-boat
-        unsure: Was it easy there?
-        hint: Think of the story.
+            feedback: Yes. They could be safer in Madinah.
+          - id: to-catch-snow
+            text: To catch snow
+            feedback: Our story tells of safety.
+          - id: to-buy-a-boat
+            text: To buy a boat
+            feedback: Our story tells of safety.
+        unsure: What did they need?
+        hint: How were some people to them?
         retry:
-          prompt: Which is kind to do when someone is unkind?
+          prompt: Someone hurts Sami. What should Sami do?
           options:
-            - id: stay-kind-yourself
-              text: Stay kind yourself
+            - id: tell-a-trusted-grown-up
+              text: Tell a trusted grown-up
               correct: true
-              feedback: Yes. Kindness is good.
-              picture: is-g01-gift
-            - id: break-things
-              text: Break things
-              feedback: Breaking things hurts.
-              picture: is-g01-broken-cup
-            - id: hide-forever
-              text: Hide forever
-              feedback: We can get help from grown-ups.
-              picture: is-g01-closed-door
+              feedback: Yes. A grown-up can keep him safe.
+            - id: keep-it-secret
+              text: Keep it secret
+              feedback: Sami can always tell. He is not wrong.
+            - id: just-stay-there
+              text: Just stay there
+              feedback: Sami can go somewhere safe.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Say: first he was in Makkah."
+        prompt: Point to where the story starts.
         criteria:
-          - I named the first city.
-          - I told it calmly.
+          - I showed the first city.
+          - I named a grown-up I trust.
 recall:
   - id: ih-g01.u6.l1.r1
-    q: Where was he first?
+    q: Where did he live first?
     a: In Makkah.
   - id: ih-g01.u6.l1.r2
-    q: How were some people?
-    a: Unkind.
+    q: Why did Muslims move?
+    a: To be safer.
 paper:
   title: On paper
-  text: Draw hills. Write nothing; just point.
+  text: Draw hills. Point to them.
 band: 1-2
-adult_note: Keep the words calm and short.
+adult_note: If your child tells of harm, listen. Get help.

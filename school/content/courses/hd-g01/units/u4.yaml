@@ -9,8 +9,8 @@ lessons:
   - hd-g01.u4.l2
   - hd-g01.u4.l3
   - hd-g01.u4.l4
-likely_error: A child greets strangers alone.
-repair: Greet with your grown-up beside you.
+likely_error: Some think we must greet everyone alone.
+repair: Greet new people with a trusted grown-up.
 summary_points:
   - Muslims often greet with a wish for peace.
   - We can reply with a kind greeting.
@@ -18,7 +18,7 @@ summary_points:
 key_visual: hd-g01-two-houses
 handout:
   title: My greeting door
-  task: Draw a door and two speech bubbles.
+  task: Say hello at a real or drawn door.
   needs: Paper and crayons.
 investigation:
   id: hd-g01.u4.inv
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Walk at home with a grown-up. Greet each person you meet at home.
+          text: Sit with a grown-up or a toy. Take turns to greet and reply.
         - type: figure
           asset: hd-g01-two-houses
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw your favourite greeting.
+          text: Show the greeting you like best.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -67,7 +67,7 @@ checks:
           - id: known-and-new-people
             text: Known and new people
             correct: true
-            feedback: Yes.
+            feedback: Yes. The greeting can welcome friends and newcomers.
             picture: is-g01-heart-card
           - id: only-toys
             text: Only toys
@@ -89,7 +89,7 @@ checks:
           - id: peace
             text: Peace
             correct: true
-            feedback: Yes.
+            feedback: Yes. The greeting wishes a person peace.
             picture: is-g01-speech-bubble
           - id: noise
             text: Noise
@@ -105,14 +105,14 @@ checks:
         goal: hd-g01.u4.o3
         kind: source
         rationale: "Lesson 3 of this unit: What does the report say to offer?"
-        show: h:bukhari-12
+        show: h:bukhari-1240
         type: choice
         prompt: What does the report say to offer?
         options:
           - id: a-greeting-of-peace
             text: A greeting of peace
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of offering salam.
             picture: is-g01-speech-bubble
           - id: a-stone
             text: A stone
@@ -134,10 +134,10 @@ checks:
           - id: reply-kindly
             text: Reply kindly
             correct: true
-            feedback: Yes.
+            feedback: Yes. A kind reply answers their hello.
             picture: is-g01-heart-card
-          - id: say-nothing-and-hide
-            text: Say nothing and hide
+          - id: turn-your-back
+            text: Turn your back
             feedback: A reply is kind.
             picture: is-g01-closed-door
           - id: shout
@@ -156,7 +156,7 @@ checks:
           - id: greet-with-a-grown-up
             text: Greet with a grown-up
             correct: true
-            feedback: Yes.
+            feedback: Yes. A grown-up helps you welcome safely.
             picture: is-g01-speech-bubble
           - id: ignore-them
             text: Ignore them
@@ -182,7 +182,7 @@ checks:
           - id: peace-be-with-you
             text: Peace be with you
             correct: true
-            feedback: Yes.
+            feedback: Yes. These words wish someone peace.
             picture: is-g01-speech-bubble
           - id: go-away
             text: Go away
@@ -197,37 +197,37 @@ checks:
       - id: hd-g01.u4.cb.2
         goal: hd-g01.u4.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What is peace?"
+        rationale: "Lesson 2 of this unit: What is salam?"
         type: choice
-        prompt: What is peace?
+        prompt: What is salam?
         options:
-          - id: being-calm-and-safe
-            text: Being calm and safe
+          - id: a-greeting-of-peace
+            text: A greeting of peace
             correct: true
-            feedback: Yes.
+            feedback: Yes. Salam wishes peace to a person.
             picture: is-g01-moon-night
-          - id: being-loud
-            text: Being loud
-            feedback: Peace is calm.
+          - id: a-kind-of-drum
+            text: A kind of drum
+            feedback: Salam is words we say.
             picture: is-g01-drum
-          - id: being-broken
-            text: Being broken
-            feedback: Peace is calm.
+          - id: a-kind-of-cup
+            text: A kind of cup
+            feedback: Salam is words we say.
             picture: is-g01-broken-cup
         unsure: What did we wish?
-        hint: Think of a quiet night.
+        hint: Think of saying hello.
       - id: hd-g01.u4.cb.3
         goal: hd-g01.u4.o3
         kind: source
         rationale: "Lesson 3 of this unit: Who does the report say to greet?"
-        show: h:bukhari-12
+        show: h:bukhari-1240
         type: choice
         prompt: Who does the report say to greet?
         options:
           - id: known-and-new-people
             text: Known and new people
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report names known and unknown people.
             picture: is-g01-heart-card
           - id: only-toys
             text: Only toys
@@ -242,24 +242,24 @@ checks:
       - id: hd-g01.u4.cb.4
         goal: hd-g01.u4.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Where is greeting safe?"
+        rationale: "Lesson 4 of this unit: A stranger says come with me."
         type: choice
-        prompt: Where is greeting safe?
+        prompt: A stranger says come with me.
         options:
-          - id: with-your-grown-up-near
-            text: With your grown-up near
+          - id: say-no-and-tell
+            text: Say no and tell
             correct: true
-            feedback: Yes.
+            feedback: Yes. Saying no and telling gets help.
             picture: is-g01-heart-card
-          - id: alone-in-the-road
-            text: Alone in the road
-            feedback: Stay near a grown-up.
+          - id: go-with-them
+            text: Go with them
+            feedback: Never go off with a stranger.
             picture: is-g01-shoes
-          - id: hiding-far-away
-            text: Hiding far away
-            feedback: Stay near a grown-up.
+          - id: keep-it-secret
+            text: Keep it secret
+            feedback: Always tell a trusted grown-up.
             picture: is-g01-closed-door
-        unsure: Where did Maya greet?
+        unsure: Who can you tell?
         hint: Who looks after you?
       - id: hd-g01.u4.cb.5
         goal: transfer
@@ -271,7 +271,7 @@ checks:
           - id: wish-her-peace
             text: Wish her peace
             correct: true
-            feedback: Yes.
+            feedback: Yes. Returning the wish is a kind reply.
             picture: is-g01-speech-bubble
           - id: turn-your-back
             text: Turn your back

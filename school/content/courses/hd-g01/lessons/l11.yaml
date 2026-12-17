@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Some food is easy to share. Bread, dates or fruit. Hana asks her grown-up first. Some people cannot eat some foods. So we ask. Then we share with care.
+        text: Some food is easy to share. Bread, dates or fruit. Hana asks her grown-up first. Some people cannot eat some foods. So we ask. A friend may say no, thank you.
       - type: gloss
         term: give
       - type: source
         ref: h:bukhari-12
         teach: A report says Prophet Muhammad taught this. Give food to others.
       - type: example
-        title: Watch how Hana chooses
+        title: Hear how Hana chooses
         setup: A friend is visiting.
         moves:
           - label: Ask
@@ -101,8 +101,8 @@ steps:
             correct: true
             feedback: Yes. Asking is wise.
             picture: is-g01-heart-card
-          - id: grab-all-of-it
-            text: Grab all of it
+          - id: take-all-of-it
+            text: Take all of it
             feedback: We ask first.
             picture: is-g01-broken-cup
           - id: hide-the-food
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a plate with two foods.
 band: 1-2
-adult_note: Ask about food needs before sharing any food.
+adult_note: Check allergies, family rules and school rules first. Anyone may say no to food.

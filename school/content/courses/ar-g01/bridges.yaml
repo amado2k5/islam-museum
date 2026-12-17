@@ -1,53 +1,53 @@
-intro: Four short cards to read with a grown-up. Nothing is marked.
+intro: Four short cards to read with a grown-up first. Nothing is marked.
 cards:
   - id: ar-g01.bridge.letter
     title: What is a letter?
     minutes: 2
-    idea: A letter is a shape that stands for a sound. Words are made with letters.
+    idea: Letters help us show sounds and make words. This year we learn each letter alone.
     question:
       id: letter
-      prompt: What do letters make?
+      prompt: What do we make with letters?
       options:
         - id: words
           text: Words
           feedback: Yes. Letters make words.
           correct: true
-        - id: shoes
-          text: Shoes
-          feedback: Shoes are things we wear.
-        - id: rain
-          text: Rain
-          feedback: Rain comes from clouds.
+        - id: pictures
+          text: Only pictures
+          feedback: Pictures show things. Letters make words.
+        - id: numbers
+          text: Only numbers
+          feedback: Numbers are for counting.
       unsure: Listen to the card again.
       hint: Think of reading.
-    example: A grown-up points to a letter on paper.
+    example: A grown-up points to a letter card.
     used_in: Units 1 to 7.
   - id: ar-g01.bridge.dots
     title: What is a dot?
     minutes: 2
-    idea: A dot is a tiny round mark. Some letters have dots above or below.
+    idea: A letter dot is a small separate mark. It can look round or like a diamond. It sits above, below or inside.
     question:
       id: dots
-      prompt: Where can a dot sit?
+      prompt: Where can a letter dot sit?
       options:
-        - id: both
-          text: Above or below
+        - id: all
+          text: Above, below or inside
           feedback: Yes. The place matters.
           correct: true
-        - id: shoe
-          text: Only in a shoe
-          feedback: Dots here belong to letters.
-        - id: never
-          text: Nowhere
-          feedback: Many letters have dots.
-      unsure: Draw one dot and move it.
-      hint: Look up and down.
-    example: Draw a line. Put one dot under it.
+        - id: above
+          text: Only above
+          feedback: Some dots sit below or inside.
+        - id: below
+          text: Only below
+          feedback: Some dots sit above or inside.
+      unsure: Listen to the card again.
+      hint: Think of each place.
+    example: A grown-up draws one mark in each place.
     used_in: Units 1 to 7.
   - id: ar-g01.bridge.direction
     title: Which way do we go?
     minutes: 2
-    idea: Arabic is read from the right side to the left. Start on the right.
+    idea: Arabic is read from right to left. A grown-up touches the right side first.
     question:
       id: direction
       prompt: Where does Arabic reading start?
@@ -61,15 +61,15 @@ cards:
           feedback: It starts at one side.
         - id: left
           text: On the left
-          feedback: It starts at the other side.
+          feedback: Arabic starts on the other side.
       unsure: Touch each side of your paper.
-      hint: Think of the card.
-    example: Slide your finger from right to left.
+      hint: Follow your grown-up's finger.
+    example: Slide a finger along the arrow on the cards.
     used_in: Every unit.
   - id: ar-g01.bridge.greeting
     title: What is a greeting?
     minutes: 2
-    idea: A greeting is a kind word when we meet. It helps people feel welcome.
+    idea: A greeting is how we say or show hello. We can speak, wave or sign.
     question:
       id: greeting
       prompt: When do we greet?
@@ -78,13 +78,13 @@ cards:
           text: When we meet
           feedback: Yes. When we meet.
           correct: true
-        - id: sleep
-          text: When asleep
-          feedback: Sleeping people do not talk.
-        - id: never
-          text: Never
-          feedback: Greetings are kind.
-      unsure: What do you say to a friend?
+        - id: leave
+          text: Only when we leave
+          feedback: Leaving has goodbye words.
+        - id: night
+          text: Only at night
+          feedback: We greet at many times.
+      unsure: What do you do when friends arrive?
       hint: Think of a door.
-    example: A toy knocks and you say hello.
+    example: A grown-up says hello and you wave.
     used_in: Unit 8.

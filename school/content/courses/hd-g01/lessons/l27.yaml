@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Sami has four dates. His friend is here. Sami would like two. So his friend gets two. He gives one, one, one, one. Both plates match. That feels fair.
+        text: Sami has four dates. His friend is here. Both would like the same. He gives one here, one there. Then again. Both plates match. That feels fair.
       - type: gloss
         term: equal
       - type: source
         ref: h:bukhari-13
-        teach: A report says Prophet Muhammad taught this. Wish for others what you like.
+        teach: A report says Prophet Muhammad taught this. Want good for others, as yourself.
       - type: example
-        title: Watch how Sami shares
+        title: Hear how Sami shares
         setup: He has four dates.
         moves:
           - label: One by one
@@ -89,25 +89,25 @@ steps:
             text: Both empty
             feedback: Both should have some.
             picture: is-g01-empty-plate
-        unsure: Which match?
+        unsure: Which plates match and have dates?
         hint: Count each plate.
       - type: choice
         id: own
         evidence: independent
-        prompt: Six spoons for two bowls?
+        prompt: Four dates for two bowls?
         options:
-          - id: three-each
-            text: Three each
+          - id: two-in-each
+            text: Two in each
             correct: true
-            feedback: Yes. Three and three.
+            feedback: Yes. Two and two.
             picture: hd-g01-fair-plates
-          - id: six-for-one
-            text: Six for one
-            feedback: Both need spoons.
+          - id: four-in-one
+            text: Four in one
+            feedback: Then one bowl stays empty.
             picture: hd-g01-unfair-plates
           - id: none-at-all
             text: None at all
-            feedback: Both need spoons.
+            feedback: Then both bowls stay empty.
             picture: is-g01-empty-plate
         unsure: Put one, then one.
         hint: Give one each time.
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw two plates that match.
 band: 1-2
-adult_note: Use spoons or dates to share fairly.
+adult_note: Equal fits when both want the same. Sometimes one needs more. Use large counters.

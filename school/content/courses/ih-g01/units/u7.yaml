@@ -3,26 +3,26 @@ number: 7
 slug: unit-7
 title: A new start
 question: What happened in Madinah?
-intro: People in Madinah welcomed those who came. A new start began.
+intro: Helpers in Madinah welcomed those who came. A new start began.
 lessons:
   - ih-g01.u7.l1
   - ih-g01.u7.l2
   - ih-g01.u7.l3
   - ih-g01.u7.l4
-likely_error: Welcome is only for friends.
-repair: A welcome can be for people new to us.
+likely_error: Being kind means going with anyone.
+repair: Be kind with your grown-up beside you.
 summary_points:
-  - People welcomed the newcomers.
-  - They shared food and homes.
+  - Helpers welcomed the newcomers.
+  - They shared fruit from their palms.
   - A mosque was built.
-key_visual: ih-g01-open-door
+key_visual: ih-g01-welcome-children
 handout:
   title: My welcome picture
-  task: Draw an open door and something to share.
-  needs: Paper and crayons.
+  task: Show one safe way to welcome someone.
+  needs: Paper and crayons, or act it.
 investigation:
   id: ih-g01.u7.inv
-  title: A welcome tray
+  title: A pretend welcome tray
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,26 +31,26 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: With a grown-up, find a tray or plate. Talk about how to welcome someone.
+          text: A grown-up gets a tray and toy food. Talk about one safe way to welcome.
         - type: figure
-          asset: ih-g01-open-door
+          asset: ih-g01-welcome-children
     - id: make
       title: Make and tell
       minutes: 5
       blocks:
         - type: text
-          text: Set a cup and a snack to share.
+          text: Offer the pretend food and say welcome.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I showed one safe welcome.
+            - I kept my grown-up near.
+  product: Something you show, say or point to.
   self_check:
     - I did it with a grown-up.
-    - I named what I found.
-    - I told it in my own words.
+    - I showed one safe welcome.
+    - I kept my grown-up near.
   paper: No screen is needed. Use paper, or just talk and point.
 checks:
   a:
@@ -60,114 +60,102 @@ checks:
       - id: ih-g01.u7.ca.1
         goal: ih-g01.u7.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Who welcomed the travellers?"
+        rationale: "Lesson 1 of this unit: Who welcomed the newcomers?"
         type: choice
-        prompt: Who welcomed the travellers?
+        prompt: Who welcomed the newcomers?
         options:
-          - id: people-of-madinah
-            text: People of Madinah
+          - id: helpers-in-madinah
+            text: Helpers in Madinah
             correct: true
-            feedback: Yes.
-            picture: ih-g01-open-door
+            feedback: Yes. The Ansar welcomed them.
           - id: the-camels
             text: The camels
-            feedback: Camels do not welcome.
-            picture: ih-g01-camel
+            feedback: Camels do not welcome people.
           - id: no-one
             text: No one
-            feedback: People did.
-            picture: is-g01-closed-door
-        unsure: Who had homes there?
+            feedback: Many helpers did.
+        unsure: Who lived there already?
         hint: Think of the new city.
       - id: ih-g01.u7.ca.2
         goal: ih-g01.u7.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: To share means what?"
+        rationale: "Lesson 2 of this unit: What does share mean?"
         type: choice
-        prompt: To share means what?
+        prompt: What does share mean?
         options:
           - id: give-part-to-others
             text: Give part to others
             correct: true
-            feedback: Yes.
-            picture: ih-g01-tray
+            feedback: Yes. Sharing gives others some.
           - id: hide-it-all
             text: Hide it all
             feedback: Hiding is not sharing.
-            picture: is-g01-closed-door
           - id: drop-it
             text: Drop it
             feedback: Dropping is not sharing.
-            picture: is-g01-spill
         unsure: Who else gets some?
         hint: Think of two dates.
       - id: ih-g01.u7.ca.3
         goal: ih-g01.u7.o3
         kind: source
-        rationale: "Checks the source the unit reads: How did people treat those who came?"
-        show: q:59:9
+        rationale: "Reads the source shown: The helpers had date palms. What did they share?"
+        show: h:bukhari-2325
         type: choice
-        prompt: How did people treat those who came?
+        prompt: The helpers had date palms. What did they share?
         options:
           - id: o1
-            text: They loved and shared
+            text: The fruit
             correct: true
-            feedback: Yes. They shared.
-            picture: is-g01-basket
+            feedback: Yes. They shared the fruit.
           - id: o2
-            text: They shut the door
-            feedback: They welcomed them.
-            picture: is-g01-closed-door
+            text: Only the leaves
+            feedback: The report tells of fruit.
           - id: o3
-            text: They hid the food
-            feedback: They shared their food.
-            picture: is-g01-empty-plate
-        unsure: What do you do for a guest?
-        hint: Think of a warm welcome.
+            text: Nothing
+            feedback: The report tells of sharing.
+        unsure: What can we eat from them?
+        hint: What grows on the palms?
       - id: ih-g01.u7.ca.4
         goal: ih-g01.u7.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: What was built in Madinah?"
+        rationale: "Lesson 4 of this unit: What did Muslims build to pray in?"
         type: choice
-        prompt: What was built in Madinah?
+        prompt: What did Muslims build to pray in?
         options:
           - id: a-mosque
             text: A mosque
             correct: true
-            feedback: Yes.
+            feedback: Yes. They built a mosque.
             picture: ih-g01-mosque-card
           - id: a-boat
             text: A boat
-            feedback: A boat is not it.
+            feedback: Boats are for water.
             picture: ih-g01-boat
-          - id: a-palm
-            text: A palm
-            feedback: A palm grows.
-            picture: ih-g01-palm
+          - id: a-farm
+            text: A farm
+            feedback: A farm grows food.
+            picture: ih-g01-farm
         unsure: What did we point to?
         hint: Think of praying.
       - id: ih-g01.u7.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A new neighbour moves in. What can you do?"
+        rationale: "Lesson mixed of this unit: A new child joins your class. What can you do?"
         type: choice
-        prompt: A new neighbour moves in. What can you do?
+        prompt: A new child joins your class. What can you do?
         options:
-          - id: welcome-them
-            text: Welcome them
+          - id: wave-with-teacher-near
+            text: Wave with teacher near
             correct: true
-            feedback: Yes.
-            picture: ih-g01-open-door
-          - id: close-the-door
-            text: Close the door
-            feedback: Welcome is kind.
-            picture: is-g01-closed-door
-          - id: hide
-            text: Hide
-            feedback: A greeting is kinder.
-            picture: is-g01-blanket
-        unsure: What would you like?
-        hint: Think of the travellers.
+            feedback: Yes. A wave is kind and safe.
+          - id: hide-their-coat
+            text: Hide their coat
+            feedback: That would upset them.
+          - id: go-outside-alone
+            text: Go outside alone
+            feedback: Stay with your grown-up.
+        unsure: Who is near to help?
+        hint: Which is kind and safe?
   b:
     id: ih-g01.u7.cb
     title: Check B
@@ -175,114 +163,105 @@ checks:
       - id: ih-g01.u7.cb.1
         goal: ih-g01.u7.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What did they give the newcomers?"
+        rationale: "Lesson 1 of this unit: What did the helpers share with newcomers?"
         type: choice
-        prompt: What did they give the newcomers?
+        prompt: What did the helpers share with newcomers?
         options:
-          - id: food-and-homes
-            text: Food and homes
+          - id: fruit-from-their-palms
+            text: Fruit from their palms
             correct: true
-            feedback: Yes.
-            picture: ih-g01-tray
-          - id: only-stones
-            text: Only stones
+            feedback: Yes. They shared the fruit.
+            picture: is-g01-dates
+          - id: stones
+            text: Stones
             feedback: Stones are not food.
             picture: is-g01-stone
-          - id: nothing
-            text: Nothing
-            feedback: They gave.
-            picture: is-g01-empty-plate
-        unsure: What do guests need?
-        hint: Think of the tray.
+          - id: boats
+            text: Boats
+            feedback: The story tells of fruit.
+            picture: ih-g01-boat
+        unsure: What grows on them?
+        hint: Think of date palms.
       - id: ih-g01.u7.cb.2
         goal: ih-g01.u7.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: A mosque is what?"
+        rationale: "Lesson 2 of this unit: What is a mosque?"
         type: choice
-        prompt: A mosque is what?
+        prompt: What is a mosque?
         options:
-          - id: a-place-for-prayer
-            text: A place for prayer
+          - id: a-place-to-pray
+            text: A place to pray
             correct: true
-            feedback: Yes.
+            feedback: Yes. Muslims pray there.
             picture: is-g01-prayer-mat
           - id: a-place-for-boats
             text: A place for boats
-            feedback: Boats are on water.
+            feedback: Boats stay on water.
             picture: ih-g01-boat
           - id: a-place-for-cars
             text: A place for cars
             feedback: Cars park elsewhere.
             picture: ih-g01-car
-        unsure: What do people do there?
-        hint: Think of a mat.
+        unsure: What do they do there?
+        hint: Think of Muslims.
       - id: ih-g01.u7.cb.3
         goal: ih-g01.u7.o3
         kind: source
-        rationale: "Checks the source the unit reads: How did people treat those who came?"
-        show: q:59:9
+        rationale: "Reads the source shown: Who would look after the date palms?"
+        show: h:bukhari-2325
         type: choice
-        prompt: How did people treat those who came?
+        prompt: Who would look after the date palms?
         options:
           - id: o1
-            text: They loved and shared
+            text: The newcomers
             correct: true
-            feedback: Yes. They shared.
-            picture: is-g01-basket
+            feedback: Yes. They worked and shared fruit.
           - id: o2
-            text: They shut the door
-            feedback: They welcomed them.
-            picture: is-g01-closed-door
+            text: Nobody
+            feedback: The trees were cared for.
           - id: o3
-            text: They hid the food
-            feedback: They shared their food.
-            picture: is-g01-empty-plate
-        unsure: What do you do for a guest?
-        hint: Think of a warm welcome.
+            text: The camels
+            feedback: The report tells of people.
+        unsure: Think of who came to Madinah.
+        hint: Who had just arrived?
       - id: ih-g01.u7.cb.4
         goal: ih-g01.u7.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Can welcome be for strangers to us?"
+        rationale: "Lesson 4 of this unit: What did Prophet Muhammad carry to build it?"
         type: choice
-        prompt: Can welcome be for strangers to us?
+        prompt: What did Prophet Muhammad carry to build it?
         options:
-          - id: yes-new-people-too
-            text: Yes, new people too
+          - id: bricks
+            text: Bricks
             correct: true
-            feedback: Yes.
-            picture: ih-g01-open-door
-          - id: no-only-friends
-            text: No, only friends
-            feedback: New people too.
-            picture: is-g01-two-cups
-          - id: no-never
-            text: No, never
-            feedback: Welcome is kind.
-            picture: is-g01-closed-door
-        unsure: What did the city do?
-        hint: Were the travellers new?
+            feedback: Yes. He carried bricks.
+          - id: snow
+            text: Snow
+            feedback: Snow cannot make a wall.
+          - id: boats
+            text: Boats
+            feedback: A boat does not make a wall.
+        unsure: Think of building.
+        hint: What makes a wall?
       - id: ih-g01.u7.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: At home a guest comes. What is a kind start?"
+        rationale: "Lesson mixed of this unit: Someone you do not know asks you to come."
         type: choice
-        prompt: At home a guest comes. What is a kind start?
+        prompt: Someone you do not know asks you to come.
         options:
-          - id: offer-water
-            text: Offer water
+          - id: get-my-grown-up
+            text: Get my grown-up
             correct: true
-            feedback: Yes.
-            picture: is-g01-water-glass
-          - id: turn-off-the-light
-            text: Turn off the light
-            feedback: That is not welcoming.
-            picture: ih-g01-night-sky
-          - id: hide-the-cups
-            text: Hide the cups
-            feedback: Guests need cups.
-            picture: is-g01-closed-door
-        unsure: Think of a tray.
-        hint: What do guests like?
+            feedback: Yes. Always get your grown-up.
+          - id: go-with-them
+            text: Go with them
+            feedback: Never go. Get your grown-up.
+          - id: keep-it-secret
+            text: Keep it secret
+            feedback: Tell your grown-up right away.
+        unsure: Should you go alone?
+        hint: Who keeps you safe?
 updated: 2026-12-16
 review:
   status: draft

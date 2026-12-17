@@ -3,23 +3,23 @@ number: 5
 slug: unit-5
 title: Madinah
 question: What was Madinah like?
-intro: Madinah had gardens and date palms. We see how it looked.
+intro: Madinah had many date palms. We learn about it.
 lessons:
   - ih-g01.u5.l1
   - ih-g01.u5.l2
   - ih-g01.u5.l3
   - ih-g01.u5.l4
-likely_error: Both places looked the same.
-repair: The two places were not the same.
+likely_error: Our cards show everything there.
+repair: Each card shows one clue only.
 summary_points:
   - Madinah had many date palms.
-  - Its old name was Yathrib.
-  - Makkah and Madinah were different.
+  - An old name for it is Yathrib.
+  - Our two cards show different clues.
 key_visual: ih-g01-palm
 handout:
   title: My palm tree
-  task: Draw a palm tree with dates on it.
-  needs: Paper and crayons.
+  task: Show a palm tree with dates.
+  needs: Paper and crayons, or point.
 investigation:
   id: ih-g01.u5.inv
   title: A paper palm tree
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: With a grown-up, find some paper. Talk about the trunk and leaves.
+          text: A grown-up gets paper leaves ready. Fix the leaves to a paper trunk.
         - type: figure
           asset: ih-g01-palm
     - id: make
@@ -39,18 +39,18 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Make a palm with a tube and paper leaves.
+          text: Point to where the dates grow.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I showed the palm.
+            - I showed where dates grow.
+  product: Something you show, say or point to.
   self_check:
     - I did it with a grown-up.
-    - I named what I found.
-    - I told it in my own words.
+    - I showed the palm.
+    - I showed where dates grow.
   paper: No screen is needed. Use paper, or just talk and point.
 checks:
   a:
@@ -67,7 +67,7 @@ checks:
           - id: date-palms
             text: Date palms
             correct: true
-            feedback: Yes.
+            feedback: Yes. Date palms grew there.
             picture: ih-g01-palm
           - id: snow
             text: Snow
@@ -77,97 +77,88 @@ checks:
             text: Boats
             feedback: Boats do not grow.
             picture: ih-g01-boat
-        unsure: Which has dates?
+        unsure: Which tree has dates?
         hint: Think of gardens.
       - id: ih-g01.u5.ca.2
         goal: ih-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: A date is what?"
+        rationale: "Lesson 2 of this unit: What is a date?"
         type: choice
-        prompt: A date is what?
+        prompt: What is a date?
         options:
           - id: a-sweet-fruit
             text: A sweet fruit
             correct: true
-            feedback: Yes.
+            feedback: Yes. It grows on date palms.
             picture: is-g01-dates
           - id: a-small-stone
             text: A small stone
-            feedback: A stone is not food.
+            feedback: A stone is not fruit.
             picture: is-g01-stone
           - id: a-toy
             text: A toy
-            feedback: A toy is not food.
+            feedback: A toy is not fruit.
             picture: is-g01-toys
-        unsure: Is it food?
+        unsure: Can it be food?
         hint: It grows on palms.
       - id: ih-g01.u5.ca.3
         goal: ih-g01.u5.o3
         kind: source
-        rationale: "Checks the source the unit reads: The report speaks of a land with what?"
+        rationale: "Reads the source shown: This dream showed a land with what trees?"
         show: h:bukhari-3622
         type: choice
-        prompt: The report speaks of a land with what?
+        prompt: This dream showed a land with what trees?
         options:
           - id: o1
             text: Date palms
             correct: true
             feedback: Yes. Many date palms.
-            picture: is-g01-dates
           - id: o2
-            text: Snow
-            feedback: It tells of date palms.
-            picture: is-g01-stone
+            text: Snowy pines
+            feedback: The report tells of date palms.
           - id: o3
-            text: Big ships
-            feedback: It tells of date palms.
-            picture: is-g01-bus
-        unsure: Think of dates.
+            text: No trees
+            feedback: The report tells of date palms.
+        unsure: Think of the green card.
         hint: They give sweet fruit.
       - id: ih-g01.u5.ca.4
         goal: ih-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which had dry hills?"
+        rationale: "Lesson 4 of this unit: Two names, Yathrib and Madinah. How many cities?"
         type: choice
-        prompt: Which had dry hills?
+        prompt: Two names, Yathrib and Madinah. How many cities?
         options:
-          - id: makkah
-            text: Makkah
+          - id: one
+            text: One
             correct: true
-            feedback: Yes.
-            picture: ih-g01-card-makkah
-          - id: madinah
-            text: Madinah
-            feedback: Madinah had gardens.
-            picture: ih-g01-card-madinah
-          - id: both-had-snow
-            text: Both had snow
-            feedback: No snow there.
-            picture: ih-g01-snow-hill
-        unsure: Which was dry?
-        hint: Think of the valley.
+            feedback: Yes. They are one city.
+          - id: two
+            text: Two
+            feedback: Both names mean one city.
+          - id: none
+            text: None
+            feedback: Madinah is a real city.
+        unsure: Think of old and new names.
+        hint: Is it the same place?
       - id: ih-g01.u5.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A friend has two toys that differ. Different means?"
+        rationale: "Lesson mixed of this unit: Lina and Ali draw. Lina's has palms. Which city?"
         type: choice
-        prompt: A friend has two toys that differ. Different means?
+        prompt: Lina and Ali draw. Lina's has palms. Which city?
         options:
-          - id: not-the-same
-            text: Not the same
+          - id: madinah
+            text: Madinah
             correct: true
-            feedback: Yes.
-            picture: ih-g01-two-cards
-          - id: just-the-same
-            text: Just the same
-            feedback: Same is the other word.
-            picture: is-g01-two-cups
-          - id: broken
-            text: Broken
-            feedback: Broken is another word.
-            picture: is-g01-broken-cup
-        unsure: Were they alike?
-        hint: Think of the two places.
+            feedback: Yes. Palms are our Madinah clue.
+          - id: makkah
+            text: Makkah
+            feedback: Our Makkah clue is a valley.
+          - id: the-sea
+            text: The sea
+            feedback: The sea is not a city.
+        unsure: Think of dates.
+        hint: Which card was green?
   b:
     id: ih-g01.u5.cb
     title: Check B
@@ -175,114 +166,105 @@ checks:
       - id: ih-g01.u5.cb.1
         goal: ih-g01.u5.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which trees had dates?"
+        rationale: "Lesson 1 of this unit: Which tree gives dates?"
         type: choice
-        prompt: Which trees had dates?
+        prompt: Which tree gives dates?
         options:
-          - id: palms
-            text: Palms
+          - id: a-date-palm
+            text: A date palm
             correct: true
-            feedback: Yes.
+            feedback: Yes. Dates grow on it.
             picture: ih-g01-palm
-          - id: pines
-            text: Pines
-            feedback: Pines have no dates.
+          - id: a-snowy-pine
+            text: A snowy pine
+            feedback: Pines do not give dates.
             picture: ih-g01-snow-hill
-          - id: bare-sticks
-            text: Bare sticks
-            feedback: Bare sticks give nothing.
-            picture: ih-g01-dry-ground
-        unsure: Which is in Madinah?
-        hint: Long leaves at the top.
+          - id: a-leafy-tree
+            text: A leafy tree
+            feedback: Dates grow on palms.
+            picture: ih-g01-tree
+        unsure: The name has a clue.
+        hint: Think of long leaves.
       - id: ih-g01.u5.cb.2
         goal: ih-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What helps a garden grow?"
+        rationale: "Lesson 2 of this unit: What does different mean?"
         type: choice
-        prompt: What helps a garden grow?
+        prompt: What does different mean?
         options:
-          - id: water-from-a-well
-            text: Water from a well
+          - id: not-the-same
+            text: Not the same
             correct: true
-            feedback: Yes.
-            picture: ih-g01-well
-          - id: a-drum
-            text: A drum
-            feedback: A drum does not help.
-            picture: is-g01-drum
-          - id: a-coat
-            text: A coat
-            feedback: A coat does not help.
-            picture: is-g01-coat
-        unsure: Think of a well.
-        hint: Plants drink it.
+            feedback: Yes. Different means not the same.
+          - id: just-the-same
+            text: Just the same
+            feedback: Same is the other way round.
+          - id: very-old
+            text: Very old
+            feedback: Old is about time.
+        unsure: Were they alike?
+        hint: Think of our two cards.
       - id: ih-g01.u5.cb.3
         goal: ih-g01.u5.o3
         kind: source
-        rationale: "Checks the source the unit reads: The report speaks of a land with what?"
+        rationale: "Reads the source shown: The report names Yathrib. Which city is it?"
         show: h:bukhari-3622
         type: choice
-        prompt: The report speaks of a land with what?
+        prompt: The report names Yathrib. Which city is it?
         options:
           - id: o1
-            text: Date palms
+            text: Madinah
             correct: true
-            feedback: Yes. Many date palms.
-            picture: is-g01-dates
+            feedback: Yes. Yathrib is Madinah.
           - id: o2
-            text: Snow
-            feedback: It tells of date palms.
-            picture: is-g01-stone
+            text: Makkah
+            feedback: Makkah is where he was.
           - id: o3
-            text: Big ships
-            feedback: It tells of date palms.
-            picture: is-g01-bus
-        unsure: Think of dates.
-        hint: They give sweet fruit.
+            text: A boat
+            feedback: Yathrib is a city.
+        unsure: Which city had two names?
+        hint: Think of the old name.
       - id: ih-g01.u5.cb.4
         goal: ih-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Two names, Yathrib and Madinah. How many places?"
+        rationale: "Lesson 4 of this unit: Yathrib is an old name for what?"
         type: choice
-        prompt: Two names, Yathrib and Madinah. How many places?
-        options:
-          - id: one
-            text: One
-            correct: true
-            feedback: Yes.
-            picture: ih-g01-card-madinah
-          - id: two
-            text: Two
-            feedback: Two names, one place.
-            picture: ih-g01-two-cards
-          - id: three
-            text: Three
-            feedback: Only one place.
-            picture: ih-g01-order-three
-        unsure: Think of old and new names.
-        hint: One card.
-      - id: ih-g01.u5.cb.5
-        goal: transfer
-        kind: apply
-        rationale: "Lesson mixed of this unit: You see palms in a drawing. Which city?"
-        type: choice
-        prompt: You see palms in a drawing. Which city?
+        prompt: Yathrib is an old name for what?
         options:
           - id: madinah
             text: Madinah
             correct: true
-            feedback: Yes.
+            feedback: Yes. It is Madinah.
             picture: ih-g01-card-madinah
           - id: makkah
             text: Makkah
-            feedback: Makkah has hills.
+            feedback: Makkah is another city.
             picture: ih-g01-card-makkah
-          - id: the-sea
-            text: The sea
-            feedback: The sea is not a city.
-            picture: ih-g01-boat
-        unsure: Think of dates.
-        hint: Which had gardens?
+          - id: a-camel
+            text: A camel
+            feedback: A camel is an animal.
+            picture: ih-g01-camel
+        unsure: Which city had two names?
+        hint: Think of the palm card.
+      - id: ih-g01.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: One cup is red, one is blue. They are what?"
+        type: choice
+        prompt: One cup is red, one is blue. They are what?
+        options:
+          - id: different
+            text: Different
+            correct: true
+            feedback: Yes. Their colours are not the same.
+          - id: the-same-colour
+            text: The same colour
+            feedback: Red and blue are two colours.
+          - id: old-names
+            text: Old names
+            feedback: Colours are not names of places.
+        unsure: Are they alike?
+        hint: Look at the colours.
 updated: 2026-12-16
 review:
   status: draft

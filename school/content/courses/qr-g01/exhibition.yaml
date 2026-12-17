@@ -1,55 +1,55 @@
 id: qr-g01.exhibition
 title: My listening museum
 minutes: 20
-intro: Make three small things to show. A quiet corner, a praise card and a One card. Tell a grown-up about each.
+intro: One thing from each surah and one way you listen. Take one card at a time. Stop when you like. Point, tell, sign or ask a grown-up to write.
 steps:
-  - title: Choose three cards.
-    text: Pick a source card. Pick a place card. Pick a story card.
-  - title: Draw one picture each.
-    text: Draw the thing. Say what it shows.
-  - title: Tell one theme.
-    text: Listen to a meaning line. Say what it is about.
+  - title: How I listen.
+    text: Choose a case card. Show what helps.
+  - title: Al-Fatihah.
+    text: Choose a source card. Tell one thing it says.
+  - title: Al-Ikhlas.
+    text: Choose the One source. Tell one thing it teaches.
 cards:
   sources:
     - id: src-listen
       label: Listen
       ref: q:7:204
-      prompt: What do we do when it is read?
+      prompt: What does this ask listeners to do?
     - id: src-praise
       label: Praise
       ref: q:1:2
       prompt: Whom do these words praise?
     - id: src-path
-      label: A path
+      label: Guidance
       ref: q:1:6
       prompt: What do these words ask for?
     - id: src-one
       label: One
       ref: q:112:1
-      prompt: How many do these words say?
+      prompt: What does this teach about Allah?
   places:
     - id: place-corner
       label: A quiet corner
       prompt: A calm place for listening.
-      caution: Any calm spot will do. Listening is what matters.
+      caution: Any calm place or time will do.
     - id: place-shelf
       label: A clean shelf
-      prompt: A safe place for a special book.
+      prompt: A safe place for a copy.
       caution: Families keep it in different places.
     - id: place-garden
       label: A garden
-      prompt: A place to think of praise.
-      caution: The garden is not praised. Allah is.
+      prompt: A place to notice creation.
+      caution: Enjoy a garden. Praise Allah who made it.
   cases:
     - id: case-radio
       label: A loud radio
       prompt: Someone is about to read.
     - id: case-question
-      label: A question
+      label: A story question
       prompt: You think of one during the reading.
     - id: case-spill
       label: A spill
-      prompt: A drink spills near the book.
+      prompt: A drink spills near a copy.
     - id: case-friend
       label: A friend
       prompt: A friend asks what you learned.
@@ -58,32 +58,32 @@ example:
   source: Qur'an 7:204 asks people to listen when it is read.
   place: A quiet corner at home.
   case: A radio is playing.
-  link: Turning it off helps everyone hear.
+  link: Asking to turn it down helps everyone hear.
 models:
   - level: clear
-    label: I sit in a quiet spot. I listen. It praises Allah.
-    comment: It says how to listen and one theme.
+    label: Al-Fatihah praises Allah and asks for guidance.
+    comment: It names one surah and its themes.
   - level: strong
-    label: I turn off noise. I listen to the end. It praises, then asks.
-    comment: It adds both moves in order.
+    label: Al-Ikhlas teaches that Allah is One. I pay attention to hear it.
+    comment: It links a surah, a teaching and listening.
 rubric:
   - criterion: Listening
-    look: I talked over it.
-    clear: I stayed quiet.
-    strong: I stayed quiet to the end.
+    look: We can find what helps together.
+    clear: I listened in my way.
+    strong: I asked for what helps me.
   - criterion: Theme
-    look: I named none.
-    clear: I named one theme.
-    strong: I named a theme and its surah.
+    look: We can hear one line again.
+    clear: I showed or told one theme.
+    strong: I said which surah it is from.
   - criterion: Telling
-    look: I did not tell.
-    clear: I told it.
-    strong: I told it in order.
-  - criterion: Care
-    look: I rushed.
-    clear: I took care.
-    strong: I fixed one thing I said.
-paper: Fold a paper in three. Draw a corner, praise and One. Say each.
+    look: We can tell it together.
+    clear: I shared one idea.
+    strong: I shared an idea from each surah.
+  - criterion: Next step
+    look: We can stop for today.
+    clear: I had a go.
+    strong: I chose what to hear again.
+paper: Talk, point or draw how you listen. A grown-up may write. Never draw Allah.
 updated: 2026-12-16
 review:
   status: draft

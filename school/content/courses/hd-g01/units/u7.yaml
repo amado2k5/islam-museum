@@ -9,8 +9,8 @@ lessons:
   - hd-g01.u7.l2
   - hd-g01.u7.l3
   - hd-g01.u7.l4
-likely_error: Good things are only for me.
-repair: Wish for others the good you like yourself.
+likely_error: Some think friends like all we like.
+repair: Want good for others. Ask what helps them.
 summary_points:
   - Think about what you like.
   - Wish the same good for others.
@@ -18,7 +18,7 @@ summary_points:
 key_visual: hd-g01-fair-plates
 handout:
   title: Two plates
-  task: Draw two plates with the same number of things.
+  task: Put the same number of counters on two.
   needs: Paper and crayons.
 investigation:
   id: hd-g01.u7.inv
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Take two real or paper plates. Put the same number on each.
+          text: Take two plates and four counters. Deal one to each until none remain.
         - type: figure
           asset: hd-g01-fair-plates
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Say who each plate is for.
+          text: Count each plate with a grown-up.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -67,7 +67,7 @@ checks:
           - id: good-things
             text: Good things
             correct: true
-            feedback: Yes.
+            feedback: Yes. A good wish hopes for good.
             picture: is-g01-heart-card
           - id: bad-things
             text: Bad things
@@ -86,10 +86,10 @@ checks:
         type: choice
         prompt: What is a friend?
         options:
-          - id: someone-you-care-about
-            text: Someone you care about
+          - id: someone-you-know-and-like
+            text: Someone you know and like
             correct: true
-            feedback: Yes.
+            feedback: Yes. We know and like our friends.
             picture: is-g01-heart-card
           - id: a-kind-of-spoon
             text: A kind of spoon
@@ -109,10 +109,10 @@ checks:
         type: choice
         prompt: What does the report teach?
         options:
-          - id: wish-others-your-good
-            text: Wish others your good
+          - id: want-good-for-others
+            text: Want good for others
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report says to want others' good.
             picture: hd-g01-fair-plates
           - id: keep-all-for-me
             text: Keep all for me
@@ -127,14 +127,14 @@ checks:
       - id: hd-g01.u7.ca.4
         goal: hd-g01.u7.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Two friends, four crayons. What now?"
+        rationale: "Lesson 4 of this unit: Two friends want dates. There are four."
         type: choice
-        prompt: Two friends, four crayons. What now?
+        prompt: Two friends want dates. There are four.
         options:
           - id: two-each
             text: Two each
             correct: true
-            feedback: Yes.
+            feedback: Yes. Two each gives both the same.
             picture: hd-g01-fair-plates
           - id: four-for-one
             text: Four for one
@@ -149,18 +149,18 @@ checks:
       - id: hd-g01.u7.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: You like a kind hello. A newcomer?"
+        rationale: "Lesson mixed of this unit: You like a kind hello. Someone joins."
         type: choice
-        prompt: You like a kind hello. A newcomer?
+        prompt: You like a kind hello. Someone joins.
         options:
-          - id: give-them-one-too
-            text: Give them one too
+          - id: offer-them-one-too
+            text: Offer them one too
             correct: true
-            feedback: Yes.
+            feedback: Yes. A hello may please them too.
             picture: is-g01-speech-bubble
-          - id: stay-silent
-            text: Stay silent
-            feedback: Share the good.
+          - id: shut-them-out
+            text: Shut them out
+            feedback: They may like a hello too.
             picture: is-g01-closed-door
           - id: make-a-face
             text: Make a face
@@ -182,7 +182,7 @@ checks:
           - id: the-same-for-each
             text: The same for each
             correct: true
-            feedback: Yes.
+            feedback: Yes. Equal means the same for each.
             picture: hd-g01-fair-plates
           - id: more-for-me
             text: More for me
@@ -197,21 +197,21 @@ checks:
       - id: hd-g01.u7.cb.2
         goal: hd-g01.u7.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What is a wish?"
+        rationale: "Lesson 2 of this unit: What is a good wish?"
         type: choice
-        prompt: What is a wish?
+        prompt: What is a good wish?
         options:
           - id: a-hope-for-good
             text: A hope for good
             correct: true
-            feedback: Yes.
+            feedback: Yes. A good wish hopes for something good.
             picture: is-g01-sun
           - id: a-loud-noise
             text: A loud noise
             feedback: A wish is a hope.
             picture: is-g01-drum
-          - id: a-broken-toy
-            text: A broken toy
+          - id: a-broken-cup
+            text: A broken cup
             feedback: A wish is a hope.
             picture: is-g01-broken-cup
         unsure: What did Maya say?
@@ -227,7 +227,7 @@ checks:
           - id: others-too
             text: Others too
             correct: true
-            feedback: Yes.
+            feedback: Yes. We can want good for others.
             picture: hd-g01-fair-plates
           - id: only-me
             text: Only me
@@ -249,7 +249,7 @@ checks:
           - id: share-a-story
             text: Share a story
             correct: true
-            feedback: Yes.
+            feedback: Yes. Your friend may enjoy a story too.
             picture: is-g01-book
           - id: hide-the-book
             text: Hide the book
@@ -264,14 +264,14 @@ checks:
       - id: hd-g01.u7.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: You like dry shoes. A friend has none."
+        rationale: "Lesson mixed of this unit: A friend needs dry shoes. What helps?"
         type: choice
-        prompt: You like dry shoes. A friend has none.
+        prompt: A friend needs dry shoes. What helps?
         options:
           - id: ask-a-grown-up-to-help
             text: Ask a grown-up to help
             correct: true
-            feedback: Yes.
+            feedback: Yes. A grown-up can find safe dry shoes.
             picture: is-g01-shoes
           - id: laugh-at-them
             text: Laugh at them

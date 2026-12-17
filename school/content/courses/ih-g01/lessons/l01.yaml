@@ -3,10 +3,10 @@ unit: ih-g01.u1
 number: 1
 slug: before-breakfast
 title: Before breakfast
-question: What do we do before breakfast?
+question: What did Rami do before eating?
 outcome:
   id: ih-g01.u1.o1
-  can: say what comes before breakfast
+  can: say what comes before in a story
 minutes: 6
 updated: 2026-12-16
 review:
@@ -25,49 +25,46 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Rami is in bed. Morning light comes in.
+        text: Rami wakes up. Then he eats.
       - type: figure
         asset: is-g01-window-morning
       - type: choice
         id: predict
         evidence: predict
-        prompt: What comes first?
+        prompt: What did Rami do first?
         options:
-          - id: wake-up
-            text: Wake up
+          - id: he-woke-up
+            text: He woke up
             correct: true
-            feedback: Yes. First we wake up.
-            picture: is-g01-window-morning
-          - id: go-to-sleep
-            text: Go to sleep
-            feedback: Sleep comes at night.
-            picture: is-g01-bed
-          - id: eat-supper
-            text: Eat supper
-            feedback: Supper is later.
-            picture: is-g01-soup
-        unsure: What do eyes do in the morning?
-        hint: Look at the light.
+            feedback: Yes. In this story, waking came first.
+          - id: he-ate
+            text: He ate
+            feedback: Eating came after he woke.
+          - id: he-played
+            text: He played
+            feedback: This story has no play yet.
+        unsure: What happened at the start?
+        hint: Listen for the first thing.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "Rami wakes up before breakfast. Then he eats bread and fruit. Waking is first. Eating comes next. Before means earlier. After means later. Say it with me: wake, then eat. Which one do you do first?"
+        text: "This is Rami's story. First Rami wakes up. Then he eats bread and fruit. Waking is before eating. Eating is after waking. Say it with me: wake, then eat. Your own morning may be different."
       - type: gloss
         term: before
       - type: text
         text: The museum puts old stories in order too.
       - type: more
         title: For the grown-up
-        text: This comes from the museum records.
+        text: The children and scene here are made up.
         source: w:museum-records
       - type: example
         title: Watch how Rami orders
-        setup: Rami thinks about his morning.
+        setup: Rami thinks about his story.
         moves:
           - label: Before
-            text: He wakes up first.
+            text: He wakes up.
           - label: After
             text: Then he eats breakfast.
   - id: try
@@ -77,78 +74,78 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which comes before eating?
+        prompt: In the story, what came before eating?
         options:
           - id: waking-up
             text: Waking up
             correct: true
-            feedback: Yes. Waking comes before eating.
-            picture: is-g01-bed
-          - id: sleeping-again
-            text: Sleeping again
-            feedback: We are up now.
-            picture: is-g01-pillow
-          - id: washing-the-plate
-            text: Washing the plate
-            feedback: The plate is washed after.
-            picture: is-g01-table
+            feedback: Yes. Rami woke before he ate.
+            picture: is-g01-window-morning
+          - id: eating-fruit
+            text: Eating fruit
+            feedback: Fruit was part of eating.
+            picture: is-g01-apple
+          - id: playing-ball
+            text: Playing ball
+            feedback: Rami did not play in this story.
+            picture: is-g01-ball
         unsure: What did Rami do first?
-        hint: Think of the start of a day.
+        hint: Think of the start.
       - type: choice
         id: own
         evidence: independent
-        prompt: Sami wakes up. What comes after?
+        prompt: Sami puts on socks, then shoes. What came first?
         options:
-          - id: eat-breakfast
-            text: Eat breakfast
+          - id: socks
+            text: Socks
             correct: true
-            feedback: Yes. Eating comes after waking.
-            picture: is-g01-table-food
-          - id: still-asleep
-            text: Still asleep
-            feedback: He is awake now.
-            picture: is-g01-pillow
-          - id: go-to-bed
-            text: Go to bed
-            feedback: Bed comes at night.
-            picture: is-g01-bed
-        unsure: What did Rami do next?
-        hint: He is awake and hungry.
+            feedback: Yes. In Sami's story, socks came first.
+            picture: is-g01-socks
+          - id: shoes
+            text: Shoes
+            feedback: Shoes came after the socks.
+            picture: is-g01-shoes
+          - id: a-coat
+            text: A coat
+            feedback: Sami's story has no coat.
+            picture: is-g01-coat
+        unsure: Which did he put on first?
+        hint: Say Sami's story again.
         retry:
-          prompt: Maya puts on shoes. What comes before?
+          prompt: Maya washes, then dries. What came before drying?
           options:
-            - id: put-on-socks
-              text: Put on socks
+            - id: washing
+              text: Washing
               correct: true
-              feedback: Yes. Socks go on first.
-              picture: is-g01-socks
-            - id: take-off-shoes
-              text: Take off shoes
-              feedback: Taking off comes later.
-              picture: is-g01-shoes
-            - id: sleep-in-them
-              text: Sleep in them
-              feedback: That is not before shoes.
+              feedback: Yes. Maya washed, then she dried.
+              picture: is-g01-tap
+            - id: sleeping
+              text: Sleeping
+              feedback: Maya did not sleep in this story.
               picture: is-g01-bed
+            - id: eating
+              text: Eating
+              feedback: Maya did not eat in this story.
+              picture: is-g01-table-food
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Tell a grown-up: first I wake, then I eat."
+        prompt: Tell a short story with before or after.
         criteria:
-          - I said what comes first.
-          - I said what comes after.
+          - I said what came before.
+          - I said what came after.
 recall:
   - id: ih-g01.u1.l1.r1
     q: What does before mean?
     a: Earlier than something else.
   - id: ih-g01.u1.l1.r2
-    q: What comes before breakfast?
-    a: Waking up.
+    q: What did Rami do before eating?
+    a: He woke up.
 paper:
   title: On paper
   text: Draw waking up, then eating.
 band: 1-2
-adult_note: Talk about a morning. Any morning routine counts.
+adult_note: Real routines differ. Praise your child's own routine too.

@@ -53,18 +53,18 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: We can greet a grown-up. We can greet a friend. We can greet a helper. With your grown-up, greet someone new. A kind face can reach many people. Some people do not smile. That is all right.
+        text: We can greet a grown-up. We can greet a friend. We can greet a helper. With your grown-up, greet someone new. You may stay quiet if unsure. Some people do not smile. That is all right.
       - type: gloss
         term: greet
       - type: source
         ref: h:muslim-2626
         teach: A report says Prophet Muhammad taught this. Show a cheerful face.
       - type: example
-        title: Watch how Sami greets
+        title: Hear how Sami greets
         setup: A helper brings a bag.
         moves:
           - label: Stay
-            text: Sami stays by his grown-up.
+            text: Sami stays by a trusted grown-up.
           - label: Greet
             text: He gives a friendly wave.
   - id: try
@@ -83,7 +83,7 @@ steps:
             picture: hd-g01-two-houses
           - id: far-away-alone
             text: Far away alone
-            feedback: Stay near a grown-up.
+            feedback: Then no grown-up can help him.
             picture: is-g01-closed-door
           - id: under-the-bed
             text: Under the bed
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a friend and a wave shape.
 band: 1-2
-adult_note: Greet new people only with your grown-up beside you.
+adult_note: Agree on who can help with new people. Your child may choose not to greet.

@@ -2,11 +2,11 @@ id: qr-g01.u5.l4
 unit: qr-g01.u5
 number: 20
 slug: listen-all-the-way
-title: Listen to the end
-question: Can I listen all the way?
+title: All seven lines
+question: Can I hear the whole meaning?
 outcome:
   id: qr-g01.u5.o4
-  can: listen while the meaning of al-Fatihah is read
+  can: hear all seven meanings and tell one
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,59 +14,63 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: meaning
-    term: meaning
-    plain: what the words tell us
+  - id: listen
+    term: listen
+    plain: pay attention to words or sounds
 sources:
-  - q:1:1-7
+  - q:1:1-4
+  - q:1:5-7
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: Lina sits on her cushion, ready.
+        text: Lina has seven small cards ready.
       - type: figure
-        asset: qr-g01-quiet-corner
+        asset: qr-g01-beads-7
       - type: choice
         id: predict
         evidence: predict
-        prompt: How can Lina listen to all of it?
+        prompt: Guess. How many ayahs will she hear?
         options:
-          - id: talking-a-lot
-            text: Talking a lot
-            feedback: Talking covers the words.
-            picture: qr-g01-talk-bubbles
-          - id: bounce-a-ball
-            text: Bounce a ball
-            feedback: Ball play can wait.
-            picture: is-g01-ball
-          - id: stay-quiet-and-listen
-            text: Stay quiet and listen
+          - id: four
+            text: Four
+            feedback: That is al-Ikhlas.
+            picture: qr-g01-beads-4
+          - id: two
+            text: Two
+            feedback: There are more.
+            picture: qr-g01-beads-2
+          - id: seven
+            text: Seven
             correct: true
-            feedback: Yes. Quiet ears catch the words.
-            picture: qr-g01-quiet-corner
-        unsure: What helps until the end?
-        hint: Think of the whole surah.
+            feedback: Yes. There are seven.
+            picture: qr-g01-beads-7
+        unsure: It is okay not to know yet.
+        hint: Think of the long bead string.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Gran reads the meaning of al-Fatihah. It begins with Allah's name. It praises Him. It speaks of mercy. It asks for help. It asks for the straight path. Lina stays quiet until the end. A small wiggle is fine. Her ears stay with Gran.
+        text: Gran reads the seven meanings. She pauses after each one. Lina turns over one card each time. She wiggles a little. That is fine. She may ask for a break. At the end, Lina tells one idea.
       - type: gloss
-        term: meaning
+        term: listen
       - type: source
-        ref: q:1:1-7
-        teach: In the name of Allah, the Kind, the Merciful.
+        ref: q:1:1-4
+        teach: In Allah's name, the Most Merciful, the Always Merciful. All praise is for Allah, Lord of all worlds. He is the Most Merciful, the Always Merciful. He is in charge of the Day of Judgement.
+      - type: source
+        ref: q:1:5-7
+        teach: We worship You alone. We ask You for help. Guide us along the straight path. The way of those You blessed. Not of people who turn away. Not of people who get lost.
       - type: example
-        title: Watch how Lina stays
-        setup: Gran begins to read.
+        title: Watch how Lina hears
+        setup: Gran reads one line at a time.
         moves:
-          - label: Start
-            text: Lina sits still.
-          - label: End
-            text: She is still listening.
+          - label: Turn
+            text: Lina turns over a card.
+          - label: Tell
+            text: At the end she tells one.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +78,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: When the reading begins, what helps?
+        prompt: Gran reads a meaning. What helps Lina follow?
         options:
-          - id: stay-quiet-and-listen
-            text: Stay quiet and listen
+          - id: a-pause-after-each-line
+            text: A pause after each line
             correct: true
-            feedback: Yes. Quiet ears catch the words.
-            picture: qr-g01-quiet-corner
-          - id: talking-a-lot
-            text: Talking a lot
-            feedback: Talking covers the words.
-            picture: qr-g01-talk-bubbles
-          - id: beat-a-drum
-            text: Beat a drum
-            feedback: A drum is too noisy here.
-            picture: is-g01-drum
-        unsure: What did Lina do?
-        hint: Use your ears.
+            feedback: Yes. Pauses give time.
+          - id: reading-very-fast
+            text: Reading very fast
+            feedback: Fast reading is hard to follow.
+          - id: talking-over-gran
+            text: Talking over Gran
+            feedback: Talk covers the words.
+        unsure: What did Gran do?
+        hint: Which gives time to think?
       - type: choice
         id: own
         evidence: independent
-        prompt: What did Gran read first?
+        prompt: Which idea comes near the end?
         options:
-          - id: a-toy-list
-            text: A toy list
-            feedback: It begins with Allah's name.
-            picture: is-g01-toys
-          - id: allah-s-name
-            text: Allah's name
+          - id: lord-of-all-worlds
+            text: Lord of all worlds
+            feedback: That comes early.
+          - id: guide-us
+            text: Guide us
             correct: true
-            feedback: Yes.
-            picture: qr-g01-first-place
-          - id: the-end-part
-            text: The end part
-            feedback: The name comes first.
-            picture: qr-g01-near-end
-        unsure: Which words open it?
-        hint: Think of the start.
+            feedback: Yes. It comes late.
+          - id: in-allah-s-name
+            text: In Allah's name
+            feedback: That comes first.
+        unsure: Listen for guide.
+        hint: It is a request.
         retry:
-          prompt: Which part came near the end?
+          prompt: Lina gets tired halfway. What may she do?
           options:
-            - id: allah-s-name
-              text: Allah's name
-              feedback: That came at the start.
-              picture: qr-g01-first-place
-            - id: a-drum-beat
-              text: A drum beat
-              feedback: There is no drum.
-              picture: is-g01-drum
-            - id: the-straight-path
-              text: The straight path
+            - id: cry-in-secret
+              text: Cry in secret
+              feedback: She can tell a grown-up.
+            - id: act-as-if-she-heard
+              text: Act as if she heard
+              feedback: Honest is better.
+            - id: ask-to-pause
+              text: Ask to pause
               correct: true
-              feedback: Yes.
-              picture: qr-g01-path-straight
+              feedback: Yes. A break is fine.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Listen to the meaning all the way through.
+        prompt: Listen to the meaning. Stop when you need.
         criteria:
-          - I listened to the end.
-          - I named one part.
+          - I heard some or all.
+          - I told or showed one idea.
 recall:
   - id: qr-g01.u5.l4.r1
-    q: What opens al-Fatihah?
-    a: Allah's name.
+    q: How many ayahs has al-Fatihah?
+    a: Seven.
   - id: qr-g01.u5.l4.r2
-    q: How do we listen?
-    a: Quietly, until the end.
+    q: Can we pause?
+    a: Yes.
 paper:
   title: On paper
-  text: Draw one part you heard.
+  text: Draw one reminder of a line.
 band: 1-2
-adult_note: Read the plain meaning slowly, or ask a reciter.
+adult_note: Pause between lines. Breaks and quiet movement are fine. Say this is meaning, not recitation.

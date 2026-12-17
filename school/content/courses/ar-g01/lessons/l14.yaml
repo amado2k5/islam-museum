@@ -1,12 +1,12 @@
 id: ar-g01.u4.l2
 unit: ar-g01.u4
 number: 14
-slug: meet-sad
-title: Meet sad
-question: What does sad look like?
+slug: meet-saad
+title: Meet saad
+question: What does saad look like?
 outcome:
   id: ar-g01.u4.o2
-  can: find sad and say its name
+  can: find saad and say its name
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: sad
-    term: sad
-    plain: one of the Arabic letters
+  - id: saad
+    term: saad
+    plain: "the letter: a loop and bowl, no dot"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,38 +40,38 @@ steps:
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Touch each dot and count again.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-one
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-sad}. It has a long loop and a bowl. It has no dots at all. A grown-up says its name aloud. It is a heavy s, unlike English s. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-sad}. It has a long loop and a bowl. It has no dots at all. A grown-up says its name aloud. It is a deeper s sound. Draw its shape in the air.
       - type: gloss
-        term: sad
+        term: saad
       - type: text
-        text: A grammar book lists sad as a letter.
+        text: A grammar book lists saad as a letter.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Hana finds sad
-        setup: Some cards lie in a row.
+        title: Hana plays match
+        setup: Two cards show the same letter.
         moves:
-          - label: Look
-            text: Hana looks at each shape.
-          - label: Count
-            text: Hana counts the dots. It has no dots at all.
+          - label: Pick
+            text: Hana picks one card.
+          - label: Match
+            text: Hana finds its twin.
           - label: Say
-            text: Hana says sad with a grown-up.
+            text: They say saad together.
   - id: try
     title: Try
     minutes: 2
@@ -79,7 +79,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card shows sad?
+        prompt: Which card shows saad?
         options:
           - id: a-loop-and-bowl-no-dot
             text: A loop and bowl, no dot
@@ -88,69 +88,69 @@ steps:
             picture: ar-g01-letter-sad
           - id: a-loop-and-bowl-one-dot
             text: A loop and bowl, one dot
-            feedback: That shape is a different letter.
+            feedback: That is daad. A loop and bowl, one dot.
             picture: ar-g01-letter-dad
-          - id: three-small-bumps-no-dots
-            text: Three small bumps, no dots
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-sin
-        unsure: Say what sad looks like.
-        hint: Think about the dots and the shape.
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That is loop ta. A loop with a tall stick.
+            picture: ar-g01-letter-ta-heavy
+        unsure: Look back at the first card.
+        hint: Think of a loop and bowl. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Lina needs sad. Which card?
+        prompt: Which card has no dots?
         options:
           - id: a-loop-and-bowl-no-dot
             text: A loop and bowl, no dot
             correct: true
             feedback: Yes. That is {w:letter-sad}.
             picture: ar-g01-letter-sad
-          - id: a-loop-with-a-tall-stick
-            text: A loop with a tall stick
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ta-heavy
-          - id: a-round-head-with-one-dot
-            text: A round head with one dot
-            feedback: That shape is a different letter.
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+          - id: a-round-head-flat-base-one-dot
+            text: A round head, flat base, one dot
+            feedback: That is fa. A round head, flat base, one dot.
             picture: ar-g01-letter-fa
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
         retry:
-          prompt: A card fell down. Which one is sad?
+          prompt: Lina wants a card without dots. Which?
           options:
             - id: a-loop-and-bowl-no-dot
               text: A loop and bowl, no dot
               correct: true
               feedback: Yes. That is {w:letter-sad}.
               picture: ar-g01-letter-sad
-            - id: three-small-bumps-no-dots
-              text: Three small bumps, no dots
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-sin
-            - id: a-loop-with-a-tall-stick
-              text: A loop with a tall stick
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-ta-heavy
+            - id: a-flat-boat-one-dot-below
+              text: A flat boat, one dot below
+              feedback: That is ba. A flat boat, one dot below.
+              picture: ar-g01-letter-ba
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace sad with your finger. Say its name aloud.
+        prompt: Make saad with string or dough.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u4.l2.r1
-    q: What does sad look like?
+    q: What does saad look like?
     a: A loop and bowl, no dot.
   - id: ar-g01.u4.l2.r2
-    q: How does sad sound?
-    a: A heavy s.
+    q: How does saad sound?
+    a: A deeper s sound.
 paper:
   title: On paper
-  text: Draw a big {w:letter-sad}. Colour it teal.
+  text: Draw a big {w:letter-sad}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: A deep s, not a loud one. Let someone who knows Arabic compare it with seen.

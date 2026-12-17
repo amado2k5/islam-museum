@@ -9,16 +9,16 @@ lessons:
   - hd-g01.u5.l2
   - hd-g01.u5.l3
   - hd-g01.u5.l4
-likely_error: I can never be quiet or cross.
-repair: Feeling cross is all right. Choose good words or quiet.
+likely_error: Some think we must always stay quiet.
+repair: Quiet stops hurting words. Speak up when hurt.
 summary_points:
-  - Say a good word.
-  - Or stay quiet for a while.
+  - Say a good word, or pause.
+  - Always speak up if hurt or unsafe.
   - Feeling cross is all right.
 key_visual: hd-g01-quiet-bubble
 handout:
-  title: Say good or hush
-  task: Draw one bubble with a kind word picture. Draw one empty.
+  title: Say good or pause
+  task: Act one kind word. Act one quiet pause.
   needs: Paper and crayons.
 investigation:
   id: hd-g01.u5.inv
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw two speech bubbles. Put a heart in one. Leave one empty.
+          text: A grown-up acts a tired friend. Choose kind words or a quiet pause.
         - type: figure
           asset: hd-g01-quiet-bubble
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Tell a grown-up when each helps.
+          text: "Then practise saying: stop, I need help."
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -67,7 +67,7 @@ checks:
           - id: well-done
             text: Well done
             correct: true
-            feedback: Yes.
+            feedback: Yes. Well done is kind when true.
             picture: is-g01-heart-card
           - id: go-away
             text: Go away
@@ -86,10 +86,10 @@ checks:
         type: choice
         prompt: What does cross mean?
         options:
-          - id: a-bit-angry
-            text: A bit angry
+          - id: feeling-a-bit-angry
+            text: Feeling a bit angry
             correct: true
-            feedback: Yes.
+            feedback: Yes. Cross is another word for angry.
             picture: is-g01-rain-cloud
           - id: very-sleepy
             text: Very sleepy
@@ -112,7 +112,7 @@ checks:
           - id: say-good-or-hush
             text: Say good or hush
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report gives these two choices.
             picture: hd-g01-quiet-bubble
           - id: shout-more
             text: Shout more
@@ -127,22 +127,22 @@ checks:
       - id: hd-g01.u5.ca.4
         goal: hd-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Your friend snatched your pen. What now?"
+        rationale: "Lesson 4 of this unit: Your friend took your pen. What now?"
         type: choice
-        prompt: Your friend snatched your pen. What now?
+        prompt: Your friend took your pen. What now?
         options:
-          - id: ask-kindly-or-pause
-            text: Ask kindly or pause
+          - id: ask-for-it-back
+            text: Ask for it back
             correct: true
-            feedback: Yes.
+            feedback: Yes. You can ask and still be kind.
             picture: hd-g01-quiet-bubble
           - id: shout-a-bad-word
             text: Shout a bad word
             feedback: Pause first.
             picture: is-g01-drum
-          - id: throw-the-paper
-            text: Throw the paper
-            feedback: Pause first.
+          - id: spill-the-paint
+            text: Spill the paint
+            feedback: That makes a mess for both.
             picture: is-g01-paint
         unsure: What did Sami do?
         hint: Breathe before you speak.
@@ -156,7 +156,7 @@ checks:
           - id: say-let-us-rebuild
             text: Say let us rebuild
             correct: true
-            feedback: Yes.
+            feedback: Yes. Rebuilding together helps fix the tower.
             picture: is-g01-toys
           - id: laugh-at-them
             text: Laugh at them
@@ -182,7 +182,7 @@ checks:
           - id: speak-gently
             text: Speak gently
             correct: true
-            feedback: Yes.
+            feedback: Yes. Gentle words are less likely to hurt.
             picture: is-g01-speech-bubble
           - id: be-rude
             text: Be rude
@@ -204,7 +204,7 @@ checks:
           - id: little-or-no-noise
             text: Little or no noise
             correct: true
-            feedback: Yes.
+            feedback: Yes. Quiet means making little or no noise.
             picture: hd-g01-quiet-bubble
           - id: a-big-bang
             text: A big bang
@@ -227,7 +227,7 @@ checks:
           - id: when-words-might-hurt
             text: When words might hurt
             correct: true
-            feedback: Yes.
+            feedback: Yes. A pause can stop hurtful words.
             picture: hd-g01-quiet-bubble
           - id: never-at-all
             text: Never at all
@@ -249,7 +249,7 @@ checks:
           - id: i-need-some-time
             text: I need some time
             correct: true
-            feedback: Yes.
+            feedback: Yes. This says what you need kindly.
             picture: hd-g01-quiet-bubble
           - id: i-do-not-like-you
             text: I do not like you
@@ -264,25 +264,25 @@ checks:
       - id: hd-g01.u5.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A friend is reading. You want to sing."
+        rationale: "Lesson mixed of this unit: Someone hurts you. What can you do?"
         type: choice
-        prompt: A friend is reading. You want to sing.
+        prompt: Someone hurts you. What can you do?
         options:
-          - id: wait-and-stay-quiet
-            text: Wait and stay quiet
+          - id: say-stop-and-tell
+            text: Say stop and tell
             correct: true
-            feedback: Yes.
-            picture: is-g01-book
-          - id: sing-very-loud
-            text: Sing very loud
-            feedback: Quiet helps them read.
+            feedback: Yes. Telling brings help to keep you safe.
+            picture: is-g01-heart-card
+          - id: stay-quiet-about-it
+            text: Stay quiet about it
+            feedback: Always tell. Then you get help.
+            picture: is-g01-closed-door
+          - id: bang-a-drum
+            text: Bang a drum
+            feedback: Tell a person with words or signs.
             picture: is-g01-drum
-          - id: take-the-book
-            text: Take the book
-            feedback: Waiting is kind.
-            picture: is-g01-broken-cup
-        unsure: What did Noor do?
-        hint: What helps them read?
+        unsure: Who do you trust?
+        hint: Who can keep you safe?
 updated: 2026-12-16
 review:
   status: draft

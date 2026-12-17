@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Quiet can help people. A baby can sleep. A friend can think. We can listen well. Quiet is not being sad. It can be a kind choice. Later we can talk again.
+        text: Quiet can help people. A baby can sleep. A friend can think. We can listen well. Quiet is not being sad. It can be a kind choice. Later we can talk again. Hurt or worried? Do not wait. Speak up.
       - type: gloss
         term: quiet
       - type: source
         ref: h:bukhari-6018
         teach: A report says Prophet Muhammad taught this. Keep quiet instead of saying harm.
       - type: example
-        title: Watch how Noor helps
+        title: Hear how Noor helps
         setup: Her brother is reading.
         moves:
           - label: See
@@ -74,23 +74,23 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which picture shows quiet?
+        prompt: Which one is quiet?
         options:
-          - id: a-sleepy-bed
-            text: A sleepy bed
+          - id: resting-on-a-bed
+            text: Resting on a bed
             correct: true
-            feedback: Yes. Calm and still.
+            feedback: Yes. Resting makes little noise.
             picture: is-g01-bed
-          - id: a-loud-drum
-            text: A loud drum
-            feedback: A drum is noisy.
+          - id: beating-a-drum
+            text: Beating a drum
+            feedback: Beating a drum is noisy.
             picture: is-g01-drum
-          - id: a-bouncing-ball
-            text: A bouncing ball
-            feedback: A ball can be noisy.
+          - id: bouncing-a-ball
+            text: Bouncing a ball
+            feedback: A bouncing ball makes thuds.
             picture: is-g01-ball
         unsure: Think of bedtime.
-        hint: Which one makes no sound?
+        hint: Which one makes least noise?
       - type: choice
         id: own
         evidence: independent
@@ -103,11 +103,11 @@ steps:
             picture: is-g01-book
           - id: to-hide-his-book
             text: To hide his book
-            feedback: She helped him.
+            feedback: Noor left the book with him.
             picture: is-g01-closed-door
           - id: to-break-things
             text: To break things
-            feedback: She helped him.
+            feedback: Nothing broke. He wanted to read.
             picture: is-g01-broken-cup
         unsure: Think of the book.
         hint: What was he doing?
@@ -123,10 +123,10 @@ steps:
               text: Sing very loud
               feedback: Quiet helps them hear.
               picture: is-g01-drum
-            - id: pull-the-phone
-              text: Pull the phone
-              feedback: Waiting is kinder.
-              picture: is-g01-broken-cup
+            - id: bounce-a-ball
+              text: Bounce a ball
+              feedback: Thuds make it hard to hear.
+              picture: is-g01-ball
   - id: my-work
     title: My work
     minutes: 1
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a sleeping room.
 band: 1-2
-adult_note: Try one quiet minute together.
+adult_note: A short pause is enough. Urgent needs always come first.

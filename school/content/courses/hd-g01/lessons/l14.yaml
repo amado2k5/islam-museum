@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: peace
-    term: peace
-    plain: being calm and free from harm
+  - id: salam
+    term: salam
+    plain: the Muslim greeting of peace
 sources:
   - h:bukhari-12
 steps:
@@ -53,9 +53,9 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Many Muslims greet by wishing peace. Gran says: peace be with you. Some say it in Arabic. Some say it in their own words. Both are a kind wish. Say it gently with Gran."
+        text: "Muslims have a greeting called salam. It wishes a person peace. In Arabic: as-salamu alaykum. The reply is: wa alaykum as-salam. In English: peace be with you."
       - type: gloss
-        term: peace
+        term: salam
       - type: source
         ref: h:bukhari-12
         teach: A report says Prophet Muhammad taught this. Offer others the greeting of peace.
@@ -83,11 +83,11 @@ steps:
             picture: is-g01-heart-card
           - id: rain
             text: Rain
-            feedback: It wishes peace.
+            feedback: The greeting is not about rain.
             picture: is-g01-rain-cloud
           - id: a-drum
             text: A drum
-            feedback: It wishes peace.
+            feedback: A drum only makes a sound.
             picture: is-g01-drum
         unsure: What did Gran say?
         hint: Think of calm.
@@ -142,10 +142,10 @@ recall:
     q: What can we say?
     a: Peace be with you.
   - id: hd-g01.u4.l2.r2
-    q: What is peace?
-    a: Calm and free from harm.
+    q: What is salam?
+    a: The greeting of peace.
 paper:
   title: On paper
-  text: Draw a speech bubble with a heart.
+  text: Say the greeting to a toy.
 band: 1-2
-adult_note: Say it in your family's own language too.
+adult_note: Model the Arabic words. Do not test how your child says them. English words here give the meaning.

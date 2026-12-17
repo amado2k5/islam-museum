@@ -2,11 +2,11 @@ id: ih-g01.u5.l2
 unit: ih-g01.u5
 number: 18
 slug: dates-and-water
-title: Dates and water
-question: What did people grow?
+title: Dates from palms
+question: What grows on a date palm?
 outcome:
   id: ih-g01.u5.o2
-  can: choose dates and water
+  can: name dates as palm fruit
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,9 +16,8 @@ review:
 terms:
   - id: date
     term: date
-    plain: a sweet fruit from a palm
+    plain: a sweet fruit from a date palm
 sources:
-  - h:bukhari-3622
   - w:museum-records
 steps:
   - id: home
@@ -26,52 +25,51 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: A bowl of dates waits.
+        text: Some dates lie on a plate.
       - type: figure
         asset: is-g01-dates
       - type: choice
         id: predict
         evidence: predict
-        prompt: What is in the bowl?
+        prompt: What is on the plate?
         options:
           - id: dates
             text: Dates
             correct: true
-            feedback: Yes. Sweet dates.
+            feedback: Yes. These are dates.
             picture: is-g01-dates
           - id: stones
             text: Stones
             feedback: Stones are not food.
             picture: is-g01-stone
-          - id: buttons
-            text: Buttons
-            feedback: These are not food.
+          - id: toys
+            text: Toys
+            feedback: Toys are not food.
             picture: is-g01-toys
-        unsure: What grows on a palm?
+        unsure: What grows on a date palm?
         hint: They are brown and sweet.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: In Madinah, people grew dates. Dates are sweet and brown. Palms need water. Wells gave water from under ground. People also grew grain. It gave food for bread. A date palm gives fruit we can share.
+        text: "Dates grow on date palms. They hang in big bunches. A date is sweet. It has a hard stone inside. Palms need water to give fruit. Madinah was known for its dates. Say: date, date palm."
       - type: gloss
         term: date
-      - type: source
-        ref: h:bukhari-3622
-        teach: A report names a land with many date palms.
-      - type: example
-        title: Watch how Rami finds water
-        setup: A garden looks dry.
-        moves:
-          - label: Look
-            text: The palms need water.
-          - label: Get
-            text: Water comes from a well.
+      - type: text
+        text: Museum records tell of palms in Madinah.
       - type: more
         title: For the grown-up
-        text: This fact rests on this source.
+        text: This comes from the museum records.
         source: w:museum-records
+      - type: example
+        title: Watch how Rami finds out
+        setup: Rami sees a palm.
+        moves:
+          - label: Look
+            text: Dates hang up high.
+          - label: Say
+            text: Dates grow on palms.
   - id: try
     title: Try
     minutes: 2
@@ -81,8 +79,8 @@ steps:
         evidence: guided
         prompt: Which one is a date?
         options:
-          - id: the-sweet-brown-fruit
-            text: The sweet brown fruit
+          - id: the-small-brown-fruit
+            text: The small brown fruit
             correct: true
             feedback: Yes. That is a date.
             picture: is-g01-dates
@@ -99,58 +97,58 @@ steps:
       - type: choice
         id: own
         evidence: independent
-        prompt: Where did water come from?
+        prompt: Where do dates grow?
         options:
-          - id: from-a-well
-            text: From a well
+          - id: on-a-date-palm
+            text: On a date palm
             correct: true
-            feedback: Yes. A well gave water.
-            picture: ih-g01-well
-          - id: from-a-toy
-            text: From a toy
-            feedback: A toy gives no water.
-            picture: is-g01-toys
-          - id: from-a-shoe
-            text: From a shoe
-            feedback: A shoe gives no water.
+            feedback: Yes. They grow on date palms.
+            picture: ih-g01-palm
+          - id: under-the-sea
+            text: Under the sea
+            feedback: Dates grow on trees.
+            picture: ih-g01-boat
+          - id: in-a-shoe
+            text: In a shoe
+            feedback: Dates grow on trees.
             picture: is-g01-shoes
-        unsure: What holds water under ground?
-        hint: Think of digging down.
+        unsure: Which has long leaves?
+        hint: Think of the tall tree.
         retry:
-          prompt: Which goes with bread?
+          prompt: What do the palms need for fruit?
           options:
-            - id: grain
-              text: Grain
+            - id: water
+              text: Water
               correct: true
-              feedback: Yes. Bread is made from grain.
-              picture: ih-g01-grain
-            - id: sand
-              text: Sand
-              feedback: Sand is not food.
-              picture: is-g01-sand
+              feedback: Yes. Palms need water.
+              picture: is-g01-water-glass
             - id: paint
               text: Paint
-              feedback: Paint is not food.
+              feedback: Paint is not for trees.
               picture: is-g01-paint
+            - id: a-drum
+              text: A drum
+              feedback: A drum does not help.
+              picture: is-g01-drum
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Name one food from a plant.
+        prompt: Name a fruit that grows in Madinah.
         criteria:
-          - I named dates.
-          - I named water.
+          - I said dates.
+          - I said where they grow.
 recall:
   - id: ih-g01.u5.l2.r1
-    q: What fruit grows on palms?
+    q: What fruit grows on date palms?
     a: Dates.
   - id: ih-g01.u5.l2.r2
-    q: Where did water come from?
-    a: Wells.
+    q: What do palms need?
+    a: Water.
 paper:
   title: On paper
-  text: Draw a date and a blue drop.
+  text: Draw a palm with bunches of dates.
 band: 1-2
-adult_note: Offer a date only if safe for your child.
+adult_note: Only offer a date if safe. Remove the stone. No need to eat.

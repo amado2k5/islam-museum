@@ -40,7 +40,7 @@ steps:
             picture: is-g01-spoon
           - id: no-too-small
             text: No, too small
-            feedback: Small good things count.
+            feedback: One spoon still helps at the table.
             picture: is-g01-empty-plate
           - id: only-big-jobs
             text: Only big jobs
@@ -53,20 +53,22 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Hana puts one spoon on the table. It is a small job. It still helps. A nod is small. A kind word is small. A cheerful face is small. All of these are good deeds.
+        text: Hana puts one spoon on the table. It is a small job. It still helps a little. A nod is small. A kind word is small. A cheerful face is small. All of these are good deeds.
       - type: gloss
         term: deed
       - type: source
         ref: h:muslim-2626
-        teach: A report says Prophet Muhammad taught this. Do not think any good is small.
+        teach: A report says Prophet Muhammad taught this. Do not look down on small good.
       - type: example
-        title: Watch how Hana counts
+        title: Hear how Hana counts
         setup: She did three small things.
         moves:
           - label: Spoon
             text: She set one spoon.
           - label: Hello
             text: She said a warm hello.
+          - label: Nod
+            text: She gave a kind nod.
   - id: try
     title: Try
     minutes: 2
@@ -81,13 +83,13 @@ steps:
             correct: true
             feedback: Yes. That helps.
             picture: is-g01-closed-door
-          - id: break-a-cup
-            text: Break a cup
-            feedback: That does not help.
+          - id: sit-on-a-cup
+            text: Sit on a cup
+            feedback: A broken cup helps nobody.
             picture: is-g01-broken-cup
-          - id: spill-milk
-            text: Spill milk
-            feedback: That does not help.
+          - id: pour-milk-out
+            text: Pour milk out
+            feedback: Poured milk cannot be drunk.
             picture: is-g01-spill
         unsure: What did Hana do?
         hint: Which one helps someone?

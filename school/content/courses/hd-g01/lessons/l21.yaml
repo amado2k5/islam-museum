@@ -3,7 +3,7 @@ unit: hd-g01.u6
 number: 21
 slug: a-kind-gift
 title: A kind gift
-question: Is a kind word a gift?
+question: Is a kind word charity?
 outcome:
   id: hd-g01.u6.o1
   can: point to a kind word
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: gift
-    term: gift
-    plain: something good that is given
+  - id: charity
+    term: charity
+    plain: good you give to please Allah
 sources:
   - h:bukhari-2989
 steps:
@@ -31,20 +31,20 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which else can be a gift?
+        prompt: What else can Lina give Gran?
         options:
           - id: a-kind-word
             text: A kind word
             correct: true
-            feedback: Yes. Words can be gifts.
+            feedback: Yes. A kind word is good.
             picture: is-g01-speech-bubble
           - id: a-loud-bang
             text: A loud bang
-            feedback: That is not a gift.
+            feedback: A bang may startle Gran.
             picture: is-g01-drum
           - id: a-broken-cup
             text: A broken cup
-            feedback: That is not a gift.
+            feedback: A broken cup could cut her.
             picture: is-g01-broken-cup
         unsure: What would Gran like to hear?
         hint: Something that makes her glad.
@@ -53,20 +53,20 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Gran is carrying washing. Lina says: thank you, Gran. Gran looks glad. The words cost no money. A good word can be a gift. It can warm a heart. You can give one today."
+        text: "Gran is carrying washing. Lina says: thank you, Gran. Gran looks glad. The words cost no money. Charity means good given to please Allah. A good word counts as charity."
       - type: gloss
-        term: gift
+        term: charity
       - type: source
         ref: h:bukhari-2989
-        teach: A report says Prophet Muhammad taught this. A good word is a gift.
+        teach: A report says Prophet Muhammad taught this. A good word is charity.
       - type: example
-        title: Watch how Lina gives
+        title: Hear how Lina gives
         setup: She has no money.
         moves:
           - label: Look
             text: She sees Gran working.
           - label: Say
-            text: "She says: you help so much."
+            text: "She says: thank you, Gran."
   - id: try
     title: Try
     minutes: 2
@@ -81,13 +81,13 @@ steps:
             correct: true
             feedback: Yes. A warm gift.
             picture: is-g01-heart-card
-          - id: no
-            text: No
-            feedback: A warm word is kinder.
+          - id: a-rude-name
+            text: A rude name
+            feedback: A rude name can hurt.
             picture: is-g01-closed-door
-          - id: go
-            text: Go
-            feedback: A warm word is kinder.
+          - id: a-grumpy-shout
+            text: A grumpy shout
+            feedback: A shout can upset her.
             picture: is-g01-shoes
         unsure: What did Lina say?
         hint: What makes someone glad?
@@ -136,16 +136,16 @@ steps:
         prompt: Give one kind word today.
         criteria:
           - I gave a kind word.
-          - I saw how it helped.
+          - I said why it is kind.
 recall:
   - id: hd-g01.u6.l1.r1
-    q: Can a word be a gift?
+    q: Is a good word charity?
     a: Yes.
   - id: hd-g01.u6.l1.r2
     q: Does it cost money?
     a: No.
 paper:
   title: On paper
-  text: Draw a gift box of words.
+  text: Say a kind word to a toy.
 band: 1-2
-adult_note: Notice kind words your child uses.
+adult_note: The report word is sadaqah, meaning charity. It begins with daily thanks for our bodies. Not every present is charity.

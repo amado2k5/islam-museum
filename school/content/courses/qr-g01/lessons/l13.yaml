@@ -3,7 +3,7 @@ unit: qr-g01.u4
 number: 13
 slug: whom-we-worship
 title: Allah alone
-question: Who do we worship?
+question: Whom do Muslims worship?
 outcome:
   id: qr-g01.u4.o1
   can: say Muslims worship Allah alone
@@ -16,7 +16,7 @@ review:
 terms:
   - id: worship
     term: worship
-    plain: to pray to and obey Allah
+    plain: showing love to Allah, such as praying
 sources:
   - q:1:5
 steps:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Gran stands near a prayer mat.
+        text: Gran sits near a clean prayer mat.
       - type: figure
         asset: is-g01-prayer-mat
       - type: choice
         id: predict
         evidence: predict
-        prompt: Whom do Muslims worship?
+        prompt: Guess. Whom do Muslims worship?
         options:
           - id: allah-alone
             text: Allah alone
             correct: true
             feedback: Yes. Only Allah.
-            picture: qr-g01-card-one
           - id: the-sun
             text: The sun
-            feedback: The sun is a thing in the sky.
-            picture: is-g01-sun
-          - id: a-toy
-            text: A toy
-            feedback: A toy is just for play.
-            picture: is-g01-toys
-        unsure: Who did al-Fatihah praise?
-        hint: Think of the meaning line.
+            feedback: Muslims believe Allah made the sun.
+          - id: a-kind-person
+            text: A kind person
+            feedback: We thank people. We worship Allah.
+        unsure: It is okay not to know yet.
+        hint: He is the Creator.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Sami hears the meaning of al-Fatihah. It speaks to Allah. It says we worship only You. Muslims do not worship the sun. They do not worship people or things. They worship Allah alone. Sami holds up one finger. He thinks of Allah alone.
+        text: Sami hears a line of al-Fatihah. It speaks to Allah. It says we worship You alone. Worship shows love to Allah. Praying is one way. Muslims do not worship the sun or people. They worship Allah alone.
       - type: gloss
         term: worship
       - type: source
         ref: q:1:5
-        teach: We worship only You. We ask You for help.
+        teach: We worship You alone. We ask You for help.
       - type: example
         title: Watch how Sami hears it
         setup: Gran says the meaning.
         moves:
           - label: Hear
-            text: Sami hears the word only.
+            text: Sami hears the word alone.
           - label: Say
-            text: "He says: only Allah."
+            text: He says only Allah.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: The meaning says we worship whom?
+        prompt: What does alone mean in this line?
         options:
-          - id: a-big-stone
-            text: A big stone
-            feedback: A stone is a thing.
-            picture: is-g01-stone
-          - id: allah-only
-            text: Allah only
+          - id: any-kind-thing
+            text: Any kind thing
+            feedback: Worship is only for Allah.
+          - id: only-allah
+            text: Only Allah
             correct: true
-            feedback: Yes.
-            picture: qr-g01-card-one
-          - id: a-bright-lamp
-            text: A bright lamp
-            feedback: A lamp is a thing.
-            picture: is-g01-lamp
-        unsure: Whom is it speaking to?
-        hint: Listen for the word only.
+            feedback: Yes. Allah and no other.
+          - id: allah-and-the-sun
+            text: Allah and the sun
+            feedback: Muslims worship only Allah.
+        unsure: What did Sami say?
+        hint: Listen for one only.
       - type: choice
         id: own
         evidence: independent
-        prompt: Which one do Muslims not worship?
+        prompt: Which is one way to worship Allah?
         options:
-          - id: allah
-            text: Allah
-            feedback: Muslims do worship Allah.
-            picture: qr-g01-card-one
-          - id: allah-alone
-            text: Allah alone
-            feedback: Muslims do worship Allah.
-            picture: qr-g01-card-praise
-          - id: a-toy-drum
-            text: A toy drum
+          - id: grabbing-a-toy
+            text: Grabbing a toy
+            feedback: That is not worship.
+          - id: shouting-at-a-friend
+            text: Shouting at a friend
+            feedback: That is not worship.
+          - id: praying-to-him
+            text: Praying to Him
             correct: true
-            feedback: Yes. A drum is only a thing.
-            picture: is-g01-drum
-        unsure: Which can you hold?
-        hint: Which is a thing?
+            feedback: Yes. Prayer is worship.
+        unsure: What did Gran do?
+        hint: Think of the mat.
         retry:
-          prompt: "Maya asks: whom do Muslims worship?"
+          prompt: Maya asks about the sun. What do Muslims say?
           options:
-            - id: allah
-              text: Allah
+            - id: allah-made-it-we-worship-him
+              text: Allah made it; we worship Him
               correct: true
-              feedback: Yes.
-              picture: qr-g01-card-one
-            - id: the-moon
-              text: The moon
-              feedback: The moon is in the sky.
-              picture: qr-g01-night-sky
-            - id: the-sea
-              text: The sea
-              feedback: The sea is water.
-              picture: qr-g01-sky-sea
+              feedback: Yes. Worship is for Allah.
+            - id: we-worship-the-sun
+              text: We worship the sun
+              feedback: Muslims worship Allah alone.
+            - id: we-worship-both
+              text: We worship both
+              feedback: Muslims worship Allah alone.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Hold up one finger. Say: Allah alone."
+        prompt: "Say or point: Allah alone."
         criteria:
           - I said whom Muslims worship.
-          - I held up one finger.
+          - I heard the word alone.
 recall:
   - id: qr-g01.u4.l1.r1
     q: Whom do Muslims worship?
     a: Allah alone.
   - id: qr-g01.u4.l1.r2
-    q: What is worship?
-    a: To pray to and obey Allah.
+    q: Name one way to worship.
+    a: Praying.
 paper:
   title: On paper
-  text: Draw one big dot.
+  text: Draw a clean place to pray.
 band: 1-2
-adult_note: Say the meaning line together once.
+adult_note: Worship includes prayer and doing good to please Allah. This is not a rule test.

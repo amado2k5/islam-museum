@@ -3,26 +3,26 @@ number: 3
 slug: unit-3
 title: "Al-Fatihah: praise"
 question: Whom do we praise?
-intro: Al-Fatihah opens with praise. We hear about Allah's mercy. He is Lord of all worlds.
+intro: Al-Fatihah praises Allah. It tells of His mercy. He is Lord of all.
 lessons:
   - qr-g01.u3.l1
   - qr-g01.u3.l2
   - qr-g01.u3.l3
   - qr-g01.u3.l4
-likely_error: Praise is only for people.
-repair: The surah praises Allah.
+likely_error: Praise is the same as asking.
+repair: Praise says how great Allah is.
 summary_points:
   - Al-Fatihah praises Allah.
-  - It calls Allah Kind and Merciful.
+  - It calls Allah Merciful.
   - It calls Allah Lord of all worlds.
 key_visual: qr-g01-sky-sea
 handout:
-  title: My praise picture
-  task: Draw sky, sea and plants. Say a praise aloud.
-  needs: Paper and crayons.
+  title: A praise moment
+  task: Look at something lovely. Say or show one praise.
+  needs: Nothing is needed.
 investigation:
   id: qr-g01.u3.inv
-  title: A praise picture
+  title: Notice and praise
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Look outside with a grown-up. Find sky, plants or water.
+          text: Look around or remember a place. Name one thing Muslims believe Allah made.
         - type: figure
           asset: qr-g01-sky-sea
     - id: make
@@ -39,19 +39,19 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw them in one picture.
+          text: Say or show a praise, if you like.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up what you did.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I joined in my own way.
+            - I showed or told one idea.
+  product: Something you made, said, signed or pointed to.
   self_check:
     - I did it with a grown-up.
     - I named what I found.
     - I told it in my own words.
-  paper: No screen is needed. Use paper, or just talk and point.
+  paper: No screen is needed. Talk, point or draw if you like.
 checks:
   a:
     id: qr-g01.u3.ca
@@ -64,21 +64,18 @@ checks:
         type: choice
         prompt: Whom does al-Fatihah praise?
         options:
-          - id: a-drum
-            text: A drum
-            feedback: It praises Allah.
-            picture: is-g01-drum
-          - id: a-bus
-            text: A bus
-            feedback: It praises Allah.
-            picture: is-g01-bus
+          - id: the-stars
+            text: The stars
+            feedback: Stars are part of creation.
+          - id: the-reader
+            text: The reader
+            feedback: A reader says the words.
           - id: allah
             text: Allah
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-praise
-        unsure: Who is Lord of all?
-        hint: Hear the meaning again.
+        unsure: Hear the meaning again.
+        hint: Who is Lord of all?
       - id: qr-g01.u3.ca.2
         goal: qr-g01.u3.o2
         kind: meaning
@@ -86,88 +83,76 @@ checks:
         type: choice
         prompt: What does mercy mean?
         options:
-          - id: great-kindness
-            text: Great kindness
+          - id: great-kindness-and-care
+            text: Great kindness and care
             correct: true
             feedback: Yes.
-            picture: is-g01-water-glass
-          - id: a-loud-noise
-            text: A loud noise
-            feedback: Mercy is kindness.
-            picture: is-g01-drum
-          - id: a-muddy-path
-            text: A muddy path
-            feedback: Mercy is kindness.
-            picture: qr-g01-puddle
-        unsure: Is it hard or gentle?
+          - id: a-loud-sound
+            text: A loud sound
+            feedback: That is noise.
+          - id: a-long-walk
+            text: A long walk
+            feedback: That is something else.
+        unsure: What did Sami do?
         hint: Think of gentle care.
       - id: qr-g01.u3.ca.3
         goal: qr-g01.u3.o3
         kind: source
-        rationale: "Lesson 3 of this unit: This meaning gives all praise to whom?"
+        rationale: "Lesson 3 of this unit: This meaning calls Allah Lord of what?"
         show: q:1:2
         type: choice
-        prompt: This meaning gives all praise to whom?
+        prompt: This meaning calls Allah Lord of what?
         options:
-          - id: the-garden
-            text: The garden
-            feedback: The surah praises Allah.
-            picture: qr-g01-garden
-          - id: allah
-            text: Allah
+          - id: only-one-home
+            text: Only one home
+            feedback: It says all worlds.
+          - id: all-the-worlds
+            text: All the worlds
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-praise
-          - id: the-sea
-            text: The sea
-            feedback: The sea is not praised here.
-            picture: qr-g01-sky-sea
-        unsure: Listen for the name.
-        hint: Who is named first?
+          - id: only-one-garden
+            text: Only one garden
+            feedback: It says all worlds.
+        unsure: Ask your grown-up to read.
+        hint: Listen for how much.
       - id: qr-g01.u3.ca.4
         goal: qr-g01.u3.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Sami sees a bright star. What can he say?"
+        rationale: "Lesson 4 of this unit: Which words are praise?"
         type: choice
-        prompt: Sami sees a bright star. What can he say?
+        prompt: Which words are praise?
         options:
-          - id: a-shut-door
-            text: A shut door
-            feedback: A shut door does not help.
-            picture: is-g01-closed-door
-          - id: a-cup
-            text: A cup
-            feedback: A cup does not fit this.
-            picture: is-g01-cup
-          - id: praise-be-to-allah
-            text: Praise be to Allah
+          - id: please-pass-the-salt
+            text: Please pass the salt
+            feedback: That asks for salt.
+          - id: close-the-window
+            text: Close the window
+            feedback: That asks someone to act.
+          - id: allah-is-wonderful
+            text: Allah is wonderful
             correct: true
-            feedback: Yes.
-            picture: qr-g01-night-sky
-        unsure: Which words are glad?
-        hint: Pick praise words.
+            feedback: Yes. That is praise.
+        unsure: Praise says who is great.
+        hint: Which speaks of Allah?
       - id: qr-g01.u3.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A friend sings praise for a cake. Who gives all food?"
+        rationale: "Lesson mixed of this unit: A friend bakes a cake. Whom can we thank?"
         type: choice
-        prompt: A friend sings praise for a cake. Who gives all food?
+        prompt: A friend bakes a cake. Whom can we thank?
         options:
-          - id: allah-muslims-believe
-            text: Allah, Muslims believe
+          - id: the-friend-and-allah
+            text: The friend and Allah
             correct: true
-            feedback: Yes. They thank Allah too.
-            picture: qr-g01-card-praise
-          - id: the-spoon
-            text: The spoon
-            feedback: A spoon only lifts food.
-            picture: is-g01-spoon
-          - id: the-plate
-            text: The plate
-            feedback: A plate only holds food.
-            picture: is-g01-empty-plate
-        unsure: Think beyond the table.
-        hint: Who is Lord of all?
+            feedback: Yes. We can thank both.
+          - id: only-the-spoon
+            text: Only the spoon
+            feedback: A spoon did not bake it.
+          - id: nobody
+            text: Nobody
+            feedback: Thanks are a kind gift.
+        unsure: Muslims believe Allah provides food.
+        hint: Who helped? Who gives food?
   b:
     id: qr-g01.u3.cb
     title: Check B
@@ -175,114 +160,99 @@ checks:
       - id: qr-g01.u3.cb.1
         goal: qr-g01.u3.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Al-Fatihah calls Allah Lord of what?"
+        rationale: "Lesson 1 of this unit: Who does the praise in al-Fatihah belong to?"
         type: choice
-        prompt: Al-Fatihah calls Allah Lord of what?
+        prompt: Who does the praise in al-Fatihah belong to?
         options:
-          - id: only-cups
-            text: Only cups
-            feedback: It says all the worlds.
-            picture: is-g01-cup
-          - id: all-the-worlds
-            text: All the worlds
-            correct: true
-            feedback: Yes.
-            picture: qr-g01-sky-sea
-          - id: only-shoes
-            text: Only shoes
-            feedback: It says all the worlds.
-            picture: is-g01-shoes
-        unsure: Think of the word all.
-        hint: It is very big.
-      - id: qr-g01.u3.cb.2
-        goal: qr-g01.u3.o2
-        kind: meaning
-        rationale: "Lesson 2 of this unit: Which is a praise?"
-        type: choice
-        prompt: Which is a praise?
-        options:
-          - id: pass-the-salt
-            text: Pass the salt
-            feedback: That is asking for salt.
-            picture: is-g01-spoon
-          - id: close-the-door
-            text: Close the door
-            feedback: That is about a door.
-            picture: is-g01-closed-door
-          - id: allah-is-kind
-            text: Allah is Kind
-            correct: true
-            feedback: Yes.
-            picture: qr-g01-card-praise
-        unsure: Which speaks of Allah?
-        hint: Which one says good things?
-      - id: qr-g01.u3.cb.3
-        goal: qr-g01.u3.o3
-        kind: source
-        rationale: "Lesson 3 of this unit: This meaning says Allah is Lord of what?"
-        show: q:1:2
-        type: choice
-        prompt: This meaning says Allah is Lord of what?
-        options:
-          - id: all-the-worlds
-            text: All the worlds
-            correct: true
-            feedback: Yes.
-            picture: qr-g01-sky-sea
-          - id: only-one-cup
-            text: Only one cup
-            feedback: It says all the worlds.
-            picture: is-g01-cup
-          - id: only-one-door
-            text: Only one door
-            feedback: It says all the worlds.
-            picture: is-g01-closed-door
-        unsure: Is it small or big?
-        hint: Listen for how much.
-      - id: qr-g01.u3.cb.4
-        goal: qr-g01.u3.o4
-        kind: apply
-        rationale: "Lesson 4 of this unit: Lina sees new leaves. How can she praise?"
-        type: choice
-        prompt: Lina sees new leaves. How can she praise?
-        options:
-          - id: hide-the-plant
-            text: Hide the plant
-            feedback: Praise needs glad words.
-            picture: is-g01-closed-door
-          - id: say-glad-words-to-allah
-            text: Say glad words to Allah
-            correct: true
-            feedback: Yes.
-            picture: qr-g01-garden
-          - id: pull-the-leaves
-            text: Pull the leaves
-            feedback: Gentle care is better.
-            picture: is-g01-broken-cup
-        unsure: What did Rami do?
-        hint: Think of words.
-      - id: qr-g01.u3.cb.5
-        goal: transfer
-        kind: apply
-        rationale: "Lesson mixed of this unit: Hana thinks of people, birds and sea. Who is Lord of all?"
-        type: choice
-        prompt: Hana thinks of people, birds and sea. Who is Lord of all?
-        options:
-          - id: the-bird
-            text: The bird
-            feedback: A bird is one creature.
-            picture: qr-g01-bird
-          - id: the-sea
-            text: The sea
-            feedback: The sea is one part.
-            picture: qr-g01-sky-sea
+          - id: gran
+            text: Gran
+            feedback: Gran reads the words.
           - id: allah
             text: Allah
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-praise
-        unsure: Think of al-Fatihah.
-        hint: Who made them, Muslims believe?
+          - id: a-tree
+            text: A tree
+            feedback: A tree is part of creation.
+        unsure: Read the meaning once more.
+        hint: Think of all praise.
+      - id: qr-g01.u3.cb.2
+        goal: qr-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Lord of all worlds means Lord of what?"
+        type: choice
+        prompt: Lord of all worlds means Lord of what?
+        options:
+          - id: only-people
+            text: Only people
+            feedback: Much more than people.
+          - id: only-the-sea
+            text: Only the sea
+            feedback: Much more than sea.
+          - id: all-creation
+            text: All creation
+            correct: true
+            feedback: Yes. Everything He made.
+        unsure: What did Lina see?
+        hint: Think of the word all.
+      - id: qr-g01.u3.cb.3
+        goal: qr-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning calls Allah what?"
+        show: q:1:3
+        type: choice
+        prompt: This meaning calls Allah what?
+        options:
+          - id: merciful
+            text: Merciful
+            correct: true
+            feedback: Yes.
+          - id: sleepy
+            text: Sleepy
+            feedback: It speaks of mercy.
+          - id: loud
+            text: Loud
+            feedback: It speaks of mercy.
+        unsure: Listen to it again.
+        hint: It means great kindness.
+      - id: qr-g01.u3.cb.4
+        goal: qr-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which words are thanks to Allah?"
+        type: choice
+        prompt: Which words are thanks to Allah?
+        options:
+          - id: where-is-the-water
+            text: Where is the water
+            feedback: That is a question.
+          - id: allah-thank-you-for-water
+            text: Allah, thank You for water
+            correct: true
+            feedback: Yes.
+          - id: water-is-in-the-cup
+            text: Water is in the cup
+            feedback: That only tells.
+        unsure: Which one speaks to Allah?
+        hint: Listen for thank You.
+      - id: qr-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami feels sad and sees stars. What is true?"
+        type: choice
+        prompt: Sami feels sad and sees stars. What is true?
+        options:
+          - id: he-must-only-smile
+            text: He must only smile
+            feedback: He need not pretend.
+          - id: sadness-is-his-fault
+            text: Sadness is his fault
+            feedback: Feeling sad is not a fault.
+          - id: he-may-tell-a-grown-up
+            text: He may tell a grown-up
+            correct: true
+            feedback: Yes. His feelings matter.
+        unsure: Think of kindness.
+        hint: Who can help him?
 updated: 2026-12-16
 review:
   status: draft

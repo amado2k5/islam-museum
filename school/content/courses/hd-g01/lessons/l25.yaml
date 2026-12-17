@@ -6,7 +6,7 @@ title: What I like
 question: What do I like?
 outcome:
   id: hd-g01.u7.o1
-  can: choose a liked thing, then give one
+  can: think of good to wish a friend
 minutes: 6
 updated: 2026-12-16
 review:
@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Lina likes apples. She likes a soft cushion. She likes a kind word. These feel good to her. Her friend may like them too. So she shares an apple. She gives a kind word.
+        text: Lina likes apples. She likes a soft cushion. She likes a kind word. These feel good to her. Her friend may like them too. She may offer an apple. She can say a kind word.
       - type: gloss
         term: like
       - type: source
         ref: h:bukhari-13
-        teach: A report says Prophet Muhammad taught this. Wish others what you like.
+        teach: A report says Prophet Muhammad taught this. Want good for others, as yourself.
       - type: example
-        title: Watch how Lina thinks
+        title: Hear how Lina thinks
         setup: She likes something good.
         moves:
           - label: Think
@@ -114,8 +114,8 @@ steps:
         retry:
           prompt: Rami likes a warm blanket. A friend is cold?
           options:
-            - id: offer-a-blanket
-              text: Offer a blanket
+            - id: offer-a-spare-blanket
+              text: Offer a spare blanket
               correct: true
               feedback: Yes. The same good.
               picture: is-g01-blanket
@@ -133,7 +133,7 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Name one thing you like. Give one.
+        prompt: Name one good thing you like.
         criteria:
           - I named a thing I like.
           - I thought of a friend.
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a thing you like.
 band: 1-2
-adult_note: Let your child choose. No choice is silly.
+adult_note: The report speaks of growing to full faith. Never judge a child's faith. Sharing takes practice. Nothing must be given away.

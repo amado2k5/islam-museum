@@ -2,11 +2,11 @@ id: ih-g01.u5.l4
 unit: ih-g01.u5
 number: 20
 slug: two-places-differ
-title: Two different places
-question: How were the two places different?
+title: Two different cards
+question: How are our two cards different?
 outcome:
   id: ih-g01.u5.o4
-  can: sort hills and palms
+  can: tell one way the cards differ
 minutes: 6
 updated: 2026-12-16
 review:
@@ -32,21 +32,18 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Are the two cards the same?
+        prompt: Are our two cards the same?
         options:
-          - id: no-they-differ
-            text: No, they differ
+          - id: no-they-are-different
+            text: No, they are different
             correct: true
-            feedback: Yes. They are different.
-            picture: ih-g01-two-cards
+            feedback: Yes. Each shows its own clue.
           - id: yes-the-same
             text: Yes, the same
-            feedback: Look at both again.
-            picture: ih-g01-card-makkah
-          - id: both-are-blank
-            text: Both are blank
+            feedback: Look at both cards again.
+          - id: both-are-empty
+            text: Both are empty
             feedback: Both cards have pictures.
-            picture: is-g01-closed-door
         unsure: What is on each card?
         hint: Look for trees and hills.
   - id: story
@@ -54,23 +51,23 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Makkah had a dry valley. Hills stood around it. Madinah had gardens and palms. The two places were different. Each place was special. Say: hills here, palms there. Point to one card, then the other. Tell what you see."
+        text: Our Makkah card shows a dry valley. A verse told of no crops there. Our Madinah card shows date palms. A report told of palms there. The cards are different. Each shows one clue.
       - type: gloss
         term: different
       - type: source
         ref: q:14:37
-        teach: One was dry. The other had palms.
+        teach: A verse and a report give our clues.
       - type: example
-        title: Watch how Sami sorts
-        setup: Sami has two piles.
+        title: Watch how Sami compares
+        setup: Sami has two cards.
         moves:
           - label: Makkah
-            text: Dry hills go here.
+            text: He sees hills and valley.
           - label: Madinah
-            text: Palm trees go there.
+            text: He sees date palms.
       - type: more
         title: For the grown-up
-        text: This fact rests on this source.
+        text: The report tells of a dream about date palms.
         source: h:bukhari-3622
   - id: try
     title: Try
@@ -79,78 +76,75 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which belongs to Makkah?
+        prompt: Which clue is on our Makkah card?
         options:
-          - id: dry-hills
-            text: Dry hills
+          - id: hills
+            text: Hills
             correct: true
-            feedback: Yes. Makkah had dry hills.
+            feedback: Yes. Hills are our Makkah clue.
             picture: ih-g01-hills
           - id: palm-gardens
             text: Palm gardens
-            feedback: That belongs to Madinah.
+            feedback: That is our Madinah clue.
             picture: ih-g01-palm-garden
           - id: snow
             text: Snow
-            feedback: Neither had snow here.
+            feedback: Neither card has snow.
             picture: ih-g01-snow-hill
-        unsure: Which grew little?
+        unsure: What is high and brown?
         hint: Think of the valley.
       - type: choice
         id: own
         evidence: independent
-        prompt: Which belongs to Madinah?
+        prompt: Which clue is on our Madinah card?
         options:
-          - id: palm-gardens
-            text: Palm gardens
+          - id: date-palms
+            text: Date palms
             correct: true
-            feedback: Yes. Madinah had palms.
-            picture: ih-g01-palm-garden
-          - id: dry-valley
-            text: Dry valley
-            feedback: That belongs to Makkah.
+            feedback: Yes. Palms are our Madinah clue.
+            picture: ih-g01-palm
+          - id: a-dry-valley
+            text: A dry valley
+            feedback: That is our Makkah clue.
             picture: ih-g01-valley
           - id: a-boat
             text: A boat
-            feedback: No boat in this story.
+            feedback: Neither card has a boat.
             picture: ih-g01-boat
-        unsure: Where was it green?
+        unsure: What is tall and green?
         hint: Think of dates.
         retry:
-          prompt: Where did more plants grow?
+          prompt: Sami sees a dry valley card. Which city?
           options:
-            - id: madinah
-              text: Madinah
-              correct: true
-              feedback: Yes. It had gardens.
-              picture: ih-g01-card-madinah
             - id: makkah
               text: Makkah
-              feedback: Its valley was dry.
-              picture: ih-g01-card-makkah
-            - id: a-shoe
-              text: A shoe
-              feedback: A shoe is not a place.
-              picture: is-g01-shoes
+              correct: true
+              feedback: Yes. It is our Makkah clue.
+            - id: madinah
+              text: Madinah
+              feedback: Our Madinah clue is palms.
+            - id: yathrib
+              text: Yathrib
+              feedback: Yathrib is another name for Madinah.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell one way the places differ.
+        prompt: Tell one thing that is different.
         criteria:
-          - I named Makkah.
-          - I named Madinah.
+          - I named one card.
+          - I told what is different.
 recall:
   - id: ih-g01.u5.l4.r1
-    q: How was Makkah?
-    a: Dry, with hills.
+    q: What is on our Makkah card?
+    a: Hills and a valley.
   - id: ih-g01.u5.l4.r2
-    q: How was Madinah?
-    a: It had gardens and palms.
+    q: What is on our Madinah card?
+    a: Date palms.
 paper:
   title: On paper
   text: Draw hills on one side, palms on other.
 band: 1-2
-adult_note: Lay the two cards side by side.
+adult_note: Real Madinah has hills too. Compare the cards, not whole cities.

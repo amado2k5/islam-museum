@@ -2,11 +2,11 @@ id: qr-g01.u8.l2
 unit: qr-g01.u8
 number: 30
 slug: hear-a-request
-title: I hear a request
-question: I hear a request. Which card?
+title: Requests
+question: What is being asked?
 outcome:
   id: qr-g01.u8.o2
-  can: match a heard request to the asking card
+  can: say what a request asks for
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,10 +14,11 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: meaning
-    term: meaning
-    plain: what the words tell us
+  - id: request
+    term: request
+    plain: words that ask for something
 sources:
+  - q:1:5
   - q:1:6
 steps:
   - id: home
@@ -31,42 +32,42 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Rami hears asking. Which card?
+        prompt: Guess. Please help us. What is it?
         options:
-          - id: the-asking-card
-            text: The asking card
+          - id: a-request
+            text: A request
             correct: true
-            feedback: Yes. That card shows asking.
-            picture: qr-g01-card-ask
-          - id: the-praise-card
-            text: The praise card
-            feedback: That card is for praise.
-            picture: qr-g01-card-praise
-          - id: the-one-card
-            text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
-        unsure: Listen for show us.
+            feedback: Yes. It asks.
+          - id: praise
+            text: Praise
+            feedback: It asks for help.
+          - id: a-number
+            text: A number
+            feedback: It is a request.
+        unsure: It is okay not to know yet.
         hint: Is something wanted?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "Gran reads: show us the straight path. That line asks for something. It asks Allah for guidance. Rami hears the word show. He picks the asking card. It has a path on it. Guidance means being shown the good way. Rami likes the path card."
+        text: A request is words asking for something. Gran says, help us, Allah. That asks for help. She says, guide us. That asks for guidance. Rami hears what is wanted. Then he says it in his way.
       - type: gloss
-        term: meaning
+        term: request
+      - type: source
+        ref: q:1:5
+        teach: We worship You alone. We ask You for help.
       - type: source
         ref: q:1:6
-        teach: Show us the straight path.
+        teach: Guide us along the straight path.
       - type: example
-        title: Watch how Rami matches
-        setup: Three cards wait.
+        title: Watch how Rami hears
+        setup: Gran reads two requests.
         moves:
-          - label: Hear
-            text: A request.
-          - label: Tap
-            text: The asking card.
+          - label: Help
+            text: The first asks for help.
+          - label: Guide
+            text: The next asks for guidance.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +75,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Show us the straight path. Which card?
+        prompt: Guide us. What is wanted?
         options:
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-          - id: the-asking-card
-            text: The asking card
+          - id: a-drink
+            text: A drink
+            feedback: It asks for guidance.
+          - id: to-be-guided
+            text: To be guided
             correct: true
-            feedback: Yes. That card shows asking.
-            picture: qr-g01-card-ask
-          - id: the-praise-card
-            text: The praise card
-            feedback: That card is for praise.
-            picture: qr-g01-card-praise
-        unsure: What is wanted?
-        hint: Think of walking.
+            feedback: Yes.
+          - id: a-new-toy
+            text: A new toy
+            feedback: It asks for guidance.
+        unsure: Think of the path.
+        hint: Listen to the first word.
       - type: choice
         id: own
         evidence: independent
-        prompt: Which line is a request?
+        prompt: We ask You for help. Who is You?
         options:
-          - id: praise-be-to-allah
-            text: Praise be to Allah
-            feedback: That is praise.
-            picture: qr-g01-card-praise
-          - id: he-is-the-one
-            text: He is the One
-            feedback: That tells about Allah.
-            picture: qr-g01-card-one
-          - id: show-us-the-way
-            text: Show us the way
+          - id: a-door
+            text: A door
+            feedback: A door cannot help.
+          - id: a-book-stand
+            text: A book stand
+            feedback: A stand cannot help.
+          - id: allah
+            text: Allah
             correct: true
-            feedback: Yes.
-            picture: qr-g01-card-ask
-        unsure: Listen for show.
-        hint: Which one wants something?
+            feedback: Yes. We ask Allah.
+        unsure: Who are we speaking to?
+        hint: Think of worship.
         retry:
-          prompt: We ask You for help. Which card?
+          prompt: Which line is not a request?
           options:
-            - id: the-asking-card
-              text: The asking card
+            - id: allah-is-merciful
+              text: Allah is Merciful
               correct: true
-              feedback: Yes. That card shows asking.
-              picture: qr-g01-card-ask
-            - id: the-one-card
-              text: The One card
-              feedback: That card is for Allah is One.
-              picture: qr-g01-card-one
-            - id: a-card-of-many-dots
-              text: A card of many dots
-              feedback: Many dots do not match this.
-              picture: qr-g01-card-many
+              feedback: Yes. It tells of Him.
+            - id: guide-us
+              text: Guide us
+              feedback: That asks.
+            - id: help-us
+              text: Help us
+              feedback: That asks.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tap the asking card when you hear a request.
+        prompt: Say what one request asks for.
         criteria:
           - I heard a request.
-          - I chose the asking card.
+          - I said what is wanted.
 recall:
   - id: qr-g01.u8.l2.r1
-    q: Which card for a request?
-    a: The asking card.
+    q: What is a request?
+    a: Words that ask.
   - id: qr-g01.u8.l2.r2
-    q: What do we ask to be shown?
-    a: The straight path.
+    q: What do we ask to be given?
+    a: Help and guidance.
 paper:
   title: On paper
-  text: Draw a path.
+  text: Draw a path or a helper's cup.
 band: 1-2
-adult_note: Use a gentle asking voice for the line.
+adult_note: Mix in praise lines so the child must listen.

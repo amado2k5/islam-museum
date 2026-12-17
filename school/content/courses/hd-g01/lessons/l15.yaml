@@ -18,7 +18,7 @@ terms:
     term: reply
     plain: what you say back
 sources:
-  - h:bukhari-12
+  - h:bukhari-1240
 steps:
   - id: home
     title: Home
@@ -33,8 +33,8 @@ steps:
         evidence: predict
         prompt: What can Noor say back?
         options:
-          - id: and-with-you-peace
-            text: And with you, peace
+          - id: peace-be-with-you-too
+            text: Peace be with you too
             correct: true
             feedback: Yes. Peace given back.
             picture: is-g01-speech-bubble
@@ -42,9 +42,9 @@ steps:
             text: Go away
             feedback: A friend wished peace.
             picture: is-g01-closed-door
-          - id: silly-face
-            text: Silly face
-            feedback: A kind reply is better.
+          - id: a-loud-drum
+            text: A loud drum
+            feedback: A drum is not a reply.
             picture: is-g01-drum
         unsure: What did the friend say?
         hint: They wished her peace.
@@ -57,16 +57,16 @@ steps:
       - type: gloss
         term: reply
       - type: source
-        ref: h:bukhari-12
-        teach: A report says Prophet Muhammad taught this. Greet others with peace.
+        ref: h:bukhari-1240
+        teach: A report says Prophet Muhammad taught this. Return the greeting of peace.
       - type: example
-        title: Watch the two turns
+        title: Hear the two turns
         setup: Noor and Sami meet.
         moves:
           - label: Send
             text: "Sami says: peace be with you."
           - label: Return
-            text: "Noor says: and with you, peace."
+            text: "Noor says: peace be with you too."
   - id: try
     title: Try
     minutes: 2
@@ -96,8 +96,8 @@ steps:
         evidence: independent
         prompt: Which reply is kind?
         options:
-          - id: and-peace-with-you
-            text: And peace with you
+          - id: peace-be-with-you-too
+            text: Peace be with you too
             correct: true
             feedback: Yes. Warm and kind.
             picture: is-g01-heart-card
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw two bubbles facing each other.
 band: 1-2
-adult_note: Take turns greeting and replying.
+adult_note: One report lists returning the greeting of peace. Practise the reply together.

@@ -2,11 +2,11 @@ id: qr-g01.u6.l3
 unit: qr-g01.u6
 number: 23
 slug: no-one-like
-title: No one like Him
-question: Is anyone like Allah?
+title: Nothing is like Him
+question: Is anything like Allah?
 outcome:
   id: qr-g01.u6.o3
-  can: say no one is like Allah
+  can: say nothing is like Allah
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,10 +14,11 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: ayah
-    term: ayah
-    plain: one small part of a surah
+  - id: one
+    term: One
+    plain: Allah has no equal and no partner
 sources:
+  - q:112:3
   - q:112:4
 steps:
   - id: home
@@ -25,48 +26,49 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Rami sees two cups that match.
+        text: Rami sorts two cups that match.
       - type: figure
         asset: is-g01-two-cups
       - type: choice
         id: predict
         evidence: predict
-        prompt: Is anyone like Allah?
+        prompt: Guess. Can two cups look alike?
         options:
-          - id: no-one
-            text: No one
+          - id: yes-cups-can-match
+            text: Yes, cups can match
             correct: true
-            feedback: Yes. No one is like Him.
-            picture: qr-g01-card-one
-          - id: yes-a-cup
-            text: Yes, a cup
-            feedback: A cup is a thing we made.
-            picture: is-g01-cup
-          - id: yes-the-sun
-            text: Yes, the sun
-            feedback: The sun is not like Allah.
-            picture: is-g01-sun
-        unsure: Can a thing match Him?
-        hint: Listen to the last ayah.
+            feedback: Yes. Things can be alike.
+            picture: is-g01-two-cups
+          - id: no-never
+            text: No, never
+            feedback: Look at the picture again.
+          - id: only-at-night
+            text: Only at night
+            feedback: They match any time.
+        unsure: It is okay not to know yet.
+        hint: Look at their shapes.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Rami has two cups that look alike. He finds two socks too. But Allah has no twin. No one is like Him. So we do not draw Allah. Rami can say this with words instead. Matching things look the same. Nothing matches Allah.
+        text: Rami has two cups that look alike. Made things can match. The surah says Allah is not like them. Nothing He made is like Him. He has no equal and no partner. He has no child. He was not born.
       - type: gloss
-        term: ayah
+        term: one
+      - type: source
+        ref: q:112:3
+        teach: He has no child. He was not born.
       - type: source
         ref: q:112:4
-        teach: No one at all is like Him.
+        teach: Nothing and no one is like Him.
       - type: example
         title: Watch how Rami thinks
-        setup: Two socks match.
+        setup: Two cups match.
         moves:
-          - label: Socks
+          - label: Cups
             text: These two are alike.
           - label: Allah
-            text: No one is like Allah.
+            text: Nothing is like Allah.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +76,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which pair is alike?
+        prompt: What does the last ayah teach?
         options:
-          - id: a-shoe-and-soup
-            text: A shoe and soup
-            feedback: These are not alike.
-            picture: is-g01-soup
-          - id: two-cups
-            text: Two cups
+          - id: the-sun-is-like-allah
+            text: The sun is like Allah
+            feedback: Nothing is like Him.
+          - id: nothing-is-like-allah
+            text: Nothing is like Allah
             correct: true
-            feedback: Yes. They match.
-            picture: is-g01-two-cups
-          - id: a-cup-and-a-ball
-            text: A cup and a ball
-            feedback: These are not alike.
-            picture: is-g01-ball
-        unsure: Which two look the same?
-        hint: Look for matching shapes.
+            feedback: Yes.
+          - id: cups-are-like-allah
+            text: Cups are like Allah
+            feedback: Nothing is like Him.
+        unsure: What did Gran read?
+        hint: Listen to the last meaning.
       - type: choice
         id: own
         evidence: independent
-        prompt: Can we draw a picture of Allah?
+        prompt: Which is true in this surah?
         options:
-          - id: yes-with-paint
-            text: Yes, with paint
-            feedback: Muslims do not draw Allah.
-            picture: is-g01-paint
-          - id: yes-on-sand
-            text: Yes, on sand
-            feedback: Muslims do not draw Allah.
-            picture: is-g01-sand
-          - id: no-we-use-words
-            text: No, we use words
+          - id: he-has-a-child
+            text: He has a child
+            feedback: The surah says He has none.
+          - id: he-was-born-one-day
+            text: He was born one day
+            feedback: The surah says He was not born.
+          - id: he-has-no-child
+            text: He has no child
             correct: true
-            feedback: Yes. Muslims do not draw Allah.
-            picture: qr-g01-talk-bubbles
-        unsure: How do Muslims speak of Him?
-        hint: Is anyone like Him?
+            feedback: Yes. The surah says so.
+        unsure: Think of the third ayah.
+        hint: Listen to the third meaning.
         retry:
-          prompt: Maya says the sea is like Allah. What helps?
+          prompt: Maya says the sea is just like Allah. What helps?
           options:
-            - id: no-one-is-like-allah
-              text: No one is like Allah
+            - id: nothing-is-like-allah
+              text: Nothing is like Allah
               correct: true
-              feedback: Yes.
-              picture: qr-g01-card-one
+              feedback: Yes. The sea was made.
             - id: the-sea-is-allah
               text: The sea is Allah
-              feedback: The sea is a made thing.
-              picture: qr-g01-sky-sea
-            - id: a-stone-is-like-him
-              text: A stone is like Him
-              feedback: Nothing is like Him.
-              picture: is-g01-stone
+              feedback: The sea is something He made.
+            - id: yes-it-is-big
+              text: Yes, it is big
+              feedback: Big does not make it like Him.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Say: no one is like Allah."
+        prompt: "Say or point: nothing is like Allah."
         criteria:
-          - I said the words.
-          - I did not draw Allah.
+          - I heard the words.
+          - I asked if unsure.
 recall:
   - id: qr-g01.u6.l3.r1
-    q: Is anyone like Allah?
-    a: No one.
+    q: Is anything like Allah?
+    a: No.
   - id: qr-g01.u6.l3.r2
-    q: Do we draw Allah?
-    a: No. We use words.
+    q: Has He a child?
+    a: No.
 paper:
   title: On paper
-  text: Draw two matching socks.
+  text: Draw two matching cups.
 band: 1-2
-adult_note: Say clearly that nothing is like Allah.
+adult_note: Keep it brief. He has no child and was not born. Answer questions calmly.

@@ -15,8 +15,8 @@ review:
   human_review: none
 terms:
   - id: wish
-    term: wish
-    plain: hope for something good
+    term: good wish
+    plain: a hope for something good
 sources:
   - h:bukhari-13
 steps:
@@ -38,13 +38,13 @@ steps:
             correct: true
             feedback: Yes. A good wish.
             picture: is-g01-heart-card
-          - id: i-hope-you-fall
-            text: I hope you fall
-            feedback: Wishes are kind.
+          - id: i-hope-you-are-sad
+            text: I hope you are sad
+            feedback: A good wish hopes for good.
             picture: is-g01-broken-cup
           - id: go-far-away
             text: Go far away
-            feedback: Wishes are kind.
+            feedback: That does not wish her good.
             picture: is-g01-closed-door
         unsure: Wish Gran the same.
         hint: What does Maya like?
@@ -58,9 +58,9 @@ steps:
         term: wish
       - type: source
         ref: h:bukhari-13
-        teach: A report says Prophet Muhammad taught this. Wish for others what you like.
+        teach: A report says Prophet Muhammad taught this. Want good for others, as yourself.
       - type: example
-        title: Watch how Maya wishes
+        title: Hear how Maya wishes
         setup: It is bedtime.
         moves:
           - label: Think
@@ -81,13 +81,13 @@ steps:
             correct: true
             feedback: Yes. A kind hope.
             picture: is-g01-sun
-          - id: lose-your-toy
-            text: Lose your toy
-            feedback: A wish is kind.
+          - id: kick-the-ball
+            text: Kick the ball
+            feedback: That is telling, not wishing.
             picture: is-g01-ball
-          - id: spill-your-milk
-            text: Spill your milk
-            feedback: A wish is kind.
+          - id: wipe-the-floor
+            text: Wipe the floor
+            feedback: That is a job, not wishing.
             picture: is-g01-spill
         unsure: What did Maya say?
         hint: Which one hopes well?
@@ -101,13 +101,13 @@ steps:
             correct: true
             feedback: Yes. A calm wish.
             picture: is-g01-bed
-          - id: bang-loudly
-            text: Bang loudly
-            feedback: Night is quiet.
+          - id: play-your-drum
+            text: Play your drum
+            feedback: That is not a wish.
             picture: is-g01-drum
-          - id: no-rest
-            text: No rest
-            feedback: Wish them rest.
+          - id: bring-an-umbrella
+            text: Bring an umbrella
+            feedback: Bedtime is for sleep.
             picture: is-g01-rain-cloud
         unsure: What did Maya wish Gran?
         hint: Think of night.
@@ -119,13 +119,13 @@ steps:
               correct: true
               feedback: Yes. A kind wish.
               picture: is-g01-lunchbox
-            - id: lose-your-lunch
-              text: Lose your lunch
-              feedback: Wishes are kind.
+            - id: sleep-well
+              text: Sleep well
+              feedback: That wish fits bedtime better.
               picture: is-g01-broken-cup
             - id: hurry-off
               text: Hurry off
-              feedback: Wish them well.
+              feedback: That does not wish them well.
               picture: is-g01-clock-face
   - id: my-work
     title: My work
@@ -139,13 +139,13 @@ steps:
           - I said it for someone else.
 recall:
   - id: hd-g01.u7.l4.r1
-    q: What is a wish?
+    q: What is a good wish?
     a: A hope for something good.
   - id: hd-g01.u7.l4.r2
     q: Name a good wish.
     a: Sleep well.
 paper:
   title: On paper
-  text: Draw a star above two friends' home.
+  text: Say a good wish to a toy.
 band: 1-2
-adult_note: Share a wish for someone, aloud.
+adult_note: A wish can be said, signed or shown.

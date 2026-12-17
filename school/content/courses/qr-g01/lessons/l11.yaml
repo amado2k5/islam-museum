@@ -6,7 +6,7 @@ title: Lord of all worlds
 question: Who is Lord of all?
 outcome:
   id: qr-g01.u3.o3
-  can: choose all the worlds
+  can: say Allah is Lord of everything
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: lord
     term: Lord
-    plain: the One who made and looks after all
+    plain: the One who made, owns and cares
 sources:
   - q:1:2
 steps:
@@ -31,29 +31,26 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Who is Lord of all this?
+        prompt: Guess. Does all worlds mean only one place?
         options:
-          - id: allah
-            text: Allah
+          - id: no-it-means-all-creation
+            text: No, it means all creation
             correct: true
-            feedback: Yes. Muslims believe this.
-            picture: qr-g01-card-praise
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp only lights a room.
-            picture: is-g01-lamp
-          - id: a-bus
-            text: A bus
-            feedback: A bus is something we ride.
-            picture: is-g01-bus
-        unsure: Who is praised there?
-        hint: Think of al-Fatihah.
+            feedback: Yes. Everything He made.
+          - id: yes-only-the-sky
+            text: Yes, only the sky
+            feedback: The sea and land count too.
+          - id: yes-only-her-home
+            text: Yes, only her home
+            feedback: All worlds is much more.
+        unsure: It is okay not to know yet.
+        hint: Think of the word all.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Lina sees stars far away. In the day she sees the sea. She sees plants and birds too. Muslims believe Allah made them all. The surah calls Him Lord of the worlds. Not just one place. All of them. Lord means the One who made and looks after all.
+        text: Lina sees stars far away. By day she sees plants and birds. Muslims believe Allah made them all. He owns them and cares for them. The surah calls Him Lord of all worlds. That is more than we can see.
       - type: gloss
         term: lord
       - type: source
@@ -64,9 +61,9 @@ steps:
         setup: She looks around her.
         moves:
           - label: Up
-            text: She points to the sky.
+            text: She thinks of the stars.
           - label: Down
-            text: She points to the plants.
+            text: She thinks of the plants.
   - id: try
     title: Try
     minutes: 2
@@ -76,76 +73,67 @@ steps:
         evidence: guided
         prompt: Allah is Lord of what?
         options:
-          - id: only-one-door
-            text: Only one door
-            feedback: The surah says all the worlds.
-            picture: is-g01-closed-door
+          - id: only-one-room
+            text: Only one room
+            feedback: The surah says all worlds.
           - id: all-the-worlds
             text: All the worlds
             correct: true
-            feedback: Yes. All of them.
-            picture: qr-g01-sky-sea
+            feedback: Yes. All of creation.
           - id: only-one-cup
             text: Only one cup
-            feedback: The surah says all the worlds.
-            picture: is-g01-cup
+            feedback: The surah says all worlds.
         unsure: Listen for the word all.
         hint: Is it small or big?
       - type: choice
         id: own
         evidence: independent
-        prompt: Which shows many parts of the world?
+        prompt: Which of these did Allah create, Muslims believe?
         options:
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon does not fit this.
-            picture: is-g01-spoon
-          - id: a-shoe
-            text: A shoe
-            feedback: Shoes do not fit this.
-            picture: is-g01-shoes
-          - id: sky-sea-and-land
-            text: Sky, sea and land
+          - id: only-the-stars
+            text: Only the stars
+            feedback: The sea and plants too.
+          - id: only-the-sea
+            text: Only the sea
+            feedback: The stars and plants too.
+          - id: all-of-them
+            text: All of them
             correct: true
-            feedback: Yes. Many parts together.
-            picture: qr-g01-sky-sea
-        unsure: Which one is very big?
-        hint: Look for the wide view.
+            feedback: Yes. Stars, sea and plants.
+        unsure: What did Lina see?
+        hint: Think of all worlds.
         retry:
-          prompt: Is the night sky part of the worlds?
+          prompt: Lord means the One who does what?
           options:
-            - id: yes-it-is
-              text: Yes, it is
+            - id: made-owns-and-cares-for-all
+              text: Made, owns and cares for all
               correct: true
-              feedback: Yes. Muslims believe so.
-              picture: qr-g01-night-sky
-            - id: no-only-the-sea
-              text: No, only the sea
-              feedback: All the worlds means more than sea.
-              picture: qr-g01-sky-sea
-            - id: no-only-toys
-              text: No, only toys
-              feedback: Toys are not the only things.
-              picture: is-g01-toys
+              feedback: Yes. That is Lord.
+            - id: lives-in-one-house
+              text: Lives in one house
+              feedback: Lord of all is not that.
+            - id: needs-our-help
+              text: Needs our help
+              feedback: Muslims believe Allah needs nothing.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Spread your arms wide. Say: all worlds."
+        prompt: Name one part of creation by word, sign or point.
         criteria:
-          - I named a part of the world.
-          - I said Lord of all.
+          - I named something created.
+          - I heard Lord of all.
 recall:
   - id: qr-g01.u3.l3.r1
     q: Lord of what?
-    a: Of all the worlds.
+    a: Of all worlds.
   - id: qr-g01.u3.l3.r2
     q: Who is Lord of all?
     a: Allah.
 paper:
   title: On paper
-  text: Draw a sky, sea and land.
+  text: Draw sky, sea and land.
 band: 1-2
-adult_note: Name sky, sea and land together.
+adult_note: All worlds means all creation, seen and unseen.

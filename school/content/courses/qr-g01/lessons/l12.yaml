@@ -2,11 +2,11 @@ id: qr-g01.u3.l4
 unit: qr-g01.u3
 number: 12
 slug: praise-in-my-words
-title: My own thanks
-question: What can I say for thanks?
+title: My own words
+question: How can I praise and thank?
 outcome:
   id: qr-g01.u3.o4
-  can: say praise in your own words
+  can: tell praise and thanks apart
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: praise
     term: praise
-    plain: saying how great and good someone is
+    plain: saying how wonderful and great Allah is
 sources:
   - q:1:2
 steps:
@@ -31,42 +31,39 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Rami say?
+        prompt: Guess. Which words praise Allah?
         options:
-          - id: nothing-is-good
-            text: Nothing is good
-            feedback: Look again. There is much good.
-            picture: is-g01-empty-plate
-          - id: allah-this-is-lovely
-            text: Allah, this is lovely
+          - id: where-are-my-boots
+            text: Where are my boots
+            feedback: That is a question about boots.
+          - id: allah-you-are-great
+            text: Allah, You are great
             correct: true
-            feedback: Yes. That is praise and thanks.
-            picture: qr-g01-card-praise
-          - id: go-away-garden
-            text: Go away, garden
-            feedback: Those words do not praise.
-            picture: is-g01-closed-door
-        unsure: What would you say to Gran?
-        hint: Think of glad words.
+            feedback: Yes. That is praise.
+          - id: i-like-rain
+            text: I like rain
+            feedback: That tells what Rami likes.
+        unsure: It is okay not to know yet.
+        hint: Which speaks of Allah?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Rami smells the wet garden. He feels glad. He says his own words. Allah, thank you for the flowers. Gran smiles. Al-Fatihah gives praise to Allah too. Rami's words are his own small praise. He can say it softly or aloud. Both are fine.
+        text: Rami smells the wet garden. He says, Allah, You are great. That is praise. Then he adds more. Thank You for the flowers. That is thanks. Gran listens. A hard day is all right too.
       - type: gloss
         term: praise
       - type: source
         ref: q:1:2
         teach: All praise is for Allah, Lord of all worlds.
       - type: example
-        title: Watch how Rami praises
+        title: Watch how Rami speaks
         setup: He sees a red flower.
         moves:
-          - label: Notice
-            text: He looks at it.
-          - label: Say
-            text: Allah, you made lovely things.
+          - label: Praise
+            text: He says Allah is great.
+          - label: Thank
+            text: He thanks Allah for the flower.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which is a praise in plain words?
+        prompt: Which words are thanks to Allah?
         options:
-          - id: give-me-a-ball
-            text: Give me a ball
-            feedback: That asks for a toy.
-            picture: is-g01-ball
-          - id: shut-the-door
-            text: Shut the door
-            feedback: That is about a door.
-            picture: is-g01-closed-door
-          - id: allah-is-great
-            text: Allah is great
+          - id: it-is-raining
+            text: It is raining
+            feedback: That only tells the weather.
+          - id: can-i-go-out
+            text: Can I go out
+            feedback: That is a question.
+          - id: allah-thank-you-for-rain
+            text: Allah, thank You for rain
             correct: true
-            feedback: Yes. That praises Allah.
-            picture: qr-g01-card-praise
-        unsure: Praise says who is great.
-        hint: Which says something good about Allah?
+            feedback: Yes. That is thanks.
+        unsure: Which words speak to Allah?
+        hint: Listen for thank You.
       - type: choice
         id: own
         evidence: independent
-        prompt: Maya sees the sea. What can she say?
+        prompt: Maya sees the sea. What praise can she say?
         options:
-          - id: praise-be-to-allah
-            text: Praise be to Allah
+          - id: all-praise-is-for-allah
+            text: All praise is for Allah
             correct: true
             feedback: Yes. That is praise.
-            picture: qr-g01-sky-sea
           - id: i-want-my-cup
             text: I want my cup
-            feedback: That is asking for a cup.
-            picture: is-g01-cup
-          - id: put-on-shoes
-            text: Put on shoes
+            feedback: That asks for a cup.
+          - id: my-shoes-are-wet
+            text: My shoes are wet
             feedback: That is about shoes.
-            picture: is-g01-shoes
-        unsure: What did the meaning say?
-        hint: Think of praise words.
+        unsure: What did Gran read?
+        hint: Think of the meaning line.
         retry:
-          prompt: Noor sees a bird sing. What fits?
+          prompt: Noor has a hard day. What may she do?
           options:
-            - id: a-shoe
-              text: A shoe
-              feedback: Shoes do not fit this.
-              picture: is-g01-shoes
-            - id: allah-how-lovely
-              text: Allah, how lovely
+            - id: keep-quiet-because-feelings-ar
+              text: Keep quiet because feelings are wrong
+              feedback: Feelings are not wrong.
+            - id: tell-a-grown-up-how-she-feels
+              text: Tell a grown-up how she feels
               correct: true
-              feedback: Yes. A kind praise.
-              picture: qr-g01-bird
-            - id: a-shut-door
-              text: A shut door
-              feedback: A shut door does not help.
-              picture: is-g01-closed-door
+              feedback: Yes. Sharing feelings helps.
+            - id: pretend-to-be-happy
+              text: Pretend to be happy
+              feedback: She need not pretend.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Say one praise in your own words.
+        prompt: Say or sign praise or thanks, if you like.
         criteria:
-          - I said my own praise.
-          - I said it to a grown-up.
+          - I heard praise and thanks.
+          - I used my own way.
 recall:
   - id: qr-g01.u3.l4.r1
-    q: What can you say in praise?
-    a: Glad, good words about Allah.
+    q: What is praise?
+    a: Saying how great Allah is.
   - id: qr-g01.u3.l4.r2
-    q: Must it be long?
-    a: No. A short praise is fine.
+    q: What is thanks?
+    a: Saying thank you for a gift.
 paper:
   title: On paper
-  text: Draw what you praised Allah for.
+  text: Draw what you thanked Allah for.
 band: 1-2
-adult_note: Accept any kind words the child chooses.
+adult_note: These are the child's own words outside ritual prayer. Gently model accurate words.

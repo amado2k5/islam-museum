@@ -2,27 +2,27 @@ id: qr-g01.u5
 number: 5
 slug: unit-5
 title: Al-Fatihah together
-question: Can I match the theme?
-intro: Al-Fatihah has two big moves. It praises Allah first. Then it asks for guidance.
+question: What is al-Fatihah about?
+intro: Al-Fatihah has two big themes. It praises Allah. It asks for guidance.
 lessons:
   - qr-g01.u5.l1
   - qr-g01.u5.l2
   - qr-g01.u5.l3
   - qr-g01.u5.l4
-likely_error: The words have one theme only.
-repair: It praises and then asks.
+likely_error: The surah only has two ideas.
+repair: Two big themes, with other ideas inside.
 summary_points:
-  - The first part praises Allah.
-  - The later part asks to be guided.
-  - We listen to the whole surah quietly.
+  - The surah opens in Allah's name.
+  - It praises Him and tells of judgement.
+  - It worships, asks help and asks guidance.
 key_visual: qr-g01-card-praise
 handout:
-  title: Praise and ask
-  task: Fold a paper. Draw praise on one half. Draw asking on the other.
-  needs: Paper and crayons.
+  title: Two theme cards
+  task: Make or use a praise card and asking card.
+  needs: Two paper cards, if you like.
 investigation:
   id: qr-g01.u5.inv
-  title: A two-part card
+  title: A two-theme game
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Make two cards with a grown-up. Draw a sunrise on the praise card.
+          text: A grown-up names the two cards. Listen to one meaning line.
         - type: figure
           asset: qr-g01-card-praise
     - id: make
@@ -39,19 +39,19 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw a path on the asking card.
+          text: Point to praise or asking.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up what you did.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I joined in my own way.
+            - I showed or told one idea.
+  product: Something you made, said, signed or pointed to.
   self_check:
     - I did it with a grown-up.
     - I named what I found.
     - I told it in my own words.
-  paper: No screen is needed. Use paper, or just talk and point.
+  paper: No screen is needed. Talk, point or draw if you like.
 checks:
   a:
     id: qr-g01.u5.ca
@@ -60,114 +60,102 @@ checks:
       - id: qr-g01.u5.ca.1
         goal: qr-g01.u5.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What does al-Fatihah do first?"
+        rationale: "Lesson 1 of this unit: What big theme comes first after the opening?"
         type: choice
-        prompt: What does al-Fatihah do first?
+        prompt: What big theme comes first after the opening?
         options:
-          - id: the-praise-card
-            text: The praise card
+          - id: praising-allah
+            text: Praising Allah
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
-          - id: the-asking-card
-            text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-        unsure: What did Rami lay down?
-        hint: Think of the start.
+            feedback: Yes.
+          - id: asking-for-toys
+            text: Asking for toys
+            feedback: No toys are in it.
+          - id: counting-beads
+            text: Counting beads
+            feedback: Counting is our helper.
+        unsure: Listen to the start again.
+        hint: Think of the praise card.
       - id: qr-g01.u5.ca.2
         goal: qr-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: A theme is what?"
+        rationale: "Lesson 2 of this unit: What is a theme?"
         type: choice
-        prompt: A theme is what?
+        prompt: What is a theme?
         options:
-          - id: a-kind-of-shoe
-            text: A kind of shoe
-            feedback: A theme is not shoes.
-            picture: is-g01-shoes
+          - id: a-kind-of-card-stand
+            text: A kind of card stand
+            feedback: A stand holds things.
           - id: what-something-is-mostly-about
             text: What something is mostly about
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-praise
-          - id: a-kind-of-bread
-            text: A kind of bread
-            feedback: A theme is not food.
-            picture: is-g01-bread
-        unsure: What is it about?
+          - id: the-first-letter
+            text: The first letter
+            feedback: A theme is a big idea.
+        unsure: What is it mostly about?
         hint: Think of the big idea.
       - id: qr-g01.u5.ca.3
         goal: qr-g01.u5.o3
         kind: source
-        rationale: "Lesson 3 of this unit: This meaning begins with whose name?"
-        show: q:1:1-2
+        rationale: "Lesson 3 of this unit: This meaning begins in whose name?"
+        show: q:1:1
         type: choice
-        prompt: This meaning begins with whose name?
+        prompt: This meaning begins in whose name?
         options:
-          - id: a-bird-s-name
-            text: A bird's name
-            feedback: It names Allah.
-            picture: qr-g01-bird
-          - id: a-toy-s-name
-            text: A toy's name
-            feedback: It names Allah.
-            picture: is-g01-toys
+          - id: gran-s-name
+            text: Gran's name
+            feedback: Gran reads it.
+          - id: no-name
+            text: No name
+            feedback: It names someone.
           - id: allah-s-name
             text: Allah's name
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-praise
-        unsure: Who is Kind and Merciful?
+        unsure: A grown-up can read again.
         hint: Listen to the first words.
       - id: qr-g01.u5.ca.4
         goal: qr-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Hana hears: show us the path. Which card?"
+        rationale: "Lesson 4 of this unit: Gran says: guide us. Which card?"
         type: choice
-        prompt: "Hana hears: show us the path. Which card?"
+        prompt: "Gran says: guide us. Which card?"
         options:
           - id: the-asking-card
             text: The asking card
             correct: true
-            feedback: Yes. That card shows asking.
+            feedback: Yes. That asks.
             picture: qr-g01-card-ask
           - id: the-praise-card
             text: The praise card
-            feedback: That card is for praise.
+            feedback: This line asks.
             picture: qr-g01-card-praise
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-        unsure: What did Maya do?
+          - id: the-one-card
+            text: The One card
+            feedback: This fits asking.
+            picture: qr-g01-card-one
+        unsure: Listen again.
         hint: Is it a request?
       - id: qr-g01.u5.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A song says thanks, then asks help. Which pair?"
+        rationale: "Lesson mixed of this unit: A child says Allah is great, then asks help. Order?"
         type: choice
-        prompt: A song says thanks, then asks help. Which pair?
+        prompt: A child says Allah is great, then asks help. Order?
         options:
-          - id: only-noise
-            text: Only noise
-            feedback: It has two parts.
-            picture: is-g01-drum
-          - id: thanks-then-asking
-            text: Thanks, then asking
+          - id: only-asking
+            text: Only asking
+            feedback: There was praise too.
+          - id: praise-then-asking
+            text: Praise, then asking
             correct: true
             feedback: Yes. Like al-Fatihah.
-            picture: qr-g01-card-praise
-          - id: asking-then-toys
-            text: Asking, then toys
-            feedback: Think of two moves.
-            picture: is-g01-toys
-        unsure: What came first?
-        hint: Think of two moves.
+          - id: asking-then-praise
+            text: Asking, then praise
+            feedback: The praise came first.
+        unsure: Think of the two moves.
+        hint: What came first?
   b:
     id: qr-g01.u5.cb
     title: Check B
@@ -175,114 +163,99 @@ checks:
       - id: qr-g01.u5.cb.1
         goal: qr-g01.u5.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which part asks?"
+        rationale: "Lesson 1 of this unit: Which part of the surah asks for guidance?"
         type: choice
-        prompt: Which part asks?
+        prompt: Which part of the surah asks for guidance?
         options:
-          - id: the-first-word
-            text: The first word
-            feedback: The start praises.
-            picture: qr-g01-first-place
-          - id: the-toy-part
-            text: The toy part
-            feedback: There is no toy part.
-            picture: is-g01-toys
-          - id: the-later-part
-            text: The later part
+          - id: the-very-first-words
+            text: The very first words
+            feedback: Those begin in Allah's name.
+          - id: no-part
+            text: No part
+            feedback: It does ask.
+          - id: a-later-part
+            text: A later part
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-ask
-        unsure: Where is the path?
+        unsure: Where is guide us?
         hint: Think of the end.
       - id: qr-g01.u5.cb.2
         goal: qr-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Guidance means what?"
+        rationale: "Lesson 2 of this unit: What does guidance mean?"
         type: choice
-        prompt: Guidance means what?
+        prompt: What does guidance mean?
         options:
-          - id: being-shown-the-good-way
-            text: Being shown the good way
+          - id: being-helped-to-the-right-way
+            text: Being helped to the right way
             correct: true
             feedback: Yes.
-            picture: qr-g01-path-straight
-          - id: being-given-a-drum
-            text: Being given a drum
-            feedback: Guidance shows a way.
-            picture: is-g01-drum
-          - id: being-sent-to-bed
-            text: Being sent to bed
-            feedback: Guidance shows a way.
-            picture: is-g01-bed
-        unsure: Who can show a way?
-        hint: Think of a path.
+          - id: winning-a-race
+            text: Winning a race
+            feedback: It is not a race.
+          - id: getting-a-new-toy
+            text: Getting a new toy
+            feedback: It is about the way.
+        unsure: What did we ask?
+        hint: Think of a helper.
       - id: qr-g01.u5.cb.3
         goal: qr-g01.u5.o3
         kind: source
-        rationale: "Lesson 3 of this unit: This meaning calls Allah Kind and what?"
-        show: q:1:1-2
+        rationale: "Lesson 3 of this unit: This meaning speaks of help from whom?"
+        show: q:1:5
         type: choice
-        prompt: This meaning calls Allah Kind and what?
+        prompt: This meaning speaks of help from whom?
         options:
-          - id: loud
-            text: Loud
-            feedback: It says Merciful.
-            picture: is-g01-drum
-          - id: merciful
-            text: Merciful
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp only gives light.
+          - id: allah
+            text: Allah
             correct: true
             feedback: Yes.
-            picture: is-g01-water-glass
-          - id: sleepy
-            text: Sleepy
-            feedback: It says Merciful.
-            picture: is-g01-bed
-        unsure: Think of mercy.
-        hint: It means great kindness.
+          - id: a-toy
+            text: A toy
+            feedback: A toy cannot help.
+        unsure: Read it once more.
+        hint: It says You alone.
       - id: qr-g01.u5.cb.4
         goal: qr-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Al-Fatihah begins with whose name?"
+        rationale: "Lesson 4 of this unit: Gran says Allah is Merciful. Praise or asking?"
         type: choice
-        prompt: Al-Fatihah begins with whose name?
+        prompt: Gran says Allah is Merciful. Praise or asking?
         options:
-          - id: a-bird-s-name
-            text: A bird's name
-            feedback: It names Allah.
-            picture: qr-g01-bird
-          - id: a-toy-s-name
-            text: A toy's name
-            feedback: It names Allah.
-            picture: is-g01-toys
-          - id: allah-s-name
-            text: Allah's name
+          - id: asking
+            text: Asking
+            feedback: Nothing is wanted here.
+          - id: neither-is-possible
+            text: Neither is possible
+            feedback: It praises Him.
+          - id: praise
+            text: Praise
             correct: true
-            feedback: Yes.
-            picture: qr-g01-card-praise
-        unsure: Who is praised?
-        hint: Think of the start.
+            feedback: Yes. It tells of Him.
+        unsure: Think of mercy.
+        hint: Is something asked?
       - id: qr-g01.u5.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A reading is long. How can Sami finish?"
+        rationale: "Lesson mixed of this unit: Sami wants to hear a long reading. What helps?"
         type: choice
-        prompt: A reading is long. How can Sami finish?
+        prompt: Sami wants to hear a long reading. What helps?
         options:
-          - id: stay-quiet-and-listen
-            text: Stay quiet and listen
+          - id: short-pauses
+            text: Short pauses
             correct: true
-            feedback: Yes. Quiet ears catch the words.
-            picture: qr-g01-quiet-corner
-          - id: talking-a-lot
-            text: Talking a lot
-            feedback: Talking covers the words.
-            picture: qr-g01-talk-bubbles
-          - id: bounce-a-ball
-            text: Bounce a ball
-            feedback: Ball play can wait.
-            picture: is-g01-ball
-        unsure: What did Lina do?
-        hint: Stay until the end.
+            feedback: Yes. Pauses help him follow.
+          - id: sitting-like-a-statue
+            text: Sitting like a statue
+            feedback: He may move quietly.
+          - id: never-asking-to-stop
+            text: Never asking to stop
+            feedback: He may ask to pause.
+        unsure: Think of Lina.
+        hint: What did Gran do?
 updated: 2026-12-16
 review:
   status: draft

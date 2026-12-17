@@ -16,7 +16,7 @@ review:
 terms:
   - id: dhal
     term: dhal
-    plain: one of the Arabic letters
+    plain: "the letter: a bent corner with a dot"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,20 +40,20 @@ steps:
             picture: ar-g01-dots-one
           - id: no-dots
             text: No dots
-            feedback: Touch each dot and count again.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-none
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-dhal}. The small corner now has a dot. One dot sits above it. A grown-up says its name aloud. It sounds like the th in this. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-dhal}. The small corner now has a dot. One dot sits above it. A grown-up says its name aloud. Its sound is like th in this. Draw its shape in the air.
       - type: gloss
         term: dhal
       - type: text
@@ -63,13 +63,13 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Sami finds dhal
+        title: Try it like Sami
         setup: Some cards lie in a row.
         moves:
           - label: Look
             text: Sami looks at each shape.
           - label: Count
-            text: Sami counts the dots. One dot sits above it.
+            text: Sami checks the dots. One dot sits above it.
           - label: Say
             text: Sami says dhal with a grown-up.
   - id: try
@@ -88,60 +88,60 @@ steps:
             picture: ar-g01-letter-dhal
           - id: a-small-bent-corner
             text: A small bent corner
-            feedback: That shape is a different letter.
+            feedback: That is dal. A small bent corner.
             picture: ar-g01-letter-dal
-          - id: a-hook-with-a-dot-above
-            text: A hook with a dot above
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-kha
-        unsure: Say what dhal looks like.
-        hint: Think about the dots and the shape.
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+        unsure: Look back at the first card.
+        hint: Think of a small corner. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Noor needs dhal. Which card?
+        prompt: Where is the dot on dhal?
         options:
-          - id: a-bent-corner-with-a-dot
-            text: A bent corner with a dot
+          - id: above-the-shape
+            text: Above the shape
             correct: true
-            feedback: Yes. That is {w:letter-dhal}.
-            picture: ar-g01-letter-dhal
-          - id: a-curved-tail-with-a-dot
-            text: A curved tail with a dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-zay
-          - id: a-curved-tail-going-down
-            text: A curved tail going down
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ra
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+            feedback: Yes. You saw the place.
+            picture: ar-g01-letter-kha
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at dhal again.
+            picture: ar-g01-letter-ba
+          - id: inside-the-hook
+            text: Inside the hook
+            feedback: Look at dhal again.
+            picture: ar-g01-letter-jim
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
         retry:
-          prompt: A card fell down. Which one is dhal?
+          prompt: Which card has one dot above?
           options:
             - id: a-bent-corner-with-a-dot
               text: A bent corner with a dot
               correct: true
               feedback: Yes. That is {w:letter-dhal}.
               picture: ar-g01-letter-dhal
-            - id: a-hook-with-a-dot-above
-              text: A hook with a dot above
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-kha
-            - id: a-curved-tail-with-a-dot
-              text: A curved tail with a dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-zay
+            - id: a-curved-tail-going-down
+              text: A curved tail going down
+              feedback: That is ra. A curved tail going down.
+              picture: ar-g01-letter-ra
+            - id: a-small-bent-corner
+              text: A small bent corner
+              feedback: That is dal. A small bent corner.
+              picture: ar-g01-letter-dal
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace dhal with your finger. Say its name aloud.
+        prompt: Trace a big dhal with your finger.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u3.l1.r1
     q: What does dhal look like?
@@ -151,6 +151,6 @@ recall:
     a: Like th in this.
 paper:
   title: On paper
-  text: Draw a big {w:letter-dhal}. Colour the dot gold.
+  text: Draw a big {w:letter-dhal}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Say th as in this, with voice. It differs from th in thin.

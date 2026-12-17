@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Noor walks with her grown-up. She sees a small stone. Someone might trip on it. Her grown-up says it is safe. Noor moves it to the side. Now the path is clear. People can walk happily.
+        text: Noor walks with her grown-up. She sees a small stone. Someone might trip on it. Noor asks before she touches it. Her grown-up says it is safe. Noor moves it to the side. Now the path is clear. People can walk happily.
       - type: gloss
         term: path
       - type: source
         ref: h:bukhari-2989
-        teach: A report says Prophet Muhammad taught this. Removing harm from the way helps.
+        teach: A report says Prophet Muhammad taught this. Moving harm from the way is charity.
       - type: example
-        title: Watch how Noor clears
+        title: Hear how Noor clears
         setup: A stone is on the path.
         moves:
           - label: Ask
@@ -87,7 +87,7 @@ steps:
             picture: hd-g01-path-stone
           - id: in-a-cup
             text: In a cup
-            feedback: It goes off the path.
+            feedback: Cups are for drinks, not stones.
             picture: is-g01-cup
         unsure: What did Noor do?
         hint: Keep the walking way clear.
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a clear path.
 band: 1-2
-adult_note: Only move safe things. Wash hands after.
+adult_note: Practise indoors with soft things. Outdoors, you decide what may be touched. Wash hands after.

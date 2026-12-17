@@ -6,7 +6,7 @@ title: Find and greet
 question: Can I find a letter and greet?
 outcome:
   id: ar-g01.u8.o4
-  can: find three letters and greet a friend
+  can: find three letters and greet a grown-up
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: friend
-    term: friend
-    plain: someone who is kind to you
+  - id: turn
+    term: turn
+    plain: your go in a game
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -25,37 +25,37 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Lina has letter cards and a toy friend.
+        text: Lina has three letter cards and a grown-up.
       - type: figure
         asset: ar-g01-row-u8
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Lina play?
+        prompt: Lina plays find and greet. What comes first?
         options:
-          - id: find-and-greet
-            text: Find and greet
+          - id: find-a-letter-card
+            text: Find a letter card
             correct: true
-            feedback: Yes. Both are fun.
+            feedback: Yes. First she finds a card.
+            picture: ar-g01-row-u8
+          - id: say-goodbye
+            text: Say goodbye
+            feedback: Goodbye comes at the end.
             picture: ar-g01-speech-bubbles
-          - id: tear-the-cards
-            text: Tear the cards
-            feedback: We take care of cards.
-            picture: is-g01-broken-cup
-          - id: hide-the-friend
-            text: Hide the friend
-            feedback: We greet our friends.
-            picture: is-g01-closed-door
-        unsure: What have we learned?
-        hint: Look at the cards and toy.
+          - id: say-good-night
+            text: Say good night
+            feedback: Bedtime words come later.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of the game's name.
+        hint: Look at what lies on the rug.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Lina finds {w:letter-alif} first. It is tall and straight. She finds {w:letter-ba} next. It has one dot below. Then she finds {w:letter-mim}, a knot with tail. She turns to her toy friend. She says {w:salam}. You can play this too.
+        text: Lina takes the first turn. She finds {w:letter-alif}. It is tall and straight. Next, she finds {w:letter-ba}. It has one dot below. Then she finds {w:letter-mim}. It has a knot and tail. Now she says {w:salam}. Her grown-up replies. Then it is your turn.
       - type: gloss
-        term: friend
+        term: turn
       - type: text
         text: The same grammar book gives letters and greetings.
       - type: more
@@ -63,7 +63,7 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Lina plays
+        title: How Lina plays
         setup: Three cards lie on the rug.
         moves:
           - label: Find
@@ -71,7 +71,7 @@ steps:
           - label: Say
             text: She says each name.
           - label: Greet
-            text: She greets her toy friend.
+            text: She greets her grown-up.
   - id: try
     title: Try
     minutes: 2
@@ -86,51 +86,51 @@ steps:
             correct: true
             feedback: Yes. That is {w:letter-alif}.
             picture: ar-g01-letter-alif
-          - id: a-tall-hook-that-curls
-            text: A tall hook that curls
-            feedback: That shape is a different letter.
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            feedback: That is lam. A tall line with a deep curl.
             picture: ar-g01-letter-lam
           - id: a-curved-tail-going-down
             text: A curved tail going down
-            feedback: That shape is a different letter.
+            feedback: That is ra. A curved tail going down.
             picture: ar-g01-letter-ra
-        unsure: Picture a thin stick.
-        hint: It stands tall.
+        unsure: Look at your cards again.
+        hint: Look for one straight line.
       - type: choice
         id: own
         evidence: independent
-        prompt: Find ba for your friend.
+        prompt: Find ba. Which card?
         options:
           - id: a-flat-boat-one-dot-below
             text: A flat boat, one dot below
             correct: true
             feedback: Yes. That is {w:letter-ba}.
             picture: ar-g01-letter-ba
-          - id: a-flat-boat-three-dots-above
-            text: A flat boat, three dots above
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-tha
-          - id: a-curvy-shape-two-dots-below
-            text: A curvy shape, two dots below
-            feedback: That shape is a different letter.
+          - id: a-deep-round-cup-one-dot-above
+            text: A deep round cup, one dot above
+            feedback: That is nun. A deep round cup, one dot above.
+            picture: ar-g01-letter-nun
+          - id: a-swan-shape-two-dots-below
+            text: A swan shape, two dots below
+            feedback: That is ya. A swan shape, two dots below.
             picture: ar-g01-letter-ya
-        unsure: Think of one dot.
-        hint: Count below the boat.
+        unsure: Look at your cards again.
+        hint: Look for a flat boat.
         retry:
           prompt: Now find mim. Which card?
           options:
-            - id: a-round-knot-with-a-tail
-              text: A round knot with a tail
+            - id: a-round-knot-tail-straight-dow
+              text: A round knot, tail straight down
               correct: true
               feedback: Yes. That is {w:letter-mim}.
               picture: ar-g01-letter-mim
-            - id: a-round-head-with-a-tail
-              text: A round head with a tail
-              feedback: That shape is a different letter.
+            - id: a-round-head-tail-curling-left
+              text: A round head, tail curling left
+              feedback: That is waw. A round head, tail curling left.
               picture: ar-g01-letter-waw
-            - id: a-round-head-with-one-dot
-              text: A round head with one dot
-              feedback: That shape is a different letter.
+            - id: a-round-head-flat-base-one-dot
+              text: A round head, flat base, one dot
+              feedback: That is fa. A round head, flat base, one dot.
               picture: ar-g01-letter-fa
   - id: my-work
     title: My work
@@ -138,10 +138,10 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Find three letters. Then greet a friend or toy.
+        prompt: Find three letters. Then greet your grown-up.
         criteria:
-          - I found three letters.
-          - I tried a greeting.
+          - I looked for three letters.
+          - I listened or greeted.
 recall:
   - id: ar-g01.u8.l4.r1
     q: Name a greeting.
@@ -153,4 +153,4 @@ paper:
   title: On paper
   text: Draw three letters and a smiling sun.
 band: 1-2
-adult_note: Lay out three letter cards. A toy can be the friend.
+adult_note: "Lay out three letter cards: alif, ba and mim."

@@ -60,11 +60,13 @@ steps:
         ref: h:bukhari-89
         teach: A report says two neighbours took turns. Each heard Prophet Muhammad teach.
       - type: example
-        title: Watch the three steps
+        title: Hear the three steps
         setup: Two neighbours share one job.
         moves:
           - label: Hear
             text: One neighbour goes and listens.
+          - label: Remember
+            text: He keeps the words in mind.
           - label: Tell
             text: He tells the other neighbour.
   - id: try
@@ -123,9 +125,9 @@ steps:
               text: She drops it
               feedback: She tries to keep it.
               picture: is-g01-spill
-            - id: she-sleeps-on-it
-              text: She sleeps on it
-              feedback: Remembering is an awake job.
+            - id: she-talks-over-it
+              text: She talks over it
+              feedback: First she needs to listen and remember.
               picture: is-g01-pillow
   - id: my-work
     title: My work
@@ -148,4 +150,4 @@ paper:
   title: On paper
   text: Draw three boxes for the steps.
 band: 1-2
-adult_note: Read aloud. Point to each step with your child.
+adult_note: Read aloud. Point to each step. Explain that Muslims learn from Prophet Muhammad. They call him the Messenger of Allah.

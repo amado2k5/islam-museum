@@ -2,11 +2,11 @@ id: qr-g01.u2.l4
 unit: qr-g01.u2
 number: 8
 slug: which-is-short
-title: The short surah
-question: Which surah is short?
+title: Fewer ayahs
+question: Which has fewer ayahs?
 outcome:
   id: qr-g01.u2.o4
-  can: choose al-Ikhlas as the short one
+  can: say al-Ikhlas has fewer ayahs than al-Fatihah
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,9 +16,10 @@ review:
 terms:
   - id: ayah
     term: ayah
-    plain: one small part of a surah
+    plain: one numbered verse in a surah
 sources:
-  - q:112:1
+  - q:1:1-7
+  - q:112:1-4
 steps:
   - id: home
     title: Home
@@ -31,42 +32,44 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which string is shorter?
+        prompt: Which string has fewer beads?
         options:
-          - id: seven
-            text: Seven
-            feedback: That shows seven beads.
+          - id: the-string-of-seven
+            text: The string of seven
+            feedback: Seven is more than four.
             picture: qr-g01-beads-7
-          - id: both-are-the-same
-            text: Both are the same
-            feedback: One string has fewer beads.
-            picture: qr-g01-card-many
-          - id: four
-            text: Four
+          - id: they-have-the-same
+            text: They have the same
+            feedback: Count each one and see.
+          - id: the-string-of-four
+            text: The string of four
             correct: true
-            feedback: Yes. That shows four.
+            feedback: Yes. Four is fewer.
             picture: qr-g01-beads-4
-        unsure: Fewer beads make it short.
+        unsure: Fewer means not as many.
         hint: Count each string.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: One string has seven beads. That is for al-Fatihah. One string has four beads. That is for al-Ikhlas. Maya lays them side by side. Four is fewer than seven. So al-Ikhlas is shorter. She counts each bead with one finger. Then she checks again.
+        text: One string has seven beads. That is for al-Fatihah. One string has four beads. That is for al-Ikhlas. Maya lays them side by side. Four is fewer than seven. Both surahs are short. Al-Ikhlas has fewer ayahs.
       - type: gloss
         term: ayah
       - type: source
-        ref: q:112:1
-        teach: "Say: He is Allah, the One."
+        ref: q:1:1-7
+        teach: Al-Fatihah has seven numbered ayahs.
+      - type: source
+        ref: q:112:1-4
+        teach: Al-Ikhlas has four numbered ayahs.
       - type: example
         title: Watch how Maya compares
         setup: Two strings lie on a table.
         moves:
           - label: Count
             text: One has seven beads.
-          - label: Look
-            text: The four one is shorter.
+          - label: Compare
+            text: The other has only four.
   - id: try
     title: Try
     minutes: 2
@@ -76,56 +79,53 @@ steps:
         evidence: guided
         prompt: Which string is for al-Ikhlas?
         options:
-          - id: four
-            text: Four
-            correct: true
-            feedback: Yes. That shows four.
-            picture: qr-g01-beads-4
-          - id: seven
-            text: Seven
-            feedback: That shows seven beads.
-            picture: qr-g01-beads-7
-          - id: one
-            text: One
-            feedback: That shows just one bead.
-            picture: qr-g01-beads-1
-        unsure: How many ayahs did it have?
-        hint: It is the shorter of two.
-      - type: choice
-        id: own
-        evidence: independent
-        prompt: Which surah is short?
-        options:
-          - id: neither-one
-            text: Neither one
-            feedback: One is shorter. Count again.
-            picture: is-g01-empty-plate
-          - id: al-ikhlas
-            text: Al-Ikhlas
+          - id: four-beads
+            text: Four beads
             correct: true
             feedback: Yes. It has four ayahs.
             picture: qr-g01-beads-4
+          - id: seven-beads
+            text: Seven beads
+            feedback: Seven is for al-Fatihah.
+            picture: qr-g01-beads-7
+          - id: one-bead
+            text: One bead
+            feedback: Al-Ikhlas has more than one.
+            picture: qr-g01-beads-1
+        unsure: What did Lina count?
+        hint: Think of the four ayahs.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Of our two surahs, which has fewer ayahs?
+        options:
+          - id: they-have-the-same
+            text: They have the same
+            feedback: Seven and four are different.
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes. It has four.
           - id: al-fatihah
             text: Al-Fatihah
-            feedback: It has seven, so it is longer.
-            picture: qr-g01-beads-7
-        unsure: Which had four?
-        hint: Think of fewer beads.
+            feedback: It has seven, which is more.
+        unsure: Count the two strings.
+        hint: Compare seven and four.
         retry:
-          prompt: Which string is for al-Fatihah?
+          prompt: How many ayahs does al-Fatihah have?
           options:
             - id: four
               text: Four
-              feedback: That shows four beads.
+              feedback: Four is for al-Ikhlas.
               picture: qr-g01-beads-4
             - id: two
               text: Two
-              feedback: That shows two beads.
+              feedback: It has more than two.
               picture: qr-g01-beads-2
             - id: seven
               text: Seven
               correct: true
-              feedback: Yes. That shows seven.
+              feedback: Yes. It has seven.
               picture: qr-g01-beads-7
   - id: my-work
     title: My work
@@ -133,19 +133,19 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Make two rows: seven buttons and four."
+        prompt: Make a row of seven and a row of four.
         criteria:
           - I made both rows.
-          - I said which is shorter.
+          - I said which has fewer.
 recall:
   - id: qr-g01.u2.l4.r1
     q: How many ayahs in al-Fatihah?
     a: Seven.
   - id: qr-g01.u2.l4.r2
-    q: Which is shorter?
+    q: Which of the two has fewer?
     a: Al-Ikhlas.
 paper:
   title: On paper
   text: Draw two strings of beads.
 band: 1-2
-adult_note: Lay out seven and four small things.
+adult_note: Both surahs are short. Compare only which has fewer ayahs.

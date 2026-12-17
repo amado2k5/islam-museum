@@ -16,7 +16,7 @@ review:
 terms:
   - id: praise
     term: praise
-    plain: saying how great and good someone is
+    plain: saying how wonderful and great Allah is
 sources:
   - q:1:2
 steps:
@@ -31,29 +31,26 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Whom does al-Fatihah praise?
+        prompt: Guess. Whom does al-Fatihah praise?
         options:
-          - id: a-ball
-            text: A ball
-            feedback: A ball is a toy.
-            picture: is-g01-ball
+          - id: a-reader
+            text: A reader
+            feedback: A reader says the words.
           - id: allah
             text: Allah
             correct: true
             feedback: Yes. All praise is for Allah.
-            picture: qr-g01-card-praise
-          - id: the-radio
-            text: The radio
-            feedback: The surah praises Allah.
-            picture: qr-g01-loud-radio
-        unsure: Who do Muslims thank?
-        hint: Think of the meaning line.
+          - id: the-sea
+            text: The sea
+            feedback: Muslims believe Allah made the sea.
+        unsure: It is okay not to know yet.
+        hint: Muslims believe He made the sea.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Noor likes the big blue sea. She says it is lovely. Muslims believe Allah made it all. Al-Fatihah gives all praise to Allah. Gran says the meaning aloud. Noor listens. Then she points to the praise card. Praise means saying how great and good someone is.
+        text: Noor likes the big blue sea. Muslims believe Allah made it. Gran reads a line of al-Fatihah. It gives all praise to Allah. Praise says how wonderful and great He is. We can thank people too. All praise in the surah is for Allah.
       - type: gloss
         term: praise
       - type: source
@@ -64,9 +61,9 @@ steps:
         setup: Noor sees a bright flower.
         moves:
           - label: See
-            text: She looks at it closely.
-          - label: Praise
-            text: "She thinks: Allah is great."
+            text: She looks closely at it.
+          - label: Say
+            text: She says Allah is great.
   - id: try
     title: Try
     minutes: 2
@@ -74,23 +71,20 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card matches praise?
+        prompt: Which sentence is praise?
         options:
-          - id: the-asking-card
-            text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-          - id: the-praise-card
-            text: The praise card
+          - id: please-help-me
+            text: Please help me.
+            feedback: That asks for something.
+          - id: the-sea-is-wet
+            text: The sea is wet.
+            feedback: That tells about water.
+          - id: allah-is-great
+            text: Allah is great.
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
-        unsure: Look for the sunrise.
-        hint: Which shows joy at good things?
+            feedback: Yes. It says how great He is.
+        unsure: Which one speaks of Allah?
+        hint: Praise says something great about Allah.
       - type: choice
         id: own
         evidence: independent
@@ -99,53 +93,47 @@ steps:
           - id: the-praise-card
             text: The praise card
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
+            feedback: Yes. Those words praise.
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
+            feedback: These words do not ask.
           - id: the-one-card
             text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
-        unsure: What did she say first?
-        hint: Listen for the word praise.
+            feedback: This line is about praise.
+        unsure: Listen for the word praise.
+        hint: Do the words ask for anything?
         retry:
-          prompt: Hana sees rain help a plant. Whom can she praise?
+          prompt: Hana sees rain help a plant. What is praise?
           options:
-            - id: the-door
-              text: The door
-              feedback: The door did not make rain.
-              picture: is-g01-closed-door
-            - id: allah
-              text: Allah
+            - id: the-plant-is-small
+              text: The plant is small.
+              feedback: That tells about the plant.
+            - id: allah-is-wonderful
+              text: Allah is wonderful.
               correct: true
-              feedback: Yes. Muslims praise Allah.
-              picture: qr-g01-card-praise
-            - id: her-shoe
-              text: Her shoe
-              feedback: A shoe did not make rain.
-              picture: is-g01-shoes
+              feedback: Yes. That praises Allah.
+            - id: i-want-an-umbrella
+              text: I want an umbrella.
+              feedback: That is a wish for a thing.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Point to something lovely. Praise Allah for it.
+        prompt: Name something lovely. Praise Allah if you like.
         criteria:
-          - I said who is praised.
-          - I found something lovely.
+          - I heard who is praised.
+          - I showed or said one idea.
 recall:
   - id: qr-g01.u3.l1.r1
     q: Whom does al-Fatihah praise?
     a: Allah.
   - id: qr-g01.u3.l1.r2
     q: What is praise?
-    a: Saying how great and good someone is.
+    a: Saying how wonderful and great Allah is.
 paper:
   title: On paper
-  text: Draw something lovely you saw.
+  text: Draw something lovely you noticed.
 band: 1-2
-adult_note: Read the meaning line twice, slowly.
+adult_note: Read the meaning twice, slowly. A feeling of any kind is allowed.

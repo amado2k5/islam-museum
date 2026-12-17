@@ -3,7 +3,7 @@ unit: ih-g01.u3
 number: 11
 slug: where-is-madinah
 title: Madinah
-question: Where is Madinah?
+question: What is Madinah?
 outcome:
   id: ih-g01.u3.o3
   can: name the Madinah card
@@ -16,7 +16,7 @@ review:
 terms:
   - id: madinah
     term: Madinah
-    plain: a city with many date palms
+    plain: the name of another city in Arabia
 sources:
   - w:museum-records
 steps:
@@ -31,21 +31,21 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What grows on this card?
+        prompt: What grows on our card?
         options:
           - id: date-palms
             text: Date palms
             correct: true
-            feedback: Yes. Palm trees grow there.
+            feedback: Yes. Our card shows date palms.
             picture: ih-g01-palm
           - id: snowy-pines
             text: Snowy pines
-            feedback: This card shows no snow.
+            feedback: Our card has no snow.
             picture: ih-g01-snow-hill
-          - id: sea-weed
-            text: Sea weed
-            feedback: This card shows no sea.
-            picture: ih-g01-boat
+          - id: no-plants
+            text: No plants
+            feedback: Our card does show trees.
+            picture: ih-g01-dry-ground
         unsure: What has long leaves on top?
         hint: Look at the tall trees.
   - id: story
@@ -53,18 +53,18 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Madinah is another city in Arabia. Many date palms grew there. Muslims love Madinah too. This card is a drawing. It is not a map. Say it with me: Madinah. Point to a palm tree and its leaves."
+        text: "Madinah is another city in Arabia. Many date palms grew there. Muslims love Madinah too. Our card shows palms to remind us. Madinah has hills too. Say: Madinah. Point to a palm leaf. Dates grow on those tall trees."
       - type: gloss
         term: madinah
       - type: text
-        text: Museum records say Madinah had many date palms.
+        text: Museum records say Madinah had date palms.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
         source: w:museum-records
       - type: example
         title: Watch how Noor names it
-        setup: Noor sees a card.
+        setup: Noor sees our card.
         moves:
           - label: Look
             text: She sees tall palms.
@@ -77,58 +77,58 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card is Madinah?
+        prompt: Which of our cards is Madinah?
         options:
           - id: the-card-with-palms
             text: The card with palms
             correct: true
-            feedback: Yes. That is Madinah.
+            feedback: Yes. Our palm card is Madinah.
             picture: ih-g01-card-madinah
-          - id: the-card-with-hills-only
-            text: The card with hills only
-            feedback: That card is Makkah.
+          - id: the-card-with-hills
+            text: The card with hills
+            feedback: Our hills card is Makkah.
             picture: ih-g01-card-makkah
-          - id: the-card-with-a-boat
-            text: The card with a boat
-            feedback: A boat is not Madinah.
-            picture: ih-g01-boat
+          - id: the-path-card
+            text: The path card
+            feedback: The path card shows travelling.
+            picture: ih-g01-card-journey
         unsure: Which card is green?
-        hint: Look for palm trees.
+        hint: Think of tall green trees.
       - type: choice
         id: own
         evidence: independent
-        prompt: What fruit grows on date palms?
+        prompt: What grows on a date palm?
         options:
           - id: dates
             text: Dates
             correct: true
-            feedback: Yes. Palms give dates.
+            feedback: Yes. Date palms give dates.
             picture: is-g01-dates
           - id: apples
             text: Apples
             feedback: Apples grow on apple trees.
             picture: is-g01-apple
-          - id: rice
-            text: Rice
-            feedback: Rice grows in wet fields.
-            picture: is-g01-rice
-        unsure: What grows on a palm?
-        hint: Think of sweet brown fruit.
+          - id: bread
+            text: Bread
+            feedback: Bread does not grow on trees.
+            picture: is-g01-bread
+        unsure: What fruit is small and brown?
+        hint: It is in the tree's name.
         retry:
-          prompt: Are Makkah and Madinah the same card?
+          prompt: Are Makkah and Madinah the same city?
           options:
-            - id: no-two-cards
-              text: No, two cards
+            - id: no-two-cities
+              text: No, two cities
               correct: true
-              feedback: Yes. Two places, two cards.
+              feedback: Yes. They are two cities.
               picture: ih-g01-two-cards
             - id: yes-the-same
               text: Yes, the same
-              feedback: They are two places.
+              feedback: Each has its own name and place.
               picture: ih-g01-card-makkah
             - id: they-are-toys
               text: They are toys
-              feedback: They are places.
+              feedback: They are real cities.
               picture: is-g01-toys
   - id: my-work
     title: My work
@@ -145,10 +145,10 @@ recall:
     q: What grew in Madinah?
     a: Date palms.
   - id: ih-g01.u3.l3.r2
-    q: Which card has palms?
+    q: Which of our cards has palms?
     a: The Madinah card.
 paper:
   title: On paper
   text: Draw palm trees. Say Madinah.
 band: 1-2
-adult_note: Say the name Madinah gently.
+adult_note: Madinah has hills too. Palms are our memory clue.

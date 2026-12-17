@@ -18,7 +18,7 @@ terms:
     term: kindness
     plain: doing good with a gentle heart
 sources:
-  - h:muslim-2625
+  - h:bukhari-12
 steps:
   - id: home
     title: Home
@@ -40,27 +40,27 @@ steps:
             picture: is-g01-bread
           - id: eat-behind-a-door
             text: Eat behind a door
-            feedback: Sami could have some.
+            feedback: Then Sami is not asked.
             picture: is-g01-closed-door
-          - id: wave-it-high
-            text: Wave it high
-            feedback: That could upset him.
+          - id: play-ball-first
+            text: Play ball first
+            feedback: That does not help with snack.
             picture: is-g01-ball
         unsure: What would a friend do?
-        hint: Sami is hungry.
+        hint: Sami has no snack.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Hana has a snack. Sami has none. Hana asks a grown-up first. Then she shares half. She does not make Sami feel shy. Sami has food too. That is why sharing is kind.
+        text: Hana has a snack. Sami has none. Hana asks her teacher quietly. The teacher asks what Sami needs. Sami would like some. Hana shares half. Sami could also say no.
       - type: gloss
         term: kindness
       - type: source
-        ref: h:muslim-2625
-        teach: A report says Prophet Muhammad taught this. Share your food with neighbours.
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Give food to others.
       - type: example
-        title: Watch how Hana shares
+        title: Hear how Hana shares
         setup: Sami has no snack.
         moves:
           - label: Ask
@@ -83,14 +83,14 @@ steps:
             picture: is-g01-table-food
           - id: so-the-box-breaks
             text: So the box breaks
-            feedback: It helps Sami.
+            feedback: A broken box helps nobody.
             picture: is-g01-broken-cup
           - id: to-show-off
             text: To show off
-            feedback: Kindness is quiet.
+            feedback: We share to help, not boast.
             picture: is-g01-drum
         unsure: What did Sami lack?
-        hint: Who is hungry?
+        hint: Who has no snack?
       - type: choice
         id: own
         evidence: independent
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw two halves of a snack.
 band: 1-2
-adult_note: Check food needs before any sharing.
+adult_note: Speak privately. Do not assume hunger. Check food rules. This report is about feeding people.

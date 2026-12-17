@@ -60,7 +60,7 @@ steps:
         ref: h:bukhari-12
         teach: A report says Prophet Muhammad taught this. Greet those you know and others.
       - type: example
-        title: Watch how Sami greets
+        title: Hear how Sami greets
         setup: Two children come to the park.
         moves:
           - label: Stay
@@ -85,9 +85,9 @@ steps:
             text: Go away
             feedback: A greeting welcomes.
             picture: is-g01-closed-door
-          - id: too-loud-bang
-            text: Too loud bang
-            feedback: Gentle is better.
+          - id: a-loud-bang
+            text: A loud bang
+            feedback: A bang may startle them.
             picture: is-g01-drum
         unsure: What did Sami say?
         hint: Which one welcomes?
@@ -146,6 +146,6 @@ recall:
     a: A grown-up.
 paper:
   title: On paper
-  text: Draw two children waving shapes.
+  text: Practise a hello with two toys.
 band: 1-2
-adult_note: Greet new people only together with your child.
+adult_note: A kind hello can be for anyone. Salam is the Muslim greeting. Ask your family about its use.

@@ -2,11 +2,11 @@ id: qr-g01.u1.l4
 unit: qr-g01.u1
 number: 4
 slug: care-for-the-book
-title: Care for the book
-question: How do we care for the book?
+title: Care for a copy
+question: How can we care for a copy?
 outcome:
   id: qr-g01.u1.o4
-  can: choose a clean, safe place for the Qur'an
+  can: choose a clean, dry, safe place
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: quran
-    term: Qur'an
-    plain: the holy book of Muslims
+  - id: mushaf
+    term: mushaf
+    plain: a printed copy of the Qur'an
 sources:
   - q:7:204
 steps:
@@ -25,48 +25,48 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Maya has read with Dad. Now they tidy.
+        text: Maya and Dad are tidying near their mushaf.
       - type: figure
         asset: qr-g01-book-stand
       - type: choice
         id: predict
         evidence: predict
-        prompt: Where can the Qur'an go?
+        prompt: Guess. Where could Dad put it?
         options:
-          - id: a-clean-shelf
-            text: A clean shelf
+          - id: on-a-clean-dry-shelf
+            text: On a clean, dry shelf
             correct: true
-            feedback: Yes. A clean shelf is a caring place.
+            feedback: Yes. It is safe there.
             picture: is-g01-shelf
-          - id: a-muddy-puddle
-            text: A muddy puddle
-            feedback: Mud would spoil a book.
+          - id: beside-a-puddle
+            text: Beside a puddle
+            feedback: Water can spoil pages.
             picture: qr-g01-puddle
-          - id: a-heap-of-toys
-            text: A heap of toys
-            feedback: Toys can pull our eyes away.
+          - id: under-a-heap-of-toys
+            text: Under a heap of toys
+            feedback: Toys could squash or tear pages.
             picture: is-g01-toys
-        unsure: Where would a special book be safe?
-        hint: Pick a clean place.
+        unsure: It is okay not to know yet.
+        hint: Think of a dry, safe place.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Maya wipes the shelf with Dad. It is clean and dry. Dad puts the Qur'an up there. Many Muslims keep it in a clean place. Care like this shows respect. Later they can listen to it again. Maya washes her hands before she helps. That is her family's way.
+        text: Maya wipes the shelf. It is clean and dry. Then Dad lifts the mushaf. He puts it up there. Many Muslims keep a copy clean and safe. Maya's job is to tidy. Dad's job is to move it.
       - type: gloss
-        term: quran
+        term: mushaf
       - type: source
         ref: q:7:204
-        teach: When the Qur'an is read, listen and pay attention.
+        teach: This verse is about listening. Care is a family habit.
       - type: example
-        title: Watch how Dad takes care
+        title: Watch how they take care
         setup: The shelf has dust.
         moves:
           - label: Wipe
             text: Maya wipes the shelf.
-          - label: Place
-            text: Dad sets the book there.
+          - label: Move
+            text: Dad sets the copy there.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +74,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which place is clean and safe?
+        prompt: Which place keeps pages safe?
         options:
-          - id: a-pile-of-sand
-            text: A pile of sand
-            feedback: Sand gets into pages.
+          - id: in-a-pile-of-sand
+            text: In a pile of sand
+            feedback: Sand can get into the pages.
             picture: is-g01-sand
-          - id: a-clean-shelf
-            text: A clean shelf
+          - id: a-clean-dry-shelf
+            text: A clean, dry shelf
             correct: true
-            feedback: Yes. A clean shelf is a caring place.
+            feedback: Yes. Dry pages stay safe.
             picture: is-g01-shelf
-          - id: a-spilled-drink
-            text: A spilled drink
-            feedback: A wet spot can harm a book.
+          - id: beside-a-spilled-drink
+            text: Beside a spilled drink
+            feedback: A drink can wet the pages.
             picture: is-g01-spill
-        unsure: Which one would not spoil pages?
+        unsure: Which place would not spoil paper?
         hint: Look for a dry place.
       - type: choice
         id: own
         evidence: independent
-        prompt: A drink spilled near the stand. What helps?
+        prompt: A drink spills near the mushaf. What now?
         options:
-          - id: bounce-a-ball
-            text: Bounce a ball
-            feedback: A ball will not dry it.
-            picture: is-g01-ball
-          - id: add-more-sand
-            text: Add more sand
-            feedback: Sand makes more mess.
-            picture: is-g01-sand
-          - id: wipe-it-with-a-cloth
-            text: Wipe it with a cloth
+          - id: leave-it-and-walk-away
+            text: Leave it and walk away
+            feedback: The pages could get wet.
+          - id: pour-more-drink
+            text: Pour more drink
+            feedback: More drink makes more mess.
+          - id: tell-a-grown-up-who-moves-it
+            text: Tell a grown-up, who moves it
             correct: true
-            feedback: Yes. Then the book stays dry.
-            picture: is-g01-cloth
-        unsure: Think of cleaning a table.
-        hint: What soaks up water?
+            feedback: Yes. A grown-up can keep it dry.
+        unsure: Think of Dad's job.
+        hint: Who can help quickly?
         retry:
-          prompt: Noor finds a good spot for a special book.
+          prompt: Noor sees toys piled on a book. Why move them?
           options:
-            - id: a-clean-shelf
-              text: A clean shelf
+            - id: the-book-could-get-squashed
+              text: The book could get squashed
               correct: true
-              feedback: Yes. A clean shelf is a caring place.
-              picture: is-g01-shelf
-            - id: a-muddy-puddle
-              text: A muddy puddle
-              feedback: Mud would spoil a book.
-              picture: qr-g01-puddle
-            - id: a-spilled-drink
-              text: A spilled drink
-              feedback: A wet spot can harm a book.
-              picture: is-g01-spill
+              feedback: Yes. Pages can bend or tear.
+            - id: toys-are-bad
+              text: Toys are bad
+              feedback: Toys are fine in their own place.
+            - id: books-like-to-sleep
+              text: Books like to sleep
+              feedback: A book does not sleep.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Help a grown-up wipe a shelf.
+        prompt: Help a grown-up tidy a safe shelf.
         criteria:
-          - I chose a clean place.
-          - I handled things gently.
+          - I helped keep it clean.
+          - I let a grown-up move the copy.
 recall:
   - id: qr-g01.u1.l4.r1
-    q: Where can the Qur'an rest?
-    a: In a clean, safe place.
+    q: Where can a copy rest?
+    a: A clean, dry, safe place.
   - id: qr-g01.u1.l4.r2
-    q: Why keep it clean?
-    a: It shows respect.
+    q: Who can move it after a spill?
+    a: A grown-up.
 paper:
   title: On paper
-  text: Draw a clean shelf.
+  text: Draw a clean, dry shelf.
 band: 1-2
-adult_note: Show where your family keeps special books.
+adult_note: The grown-up handles the mushaf. Families follow their own teacher about touching it.

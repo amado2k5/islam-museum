@@ -3,88 +3,88 @@ cards:
   - id: ih-g01.bridge.before
     title: Before and after
     minutes: 2
-    idea: Before means earlier. After means later. We wake before we eat.
+    idea: Before means earlier. After means later. Rami wakes, then eats.
     question:
       id: first
-      prompt: Which comes first?
+      prompt: In Rami's story, what came first?
       options:
         - id: wake
-          text: Wake up
-          feedback: Yes. We wake first.
+          text: Waking
+          feedback: Yes. He woke, then he ate.
           correct: true
-        - id: sleep
-          text: Sleep at night
-          feedback: That comes later.
-        - id: supper
-          text: Eat supper
-          feedback: Supper comes later.
-      unsure: What happens when light comes in?
-      hint: Think of the morning.
+        - id: eat
+          text: Eating
+          feedback: Eating came after waking.
+        - id: play
+          text: Playing
+          feedback: This story has no play.
+      unsure: What did he do first?
+      hint: Listen to the story again.
     example: A child wakes, then eats bread.
     used_in: Units 1 and 8.
   - id: ih-g01.bridge.muhammad
     title: Who is Prophet Muhammad?
     minutes: 2
-    idea: Muslims believe Prophet Muhammad is Allah's messenger. We do not draw him. We tell of the places.
+    idea: Muslims believe Prophet Muhammad is Allah's messenger. In these lessons we show places, never him.
     question:
-      id: place
-      prompt: What do we show for him?
+      id: messenger
+      prompt: What do Muslims believe he is?
       options:
-        - id: place
-          text: The places
-          feedback: Yes. We show the places.
+        - id: messenger
+          text: Allah's messenger
+          feedback: Yes. Muslims believe this.
           correct: true
-        - id: picture
-          text: His picture
-          feedback: We do not draw him.
-        - id: toy
-          text: A toy
-          feedback: We do not use a toy.
-      unsure: What do the cards show?
-      hint: Think of the cards.
+        - id: builder
+          text: A boat builder
+          feedback: The card does not say that.
+        - id: trader
+          text: A toy seller
+          feedback: The card does not say that.
+      unsure: Whose messenger is he?
+      hint: He brought a message.
     example: A card shows hills, with no people.
     used_in: Units 4 and 6.
   - id: ih-g01.bridge.card
     title: What is a place card?
     minutes: 2
-    idea: A place card is a small drawing. It helps us remember a place. It is not a map.
+    idea: A place card is a small picture. It helps us remember a place. It does not show the way.
     question:
-      id: no
-      prompt: Is a place card a map?
+      id: remember
+      prompt: What is a place card for?
       options:
-        - id: no
-          text: No, a drawing
-          feedback: Yes. It is a drawing.
+        - id: remember
+          text: To remember a place
+          feedback: Yes. It helps us remember.
           correct: true
-        - id: yes
-          text: Yes, a map
-          feedback: It is only a drawing.
-        - id: food
-          text: It is food
-          feedback: It is a picture.
-      unsure: What did we call it?
-      hint: Is it to scale?
+        - id: way
+          text: To show the way
+          feedback: It does not show the way.
+        - id: eat
+          text: To eat
+          feedback: A card is not food.
+      unsure: What does a picture help us do?
+      hint: Think why we draw it.
     example: A card with palms stands for Madinah.
     used_in: Units 3 to 8.
   - id: ih-g01.bridge.long
     title: What is long ago?
     minutes: 2
-    idea: Long ago is a very old time. It was before we were born.
+    idea: Long ago means many years back. We were not born.
     question:
       id: old
-      prompt: When is long ago?
+      prompt: In our story, when is long ago?
       options:
         - id: old
-          text: Before we were born
-          feedback: Yes. Very long back.
+          text: Many years back
+          feedback: Yes. Very far back.
           correct: true
         - id: today
           text: This morning
-          feedback: That is not long ago.
+          feedback: This morning was just now.
         - id: soon
           text: Next week
-          feedback: That is later.
+          feedback: Next week is still to come.
       unsure: Were we born then?
       hint: Is it far back?
-    example: An old lamp sits on a shelf.
+    example: Gran was young. Our story is much older still.
     used_in: Unit 2 and more.

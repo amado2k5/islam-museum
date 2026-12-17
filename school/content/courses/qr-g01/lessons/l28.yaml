@@ -6,7 +6,7 @@ title: Hear and point
 question: Can I hear and point?
 outcome:
   id: qr-g01.u7.o4
-  can: point to the right theme card
+  can: point to the card for a line
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,10 +14,11 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: theme
-    term: theme
-    plain: what something is mostly about
+  - id: request
+    term: request
+    plain: words that ask for something
 sources:
+  - q:1:2
   - q:1:6
   - q:112:1
 steps:
@@ -26,40 +27,46 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Noor waits with two cards.
+        text: Noor has three theme cards.
       - type: figure
-        asset: qr-g01-card-ask
+        asset: qr-g01-card-praise
       - type: choice
         id: predict
         evidence: predict
-        prompt: Noor hears a request. Which card?
+        prompt: Guess. A line asks for help. Which card?
         options:
           - id: the-asking-card
             text: The asking card
             correct: true
-            feedback: Yes. That card shows asking.
+            feedback: Yes. Asking card.
             picture: qr-g01-card-ask
+          - id: the-praise-card
+            text: The praise card
+            feedback: This one asks.
+            picture: qr-g01-card-praise
           - id: the-one-card
             text: The One card
-            feedback: That card is for Allah is One.
+            feedback: This one asks.
             picture: qr-g01-card-one
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-        unsure: Is something wanted?
-        hint: Listen for show us.
+        unsure: It is okay not to know yet.
+        hint: Is something wanted?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Gran reads a line. Show us the straight path. Noor points to the asking card. Then Gran reads another. He is Allah, the One. Noor points to the One card. Listening helps her choose. If she is not sure, Gran reads it again.
+        text: Gran names the three cards. They are praise, asking and One. Then she reads a line. Noor listens to the end. She points to one card. If she is unsure, Gran reads it again.
       - type: gloss
-        term: theme
+        term: request
+      - type: source
+        ref: q:1:2
+        teach: All praise is for Allah, Lord of all worlds.
       - type: source
         ref: q:1:6
-        teach: Show us the straight path.
+        teach: Guide us along the straight path.
+      - type: source
+        ref: q:112:1
+        teach: The first line here is the opening. It is not counted in al-Ikhlas. Ayah one says He is Allah, the One.
       - type: example
         title: Watch how Noor points
         setup: Gran reads two lines.
@@ -68,9 +75,6 @@ steps:
             text: "A request: the asking card."
           - label: One
             text: "Allah is One: the One card."
-      - type: source
-        ref: q:112:1
-        teach: Listen to these words too.
   - id: try
     title: Try
     minutes: 2
@@ -82,55 +86,46 @@ steps:
         options:
           - id: the-praise-card
             text: The praise card
-            feedback: That card is for praise.
-            picture: qr-g01-card-praise
+            feedback: Choose the card about One.
           - id: the-one-card
             text: The One card
             correct: true
-            feedback: Yes. That card is for One.
-            picture: qr-g01-card-one
+            feedback: Yes.
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-        unsure: How many does it say?
-        hint: Listen for the word One.
+            feedback: Nothing is asked.
+        unsure: Listen for the word One.
+        hint: Which theme was it?
       - type: choice
         id: own
         evidence: independent
-        prompt: "Gran reads: All praise is for Allah. Which card?"
+        prompt: "Gran reads: how wonderful Allah is. Which card?"
         options:
           - id: the-one-card
             text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
+            feedback: This line praises.
+          - id: the-asking-card
+            text: The asking card
+            feedback: Nothing is asked.
           - id: the-praise-card
             text: The praise card
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
-        unsure: Does it ask for anything?
-        hint: Listen for praise.
+            feedback: Yes. It praises.
+        unsure: It says something great.
+        hint: Does it ask for anything?
         retry:
-          prompt: "Gran reads: ask for the straight path. Which card?"
+          prompt: "Gran reads: help us, Allah. Which card?"
           options:
             - id: the-asking-card
               text: The asking card
               correct: true
-              feedback: Yes. That card shows asking.
-              picture: qr-g01-card-ask
+              feedback: Yes. It asks.
             - id: the-praise-card
               text: The praise card
-              feedback: That card is for praise.
-              picture: qr-g01-card-praise
+              feedback: This one asks.
             - id: the-one-card
               text: The One card
-              feedback: That card is for Allah is One.
-              picture: qr-g01-card-one
+              feedback: This one asks.
   - id: my-work
     title: My work
     minutes: 1
@@ -140,16 +135,16 @@ steps:
         prompt: Play the pointing game with a grown-up.
         criteria:
           - I listened first.
-          - Then I pointed.
+          - Then I pointed or told.
 recall:
   - id: qr-g01.u7.l4.r1
     q: What do you do first?
     a: Listen.
   - id: qr-g01.u7.l4.r2
     q: What next?
-    a: Point to the card.
+    a: Point to a card.
 paper:
   title: On paper
-  text: Draw your two cards.
+  text: Draw your three cards.
 band: 1-2
-adult_note: Read one meaning line, then wait.
+adult_note: Show all three theme cards and name them first.

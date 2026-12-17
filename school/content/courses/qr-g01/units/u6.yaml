@@ -1,28 +1,28 @@
 id: qr-g01.u6
 number: 6
 slug: unit-6
-title: "Al-Ikhlas: one"
-question: What is al-Ikhlas about?
-intro: Al-Ikhlas is short. It says Allah is One. No one is like Him.
+title: "Al-Ikhlas: One"
+question: What does al-Ikhlas teach?
+intro: Al-Ikhlas is a short surah. Allah is One. Nothing is like Him.
 lessons:
   - qr-g01.u6.l1
   - qr-g01.u6.l2
   - qr-g01.u6.l3
   - qr-g01.u6.l4
-likely_error: We can draw Allah.
-repair: We do not picture Allah.
+likely_error: Something we can see is like Allah.
+repair: Nothing is like Allah. We use words.
 summary_points:
-  - Al-Ikhlas says Allah is One.
-  - Muslims believe Allah needs nothing.
-  - No one is like Allah.
-key_visual: qr-g01-card-one
+  - Allah is One, with no partner.
+  - He needs nothing, and all need Him.
+  - He has no child and was not born.
+key_visual: qr-g01-beads-4
 handout:
-  title: My One card
-  task: "Draw one big dot on a card. Say: Allah is One."
-  needs: Paper and a crayon.
+  title: Four meanings
+  task: A grown-up reads four meanings. Count them.
+  needs: Four paper circles, if you like.
 investigation:
   id: qr-g01.u6.inv
-  title: One finger
+  title: Four meanings
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,27 +31,27 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Sit with a grown-up. Hold up one finger as they read.
+          text: A grown-up sets out four paper circles. Hear one plain meaning for each.
         - type: figure
-          asset: qr-g01-card-one
+          asset: qr-g01-beads-4
     - id: make
       title: Make and tell
       minutes: 5
       blocks:
         - type: text
-          text: Count the four parts together.
+          text: Say or point to one you know.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up what you did.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I joined in my own way.
+            - I showed or told one idea.
+  product: Something you made, said, signed or pointed to.
   self_check:
     - I did it with a grown-up.
     - I named what I found.
     - I told it in my own words.
-  paper: No screen is needed. Use paper, or just talk and point.
+  paper: No screen is needed. Talk, point or draw if you like.
 checks:
   a:
     id: qr-g01.u6.ca
@@ -60,114 +60,99 @@ checks:
       - id: qr-g01.u6.ca.1
         goal: qr-g01.u6.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: How many is Allah?"
+        rationale: "Lesson 1 of this unit: What does Allah is One mean?"
         type: choice
-        prompt: How many is Allah?
+        prompt: What does Allah is One mean?
         options:
-          - id: three
-            text: Three
-            feedback: That shows three beads.
-            picture: qr-g01-beads-3
-          - id: four
-            text: Four
-            feedback: That shows four beads.
-            picture: qr-g01-beads-4
-          - id: one
-            text: One
+          - id: he-is-small
+            text: He is small
+            feedback: One does not mean small.
+          - id: he-is-one-of-many
+            text: He is one of many
+            feedback: There is no other.
+          - id: he-has-no-partner-or-equal
+            text: He has no partner or equal
             correct: true
-            feedback: Yes. That shows one.
-            picture: qr-g01-beads-1
-        unsure: What did Gran read first?
-        hint: Think of one finger.
+            feedback: Yes.
+        unsure: What did Sami hear?
+        hint: Think of no partner.
       - id: qr-g01.u6.ca.2
         goal: qr-g01.u6.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Who turns to Allah for help?"
+        rationale: "Lesson 2 of this unit: Who needs food and sleep?"
         type: choice
-        prompt: Who turns to Allah for help?
+        prompt: Who needs food and sleep?
         options:
-          - id: everyone
-            text: Everyone
+          - id: people
+            text: People
             correct: true
             feedback: Yes.
-            picture: qr-g01-sky-sea
-          - id: only-the-lamp
-            text: Only the lamp
-            feedback: The meaning says all.
-            picture: is-g01-lamp
-          - id: only-a-cup
-            text: Only a cup
-            feedback: The meaning says all.
-            picture: is-g01-cup
-        unsure: Is it a few or everyone?
-        hint: Listen for all.
+          - id: allah
+            text: Allah
+            feedback: Muslims believe He needs nothing.
+          - id: nobody-at-all
+            text: Nobody at all
+            feedback: People do need them.
+        unsure: Think of Hana.
+        hint: Who gets hungry?
       - id: qr-g01.u6.ca.3
         goal: qr-g01.u6.o3
         kind: source
-        rationale: "Lesson 3 of this unit: This meaning says who is like Him?"
-        show: q:112:4
+        rationale: "Lesson 3 of this unit: This meaning says Allah needs what?"
+        show: q:112:2
         type: choice
-        prompt: This meaning says who is like Him?
+        prompt: This meaning says Allah needs what?
         options:
-          - id: the-sun
-            text: The sun
-            feedback: No one is like Him.
-            picture: is-g01-sun
-          - id: no-one
-            text: No one
+          - id: sleep
+            text: Sleep
+            feedback: He needs no sleep.
+          - id: nothing
+            text: Nothing
             correct: true
-            feedback: Yes.
-            picture: qr-g01-card-one
-          - id: a-bird
-            text: A bird
-            feedback: No one is like Him.
-            picture: qr-g01-bird
-        unsure: Is anything His match?
-        hint: Hear the line again.
+            feedback: Yes. All need Him.
+          - id: food
+            text: Food
+            feedback: He needs no food.
+        unsure: Ask to hear it again.
+        hint: Listen for how much.
       - id: qr-g01.u6.ca.4
         goal: qr-g01.u6.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Sami hears the four ayahs. Which card?"
+        rationale: "Lesson 4 of this unit: Noor hears all four meanings. Which surah?"
         type: choice
-        prompt: Sami hears the four ayahs. Which card?
+        prompt: Noor hears all four meanings. Which surah?
         options:
-          - id: the-asking-card
-            text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-          - id: the-one-card
-            text: The One card
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: That has seven.
+          - id: neither
+            text: Neither
+            feedback: It is al-Ikhlas.
+          - id: al-ikhlas
+            text: Al-Ikhlas
             correct: true
-            feedback: Yes. That card is for One.
-            picture: qr-g01-card-one
-        unsure: What did Noor pick?
-        hint: Think of the theme.
+            feedback: Yes.
+        unsure: What did Noor learn?
+        hint: Count the meanings.
       - id: qr-g01.u6.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A friend wants to draw Allah. What helps?"
+        rationale: "Lesson mixed of this unit: A friend wants to show Allah with a toy. What helps?"
         type: choice
-        prompt: A friend wants to draw Allah. What helps?
+        prompt: A friend wants to show Allah with a toy. What helps?
         options:
-          - id: say-words-about-him
-            text: Say words about Him
+          - id: tell-him-we-use-words
+            text: Tell him we use words
             correct: true
-            feedback: Yes. That is how we speak.
-            picture: qr-g01-talk-bubbles
-          - id: draw-a-big-sun
-            text: Draw a big sun
-            feedback: Muslims do not draw Allah.
-            picture: is-g01-sun
-          - id: draw-a-shape
-            text: Draw a shape
-            feedback: Muslims do not draw Allah.
-            picture: is-g01-paint
-        unsure: What do Muslims use?
-        hint: Is anyone like Him?
+            feedback: Yes. Nothing is like Allah.
+          - id: pick-the-biggest-toy
+            text: Pick the biggest toy
+            feedback: No toy is like Him.
+          - id: pick-a-shiny-toy
+            text: Pick a shiny toy
+            feedback: No toy is like Him.
+        unsure: Speak kindly to him.
+        hint: Is anything like Him?
   b:
     id: qr-g01.u6.cb
     title: Check B
@@ -175,114 +160,99 @@ checks:
       - id: qr-g01.u6.cb.1
         goal: qr-g01.u6.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which surah says Allah is One?"
+        rationale: "Lesson 1 of this unit: Which surah says He is Allah, the One?"
         type: choice
-        prompt: Which surah says Allah is One?
+        prompt: Which surah says He is Allah, the One?
         options:
-          - id: a-song-on-the-radio
-            text: A song on the radio
-            feedback: It is a surah.
-            picture: qr-g01-loud-radio
+          - id: neither
+            text: Neither
+            feedback: One of them says it.
           - id: al-ikhlas
             text: Al-Ikhlas
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-one
-          - id: a-cooking-book
-            text: A cooking book
-            feedback: It is a surah.
-            picture: is-g01-book
-        unsure: Think of the One card.
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: It praises and asks.
+        unsure: Think of Noor.
         hint: It has four ayahs.
       - id: qr-g01.u6.cb.2
         goal: qr-g01.u6.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Does Allah need food?"
+        rationale: "Lesson 2 of this unit: Who needs Allah, Muslims believe?"
         type: choice
-        prompt: Does Allah need food?
+        prompt: Who needs Allah, Muslims believe?
         options:
-          - id: yes-bread
-            text: Yes, bread
-            feedback: People need bread.
-            picture: is-g01-bread
-          - id: yes-soup
-            text: Yes, soup
-            feedback: People need soup.
-            picture: is-g01-soup
-          - id: no
-            text: No
+          - id: only-grown-ups
+            text: Only grown-ups
+            feedback: All creation needs Him.
+          - id: nobody
+            text: Nobody
+            feedback: All need Him.
+          - id: all-he-made
+            text: All He made
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-one
-        unsure: Think of Hana.
-        hint: Who gets hungry?
+        unsure: What did Gran read?
+        hint: Think of all creation.
       - id: qr-g01.u6.cb.3
         goal: qr-g01.u6.o3
         kind: source
-        rationale: "Lesson 3 of this unit: After this line, can anything match Allah?"
+        rationale: "Lesson 3 of this unit: What does this meaning teach?"
         show: q:112:4
         type: choice
-        prompt: After this line, can anything match Allah?
+        prompt: What does this meaning teach?
         options:
-          - id: no-nothing-can
-            text: No, nothing can
+          - id: nothing-is-like-allah
+            text: Nothing is like Allah
             correct: true
-            feedback: Yes. No one is like Him.
-            picture: qr-g01-card-one
-          - id: yes-a-cup
-            text: Yes, a cup
-            feedback: No one is like Him.
-            picture: is-g01-cup
-          - id: yes-the-sun
-            text: Yes, the sun
-            feedback: No one is like Him.
-            picture: is-g01-sun
-        unsure: What did Rami learn?
-        hint: Listen to the line again.
+            feedback: Yes.
+          - id: the-sun-is-like-him
+            text: The sun is like Him
+            feedback: Nothing is like Him.
+          - id: a-cup-is-like-him
+            text: A cup is like Him
+            feedback: Nothing is like Him.
+        unsure: Ask to hear it again.
+        hint: Listen for like Him.
       - id: qr-g01.u6.cb.4
         goal: qr-g01.u6.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Lina says: no one is like Allah. Right idea?"
+        rationale: "Lesson 4 of this unit: Which is true of Allah in this surah?"
         type: choice
-        prompt: "Lina says: no one is like Allah. Right idea?"
+        prompt: Which is true of Allah in this surah?
         options:
-          - id: no-a-stone-is
-            text: No, a stone is
-            feedback: A stone is not like Him.
-            picture: is-g01-stone
-          - id: yes-al-ikhlas-says-so
-            text: Yes, al-Ikhlas says so
+          - id: he-has-a-child
+            text: He has a child
+            feedback: He has no child.
+          - id: he-was-not-born
+            text: He was not born
             correct: true
             feedback: Yes.
-            picture: qr-g01-card-one
-          - id: no-the-sea-is
-            text: No, the sea is
-            feedback: The sea is not like Him.
-            picture: qr-g01-sky-sea
-        unsure: What did Rami learn?
-        hint: Think of the last ayah.
+          - id: he-was-born-long-ago
+            text: He was born long ago
+            feedback: He was not born.
+        unsure: Hear the meaning again.
+        hint: Think of the third ayah.
       - id: qr-g01.u6.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Which twin idea does Allah have?"
+        rationale: "Lesson mixed of this unit: Lina sees the sea and says nothing is like Allah. Right?"
         type: choice
-        prompt: Which twin idea does Allah have?
+        prompt: Lina sees the sea and says nothing is like Allah. Right?
         options:
-          - id: a-matching-cup
-            text: A matching cup
-            feedback: Cups match cups, not Allah.
-            picture: is-g01-two-cups
-          - id: a-matching-sock
-            text: A matching sock
-            feedback: Socks match socks, not Allah.
-            picture: is-g01-socks
-          - id: none-at-all
-            text: None at all
+          - id: no-the-sea-is-like-him
+            text: No, the sea is like Him
+            feedback: Nothing is like Him.
+          - id: only-at-night
+            text: Only at night
+            feedback: It is true all the time.
+          - id: yes-the-sea-was-made
+            text: Yes, the sea was made
             correct: true
-            feedback: Yes. No one is like Him.
-            picture: qr-g01-card-one
-        unsure: Think of al-Ikhlas.
-        hint: Is anyone His match?
+            feedback: Yes.
+        unsure: Who made the sea?
+        hint: Think of the last ayah.
 updated: 2026-12-16
 review:
   status: draft

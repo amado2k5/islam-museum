@@ -13,13 +13,13 @@ likely_error: He went to Madinah first.
 repair: First Makkah, then Madinah.
 summary_points:
   - First he lived in Makkah.
-  - Some people there were unkind.
-  - He moved to Madinah, with Abu Bakr.
+  - Some there treated Muslims badly.
+  - He moved to Madinah with Abu Bakr.
 key_visual: ih-g01-card-journey
 handout:
   title: Finger path
-  task: Draw two places and a path between them.
-  needs: Paper and crayons.
+  task: Trace a path from one city to another.
+  needs: Two cards, or just point.
 investigation:
   id: ih-g01.u6.inv
   title: Walk a finger path
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: With a grown-up, lay two cards down. Talk about where the story begins.
+          text: A grown-up lays two cards down. Point to where the story begins.
         - type: figure
           asset: ih-g01-card-journey
     - id: make
@@ -39,18 +39,18 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Walk your finger from Makkah to Madinah.
+          text: Move a finger from Makkah to Madinah.
         - type: selfcheck
           id: made
-          prompt: Tell a grown-up what you made.
+          prompt: Show or tell a grown-up.
           criteria:
-            - I made it.
-            - I told what it shows.
-  product: One small drawing or thing you made.
+            - I started at Makkah.
+            - I ended at Madinah.
+  product: Something you show, say or point to.
   self_check:
     - I did it with a grown-up.
-    - I named what I found.
-    - I told it in my own words.
+    - I started at Makkah.
+    - I ended at Madinah.
   paper: No screen is needed. Use paper, or just talk and point.
 checks:
   a:
@@ -60,14 +60,14 @@ checks:
       - id: ih-g01.u6.ca.1
         goal: ih-g01.u6.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Where was Prophet Muhammad first?"
+        rationale: "Lesson 1 of this unit: Where did Prophet Muhammad live first?"
         type: choice
-        prompt: Where was Prophet Muhammad first?
+        prompt: Where did Prophet Muhammad live first?
         options:
           - id: makkah
             text: Makkah
             correct: true
-            feedback: Yes.
+            feedback: Yes. He lived there first.
             picture: ih-g01-card-makkah
           - id: madinah
             text: Madinah
@@ -75,99 +75,90 @@ checks:
             picture: ih-g01-card-madinah
           - id: at-sea
             text: At sea
-            feedback: No boat in this story.
+            feedback: He lived in a city.
             picture: ih-g01-boat
         unsure: Where was he born?
         hint: Think of the hills.
       - id: ih-g01.u6.ca.2
         goal: ih-g01.u6.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What does move mean?"
+        rationale: "Lesson 2 of this unit: What is the Hijrah?"
         type: choice
-        prompt: What does move mean?
+        prompt: What is the Hijrah?
         options:
-          - id: live-somewhere-new
-            text: Live somewhere new
+          - id: the-move-to-madinah
+            text: The move to Madinah
             correct: true
-            feedback: Yes.
+            feedback: Yes. From Makkah to Madinah.
             picture: ih-g01-card-journey
-          - id: sleep-all-day
-            text: Sleep all day
-            feedback: That is not moving.
+          - id: a-long-sleep
+            text: A long sleep
+            feedback: That is not the Hijrah.
             picture: is-g01-bed
-          - id: sit-still
-            text: Sit still
-            feedback: That is not moving.
-            picture: is-g01-stone
-        unsure: Do you go there?
-        hint: Think of going away.
+          - id: a-shop
+            text: A shop
+            feedback: That is not the Hijrah.
+            picture: is-g01-coin-jar
+        unsure: Where did the journey go?
+        hint: Think of the path.
       - id: ih-g01.u6.ca.3
         goal: ih-g01.u6.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The verse tells of two what?"
+        rationale: "Reads the source shown: This verse tells of a cave. How many were there?"
         show: q:9:40
         type: choice
-        prompt: The verse tells of two what?
+        prompt: This verse tells of a cave. How many were there?
         options:
-          - id: travellers-together
-            text: Travellers together
+          - id: o1
+            text: Two
             correct: true
-            feedback: Yes.
-            picture: ih-g01-path-sand
-          - id: toys
-            text: Toys
-            feedback: It tells of travellers.
-            picture: is-g01-toys
-          - id: boats
-            text: Boats
-            feedback: It tells of travellers.
-            picture: ih-g01-boat
-        unsure: Who went together?
-        hint: Think of the friend.
+            feedback: Yes. It tells of two.
+          - id: o2
+            text: A hundred
+            feedback: The verse tells of two.
+          - id: o3
+            text: None
+            feedback: The verse tells of two.
+        unsure: Was he alone?
+        hint: Count the people in the cave.
       - id: ih-g01.u6.ca.4
         goal: ih-g01.u6.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Who went to Madinah in small groups?"
+        rationale: "Lesson 4 of this unit: Who went with Prophet Muhammad?"
         type: choice
-        prompt: Who went to Madinah in small groups?
+        prompt: Who went with Prophet Muhammad?
         options:
-          - id: many-muslims
-            text: Many Muslims
+          - id: abu-bakr
+            text: Abu Bakr
             correct: true
-            feedback: Yes.
-            picture: ih-g01-camels-path
-          - id: only-toys
-            text: Only toys
-            feedback: People moved.
-            picture: is-g01-toys
-          - id: no-one
-            text: No one
-            feedback: Many went.
-            picture: is-g01-closed-door
-        unsure: Did others go?
-        hint: Think of the camels.
+            feedback: Yes. Abu Bakr went with him.
+          - id: nobody
+            text: Nobody
+            feedback: A friend went with him.
+          - id: every-person-there
+            text: Every person there
+            feedback: He set out with his friend.
+        unsure: Who was his close friend?
+        hint: Think of the cave.
       - id: ih-g01.u6.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A friend moves to a new home. What can we do?"
+        rationale: "Lesson mixed of this unit: A friend moves away. What can help?"
         type: choice
-        prompt: A friend moves to a new home. What can we do?
+        prompt: A friend moves away. What can help?
         options:
-          - id: say-a-kind-goodbye
-            text: Say a kind goodbye
+          - id: draw-them-a-card
+            text: Draw them a card
             correct: true
-            feedback: Yes.
-            picture: is-g01-gift
-          - id: break-their-box
-            text: Break their box
-            feedback: That is not kind.
-            picture: is-g01-broken-cup
-          - id: hide
-            text: Hide
-            feedback: A kind word helps.
-            picture: is-g01-closed-door
-        unsure: What is kind?
-        hint: Think of a good friend.
+            feedback: Yes. That is one kind way.
+          - id: say-goodbye-kindly
+            text: Say goodbye kindly
+            feedback: Yes, that helps too. So does a card.
+          - id: take-their-bag
+            text: Take their bag
+            feedback: That would not help them.
+        unsure: How can you show kindness?
+        hint: Which shows you care?
   b:
     id: ih-g01.u6.cb
     title: Check B
@@ -175,114 +166,102 @@ checks:
       - id: ih-g01.u6.cb.1
         goal: ih-g01.u6.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which came first?"
+        rationale: "Lesson 1 of this unit: Which city did he move to?"
         type: choice
-        prompt: Which came first?
-        options:
-          - id: makkah
-            text: Makkah
-            correct: true
-            feedback: Yes.
-            picture: ih-g01-card-makkah
-          - id: madinah
-            text: Madinah
-            feedback: Madinah came next.
-            picture: ih-g01-card-madinah
-          - id: snow
-            text: Snow
-            feedback: No snow in this story.
-            picture: ih-g01-snow-hill
-        unsure: Which has hills?
-        hint: Think of where he was born.
-      - id: ih-g01.u6.cb.2
-        goal: ih-g01.u6.o2
-        kind: meaning
-        rationale: "Lesson 2 of this unit: Abu Bakr was his what?"
-        type: choice
-        prompt: Abu Bakr was his what?
-        options:
-          - id: close-friend
-            text: Close friend
-            correct: true
-            feedback: Yes.
-            picture: ih-g01-path-sand
-          - id: camel
-            text: Camel
-            feedback: He was a person.
-            picture: ih-g01-camel
-          - id: house
-            text: House
-            feedback: He was a person.
-            picture: ih-g01-house
-        unsure: He stayed near.
-        hint: Who travels with you?
-      - id: ih-g01.u6.cb.3
-        goal: ih-g01.u6.o3
-        kind: source
-        rationale: "Lesson 3 of this unit: The verse says they were how?"
-        show: q:9:40
-        type: choice
-        prompt: The verse says they were how?
-        options:
-          - id: together
-            text: Together
-            correct: true
-            feedback: Yes.
-            picture: is-g01-two-cups
-          - id: far-apart
-            text: Far apart
-            feedback: They were together.
-            picture: ih-g01-snow-hill
-          - id: asleep-at-sea
-            text: Asleep at sea
-            feedback: No sea here.
-            picture: ih-g01-boat
-        unsure: Was he alone?
-        hint: Think of two friends.
-      - id: ih-g01.u6.cb.4
-        goal: ih-g01.u6.o4
-        kind: apply
-        rationale: "Lesson 4 of this unit: Where did the move end?"
-        type: choice
-        prompt: Where did the move end?
+        prompt: Which city did he move to?
         options:
           - id: madinah
             text: Madinah
             correct: true
-            feedback: Yes.
+            feedback: Yes. He moved to Madinah.
             picture: ih-g01-card-madinah
           - id: makkah
             text: Makkah
-            feedback: He left Makkah.
+            feedback: He moved away from Makkah.
             picture: ih-g01-card-makkah
           - id: a-shop
             text: A shop
-            feedback: It ended at Madinah.
+            feedback: He moved to a city.
             picture: is-g01-coin-jar
-        unsure: Which card was next?
+        unsure: Which card came next?
         hint: Think of palms.
+      - id: ih-g01.u6.cb.2
+        goal: ih-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does together mean?"
+        type: choice
+        prompt: What does together mean?
+        options:
+          - id: with-each-other
+            text: With each other
+            correct: true
+            feedback: Yes. Together means with each other.
+          - id: far-apart
+            text: Far apart
+            feedback: Apart is the other way.
+          - id: very-early
+            text: Very early
+            feedback: That is about time.
+        unsure: Were they alone?
+        hint: Think of two friends.
+      - id: ih-g01.u6.cb.3
+        goal: ih-g01.u6.o3
+        kind: source
+        rationale: "Reads the source shown: The verse tells of help in the cave. Whose?"
+        show: q:9:40
+        type: choice
+        prompt: The verse tells of help in the cave. Whose?
+        options:
+          - id: o1
+            text: Allah's help
+            correct: true
+            feedback: Yes. Allah helped them.
+          - id: o2
+            text: A boat's help
+            feedback: The verse tells of Allah.
+          - id: o3
+            text: No help at all
+            feedback: The verse says help came.
+        unsure: Listen for the name.
+        hint: Who did he tell his friend about?
+      - id: ih-g01.u6.cb.4
+        goal: ih-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: What happened before the journey to Madinah?"
+        type: choice
+        prompt: What happened before the journey to Madinah?
+        options:
+          - id: he-lived-in-makkah
+            text: He lived in Makkah
+            correct: true
+            feedback: Yes. That came first.
+          - id: a-mosque-was-built-there
+            text: A mosque was built there
+            feedback: That came after he arrived.
+          - id: he-was-welcomed-there
+            text: He was welcomed there
+            feedback: The welcome came after.
+        unsure: Where did he begin?
+        hint: Think of the start.
       - id: ih-g01.u6.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Lina's family moves house. What word fits?"
+        rationale: "Lesson mixed of this unit: Lina's family goes to live in a new home."
         type: choice
-        prompt: Lina's family moves house. What word fits?
+        prompt: Lina's family goes to live in a new home.
         options:
-          - id: move
-            text: Move
+          - id: they-move
+            text: They move
             correct: true
-            feedback: Yes.
-            picture: ih-g01-card-journey
-          - id: trade
-            text: Trade
-            feedback: Trade is swapping.
-            picture: ih-g01-goods
-          - id: sleep
-            text: Sleep
-            feedback: Sleep is resting.
-            picture: is-g01-bed
-        unsure: Which word did we learn?
-        hint: Going to live somewhere new.
+            feedback: Yes. That is moving.
+          - id: they-trade
+            text: They trade
+            feedback: Trade is buying or swapping.
+          - id: they-nap
+            text: They nap
+            feedback: A nap is sleep.
+        unsure: Think of the Hijrah.
+        hint: What word fits a new home?
 updated: 2026-12-16
 review:
   status: draft

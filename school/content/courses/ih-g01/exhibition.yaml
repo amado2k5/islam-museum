@@ -1,89 +1,89 @@
 id: ih-g01.exhibition
-title: My three-card museum
-minutes: 20
-intro: Make three cards to show. One card for the start. One for the journey. One for the end. Tell a grown-up about each.
+title: Tell the story with three cards
+minutes: 15
+intro: Put three cards in order and tell the story. Do one part at a time. You may point, speak or sign.
 steps:
-  - title: Choose three cards.
-    text: Pick the start, journey and end cards with a grown-up.
-  - title: Draw each card.
-    text: Draw hills, a path and palm trees. Draw no people.
+  - title: Get three cards.
+    text: A grown-up gives you hills, a path and palms.
+  - title: Put them in order.
+    text: Mix the cards. Then put the start first.
   - title: Tell the story.
     text: Point and say first, next and last.
 cards:
   sources:
     - id: src-valley
-      label: A dry valley
+      label: A valley
       ref: q:14:37
-      prompt: What did the valley grow little of?
+      prompt: What did not grow in the valley?
     - id: src-two
-      label: Two travellers
+      label: Two in a cave
       ref: q:9:40
-      prompt: Who was with the two travellers?
+      prompt: Who helped the two in the cave?
     - id: src-welcome
       label: Welcome
       ref: q:59:9
-      prompt: What did the people give?
+      prompt: The verse praises the helpers. How can we welcome?
     - id: src-palms
       label: Palms
       ref: h:bukhari-3622
-      prompt: What trees grew in Madinah?
+      prompt: What trees were in the dream?
   places:
     - id: place-makkah
       label: Makkah
-      prompt: Hills and a dry valley.
-      caution: The card is a drawing, not a map.
+      prompt: Hills and a valley.
+      caution: The card is one clue, not the whole city.
     - id: place-madinah
       label: Madinah
-      prompt: Gardens and date palms.
-      caution: The card is a drawing, not a map.
+      prompt: Date palms.
+      caution: Madinah has hills too.
     - id: place-path
       label: The path
-      prompt: A way from one city to another.
-      caution: We do not draw the travellers.
+      prompt: A journey from one city to another.
+      caution: It is not the real route.
   cases:
     - id: case-new
-      label: A new child
-      prompt: A new child comes to play.
-    - id: case-guest
-      label: A guest
-      prompt: A guest is thirsty.
+      label: A new classmate
+      prompt: Your teacher is near. How can you welcome?
+    - id: case-share
+      label: Sharing
+      prompt: A friend has no crayon. What can you do?
     - id: case-morning
       label: A morning
       prompt: Tell what came first today.
     - id: case-old
       label: An old thing
-      prompt: An old pot sits on a shelf.
+      prompt: Ask a grown-up how old it is.
 example:
   theme: First, next, last
-  source: Qur'an 9:40 tells of two travellers.
+  source: Qur'an 9:40 tells of two in a cave.
   place: Hills, a path, then palms.
-  case: A new child at the door.
-  link: People welcomed them. We can welcome too.
+  case: A new classmate, with a teacher near.
+  link: Helpers welcomed newcomers. We can be kind too.
 models:
   - level: clear
     label: First Makkah. Next the journey. Last Madinah.
-    comment: It puts the cards in order.
+    comment: It puts the three cards in order.
   - level: strong
-    label: First Makkah, where he was born. Next the journey. Last Madinah.
-    comment: It adds one fact about the start.
+    label: First Makkah, where he was born. Next the journey with Abu Bakr. Last Madinah, where helpers welcomed them.
+    comment: It adds one fact to each card.
 rubric:
-  - criterion: Order
-    look: I mixed the cards.
-    clear: I put three in order.
-    strong: I said first, next, last.
-  - criterion: Places
-    look: I named no place.
-    clear: I named one place.
-    strong: I named both places.
+  - criterion: Start
+    look: With help, I find the start card.
+    clear: I find the start card.
+    strong: I can say why it is first.
+  - criterion: Journey
+    look: With help, I find the path card.
+    clear: I put the path card in the middle.
+    strong: I can say who travelled.
+  - criterion: Arrival
+    look: With help, I find the last card.
+    clear: I put the palm card last.
+    strong: I can say what happened there.
   - criterion: Telling
-    look: I did not tell.
-    clear: I told it.
-    strong: I told it and pointed.
-  - criterion: Care
-    look: I rushed.
-    clear: I took care.
-    strong: I fixed one card.
-paper: Fold a paper in three. Draw hills, path, palms. Say each one.
+    look: I point with help.
+    clear: I tell or point on my own.
+    strong: I tell one extra thing.
+paper: A grown-up folds paper in three. Show hills, a path and palms.
 updated: 2026-12-16
 review:
   status: draft

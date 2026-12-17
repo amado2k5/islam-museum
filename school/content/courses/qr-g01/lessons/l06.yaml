@@ -3,10 +3,10 @@ unit: qr-g01.u2
 number: 6
 slug: what-is-an-ayah
 title: What is an ayah?
-question: What is an ayah?
+question: How many ayahs has al-Ikhlas?
 outcome:
   id: qr-g01.u2.o2
-  can: count the small parts of al-Ikhlas
+  can: count the four ayahs of al-Ikhlas
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,9 +16,9 @@ review:
 terms:
   - id: ayah
     term: ayah
-    plain: one small part of a surah
+    plain: one numbered verse in a surah
 sources:
-  - q:112:1
+  - q:112:1-4
 steps:
   - id: home
     title: Home
@@ -31,12 +31,12 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: How many beads are there?
+        prompt: How many beads can you count?
         options:
           - id: four
             text: Four
             correct: true
-            feedback: Yes. That shows four.
+            feedback: Yes. There are four.
             picture: qr-g01-beads-4
           - id: two
             text: Two
@@ -53,20 +53,20 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: A surah has small parts. Each small part is an ayah. Al-Ikhlas has four ayahs. Lina touches one bead for each. One, two, three, four. A grown-up can say the meaning. Lina moves a bead each time. She does not need to read the words. Her fingers can count.
+        text: A surah has small numbered parts. Each one is an ayah. Gran reads al-Ikhlas. First comes the opening line. It is not counted here. Then come four ayahs. Lina moves one bead for each ayah.
       - type: gloss
         term: ayah
       - type: source
-        ref: q:112:1
-        teach: "Say: He is Allah, the One."
+        ref: q:112:1-4
+        teach: The opening line is not counted here. Then come four ayahs.
       - type: example
         title: Watch how Lina counts
         setup: Gran reads al-Ikhlas.
         moves:
-          - label: First
-            text: Lina moves one bead.
-          - label: End
-            text: She has moved four beads.
+          - label: Start
+            text: Lina waits through the opening line.
+          - label: Count
+            text: Then she moves four beads.
   - id: try
     title: Try
     minutes: 2
@@ -74,73 +74,67 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: A small part of a surah is what?
+        prompt: What is an ayah?
         options:
-          - id: a-drum
-            text: A drum
-            feedback: A drum is not part of a surah.
-            picture: is-g01-drum
-          - id: an-ayah
-            text: An ayah
+          - id: the-book-stand
+            text: The book stand
+            feedback: A stand holds a copy.
+          - id: a-numbered-verse-in-a-surah
+            text: A numbered verse in a surah
             correct: true
-            feedback: Yes. One ayah is one part.
-            picture: qr-g01-beads-1
-          - id: a-shoe
-            text: A shoe
-            feedback: A shoe is not part of a surah.
-            picture: is-g01-shoes
+            feedback: Yes. It is one verse.
+          - id: a-whole-surah
+            text: A whole surah
+            feedback: A surah holds many ayahs.
         unsure: Think of one bead.
-        hint: We said a new word.
+        hint: It is small.
       - type: choice
         id: own
         evidence: independent
-        prompt: How many ayahs are in al-Ikhlas?
+        prompt: Lina moves one bead each ayah. How many beads?
         options:
-          - id: three
-            text: Three
-            feedback: That shows three beads.
-            picture: qr-g01-beads-3
           - id: five
             text: Five
-            feedback: That shows five beads.
+            feedback: The opening line is not counted.
             picture: qr-g01-beads-5
+          - id: seven
+            text: Seven
+            feedback: Seven is for al-Fatihah.
+            picture: qr-g01-beads-7
           - id: four
             text: Four
             correct: true
-            feedback: Yes. That shows four.
+            feedback: Yes. Al-Ikhlas has four ayahs.
             picture: qr-g01-beads-4
-        unsure: Count on your fingers.
-        hint: Think of Lina's beads.
+        unsure: Hear the four meanings again.
+        hint: Do not count the opening line.
         retry:
-          prompt: Lina moves one bead each ayah. How many?
+          prompt: Which line is not counted in al-Ikhlas?
           options:
-            - id: four
-              text: Four
+            - id: the-opening-line
+              text: The opening line
               correct: true
-              feedback: Yes. That shows four.
-              picture: qr-g01-beads-4
-            - id: one
-              text: One
-              feedback: That shows just one bead.
-              picture: qr-g01-beads-1
-            - id: seven
-              text: Seven
-              feedback: That shows seven beads.
-              picture: qr-g01-beads-7
+              feedback: Yes. It comes before ayah one.
+            - id: the-first-ayah
+              text: The first ayah
+              feedback: The first ayah is counted.
+            - id: the-last-ayah
+              text: The last ayah
+              feedback: The last ayah is counted.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Put four small things in a row. Count them.
+        prompt: Count four fingers or circles as a grown-up reads.
         criteria:
-          - I counted four things.
-          - I said the word ayah.
+          - I counted the four ayahs.
+          - I heard the word ayah.
 recall:
   - id: qr-g01.u2.l2.r1
     q: What is an ayah?
-    a: A small part of a surah.
+    a: A numbered verse.
   - id: qr-g01.u2.l2.r2
     q: How many in al-Ikhlas?
     a: Four.
@@ -148,4 +142,4 @@ paper:
   title: On paper
   text: Draw four beads on a string.
 band: 1-2
-adult_note: Hold up a finger for each bead counted.
+adult_note: Read the four plain meanings, pausing after each. Do not count the opening line.

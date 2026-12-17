@@ -1,12 +1,12 @@
 id: ar-g01.u5.l1
 unit: ar-g01.u5
 number: 17
-slug: meet-za-heavy
-title: Meet heavy za
-question: What does heavy za look like?
+slug: meet-loop-za
+title: Meet loop za
+question: What does loop za look like?
 outcome:
   id: ar-g01.u5.o1
-  can: find heavy za and say its name
+  can: find loop za and say its name
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,9 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: heavy-za
-    term: heavy za
-    plain: one of the Arabic letters
+  - id: loop-za
+    term: loop za
+    plain: "the letter: a loop, a stick and a dot"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,38 +40,38 @@ steps:
             picture: ar-g01-dots-one
           - id: no-dots
             text: No dots
-            feedback: Touch each dot and count again.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-none
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Count each small mark again.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-za-heavy}. The loop and stick now have a dot. One dot sits above it. A grown-up says its name aloud. English has no sound like this one. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-za-heavy}. The loop and stick now have a dot. One dot sits above it. A grown-up says its name aloud. It is a deep sound to hear first. Just listen. You need not force it. Draw its shape in the air.
       - type: gloss
-        term: heavy-za
+        term: loop-za
       - type: text
-        text: A grammar book lists heavy za as a letter.
+        text: A grammar book lists loop za as a letter.
       - type: more
         title: For the grown-up
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Noor finds heavy za
+        title: Try it like Noor
         setup: Some cards lie in a row.
         moves:
           - label: Look
             text: Noor looks at each shape.
           - label: Count
-            text: Noor counts the dots. One dot sits above it.
+            text: Noor checks the dots. One dot sits above it.
           - label: Say
-            text: Noor says heavy za with a grown-up.
+            text: Noor says loop za with a grown-up.
   - id: try
     title: Try
     minutes: 2
@@ -79,7 +79,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which card shows heavy za?
+        prompt: Which card shows loop za?
         options:
           - id: a-loop-a-stick-and-a-dot
             text: A loop, a stick and a dot
@@ -88,36 +88,36 @@ steps:
             picture: ar-g01-letter-za-heavy
           - id: a-loop-with-a-tall-stick
             text: A loop with a tall stick
-            feedback: That shape is a different letter.
+            feedback: That is loop ta. A loop with a tall stick.
             picture: ar-g01-letter-ta-heavy
-          - id: a-loop-and-bowl-no-dot
-            text: A loop and bowl, no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-sad
-        unsure: Say what heavy za looks like.
-        hint: Think about the dots and the shape.
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+        unsure: Look back at the first card.
+        hint: Think of a loop and stick. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Omar needs heavy za. Which card?
+        prompt: Where is the dot on loop za?
         options:
-          - id: a-loop-a-stick-and-a-dot
-            text: A loop, a stick and a dot
+          - id: above-the-shape
+            text: Above the shape
             correct: true
-            feedback: Yes. That is {w:letter-za-heavy}.
-            picture: ar-g01-letter-za-heavy
-          - id: a-loop-and-bowl-one-dot
-            text: A loop and bowl, one dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-dad
-          - id: a-tall-corner-with-a-mark
-            text: A tall corner with a mark
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-kaf
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+            feedback: Yes. You saw the place.
+            picture: ar-g01-letter-kha
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at loop za again.
+            picture: ar-g01-letter-ba
+          - id: inside-the-hook
+            text: Inside the hook
+            feedback: Look at loop za again.
+            picture: ar-g01-letter-jim
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
         retry:
-          prompt: A card fell down. Which one is heavy za?
+          prompt: Which card has one dot above?
           options:
             - id: a-loop-a-stick-and-a-dot
               text: A loop, a stick and a dot
@@ -126,31 +126,31 @@ steps:
               picture: ar-g01-letter-za-heavy
             - id: a-loop-and-bowl-no-dot
               text: A loop and bowl, no dot
-              feedback: That shape is a different letter.
+              feedback: That is saad. A loop and bowl, no dot.
               picture: ar-g01-letter-sad
-            - id: a-loop-and-bowl-one-dot
-              text: A loop and bowl, one dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-dad
+            - id: a-tall-corner-with-a-mark-insi
+              text: A tall corner with a mark inside
+              feedback: That is kaf. A tall corner with a mark inside.
+              picture: ar-g01-letter-kaf
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace heavy za with your finger. Say its name aloud.
+        prompt: Trace a big loop za with your finger.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u5.l1.r1
-    q: What does heavy za look like?
+    q: What does loop za look like?
     a: A loop, a stick and a dot.
   - id: ar-g01.u5.l1.r2
-    q: How does heavy za sound?
-    a: No English sound is like it.
+    q: How does loop za sound?
+    a: A deep sound to hear first.
 paper:
   title: On paper
-  text: Draw a big {w:letter-za-heavy}. Colour the dot gold.
+  text: Draw a big {w:letter-za-heavy}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Often a deep th, as in this. Some speakers say a deep z. Never force it.

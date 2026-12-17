@@ -9,7 +9,7 @@ lessons:
   - hd-g01.u8.l2
   - hd-g01.u8.l3
   - hd-g01.u8.l4
-likely_error: There is only one kind reply.
+likely_error: Some think there is one kind reply.
 repair: Many replies can be kind.
 summary_points:
   - We can pick a kind reply.
@@ -17,8 +17,8 @@ summary_points:
   - Many replies can be kind.
 key_visual: is-g01-speech-bubble
 handout:
-  title: My kind reply book
-  task: "Draw three pages: a fall, a greeting, a snack."
+  title: My kind reply cards
+  task: Show a fall, a greeting, a snack.
   needs: Paper and crayons.
 investigation:
   id: hd-g01.u8.inv
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Fold paper into three pages. Draw a kind reply on each.
+          text: Take three cards with a grown-up. Draw or act one reply for each.
         - type: figure
           asset: is-g01-speech-bubble
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Tell each story to a grown-up.
+          text: Tell or show each one.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -67,7 +67,7 @@ checks:
           - id: are-you-all-right
             text: Are you all right?
             correct: true
-            feedback: Yes.
+            feedback: Yes. Asking shows you care how they are.
             picture: is-g01-speech-bubble
           - id: ha-ha
             text: Ha ha
@@ -89,7 +89,7 @@ checks:
           - id: make-them-feel-wanted
             text: Make them feel wanted
             correct: true
-            feedback: Yes.
+            feedback: Yes. Welcome means helping someone feel wanted.
             picture: is-g01-heart-card
           - id: shut-them-out
             text: Shut them out
@@ -105,14 +105,14 @@ checks:
         goal: hd-g01.u8.o3
         kind: source
         rationale: "Lesson 3 of this unit: What does the report ask about food?"
-        show: h:muslim-2625
+        show: h:bukhari-12
         type: choice
         prompt: What does the report ask about food?
         options:
-          - id: share-with-neighbours
-            text: Share with neighbours
+          - id: give-food-to-others
+            text: Give food to others
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of giving food.
             picture: hd-g01-soup-pot
           - id: hide-it-all
             text: Hide it all
@@ -123,29 +123,29 @@ checks:
             feedback: It asks for sharing.
             picture: is-g01-broken-cup
         unsure: What did Hana do?
-        hint: Think of the broth.
+        hint: Think of the snack.
       - id: hd-g01.u8.ca.4
         goal: hd-g01.u8.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which story did Maya tell?"
+        rationale: "Lesson 4 of this unit: Which teaching can you tell Gran?"
         type: choice
-        prompt: Which story did Maya tell?
+        prompt: Which teaching can you tell Gran?
         options:
-          - id: a-report-she-learned
-            text: A report she learned
+          - id: a-good-word-counts
+            text: A good word counts
             correct: true
-            feedback: Yes.
+            feedback: Yes. This retells a lesson about good words.
             picture: is-g01-book
-          - id: a-drum-song
-            text: A drum song
-            feedback: She told a teaching.
+          - id: always-bang-drums
+            text: Always bang drums
+            feedback: No lesson taught that.
             picture: is-g01-drum
-          - id: a-shoe-list
-            text: A shoe list
-            feedback: She told a teaching.
+          - id: never-share-shoes
+            text: Never share shoes
+            feedback: No lesson taught that.
             picture: is-g01-shoes
-        unsure: What did she choose?
-        hint: Think of the telling.
+        unsure: What did Maya choose?
+        hint: Think of kind words.
       - id: hd-g01.u8.ca.5
         goal: transfer
         kind: apply
@@ -156,15 +156,15 @@ checks:
           - id: let-us-look-together
             text: Let us look together
             correct: true
-            feedback: Yes.
+            feedback: Yes. Looking together helps your friend.
             picture: is-g01-heart-card
           - id: too-bad
             text: Too bad
             feedback: Kind words help.
             picture: is-g01-rain-cloud
-          - id: not-my-kite
-            text: Not my kite
-            feedback: Helping is kind.
+          - id: shut-the-door
+            text: Shut the door
+            feedback: Then your friend looks alone.
             picture: is-g01-closed-door
         unsure: What would help you?
         hint: They feel sad.
@@ -182,7 +182,7 @@ checks:
           - id: it-shows-care
             text: It shows care
             correct: true
-            feedback: Yes.
+            feedback: Yes. Her question shows care for Sami.
             picture: is-g01-heart-card
           - id: it-makes-noise
             text: It makes noise
@@ -204,7 +204,7 @@ checks:
           - id: why-you-choose-it
             text: Why you choose it
             correct: true
-            feedback: Yes.
+            feedback: Yes. A reason tells why we choose.
             picture: is-g01-speech-bubble
           - id: a-kind-of-bread
             text: A kind of bread
@@ -219,37 +219,37 @@ checks:
       - id: hd-g01.u8.cb.3
         goal: hd-g01.u8.o3
         kind: source
-        rationale: "Lesson 3 of this unit: Who does the report ask us to remember?"
-        show: h:muslim-2625
+        rationale: "Lesson 3 of this unit: Who can get food from us?"
+        show: h:bukhari-12
         type: choice
-        prompt: Who does the report ask us to remember?
+        prompt: Who can get food from us?
         options:
-          - id: our-neighbours
-            text: Our neighbours
+          - id: other-people
+            text: Other people
             correct: true
-            feedback: Yes.
+            feedback: Yes. The report speaks of feeding people.
             picture: hd-g01-two-houses
           - id: only-toys
             text: Only toys
-            feedback: It speaks of neighbours.
+            feedback: Toys do not eat.
             picture: is-g01-toys
           - id: only-shoes
             text: Only shoes
-            feedback: It speaks of neighbours.
+            feedback: Shoes do not eat.
             picture: is-g01-shoes
-        unsure: Who lives near you?
-        hint: Think of the broth.
+        unsure: Who got food?
+        hint: Think of the snack.
       - id: hd-g01.u8.cb.4
         goal: hd-g01.u8.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: You can only tell one thing. Which?"
+        rationale: "Lesson 4 of this unit: Gran asks what you learned."
         type: choice
-        prompt: You can only tell one thing. Which?
+        prompt: Gran asks what you learned.
         options:
           - id: a-teaching-in-your-words
             text: A teaching in your words
             correct: true
-            feedback: Yes.
+            feedback: Yes. Your own words can share the meaning.
             picture: is-g01-book
           - id: a-shout
             text: A shout
@@ -271,7 +271,7 @@ checks:
           - id: rest-well-gran
             text: Rest well, Gran
             correct: true
-            feedback: Yes.
+            feedback: Yes. A good wish may comfort Gran.
             picture: is-g01-pillow
           - id: play-loudly-now
             text: Play loudly now

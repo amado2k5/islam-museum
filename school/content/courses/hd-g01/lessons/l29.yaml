@@ -53,14 +53,14 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: "Sami trips on a cushion. He is not hurt. He feels a bit shy. Lina asks: are you all right? Her words are kind. They show she cares. That is her reason."
+        text: "Sami trips on a cushion. He feels a bit shy. Lina asks: are you all right? Sami says yes. If hurt, they call a grown-up. Her words are kind. They show she cares. That is her reason."
       - type: gloss
         term: reason
       - type: source
         ref: h:bukhari-6018
         teach: A report says Prophet Muhammad taught this. Say good words or keep quiet.
       - type: example
-        title: Watch how Lina chooses
+        title: Hear how Lina chooses
         setup: Sami is on the floor.
         moves:
           - label: Think
@@ -83,14 +83,14 @@ steps:
             picture: is-g01-heart-card
           - id: it-makes-noise
             text: It makes noise
-            feedback: It is about care.
+            feedback: Her question is not just noise.
             picture: is-g01-drum
           - id: it-hides-sami
             text: It hides Sami
-            feedback: It is about care.
+            feedback: Her question does not hide him.
             picture: is-g01-closed-door
-        unsure: What did Lina show?
-        hint: How does Sami feel after?
+        unsure: What did Lina ask?
+        hint: Who is Lina thinking about?
       - type: choice
         id: own
         evidence: independent
@@ -119,9 +119,9 @@ steps:
               correct: true
               feedback: Yes. A calm reply.
               picture: is-g01-cloth
-            - id: you-always-spill
-              text: You always spill
-              feedback: That may hurt.
+            - id: you-spilled-it-all
+              text: You spilled it all
+              feedback: That may upset him.
               picture: is-g01-spill
             - id: go-away
               text: Go away
@@ -148,4 +148,4 @@ paper:
   title: On paper
   text: Draw a friend getting help.
 band: 1-2
-adult_note: Praise any kind reply your child gives.
+adult_note: Do not lift someone who has fallen. A grown-up should check any hurt.

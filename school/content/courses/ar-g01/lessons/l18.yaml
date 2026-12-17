@@ -16,7 +16,7 @@ review:
 terms:
   - id: ayn
     term: ayn
-    plain: one of the Arabic letters
+    plain: "the letter: an open curl and bowl, no dot"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,20 +40,20 @@ steps:
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Touch each dot and count again.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-one
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ayn}. It curls open, with a bowl below. It has no dots at all. A grown-up says its name aloud. English has no sound like this one. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-ayn}. It curls open, with a bowl below. It has no dots at all. A grown-up says its name aloud. It comes from deep in the throat. Just listen. You need not force it. Draw its shape in the air.
       - type: gloss
         term: ayn
       - type: text
@@ -63,15 +63,15 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Omar finds ayn
-        setup: Some cards lie in a row.
+        title: Omar plays match
+        setup: Two cards show the same letter.
         moves:
-          - label: Look
-            text: Omar looks at each shape.
-          - label: Count
-            text: Omar counts the dots. It has no dots at all.
+          - label: Pick
+            text: Omar picks one card.
+          - label: Match
+            text: Omar finds its twin.
           - label: Say
-            text: Omar says ayn with a grown-up.
+            text: They say ayn together.
   - id: try
     title: Try
     minutes: 2
@@ -81,76 +81,76 @@ steps:
         evidence: guided
         prompt: Which card shows ayn?
         options:
-          - id: an-open-curl-no-dot
-            text: An open curl, no dot
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
             correct: true
             feedback: Yes. That is {w:letter-ayn}.
             picture: ar-g01-letter-ayn
-          - id: an-open-curl-with-a-dot
-            text: An open curl with a dot
-            feedback: That shape is a different letter.
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            feedback: That is ghayn. An open curl and bowl, one dot.
             picture: ar-g01-letter-ghayn
-          - id: a-hook-with-a-dot-inside
-            text: A hook with a dot inside
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-jim
-        unsure: Say what ayn looks like.
-        hint: Think about the dots and the shape.
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That is hook ha. A hook with no dot.
+            picture: ar-g01-letter-ha
+        unsure: Look back at the first card.
+        hint: Think of an open curl. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Maya needs ayn. Which card?
+        prompt: Which card has no dots?
         options:
-          - id: an-open-curl-no-dot
-            text: An open curl, no dot
+          - id: an-open-curl-and-bowl-no-dot
+            text: An open curl and bowl, no dot
             correct: true
             feedback: Yes. That is {w:letter-ayn}.
             picture: ar-g01-letter-ayn
-          - id: a-hook-with-no-dot
-            text: A hook with no dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-ha
-          - id: a-round-head-with-one-dot
-            text: A round head with one dot
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-fa
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+          - id: an-open-curl-and-bowl-one-dot
+            text: An open curl and bowl, one dot
+            feedback: That is ghayn. An open curl and bowl, one dot.
+            picture: ar-g01-letter-ghayn
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That is jim. A hook with a dot inside.
+            picture: ar-g01-letter-jim
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
         retry:
-          prompt: A card fell down. Which one is ayn?
+          prompt: Maya wants a card without dots. Which?
           options:
-            - id: an-open-curl-no-dot
-              text: An open curl, no dot
+            - id: an-open-curl-and-bowl-no-dot
+              text: An open curl and bowl, no dot
               correct: true
               feedback: Yes. That is {w:letter-ayn}.
               picture: ar-g01-letter-ayn
-            - id: a-hook-with-a-dot-inside
-              text: A hook with a dot inside
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-jim
-            - id: a-hook-with-no-dot
-              text: A hook with no dot
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-ha
+            - id: a-round-head-flat-base-one-dot
+              text: A round head, flat base, one dot
+              feedback: That is fa. A round head, flat base, one dot.
+              picture: ar-g01-letter-fa
+            - id: a-flat-boat-one-dot-below
+              text: A flat boat, one dot below
+              feedback: That is ba. A flat boat, one dot below.
+              picture: ar-g01-letter-ba
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace ayn with your finger. Say its name aloud.
+        prompt: Make ayn with string or dough.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u5.l2.r1
     q: What does ayn look like?
-    a: An open curl, no dot.
+    a: An open curl and bowl, no dot.
   - id: ar-g01.u5.l2.r2
     q: How does ayn sound?
-    a: No English sound is like it.
+    a: From deep in the throat.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ayn}. Colour it teal.
+  text: Draw a big {w:letter-ayn}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: English has no match. Ask someone who knows Arabic. Never force the throat.

@@ -3,10 +3,10 @@ unit: qr-g01.u5
 number: 17
 slug: which-part-praises
 title: The praising part
-question: Which part praises?
+question: Which lines praise?
 outcome:
   id: qr-g01.u5.o1
-  can: match praise to the first part
+  can: match praise lines to the praise card
 minutes: 6
 updated: 2026-12-16
 review:
@@ -18,55 +18,66 @@ terms:
     term: theme
     plain: what something is mostly about
 sources:
-  - q:1:2-4
+  - q:1:1
+  - q:1:2
+  - q:1:3
+  - q:1:4
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: "Rami holds two cards: praise and ask."
+        text: Rami has a praise card and an asking card.
       - type: figure
         asset: qr-g01-card-praise
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which card fits the start?
+        prompt: Guess. Which card fits the first lines?
         options:
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
+            feedback: Asking comes later.
             picture: qr-g01-card-ask
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
+          - id: no-card
+            text: No card
+            feedback: Praise is at the start.
           - id: the-praise-card
             text: The praise card
             correct: true
-            feedback: Yes. That card shows praise.
+            feedback: Yes. The surah starts with praise.
             picture: qr-g01-card-praise
-        unsure: Think of the sea and sky.
-        hint: What did the surah say first?
+        unsure: It is okay not to know yet.
+        hint: What did we learn about praise?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Al-Fatihah begins by praising Allah. It says He is Lord of all. It says He is full of mercy. It says He is Master. Rami puts the praise card down first. Then he waits for the next part. Praise words tell how great Allah is. They do not ask.
+        text: Al-Fatihah begins in Allah's name. It praises the Lord of all. It tells of His mercy. It says He is in charge. That is the Day of Judgement. He judges everyone fairly. Rami puts down the praise card.
       - type: gloss
         term: theme
       - type: source
-        ref: q:1:2-4
+        ref: q:1:1
+        teach: In Allah's name, the Most Merciful, the Always Merciful.
+      - type: source
+        ref: q:1:2
         teach: All praise is for Allah, Lord of all worlds.
+      - type: source
+        ref: q:1:3
+        teach: He is the Most Merciful, the Always Merciful.
+      - type: source
+        ref: q:1:4
+        teach: He is in charge of the Day of Judgement.
       - type: example
         title: Watch how Rami matches
-        setup: Gran reads the start.
+        setup: Gran reads the first lines.
         moves:
           - label: Hear
-            text: Rami hears praise words.
+            text: He hears words about Allah.
           - label: Match
-            text: He puts down the praise card.
+            text: He chooses the praise card.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +85,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: "Gran says: Lord of all worlds. Which card?"
+        prompt: "Gran says: Allah made all the worlds. Which card?"
         options:
           - id: the-praise-card
             text: The praise card
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
+            feedback: Yes. It says how great He is.
           - id: the-asking-card
             text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-          - id: the-one-card
-            text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
-        unsure: "Listen: is something requested?"
-        hint: Does it praise or ask?
+            feedback: Nothing is being asked.
+          - id: no-card
+            text: No card
+            feedback: It fits the praise card.
+        unsure: It tells something about Allah.
+        hint: Is something being asked?
       - type: choice
         id: own
         evidence: independent
-        prompt: He is full of mercy. Which card?
+        prompt: "Gran says: He judges everyone fairly. What is this?"
         options:
-          - id: a-card-of-many-dots
-            text: A card of many dots
-            feedback: Many dots do not match this.
-            picture: qr-g01-card-many
-          - id: the-praise-card
-            text: The praise card
+          - id: a-story-about-a-bus
+            text: A story about a bus
+            feedback: It is about Allah.
+          - id: something-true-about-allah
+            text: Something true about Allah
             correct: true
-            feedback: Yes. That card shows praise.
-            picture: qr-g01-card-praise
-          - id: the-asking-card
-            text: The asking card
-            feedback: That card is for asking.
-            picture: qr-g01-card-ask
-        unsure: Is it asking for something?
-        hint: Does it tell about Allah?
+            feedback: Yes. Muslims believe He is fair.
+          - id: a-request-for-a-toy
+            text: A request for a toy
+            feedback: No one is asking.
+        unsure: Think of the fourth line.
+        hint: Is it asking for something?
         retry:
-          prompt: Which words praise Allah?
+          prompt: Which sentence asks, not praises?
           options:
-            - id: show-us-the-path
-              text: Show us the path
-              feedback: Those words ask.
-              picture: qr-g01-card-ask
-            - id: pass-the-cup
-              text: Pass the cup
-              feedback: Those words ask for a cup.
-              picture: is-g01-cup
-            - id: all-praise-is-for-allah
-              text: All praise is for Allah
+            - id: allah-is-merciful
+              text: Allah is Merciful
+              feedback: That tells of mercy.
+            - id: allah-is-lord-of-all
+              text: Allah is Lord of all
+              feedback: That praises Him.
+            - id: guide-us-please
+              text: Guide us, please
               correct: true
-              feedback: Yes.
-              picture: qr-g01-card-praise
+              feedback: Yes. That asks.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tap the praise card as a grown-up reads.
+        prompt: Point to the praise card as a grown-up reads.
         criteria:
-          - I found the praising part.
-          - I used my card.
+          - I found praise lines.
+          - I asked if I was unsure.
 recall:
   - id: qr-g01.u5.l1.r1
-    q: What does the start do?
-    a: It praises Allah.
+    q: What do the first lines do?
+    a: They praise Allah.
   - id: qr-g01.u5.l1.r2
-    q: What is a theme?
-    a: What something is mostly about.
+    q: Who judges fairly?
+    a: Allah.
 paper:
   title: On paper
-  text: Draw a sunrise card.
+  text: Draw or tell one praise.
 band: 1-2
-adult_note: Point to the praise card while reading.
+adult_note: Judgement day is fair. Keep it gentle. A child may ask or save questions.

@@ -16,7 +16,7 @@ review:
 terms:
   - id: ra
     term: ra
-    plain: one of the Arabic letters
+    plain: "the letter: a curved tail going down"
 sources:
   - w:thatcher-arabic-grammar
 steps:
@@ -40,20 +40,20 @@ steps:
             picture: ar-g01-dots-none
           - id: one-dot
             text: One dot
-            feedback: Touch each dot and count again.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-one
           - id: two-dots
             text: Two dots
-            feedback: Look once more, nice and slowly.
+            feedback: Look again. There is no separate mark.
             picture: ar-g01-dots-two
-        unsure: Look for small round marks.
-        hint: Point to each dot as you count.
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Look at this new letter. It is {w:letter-ra}. It slides down like a little tail. It has no dots at all. A grown-up says its name aloud. It is a tapped r, unlike English r. Draw its shape in the air with one finger.
+        text: Look at this new letter. It is {w:letter-ra}. It slides down like a little tail. It has no dots at all. A grown-up says its name aloud. It is a little tongue-tip r. Draw its shape in the air.
       - type: gloss
         term: ra
       - type: text
@@ -63,15 +63,15 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Noor finds ra
-        setup: Some cards lie in a row.
+        title: Noor plays match
+        setup: Two cards show the same letter.
         moves:
-          - label: Look
-            text: Noor looks at each shape.
-          - label: Count
-            text: Noor counts the dots. It has no dots at all.
+          - label: Pick
+            text: Noor picks one card.
+          - label: Match
+            text: Noor finds its twin.
           - label: Say
-            text: Noor says ra with a grown-up.
+            text: They say ra together.
   - id: try
     title: Try
     minutes: 2
@@ -88,69 +88,69 @@ steps:
             picture: ar-g01-letter-ra
           - id: a-curved-tail-with-a-dot
             text: A curved tail with a dot
-            feedback: That shape is a different letter.
+            feedback: That is zay. A curved tail with a dot.
             picture: ar-g01-letter-zay
-          - id: a-round-head-with-a-tail
-            text: A round head with a tail
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-waw
-        unsure: Say what ra looks like.
-        hint: Think about the dots and the shape.
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That is dal. A small bent corner.
+            picture: ar-g01-letter-dal
+        unsure: Look back at the first card.
+        hint: Think of a little tail. Check the dots.
       - type: choice
         id: own
         evidence: independent
-        prompt: Omar needs ra. Which card?
+        prompt: Which card has no dots?
         options:
           - id: a-curved-tail-going-down
             text: A curved tail going down
             correct: true
             feedback: Yes. That is {w:letter-ra}.
             picture: ar-g01-letter-ra
-          - id: a-small-bent-corner
-            text: A small bent corner
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-dal
-          - id: a-tall-straight-line
-            text: A tall straight line
-            feedback: That shape is a different letter.
-            picture: ar-g01-letter-alif
-        unsure: Count the dots on each card.
-        hint: Check the shape, then the dots.
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That is zay. A curved tail with a dot.
+            picture: ar-g01-letter-zay
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
         retry:
-          prompt: A card fell down. Which one is ra?
+          prompt: Omar wants a card without dots. Which?
           options:
             - id: a-curved-tail-going-down
               text: A curved tail going down
               correct: true
               feedback: Yes. That is {w:letter-ra}.
               picture: ar-g01-letter-ra
-            - id: a-round-head-with-a-tail
-              text: A round head with a tail
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-waw
-            - id: a-small-bent-corner
-              text: A small bent corner
-              feedback: That shape is a different letter.
-              picture: ar-g01-letter-dal
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
+            - id: a-flat-boat-three-dots-above
+              text: A flat boat, three dots above
+              feedback: That is tha. A flat boat, three dots above.
+              picture: ar-g01-letter-tha
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Trace ra with your finger. Say its name aloud.
+        prompt: Make ra with string or dough.
         criteria:
-          - I found the letter.
-          - I traced it.
+          - I tried it.
+          - I looked at the shape.
 recall:
   - id: ar-g01.u3.l2.r1
     q: What does ra look like?
     a: A curved tail going down.
   - id: ar-g01.u3.l2.r2
     q: How does ra sound?
-    a: A tapped r.
+    a: A little tongue-tip r.
 paper:
   title: On paper
-  text: Draw a big {w:letter-ra}. Colour it teal.
+  text: Draw a big {w:letter-ra}. Use any colour.
 band: 1-2
-adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
+adult_note: Tap or roll the tongue tip once. Hear a grown-up say it first.

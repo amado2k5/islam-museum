@@ -3,10 +3,10 @@ unit: qr-g01.u5
 number: 18
 slug: which-part-asks
 title: The asking part
-question: Which part asks?
+question: Which lines ask?
 outcome:
   id: qr-g01.u5.o2
-  can: match asking to the later part
+  can: match asking lines to the asking card
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,11 +14,13 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: theme
-    term: theme
-    plain: what something is mostly about
+  - id: request
+    term: request
+    plain: words that ask for something
 sources:
-  - q:1:6-7
+  - q:1:5
+  - q:1:6
+  - q:1:7
 steps:
   - id: home
     title: Home
@@ -31,42 +33,46 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What is in the later part?
+        prompt: Guess. What does this card stand for?
         options:
-          - id: asking-for-a-path
-            text: Asking for a path
+          - id: the-asking-card
+            text: The asking card
             correct: true
-            feedback: Yes. It asks to be shown.
+            feedback: Yes. It stands for asking.
             picture: qr-g01-card-ask
-          - id: a-story-about-toys
-            text: A story about toys
-            feedback: The later part asks for guidance.
-            picture: is-g01-toys
-          - id: a-cooking-list
-            text: A cooking list
-            feedback: The later part asks for guidance.
-            picture: is-g01-soup
-        unsure: Something is wanted. What?
-        hint: Think of the path.
+          - id: a-toy-shop
+            text: A toy shop
+            feedback: The card is about words.
+          - id: a-road-race
+            text: A road race
+            feedback: The card is about words.
+        unsure: It is okay not to know yet.
+        hint: Look for the arrow.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: After praise, the surah asks. It asks Allah to show the way. It asks for the straight path. Maya hears a request. She lays down the ask card. Praise comes first. Asking comes after. To ask is to want help or a gift. Listen for that.
+        text: After praise, the surah turns to Allah. It says we worship You alone. It asks for help. Then it asks for guidance. To ask is to say what you need. Maya puts down the asking card.
       - type: gloss
-        term: theme
+        term: request
       - type: source
-        ref: q:1:6-7
-        teach: Show us the straight path.
+        ref: q:1:5
+        teach: We worship You alone. We ask You for help.
+      - type: source
+        ref: q:1:6
+        teach: Guide us along the straight path.
+      - type: source
+        ref: q:1:7
+        teach: This is our plain explanation. The way of those You blessed. Not of people who turn away. Not of people who get lost.
       - type: example
         title: Watch how Maya matches
-        setup: Gran reads near the end.
+        setup: Gran reads the later lines.
         moves:
           - label: Hear
             text: Maya hears a request.
           - label: Match
-            text: She puts down the ask card.
+            text: She puts down the asking card.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +80,69 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Show us the straight path. Which card?
+        prompt: "Gran says: help us, Allah. Which card?"
         options:
-          - id: the-one-card
-            text: The One card
-            feedback: That card is for Allah is One.
-            picture: qr-g01-card-one
+          - id: no-card
+            text: No card
+            feedback: It is a request.
           - id: the-asking-card
             text: The asking card
             correct: true
-            feedback: Yes. That card shows asking.
-            picture: qr-g01-card-ask
+            feedback: Yes. That is a request.
           - id: the-praise-card
             text: The praise card
-            feedback: That card is for praise.
-            picture: qr-g01-card-praise
-        unsure: Listen for the word show.
-        hint: Is something being requested?
+            feedback: These words ask for help.
+        unsure: Listen for help.
+        hint: Is something wanted?
       - type: choice
         id: own
         evidence: independent
         prompt: Which words ask for something?
         options:
-          - id: praise-be-to-allah
-            text: Praise be to Allah
+          - id: all-praise-is-for-allah
+            text: All praise is for Allah
             feedback: Those words praise.
-            picture: qr-g01-card-praise
           - id: he-is-merciful
             text: He is Merciful
-            feedback: Those words tell about Allah.
-            picture: is-g01-water-glass
-          - id: show-us-the-way
-            text: Show us the way
+            feedback: Those words tell of Him.
+          - id: please-guide-us
+            text: Please guide us
             correct: true
-            feedback: Yes.
-            picture: qr-g01-card-ask
-        unsure: Which one says show?
-        hint: Which one wants something?
+            feedback: Yes. They ask.
+        unsure: Listen for please.
+        hint: Which one wants help?
         retry:
-          prompt: "What comes first: praise or asking?"
+          prompt: What comes first in al-Fatihah?
           options:
-            - id: praise-first
-              text: Praise first
+            - id: praising-allah
+              text: Praising Allah
               correct: true
               feedback: Yes. Then asking.
-              picture: qr-g01-card-praise
-            - id: asking-first
-              text: Asking first
-              feedback: Praise comes before asking.
-              picture: qr-g01-card-ask
-            - id: toys-first
-              text: Toys first
-              feedback: Toys are not in it.
-              picture: is-g01-toys
+            - id: asking-for-guidance
+              text: Asking for guidance
+              feedback: Praise comes first.
+            - id: asking-for-a-toy
+              text: Asking for a toy
+              feedback: No toy is in it.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Put the praise card, then the ask card.
+        prompt: Put down the praise card, then the asking card.
         criteria:
-          - I found the asking part.
-          - I put the cards in order.
+          - I found asking lines.
+          - I put praise first.
 recall:
   - id: qr-g01.u5.l2.r1
-    q: What does the later part do?
-    a: It asks to be guided.
+    q: What do the later lines do?
+    a: They ask.
   - id: qr-g01.u5.l2.r2
-    q: What comes first?
-    a: Praise.
+    q: What do they ask for?
+    a: Help and guidance.
 paper:
   title: On paper
-  text: Draw a path card.
+  text: Draw a path for guidance.
 band: 1-2
-adult_note: Make your voice gentle for the request.
+adult_note: Read gently and the same way each time. This is not a style of recitation.

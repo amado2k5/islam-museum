@@ -25,35 +25,35 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Noor opens the door to her aunt.
+        text: A grown-up opens the door. Noor sees her aunt.
       - type: figure
         asset: ar-g01-open-door
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Noor do?
+        prompt: What can Noor say to her aunt?
         options:
-          - id: greet-her-aunt
-            text: Greet her aunt
+          - id: w-salam
+            text: "{w:salam}"
             correct: true
-            feedback: Yes. A greeting is kind.
+            feedback: Yes. It wishes peace.
             picture: ar-g01-speech-bubbles
-          - id: shut-the-door
-            text: Shut the door
-            feedback: Her aunt came to see her.
-            picture: is-g01-closed-door
-          - id: hide-her-toys
-            text: Hide her toys
-            feedback: First, say hello.
-            picture: is-g01-toys
-        unsure: What do you say when you meet?
-        hint: Her aunt has come.
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of a hello.
+        hint: Her aunt has just arrived.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Noor sees her aunt at the door. Noor says {w:salam}. It means peace be on you. Many Muslims greet each other this way. Say it slowly with your grown-up. Try it two times. A small mistake is fine.
+        text: Noor sees her aunt. Noor says {w:salam}. It means peace be on you. Many Muslims greet each other this way. Listen, then say it with your grown-up. You need not read the words. A small mistake is fine. A wave is a kind hello too.
       - type: gloss
         term: greeting
       - type: text
@@ -63,7 +63,7 @@ steps:
         text: This comes from the museum records.
         source: w:thatcher-arabic-grammar
       - type: example
-        title: Watch how Noor greets
+        title: How Noor greets
         setup: Her aunt stands at the door.
         moves:
           - label: Look
@@ -79,42 +79,42 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which words greet someone?
+        prompt: Which words greet someone who arrives?
         options:
           - id: w-salam
             text: "{w:salam}"
             correct: true
             feedback: Yes. It wishes peace.
             picture: ar-g01-speech-bubbles
-          - id: go-away
-            text: Go away
-            feedback: Those words send people off.
-            picture: is-g01-closed-door
-          - id: more-soup
-            text: More soup
-            feedback: That asks for food.
-            picture: is-g01-soup
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
         unsure: What did Noor say?
-        hint: Which one wishes peace?
+        hint: Which one says hello?
       - type: choice
         id: own
         evidence: independent
-        prompt: Sami meets his grandpa. What can he say?
+        prompt: Sami meets his grandpa. How can he greet?
         options:
           - id: w-salam
             text: "{w:salam}"
             correct: true
-            feedback: Yes. A kind hello.
+            feedback: Yes. It wishes peace.
             picture: ar-g01-speech-bubbles
-          - id: where-is-my-ball
-            text: Where is my ball
-            feedback: Greet him first.
-            picture: is-g01-ball
-          - id: i-am-full
-            text: I am full
-            feedback: That is not a greeting.
-            picture: is-g01-empty-plate
-        unsure: What did Noor say at the door?
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
+        unsure: What did Noor say?
         hint: They have only just met.
         retry:
           prompt: Maya sees her teacher. What can she say?
@@ -122,25 +122,25 @@ steps:
             - id: w-salam
               text: "{w:salam}"
               correct: true
-              feedback: Yes. She greets her teacher.
+              feedback: Yes. It wishes peace.
               picture: ar-g01-speech-bubbles
-            - id: my-shoes
-              text: My shoes
-              feedback: That is not a greeting.
-              picture: is-g01-shoes
-            - id: it-is-mine
-              text: It is mine
-              feedback: That is not a hello.
-              picture: is-g01-toys
+            - id: good-night
+              text: Good night
+              feedback: We say good night at bedtime.
+              picture: ar-g01-speech-bubbles
+            - id: thank-you
+              text: Thank you
+              feedback: We say thank you for help.
+              picture: ar-g01-speech-bubbles
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Say the greeting to a grown-up or a toy.
+        prompt: Say the greeting with a grown-up.
         criteria:
-          - I tried the greeting.
+          - I listened or tried it.
           - I know it wishes peace.
 recall:
   - id: ar-g01.u8.l1.r1
@@ -151,6 +151,6 @@ recall:
     a: Words we say when we meet.
 paper:
   title: On paper
-  text: Draw two friends' toys meeting. Say the greeting.
+  text: Draw two speech bubbles. Then say hello.
 band: 1-2
-adult_note: Say the greeting slowly first. Your child may copy you.
+adult_note: Say it slowly first. Your child may listen, or echo you.

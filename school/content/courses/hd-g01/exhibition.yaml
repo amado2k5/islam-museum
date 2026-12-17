@@ -1,20 +1,20 @@
 id: hd-g01.exhibition
-title: My kind reply book
+title: My kind reply show
 minutes: 20
-intro: Make three small pages to show. One fall, one greeting, one snack. Tell a grown-up each kind reply.
+intro: Show one kind reply to a grown-up. Say it, sign it, point, act or draw. One sitting is enough.
 steps:
-  - title: Choose three cards.
-    text: Pick a report card. Pick a place card. Pick a story card.
-  - title: Draw one page each.
-    text: Draw what happens. Show a kind reply.
+  - title: Choose two cards.
+    text: Pick one report card. Pick one story card. A place card is extra.
+  - title: Show a kind reply.
+    text: Act it, say it or draw it.
   - title: Say why it is kind.
-    text: Tell your reason. Then tell one report in your words.
+    text: Tell your reason. Then tell the report in your own words.
 cards:
   sources:
     - id: src-word
-      label: Good or quiet
+      label: Good words
       ref: h:bukhari-6018
-      prompt: What can we say, or not say?
+      prompt: Which good words can we say?
     - id: src-face
       label: A cheerful face
       ref: h:muslim-2626
@@ -51,39 +51,39 @@ cards:
       label: No snack
       prompt: A friend has no snack.
     - id: case-bag
-      label: A full basket
-      prompt: Someone carries a full basket.
+      label: A light basket
+      prompt: A friend asks for help with a basket.
 example:
   theme: Kind words
   source: A report asks us to say good words.
-  place: A doorway at school.
+  place: A doorway at school, with a teacher.
   case: A new child is here.
-  link: A kind greeting helps the child feel welcome.
+  link: A kind greeting may help the child feel welcome.
 models:
   - level: clear
     label: A new child is here. I say peace be with you.
     comment: It picks a kind reply.
   - level: strong
-    label: I say peace be with you. It makes the child feel welcome.
+    label: I say peace be with you. It may help the child feel welcome.
     comment: It adds the reason.
 rubric:
   - criterion: Reply
-    look: I picked none.
-    clear: I picked a kind reply.
-    strong: I picked one that fits well.
+    look: Let us choose one together.
+    clear: I showed a kind reply.
+    strong: My reply fits the story.
   - criterion: Reason
-    look: I gave no reason.
-    clear: I said why.
+    look: Let us think about who it helps.
+    clear: I showed why, with any help.
     strong: I said how it helps.
-  - criterion: Telling
-    look: I did not tell.
-    clear: I told it.
-    strong: I told it in order.
+  - criterion: Meaning
+    look: Let us hear the report again.
+    clear: I shared one teaching.
+    strong: I kept its meaning in my words.
   - criterion: Care
-    look: I rushed.
-    clear: I took care.
-    strong: I checked when unsure.
-paper: Fold paper into three. Draw three kind replies. Say each one.
+    look: Let us check together.
+    clear: I know who can help me.
+    strong: I asked when unsure.
+paper: Draw one kind reply, or act it with toys.
 updated: 2026-12-16
 review:
   status: draft
