@@ -136,7 +136,7 @@ steps:
         prompt: Say a kind reply to a toy.
         criteria:
           - I gave a kind reply.
-          - I said why.
+          - I said or showed why.
 recall:
   - id: hd-g01.u8.l1.r1
     q: What can you ask?
@@ -146,6 +146,6 @@ recall:
     a: It shows care.
 paper:
   title: On paper
-  text: Draw a friend getting help.
+  text: Draw a friend getting help. Or tell it.
 band: 1-2
 adult_note: Do not lift someone who has fallen. A grown-up should check any hurt.

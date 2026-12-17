@@ -74,23 +74,23 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What helps the soup go further?
+        prompt: Why does Dad make more soup?
         options:
-          - id: add-water
-            text: Add water
+          - id: to-share-it
+            text: To share it
             correct: true
-            feedback: Yes. Water makes more.
+            feedback: Yes. Sharing is kind.
             picture: is-g01-water-glass
-          - id: add-sand
-            text: Add sand
-            feedback: Sand is not food.
+          - id: to-play-in-sand
+            text: To play in sand
+            feedback: The soup is for eating.
             picture: is-g01-sand
-          - id: add-paint
-            text: Add paint
-            feedback: Paint is not food.
+          - id: to-paint-with-it
+            text: To paint with it
+            feedback: The soup is for eating.
             picture: is-g01-paint
-        unsure: What did Dad add?
-        hint: What can you drink?
+        unsure: Who got a bowl?
+        hint: Remember the bowl next door.
       - type: choice
         id: own
         evidence: independent
@@ -101,16 +101,16 @@ steps:
             correct: true
             feedback: Yes. Next door.
             picture: hd-g01-two-houses
-          - id: the-bin
-            text: The bin
-            feedback: Good soup is shared.
+          - id: nobody-at-all
+            text: Nobody at all
+            feedback: Then nobody enjoys it.
             picture: is-g01-broken-cup
-          - id: the-shoe-rack
-            text: The shoe rack
+          - id: only-the-shoes
+            text: Only the shoes
             feedback: Soup is for people.
             picture: is-g01-shoes
         unsure: Who did they visit?
-        hint: Think of next door.
+        hint: Picture the homes on a street.
         retry:
           prompt: Sami has a big pot. What can he ask?
           options:
@@ -136,7 +136,7 @@ steps:
         prompt: Pretend to share soup with a grown-up.
         criteria:
           - I pretended to share.
-          - I said who gets some.
+          - I said or showed who gets some.
 recall:
   - id: hd-g01.u3.l1.r1
     q: What did Dad add?
@@ -146,6 +146,6 @@ recall:
     a: The neighbour.
 paper:
   title: On paper
-  text: Draw a pot and two bowls.
+  text: Draw a pot and two bowls. Or tell it.
 band: 1-2
 adult_note: Only grown-ups cook or carry hot soup. The report is about generosity, not a recipe.

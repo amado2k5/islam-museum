@@ -121,24 +121,24 @@ checks:
       - id: ih-g01.u1.ca.4
         goal: ih-g01.u1.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Mum plants a seed, then waters it. What was first?"
+        rationale: "Lesson 4 of this unit: Mum wants to grow a bean. What comes before watering?"
         type: choice
-        prompt: Mum plants a seed, then waters it. What was first?
+        prompt: Mum wants to grow a bean. What comes before watering?
         options:
           - id: planting-the-seed
             text: Planting the seed
             correct: true
-            feedback: Yes. The seed went in first.
+            feedback: Yes. The seed goes in, then water.
             picture: is-g01-sand
-          - id: watering
-            text: Watering
-            feedback: Water came second.
-            picture: is-g01-water-glass
-          - id: picking-a-flower
-            text: Picking a flower
-            feedback: The story has no picking.
+          - id: seeing-the-plant
+            text: Seeing the plant
+            feedback: The plant comes after water.
             picture: is-g01-plant
-        unsure: What must be there to water?
+          - id: eating-beans
+            text: Eating beans
+            feedback: Beans come much later.
+            picture: is-g01-soup
+        unsure: What do we water?
         hint: Think of the soil.
       - id: ih-g01.u1.ca.5
         goal: transfer

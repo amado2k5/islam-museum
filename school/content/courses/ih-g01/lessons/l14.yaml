@@ -18,8 +18,8 @@ terms:
     term: Ka'bah
     plain: a sacred building in Makkah
 sources:
-  - q:2:125
   - w:museum-records
+  - q:2:125
 steps:
   - id: home
     title: Home
@@ -43,10 +43,10 @@ steps:
             text: In Madinah
             feedback: It is in Makkah.
             picture: ih-g01-card-madinah
-          - id: on-a-boat
-            text: On a boat
-            feedback: It is a building on land.
-            picture: ih-g01-boat
+          - id: in-a-garden
+            text: In a garden
+            feedback: It is in the city of Makkah.
+            picture: ih-g01-place-garden
         unsure: Which city did we meet first?
         hint: Think of the hills card.
   - id: story
@@ -57,9 +57,12 @@ steps:
         text: The Ka'bah is a sacred building in Makkah. Muslims worship Allah, not the building. When they pray, they face it. Many Muslims visit it. Our picture is a simple drawing. The Ka'bah stands in the Sacred Mosque.
       - type: gloss
         term: kaabah
-      - type: source
-        ref: q:2:125
-        teach: A verse tells of the House for worship.
+      - type: text
+        text: A verse tells of the House for worship.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Hana tells
         setup: Hana sees the drawing.
@@ -70,8 +73,8 @@ steps:
             text: She says Muslims worship Allah.
       - type: more
         title: For the grown-up
-        text: Museum records support the history in this lesson.
-        source: w:museum-records
+        text: The verse tells of the House and worship.
+        source: q:2:125
   - id: try
     title: Try
     minutes: 2
@@ -105,8 +108,8 @@ steps:
           - id: towards-the-sea
             text: Towards the sea
             feedback: They face the Ka'bah.
-          - id: any-toy
-            text: Any toy
+          - id: towards-the-hills
+            text: Towards the hills
             feedback: They face the Ka'bah.
         unsure: Which building did we meet?
         hint: Think of the sacred building.

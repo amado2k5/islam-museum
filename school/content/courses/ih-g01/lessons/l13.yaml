@@ -18,8 +18,8 @@ terms:
     term: valley
     plain: low ground between hills
 sources:
-  - q:14:37
   - w:museum-records
+  - q:14:37
 steps:
   - id: home
     title: Home
@@ -57,9 +57,12 @@ steps:
         text: Makkah sits in a valley. A valley is low ground. Hills stand around it. Ibrahim's family lived in that valley. Crops did not grow there. He asked Allah to give them fruit.
       - type: gloss
         term: valley
-      - type: source
-        ref: q:14:37
-        teach: A verse tells of a valley without crops.
+      - type: text
+        text: A verse tells of a valley without crops.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Maya points
         setup: Maya looks at one picture.
@@ -70,8 +73,8 @@ steps:
             text: She points down between hills.
       - type: more
         title: For the grown-up
-        text: Museum records support the history in this lesson.
-        source: w:museum-records
+        text: The verse tells of a valley without crops.
+        source: q:14:37
   - id: try
     title: Try
     minutes: 2

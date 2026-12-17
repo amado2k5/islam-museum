@@ -136,7 +136,7 @@ steps:
         prompt: Act sharing with a toy.
         criteria:
           - I asked a grown-up.
-          - I said why.
+          - I said or showed why.
 recall:
   - id: hd-g01.u8.l3.r1
     q: What do we do first?
@@ -146,6 +146,6 @@ recall:
     a: So others have food.
 paper:
   title: On paper
-  text: Draw two halves of a snack.
+  text: Draw two halves of a snack. Or tell it.
 band: 1-2
 adult_note: Speak privately. Do not assume hunger. Check food rules. This report is about feeding people.

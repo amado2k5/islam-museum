@@ -53,7 +53,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: A report is like that cup. We carry it with care. We say what we heard. We do not add to it. If we forget, we ask. Then others hear it well. Later we may explain it in our words.
+        text: The cup is a picture for care. We carry a report with care. We say what we heard. We do not add to it. If we forget, we ask who read it. Then others hear it well. Later we may explain it in our words.
       - type: gloss
         term: careful
       - type: source
@@ -136,7 +136,7 @@ steps:
         prompt: Tell one short thing you heard today.
         criteria:
           - I told it with care.
-          - I said if I was unsure.
+          - I said or showed if I was unsure.
 recall:
   - id: hd-g01.u1.l4.r1
     q: What if we forget?
@@ -146,6 +146,6 @@ recall:
     a: Taking time to do it right.
 paper:
   title: On paper
-  text: Draw a full cup held steady.
+  text: Draw a full cup held steady. Or tell it.
 band: 1-2
 adult_note: The cup is only a picture for care. An exact repeat keeps the words. Explaining keeps the meaning.

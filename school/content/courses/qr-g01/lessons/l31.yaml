@@ -109,9 +109,9 @@ steps:
         retry:
           prompt: What does no equal mean?
           options:
-            - id: he-has-a-twin
-              text: He has a twin
-              feedback: Nothing matches Him.
+            - id: he-has-a-helper-like-him
+              text: He has a helper like Him
+              feedback: No one shares with Him.
             - id: nothing-matches-allah
               text: Nothing matches Allah
               correct: true

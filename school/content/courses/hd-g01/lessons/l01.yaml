@@ -47,13 +47,13 @@ steps:
             feedback: Playing does not come first here.
             picture: is-g01-ball
         unsure: How does news reach you?
-        hint: Think about news.
+        hint: Picture Sami with his news.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Long ago, people listened to Prophet Muhammad. They kept his words in mind. Later they told other people. Words passed on like this are reports. Two neighbours took turns to go to him. Each one brought back the news.
+        text: Muslims learn from Prophet Muhammad, Allah's Messenger. Long ago, people listened to him. They kept his words in mind. Later they told other people. Words passed on like this are reports. Two neighbours took turns to go to him. Each one brought back the news.
       - type: gloss
         term: report
       - type: source
@@ -83,16 +83,16 @@ steps:
             correct: true
             feedback: Yes. Keep it in mind.
             picture: hd-g01-news-steps
-          - id: forget-it
-            text: Forget it
-            feedback: We try to keep it.
-            picture: is-g01-closed-door
-          - id: hide-it
-            text: Hide it
-            feedback: Good news is for sharing.
-            picture: is-g01-shelf
+          - id: go-to-sleep
+            text: Go to sleep
+            feedback: Sleep does not come after hearing here.
+            picture: is-g01-bed
+          - id: play-a-game
+            text: Play a game
+            feedback: Playing is not one of the steps.
+            picture: is-g01-ball
         unsure: What happens before telling?
-        hint: You want to keep it.
+        hint: Look at the middle card.
       - type: choice
         id: own
         evidence: independent
@@ -121,10 +121,10 @@ steps:
               correct: true
               feedback: Yes. She keeps it in mind.
               picture: is-g01-heart-card
-            - id: she-drops-it
-              text: She drops it
-              feedback: She tries to keep it.
-              picture: is-g01-spill
+            - id: she-goes-to-play
+              text: She goes to play
+              feedback: Then she may not remember it.
+              picture: is-g01-ball
             - id: she-talks-over-it
               text: She talks over it
               feedback: First she needs to listen and remember.
@@ -137,8 +137,8 @@ steps:
         id: did
         prompt: "Say: hear, remember, tell."
         criteria:
-          - I said the three steps.
-          - I said them in order.
+          - I said or showed the three steps.
+          - I said or showed them in order.
 recall:
   - id: hd-g01.u1.l1.r1
     q: What comes first?
@@ -148,6 +148,6 @@ recall:
     a: Words that tell what someone said.
 paper:
   title: On paper
-  text: Draw three boxes for the steps.
+  text: Draw three boxes for the steps. Or tell it.
 band: 1-2
 adult_note: Read aloud. Point to each step. Explain that Muslims learn from Prophet Muhammad. They call him the Messenger of Allah.

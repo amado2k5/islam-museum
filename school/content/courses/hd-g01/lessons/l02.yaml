@@ -81,16 +81,16 @@ steps:
             correct: true
             feedback: Yes. His neighbour told him.
             picture: hd-g01-two-houses
-          - id: a-ball
-            text: A ball
-            feedback: A ball cannot talk.
-            picture: is-g01-ball
+          - id: nobody-told-him
+            text: Nobody told him
+            feedback: The two men told each other.
+            picture: is-g01-closed-door
           - id: a-lamp
             text: A lamp
             feedback: A lamp cannot tell news.
             picture: is-g01-lamp
         unsure: Who took the other day?
-        hint: He lived near Umar.
+        hint: Look at the two homes.
       - type: choice
         id: own
         evidence: independent
@@ -136,7 +136,7 @@ steps:
         prompt: Point to a door in the picture.
         criteria:
           - I showed who lives near.
-          - I said how news is shared.
+          - I said or showed how news is shared.
 recall:
   - id: hd-g01.u1.l2.r1
     q: Who is a neighbour?
@@ -146,6 +146,6 @@ recall:
     a: The news.
 paper:
   title: On paper
-  text: Draw two homes side by side.
+  text: Draw two homes side by side. Or tell it.
 band: 1-2
 adult_note: Umar and his neighbour took turns. They shared what they learned and saw. No real names or homes are needed.

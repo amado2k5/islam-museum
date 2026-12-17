@@ -2,7 +2,7 @@ id: hd-g01.u6.l1
 unit: hd-g01.u6
 number: 21
 slug: a-kind-gift
-title: A kind gift
+title: A word that counts
 question: Is a kind word charity?
 outcome:
   id: hd-g01.u6.o1
@@ -136,7 +136,7 @@ steps:
         prompt: Give one kind word today.
         criteria:
           - I gave a kind word.
-          - I said why it is kind.
+          - I said or showed why it is kind.
 recall:
   - id: hd-g01.u6.l1.r1
     q: Is a good word charity?

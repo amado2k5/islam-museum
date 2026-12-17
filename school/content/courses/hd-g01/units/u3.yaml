@@ -60,25 +60,25 @@ checks:
       - id: hd-g01.u3.ca.1
         goal: hd-g01.u3.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What did Dad add to the soup?"
+        rationale: "Lesson 1 of this unit: Why did Dad make enough soup?"
         type: choice
-        prompt: What did Dad add to the soup?
+        prompt: Why did Dad make enough soup?
         options:
-          - id: water
-            text: Water
+          - id: to-share-it
+            text: To share it
             correct: true
             feedback: Yes. Water made enough broth to share.
             picture: is-g01-water-glass
-          - id: sand
-            text: Sand
-            feedback: Sand is not food.
+          - id: to-play-in-sand
+            text: To play in sand
+            feedback: Soup is for eating.
             picture: is-g01-sand
-          - id: paint
-            text: Paint
-            feedback: Paint is not food.
+          - id: to-paint-a-wall
+            text: To paint a wall
+            feedback: Soup is for eating.
             picture: is-g01-paint
-        unsure: What makes more soup?
-        hint: Think of a jug.
+        unsure: Who was the soup for?
+        hint: Remember who Dad visited.
       - id: hd-g01.u3.ca.2
         goal: hd-g01.u3.o2
         kind: meaning
@@ -100,7 +100,7 @@ checks:
             feedback: A spoon is a thing.
             picture: is-g01-spoon
         unsure: Who lives close?
-        hint: Think of next door.
+        hint: Picture the homes on a street.
       - id: hd-g01.u3.ca.3
         goal: hd-g01.u3.o3
         kind: source
@@ -192,7 +192,7 @@ checks:
             text: A lamp
             feedback: A lamp does not eat.
             picture: is-g01-lamp
-        unsure: Think of next door.
+        unsure: Picture the homes on a street.
         hint: Who lives near?
       - id: hd-g01.u3.cb.2
         goal: hd-g01.u3.o2
@@ -215,7 +215,7 @@ checks:
             feedback: Broth is food.
             picture: is-g01-toys
         unsure: What did Dad make?
-        hint: Think of the pot.
+        hint: Remember what Dad cooked.
       - id: hd-g01.u3.cb.3
         goal: hd-g01.u3.o3
         kind: source
@@ -282,7 +282,7 @@ checks:
             feedback: A toy cannot help.
             picture: is-g01-bus
         unsure: Who goes with Noor?
-        hint: Think of safety.
+        hint: Remember who went visiting.
 updated: 2026-12-16
 review:
   status: draft

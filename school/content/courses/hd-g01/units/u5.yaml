@@ -109,8 +109,8 @@ checks:
         type: choice
         prompt: What does the report say to do?
         options:
-          - id: say-good-or-hush
-            text: Say good or hush
+          - id: say-good-or-pause
+            text: Say good or pause
             correct: true
             feedback: Yes. The report gives these two choices.
             picture: hd-g01-quiet-bubble
@@ -123,7 +123,7 @@ checks:
             feedback: It speaks of words.
             picture: is-g01-broken-cup
         unsure: What can we do instead?
-        hint: Think of two choices.
+        hint: Remember what Rami tried.
       - id: hd-g01.u5.ca.4
         goal: hd-g01.u5.o4
         kind: apply
@@ -210,12 +210,12 @@ checks:
             text: A big bang
             feedback: Quiet is not noisy.
             picture: is-g01-drum
-          - id: a-red-ball
-            text: A red ball
-            feedback: Quiet is about sound.
+          - id: a-bouncing-ball
+            text: A bouncing ball
+            feedback: Bouncing makes thuds.
             picture: is-g01-ball
         unsure: What helps a baby sleep?
-        hint: Think of bedtime.
+        hint: Remember the sleeping baby.
       - id: hd-g01.u5.cb.3
         goal: hd-g01.u5.o3
         kind: source
@@ -235,7 +235,7 @@ checks:
             picture: is-g01-closed-door
           - id: only-at-school
             text: Only at school
-            feedback: It helps anywhere.
+            feedback: Quiet helps in other places too.
             picture: is-g01-book
         unsure: What did Rami do?
         hint: Think of cross times.

@@ -89,7 +89,7 @@ steps:
             text: Bouncing a ball
             feedback: A bouncing ball makes thuds.
             picture: is-g01-ball
-        unsure: Think of bedtime.
+        unsure: Remember the sleeping baby.
         hint: Which one makes least noise?
       - type: choice
         id: own
@@ -133,10 +133,10 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Try one quiet minute.
+        prompt: Try a short quiet pause.
         criteria:
-          - I tried being quiet.
-          - I said why quiet helps.
+          - I tried a pause.
+          - I said or showed why quiet helps.
 recall:
   - id: hd-g01.u5.l3.r1
     q: Can quiet be good?
@@ -146,6 +146,6 @@ recall:
     a: Not always.
 paper:
   title: On paper
-  text: Draw a sleeping room.
+  text: Draw a sleeping room. Or tell it.
 band: 1-2
 adult_note: A short pause is enough. Urgent needs always come first.

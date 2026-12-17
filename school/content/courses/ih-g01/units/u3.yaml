@@ -104,23 +104,23 @@ checks:
       - id: ih-g01.u3.ca.3
         goal: ih-g01.u3.o3
         kind: source
-        rationale: "Reads the source shown: This verse tells of a family. Where did they stay?"
-        show: q:14:37
+        rationale: "Reads the source shown: This dream tells of a move. From where?"
+        show: h:bukhari-3622
         type: choice
-        prompt: This verse tells of a family. Where did they stay?
+        prompt: This dream tells of a move. From where?
         options:
           - id: o1
-            text: In a valley
+            text: From Makkah
             correct: true
-            feedback: Yes. The verse tells of a valley.
+            feedback: Yes. He was leaving Makkah.
           - id: o2
-            text: On a boat
-            feedback: The verse tells of a valley.
+            text: From a boat
+            feedback: The report names Makkah.
           - id: o3
-            text: On the snow
-            feedback: The verse tells of a valley.
-        unsure: Think of ground between hills.
-        hint: It is low land.
+            text: From the snow
+            feedback: The report names Makkah.
+        unsure: Where did he live first?
+        hint: Which city has hills?
       - id: ih-g01.u3.ca.4
         goal: ih-g01.u3.o4
         kind: apply
@@ -210,23 +210,23 @@ checks:
       - id: ih-g01.u3.cb.3
         goal: ih-g01.u3.o3
         kind: source
-        rationale: "Reads the source shown: The verse tells of a place. What is nearby?"
-        show: q:14:37
+        rationale: "Reads the source shown: The dream showed a new land. Which city?"
+        show: h:bukhari-3622
         type: choice
-        prompt: The verse tells of a place. What is nearby?
+        prompt: The dream showed a new land. Which city?
         options:
           - id: o1
-            text: Allah's holy House
+            text: Madinah
             correct: true
-            feedback: Yes. The verse names the House.
+            feedback: Yes. It was Madinah.
           - id: o2
-            text: A big shop
-            feedback: The verse names Allah's House.
+            text: Makkah
+            feedback: He was leaving Makkah.
           - id: o3
-            text: A boat dock
-            feedback: The verse names Allah's House.
-        unsure: Listen for the word House.
-        hint: It is for prayer.
+            text: A ship
+            feedback: The report names a city.
+        unsure: Which city came second?
+        hint: Think of the palm card.
       - id: ih-g01.u3.cb.4
         goal: ih-g01.u3.o4
         kind: apply

@@ -93,14 +93,14 @@ checks:
             picture: is-g01-speech-bubble
           - id: noise
             text: Noise
-            feedback: It wishes peace.
+            feedback: Noise is not a wish.
             picture: is-g01-drum
           - id: rain
             text: Rain
-            feedback: It wishes peace.
+            feedback: The greeting is not about rain.
             picture: is-g01-rain-cloud
         unsure: What did Gran say?
-        hint: Think of calm.
+        hint: Remember what Gran said.
       - id: hd-g01.u4.ca.3
         goal: hd-g01.u4.o3
         kind: source

@@ -18,8 +18,8 @@ terms:
     term: kind
     plain: gentle and helpful to others
 sources:
-  - q:59:9
   - w:museum-records
+  - q:59:9
 steps:
   - id: home
     title: Home
@@ -57,9 +57,12 @@ steps:
         text: Never go with someone you do not know.
       - type: gloss
         term: kind
-      - type: source
-        ref: q:59:9
-        teach: The verse praises love for those who came.
+      - type: text
+        text: The verse praises love for those who came.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Sami welcomes
         setup: A new child joins his class.
@@ -70,8 +73,8 @@ steps:
             text: He shows where to sit.
       - type: more
         title: For the grown-up
-        text: Museum records support the history in this lesson.
-        source: w:museum-records
+        text: The verse praises the helpers in Madinah.
+        source: q:59:9
   - id: try
     title: Try
     minutes: 2

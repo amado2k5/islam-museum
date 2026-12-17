@@ -39,10 +39,10 @@ steps:
             correct: true
             feedback: Yes. These are date palms.
             picture: ih-g01-palm
-          - id: snowy-pines
-            text: Snowy pines
-            feedback: There is no snow here.
-            picture: ih-g01-snow-hill
+          - id: apple-trees
+            text: Apple trees
+            feedback: These trees have long leaves.
+            picture: is-g01-apple
           - id: round-leafy-trees
             text: Round leafy trees
             feedback: Palms have long leaves.
@@ -86,14 +86,14 @@ steps:
             correct: true
             feedback: Yes. Many date palms grew there.
             picture: ih-g01-palm
-          - id: snowy-pines
-            text: Snowy pines
+          - id: apple-trees
+            text: Apple trees
             feedback: The lesson told of palms.
-            picture: ih-g01-snow-hill
-          - id: sea-boats
-            text: Sea boats
-            feedback: Boats do not grow.
-            picture: ih-g01-boat
+            picture: is-g01-apple
+          - id: round-leafy-trees
+            text: Round leafy trees
+            feedback: The lesson told of palms.
+            picture: ih-g01-tree
         unsure: Which tree has dates?
         hint: Think of the green card.
       - type: choice
@@ -124,14 +124,14 @@ steps:
               correct: true
               feedback: Yes. They grew in gardens.
               picture: ih-g01-palm-garden
-            - id: in-a-bed
-              text: In a bed
-              feedback: Beds are for sleep.
-              picture: is-g01-bed
-            - id: in-a-shoe
-              text: In a shoe
-              feedback: A shoe is too small.
-              picture: is-g01-shoes
+            - id: on-bare-rock
+              text: On bare rock
+              feedback: Palms need soil and water.
+              picture: is-g01-stone
+            - id: on-the-sea
+              text: On the sea
+              feedback: Palms do not grow on water.
+              picture: ih-g01-boat
   - id: my-work
     title: My work
     minutes: 1

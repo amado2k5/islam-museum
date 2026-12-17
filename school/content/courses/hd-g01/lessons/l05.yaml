@@ -74,20 +74,20 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which one is cheerful?
+        prompt: Which greeting is cheerful?
         options:
           - id: a-warm-hello
             text: A warm hello
             correct: true
             feedback: Yes. That is cheerful.
             picture: is-g01-speech-bubble
-          - id: a-slammed-door
-            text: A slammed door
-            feedback: A slam is not friendly.
-            picture: is-g01-closed-door
-          - id: a-thrown-shoe
-            text: A thrown shoe
-            feedback: That is not cheerful.
+          - id: a-grumpy-shout
+            text: A grumpy shout
+            feedback: A shout may upset Gran.
+            picture: is-g01-drum
+          - id: no-answer
+            text: No answer
+            feedback: Gran would not feel greeted.
             picture: is-g01-shoes
         unsure: What did Noor say?
         hint: Which one sounds friendly?
@@ -146,6 +146,6 @@ recall:
     a: Yes.
 paper:
   title: On paper
-  text: Draw a warm sun.
+  text: Draw a warm sun. Or tell it.
 band: 1-2
 adult_note: Smiling is one way only. A wave or words work too. Tired or sad faces are never wrong.

@@ -91,14 +91,14 @@ checks:
             correct: true
             feedback: Yes. It is in Makkah.
             picture: ih-g01-card-kaaba
-          - id: a-palm-tree
-            text: A palm tree
-            feedback: A palm is a tree.
-            picture: ih-g01-palm
-          - id: a-camel
-            text: A camel
-            feedback: A camel is an animal.
-            picture: ih-g01-camel
+          - id: a-shop
+            text: A shop
+            feedback: It is not for selling things.
+            picture: ih-g01-goods
+          - id: a-hill
+            text: A hill
+            feedback: Hills stand around the city.
+            picture: ih-g01-hills
         unsure: Is it a building or animal?
         hint: Muslims face it to pray.
       - id: ih-g01.u4.ca.3
@@ -137,10 +137,10 @@ checks:
             text: In Madinah
             feedback: He moved there later.
             picture: ih-g01-card-madinah
-          - id: at-sea
-            text: At sea
-            feedback: He was born in a city.
-            picture: ih-g01-boat
+          - id: in-a-garden
+            text: In a garden
+            feedback: He was born in Makkah.
+            picture: ih-g01-place-garden
         unsure: Which city did we meet first?
         hint: Think of the hills.
       - id: ih-g01.u4.ca.5
@@ -213,23 +213,23 @@ checks:
       - id: ih-g01.u4.cb.3
         goal: ih-g01.u4.o3
         kind: source
-        rationale: "Reads the source shown: Ibrahim asked for food for his family. Which food?"
-        show: q:14:37
+        rationale: "Reads the source shown: The verse tells of people and the House."
+        show: q:2:125
         type: choice
-        prompt: Ibrahim asked for food for his family. Which food?
+        prompt: The verse tells of people and the House.
         options:
           - id: o1
-            text: Fruits
+            text: It is a safe place
             correct: true
-            feedback: Yes. He asked for fruits.
+            feedback: Yes. It is a safe place.
           - id: o2
-            text: Snow
-            feedback: The verse speaks of fruits.
+            text: It is a shop
+            feedback: The verse tells of safety.
           - id: o3
-            text: Fish
-            feedback: The verse speaks of fruits.
-        unsure: Think of a fruit bowl.
-        hint: It can grow on trees.
+            text: It is a boat
+            feedback: The verse tells of a House.
+        unsure: Would anyone be hurt there?
+        hint: How should people feel there?
       - id: ih-g01.u4.cb.4
         goal: ih-g01.u4.o4
         kind: apply

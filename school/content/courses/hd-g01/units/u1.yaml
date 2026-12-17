@@ -100,7 +100,7 @@ checks:
             feedback: A cloud is in the sky.
             picture: is-g01-rain-cloud
         unsure: Who lives near you?
-        hint: Think of next door.
+        hint: Picture the homes on a street.
       - id: hd-g01.u1.ca.3
         goal: hd-g01.u1.o3
         kind: source
@@ -123,7 +123,7 @@ checks:
             feedback: It asks us to tell.
             picture: is-g01-closed-door
         unsure: What did we play?
-        hint: Who missed it?
+        hint: Who has not heard yet?
       - id: hd-g01.u1.ca.4
         goal: hd-g01.u1.o4
         kind: apply
@@ -162,9 +162,9 @@ checks:
             text: Keep it hidden
             feedback: He could hear it too.
             picture: is-g01-closed-door
-          - id: take-his-toy
-            text: Take his toy
-            feedback: That does not help.
+          - id: tell-a-different-story
+            text: Tell a different story
+            feedback: Then he misses the real one.
             picture: is-g01-toys
         unsure: What did the neighbours do?
         hint: He did not hear it.
@@ -193,7 +193,7 @@ checks:
             feedback: That is not about words.
             picture: is-g01-spill
         unsure: What comes before telling?
-        hint: Keep it in mind.
+        hint: Look at the middle card.
       - id: hd-g01.u1.cb.2
         goal: hd-g01.u1.o2
         kind: meaning

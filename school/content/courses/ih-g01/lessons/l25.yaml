@@ -18,8 +18,8 @@ terms:
     term: welcome
     plain: to greet someone gladly
 sources:
-  - q:59:9
   - h:bukhari-2325
+  - q:59:9
 steps:
   - id: home
     title: Home
@@ -58,8 +58,8 @@ steps:
       - type: gloss
         term: welcome
       - type: source
-        ref: q:59:9
-        teach: A verse praises people who welcomed newcomers.
+        ref: h:bukhari-2325
+        teach: A report tells how helpers shared.
       - type: example
         title: Watch how Hana welcomes
         setup: A new child joins her class.
@@ -70,8 +70,8 @@ steps:
             text: Hana says welcome.
       - type: more
         title: For the grown-up
-        text: This report tells of sharing fruit from palms.
-        source: h:bukhari-2325
+        text: The verse praises the helpers in Madinah.
+        source: q:59:9
   - id: try
     title: Try
     minutes: 2

@@ -81,14 +81,14 @@ steps:
             correct: true
             feedback: Yes. That is near.
             picture: hd-g01-two-houses
-          - id: the-moon
-            text: The moon
-            feedback: The moon is very far.
+          - id: a-home-on-the-moon
+            text: A home on the moon
+            feedback: That home is not near.
             picture: is-g01-moon-night
-          - id: the-sun
-            text: The sun
-            feedback: The sun is very far.
-            picture: is-g01-sun
+          - id: a-far-off-city
+            text: A far-off city
+            feedback: A city far away is not near.
+            picture: is-g01-bus
         unsure: Where did Noor go?
         hint: Think of walking a few steps.
       - type: choice
@@ -146,6 +146,6 @@ recall:
     a: The home beside yours.
 paper:
   title: On paper
-  text: Draw your home and one beside it.
+  text: Draw your home and one beside it. Or tell it.
 band: 1-2
 adult_note: "Any home works: a flat, tent or house. Nobody needs to visit for this lesson."

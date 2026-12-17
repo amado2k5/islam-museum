@@ -153,8 +153,8 @@ checks:
         type: choice
         prompt: A friend's kite is lost. What is kind?
         options:
-          - id: let-us-look-together
-            text: Let us look together
+          - id: look-with-a-grown-up
+            text: Look with a grown-up
             correct: true
             feedback: Yes. Looking together helps your friend.
             picture: is-g01-heart-card
@@ -186,11 +186,11 @@ checks:
             picture: is-g01-heart-card
           - id: it-makes-noise
             text: It makes noise
-            feedback: It shows care.
+            feedback: Asking is not just noise.
             picture: is-g01-drum
           - id: it-wins-a-game
             text: It wins a game
-            feedback: It shows care.
+            feedback: A fall is not a game.
             picture: is-g01-ball
         unsure: What did Lina do?
         hint: Think of feelings.

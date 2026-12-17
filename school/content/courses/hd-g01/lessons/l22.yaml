@@ -33,10 +33,10 @@ steps:
         evidence: predict
         prompt: What can Sami do?
         options:
-          - id: help-to-carry-it
-            text: Help to carry it
+          - id: ask-to-help-him
+            text: Ask to help him
             correct: true
-            feedback: Yes. That helps.
+            feedback: Yes. Asking comes first.
             picture: is-g01-basket
           - id: walk-past-quickly
             text: Walk past quickly
@@ -110,7 +110,7 @@ steps:
             feedback: That is too heavy.
             picture: is-g01-bed
         unsure: What can you hold easily?
-        hint: Think of small arms.
+        hint: Think of what is light.
         retry:
           prompt: Gran carries shopping. What can you do?
           options:

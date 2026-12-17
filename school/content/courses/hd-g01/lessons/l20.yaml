@@ -74,7 +74,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which is kinder than give me?
+        prompt: How can Sami ask kindly?
         options:
           - id: can-i-have-a-turn
             text: Can I have a turn?
@@ -94,7 +94,7 @@ steps:
       - type: choice
         id: own
         evidence: independent
-        prompt: Which is kinder than boring?
+        prompt: The game is dull. What helps?
         options:
           - id: can-we-try-another
             text: Can we try another?
@@ -146,6 +146,6 @@ recall:
     a: Can I have a turn?
 paper:
   title: On paper
-  text: Draw two bubbles and a heart.
+  text: Draw two bubbles and a heart. Or tell it.
 band: 1-2
 adult_note: Practise swaps playfully. Firm words like stop are right when unsafe.

@@ -89,7 +89,7 @@ steps:
             text: Wipe the floor
             feedback: That is a job, not wishing.
             picture: is-g01-spill
-        unsure: What did Maya say?
+        unsure: What good wish could you say?
         hint: Which one hopes well?
       - type: choice
         id: own
@@ -136,7 +136,7 @@ steps:
         prompt: Say one good wish aloud.
         criteria:
           - I made a good wish.
-          - I said it for someone else.
+          - I said or showed it for someone else.
 recall:
   - id: hd-g01.u7.l4.r1
     q: What is a good wish?

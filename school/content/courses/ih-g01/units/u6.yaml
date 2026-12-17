@@ -104,23 +104,23 @@ checks:
       - id: ih-g01.u6.ca.3
         goal: ih-g01.u6.o3
         kind: source
-        rationale: "Reads the source shown: This verse tells of a cave. How many were there?"
-        show: q:9:40
+        rationale: "Reads the source shown: This report tells a journey. Who went along?"
+        show: h:bukhari-3905
         type: choice
-        prompt: This verse tells of a cave. How many were there?
+        prompt: This report tells a journey. Who went along?
         options:
           - id: o1
-            text: Two
+            text: Abu Bakr
             correct: true
-            feedback: Yes. It tells of two.
+            feedback: Yes. Abu Bakr went too.
           - id: o2
-            text: A hundred
-            feedback: The verse tells of two.
+            text: Nobody
+            feedback: A friend went with him.
           - id: o3
-            text: None
-            feedback: The verse tells of two.
-        unsure: Was he alone?
-        hint: Count the people in the cave.
+            text: A toy
+            feedback: A friend went with him.
+        unsure: Who rested in the cave?
+        hint: Think of a close friend.
       - id: ih-g01.u6.ca.4
         goal: ih-g01.u6.o4
         kind: apply
@@ -151,9 +151,9 @@ checks:
             text: Draw them a card
             correct: true
             feedback: Yes. That is one kind way.
-          - id: say-goodbye-kindly
-            text: Say goodbye kindly
-            feedback: Yes, that helps too. So does a card.
+          - id: laugh-at-them
+            text: Laugh at them
+            feedback: That could hurt them.
           - id: take-their-bag
             text: Take their bag
             feedback: That would not help them.
@@ -207,23 +207,23 @@ checks:
       - id: ih-g01.u6.cb.3
         goal: ih-g01.u6.o3
         kind: source
-        rationale: "Reads the source shown: The verse tells of help in the cave. Whose?"
-        show: q:9:40
+        rationale: "Reads the source shown: The report tells of a helper on the way."
+        show: h:bukhari-3905
         type: choice
-        prompt: The verse tells of help in the cave. Whose?
+        prompt: The report tells of a helper on the way.
         options:
           - id: o1
-            text: Allah's help
+            text: A guide
             correct: true
-            feedback: Yes. Allah helped them.
+            feedback: Yes. A guide showed the way.
           - id: o2
-            text: A boat's help
-            feedback: The verse tells of Allah.
+            text: A talking tree
+            feedback: The report tells of a guide.
           - id: o3
-            text: No help at all
-            feedback: The verse says help came.
-        unsure: Listen for the name.
-        hint: Who did he tell his friend about?
+            text: A bus driver
+            feedback: There were no buses then.
+        unsure: Who can lead a journey?
+        hint: Who knows the roads?
       - id: ih-g01.u6.cb.4
         goal: ih-g01.u6.o4
         kind: apply

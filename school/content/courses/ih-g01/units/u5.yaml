@@ -69,14 +69,14 @@ checks:
             correct: true
             feedback: Yes. Date palms grew there.
             picture: ih-g01-palm
-          - id: snow
-            text: Snow
-            feedback: Snow is not a plant.
-            picture: ih-g01-snow-hill
-          - id: boats
-            text: Boats
-            feedback: Boats do not grow.
-            picture: ih-g01-boat
+          - id: apple-trees
+            text: Apple trees
+            feedback: Our lesson told of date palms.
+            picture: is-g01-apple
+          - id: only-grass
+            text: Only grass
+            feedback: Tall date palms grew there.
+            picture: is-g01-plant
         unsure: Which tree has dates?
         hint: Think of gardens.
       - id: ih-g01.u5.ca.2
@@ -188,22 +188,22 @@ checks:
       - id: ih-g01.u5.cb.2
         goal: ih-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What does different mean?"
+        rationale: "Lesson 2 of this unit: How are our two cards different?"
         type: choice
-        prompt: What does different mean?
+        prompt: How are our two cards different?
         options:
-          - id: not-the-same
-            text: Not the same
+          - id: one-shows-palms
+            text: One shows palms
             correct: true
-            feedback: Yes. Different means not the same.
-          - id: just-the-same
-            text: Just the same
-            feedback: Same is the other way round.
-          - id: very-old
-            text: Very old
-            feedback: Old is about time.
-        unsure: Were they alike?
-        hint: Think of our two cards.
+            feedback: Yes. Only one card shows palms.
+          - id: both-show-only-hills
+            text: Both show only hills
+            feedback: One card shows palm trees.
+          - id: both-show-snow
+            text: Both show snow
+            feedback: Neither card shows snow.
+        unsure: What grows on just one?
+        hint: Look at both cards.
       - id: ih-g01.u5.cb.3
         goal: ih-g01.u5.o3
         kind: source

@@ -90,7 +90,7 @@ steps:
             feedback: A drum only makes a sound.
             picture: is-g01-drum
         unsure: What did Gran say?
-        hint: Think of calm.
+        hint: Remember what Gran said.
       - type: choice
         id: own
         evidence: independent
@@ -135,8 +135,8 @@ steps:
         id: did
         prompt: "Say: peace be with you."
         criteria:
-          - I said a greeting aloud.
-          - I said it gently.
+          - I said or showed a greeting aloud.
+          - I said or showed it gently.
 recall:
   - id: hd-g01.u4.l2.r1
     q: What can we say?

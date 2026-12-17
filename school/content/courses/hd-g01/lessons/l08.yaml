@@ -33,15 +33,15 @@ steps:
         evidence: predict
         prompt: How can Maya welcome them?
         options:
-          - id: with-a-warm-face
-            text: With a warm face
+          - id: with-kind-words
+            text: With kind words
             correct: true
-            feedback: Yes. That feels welcome.
+            feedback: Yes. Kind words welcome.
             picture: is-g01-sun
-          - id: with-a-frown
-            text: With a frown
-            feedback: A warm face is friendlier.
-            picture: is-g01-rain-cloud
+          - id: shut-the-door
+            text: Shut the door
+            feedback: Then her friend stays outside.
+            picture: is-g01-closed-door
           - id: with-a-shout
             text: With a shout
             feedback: Gentle is friendlier.
@@ -74,23 +74,23 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which face fits a welcome?
+        prompt: Which action welcomes a guest?
         options:
-          - id: a-warm-glad-one
-            text: A warm, glad one
+          - id: wave-and-say-hello
+            text: Wave and say hello
             correct: true
-            feedback: Yes. Warm and glad.
+            feedback: Yes. That welcomes them.
             picture: is-g01-sun
-          - id: a-stormy-one
-            text: A stormy one
-            feedback: Stormy faces do not welcome.
-            picture: is-g01-rain-cloud
-          - id: a-sleepy-one
-            text: A sleepy one
-            feedback: A glad one welcomes.
+          - id: walk-away
+            text: Walk away
+            feedback: The guest is left alone.
+            picture: is-g01-shoes
+          - id: go-to-bed
+            text: Go to bed
+            feedback: The guest is still waiting.
             picture: is-g01-bed
-        unsure: What did Maya show?
-        hint: Think of sunshine.
+        unsure: What did Maya say?
+        hint: Picture a friend arriving.
       - type: choice
         id: own
         evidence: independent
@@ -105,8 +105,8 @@ steps:
             text: Go away
             feedback: That does not welcome.
             picture: is-g01-closed-door
-          - id: be-quiet
-            text: Be quiet
+          - id: bang-a-drum
+            text: Bang a drum
             feedback: A warm word is better.
             picture: is-g01-drum
         unsure: What did Maya say?

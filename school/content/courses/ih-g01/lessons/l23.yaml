@@ -18,8 +18,8 @@ terms:
     term: friend
     plain: someone who cares about you
 sources:
-  - q:9:40
   - h:bukhari-3905
+  - q:9:40
 steps:
   - id: home
     title: Home
@@ -55,8 +55,8 @@ steps:
       - type: gloss
         term: friend
       - type: source
-        ref: q:9:40
-        teach: A verse tells of two in a cave.
+        ref: h:bukhari-3905
+        teach: A report tells of the journey.
       - type: example
         title: Watch how Noor tells
         setup: Noor tells of the journey.
@@ -67,8 +67,8 @@ steps:
             text: They went to Madinah.
       - type: more
         title: For the grown-up
-        text: This report tells the journey and names Abu Bakr.
-        source: h:bukhari-3905
+        text: The verse tells of the two in a cave.
+        source: q:9:40
   - id: try
     title: Try
     minutes: 2
@@ -126,10 +126,10 @@ steps:
     blocks:
       - type: selfcheck
         id: did
-        prompt: Say who went with him.
+        prompt: Say who went. Name one kind act.
         criteria:
           - I named Abu Bakr.
-          - I named a way friends help.
+          - I named a kind act.
 recall:
   - id: ih-g01.u6.l3.r1
     q: Who went with him?
@@ -141,4 +141,4 @@ paper:
   title: On paper
   text: Draw a path with two sets of prints.
 band: 1-2
-adult_note: The verse does not name the friend. The report names Abu Bakr.
+adult_note: Footprints are signs, not real tracks. The report names Abu Bakr.
