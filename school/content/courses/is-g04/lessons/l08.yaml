@@ -1,0 +1,121 @@
+id: is-g04.u2.l8
+unit: is-g04.u2
+number: 8
+slug: kept-safe
+title: Kept safe
+question: How has the Qur'an been kept?
+outcome:
+  id: is-g04.u2.o4
+  can: say what the verse promises and what people do to keep the Qur'an
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: guardian, term: guardian, plain: "one who keeps something safe" }
+  - { id: memorise, term: memorise, plain: "to learn words by heart" }
+  - { id: promise, term: promise, plain: "saying that something will surely be done" }
+sources: ["q:15:9"]
+steps:
+  - id: open
+    title: Something to keep
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam has a poem she loves. She wants it to stay the same for many years. How could people help to keep words safe?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which is the best way to help keep words the same?
+        options:
+          - { id: learn, text: "Learn them by heart and check them with others.", correct: true, feedback: "Yes. Many memories can check one another." }
+          - { id: once, text: "Hear them once and never say them again.", feedback: "Words heard once can easily slip away." }
+          - { id: change, text: "Let each person change a few words.", feedback: "Changing words does not keep them the same." }
+        unsure: "Think about how you would keep a song from being forgotten."
+        hint: "Think of saying it often and checking it."
+  - id: read
+    title: The verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:15:9"
+        teach_heading: What this verse tells
+        teach: |
+          Allah says He sends down the Reminder, and He is its Guardian. Muslims understand the Reminder to mean the Qur'an. A guardian keeps something safe.
+        applies: |
+          This is the promise in the verse. Allah keeps the Qur'an.
+      - type: gloss
+        term: guardian
+      - type: gloss
+        term: promise
+      - type: text
+        text: |
+          People also take care of it. They *memorise* it, recite it and write it down. Later, the written parts were gathered into one book.
+      - type: gloss
+        term: memorise
+      - type: text
+        text: |
+          Think about how a poem stays the same. People learn it, say it and check each other.
+
+          To memorise means to learn words by heart. To recite means to say them aloud. To write means to put them on paper.
+
+          The verse says Allah is the Guardian. A guardian keeps something safe.
+
+          People also care for the words. These are two different things. One is Allah's promise. The other is what people do.
+      - type: figure
+        asset: is-g04-u2-keeping
+  - id: try
+    title: Sort the promise and the care
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A child says, I keep the Qur'an by learning it. Is that the verse's promise?"
+        moves:
+          - { label: The promise, text: "The verse says Allah is its Guardian." }
+          - { label: The care, text: "Learning it is what people do." }
+      - type: sort
+        id: keep
+        evidence: guided
+        prompt: Is it the promise in the verse, or something people do?
+        categories:
+          - { id: promise, label: The promise }
+          - { id: people, label: What people do }
+        items:
+          - { id: i1, text: "Allah is its Guardian.", category: promise, feedback: "This is in verse 15:9." }
+          - { id: i2, text: "A pupil learns a surah by heart.", category: people, feedback: "This is care that a person gives." }
+          - { id: i3, text: "Someone writes the words carefully.", category: people, feedback: "Writing is something people do." }
+          - { id: i4, text: "A class recites together and listens.", category: people, feedback: "Reciting together is something people do." }
+        hint: "Which line speaks of what Allah does?"
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Dana asks how people help keep the Qur'an. Which answer is best?
+        options:
+          - { id: all, text: "They memorise, recite and write it, and check one another.", correct: true, feedback: "Yes. These are ways people care for the words." }
+          - { id: cover, text: "They put it in a shiny cover and never open it.", feedback: "A closed book is not learned or checked." }
+          - { id: none, text: "They do nothing at all.", feedback: "Allah keeps it, and people also take care of it." }
+        reason:
+          prompt: Why is this answer good?
+          options:
+            - { id: use, text: "Using the words often helps people remember and check them.", correct: true, feedback: "Right. Saying and checking them keeps them fresh." }
+            - { id: shiny, text: "Shiny covers last longest.", feedback: "A cover does not keep words in the memory." }
+            - { id: easy, text: "It takes the least work.", feedback: "Memorising takes effort. Ease is not the reason." }
+        unsure: "Which answer keeps the words in people's minds?"
+        hint: "Think about what keeps a poem remembered."
+        retry:
+          prompt: "Which of these is the promise in verse 15:9?"
+          options:
+            - { id: god, text: "Allah is the Guardian of the Reminder.", correct: true, feedback: "Yes. This is what the verse says." }
+            - { id: child, text: "Every child must write it out.", feedback: "The verse does not say this." }
+recall:
+  - { id: is-g04.u2.l8.r1, q: "What does verse 15:9 promise?", a: "Allah sends down the Reminder and is its Guardian." }
+  - { id: is-g04.u2.l8.r2, q: "Name two things people do to keep the Qur'an.", a: "Any two: memorise it, recite it, write it down." }
+paper:
+  title: Ways to keep
+  text: |
+    Draw three boxes. Label them Heart, Voice and Paper. In each box, write one way people keep the Qur'an.

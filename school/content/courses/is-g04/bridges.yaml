@@ -1,0 +1,82 @@
+intro: "Four short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked."
+cards:
+  - id: is-g04.bridge.books
+    title: The books Allah sent
+    minutes: 2
+    idea: |
+      Muslims believe in six things. One of them is that Allah sent books to guide people. The Qur'an is the book sent to Prophet Muhammad.
+    question:
+      id: books
+      prompt: Which is one of the six beliefs?
+      options:
+        - id: books
+          text: Belief in the books Allah sent.
+          correct: true
+          feedback: "Yes. The Qur'an is one of those books."
+        - id: clothes
+          text: Belief in wearing one colour.
+          feedback: "Colours are not one of the six beliefs. Think about what guides people."
+      unsure: "Think about what Allah sent to guide people."
+      hint: "Think about what the Qur'an is."
+    example: "A book on the shelf can guide you to do something. Muslims believe the Qur'an guides them."
+    used_in: "Units 1 and 2."
+  - id: is-g04.bridge.surah
+    title: Surah and ayah
+    minutes: 2
+    idea: |
+      The Qur'an has chapters. A chapter is called a *surah*. A surah is made of verses. A verse is called an *ayah*.
+    question:
+      id: surah
+      prompt: "In \"Qur'an 96:1\", what is 96?"
+      options:
+        - id: surah
+          text: The number of the surah.
+          correct: true
+          feedback: "Yes. The surah comes first, then the ayah."
+        - id: ayah
+          text: The number of the ayah.
+          feedback: "The first number is the surah. The ayah comes after the colon."
+      unsure: "Look before the colon. The bigger part comes first."
+      hint: "A chapter comes before its verse."
+    example: "Qur'an 2:189 means surah 2, ayah 189."
+    used_in: "Every lesson with a verse."
+  - id: is-g04.bridge.report
+    title: What a report is
+    minutes: 2
+    idea: |
+      A *report* tells what Prophet Muhammad said or did. A person who saw or heard it told it. A collector wrote it in a book.
+    question:
+      id: report
+      prompt: Who is the narrator of a report?
+      options:
+        - id: teller
+          text: The person who told it.
+          correct: true
+          feedback: "Yes. The narrator passed it on."
+        - id: reader
+          text: Anyone who reads it today.
+          feedback: "A reader today did not tell it first. Think about who passed it on."
+      unsure: "Narrate means to tell."
+      hint: "The word is about telling."
+    example: "A report in Sahih al-Bukhari, narrated by Aishah, tells how the first words came."
+    used_in: "Lessons that use reports."
+  - id: is-g04.bridge.calendar
+    title: Two ways to count a year
+    minutes: 2
+    idea: |
+      Many calendars follow the sun. The Islamic calendar follows the moon. It has twelve months.
+    question:
+      id: calendar
+      prompt: What does the Islamic calendar follow?
+      options:
+        - id: moon
+          text: The moon.
+          correct: true
+          feedback: "Yes. Each new month starts with a new crescent."
+        - id: weather
+          text: The weather.
+          feedback: "Weather changes too often to count months. Look up at night."
+      unsure: "Think of what you can see at night that changes shape."
+      hint: "Think about the night sky."
+    example: "When a thin moon shape appears, a new month can begin."
+    used_in: "Units 3 to 8."

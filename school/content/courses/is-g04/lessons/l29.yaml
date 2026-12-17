@@ -1,0 +1,182 @@
+id: is-g04.u8.l29
+unit: is-g04.u8
+number: 29
+slug: label-the-year
+title: Label the year
+question: Can I label the worship months?
+outcome:
+  id: is-g04.u8.o1
+  can: annotate a lunar calendar with Ramadan, the two Eids and Hajj
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: lunar
+  term: lunar calendar
+  plain: a calendar that follows the moon
+- id: annotate
+  term: annotate
+  plain: to add short labels or notes to a picture
+- id: crescent
+  term: crescent
+  plain: the thin curved shape of a new moon
+sources:
+- h:bukhari-1909
+- h:bukhari-956
+steps:
+- id: open
+  title: A blank ring
+  minutes: 2
+  blocks:
+  - type: story
+    text: Dina has a calendar with twelve empty months. She wants to mark Ramadan, the two Eids and Hajj.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help her know where a month begins?
+    options:
+    - id: moon
+      text: Watching for the new moon.
+      correct: true
+      feedback: Yes. The month follows the moon.
+    - id: tree
+      text: Counting the leaves on a tree.
+      feedback: Leaves do not start a month.
+    - id: bell
+      text: Waiting for the school bell.
+      feedback: The bell tells the time of a lesson, not the start of a month.
+    unsure: What changes shape across a month?
+    hint: A lunar calendar follows something in the sky.
+- id: read
+  title: Read two reports
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-1909
+    teach_heading: What this report says
+    teach: A report in Sahih al-Bukhari (number 1909), narrated by Abu Hurayrah, speaks of the crescent. It says to begin fasting when the Ramadan crescent is seen. Stop when the next crescent is seen. If clouds hide it, complete thirty days of the month before.
+    applies: The crescent helps us place Ramadan and the end of it on a calendar.
+  - type: gloss
+    term: lunar
+  - type: gloss
+    term: crescent
+  - type: source
+    ref: h:bukhari-956
+    teach_heading: What this report says
+    teach: A report in Sahih al-Bukhari (number 956), narrated by Abu Said al-Khudri, speaks of the two Eids. Prophet Muhammad went out to pray on both.
+    applies: So both Eids are days to mark on a calendar.
+  - type: figure
+    asset: is-g04-u8-moon-year
+  - type: text
+    text: A lunar calendar has twelve months. Each month follows the moon. The crescent is the thin new shape that marks a beginning. The names of the months stay in the same order every year.
+- id: mark
+  title: Mark the months
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: annotate
+  - type: example
+    title: Four labels
+    setup: Ramadan is the ninth month. Shawwal is tenth. Dhu al-Hijjah is twelfth.
+    moves:
+    - label: Ramadan
+      text: Mark month nine.
+    - label: Eid al-Fitr
+      text: Mark the first day of month ten, after Ramadan.
+    - label: Hajj
+      text: Mark month twelve, the month of Hajj.
+    - label: Eid al-Adha
+      text: Mark day ten of month twelve.
+  - type: text
+    text: Communities may start a month on different days. Many Muslims follow their community.
+  - type: text
+    text: Write short labels beside the months. A label is a few words that say what happens then. Keep each label small and clear.
+  - type: sort
+    id: months
+    evidence: guided
+    prompt: Which month gets each label?
+    categories:
+    - id: nine
+      label: Month 9, Ramadan
+    - id: ten
+      label: Month 10, Shawwal
+    - id: twelve
+      label: Month 12, Dhu al-Hijjah
+    items:
+    - id: i1
+      text: The fasting month.
+      category: nine
+      feedback: Ramadan is the fasting month, month nine.
+    - id: i2
+      text: Eid al-Fitr.
+      category: ten
+      feedback: Eid al-Fitr comes on the first day of month ten.
+    - id: i3
+      text: Hajj.
+      category: twelve
+      feedback: Hajj is in month twelve.
+    - id: i4
+      text: Eid al-Adha.
+      category: twelve
+      feedback: Eid al-Adha is on day ten of month twelve.
+    hint: Look at the labels on the calendar picture.
+- id: new
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Bilal has marked Eid al-Fitr in Ramadan. What should he change?
+    options:
+    - id: after
+      text: Move it to the first day of Shawwal.
+      correct: true
+      feedback: Yes. It comes after Ramadan ends.
+    - id: hajj
+      text: Move it to Dhu al-Hijjah with Eid al-Adha.
+      feedback: That is the month of the other Eid.
+    - id: leave
+      text: Leave it, because both Eids are in Ramadan.
+      feedback: Neither Eid is in Ramadan. Fitr follows it. Adha is in month twelve.
+    unsure: When does the fasting end?
+    hint: Think about what comes just after month nine.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: ends
+        text: Eid al-Fitr comes when Ramadan has ended.
+        correct: true
+        feedback: Yes. It is the start of the next month.
+      - id: both
+        text: Both Eids are always in one month.
+        feedback: The two Eids are in different months.
+      - id: name
+        text: Shawwal is the longest name on the list.
+        feedback: The length of a name does not place a festival.
+    retry:
+      prompt: Salma writes Eid al-Adha in month ten. What should she change?
+      options:
+      - id: twelve
+        text: Move it to day ten of month twelve.
+        correct: true
+        feedback: Yes. Eid al-Adha is in Dhu al-Hijjah.
+      - id: nine
+        text: Move it to month nine.
+        feedback: Month nine is Ramadan.
+      - id: stay
+        text: Keep it in month ten with the other Eid.
+        feedback: Month ten has Eid al-Fitr.
+recall:
+- id: is-g04.u8.l29.r1
+  q: Which month is Ramadan, and which holds Hajj?
+  a: Ramadan is month nine. Hajj is in month twelve, Dhu al-Hijjah.
+- id: is-g04.u8.l29.r2
+  q: What does the report say to do if clouds hide the crescent?
+  a: Complete thirty days of the month before.
+paper:
+  title: Without a screen
+  text: Draw twelve boxes in order. Number them one to twelve. Add labels for Ramadan, Eid al-Fitr, Hajj and Eid al-Adha.

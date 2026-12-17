@@ -1,0 +1,153 @@
+id: is-g04.u5.l20
+unit: is-g04.u5
+number: 20
+slug: eid-in-the-hajj-month
+title: Eid in the Hajj month
+question: When is Eid al-Adha?
+outcome:
+  id: is-g04.u5.o4
+  can: place Eid al-Adha in Dhu al-Hijjah, the month of Hajj
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: hajj
+  term: Hajj
+  plain: a special journey of worship to Makkah
+- id: dhu
+  term: Dhu al-Hijjah
+  plain: the last month of the moon year, when Hajj takes place
+sources:
+- h:bukhari-956
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil has two stars for two Eids. The first is on the calendar, just after Ramadan. The second star is still in the pupil's hand. Which month should it go in?
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which month do you think has Eid al-Adha?
+    options:
+    - id: dhu
+      text: The month of Hajj.
+      correct: true
+      feedback: You will check this against the calendar.
+    - id: ramadan
+      text: Ramadan again.
+      feedback: Ramadan is the fasting month. Look for another month below.
+    - id: shawwal
+      text: Shawwal.
+      feedback: That month begins with Eid al-Fitr. Think about the other festival.
+    unsure: This Eid is linked to a journey to Makkah.
+    hint: Think about the name of the month when Hajj happens.
+- id: read
+  title: Read and compare
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-956
+    teach: A report in Sahih al-Bukhari (number 956), narrated by Abu Said al-Khudri, tells of two days. On Eid al-Fitr and Eid al-Adha, Prophet Muhammad went out to the prayer place. He began with the prayer. Then he stood and spoke to people sitting in rows.
+    applies: It shows that both Eids begin with prayer. It does not give the month.
+  - type: gloss
+    term: hajj
+  - type: gloss
+    term: dhu
+  - type: text
+    text: Eid al-Adha is on the tenth day of Dhu al-Hijjah. That is the month of Hajj. Many Muslims pray together that morning. They share food with family and neighbours. They try to be kind, and they greet one another warmly. Some communities begin months on different days. Many Muslims follow their own community. Eid is a day to be glad together. A kind greeting costs nothing, and anyone can offer one.
+  - type: example
+    title: A worked example
+    setup: Where does Eid al-Adha go on a calendar?
+    moves:
+    - label: Find the month
+      text: Look for Dhu al-Hijjah, the last month.
+    - label: Find the day
+      text: Count to the tenth day.
+    - label: Mark it
+      text: Put the second star there.
+- id: try
+  title: Look and give a reason
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u5-two-eids
+    caption: Two festivals on the moon calendar.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Where does the second star belong?
+    options:
+    - id: ten
+      text: On the tenth of Dhu al-Hijjah.
+      correct: true
+      feedback: Yes. That is Eid al-Adha.
+    - id: one
+      text: On the first of Shawwal.
+      feedback: That day is Eid al-Fitr. The second festival is different.
+    - id: ram
+      text: On the tenth of Ramadan.
+      feedback: Ramadan is the month of fasting, not of Hajj.
+    unsure: Look for the month marked Hajj.
+    hint: Which month on the drawing has the Hajj label?
+    reason:
+      prompt: Which reason card fits?
+      options:
+      - id: month
+        text: It comes in the month of Hajj.
+        correct: true
+        feedback: Yes. That is how we find its place.
+      - id: after
+        text: It comes right after Ramadan.
+        feedback: That is true of Eid al-Fitr.
+      - id: start
+        text: Every festival is on the first day.
+        feedback: Eid al-Adha is on the tenth.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A greeting card says: Eid al-Adha, enjoy the day after Ramadan! What is the mistake?'
+    options:
+    - id: month
+      text: Eid al-Adha is in Dhu al-Hijjah, not just after Ramadan.
+      correct: true
+      feedback: Yes. The card mixes up the two Eids.
+    - id: none
+      text: There is no mistake, as all Eids follow Ramadan.
+      feedback: Only Eid al-Fitr follows Ramadan.
+    - id: name
+      text: Eid al-Adha does not have a prayer.
+      feedback: The report says both Eids have a prayer.
+    unsure: Which Eid follows Ramadan?
+    hint: Check which festival the card names, then its month.
+    retry:
+      prompt: 'A poster says: Eid al-Fitr is in the month of Hajj. Which fix is right?'
+      options:
+      - id: fitr
+        text: Eid al-Fitr is the first day of Shawwal, after Ramadan.
+        correct: true
+        feedback: Yes. The month of Hajj has Eid al-Adha.
+      - id: same
+        text: Keep it, since both Eids are in one month.
+        feedback: The two Eids are in different months.
+      - id: adha
+        text: Change it to say Eid al-Fitr is in Ramadan.
+        feedback: It comes when Ramadan is over, so it is not inside it.
+recall:
+- id: is-g04.u5.l20.r1
+  q: In which month is Eid al-Adha?
+  a: In Dhu al-Hijjah, the month of Hajj, on the tenth day.
+- id: is-g04.u5.l20.r2
+  q: What do both Eids begin with at the prayer place?
+  a: The prayer, and then speaking to the people.
+paper:
+  title: Two stars
+  text: Draw twelve small boxes for the twelve moon months. Write Shawwal in the tenth and Dhu al-Hijjah in the last. Put one star in each, and say which Eid it is.

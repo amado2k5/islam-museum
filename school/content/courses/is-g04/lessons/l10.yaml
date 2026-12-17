@@ -1,0 +1,163 @@
+id: is-g04.u3.l10
+unit: is-g04.u3
+number: 10
+slug: new-moons
+title: A new moon, a new month
+question: What are the new moons for?
+outcome:
+  id: is-g04.u3.o2
+  can: say what a verse gives the new moons for
+minutes: 11
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: new-moon
+  term: new moon
+  plain: the first thin crescent that marks a new month
+- id: season
+  term: fixed season
+  plain: a set time that people can rely on
+- id: pilgrimage
+  term: pilgrimage
+  plain: a journey to a special place for worship; here, Hajj
+sources:
+- q:2:189
+steps:
+- id: open
+  title: The first thin curve
+  minutes: 2
+  blocks:
+  - type: story
+    text: Rayan's aunt points to a very thin crescent after sunset. "A new month may be starting," she says.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might people watch for a thin new crescent?
+    options:
+    - id: time
+      text: It helps them know times, such as when a month begins.
+      correct: true
+      feedback: Yes, that is a good idea to test. Now read the verse.
+    - id: light
+      text: It gives the brightest light for reading.
+      feedback: A thin crescent gives very little light. Think about time.
+    - id: warm
+      text: It makes the evening warmer.
+      feedback: The moon does not warm the evening. Think about what people count.
+    unsure: What did Rayan's aunt say might be starting?
+    hint: Listen to the words about a month.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:2:189
+    teach: The verse says people asked about new moons. The answer is that they are fixed seasons for people and for the pilgrimage. The verse then speaks about entering houses and about duty to Allah.
+    applies: This lesson uses only the first part, about new moons.
+  - type: gloss
+    term: new-moon
+  - type: gloss
+    term: season
+  - type: gloss
+    term: pilgrimage
+  - type: figure
+    asset: is-g04-u3-new-moon-uses
+    caption: Two uses that the verse names.
+  - type: text
+    text: A *new moon* can show that a new month has begun. Many communities look for it in the evening sky. Some use calculation. So they may start a month on different days.
+  - type: text
+    text: 'Think about a clock. It helps people agree on a time of day. The moon can help people agree on a time of the month.
+
+
+      The verse names people first. People plan many things by months. It also names the pilgrimage, which is called Hajj. Hajj comes in its own month each year.
+
+
+      The verse does not tell us how each community must find the new crescent. So we do not say that one way is the only way. You can listen to what your own family or community does. You can also be kind when another family does something different.'
+  - type: example
+    title: A worked example
+    setup: A family wants to know when a month of worship begins.
+    moves:
+    - label: Ask
+      text: What marks a new month? The new crescent.
+    - label: Check
+      text: The community may look for it or calculate it.
+    - label: Answer
+      text: The family follows its community and waits for the news.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: According to the verse, what are new moons?
+    options:
+    - id: seasons
+      text: Fixed seasons for people and for the pilgrimage.
+      correct: true
+      feedback: Yes. The verse names both.
+    - id: lamps
+      text: Lamps so that travellers never need other light.
+      feedback: The verse does not say this. It speaks of set times.
+    - id: signs
+      text: Signs that tell each person what they will do.
+      feedback: The verse says nothing about that. It speaks of fixed seasons.
+    unsure: Look at the two boxes in the drawing.
+    hint: One use is for people. What is the other?
+    reason:
+      prompt: Why is a shared sign in the sky useful for people?
+      options:
+      - id: plan
+        text: Many people can watch it and plan the same times.
+        correct: true
+        feedback: Yes. A sign that all can see helps people plan.
+      - id: hide
+        text: Only one person can ever see it.
+        feedback: A crescent can be seen by many people. That is why it helps.
+      - id: never
+        text: It never changes, so no one has to count.
+        feedback: The moon does change. Its changes are what people count.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: differ
+    evidence: independent
+    prompt: Ali's family starts a month today. Sara's community starts it tomorrow. What is a fair thing to say?
+    options:
+    - id: ways
+      text: Communities can begin a month on different days.
+      correct: true
+      feedback: Yes. Sighting and calculation can differ, and many Muslims follow their community.
+    - id: wrong
+      text: One family must be silly to choose that day.
+      feedback: Calling them silly is unkind. Different ways can give different days.
+    - id: nomoon
+      text: The moon does not help with months at all.
+      feedback: The verse gives new moons as fixed seasons for people.
+    unsure: What two ways of finding the new month did you read about?
+    hint: Some look, some calculate.
+    retry:
+      prompt: Two friends in different towns start a month on different days. What should they do?
+      options:
+      - id: respect
+        text: Speak kindly, and each follow their own community.
+        correct: true
+        feedback: Yes. That is calm and fair.
+      - id: argue
+        text: Argue until one friend gives in.
+        feedback: An argument does not move the moon. Kindness matters here.
+      - id: quit
+        text: Stop using months at all.
+        feedback: The months still help. The difference is only about the start day.
+recall:
+- id: is-g04.u3.l10.r1
+  q: What are new moons, according to the verse you read?
+  a: Fixed seasons for people and for the pilgrimage.
+- id: is-g04.u3.l10.r2
+  q: Why might two communities start a month on different days?
+  a: Some look for the crescent and some calculate it.
+paper:
+  title: A two-box card
+  text: Draw a thin crescent at the top of a page. Draw two boxes under it. Write one use of new moons in each box.

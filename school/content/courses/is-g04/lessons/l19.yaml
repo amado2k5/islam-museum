@@ -1,0 +1,181 @@
+id: is-g04.u5.l19
+unit: is-g04.u5
+number: 19
+slug: the-gift-before-prayer
+title: A gift before the prayer
+question: What is the gift before the Eid prayer?
+outcome:
+  id: is-g04.u5.o3
+  can: say what the gift is, who it can help and when it is given
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: measure
+  term: measure
+  plain: a set amount of something, such as food
+- id: barley
+  term: barley
+  plain: a grain that people cook and eat
+- id: zakat-fitr
+  term: Zakat al-Fitr
+  plain: the name many Muslims give to this gift of food
+sources:
+- h:bukhari-1503
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ramadan is almost over. A family wants to give a gift of food for Eid. One person says they will give it next week. Another says they should give it sooner. Who has the right time?
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: When do you think this gift is meant to be given?
+    options:
+    - id: before
+      text: Before people go out to the Eid prayer.
+      correct: true
+      feedback: You will test this with the report now.
+    - id: after
+      text: After the Eid meal is finished.
+      feedback: Read the report and check which side of the prayer it gives.
+    - id: later
+      text: In the middle of the next month.
+      feedback: The gift belongs to the end of Ramadan. Read on to see.
+    unsure: The gift is for the end of Ramadan. Think about which morning follows.
+    hint: Think about whether the gift helps with the festival day itself.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-1503
+    teach: A report in Sahih al-Bukhari (number 1503), narrated by Abdullah ibn Umar, is about food. It tells of a gift for the end of Ramadan. Prophet Muhammad set it as a measure of dates or barley. He said to give it before people go out to the Eid prayer.
+    applies: The report gives the food and the time. It does not say who receives it.
+  - type: gloss
+    term: zakat-fitr
+  - type: gloss
+    term: measure
+  - type: gloss
+    term: barley
+  - type: text
+    text: Many Muslims give this gift so that people in need have food for Eid. Giving it before the prayer lets it arrive in time for the day. The report names two foods, dates and barley. Families give it in different ways. A parent or trusted adult can tell how theirs does it.
+  - type: example
+    title: A worked example
+    setup: A pretend family wants to give food before Eid. When should it be handed on?
+    moves:
+    - label: Find the time
+      text: The report says before people go out to the prayer.
+    - label: Think why
+      text: Food given in time can be used on Eid day.
+    - label: Answer
+      text: Hand it on before the prayer, not the week after.
+- id: try
+  title: Choose with a reason
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u5-gift
+    caption: The end of Ramadan, the gift and the Eid prayer, in time order.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Which family gives the gift at the right time?
+    options:
+    - id: night
+      text: The family that gives it on the night before Eid.
+      correct: true
+      feedback: Yes. That is before people go out to the prayer.
+    - id: noon
+      text: The family that gives it after lunch on Eid.
+      feedback: By lunch, the prayer is over. The report says before people go out.
+    - id: month
+      text: The family that gives it a month later.
+      feedback: A month later is far past the end of Ramadan.
+    unsure: Look at where the prayer sits on the drawing.
+    hint: Which answer comes before the prayer on the line?
+    reason:
+      prompt: Which reason card fits?
+      options:
+      - id: report
+        text: The report says to give it before the Eid prayer.
+        correct: true
+        feedback: Yes. The time comes from the report.
+      - id: easy
+        text: Night time is easier for everyone.
+        feedback: It may be easy, but the reason here is the time in the report.
+      - id: big
+        text: A gift given at night feels bigger.
+        feedback: The size of the gift does not change with the hour.
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Who could this food help on Eid? Sort the cards.
+    categories:
+    - id: 'yes'
+      label: Could be helped
+    - id: 'no'
+      label: Not the point of this gift
+    items:
+    - id: s1
+      text: A home with little food for the day.
+      category: 'yes'
+      feedback: Food can make Eid a better day for them.
+    - id: s2
+      text: A shop that already has full shelves.
+      category: 'no'
+      feedback: A full shop does not need a gift of food.
+    - id: s3
+      text: A neighbour who cannot afford a festival meal.
+      category: 'yes'
+      feedback: The gift can help them share in the day.
+    hint: Ask who has too little food.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A class plans a pretend food gift for Eid. Which plan follows the report best?
+    options:
+    - id: early
+      text: Collect dates and hand them out before the prayer.
+      correct: true
+      feedback: Yes. It is food, and it is given in time.
+    - id: late
+      text: Collect dates and hand them out the week after Eid.
+      feedback: The food is kind, but the time is wrong for this gift.
+    - id: toy
+      text: Hand out toys on the morning of Eid.
+      feedback: Toys may be kind, but this report names food.
+    unsure: 'Check two things: what is given, and when.'
+    hint: Think about food and about the prayer.
+    retry:
+      prompt: 'Another plan: give barley on the morning after the Eid prayer. What should change?'
+      options:
+      - id: time
+        text: Give it before people go out to the prayer.
+        correct: true
+        feedback: Yes. The food fits. Only the time needs to move.
+      - id: food
+        text: Change the barley to a toy.
+        feedback: Barley is a food the report names. Look at the time.
+      - id: nothing
+        text: Nothing needs to change.
+        feedback: The report gives a time before the prayer. This plan is after it.
+recall:
+- id: is-g04.u5.l19.r1
+  q: What food did the report name for this gift?
+  a: A measure of dates or barley.
+- id: is-g04.u5.l19.r2
+  q: When is the gift to be given?
+  a: Before people go out to the Eid prayer.
+paper:
+  title: A gift box
+  text: 'Draw a small box on paper. Draw dates or barley inside it. Write on the lid: before the Eid prayer.'

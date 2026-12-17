@@ -1,0 +1,170 @@
+id: is-g04.u3.l11
+unit: is-g04.u3
+number: 11
+slug: twelve-months
+title: The ring of twelve months
+question: What are the twelve months?
+outcome:
+  id: is-g04.u3.o3
+  can: put month names of the lunar year in order on a ring
+minutes: 11
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: lunar-year
+  term: lunar year
+  plain: a year of twelve months that follow the moon
+- id: ring
+  term: ring
+  plain: a circle that goes round and starts again
+sources:
+- q:10:5
+steps:
+- id: open
+  title: What comes after?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor has a paper ring with month names. Ramadan is on it. She wonders where it sits and what follows it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: After the last month of a year, what do you think happens?
+    options:
+    - id: again
+      text: The first month comes round again.
+      correct: true
+      feedback: Yes, that is what a ring shows. Let us see the names.
+    - id: stop
+      text: Time stops until someone starts it.
+      feedback: Time does not stop. A new year begins.
+    - id: new
+      text: A brand new month name is made each year.
+      feedback: The same names come round each year.
+    unsure: Think of the days of a week. What happens after the last day?
+    hint: Think about a circle.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:10:5
+    teach: This verse says the moon has measured stages. So people may know the number of years and the reckoning.
+    applies: It does not list month names. The names below are the ones used in the Islamic calendar.
+  - type: text
+    text: 'A *lunar year* has twelve months. In order they are: Muharram, Safar, Rabi al-Awwal, Rabi al-Thani, Jumada al-Ula and Jumada al-Akhirah. Then come Rajab, Shaban, Ramadan, Shawwal, Dhul-Qadah and Dhul-Hijjah.'
+  - type: gloss
+    term: lunar-year
+  - type: figure
+    asset: is-g04-u3-month-ring
+    caption: Twelve months in a ring. After 12 comes 1 again.
+  - type: gloss
+    term: ring
+  - type: text
+    text: Ramadan is the ninth month. The pilgrimage called Hajj is in Dhul-Hijjah, the twelfth.
+  - type: text
+    text: 'Say the names slowly, a few at a time. Start with Muharram and Safar. Then come the two months called Rabi. After them come the two months called Jumada.
+
+
+      The next four are Rajab, Shaban, Ramadan and Shawwal. The last two are Dhul-Qadah and Dhul-Hijjah.
+
+
+      You do not need to know them all today. A ring helps because you can find a name, then step forward or back. Stepping forward moves you to the next month. Stepping back shows the month before.
+
+
+      When you reach the end of the ring, keep going. A new year begins with Muharram.'
+  - type: example
+    title: A worked example
+    setup: Where does Shawwal go?
+    moves:
+    - label: Find Ramadan
+      text: Ramadan is month 9.
+    - label: Step on once
+      text: The next place on the ring is 10.
+    - label: Answer
+      text: Shawwal comes straight after Ramadan.
+- id: try
+  title: Put them in order
+  minutes: 3
+  blocks:
+  - type: order
+    id: three
+    evidence: guided
+    prompt: Put these months in order, starting from the earliest on the ring.
+    items:
+    - id: sh
+      text: Shaban
+    - id: ra
+      text: Ramadan
+    - id: sw
+      text: Shawwal
+    - id: dq
+      text: Dhul-Qadah
+    orders:
+    - - sh
+      - ra
+      - sw
+      - dq
+    why: Shaban is 8, Ramadan is 9, Shawwal is 10 and Dhul-Qadah is 11.
+    hint: Find each name on the ring and read its number.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Why is a ring a good picture for the months?
+    options:
+    - id: round
+      text: After the twelfth month, the first one comes again.
+      correct: true
+      feedback: Yes. The ring shows that the year starts over.
+    - id: round-moon
+      text: The names are all round words.
+      feedback: The shape of a word does not matter here.
+    - id: any
+      text: It lets the months come in any order.
+      feedback: The order stays the same every year.
+    unsure: What happens after Dhul-Hijjah?
+    hint: Follow the ring past number 12.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: after
+    evidence: independent
+    prompt: Which month comes straight after Dhul-Hijjah?
+    options:
+    - id: muh
+      text: Muharram
+      correct: true
+      feedback: Yes. It is month 1, so the ring starts again.
+    - id: saf
+      text: Safar
+      feedback: Safar is month 2. One month comes before it.
+    - id: dhq
+      text: Dhul-Qadah
+      feedback: Dhul-Qadah is month 11. It comes before Dhul-Hijjah.
+    unsure: Dhul-Hijjah is number 12. Which number follows on a ring?
+    hint: Go past 12 to the start.
+    retry:
+      prompt: Which month comes straight before Ramadan?
+      options:
+      - id: shaban
+        text: Shaban
+        correct: true
+        feedback: Yes. Shaban is month 8 and Ramadan is month 9.
+      - id: shawwal
+        text: Shawwal
+        feedback: Shawwal is month 10. It comes after Ramadan.
+      - id: rajab
+        text: Rajab
+        feedback: Rajab is month 7. One month lies between it and Ramadan.
+recall:
+- id: is-g04.u3.l11.r1
+  q: How many months are in the lunar year, and which comes first?
+  a: Twelve. Muharram comes first.
+- id: is-g04.u3.l11.r2
+  q: Which month is the ninth?
+  a: Ramadan.
+paper:
+  title: My month ring
+  text: Draw a big circle. Write the twelve month names round it, numbered 1 to 12. Look at the ring picture to check.

@@ -1,0 +1,177 @@
+id: is-g04.u6.l21
+unit: is-g04.u6
+number: 21
+slug: who-goes-on-hajj
+title: Who goes on Hajj?
+question: Who is called to Hajj?
+outcome:
+  id: is-g04.u6.o1
+  can: sort who is asked to make Hajj, using the words about finding a way
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: hajj
+  term: Hajj
+  plain: a special journey of worship to Makkah
+- id: pilgrim
+  term: pilgrim
+  plain: a person who travels on a journey of worship
+- id: way
+  term: find a way
+  plain: to be able to make the journey
+sources:
+- q:3:97
+- q:22:27
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A story: two neighbours talk about Hajj. One says everyone must go every year. The other says it is for people who can make the journey. Which sounds right?'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you guess the Qur'an says?
+    options:
+    - id: able
+      text: It is for those who can find a way.
+      correct: true
+      feedback: You will check this in the verse.
+    - id: all
+      text: Everyone must go each year.
+      feedback: That is a big claim. Read the verse and look for a limit.
+    - id: few
+      text: Only teachers may go.
+      feedback: Read the verse and see whom it speaks of.
+    unsure: Think about people who are far away or not well.
+    hint: Look for words that say who can go.
+- id: read
+  title: Read the verses
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:3:97
+    teach: This verse speaks of a place where Ibrahim stood to pray. The meaning writes his name as Abraham. It says pilgrimage to the House is a duty to Allah. The duty is for people who can find a way there.
+    applies: The words about finding a way show that Hajj is for those who can.
+  - type: source
+    ref: q:22:27
+    teach: This verse speaks of announcing the pilgrimage to people. It says they will come, on foot and on lean camels, from deep valleys and far places.
+    applies: It shows that people travel from far to make this journey.
+  - type: gloss
+    term: hajj
+  - type: gloss
+    term: pilgrim
+  - type: gloss
+    term: way
+  - type: text
+    text: Finding a way can depend on health, money and a safe road. The verse does not ask everyone to go. It speaks of people who can. Many Muslims go once in their life if they are able. Some cannot go, and that is all right.
+  - type: example
+    title: A worked example
+    setup: A pretend woman wants to go. She cannot walk far and has no money for travel.
+    moves:
+    - label: Ask the question
+      text: Can she find a way now?
+    - label: Look at the clues
+      text: She lacks the money and the strength.
+    - label: Answer
+      text: For now she cannot find a way.
+- id: try
+  title: Sort the cards
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u6-who
+    caption: 'A question card: can this person find a way?'
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Can this pretend person find a way now?
+    categories:
+    - id: can
+      label: Can find a way
+    - id: not
+      label: Cannot yet
+    items:
+    - id: s1
+      text: A man who is well, has money and a safe road.
+      category: can
+      feedback: He has what he needs for the journey.
+    - id: s2
+      text: A woman who is too ill to travel.
+      category: not
+      feedback: Illness can stop the journey.
+    - id: s3
+      text: A boy whose family has no money for travel.
+      category: not
+      feedback: Without money for the road, there is no way yet.
+    - id: s4
+      text: A traveller who is strong and has saved for the trip.
+      category: can
+      feedback: Strength and savings help make a way.
+    hint: Look for health, money and a safe way.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Why is a person who cannot find a way not asked to go?
+    options:
+    - id: verse
+      text: The verse speaks of those who can find a way.
+      correct: true
+      feedback: Yes. The reason is in the words of the verse.
+    - id: tired
+      text: Journeys always make people tired.
+      feedback: Tiredness is not the reason the verse gives.
+    - id: far
+      text: Only people who live nearby should go.
+      feedback: The second verse says people come from far places.
+    unsure: Look back at the first verse.
+    hint: Which words tell who the duty is for?
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A pupil writes: Everyone must go on Hajj every year. Which fix is best?'
+    options:
+    - id: able
+      text: Say that Hajj is for those who can find a way.
+      correct: true
+      feedback: Yes. That matches the verse.
+    - id: never
+      text: Say that nobody needs to go.
+      feedback: The verse does speak of a duty for those who can.
+    - id: rich
+      text: Say that only rich people may go.
+      feedback: Money is one part. The verse speaks of finding a way, not of being rich.
+    unsure: What does the verse say about who?
+    hint: Find the words about finding a way.
+    retry:
+      prompt: 'A second pupil writes: Only people near Makkah can go. What would you change?'
+      options:
+      - id: far
+        text: Say that people also come from far places.
+        correct: true
+        feedback: Yes. The verse in the second reading says so.
+      - id: keep
+        text: Keep it, because travel is hard.
+        feedback: Travel can be hard, but people still come from far.
+      - id: all
+        text: Say that everyone must come, near or far.
+        feedback: It is for those who can find a way, wherever they live.
+recall:
+- id: is-g04.u6.l21.r1
+  q: Who is the duty of Hajj for, in the verse?
+  a: For people who can find a way there.
+- id: is-g04.u6.l21.r2
+  q: Name one thing that can affect finding a way.
+  a: Health, money or a safe road.
+paper:
+  title: Two circles
+  text: Draw two circles. Label one Can and the other Not yet. Draw a suitcase in one and a waiting chair in the other. Do not draw any people.

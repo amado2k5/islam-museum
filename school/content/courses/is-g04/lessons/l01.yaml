@@ -1,0 +1,120 @@
+id: is-g04.u1.l1
+unit: is-g04.u1
+number: 1
+slug: what-is-revelation
+title: A message that is sent
+question: What is revelation?
+outcome:
+  id: is-g04.u1.o1
+  can: tell what belongs to revelation apart from a person's own idea
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: revelation, term: revelation, plain: "what Allah sent to a prophet, as Muslims believe" }
+  - { id: quran, term: "Qur'an", plain: "the book Muslims believe Allah sent to Prophet Muhammad" }
+  - { id: prophet, term: prophet, plain: "a person Allah chose to bring a message to people" }
+sources: ["q:17:106", "q:2:2"]
+steps:
+  - id: open
+    title: Two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami has two cards. One says, "I think blue is the best colour." The other says, "This is a verse from the Qur'an."
+
+          He wants to know how the two cards are different.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Muslims believe Allah sent books. Which card is about something sent by Allah?
+        options:
+          - { id: verse, text: "The card with a verse from the Qur'an.", correct: true, feedback: "Yes. Muslims believe the Qur'an was sent by Allah." }
+          - { id: colour, text: "The card about the best colour.", feedback: "That card starts with I think. It is Sami's own idea." }
+          - { id: both, text: "Both cards, because both are written down.", feedback: "Writing something down does not change where it came from. Look at who each one comes from." }
+        unsure: "Ask of each card: did a person think of this, or do Muslims believe Allah sent it?"
+        hint: "Find the words I think on one card."
+  - id: read
+    title: Read about revelation
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Muslims believe Allah sent messages to prophets. This is called *revelation*. A prophet did not make up the message. He received it and passed it on.
+      - type: gloss
+        term: revelation
+      - type: gloss
+        term: prophet
+      - type: source
+        ref: "q:17:106"
+        teach_heading: What this verse tells
+        teach: |
+          This verse calls the book a Qur'an. It says Allah divided it into parts. It was to be recited to people at times, a little at a time. Allah says He sent it down by revelation.
+        applies: |
+          So the verse itself speaks of the Qur'an as something sent. It was not someone's own idea.
+      - type: gloss
+        term: quran
+      - type: figure
+        asset: is-g04-u1-two-arrows
+  - id: example
+    title: Try it with a guide
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:2:2"
+        teach: |
+          This verse says there is no doubt in this book. It is a guide for people who take care to keep away from wrong.
+        applies: |
+          We use it to see that Muslims receive the book as guidance, not as one person's opinion.
+      - type: example
+        title: A worked example
+        setup: "A friend says, I think every house should have a garden. Is this revelation?"
+        moves:
+          - { label: Look for the source, text: "It begins with I think. It comes from the friend." }
+          - { label: Decide, text: "It is a person's own idea. It may be a fine idea, but it is not revelation." }
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Put each sentence in the right box.
+        categories:
+          - { id: sent, label: "About revelation" }
+          - { id: own, label: "A person's own idea" }
+        items:
+          - { id: i1, text: "Muslims believe Allah sent the Qur'an to Prophet Muhammad.", category: sent, feedback: "This is about what Muslims believe Allah sent." }
+          - { id: i2, text: "I like reading in the morning.", category: own, feedback: "This is what one person likes." }
+          - { id: i3, text: "A verse says the book is guidance.", category: sent, feedback: "This comes from the Qur'an, at verse 2:2." }
+          - { id: i4, text: "My favourite season is spring.", category: own, feedback: "This is a choice a person made." }
+        hint: "Ask where each sentence comes from."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Lina writes a poem about rain. Is her poem revelation?
+        options:
+          - { id: "no", text: "No. It is Lina's own work.", correct: true, feedback: "Yes. A lovely poem can still be a person's own idea." }
+          - { id: "yes", text: "Yes, because the poem is about something Allah made.", feedback: "Writing about rain does not make words revelation. Lina made the words." }
+          - { id: book, text: "Yes, if she writes it neatly in a book.", feedback: "A neat book does not change who made the words." }
+        reason:
+          prompt: Why is it so?
+          options:
+            - { id: maker, text: "Lina thought of the words herself.", correct: true, feedback: "Right. Where the words come from decides it." }
+            - { id: short, text: "A poem is too short.", feedback: "Length does not decide it. Some verses are very short." }
+            - { id: rain, text: "Rain is not an important topic.", feedback: "The topic does not decide it. The source does." }
+        unsure: "Who thought of the words in the poem?"
+        hint: "Think about who made the words."
+        retry:
+          prompt: "A card says, I think we should eat at six. What is it?"
+          options:
+            - { id: own, text: "A person's own idea.", correct: true, feedback: "Yes. It starts with I think." }
+            - { id: rev, text: "Revelation, because it says should.", feedback: "People say should about many ideas. That does not make them revelation." }
+recall:
+  - { id: is-g04.u1.l1.r1, q: "What does revelation mean?", a: "What Allah sent to a prophet, as Muslims believe." }
+  - { id: is-g04.u1.l1.r2, q: "How can you tell a person's own idea apart from revelation?", a: "Ask where the words come from. An idea that a person made up is their own." }
+paper:
+  title: Two boxes
+  text: |
+    Draw two boxes on a sheet. Name one box Sent and the other My idea. Write one sentence in each. For Sent, write: Muslims believe Allah sent the Qur'an.

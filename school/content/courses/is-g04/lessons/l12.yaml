@@ -1,0 +1,167 @@
+id: is-g04.u3.l12
+unit: is-g04.u3
+number: 12
+slug: moon-year-sun-year
+title: Two kinds of year
+question: Why is the lunar year shorter?
+outcome:
+  id: is-g04.u3.o4
+  can: compare the moon year with the sun year and say why months move through the seasons
+minutes: 11
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: lunar
+  term: lunar
+  plain: to do with the moon
+- id: solar
+  term: solar
+  plain: to do with the sun
+- id: season
+  term: season
+  plain: a time of year, such as a cool time or a hot time
+sources:
+- q:10:5
+steps:
+- id: open
+  title: Same month, new weather
+  minutes: 2
+  blocks:
+  - type: story
+    text: Grandad says, "Ramadan came in warm days when I was small. Later it came in cool days." Hana is puzzled.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Ramadan come at a different time of the weather?
+    options:
+    - id: short
+      text: A year counted by the moon is shorter than a sun year.
+      correct: true
+      feedback: Good idea. Let us measure the two years.
+    - id: moved
+      text: Each family picks any month it likes for Ramadan.
+      feedback: The month's name and place in the ring stay the same.
+    - id: clock
+      text: Clocks run faster during Ramadan.
+      feedback: Clocks keep the same speed. Look at the length of a year.
+    unsure: Think of two rulers of different lengths.
+    hint: Are the two kinds of year the same length?
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:10:5
+    teach: This verse names both the sun and the moon. It says the moon has measured stages. So people may know the number of years and the reckoning.
+    applies: It does not give day counts. The numbers below are general facts about calendars.
+  - type: text
+    text: A *lunar* month is 29 or 30 days. Twelve of them make about 354 days.
+  - type: gloss
+    term: lunar
+  - type: text
+    text: A *solar* year is about 365 days. That is about 11 days more.
+  - type: gloss
+    term: solar
+  - type: gloss
+    term: season
+  - type: figure
+    asset: is-g04-u3-two-years
+    caption: Two years side by side. Not every year has exactly these numbers.
+  - type: text
+    text: So each lunar month begins about 11 days earlier in the sun year than before. Over many years it moves through all the seasons.
+  - type: text
+    text: 'Picture two runners going round the same track. One finishes a lap a little sooner each time. After many laps, they are far apart. The moon year and the sun year are like that.
+
+
+      This is why a month such as Ramadan can come in different weather at different times of life. Grandad was right, and nothing was mixed up.
+
+
+      The name of the month stays the same. Its place in the ring stays the same. Only the weather and the length of daylight around it change.'
+  - type: example
+    title: A worked example
+    setup: A lunar month begins on a certain day of the sun year.
+    moves:
+    - label: One moon year later
+      text: About 354 days pass, and the month begins again.
+    - label: Compare
+      text: The sun year needs about 365 days to come round.
+    - label: Answer
+      text: So the month begins about 11 days earlier than before.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Which year is shorter, and about how much?
+    options:
+    - id: moon
+      text: The moon year, by about 11 days.
+      correct: true
+      feedback: Yes. 354 is about 11 less than 365.
+    - id: sun
+      text: The sun year, by about 11 days.
+      feedback: Look at the bars. The sun bar is longer.
+    - id: same
+      text: Neither one. They are the same length.
+      feedback: The two bars are not the same length.
+    unsure: Look at the two bars in the drawing.
+    hint: Which bar stops first?
+    reason:
+      prompt: Why does the moon year end sooner?
+      options:
+      - id: months
+        text: Its twelve months follow the moon and add up to fewer days.
+        correct: true
+        feedback: Yes. Moon months of 29 or 30 days make about 354.
+      - id: fewer
+        text: It has only eleven months.
+        feedback: Both kinds here have twelve months. The days add up differently.
+      - id: skip
+        text: People skip the days when clouds hide the moon.
+        feedback: Clouds do not remove days. The months themselves are shorter.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: drift
+    evidence: independent
+    prompt: A month of the moon year starts in cool weather now. After many years, what can happen?
+    options:
+    - id: move
+      text: It can start in other seasons, including warm ones.
+      correct: true
+      feedback: Yes. It moves earlier by about 11 days each sun year.
+    - id: stay
+      text: It will always start in cool weather.
+      feedback: It begins earlier each year, so the weather around it changes.
+    - id: gone
+      text: It will drop off the ring.
+      feedback: All twelve months stay on the ring.
+    unsure: Think about 11 days, again and again.
+    hint: Small moves add up.
+    retry:
+      prompt: Omar's cousin says, "Dhul-Hijjah always comes in summer." What is the best reply?
+      options:
+      - id: 'no'
+        text: No. It moves through the seasons over the years.
+        correct: true
+        feedback: Yes. The moon year is shorter than the sun year.
+      - id: 'yes'
+        text: Yes, because month 12 is always a summer month.
+        feedback: Month numbers on the moon ring do not fix the weather.
+      - id: half
+        text: It moves only if someone decides to move it.
+        feedback: No one needs to move it. The shorter year does that.
+recall:
+- id: is-g04.u3.l12.r1
+  q: About how many days are in a lunar year and in a solar year?
+  a: About 354 in a lunar year and about 365 in a solar year.
+- id: is-g04.u3.l12.r2
+  q: Why do the lunar months move through the seasons?
+  a: The lunar year is about 11 days shorter than the sun year.
+paper:
+  title: Two paper strips
+  text: Cut or tear two strips of paper. Make one a little shorter. Label them moon year, about 354, and sun year, about 365.

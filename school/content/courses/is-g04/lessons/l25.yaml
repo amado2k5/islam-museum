@@ -1,0 +1,182 @@
+id: is-g04.u7.l25
+unit: is-g04.u7
+number: 25
+slug: what-is-a-trust
+title: What is a trust?
+question: What is a trust?
+outcome:
+  id: is-g04.u7.o1
+  can: tell something held in trust from something of your own
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: trust
+  term: trust
+  plain: something left in your care, which you must look after
+- id: owner
+  term: owner
+  plain: the person something belongs to
+- id: deposit
+  term: deposit
+  plain: a thing left with someone to keep safe and give back
+sources:
+- q:4:58
+steps:
+- id: open
+  title: The red notebook
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Sami is moving seats. His friend Nur asks him to keep her red notebook until lunch.
+
+      Sami likes the notebook. It has many empty pages.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the notebook while Sami is holding it?
+    options:
+    - id: trust
+      text: Nur's notebook, left in Sami's care.
+      correct: true
+      feedback: Yes. It is in his hands, but it still belongs to Nur.
+    - id: gift
+      text: Sami's notebook, because he is holding it now.
+      feedback: Holding a thing is not owning it. Nur asked him to keep it, not to have it.
+    - id: free
+      text: Nobody's notebook, until lunch comes.
+      feedback: It did not stop being Nur's. She only asked for help with it.
+    unsure: Ask who it belonged to before Nur handed it over.
+    hint: Listen to the word keep. What did Nur ask for?
+- id: read
+  title: Read the verse
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:4:58
+    teach_heading: What this can teach us
+    teach: This verse says Allah commands people to give deposits back to their owners. It also says to judge justly between people.
+    applies: We use the first part here. What is left with you goes back to the one it belongs to.
+  - type: gloss
+    term: deposit
+  - type: gloss
+    term: owner
+  - type: gloss
+    term: trust
+  - type: text
+    text: A *trust* can be a book, a task or a promise. It can also be a secret that is safe to keep. It is not only money.
+  - type: figure
+    asset: is-g04-u7-trust-shelf
+  - type: text
+    text: Something lent to you is still the owner's. A job you agreed to do is waiting to be done. A safe secret is waiting to be kept. In each case, somebody is counting on you.
+- id: try
+  title: Which shelf?
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: A cousin lends Lina a game for one week.
+    moves:
+    - label: Whose is it?
+      text: It belongs to the cousin, so the cousin is the owner.
+    - label: What is it?
+      text: It is a trust while Lina has it.
+    - label: What is owed?
+      text: Lina looks after it and gives it back.
+  - type: sort
+    id: shelves
+    evidence: guided
+    prompt: Which things are held in trust, and which are your own?
+    categories:
+    - id: trust
+      label: Held in trust
+    - id: own
+      label: Your own
+    items:
+    - id: i1
+      text: A library book you borrowed.
+      category: trust
+      feedback: The library owns it. You have it for a while and give it back.
+    - id: i2
+      text: A picture you drew on your own paper.
+      category: own
+      feedback: It is yours. Nobody left it with you.
+    - id: i3
+      text: A ruler a classmate lent you.
+      category: trust
+      feedback: It goes back to your classmate.
+    - id: i4
+      text: A pair of socks that belongs to you.
+      category: own
+      feedback: These are yours. You are still careful, but nobody is waiting for them.
+    - id: i5
+      text: A message an aunt asked you to pass to a neighbour.
+      category: trust
+      feedback: The message was left with you to carry. It is a task in your care.
+    hint: 'Ask of each one: is somebody else counting on getting it back or getting it done?'
+  - type: safety
+    title: Secrets
+    text: A trusted adult should hear any secret that is unsafe. That includes a secret that could hurt someone. Never keep it, even if you promised.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Now try a new case. Ask two questions. Who does it belong to? What were you asked to do with it?
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Omar finds his sister's pencil case in his bag. She lent it yesterday. What is best?
+    options:
+    - id: back
+      text: Give it back to her and say thank you.
+      correct: true
+      feedback: Yes. The case is hers, and it goes back to its owner.
+    - id: keep
+      text: Keep it, because she has not asked for it yet.
+      feedback: A trust does not end because the owner is quiet. It is still hers.
+    - id: give
+      text: Give it to a friend who has no pencil case.
+      feedback: Being kind is good, but the case is not Omar's to give away.
+    unsure: Whose case is it?
+    hint: Start with the owner.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: owner
+        text: It belongs to his sister, and she left it in his care.
+        correct: true
+        feedback: Yes. That is what makes it a trust.
+      - id: small
+        text: A pencil case is small, so it does not matter much.
+        feedback: Small things can be trusts too. Size does not change who owns it.
+      - id: bag
+        text: It is in his bag, so it is his now.
+        feedback: Where a thing is does not say who owns it.
+    retry:
+      prompt: A neighbour asks Hana to hold a parcel until four o'clock. Hana is curious. What should she do?
+      options:
+      - id: hold
+        text: Keep it closed and hand it to the neighbour.
+        correct: true
+        feedback: Yes. The parcel is the neighbour's, left in her care.
+      - id: open
+        text: Open it carefully and then tape it shut again.
+        feedback: Looking inside was not part of what she was asked to do.
+      - id: leave
+        text: Leave it outside so she does not have to mind it.
+        feedback: Then nobody is looking after it. She agreed to hold it.
+recall:
+- id: is-g04.u7.l25.r1
+  q: What is a trust?
+  a: Something left in your care, which you must look after and give back or finish.
+- id: is-g04.u7.l25.r2
+  q: Name a trust that is not money.
+  a: A borrowed book, a job you agreed to do, a promise, or a safe secret.
+paper:
+  title: Without a screen
+  text: Draw two shelves on paper. Label them Held in trust and My own. Draw two things on each shelf. No money or printer is needed.

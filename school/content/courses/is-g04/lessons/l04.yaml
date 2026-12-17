@@ -1,0 +1,115 @@
+id: is-g04.u1.l4
+unit: is-g04.u1
+number: 4
+slug: comfort-at-home
+title: Comfort at home
+question: Who comforted him when he came home?
+outcome:
+  id: is-g04.u1.o4
+  can: say the two things Khadijah did, from the report
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: comfort, term: comfort, plain: "to help someone feel calm and cared for" }
+  - { id: remind, term: remind, plain: "to help someone think of something again" }
+  - { id: report, term: report, plain: "words passed down about what Prophet Muhammad said or did" }
+sources: ["h:bukhari-3-g04"]
+steps:
+  - id: open
+    title: Going home
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Prophet Muhammad had heard the first words in the cave of Hira. Then he went home. Someone there was ready to help him.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who do you think comforted him at home?
+        options:
+          - { id: khadijah, text: "Khadijah.", correct: true, feedback: "Yes. The report names Khadijah." }
+          - { id: trader, text: "A trader in the market.", feedback: "He went home, not to the market." }
+          - { id: nobody, text: "Nobody was there.", feedback: "The report says someone did comfort him." }
+        unsure: "Think about who is at home with him in the report."
+        hint: "Think about who was waiting at home."
+  - id: read
+    title: What the report says
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-3-g04"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, says that he went home to Khadijah. She comforted him. She also reminded him of the good he did for others.
+        applies: |
+          So Khadijah did two things. She comforted him, and she reminded him of his good deeds.
+      - type: gloss
+        term: comfort
+      - type: gloss
+        term: remind
+      - type: gloss
+        term: report
+      - type: text
+        text: |
+          Read the two things slowly. The first is comfort. Comfort helps a person feel calm and cared for.
+
+          The second is reminding. Khadijah reminded him of the good he did for others. To remind is to help someone think of something again.
+
+          These are two different kinds of help. One is about how a person feels now. The other looks back at good things already done.
+
+          A friend can do both. They can stay close and also remember something good about you.
+      - type: figure
+        asset: is-g04-u1-two-things
+  - id: try
+    title: Two things, two kinds of help
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Layla is worried before reading aloud. Her friend wants to help in two ways."
+        moves:
+          - { label: Comfort, text: "The friend says, I am here with you." }
+          - { label: Remind, text: "The friend says, you read well yesterday, and you practised." }
+      - type: choice
+        id: two
+        evidence: guided
+        prompt: Which answer gives both things Khadijah did?
+        options:
+          - { id: both, text: "She comforted him and reminded him of the good he did.", correct: true, feedback: "Yes. These are the two things in the report." }
+          - { id: one, text: "She comforted him and asked him to stay away from people.", feedback: "Only the first part is in the report. Check the second." }
+          - { id: other, text: "She told him a story and made a meal.", feedback: "The report does not say this. Keep to what it says." }
+        unsure: "Look for the two doing words in the report."
+        hint: "One is about feeling calm. One is about remembering."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Adam is sad because his tower fell. Which words remind him of something good?
+        options:
+          - { id: good, text: "You helped your friend build theirs. You are a kind builder.", correct: true, feedback: "Yes. These words bring back something good that Adam did." }
+          - { id: calm, text: "I am sorry. I will sit with you.", feedback: "This comforts him, but it does not remind him of anything good." }
+          - { id: blame, text: "You should have built it lower.", feedback: "This points to a mistake. It does not remind him of good." }
+        reason:
+          prompt: Why does this remind him?
+          options:
+            - { id: past, text: "It brings back a good thing he already did.", correct: true, feedback: "Right. Reminding helps someone think of something again." }
+            - { id: loud, text: "It uses the most words.", feedback: "Many words do not make a reminder." }
+            - { id: new, text: "It tells him something new about towers.", feedback: "A reminder is about something he already knows." }
+        unsure: "Which words speak about something Adam has already done?"
+        hint: "A reminder looks back."
+        retry:
+          prompt: "Maya is nervous about a match. Which words comfort her?"
+          options:
+            - { id: with, text: "I am here with you. Take a slow breath.", correct: true, feedback: "Yes. These words help her feel calm and cared for." }
+            - { id: hurry, text: "Hurry up, or you will lose your turn.", feedback: "This makes things feel rushed. It does not calm her." }
+recall:
+  - { id: is-g04.u1.l4.r1, q: "What two things did Khadijah do?", a: "She comforted him and reminded him of the good he did for others." }
+  - { id: is-g04.u1.l4.r2, q: "Where did Prophet Muhammad go after the cave?", a: "Home to Khadijah." }
+paper:
+  title: A kind card
+  text: |
+    Fold a sheet into a card. On one side, write words that comfort a made-up friend. On the other side, write words that remind them of something good.

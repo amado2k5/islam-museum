@@ -1,0 +1,121 @@
+id: is-g04.u2.l5
+unit: is-g04.u2
+number: 5
+slug: a-guide
+title: A guide for the way
+question: Why is the Qur'an called a guide?
+outcome:
+  id: is-g04.u2.o1
+  can: match the idea of a guide to a signpost and to the verse
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: guide, term: guide, plain: "something or someone that shows the right way" }
+  - { id: signpost, term: signpost, plain: "a post with arrows that shows which way to go" }
+  - { id: doubt, term: doubt, plain: "not being sure" }
+sources: ["q:2:2"]
+steps:
+  - id: open
+    title: Two paths
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zara walks in a park. The path splits in two. A signpost says Pond this way. Now she knows which path to take.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What did the signpost do for Zara?
+        options:
+          - { id: show, text: "It showed her the way.", correct: true, feedback: "Yes. It helped her choose a path." }
+          - { id: walk, text: "It walked the path for her.", feedback: "A signpost stays still. Zara does the walking." }
+          - { id: stop, text: "It stopped her from walking.", feedback: "It helped her go on. It did not stop her." }
+        unsure: "What did Zara know after she saw the sign?"
+        hint: "Think about what changed for Zara."
+  - id: read
+    title: The verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:2:2"
+        teach_heading: What this verse tells
+        teach: |
+          This verse says there is no doubt in this book. It is a guidance for people who take care to keep away from wrong.
+        applies: |
+          Muslims call the Qur'an a guide. The verse is one reason why.
+      - type: gloss
+        term: guide
+      - type: gloss
+        term: doubt
+      - type: text
+        text: |
+          A *signpost* shows a path. The Qur'an shows Muslims how to live well. People still choose to follow it.
+      - type: gloss
+        term: signpost
+      - type: text
+        text: |
+          Think of the signpost again. It does not walk for you. It shows a way, and you choose to walk.
+
+          A guide helps a person who wants to go the right way. The verse speaks of people who keep away from wrong.
+
+          A guide can help with choices too. It can help a person know what is good to do.
+
+          So a Muslim may turn to the Qur'an to learn how to live. A guide is useful when someone chooses to follow it.
+      - type: figure
+        asset: is-g04-u2-signpost
+  - id: try
+    title: Match the parts
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "How is a guidebook like a signpost?"
+        moves:
+          - { label: What they share, text: "Both help a person find the right way." }
+          - { label: Where it differs, text: "A signpost shows one turn. A book can teach many things." }
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Does each sentence show the way, or not?
+        categories:
+          - { id: guides, label: Guides }
+          - { id: not, label: Does not guide }
+        items:
+          - { id: i1, text: "A map sign that says Exit this way.", category: guides, feedback: "It shows where to go." }
+          - { id: i2, text: "A teacher showing how to tie a lace.", category: guides, feedback: "The teacher shows the way to do it." }
+          - { id: i3, text: "A blank card with no words or arrows.", category: not, feedback: "It shows nothing to follow." }
+          - { id: i4, text: "A painted stone that only looks pretty.", category: not, feedback: "It is nice to see, but shows no way." }
+        hint: "Ask: would this help someone know what to do?"
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Ben says the Qur'an is a guide because it has a nice cover. Which reason is better?
+        options:
+          - { id: way, text: "It shows Muslims the right way to live.", correct: true, feedback: "Yes. A guide shows the way, and the verse calls it guidance." }
+          - { id: heavy, text: "It is a book you can hold.", feedback: "Many books can be held. That does not make them guides." }
+          - { id: cover, text: "Ben is right, because a nice cover helps.", feedback: "A cover does not show anyone the way." }
+        reason:
+          prompt: Which clue supports your answer?
+          options:
+            - { id: verse, text: "Verse 2:2 calls the book guidance.", correct: true, feedback: "Right. You used the verse as your reason." }
+            - { id: old, text: "Old things are always guides.", feedback: "The verse does not say this." }
+            - { id: long, text: "Long books are always guides.", feedback: "Length does not make a guide." }
+        unsure: "What does a guide do for a person?"
+        hint: "Think of the signpost and what it does."
+        retry:
+          prompt: "Ria says a signpost is a guide because it is tall. What is the better reason?"
+          options:
+            - { id: arrow, text: "It shows which way to go.", correct: true, feedback: "Yes. Showing the way is what a guide does." }
+            - { id: tall, text: "She is right. Tall things guide.", feedback: "A tall wall shows no way." }
+recall:
+  - { id: is-g04.u2.l5.r1, q: "What does a guide do?", a: "It shows the right way." }
+  - { id: is-g04.u2.l5.r2, q: "What does verse 2:2 call the book?", a: "A guidance for people who keep away from wrong." }
+paper:
+  title: Draw a signpost
+  text: |
+    Draw a signpost with two arrows. On one arrow write Guide. On the other write one thing a guide helps a person do.

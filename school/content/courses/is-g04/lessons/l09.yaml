@@ -1,0 +1,163 @@
+id: is-g04.u3.l9
+unit: is-g04.u3
+number: 9
+slug: moon-shapes
+title: Shapes in the night sky
+question: What do the moon's shapes tell us?
+outcome:
+  id: is-g04.u3.o1
+  can: put drawn moon shapes in order and say what the moon helps us count
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: phase
+  term: phase
+  plain: one of the shapes the moon seems to have
+- id: crescent
+  term: crescent
+  plain: a thin, curved moon shape
+- id: reckoning
+  term: reckoning
+  plain: counting and working things out, such as time
+sources:
+- q:10:5
+steps:
+- id: open
+  title: Look up
+  minutes: 2
+  blocks:
+  - type: story
+    text: Salma looks out of her window on two nights, one week apart. On the first night the moon is a thin curve. On the second night it is half lit.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think is happening to the moon?
+    options:
+    - id: changing
+      text: The part we see lit is changing, night by night.
+      correct: true
+      feedback: Yes, that is a good start. Read on to see the order of the shapes.
+    - id: two
+      text: There are two different moons in the sky.
+      feedback: It is one moon. We see a different amount of it lit on different nights.
+    - id: broken
+      text: A piece of the moon broke off, then came back.
+      feedback: The moon stays whole. Only the lit part we see changes.
+    unsure: Think of the same ball under a lamp, seen from different sides.
+    hint: Is it a different moon, or a different look at one moon?
+- id: read
+  title: Read and see
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:10:5
+    teach: This verse says Allah made the sun a splendour and the moon a light. He measured stages for the moon. Through these, people can know the number of years and the reckoning.
+    applies: 'We use one idea: the moon''s stages help people count time.'
+  - type: gloss
+    term: reckoning
+  - type: text
+    text: Each shape we see is called a *phase*. A thin curve is called a *crescent*.
+  - type: gloss
+    term: phase
+  - type: gloss
+    term: crescent
+  - type: figure
+    asset: is-g04-u3-moon-shapes
+    caption: One round of moon shapes, as seen from many northern places. Elsewhere it may look turned.
+  - type: text
+    text: 'Look at the drawing from shape 1 to shape 4. The lit part grows each time. It starts as a thin curve and ends as a full circle.
+
+
+      Now look from shape 5 to shape 8. The lit part grows smaller. At the end, the moon is not seen for a short while. Then a thin curve appears again, and a new round begins.
+
+
+      You do not need to draw it every night. Just look when you can, with a grown-up if it is dark outside. A cloudy night is fine too. You can try again another evening.'
+  - type: example
+    title: A worked example
+    setup: Zaid sees a thin crescent. A few nights later the moon is half lit.
+    moves:
+    - label: Find the shape
+      text: A thin crescent is shape 1. Half lit is shape 2.
+    - label: Say what comes next
+      text: After shape 2 comes shape 3, more than half lit.
+    - label: Say what it helps with
+      text: The changing shapes help people count the days.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: The verse speaks of stages for the moon. What do the stages help people do?
+    options:
+    - id: count
+      text: Know the number of years and count time.
+      correct: true
+      feedback: 'Yes. The verse says this: the number of years and the reckoning.'
+    - id: weather
+      text: Know whether it will rain tomorrow.
+      feedback: The verse does not speak about rain. Look for the words about counting.
+    - id: sleep
+      text: Know exactly what hour to sleep.
+      feedback: The verse does not speak about bedtime. It speaks of years and reckoning.
+    unsure: Read the source note again. What can people know through the stages?
+    hint: Listen for a word about numbers.
+    reason:
+      prompt: Why is the moon useful for counting?
+      options:
+      - id: repeat
+        text: Its shapes change in a regular order that comes round again.
+        correct: true
+        feedback: Yes. A pattern that repeats can be counted.
+      - id: same
+        text: It looks exactly the same every night.
+        feedback: It does not look the same. A thing that never changes cannot mark days.
+      - id: pick
+        text: Each person can choose what shape it has.
+        feedback: No one chooses the shape. That is why many people can watch it.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: next
+    evidence: independent
+    prompt: Huda sees the full moon, shape 4. Which shape comes next in the order?
+    options:
+    - id: less
+      text: 'Shape 5: a little less than full.'
+      correct: true
+      feedback: Yes. After the full moon the lit part grows smaller.
+    - id: thin
+      text: 'Shape 1: a thin crescent.'
+      feedback: Shape 1 comes at the start of the round. Shape 5 comes straight after full.
+    - id: same
+      text: The full moon again the next night, for weeks.
+      feedback: The moon keeps changing. It does not stay full for weeks.
+    unsure: Find shape 4 in the drawing. Move one step on.
+    hint: The numbers show the order.
+    retry:
+      prompt: Musa sees shape 6, half lit and getting smaller. What comes next?
+      options:
+      - id: seven
+        text: 'Shape 7: a thin crescent.'
+        correct: true
+        feedback: Yes. The lit part is still shrinking.
+      - id: five
+        text: 'Shape 5: nearly full.'
+        feedback: Shape 5 came before shape 6. The order moves forward.
+      - id: four
+        text: 'Shape 4: full.'
+        feedback: Full came earlier in the round. After 6 comes 7.
+recall:
+- id: is-g04.u3.l9.r1
+  q: What do we call the shapes the moon seems to have?
+  a: Phases. A thin curve is called a crescent.
+- id: is-g04.u3.l9.r2
+  q: What does the verse say the moon's stages help people know?
+  a: The number of years and the reckoning.
+paper:
+  title: A moon strip
+  text: On paper, draw eight circles in a row. Shade them to copy the eight shapes. Write the numbers under them.

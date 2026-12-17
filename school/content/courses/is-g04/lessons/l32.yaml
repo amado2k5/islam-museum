@@ -1,0 +1,168 @@
+id: is-g04.u8.l32
+unit: is-g04.u8
+number: 32
+slug: explain-my-calendar
+title: Explain my calendar
+question: Can I explain my calendar to someone?
+outcome:
+  id: is-g04.u8.o4
+  can: give two linked reasons for two marks on a lunar calendar
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: linked
+  term: linked reasons
+  plain: two reasons that join to explain one thing
+- id: season
+  term: fixed season
+  plain: a set time that comes round
+- id: pilgrimage
+  term: pilgrimage
+  plain: a journey made to worship, such as Hajj
+sources:
+- q:2:189
+- q:2:185
+steps:
+- id: open
+  title: The question at the wall
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zaynab shows her wall calendar. Her friend points at Ramadan and asks, Why did you mark this?
+  - type: text
+    text: Zaynab wants her answer to be fair and clear. Her friend should be able to check it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help her answer well?
+    options:
+    - id: why
+      text: Say what the mark is, and give a reason from a source.
+      correct: true
+      feedback: Yes. A reason shows why the mark is there.
+    - id: pretty
+      text: Say the colour of the mark looks nice.
+      feedback: The colour does not explain why Ramadan is marked.
+    - id: guess
+      text: Say she just felt like adding it.
+      feedback: That gives no reason her friend can check.
+    unsure: What would you want to hear if you asked why?
+    hint: Think about an answer that can be checked.
+- id: read
+  title: Read two verses
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:2:189
+    teach_heading: What this can teach us
+    teach: This verse tells that new moons are fixed seasons for people and for the pilgrimage.
+    applies: So a new moon helps mark times, including the time of pilgrimage.
+  - type: source
+    ref: q:2:185
+    teach_heading: What this can teach us
+    teach: This verse says the Qur'an was revealed in the month of Ramadan, as guidance. It also speaks of fasting that month.
+    applies: So Ramadan is marked, and one reason is that the Qur'an came in it.
+  - type: gloss
+    term: linked
+  - type: gloss
+    term: season
+  - type: gloss
+    term: pilgrimage
+  - type: figure
+    asset: is-g04-u8-two-reasons
+  - type: text
+    text: A linked reason joins two ideas with a word such as so or because. One idea says what the source says. The other says what it means for your mark.
+- id: try
+  title: Join the reasons
+  minutes: 3
+  blocks:
+  - type: example
+    title: Two linked reasons
+    setup: Zaynab explains two marks.
+    moves:
+    - label: Ramadan
+      text: The Qur'an was revealed in it, so it is a month of fasting and guidance.
+    - label: Hajj
+      text: New moons mark times, so they help us find the pilgrimage month.
+  - type: text
+    text: Say your reason aloud in a calm voice. First name the mark. Then tell what the verse says. Then join them.
+  - type: choice
+    id: pair
+    evidence: guided
+    prompt: Which pair of reasons explains the Ramadan mark?
+    options:
+    - id: two
+      text: The Qur'an was revealed in it, and the verse speaks of fasting then.
+      correct: true
+      feedback: Yes. Both reasons come from the verse and join up.
+    - id: colour
+      text: It is painted green, and green is calm.
+      feedback: A colour is not a reason from a source.
+    - id: wrong
+      text: The verse says pilgrimage is in it, and that it has no new moon.
+      feedback: The verse does not say that. Ramadan has its own new moon.
+    unsure: Which pair comes from the verse about Ramadan?
+    hint: Check each part against what you read.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: If you do not know a reason, it is fine to say so. You can look again at your source.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A cousin points at the Hajj mark and asks why it is there. What is best?
+    options:
+    - id: moon
+      text: New moons mark set times, and the verse names the pilgrimage.
+      correct: true
+      feedback: Yes. The two reasons link to the mark.
+    - id: start
+      text: Every month starts with Hajj.
+      feedback: Only one month is marked for Hajj.
+    - id: memo
+      text: I wrote it, so it must be right.
+      feedback: That does not give a reason.
+    unsure: Which verse speaks of the pilgrimage?
+    hint: Think about new moons and times.
+    reason:
+      prompt: Why is this a good answer?
+      options:
+      - id: link
+        text: It joins the moon to the pilgrimage, using what the verse says.
+        correct: true
+        feedback: Yes. The reasons are linked.
+      - id: long
+        text: It is the longest answer.
+        feedback: A long answer is not always a linked one.
+      - id: nice
+        text: It sounds grown up.
+        feedback: Sounding grown up is not a reason.
+    retry:
+      prompt: A neighbour asks why Ramadan is marked. What is best?
+      options:
+      - id: quran
+        text: The Qur'an was revealed in it, and the verse speaks of fasting.
+        correct: true
+        feedback: Yes. Two linked reasons from the verse.
+      - id: pil
+        text: It is the pilgrimage month.
+        feedback: The pilgrimage mark is in another month.
+      - id: short
+        text: Because the word is short.
+        feedback: The length of a word is not a reason.
+recall:
+- id: is-g04.u8.l32.r1
+  q: What does Surah 2, verse 189, give the new moons for?
+  a: They are fixed seasons for people and for the pilgrimage.
+- id: is-g04.u8.l32.r2
+  q: Give one reason from Surah 2, verse 185, to mark Ramadan.
+  a: The Qur'an was revealed in that month.
+paper:
+  title: Without a screen
+  text: Draw two boxes on your calendar paper. In each, write one mark and two short reasons joined by the word so.

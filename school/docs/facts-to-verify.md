@@ -514,3 +514,13 @@ No person has checked any of these.
 3. The forms checked in Wiktionary only (Tangier, India, China, "he dictated").
 4. Ibn Battuta: the dates, the departure from Tangier, and the wording on China.
 
+
+## Grade 4, Islamic Studies (`is-g04`): facts no cited source gives word for word (16 December 2026)
+
+- The names, order and numbers of the twelve lunar months; a lunar month of 29 or 30 days, a year of about 354 days against about 365 for the sun, so months move about 11 days a year.
+- Eid al-Fitr on 1 Shawwal; Eid al-Adha on 10 Dhu al-Hijjah; the Hajj days of the 8th to 10th and after.
+- That communities may begin a month on different days (sighting or calculation).
+- Explanations the lessons add: what revelation, prophet, angel, Lord, worship mean; the angel of the first revelation known as Jibril; "light" as guidance (14:1); the "Reminder" of 15:9 as the Qur'an; revelation over years, then memorised, written and gathered.
+- "Zakat al-Fitr" helps people in need (report 1503 names no recipients).
+- Applying 4:58 (deposits) to promises, and 8:27 to telling early; the advice never to keep an unsafe secret.
+- The moon-shape order as seen from the north.

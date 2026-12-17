@@ -1,0 +1,163 @@
+id: is-g04.u4.l13
+unit: is-g04.u4
+number: 13
+slug: ramadan-begins
+title: Looking for the crescent
+question: When does Ramadan begin?
+outcome:
+  id: is-g04.u4.o1
+  can: say how a report tells people to begin Ramadan when the sky is clear or cloudy
+minutes: 11
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: ramadan
+  term: Ramadan
+  plain: the ninth month of the lunar year, a month of fasting
+- id: fast
+  term: fast
+  plain: to go without food and drink for a set time, as worship
+- id: sighting
+  term: sighting
+  plain: seeing the new crescent with your own eyes
+sources:
+- h:bukhari-1909
+steps:
+- id: open
+  title: A grey evening
+  minutes: 2
+  blocks:
+  - type: story
+    text: Maryam's family watches the sky for the new crescent. Thick clouds cover the west. No one can see a thing.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a person can do when the clouds hide the sky?
+    options:
+    - id: rule
+      text: Follow a set rule for counting the days.
+      correct: true
+      feedback: Good thought. Now see what a report says.
+    - id: guess
+      text: Each child guesses a day and begins then.
+      feedback: A guess for each child would give many different days.
+    - id: never
+      text: Skip Ramadan that year.
+      feedback: The month still comes. There is a way to go on.
+    unsure: Can a month be counted even if the moon is hidden?
+    hint: Think about counting days.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: text
+    text: A report in Sahih al-Bukhari (number 1909), narrated by Abu Hurayrah, is about this. It says to begin fasting when the new crescent of Ramadan is seen. It says to stop when the next crescent is seen. If clouds hide it, complete thirty days of the month before.
+  - type: gloss
+    term: ramadan
+  - type: gloss
+    term: fast
+  - type: source
+    ref: h:bukhari-1909
+    teach: This report ties the start of Ramadan to seeing the crescent. When clouds hide it, the month before is completed to thirty days.
+    applies: Many communities look for the crescent. Some use calculation. They may begin on different days.
+  - type: gloss
+    term: sighting
+  - type: figure
+    asset: is-g04-u4-crescent-path
+    caption: A teaching sketch of the report. Communities today may also use calculation.
+  - type: text
+    text: 'Remember that a crescent is a thin, curved moon. It can be very faint, low in the evening sky. That makes it hard to see, even on some clear evenings.
+
+
+      The report gives a plain plan. Look for the crescent. If it is seen, the new month begins. If clouds hide it, finish thirty days first. Then the new month starts.
+
+
+      Different communities may still begin on different days. This is because they may look, or calculate, in different ways. Be calm and kind about it. Many Muslims follow what their own community decides.'
+  - type: example
+    title: A worked example
+    setup: It is the end of Shaban and the sky is cloudy.
+    moves:
+    - label: Look
+      text: No crescent can be seen.
+    - label: Use the report
+      text: Complete thirty days of Shaban.
+    - label: Answer
+      text: Then Ramadan begins.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: The sky is cloudy. What does the report say to do?
+    options:
+    - id: thirty
+      text: Complete thirty days of the month before.
+      correct: true
+      feedback: Yes. Then Ramadan begins.
+    - id: start
+      text: Start Ramadan at once, because clouds came.
+      feedback: Clouds do not show that the new month has begun.
+    - id: wait
+      text: Wait until a clear sky, however long it takes.
+      feedback: The report gives a number so that nobody waits without end.
+    unsure: Follow the cloud path in the drawing.
+    hint: The report gives a number.
+    reason:
+      prompt: Why does the number thirty help?
+      options:
+      - id: clear
+        text: It gives a clear next step when the moon cannot be seen.
+        correct: true
+        feedback: Yes. People can act without guessing.
+      - id: moon
+        text: It makes the clouds go away sooner.
+        feedback: A number cannot move clouds.
+      - id: pick
+        text: It lets each person choose any day.
+        feedback: 'It does the opposite: it gives one way to count.'
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: clear
+    evidence: independent
+    prompt: On another year the sky is clear and the new crescent is seen. What does the report point to?
+    options:
+    - id: begin
+      text: Ramadan begins.
+      correct: true
+      feedback: Yes. The crescent has been seen.
+    - id: thirty
+      text: Still complete thirty days first.
+      feedback: Thirty days is for when clouds hide the crescent.
+    - id: end
+      text: Ramadan has ended.
+      feedback: This is the crescent of Ramadan, so the month starts.
+    unsure: Was the crescent hidden or seen this time?
+    hint: Follow the yes path.
+    retry:
+      prompt: Ramadan is near its end. Clouds hide the next crescent. What is the best idea from the report?
+      options:
+      - id: finish
+        text: Complete thirty days of Ramadan.
+        correct: true
+        feedback: Yes. Then the next month begins.
+      - id: stop
+        text: Stop fasting at once because of the clouds.
+        feedback: The report ties stopping to the crescent or a full count.
+      - id: forever
+        text: Keep the month going without end.
+        feedback: A count of thirty gives the month an end.
+recall:
+- id: is-g04.u4.l13.r1
+  q: What does the report say to do when clouds hide the crescent?
+  a: Complete thirty days of the month before.
+- id: is-g04.u4.l13.r2
+  q: Why might communities begin Ramadan on different days?
+  a: Some look for the crescent and some use calculation.
+paper:
+  title: A crescent path
+  text: Draw two arrows from the words Is it seen. Draw where each arrow leads. Use the pictures of a moon and a cloud.

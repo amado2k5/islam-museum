@@ -1,0 +1,174 @@
+id: is-g04.u8.l31
+unit: is-g04.u8
+number: 31
+slug: good-work-not-lost
+title: Is good work ever wasted?
+question: Is good work ever wasted?
+outcome:
+  id: is-g04.u8.o3
+  can: use the meaning of a verse to think about good work nobody praises
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: believe
+  term: believe
+  plain: to trust that something is true
+- id: reward
+  term: reward
+  plain: something good given in return
+- id: waste
+  term: waste
+  plain: to lose something so it does no good
+sources:
+- q:18:30
+steps:
+- id: open
+  title: The quiet shelf
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ruqayya straightens the library shelf. No one sees her. Later, the books are mixed up again.
+  - type: text
+    text: She put each book in its place with care. Then others took some out. Her work is hard to see now. Did it matter at all?
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would you say about her good work?
+    options:
+    - id: kept
+      text: It may still count, even if nobody saw.
+      correct: true
+      feedback: Yes. The verse you will read speaks of good work not being lost.
+    - id: gone
+      text: It is wasted, because nobody said thank you.
+      feedback: Thanks are kind, but they are not the only measure.
+    - id: mess
+      text: It is wasted, because books got mixed again.
+      feedback: A later mess does not take away the effort she made.
+    unsure: Does good work need a crowd to matter?
+    hint: Think about what she did, not who watched.
+- id: read
+  title: Read the verse
+  minutes: 2
+  blocks:
+  - type: source
+    ref: q:18:30
+    teach_heading: What this can teach us
+    teach: This verse speaks of those who believe and do good works. Allah does not let the reward of good work be lost.
+    applies: We use it to think about good work that people miss. It does not say people will thank you.
+  - type: gloss
+    term: believe
+  - type: gloss
+    term: reward
+  - type: gloss
+    term: waste
+  - type: figure
+    asset: is-g04-u8-kept-work
+  - type: text
+    text: The verse says two things about the people it names. They believe, and they do good works. Then it says their reward is not lost.
+- id: try
+  title: Which fits the verse?
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Musa helps pick up paper after a picnic. The wind blows more in.
+    moves:
+    - label: What he did
+      text: He did a good, useful thing.
+    - label: What the verse says
+      text: Good work of believers is not lost with Allah.
+    - label: Where it stops
+      text: It does not say the ground will stay clean.
+  - type: text
+    text: Keep to what the verse says. Do not add promises it does not make. A careful reader checks each sentence against the words.
+  - type: sort
+    id: claims
+    evidence: guided
+    prompt: What does the verse say, and what does it not say?
+    categories:
+    - id: says
+      label: The verse says this
+    - id: 'no'
+      label: The verse does not say this
+    items:
+    - id: i1
+      text: Good work is not lost with Allah.
+      category: says
+      feedback: This is what the verse says.
+    - id: i2
+      text: Everyone will thank you.
+      category: 'no'
+      feedback: The verse does not speak of thanks from people.
+    - id: i3
+      text: The reward is for those who believe and do good works.
+      category: says
+      feedback: The verse names these people.
+    - id: i4
+      text: Your work will never be undone.
+      category: 'no'
+      feedback: The verse does not promise that.
+    hint: Read the verse again and match each sentence to it.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Praise from people can be nice. It is not the same as the reward the verse speaks about.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Idris helps fold chairs. Another pupil gets the praise. What fits the verse?
+    options:
+    - id: still
+      text: His good work is not lost with Allah, even without praise.
+      correct: true
+      feedback: Yes. The verse speaks of reward that is not lost.
+    - id: stop
+      text: He should stop helping, because nobody noticed.
+      feedback: The verse does not ask us to stop when no one notices.
+    - id: claim
+      text: The verse promises that he will get praise soon.
+      feedback: The verse says nothing about praise from people.
+    unsure: What does the verse promise, and what does it leave out?
+    hint: Stay with the words of the verse.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: verse
+        text: The verse says good work is not lost, not that people praise it.
+        correct: true
+        feedback: Yes. That keeps to the verse.
+      - id: loud
+        text: Loud helpers are the best helpers.
+        feedback: The verse does not speak of loudness.
+      - id: chairs
+        text: Folding chairs is the biggest job there is.
+        feedback: The verse does not rank jobs.
+    retry:
+      prompt: Aisha cleans paint brushes. Later, someone uses them and leaves them dirty. What fits?
+      options:
+      - id: kept
+        text: Her good work is not lost with Allah.
+        correct: true
+        feedback: Yes. The later mess does not erase her work.
+      - id: useless
+        text: Her work was useless, so it was wasted.
+        feedback: The verse says reward for good work is not lost.
+      - id: never
+        text: No one will ever make them dirty again.
+        feedback: The verse does not promise that.
+recall:
+- id: is-g04.u8.l31.r1
+  q: Who does Surah 18, verse 30, speak about?
+  a: Those who believe and do good works.
+- id: is-g04.u8.l31.r2
+  q: What does the verse say about their reward?
+  a: Allah does not let the reward of good work be lost.
+paper:
+  title: Without a screen
+  text: Draw a jar. Inside, draw small good actions from a story. Under the jar, write Good work is not lost with Allah.

@@ -1,0 +1,124 @@
+id: is-g04.u2.l7
+unit: is-g04.u2
+number: 7
+slug: from-darkness-to-light
+title: Light on the way
+question: What does light mean in this verse?
+outcome:
+  id: is-g04.u2.o3
+  can: choose what the picture of light stands for, and give a reason
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: scripture, term: scripture, plain: "a holy book" }
+  - { id: path, term: path, plain: "a way to walk along" }
+  - { id: picture-word, term: picture word, plain: "a word that helps you see an idea, like light for guidance" }
+sources: ["q:14:1"]
+steps:
+  - id: open
+    title: A dark room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Ibra looks for his shoes in a dim room. He cannot tell where they are. Then he switches on the lamp.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the lamp help Ibra do?
+        options:
+          - { id: see, text: "See where things are.", correct: true, feedback: "Yes. Light helps us see what is there." }
+          - { id: find, text: "Make new shoes appear.", feedback: "The lamp adds no shoes. It helps him see the ones there." }
+          - { id: warm, text: "Keep his feet warm.", feedback: "He wants to find the shoes. Think about seeing." }
+        unsure: "What changes when the lamp comes on?"
+        hint: "Think about what eyes need."
+  - id: read
+    title: The verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:14:1"
+        teach_heading: What this verse tells
+        teach: |
+          Allah sent this scripture to Prophet Muhammad. With it, he brings people out of darkness into light. This happens by the permission of their Lord. The light leads to the path of Allah.
+        applies: |
+          Here darkness and light are picture words. They help us think about finding the right way.
+      - type: gloss
+        term: scripture
+      - type: gloss
+        term: path
+      - type: gloss
+        term: picture-word
+      - type: text
+        text: |
+          Light in this verse stands for guidance. It helps a person know what is right. It does not mean a lamp in a room.
+      - type: text
+        text: |
+          Think about a dim room. Before the lamp is on, it is hard to see. After it is on, you can see where to step.
+
+          The verse uses darkness and light as picture words. Darkness is like not knowing the way. Light is like being shown the way.
+
+          The verse says the light leads to the path of Allah. A path is a way to walk along.
+
+          So when you read light here, think about guidance.
+      - type: figure
+        asset: is-g04-u2-lamp-path
+  - id: try
+    title: Choose with a reason
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A friend says, your words lit up my day. What does lit up mean?"
+        moves:
+          - { label: Not a lamp, text: "No lamp was switched on." }
+          - { label: The idea, text: "The words helped the day feel bright and clear." }
+      - type: choice
+        id: meaning
+        evidence: guided
+        prompt: In verse 14:1, what does light stand for?
+        options:
+          - { id: guide, text: "Guidance to the right way.", correct: true, feedback: "Yes. The verse joins light with the path of Allah." }
+          - { id: sun, text: "Only the morning sun.", feedback: "The verse says the scripture brings people into light. That is not the sun." }
+          - { id: electric, text: "Electric lamps in houses.", feedback: "The verse uses light as a picture for something else." }
+        reason:
+          prompt: Why did you choose it?
+          options:
+            - { id: path, text: "The verse links the light to a path.", correct: true, feedback: "Right. A path is a way to follow." }
+            - { id: bright, text: "Bright things are always the answer.", feedback: "Use what the verse says, not a rule about brightness." }
+            - { id: short, text: "It is the shortest answer.", feedback: "Length is not a clue." }
+        unsure: "Look at where the light leads in the verse."
+        hint: "The verse speaks of a path."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A teacher says, the lesson brought light to a hard sum. What does light mean here?
+        options:
+          - { id: understand, text: "It helped the class understand.", correct: true, feedback: "Yes. It is a picture word for seeing an idea clearly." }
+          - { id: lamp, text: "A lamp was carried in.", feedback: "No lamp is mentioned. The light is about the sum." }
+          - { id: paper, text: "The paper turned white.", feedback: "The words are about understanding, not colour." }
+        reason:
+          prompt: What kind of word is light here?
+          options:
+            - { id: picture, text: "A picture word for understanding.", correct: true, feedback: "Right. It helps you picture an idea." }
+            - { id: real, text: "A real beam in the room.", feedback: "Nothing in the sentence shows a beam." }
+            - { id: name, text: "A person's name.", feedback: "No person is named." }
+        unsure: "Is anything switched on in the sentence?"
+        hint: "Think about the sum, not the room."
+        retry:
+          prompt: "A book gave light to my question. What does light mean here?"
+          options:
+            - { id: clear, text: "It made the question clearer.", correct: true, feedback: "Yes. Light stands for seeing clearly." }
+            - { id: glow, text: "The book began to glow.", feedback: "That is not what the saying means." }
+recall:
+  - { id: is-g04.u2.l7.r1, q: "In verse 14:1, what are people brought out of and into?", a: "Out of darkness and into light." }
+  - { id: is-g04.u2.l7.r2, q: "What does light stand for in the verse?", a: "Guidance to the path of Allah." }
+paper:
+  title: Dark and light
+  text: |
+    Fold a sheet in half. Shade one half with pencil. Draw a path on the other half. Write Guidance beside the path.

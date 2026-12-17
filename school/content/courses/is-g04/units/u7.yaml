@@ -1,0 +1,331 @@
+id: is-g04.u7
+number: 7
+slug: unit-7
+title: A trust and a promise
+question: What does it mean to keep a trust?
+intro: |
+  A borrowed book, a class job and a promise can all be in your care. In this unit you learn what a trust is. You follow a promise into a trust. You practise saying early when you cannot keep one.
+lessons:
+- is-g04.u7.l25
+- is-g04.u7.l26
+- is-g04.u7.l27
+- is-g04.u7.l28
+likely_error: Thinking that a trust is only money.
+repair: A trust can be a book, a task, a promise or a secret that is safe to keep. Unsafe secrets go to a trusted adult.
+summary_points:
+- A trust is something left in your care. It may be a thing, a job, a promise or a safe secret.
+- A promise becomes a trust when someone counts on it.
+- A report says each person is like a shepherd with someone or something in their care.
+- If you cannot keep a promise, say so early, say what is true and offer a plan.
+key_visual: is-g04-u7-trust-shelf
+handout:
+  title: My two shelves
+  task: Draw two shelves on a sheet of paper. Label them Held in trust and My own. Draw three things on each shelf. Pick one trust and write how you would give it back or finish it.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g04.u7.inv
+  title: My care list
+  minutes: 15
+  brief: Make a private list of things a child might have in their care. Then choose how to look after one of them.
+  steps:
+  - id: sort
+    title: Sort the care
+    minutes: 5
+    blocks:
+    - type: story
+      text: A story class has a list of things. Some are in a child's care and some are not.
+    - type: sort
+      id: care
+      evidence: guided
+      prompt: Which things are in a child's care here?
+      categories:
+      - id: in
+        label: In the child's care
+      - id: out
+        label: Not in the child's care
+      items:
+      - id: i1
+        text: A borrowed book in your bag.
+        category: in
+        feedback: It was lent to you.
+      - id: i2
+        text: A job you agreed to do.
+        category: in
+        feedback: Someone is counting on it.
+      - id: i3
+        text: A stranger's car parked in the street.
+        category: out
+        feedback: Nobody asked you to look after it.
+      - id: i4
+        text: A safe secret a friend asked you to keep.
+        category: in
+        feedback: It was trusted to you.
+      hint: Ask who gave it to you to look after.
+    - type: safety
+      title: Secrets that are not safe
+      text: If a secret could hurt someone, tell a trusted adult. Do not add it to your list.
+  - id: make
+    title: Make your list
+    minutes: 7
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A pupil makes a care list from a story.
+      moves:
+      - label: Name it
+        text: The class puzzle.
+      - label: Why it is in care
+        text: The teacher asked for help with it.
+      - label: What to do
+        text: Put the pieces back and tell the teacher if one is missing.
+    - type: teachback
+      id: list
+      prompt: Say or write three lines for one thing. Give its name, why it is in your care and what to do.
+      model: The library book. The library lent it to me. I keep it dry and take it back on the right day.
+      criteria:
+      - It names a thing or job.
+      - It says why it is in someone's care.
+      - It says one honest action.
+  - id: check
+    title: Keep it private
+    minutes: 3
+    blocks:
+    - type: choice
+      id: private
+      evidence: independent
+      prompt: The list belongs to you. What is a good way to keep it?
+      options:
+      - id: keep
+        text: Keep the paper for yourself, and use it when you need it.
+        correct: true
+        feedback: Yes. The list is private and yours.
+      - id: show
+        text: Make every classmate read it aloud.
+        feedback: No one needs to share a private list.
+      - id: secret
+        text: Add a secret that could hurt someone, and hide it.
+        feedback: An unsafe secret is not for hiding. Tell a trusted adult.
+      unsure: What did the brief say about the list?
+      hint: Look for the word private.
+  product: A short private care list on paper.
+  self_check:
+  - My list names at least one thing and why it is in my care.
+  - I wrote one honest action.
+  - I left out any secret that is not safe to keep.
+  paper: Fold a sheet into three strips. Write a thing, a reason and an action. Keep the paper to yourself.
+checks:
+  a:
+    id: is-g04.u7.ca
+    title: Check A
+    items:
+    - id: is-g04.u7.ca.1
+      goal: is-g04.u7.o3
+      kind: recall
+      rationale: Recall of who the report names, from lesson 27.
+      type: choice
+      prompt: In the shepherd report, which list has only people the report names?
+      options:
+      - id: four
+        text: A ruler, a man, a woman and a servant.
+        correct: true
+        feedback: Yes. The report names these four.
+      - id: sea
+        text: A sailor, a farmer, a baker and a teacher.
+        feedback: These are good jobs, but the report does not name them.
+      - id: sheep
+        text: Only a shepherd who keeps real sheep.
+        feedback: The report uses the shepherd as a picture. Then it names other people.
+      unsure: Think of the four cards in the lesson picture.
+      hint: Ask who the report uses the shepherd to talk about.
+    - id: is-g04.u7.ca.2
+      goal: is-g04.u7.o1
+      kind: meaning
+      rationale: Meaning of a trust, from lesson 25.
+      type: choice
+      prompt: Which sentence best says what a trust is?
+      options:
+      - id: care
+        text: Something left in your care, to look after and give back or finish.
+        correct: true
+        feedback: Yes. It is in your care but it is not simply yours.
+      - id: own
+        text: Anything you own and like very much.
+        feedback: Owning is not the same as holding for someone else.
+      - id: money
+        text: Only money that someone keeps in a safe place.
+        feedback: A trust can be a book, a task or a promise, not only money.
+      unsure: Picture a borrowed book. What is true of it?
+      hint: Ask who is waiting for it.
+    - id: is-g04.u7.ca.3
+      goal: is-g04.u7.o2
+      kind: source
+      rationale: 'Source use: what Qur''an 23:8 describes.'
+      show: q:23:8
+      type: choice
+      prompt: Which act fits the verse shown here?
+      options:
+      - id: kept
+        text: Looking after a promise you made until you have kept it.
+        correct: true
+        feedback: Yes. The verse speaks of looking after pledges and covenants.
+      - id: cold
+        text: Keeping your own coat warm and dry.
+        feedback: The verse is about pledges and covenants, not about your own coat.
+      - id: fast
+        text: Running faster than everyone else in a race.
+        feedback: Running fast is not mentioned in the verse.
+      unsure: Read the verse again. What do these people look after?
+      hint: Find the two things the verse names.
+    - id: is-g04.u7.ca.4
+      goal: is-g04.u7.o4
+      kind: apply
+      rationale: Choosing an honest early message.
+      type: choice
+      prompt: Zara cannot bring the story cards she promised for Friday. It is Wednesday. What is best?
+      options:
+      - id: now
+        text: Tell the group today and suggest another way.
+        correct: true
+        feedback: Yes. It is early, true and helps them plan.
+      - id: friday
+        text: Wait until Friday and say sorry then.
+        feedback: Sorry is kind, but the group has no time to plan.
+      - id: silent
+        text: Stay quiet and hope the group does not need them.
+        feedback: The group planned around her promise and needs to know.
+      unsure: When can the group still change the plan?
+      hint: Think about what helps the group most.
+    - id: is-g04.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that a trust is only money.
+      type: choice
+      prompt: Which of these is a trust, even though no money is involved?
+      options:
+      - id: key
+        text: Looking after a friend's library card until home time.
+        correct: true
+        feedback: Yes. It belongs to the friend and is in your care.
+      - id: sock
+        text: Choosing which of your own socks to wear.
+        feedback: Your own socks are not left with you by someone else.
+      - id: cloud
+        text: Watching a cloud move across the sky.
+        feedback: Nobody gave you the cloud to look after.
+      unsure: 'Ask of each: is someone counting on you?'
+      hint: Look for something that belongs to another person.
+  b:
+    id: is-g04.u7.cb
+    title: Check B
+    items:
+    - id: is-g04.u7.cb.1
+      goal: is-g04.u7.o2
+      kind: recall
+      rationale: Recall of the two-step chain from lesson 26.
+      type: choice
+      prompt: In the chain from promise to trust, what happens after you make a promise?
+      options:
+      - id: count
+        text: Someone counts on it.
+        correct: true
+        feedback: Yes. That is when it becomes a trust.
+      - id: forget
+        text: The promise is finished.
+        feedback: Saying it is only the start. It still has to be done.
+      - id: money
+        text: Someone gives you money.
+        feedback: The chain needs no money.
+      unsure: Think of the plant on the sill.
+      hint: What did the teacher do after the words?
+    - id: is-g04.u7.cb.2
+      goal: is-g04.u7.o4
+      kind: meaning
+      rationale: Meaning of being honest when a promise cannot be kept.
+      type: choice
+      prompt: What does it mean to be honest about a promise you cannot keep?
+      options:
+      - id: 'true'
+        text: Say what is true, early enough for the other person to act.
+        correct: true
+        feedback: Yes. Honest words help them plan.
+      - id: nice
+        text: Say something pleasant so nobody feels sad.
+        feedback: Pleasant words that hide the truth are not honest.
+      - id: never
+        text: Never make any promise again.
+        feedback: Honesty is about the truth, not about stopping promises.
+      unsure: Which choice hides nothing?
+      hint: Think of the three parts from the lesson.
+    - id: is-g04.u7.cb.3
+      goal: is-g04.u7.o3
+      kind: source
+      rationale: 'Source use: the report about shepherds.'
+      show: h:bukhari-893
+      type: choice
+      prompt: Which idea fits the report shown here?
+      options:
+      - id: asked
+        text: People will be asked about those in their care.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: sheep
+        text: Only people who keep sheep have anyone in their care.
+        feedback: The report names other people too.
+      - id: free
+        text: Nobody needs to look after anything.
+        feedback: The report says the opposite.
+      unsure: Read the report again. Who is asked about what?
+      hint: Look for the words about care.
+    - id: is-g04.u7.cb.4
+      goal: is-g04.u7.o1
+      kind: apply
+      rationale: Sorting what is held in trust from what is your own.
+      type: sort
+      prompt: Sort each thing.
+      categories:
+      - id: trust
+        label: Held in trust
+      - id: own
+        label: Your own
+      items:
+      - id: i1
+        text: A bike helmet lent by a cousin.
+        category: trust
+        feedback: It goes back to the cousin.
+      - id: i2
+        text: Your own drawing of a tree.
+        category: own
+        feedback: It is yours.
+      - id: i3
+        text: A job you agreed to do for your class.
+        category: trust
+        feedback: The class is counting on you.
+      - id: i4
+        text: A toy that was given to you to keep.
+        category: own
+        feedback: A gift to keep is yours.
+      hint: Ask whether someone is waiting to get it back or see it done.
+    - id: is-g04.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer about safe and unsafe secrets and the idea that a trust is only money.
+      type: choice
+      prompt: A friend asks you to keep a secret about something that could hurt them. What is best?
+      options:
+      - id: tell
+        text: Tell a trusted adult.
+        correct: true
+        feedback: Yes. A secret that could hurt someone is not one to keep.
+      - id: keep
+        text: Keep it, because a trust is a trust.
+        feedback: A safe secret can be kept. One that could hurt someone cannot.
+      - id: share
+        text: Tell many children so they can help.
+        feedback: Telling many children spreads it. A trusted adult can help.
+      unsure: Is this secret safe to keep?
+      hint: Think about who could keep your friend safe.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

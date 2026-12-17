@@ -1,0 +1,158 @@
+id: is-g04.u6.l23
+unit: is-g04.u6
+number: 23
+slug: the-ninth-day-route
+title: The road to Arafah
+question: Where do pilgrims go on the 9th?
+outcome:
+  id: is-g04.u6.o3
+  can: read a schematic route with a key and find where pilgrims go on the ninth
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: route
+  term: route
+  plain: the way from one place to another
+- id: schematic
+  term: schematic
+  plain: a simple drawing that shows order, not real size
+- id: key
+  term: key
+  plain: a small box that says what the signs on a drawing mean
+sources:
+- h:muslim-1218
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil finds a drawing with four stops and arrows. Some stops have shapes. The pupil wants to know where the ninth day is. A small box in the corner may help.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where do you think the pupil should look first?
+    options:
+    - id: key
+      text: At the box that explains the shapes.
+      correct: true
+      feedback: That box is called a key. You will use it.
+    - id: colour
+      text: At the biggest shape, whatever it means.
+      feedback: Size may not tell the day. Find what the shapes mean.
+    - id: end
+      text: At the last stop only.
+      feedback: The last stop may not be the ninth day. Read the key.
+    unsure: What tells us what a shape means?
+    hint: Look for the small box.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:muslim-1218
+    teach: A report in Sahih Muslim (number 1218), narrated by Jabir ibn Abdullah, is about a pilgrimage. It says pilgrims went to Mina on the eighth of Dhu al-Hijjah. Prophet Muhammad then went to Arafah and stayed until sunset. He spent the night at Muzdalifah, and then went on to Mina. The report does not give the distance between these places.
+    applies: The drawing uses only this order of places.
+  - type: gloss
+    term: route
+  - type: gloss
+    term: schematic
+  - type: gloss
+    term: key
+  - type: text
+    text: The ninth day is at Arafah. Pilgrims stay there until the sun sets. Then they move to Muzdalifah. The drawing is not to scale. Its arrows show order, not distance. A key helps you read it. The circle shows Mina. The sun shows the ninth. The moon shape shows the night. Read the key first, then follow the arrows from left to right.
+  - type: example
+    title: A worked example
+    setup: On the drawing, how do we find the ninth?
+    moves:
+    - label: Read the key
+      text: The sun shape means the ninth day.
+    - label: Find the sun
+      text: It sits beside Arafah.
+    - label: Say the answer
+      text: On the ninth, pilgrims are at Arafah.
+- id: try
+  title: Use the key
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u6-route
+    caption: A schematic route. Not to scale.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: On the drawing, which stop belongs to the ninth day?
+    options:
+    - id: arafah
+      text: Arafah.
+      correct: true
+      feedback: Yes. The sun mark in the key points to the ninth.
+    - id: mina
+      text: Mina.
+      feedback: Mina has the mark for the eighth, and the return later.
+    - id: muzdalifah
+      text: Muzdalifah.
+      feedback: Muzdalifah is marked for the night.
+    unsure: Look at the key first.
+    hint: Find the shape that stands for the ninth.
+    reason:
+      prompt: Which reason card fits?
+      options:
+      - id: key
+        text: The key says the sun mark is the ninth, and it is at Arafah.
+        correct: true
+        feedback: Yes. The key lets us read the drawing.
+      - id: top
+        text: It is higher on the page.
+        feedback: Where a stop sits does not tell the day.
+      - id: far
+        text: It is the farthest place.
+        feedback: The drawing is not to scale, so it cannot show distance.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A pupil says: Arafah is twice as far as Mina, because the line is longer. Is that right?'
+    options:
+    - id: 'no'
+      text: No. The drawing is not to scale, so line length shows nothing.
+      correct: true
+      feedback: Yes. Only the order is shown.
+    - id: 'yes'
+      text: Yes. Longer lines mean longer roads.
+      feedback: That is true only of a drawing made to scale.
+    - id: half
+      text: Yes, but only for the ninth day.
+      feedback: No day changes what a sketch can show.
+    unsure: What does the label under the drawing say?
+    hint: Read the words about scale.
+    retry:
+      prompt: 'A second pupil says: the route ends at Arafah. Using the order, what comes after?'
+      options:
+      - id: muz
+        text: Muzdalifah, and then Mina.
+        correct: true
+        feedback: Yes. The report goes on after Arafah.
+      - id: stop
+        text: Nothing, the journey stops there.
+        feedback: The report says the pilgrims move on after sunset.
+      - id: mina
+        text: Mina, without any night on the way.
+        feedback: The night is at Muzdalifah, before Mina.
+recall:
+- id: is-g04.u6.l23.r1
+  q: Where do pilgrims go on the ninth?
+  a: To Arafah.
+- id: is-g04.u6.l23.r2
+  q: What does a key do on a drawing?
+  a: It tells what the shapes or signs mean.
+paper:
+  title: My route
+  text: Draw three dots and join them with arrows. Label them Mina, Arafah and Muzdalifah. Add a small key with a sun for the ninth.

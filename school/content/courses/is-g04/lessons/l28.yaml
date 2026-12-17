@@ -1,0 +1,169 @@
+id: is-g04.u7.l28
+unit: is-g04.u7
+number: 28
+slug: saying-so-early
+title: When you cannot keep it
+question: What if I cannot keep a promise?
+outcome:
+  id: is-g04.u7.o4
+  can: choose an honest way to say early that you cannot keep a promise
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: honest
+  term: honest
+  plain: telling what is true, without hiding it
+- id: betray
+  term: betray
+  plain: to break the trust of someone who counts on you
+- id: early
+  term: early
+  plain: before it is too late for the other person to plan
+sources:
+- q:4:58
+- q:8:27
+steps:
+- id: open
+  title: The big poster
+  minutes: 2
+  blocks:
+  - type: story
+    text: Layla promised to bring paints for a poster on Monday. On Sunday she finds the paint box is empty.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help most now?
+    options:
+    - id: tell
+      text: Tell her group on Sunday, so they can plan.
+      correct: true
+      feedback: Yes. They still have time to find another way.
+    - id: wait
+      text: Say nothing until Monday, when the group meets.
+      feedback: By then there is little time to change the plan.
+    - id: pretend
+      text: Say the paints are coming, and hope it works out.
+      feedback: That is not true. The group would plan around it.
+    unsure: When would the group still have time to act?
+    hint: Think about what the group can do with each choice.
+- id: read
+  title: Read two verses
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:4:58
+    teach_heading: What this can teach us
+    teach: This verse says Allah commands people to give deposits back to their owners. It also says to judge justly.
+    applies: Something promised to a person is waiting for them, a bit like a deposit.
+  - type: source
+    ref: q:8:27
+    teach_heading: What this can teach us
+    teach: This verse speaks to believers. It says not to betray Allah and His messenger, and not to betray your trusts knowingly.
+    applies: The verse is about what is done on purpose. So we do not hide a problem from someone who counts on us.
+  - type: gloss
+    term: betray
+  - type: gloss
+    term: honest
+  - type: gloss
+    term: early
+  - type: figure
+    asset: is-g04-u7-tell-early
+  - type: text
+    text: Sometimes a promise cannot be kept. A thing is lost, or a plan changes. Hiding it leaves the other person waiting. Telling them early gives them time to choose a new way.
+- id: try
+  title: Three honest parts
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Karim cannot return a borrowed book on Friday.
+    moves:
+    - label: Say it early
+      text: He speaks on Wednesday, not on Friday afternoon.
+    - label: Say what is true
+      text: I left it at my cousin's house.
+    - label: Offer a plan
+      text: I can bring it on Monday.
+  - type: text
+    text: Telling early is not the same as giving up. You can still help. Offer a new time, or another person who can do it.
+  - type: choice
+    id: words
+    evidence: guided
+    prompt: Noor promised to draw a sign. Her hand is sore. Which message is best?
+    options:
+    - id: plan
+      text: I cannot draw it today. Can someone else start it, or can it wait?
+      correct: true
+      feedback: Yes. It is early, true and offers a way forward.
+    - id: vague
+      text: I am busy, maybe, we will see.
+      feedback: The group still does not know if the sign will come.
+    - id: late
+      text: Say nothing and arrive without the sign.
+      feedback: The group finds out too late to change its plan.
+    unsure: Which message lets the group decide what to do?
+    hint: Look for a true fact and a next step.
+- id: new
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Hamza said he would water a neighbour's plant, but his family will be away. What is best?
+    options:
+    - id: tell
+      text: Tell the neighbour before he leaves, and ask who else can help.
+      correct: true
+      feedback: Yes. It is honest, early and keeps the plant cared for.
+    - id: go
+      text: Go away quietly and hope the plant is all right.
+      feedback: The neighbour is counting on him and would not know.
+    - id: say
+      text: Say yes again, because he does not want to disappoint.
+      feedback: Saying yes when he cannot do it is not honest.
+    unsure: What does the neighbour need to know, and when?
+    hint: Count the time the neighbour has to find help.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: plan
+        text: The neighbour can plan, and nothing is hidden.
+        correct: true
+        feedback: Yes. Telling early keeps trust honest.
+      - id: blame
+        text: Then nobody can blame him.
+        feedback: The aim is to care for the plant and the neighbour, not to escape blame.
+      - id: cool
+        text: Saying sorry always makes a promise done.
+        feedback: Sorry is kind, but the plant still needs water.
+    retry:
+      prompt: Iman promised to bring the class puzzle. She cannot find it. What is best?
+      options:
+      - id: tell
+        text: Tell the teacher now and ask what else to do.
+        correct: true
+        feedback: Yes. The teacher can plan something.
+      - id: hide
+        text: Keep quiet and hope nobody remembers.
+        feedback: Someone is counting on it, and they need to know.
+      - id: invent
+        text: Say a friend has it, without asking.
+        feedback: That is not true, and it would put a friend in trouble.
+  - type: safety
+    title: Unsafe secrets
+    text: If someone asks you to keep a secret that could hurt someone, tell a trusted adult. That is not breaking a good trust.
+recall:
+- id: is-g04.u7.l28.r1
+  q: What are the three honest parts of saying you cannot?
+  a: Say it early, say what is true, and offer a plan.
+- id: is-g04.u7.l28.r2
+  q: What does Surah 8, verse 27, ask believers not to do?
+  a: To betray Allah and His messenger, or to betray their trusts knowingly.
+paper:
+  title: Without a screen
+  text: Draw three boxes in a row. Write Early, True and Plan. In each box, write words that Karim could say about the book.

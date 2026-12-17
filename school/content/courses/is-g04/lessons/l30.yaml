@@ -1,0 +1,164 @@
+id: is-g04.u8.l30
+unit: is-g04.u8
+number: 30
+slug: a-small-deed
+title: The small deed that stays
+question: Which small deed will last?
+outcome:
+  id: is-g04.u8.o2
+  can: choose a small deed to keep up and give a reason
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: deed
+  term: deed
+  plain: something a person does
+- id: regular
+  term: regular
+  plain: done again and again, at set times
+- id: moderation
+  term: moderation
+  plain: not too much and not too little
+sources:
+- h:bukhari-6464
+steps:
+- id: open
+  title: Two plans
+  minutes: 2
+  blocks:
+  - type: story
+    text: Adam plans to tidy the whole class in one huge day. Hiba plans to put one book back each day.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which plan seems easier to keep up?
+    options:
+    - id: one
+      text: Putting one book back each day.
+      correct: true
+      feedback: Yes. It is small enough to do again and again.
+    - id: huge
+      text: Tidying everything in one huge day.
+      feedback: A huge job is hard to repeat.
+    - id: none
+      text: Neither plan can ever be kept.
+      feedback: A small plan can often be kept.
+    unsure: Which plan could you imagine doing next week too?
+    hint: Think about the size of each plan.
+- id: read
+  title: Read the report
+  minutes: 2
+  blocks:
+  - type: source
+    ref: h:bukhari-6464
+    teach_heading: What this report says
+    teach: A report in Sahih al-Bukhari (number 6464), narrated by Aishah, gives advice. It asks people to aim for what is right and keep to moderation. It says the deed Allah loves most is the one kept up, even if it is small.
+    applies: We use it to choose a deed that can be done again and again.
+  - type: gloss
+    term: deed
+  - type: gloss
+    term: regular
+  - type: gloss
+    term: moderation
+  - type: figure
+    asset: is-g04-u8-small-drops
+  - type: text
+    text: Think of a path across grass. One big jump does not make it. Many small steps, again and again, can. A small deed kept up is like those steps.
+  - type: text
+    text: Moderation means you do not take on more than you can keep. A plan that is too large can tire a person quickly.
+- id: try
+  title: Choose the lasting one
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Jana wants to help at home in a way that lasts.
+    moves:
+    - label: Huge plan
+      text: Clean every room on Saturday.
+    - label: Small plan
+      text: Put her shoes away each evening.
+    - label: Why the small one
+      text: She can keep it up, so it fits the report.
+  - type: text
+    text: Ask two things of a plan. Can it be done often? Is it small enough to keep up on an ordinary day?
+  - type: choice
+    id: plan
+    evidence: guided
+    prompt: Which plan is most like the report?
+    options:
+    - id: daily
+      text: Water the class plant for a minute every school day.
+      correct: true
+      feedback: Yes. It is small and kept up.
+    - id: once
+      text: Water it a whole bucket once, and then stop.
+      feedback: It is big but it is not kept up.
+    - id: wait
+      text: Wait until there is a very big deed to do.
+      feedback: The report speaks well of small deeds that are kept up.
+    unsure: Which plan has the words every day?
+    hint: Look for something repeated.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: A plan can be kind and still be too big. Look for the one that can happen again and again.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Yahya wants to be kind to others. Which plan will most likely last?
+    options:
+    - id: greet
+      text: Greet one person kindly each morning.
+      correct: true
+      feedback: Yes. It is small and repeated.
+    - id: party
+      text: Give everyone a party once, then stop.
+      feedback: It is large but not repeated.
+    - id: all
+      text: Do fifty kind things on the first day only.
+      feedback: So many at once is hard to keep up.
+    unsure: Which plan is small and comes back?
+    hint: Think about next month.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: kept
+        text: It is small, so he can keep it up.
+        correct: true
+        feedback: Yes. The report values a deed that is kept up.
+      - id: big
+        text: It is the biggest plan, so it matters most.
+        feedback: Size is not the point in this report.
+      - id: seen
+        text: People will notice it and praise him.
+        feedback: The report does not speak of being noticed.
+    retry:
+      prompt: Sana wants to read more. Which plan is best to keep up?
+      options:
+      - id: page
+        text: Read one page each evening.
+        correct: true
+        feedback: Yes. It is small and regular.
+      - id: night
+        text: Read a whole shelf in one night.
+        feedback: That is too much to keep up.
+      - id: skip
+        text: Read only when she feels like it.
+        feedback: That is not regular.
+recall:
+- id: is-g04.u8.l30.r1
+  q: What does the report about deeds say Allah loves most?
+  a: The deed that is kept up, even if it is small.
+- id: is-g04.u8.l30.r2
+  q: Why might a small deed be a good choice?
+  a: It is easier to do again and again.
+paper:
+  title: Without a screen
+  text: Draw seven small boxes for a week. Choose one small deed and draw it above the boxes. Tick a box for each day in a story.

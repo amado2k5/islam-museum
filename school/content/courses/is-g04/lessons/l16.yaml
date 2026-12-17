@@ -1,0 +1,161 @@
+id: is-g04.u4.l16
+unit: is-g04.u4
+number: 16
+slug: night-of-decree
+title: A night of peace
+question: What is the Night of Decree?
+outcome:
+  id: is-g04.u4.o4
+  can: retell Surah 97 in two plain sentences
+minutes: 11
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: decree
+  term: Night of Decree
+  plain: a special night, also called the Night of Power
+- id: surah
+  term: surah
+  plain: one chapter of the Qur'an
+- id: dawn
+  term: dawn
+  plain: the first light before sunrise
+sources:
+- q:97:1-5
+steps:
+- id: open
+  title: Which night?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Amina hears her aunt speak of a special night in Ramadan. Amina asks what makes it special.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a surah might say about such a night?
+    options:
+    - id: qur
+      text: That something great came from Allah on it.
+      correct: true
+      feedback: A good guess. Now read the surah.
+    - id: food
+      text: Which food to cook on it.
+      feedback: Think about what the Qur'an is sent to do.
+    - id: game
+      text: The rules of a game for it.
+      feedback: The surah is about the night, not a game.
+    unsure: What came down in Ramadan?
+    hint: Think about the verse on Ramadan.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:97:1-5
+    teach: This short surah says Allah revealed it on the Night of Power, also called the Night of Decree. It says the night is better than a thousand months. The angels and the Spirit come down, by their Lord's permission. It is peace until dawn.
+    applies: We retell it. We do not try to picture angels or the Spirit.
+  - type: gloss
+    term: decree
+  - type: gloss
+    term: surah
+  - type: figure
+    asset: is-g04-u4-night-to-dawn
+    caption: Peace runs from night until dawn. A teaching sketch.
+  - type: gloss
+    term: dawn
+  - type: text
+    text: In the first verse, the word it points to the Qur'an. A thousand months is a very long time, more than eighty years. The surah says this night is better than that.
+  - type: text
+    text: 'The surah has five short verses. It begins by saying that Allah sent the Qur''an down on this night. Then it asks a question about how great the night is.
+
+
+      Next, it says the night is better than a thousand months. After that it tells of angels and the Spirit coming down. The last verse says the night is peace until dawn.
+
+
+      We do not know more about that night from these verses. So a careful retelling stops where the surah stops. It does not add a date, a sound or a colour.'
+  - type: example
+    title: A worked example
+    setup: Retell the surah in two sentences.
+    moves:
+    - label: Sentence one
+      text: Allah revealed the Qur'an on a night better than a thousand months.
+    - label: Sentence two
+      text: It is a night of peace until the dawn.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Which sentence says only what the surah says?
+    options:
+    - id: peace
+      text: The night is peace until the dawn.
+      correct: true
+      feedback: Yes. That is the last verse.
+    - id: date
+      text: The night is on the first day of Ramadan.
+      feedback: The surah does not give a date.
+    - id: sleep
+      text: Everyone must stay awake all of it.
+      feedback: The surah does not say what anyone must do.
+    unsure: Check each sentence against the source note.
+    hint: Look for something the surah really says.
+    reason:
+      prompt: Why is this answer a safe one to give?
+      options:
+      - id: text
+        text: It comes from the words of the surah.
+        correct: true
+        feedback: Yes. A retelling keeps to the source.
+      - id: long
+        text: It is the longest sentence.
+        feedback: Length does not show that a sentence is true.
+      - id: nice
+        text: It sounds pleasant, so it must be in the surah.
+        feedback: Something can sound nice and still not be there.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: retell
+    evidence: independent
+    prompt: Which pair of sentences retells the surah best?
+    options:
+    - id: good
+      text: The night is better than a thousand months. It is peace until dawn.
+      correct: true
+      feedback: Yes. Both come from the surah.
+    - id: extra
+      text: The night is a thousand days long. The sun stays away for a year.
+      feedback: The surah says better than a thousand months. It says nothing about a year.
+    - id: less
+      text: The night is like any other night. Nothing comes down.
+      feedback: The surah says it is better and that angels and the Spirit come down.
+    unsure: Find the number and the last word in the surah.
+    hint: Keep to what the surah says.
+    retry:
+      prompt: Which sentence adds something the surah does not say?
+      options:
+      - id: add
+        text: The surah gives the exact date of the night.
+        correct: true
+        feedback: Yes. That is added. The surah gives no date.
+      - id: months
+        text: The night is better than a thousand months.
+        feedback: This is in the surah, so it is not added.
+      - id: peace
+        text: The night is peace until dawn.
+        feedback: This is in the surah, so it is not added.
+recall:
+- id: is-g04.u4.l16.r1
+  q: How does Surah 97 compare the night with months?
+  a: It says the night is better than a thousand months.
+- id: is-g04.u4.l16.r2
+  q: How long does the peace of the night last, in the surah?
+  a: Until the dawn.
+paper:
+  title: Two sentences and a sunrise
+  text: Draw a dark sky and a sunrise. Write your two sentences about the night under the drawing.

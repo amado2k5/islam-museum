@@ -1,0 +1,121 @@
+id: is-g04.u1.l3
+unit: is-g04.u1
+number: 3
+slug: the-first-words
+title: Read, create, pen
+question: What were the first words about?
+outcome:
+  id: is-g04.u1.o3
+  can: point out reading, the Lord who creates and the pen in the meaning of the first words
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: lord, term: Lord, plain: "a name for Allah, who made and cares for all" }
+  - { id: generous, term: generous, plain: "giving a lot, freely" }
+  - { id: pen, term: pen, plain: "a tool for writing" }
+sources: ["q:96:1-5"]
+steps:
+  - id: open
+    title: Guess first
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf opens a new notebook. On the first page he wants to write the first words Prophet Muhammad heard. What were they about?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the first words asked him to do?
+        options:
+          - { id: read, text: "To read.", correct: true, feedback: "Yes. The first word in the meaning is Read." }
+          - { id: run, text: "To run.", feedback: "The meaning does not ask for running. Read the verses next." }
+          - { id: sleep, text: "To sleep.", feedback: "The meaning does not speak of sleep here." }
+        unsure: "Think about what a notebook and words are used for."
+        hint: "It is something you do with words."
+  - id: read
+    title: The first five verses
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: What these verses tell
+        teach: |
+          These verses begin with the command to read. Read in the name of the Lord who creates. He made people. The Lord is the most generous. He teaches by the pen. He teaches people what they did not know.
+        applies: |
+          Look for three things here. There is reading, the Lord who creates and the pen.
+      - type: gloss
+        term: lord
+      - type: gloss
+        term: generous
+      - type: gloss
+        term: pen
+      - type: text
+        text: |
+          The first word in the meaning is Read. It is a doing word. It asks for an action.
+
+          Next, the verses speak of the Lord who creates. This means Allah makes things. The verses also say He made people.
+
+          Then the verses speak of teaching. The pen is a tool for writing. With a pen, people can save words and share them.
+
+          Last, the verses say the Lord teaches people what they did not know. Learning is part of the first words.
+
+          So the first words bring three ideas together: reading, creating and learning with the pen.
+      - type: figure
+        asset: is-g04-u1-three-things
+  - id: try
+    title: Find the three things
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Which verse speaks about learning with writing?"
+        moves:
+          - { label: Look for the tool, text: "A pen is a tool for writing." }
+          - { label: Find the verse, text: "The meaning says the Lord teaches by the pen. That is verse 4." }
+      - type: sort
+        id: find
+        evidence: guided
+        prompt: Put each line under Reading, Creating or Teaching.
+        categories:
+          - { id: reading, label: Reading }
+          - { id: creating, label: Creating }
+          - { id: teaching, label: Teaching }
+        items:
+          - { id: i1, text: "The verses tell him to read.", category: reading, feedback: "This is about reading." }
+          - { id: i2, text: "The Lord creates people.", category: creating, feedback: "This is about creating." }
+          - { id: i3, text: "The Lord teaches by the pen.", category: teaching, feedback: "This is about teaching." }
+          - { id: i4, text: "He teaches what people did not know.", category: teaching, feedback: "This is about teaching too." }
+        hint: "Find the doing word in each line."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Hana has learned to write her letters. Which idea from the verses fits best?
+        options:
+          - { id: pen, text: "The Lord teaches by the pen.", correct: true, feedback: "Yes. Writing uses a pen, and these verses speak of learning with it." }
+          - { id: clot, text: "The Lord created people.", feedback: "That is true in the verses, but it is about creating, not writing." }
+          - { id: none, text: "The verses say nothing about writing.", feedback: "Look for the pen in the meaning." }
+        reason:
+          prompt: Which clue helped you?
+          options:
+            - { id: tool, text: "Writing uses a pen, and the verses name the pen.", correct: true, feedback: "Right. You matched the tool to the verse." }
+            - { id: long, text: "The longest line must be the answer.", feedback: "Length is not a clue. Look for what the line is about." }
+            - { id: first, text: "The first line is always the answer.", feedback: "Not always. Choose the line that fits the case." }
+        unsure: "What does Hana use to write?"
+        hint: "Which tool is in the verses?"
+        retry:
+          prompt: "Ali learns that people did not know something, and then learned it. Which idea fits?"
+          options:
+            - { id: teach, text: "The Lord teaches people what they did not know.", correct: true, feedback: "Yes. This is about learning new things." }
+            - { id: create, text: "Only the line about creating fits.", feedback: "Creating is a different part. Ali's case is about learning." }
+recall:
+  - { id: is-g04.u1.l3.r1, q: "What three things can you point out in the first verses?", a: "Reading, the Lord who creates and the pen." }
+  - { id: is-g04.u1.l3.r2, q: "In the meaning, what does the Lord teach people?", a: "What they did not know." }
+paper:
+  title: Three word cards
+  text: |
+    Write three words big on a sheet: Read, Create, Pen. Under each word, write one short sentence from the meaning of the verses. Draw a small pen or book beside one word.

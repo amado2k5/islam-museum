@@ -1,0 +1,280 @@
+id: is-g04.u5
+number: 5
+slug: unit-5
+title: Two festivals
+question: What are the two festivals of the year?
+intro: Two festivals come each year. In this unit you place them on the moon calendar. You learn what Prophet Muhammad did on the morning, and about a gift of food.
+lessons:
+- is-g04.u5.l17
+- is-g04.u5.l18
+- is-g04.u5.l19
+- is-g04.u5.l20
+likely_error: Both Eids are in Ramadan.
+repair: Eid al-Fitr follows Ramadan. Eid al-Adha comes in Dhu al-Hijjah.
+summary_points:
+- Eid al-Fitr is on the first day of Shawwal, after Ramadan.
+- Before the Fitr prayer, Prophet Muhammad ate an odd number of dates.
+- He set a gift of food to be given before people go out to the Eid prayer.
+- Eid al-Adha is on the tenth day of Dhu al-Hijjah.
+key_visual: is-g04-u5-two-eids
+handout:
+  title: My two Eids
+  task: Draw twelve boxes for the moon months. Mark Shawwal and Dhu al-Hijjah with a star each. Under each star, write the name of the Eid.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g04.u5.inv
+  title: A good Eid card
+  minutes: 15
+  brief: Make a card that wishes a neighbour a good Eid. It can be for Eid al-Fitr or Eid al-Adha.
+  steps:
+  - id: look
+    title: Choose your Eid
+    minutes: 5
+    blocks:
+    - type: story
+      text: Eid al-Fitr is on the first day of Shawwal. Eid al-Adha is on the tenth day of Dhu al-Hijjah.
+    - type: choice
+      id: pick
+      evidence: guided
+      prompt: Which Eid comes right after Ramadan?
+      options:
+      - id: fitr
+        text: Eid al-Fitr.
+        correct: true
+        feedback: Yes. It is on the first day of Shawwal.
+      - id: adha
+        text: Eid al-Adha.
+        feedback: That one is in the month of Hajj.
+      unsure: Think about the month after Ramadan.
+      hint: Which Eid is linked to the end of the fast?
+  - id: make
+    title: Make the card
+    minutes: 10
+    blocks:
+    - type: example
+      title: A sample card
+      setup: A pupil writes a card for a neighbour.
+      moves:
+      - label: Name the Eid
+        text: A happy Eid al-Fitr to you.
+      - label: Add kindness
+        text: I hope your day is full of kind things.
+    - type: selfcheck
+      id: card
+      prompt: Look at your card.
+      criteria:
+      - It names one Eid and gets its time right.
+      - It has a kind wish.
+      - It has no drawing of a person.
+  product: A folded greeting card with a kind wish for one Eid.
+  self_check:
+  - My card names one Eid.
+  - The month I wrote for it is right.
+  - My wish is kind and simple.
+  paper: Fold a sheet in half. Draw a moon or dates on the front. Write your kind wish inside.
+checks:
+  a:
+    id: is-g04.u5.ca
+    title: Check A
+    items:
+    - id: is-g04.u5.ca.1
+      goal: is-g04.u5.o1
+      kind: recall
+      rationale: Recall of when Eid al-Fitr is.
+      type: choice
+      prompt: When is Eid al-Fitr?
+      options:
+      - id: a
+        text: On the first day of Shawwal.
+        correct: true
+        feedback: Yes. It follows Ramadan.
+      - id: b
+        text: On the tenth day of Ramadan.
+        feedback: Ramadan is the month of the fast.
+      - id: c
+        text: On the tenth of Dhu al-Hijjah.
+        feedback: That is Eid al-Adha.
+      unsure: Name the month after Ramadan.
+      hint: Ask which month follows the fast.
+    - id: is-g04.u5.ca.2
+      goal: is-g04.u5.o2
+      kind: meaning
+      rationale: Meaning of the order in the reports.
+      type: choice
+      prompt: What did Prophet Muhammad do before setting out on Eid al-Fitr?
+      options:
+      - id: a
+        text: He ate some dates.
+        correct: true
+        feedback: Yes. He ate an odd number.
+      - id: b
+        text: He spoke to the people.
+        feedback: Speaking came after the prayer.
+      - id: c
+        text: He fasted until night.
+        feedback: The fast had ended.
+      unsure: Think of the word before.
+      hint: Ask what happened at home.
+    - id: is-g04.u5.ca.3
+      goal: is-g04.u5.o3
+      kind: source
+      rationale: Use of the report on the gift.
+      show: h:bukhari-1503
+      type: choice
+      prompt: Read the report shown. When is the gift to be given?
+      options:
+      - id: a
+        text: Before people go out to the Eid prayer.
+        correct: true
+        feedback: Yes. That is the time in the report.
+      - id: b
+        text: After the Eid prayer.
+        feedback: The report says before people go out.
+      - id: c
+        text: A week after Eid.
+        feedback: That is long after the time given.
+      unsure: Find the words about going out.
+      hint: Ask which comes first, the gift or the prayer.
+    - id: is-g04.u5.ca.4
+      goal: is-g04.u5.o4
+      kind: apply
+      rationale: Placing Eid al-Adha on a calendar.
+      type: choice
+      prompt: A calendar has Shawwal and Dhu al-Hijjah. Where does the Eid al-Adha star go?
+      options:
+      - id: a
+        text: Dhu al-Hijjah, the tenth day.
+        correct: true
+        feedback: Yes. It is in the month of Hajj.
+      - id: b
+        text: Shawwal, the first day.
+        feedback: That is Eid al-Fitr.
+      - id: c
+        text: Shawwal, the tenth day.
+        feedback: Eid al-Adha is not in Shawwal.
+      unsure: Think about the month of Hajj.
+      hint: Ask which month has Hajj.
+    - id: is-g04.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Repairs the likely error that both Eids are in Ramadan.
+      type: choice
+      prompt: A pupil says both Eids happen during Ramadan. What would you tell them?
+      options:
+      - id: a
+        text: Fitr comes after Ramadan and Adha is in Dhu al-Hijjah.
+        correct: true
+        feedback: Yes. Neither is in the middle of Ramadan.
+      - id: b
+        text: Both are in Dhu al-Hijjah.
+        feedback: Only Eid al-Adha is in that month.
+      - id: c
+        text: Only Eid al-Adha is in Ramadan.
+        feedback: Eid al-Adha is in the month of Hajj.
+      unsure: Place each Eid separately.
+      hint: Ask which month each Eid belongs to.
+  b:
+    id: is-g04.u5.cb
+    title: Check B
+    items:
+    - id: is-g04.u5.cb.1
+      goal: is-g04.u5.o1
+      kind: recall
+      rationale: Recall of the month after Ramadan.
+      type: choice
+      prompt: Which month starts with Eid al-Fitr?
+      options:
+      - id: a
+        text: Shawwal.
+        correct: true
+        feedback: Yes. Shawwal follows Ramadan.
+      - id: b
+        text: Ramadan.
+        feedback: Ramadan ends before the festival.
+      - id: c
+        text: Dhu al-Hijjah.
+        feedback: That month has Eid al-Adha.
+      unsure: Think about after the fast.
+      hint: Ask which month comes next.
+    - id: is-g04.u5.cb.2
+      goal: is-g04.u5.o2
+      kind: meaning
+      rationale: Meaning of an odd number.
+      type: choice
+      prompt: The report says Prophet Muhammad ate an odd number of dates. Which is odd?
+      options:
+      - id: a
+        text: Three.
+        correct: true
+        feedback: Yes. Three is odd.
+      - id: b
+        text: Four.
+        feedback: Four can be split into two equal halves.
+      - id: c
+        text: Six.
+        feedback: Six can be split into two equal halves.
+      unsure: Try sharing the number into two equal parts.
+      hint: Ask which number leaves one over.
+    - id: is-g04.u5.cb.3
+      goal: is-g04.u5.o3
+      kind: source
+      rationale: Use of the report on the prayer place.
+      show: h:bukhari-956
+      type: choice
+      prompt: Read the report shown. What did he do after the prayer?
+      options:
+      - id: a
+        text: He stood and spoke to the people.
+        correct: true
+        feedback: Yes. The report gives that order.
+      - id: b
+        text: He went home to eat dates.
+        feedback: The dates were before he set out.
+      - id: c
+        text: He began to fast again.
+        feedback: The report does not say that.
+      unsure: Find what happens after the prayer begins.
+      hint: Ask what comes second in the report.
+    - id: is-g04.u5.cb.4
+      goal: is-g04.u5.o4
+      kind: apply
+      rationale: Choosing the time for the other Eid.
+      type: choice
+      prompt: A school calendar shows Dhu al-Hijjah. Which day is Eid al-Adha?
+      options:
+      - id: a
+        text: The tenth.
+        correct: true
+        feedback: Yes. It is the tenth day.
+      - id: b
+        text: The first.
+        feedback: The first day is not the festival day.
+      - id: c
+        text: The twenty-seventh.
+        feedback: That is not the day of this Eid.
+      unsure: Think about the day in the month.
+      hint: Ask which day the second star sits on.
+    - id: is-g04.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Uses the gift timing in a new case.
+      type: choice
+      prompt: A family wants to give a gift of food for the end of Ramadan. When should it arrive?
+      options:
+      - id: a
+        text: Before the Eid prayer.
+        correct: true
+        feedback: Yes. That is the time in the report.
+      - id: b
+        text: After the Eid meal.
+        feedback: The prayer is over by then.
+      - id: c
+        text: At the start of next Ramadan.
+        feedback: That is far too late.
+      unsure: Think about the prayer.
+      hint: Ask which side of the prayer the report gives.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
