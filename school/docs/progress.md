@@ -261,3 +261,5 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 ## Grade 4, hd-g04 released, 17 December 2026
 
 - `hd-g04` **released in the repository** on its AI review; `reviews/hd-g04/`, `docs/evidence/2026-12-16/checks-hd-g04.md`. Next: `ih-g04` (in review), `qr-g04`, `ar-g04`.
+
+**Grade 3, Hadith (`hd-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/hd-g03/`). No teacher or scholar has reviewed it and no child has tried it. Not deployed.

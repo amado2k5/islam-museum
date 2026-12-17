@@ -1,0 +1,157 @@
+id: hd-g03.u1.l3
+unit: hd-g03.u1
+number: 3
+slug: who-is-a-narrator
+title: After the bell
+question: Who is a narrator?
+outcome:
+  id: hd-g03.u1.o3
+  can: name the narrator as the person who told a report
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: narrator
+  term: narrator
+  plain: the person who told a report
+- id: report
+  term: report
+  plain: words that tell what someone said or did
+sources:
+- h:bukhari-13-g03
+steps:
+- id: open
+  title: A bell rings
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ms Amina rings a small bell. The class sits down quietly. "Here is a report," she says. "Anas ibn Malik told it." Zaid raises his hand. "Did Anas tell it first?" Ms Amina says, "He heard it and passed it on." Zaid nods. "So he is the one who told us." "Yes," she says. "We call him the narrator."
+  - type: figure
+    asset: hd-g03-bell
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did Anas ibn Malik do?
+    options:
+    - id: told
+      text: He told the report to others.
+      correct: true
+      feedback: Yes. He passed it on.
+    - id: bell
+      text: He rang the bell.
+      feedback: Ms Amina rang the bell.
+    - id: made
+      text: He made up the teaching.
+      feedback: Anas passed on a teaching. That is a narrator's job.
+    unsure: Think about what Ms Amina said about him.
+    hint: Listen for the words passed on.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *narrator* is the person who told a report. A narrator hears or sees something and passes it on. The job is not to invent it.
+
+
+      In this report, the narrator is Anas ibn Malik. He was a Companion. He met Prophet Muhammad, believed in him and stayed Muslim. Not every narrator is a Companion. Some heard a report from other people.
+
+
+      The teaching in it belongs to Prophet Muhammad.
+
+
+      You can look for words like told by. The name after them is often the narrator.'
+  - type: source
+    ref: h:bukhari-13-g03
+    teach_heading: The narrator here
+    teach: Anas ibn Malik told this report. It teaches that full faith includes this. Want for your brother what you want yourself. Brother means a fellow Muslim. We add our own idea. Be kind to everyone.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: A card says, "Told by Anas ibn Malik. Sahih al-Bukhari, report 13."
+    moves:
+    - label: Find the narrator
+      text: Anas ibn Malik is on the card.
+    - label: Say his job
+      text: He told the report. He is the narrator.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows how the teaching reached us. Follow the numbers.
+  - type: figure
+    asset: hd-g03-u1-narrator-strip
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which narrator is named in this picture?
+    options:
+    - id: anas
+      text: Anas
+      correct: true
+      feedback: Yes. Anas told it. That makes him the narrator.
+    - id: pm
+      text: Prophet Muhammad
+      feedback: He taught it. The narrator is the one who told it.
+    - id: bk
+      text: The book
+      feedback: A book keeps the report. A book is not a person.
+    unsure: Find the card with the word told.
+    hint: The narrator tells what was taught.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A card says, "Umar ibn al-Khattab told it. Sahih al-Bukhari, report 1." What is Umar?
+    options:
+    - id: nar
+      text: The narrator
+      correct: true
+      feedback: Yes. He told the report.
+    - id: teach
+      text: The teaching
+      feedback: The teaching is the message. Umar is a person.
+    - id: book
+      text: The book
+      feedback: A book holds reports. Umar is a person.
+    unsure: Think about what Umar did.
+    hint: Who told it has a special name.
+    reason:
+      prompt: Why is Umar the narrator?
+      options:
+      - id: told
+        text: He told the report.
+        correct: true
+        feedback: Yes. The narrator tells it.
+      - id: long
+        text: His name is long.
+        feedback: The length of a name does not matter.
+    retry:
+      prompt: A card says, "Told by Abu Hurayrah. Sahih al-Bukhari, report 2989." Who is the narrator?
+      options:
+      - id: abu
+        text: Abu Hurayrah
+        correct: true
+        feedback: Yes. He is the one who told it.
+      - id: none
+        text: Nobody
+        feedback: The card names a person who told it.
+      - id: card
+        text: The card
+        feedback: A card only holds the words.
+recall:
+- id: hd-g03.u1.l3.r1
+  q: What is a narrator?
+  a: The person who told a report.
+- id: hd-g03.u1.l3.r2
+  q: Who is the narrator of Sahih al-Bukhari 13?
+  a: Anas ibn Malik.
+paper:
+  title: Name the narrator
+  text: Write this on paper and finish it. The narrator of this report is ___. He ___ it.

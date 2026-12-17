@@ -1,0 +1,164 @@
+id: hd-g03.u3.l11
+unit: hd-g03.u3
+number: 11
+slug: actions-go-by-intentions
+title: The water jug
+question: What does the report teach in plain words?
+outcome:
+  id: hd-g03.u3.o3
+  can: say in your own words that actions go by intentions
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: action
+  term: action
+  plain: something a person does
+- id: intention
+  term: intention
+  plain: the reason you mean to do something
+sources:
+- h:bukhari-1-g03
+steps:
+- id: open
+  title: A clay jug
+  minutes: 2
+  blocks:
+  - type: story
+    text: A clay water jug and a cup sit on a table. Sana fills the cup for her cousin. Her cousin is thirsty after playing. "What did you mean to do?" Grandma asks. "I meant to help him feel better," Sana says. Grandma nods. "Your action had a reason."
+  - type: figure
+    asset: is-g03-water-jug
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why did Sana fill the cup?
+    options:
+    - id: h
+      text: To help her cousin feel better
+      correct: true
+      feedback: Yes. That was her reason.
+    - id: j
+      text: To finish all the water
+      feedback: The story is about helping her cousin.
+    - id: s
+      text: To keep the water for herself
+      feedback: She filled it for her cousin.
+    unsure: Think about what Sana told Grandma.
+    hint: She said what she meant.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'An *action* is something a person does. An *intention* is the reason behind it.
+
+
+      In plain words, the report says this. What we do goes with why we meant to do it. Filling a cup is the action. Helping is the intention.
+
+
+      You can say the same idea with your own words. Your words should stay close to the teaching. Say what people do. Then say why. This is called saying it in plain words. A story can tell us a reason. In real life, we may not know it.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: The report, simply
+    teach: Umar ibn al-Khattab told this report. Part of it says actions go by their intentions. The reward fits what a person intended. It does not promise every wish comes true.
+  - type: gloss
+    term: action
+  - type: gloss
+    term: intention
+  - type: example
+    title: Watch how
+    setup: Sam opens a door for a man with boxes.
+    moves:
+    - label: The action
+      text: Sam opens the door.
+    - label: The intention
+      text: He means to help.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture puts the two words side by side.
+  - type: figure
+    asset: hd-g03-u3-action-intention-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is it an action or an intention?
+    categories:
+    - id: a
+      label: Action
+    - id: i
+      label: Intention
+    items:
+    - id: c
+      text: Fill the cup
+      category: a
+      feedback: You can see someone do it.
+    - id: h
+      text: To help a thirsty cousin
+      category: i
+      feedback: This tells why.
+    - id: o
+      text: Open the door
+      category: a
+      feedback: This is something done.
+    - id: k
+      text: To be kind
+      category: i
+      feedback: This is a reason.
+    hint: An action is done. An intention tells why.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which sentence says the teaching in plain words?
+    options:
+    - id: r
+      text: What we do goes with why we do it.
+      correct: true
+      feedback: Yes. That is the teaching.
+    - id: f
+      text: Only the biggest actions count.
+      feedback: The report does not say size matters.
+    - id: n
+      text: Reasons do not matter at all.
+      feedback: The report says reasons do matter.
+    unsure: Think about action and intention.
+    hint: Both words should be in the idea.
+    reason:
+      prompt: Why is that right?
+      options:
+      - id: both
+        text: It joins the action and the reason.
+        correct: true
+        feedback: Yes. The two go together.
+      - id: short
+        text: It has the word do.
+        feedback: One word is not enough. Look for why too.
+    retry:
+      prompt: Which sentence fits the report best?
+      options:
+      - id: y
+        text: Why we act matters.
+        correct: true
+        feedback: Yes. Intentions matter.
+      - id: w
+        text: Only what we do matters.
+        feedback: The report speaks of why, too.
+      - id: z
+        text: Wishing makes anything happen.
+        feedback: The report does not promise that.
+recall:
+- id: hd-g03.u3.l11.r1
+  q: What is an action?
+  a: Something a person does.
+- id: hd-g03.u3.l11.r2
+  q: What does the report teach?
+  a: Actions go by intentions.
+paper:
+  title: In my words
+  text: Write the teaching in your own words. Use the words do and why. You may copy the card's sentence. A grown-up can check the meaning.
