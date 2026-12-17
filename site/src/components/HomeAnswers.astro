@@ -3,16 +3,17 @@
 // answer and the link to the sourced page. The text is each question record's own summary.
 import { INTRO } from "../lib/islam-guide";
 import { byId, href, labelOf, summaryOf } from "../lib/graph";
-import type { Lang } from "../lib/i18n";
+import { ui, type Lang } from "../lib/i18n";
 
 const { lang } = Astro.props as { lang: Lang };
-const answers = [INTRO, "question/who-was-muhammad"].map((id) => byId.get(id)!);
+// "What is Islam?" already heads this block on the homepage, so its answer takes no second heading.
+const intro = byId.get(INTRO)!;
+const who = byId.get("question/who-was-muhammad")!;
+const T = ui(lang);
+const link = "color:inherit;text-decoration:underline;text-underline-offset:.24em";
 ---
 <div class="ui" style="max-width:44rem;margin:1.25rem auto 0;text-align:start">
-  {answers.map((n) => (
-    <div style="margin-top:1rem">
-      <h2 style="font-size:1.1rem;margin:0"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={href(lang, n.id)}>{labelOf(n, lang)}</a></h2>
-      <p style="margin:.25rem 0 0">{summaryOf(n, lang)}</p>
-    </div>
-  ))}
+  <p style="margin:0">{summaryOf(intro, lang)} <a style={link} href={href(lang, INTRO)}>{T.vpdepth.q_open}</a></p>
+  <h2 style="font-size:1.1rem;margin:1rem 0 0"><a style={link} href={href(lang, who.id)}>{labelOf(who, lang)}</a></h2>
+  <p style="margin:.25rem 0 0">{summaryOf(who, lang)}</p>
 </div>
