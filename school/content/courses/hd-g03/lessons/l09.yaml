@@ -1,0 +1,154 @@
+id: hd-g03.u3.l9
+unit: hd-g03.u3
+number: 9
+slug: what-is-an-intention
+title: The path with two ways
+question: What is an intention?
+outcome:
+  id: hd-g03.u3.o1
+  can: say that an intention is the reason you mean to do something
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: intention
+  term: intention
+  plain: the reason you mean to do something
+- id: reason
+  term: reason
+  plain: why you do something
+sources:
+- h:bukhari-1-g03
+steps:
+- id: open
+  title: A garden path
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor stands in a garden where one path splits into two. She wants to water the flowers. Her aunt asks, "Why will you go that way?" Noor thinks. "I want the flowers to drink," she says. Her aunt smiles. "You had a reason before you took a step."
+  - type: figure
+    asset: is-g03-garden-paths
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did Noor have before she took a step?
+    options:
+    - id: rea
+      text: A reason to water the flowers
+      correct: true
+      feedback: Yes. She knew why she was going.
+    - id: tired
+      text: A wish for a new flower
+      feedback: She wants to water them, not get a new one.
+    - id: gift
+      text: A job her aunt did for her
+      feedback: Noor gave her own reason.
+    unsure: Think about what Noor told her aunt.
+    hint: She said what she wanted.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'An *intention* is the reason you mean to do something. A *reason* tells why. It is not a thing inside your body.
+
+
+      People cannot see it by looking. Sometimes you know why. Sometimes you are not sure.
+
+
+      You can have a good intention when you help. You can think of it before you start. A short pause can help you notice it. A reason comes before many things we do.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: A report about reasons
+    teach: Umar ibn al-Khattab told this report. This part says the reward for a deed goes with its intention. A reward is something good given back. Only wishing for a thing does not make it happen.
+  - type: gloss
+    term: intention
+  - type: gloss
+    term: reason
+  - type: example
+    title: Watch how
+    setup: Ben picks up a fallen book.
+    moves:
+    - label: The action
+      text: Ben picks up the book.
+    - label: The intention
+      text: He means to help the person who dropped it.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows two parts. Read it from left to right.
+  - type: figure
+    asset: hd-g03-u3-intention-strip
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card comes before the action?
+    options:
+    - id: r
+      text: The reason inside
+      correct: true
+      feedback: Yes. It comes first.
+    - id: a
+      text: The action outside
+      feedback: The action comes after the reason.
+    - id: n
+      text: A thank you after
+      feedback: No card shows thanks.
+    unsure: The cards have numbers.
+    hint: Find where the action card sits. What comes before it?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ava waters a plant so it can grow. What is her intention?
+    options:
+    - id: g
+      text: To help the plant grow
+      correct: true
+      feedback: Yes. That is why she does it.
+    - id: w
+      text: Water
+      feedback: Water is what she uses. It is not the reason.
+    - id: p
+      text: The plant pot
+      feedback: The pot is a thing, not a reason.
+    unsure: Ask why Ava is doing it.
+    hint: Find the words after so.
+    reason:
+      prompt: Why is that her intention?
+      options:
+      - id: why
+        text: It tells why she waters.
+        correct: true
+        feedback: Yes. An intention is the why.
+      - id: what
+        text: It tells what colour the pot is.
+        feedback: The colour is not a reason.
+    retry:
+      prompt: Omar sweeps the floor so no one slips. What is his intention?
+      options:
+      - id: s
+        text: To keep people safe
+        correct: true
+        feedback: Yes. That is why he sweeps.
+      - id: b
+        text: The broom
+        feedback: The broom is a tool, not a reason.
+      - id: f
+        text: The floor
+        feedback: The floor is the place, not the reason.
+recall:
+- id: hd-g03.u3.l9.r1
+  q: What is an intention?
+  a: The reason you mean to do something.
+- id: hd-g03.u3.l9.r2
+  q: Where does a reason live?
+  a: Inside a person.
+paper:
+  title: My reason drawing
+  text: Draw a plant and a watering can. Write one reason under your drawing.

@@ -1,0 +1,153 @@
+id: ar-g01.u6.l2
+unit: ar-g01.u6
+number: 22
+slug: meet-kaf
+title: Meet kaf
+question: What does kaf look like?
+outcome:
+  id: ar-g01.u6.o2
+  can: find kaf and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: kaf
+    term: kaf
+    plain: "the letter: a tall corner with a mark inside"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina finds a card on the table.
+      - type: figure
+        asset: ar-g01-letter-kaf
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: The mark inside kaf is not a dot.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: The mark inside kaf is not a dot.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-kaf}. The small mark inside is not a dot. It has no dots at all. A grown-up says its name aloud. Its sound is like k in kite. Draw its shape in the air.
+      - type: gloss
+        term: kaf
+      - type: text
+        text: A grammar book lists kaf as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Lina plays match
+        setup: Two cards show the same letter.
+        moves:
+          - label: Pick
+            text: Lina picks one card.
+          - label: Match
+            text: Lina finds its twin.
+          - label: Say
+            text: They say kaf together.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows kaf?
+        options:
+          - id: a-tall-corner-with-a-mark-insi
+            text: A tall corner with a mark inside
+            correct: true
+            feedback: Yes. That is {w:letter-kaf}.
+            picture: ar-g01-letter-kaf
+          - id: a-tall-line-with-a-deep-curl
+            text: A tall line with a deep curl
+            feedback: That is lam. A tall line with a deep curl.
+            picture: ar-g01-letter-lam
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That is dal. A small bent corner.
+            picture: ar-g01-letter-dal
+        unsure: Look back at the first card.
+        hint: Think of a tall corner. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which card has no dots?
+        options:
+          - id: a-tall-corner-with-a-mark-insi
+            text: A tall corner with a mark inside
+            correct: true
+            feedback: Yes. That is {w:letter-kaf}.
+            picture: ar-g01-letter-kaf
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+          - id: a-round-head-deep-bowl-two-dot
+            text: A round head, deep bowl, two dots
+            feedback: That is qaf. A round head, deep bowl, two dots.
+            picture: ar-g01-letter-qaf
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
+        retry:
+          prompt: Sami wants a card without dots. Which?
+          options:
+            - id: a-tall-corner-with-a-mark-insi
+              text: A tall corner with a mark inside
+              correct: true
+              feedback: Yes. That is {w:letter-kaf}.
+              picture: ar-g01-letter-kaf
+            - id: a-round-head-flat-base-one-dot
+              text: A round head, flat base, one dot
+              feedback: That is fa. A round head, flat base, one dot.
+              picture: ar-g01-letter-fa
+            - id: an-open-curl-and-bowl-one-dot
+              text: An open curl and bowl, one dot
+              feedback: That is ghayn. An open curl and bowl, one dot.
+              picture: ar-g01-letter-ghayn
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Make kaf with string or dough.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u6.l2.r1
+    q: What does kaf look like?
+    a: A tall corner with a mark inside.
+  - id: ar-g01.u6.l2.r2
+    q: How does kaf sound?
+    a: Like k in kite.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-kaf}. Use any colour.
+band: 1-2
+adult_note: The small inside mark is part of kaf. Compare it with a real dot.

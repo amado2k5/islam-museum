@@ -1007,6 +1007,27 @@ reports:
     about: "Sending Muadh to Yemen, Prophet Muhammad said zakat is taken from the wealthy among the people and given to their poor."
     link: "https://sunnah.com/bukhari:1395"
     verified: "Read in English in the open dataset (fawazahmed0/hadith-api, eng-bukhari) on 16 Dec 2026; number, narrator and subject checked. Edition check by a scholar: pending."
+  - id: bukhari-3622
+    collection: Sahih al-Bukhari
+    number: "3622"
+    in_book: "Book 61 (Virtues and merits of Prophet Muhammad and his Companions), report 128"
+    narrator: "Abu Musa"
+    about: "Prophet Muhammad tells of a dream in which he was moving from Makkah to a land with many date palms; he thought it might be al-Yamama or Hajar, and it was Madinah, Yathrib. The report goes on to other parts of the dream that the course does not use."
+    verified: "Read in full, in English, in the open dataset (fawazahmed0/hadith-api, eng-bukhari) on 16 Dec 2026: number, narrator and subject checked. The Arabic was not read. Edition check by a scholar: pending."
+  - id: bukhari-2325
+    collection: Sahih al-Bukhari
+    number: "2325"
+    in_book: "Book 41 (Agriculture), report 6"
+    narrator: "Abu Huraira"
+    about: "The Ansar offered to divide their date palms with the emigrants. Prophet Muhammad said no. It was agreed that the emigrants would tend the trees and share the fruit."
+    verified: "Read in full, in English, in the open dataset (fawazahmed0/hadith-api, eng-bukhari) on 16 Dec 2026: number, narrator and subject checked. The Arabic was not read. Edition check by a scholar: pending."
+  - id: bukhari-3906
+    collection: Sahih al-Bukhari
+    number: "3906"
+    in_book: "Book 63 (Merits of the Helpers in Madinah), report 131"
+    narrator: "Urwah bin al-Zubair and others"
+    about: "The arrival in Madinah: the stop at Quba and its mosque, then the drying yard for dates where Prophet Muhammad built his mosque, carrying bricks himself."
+    verified: "The passages on the arrival and the two mosques read, in English, in the open dataset (fawazahmed0/hadith-api, eng-bukhari) on 16 Dec 2026: number and subject checked. The narrator chain and the Arabic were not checked. Edition check by a scholar: pending."
   - id: muslim-223
     collection: Sahih Muslim
     number: "223"
@@ -1104,6 +1125,236 @@ reports:
     narrator: "Jabir ibn Abdullah"
     about: "From a long account of the pilgrimage of Prophet Muhammad: on the 8th of Dhul-Hijjah the pilgrims went to Mina; he went on to Arafah and stayed there until the sun set; then to Muzdalifah for the night; and then on to continue with more of the rites at Mina."
     verified: "Read in the open dataset on 16 Dec 2026 by the AI that writes the course (dataset numbers 1218.01 to 1218.03). The course uses only the order of places. Edition check by a scholar: pending."
+  - id: muslim-8-g03
+    collection: Sahih Muslim
+    number: "8"
+    in_book: "Book of Faith, first report"
+    narrator: "Umar ibn al-Khattab"
+    about: "A visitor asked Prophet Muhammad what belief is. The answer names six things. Belief in Allah, His angels, His books, His messengers, the Last Day, and the decree, good and bad. Afterwards he said the visitor was the angel Jibril, who came to teach them their religion."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending."
+  - id: bukhari-13-g03
+    collection: Sahih al-Bukhari
+    number: "13"
+    in_book: "Book of Faith"
+    narrator: "Anas ibn Malik"
+    about: "Prophet Muhammad taught that full faith includes wanting for your fellow Muslim what you want for yourself. The English says none will have faith until he wishes this for his brother. Reading that as full faith is not checked by a scholar."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-1445-g03
+    collection: Sahih al-Bukhari
+    number: "1445"
+    in_book: "Book of Zakat"
+    narrator: "Abu Musa al-Ashari"
+    about: "Prophet Muhammad said every Muslim has charity to give. If someone has nothing, they can work and give from earnings. If not, help someone in need. If not, do good and avoid harm."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending."
+  - id: bukhari-2989-g03
+    collection: Sahih al-Bukhari
+    number: "2989"
+    in_book: "Book of Jihad"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad named small good acts as charity. One is helping someone with a riding animal or luggage. A good word is another."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending."
+  - id: bukhari-6021-g03
+    collection: Sahih al-Bukhari
+    number: "6021"
+    in_book: "Book of Good Manners"
+    narrator: "Jabir ibn Abdullah"
+    about: "Prophet Muhammad said that every good deed is charity."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending."
+  - id: bukhari-1-g03
+    collection: Sahih al-Bukhari
+    number: "1"
+    in_book: "Book of Revelation, report 1"
+    narrator: "Umar ibn al-Khattab"
+    about: "Prophet Muhammad taught that the reward of deeds depends on their intentions. Each person is rewarded for what he intended. Shortened: the examples about moving to Madinah are left out."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-2442-g03
+    collection: Sahih al-Bukhari
+    number: "2442"
+    in_book: "Book of Oppression"
+    narrator: "Abdullah ibn Umar"
+    about: "Part of a longer report. Prophet Muhammad said a Muslim is a brother to a Muslim. He should not wrong him or hand him over to someone who would. Whoever meets his brother's need, Allah meets his need. Shortened: the parts about easing a hardship and covering a fault, and their reward on the Day of Resurrection, are left out."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-6011-g03
+    collection: Sahih al-Bukhari
+    number: "6011"
+    in_book: "Book of Good Manners"
+    narrator: "al-Numan ibn Bashir"
+    about: "Prophet Muhammad compared the mercy, love and kindness among believers to one body. When one part is unwell, the whole body shares its sleeplessness and fever."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-6019-g03
+    collection: Sahih al-Bukhari
+    number: "6019"
+    in_book: "Book of Good Manners"
+    narrator: "Abu Shurayh al-Adawi"
+    about: "Prophet Muhammad taught that whoever believes in Allah and the Last Day should honour, with generosity, a neighbour and a guest, and should say what is good or keep quiet. Shortened: the part about how long a guest is hosted is left out."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-2486-g03
+    collection: Sahih al-Bukhari
+    number: "2486"
+    in_book: "Book of Partnership"
+    narrator: "Abu Musa al-Ashari"
+    about: "Prophet Muhammad spoke of the Ashari people. When food ran short on an expedition, or for their families in Madinah, they gathered what they had on one cloth. They shared it equally, measured with a bowl. He praised them, saying they are from him and he is from them. This means closeness and approval, not family."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-446-g03
+    collection: Sahih al-Bukhari
+    number: "446"
+    in_book: "Book of Prayer"
+    narrator: "Abdullah ibn Umar"
+    about: "In the time of Prophet Muhammad, the mosque was built of mud bricks. Its roof was palm leaves. Its pillars were palm trunks."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-2325-g03
+    collection: Sahih al-Bukhari
+    number: "2325"
+    in_book: "Book of Farming"
+    narrator: "Abu Hurayrah"
+    about: "The Ansar offered to share their palm trees. The plan was that the newcomers would care for the trees. Both would share the fruit."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-2049-g03
+    collection: Sahih al-Bukhari
+    number: "2049"
+    in_book: "Book of Sales"
+    narrator: "Anas ibn Malik"
+    about: "A newcomer was offered half of a friend's wealth. He thanked his friend and asked to be shown the market instead."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-2072-g03
+    collection: Sahih al-Bukhari
+    number: "2072"
+    in_book: "Book of Sales"
+    narrator: "al-Miqdam"
+    about: "Prophet Muhammad praised food earned by working with your own hands. He said Prophet Dawud ate from his own work."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-50-g03
+    collection: Sahih al-Bukhari
+    number: "50"
+    in_book: "Book of Faith"
+    narrator: "Abu Hurayrah"
+    about: "A visitor asked about belief. Prophet Muhammad named Allah, His angels, meeting Him, His messengers and the rising again."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending."
+  - id: bukhari-1-g04
+    collection: Sahih al-Bukhari
+    number: "1"
+    in_book: "Book 1 (Revelation), report 1"
+    narrator: "Umar ibn al-Khattab"
+    about: "Deeds are judged by what a person means to do, and each person is rewarded for what they meant. The report goes on with an example about moving to another place."
+    verified: "Read in English in the open dataset on 17 Dec 2026 by the AI settling the Hadith 4 review. The details of the example are left out for young readers. Edition check by a scholar: pending."
+  - id: bukhari-631
+    collection: Sahih al-Bukhari
+    number: "631"
+    in_book: "Book of the Call to Prayer"
+    narrator: "Malik ibn al-Huwayrith"
+    about: "Young men stayed with Prophet Muhammad for twenty days. He was kind to them and sent them home to teach their families. He told them to pray as they had seen him pray."
+    verified: "Read in the open dataset on 16 Dec 2026 by the AI that writes the course (number, narrator and subject). Edition check by a scholar: pending."
+  - id: bukhari-6012
+    collection: Sahih al-Bukhari
+    number: "6012"
+    in_book: "Book of Good Manners"
+    narrator: "Anas ibn Malik"
+    about: "If a Muslim plants a plant and a person or an animal eats from it, it is counted for the planter as charity."
+    verified: "Read in the open dataset on 16 Dec 2026 by the AI that writes the course (number, narrator and subject). Edition check by a scholar: pending."
+  - id: muslim-2244
+    collection: Sahih Muslim
+    number: "2244"
+    in_book: "Book of Greetings"
+    narrator: "Abu Hurayrah"
+    about: "A thirsty traveller gave water to a thirsty dog, and Allah appreciated the deed. Asked whether there is reward for serving animals, Prophet Muhammad said there is reward for serving every living creature."
+    verified: "Read in the open dataset on 16 Dec 2026 by the AI that writes the course (Arabic number 2244, dataset running number 5859). Edition check by a scholar: pending."
+  - id: bukhari-2363-g04
+    collection: Sahih al-Bukhari
+    number: "2363"
+    in_book: "Book of Watering"
+    narrator: "Abu Hurayrah"
+    about: "A thirsty man went down a well and drank. He saw a thirsty dog and thought it was suffering as he had. He filled his shoe with water, climbed up and gave the dog a drink, and Allah forgave him. Asked whether there is reward in caring for animals, Prophet Muhammad said there is reward for helping every living creature."
+    verified: "Read in the open dataset (English) on 16 Dec 2026 by the AI that writes the course. Edition check by a scholar: pending."
+  - id: bukhari-6094-g04
+    collection: Sahih al-Bukhari
+    number: "6094"
+    in_book: "Book of Good Manners"
+    narrator: "Abdullah ibn Masud"
+    about: "Truthfulness leads to goodness, and a person who keeps telling the truth becomes a truthful person. The report also warns against lying."
+    verified: "Read in the open dataset on 16 Dec 2026. The warning's description of its result is left out for young readers; the chain names only Abdullah, understood to be Ibn Masud. Edition check by a scholar: pending."
+  - id: muslim-102-g04
+    collection: Sahih Muslim
+    number: "102"
+    in_book: "Book 1 (Faith)"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad put his hand into a heap of food and found it wet underneath. The seller said rain had reached it. Prophet Muhammad asked why the wet part was not placed on top where people could see it, and warned strongly against deceiving others."
+    verified: "Same report as muslim-102, read in the open dataset on 16 Dec 2026. The wording of the warning is softened for young readers. Edition check by a scholar: pending."
+  - id: bukhari-6018-g03
+    collection: Sahih al-Bukhari
+    number: "6018"
+    in_book: "Book of Good Manners"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad taught that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or keep quiet. Lessons about speech and neighbours use a shortened form that leaves out the guest."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-1445-g03-hd
+    collection: Sahih al-Bukhari
+    number: "1445"
+    in_book: "Book of Zakat"
+    narrator: "Abu Musa al-Ashari"
+    about: "Prophet Muhammad said every Muslim has charity to give. Someone with nothing should work with their hands, earn, help themselves and give. If he cannot, he should help a person in need who asks. If he cannot do that, he should do good and keep from wrong, and that is charity. Shortened: the questions people asked are condensed."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-2989-g03-hd
+    collection: Sahih al-Bukhari
+    number: "2989"
+    in_book: "Book of Jihad"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad said charity is due for each joint of the body every day. Judging fairly between two people is charity. So is helping a person onto a riding animal or lifting their bags onto it. So are a good word, each step to the prayer, and removing something harmful from the way. Lessons use two examples from this longer list. They set children none of these duties. Adults remove dangerous things."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Checked again against the same dataset on 17 Dec 2026 (Claude Sonnet 5.5). Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-6021-g03-hd
+    collection: Sahih al-Bukhari
+    number: "6021"
+    in_book: "Book of Good Manners"
+    narrator: "Jabir ibn Abdullah"
+    about: "Prophet Muhammad said that every good deed is charity."
+    verified: "Read in English in the open hadith dataset on 16 Dec 2026 by an AI (Claude Sonnet 5.5), for Grade 3. Said in short sentences for a young reader. Edition check by a scholar: pending. Dataset: fawazahmed0/hadith-api@1, eng-bukhari (served from branch 1, commit df57907be35291c91ad6a6691180e22ca9920784 on 17 Dec 2026; the cited file matched)."
+  - id: bukhari-1894
+    collection: Sahih al-Bukhari
+    number: "1894"
+    in_book: "Book 30 (Fasting), report 4"
+    narrator: "Abu Hurayrah"
+    about: "Fasting is a shield; a fasting person should not behave badly, and if someone fights or insults them they should say that they are fasting."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-1903
+    collection: Sahih al-Bukhari
+    number: "1903"
+    in_book: "Book 30 (Fasting), report 13"
+    narrator: "Abu Hurayrah"
+    about: "Whoever does not give up false speech and acting on it, Allah has no need of their leaving food and drink."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-1923
+    collection: Sahih al-Bukhari
+    number: "1923"
+    in_book: "Book 30 (Fasting), report 32"
+    narrator: "Anas ibn Malik"
+    about: "Prophet Muhammad told people to eat the meal before dawn (suhur), for there is a blessing in it."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-2486
+    collection: Sahih al-Bukhari
+    number: "2486"
+    in_book: "Book 47 (Partnership), report 4"
+    narrator: "Abu Musa al-Ash'ari"
+    about: "When food ran short, the Ash'ari tribe gathered what they had in one cloth and shared it equally with a measure; Prophet Muhammad praised them."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-3443
+    collection: Sahih al-Bukhari
+    number: "3443"
+    in_book: "Book 60 (Prophets), report 113"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad said he is the closest of people to Jesus son of Mary; the prophets are like brothers from one father, their mothers differ and their religion is one."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-2587-is-g05
+    collection: Sahih al-Bukhari
+    number: "2587"
+    narrator: "al-Nu'man ibn Bashir"
+    about: "His father gave him a gift and was asked by his mother to have Prophet Muhammad witness it. Asked whether he had given the like to all his children, he said no; Prophet Muhammad told him to fear Allah and be just to his children, and the father took the gift back."
+    verified: "Read in Arabic and English in the open dataset (fawazahmed0/hadith-api) on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-4505-is-g05
+    collection: Sahih al-Bukhari
+    number: "4505"
+    in_book: "Book 65 (Commentary on the Qur'an)"
+    narrator: "Ata, reporting an explanation from Ibn Abbas"
+    about: "Ata heard Ibn Abbas recite the words on feeding a person in need and say they are not abrogated: they are for an old man or woman who cannot fast, who feed a poor person for each day."
+    verified: "Read in Arabic and English in the open dataset (fawazahmed0/hadith-api) on 16 Dec 2026. Edition check by a scholar: pending."
   - id: bukhari-95
     collection: Sahih al-Bukhari
     number: "95"

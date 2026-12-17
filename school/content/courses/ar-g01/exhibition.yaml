@@ -1,0 +1,88 @@
+id: ar-g01.exhibition
+title: My letter museum
+minutes: 10
+intro: Choose one letter and one greeting. Show them to a grown-up.
+steps:
+  - title: Choose a letter.
+    text: Pick one letter card you know.
+  - title: Draw it.
+    text: Draw your letter. Add dots only if it has them.
+  - title: Show and greet.
+    text: Point to your letter. Say or show hello.
+cards:
+  sources:
+    - id: src-letters
+      label: The letters
+      ref: w:thatcher-arabic-grammar
+      prompt: Which letter will you show?
+    - id: src-peace
+      label: Peace greeting
+      ref: w:thatcher-arabic-grammar
+      prompt: Will you say or show hello?
+    - id: src-morning
+      label: Morning greeting
+      ref: w:wiktionary-arabic
+      prompt: Would you like to try good morning?
+    - id: src-reply
+      label: The reply
+      ref: w:wiktionary-arabic
+      prompt: Would you like to reply?
+  places:
+    - id: place-table
+      label: A table
+      prompt: Lay your letter card here.
+      caution: Any clean flat place will do.
+    - id: place-floor
+      label: A rug
+      prompt: Sit and show your card.
+      caution: Sit near your grown-up.
+    - id: place-shelf
+      label: A shelf
+      prompt: Stand your letter picture here.
+      caution: A grown-up helps if it is high.
+  cases:
+    - id: case-boat
+      label: Two boats
+      prompt: Two letters look alike.
+    - id: case-visit
+      label: A visitor
+      prompt: A family friend comes to see you.
+    - id: case-morning
+      label: Morning
+      prompt: You wake and see a grown-up.
+    - id: case-hard
+      label: A hard sound
+      prompt: You would rather listen today.
+example:
+  theme: Hello letters
+  source: The grammar book lists the letter ba.
+  place: A table with letter cards.
+  case: A family friend comes to see you.
+  link: I show my letter and then greet.
+models:
+  - level: clear
+    label: Point to {w:letter-ba}. Say ba with help.
+    comment: It shows one letter.
+  - level: strong
+    label: Show its dot below. Then say {w:salam}.
+    comment: It shows where the dot sits and greets.
+rubric:
+  - criterion: Letter
+    look: I looked at the cards.
+    clear: I showed a letter.
+    strong: I showed how two letters differ.
+  - criterion: Dots
+    look: I looked with help.
+    clear: I counted dots, or said none.
+    strong: I showed where the dots sit.
+  - criterion: Greeting
+    look: I listened to a greeting.
+    clear: I said or showed hello.
+    strong: I greeted and replied.
+  - criterion: Care
+    look: I took a break.
+    clear: I chose how to practise.
+    strong: I asked for help when stuck.
+paper: Use one sheet. Draw your letter. Draw two speech bubbles.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

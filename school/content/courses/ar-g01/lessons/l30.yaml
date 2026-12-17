@@ -1,0 +1,153 @@
+id: ar-g01.u8.l2
+unit: ar-g01.u8
+number: 30
+slug: say-it-back
+title: The answer
+question: What do we say back?
+outcome:
+  id: ar-g01.u8.o2
+  can: say the reply to the greeting of peace
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: reply
+    term: reply
+    plain: words we say back
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Mum greets Omar in the kitchen.
+      - type: figure
+        asset: ar-g01-speech-bubbles
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Mum says {w:salam}. What can Omar say back?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. That answers the greeting.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of a reply.
+        hint: Omar sends peace back.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Mum says {w:salam}. Omar says {w:wa-alaykum}. It means, and on you be peace. Now both have wished peace. It is like passing a ball. One sends it, one sends it back. Listen, then try it with your grown-up.
+      - type: gloss
+        term: reply
+      - type: text
+        text: A grammar book gives this answer too.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: How Omar replies
+        setup: Mum greets Omar.
+        moves:
+          - label: Hear
+            text: Omar hears the greeting.
+          - label: Say
+            text: He says the answer.
+          - label: Smile
+            text: They smile at each other.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Mum says {w:salam}. Which is the reply?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. That answers the greeting.
+            picture: ar-g01-speech-bubbles
+          - id: goodbye
+            text: Goodbye
+            feedback: We say goodbye when we leave.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
+        unsure: What did Omar say?
+        hint: It also wishes peace.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Gran says {w:salam}. What can Rami say back?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. That answers the greeting.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: We say good night at bedtime.
+            picture: ar-g01-speech-bubbles
+          - id: thank-you
+            text: Thank you
+            feedback: We say thank you for help.
+            picture: ar-g01-speech-bubbles
+        unsure: Think of the ball game.
+        hint: Send peace back to Gran.
+        retry:
+          prompt: Hana hears {w:salam}. What can she say?
+          options:
+            - id: w-wa-alaykum
+              text: "{w:wa-alaykum}"
+              correct: true
+              feedback: Yes. That answers the greeting.
+              picture: ar-g01-speech-bubbles
+            - id: goodbye
+              text: Goodbye
+              feedback: We say goodbye when we leave.
+              picture: ar-g01-speech-bubbles
+            - id: good-night
+              text: Good night
+              feedback: We say good night at bedtime.
+              picture: ar-g01-speech-bubbles
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: A grown-up greets you. You answer.
+        criteria:
+          - I listened or tried it.
+          - I know it is a reply.
+recall:
+  - id: ar-g01.u8.l2.r1
+    q: What does the reply wish?
+    a: Peace on you too.
+  - id: ar-g01.u8.l2.r2
+    q: What is a reply?
+    a: Words we say back.
+paper:
+  title: On paper
+  text: Draw two speech bubbles. Say what goes in each.
+band: 1-2
+adult_note: Greet your child. Help them answer, or just listen together.

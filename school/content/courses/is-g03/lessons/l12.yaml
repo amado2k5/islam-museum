@@ -1,0 +1,164 @@
+id: is-g03.u3.l12
+unit: is-g03.u3
+number: 12
+slug: do-choices-matter
+title: Two ways in the garden
+question: Do our choices still matter?
+outcome:
+  id: is-g03.u3.o4
+  can: choose a good act and give one reason it matters
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: choice
+  term: choice
+  plain: what a person picks to do
+- id: decree
+  term: decree
+  plain: what Allah knows and wills, good and bad
+sources:
+- h:muslim-8-g03
+steps:
+- id: open
+  title: The path splits
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Noor walks in the garden. The path splits into two ways. On one way, a small child has dropped her crayons. On the other way, there is a bench. Noor is tired. Both paths are safe.
+  - type: figure
+    asset: is-g03-garden-paths
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can Noor do here?
+    options:
+    - id: choose
+      text: She can choose what to do.
+      correct: true
+      feedback: Yes. She can help, or she can rest safely.
+    - id: stuck
+      text: She must stand still all day.
+      feedback: The path splits, so she has a choice.
+    - id: nothing
+      text: Nothing she does makes a difference.
+      feedback: Think about the child with the crayons. Noor could help.
+    unsure: Does Noor have more than one way?
+    hint: Think about what the split path gives her.
+- id: read
+  title: Read about choosing
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Muslims believe in Allah's *decree*. Nothing is outside what Allah knows and wills. People still make a *choice*. They answer for choices they can make.
+
+      Noor can help with the crayons. She may also rest safely. Both are allowed. Flowers do not make one path better. An accident is nothing to be ashamed of. You can help put things right. When a choice is hard, ask a grown-up you trust.
+  - type: source
+    ref: h:muslim-8-g03
+    teach_heading: What the report tells us
+    teach: |
+      This report names six beliefs. The last one is the decree, good and bad.
+  - type: gloss
+    term: decree
+  - type: gloss
+    term: choice
+  - type: example
+    title: Watch how
+    setup: Ben sees a spilled box of crayons.
+    moves:
+    - label: Think
+      text: Someone needs help.
+    - label: Choose
+      text: He picks them up with her.
+    - label: Say why
+      text: Helping is a good thing to do.
+- id: picture
+  title: Stop, think, choose
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows four steps. Noor uses them on the path.
+  - type: figure
+    asset: is-g03-u3-choose
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Noor has stopped and is thinking. What comes next?
+    options:
+    - id: choose
+      text: Choose what to do.
+      correct: true
+      feedback: Yes. After thinking, she chooses.
+    - id: stop
+      text: Stop again and wait all day.
+      feedback: She has already stopped. Look at the next card.
+    - id: forget
+      text: Forget about the crayons.
+      feedback: Forgetting is not a card in the picture. Look after Think.
+    reason:
+      prompt: Why does her choosing matter?
+      options:
+      - id: try
+        text: Muslims choose and try to do good.
+        correct: true
+        feedback: Yes. Her choice can help someone.
+      - id: 'no'
+        text: Choosing changes nothing at all.
+        feedback: Her help makes a difference to the child.
+    unsure: Find the card that says Think.
+    hint: Think about what thinking leads to.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ali says, "Allah knows all things, so I need not tidy." What can you tell him?
+    options:
+    - id: still
+      text: He can still choose to tidy.
+      correct: true
+      feedback: Yes. Muslims believe he still chooses.
+    - id: right
+      text: He is right, so he can stop trying.
+      feedback: The lesson says people still try to do good.
+    - id: know
+      text: He must first find out what Allah knows.
+      feedback: People cannot know all things. Ali can choose now.
+    reason:
+      prompt: Why can he still choose?
+      options:
+      - id: both
+        text: Allah knows and wills, and people still choose.
+        correct: true
+        feedback: Yes. Both ideas are held together.
+      - id: tidy
+        text: Tidy rooms are the only good thing.
+        feedback: Many things are good. Think about why choosing matters.
+    unsure: Think about Noor on the path. Did she still choose?
+    hint: Think about whether people stop trying.
+    retry:
+      prompt: Mia says, "My kind word will not matter." What could you say?
+      options:
+      - id: try
+        text: You can still choose it and try.
+        correct: true
+        feedback: Yes. A kind word is a good choice.
+      - id: skip
+        text: Then do not say anything.
+        feedback: The lesson says to choose and try to do good.
+recall:
+- id: is-g03.u3.l12.r1
+  q: What is the decree about?
+  a: What Allah knows and wills, good and bad.
+- id: is-g03.u3.l12.r2
+  q: Do people still choose?
+  a: Yes, they choose and try to do good.
+paper:
+  title: Two paths
+  text: |
+    Draw two safe paths for a pretend child. Put a star on one. Write why.

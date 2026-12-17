@@ -1,0 +1,153 @@
+id: ar-g01.u1.l1
+unit: ar-g01.u1
+number: 1
+slug: meet-alif
+title: Meet alif
+question: What does alif look like?
+outcome:
+  id: ar-g01.u1.o1
+  can: find alif and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: alif
+    term: alif
+    plain: "the letter: a tall straight line"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina finds a card on the table.
+      - type: figure
+        asset: ar-g01-letter-alif
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Look again. There is no separate mark.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look again. There is no separate mark.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-alif}. It stands tall, like a thin stick. It has no dots at all. A grown-up says its name aloud. It often helps make a long aa sound. Draw its shape in the air.
+      - type: gloss
+        term: alif
+      - type: text
+        text: A grammar book lists alif as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Try it like Lina
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Lina looks at each shape.
+          - label: Count
+            text: Lina checks the dots. It has no dots at all.
+          - label: Say
+            text: Lina says alif with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows alif?
+        options:
+          - id: a-tall-straight-line
+            text: A tall straight line
+            correct: true
+            feedback: Yes. That is {w:letter-alif}.
+            picture: ar-g01-letter-alif
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That is tha. A flat boat, three dots above.
+            picture: ar-g01-letter-tha
+        unsure: Look back at the first card.
+        hint: Think of a straight line. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which card has no dots?
+        options:
+          - id: a-tall-straight-line
+            text: A tall straight line
+            correct: true
+            feedback: Yes. That is {w:letter-alif}.
+            picture: ar-g01-letter-alif
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That is ba. A flat boat, one dot below.
+            picture: ar-g01-letter-ba
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That is tha. A flat boat, three dots above.
+            picture: ar-g01-letter-tha
+        unsure: Check each card for marks.
+        hint: Look for small separate marks.
+        retry:
+          prompt: Sami wants a card without dots. Which?
+          options:
+            - id: a-tall-straight-line
+              text: A tall straight line
+              correct: true
+              feedback: Yes. That is {w:letter-alif}.
+              picture: ar-g01-letter-alif
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
+            - id: a-flat-boat-one-dot-below
+              text: A flat boat, one dot below
+              feedback: That is ba. A flat boat, one dot below.
+              picture: ar-g01-letter-ba
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace a big alif with your finger.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u1.l1.r1
+    q: What does alif look like?
+    a: A tall straight line.
+  - id: ar-g01.u1.l1.r2
+    q: How does alif sound?
+    a: It often helps make a long aa.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-alif}. Use any colour.
+band: 1-2
+adult_note: Alif is its name. It often marks a long aa. It can also carry hamza, taught later.

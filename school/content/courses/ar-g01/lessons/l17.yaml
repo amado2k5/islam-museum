@@ -1,0 +1,153 @@
+id: ar-g01.u5.l1
+unit: ar-g01.u5
+number: 17
+slug: meet-loop-za
+title: Meet loop za
+question: What does loop za look like?
+outcome:
+  id: ar-g01.u5.o1
+  can: find loop za and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: loop-za
+    term: loop za
+    plain: "the letter: a loop, a stick and a dot"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor sees a card by the window.
+      - type: figure
+        asset: ar-g01-letter-za-heavy
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-za-heavy}. The loop and stick now have a dot. One dot sits above it. A grown-up says its real name aloud. It is a deep sound to hear first. Just listen. You need not force it. Loop za is a shape helper. Draw its shape in the air.
+      - type: gloss
+        term: loop-za
+      - type: text
+        text: A grammar book lists loop za as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Try it like Noor
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Noor looks at each shape.
+          - label: Count
+            text: Noor checks the dots. One dot sits above it.
+          - label: Say
+            text: Noor says its real name with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows loop za?
+        options:
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            correct: true
+            feedback: Yes. That is {w:letter-za-heavy}.
+            picture: ar-g01-letter-za-heavy
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That is loop ta. A loop with a tall stick.
+            picture: ar-g01-letter-ta-heavy
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+        unsure: Look back at the first card.
+        hint: Think of a loop and stick. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where is the dot on loop za?
+        options:
+          - id: above-the-shape
+            text: Above the shape
+            correct: true
+            feedback: Yes. You saw the place.
+            picture: ar-g01-place-above
+          - id: below-the-shape
+            text: Below the shape
+            feedback: Look at loop za again.
+            picture: ar-g01-place-below
+          - id: inside-the-shape
+            text: Inside the shape
+            feedback: Look at loop za again.
+            picture: ar-g01-place-inside
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
+        retry:
+          prompt: Which card has one dot above?
+          options:
+            - id: a-loop-a-stick-and-a-dot
+              text: A loop, a stick and a dot
+              correct: true
+              feedback: Yes. That is {w:letter-za-heavy}.
+              picture: ar-g01-letter-za-heavy
+            - id: a-loop-and-bowl-no-dot
+              text: A loop and bowl, no dot
+              feedback: That is saad. A loop and bowl, no dot.
+              picture: ar-g01-letter-sad
+            - id: an-open-curl-and-bowl-no-dot
+              text: An open curl and bowl, no dot
+              feedback: That is ayn. An open curl and bowl, no dot.
+              picture: ar-g01-letter-ayn
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace a big loop za with your finger.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u5.l1.r1
+    q: What does loop za look like?
+    a: A loop, a stick and a dot.
+  - id: ar-g01.u5.l1.r2
+    q: How does loop za sound?
+    a: A deep sound to hear first.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-za-heavy}. Use any colour.
+band: 1-2
+adult_note: Often a deep th, as in this. Some speakers say a deep z. Never force it. Say its real name, ẓāʾ. 'Loop za' only helps with the shape.

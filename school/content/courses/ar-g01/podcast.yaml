@@ -1,0 +1,185 @@
+id: ar-g01.podcast
+episode: AR-G01-EN-01
+course_edition: 2026.12-ai.1
+title: Boats, dots and hello
+language: en
+target_minutes: 4
+question: How do dots help us tell letters apart?
+summary: "Two voices look at dots and try two greetings. A script only: a grown-up needs the letter cards beside it."
+key_ideas:
+  - Letters have shapes.
+  - Dots and their places matter.
+  - A greeting is kind.
+pause_questions:
+  - How many dots does tha have?
+  - Who could you greet today?
+rights: Script only. No recording exists. CC BY-SA 4.0.
+voices:
+  - id: a
+    role: A grown-up voice
+  - id: b
+    role: A child voice
+audio:
+  status: not-recorded
+chapters:
+  - id: ar-g01.podcast.c1
+    start: 0:00
+    title: A little boat
+    action: Look at the ba card.
+    lessons:
+      - ar-g01.u1.l2
+    lines:
+      - who: a
+        text: Today we look at a flat boat.
+      - who: a
+        text: Have your letter cards ready beside you.
+      - who: b
+        text: I have them here. They are on the table.
+      - who: b
+        text: I like boats. Is it a letter?
+      - who: a
+        text: Put the card with one dot below here.
+      - who: a
+        text: This letter is {w:letter-ba}.
+      - who: b
+        text: Where is the dot?
+      - who: a
+        text: Under the boat. Point to it. I will wait.
+      - who: b
+        text: I found it. It is below.
+      - who: a
+        text: Now draw the boat beside the card.
+      - who: b
+        text: My boat is wobbly.
+      - who: a
+        text: That is all right. Wobbly boats are fine.
+      - who: b
+        text: Can I use my finger in the air?
+      - who: a
+        text: Yes. Or trace it on the table.
+      - who: a
+        text: Now say ba with your grown-up.
+      - who: b
+        text: We said it together.
+      - who: a
+        text: One name and one sound. Both are good.
+      - who: b
+        text: The sound is at the start of ball.
+      - who: a
+        text: Yes. Ball is just an English word.
+      - who: a
+        text: It helps you hear the sound.
+  - id: ar-g01.podcast.c2
+    start: 1:20
+    title: More dots
+    action: Point to the ta and tha cards.
+    lessons:
+      - ar-g01.u1.l3
+      - ar-g01.u1.l4
+    lines:
+      - who: b
+        text: What if I put two dots on top?
+      - who: a
+        text: Then the letter is {w:letter-ta}.
+      - who: b
+        text: And three dots on top?
+      - who: a
+        text: Make a guess. Point to each dot.
+      - who: b
+        text: Is it a new letter?
+      - who: a
+        text: Yes. It is {w:letter-tha}.
+      - who: b
+        text: The boat is the same. The dots changed.
+      - who: a
+        text: You noticed that well.
+      - who: b
+        text: One dot below. That one is ba.
+      - who: a
+        text: Two dots above. That one is ta.
+      - who: b
+        text: Three dots above. That one is tha.
+      - who: a
+        text: Point to the card with two dots.
+      - who: b
+        text: I am pointing. It is ta.
+      - who: a
+        text: Yes. Say it with your grown-up.
+      - who: b
+        text: Count the dots. Look where they sit.
+      - who: a
+        text: Good. Now mix the three cards.
+      - who: b
+        text: I mixed them. Which one comes first?
+      - who: a
+        text: Find the one with a dot below.
+      - who: b
+        text: That is ba. I found it.
+      - who: a
+        text: Now find the two dots together.
+      - who: b
+        text: Here they are, on top of ta.
+  - id: ar-g01.podcast.c3
+    start: 2:40
+    title: Saying hello
+    action: Greet your grown-up.
+    lessons:
+      - ar-g01.u8.l1
+      - ar-g01.u8.l2
+      - ar-g01.u8.l3
+    lines:
+      - who: a
+        text: Knock, knock. A grown-up opens the door.
+      - who: b
+        text: What can I say to our friend?
+      - who: a
+        text: Try {w:salam}. It wishes peace.
+      - who: b
+        text: What does our friend say back?
+      - who: a
+        text: Our friend can say {w:wa-alaykum}.
+      - who: a
+        text: Now you try. I will wait.
+      - who: b
+        text: I tried it.
+      - who: a
+        text: At breakfast, try {w:sabah-al-khayr}.
+      - who: b
+        text: Is there a reply to that?
+      - who: a
+        text: Yes. Say {w:sabah-an-nur} back.
+      - who: b
+        text: What if I forget the words?
+      - who: a
+        text: Ask a grown-up to help you.
+      - who: b
+        text: Can I wave as well?
+      - who: a
+        text: Yes. A wave is a kind hello too.
+      - who: b
+        text: Can we practise once more together?
+      - who: a
+        text: Of course. Listen first, then join in.
+      - who: b
+        text: I will listen first.
+      - who: a
+        text: Take a little rest if you like.
+      - who: b
+        text: Goodbye. See you next time.
+pronunciation:
+  - term: ba
+    say: baa
+  - term: ta
+    say: taa
+  - term: tha
+    say: thaa, th as in thin
+prohibited:
+  - No music with words.
+  - No voice for Allah or a prophet.
+  - Do not read a verse in Arabic.
+sources:
+  - w:thatcher-arabic-grammar
+  - w:wiktionary-arabic
+disclosure: Written by an AI. No recording exists. No child has tried it. No Arabic teacher has checked it.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

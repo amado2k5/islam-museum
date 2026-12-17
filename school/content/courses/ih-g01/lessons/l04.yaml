@@ -1,0 +1,145 @@
+id: ih-g01.u1.l4
+unit: ih-g01.u1
+number: 4
+slug: my-own-day
+title: Noor's day
+question: Can I tell a day in order?
+outcome:
+  id: ih-g01.u1.o4
+  can: say first and then about a day
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: then
+    term: then
+    plain: what comes next in a story
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor tells her day.
+      - type: figure
+        asset: ih-g01-my-day
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Noor wakes, eats, then plays. What was first?
+        options:
+          - id: she-woke-up
+            text: She woke up
+            correct: true
+            feedback: Yes. Noor's day began with waking.
+          - id: she-ate
+            text: She ate
+            feedback: Eating came second.
+          - id: she-played
+            text: She played
+            feedback: Play came third.
+        unsure: What did Noor do first?
+        hint: Listen to the start.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor wakes up first. Then she eats breakfast. Then she plays in the garden. Last, she goes to sleep. This is Noor's day. Your day may be different. Use first and then. Then tell one part of yours.
+      - type: gloss
+        term: then
+      - type: text
+        text: A story is easier with first and then.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Noor tells
+        setup: Noor tells her day.
+        moves:
+          - label: First
+            text: She wakes up.
+          - label: Then
+            text: She eats breakfast.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What did Noor do at the end?
+        options:
+          - id: sleep
+            text: Sleep
+            correct: true
+            feedback: Yes. Noor's day ended with sleep.
+            picture: is-g01-bed
+          - id: eat-breakfast
+            text: Eat breakfast
+            feedback: Breakfast was near the start.
+            picture: is-g01-table-food
+          - id: wake-up
+            text: Wake up
+            feedback: Waking was at the start.
+            picture: is-g01-window-morning
+        unsure: What did she do last?
+        hint: Think of the end.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: After Noor woke up, what did she do?
+        options:
+          - id: she-ate-breakfast
+            text: She ate breakfast
+            correct: true
+            feedback: Yes. She ate after waking.
+            picture: is-g01-table-food
+          - id: she-went-to-sleep
+            text: She went to sleep
+            feedback: Sleep came at the end.
+            picture: is-g01-bed
+          - id: she-played-ball
+            text: She played ball
+            feedback: Play came after breakfast.
+            picture: is-g01-ball
+        unsure: What came second?
+        hint: Say the start again.
+        retry:
+          prompt: Which tells Noor's day in order?
+          options:
+            - id: wake-eat-play
+              text: Wake, eat, play
+              correct: true
+              feedback: Yes. That is how she told it.
+            - id: eat-play-wake
+              text: Eat, play, wake
+              feedback: Noor woke up before eating.
+            - id: play-wake-eat
+              text: Play, wake, eat
+              feedback: Noor woke up before playing.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a short day with first and then.
+        criteria:
+          - I said first.
+          - I said then.
+recall:
+  - id: ih-g01.u1.l4.r1
+    q: Which word shows the first thing?
+    a: First.
+  - id: ih-g01.u1.l4.r2
+    q: Which word shows what comes next?
+    a: Then.
+paper:
+  title: On paper
+  text: Draw two boxes. Show first and then.
+band: 1-2
+adult_note: Let your child tell any day. No answer is wrong.

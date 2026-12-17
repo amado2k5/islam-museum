@@ -1,0 +1,1980 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g01",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed.",
+ "how_it_was_settled": "ChatGPT reviewed the first draft; its findings were settled by AI workers of the same model as the signing AI. Gemini reviewed the revised text; its findings were settled the same way. Both were told what had changed and asked to confirm; what they then raised was settled too.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 315,
+  "committed": false,
+  "note": "ChatGPT read the 345-page first draft; Gemini read the revised copy."
+ },
+ "request": "(see reviews/qr-g01: each reviewer was asked to be strict, to read the whole PDF, to judge sources, facts, Sunni scholarship and teaching, to review it as a teacher of children of 6 to 7, including every picture and the boundary with Grade 2, to give each finding an id, severity, location, words at fault, evidence and fix, and not to approve the course)",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g01/chatgpt-review-2026-12-16.md",
+   "passes": "It said \"345 of 345 pages read in full\". Then a confirmation of the changes in the same chat.",
+   "said_it_did_not": "test the live site or with children, or approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 5,
+    "high": 51,
+    "medium": 144,
+    "low": 1
+   },
+   "decisions": {
+    "fixed": 192,
+    "rejected": 8,
+    "deferred-low": 1
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g01/gemini-review-2026-12-16.md",
+   "passes": "Pages 1 to 297, then 298 to 315 in the same chat (315 of 315 pages), then a confirmation of the changes.",
+   "said_it_did_not": "approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 3,
+    "high": 3,
+    "medium": 3,
+    "low": 3
+   },
+   "decisions": {
+    "fixed": 5,
+    "rejected": 4,
+    "deferred-low": 3
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "QR-G01-001",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF p. 1 | Review cover and contents | Record: `No record ID printed` | Contents, items 9–19.",
+   "summary": "Words at fault: 0. Unit 1 check, form B; 1. Unit 1 summary; 0. Unit 3 etc.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G01-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 3 | Course page: Qur'an 1: Listen and learn | Record: `qr-g01` | Course introduction and every lesson navigation.",
+   "summary": "Words at fault: Take them in any order. Nothing is locked.",
+   "decision": "fixed",
+   "change": "About and welcome cards give the order: start at lesson 1. Left: no enforced order or recommended-start link (engine)."
+  },
+  {
+   "id": "QR-G01-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 3 | Course page: Qur'an 1: Listen and learn | Record: `qr-g01` | Course headline, About, adult guide p6, lesson source/audio notices throughout.",
+   "summary": "Words at fault: Listen with a grown-up. The school plays no recitation. … A grown-up or a reciter is needed to say the words or read the meaning.",
+   "decision": "fixed",
+   "change": "Course presented as meanings and listening manners; three kinds of English, full plain meaning of both surahs, adult end-of-course checklist, recitation via adult or trusted reciter."
+  },
+  {
+   "id": "QR-G01-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 3 | Course page: Qur'an 1: Listen and learn | Record: `qr-g01` | Course home and unit/lesson overview; Grade 1→Grade 2 handoff, p285 recap and p304 exhibition.",
+   "summary": "Words at fault: Next steps / You have finished.",
+   "decision": "fixed",
+   "change": "Course presented as meanings and listening manners; three kinds of English, full plain meaning of both surahs, adult end-of-course checklist, recitation via adult or trusted reciter."
+  },
+  {
+   "id": "QR-G01-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 6 | For parents and teachers | Record: `qr-g01 adults' guide` | Adult guide, Two kinds of English.",
+   "summary": "Words at fault: The short line under it carries the meaning in plain words. … Some verses, such as 1:4 and the end of 1:7, say more than the short line does. The lessons leave those parts for later.",
+   "decision": "fixed",
+   "change": "Course presented as meanings and listening manners; three kinds of English, full plain meaning of both surahs, adult end-of-course checklist, recitation via adult or trusted reciter."
+  },
+  {
+   "id": "QR-G01-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 6 | For parents and teachers | Record: `qr-g01 adults' guide` | Adult guide, sound and use instructions.",
+   "summary": "Words at fault: Read each step aloud, or press Listen. … then tell them and try the next one.",
+   "decision": "fixed",
+   "change": "Adult guide says what to read and what to hold back. Left: what Listen reads and any adult-only toggle are engine features, untested."
+  },
+  {
+   "id": "QR-G01-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 6 | For parents and teachers | Record: `qr-g01 adults' guide` | Adult guide and course-wide repeated listening definition.",
+   "summary": "Words at fault: We stay quiet and listen; use your ears and stay quiet; quiet ears catch the words.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 6 | For parents and teachers | Record: `qr-g01 adults' guide` | Adult guide, What it does not decide; L4 p25; Unit 1 summary p40.",
+   "summary": "Words at fault: Ways of keeping a copy of the Qur’an differ … ask a teacher or scholar … Maya washes her hands before she helps. That is her family’s way.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 6 | For parents and teachers | Record: `qr-g01 adults' guide` | Adult guide, Care.",
+   "summary": "Words at fault: get help from a trusted person straight away.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 7 | For parents and teachers | Record: `qr-g01 adults' guide` | Likely mistakes table, Unit 3.",
+   "summary": "Words at fault: Praise is only for people. The surah praises Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 7 | For parents and teachers | Record: `qr-g01 adults' guide` | Likely mistakes table, Unit 4.",
+   "summary": "Words at fault: We can only ask for toys.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 7 | For parents and teachers | Record: `qr-g01 adults' guide` | Likely mistakes table, Unit 6.",
+   "summary": "Words at fault: We can draw Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 8 | Unit 1: Ready to listen | Record: `qr-g01.u1` | Unit 1 and all unit pages (42,79,114,150,189,225,264), time estimate.",
+   "summary": "Words at fault: About 39 minutes … Unit check 5 min · a second set of questions.",
+   "decision": "fixed",
+   "change": "Time text says planned, not measured; Check B optional. Left: unit minute figures are engine-computed and unmeasured."
+  },
+  {
+   "id": "QR-G01-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 8 | Unit 1: Ready to listen | Record: `qr-g01.u1` | All eight units, summaries and refreshers; especially units 5,7,8 and pp299–302.",
+   "summary": "Words at fault: Use the cards; pick the cards; Recall.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 9 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | All lessons, Step 1 Home (examples pp9,43,54,80,115,190,265).",
+   "summary": "Words at fault: Where can Lina sit?; What can be inside it?; Which surah is at the front?; Whom does al-Fatihah praise?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 9 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Lesson 1 Home/Try pp9–12; L2 p15; U1 check A Q1 p30 and Q5 p33.",
+   "summary": "Words at fault: A heap of toys; By loud music; Beat a drum; A quiet corner.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 9 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Course-wide Try and check design; examples L1 pp11–12, L5 pp45–47, L21 pp192–194, U2 B Q5 p75, U6 B Q5 p221, U8 B p295.",
+   "summary": "Words at fault: Beat a drum; It is a fruit; Five; A soft pillow; A toy.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 9 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Lesson structure and no-child-trial status across the course.",
+   "summary": "Words at fault: Hear it; Try; My work; Without a screen.",
+   "decision": "fixed",
+   "change": "Movement, pointing, breaks and passing allowed. Left: no trials with children."
+  },
+  {
+   "id": "QR-G01-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Lesson 1 Story.",
+   "summary": "Words at fault: Lina turns the radio off.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 11 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Lesson 1 Try Q1.",
+   "summary": "Words at fault: Which sound should stop first? A soft pillow; The loud radio; A quiet corner.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 11 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Course-wide Try/another example and checks; examples L1 p11, L6 pp50–51, L9 p82, L22 p198, U5 B p184.",
+   "summary": "Words at fault: Yes. / Try again. / It says Merciful. / [correct option repeated].",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 11 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Course-wide Hint and Show me the answer panels; examples L1, L9, L21 and U2/U6 checks.",
+   "summary": "Words at fault: Give me a hint / Show me the answer / [Correct answer].",
+   "decision": "fixed",
+   "change": "Hints rewritten to remind of the story or meaning. Left: two-layer help and answer panels are engine features."
+  },
+  {
+   "id": "QR-G01-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 12 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Lesson 1 Try Q2.",
+   "summary": "Words at fault: Sami wants to listen. Where can he go? Talking a lot.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 12 | Unit 1, Lesson 1: A calm spot | Record: `qr-g01.u1.l1` | Lesson 1 Try another example.",
+   "summary": "Words at fault: Hana is ready to hear. What spot helps? … A calm cushion … Beat a drum.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-025",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 16 | Unit 1, Lesson 2: Ears first | Record: `qr-g01.u1.l2` | Lesson 2 Try Q2 p17, refresher p301 and exhibition p303.",
+   "summary": "Words at fault: Maya has a question during the reading. What now? … Wait, then ask … Her question can wait.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 17 | Unit 1, Lesson 2: Ears first | Record: `qr-g01.u1.l2` | Lesson 2 Try Q2 picture.",
+   "summary": "Words at fault: Wait, then ask.",
+   "decision": "fixed",
+   "change": "Question is now words only, with no icon to follow."
+  },
+  {
+   "id": "QR-G01-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 18 | Unit 1, Lesson 2: Ears first | Record: `qr-g01.u1.l2` | Lesson 2 My work and vocabulary.",
+   "summary": "Words at fault: Close your lips. Count three sounds you hear … Draw three things you heard.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-028",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 19 | Unit 1, Lesson 3: The Qur'an | Record: `qr-g01.u1.l3` | Lesson 3 objective and picture, L4 p24 and U1 check B Q4 p37–38.",
+   "summary": "Words at fault: A closed book on a stand (the Qur’an); point to the Qur’an drawn as a closed book.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-029",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 20 | Unit 1, Lesson 3: The Qur'an | Record: `qr-g01.u1.l3` | Lesson 3 Story/source; p23 recall.",
+   "summary": "Words at fault: Word Qur'an means the holy book of Muslims. … Qur’an 7:204.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 20 | Unit 1, Lesson 3: The Qur'an | Record: `qr-g01.u1.l3` | Lesson 3 Try Q2 pp21–22.",
+   "summary": "Words at fault: Muslims believe the Qur’an is whose word? A bird’s song; Allah’s word; A radio song.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-031",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 24 | Unit 1, Lesson 4: Care for the book | Record: `qr-g01.u1.l4` | Lesson 4 source p25, unit summary p40.",
+   "summary": "Words at fault: Qur’an 7:204 … When the Qur’an is read, listen and pay attention.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 24 | Unit 1, Lesson 4: Care for the book | Record: `qr-g01.u1.l4` | Lesson 4 Home wrong feedback pp24–25.",
+   "summary": "Words at fault: A heap of toys — Toys can pull our eyes away.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 26 | Unit 1, Lesson 4: Care for the book | Record: `qr-g01.u1.l4` | Lesson 4 Try Q2 pp26–27.",
+   "summary": "Words at fault: A drink spilled near the stand. … Wipe it with a cloth … Then the book stays dry.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 29 | Unit 1 investigation | Record: `qr-g01.u1 investigation` | Unit 1 investigation, self-review.",
+   "summary": "Words at fault: Make a quiet corner … I told what it shows.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 30 | Unit 1 check, form A | Record: `qr-g01.u1 check A` | All check forms A and B; examples pp30–39,67–76,102–111,177–186,287–296.",
+   "summary": "Words at fault: I am not sure yet.",
+   "decision": "fixed",
+   "change": "Gentle 'not sure' text on questions; guessing welcomed. Left: how the engine shows the option and retry."
+  },
+  {
+   "id": "QR-G01-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 31 | Unit 1 check, form A | Record: `qr-g01.u1 check A` | Unit 1 check A Q2 (and p36 check B Q2).",
+   "summary": "Words at fault: What does listening mean? / Which one means listen? … Stay quiet and listen.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 37 | Unit 1 check, form B | Record: `qr-g01.u1 check B` | Unit 1 check B Q3.",
+   "summary": "Words at fault: The meaning asks us to give it what? … Our ears and care.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 38 | Unit 1 check, form B | Record: `qr-g01.u1 check B` | Unit 1 check B Q5.",
+   "summary": "Words at fault: Gran is praying quietly. What can Hana do? … Play softly elsewhere.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 39 | Unit 1 check, form B | Record: `qr-g01.u1 check B` | All 16 check endings.",
+   "summary": "Words at fault: Try the second set when you are ready.",
+   "decision": "fixed",
+   "change": "Course text says Check B is optional, on another day. Left: the engine's end-of-check prompt."
+  },
+  {
+   "id": "QR-G01-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 42 | Unit 2: A surah and its parts | Record: `qr-g01.u2` | Unit 2 title picture and L8/investigation pp59,65.",
+   "summary": "Words at fault: Seven / Describe this picture: Seven.",
+   "decision": "fixed",
+   "change": "Unit 2 title picture is now the book, not the unlabelled seven beads. Left: the seven-bead handout/register label."
+  },
+  {
+   "id": "QR-G01-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 44 | Unit 2, Lesson 5: What is a surah? | Record: `qr-g01.u2.l1` | Lesson 5 Story source; L7 p55; L8 p60; U2 checks pp68–74.",
+   "summary": "Words at fault: Qur’an 1:1 / 112:1 cited for definition, order and counts.",
+   "decision": "fixed",
+   "change": "Source blocks now pair each verse or range with its own plain explanation (fix_qr.py); the 1:2 / 112:1 mispairing is gone."
+  },
+  {
+   "id": "QR-G01-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 44 | Unit 2, Lesson 5: What is a surah? | Record: `qr-g01.u2.l1` | Lesson 5 Story and My work p47.",
+   "summary": "Words at fault: A big basket holds many apples. The Qur’an holds many parts too. … each part is called a surah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 45 | Unit 2, Lesson 5: What is a surah? | Record: `qr-g01.u2.l1` | Lesson 5 Try Q1, another example pp45–47.",
+   "summary": "Words at fault: Which one is a surah? Al-Fatihah / A shoe / A spoon. Name a surah too: Al-Ikhlas / A stone / A cup.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 48 | Unit 2, Lesson 6: What is an ayah? | Record: `qr-g01.u2.l2` | Lesson 6 Home and Try pp49–52, U2 Check B Q2 p73.",
+   "summary": "Words at fault: Four … That shows four … Count on your fingers.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-045",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 49 | Unit 2, Lesson 6: What is an ayah? | Record: `qr-g01.u2.l2` | Lesson 6 story and source, L8 pp59–63; L21 p191; L24 p206; L27 p239–240; L31 p276; checks and source register p309.",
+   "summary": "Words at fault: 112:1 above Arabic basmalah plus Qul huwa … one bead for each; Count the lines.",
+   "decision": "fixed",
+   "change": "Opening line explained as counted in al-Fatihah and not in al-Ikhlas; difference noted for adults. Arabic text untouched."
+  },
+  {
+   "id": "QR-G01-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 51 | Unit 2, Lesson 6: What is an ayah? | Record: `qr-g01.u2.l2` | Lesson 6 Try another example.",
+   "summary": "Words at fault: Lina moves one bead each ayah. How many?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 52 | Unit 2, Lesson 6: What is an ayah? | Record: `qr-g01.u2.l2` | Lesson 6 My work, L8 p63 and U2 investigation p65.",
+   "summary": "Words at fault: Put four small things in a row; seven buttons and four; get seven beads or seven buttons.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 53 | Unit 2, Lesson 6: What is an ayah? | Record: `qr-g01.u2.l2` | PDF pagination and question/source continuity at pp53,64,135,162, and other continuation pages.",
+   "summary": "Words at fault: [Remaining recap/source text on a nearly empty continuation page.]",
+   "decision": "rejected",
+   "reason": "Review-copy (PDF) pagination; no course file controls it."
+  },
+  {
+   "id": "QR-G01-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 54 | Unit 2, Lesson 7: The first surah | Record: `qr-g01.u2.l3` | Lesson 7 Home and Try Q1 p56: ordinal drawing.",
+   "summary": "Words at fault: The first one; Which mark shows the first place?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 55 | Unit 2, Lesson 7: The first surah | Record: `qr-g01.u2.l3` | Lesson 7 Story and check B p74–75.",
+   "summary": "Words at fault: Al-Fatihah is at the very start. Al-Ikhlas comes near the end. … Which surah do you meet first?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 59 | Unit 2, Lesson 8: The short surah | Record: `qr-g01.u2.l4` | Lesson 8 Home and story pp59–60.",
+   "summary": "Words at fault: Which string is shorter? … Four is fewer than seven. So al-Ikhlas is shorter.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-052",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 62 | Unit 2, Lesson 8: The short surah | Record: `qr-g01.u2.l4` | Lesson 8 Try Q2; U2 check A Q4 p69–70; U7 check B Q1 p257.",
+   "summary": "Words at fault: Which surah is short? … Al-Ikhlas [correct]; Al-Fatihah … It has seven, so it is longer.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 65 | Unit 2 investigation | Record: `qr-g01.u2 investigation` | Unit 2 investigation, What you will make.",
+   "summary": "Words at fault: Count both groups with a grown-up. … One small drawing or thing you made.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-054",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 69 | Unit 2 check, form A | Record: `qr-g01.u2 check A` | Unit 2 check A Q3 (p68 source, p69 item).",
+   "summary": "Words at fault: This meaning comes from which surah’s start? … Al-Fatihah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 70 | Unit 2 check, form A | Record: `qr-g01.u2 check A` | Unit 2 check A Q5.",
+   "summary": "Words at fault: Seven stars and four stars. Which is fewer? … That shows seven beads.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 73 | Unit 2 check, form B | Record: `qr-g01.u2 check B` | Unit 2 check B Q2, source Q3 and Q4 p74–75.",
+   "summary": "Words at fault: How many ayahs does al-Fatihah have?; Where is al-Fatihah?; Which surah do you meet first?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 75 | Unit 2 check, form B | Record: `qr-g01.u2 check B` | Unit 2 check B Q5.",
+   "summary": "Words at fault: Rami has four pears. How is that like al-Ikhlas? … It has four parts.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 75 | Unit 2 check, form B | Record: `qr-g01.u2 check B` | Unit 2 check B Q5, option pictures.",
+   "summary": "Words at fault: Rami has four pears. … It is a fruit.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 79 | Unit 3: Al-Fatihah: praise | Record: `qr-g01.u3` | Unit 3 cover, Lesson 9 p80, investigation p101, picture register p344.",
+   "summary": "Words at fault: qr-g01-sky-sea: A wide view of blue sky, sea and a green shore with plants, with .",
+   "decision": "fixed",
+   "change": "Alt text repaired in pics_qr.py and reg-qr-g01.json."
+  },
+  {
+   "id": "QR-G01-060",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "PDF p. 80 | Unit 3, Lesson 9: Praise to Allah | Record: `qr-g01.u3.l1` | Lesson 9 Home p80, Try another example p83; L11 p91; U3 A Q1 p102, Q3 p104, Q5 p105; U3 B Q5 p110; L27 Q1 p241.",
+   "summary": "Words at fault: Allah [correct answer], pictured by the sunrise card.",
+   "decision": "fixed",
+   "change": "fix_qr.py removes every option picture from any question whose words name Allah; many-dot and bead mappings removed."
+  },
+  {
+   "id": "QR-G01-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 80 | Unit 3, Lesson 9: Praise to Allah | Record: `qr-g01.u3.l1` | Lesson 9 Try Q1 p82 and theme-card introduction.",
+   "summary": "Words at fault: Which card matches praise? … Look for the sunrise.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 81 | Unit 3, Lesson 9: Praise to Allah | Record: `qr-g01.u3.l1` | Lesson 9 Story and p84 vocabulary.",
+   "summary": "Words at fault: Praise means saying how great and good someone is.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 82 | Unit 3, Lesson 9: Praise to Allah | Record: `qr-g01.u3.l1` | Lesson 9 Try Q2, L17 pp153–155, L29 pp267–269.",
+   "summary": "Words at fault: Gran says: all praise is for Allah. Which card?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-064",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 85 | Unit 3, Lesson 10: Allah is Merciful | Record: `qr-g01.u3.l2` | Lesson 10 story pp86–87; L5 p44, L7 p55, L19 p165, L20 p171, L27 p239, U3 summary p112.",
+   "summary": "Words at fault: Very Kind … Merciful; “In the name of Allah, the Kind, the Merciful.”",
+   "decision": "fixed",
+   "change": "One gloss used throughout: 'the Most Merciful, the Always Merciful', labelled as our explanation. Needs scholar review."
+  },
+  {
+   "id": "QR-G01-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 85 | Unit 3, Lesson 10: Allah is Merciful | Record: `qr-g01.u3.l2` | Lesson 10 hero bird image p85 and reused options pp21,88,110,215,254, plus p345 qr-g01-bird.",
+   "summary": "Words at fault: A bird.",
+   "decision": "fixed",
+   "change": "Bird picture is no longer used. Left: its register entry; no adult hide-pictures switch."
+  },
+  {
+   "id": "QR-G01-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 86 | Unit 3, Lesson 10: Allah is Merciful | Record: `qr-g01.u3.l2` | Lesson 10, real-world story and Try Q1 p87.",
+   "summary": "Words at fault: Allah’s mercy is far greater; Mercy = great kindness and care.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 88 | Unit 3, Lesson 10: Allah is Merciful | Record: `qr-g01.u3.l2` | Lesson 10 Try Q2.",
+   "summary": "Words at fault: What does al-Fatihah call Allah? A bird; A stone; Merciful.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 91 | Unit 3, Lesson 11: Lord of all worlds | Record: `qr-g01.u3.l3` | Lesson 11 objective, pp92–95.",
+   "summary": "Words at fault: By the end you can choose all the worlds. … Lord means the One who made and looks after all.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 94 | Unit 3, Lesson 11: Lord of all worlds | Record: `qr-g01.u3.l3` | Lesson 11 Try another example.",
+   "summary": "Words at fault: Is the night sky part of the worlds? No, only toys / No, only the sea / Yes, it is. … Yes. Muslims believe so.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 95 | Unit 3, Lesson 11: Lord of all worlds | Record: `qr-g01.u3.l3` | Lesson 11 My work.",
+   "summary": "Words at fault: Spread your arms wide. Say: all worlds.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-071",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 96 | Unit 3, Lesson 12: My own thanks | Record: `qr-g01.u3.l4` | Lesson 12 Home p96–97 and Try another example pp98–100.",
+   "summary": "Words at fault: Allah, this is lovely; Allah, how lovely; Yes. That is praise and thanks; A kind praise.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-072",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 97 | Unit 3, Lesson 12: My own thanks | Record: `qr-g01.u3.l4` | Lesson 12 Home, wrong-option feedback.",
+   "summary": "Words at fault: Nothing is good — Look again. There is much good.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 97 | Unit 3, Lesson 12: My own thanks | Record: `qr-g01.u3.l4` | Lesson 12 Story and adult directive p96.",
+   "summary": "Words at fault: He can say it softly or aloud. Both are fine. … Accept any kind words the child chooses.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 101 | Unit 3 investigation | Record: `qr-g01.u3 investigation` | Unit 3 investigation.",
+   "summary": "Words at fault: Drawing sky, plants or water; I named what I found.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 105 | Unit 3 check, form A | Record: `qr-g01.u3 check A` | Unit 3 check A Q5.",
+   "summary": "Words at fault: A friend sings praise for a cake. Who gives all food?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 108 | Unit 3 check, form B | Record: `qr-g01.u3 check B` | Unit 3 check B Q2 and Q4 pp109–110.",
+   "summary": "Words at fault: Pass the salt; Close the door; Allah is Kind; Say glad words to Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-077",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "PDF p. 115 | Unit 4, Lesson 13: Allah alone | Record: `qr-g01.u4.l1` | Lesson 13 Home p115, Try Q1 p117, Q2 pp117–118 and another example p118; U4 A Q1 p138.",
+   "summary": "Words at fault: Allah alone / Allah only / Allah [answers adjacent to green dot or sunrise card].",
+   "decision": "fixed",
+   "change": "fix_qr.py removes every option picture from any question whose words name Allah; many-dot and bead mappings removed."
+  },
+  {
+   "id": "QR-G01-078",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 116 | Unit 4, Lesson 13: Allah alone | Record: `qr-g01.u4.l1` | Lesson 13 and 14, What this can teach us (p121), U4 summary p148.",
+   "summary": "Words at fault: We worship only You. We ask You for help.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 116 | Unit 4, Lesson 13: Allah alone | Record: `qr-g01.u4.l1` | Lesson 13 Word and U4 check A Q2 p139, L14 p121, L22 p196.",
+   "summary": "Words at fault: worship means to pray to and obey Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 118 | Unit 4, Lesson 13: Allah alone | Record: `qr-g01.u4.l1` | Lesson 13 Try Q2.",
+   "summary": "Words at fault: Which one do Muslims not worship? Allah; A toy drum; Allah alone.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-081",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 119 | Unit 4, Lesson 13: Allah alone | Record: `qr-g01.u4.l1` | Lesson 13 My work and paper task.",
+   "summary": "Words at fault: Draw one big dot. … Hold up one finger.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-082",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "PDF p. 120 | Unit 4, Lesson 14: Asking for help | Record: `qr-g01.u4.l2` | Lesson 14 Home p120; U4 B Q1 p143.",
+   "summary": "Words at fault: Allah [correct answer] shown with an asking/straight-path arrow card.",
+   "decision": "fixed",
+   "change": "fix_qr.py removes every option picture from any question whose words name Allah; many-dot and bead mappings removed."
+  },
+  {
+   "id": "QR-G01-083",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 120 | Unit 4, Lesson 14: Asking for help | Record: `qr-g01.u4.l2` | Lesson 14 home and story pp121–122.",
+   "summary": "Words at fault: Hana cannot do up her shoe; tries to tie her shoe; The lace is loose.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-084",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 122 | Unit 4, Lesson 14: Asking for help | Record: `qr-g01.u4.l2` | Lesson 14 Try Q2, p123 Try another example; p124 My work; U4 A Q4 p140–141.",
+   "summary": "Words at fault: Ask Allah and try again; Ask Allah and a grown-up; Yes. Both are good.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-085",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 123 | Unit 4, Lesson 14: Asking for help | Record: `qr-g01.u4.l2` | Lesson 14 Try another example and Q2.",
+   "summary": "Words at fault: Lina needs help with a heavy bag. / Kick the bag.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 124 | Unit 4, Lesson 14: Asking for help | Record: `qr-g01.u4.l2` | Lesson 14 paper task.",
+   "summary": "Words at fault: Draw two helping hands of a cup.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-087",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 125 | Unit 4, Lesson 15: The straight path | Record: `qr-g01.u4.l3` | Lesson 15, Story p126, p128 Try Q2 and p129 recap; U4 B Q2 p144.",
+   "summary": "Words at fault: The straight path … means the good way to live. A good way is kind and true. Sharing is part of it.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 125 | Unit 4, Lesson 15: The straight path | Record: `qr-g01.u4.l3` | Lesson 15 Home and investigation p136.",
+   "summary": "Words at fault: Noor sees three paths on a card. [image only a beige trapezoid]; A straight path.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-089",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 127 | Unit 4, Lesson 15: The straight path | Record: `qr-g01.u4.l3` | Lesson 15 Try p127–129; L16 p133; U4 A Q3 p140 and B Q3 p145.",
+   "summary": "Words at fault: The straight path … A good path goes on; stopped way; twisty way.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 129 | Unit 4, Lesson 15: The straight path | Record: `qr-g01.u4.l3` | Lesson 15 My work and Unit 4 investigation pp136–137.",
+   "summary": "Words at fault: Walk a straight line with a grown-up. … I said what we ask.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-091",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 130 | Unit 4, Lesson 16: Blessed people | Record: `qr-g01.u4.l4` | Lesson 16 adult direction and Qur'an 1:7 pp131–132; lesson 18 pp158–159; whole lesson 20 p171.",
+   "summary": "Words at fault: Read only the first part with the child. … The path of those You have blessed.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-092",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 131 | Unit 4, Lesson 16: Blessed people | Record: `qr-g01.u4.l4` | Lesson 16 Story, blessing definition, pp132–134; U4 check B Q4 p145.",
+   "summary": "Words at fault: Allah gave them His good gifts. … Maya thinks of her warm home. … A good gift from Allah … Clean water / warm blanket.",
+   "decision": "fixed",
+   "change": "Blessed = guided to Allah's way; things do not make anyone better."
+  },
+  {
+   "id": "QR-G01-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 134 | Unit 4, Lesson 16: Blessed people | Record: `qr-g01.u4.l4` | Lesson 16 Try another example and feedback.",
+   "summary": "Words at fault: Spilled soup — A spill is a mess. A torn cup — A broken thing is not a gift.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-094",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 136 | Unit 4 investigation | Record: `qr-g01.u4 investigation` | Unit 4 investigation, My work / rubric.",
+   "summary": "Words at fault: I made it. I told what it shows.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-095",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 141 | Unit 4 check, form A | Record: `qr-g01.u4 check A` | Unit 4 A Q5 and L15 p128.",
+   "summary": "Words at fault: Sami wants to share. Is that part of a good way? / A friend can share or grab. Which is a good way?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 143 | Unit 4 check, form B | Record: `qr-g01.u4 check B` | Unit 4 check B Q1.",
+   "summary": "Words at fault: Whom does al-Fatihah ask for help? A stone; A spoon; Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 145 | Unit 4 check, form B | Record: `qr-g01.u4 check B` | Unit 4 B Q4.",
+   "summary": "Words at fault: Which is a blessing? Mud on a mat; A warm blanket; A broken cup.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-098",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 150 | Unit 5: Al-Fatihah together | Record: `qr-g01.u5` | Unit 5 intro, L17–20, Unit 5 summary pp187–188, L25 p226, U7 summary p262.",
+   "summary": "Words at fault: Al-Fatihah has two big moves. It praises Allah first. Then it asks for guidance.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 151 | Unit 5, Lesson 17: The praising part | Record: `qr-g01.u5.l1` | Lesson 17 Home and L18 p157, L19 p163, L24 p205, L28 p244 and L29–32 pp265–280.",
+   "summary": "Words at fault: Rami holds two cards; Noor lays two cards side by side; Noor has three theme cards; [picture of only one of them].",
+   "decision": "fixed",
+   "change": "Home figures in theme lessons of Units 5, 7 and 8 now show a neutral book, not the answer card."
+  },
+  {
+   "id": "QR-G01-100",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 152 | Unit 5, Lesson 17: The praising part | Record: `qr-g01.u5.l1` | Lesson 17 Story and verse summary pp152–153; adult guide p6; full reading p171.",
+   "summary": "Words at fault: It says He is Master. … Owner of the Day of Judgment … All praise is for Allah, Lord of all worlds.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 153 | Unit 5, Lesson 17: The praising part | Record: `qr-g01.u5.l1` | Lesson 17 Try Q1–2 pp153–154.",
+   "summary": "Words at fault: Lord of all worlds. Which card? He is full of mercy. Which card? … Does it praise or ask?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 156 | Unit 5, Lesson 17: The praising part | Record: `qr-g01.u5.l1` | Lesson 17 Without a screen.",
+   "summary": "Words at fault: Draw a sunrise card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 157 | Unit 5, Lesson 18: The asking part | Record: `qr-g01.u5.l2` | Lesson 18 and L30 p270 adult direction.",
+   "summary": "Words at fault: Make your voice gentle for the request; Use a gentle asking voice.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-104",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 158 | Unit 5, Lesson 18: The asking part | Record: `qr-g01.u5.l2` | Lesson 18 Story and 1:6–7 block pp158–159.",
+   "summary": "Words at fault: After praise, the surah asks … To ask is to want help or a gift. … Show us the straight path.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-105",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 160 | Unit 5, Lesson 18: The asking part | Record: `qr-g01.u5.l2` | Lesson 18 Try Q2 and example p161.",
+   "summary": "Words at fault: Which words ask for something? … Show us the way; hint Which one says show?; What comes first … Toys first.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 163 | Unit 5, Lesson 19: Praise and asking | Record: `qr-g01.u5.l3` | Lesson 19 Home p164, Try Q1 p165; U7 A Q1 p252.",
+   "summary": "Words at fault: Praising and asking [correct answer] illustrated by asking card alone; Praise and ask [correct answer] illustrated by praise card alone.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-107",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 165 | Unit 5, Lesson 19: Praise and asking | Record: `qr-g01.u5.l3` | Lesson 19 1:1–2 and 1:6 source blocks, p166 Q2.",
+   "summary": "Words at fault: In the name of Allah, the Kind, the Merciful. … Listen to these words too.",
+   "decision": "fixed",
+   "change": "Source blocks now pair each verse or range with its own plain explanation (fix_qr.py); the 1:2 / 112:1 mispairing is gone."
+  },
+  {
+   "id": "QR-G01-108",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 169 | Unit 5, Lesson 20: Listen to the end | Record: `qr-g01.u5.l4` | Lesson 20 adult directions, source pp170–171 and My work p173, Unit 5 summary p187.",
+   "summary": "Words at fault: Read the plain meaning slowly, or ask a reciter. … What this can teach us: In the name of Allah, the Kind, the Merciful. … Listen to the meaning all the way through.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 170 | Unit 5, Lesson 20: Listen to the end | Record: `qr-g01.u5.l4` | Lesson 20 story and watch sequence p171; check B Q5 p185–186.",
+   "summary": "Words at fault: A small wiggle is fine … Lina sits still … How do we listen? Quietly, until the end.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-110",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 173 | Unit 5, Lesson 20: Listen to the end | Record: `qr-g01.u5.l4` | Lesson 20 Without a screen.",
+   "summary": "Words at fault: Draw one part you heard.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-111",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 175 | Unit 5 investigation | Record: `qr-g01.u5 investigation` | Unit 5 investigation.",
+   "summary": "Words at fault: Make two cards … draw a sunrise … Draw a path … Tell a grown-up what you made.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-112",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 177 | Unit 5 check, form A | Record: `qr-g01.u5 check A` | Unit 5 check A Q1.",
+   "summary": "Words at fault: What does al-Fatihah do first? [Correct answer] The praise card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 178 | Unit 5 check, form A | Record: `qr-g01.u5 check A` | Unit 5 check A Q2; unit summary p187.",
+   "summary": "Words at fault: What is a theme? … What something is mostly about.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-114",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 179 | Unit 5 check, form A | Record: `qr-g01.u5 check A` | Unit 5 check A Q3; B Q4 p185.",
+   "summary": "Words at fault: This meaning begins with whose name? / Al-Fatihah begins with whose name? … Allah’s name.",
+   "decision": "fixed",
+   "change": "fix_qr.py removes every option picture from any question whose words name Allah; many-dot and bead mappings removed."
+  },
+  {
+   "id": "QR-G01-115",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 180 | Unit 5 check, form A | Record: `qr-g01.u5 check A` | Unit 5 check A Q5.",
+   "summary": "Words at fault: A song says thanks, then asks help. … Thanks, then asking … Like al-Fatihah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-116",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 183 | Unit 5 check, form B | Record: `qr-g01.u5 check B` | Unit 5 check B Q2.",
+   "summary": "Words at fault: Guidance means what? … Being shown the good way.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 184 | Unit 5 check, form B | Record: `qr-g01.u5 check B` | Unit 5 check B Q3.",
+   "summary": "Words at fault: This meaning calls Allah Kind and what? … Sleepy, Loud, Merciful.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 184 | Unit 5 check, form B | Record: `qr-g01.u5 check B` | Unit 5 check B Q3.",
+   "summary": "Words at fault: This meaning calls Allah Kind and what? Sleepy / Loud / Merciful.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-119",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 189 | Unit 6: Al-Ikhlas: one | Record: `qr-g01.u6` | Unit 6 heading/lesson navigation; L21 p190, L25 p225, checks p213 and p294.",
+   "summary": "Words at fault: How many is Allah? … Maya listens for a number word … Listen for a number.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-120",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 190 | Unit 6, Lesson 21: Allah is One | Record: `qr-g01.u6.l1` | Lesson 21 Home p190–191, Try pp192–194, U6 A Q1 p213, U8 B Q3 p294.",
+   "summary": "Words at fault: One [answer shown as one bead on a line]; Two/Five/Four/Three — That shows … beads.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-121",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 191 | Unit 6, Lesson 21: Allah is One | Record: `qr-g01.u6.l1` | Lesson 21 Story, paper p194, Unit 6 investigation p211, handout p224, L26 p237, L31 p279, podcast p307 and exhibition p303.",
+   "summary": "Words at fault: One finger stands for the word One. It is not a picture. … Draw one dot on a card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-122",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 191 | Unit 6, Lesson 21: Allah is One | Record: `qr-g01.u6.l1` | Lesson 21 word/recap, L23 p201, L31 p276.",
+   "summary": "Words at fault: Word ayah means one small part of a surah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-123",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 192 | Unit 6, Lesson 21: Allah is One | Record: `qr-g01.u6.l1` | Lesson 21 Q1, and all theme tasks using “many dots” (pp82,122,152,154,209,216,228,244,247,267–274,277,290,292).",
+   "summary": "Words at fault: A card of many dots — Many dots do not match this.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-124",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 195 | Unit 6, Lesson 22: Allah needs nothing | Record: `qr-g01.u6.l2` | Lesson 22, home question and Try pp195–199.",
+   "summary": "Words at fault: Does Allah need water like Hana? Yes, every day / Yes, and a bed; Does Allah need a bed? Yes, a blanket.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-125",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 196 | Unit 6, Lesson 22: Allah needs nothing | Record: `qr-g01.u6.l2` | Lesson 22 Story, source summary, p198 Q2, p199 recall; U6 check A Q2 p214; L24 p206.",
+   "summary": "Words at fault: Everyone turns to Him for help. All creatures need Him. … Allah is the One all always turn to.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-126",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "PDF p. 197 | Unit 6, Lesson 22: Allah needs nothing | Record: `qr-g01.u6.l2` | Lesson 22 Try Q1 p197 and Q2 p198.",
+   "summary": "Words at fault: Who needs food? Allah [wrong choice with green dot]; Who do all turn to for help? Allah [correct choice with green dot].",
+   "decision": "fixed",
+   "change": "fix_qr.py removes every option picture from any question whose words name Allah; many-dot and bead mappings removed."
+  },
+  {
+   "id": "QR-G01-127",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 197 | Unit 6, Lesson 22: Allah needs nothing | Record: `qr-g01.u6.l2` | Lesson 22 Try Q1 and p198 wrong feedback.",
+   "summary": "Words at fault: Who needs food? People; A stone; Allah. / A lamp cannot help all.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-128",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 200 | Unit 6, Lesson 23: No one like Him | Record: `qr-g01.u6.l3` | Lesson 23 Story p201, Try pp202–204, U6 B Q5 p221.",
+   "summary": "Words at fault: Allah has no twin; Matching things look the same. Nothing matches Allah. Which twin idea does Allah have?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-129",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 200 | Unit 6, Lesson 23: No one like Him | Record: `qr-g01.u6.l3` | Lesson 23 Home p200–201 and Try example p203, U6 A Q3 p215 / B Q3–5 pp220–221.",
+   "summary": "Words at fault: No one [green dot]; No one is like Allah [green dot]; No, nothing can [green dot]; None at all [green dot].",
+   "decision": "fixed",
+   "change": "fix_qr.py removes every option picture from any question whose words name Allah; many-dot and bead mappings removed."
+  },
+  {
+   "id": "QR-G01-130",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 202 | Unit 6, Lesson 23: No one like Him | Record: `qr-g01.u6.l3` | Lesson 23 Try Q2 and example p203, p204 checklist; U6 A Q5 p216.",
+   "summary": "Words at fault: Can we draw a picture of Allah? Yes, with paint; Yes, on sand; The sea is Allah; A stone is like Him; I did not draw Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-131",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 202 | Unit 6, Lesson 23: No one like Him | Record: `qr-g01.u6.l3` | Lesson 23 Try Q1 image options.",
+   "summary": "Words at fault: Which pair is alike? Two cups; A cup and a ball; A shoe and soup.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-132",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 205 | Unit 6, Lesson 24: The Allah is One surah | Record: `qr-g01.u6.l4` | Lesson 24 heading, p206–207 whole-surah passage and p209 recap.",
+   "summary": "Words at fault: Whose surah is this? … He is not a parent or a child. … Read the four plain meanings slowly … What this can teach us: Say: He is Allah, the One.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-133",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 208 | Unit 6, Lesson 24: The Allah is One surah | Record: `qr-g01.u6.l4` | Lesson 24 Try Q2.",
+   "summary": "Words at fault: How many ayahs does al-Ikhlas have? … Count the lines.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-134",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 211 | Unit 6 investigation | Record: `qr-g01.u6 investigation` | Unit 6 investigation.",
+   "summary": "Words at fault: One finger … Count the four parts together. Tell a grown-up what you made.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-135",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 214 | Unit 6 check, form A | Record: `qr-g01.u6 check A` | Unit 6 check A Q2 and Q3 p215.",
+   "summary": "Words at fault: Who turns to Allah for help? Everyone / Only the lamp / Only a cup; This meaning says who is like Him?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-136",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 218 | Unit 6 check, form B | Record: `qr-g01.u6 check B` | Unit 6 check B Q1; similar L26 p233, L31 p278.",
+   "summary": "Words at fault: A song on the radio — It is a surah. A cooking book — It is a surah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-137",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 221 | Unit 6 check, form B | Record: `qr-g01.u6 check B` | Unit 6 B Q5.",
+   "summary": "Words at fault: Which twin idea does Allah have?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-138",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 223 | Unit 6 summary | Record: `qr-g01.u6 summary` | Unit 6 summary and U6 check A/B p213–222.",
+   "summary": "Words at fault: The main ideas: Allah is One, Allah needs nothing, no one is like Allah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-139",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 225 | Unit 7: Two surahs | Record: `qr-g01.u7` | Unit 7 overview picture, pp226,232 and later sorting.",
+   "summary": "Words at fault: Two surahs; The One card.",
+   "decision": "fixed",
+   "change": "Unit 7 overview shows a neutral book; sorting uses named surah cards."
+  },
+  {
+   "id": "QR-G01-140",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 226 | Unit 7, Lesson 25: Which praises and asks? | Record: `qr-g01.u7.l1` | Lesson 25 adult prompt / My work p230.",
+   "summary": "Words at fault: Lay the two theme cards on the floor. … Put a finger on the al-Fatihah card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-141",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 228 | Unit 7, Lesson 25: Which praises and asks? | Record: `qr-g01.u7.l1` | Lesson 25 Try Q1 and p229 “Which surah?”.",
+   "summary": "Words at fault: Which card goes with al-Fatihah? … The praise card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-142",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 232 | Unit 7, Lesson 26: Which says One? | Record: `qr-g01.u7.l2` | Lesson 26 Home and story; U7 check A Q2 p253.",
+   "summary": "Words at fault: Which surah says Allah is One? … It says Allah is One.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-143",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 235 | Unit 7, Lesson 26: Which says One? | Record: `qr-g01.u7.l2` | Lesson 26 Q2 hint and p237 paper task.",
+   "summary": "Words at fault: How many is Allah? … Draw one dot with four beads.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-144",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 238 | Unit 7, Lesson 27: How they begin | Record: `qr-g01.u7.l3` | Lesson 27, story p239–240, adult notes p6 and source register p309.",
+   "summary": "Words at fault: Before al-Fatihah, Maya hears a line. Before al-Ikhlas, she hears it too. … both surahs open with the same line.",
+   "decision": "fixed",
+   "change": "Opening line explained as counted in al-Fatihah and not in al-Ikhlas; difference noted for adults. Arabic text untouched."
+  },
+  {
+   "id": "QR-G01-145",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 240 | Unit 7, Lesson 27: How they begin | Record: `qr-g01.u7.l3` | Lesson 27 Try Q1 p241 and Q2.",
+   "summary": "Words at fault: Opening line names whom? Allah [sunrise]. … What do the two surahs share? The same number / An opening line.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-146",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 242 | Unit 7, Lesson 27: How they begin | Record: `qr-g01.u7.l3` | Lesson 27 Try another example and paper p243.",
+   "summary": "Words at fault: The line says Allah is Kind and what? … Draw two books with one colour start.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-147",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 244 | Unit 7, Lesson 28: Hear and point | Record: `qr-g01.u7.l4` | Lesson 28 Home p244–245, Try p246–248, U7 investigation p250.",
+   "summary": "Words at fault: Noor waits with two cards. … Play the pointing game … Draw your two cards.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-148",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 247 | Unit 7, Lesson 28: Hear and point | Record: `qr-g01.u7.l4` | Lesson 28 Try Q2, sources p249.",
+   "summary": "Words at fault: Gran reads: All praise is for Allah. Which card? … Sources: Qur’an 1:6; Qur’an 112:1.",
+   "decision": "fixed",
+   "change": "Source blocks now pair each verse or range with its own plain explanation (fix_qr.py); the 1:2 / 112:1 mispairing is gone."
+  },
+  {
+   "id": "QR-G01-149",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 248 | Unit 7, Lesson 28: Hear and point | Record: `qr-g01.u7.l4` | Lesson 28 Try another example.",
+   "summary": "Words at fault: Gran reads: ask for the straight path. Which card?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-150",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 250 | Unit 7 investigation | Record: `qr-g01.u7 investigation` | Unit 7 investigation.",
+   "summary": "Words at fault: Put it beside the right card. … Tell a grown-up what you made.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-151",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 253 | Unit 7 check, form A | Record: `qr-g01.u7 check A` | Unit 7 check A Q2 and p255 Q5.",
+   "summary": "Words at fault: What does al-Ikhlas say? … Two books start alike but differ. Like what? … These two surahs.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-152",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 254 | Unit 7 check, form A | Record: `qr-g01.u7 check A` | Unit 7 check A Q3.",
+   "summary": "Words at fault: This opening line names whom? Allah [correct, five-box ordinal graphic].",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-153",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 257 | Unit 7 check, form B | Record: `qr-g01.u7 check B` | Unit 7 check B Q1 and Q4 pp259–260.",
+   "summary": "Words at fault: Which surah is short? … Lina hears praise words. Which surah?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-154",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 260 | Unit 7 check, form B | Record: `qr-g01.u7 check B` | Unit 7 check B Q5.",
+   "summary": "Words at fault: They differ [many-dot graphic].",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-155",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 264 | Unit 8: Listen and match | Record: `qr-g01.u8` | Unit 8 illustration and L29–31.",
+   "summary": "Words at fault: We pick the right card … three cards; quiet corner.",
+   "decision": "fixed",
+   "change": "Unit 8 rewritten with mixed new lines and a sharing lesson, using only taught surahs."
+  },
+  {
+   "id": "QR-G01-156",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 265 | Unit 8, Lesson 29: I hear praise | Record: `qr-g01.u8.l1` | Lesson 29 Home and Try pp267–269.",
+   "summary": "Words at fault: Lina hears praise. Which card? … All praise is for Allah. Which card? … Which card for praise? The praise card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-157",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 268 | Unit 8, Lesson 29: I hear praise | Record: `qr-g01.u8.l1` | Lesson 29 Q2 and another example.",
+   "summary": "Words at fault: How great Allah is! … Lord of all the worlds.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-158",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 270 | Unit 8, Lesson 30: I hear a request | Record: `qr-g01.u8.l2` | Lesson 30 Home, Try pp272–274.",
+   "summary": "Words at fault: Rami hears asking. Which card? … Show us the straight path … Listen for show.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-159",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 273 | Unit 8, Lesson 30: I hear a request | Record: `qr-g01.u8.l2` | Lesson 30 Try another example and p274 Sources.",
+   "summary": "Words at fault: We ask You for help. … Qur’an 1:6.",
+   "decision": "fixed",
+   "change": "Source blocks now pair each verse or range with its own plain explanation (fix_qr.py); the 1:2 / 112:1 mispairing is gone."
+  },
+  {
+   "id": "QR-G01-160",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 275 | Unit 8, Lesson 31: I hear One | Record: `qr-g01.u8.l3` | Lesson 31 Home, p276 Story, p277 hints, U8 B Q3 p294.",
+   "summary": "Words at fault: Maya listens for a number word; How many did she hear? … Listen for the number.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-161",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 278 | Unit 8, Lesson 31: I hear One | Record: `qr-g01.u8.l3` | Lesson 31 Try another example, p279 Sources.",
+   "summary": "Words at fault: No one is like Him. Which card? … Qur’an 112:1.",
+   "decision": "fixed",
+   "change": "Source blocks now pair each verse or range with its own plain explanation (fix_qr.py); the 1:2 / 112:1 mispairing is gone."
+  },
+  {
+   "id": "QR-G01-162",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 280 | Unit 8, Lesson 32: Share one theme | Record: `qr-g01.u8.l4` | Lesson 32 adult prompt.",
+   "summary": "Words at fault: Praise the telling. Do not correct sounds.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-163",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 281 | Unit 8, Lesson 32: Share one theme | Record: `qr-g01.u8.l4` | Lesson 32 Home and p284 another example.",
+   "summary": "Words at fault: Nothing at all — Noor learned a lot. Try again. … She must hide; She must stop.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-164",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "PDF p. 281 | Unit 8, Lesson 32: Share one theme | Record: `qr-g01.u8.l4` | Lesson 32 Story, source Qur'an 1:2, What this can teach us.",
+   "summary": "Words at fault: “Say: He is Allah, the One.” under Qur’an 1:2 (Praise be to Allah, Lord of the Worlds).",
+   "decision": "fixed",
+   "change": "Source blocks now pair each verse or range with its own plain explanation (fix_qr.py); the 1:2 / 112:1 mispairing is gone."
+  },
+  {
+   "id": "QR-G01-165",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 282 | Unit 8, Lesson 32: Share one theme | Record: `qr-g01.u8.l4` | Lesson 32 Try Q1 and Q2 pp282–284.",
+   "summary": "Words at fault: Which is a theme to tell? The soup is hot / Al-Fatihah praises and asks / My shoe is blue; Who can help Noor with the sounds? A toy truck / A spoon / A teacher or reciter.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-166",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 285 | Unit 8, Lesson 32: Share one theme | Record: `qr-g01.u8.l4` | Lesson 32 recap; course guide p6.",
+   "summary": "Words at fault: Who helps with sound? A teacher or reciter.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-167",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 286 | Unit 8 investigation | Record: `qr-g01.u8 investigation` | Unit 8 investigation and self-review.",
+   "summary": "Words at fault: Make three theme cards together. The grown-up reads one meaning line. You point, then swap turns.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-168",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 287 | Unit 8 check, form A | Record: `qr-g01.u8 check A` | Unit 8 check A Q1 and Q4 p289, B Q1 p292.",
+   "summary": "Words at fault: All praise is for Allah. Which card?; Gran reads: show us the path; He is the One.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-169",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 288 | Unit 8 check, form A | Record: `qr-g01.u8 check A` | Unit 8 check A Q2.",
+   "summary": "Words at fault: A request means what? … Asking for something; Going to sleep; Making a noise.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-170",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 290 | Unit 8 check, form A | Record: `qr-g01.u8 check A` | Unit 8 check A Q5.",
+   "summary": "Words at fault: A friend tells a story. What comes first? … Stay quiet and listen.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-171",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 294 | Unit 8 check, form B | Record: `qr-g01.u8 check B` | Unit 8 check B Q4.",
+   "summary": "Words at fault: Sami cannot say the Arabic. What can he do? … Give up / Shout loudly.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-172",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 295 | Unit 8 check, form B | Record: `qr-g01.u8 check B` | Unit 8 check B Q5.",
+   "summary": "Words at fault: Which two things has Sami learned? … Listen, then match … Drum, then run / Spill, then hide.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-173",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 299 | Quick refreshers | Record: `qr-g01 refreshers` | Refresher 1 and 2.",
+   "summary": "Words at fault: Who is Allah? … Who do Muslims say is One?; What is the Qur’an? … How do many Muslims keep it?",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-174",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 300 | Quick refreshers | Record: `qr-g01 refreshers` | Refresher 3, p301 example.",
+   "summary": "Words at fault: A surah is a part of the Qur’an. An ayah is a small part of a surah.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-175",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 301 | Quick refreshers | Record: `qr-g01 refreshers` | Refresher 4.",
+   "summary": "Words at fault: We sit somewhere calm. We stay quiet. We let the reader finish.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-176",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 303 | Final exhibition and self-review rubric | Record: `qr-g01 exhibition` | Final exhibition, directions vs choices and worked example.",
+   "summary": "Words at fault: Make three small things … A quiet corner, a praise card and a One card. … Pick a source card. Pick a place card. Pick a story card.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-177",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 303 | Final exhibition and self-review rubric | Record: `qr-g01 exhibition` | Exhibition source card One and new case.",
+   "summary": "Words at fault: Qur’an 112:1 … How many do these words say?; A question you think of one during the reading.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-178",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 303 | Final exhibition and self-review rubric | Record: `qr-g01 exhibition` | Exhibition place card garden.",
+   "summary": "Words at fault: The garden is not praised. Allah is.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-179",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 303 | Final exhibition and self-review rubric | Record: `qr-g01 exhibition` | Exhibition model labels, p304 Clear/Strong.",
+   "summary": "Words at fault: It praises Allah. / It praises, then asks.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-180",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 304 | Final exhibition and self-review rubric | Record: `qr-g01 exhibition` | Exhibition self-review rubric.",
+   "summary": "Words at fault: Listening: I talked over it / I stayed quiet / I stayed quiet to the end; Telling: I did not tell; Care: I rushed.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-181",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 304 | Final exhibition and self-review rubric | Record: `qr-g01 exhibition` | Exhibition timing and without screen.",
+   "summary": "Words at fault: Fold a paper in three. Draw a corner, praise and One. Say each.",
+   "decision": "fixed",
+   "change": "Lesson, check or course record rewritten in qr.py / meta_qr_g01.py as the finding asks, in the school's own plain wording. No scholar, teacher or child has checked it."
+  },
+  {
+   "id": "QR-G01-182",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 305 | Podcast: draft script (no recording exists) | Record: `qr-g01 podcast` | Podcast timing script.",
+   "summary": "Words at fault: 3 min; timestamps 0:00, 1:20, 2:40.",
+   "decision": "fixed",
+   "change": "Script now fits its stated 3 minutes by word count. Left: not recorded or timed; timestamps are estimates."
+  },
+  {
+   "id": "QR-G01-183",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 305 | Podcast: draft script (no recording exists) | Record: `qr-g01 podcast` | Podcast first segment.",
+   "summary": "Words at fault: Sit quietly; My legs like to move … That is all right; Some people sit. Some people lie down. The later adult also says Stay very quiet.",
+   "decision": "fixed",
+   "change": "Podcast rewritten: inclusive listening, urgent exception, no finger-for-Allah, four meanings, own words marked."
+  },
+  {
+   "id": "QR-G01-184",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 306 | Podcast: draft script (no recording exists) | Record: `qr-g01 podcast` | Podcast Listening.",
+   "summary": "Words at fault: Stay very quiet. Count to five inside.",
+   "decision": "fixed",
+   "change": "Podcast rewritten: inclusive listening, urgent exception, no finger-for-Allah, four meanings, own words marked."
+  },
+  {
+   "id": "QR-G01-185",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 306 | Podcast: draft script (no recording exists) | Record: `qr-g01 podcast` | Podcast praise example and sources p307.",
+   "summary": "Words at fault: Thank you for the rain. … Thank you for the bird.",
+   "decision": "fixed",
+   "change": "Podcast rewritten: inclusive listening, urgent exception, no finger-for-Allah, four meanings, own words marked."
+  },
+  {
+   "id": "QR-G01-186",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 307 | Podcast: draft script (no recording exists) | Record: `qr-g01 podcast` | Podcast final segment.",
+   "summary": "Words at fault: One finger. No one is like Him. … Here are four. And one for Allah is One.",
+   "decision": "fixed",
+   "change": "Podcast rewritten: inclusive listening, urgent exception, no finger-for-Allah, four meanings, own words marked."
+  },
+  {
+   "id": "QR-G01-187",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 308 | Sources used in the course | Record: `source registers` | Sources used in the course, Qur'an passage list and Works p309.",
+   "summary": "Words at fault: PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK … Copyright (C) 2007-2026 … Version 1.1.",
+   "decision": "rejected",
+   "reason": "The Tanzil notice comes from the school's source register, outside the course files; not checked or changed in this pass."
+  },
+  {
+   "id": "QR-G01-188",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 308 | Sources used in the course | Record: `source registers` | Source register and all repeated source lists.",
+   "summary": "Words at fault: PDF list shows lessons only; Sources used in the course; Reports (hadith) [empty for this course].",
+   "decision": "rejected",
+   "reason": "The course-scoped source ledger is generated outside the course files, and no tafsir was read for it. The course cites no hadith report."
+  },
+  {
+   "id": "QR-G01-189",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 309 | Sources used in the course | Record: `source registers` | Source register, Pickthall and Tanzil provenance.",
+   "summary": "Words at fault: Capital letters and punctuation were not compared. … No person has repeated this check.",
+   "decision": "rejected",
+   "reason": "Needs a qualified Qur'an proofreader; an AI cannot supply that check."
+  },
+  {
+   "id": "QR-G01-190",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 309–330 | Sources used in the course | Record: `source registers` | Whole-school works and pictures registry; QR-G01 source relevance.",
+   "summary": "Words at fault: Every source these courses use … Wiktionary … history/data/legal works for other grades.",
+   "decision": "rejected",
+   "reason": "The whole-school source register is generated outside the course files."
+  },
+  {
+   "id": "QR-G01-191",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 313 | Sources used in the course | Record: `source registers` | Source register licence and font claims.",
+   "summary": "Words at fault: The font files are unchanged … course text and pictures CC BY-SA.",
+   "decision": "rejected",
+   "reason": "Licence and font records are outside the course files; not verified in this pass."
+  },
+  {
+   "id": "QR-G01-192",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 327–330 | Sources used in the course | Record: `source registers` | Sources used in course, Pictures registry.",
+   "summary": "Words at fault: Pending: a teacher to confirm … [lists only 10 AI-generated names plus 9 code drawings].",
+   "decision": "rejected",
+   "reason": "The source and picture registry is generated outside the course files."
+  },
+  {
+   "id": "QR-G01-193",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 331 | Pictures made with an AI image tool | Record: `picture register` | Picture register heading and cover p1.",
+   "summary": "Words at fault: 42 picture(s) of this course were made with an AI image tool … Made for this course.",
+   "decision": "rejected",
+   "reason": "The picture register heading and counts are generated outside the course files."
+  },
+  {
+   "id": "QR-G01-194",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 334 | Pictures made with an AI image tool | Record: `picture register` | Picture register is-g01-prayer-mat (L13 p115, check A p139).",
+   "summary": "Words at fault: A plain mat with a border of small shapes, lying flat.",
+   "decision": "fixed",
+   "change": "Prayer mat kept only as a clean place to pray, with no duty stated. Left: register label unchanged."
+  },
+  {
+   "id": "QR-G01-195",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 335 | Pictures made with an AI image tool | Record: `picture register` | Picture register is-g01-bus and L5 Q2 p46 / U2 A Q2 p68.",
+   "summary": "Words at fault: A school bus / A big school bus.",
+   "decision": "fixed",
+   "change": "Bus picture no longer chosen for surah questions. Left: register entry, if any, unchanged."
+  },
+  {
+   "id": "QR-G01-196",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 340 | Pictures made with an AI image tool | Record: `picture register` | Picture register is-g01-shelf and L4 p24–27.",
+   "summary": "Words at fault: A clean shelf.",
+   "decision": "fixed",
+   "change": "Shelf is described as clean and dry and the mushaf is moved by an adult. Left: picture art unchanged."
+  },
+  {
+   "id": "QR-G01-197",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 342 | Pictures made with an AI image tool | Record: `picture register` | Picture register qr-g01-quiet-corner, throughout Unit 1 etc..",
+   "summary": "Words at fault: A calm corner … no radio, toys or people.",
+   "decision": "fixed",
+   "change": "Quiet corner used for place or as a neutral home figure; actions are words. Left: picture art unchanged."
+  },
+  {
+   "id": "QR-G01-198",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 343 | Pictures made with an AI image tool | Record: `picture register` | Picture register qr-g01-book-stand, qr-g01-loud-radio, qr-g01-puddle.",
+   "summary": "Words at fault: The Qur'an / Loud radio / A muddy puddle.",
+   "decision": "fixed",
+   "change": "Book is called a drawing that stands for a copy. Left: register labels unchanged."
+  },
+  {
+   "id": "QR-G01-199",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 344 | Pictures made with an AI image tool | Record: `picture register` | Picture register qr-g01-sky-sea, garden, night-sky and p79 broken alt.",
+   "summary": "Words at fault: … with .",
+   "decision": "fixed",
+   "change": "Broken alt text for sky-sea repaired in pics_qr.py and reg-qr-g01.json."
+  },
+  {
+   "id": "QR-G01-200",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 345 | Pictures made with an AI image tool | Record: `picture register` | Picture register qr-g01-bird and reused bird option.",
+   "summary": "Words at fault: A bird.",
+   "decision": "fixed",
+   "change": "Bird picture is no longer used. Left: register entry and scholar review of picture policy."
+  },
+  {
+   "id": "QR-G01-GEM-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u4.l4, u5.l4, adults' guide",
+   "summary": "Plain line for 1:7 dropped anger and softened the verse",
+   "decision": "fixed",
+   "change": "Plain line now: 'The way of those You blessed. Not of those who earn Your anger. Not of those who lose the way.' (snapshot Pickthall: 'those who earn Thine anger nor of those who go astray'). Lesson note and adults' guide updated to match."
+  },
+  {
+   "id": "QR-G01-GEM-002",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "rendered Arabic pages",
+   "summary": "Arabic text appears corrupted",
+   "decision": "rejected",
+   "reason": "No source-data error: all verses in school/sources/quran.snapshot.json match their recorded text hashes, 12:2 and 1:2 carry the correct Uthmani forms, and the course files type no Arabic (refs only). The reported corruption comes from the reviewer's text extraction; page renders show the Arabic correct."
+  },
+  {
+   "id": "QR-G01-GEM-003",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "picture register, pp. 298-315",
+   "summary": "Aniconism check of pictures: rated Critical in the first pass, closed by the reviewer after reading the picture register",
+   "decision": "rejected",
+   "reason": "Withdrawn by the reviewer: closed as resolved for aniconism, no picture shows a person or Allah. No change. A human teacher check of the pictures is still pending."
+  },
+  {
+   "id": "QR-G01-GEM-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u2.l2, u2 Check B, u6.l4, u7.l3",
+   "summary": "Basmalah numbering enforced without saying counts differ",
+   "decision": "fixed",
+   "change": "Feedback for 'Five' / 'Yes, as ayah one' now says it is not counted in our copy and teachers may count differently; the u2.l2 and u7.l3 stories say so too. Keyed answers unchanged."
+  },
+  {
+   "id": "QR-G01-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u3.l1 task (also u5 Check A, u7.l2)",
+   "summary": "Theme cards used before they are taught",
+   "decision": "fixed",
+   "change": "u3.l1 task now offers Praise / A question / A story about the sea. u5 Check A drops the One card option. u7.l2 story now introduces the One card before its question. The praise card in u3 is gone; praise and asking cards are first used in unit 5, where they are introduced."
+  },
+  {
+   "id": "QR-G01-GEM-006",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "course-wide source panels",
+   "summary": "Pickthall's archaic English shown beside every verse",
+   "decision": "rejected",
+   "reason": "Not a course-data change: the source block renders the Arabic and Pickthall from the frozen snapshot in the engine (school/src/lib/render/blocks.mjs). The plain line under it is ours and the adults' guide says to hold source lines back. A closed-by-default panel would be an engine change for the owner to decide."
+  },
+  {
+   "id": "QR-G01-GEM-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1-u4, u8 options",
+   "summary": "Silly or irreverent distractors",
+   "decision": "fixed",
+   "change": "Replaced the cup/shoes, 'Give up for ever', 'Pour more drink', Shelves/Cups, Sleepy/Noisy/Loud, 'Only the spoon', spoon, pear colour/taste, bird, thrown shoe, shoe/door and race options with plausible ones; no joking words about Allah. Left: a few easy object distractors elsewhere (for example who needs food in u6.l2), kept for 6-year-olds."
+  },
+  {
+   "id": "QR-G01-GEM-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 2, 5-8",
+   "summary": "Heavy repetition of the same questions",
+   "decision": "fixed",
+   "change": "Partly: two u7 Check B items and one u8 Check A item replaced with new listening situations. The rest of the repetition is left on purpose as practice for this age."
+  },
+  {
+   "id": "QR-G01-GEM-009",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u1.l3, u6.l2, u8.l4, refreshers",
+   "summary": "Honorific after Prophet Muhammad inconsistent",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G01-GEM-010",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course scope",
+   "summary": "Grade 1 / Grade 2 boundary",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G01-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "review PDF pp. 298-304",
+   "summary": "Other courses' works listed under Sources",
+   "decision": "rejected",
+   "reason": "Real, but not in course files: ownSources() in school/src/build.mjs keeps every work except uncited hadith collections. Needs a build change (filter works to those the course cites by w: id), for the owner of the engine."
+  },
+  {
+   "id": "QR-G01-GEM-012",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register appendix",
+   "summary": "alt_before wording, double periods, typos in register text",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G01-201",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Al-Ikhlas count wording",
+   "summary": "Four versus five concerns lam yalid, not the opening line",
+   "decision": "fixed",
+   "change": "Count wording now reads: our copy counts four ayahs, some other recognised traditions count five, the words are the same; remaining opening-line notes are kept separate from the count."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person."
+ }
+}

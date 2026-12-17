@@ -1,0 +1,164 @@
+id: hd-g03.u1.l4
+unit: hd-g03.u1
+number: 4
+slug: words-and-teller
+title: Two cups on a table
+question: How do we tell the words from the teller?
+outcome:
+  id: hd-g03.u1.o4
+  can: sort two cards into who told and what was taught
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: teaching
+  term: teaching
+  plain: the thing that the report wants us to learn
+- id: narrator
+  term: narrator
+  plain: the person who told a report
+sources:
+- h:bukhari-13-g03
+steps:
+- id: open
+  title: Two cups
+  minutes: 2
+  blocks:
+  - type: story
+    text: Maya sees two cups on a table. One is full and one is empty. "They look alike," she says. Her uncle smiles. "Each one has its own job." Then he holds up two cards. One card names who told a report. The other card holds the teaching. Maya says, "I will not mix them."
+  - type: figure
+    asset: is-g03-two-cups
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does Maya keep two cards?
+    options:
+    - id: jobs
+      text: Each card has its own job.
+      correct: true
+      feedback: Yes. One names the teller. One holds the teaching.
+    - id: same
+      text: Both cards say the same words.
+      feedback: The two cards show different things.
+    - id: play
+      text: She wants to play a game.
+      feedback: The cards help her sort what she reads.
+    unsure: Think about what her uncle said.
+    hint: Look at what each card holds.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *teaching* is what a report wants us to learn. A *narrator* is the person who told it. These are two different parts.
+
+
+      Try asking two questions. Who told it? What does it teach? The first answer is a name. The second answer is an idea.
+
+
+      Keep the two cards side by side. Then each part has its own place. You can point to the name first.'
+  - type: source
+    ref: h:bukhari-13-g03
+    teach_heading: Two parts, one report
+    teach: Anas ibn Malik told this report. It teaches wanting for your brother what you want yourself. The name is not the teaching.
+  - type: gloss
+    term: teaching
+  - type: gloss
+    term: narrator
+  - type: example
+    title: Watch how
+    setup: 'A card says: Abu Hurayrah. Sahih al-Bukhari, report 6018. Say good words.'
+    moves:
+    - label: Who told it
+      text: Abu Hurayrah.
+    - label: What it teaches
+      text: Say good words.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: Here are two empty cards. Each one waits for one part of the report.
+  - type: figure
+    asset: hd-g03-u1-two-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Put each line on a card.
+    categories:
+    - id: who
+      label: Who told it
+    - id: what
+      label: What it teaches
+    items:
+    - id: anas
+      text: Anas ibn Malik
+      category: who
+      feedback: Anas is a person who told it.
+    - id: want
+      text: Want for your brother what you want
+      category: what
+      feedback: This is the lesson to learn.
+    - id: abu
+      text: Abu Hurayrah
+      category: who
+      feedback: This is the name of a teller.
+    - id: kind
+      text: Speak kind words
+      category: what
+      feedback: This is an idea to learn.
+    hint: A person tells. An idea teaches.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami reads a card from Jabir, Sahih al-Bukhari report 6021. Which part is the teaching?
+    options:
+    - id: good
+      text: Every good deed is charity
+      correct: true
+      feedback: Yes. That is the idea to learn.
+    - id: jab
+      text: Jabir
+      feedback: Jabir told it. He is the narrator.
+    - id: told
+      text: Told it
+      feedback: These words only show that someone told it.
+    unsure: Ask what idea we can learn.
+    hint: The teaching is not a name.
+    reason:
+      prompt: Why is it the teaching?
+      options:
+      - id: idea
+        text: It is the idea we learn.
+        correct: true
+        feedback: Yes. A teaching gives an idea.
+      - id: person
+        text: It is a person.
+        feedback: Look again. It is not a name.
+    retry:
+      prompt: A card says Umar told Sahih al-Bukhari report 1. Who is the narrator?
+      options:
+      - id: umar
+        text: Umar
+        correct: true
+        feedback: Yes. Umar told it.
+      - id: act
+        text: Actions go by intentions.
+        feedback: That is the teaching, not the person.
+      - id: card
+        text: The card
+        feedback: A card cannot tell a report.
+recall:
+- id: hd-g03.u1.l4.r1
+  q: What is a teaching?
+  a: What a report wants us to learn.
+- id: hd-g03.u1.l4.r2
+  q: What two questions can you ask?
+  a: Who told it, and what does it teach?
+paper:
+  title: Draw two cards
+  text: Draw two boxes. Write a teller in one and a teaching in the other. Add the book and number.

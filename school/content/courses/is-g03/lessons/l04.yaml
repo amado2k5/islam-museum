@@ -1,0 +1,127 @@
+id: is-g03.u1.l4
+unit: is-g03.u1
+number: 4
+slug: what-about-angels
+title: The crayon box
+question: What do Muslims say about angels?
+outcome:
+  id: is-g03.u1.o4
+  can: say that angels are part of belief and tell one thing about them
+minutes: 9
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+  - { id: angels, term: angels, plain: "beings Allah made, which we usually do not see" }
+  - { id: believers, term: believers, plain: "people who believe" }
+sources: ["h:muslim-8-g03", "q:2:285"]
+
+steps:
+  - id: open
+    title: A drawing day
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zara opens a box of crayons. She is making a poster of the six beliefs. For books, she draws a closed book. Then she reaches "angels". She holds a yellow crayon and stops. Her mum says, "We believe in angels. For your school poster, write the word Angels."
+      - type: figure
+        asset: is-g03-crayons
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What will Zara put on her school poster for angels?
+        options:
+          - { id: word, text: The word Angels., correct: true, feedback: "Yes. A word can stand for the belief." }
+          - { id: draw, text: The word Books again., feedback: "Zara already showed books. Now she has reached angels." }
+          - { id: skip, text: Nothing about angels., feedback: "Angels are one of the six beliefs. They stay on the page." }
+        unsure: "Listen to what her mum says at the end."
+        hint: "It uses letters, not shapes."
+
+  - id: read
+    title: Read about angels
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          *Angels* are beings Allah made. We usually do not see them. Muslims believe in them because Allah has told them so.
+      - type: gloss
+        term: angels
+      - type: source
+        ref: "h:muslim-8-g03"
+        teach_heading: What the report says
+        teach: |
+          A visitor asked Prophet Muhammad what belief is. The answer names angels, after Allah.
+          Then Prophet Muhammad said the visitor was the angel Jibril.
+          Jibril came to teach people about their religion.
+      - type: source
+        ref: "q:2:285"
+        teach_heading: What the verse tells us
+        teach: |
+          The verse speaks of the messenger and the *believers*. Believers are people who believe. Each believes in Allah, His angels, His books and His messengers.
+      - type: gloss
+        term: believers
+      - type: text
+        text: |
+          Angels are part of belief. We do not invent pictures of them in this course.
+          A word helps us remember the belief.
+      - type: example
+        title: Watch Zara
+        setup: "Zara wants to show angels on her page."
+        moves:
+          - { label: What she knows, text: "Angels are part of belief. Jibril is an angel." }
+          - { label: What she does, text: "She writes the word Angels neatly on her poster." }
+
+  - id: picture
+    title: Three cards
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: is-g03-u1-angel-cards
+      - type: sort
+        id: guided
+        evidence: guided
+        prompt: Does each sentence fit what you learned about angels?
+        categories:
+          - { id: yes, label: "Fits" }
+          - { id: no, label: "Does not fit" }
+        items:
+          - { id: made, text: "Allah made the angels.", category: yes, feedback: "This matches the first card." }
+          - { id: teach, text: "Jibril came to teach.", category: yes, feedback: "This matches the last card and the report." }
+          - { id: list, text: "Angels are part of belief.", category: yes, feedback: "The report and the verse both name angels." }
+          - { id: door, text: "Angels are our next-door neighbours.", category: no, feedback: "Angels are beings Allah made. They are not our neighbours." }
+          - { id: seen, text: "We see angels every day.", category: no, feedback: "The second card says we usually do not see them." }
+        hint: "Read all three cards before you sort."
+
+  - id: try
+    title: Answer a friend
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Ali asks, "What are angels?" Which answer fits?
+        options:
+          - { id: beings, text: "Beings Allah made, usually not seen.", correct: true, feedback: "Yes. That is what the lesson says about angels." }
+          - { id: people, text: People who visit our school., feedback: "Angels are not school visitors. Read the first card again." }
+          - { id: book, text: A kind of holy book., feedback: "Books are a different one of the six." }
+        reason:
+          prompt: Why do Muslims believe in angels?
+          options:
+            - { id: told, text: Allah has told them about angels., correct: true, feedback: "Yes. They trust what Allah has told them." }
+            - { id: drew, text: Someone drew a picture of them., feedback: "A drawing is not the reason. Think about who told us." }
+        unsure: "Think about who made angels."
+        hint: "Look at the first two cards."
+        retry:
+          prompt: In the report, who was the visitor?
+          options:
+            - { id: jibril, text: The angel Jibril., correct: true, feedback: "Yes. He came to teach about religion." }
+            - { id: neighbour, text: A neighbour from next door., feedback: "Look at the last card again." }
+            - { id: teacher, text: Zara's school teacher., feedback: "Zara is in our story. The visitor is in the report." }
+
+recall:
+  - { id: is-g03.u1.l4.r1, q: "Are angels part of belief?", a: "Yes. They are one of the six beliefs." }
+  - { id: is-g03.u1.l4.r2, q: "Tell one thing about angels.", a: "Any one, such as: Allah made them. Or: Jibril came to teach." }
+
+paper:
+  title: A word card
+  text: |
+    Make a card with the word Angels. Add a neat line around it. Write one thing you learned about angels.

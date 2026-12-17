@@ -1,0 +1,165 @@
+id: is-g03.u8.l30
+unit: is-g03.u8
+number: 30
+slug: why-does-charity-matter
+title: The basket at the door
+question: Why does charity matter to a Muslim?
+outcome:
+  id: is-g03.u8.o2
+  can: give one reason why charity matters, using a report
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: charity
+  term: charity
+  plain: a gift or good act for someone, without asking for pay
+sources:
+- h:bukhari-6021-g03
+- h:bukhari-2989-g03
+- q:2:261
+steps:
+- id: open
+  title: Something for the basket
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      A basket of bread and fruit sits by the door. Auntie will take it to someone. Zara has no money. She wants to give something too.
+  - type: figure
+    asset: is-g03-food-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Zara give?
+    options:
+    - id: help
+      text: Her help with carrying something light.
+      correct: true
+      feedback: Yes. Help is a gift, even without money.
+    - id: nothing
+      text: Nothing, because she has no money.
+      feedback: Money is not the only gift. Think of what her hands can do.
+    - id: takes
+      text: She can take fruit for herself.
+      feedback: Taking is not giving. Think about what she offers others.
+    unsure: What can a person give besides money?
+    hint: Think about hands and words.
+- id: read
+  title: Read about charity
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      *Charity* is a gift or good act for someone. The giver does not ask for pay. Money is one kind of charity. It is not the only kind.
+
+      A smile of welcome, a good word and a helping hand can be gifts too.
+
+      Muslims give for Allah and to help others.
+
+      Think of the basket by the door. Auntie gives food. Zara can give her help. Both gifts are for someone else.
+  - type: source
+    ref: h:bukhari-6021-g03
+    teach_heading: What the report tells us
+    teach: |-
+      Prophet Muhammad said that every good deed is charity.
+    applies: |-
+      A deed is something you do. So many small acts can count. Holding a door is a deed. So is sharing a pencil.
+  - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: Another report
+    teach: |-
+      Helping a person with their load is charity. A good word is too. Choose light things, and ask a grown-up.
+  - type: source
+    ref: q:2:261
+    teach_heading: Remember the grain
+    teach: |-
+      The verse says a gift for Allah is like a grain. It grows seven ears, with a hundred grains in each. Muslims believe Allah can make the reward grow.
+  - type: gloss
+    term: charity
+  - type: example
+    title: Watch how
+    setup: Zara is asked why charity matters to a Muslim.
+    moves:
+    - label: Name the action
+      text: Charity matters.
+    - label: Give one reason
+      text: Because Muslims give for Allah, to help others.
+- id: picture
+  title: Ways to give
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The picture puts charity in the middle. Around it are ways to give.
+  - type: figure
+    asset: is-g03-u8-ways-to-give
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Yahya tells a sad friend, "I am glad you are here." Which circle fits?
+    options:
+    - id: word
+      text: A kind word
+      correct: true
+      feedback: Yes. His words are a kind gift.
+    - id: load
+      text: Help with a load
+      feedback: He is not carrying anything. Look at what he said.
+    - id: money
+      text: A coin
+      feedback: There is no coin in this story or in the picture.
+    unsure: Did Yahya give something with his hands or his mouth?
+    hint: He used words.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which sentence says why charity matters to a Muslim?
+    options:
+    - id: good
+      text: It is for Allah, and it helps others.
+      correct: true
+      feedback: Yes. This gives a reason, not just a name.
+    - id: rich
+      text: Only people with money can do it.
+      feedback: The report says every good deed. That includes people without money.
+    - id: praise
+      text: It makes people praise the giver.
+      feedback: Muslims can give quietly. Praise is not the reason.
+    unsure: Who is the gift for, and who does it help?
+    hint: Think about why Auntie takes the basket.
+    reason:
+      prompt: Why can a person without money give too?
+      options:
+      - id: report
+        text: Because every good deed is charity.
+        correct: true
+        feedback: Yes. So a person without money can give too.
+      - id: advert
+        text: Because only bought things count.
+        feedback: The report speaks of every good deed, not only bought things.
+    retry:
+      prompt: Lina shares a pencil. Why can this be charity?
+      options:
+      - id: deed
+        text: It is a good deed for someone.
+        correct: true
+        feedback: Yes. A small good deed counts.
+      - id: price
+        text: She asks for money for it.
+        feedback: Asking for money makes it a sale, not a gift.
+recall:
+- id: is-g03.u8.l30.r1
+  q: What did Prophet Muhammad say every good deed is?
+  a: Charity.
+- id: is-g03.u8.l30.r2
+  q: Give one reason why charity matters.
+  a: It is a good deed anyone can do for others.
+paper:
+  title: A basket of gifts
+  text: |-
+    Draw a basket. Inside, write two gifts that cost no money. Write why one matters.

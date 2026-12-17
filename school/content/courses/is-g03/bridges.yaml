@@ -1,0 +1,78 @@
+intro: "Four short cards to help you remember. Read one before a lesson. Skip it if you like. Nothing is marked."
+cards:
+  - id: is-g03.bridge.trust
+    title: Belief and trust
+    minutes: 2
+    idea: |
+      To *trust* is to feel sure you can count on someone. You trust a chair to hold you.
+
+      A *belief* is something you trust is true. Muslims believe in Allah. They do not see Allah in this life. They trust what He has told them.
+    question:
+      id: trust
+      prompt: What does it mean to trust?
+      options:
+        - { id: rely, text: To feel sure you can count on someone., correct: true, feedback: "Yes. Trusting means you can count on them." }
+        - { id: see, text: To see something with your eyes., feedback: "Seeing is one thing. Trusting means relying on someone or something." }
+        - { id: guess, text: To make a quick guess., feedback: "A guess can change fast. Trust is about relying." }
+      unsure: "Think about sitting on a chair. What do you expect it to do?"
+      hint: "The card gives another word that starts with R."
+    example: |
+      Amal's teacher says the class will plant seeds tomorrow. Amal has not seen it happen yet. She trusts her teacher's word, so she gets ready.
+    used_in: "Unit 1, which begins with what it means to believe."
+  - id: is-g03.bridge.sources
+    title: The Qur'an and reports
+    minutes: 2
+    idea: |
+      Muslims believe the *Qur'an* is the word of Allah. A *verse* is a short part of it.
+
+      A *report* is words passed on about what was said or done. Some reports tell what Prophet Muhammad said.
+    question:
+      id: kind
+      prompt: Which one is a report?
+      options:
+        - { id: report, text: Words passed on about what Prophet Muhammad said., correct: true, feedback: "Yes. A report passes on what was said or done." }
+        - { id: verse, text: A verse of the Qur'an., feedback: "A verse is part of the Qur'an. A report is a different kind of source." }
+        - { id: mine, text: A new story you make up today., feedback: "A made-up story is fine for play. It is not a report." }
+      unsure: "Read the second part of the card again."
+      hint: "Look for the words about passing something on."
+    example: |
+      A lesson shows "Qur'an 2:152". That is a verse. Another shows "Sahih al-Bukhari 6021". That is a report in a book of reports.
+    used_in: "Every lesson that shows a verse or a report."
+  - id: is-g03.bridge.clean
+    title: Clean and ready to pray
+    minutes: 2
+    idea: |
+      Muslims get ready for prayer. When needed, they wash in a set way first. This washing is called *wudu*.
+
+      Qur'an 5:6 speaks about washing for prayer. A grown-up you trust can show how.
+    question:
+      id: ready
+      prompt: What is wudu?
+      options:
+        - { id: wash, text: Washing to get ready for prayer., correct: true, feedback: "Yes. Wudu is the washing before prayer." }
+        - { id: food, text: A meal eaten after prayer., feedback: "The card talks about water and getting ready." }
+        - { id: mat, text: A mat to sit on., feedback: "A mat is a thing. Wudu is something a person does." }
+      unsure: "Think about what happens before the prayer starts."
+      hint: "It uses water."
+    example: |
+      In a story, Rafi sees his uncle wash at a tap. Then his uncle gets ready to pray. Rafi says, "That is wudu."
+    used_in: "Unit 4, where lessons talk about prayer."
+  - id: is-g03.bridge.ramadan
+    title: Ramadan
+    minutes: 2
+    idea: |
+      *Ramadan* is a month in the Muslim year. In it, many Muslims fast. To *fast* is to go without food and drink for a time.
+
+      The fast is from dawn until sunset. Qur'an 2:183 speaks about fasting. Some people do not fast. A grown-up you trust can answer questions. This card does not ask you to fast.
+    question:
+      id: month
+      prompt: What is Ramadan?
+      options:
+        - { id: month, text: A month when many Muslims fast., correct: true, feedback: "Yes. Ramadan is a month, and fasting is part of it." }
+        - { id: day, text: A single day of the week., feedback: "It is longer than a day. Read the first line again." }
+        - { id: book, text: The name of a book., feedback: "Ramadan is a time of year, not a book." }
+      unsure: "Look at the first sentence of the card."
+      hint: "It is longer than a week."
+    example: |
+      A story family looks at a calendar. "Ramadan starts soon," says the aunt. She means a whole month is coming.
+    used_in: "A reminder from earlier learning, about acts Muslims do."

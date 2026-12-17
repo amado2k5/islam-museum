@@ -1,0 +1,260 @@
+id: qr-g01.u8
+number: 8
+slug: unit-8
+title: Listen and share
+question: Can I match and share?
+intro: We hear meanings in mixed order. We match them. We share one.
+lessons:
+  - qr-g01.u8.l1
+  - qr-g01.u8.l2
+  - qr-g01.u8.l3
+  - qr-g01.u8.l4
+likely_error: I must say it perfectly.
+repair: No one needs perfect words here.
+summary_points:
+  - We can tell praise, asking and One apart.
+  - We listen to the whole line first.
+  - A trusted teacher can help with Arabic later.
+key_visual: qr-g01-quiet-corner
+handout:
+  title: A sharing game
+  task: Use three theme cards. Take turns if you like.
+  needs: Three paper cards.
+investigation:
+  id: qr-g01.u8.inv
+  title: A listening game
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Lay out the three theme cards. A grown-up reads mixed lines.
+        - type: figure
+          asset: qr-g01-quiet-corner
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Point, say or sign your choice.
+        - type: selfcheck
+          id: made
+          prompt: Show or tell a grown-up what you did.
+          criteria:
+            - I joined in my own way.
+            - I showed or told one idea.
+  product: Something you made, said, signed or pointed to.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Talk, point or draw if you like.
+checks:
+  a:
+    id: qr-g01.u8.ca
+    title: Check A
+    items:
+      - id: qr-g01.u8.ca.1
+        goal: qr-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Gran says Allah is Lord of all. Which card?"
+        type: choice
+        prompt: Gran says Allah is Lord of all. Which card?
+        options:
+          - id: the-praise-card
+            text: The praise card
+            correct: true
+            feedback: Yes.
+          - id: the-asking-card
+            text: The asking card
+            feedback: Nothing is asked.
+          - id: no-card
+            text: No card
+            feedback: It praises Him.
+        unsure: Think of praise.
+        hint: Is it a request?
+      - id: qr-g01.u8.ca.2
+        goal: qr-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a request?"
+        type: choice
+        prompt: What is a request?
+        options:
+          - id: a-quiet-place
+            text: A quiet place
+            feedback: A place is not words.
+          - id: words-that-ask-for-something
+            text: Words that ask for something
+            correct: true
+            feedback: Yes.
+          - id: words-that-count
+            text: Words that count
+            feedback: Counting is not asking.
+        unsure: What did Rami learn?
+        hint: Think of help us.
+      - id: qr-g01.u8.ca.3
+        goal: qr-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning asks for what?"
+        show: q:1:6
+        type: choice
+        prompt: This meaning asks for what?
+        options:
+          - id: a-toy
+            text: A toy
+            feedback: It asks for guidance.
+          - id: sleep
+            text: Sleep
+            feedback: It asks for guidance.
+          - id: guidance
+            text: Guidance
+            correct: true
+            feedback: Yes.
+        unsure: Think of the path.
+        hint: Listen for guide.
+      - id: qr-g01.u8.ca.4
+        goal: qr-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A child tells what al-Ikhlas teaches. Which fits?"
+        type: choice
+        prompt: A child tells what al-Ikhlas teaches. Which fits?
+        options:
+          - id: allah-is-one
+            text: Allah is One
+            correct: true
+            feedback: Yes.
+          - id: guide-us
+            text: Guide us
+            feedback: That is al-Fatihah.
+          - id: count-to-seven
+            text: Count to seven
+            feedback: That is a counting game.
+        unsure: It is okay to hear again.
+        hint: Think of al-Ikhlas.
+      - id: qr-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami misses one word in a line. What helps?"
+        type: choice
+        prompt: Sami misses one word in a line. What helps?
+        options:
+          - id: talk-over-the-reader
+            text: Talk over the reader
+            feedback: Then more words are lost.
+          - id: ask-to-hear-it-again
+            text: Ask to hear it again
+            correct: true
+            feedback: Yes. Asking is welcome.
+          - id: guess-and-stop-listening
+            text: Guess and stop listening
+            feedback: Hearing again helps more.
+        unsure: Can a line be read again?
+        hint: Think of Noor.
+  b:
+    id: qr-g01.u8.cb
+    title: Check B
+    items:
+      - id: qr-g01.u8.cb.1
+        goal: qr-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Gran says: please guide us. Which card?"
+        type: choice
+        prompt: "Gran says: please guide us. Which card?"
+        options:
+          - id: the-praise-card
+            text: The praise card
+            feedback: This asks.
+            picture: qr-g01-card-praise
+          - id: the-one-card
+            text: The One card
+            feedback: This asks.
+            picture: qr-g01-card-one
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-ask
+        unsure: Listen for please.
+        hint: Is something wanted?
+      - id: qr-g01.u8.cb.2
+        goal: qr-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does praise say?"
+        type: choice
+        prompt: What does praise say?
+        options:
+          - id: how-great-allah-is
+            text: How great Allah is
+            correct: true
+            feedback: Yes.
+          - id: what-we-want
+            text: What we want
+            feedback: That is a request.
+          - id: how-many-cups
+            text: How many cups
+            feedback: That is counting.
+        unsure: What did Lina hear?
+        hint: Think of the sea.
+      - id: qr-g01.u8.cb.3
+        goal: qr-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning teaches what?"
+        show: q:112:4
+        type: choice
+        prompt: This meaning teaches what?
+        options:
+          - id: allah-needs-sleep
+            text: Allah needs sleep
+            feedback: He needs nothing.
+          - id: nothing-is-like-allah
+            text: Nothing is like Allah
+            correct: true
+            feedback: Yes.
+          - id: guide-us
+            text: Guide us
+            feedback: That asks.
+        unsure: Hear it once more.
+        hint: Listen for like Him.
+      - id: qr-g01.u8.cb.4
+        goal: qr-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Sami cannot say the Arabic. What may he do?"
+        type: choice
+        prompt: Sami cannot say the Arabic. What may he do?
+        options:
+          - id: he-may-not-take-part
+            text: He may not take part
+            feedback: He may take part.
+          - id: he-must-shout
+            text: He must shout
+            feedback: No shouting is needed.
+          - id: listen-and-point-or-tell
+            text: Listen and point or tell
+            correct: true
+            feedback: Yes. That counts here.
+        unsure: Think of Noor.
+        hint: Do we test sounds here?
+      - id: qr-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A new line says: Allah cares for us. Theme?"
+        type: choice
+        prompt: "A new line says: Allah cares for us. Theme?"
+        options:
+          - id: about-allah-s-greatness-and-ca
+            text: About Allah's greatness and care
+            correct: true
+            feedback: Yes.
+          - id: a-request-for-a-toy
+            text: A request for a toy
+            feedback: Nothing is asked.
+          - id: a-counting-line
+            text: A counting line
+            feedback: There is no number.
+        unsure: It tells something good.
+        hint: Is something asked?
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }

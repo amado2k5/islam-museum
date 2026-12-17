@@ -1,0 +1,166 @@
+# The companion episode for Islamic Studies 5: a script only. No audio exists yet, and the page says so.
+id: is-g05.podcast
+episode: IS-G05-EN-01
+course_edition: "2026.12-ai.1"
+title: "One jug, two friends: what is fair?"
+language: en
+target_minutes: 6
+question: How do you share something fairly?
+summary: |
+  A guide and a learner walk through Islamic Studies 5 in about six minutes: guidance, fasting, giving and fair shares. You pause and answer aloud.
+key_ideas:
+  - Muslims believe Allah sends guidance, and the Qur'an names some messengers but not all.
+  - Giving does not need money, and a fast asks for good words as well as leaving food.
+  - A fair share asks who needs what, then chooses a rule and checks it.
+pause_questions:
+  - What is shared, and who needs it?
+  - Which rule would be fair to each, and why?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. No recording has been made. A recording needs two performers with a written release, or a disclosed licensed synthetic voice; no real child's voice.
+chapters:
+  - id: is-g05.podcast.c1
+    start: "0:00"
+    title: "Two cups, one jug"
+    action: "Pause and say what is shared."
+    lessons: [is-g05.u7.l25, is-g05.u8.l29]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Islamic Studies 5. It lasts about six minutes. Two voices ask questions. You can pause and answer aloud or in your head."
+      - who: learner
+        text: "I have a question. Two friends have one jug of water. One friend is very thirsty. The other had a drink a moment ago. Should they split it in half?"
+      - who: guide
+        text: "Good question. Pause here. What would you do, and why?"
+      - who: learner
+        text: "Maybe not in half. The thirsty friend needs more."
+      - who: guide
+        text: "You noticed need. Sometimes equal shares are fair. Sometimes need makes a different share fair."
+      - who: learner
+        text: "Why do we need a whole course for that?"
+      - who: guide
+        text: "Because sharing happens every day. You share a table, a pencil box or a turn. A good choice needs a reason you can say out loud."
+      - who: learner
+        text: "So I should ask before I decide."
+      - who: guide
+        text: "Yes. Ask what is shared, who needs it and what would help. We will come back to your jug at the end."
+  - id: is-g05.podcast.c2
+    start: "1:05"
+    title: "Guidance"
+    action: "Say one place you look for a good way."
+    lessons: [is-g05.u1.l1, is-g05.u1.l2]
+    lines:
+      - who: guide
+        text: "Muslims believe Allah sends guidance so that people can find a good way. The Qur'an says a messenger was sent to every nation."
+      - who: learner
+        text: "Does the Qur'an name all of them?"
+      - who: guide
+        text: "No. It names some messengers and says there are others it has not named. So we do not invent names or stories."
+      - who: learner
+        text: "So if I do not know a name, I should not guess it."
+      - who: guide
+        text: "Yes. And Prophet Muhammad is described in the Qur'an as a mercy to the peoples."
+      - who: learner
+        text: "How does a person know which way is good?"
+      - who: guide
+        text: "Sometimes we can look and test. Sometimes we ask a grown-up we trust. Muslims also turn to what Allah sent through messengers."
+      - who: learner
+        text: "What did the messengers ask people to do?"
+      - who: guide
+        text: "The verses you read tell of one shared message: serve Allah and keep away from false gods. The messengers also brought good news and warnings."
+      - who: learner
+        text: "I will say it in my own words, and not add more."
+  - id: is-g05.podcast.c3
+    start: "2:15"
+    title: "Fasting"
+    action: "Say what a fast stops, and when."
+    lessons: [is-g05.u4.l13, is-g05.u5.l17]
+    lines:
+      - who: guide
+        text: "Many Muslims fast in the month of Ramadan. A verse says fasting is prescribed, so that people may guard against what is wrong."
+      - who: learner
+        text: "Do children have to fast?"
+      - who: guide
+        text: "Only once a person has reached maturity, grown up in the religious sense, and can meet its conditions. Before that it is not required. A report says nothing is written against a child before puberty. Several hadith scholars have graded this report sound. Nobody should press a child to fast. If you feel unwell, hungry or thirsty, tell a grown-up you trust straight away. Families who are unsure can ask someone knowledgeable."
+      - who: guide
+        text: "The verses also name the sick and the traveller, who may fast later. Fasting is worship for Allah. Those who fast take no food or drink from dawn to sunset. A meal before dawn is called suhur. The meal at sunset is called iftar."
+      - who: learner
+        text: "My cousin says fasting is only about food."
+      - who: guide
+        text: "A report asks for more. A fasting person should leave false words and bad behaviour too."
+      - who: guide
+        text: "That aim of guarding against wrong is about how a person behaves, not only about food."
+      - who: learner
+        text: "What would that look like at home?"
+      - who: guide
+        text: "Maybe speaking calmly, keeping your word, and not saying something unkind. These are good on any day."
+      - who: learner
+        text: "And if somebody cannot fast?"
+      - who: guide
+        text: "The passage speaks of ease. Some people are excused and may fast later. Families and people who know help each child."
+  - id: is-g05.podcast.c4
+    start: "3:25"
+    title: "Giving"
+    action: "Name one gift that costs no money."
+    lessons: [is-g05.u6.l21, is-g05.u6.l22]
+    lines:
+      - who: guide
+        text: "Zakat is a duty for Muslims who have enough wealth. It is a set share. Here, sadaqah means voluntary giving. A report says every good deed is sadaqah."
+      - who: learner
+        text: "So helping carry bags counts?"
+      - who: guide
+        text: "Yes, it is a good deed. You do not need money to give."
+      - who: learner
+        text: "And when I give something, it should be good, not broken or spoiled."
+      - who: guide
+        text: "That is what a verse asks: give from good things."
+      - who: learner
+        text: "My list has a smile, some help and an old book."
+      - who: guide
+        text: "Those are good ideas. Make sure the book is in good shape and that the person would like it."
+  - id: is-g05.podcast.c5
+    start: "4:30"
+    title: "Fair shares"
+    action: "Choose a rule for your case."
+    lessons: [is-g05.u7.l27, is-g05.u8.l32]
+    lines:
+      - who: guide
+        text: "When food ran short, some families gathered what they had. Then they shared it equally with one bowl. Prophet Muhammad praised them."
+      - who: learner
+        text: "So equal was fair for them."
+      - who: guide
+        text: "It was fair in that case. In another case, one person may need more. Ask who needs what. Then choose a rule, give a reason and check it later."
+      - who: learner
+        text: "I will try it with our garden bench."
+      - who: guide
+        text: "Pause now. What is shared, who needs it, and which rule would you choose?"
+      - who: learner
+        text: "What if two people both say they need it most?"
+      - who: guide
+        text: "Then listen to both before you decide. Ask what each needs. A fair rule can be equal shares, more for more need, or taking turns."
+      - who: learner
+        text: "How will I know the rule worked?"
+      - who: guide
+        text: "Set a day to check. If it did not work, change it kindly. That is part of being fair."
+      - who: learner
+        text: "So for the jug, both get enough, and the thirsty friend gets more. We check right away."
+      - who: guide
+        text: "That is a good answer, because it gives a reason. Thank you for listening."
+pronunciation:
+  - { term: suhur, say: "soo-HOOR" }
+  - { term: iftar, say: "if-TAAR" }
+  - { term: zakat, say: "za-KAAT" }
+  - { term: sadaqah, say: "SA-da-ka" }
+prohibited:
+  - "No Qur'an recitation by a machine voice."
+  - "No voice speaks as a prophet or a Companion."
+  - "No music."
+sources: ["q:16:36", "q:4:164-165", "q:21:107", "q:2:183-185", "h:bukhari-1903", "h:bukhari-1919", "h:bukhari-1923", "h:bukhari-1954", "h:bukhari-1957", "h:abudawud-4398", "h:bukhari-8", "q:9:60", "h:bukhari-6021", "q:2:267", "h:bukhari-2486"]
+disclosure: "This script was written by AI and checked by AI. No teacher or scholar has reviewed it, and no recording exists."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

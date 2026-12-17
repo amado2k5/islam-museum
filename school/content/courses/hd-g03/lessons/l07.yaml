@@ -1,0 +1,154 @@
+id: hd-g03.u2.l7
+unit: hd-g03.u2
+number: 7
+slug: where-was-it-written
+title: The shelf of books
+question: Where was this report written down?
+outcome:
+  id: hd-g03.u2.o3
+  can: name Sahih al-Bukhari as a book where reports are written
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: book
+  term: Sahih al-Bukhari
+  plain: a book of reports gathered by al-Bukhari
+- id: gather
+  term: gather
+  plain: to bring things together in one place
+sources:
+- h:bukhari-13-g03
+steps:
+- id: open
+  title: A shelf of books
+  minutes: 2
+  blocks:
+  - type: story
+    text: A shelf holds books with plain covers. A small plant sits beside them. Ibrahim points and asks his aunt, "Where do reports live?" She says, "Many are written in books." She tells him about a man called al-Bukhari. "He gathered reports," she says. "His book is called Sahih al-Bukhari."
+  - type: figure
+    asset: hd-g03-bookshelf
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did al-Bukhari do?
+    options:
+    - id: g
+      text: He gathered reports.
+      correct: true
+      feedback: Yes. He brought them together.
+    - id: p
+      text: He planted a tree.
+      feedback: The story says nothing about that.
+    - id: s
+      text: He sold bread.
+      feedback: The story speaks of reports.
+    unsure: Think about what the aunt said.
+    hint: What did he gather?
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To *gather* means to bring things together. A man named al-Bukhari gathered many reports. His book is called *Sahih al-Bukhari*.
+
+
+      When we know the book and number, we can find the report. A grown-up you trust can help you look.
+
+
+      Report 13 in that book is about wanting good for a fellow Muslim. The book and number are like a label on a shelf. They do not show that a saying is sound. Scholars study that.'
+  - type: source
+    ref: h:bukhari-13-g03
+    teach_heading: A report in the book
+    teach: Anas ibn Malik told this report. It is written in Sahih al-Bukhari, in the part about faith. It teaches wanting for your brother what you want yourself.
+  - type: gloss
+    term: book
+  - type: gloss
+    term: gather
+  - type: example
+    title: Watch how
+    setup: A card says, "Sahih al-Bukhari, report 13."
+    moves:
+    - label: Find the book name
+      text: Sahih al-Bukhari, report 13.
+    - label: Say what it tells
+      text: Where the report can be found.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows three things on our report cards. The meaning is in our words.
+  - type: figure
+    asset: hd-g03-u2-book-strip
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card tells where to find the report?
+    options:
+    - id: w
+      text: Book and number
+      correct: true
+      feedback: Yes. It holds the book and its number.
+    - id: t
+      text: Who told it
+      feedback: This card holds the narrator.
+    - id: m
+      text: Our short meaning
+      feedback: This card holds the teaching.
+    unsure: Look for the word book.
+    hint: You are looking for the place.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Mina wants to say where a report is written. What can she write?
+    options:
+    - id: b
+      text: Sahih al-Bukhari
+      correct: true
+      feedback: Yes. It is the name of the book.
+    - id: a
+      text: Anas ibn Malik
+      feedback: He is the narrator, not the book.
+    - id: f
+      text: Be kind to others
+      feedback: That is an idea, not a place.
+    unsure: She needs a book name.
+    hint: Think about the shelf.
+    reason:
+      prompt: Why does a book name help?
+      options:
+      - id: find
+        text: We can find the report and look at it.
+        correct: true
+        feedback: Yes. A place to look helps.
+      - id: pretty
+        text: It makes the card pretty.
+        feedback: Its job is to help us find the report.
+    retry:
+      prompt: A card says, "Jabir told it. Sahih al-Bukhari, report 6021." Where is it?
+      options:
+      - id: s
+        text: Sahih al-Bukhari, report 6021
+        correct: true
+        feedback: Yes. That is the book and number.
+      - id: j
+        text: Jabir
+        feedback: Jabir told it.
+      - id: t
+        text: Told it
+        feedback: These words show someone told it.
+recall:
+- id: hd-g03.u2.l7.r1
+  q: Who gathered the reports in Sahih al-Bukhari?
+  a: A man named al-Bukhari.
+- id: hd-g03.u2.l7.r2
+  q: Why is it good to know the book?
+  a: We can find the report and look at it.
+paper:
+  title: My report card
+  text: Draw a book. Write Sahih al-Bukhari on the cover. Write the number 13 and who told it.
