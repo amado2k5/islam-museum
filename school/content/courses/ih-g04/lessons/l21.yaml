@@ -1,0 +1,151 @@
+id: ih-g04.u6.l21
+unit: ih-g04.u6
+number: 21
+slug: where-a-count-begins
+title: Where to begin
+question: What is a calendar's start?
+outcome:
+  id: ih-g04.u6.o1
+  can: choose where a count of years could begin, and say why it needs a start
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: calendar
+  term: calendar
+  plain: a way of counting days, months and years
+- id: count
+  term: count
+  plain: to say numbers in order to find how many
+- id: start
+  term: starting point
+  plain: the chosen moment a count begins from
+sources:
+- h:bukhari-3934
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-wall-calendar, caption: "A picture to look at." }
+  - type: story
+    text: A pretend reading club wants to number its years. Noor says, "Year 1 of what?" Nobody knows yet where to begin. The club wants to write a number on the front of its new book.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What must the club choose first, before it can number years?
+    options:
+    - id: start
+      text: A moment to count from.
+      correct: true
+      feedback: Yes. Every count needs a starting point.
+    - id: name
+      text: A new name for each year.
+      feedback: Names do not tell where the counting begins.
+    - id: colour
+      text: A name for the club's new book.
+      feedback: A book name does not tell where counting begins.
+    unsure: What does year 1 need?
+    hint: Ask what year 1 is counted from.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. As year 1, the Companions chose the year Prophet Muhammad arrived in Madinah.
+    applies: We use it to show one real start. The same report names other starts that were not chosen.
+  - type: gloss
+    term: calendar
+  - type: gloss
+    term: count
+  - type: gloss
+    term: start
+  - type: text
+    text: 'A calendar needs a start. Then each year gets a number after it: 1, 2, 3 and so on. A start is a choice people make. Different calendars choose different starts.'
+  - type: text
+    text: Think about your own page numbers. Page 1 is where the counting begins. A calendar works in a like way with years. Without a first year, a number tells us very little. Keep this in mind for the next lessons.
+  - type: figure
+    asset: ih-g04-u6-start-flag
+  - type: example
+    title: A worked example
+    setup: A pretend garden club counts its years from the day it planted its first tree.
+    moves:
+    - label: The start
+      text: The planting day is the starting point.
+    - label: The count
+      text: The first year after it is year 1, then year 2.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Why does a count of years need a start? Pick the best reason.
+    options:
+    - id: one
+      text: So that each year can get a number counted from one point.
+      correct: true
+      feedback: Yes. Numbers count from the start.
+    - id: make
+      text: So that every year has the same number of days.
+      feedback: Counting rules set that. A start tells where the numbers begin.
+    - id: stop
+      text: So that counting can stop after ten years.
+      feedback: A start begins a count. It does not end it.
+    unsure: What happens after year 1?
+    hint: Think about how numbers go.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend school band wants to number its years. Which is a good starting point?
+    options:
+    - id: first
+      text: The day of its first practice.
+      correct: true
+      feedback: Yes. It is one clear moment to count from.
+    - id: every
+      text: A different day each year.
+      feedback: Then the numbers would not count from one point.
+    - id: many
+      text: Each member starts from the day they joined.
+      feedback: Then one year could get different numbers. Choose one start for all.
+    unsure: Which choice is one fixed moment?
+    hint: Ask whether everyone would get the same number.
+    reason:
+      prompt: Why is that a good start?
+      options:
+      - id: fixed
+        text: It is one moment that everyone in the band can share.
+        correct: true
+        feedback: Yes. A shared, fixed start keeps numbers matching.
+      - id: long
+        text: It was the first thing that ever happened to the band.
+        feedback: It need not be the first thing. It needs to be one agreed moment.
+    retry:
+      prompt: A pretend chess club numbers its years. Which choice works?
+      options:
+      - id: open
+        text: Count from the day it first opened.
+        correct: true
+        feedback: Yes. It is one fixed moment.
+      - id: change
+        text: Change the start every month.
+        feedback: Then the numbers would keep changing.
+recall:
+- id: ih-g04.u6.l21.r1
+  q: What is a starting point of a calendar?
+  a: The chosen moment from which years are counted.
+- id: ih-g04.u6.l21.r2
+  q: Why must a count of years have a start?
+  a: So that each year can get a number counted from one point.
+paper:
+  title: Draw a start flag
+  text: Draw a line. Put a flag at the left end and write start. Mark years 1, 2 and 3 after it.

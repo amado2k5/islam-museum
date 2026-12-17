@@ -1,0 +1,164 @@
+id: ih-g04.u3.l11
+unit: ih-g04.u3
+number: 11
+slug: why-a-group
+title: Why a group?
+question: Why might a group help?
+outcome:
+  id: ih-g04.u3.o3
+  can: give two linked reasons why a group can help with a choice
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: reason
+  term: reason
+  plain: the why behind a choice
+- id: linked
+  term: linked reasons
+  plain: two different reasons that help with the same choice
+sources:
+- h:bukhari-3700-g04
+adult_note: "The full report behind Sahih al-Bukhari 3700 describes an attack and a death. Read it yourself before sharing it with a child."
+steps:
+- id: open
+  title: One or many?
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ih-g04-pic-six-cushions, caption: "Six places to talk." }
+  - type: story
+    text: |-
+      In a pretend class, one pupil says, I alone will choose the new plant helper.
+
+      Another says, Let six of us talk first.
+
+      Both want the plants to be cared for. They only disagree about how to choose.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which idea might find out more?
+    options:
+    - id: many
+      text: Six pupils talking first.
+      correct: true
+      feedback: Yes. Many can notice more things. Now read the report.
+    - id: alone
+      text: One pupil choosing at once.
+      feedback: One person may miss something others know.
+    - id: none
+      text: Not choosing at all.
+      feedback: The plants would still need a helper.
+    unsure: Who would hear more ideas?
+    hint: Think about how many people can share what they know.
+- id: read
+  title: Report and thinking
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-3700-g04
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 3700), narrated by Amr ibn Maymun, says Umar named six men. They were to choose a leader among themselves. He said Prophet Muhammad had been pleased with them. They talked and gave up places to one another.
+    applies: The report tells whom Umar thought suitable. It does not say why they were exactly six. So the reasons below are our own thinking.
+  - type: text
+    text: |-
+      Think about a pretend garden. One helper knows which plants need shade. Another knows which days are free. A third knows where the watering can is kept.
+
+      One person alone might forget one of these. When three share, fewer things are missed.
+
+      More people can also mean more talk. So a small group works best when everyone listens.
+  - type: gloss
+    term: reason
+  - type: gloss
+    term: linked
+  - type: figure
+    asset: ih-g04-u3-reasons
+  - type: text
+    text: Here are two linked reasons a group can help. First, each person knows different things. Second, others can catch a mistake. Both help the group choose with care.
+  - type: example
+    title: A worked example
+    setup: A club picks a day for its picnic.
+    moves:
+    - label: Reason one
+      text: Each member knows different busy days.
+    - label: Reason two
+      text: If one forgets a holiday, another can say so.
+    - label: Link
+      text: Both help the club pick a day that works.
+- id: try
+  title: Find the linked pair
+  minutes: 3
+  blocks:
+  - type: choice
+    id: pair
+    evidence: guided
+    prompt: Which two reasons are linked for a group choosing?
+    options:
+    - id: good
+      text: Each knows different things, and others can catch a mistake.
+      correct: true
+      feedback: Yes. These are two different reasons, and both help the choice.
+    - id: unlinked
+      text: Each shares what they know, and each says it again.
+      feedback: Saying it again is not a second reason.
+    - id: wrong
+      text: A group has more people, so it is always right.
+      feedback: A group can still make mistakes.
+    unsure: Look for two different ways a group can help.
+    hint: Is the second part a new reason, or the same one again?
+- id: new
+  title: A new group
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend team must pick a game. Why might a small group help?
+    options:
+    - id: share
+      text: Each knows something different, and others can catch mistakes.
+      correct: true
+      feedback: Yes. These are two reasons that help the same choice.
+    - id: fast
+      text: A group always finishes faster than one person.
+      feedback: Talking together often takes longer, not less.
+    - id: same
+      text: Everyone already knows all the same things.
+      feedback: If so, a group would add little.
+    unsure: What can several people do that one cannot?
+    hint: Think about what each person knows.
+    reason:
+      prompt: Is it true the report gives this reason for Umar's six?
+      options:
+      - id: 'no'
+        text: No. It says whom he thought suitable, not why six.
+        correct: true
+        feedback: Yes. You keep the report and your thinking apart.
+      - id: 'yes'
+        text: Yes. The report lists these reasons.
+        feedback: The report does not give our two reasons.
+      - id: guess
+        text: Yes, because groups usually have these reasons.
+        feedback: What usually happens is not what this report says.
+    retry:
+      prompt: Another one. A family picks a walk. Why ask more than one person?
+      options:
+      - id: more
+        text: Each knows different paths, and others can spot a problem.
+        correct: true
+        feedback: Yes. Two different reasons help the choice.
+      - id: noise
+        text: If more people agree, the walk must be the best one.
+        feedback: Agreeing does not make sure that nothing was missed.
+      - id: tired
+        text: Asking others lets one person avoid thinking about it.
+        feedback: Asking helps each person think, not stop thinking.
+recall:
+- id: ih-g04.u3.l11.r1
+  q: Name two linked reasons a group can help.
+  a: Each knows different things, and others can catch a mistake.
+- id: ih-g04.u3.l11.r2
+  q: Does the report say why there were exactly six?
+  a: No. It says whom Umar thought suitable. Our reasons are our thinking.
+paper:
+  title: Link two reasons
+  text: Draw two boxes with arrows to a third. Write one reason in each box. Write the choice in the third. Draw no person.

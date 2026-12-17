@@ -1,0 +1,315 @@
+id: ih-g04.u7
+number: 7
+slug: unit-7
+title: New towns
+question: Why were new towns built?
+intro: In this unit you find some old towns on a drawn map. You learn where they stood and how they began. Then you plan a pretend town.
+lessons:
+- ih-g04.u7.l25
+- ih-g04.u7.l26
+- ih-g04.u7.l27
+- ih-g04.u7.l28
+likely_error: A town grows by itself.
+repair: Some towns are planned and some grow slowly. All need water, shelter and food.
+summary_points:
+- A key says what each mark on a map means.
+- Basra grew from a camp, and both Basra and Kufa are in Iraq.
+- Fustat began as a camp of Amr ibn al-As, in Umar's time.
+- Our pretend Muslim town plans water, homes, a mosque and a market.
+key_visual: ih-g04-u7-map
+handout:
+  title: My town plan
+  task: Draw a pretend town with water, a mosque, a market and homes. Add a key. Write one sentence about why it has water.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u7.inv
+  title: Plan a new town
+  minutes: 15
+  brief: Make a plan of a pretend town on paper. Give it water, a mosque, a market and homes. Add a key.
+  steps:
+  - id: think
+    title: List the needs
+    minutes: 5
+    blocks:
+    - type: text
+      text: A plan starts with needs. People need water, homes and food. Our pretend Muslim town also has a mosque.
+    - type: sort
+      id: list
+      evidence: guided
+      prompt: Is each thing a need of the town or just a decoration?
+      categories:
+      - id: need
+        label: A need
+      - id: extra
+        label: Decoration
+      items:
+      - id: i1
+        text: A way to get water
+        category: need
+        feedback: People use water every day.
+      - id: i2
+        text: Places for families to sleep
+        category: need
+        feedback: Homes give shelter.
+      - id: i3
+        text: A painted pattern on every door
+        category: extra
+        feedback: A pattern looks nice, but the town works without it.
+      - id: i4
+        text: A place to buy food
+        category: need
+        feedback: A market serves this.
+      hint: Ask what would go wrong without it.
+  - id: draw
+    title: Draw the plan
+    minutes: 10
+    blocks:
+    - type: text
+      text: Draw water first. Then add a mosque, a market and homes. Make a key box. Write not to scale.
+    - type: choice
+      id: key
+      evidence: independent
+      prompt: Your friend cannot tell what your square marks mean. What helps most?
+      options:
+      - id: key
+        text: Add the square to the key, with its meaning
+        correct: true
+        feedback: Yes. The key explains each mark.
+      - id: big
+        text: Draw the squares much larger
+        feedback: Size does not say what a mark means.
+      - id: more
+        text: Draw more squares nearby
+        feedback: More marks do not explain them.
+      unsure: Which part of a map explains marks?
+      hint: Think of the small box on a map.
+      retry:
+        prompt: Your plan has two marks that look the same, one for wells and one for homes. What do you do?
+        options:
+        - id: diff
+          text: Change one mark and update the key
+          correct: true
+          feedback: Yes. Each thing gets its own mark.
+        - id: leave
+          text: Leave both marks as they are
+          feedback: A reader cannot tell them apart.
+        - id: nokey
+          text: Remove the key box
+          feedback: Then no mark is explained.
+  product: A drawn plan of a pretend town with a key.
+  self_check:
+  - My plan has water, a mosque, a market and homes.
+  - Every mark is in the key.
+  - I wrote not to scale.
+  paper: Use one sheet and a pencil. Draw the plan large. Put the key in one corner.
+checks:
+  a:
+    id: ih-g04.u7.ca
+    title: Check A
+    items:
+    - id: ih-g04.u7.ca.1
+      goal: ih-g04.u7.o1
+      kind: recall
+      rationale: Recall of the key, lesson 25.
+      type: choice
+      prompt: What does the key of a map tell you?
+      options:
+      - id: m
+        text: What each mark means
+        correct: true
+        feedback: Yes.
+      - id: w
+        text: How long a walk takes
+        feedback: A key does not give walking time.
+      - id: h
+        text: Who drew the map
+        feedback: A key explains marks, not makers.
+      unsure: Think of the small box on a map.
+      hint: "Ask: what is the small box there to do?"
+    - id: ih-g04.u7.ca.2
+      goal: ih-g04.u7.o2
+      kind: meaning
+      rationale: Meaning of compare, lesson 26.
+      type: choice
+      prompt: What does it mean to compare Kufa and Basra?
+      options:
+      - id: sd
+        text: Find what is the same and what is different
+        correct: true
+        feedback: Yes.
+      - id: w
+        text: Choose which town is the winner
+        feedback: Comparing is not a contest.
+      - id: o
+        text: Learn about only one of them
+        feedback: You need both to compare.
+      unsure: Think of two things side by side.
+      hint: "Ask: what would you look at in each town?"
+    - id: ih-g04.u7.ca.3
+      goal: transfer
+      kind: source
+      rationale: Reading a town card, lesson 27. A verse used in a new way.
+      show: q:42:38
+      type: choice
+      prompt: Affairs means shared matters. Which planning step fits the verse's words best?
+      options:
+      - id: talk
+        text: The families talk together about where the well goes
+        correct: true
+        feedback: Yes. Their affairs are a matter of counsel.
+      - id: one
+        text: The wisest person decides alone, to save time
+        feedback: Counsel means talking together.
+      - id: none
+        text: Each family digs where it likes, without asking others
+        feedback: This skips talking together.
+      unsure: Look for the word counsel.
+      hint: "Ask: what does the word counsel mean?"
+    - id: ih-g04.u7.ca.4
+      goal: ih-g04.u7.o3
+      kind: apply
+      rationale: Town card lines, lesson 27.
+      type: choice
+      prompt: 'A pretend card says: Began: traders stopped by a spring. What does this line tell?'
+      options:
+      - id: how
+        text: How the town started
+        correct: true
+        feedback: Yes. The heading says Began.
+      - id: where
+        text: Which country it is in
+        feedback: No country is named.
+      - id: now
+        text: What it is like today
+        feedback: The line is about the start.
+      unsure: Read the heading of the line.
+      hint: The first word gives the clue.
+    - id: ih-g04.u7.ca.5
+      goal: ih-g04.u7.o4
+      kind: apply
+      rationale: Town needs, lesson 28.
+      type: sort
+      prompt: Sort each pretend thing by the need it serves.
+      categories:
+      - id: water
+        label: Water
+      - id: market
+        label: Market
+      - id: homes
+        label: Homes
+      items:
+      - id: i1
+        text: A well by the road
+        category: water
+        feedback: A well gives water.
+      - id: i2
+        text: A stall that sells onions
+        category: market
+        feedback: Selling belongs to a market.
+      - id: i3
+        text: A house with beds
+        category: homes
+        feedback: Beds are in homes.
+      hint: Ask what people would do there.
+  b:
+    id: ih-g04.u7.cb
+    title: Check B
+    items:
+    - id: ih-g04.u7.cb.1
+      goal: ih-g04.u7.o3
+      kind: recall
+      rationale: Recall of how Fustat began, lesson 27.
+      type: choice
+      prompt: How did Fustat begin?
+      options:
+      - id: e
+        text: As a camp of Amr ibn al-As
+        correct: true
+        feedback: Yes. It later became part of old Cairo.
+      - id: c
+        text: As a new part added to Cairo
+        feedback: Cairo grew beside Fustat later.
+      - id: m
+        text: As a camp of Utba ibn Ghazwan
+        feedback: Utba set up the camp at Basra.
+      unsure: Think of the line headed Began.
+      hint: "Ask: who set up each town?"
+    - id: ih-g04.u7.cb.2
+      goal: ih-g04.u7.o1
+      kind: meaning
+      rationale: Meaning of a key, lesson 25.
+      type: choice
+      prompt: A key says a star means a library. What does a star on that map show?
+      options:
+      - id: lib
+        text: A library
+        correct: true
+        feedback: Yes. The key gives the meaning.
+      - id: sky
+        text: A mosque
+        feedback: On this map the key decides the meaning.
+      - id: best
+        text: The most important town
+        feedback: The key says library, not important.
+      unsure: Use the key.
+      hint: "Ask: what does this map's key say?"
+    - id: ih-g04.u7.cb.3
+      goal: ih-g04.u7.o2
+      kind: source
+      rationale: Reading directions on the drawn map, using a report.
+      show: h:bukhari-3934
+      type: choice
+      prompt: On our map, north is at the top. The report's town is below Kufa and Basra. Which way is it?
+      options:
+      - id: s
+        text: South of Kufa and Basra
+        correct: true
+        feedback: Yes. The report names Madinah. Lower on this map means south.
+      - id: n
+        text: North of Kufa and Basra
+        feedback: North is up, and the town is lower.
+      - id: e
+        text: East of Kufa and Basra
+        feedback: East is to the right. Below means south.
+      unsure: Picture a page with north at the top.
+      hint: "Ask: which way is down on this map?"
+    - id: ih-g04.u7.cb.4
+      goal: ih-g04.u7.o4
+      kind: apply
+      rationale: Town needs, lesson 28.
+      type: choice
+      prompt: A pretend village has homes and a well. Families walk far to buy bread. What should the plan add?
+      options:
+      - id: m
+        text: A market
+        correct: true
+        feedback: Yes. A market is a place to buy and sell.
+      - id: w
+        text: Another well
+        feedback: They already have water.
+      - id: h
+        text: More homes
+        feedback: More homes would not bring bread.
+      unsure: What is the trouble in the story?
+      hint: Think about buying.
+    - id: ih-g04.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error: a town grows by itself.'
+      type: choice
+      prompt: Sam says a new town will get its water without any thought. What is the best answer?
+      options:
+      - id: p
+        text: People need to plan how water will reach it
+        correct: true
+        feedback: Yes. Families need water, so someone must think about it.
+      - id: g
+        text: A river nearby means nothing else is needed
+        feedback: Water still has to reach the homes.
+      - id: n
+        text: Build all the homes first, and ask about water later
+        feedback: Families need water from the first day.
+      unsure: Who does the planning?
+      hint: Think of the people who live there.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }

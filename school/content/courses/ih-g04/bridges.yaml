@@ -1,0 +1,78 @@
+intro: Five short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
+cards:
+- id: ih-g04.bridge.madinah
+  title: Madinah
+  minutes: 2
+  idea: Muslims lived together in *Madinah*. People shared and helped each other. This course comes before Grade 5, which tells about later times and great cities.
+  question:
+    id: madinah
+    prompt: Where did many Muslims move and build a new community?
+    options:
+    - id: a
+      text: Madinah.
+      correct: true
+      feedback: Yes. Madinah was their home.
+    - id: b
+      text: Makkah.
+      feedback: Many moved away from Makkah. They built the new community in Madinah.
+    unsure: Think of the city where Prophet Muhammad moved.
+    hint: Which town did they leave, and which did they go to?
+  example: People helped newcomers in Madinah.
+  used_in: Units 1 and 2.
+- id: ih-g04.bridge.strip
+  title: What is an event strip?
+  minutes: 2
+  idea: A *strip* shows events in order, from first to last.
+  question:
+    id: strip
+    prompt: What does a strip show?
+    options:
+    - id: a
+      text: Events in order.
+      correct: true
+      feedback: Yes. Left to right shows first to last.
+    - id: b
+      text: Events from most important to least.
+      feedback: A strip goes by time, not by which event matters most.
+    unsure: Think about what comes first.
+    hint: Read it from left to right.
+  example: Umar led after Abu Bakr.
+  used_in: Units 1, 4 and 6.
+- id: ih-g04.bridge.map
+  title: Reading a map key
+  minutes: 2
+  idea: A *key* says what each mark on a map means.
+  question:
+    id: map
+    prompt: What does a key tell you?
+    options:
+    - id: a
+      text: What the marks mean.
+      correct: true
+      feedback: Yes. Read it before the map.
+    - id: b
+      text: How far apart two towns are.
+      feedback: A distance needs a scale. A key explains the marks.
+    unsure: Look for the box beside the map.
+    hint: It explains symbols.
+  example: A circle may mean a town.
+  used_in: Unit 7.
+- id: ih-g04.bridge.leader
+  title: What does a leader do?
+  minutes: 2
+  idea: A *leader* helps people decide and look after one another.
+  question:
+    id: leader
+    prompt: What helps a leader decide well?
+    options:
+    - id: a
+      text: Listening to people.
+      correct: true
+      feedback: Yes. Listening helps.
+    - id: b
+      text: Choosing alone, so it is quick.
+      feedback: Quick is not always careful. The leader may miss what others know.
+    unsure: Think about your own group games.
+    hint: Who knows things that you do not?
+  example: A team asks everyone before choosing a game.
+  used_in: Units 2 and 3.
