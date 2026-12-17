@@ -1,0 +1,40 @@
+# Unit 8 pictures for ih-g12. Same fields as assets/register.yaml.
+assets:
+  - id: ih-g12-u8-plan
+    kind: diagram
+    file: ih-g12-u8-plan.svg
+    status: original
+    title: "Building an exhibition"
+    concept: "An exhibition is built from a question to a revision."
+    alt_before: "Five boxes joined by arrows from top to bottom, from question to revision."
+    text_equivalent:
+      - "1 Question: what do I ask?"
+      - "2 Items: five to eight, each with a job."
+      - "3 Records and labels: can a reader check?"
+      - "4 Other view and gap: whose voice is missing?"
+      - "5 Talk and revision: what did I change?"
+    caption: "A teaching sketch. You may go back a step at any time."
+    misconception: "That the steps only ever run one way."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width; a historian to check the facts."
+    used_in: [ih-g12.u8, ih-g12.u8.l29]
+  - id: ih-g12-u8-record
+    kind: diagram
+    file: ih-g12-u8-record.svg
+    status: original
+    title: "A record and a label"
+    concept: "A record identifies an item; a label explains it to a visitor."
+    alt_before: "A table headed Catalogue record with four rows, above a box headed Label with three lines."
+    text_equivalent:
+      - "Record, what it is: a date line."
+      - "Record, made or published by: name."
+      - "Record, date: year or day."
+      - "Record, where read: address and date read."
+      - "Label: what it is, a fact with who says it, and one limit."
+    caption: "A layout to copy by hand."
+    misconception: "That a label replaces the record."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width; a historian to check the facts."
+    used_in: [ih-g12.u8.l30]

@@ -1,0 +1,130 @@
+id: hd-g12.u8.l29
+unit: hd-g12.u8
+number: 29
+slug: parts-of-a-dossier
+title: The parts of a dossier
+question: What goes into an annotated report dossier?
+outcome:
+  id: hd-g12.u8.o1
+  can: plan the parts of an annotated report dossier and set aside time for each
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: dossier, term: dossier, plain: "a collected, ordered set of notes and writing on one question" }
+  - { id: annotate, term: to annotate, plain: "to add a note that says what something is, where it came from and what it does not show" }
+  - { id: limit, term: stated limit, plain: "an honest line saying what you did not check" }
+sources: ["h:bukhari-13"]
+
+steps:
+  - id: open
+    title: A folder of quotations
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zara shows Omar her project folder. It has twelve sayings pasted one under another, some with numbers, and a heading that reads "My research". Omar asks which of them she opened herself. She pauses.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Zara's folder most need to become a dossier?
+        options:
+          - { id: trace, text: "Notes on where each was read, and what was not checked.", correct: true, feedback: "Yes. A dossier shows the work behind each line, including its gaps." }
+          - { id: more, text: "Many more sayings, so that the folder looks thorough.", feedback: "More items without tracing only adds more unchecked lines." }
+          - { id: style, text: "A neat cover, a clear title and a single style of lettering.", feedback: "Tidiness helps a reader, but it does not show where anything came from." }
+        unsure: "What would Omar need in order to check one of the lines?"
+        hint: "Think about what a second reader could verify."
+
+  - id: read
+    title: See one report traced
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: A starting point
+        teach: |
+          A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that true belief is tied to wanting for one's brother the good one wants for oneself. Its chain runs from al-Bukhari from Musaddad from Yahya from Shu'bah from Qatadah from Anas, and also from Husayn al-Mu'allim from Qatadah from Anas.
+        applies: |
+          A list of names shows who is named. It is not your verdict on whether the chain is sound.
+      - type: gloss
+        term: dossier
+      - type: gloss
+        term: annotate
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          A dossier has a reference table, a sketch of the named narrators, the wording differences in your own words, any grading with its author, the stated limits, an essay of about 700 to 1,000 words, a three-minute talk and one revision. Plan it over several sittings. Leave a day between writing and revising. Name the edition or website you actually read, so that someone else can follow the same path. Numbering can differ between them.
+      - type: figure
+        asset: hd-g12-u8-dossier-parts
+      - type: example
+        title: A worked example
+        setup: "Imran plans the reference row for al-Bukhari 13."
+        moves:
+          - { label: Reference, text: "Sahih al-Bukhari 13, Anas ibn Malik." }
+          - { label: Read where, text: "An open hadith dataset, with the date he read it." }
+          - { label: Limit, text: "He has not checked a printed edition." }
+
+  - id: try
+    title: Put each line in its place
+    minutes: 4
+    blocks:
+      - type: sort
+        id: place
+        evidence: guided
+        prompt: "Which part of the dossier does each line belong to?"
+        categories:
+          - { id: ref, label: Reference table }
+          - { id: words, label: Wording differences }
+          - { id: lim, label: Stated limits }
+        items:
+          - { id: coll, text: "Sahih Muslim 45, narrated by Anas ibn Malik, date read.", category: ref, feedback: "This lets a reader find it." }
+          - { id: doubt, text: "In this version a narrator is unsure between brother and neighbour.", category: words, feedback: "This is how one wording differs." }
+          - { id: print, text: "I did not open a printed edition.", category: lim, feedback: "It says what was not checked." }
+          - { id: other, text: "I did not search Sunan al-Nasai.", category: lim, feedback: "A gap, stated openly." }
+          - { id: num, text: "Sunan Ibn Majah 66, narrated by Anas ibn Malik.", category: ref, feedback: "Collection, number and narrator." }
+        hint: "Ask whether it locates, compares or admits a gap."
+
+  - id: repair
+    title: Not a list of quotations
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The common mistake is to think that more quotations make a better dossier. A dossier is a traced, annotated account: every line has a place, a note and a limit where one is needed. Two well traced collections are worth more than ten copied lines. If you never opened it, say so or leave it out.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Maya has four evenings for her dossier. Which plan is soundest?"
+        options:
+          - { id: stage, text: "Trace, compare and note limits, write, then speak and revise.", correct: true, feedback: "Yes. Each stage rests on the one before, and there is time to revise." }
+          - { id: essay, text: "Write the essay first, then search for references that fit it.", feedback: "That invites bending the sources to the essay." }
+          - { id: copy, text: "Copy sayings on three evenings, then format them on the fourth.", feedback: "That gives a folder of quotations without tracing or comment." }
+        reason:
+          prompt: Why does tracing come first?
+          options:
+            - { id: base, text: "What you may claim depends on what you have actually read.", correct: true, feedback: "Yes. The essay can only say what the tracing supports." }
+            - { id: speed, text: "Searching is the quickest of the tasks, so it is out of the way.", feedback: "Searching can take a while. The reason is that the claims rest on it." }
+            - { id: marks, text: "A reader looks only at the reference table and not the rest.", feedback: "A reader looks at all of it, including how you argue." }
+        unsure: "What does the essay need before it can be written?"
+        hint: "Think about what each stage depends on."
+        retry:
+          prompt: "Another one. Rayan has one evening left and an unfinished dossier. What fits?"
+          options:
+            - { id: trim, text: "Cut to what he has traced and state what is missing.", correct: true, feedback: "Yes. A smaller honest dossier beats a padded one." }
+            - { id: fill, text: "Add references from memory so that the table looks full.", feedback: "A reference he did not check may be wrong." }
+            - { id: hide, text: "Leave out the limits so that no gap is visible to a reader.", feedback: "Hiding gaps overstates what he did." }
+
+recall:
+  - { id: hd-g12.u8.l29.r1, q: "Name four parts of an annotated report dossier.", a: "For example: a reference table, a sketch of the named narrators, the wording differences, any grading with its author, the stated limits, an essay, a talk and a revision." }
+  - { id: hd-g12.u8.l29.r2, q: "What is a stated limit?", a: "An honest line saying what you did not check." }
+
+paper:
+  title: Without a screen
+  text: |
+    On one page, list the parts of the dossier down the left side. Beside each, write the sitting in which you will do it, leaving at least one day before the revision. At the foot, write your restart rule: what you will do if you miss a sitting.

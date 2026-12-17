@@ -1,0 +1,136 @@
+id: ih-g12.u7.l28
+unit: ih-g12.u7
+number: 28
+slug: a-collection-on-a-screen
+title: A collection on a screen
+question: What happens when a collection goes online?
+outcome:
+  id: ih-g12.u7.o4
+  can: weigh what putting copies online gains and what a copy on a screen cannot do
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: digitise, term: digitise, plain: "to make computer images or files of something" }
+  - { id: copy, term: copy, plain: "an image or version made from an original" }
+  - { id: upkeep, term: maintenance, plain: "the repeated work that keeps a thing sound" }
+sources: ["w:ih12-qdl", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar says to his study partner: "Once everything is photographed and online, nothing can be lost, and nobody needs to look after the originals."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the weakest part of Omar's claim?
+        options:
+          - { id: care, text: "An image cannot do the work that keeps the original thing sound.", correct: true, feedback: "Yes. The picture and the thing are two things, and each needs its own care." }
+          - { id: useless, text: "Online images are of no real use to anyone who wants to study seriously.", feedback: "Free images can help a great deal. That is not the weak point." }
+          - { id: cost, text: "Putting things online is a passing fashion that will soon be given up.", feedback: "Nothing here tells us what will be given up. Look at what an image is." }
+        unsure: "Does a photo of a roof keep out rain?"
+        hint: "Ask what happens to the original after the photo is taken."
+
+  - id: read
+    title: Read two cases
+    minutes: 6
+    blocks:
+      - type: more
+        title: A digital library
+        source: w:ih12-qdl
+        text: According to the Qatar National Library, the Qatar Digital Library is a partnership of Qatar Foundation, Qatar National Library and the British Library, agreed in 2012. It puts Gulf records and Arabic scientific manuscripts online free. It had 1.5 million images by October 2018.
+      - type: more
+        title: A building kept by hand
+        source: w:museum-records
+        text: Islam Museum's records say the Great Mosque of Djenne in Mali is built of mud-brick. The present building dates from the early twentieth century, on the site of an older mosque, and is kept by yearly community maintenance.
+      - type: gloss
+        term: digitise
+      - type: gloss
+        term: copy
+      - type: gloss
+        term: upkeep
+      - type: text
+        text: |
+          The first case shows a gain. A reader far from the shelves can look without paying. The count of images has a date, October 2018, and it counts images, not books.
+
+          The second case is separate: these facts do not connect the mosque with that library. This lesson sets them side by side to ask a question. A photograph could record how the walls looked on one day. It could not do the year's work on them.
+      - type: figure
+        asset: ih-g12-u7-memory-timeline
+      - type: example
+        title: Weighing a case
+        setup: "A made-up archive plans to photograph its old letters."
+        moves:
+          - { label: Gain, text: "People far away could read them." }
+          - { label: Limit, text: "An image may not show the back of a sheet unless it is photographed too." }
+          - { label: Still needed, text: "Care for the paper, and a note of when the images were made." }
+
+  - id: try
+    title: Gain or limit?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-gain
+        evidence: guided
+        prompt: "Sort each point. These are reasoned points about copies, not facts from the two sources."
+        categories:
+          - { id: gain, label: A gain from online images }
+          - { id: limit, label: Something images cannot do }
+        items:
+          - { id: far, text: A student in another country can look at a page., category: gain, feedback: "Distance matters less for seeing." }
+          - { id: wall, text: Repairing a mud-brick wall after the rains., category: limit, feedback: "Only work on the wall can do that." }
+          - { id: many, text: Many readers can study one page at the same time., category: gain, feedback: "A copy can be in many places." }
+          - { id: skill, text: Passing a builder's skill through working side by side., category: limit, feedback: "A picture of the result is not the doing of it." }
+        hint: "Ask whether a picture alone could bring this about."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Choose: the screen or the real thing." You need not pick a side. Ask what each does. Then say what you do not know, such as who chose what to photograph first, or how long the files will be kept.
+      - type: text
+        text: |
+          Weighing means saying how far each point goes. Free access matters most to someone who could not travel to the shelves. It matters less to someone who needs to handle the paper itself. The limit matters most where the thing lives through repeated work, as with a building that needs care every year.
+
+          So a fair judgement names the gain, names the limit and says for whom. It also gives the date of any count. It does not promise that files or walls will last. Both points can be true at once.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up village has a yearly boat-building day. A group offers to film it and put the film online. Which judgement is best supported?"
+        options:
+          - { id: both, text: "The film can show it to people far off; the skill still needs people who do it.", correct: true, feedback: "Yes. It names a gain and a limit without refusing either." }
+          - { id: enough, text: "Once it has been filmed, the building day can stop, since the film now keeps the skill safe.", feedback: "A film records a day. It does not build the next boat." }
+          - { id: harm, text: "Filming must harm the day, so no record of any kind should be made of it.", feedback: "Nothing shows that filming must harm it. A record can have real uses." }
+        reason:
+          prompt: What is the key difference behind this?
+          options:
+            - { id: rec, text: "A record of a practice is not the same as carrying it on.", correct: true, feedback: "Yes. The same difference holds between an image and a wall." }
+            - { id: age, text: "Old practices are worth more than any new way of recording them.", feedback: "This ranks old above new without giving a reason." }
+            - { id: size, text: "A film holds less information than the number of people watching.", feedback: "That is not what decides the matter." }
+        unsure: "What will the film be able to do next year, and what will it not?"
+        hint: "Ask what a viewer gets and what the village still has to do."
+        retry:
+          prompt: "Another one. A made-up museum says it has 5,000 images online, counted in 2019. What may you say?"
+          options:
+            - { id: as2019, text: "In 2019 it counted 5,000 images online; later numbers are not given.", correct: true, feedback: "Yes. A dated count speaks for its date." }
+            - { id: obj, text: "It owns 5,000 objects, and every one of them can be seen online.", feedback: "Images are not objects: one object may have many images." }
+            - { id: today, text: "It has exactly 5,000 images online today, and anyone can safely rely on that number.", feedback: "The count is from 2019." }
+
+recall:
+  - { id: ih-g12.u7.l28.r1, q: "What does the Qatar Digital Library put online, and how much by October 2018?", a: "Gulf records and Arabic scientific manuscripts, free; 1.5 million images by October 2018." }
+  - { id: ih-g12.u7.l28.r2, q: "How is the Great Mosque of Djenne kept, according to Islam Museum's records?", a: "By yearly maintenance by the community." }
+
+paper:
+  title: Without a screen
+  text: |
+    Pick an imaginary thing worth keeping. Draw two columns, "A copy can" and "A copy cannot", with three entries in each. Under them, write one thing you would want to know about who made the copy and when.

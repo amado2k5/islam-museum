@@ -1,0 +1,118 @@
+id: qr-g11.u4.l15
+unit: qr-g11.u4
+number: 15
+slug: checking-my-own-bias
+title: "A check for bias"
+question: "How can a person check bias?"
+outcome:
+  id: qr-g11.u4.o3
+  can: "design a simple check for bias, and say that it is the course's idea and not part of the verse"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: bias, term: bias, plain: "a lean towards one side before the facts are weighed" }
+  - { id: swaptest, term: swap test, plain: "asking whether you would judge the same if the people changed places" }
+sources: ["q:5:8"]
+
+steps:
+  - id: open
+    title: Two late arrivals
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Karim runs the sign-in table at a fictional chess evening. His friend arrives ten minutes late, and Karim writes "traffic, fine". A boy he finds annoying arrives ten minutes late, and Karim writes "careless". Karim says he is being fair.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could help Karim notice a lean in his own judging?
+        options:
+          - { id: swap, text: "Asking what he would write if the two names were exchanged.", correct: true, feedback: "You will build on this below." }
+          - { id: sure, text: "Asking himself whether he feels sure that he is fair.", feedback: "Feeling sure is easy, even when a lean is there." }
+          - { id: like, text: "Asking which of the two he likes more.", feedback: "That names the feeling but does not test the entries." }
+        unsure: "What is different between the two entries, apart from the names?"
+        hint: "Look for a test he can do on paper."
+
+  - id: read
+    title: The verse, then our own idea
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          The verse asks believers to be stedfast witnesses for Allah in fairness, and not to let hatred of any people lead them into unjust dealing. They are to deal justly, as nearer to their duty, and to observe their duty to Allah, who knows what they do.
+        applies: |
+          The verse gives the aim. It does not say how a person can find their own bias.
+      - type: text
+        text: |
+          What follows is the course's idea. It is not in the verse and not from a commentator. First, write what happened before writing what you think of it. Second, use a swap test. Third, ask what fact would change your mind.
+      - type: gloss
+        term: bias
+      - type: gloss
+        term: swaptest
+      - type: figure
+        asset: qr-g11-u4-same-questions
+      - type: text
+        text: |
+          A check like this has limits. It can show that two entries differ. It cannot show what is in anyone's heart, and it may miss a lean that you apply to both sides.
+      - type: text
+        text: |
+          Why write things down first? A feeling about a person can arrive before you have looked at what happened. A note of the facts gives you something to return to. The swap test then asks whether your words depend on the name. If they do, look at the facts again before you decide.
+
+          Treat this as a tool to try, not a guarantee. A careful reader can suggest a better one.
+      - type: example
+        title: A worked example
+        setup: "A fictional judge writes that a disliked entrant's model is \"messy\" and a friend's similar model is \"full of energy\"."
+        moves:
+          - { label: Describe first, text: "Both models have glue showing on two edges." }
+          - { label: Swap, text: "Would she call the friend's model messy if a stranger had made it?" }
+          - { label: Decide, text: "Use one word for the same glue on both." }
+
+  - id: try
+    title: Test the checks
+    minutes: 5
+    blocks:
+      - type: sort
+        id: tests
+        evidence: guided
+        prompt: Which of these could actually show a lean?
+        categories:
+          - { id: yes, label: Could show a lean }
+          - { id: no, label: Would not show it }
+        items:
+          - { id: a, text: "Exchanging the names and judging again.", category: yes, feedback: "A changed answer points to the name, not the facts." }
+          - { id: b, text: "Promising yourself to be fair.", category: no, feedback: "A good aim, but it tests nothing." }
+          - { id: c, text: "Comparing the words you used for the same act by two people.", category: yes, feedback: "Harsher words for one person are something you can see." }
+          - { id: d, text: "Judging faster so that feelings have no time.", category: no, feedback: "Speed does not remove a lean." }
+        hint: "Ask of each: after doing it, is there anything on paper to compare?"
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional prize panel scored a talk by someone they dislike very low. Which step is the best check of their own bias?
+        options:
+          - { id: swap, text: "List the points the talk met, then ask what score the same points would get from a favourite speaker.", correct: true, feedback: "Yes. It puts facts first and then swaps the person." }
+          - { id: raise, text: "Raise the score by a few marks to show they are not biased.", feedback: "A guessed correction may be as unfair as the first score." }
+          - { id: agree, text: "Keep the score if every panel member feels the same way.", feedback: "A whole group can share one lean." }
+        unsure: "What would you need on paper to compare two speakers?"
+        hint: "Think about what comes before the number."
+        retry:
+          prompt: "A new example. A fictional pupil is sure that her rival's poster copied her idea. Which step checks her bias best?"
+          options:
+            - { id: fact, text: "Write what the two posters share, and ask what she would say if her best friend had made the other one.", correct: true, feedback: "Yes. She looks at facts and swaps the person." }
+            - { id: ask, text: "Ask her friends to agree that the rival usually copies.", feedback: "That gathers support, not evidence about this poster." }
+            - { id: calm, text: "Wait until she feels calm, then keep the same conclusion.", feedback: "Calm may help, but nothing has been tested." }
+
+recall:
+  - { id: qr-g11.u4.l15.r1, q: "What is a swap test?", a: "Asking whether you would judge the same if the people changed places." }
+  - { id: qr-g11.u4.l15.r2, q: "Is the swap test part of Qur'an 5:8?", a: "No. It is the course's idea for trying to meet the aim the verse gives." }
+paper:
+  title: Without a screen
+  text: |
+    Write your own three-step check on a card. Test it on a fictional case with two people who did the same thing. Write one thing your check can show and one thing it cannot.

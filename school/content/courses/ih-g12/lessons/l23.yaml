@@ -1,0 +1,148 @@
+id: ih-g12.u6.l23
+unit: ih-g12.u6
+number: 23
+slug: a-year-of-one-thousand
+title: A year of one thousand
+question: What does a sudden drop tell us?
+outcome:
+  id: ih-g12.u6.o3
+  can: give a cause only where the source gives one, and say plainly where it does not
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: drop, term: drop, plain: "a fall from one figure to a lower one" }
+  - { id: cause, term: cause, plain: "what brings something about" }
+  - { id: pandemic, term: pandemic, plain: "a disease spreading across many countries at once" }
+sources: ["w:ih12-saudipedia-hajj"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq sees three totals: 2,489,406 in 2019, 1,000 in 2020 and 926,062 in 2022. He writes: "A pandemic cut the numbers in 2020 and 2022, and then people lost interest." His tutor, Noor, asks him to mark which words the source gave him.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A source gives a reason beside one low year only. What may you say about another low year?
+        options:
+          - id: open
+            text: That it is lower, and that no reason is given here.
+            correct: true
+            feedback: "Yes. A nearby year is not evidence of the same cause."
+          - id: same
+            text: That the same reason explains it, as it is close in time.
+            feedback: "Closeness in time may suggest a question, but the source has not answered it."
+          - id: none
+            text: That it had no cause, because the source names none.
+            feedback: "Things have causes. You simply have not been given this one."
+        unsure: "Think about the difference between \"I was not told\" and \"there was nothing\"."
+        hint: "Ask what the source said about each year separately."
+
+  - id: read
+    title: Read the drop
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, cites the statistics authority. It gives 2,489,406 pilgrims for 2019 and 1,000 for 2020, and links 2020 to a pandemic. For 2022 it gives 926,062. The same page says the 1,000 pilgrims of 2020 came from within Saudi Arabia, and gives 58,745 for 2021, limited to citizens and residents as a precaution against the virus. It gives no reason beside the 2022 figure.
+
+          A sudden drop is a signal to look for a cause. It is not the cause itself. A reader can say that something is different about a year long before knowing what.
+      - type: gloss
+        term: drop
+      - type: gloss
+        term: cause
+      - type: gloss
+        term: pandemic
+      - type: compare
+        title: Two low years
+        columns: ["2020", "2022"]
+        rows:
+          - { label: Total, cells: ["1,000", "926,062"] }
+          - { label: Compared with 2019, cells: ["Far lower", "Lower"] }
+          - { label: Reason given here, cells: ["Pandemic", "None"] }
+      - type: example
+        title: A worked example
+        setup: "Write one honest sentence for each year."
+        moves:
+          - { label: "2020", text: "The total was 1,000, which Saudipedia links to a pandemic." }
+          - { label: "2022", text: "The total was 926,062, below 2019; the facts used here give no reason." }
+      - type: text
+        text: |
+          Notice the word *links*. It reports what the page says. It is not a study of how the pandemic worked, and it does not tell us who could or could not come. A writer who wants to say more needs a further source that speaks to the year in question, and should then name it.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-saudipedia-hajj"
+        text: "Saudipedia, \"Timeline of the number of pilgrims from 1970 to 2025\", read on 16 December 2026. The address is in the course's source list."
+
+  - id: try
+    title: Mark the words
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-drop
+        evidence: guided
+        prompt: "Tariq's claims: which does the source support?"
+        categories:
+          - { id: yes, label: Supported }
+          - { id: no, label: Not supported }
+        items:
+          - { id: low, text: The 2020 total was far lower than the 2019 total., category: yes, feedback: "1,000 against 2,489,406." }
+          - { id: link, text: The source links the 2020 figure to a pandemic., category: yes, feedback: "That is the one reason given." }
+          - { id: twenty2, text: The pandemic explains the 2022 figure., category: no, feedback: "No reason is given for 2022 in these facts." }
+          - { id: interest, text: People lost interest in going after 2019., category: no, feedback: "A total does not report anyone's interest." }
+        hint: "For each claim, look for the words in the source that would say it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The mind likes one story that covers every low figure. You might reasonably suspect that the pandemic still mattered in 2022. That is a good *question*, and a researcher could test it with a source about 2022. Until then, write "a possibility to check", not "because". Honest wording is part of the evidence you hand on to a reader.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up theatre record: 9,000 seats sold in 2008; 500 in 2009, \"roof under repair\"; 4,000 in 2010, with no note. What is fair?"
+        options:
+          - id: fair
+            text: The note explains 2009; the reason for 2010's figure is not given.
+            correct: true
+            feedback: "Yes. It uses the note where it is and admits where it is not."
+          - id: roof
+            text: The roof repairs explain why both 2009 and 2010 were low.
+            feedback: "The note sits beside 2009 only."
+          - id: poor
+            text: By 2010 audiences had found other things that they liked more.
+            feedback: "This is a guess about people's choices."
+        reason:
+          prompt: Why?
+          options:
+            - { id: beside, text: "A reason covers the figure it is given for.", correct: true, feedback: "Yes. Carrying it further needs evidence." }
+            - { id: always, text: "Low years in a row always have different causes.", feedback: "They may share one. You cannot tell from this." }
+            - { id: never, text: "A note in a record cannot be trusted as evidence.", feedback: "It is evidence of what the recorder wrote, and it can be weighed." }
+        unsure: "Which year has a note, and what does the note cover?"
+        hint: "Place each note next to its own figure."
+        retry:
+          prompt: "Another one. A made-up bakery sold 100 loaves on Monday, 10 on Tuesday (\"oven broke\") and 60 on Wednesday. What can you say of Wednesday?"
+          options:
+            - { id: unknown, text: "It was below Monday, and no reason is recorded.", correct: true, feedback: "Yes. It states the comparison and the gap." }
+            - { id: oven, text: "It was below Monday because the oven was still broken.", feedback: "The note is for Tuesday only." }
+            - { id: repaired, text: "It shows that the oven was fully repaired by then.", feedback: "Sales alone do not report a repair." }
+
+recall:
+  - { id: ih-g12.u6.l23.r1, q: "What totals are given for 2019, 2020 and 2022?", a: "2,489,406, 1,000 and 926,062 (Saudipedia)." }
+  - { id: ih-g12.u6.l23.r2, q: "Which of those years has a reason in this lesson's facts?", a: "Only 2020, which the source links to a pandemic." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the three totals in a column. Beside each, write either the reason given or "none given". Under the column, write one question you would take to a source about 2022.

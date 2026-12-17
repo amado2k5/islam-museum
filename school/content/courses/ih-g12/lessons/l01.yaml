@@ -1,0 +1,152 @@
+id: ih-g12.u1.l1
+unit: ih-g12.u1
+number: 1
+slug: the-box-of-unsorted-papers
+title: The box of unsorted papers
+question: What makes recent history hard to write?
+outcome:
+  id: ih-g12.u1.o1
+  can: sort sources about recent times by kind and say what each can and cannot show
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: source, term: source, plain: "anything you learn from about the past, such as a report, a record or a person's account" }
+  - { id: kind, term: kind of source, plain: "what sort of thing it is and who made it, which tells you what it is able to show" }
+  - { id: archive, term: archive, plain: "a collection of papers, pictures or recordings kept so that people can use them later" }
+sources: ["w:ih12-domid", "w:ih12-pew-change"]
+
+steps:
+  - id: open
+    title: Too much and too little
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina, 18, wants to write about people who moved to her made-up town around fifty years ago. She finds a printed report full of totals, a leaflet from a club about itself, and a neighbour who was there. She expects recent history to be easy, because it happened so lately.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might recent history still be hard to write?
+        options:
+          - id: mixed
+            text: Sources differ in kind, and some things were never gathered or kept.
+            correct: true
+            feedback: "Yes. Lately does not mean complete. Each source shows some things and leaves others out."
+          - id: none
+            text: Nothing was written down until long after the events had ended.
+            feedback: "Some things are recorded at once. The trouble is which things, by whom and for what purpose."
+          - id: same
+            text: All recent sources say the same thing, so there is nothing to compare.
+            feedback: "A report of totals and a neighbour's memory answer different questions. There is much to compare."
+        unsure: "Think of last month in any made-up club. Who wrote something down, and about what?"
+        hint: "Ask what each of Lina's three finds was made to do."
+
+  - id: read
+    title: Two real examples
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Here are two sources about recent times.
+
+          DOMiD, a centre in Germany, tells its own story. It was begun in 1990 by immigrants from Turkey to keep migrants' history. They felt that historians, museums and archives were not attending to it. In 2007, after a merger, it took its present name.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-domid"
+        text: "This is DOMiD's own account of its founding, told in the school's words. It is the institution speaking about itself."
+      - type: gloss
+        term: archive
+      - type: text
+        text: |
+          The second is a report from Pew Research Center, a research institute, published in June 2025. It says there were about 1.68 billion Muslims in 2010 and 2.02 billion in 2020. Notice the dates: the latest of these figures describes a year five years before the report came out.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-pew-change"
+        text: "Figures from Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020, June 2025."
+      - type: text
+        text: |
+          Recent times leave many kinds of paper, sound and picture. Some were made to count, some to tell a story, and some to remember one life. Before you use any of them, ask what it was made to do. That question tells you what you may take from it, and what you must look for elsewhere.
+      - type: gloss
+        term: source
+      - type: gloss
+        term: kind
+      - type: figure
+        asset: ih-g12-u1-kinds-of-source
+      - type: example
+        title: A worked example
+        setup: "Take DOMiD's account of its founding."
+        moves:
+          - { label: Kind, text: "An institution's account of itself." }
+          - { label: Can show, text: "What the centre says about who began it, when and why." }
+          - { label: Cannot show alone, text: "What all migrants thought, or what every museum in Germany did." }
+
+  - id: try
+    title: Sort four finds
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-kinds
+        evidence: guided
+        prompt: "Sort these made-up finds by kind."
+        categories:
+          - { id: self, label: A group about itself }
+          - { id: study, label: A study or count }
+          - { id: person, label: One person's memory }
+        items:
+          - { id: leaflet, text: "A sports club's leaflet on how the club began", category: self, feedback: "The club is describing the club. Good for its own story, to be read as that." }
+          - { id: table, text: "A statistics office's table of residents by year", category: study, feedback: "It was made to count. Look for the year and what was counted." }
+          - { id: talk, text: "A retired baker saying what her first week in town was like", category: person, feedback: "It is one life, told later." }
+          - { id: survey, text: "A research institute's report on a survey of households", category: study, feedback: "It was made to measure something. Read what it asked and when." }
+        hint: "Ask who made it and what they were describing."
+
+  - id: repair
+    title: Lately is not complete
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          One mistake is to think one good source settles everything. A table of totals may say nothing about why people came. A memory may say much about one life and nothing about totals. Choose the source that fits your question, and say what it cannot answer.
+
+  - id: transfer
+    title: A new question
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Omar asks how many students a made-up college had in 1998. He has four lines from the college's former cook about noisy lunchtimes. What is the fairest use of them?"
+        options:
+          - id: fit
+            text: Use them on lunchtime life as she recalls it, and seek a record for the number.
+            correct: true
+            feedback: "Yes. The memory can show what one person recalls. A number needs something made at the time, or something that counted."
+          - id: count
+            text: Work out a likely number from how noisy she says the lunch hall used to be each day.
+            feedback: "Noise is not a count. That turns a memory into a figure it never gave."
+          - id: drop
+            text: Reject them completely, because a memory has no place in history.
+            feedback: "A memory can show things no table holds. It just does not answer this question."
+        reason:
+          prompt: Why?
+          options:
+            - { id: kind, text: "Each kind of source can show some things and not others.", correct: true, feedback: "Yes. Match the source to the question." }
+            - { id: age, text: "A person's memory is always less true than any printed page.", feedback: "Print can be wrong too. The point is what the source is able to show." }
+            - { id: cook, text: "A cook could not have noticed anything about students.", feedback: "She may have seen much at lunch. She did not give a count." }
+        unsure: "What did the cook see, and what did Omar ask?"
+        hint: "Compare what was asked with what the lines are about."
+        retry:
+          prompt: "Another one. Sara has a club's own booklet saying its members were happy. She asks what members thought. What should she write?"
+          options:
+            - { id: says, text: "The club's booklet says its members were happy.", correct: true, feedback: "Yes. It names who is speaking and claims no more." }
+            - { id: all, text: "All the members of the club were happy there.", feedback: "The booklet is the club about itself. It is not each member speaking." }
+            - { id: false, text: "The members were unhappy, as clubs praise themselves.", feedback: "Nothing shows that either. Do not swap one guess for another." }
+
+recall:
+  - { id: ih-g12.u1.l1.r1, q: "What two things should you say about a source besides what it tells you?", a: "What kind of source it is, including who made it, and what it cannot show for your question." }
+  - { id: ih-g12.u1.l1.r2, q: "According to DOMiD's own account, who began it and why?", a: "Immigrants from Turkey began it in 1990 to keep migrants' history, which they felt historians, museums and archives were not attending to." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose a made-up question about the recent past, such as how a market changed. On paper, list three possible sources of different kinds. For each write one thing it could show and one thing it could not.

@@ -1,0 +1,143 @@
+id: hd-g12.u2.l5
+unit: hd-g12.u2
+number: 5
+slug: five-collections-one-teaching
+title: Five collections, one teaching
+question: Which collections carry this report?
+outcome:
+  id: hd-g12.u2.o5
+  can: fill a table across five collections with number, narrator and the key word of each version
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: collector, term: collector, plain: "the scholar who gathered the reports of a collection" }
+  - { id: wording, term: wording, plain: "the particular words in which a version is given" }
+sources: ["h:bukhari-13", "h:muslim-45", "h:tirmidhi-2515", "h:nasai-5016", "h:ibnmajah-66"]
+
+steps:
+  - id: open
+    title: One place or several
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tomas cites one collection for the teaching about loving for others. His tutor asks, "Is it anywhere else?" Tomas answers, "Why look? One is enough."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can looking in other collections add to his dossier?
+        options:
+          - { id: see, text: "It shows where else the teaching is written, and how.", correct: true, feedback: "Yes. You can then compare wordings and narrators." }
+          - { id: vote, text: "It settles how strong the report is by counting up the books.", feedback: "Counting books is not grading. Ask what a second copy lets you see." }
+          - { id: none, text: "It adds nothing once one reference has been found.", feedback: "One reference lets a reader check. More show whether the versions differ." }
+        unsure: "What could two versions show that one cannot?"
+        hint: "Ask what you could compare."
+
+  - id: read
+    title: Five entries
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach: |
+          Al-Bukhari 13, from Anas ibn Malik: true belief is tied to wanting for one's brother the good one wants for oneself.
+      - type: source
+        ref: "h:muslim-45"
+        teach: |
+          Muslim 45, from Anas: the same teaching, with one point of doubt. It reads his brother, or said his neighbour.
+      - type: source
+        ref: "h:tirmidhi-2515"
+        teach: |
+          Al-Tirmidhi 2515, from Anas: the teaching with the word brother. Al-Tirmidhi calls it sound.
+      - type: source
+        ref: "h:nasai-5016"
+        teach: |
+          Al-Nasai 5016, from Anas: the word is brother.
+      - type: source
+        ref: "h:ibnmajah-66"
+        teach: |
+          Ibn Majah 66, from Anas: his brother, or he said his neighbour.
+      - type: gloss
+        term: collector
+      - type: gloss
+        term: wording
+      - type: text
+        text: |
+          The five entries share a narrator, Anas ibn Malik, and a subject. They do not all share every word. A table lets you see both at once. Give one row to each collection, and columns for number, narrator and the word at issue.
+
+          Keep each cell to what that entry shows. Do not copy a word from one row into another.
+
+          Why bother with five? A second entry can show a different word, a different narrator or a remark from the collector. Where the entries agree, you can say which ones agree. Where they differ, you can say exactly how. Either way your reader can go and check each row for themselves. Tomas could then answer his tutor with a list instead of a shrug.
+      - type: figure
+        asset: hd-g12-u2-table
+      - type: example
+        title: A worked example
+        setup: "The first row of the table."
+        moves:
+          - { label: Collection, text: "Sahih al-Bukhari." }
+          - { label: Number and narrator, text: "13, Anas ibn Malik." }
+          - { label: Word at issue, text: "brother" }
+
+  - id: try
+    title: Sort the entries
+    minutes: 4
+    blocks:
+      - type: sort
+        id: wordsort
+        evidence: guided
+        prompt: "Put each entry under the word it gives."
+        categories:
+          - { id: brother, label: brother only }
+          - { id: either, label: brother or neighbour }
+        items:
+          - { id: b, text: "Al-Bukhari 13", category: brother, feedback: "This entry gives brother." }
+          - { id: m, text: "Muslim 45", category: either, feedback: "This entry shows the doubt between the two words." }
+          - { id: t, text: "Al-Tirmidhi 2515", category: brother, feedback: "This entry gives brother." }
+          - { id: n, text: "Al-Nasai 5016", category: brother, feedback: "This entry gives brother." }
+          - { id: i, text: "Ibn Majah 66", category: either, feedback: "Like Muslim 45, it shows the doubt." }
+        hint: "Go back to each entry's description, one by one."
+
+  - id: repair
+    title: Five books are not a grade
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to write, "Five collections, so it must be five times stronger." A table answers the question where it is found. It does not grade anything. If a grading matters, record who gave it, separately.
+
+  - id: transfer
+    title: A table with gaps
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Amira has read only two of the five entries. Her table has five rows. What should the other three rows say?"
+        options:
+          - { id: unread, text: "\"Not yet read\", until she has opened each one.", correct: true, feedback: "Yes. The gap is visible and true." }
+          - { id: copy, text: "The same word as the two rows she has read.", feedback: "Versions can differ, so copying invents what she has not seen." }
+          - { id: drop, text: "Nothing, because she should delete those rows.", feedback: "Deleting hides that there is more to check. Mark them instead." }
+        reason:
+          prompt: Why not fill them from the rows she has?
+          options:
+            - { id: differ, text: "Entries with one subject can differ in words.", correct: true, feedback: "Yes. Muslim 45 and Al-Bukhari 13 show this." }
+            - { id: longer, text: "A table with empty cells looks more serious.", feedback: "Looks are not the point. The cells must report real reading." }
+            - { id: false, text: "Other collections usually contradict each other.", feedback: "That is not shown here. They may agree, but she has to look." }
+        unsure: "What does a filled cell tell a reader you did?"
+        hint: "A cell is a claim that you saw something."
+        retry:
+          prompt: "Another one. A friend says: \"It is in al-Nasai 5016, so al-Nasai has the neighbour wording too, like Muslim.\" What do you reply?"
+          options:
+            - { id: no, text: "That entry gives brother; check before adding more.", correct: true, feedback: "Yes. Report each entry by its own words." }
+            - { id: yes, text: "Agreed, since all five entries share the very same narrator.", feedback: "A shared narrator does not make every wording the same." }
+            - { id: maybe, text: "Write both words in every row, to be careful.", feedback: "That adds a doubt to entries that do not show one." }
+
+recall:
+  - { id: hd-g12.u2.l5.r1, q: "Which five entries did this lesson table, all from Anas ibn Malik?", a: "Al-Bukhari 13, Muslim 45, al-Tirmidhi 2515, al-Nasai 5016 and Ibn Majah 66." }
+  - { id: hd-g12.u2.l5.r2, q: "Which of them show a doubt between brother and neighbour?", a: "Muslim 45 and Ibn Majah 66." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with five rows and four columns: collection, number, narrator, word at issue. Fill it from memory, then check it against the lesson. Mark any cell you had guessed.

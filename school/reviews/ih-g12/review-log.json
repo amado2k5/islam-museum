@@ -1,0 +1,464 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g12",
+ "scope": "the whole English course",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction).",
+ "how_it_was_settled": "Claude Sonnet 5.5 settled every finding itself against the lesson's sources; two claims about broken Arabic were checked against rendered pages. ChatGPT was sent a summary of the changes in its chat; the changes made after Gemini's review were not sent back.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 334,
+  "committed": false
+ },
+ "request": "Course ih-g12. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 12 (ages 17 to 18), the school's last year: Muslim societies in the modern world, seen through sources, movement of people, institutions and culture. It has 8 units and 32 lessons of about 20 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition and a podcast script. It is free, self-paced, asks for no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so. It is meant to say nothing about armed groups or present-day conflicts, to take no side in party politics and never to claim that a learner is qualified or admitted anywhere. The school has a hard rule that no terrorist organisation is named or alluded to anywhere: flag any mention or allusion you see. The lessons were drafted by an AI model from the sources each lesson cites. No historian, teacher or scholar has reviewed them.\n\nThe attached three PDF files (part a, part b, part c) are together the whole course as a learner can read it. Every hint, model answer and feedback panel and every branch is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review all three files, reading every page in full, and list every issue you find, in particular:\n1. Dates, numbers, places and names against the cited sources; Qur'an and hadith: wrong or unverifiable references (surah and verse, collection and number, narrator); verses or reports that do not say what the lesson says they say; plain-English restatements that add to, soften or distort the source; a source applied to something it does not reach without saying that this is the lesson's own step.\n2. Facts: wrong or unverifiable claims.\n3. Sunni scholarship: positions misrepresented; a recognised difference of opinion presented as the only view; rulings given in the school's own voice; sectarian slant.\n4. Suitability for ages 17 to 18: reading level and tone (not childish, not too hard); anything preachy, shaming or intrusive; safety of the service projects, online contact and consultation. No task should ask the learner for private details.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful or wrong feedback; hints or wording that give the answer away (for example the right option always being the longest or the only careful one); tasks that test something other than the stated goal; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\nSeverity: critical = serious harm to a young person, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\nSeparate confirmed problems from doubts. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly, file by file, whether you read the whole file (give each file's page count), and if not, which part you did not read. Begin your answer with the course id ih-g12.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g12/chatgpt-review-2026-12-16.md",
+   "passes": "One pass over the whole review PDF in one chat, and a follow-up on the changes.",
+   "said_it_did_not": "a visual inspection of every rendered page; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 4,
+    "medium": 22,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 24,
+    "rejected": 2,
+    "deferred-low": 7
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g12/gemini-review-2026-12-16.md",
+   "passes": "The course in three files in one chat (it read pages 1-298), then pages 299-334 sent separately; it then said it had read all 334 pages.",
+   "said_it_did_not": "approve the course or confirm religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 1,
+    "medium": 5,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 3,
+    "rejected": 3,
+    "deferred-low": 7
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G12-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g12.u4.l15",
+   "summary": "Median age defined as half younger and half older",
+   "decision": "fixed",
+   "change": "Definition, lesson, check and summary now say at least half are that age or younger and at least half that age or older."
+  },
+  {
+   "id": "IH-G12-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g12.u5.l18",
+   "summary": "The 361 million total is not of complete Qur'ans only",
+   "decision": "fixed",
+   "change": "Lesson 18, its diagram, examples and the podcast say it covers complete Qur'ans, parts, translations and works about them."
+  },
+  {
+   "id": "IH-G12-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g12.u2 and u3",
+   "summary": "Recruitment chronology implies families could not come before 1974",
+   "decision": "fixed",
+   "change": "From the bpb page: contracts were at first limited to two years and many firms soon set that aside; some family members may have come earlier. The feedback no longer says joining came later, and lessons 6 and 10 add, from the German Foreign Office, that the two-year limit was set aside in 1964."
+  },
+  {
+   "id": "IH-G12-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g12.u4.l14",
+   "summary": "Sort item has two defensible answers",
+   "decision": "fixed",
+   "change": "The item now asks how many Muslims lived in the largest region."
+  },
+  {
+   "id": "IH-G12-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u1.l3",
+   "summary": "Taqwa lost in 'best in conduct'",
+   "decision": "fixed",
+   "change": "Lessons 3 and 16 explain the Arabic phrase behind Pickthall's words."
+  },
+  {
+   "id": "IH-G12-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u1.l2",
+   "summary": "Migrant definitions withheld",
+   "decision": "fixed",
+   "change": "Lessons 2 and 9 give the publishers' definitions, read on their pages."
+  },
+  {
+   "id": "IH-G12-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u3.l9",
+   "summary": "Estimates presented as counts",
+   "decision": "fixed",
+   "change": "Lessons 9 and 13 and the unit summary say these are estimates and how they are built."
+  },
+  {
+   "id": "IH-G12-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u2.l7",
+   "summary": "Student figure not defined",
+   "decision": "fixed",
+   "change": "Now higher-education students; lesson 7 also says that the article does not say which year the figure describes."
+  },
+  {
+   "id": "IH-G12-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u5.l17",
+   "summary": "Attendance turned into an admission rule",
+   "decision": "fixed",
+   "change": "Now said to be attended by these students, as the page words it."
+  },
+  {
+   "id": "IH-G12-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u6.l21",
+   "summary": "Choice of eight years attributed to the publisher",
+   "decision": "fixed",
+   "change": "The lesson says the school chose them from a longer timeline."
+  },
+  {
+   "id": "IH-G12-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u6.l23",
+   "summary": "Pandemic context omitted",
+   "decision": "fixed",
+   "change": "Lesson 23 adds the 2020 restriction to Saudi Arabia and the 2021 total, from the same page."
+  },
+  {
+   "id": "IH-G12-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u6.l22",
+   "summary": "2025 figures presented as current",
+   "decision": "fixed",
+   "change": "The question and text speak of 2025 and say 2026 figures have since been published."
+  },
+  {
+   "id": "IH-G12-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u6.l24",
+   "summary": "Terminal capacity omitted",
+   "decision": "fixed",
+   "change": "Lesson 24 gives the estimated capacities and says they are not counts of use."
+  },
+  {
+   "id": "IH-G12-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u3.l12",
+   "summary": "Recognition presented as the whole definition",
+   "decision": "fixed",
+   "change": "Now communities, groups or individuals, as one condition among others."
+  },
+  {
+   "id": "IH-G12-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u7.l27",
+   "summary": "Manuscript claim inadequately qualified",
+   "decision": "fixed",
+   "change": "The unsupported remark about a debate is replaced: the course has not checked the claim and does not adopt it, and a claim about a copy is not about transmission."
+  },
+  {
+   "id": "IH-G12-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u7.l28",
+   "summary": "A library partner omitted",
+   "decision": "fixed",
+   "change": "Changed as the finding asks. All three partners are named."
+  },
+  {
+   "id": "IH-G12-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u1.l4",
+   "summary": "Artificial distinction about the architect",
+   "decision": "fixed",
+   "change": "Lesson 4 says both sources name the architect and asks whether one took it from the other."
+  },
+  {
+   "id": "IH-G12-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Model below the required standard",
+   "decision": "fixed",
+   "change": "The strong excerpt gives the second source's full record. A complete model was not written, so that it is not copied."
+  },
+  {
+   "id": "IH-G12-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u8 investigation",
+   "summary": "Trial model incomplete",
+   "decision": "fixed",
+   "change": "The model now gives the record, labels, talk line and change note."
+  },
+  {
+   "id": "IH-G12-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u3",
+   "summary": "Unit question not answered by the model",
+   "decision": "fixed",
+   "change": "The question is now what the records show about newcomers and their communities."
+  },
+  {
+   "id": "IH-G12-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "checks",
+   "summary": "Distractors implausible",
+   "decision": "fixed",
+   "change": "One unit 2 item rewritten with plausible wrong options. A course-wide rewrite was not made."
+  },
+  {
+   "id": "IH-G12-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course",
+   "summary": "History too narrow",
+   "decision": "fixed",
+   "change": "The course page says it is not a full history and why. More case studies would need sources not yet opened."
+  },
+  {
+   "id": "IH-G12-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "review PDF",
+   "summary": "Addresses missing",
+   "decision": "rejected",
+   "reason": "The review PDF prints no link targets; the site's Sources page links each work's address."
+  },
+  {
+   "id": "IH-G12-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g12.u1.l3",
+   "summary": "Interview safeguarding inconsistent",
+   "decision": "fixed",
+   "change": "Under-eighteens need a parent or carer's agreement, never meet online strangers, and taking part is optional."
+  },
+  {
+   "id": "IH-G12-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources",
+   "summary": "Living scholars named in the register",
+   "decision": "rejected",
+   "reason": "The register is the school's public credit list for works used; authors are named as credit, and no course lesson names a living person."
+  },
+  {
+   "id": "IH-G12-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "podcast",
+   "summary": "Podcast departs from the statistical rules",
+   "decision": "fixed",
+   "change": "The pause question, publication year and publishers are corrected."
+  },
+  {
+   "id": "IH-G12-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "contents",
+   "summary": "Clipped numbers",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G12-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "exhibition",
+   "summary": "Card titles run together",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G12-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "various",
+   "summary": "Repeated words",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G12-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g12.u4.l13",
+   "summary": "Rounding and a missing region in a chart",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G12-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g12.u4.l13",
+   "summary": "Definition of estimate",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G12-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g12.u7 check B",
+   "summary": "Feedback wording",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G12-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ih-g12.u5.l20",
+   "summary": "Precision on the 1973 decision",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "lesson 16",
+   "summary": "Qur'an 49:13 shown truncated",
+   "decision": "rejected",
+   "reason": "The page was rendered and viewed: the verse is complete, with its last word on a second line. The reviewer read the extracted text."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lesson 24",
+   "summary": "Capacity given and then denied",
+   "decision": "fixed",
+   "change": "The sorting feedback now gives the page's estimate for one time, and the recall answer no longer names capacity as unknown."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 4 check B",
+   "summary": "Median age group misnamed",
+   "decision": "fixed",
+   "change": "The question now asks for Muslims and the world's people as a whole, as the lesson states."
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lesson 32",
+   "summary": "Two Pew shares not reconciled",
+   "decision": "fixed",
+   "change": "Lesson 32 now says the 2024 report on migrants gives the 2020 share as about 25%."
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit checks",
+   "summary": "Qur'an 17:36 garbled",
+   "decision": "rejected",
+   "reason": "The page was rendered and viewed: the Arabic shows correctly. The garbling is in the reviewer's text extraction of the review copy."
+  },
+  {
+   "id": "G-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "contents",
+   "summary": "Numbering and ids in print",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "lesson 15",
+   "summary": "Two titles for one report",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "DOMiD capitalisation",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "lessons 18 and 28",
+   "summary": "Two definitions of copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources page",
+   "summary": "Verse index lists lessons only",
+   "decision": "rejected",
+   "reason": "The page is made by the school's engine from each lesson's sources, the same in every course; checks and summaries repeat those lessons' sources. Listing every appearance is an engine change outside this course."
+  },
+  {
+   "id": "G-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "podcast",
+   "summary": "Lesson 19 not signposted",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "Attribution wording varies",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit 8 and exhibition",
+   "summary": "DOMiD capitalisation again",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

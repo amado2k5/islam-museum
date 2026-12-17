@@ -1,0 +1,248 @@
+id: ih-g08.u2
+number: 2
+slug: unit-2
+title: Across the desert
+question: How did people and goods cross the Sahara?
+intro: |
+  You follow one traveller's caravan from the edge of the desert to the lands south of it. You meet a town, a salt village and people the record barely shows. You practise saying who reports each thing, and where the reports stop.
+lessons: [ih-g08.u2.l5, ih-g08.u2.l6, ih-g08.u2.l7, ih-g08.u2.l8]
+likely_error: "Imagining details that no source gives, such as storms, feelings or numbers."
+repair: "Keep to the account. When it does not say something, write that it does not say, and mark your own ideas as your own."
+summary_points:
+  - "Al-Idrisi and Yaqut describe Sijilmasa as a town on the way south. Ibn Battuta says he set out from it in 753 AH (about 1352 CE)."
+  - "He reports Taghaza after twenty-five days, then, on one part of the way, ten days of desert with almost no water, and Walata two months after leaving."
+  - "He says salt was used as money south of the desert, and cost more in the city of Mali than at Walata."
+  - "He reports people enslaved by the Massufa digging salt at Taghaza. The record used here does not give their names or words."
+key_visual: ih-g08-u2-salt-prices
+handout:
+  title: My caravan evidence file
+  task: |
+    Fold a sheet into three. Write "Who says it", "What is said" and "What is not said". Add one line each for Sijilmasa, Taghaza, the salt price and the people at Taghaza. Finish with one sentence that begins "My own inference is".
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u2.inv
+  title: A caravan evidence file
+  minutes: 20
+  brief: "Open four clues about a desert crossing. Put the journey in order, separate what is said from what is added, and write a short file that a stranger could check."
+  steps:
+    - id: clues
+      title: Open the clues
+      minutes: 6
+      blocks:
+        - type: inspect
+          id: file
+          prompt: Open each clue and note who is speaking.
+          clues:
+            - { id: idrisi, label: "Clue A · al-Idrisi, geographer", reveal: "Sijilmasa is a large city and the caravan route to the Sudan, the lands south of the desert. It has gardens and no fortress." }
+            - { id: yaqut, label: "Clue B · Yaqut, dictionary of places", reveal: "Sijilmasa is ten days south of Fez, on the road of those going to Ghana, which Yaqut calls a source of gold." }
+            - { id: battuta, label: "Clue C · Ibn Battuta, traveller", reveal: "He says he left Sijilmasa with a caravan in 753 AH. After twenty-five days came Taghaza, a salt village. He reached Walata two months after leaving." }
+            - { id: salt, label: "Clue D · Ibn Battuta at Taghaza", reveal: "He says the only people living at Taghaza were people enslaved by the Massufa, who dug the salt." }
+    - id: sort
+      title: Said or added?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: said
+          evidence: guided
+          prompt: Which sentences do the clues say, and which are added?
+          categories:
+            - { id: said, label: "A clue says this" }
+            - { id: added, label: "Added by someone" }
+          items:
+            - { id: s1, text: "Sijilmasa has gardens.", category: said, feedback: "Clue A says so." }
+            - { id: s2, text: "Ibn Battuta reached Taghaza after twenty-five days.", category: said, feedback: "Clue C gives this." }
+            - { id: s3, text: "The caravan was attacked on the way.", category: added, feedback: "No clue mentions an attack." }
+            - { id: s4, text: "The road to Ghana passed through Sijilmasa's markets every single day.", category: added, feedback: "Clue B speaks of a road, not of daily traffic or markets." }
+            - { id: s5, text: "Sijilmasa was south of Fez.", category: said, feedback: "Clue B says ten days south of Fez." }
+          after: "An added sentence is not always false. It is just not shown by these clues."
+          hint: "Find the clue that holds the words. If none does, it was added."
+        - type: order
+          id: journey
+          evidence: guided
+          prompt: Put Ibn Battuta's crossing in order.
+          items:
+            - { id: s, text: "Leaves Sijilmasa." }
+            - { id: t, text: "Reaches Taghaza." }
+            - { id: w, text: "Reaches Walata." }
+          orders:
+            - [s, t, w]
+          why: "Clue C gives twenty-five days to Taghaza and two months to Walata, both counted from his leaving."
+          hint: "Count the time for each arrival."
+    - id: write
+      title: Write the file
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One line of an evidence file about a harbour (made up)."
+          moves:
+            - { label: Who says it, text: "A visitor's diary." }
+            - { label: What is said, text: "Ships left from the harbour in spring." }
+            - { label: What is not said, text: "Where the ships went." }
+        - type: teachback
+          id: file-note
+          prompt: "Write or say three lines about the crossing: who says it, what is said and what is not said."
+          model: |
+            Ibn Battuta says he left Sijilmasa in 753 AH and passed Taghaza on the way to Walata. He reports people enslaved by the Massufa digging salt at Taghaza. The clues do not give their names, or say what happened to the caravan each day.
+          criteria:
+            - "It names a writer for what is said."
+            - "It states one thing that is not said."
+            - "It adds no event that no clue gives."
+        - type: choice
+          id: fair-next
+          evidence: independent
+          prompt: "A friend wants to add \"a storm struck on day twelve\". What should happen?"
+          options:
+            - { id: label, text: "Leave it out of the file, or label it as made up.", correct: true, feedback: "Yes. No clue gives a storm, so it cannot stand as evidence." }
+            - { id: keep, text: "Keep it, since a long desert journey surely had one.", feedback: "\"Surely\" is a guess. A guess is not a clue." }
+            - { id: place, text: "Keep it, but say it happened near Taghaza.", feedback: "Adding a place makes an invented event look more real." }
+          unsure: "Which clue would you point to for the storm?"
+          hint: "Ask where the sentence came from."
+          retry:
+            prompt: "Another one. A friend wants to add \"the merchants were very happy\". What should happen?"
+            options:
+              - { id: out, text: "Leave it out: no clue says how the merchants felt.", correct: true, feedback: "Yes. Feelings need a source too." }
+              - { id: in, text: "Keep it, because salt sold for a good price.", feedback: "A price does not tell anyone's feelings." }
+              - { id: soft, text: "Write \"the merchants were quite happy\" instead.", feedback: "A softer word is still unsupported." }
+  product: "A three-line caravan evidence file and an ordered crossing."
+  self_check:
+    - "Each claim has a writer's name."
+    - "My journey order follows the times in the clues."
+    - "I wrote at least one thing that is not said."
+    - "I added no event, feeling or number of my own as if it were history."
+  paper: "Copy clues A, B, C and D onto cards. Sort them, order the three arrivals, and write the three-line file under them. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: ih-g08.u2.ca
+    title: Check A
+    items:
+      - id: ih-g08.u2.ca.1
+        goal: ih-g08.u2.o1
+        kind: recall
+        rationale: "Recall of who says what about Sijilmasa, from lesson 5."
+        type: choice
+        prompt: "Which writer in this unit says he himself left Sijilmasa with a caravan?"
+        options:
+          - { id: battuta, text: "Ibn Battuta.", correct: true, feedback: "Yes. He tells of his own journey in 753 AH." }
+          - { id: idrisi, text: "Al-Idrisi.", feedback: "In lesson 5, al-Idrisi describes the city as a geographer, not his own crossing." }
+          - { id: yaqut, text: "Yaqut.", feedback: "Yaqut wrote a dictionary of places. He is not the one who tells this journey." }
+        unsure: "Which writer is called a traveller?"
+        hint: "Think about which writer speaks as \"I\" about a trip."
+      - id: ih-g08.u2.ca.2
+        goal: ih-g08.u2.o3
+        kind: meaning
+        rationale: "Meaning of salt used as money, from lesson 7."
+        type: choice
+        prompt: "What does it mean that salt was used as money?"
+        options:
+          - { id: exchange, text: "People accepted it in exchange for other things.", correct: true, feedback: "Yes. A traveller could buy food with pieces of salt." }
+          - { id: coins, text: "Salt was pressed into coins with a ruler's name on them.", feedback: "The account does not say salt was made into coins." }
+          - { id: food, text: "People ate salt in place of money and food.", feedback: "The account says it was used to buy things, as others use gold and silver." }
+        unsure: "What did the traveller do with his salt on the road?"
+        hint: "Think about what money is for."
+      - id: ih-g08.u2.ca.3
+        goal: ih-g08.u2.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to keeping to what the account gives in lesson 6."
+        type: choice
+        prompt: "Which statement keeps to what this verse says? A pupil is about to write that a caravan met a storm, but has read nothing that says so."
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and names what will be asked about." }
+          - { id: likely, text: "You may follow what seems likely, even without knowing; only deeds are asked about.", feedback: "The verse says not to follow what you have no knowledge of, and it names hearing, sight and heart." }
+          - { id: seen, text: "Follow only what you saw yourself; hearing from others is not asked about.", feedback: "The verse names hearing among the things that will be asked about." }
+        unsure: "Read the verse twice. What should not be followed?"
+        hint: "Check each statement against both sentences of the verse."
+      - id: ih-g08.u2.ca.4
+        goal: ih-g08.u2.o4
+        kind: apply
+        rationale: "Applying lesson 8: state what is told about unfree workers and what is not."
+        type: choice
+        prompt: "A made-up report says unfree workers carried water to a fort. Which note is fair?"
+        options:
+          - { id: told, text: "The report says they carried water. It does not give their words.", correct: true, feedback: "Yes. It states the report and marks the silence." }
+          - { id: paid, text: "The workers were probably paid well, as the report has no complaint.", feedback: "No complaint in a report does not show good treatment." }
+          - { id: drop, text: "Since little is known, it is better not to mention the workers.", feedback: "Leaving them out hides what the report does say." }
+        unsure: "What does the report tell, and whose voice is missing?"
+        hint: "Count the facts in the report's one sentence."
+      - id: ih-g08.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error: adding details no source gives."
+        type: choice
+        prompt: "A made-up letter says: \"We crossed the hills to the port.\" Which sentence keeps to it?"
+        options:
+          - { id: plain, text: "The writer says the group crossed hills to reach the port.", correct: true, feedback: "Yes. It adds nothing." }
+          - { id: snow, text: "The writer's group struggled over snowy hills to the port.", feedback: "Snow and struggle are not in the letter." }
+          - { id: days, text: "The writer's group spent a week crossing hills to the port.", feedback: "No length of time is given." }
+        unsure: "Which words in each sentence are also in the letter?"
+        hint: "Underline anything that is new."
+  b:
+    id: ih-g08.u2.cb
+    title: Check B
+    items:
+      - id: ih-g08.u2.cb.1
+        goal: ih-g08.u2.o2
+        kind: recall
+        rationale: "Recall of the order of the crossing, from lesson 6."
+        type: order
+        prompt: "Put these three stops of Ibn Battuta's journey in order."
+        items:
+          - { id: w, text: "Walata" }
+          - { id: z, text: "Zaghari" }
+          - { id: t, text: "Taghaza" }
+        orders:
+          - [t, w, z]
+        why: "Taghaza is on the desert crossing, Walata is its end, and Zaghari is ten days beyond Walata."
+        hint: "Which stop came before the end of the desert?"
+      - id: ih-g08.u2.cb.2
+        goal: ih-g08.u2.o4
+        kind: meaning
+        rationale: "Meaning of a partial record, from lesson 8."
+        type: choice
+        prompt: "What is a partial record?"
+        options:
+          - { id: some, text: "One that shows some things and leaves others out.", correct: true, feedback: "Yes. It can be truthful and still be incomplete." }
+          - { id: wrong, text: "One that is wrong in most of what it says.", feedback: "Partial is about what is missing, not about being wrong." }
+          - { id: torn, text: "One that survives only as a torn page.", feedback: "A torn page can be partial, but a whole book can be partial too." }
+        unsure: "Think of the workers at Taghaza. What did we not learn about them?"
+        hint: "Think about the word part."
+      - id: ih-g08.u2.cb.3
+        goal: ih-g08.u2.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to keeping to the prices a named source gives in lesson 7."
+        type: choice
+        prompt: "A pupil has seen a salt price for a market but cannot tell where the figure came from. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and names what will be asked about." }
+          - { id: repeat, text: "Repeating a figure needs no knowledge, because only the first speaker is asked about it.", feedback: "The verse says not to follow what you have no knowledge of. It does not say only a first speaker is asked." }
+          - { id: false, text: "A figure with no known source must be declared false.", feedback: "The verse does not say that. Not knowing is different from knowing it is false." }
+        unsure: "Does the pupil know that the figure is right?"
+        hint: "Check each statement against both sentences of the verse."
+      - id: ih-g08.u2.cb.4
+        goal: ih-g08.u2.o1
+        kind: apply
+        rationale: "Keeping each claim with its writer, from lesson 5, in a new case."
+        type: choice
+        prompt: "Writer A says a made-up town has a market. Writer B says he set out from it. Which sentence is fair?"
+        options:
+          - { id: split, text: "A describes a market. B says a journey of his began there.", correct: true, feedback: "Yes. Each claim stays with its writer." }
+          - { id: merge, text: "Both writers say that traders set out from its market.", feedback: "A mentions no journey, and B mentions no market or traders." }
+          - { id: all, text: "B shows that every journey in the region began there.", feedback: "One man's journey does not show every journey." }
+        unsure: "What exactly does each writer say?"
+        hint: "Take one writer at a time."
+      - id: ih-g08.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error, with a different setting."
+        type: choice
+        prompt: "A made-up list reads: \"Five boats left the quay.\" A pupil writes: \"Five boats left in a hurry.\" What should change?"
+        options:
+          - { id: remove, text: "Remove \"in a hurry\": the list says nothing about it.", correct: true, feedback: "Yes. The pupil added a detail." }
+          - { id: number, text: "Remove \"Five\": a list cannot be trusted to count.", feedback: "The number is what the list says. Keep it with the list as its source." }
+          - { id: add, text: "Add why they hurried, so that the sentence is clear.", feedback: "That adds a second invented detail to the first." }
+        unsure: "Which words are in the list and which are not?"
+        hint: "Compare the two sentences word by word."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

@@ -1,0 +1,132 @@
+id: ih-g11.u7.l27
+unit: ih-g11.u7
+number: 27
+slug: exile-and-return
+title: Gone and returned
+question: What did a ruler's exile and return mean in Morocco?
+outcome:
+  id: ih-g11.u7.o3
+  can: retell the exile and return of Mohammed V with dates, and say where the record stops
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: depose, term: depose, plain: "to remove a ruler from the throne" }
+  - { id: protectorate, term: protectorate, plain: "a country that keeps a ruler of its own while a foreign power holds control over it" }
+  - { id: chronology, term: chronology, plain: "events set out in the order of their dates" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: An empty chair
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up gallery shows a chair with a label: "A ruler was sent away, and later came back." A visitor says, "So the return proves the sending away changed nothing."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what would you want to know about such a story?
+        options:
+          - { id: dates, text: "When each step happened, and what came after.", correct: true, feedback: "Good. Dates and later steps show what can be said and what cannot." }
+          - { id: none, text: "Nothing more, since the return is the whole story.", feedback: "A return is one step. Ask what stood before it and after it." }
+          - { id: mind, text: "What the ruler felt inside on each day.", feedback: "A record rarely shows that. Ask first for dates and actions." }
+        unsure: "Think of the order of the story: what came first?"
+        hint: "Ask what would let you lay the events in a line."
+
+  - id: read
+    title: Read the steps
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: depose
+      - type: gloss
+        term: protectorate
+      - type: gloss
+        term: chronology
+      - type: text
+        text: |
+          Mohammed V was born in 1909 and became sultan of Morocco in 1927 (about 1345 AH, converted). Morocco was then under French and Spanish protectorates. In 1947 he gave a speech at Tangier that openly appealed for Moroccan independence.
+      - type: text
+        text: |
+          In 1953 (about 1372 AH, converted) the French authorities deposed him, exiled him to Corsica and later to Madagascar, and put his cousin on the throne. Facing rising opposition, the French government allowed his return in 1955 (about 1375 AH, converted). In 1956 (about 1375 AH, converted) he negotiated independence with France and Spain. In 1957 he took the title of king.
+      - type: text
+        text: |
+          A chronology answers the question of order: what came first, and what came next. It is a sound base for further questions, such as why the French government changed its course. These dates alone cannot answer that. They also do not show what the ruler felt, or what people in different towns said to one another. To answer those questions you would need other sources, and you would ask who made each one. State what the order shows, and then stop.
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: |
+          The museum's record person/mohammed-v-of-morocco, built on English, Arabic and Urdu Wikipedia articles, says he played an important part in restoring independence. That is the record's judgement. No historian has checked this lesson.
+      - type: example
+        title: A worked example
+        setup: "Turn the story into a short chronology with one limit."
+        moves:
+          - { label: Removed, text: "1953: deposed and exiled by the French authorities." }
+          - { label: Returned, text: "1955: allowed to return." }
+          - { label: After, text: "1956: independence negotiated." }
+          - { label: Limit, text: "These dates give the order. They do not tell us what every Moroccan thought." }
+
+  - id: try
+    title: Order the story
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the steps in order.
+        items:
+          - { id: ind, text: "He negotiates independence, the year after coming home." }
+          - { id: dep, text: "He is removed and sent away, six years after the Tangier speech." }
+          - { id: ret, text: "He is allowed home, two years after being removed." }
+          - { id: king, text: "He takes the title of king, the year after the negotiation." }
+          - { id: spe, text: "He speaks at Tangier in 1947." }
+        orders:
+          - [spe, dep, ret, ind, king]
+        why: "1947 speech, 1953 removal, 1955 return, 1956 independence, 1957 title of king."
+        hint: "Begin with the only dated clue, then count forward from it."
+      - type: choice
+        id: meaning
+        evidence: guided
+        prompt: What can this chronology support about the return?
+        options:
+          - { id: before, text: "It came before the 1956 independence agreements and the title of king in 1957.", correct: true, feedback: "Yes. That is what the order of dates shows." }
+          - { id: everyone, text: "It made every person in Morocco pleased.", feedback: "The record shows nothing about every person's view." }
+          - { id: only, text: "It was the single cause of independence.", feedback: "Coming first is not the same as being the only cause." }
+        unsure: "Which option is about order only?"
+        hint: "Ask whether the statement needs more than the dates."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up record says: "Ruler Tamsa was removed in 1920, returned in 1924 and signed a new charter in 1925." A made-up website says the return caused the charter.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: What is the best judgement on the website's claim?
+        options:
+          - { id: order, text: "The dates show the return came first, but not that it caused the charter.", correct: true, feedback: "Yes. Order is shown; cause needs other evidence." }
+          - { id: yes, text: "It is proved, because one event came a year before the other.", feedback: "Coming earlier does not by itself show that one caused the other." }
+          - { id: no, text: "It is certainly false, because the charter came later.", feedback: "Later events can be linked to earlier ones. This record simply does not show it." }
+        unsure: "What does the record say happened between the two events?"
+        hint: "Does the record contain the word cause, or anything like it?"
+        retry:
+          prompt: "A made-up record: \"A school closed in 1930 and a library opened in 1931.\" A poster says the closing led to the library. Which reply fits?"
+          options:
+            - { id: ask, text: "The order is clear, but a link needs evidence that the record does not give.", correct: true, feedback: "Yes. Two dates give an order, not a reason." }
+            - { id: true, text: "It is true, since the years are next to each other.", feedback: "Nearness in time is not a reason." }
+            - { id: false, text: "It is false, since a school and a library are different things.", feedback: "Difference does not rule out a link. The record just does not show one." }
+
+recall:
+  - { id: ih-g11.u7.l27.r1, q: "In which years was Mohammed V exiled and allowed back?", a: "He was exiled in 1953 and allowed to return in 1955." }
+  - { id: ih-g11.u7.l27.r2, q: "What did he do in 1956 and in 1957?", a: "He negotiated independence with France and Spain in 1956 and took the title of king in 1957." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark 1947, 1953, 1955, 1956 and 1957. Label each mark in a few words. Under the line, write one thing the line shows and one thing it cannot show.

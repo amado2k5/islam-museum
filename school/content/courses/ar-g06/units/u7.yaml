@@ -1,0 +1,241 @@
+id: ar-g06.u7
+number: 7
+slug: unit-7
+title: In the museum
+question: What can you show, and how do you name it?
+intro: |
+  A guide needs words for the things on show. In this unit you label seven objects, say where each one is, describe one with a single word, and find words for lamps and a pen in two verses of the Qur'an, shown whole. A verse word is not a museum label.
+lessons: [ar-g06.u7.l25, ar-g06.u7.l26, ar-g06.u7.l27, ar-g06.u7.l28]
+likely_error: "Treating the meaning of a word on a modern label as the meaning of the same word in a verse."
+repair: "Say which is which. The label is about the object in front of you. A verse speaks of what its own words say, so read it before you connect them."
+summary_points:
+  - "Seven object words: kitābun book, kharīṭatun map, miṣbāḥun lamp, dirhamun a dirham (a kind of coin), khazafun pottery, bisāṭun large carpet, ṣūratun picture."
+  - "To say where something is: the object with al-, then a place word such as fī, ʿalā or bi-jānibi, then the place."
+  - "To describe: hādhā or hādhihi, the object, then one matching describing word."
+  - "Qur'an 67:5 and 96:4 use words linked to lamp and pen. A museum label does not claim its object is the one in a verse."
+key_visual: ar-u7-shelf
+handout:
+  title: Three object labels
+  task: |
+    Choose three of the seven objects. For each, draw it on a card and write four lines in Latin letters: its word; hādhā or hādhihi with one describing word; one sentence saying where it is, using fī, ʿalā or bi-jānibi; and its English meaning. Check that hādhā or hādhihi and the describing word match the object. If you use a verse word, write "In the verse" on a separate line.
+  needs: Paper, card and a pencil.
+investigation:
+  id: ar-g06.u7.inv
+  title: Labels for three objects
+  minutes: 20
+  brief: "Your paper museum opens soon. Make labels for three objects, so that a visitor knows what each one is, where it is and what it is like."
+  steps:
+    - id: name
+      title: Choose and name
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:kitab}, or point to it.
+        - type: words
+          title: Object words
+          entries: [kitab, kharita, misbah, dirham, khazaf, bisat, sura]
+        - type: teachback
+          id: names
+          prompt: "Draw a map, a dirham and a lamp on three cards. Copy the Arabic word onto each label, with its Latin letters and its meaning. If you cannot write the script yet, Latin letters are allowed as a helper. Keep these three cards for every step."
+          model: |
+            Card 1: a drawing of a map, kharīṭatun. Card 2: a drawing of a dirham, dirhamun. Card 3: a drawing of a lamp, miṣbāḥun. Each label has the Arabic word copied from the table, the Latin letters and the meaning.
+          criteria:
+            - "The map, the dirham and the lamp are drawn."
+            - "Each label has the Arabic word, or Latin letters as a helper, and the meaning."
+            - "Each word matches its drawing."
+    - id: place
+      title: Say where it is
+      minutes: 10
+      blocks:
+        - type: words
+          title: Place words
+          entries: [fi, ala, bijanibi]
+        - type: example
+          title: A worked example
+          setup: "The map hangs next to the window."
+          moves:
+            - { label: Object, text: "al-kharīṭatu" }
+            - { label: Place word, text: "bi-jānibi" }
+            - { label: Place, text: "ash-shubbāki" }
+            - { label: Sentence, text: "{w:u7-map-beside-window}" }
+        - type: teachback
+          id: places
+          prompt: Add one sentence to each card that says where the object is. Use fī, ʿalā or bi-jānibi.
+          model: |
+            al-kharīṭatu bi-jānibi ash-shubbāki. ad-dirhamu ʿalā aṭ-ṭāwilati. al-miṣbāḥu bi-jānibi al-bābi.
+          criteria:
+            - "Each sentence begins with the object."
+            - "Each has one place word."
+            - "Each names a place after the place word."
+    - id: describe
+      title: Describe and check
+      minutes: 5
+      blocks:
+        - type: choice
+          id: match
+          evidence: independent
+          prompt: A card shows a new dirham. Which sentence is matched correctly?
+          options:
+            - { id: ok, text: "hādhā dirhamun jadīdun", correct: true, feedback: "Yes. dirhamun is a masculine noun, so hādhā and jadīdun go with it." }
+            - { id: fem, text: "hādhihi dirhamun jadīdatun", feedback: "These forms match a feminine word. dirhamun is a masculine noun." }
+            - { id: half, text: "hādhā dirhamun jadīdatun", feedback: "hādhā is right, but the describing word must match the dirham too." }
+          unsure: "The dirham word is a masculine noun. Pick the two words that match it."
+          hint: "Two words in the sentence have to match the object."
+          retry:
+            prompt: "Your lamp card shows an old lamp. Which sentence is matched correctly?"
+            options:
+              - { id: ok, text: "hādhā miṣbāḥun qadīmun", correct: true, feedback: "Yes. miṣbāḥun is a masculine noun, so both matching words are masculine." }
+              - { id: fem, text: "hādhihi miṣbāḥun qadīmatun", feedback: "These forms match a feminine word. miṣbāḥun is masculine." }
+              - { id: half, text: "hādhā miṣbāḥun qadīmatun", feedback: "The first word matches. Does the describing word?" }
+        - type: teachback
+          id: add
+          prompt: "Add a describing sentence to each card, with hādhā or hādhihi and one describing word."
+          model: |
+            hādhihi kharīṭatun jadīdatun. hādhā dirhamun qadīmun. hādhā miṣbāḥun ṣaghīrun.
+          criteria:
+            - "hādhā or hādhihi matches the object."
+            - "The describing word matches too."
+            - "Each sentence has one describing word only."
+  product: "Three label cards, each with a drawing, the object word, a place sentence and a describing sentence."
+  self_check:
+    - "Each card has its own object."
+    - "Each place sentence has one place word."
+    - "hādhā and hādhihi match the objects."
+    - "If I mention a verse, I keep it apart from my label."
+  paper: "This whole task is on paper. Draw three objects on card, or cut three squares from a sheet. Write in Latin letters. The course cannot check how you say your sentences; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online."
+checks:
+  a:
+    id: ar-g06.u7.ca
+    title: Check A
+    items:
+      - id: ar-g06.u7.ca.1
+        goal: ar-g06.u7.o25
+        kind: recall
+        rationale: "Recall of the object words from lesson 25."
+        type: choice
+        prompt: Which word means a lamp?
+        options:
+          - { id: ok, text: "miṣbāḥun", correct: true, feedback: "Yes. miṣbāḥun is a lamp." }
+          - { id: k, text: "khazafun", feedback: "khazafun is pottery." }
+          - { id: b, text: "bisāṭun", feedback: "bisāṭun is a large carpet." }
+        unsure: "Think of the shelf of seven objects."
+        hint: "Picture each word with its drawing."
+      - id: ar-g06.u7.ca.2
+        goal: ar-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of a place word, lesson 26."
+        type: choice
+        prompt: "In al-miṣbāḥu bi-jānibi al-bābi, what does bi-jānibi tell you?"
+        options:
+          - { id: ok, text: "The lamp is next to the door.", correct: true, feedback: "Yes. bi-jānibi means beside." }
+          - { id: in, text: "The lamp is inside the door.", feedback: "That would use the word for in. bi-jānibi means something else." }
+          - { id: on, text: "The lamp is on top of the door.", feedback: "That would use the word for on. bi-jānibi means something else." }
+        unsure: "Think of the drawing with the door and the lamp."
+        hint: "Recall what each place word does."
+      - id: ar-g06.u7.ca.3
+        goal: ar-g06.u7.o28
+        kind: source
+        show: "q:96:4"
+        rationale: "Finding the word for a pen in a verse, lesson 28."
+        type: choice
+        keep_order: true
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Which word, counting from the right, holds pen? Everyday form, not verse text: {w:qalam}. In today's words: \"teacheth\" = teaches."
+        options:
+          - { id: one, text: "Word 1", feedback: "Word 1 does not hold the letters of pen. Look further." }
+          - { id: two, text: "Word 2", feedback: "Look for the letters q, l and m in word 2: they are not all there." }
+          - { id: three, text: "Word 3", correct: true, feedback: "Yes. Word 3 holds the word for pen after its joined beginning." }
+        unsure: "Count from the right and look for q, l and m."
+        hint: "The word has something joined at its start."
+      - id: ar-g06.u7.ca.4
+        goal: ar-g06.u7.o27
+        kind: apply
+        rationale: "Matching this and describing word, lesson 27."
+        type: choice
+        prompt: "You see a small picture. ṣūratun is a feminine noun. Which sentence describes it?"
+        options:
+          - { id: ok, text: "hādhihi ṣūratun ṣaghīratun", correct: true, feedback: "Yes. Both matching words are feminine." }
+          - { id: masc, text: "hādhā ṣūratun ṣaghīrun", feedback: "These are the masculine forms." }
+          - { id: half, text: "hādhā ṣūratun ṣaghīratun", feedback: "The describing word matches, but the first word does not." }
+        unsure: "Two words must match a feminine noun."
+        hint: "Check both the first and the last word."
+      - id: ar-g06.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error."
+        type: choice
+        prompt: "A museum card says miṣbāḥun beside a modern electric torch. A friend says, \"So this is what Qur'an 67:5 means by lamps.\" What do you say?"
+        options:
+          - { id: split, text: "\"The card names our object. The verse speaks of lamps in the world's heaven.\"", correct: true, feedback: "Yes. One word can be used for different things. Read the verse for what it speaks of." }
+          - { id: yes, text: "\"Yes, a word keeps one meaning wherever you meet it.\"", feedback: "The verse places its lamps in the world's heaven. A torch on a shelf is not one of them." }
+          - { id: no, text: "\"No, that word is never used for a thing that shines today.\"", feedback: "The word can name a lamp today. That does not make your torch the lamps of the verse." }
+        unsure: "Ask where the verse places its lamps."
+        hint: "Compare what each one is talking about."
+  b:
+    id: ar-g06.u7.cb
+    title: Check B
+    items:
+      - id: ar-g06.u7.cb.1
+        goal: ar-g06.u7.o25
+        kind: recall
+        rationale: "Recall of another object word, lesson 25."
+        type: choice
+        prompt: Which word means a map?
+        options:
+          - { id: ok, text: "kharīṭatun", correct: true, feedback: "Yes. kharīṭatun is a map." }
+          - { id: k, text: "kitābun", feedback: "kitābun is a book." }
+          - { id: s, text: "ṣūratun", feedback: "ṣūratun is a picture." }
+        unsure: "Think of the shelf of seven objects."
+        hint: "Picture each word with its drawing."
+      - id: ar-g06.u7.cb.2
+        goal: ar-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of another place word, lesson 26."
+        type: choice
+        prompt: "In al-khazafu fī al-ghurfati, what does fī tell you?"
+        options:
+          - { id: ok, text: "The pottery is in the room.", correct: true, feedback: "Yes. fī means in." }
+          - { id: on, text: "The pottery is on the roof of the room.", feedback: "That would use a word for on. fī means something else." }
+          - { id: by, text: "The pottery is beside the room.", feedback: "That would use the word for beside. fī means something else." }
+        unsure: "Think of the three parts of the sentence."
+        hint: "Recall what each place word does."
+      - id: ar-g06.u7.cb.3
+        goal: ar-g06.u7.o28
+        kind: source
+        show: "q:67:5"
+        rationale: "Finding the word for lamps in a verse, lesson 28."
+        type: choice
+        keep_order: true
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Which word, from the right, holds lamps? One lamp, everyday form, not verse text: {w:misbah}. In today's words: \"the world's heaven\" = the nearest sky; \"verily\" = truly."
+        options:
+          - { id: one, text: "Word 1", feedback: "Word 1 does not hold the letters of lamp. Look further." }
+          - { id: three, text: "Word 3", feedback: "Word 3 does not hold the letters ṣ, b and ḥ together. Look further." }
+          - { id: five, text: "Word 5", correct: true, feedback: "Yes. Word 5 holds the plural, with something joined at its start." }
+        unsure: "Count from the right and look for ṣ, b and ḥ."
+        hint: "The plural looks a little different from the singular."
+      - id: ar-g06.u7.cb.4
+        goal: ar-g06.u7.o27
+        kind: apply
+        rationale: "Matching this and describing word with a masculine object."
+        type: choice
+        prompt: "You see a big book. kitābun is a masculine noun. Which sentence describes it?"
+        options:
+          - { id: ok, text: "hādhā kitābun kabīrun", correct: true, feedback: "Yes. Both matching words are masculine." }
+          - { id: fem, text: "hādhihi kitābun kabīratun", feedback: "These are the feminine forms." }
+          - { id: half, text: "hādhā kitābun kabīratun", feedback: "The first word matches, but the describing word does not." }
+        unsure: "Two words must match the object."
+        hint: "Check both the first and the last word."
+      - id: ar-g06.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with the pen."
+        type: choice
+        prompt: "A label under a plastic pen says qalamun. A visitor says, \"So this pen is the pen of Qur'an 96:4.\" What do you say?"
+        options:
+          - { id: split, text: "\"The label names our pen. The verse speaks of teaching by the pen.\"", correct: true, feedback: "Yes. Sharing a word does not show that the verse means this object." }
+          - { id: yes, text: "\"Yes, because the same word is used for both of them.\"", feedback: "One word names many pens. Nothing in the verse points to this one." }
+          - { id: no, text: "\"No, the word cannot be used for any pen made in our time.\"", feedback: "The word can name a pen now. That does not make it the pen of the verse." }
+        unsure: "Ask what each one is talking about."
+        hint: "A shared word is not a shared object."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

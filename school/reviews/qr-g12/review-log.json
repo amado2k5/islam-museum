@@ -1,0 +1,439 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g12",
+ "scope": "the whole English course",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction).",
+ "how_it_was_settled": "Claude Sonnet 5.5 and its helper settled every finding; some commentary statements were rechecked on quran.com and others rest on the research notes.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 353,
+  "committed": false
+ },
+ "request": "Course qr-g12. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Qur'an for Grade 12 (ages 17 to 18), the school's last year. It has 8 units and 32 lessons of about 20 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition (a study pathway) and a podcast script. It is free, self-paced, asks for no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so. It studies themes, commentary (al-Tabari, al-Qurtubi, Ibn Kathir, al-Sa'di, Ma'arif al-Qur'an), differences of reading, recitation practice and study habits. Verse text and English meanings (Pickthall) are taken from frozen records; do not retype Arabic verses in your answer. It is meant to give no rulings, to say nothing about present-day conflicts, and never to claim that a learner is qualified or admitted anywhere. The school has a hard rule that no terrorist organisation is named or alluded to anywhere: flag any mention or allusion you see. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them. Please check especially every statement about what a commentator says: flag anything that the named work does not say at that verse, and say when you could not check it.\n\nThe attached three PDF files (part a, part b, part c) are together the whole course as a learner can read it. Every hint, model answer and feedback panel and every branch is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review all three files, reading every page in full, and list every issue you find, in particular:\n1. Every statement about what a commentator says; Qur'an and hadith: wrong or unverifiable references (surah and verse, collection and number, narrator); verses or reports that do not say what the lesson says they say; plain-English restatements that add to, soften or distort the source; a source applied to something it does not reach without saying that this is the lesson's own step.\n2. Facts: wrong or unverifiable claims.\n3. Sunni scholarship: positions misrepresented; a recognised difference of opinion presented as the only view; rulings given in the school's own voice; sectarian slant.\n4. Suitability for ages 17 to 18: reading level and tone (not childish, not too hard); anything preachy, shaming or intrusive; safety of the service projects, online contact and consultation. No task should ask the learner for private details.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful or wrong feedback; hints or wording that give the answer away (for example the right option always being the longest or the only careful one); tasks that test something other than the stated goal; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\nSeverity: critical = serious harm to a young person, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\nSeparate confirmed problems from doubts. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly, file by file, whether you read the whole file (give each file's page count), and if not, which part you did not read. Begin your answer with the course id qr-g12.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g12/chatgpt-review-2026-12-16.md",
+   "passes": "One pass over the review PDF of 353 pages in one chat, then a summary of the changes in the same chat.",
+   "said_it_did_not": "a visual proofreading of every Arabic line; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 5,
+    "medium": 24,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 29,
+    "rejected": 0,
+    "deferred-low": 7
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g12/gemini-review-2026-12-16.md",
+   "passes": "The fixed course in three files in one chat (it read pages 1-302), then pages 303-357 sent separately; it then said it had read all 357 pages.",
+   "said_it_did_not": "approve the course or check the commentaries against the works",
+   "findings": {
+    "critical": 0,
+    "high": 0,
+    "medium": 2,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 2,
+    "rejected": 0,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "QR-G12-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "lesson 12",
+   "summary": "Backbiting and slander collapsed",
+   "decision": "fixed",
+   "change": "The answer key now says true and disliked talk is backbiting and untrue talk is slander, citing Sahih Muslim 2589; feedback, the Unit 3 check and model and a recall answer were matched to it."
+  },
+  {
+   "id": "QR-G12-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "lessons 6, 8, 22; unit 2",
+   "summary": "False contrast between al-Tabari and al-Sa'di on 2:83",
+   "decision": "fixed",
+   "change": "Lesson 6 now reports al-Tabari's two readings of the word and the explanations he records; lesson 8 uses the balance in 55:7-9 instead, lesson 22 uses 20:114, and the Unit 2 check question was replaced."
+  },
+  {
+   "id": "QR-G12-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "adults' guide, lessons, podcast",
+   "summary": "Incomplete safeguarding escalation",
+   "decision": "fixed",
+   "change": "One safety statement (tell another adult, emergency services, no proof needed, no risky confronting) is now in the named lessons, adults' guide and podcast, shortened in Unit 3 and exhibition; under-18 consent and no secret contact were added."
+  },
+  {
+   "id": "QR-G12-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "lessons 11, 24, 31",
+   "summary": "41:33 restated as praying to the Lord",
+   "decision": "fixed",
+   "change": "The three lessons now say calling people to God, note that Pickthall writes of prayer while the Arabic refers to inviting others, and say commentators differ over whom it particularly concerns. Pickthall's text is unchanged."
+  },
+  {
+   "id": "QR-G12-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "unit 7 investigation",
+   "summary": "Wrong answer key on a week with no entries",
+   "decision": "fixed",
+   "change": "The correct option now reads 'no sessions recorded; whether I practised is not established', and its feedback says that missing entries do not prove he did nothing."
+  },
+  {
+   "id": "QR-G12-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 8, 12, 21; units 2, 6",
+   "summary": "Conflated attributions on 50:18",
+   "decision": "fixed",
+   "change": "Each name is now attached to the work it was read in: al-Tabari (al-Hasan, Qatada, Ikrimah), al-Qurtubi (Abu al-Jawza', Mujahid, Ikrimah), Ma'arif (Ibn Abbas, and its reconciling report), Ibn Kathir (al-Hasan, Qatada)."
+  },
+  {
+   "id": "QR-G12-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 10, 23; unit 6 investigation",
+   "summary": "Palm and believer set up as rivals",
+   "decision": "fixed",
+   "change": "The lessons now separate what the good word is, which tree is pictured (palm, against a tree in Paradise) and what the tree stands for; the Unit 6 investigation was rebuilt on these three questions."
+  },
+  {
+   "id": "QR-G12-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 3 investigation",
+   "summary": "Good word confused with good tree",
+   "decision": "fixed",
+   "change": "The draft line and sort item now read 'The good tree is a date palm', with feedback saying that early authorities and al-Sa'di explain it so and that the word is not the tree."
+  },
+  {
+   "id": "QR-G12-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 13, 30; unit 4",
+   "summary": "Al-Tabari on trusts reported in half",
+   "decision": "fixed",
+   "change": "Lessons 13 and 30, the sort, recall and Unit 4 question now give both parts: he prefers those in charge of Muslims' affairs and then lets the verse take in everyone holding a trust in religion or worldly life."
+  },
+  {
+   "id": "QR-G12-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 8",
+   "summary": "Ma'arif on the repeated 'read' incomplete",
+   "decision": "fixed",
+   "change": "The retry question now says Ma'arif also allows emphasis, and the correct answer is that the two accounts overlap."
+  },
+  {
+   "id": "QR-G12-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 11, exhibition, podcast",
+   "summary": "Al-Sa'di's qualification on 17:53 omitted",
+   "decision": "fixed",
+   "change": "All three places now say the better of two good courses of speech is chosen when both cannot be followed."
+  },
+  {
+   "id": "QR-G12-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 1",
+   "summary": "Sadid explained as directness",
+   "decision": "fixed",
+   "change": "Lesson 1 now says commentators explain straight speech as right, truthful and sound, and contrasts kindness with truth instead of directness."
+  },
+  {
+   "id": "QR-G12-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 9, unit 3 check",
+   "summary": "Al-Sa'di's allowance for uncertainty applied loosely",
+   "decision": "fixed",
+   "change": "The worked example and the check option now describe a speaker who has tried to verify and still cannot be certain."
+  },
+  {
+   "id": "QR-G12-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 4, 19",
+   "summary": "Ma'arif on certainty detached from its subject",
+   "decision": "fixed",
+   "change": "Both lessons now say the distinction is between basic beliefs and subsidiary rulings; lesson 4 labels any use for study confidence as the lesson's own step."
+  },
+  {
+   "id": "QR-G12-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 15, 23; unit 4 check",
+   "summary": "Condition in 60:8 shortened",
+   "decision": "fixed",
+   "change": "The check option, summaries and recall answer now say fighting over religion and driving from homes."
+  },
+  {
+   "id": "QR-G12-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 23",
+   "summary": "Unnamed restrictive readings of 60:8",
+   "decision": "fixed",
+   "change": "Al-Qurtubi's holders are now named (al-Hasan, Mujahid), the women-and-children reading is marked as unnamed, and his statement that most hold the verse still applies is added."
+  },
+  {
+   "id": "QR-G12-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 20",
+   "summary": "English of 35:28 ambiguous",
+   "decision": "fixed",
+   "change": "A note explains that the Arabic stresses who truly fears God and that commentators mean knowing God, not study or degrees by themselves."
+  },
+  {
+   "id": "QR-G12-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 18",
+   "summary": "Unclear instruction in 58:11",
+   "decision": "fixed",
+   "change": "The lesson now says going up higher means getting up when called, that al-Tabari takes it to cover every good, and that raised ranks are a separate statement."
+  },
+  {
+   "id": "QR-G12-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 11",
+   "summary": "Next verse used without saying so",
+   "decision": "fixed",
+   "change": "The sentence now says Ibn Kathir goes on to the next verse, 41:35, which is not shown, for the remark about the patient."
+  },
+  {
+   "id": "QR-G12-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 14, 15, 17, 21, 23; unit 6",
+   "summary": "Reports lack collection numbers",
+   "decision": "fixed",
+   "change": "Added al-Bukhari 2587, 2620, 3 and 4698 and al-Tirmidhi 2319 with narrators; three new register entries for reports say they were read in English in the open hadith dataset, with no scholar's edition check."
+  },
+  {
+   "id": "QR-G12-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source register",
+   "summary": "Grade 12 readings not documented",
+   "decision": "fixed",
+   "change": "All five commentary entries now list the Grade 12 verses, language, the interface address pattern, date, excerpt reading and the known gaps; they do not name a printed edition."
+  },
+  {
+   "id": "QR-G12-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 7, 30; unit 2; exhibition",
+   "summary": "Citation models fail their own rules",
+   "decision": "fixed",
+   "change": "Lesson 7 gained a note with a real reference for each of the five commentaries; the card and exhibition models name work, verse, site and date, and made-up examples now give a page title and full date."
+  },
+  {
+   "id": "QR-G12-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "units 2 and 6",
+   "summary": "Too little evidence to examine",
+   "decision": "fixed",
+   "change": "The report behind al-Tabari's preference and Ibn Kathir's reason on 50:18 are now restated, with tasks asking learners to explain the step taken. No translated excerpts were quoted; restatements only."
+  },
+  {
+   "id": "QR-G12-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "checks of units 2, 5, 7, 8",
+   "summary": "Assessments too easy",
+   "decision": "fixed",
+   "change": "Many implausible distractors in these checks were replaced with partly correct ones, and the unit handouts now ask for a two-sentence written explanation. Other units' checks were not reworked."
+  },
+  {
+   "id": "QR-G12-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 12",
+   "summary": "Overlapping categories in the sort",
+   "decision": "fixed",
+   "change": "The prompt now asks which part each act most directly shows and says one act can fall under more than one."
+  },
+  {
+   "id": "QR-G12-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "investigations of units 1, 3, 4",
+   "summary": "Model answers fail their own criteria",
+   "decision": "fixed",
+   "change": "The Unit 1 model includes the duty to God, Unit 3 names the translator, and Unit 4 now asks for about 100 words with a model that gives verse, translator, commentator and where read."
+  },
+  {
+   "id": "QR-G12-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 7 investigation",
+   "summary": "Portfolio model invents a count",
+   "decision": "fixed",
+   "change": "'Once' was removed and the model now gives three weeks with review and spare days."
+  },
+  {
+   "id": "QR-G12-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "No complete model; time unrealistic",
+   "decision": "fixed",
+   "change": "Unit 8's investigation now ends with a full fictional model (six stops, essay of about 750 words, record, talk outline, challenge and revision); the exhibition is described as about five hours over several sittings, though its minutes field stays 90, the schema's maximum."
+  },
+  {
+   "id": "QR-G12-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lessons 14, 30, podcast",
+   "summary": "Personal disclosure and broad ethical claim",
+   "decision": "fixed",
+   "change": "The card question and podcast pause now use made-up people, and lesson 14 speaks only of the judgement and says it does not judge feelings."
+  },
+  {
+   "id": "QR-G12-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "cover",
+   "summary": "Lesson numbers clipped in the contents",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G12-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 10",
+   "summary": "Trunk labelled but not named by the verse",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G12-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 27",
+   "summary": "Title promises six weeks and one passage",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G12-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 32",
+   "summary": "'Any undergraduate course' overstated",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G12-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course navigation",
+   "summary": "'Take them in any order' despite dependencies",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G12-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson endings",
+   "summary": "'Without a screen' label repeated",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G12-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "podcast",
+   "summary": "Source list omits passages discussed",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "diagrams",
+   "summary": "Two death years for al-Sa'di",
+   "decision": "fixed",
+   "change": "The commentators diagram now gives 1957, as the lessons do."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "course page and adults guide",
+   "summary": "Exhibition time stated two ways",
+   "decision": "fixed",
+   "change": "The course page, adults' guide and exhibition now say at least 90 minutes and often about five hours. The menu label from the engine was not changed."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "contents",
+   "summary": "Numbering in print",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "lesson 17",
+   "summary": "iqra shown as igra",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "headers",
+   "summary": "Ids read as digits",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "exhibition",
+   "summary": "Duration badge 90 minutes",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "headers 31 and 32",
+   "summary": "Ids read as digits again",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

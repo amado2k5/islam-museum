@@ -1,0 +1,244 @@
+id: qr-g11.u2
+number: 2
+slug: unit-2
+title: Trusts and judging
+question: Who is asked to return trusts and judge fairly?
+intro: |
+  Qur'an 4:58 asks for two things: giving deposits back and judging justly. In this unit you restate them, compare who commentators think is addressed, report accounts that differ, and defend a view while naming what it cannot show.
+lessons: [qr-g11.u2.l5, qr-g11.u2.l6, qr-g11.u2.l7, qr-g11.u2.l8]
+likely_error: "Shrinking the verse to one story."
+repair: "Say what a report adds and what it does not. A connected event does not by itself set the limit of the words."
+summary_points:
+  - "4:58 asks you to give deposits back, and to judge justly if you judge between people."
+  - "al-Tabari prefers that those in authority are addressed, without saying only they hold trusts; al-Qurtubi finds the verse most evidently general."
+  - "The accounts about the key differ, and this course does not rank them."
+  - "A fair view gives a reason and names a limitation."
+key_visual: qr-g11-u2-two-readings
+handout:
+  title: The two-reading chart
+  task: |
+    Draw two columns: al-Tabari, al-Qurtubi. In each write who is addressed and one example. Below the chart, write what both keep the same, and one sentence on what the reports about a key add and do not add.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g11.u2.inv
+  title: The two-reading chart
+  minutes: 30
+  brief: "Build a chart of two readings of who 4:58 addresses, then add a note on what an occasion can and cannot show."
+  steps:
+    - id: words
+      title: Start with the words
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:4:58"
+          teach: |
+            The verse commands you to give deposits back to their owners and, if you judge between people, to judge justly.
+        - type: order
+          id: steps
+          evidence: guided
+          prompt: "Put these steps for comparing readings in order. You need the words before you weigh a reading, and you list both readings before you say what they share."
+          items:
+            - { id: verse, text: "Restate what the verse asks." }
+            - { id: two, text: "Write down each commentator's reading with his name." }
+            - { id: same, text: "Mark what both readings keep the same." }
+            - { id: limit, text: "Say what the chart still leaves open." }
+          orders:
+            - [verse, two, same, limit]
+          why: "The words come first, then the two readings, then what they share, and last what stays open."
+          hint: "Ask which step the others need before they can be done."
+    - id: readings
+      title: Fill the chart
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            al-Tabari reports several views and prefers that the verse speaks to those in authority, about public funds, rights and fair judgement. al-Qurtubi finds it most evidently general, covering officials and ordinary people.
+        - type: sort
+          id: cells
+          evidence: guided
+          prompt: Put each entry in the right column.
+          categories:
+            - { id: tab, label: "al-Tabari" }
+            - { id: qur, label: "al-Qurtubi" }
+            - { id: both, label: "Both keep" }
+          items:
+            - { id: a, text: "Those in authority are meant.", category: tab, feedback: "This is his preference." }
+            - { id: b, text: "Officials and ordinary people are meant.", category: qur, feedback: "This is his general reading." }
+            - { id: c, text: "Judging between people should be just.", category: both, feedback: "The verse's words ask it, so both readings keep it." }
+          hint: "Ask whether the entry separates the two readers or comes straight from the verse."
+    - id: occasion
+      title: Add the occasion
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked note
+          setup: "An invented rule: a club writes \"Return what you borrow\" after someone kept a net."
+          moves:
+            - { label: Adds, text: "An event that may have prompted the rule." }
+            - { label: Does not add, text: "A limit to nets only." }
+            - { label: Sentence, text: "\"The net story shows one case. The words ask for borrowed things to be returned.\"" }
+        - type: teachback
+          id: note
+          prompt: "Write two or three sentences on the reports about the key: what they add and what they do not add."
+          model: |
+            Commentators connect the verse with the key of the Ka'bah. Some relate that Ali took it and that Uthman then accepted Islam; Ibn Kathir says Uthman was already Muslim and relates requests about the key. The reports add an occasion. They do not by themselves show how wide the address is, and the verse itself names no key.
+          criteria:
+            - "It says the accounts differ."
+            - "It says what the report adds."
+            - "It says what the report does not show."
+        - type: choice
+          id: chart
+          evidence: independent
+          prompt: "A chart note says: \"Both readers agree it was about one key.\" What is the best correction?"
+          options:
+            - { id: differ, text: "They differ on the address, and one event does not set the limit of the words.", correct: true, feedback: "Yes. Neither reading here is described as limiting the verse to a key." }
+            - { id: keep, text: "It is right, since every reading rests on the key.", feedback: "The readings shown are about who is addressed, not the key." }
+            - { id: drop, text: "Remove all mention of commentators.", feedback: "The fix is to report them accurately." }
+          unsure: "What did each reader claim?"
+          hint: "Compare the note with what you wrote in each column."
+          retry:
+            prompt: "Another one: \"The occasion decides the address completely.\""
+            options:
+              - { id: no, text: "An occasion does not by itself settle how wide the address is.", correct: true, feedback: "Yes. Reasons beyond the event are needed." }
+              - { id: yes, text: "True, events always decide the address.", feedback: "That is the step that has not been shown." }
+              - { id: never, text: "Occasions can never be mentioned.", feedback: "They can be reported as accounts." }
+  product: "A two-reading chart and a note on the occasion."
+  self_check:
+    - "My chart names al-Tabari and al-Qurtubi with their readings."
+    - "I kept the verse's two requests and the condition."
+    - "My note says the accounts differ."
+    - "I did not let the story set the limit of the words."
+  paper: "Draw the chart on paper, copy the two readings from the story into the columns, then write your note underneath."
+checks:
+  a:
+    id: qr-g11.u2.ca
+    title: Check A
+    items:
+      - id: qr-g11.u2.ca.1
+        goal: qr-g11.u2.o1
+        kind: recall
+        rationale: "Recall of the two requests, from lesson 5."
+        type: choice
+        prompt: "Which list gives the two requests of 4:58?"
+        options:
+          - { id: two, text: "Give deposits back to their owners, and judge justly if you judge between people.", correct: true, feedback: "Yes, with the condition kept." }
+          - { id: judge, text: "Judge between people whenever you can, and do it justly.", feedback: "The first request is missing and the condition has become a duty to judge." }
+          - { id: keep, text: "Keep deposits safe, and trust every judge.", feedback: "The verse asks you to give deposits back, not to keep them or to trust every judge." }
+        unsure: "Think of one request about an object and one about judging."
+        hint: "Recall which request has a condition."
+      - id: qr-g11.u2.ca.2
+        goal: qr-g11.u2.o4
+        kind: meaning
+        rationale: "Meaning of a limitation, from lesson 8."
+        type: choice
+        prompt: "What is a limitation of a view?"
+        options:
+          - { id: cannot, text: "Something your view or evidence cannot show.", correct: true, feedback: "Yes. Naming it makes the defence honest." }
+          - { id: weak, text: "A sign that the view should be given up.", feedback: "Every view has limits. That alone does not defeat it." }
+          - { id: rule, text: "A rule that stops people from holding views.", feedback: "A limitation is part of a defence, not a ban on views." }
+        unsure: "What does a careful speaker admit after giving reasons?"
+        hint: "Think about what a reason does not reach."
+      - id: qr-g11.u2.ca.3
+        goal: qr-g11.u2.o2
+        kind: source
+        show: "q:4:58"
+        rationale: "Reading the address against the words, from lesson 6."
+        type: choice
+        prompt: "al-Tabari prefers that those in authority are addressed. Which statement about the words shown is accurate?"
+        options:
+          - { id: you, text: "The words say \"you\" without naming a group, so the narrower address is al-Tabari's reading.", correct: true, feedback: "Yes. It separates the wording from the reading." }
+          - { id: named, text: "The words name officials, so no reading is needed.", feedback: "Read the sentence. No office is named." }
+          - { id: none, text: "The words cannot be read by anyone, so no preference can be given.", feedback: "Commentators do read them and give preferences." }
+        unsure: "Look for any named group in the English."
+        hint: "Ask what the words say and what a commentator adds."
+      - id: qr-g11.u2.ca.4
+        goal: qr-g11.u2.o3
+        kind: apply
+        rationale: "Reporting differing accounts, from lesson 7."
+        type: choice
+        prompt: "Which sentence reports the accounts about the key fairly?"
+        options:
+          - { id: fair, text: "Some commentators relate a disagreement and a change of faith on hearing the verse; Ibn Kathir's account differs.", correct: true, feedback: "Yes. It reports both without choosing." }
+          - { id: one, text: "All commentators relate the same disagreement.", feedback: "Ibn Kathir says Uthman was already Muslim, so not all of them tell it that way." }
+          - { id: verse, text: "The verse tells of a disagreement over the key.", feedback: "The verse names no key. The accounts are from commentators." }
+        unsure: "Which sentence keeps the difference visible?"
+        hint: "Check for words like all, and for who is speaking."
+      - id: qr-g11.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: shrinking a sentence to its occasion."
+        type: choice
+        prompt: "A notice in a fictional allotment club, \"Clean your tools after use\", was written after a muddy spade. A member says it applies to spades only. What is the best reply?"
+        options:
+          - { id: words, text: "The spade explains why it was written, but the words say tools.", correct: true, feedback: "Yes. An occasion does not by itself set the limit." }
+          - { id: spade, text: "Agreed, since a rule can only mean the thing that started it.", feedback: "The words say more than one spade." }
+          - { id: forget, text: "Forget the spade, because it has nothing to tell anyone.", feedback: "The occasion can be reported. It just does not limit the words." }
+        unsure: "Compare the word in the notice with the thing in the story."
+        hint: "Ask what the sentence itself names."
+  b:
+    id: qr-g11.u2.cb
+    title: Check B
+    items:
+      - id: qr-g11.u2.cb.1
+        goal: qr-g11.u2.o2
+        kind: recall
+        rationale: "Recall of the two readings, from lesson 6."
+        type: choice
+        prompt: "Which pairing is correct for 4:58?"
+        options:
+          - { id: pair, text: "al-Tabari prefers those in authority; al-Qurtubi finds it general.", correct: true, feedback: "Yes." }
+          - { id: swap, text: "al-Tabari finds it general; al-Qurtubi prefers those in authority.", feedback: "These are swapped." }
+          - { id: same, text: "Both read it as for officials only.", feedback: "They differ." }
+        unsure: "Think of which writer widens it."
+        hint: "Recall who covers ordinary people."
+      - id: qr-g11.u2.cb.2
+        goal: qr-g11.u2.o3
+        kind: meaning
+        rationale: "Meaning of differing accounts, from lesson 7."
+        type: choice
+        prompt: "What does it mean that two accounts of an event differ?"
+        options:
+          - { id: diff, text: "They do not say the same thing, so each should be reported with its source.", correct: true, feedback: "Yes." }
+          - { id: false, text: "Both must be false.", feedback: "A difference does not show that both are false." }
+          - { id: later, text: "The later one is always correct.", feedback: "Date alone does not settle it." }
+        unsure: "What should a reader be told about them?"
+        hint: "Think about what a difference does and does not show."
+      - id: qr-g11.u2.cb.3
+        goal: qr-g11.u2.o1
+        kind: source
+        show: "q:4:58"
+        rationale: "Restating without adding, from lesson 5."
+        type: choice
+        prompt: "Which restatement adds something that is not in the words shown?"
+        options:
+          - { id: add, text: "If you judge between people, judge justly and never accept a gift.", correct: true, feedback: "Yes. Gifts are not mentioned." }
+          - { id: owners, text: "Give deposits back to their owners.", feedback: "These words are in the verse." }
+          - { id: judge, text: "If you judge between people, judge justly.", feedback: "These words are in the verse." }
+        unsure: "Check each part against the sentence."
+        hint: "Set each restatement beside the verse and ask whether each part has a match in its words."
+      - id: qr-g11.u2.cb.4
+        goal: qr-g11.u2.o4
+        kind: apply
+        rationale: "Defending a view with a limit, from lesson 8."
+        type: choice
+        prompt: "A student defends al-Tabari's narrower reading of 4:58. Which version is honest?"
+        options:
+          - { id: limit, text: "\"al-Tabari prefers it, pointing to the next verse on obeying those in authority; al-Qurtubi reads it more widely.\"", correct: true, feedback: "Yes. It gives support and names what stands against it." }
+          - { id: sure, text: "\"al-Tabari prefers it, so it is certain and nothing is left open.\"", feedback: "Another commentator reads it more widely." }
+          - { id: empty, text: "\"I like it best, so it is right.\"", feedback: "Liking a view is not a reason." }
+        unsure: "Which version names what stands against it?"
+        hint: "Ask whether the view admits any limit."
+      - id: qr-g11.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a different setting."
+        type: choice
+        prompt: "A fictional school rule, \"Share the printer fairly\", was made after two pupils argued. Someone says, \"It only ever concerns those two.\" What is wrong?"
+        options:
+          - { id: reach, text: "It takes the event as the limit, but the rule's words do not name the two pupils.", correct: true, feedback: "Yes. A connected event does not by itself set the reach." }
+          - { id: nothing, text: "Nothing, because rules only concern the people who caused them.", feedback: "A rule's words may reach further than its occasion." }
+          - { id: erase, text: "The argument should be forgotten, as events never matter.", feedback: "The event can be told. It just does not set the limit." }
+        unsure: "Does the rule name anyone?"
+        hint: "Compare the words of the rule with the story behind it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

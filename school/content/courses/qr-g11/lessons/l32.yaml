@@ -1,0 +1,165 @@
+id: qr-g11.u8.l32
+unit: qr-g11.u8
+number: 32
+slug: revise-your-defence
+title: Revise your defence
+question: How do you revise?
+outcome:
+  id: qr-g11.u8.o32
+  can: check a defence against a model and revise one sentence with a reason
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: revise, term: revise, plain: "to change your work for a reason after checking it" }
+  - { id: model, term: model, plain: "a sample answer to compare with, not to copy" }
+sources: ["q:5:8", "w:tafsir-al-razi", "w:tafsir-al-tabari", "w:tafsir-al-kashshaf"]
+
+steps:
+  - id: open
+    title: "Done already?"
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ren finishes a defence and says, "It sounds fine to me." His study partner asks, "Would it sound fine if a person you disagree with had written it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why is that a useful question?
+        options:
+          - id: same
+            text: It helps Ren check his work by one standard, without favouring himself.
+            correct: true
+            feedback: "Yes. We often go easier on our own reasons."
+          - id: copy
+            text: It tells Ren to copy the views of people he disagrees with.
+            feedback: "The question asks for a fair check, not for a change of view."
+          - id: skip
+            text: It shows that revising is pointless if Ren is sure.
+            feedback: "Feeling sure does not show that the reasons hold."
+        unsure: "Think about judging two answers, one friendly and one not."
+        hint: "Ask what changes when the writer is someone else."
+
+  - id: read
+    title: Justice and your own work
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          The verse tells believers to be steadfast witnesses for Allah in fairness, and not to let hatred of any people lead them to act unjustly. They are to deal justly, which is nearer to their duty, and to observe their duty to Allah, who knows what they do.
+        applies: |
+          The verse speaks of justice despite hatred. Using it to check an essay is the course's idea, not something the verse states.
+      - type: text
+        text: |
+          *al-Tabari* reads the verse as fairness to friend and enemy. *al-Razi* prefers the general reading over linking it to one event.
+
+          A *model* shows what good parts look like. Compare yours part by part: verse, reading, support, second view, limit. Then change one sentence and write why.
+
+          "Be just" does not by itself say how to find your own bias, so make a check of your own and call it yours.
+      - type: gloss
+        term: revise
+      - type: gloss
+        term: model
+      - type: text
+        text: |
+          Try one more check. Swap the names in your own examples, so that the friend becomes the stranger. If your judgement changes when only the name changes, look again at your reason.
+      - type: more
+        title: "Where al-Tabari says this"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari's commentary on 5:8."
+      - type: more
+        title: "Where al-Zamakhshari says this"
+        source: "w:tafsir-al-kashshaf"
+        text: "al-Zamakhshari, al-Kashshaf, on 5:8."
+      - type: more
+        title: "Where al-Razi says this"
+        source: "w:tafsir-al-razi"
+        text: "al-Razi, al-Tafsir al-Kabir, on 5:8."
+
+  - id: try
+    title: Check against a model
+    minutes: 5
+    blocks:
+      - type: example
+        title: A model to compare
+        setup: "Reading: al-Razi prefers that 5:8 is read generally."
+        moves:
+          - { label: Verse, text: "Hatred of a people must not lead to unfairness." }
+          - { label: My support, text: "My own reason, not al-Razi's: the words name any people and do not point to one event." }
+          - { label: Second view, text: "al-Zamakhshari, of the Mutazili school, explains the hatred here as hatred of those who worship others beside Allah, and argues that justice is then owed all the more to believers: his focus is one group, not a limit on who is owed justice." }
+          - { label: Limit, text: "It does not say how to check your own bias." }
+      - type: choice
+        id: gap
+        evidence: guided
+        prompt: "A draft says: \"al-Razi says it is general. I agree. The end.\" What is the most useful revision?"
+        options:
+          - id: parts
+            text: Add a reason from the words, a second view and a limit.
+            correct: true
+            feedback: "Yes. Those parts are missing when you compare with the model."
+          - id: longer
+            text: Add that al-Razi is a well-known commentator, so his view needs no other support.
+            feedback: "A scholar's standing is not a reason from the words, and it answers no objection."
+          - id: name
+            text: Remove al-Razi's name, so it sounds like your own idea.
+            feedback: "That hides whose reading it is."
+        unsure: "Compare the draft with the parts of the model."
+        hint: "Count which parts of a full defence are present."
+
+      - type: teachback
+        id: weigh
+        prompt: "al-Razi reads 5:8 generally; al-Zamakhshari explains its hatred as hatred of idolaters. In two or three sentences, weigh the two against the words of the verse."
+        model: |
+          The words say any people and name no group, which fits al-Razi's wide reading. al-Zamakhshari reads a particular hatred, yet still argues that believers are owed justice all the more. The words alone do not show why he chose that group.
+        criteria:
+          - "It states both views with their owners."
+          - "It tests them against words of the verse."
+          - "It writes a limit of its own."
+
+  - id: repair
+    title: Revise with a reason
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A good revision says what changed and why. "I changed 'all commentators agree' to 'al-Tabari reads it this way', because I only read his account." Do not revise to please a friend. Revise when a check shows a gap.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up pupil finds that a sentence claims 5:8 lists steps for checking bias. What revision is best?
+        options:
+          - id: own
+            text: Say the steps are the pupil's own, and that the verse asks for justice.
+            correct: true
+            feedback: "Yes. The verse keeps its words and the steps keep their owner."
+          - id: keep
+            text: Keep the sentence, because checking bias is a good idea.
+            feedback: "A good idea is still not the verse's words."
+          - id: cut
+            text: Delete the verse from the essay altogether.
+            feedback: "The verse can still support the aim of justice."
+        unsure: "Which words does the verse actually contain?"
+        hint: "Keep the source and the pupil's own idea apart."
+        retry:
+          prompt: "Another one. A pupil writes a limitation: \"None, I checked twice.\" What is fair?"
+          options:
+            - { id: find, text: "Ask what the evidence still does not settle and write it down.", correct: true, feedback: "Yes. Checking twice does not close every question." }
+            - { id: ok, text: "Keep it, since checking twice removes all limits.", feedback: "Reading again does not add evidence." }
+            - { id: drop, text: "Drop the whole essay, because it has a gap.", feedback: "Every reading leaves something open. Name it instead." }
+
+recall:
+  - { id: qr-g11.u8.l32.r1, q: "What should a revision include?", a: "What changed and why." }
+  - { id: qr-g11.u8.l32.r2, q: "What does 5:8 say hatred must not lead to?", a: "Dealing unjustly." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your defence in five labelled lines: Verse, Reading, Support, Second view, Limit. Compare with the model, change one line and write one sentence saying why.

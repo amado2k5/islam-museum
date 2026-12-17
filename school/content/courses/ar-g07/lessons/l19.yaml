@@ -1,0 +1,150 @@
+id: ar-g07.u5.l19
+unit: ar-g07.u5
+number: 19
+slug: between-the-museum-and-the-market
+title: Between the museum and the market
+question: How do I say between two places?
+outcome:
+  id: ar-g07.u5.o3
+  can: say that something is between two places, naming both
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: pair, term: pair, plain: "the two places that a thing sits between" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A stall needs a spot
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On a made-up street, the museum is at the left end and the market is at the right end. A tree stands in the middle, on the same side of the street. A visitor asks where the tree is.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which answer do you guess tells the visitor the most about the tree's place?
+        options:
+          - { id: both, text: "It is between the museum and the market.", correct: true, feedback: "Yes. Naming both ends narrows the spot to the stretch in the middle." }
+          - { id: one, text: "It is beside the museum, on this street.", feedback: "The tree is in the middle, not right next to the museum." }
+          - { id: far, text: "It is in front of the market, near the end.", feedback: "Front means the door side of a building. The story gives no door here, and the tree is in the middle." }
+        unsure: "Imagine hearing each answer while standing at the museum."
+        hint: "Ask which answer points to the middle."
+
+  - id: read
+    title: One word, two names
+    minutes: 4
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [bayna, wa, bayna-mathaf-suq]
+      - type: gloss
+        term: pair
+      - type: text
+        text: |
+          {w:bayna} means between. In this course we name two places and join them with {w:wa}, which means and. Arabic can also use it with a plural noun or a word like "them", which this course does not practise.
+
+          Look at {w:bayna-mathaf-suq}. The museum comes after bayna, then and, then the market. Both names end in **-i**. In the Latin letters, *wa* runs into the word for market: was-suqi.
+
+          Think of a line with two ends and something in the middle. The two ends are the two places you name. The thing in the middle is the one you are talking about.
+
+          If you name only one end, the listener does not know which stretch you mean. If you name both, they can look from one place to the other and find the spot.
+
+          The Latin letters help you hear the parts. First say bayna, then the museum, al-mathafi, then was-suqi, and the market. Say the whole phrase slowly and point at each place as you name it.
+      - type: sequence
+        title: A teaching sketch of the street
+        note: "A made-up street, from left to right."
+        items:
+          - { label: Left end, text: "Museum" }
+          - { label: Middle, text: "Tree" }
+          - { label: Right end, text: "Market" }
+      - type: example
+        title: A worked example
+        setup: "A guide is asked where the tree on this street is."
+        moves:
+          - { label: Find the two ends, text: "The museum and the market." }
+          - { label: Use the place word, text: "{w:bayna} comes first." }
+          - { label: Say the phrase, text: "{w:bayna-mathaf-suq}. It means between the museum and the market." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar of written Arabic explains that a noun after a place word takes the -i ending."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put the phrase together
+    minutes: 3
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the pieces in order to say: between the museum and the market."
+        items:
+          - { id: b, text: "bayna (between)" }
+          - { id: m, text: "al-mathafi (the museum)" }
+          - { id: w, text: "wa (and)" }
+          - { id: s, text: "as-suqi (the market)" }
+        orders:
+          - [b, m, w, s]
+        why: "bayna comes first, then the first place, then wa, then the second place, as in the sentence in the table."
+        hint: "The place word opens the phrase."
+
+  - id: repair
+    title: One name is not enough
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Between the museum" leaves the listener asking: and what? In this course, between names two places. If only one place is known, another word such as beside may fit.
+
+          Also check the middle. If the thing is at one end, it is not between the two places, even when both are named.
+      - type: choice
+        id: one-name
+        evidence: guided
+        prompt: "A note says only: the tree is next to the library, on one side of it. No second place is named. Which word suits it?"
+        options:
+          - { id: beside, text: "{w:bijanibi}, which needs just one place.", correct: true, feedback: "Yes. One neighbour calls for beside." }
+          - { id: between, text: "{w:bayna}, which works with one place too.", feedback: "Here between names two places, and the note names one." }
+          - { id: behind, text: "{w:khalfa}, since the library is the only name.", feedback: "Behind is about the side opposite the door. The note says to one side." }
+        unsure: "How many places does the note name?"
+        hint: "Count the places before you choose."
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up square, a fountain stands in the middle of a straight path. The school is at one end of the path and the mosque is at the other.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which English sentence uses between correctly for this square?
+        options:
+          - { id: ok, text: "The fountain is between the school and the mosque.", correct: true, feedback: "Yes. Both ends of the path are named." }
+          - { id: swap, text: "The school is between the fountain and the mosque.", feedback: "The school is at an end. The fountain is in the middle." }
+          - { id: one, text: "The mosque is between the fountain and the school.", feedback: "The mosque is at the other end of the path, not in the middle." }
+        reason:
+          prompt: What did you check?
+          options:
+            - { id: mid, text: "Which thing has one named place on each side.", correct: true, feedback: "Yes. That thing is the one between." }
+            - { id: first, text: "Which place is mentioned first in the story.", feedback: "The order of the sentences does not tell you who is in the middle." }
+            - { id: big, text: "Which building is the largest one in the square.", feedback: "Size does not decide what is between." }
+        unsure: "Picture the path and walk from one end to the other."
+        hint: "Find the thing with a place on both sides."
+        retry:
+          prompt: "Another one. A bench stands in the middle of a straight row, with a shop at one end and a garden at the other. Which sentence is right?"
+          options:
+            - { id: ok, text: "The bench is between the shop and the garden.", correct: true, feedback: "Yes. It has one named place on each side." }
+            - { id: shop, text: "The shop is between the bench and the garden.", feedback: "The shop is at an end of the row." }
+            - { id: garden, text: "The garden is between the shop and the bench.", feedback: "The garden is at the other end." }
+
+recall:
+  - { id: ar-g07.u5.l19.r1, q: "In this course, how does bayna name two places?", a: "It names both, joined by wa, which means and." }
+  - { id: ar-g07.u5.l19.r2, q: "What is the Arabic for between the museum and the market?", a: "{w:bayna-mathaf-suq}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with a box at each end. Label one "museum" and one "market". Draw a dot in the middle. Say {w:bayna-mathaf-suq} while you point from the dot to each box. Check that you named both boxes.

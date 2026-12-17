@@ -1,0 +1,140 @@
+id: ar-g07.u2.l7
+unit: ar-g07.u2
+number: 7
+slug: the-girls-writing-circle
+title: The writing circle
+question: How does a verb show a group of women or girls?
+outcome:
+  id: ar-g07.u2.o3
+  can: choose the present verb form that tells about a group of females
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: females, term: group of females, plain: "a group made only of women or girls" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A writing circle meets in a made-up library. All its members today are girls. Omar, who helps at the desk, tells a visitor what they are doing.
+      - type: words
+        title: The form for a group with males
+        entries: [they-write, they-go]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Omar tells the visitor about the girls. Guess: will he use the same verb as for a group of boys?"
+        options:
+          - { id: diff, text: "No. A group made only of females has its own ending.", correct: true, feedback: "Yes. The next part shows it." }
+          - { id: same, text: "Yes. A verb about a group always ends in the same way.", feedback: "Not in Arabic. The verb also shows whether the group is only female." }
+          - { id: sing, text: "No. He uses the form for one woman, since they are all female.", feedback: "The form for one female is for one person. Several girls need a group form." }
+        unsure: "Think about what a verb can show besides how many."
+        hint: "Ask whether the verb can show more than the number."
+
+  - id: read
+    title: The -na ending
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: females
+      - type: text
+        text: |
+          When a present verb tells about a group of females, it begins with **ya-** and ends with **-na**.
+
+          Compare the two endings. The group with males ends in **-ūna**, and the group of females ends in **-na**. The difference is one vowel sound, the *u*. Read to the last letters each time.
+
+          {w:hunna} means *they*, for females only. {w:hum} is used for a group with males, including a mixed group.
+
+          This course teaches the female group form only for the present tense, and only for talking about them.
+      - type: text
+        text: |
+          Before you choose, ask who is in the group. If even one man or boy is there, use the form ending in -ūna. If every member is a woman or girl, and you are telling someone else about them, use -na.
+
+          Do not guess from the way the group looks in a picture or from its size. Use what the story tells you about who is in it.
+      - type: words
+        title: Verbs for a group of females
+        entries: [theyf-write, theyf-go, theyf-sit, theyf-enter]
+      - type: text
+        text: |
+          The middle of each verb stays the same. Only the start and the end carry the news: ya- tells that you speak about them, and -na tells who they are. Say {w:theyf-go} and {w:they-go} slowly and listen for the u.
+      - type: example
+        title: A worked example
+        setup: "Omar wants to say that the girls are sitting."
+        moves:
+          - { label: Who is in the group, text: "Girls only, so it is a group of females." }
+          - { label: Build the verb, text: "Begin with ya-, keep the middle, end with -na." }
+          - { label: Say it, text: "{w:theyf-sit}" }
+      - type: more
+        title: Where this comes from
+        text: "The forms follow Thatcher's tables, worked out from the pattern for one verb. It is restated here, not quoted."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which group?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which-group
+        evidence: guided
+        prompt: "Each verb tells about a group. Is it only females, or a group with males?"
+        categories:
+          - { id: f, label: Females only }
+          - { id: m, label: A group with males }
+        items:
+          - { id: a, text: "{w:theyf-go}", category: f, feedback: "It ends in -na, with no u before it." }
+          - { id: b, text: "{w:they-enter}", category: m, feedback: "It ends in -ūna." }
+          - { id: c, text: "{w:theyf-write}", category: f, feedback: "The ending is -na." }
+          - { id: d, text: "{w:they-sit}", category: m, feedback: "The ending is -ūna." }
+        hint: "Look for the u before the n."
+
+  - id: repair
+    title: Mend a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Omar first says {w:they-go} about the girls. That ending tells the visitor there are males in the group. He changes it to {w:theyf-go}.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At the museum, a guide tells a colleague about a group of women who are now entering the hall.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb does the guide use?"
+        options:
+          - { id: ok, text: "{w:theyf-enter}", correct: true, feedback: "Yes. Women only, told about, now: ya- and -na." }
+          - { id: males, text: "{w:they-enter}", feedback: "This says the group has males in it." }
+          - { id: past, text: "{w:dakhalat}", feedback: "This tells of one female in the past. The women are many, and it is happening now." }
+        reason:
+          prompt: Why is that right?
+          options:
+            - { id: ok, text: "The group is all women, and the guide talks about them.", correct: true, feedback: "Yes. Both facts decide the form." }
+            - { id: hall, text: "The hall is named in the sentence after the verb.", feedback: "The place does not change this verb. The people do." }
+            - { id: listener, text: "The colleague who listens is one person.", feedback: "The listener is not the group being described." }
+        unsure: "Who is in the group, and is the guide speaking to them or about them?"
+        hint: "Check who makes up the group."
+        retry:
+          prompt: "Another one. A man tells his friend about some girls who are writing now."
+          options:
+            - { id: ok, text: "{w:theyf-write}", correct: true, feedback: "Yes. ya- and -na." }
+            - { id: mixed, text: "{w:they-write}", feedback: "This ends in -ūna, for a group with males." }
+            - { id: one, text: "{w:she-writes}", feedback: "This is about one female, not a group." }
+
+recall:
+  - { id: ar-g07.u2.l7.r1, q: "What beginning and ending does a present verb take for a group of females?", a: "It begins with ya- and ends with -na." }
+  - { id: ar-g07.u2.l7.r2, q: "Which verb ending shows that a group has males, -ūna or -na?", a: "-ūna." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write {w:they-write} and {w:theyf-write} one above the other. Circle the ending of each. Beside each, write who is in the group. Then do the same with {w:they-go} and {w:theyf-go}.

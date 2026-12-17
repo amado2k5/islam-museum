@@ -1,0 +1,129 @@
+id: qr-g12.u7.l25
+unit: qr-g12.u7
+number: 25
+slug: the-first-portfolio-page
+title: The first portfolio page
+question: What goes in a portfolio?
+outcome:
+  id: qr-g12.u7.o1
+  can: plan a portfolio entry that records only what really happened
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: portfolio, term: portfolio, plain: "a collection of your own dated notes that shows what you worked on over time" }
+  - { id: entry, term: entry, plain: "one dated note in the portfolio, about one practice session" }
+sources: ["q:96:1-5"]
+
+steps:
+  - id: open
+    title: A page of praise
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris, 17, wants to keep a record of his recitation practice. His first page says: "Surah 96. I did really well. I know it now." A week later he reads the page again and cannot tell what he did, when he did it, or how he knows.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main thing missing from Idris's page?
+        options:
+          - { id: facts, text: "Dated facts of what he did and who heard it.", correct: true, feedback: "Yes. A later reader, including Idris himself, needs to know what happened." }
+          - { id: praise, text: "A note of which verses felt easy and which felt hard.", feedback: "Useful to add, but without the date and what he did, the page still cannot be followed." }
+          - { id: long, text: "A copy of every verse, written out in full on the page.", feedback: "The passage can be named by surah and verse. Copying it does not show what he did with it." }
+        unsure: "Imagine you find this page a year from now. What would you want to ask?"
+        hint: "Ask what someone would need in order to trust the page."
+
+  - id: read
+    title: A passage to plan around
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: What the verses say
+        teach: |
+          In Pickthall's meaning, these verses begin with "Read" in the name of the Lord who creates. They say the Lord created the human being from a clot, is the Most Bounteous, teaches by the pen, and teaches the human being what that being did not know.
+        applies: |
+          The verses do not mention portfolios. This lesson uses them as a sample passage for planning, and keeping a written record is the lesson's own step.
+      - type: gloss
+        term: portfolio
+      - type: gloss
+        term: entry
+      - type: text
+        text: |
+          A useful entry has five parts. The **passage**, by surah and verse. The **date**. What you **practised**, in plain words. What you **noticed**, including what is still hard. **Who listened**, or "nobody yet".
+
+          The portfolio belongs to you. The school holds no recording and collects none. It cannot check anyone's recitation.
+      - type: figure
+        asset: qr-g12-u7-entry-card
+      - type: example
+        title: A worked example
+        setup: "A made-up learner, Salma, writes an entry after one evening."
+        moves:
+          - { label: Passage and date, text: "96:1-5, 4 March." }
+          - { label: Practised, text: "Read it through three times with the printed page open." }
+          - { label: Noticed, text: "I stopped twice at the same place in verse 4." }
+          - { label: Who listened, text: "Nobody yet." }
+
+  - id: try
+    title: Fact or verdict
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-lines
+        evidence: guided
+        prompt: "Sort these lines from a made-up portfolio."
+        categories:
+          - { id: record, label: Records what happened }
+          - { id: verdict, label: Claims more than it shows }
+        items:
+          - { id: times, text: "I practised 96:1-3 on two evenings this week.", category: record, feedback: "It says what was done and how often." }
+          - { id: stop, text: "I paused and checked the page during verse 2.", category: record, feedback: "This is something you can notice for yourself." }
+          - { id: perfect, text: "My recitation of 96:1-5 is now fully correct.", category: verdict, feedback: "No qualified listener is mentioned, so the page cannot show this." }
+          - { id: better, text: "Anyone who hears me will say I have mastered it.", category: verdict, feedback: "This guesses what other people would think." }
+        hint: "Ask: did the writer see or do this, or is it a judgement nobody has checked?"
+
+  - id: repair
+    title: Honest gaps
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A tempting idea is that a full portfolio proves that the recitation is correct. It does not. Twenty entries show that practice took place. Only a qualified listener can check the recitation itself. Keep each entry short enough that you will really write it, and write it the same day, while you still remember what happened. A gap, such as "I missed this week", is also honest information and helps you plan again.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Laila was ill and did not practise on Tuesday. Her plan had a session that day. What should the entry say?"
+        options:
+          - { id: missed, text: "Tuesday: no session. Thursday next.", correct: true, feedback: "Yes. It is true, short and useful for planning. Private reasons need not be written." }
+          - { id: fill, text: "Tuesday: practised as planned, and more on Thursday.", feedback: "That records something that did not happen, even if she means to make it up." }
+          - { id: blank, text: "Nothing at all, so that the pages show only the good days.", feedback: "Then the record looks fuller than the week was, and the plan cannot be adjusted." }
+        reason:
+          prompt: Why is that the better entry?
+          options:
+            - { id: true, text: "A record is useful only if it matches what happened.", correct: true, feedback: "Yes. You can plan from a true page." }
+            - { id: detail, text: "A record must give the full reason for each missed day.", feedback: "No reason is needed. A private matter can stay private." }
+            - { id: show, text: "A record is mainly to show others how hard you work.", feedback: "The portfolio is first your own tool, and it should not be shaped to impress." }
+        unsure: "Which line would still help Laila in a month?"
+        hint: "Compare each line with what really took place."
+        retry:
+          prompt: "Another one. Harun practised, but he is not sure whether it was Monday or Wednesday. What should he write?"
+          options:
+            - { id: unsure, text: "Record it as Monday or Wednesday, not sure.", correct: true, feedback: "Yes. Saying what you are unsure of keeps the record honest." }
+            - { id: pick, text: "Choose Monday, because an exact date looks more careful.", feedback: "An exact date that is a guess claims more than he knows." }
+            - { id: drop, text: "Leave the session out, since an entry needs an exact date.", feedback: "The practice happened. He can record it and mark the doubt." }
+
+recall:
+  - { id: qr-g12.u7.l25.r1, q: "What five parts make a useful portfolio entry?", a: "The passage, the date, what was practised, what was noticed, and who listened." }
+  - { id: qr-g12.u7.l25.r2, q: "What can a full portfolio show, and what can it not show?", a: "It can show that practice took place. It cannot show that the recitation is correct; a qualified listener checks that." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule a page into five columns: passage, date, practised, noticed, listened. Fill one row for a made-up learner who practised 96:1-5. Then underline any word on the page that judges rather than records, and rewrite that line.

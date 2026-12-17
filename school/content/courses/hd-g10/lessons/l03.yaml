@@ -1,0 +1,178 @@
+id: hd-g10.u1.l3
+unit: hd-g10.u1
+number: 3
+slug: passing-on-all-you-hear
+title: Passing on all you hear
+question: Why is passing on everything you hear a problem?
+outcome:
+  id: hd-g10.u1.o3
+  can: explain the warning about passing on all one hears and apply it to a new message
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: warning
+  term: warning
+  plain: words that tell someone of a danger so that they can avoid it
+- id: check
+  term: to check
+  plain: to find out whether something is so before relying on it
+sources:
+- q:17:36
+- w:muslim-introduction
+steps:
+- id: open
+  title: Forty messages
+  minutes: 3
+  blocks:
+  - type: story
+    text: In a fictional study group, Bilal forwards every message he receives. He writes none of them himself. When one turns out to be wrong, he says, "I did not invent it."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Is Bilal's reply enough?
+    options:
+    - id: a
+      text: No. He chose to pass it on without knowing whether it was so.
+      correct: true
+      feedback: Yes. Not inventing a message and being careful with it are different things.
+    - id: b
+      text: Yes. Only the person who first invented it has any part in the problem.
+      feedback: The inventor did something, but the message reached more people through Bilal. Ask what he chose to do.
+    - id: c
+      text: Yes, as long as he forwards every message and does not pick some.
+      feedback: Forwarding all of them means none is looked at. That makes the problem bigger.
+    unsure: Think of someone who only ever hears the message from Bilal.
+    hint: Ask what Bilal did himself, apart from who wrote the words.
+- id: read
+  title: A warning and a verse
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: warning
+  - type: gloss
+    term: check
+  - type: text
+    text: |-
+      Muslim's introduction to his collection includes a report, narrated by Abu Hurayrah, saying that passing on everything one hears is lie enough for a person.
+
+      The point is about quantity without care. Among all that a person hears, some will be wrong. Someone who hands all of it on will hand on the wrong things too, even without meaning to.
+  - type: source
+    ref: q:17:36
+    teach_heading: What the verse says
+    teach: This verse tells the person it addresses not to follow what they have no knowledge of. It adds that the hearing, the sight and the heart will each be asked about.
+    applies: 'The verse is wider than messages. Here we take one use of it: before relying on something you heard and handing it on, ask what you actually know.'
+  - type: text
+    text: |-
+      Care does not mean never speaking. It means knowing which kind of thing you hold: something you saw, something you checked, or something you only heard. You can say the third too, if you say plainly that you have not checked it, and if passing it on would help someone and harm nobody.
+
+      The warning also reaches people who mean well. A kind message that turns out to be wrong can still cause trouble. Good intentions do not check anything.
+  - type: example
+    title: A worked example
+    setup: 'You hear: "The museum trip has moved to Tuesday."'
+    moves:
+    - label: What do I know
+      text: Only that someone said it.
+    - label: How can I check
+      text: Ask the organiser, or read the notice.
+    - label: Until then
+      text: Do not hand it on as fact.
+  - type: more
+    title: The report in the introduction
+    text: The school describes this report in its own words and gives no grading of it. It was read in a digital copy of an Arabic edition of Muslim's introduction.
+    source: w:muslim-introduction
+- id: try
+  title: Choose for Bilal
+  minutes: 6
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Bilal hears that a local reading room will close. He does not know who first said it. What follows the warning best?
+    options:
+    - id: a
+      text: Find out from someone who would know, and hold the message until then.
+      correct: true
+      feedback: Yes. He checks first, and nothing unchecked travels through him.
+    - id: b
+      text: 'Send it on to everyone with the words: I am only passing this along to you.'
+      feedback: Those words do not say the news is unchecked, and sending it to everyone may spread worry for nothing.
+    - id: c
+      text: Send it only to a few close friends, so that not many people will see it.
+      feedback: Fewer people hear it, but it is still handed on unchecked, and they may pass it further.
+    unsure: Which choice leaves Bilal knowing more than before?
+    hint: Ask which choice deals with what he does not yet know.
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: Which of these could Bilal pass on after what he has done?
+    categories:
+    - id: 'yes'
+      label: He has checked it
+    - id: 'no'
+      label: He has not checked it
+    items:
+    - id: i1
+      text: A time he read on the organiser's own notice.
+      category: 'yes'
+      feedback: He went to a place that can show it.
+    - id: i2
+      text: A story that several friends repeated to him.
+      category: 'no'
+      feedback: Repeating does not check. They may all have it from one person.
+    - id: i3
+      text: A rumour that sounds likely.
+      category: 'no'
+      feedback: Sounding likely is not finding out.
+    - id: i4
+      text: A change that the person in charge confirmed to him.
+      category: 'yes'
+      feedback: He asked someone in a position to know.
+    hint: Ask whether he did anything to find out, or only received it.
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: safety
+    title: If someone may be hurt
+    text: Holding back from publishing is not keeping quiet about danger. Tell a responsible adult or the right authority at once, and say that you have not checked it.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A fictional hiker hears from a stranger that a path is shut. She is writing a guide for others. What should she write?
+    options:
+    - id: a
+      text: Nothing yet, or a note that the report is unchecked.
+      correct: true
+      feedback: Yes. Readers will not be led to think she knows what she does not.
+    - id: b
+      text: '"The path is shut", because it is safer to warn people.'
+      feedback: It sounds cautious, but it states as fact something she has not found out.
+    - id: c
+      text: '"The path is open", because strangers are often mistaken.'
+      feedback: That is also a claim without knowledge, only in the other direction.
+    unsure: What does she actually know after meeting the stranger?
+    hint: Keep what she heard apart from what she found out.
+    retry:
+      prompt: Another one. A pupil hears that a bus route has changed and wants to tell the family. What is best?
+      options:
+      - id: a
+        text: Look up the bus company's notice before saying it is so.
+        correct: true
+        feedback: Yes. Then what is passed on has been checked.
+      - id: b
+        text: Say it straight away, since family members can check it later.
+        feedback: That hands the job to others after the claim has already travelled.
+      - id: c
+        text: Say it, but only once.
+        feedback: The number of times does not matter if it was never checked.
+recall:
+- id: hd-g10.u1.l3.r1
+  q: What is the problem with passing on everything you hear?
+  a: Some of it will be wrong, and whoever hands on all of it hands on the wrong things too.
+- id: hd-g10.u1.l3.r2
+  q: What does 17:36 tell the person it addresses?
+  a: Not to follow what they have no knowledge of, because hearing, sight and heart will be asked about.
+paper:
+  title: Without a screen
+  text: 'Think of an invented message, such as a changed meeting place. On paper, write three lines: what you know, what you only heard, and how you would check. Self-check: is your "know" line free of anything you only heard?'

@@ -1,0 +1,222 @@
+id: qr-g11.u6.l23
+unit: qr-g11.u6
+number: 23
+slug: the-balance
+title: The measure set in place
+question: What is the balance in ar-Rahman?
+outcome:
+  id: qr-g11.u6.o3
+  can: compare literal and wider readings of the balance in Qur'an 55:7-9 and say who gives them
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+- id: literal
+  term: literal
+  plain: taken in the plain everyday sense, such as a real weighing scale
+- id: figurative
+  term: figurative
+  plain: taken as a picture of something else, such as fairness
+sources:
+- q:55:7-9
+- w:tafsir-al-tabari
+- w:tafsir-al-jalalayn
+- w:tafsir-al-qurtubi
+- w:tafsir-al-kashshaf
+steps:
+- id: open
+  title: A balance on a cover
+  minutes: 3
+  blocks:
+  - type: story
+    text: A made-up book cover shows a weighing scale under the title "The Balance". Omar says the verses mean shop
+      scales. Lulu says they mean fairness.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before reading the commentators, what is a sensible first view?
+    options:
+    - id: both
+      text: Both may be possible readings, so see what the words and commentators say.
+      correct: true
+      feedback: A careful start.
+    - id: omar
+      text: Only a shop scale can be meant, because the word is about weighing.
+      feedback: A word about weighing can be read more widely. Check.
+    - id: lulu
+      text: Only fairness can be meant, since a verse cannot speak of objects.
+      feedback: Verses often speak of real things. Do not rule out either.
+    unsure: What could make either student right?
+    hint: Ask what the words allow, then who reads them how.
+- id: read
+  title: Read and compare
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:55:7-9
+    teach_heading: The words
+    teach: The verses say that Allah raised the sky and set the measure, so that people do not go beyond the measure.
+      They are told to weigh with justice (Pickthall writes *observe the measure strictly*) and not to give short measure.
+    applies: Pickthall writes *measure*. This unit also calls it the *balance*, a word for a weighing scale and
+      for fair weighing.
+  - type: gloss
+    term: literal
+  - type: gloss
+    term: figurative
+  - type: text
+    text: '**al-Tabari** and **al-Jalalayn** explain the balance in verse 7 as justice. On verses 8 and 9 they speak of real
+      weighing too: no wrong and no short weight. These fit together.
+
+
+      For verse 7, **al-Qurtubi** also records other readings: the physical scale, the Qur''an, or the scale of the Last Day.
+
+
+      **al-Zamakhshari**, a scholar of the Mutazili school, takes it as every instrument of measure.
+
+
+      So a literal reading and a wider or figurative reading are both possible. This course gives no verdict.'
+  - type: more
+    title: Where the readings come from
+    text: al-Tabari (died 310 AH) and al-Jalalayn on 55:7 to 9. An AI helper read these in Arabic;
+      no scholar has checked them.
+    source: w:tafsir-al-tabari
+  - type: more
+    title: al-Jalalayn
+    text: A short commentary by al-Mahalli and al-Suyuti.
+    source: w:tafsir-al-jalalayn
+  - type: more
+    title: al-Qurtubi
+    text: Records other readings of the balance in his entry on 55:7-9.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: al-Zamakhshari
+    text: Takes the balance to be every instrument of measure.
+    source: w:tafsir-al-kashshaf
+  - type: example
+    title: A worked example
+    setup: 'A note says: "The balance is justice."'
+    moves:
+    - label: Whose reading
+      text: al-Tabari and al-Jalalayn explain it so.
+    - label: Other readings
+      text: al-Qurtubi records others, and al-Zamakhshari reads instruments of measure.
+    - label: Better note
+      text: '"al-Tabari explains the balance as justice."'
+- id: try
+  title: Who reads it so?
+  minutes: 4
+  blocks:
+  - type: text
+    text: A literal reading takes a word in its plain sense. A wider or figurative reading takes it to stand for
+      more, such as fairness in general. The same commentary can record more than one reading, so ask of each whether
+      the commentator gives it as his explanation or records it as a view.
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Sort each reading under who is reported to give or record it.
+    categories:
+    - id: just
+      label: al-Tabari and al-Jalalayn
+    - id: zam
+      label: al-Zamakhshari
+    - id: qur
+      label: al-Qurtubi records it
+    items:
+    - id: i1
+      text: The balance is justice.
+      category: just
+      feedback: al-Tabari and al-Jalalayn explain it so.
+    - id: i2
+      text: It is every instrument of measure.
+      category: zam
+      feedback: This is al-Zamakhshari's reading.
+    - id: i3
+      text: It can be the scale of the Last Day.
+      category: qur
+      feedback: al-Qurtubi records this reading.
+    - id: i4
+      text: It can be the Qur'an.
+      category: qur
+      feedback: al-Qurtubi records this reading.
+    hint: Check which commentator lists several readings.
+- id: repair
+  title: One picture, one meaning?
+  minutes: 3
+  blocks:
+  - type: text
+    text: When a passage allows more than one reading, a careful summary says which reading it is using. It does
+      not turn one reading into the only one, and it does not invent a new one and give it a commentator's name.
+  - type: choice
+    id: one
+    evidence: guided
+    prompt: 'Omar now says: "The verses order shop scales, and nothing else." What is the best reply?'
+    options:
+    - id: wider
+      text: The shop scale is one possible reading; others read justice or every measure.
+      correct: true
+      feedback: Yes. It keeps his reading and adds the others.
+    - id: 'no'
+      text: Shop scales cannot be part of the meaning at all.
+      feedback: A physical scale is among the readings recorded.
+    - id: same
+      text: All commentators agree that it means shop scales.
+      feedback: The lesson shows several readings, not one agreed.
+    unsure: Which words in his sentence shut out other readings?
+    hint: Look at what the three commentary reports allow.
+- id: transfer
+  title: A new claim
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A made-up poster about these verses says: "The balance means only a court''s fairness." What is the
+      careful correction?'
+    options:
+    - id: adj
+      text: '"Some explain it as justice; other readings include real instruments of measure."'
+      correct: true
+      feedback: Yes. It names a reading and leaves room.
+    - id: shop
+      text: '"The balance means only a shop''s scale."'
+      feedback: This replaces one narrow claim with another.
+    - id: any
+      text: '"The balance can mean anything we like."'
+      feedback: The readings are named ones, not any meaning at all.
+    unsure: Which reply keeps more than one reading in view without inventing one?
+    hint: Ask which readings have a name behind them.
+    reason:
+      prompt: Why?
+      options:
+      - id: keep
+        text: It states readings that are reported and does not claim one is the only one.
+        correct: true
+        feedback: Right.
+      - id: law
+        text: It avoids the word justice.
+        feedback: The word justice is not the problem.
+    retry:
+      prompt: 'Another poster says: "al-Zamakhshari says the balance is the scale of the Last Day." What is wrong?'
+      options:
+      - id: name
+        text: That reading is one al-Qurtubi records; al-Zamakhshari reads every instrument of measure.
+        correct: true
+        feedback: Yes.
+      - id: none
+        text: Nothing is wrong.
+        feedback: Check which name goes with which reading.
+      - id: 'false'
+        text: No commentator mentions the Last Day.
+        feedback: al-Qurtubi records it.
+recall:
+- id: qr-g11.u6.l23.r1
+  q: How do al-Tabari and al-Jalalayn explain the balance in 55:7?
+  a: As justice.
+- id: qr-g11.u6.l23.r2
+  q: Name one other reading.
+  a: 'Any one of: a physical scale, the Qur''an, the scale of the Last Day, or every instrument of measure.'
+paper:
+  title: Without a screen
+  text: Write the three words justice, scale and every measure. Beside each, write whose reading or record it is.
+    Circle any you would call literal.

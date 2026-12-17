@@ -1,0 +1,166 @@
+id: qr-g11.u1.l1
+unit: qr-g11.u1
+number: 1
+slug: four-voices
+title: Four voices around one verse
+question: What is the verse, and what is said about it?
+outcome:
+  id: qr-g11.u1.o1
+  can: separate a verse, a context report, a commentary and the reader's own idea
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: commentary, term: commentary, plain: "a scholar's written explanation of the Qur'an, verse by verse" }
+  - { id: context-report, term: context report, plain: "what a commentator relates about an occasion connected with a verse" }
+  - { id: reading, term: reading, plain: "one way of understanding what a text means" }
+sources: ["q:4:58", "w:tafsir-al-tabari", "w:tafsir-al-razi"]
+
+steps:
+  - id: open
+    title: Look at a crowded page
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Harbourfield, Salma opens a study sheet on fair judging. It has a verse, a short story about an event, a scholar's explanation and a note in pencil from an earlier reader. They all sit on one page in the same black print.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Salma do first?
+        options:
+          - { id: label, text: "Label who is speaking in each part.", correct: true, feedback: "Yes. Parts on one page can come from very different speakers. Naming them comes before weighing them." }
+          - { id: longest, text: "Start with the longest part, since it explains the most.", feedback: "A long explanation may help, but length does not show whether it is the verse or somebody's words about the verse." }
+          - { id: merge, text: "Treat the whole page as one message about judging.", feedback: "This mixes the verse with what others have said about it. Then nobody can tell which words come from where." }
+        unsure: "Think about what goes wrong if you quote the pencil note as if it were the verse."
+        hint: "Ask what you would need to know about each part before you quoted it."
+
+  - id: read
+    title: Read the verse and one commentator
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that Allah commands you to give deposits back to their owners and, if you judge between people, to judge justly. It calls this advice from Allah good, and says that Allah hears and sees.
+        applies: |
+          This is the verse itself. It names no key, no particular person and no office.
+      - type: gloss
+        term: commentary
+      - type: text
+        text: |
+          The commentator al-Tabari reports several views about this verse. He prefers that it speaks to those in authority, about public money, people's rights and fair judgement. That is his reading, under his name. Other commentators read it differently.
+      - type: more
+        title: Where this comes from
+        source: "w:tafsir-al-tabari"
+        text: |
+          This is restated from al-Tabari's commentary, volume 8, pages 492 to 493, as read by an AI helper. No scholar has checked the restatement.
+      - type: gloss
+        term: context-report
+      - type: text
+        text: |
+          Some commentators, al-Razi among them, also relate a context report about a disagreement over the key of the Ka'bah. The reports differ, as lesson 7 shows.
+      - type: more
+        title: About this course
+        source: "w:tafsir-al-razi"
+        text: |
+          An AI wrote these explanations and no scholar has checked them. No recording of the verses exists here, and nobody is asked to judge a recitation.
+      - type: gloss
+        term: reading
+      - type: example
+        title: A worked example
+        setup: "A pupil reads one line from the sheet: \"al-Tabari prefers that the verse speaks to those in authority.\""
+        moves:
+          - { label: Which voice, text: "A commentary, because it names a scholar and his preference." }
+          - { label: Not the verse, text: "The verse's English says \"if ye judge\". The narrower address is al-Tabari's reading." }
+          - { label: Fair wording, text: "\"al-Tabari reads it as addressed to those in authority.\"" }
+
+  - id: try
+    title: Sort the voices
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: qr-g11-u1-four-voices
+      - type: sort
+        id: voices
+        evidence: guided
+        prompt: Whose voice is each sentence?
+        categories:
+          - { id: verse, label: "The verse" }
+          - { id: report, label: "A context report" }
+          - { id: comm, label: "A commentary" }
+          - { id: me, label: "My own idea" }
+        items:
+          - { id: i1, text: "Give deposits back to their owners.", category: verse, feedback: "These words restate the verse's command." }
+          - { id: i2, text: "A disagreement over the key of the Ka'bah is related in connection with the verse.", category: report, feedback: "It tells of an event connected with the verse, as commentators relate it." }
+          - { id: i3, text: "al-Tabari prefers that the verse speaks to those in authority.", category: comm, feedback: "It names a commentator and his reading." }
+          - { id: i4, text: "I think the verse is useful when friends lend each other things.", category: me, feedback: "\"I think\" marks your own idea. It may be worth discussing, but it is not the verse." }
+          - { id: i5, text: "If you judge between people, judge justly.", category: verse, feedback: "This restates the verse, with its condition \"if you judge\"." }
+        hint: "Ask of each sentence: is it from the verse, about an event, under a scholar's name, or mine?"
+
+  - id: repair
+    title: Repair a card
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Each voice can do a different job. The verse gives the words to be understood. A context report may tell what was going on around them. A commentary offers a scholar's reading, with his name on it. Your own note can raise a question worth testing.
+
+          The trouble starts when the labels fall off. A reader who quotes al-Tabari's preference as if it were the verse has made his reading sound final, although others read it differently. Put the name back, and the reader can see that it is a reading and can check it.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: "A card reads: \"The Qur'an says only rulers must return deposits.\" Which repair is best?"
+        options:
+          - { id: split, text: "\"4:58 says give deposits back. al-Tabari reads it as addressed to those in authority.\"", correct: true, feedback: "Yes. Each voice now has its own label." }
+          - { id: drop, text: "\"4:58 says give deposits back. Commentators' views add nothing and can be dropped.\"", feedback: "Commentary can help a reader. The problem was only that it was passed off as the verse." }
+          - { id: swap, text: "\"al-Tabari says give deposits back, and the Qur'an prefers that rulers do it.\"", feedback: "The labels are now swapped. The command is in the verse and the preference is al-Tabari's." }
+        unsure: "Check which part of the card is in the verse you read."
+        hint: "Ask who is the source of each half of the card."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On a poster in the fictional town of Cedarwell someone has written: "Verse 4:58 was about a key, so it is only about keys."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which comment keeps the voices apart?
+        options:
+          - { id: apart, text: "The key belongs to context reports. The verse itself speaks of deposits and judging.", correct: true, feedback: "Yes. A report about an occasion is not the verse's wording, so it cannot be quoted as the whole of its meaning." }
+          - { id: agree, text: "The poster is right, since the report tells us everything the verse is about.", feedback: "The verse speaks of deposits and of judging. A report about one occasion does not replace those words." }
+          - { id: reject, text: "The report must be false, because the verse does not mention a key.", feedback: "A verse can be silent about an event that commentators relate. Silence does not show the report is false." }
+        reason:
+          prompt: What did the poster mix up?
+          options:
+            - { id: occasion, text: "It treated a related occasion as the verse's own words and limit.", correct: true, feedback: "Yes. The occasion and the wording are different voices." }
+            - { id: date, text: "It gave no date for the commentators.", feedback: "Dates are useful, but the slip is about which voice is speaking." }
+            - { id: lang, text: "It was written in English.", feedback: "The language is not the slip. Look at what was claimed about the verse." }
+        unsure: "Ask where the word \"key\" comes from on the poster."
+        hint: "Compare the poster's words with what the verse says and with what commentators relate."
+        retry:
+          prompt: "Another one. A blog says: \"al-Tabari said it, so the verse itself names officials.\" Which comment is best?"
+          options:
+            - { id: named, text: "That is al-Tabari's reading. The verse's wording does not name officials.", correct: true, feedback: "Yes. A scholar's name marks a reading, not a new word in the verse." }
+            - { id: yes, text: "That is right, because a respected commentator's words count as the verse.", feedback: "Respect for a scholar does not turn his explanation into the verse." }
+            - { id: none, text: "al-Tabari's view should be ignored, as only the reader's view counts.", feedback: "His reading is worth knowing. It simply needs his name on it." }
+
+recall:
+  - { id: qr-g11.u1.l1.r1, q: "What four voices can sit around a verse on a study page?", a: "The verse, a context report, a commentary and the reader's own idea." }
+  - { id: qr-g11.u1.l1.r2, q: "Why label al-Tabari's preference with his name?", a: "Because it is his reading of who the verse addresses, not the verse's own words." }
+
+explore:
+  - title: Your own label test
+    text: |
+      Take any short study note about a verse. Without sharing anything personal, mark each sentence V, R, C or M for verse, report, commentary and me. Note any sentence you cannot place.
+    answer: "A good answer has a mark for each sentence and names the ones that stay unclear instead of guessing."
+
+paper:
+  title: Without a screen
+  text: |
+    Write four headings: Verse, Context report, Commentary, Me. Sort these under them: "Give deposits back to their owners." "Commentators relate a disagreement over a key." "al-Tabari prefers that it speaks to those in authority." "I think this matters when friends lend things." Then rewrite this card fairly: "The Qur'an says only rulers return deposits."

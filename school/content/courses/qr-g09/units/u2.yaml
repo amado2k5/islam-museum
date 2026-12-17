@@ -1,0 +1,219 @@
+id: qr-g09.u2
+number: 2
+slug: unit-2
+title: The brothers and the well
+question: What do the words and deeds in these verses show, and what do they leave unsaid?
+intro: |
+  Surah Yusuf now turns to the brothers. You follow their talk, their request to their father, the evening with the shirt, and his answer. You keep asking what the verses report and what they leave unsaid.
+lessons: [qr-g09.u2.l5, qr-g09.u2.l6, qr-g09.u2.l7, qr-g09.u2.l8]
+likely_error: "I know what each brother felt."
+repair: "Say only what the verses report: who spoke, what was said and done, and mark what is not told."
+summary_points:
+  - "In verses 8 to 10 the brothers complain and propose, and one among them says not to kill Yusuf."
+  - "To their father they speak of play and good care, which does not match their talk among themselves."
+  - "Verse 18 reports his answer: comely patience, and Allah's help sought about what they describe."
+  - "\"Then, when\" and \"And they came\" move the story on, and gaps between them stay unfilled."
+key_visual: qr-g09-u2-scenes
+handout:
+  title: My scene chart
+  task: |
+    Draw four columns: speaker, words, what happens next, what is not said. Fill one row each for verses 8 to 10, 11 to 14, 15 and 16 to 18. Write restatements in your own words, with the verse number. Where the verses are silent, write "not told here".
+  needs: Paper and a pen.
+investigation:
+  id: qr-g09.u2.inv
+  title: The scene chart
+  minutes: 30
+  brief: "Build a scene chart for the brothers' story with four columns: speaker, words, what happens next, what is not said. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: plan
+      title: The talk and the request
+      minutes: 9
+      blocks:
+        - type: source
+          ref: "q:12:8-10"
+          teach: |
+            The brothers complain that Yusuf and his brother are dearer to their father. One proposal is to kill Yusuf or send him away. One among them says to put him in the pit instead.
+        - type: source
+          ref: "q:12:11-14"
+          teach: |
+            They ask their father to send Yusuf with them to play, and promise care. He speaks of sadness and of his fear of a wolf. They answer that if a wolf ate him although they are a strong band, they would have perished.
+        - type: sort
+          id: rows
+          evidence: guided
+          prompt: "Before you write, sort these notes. Which may go in the chart?"
+          categories:
+            - { id: keep, label: "The verses show it" }
+            - { id: cut, label: "Not told here" }
+          items:
+            - { id: a, text: "One among them spoke against killing Yusuf.", category: keep, feedback: "Verse 10 reports this." }
+            - { id: b, text: "Their father spoke of being afraid of a wolf.", category: keep, feedback: "Verse 13 reports his words." }
+            - { id: c, text: "The speaker in verse 10 was trembling.", category: cut, feedback: "No verse here describes him." }
+            - { id: d, text: "Every brother was angry all day.", category: cut, feedback: "The verses do not report each brother's feelings or the whole day." }
+          hint: "Ask which words of a verse you could point to."
+    - id: day
+      title: The day and the evening
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:12:15-18"
+          teach: |
+            They lead him off and agree about the pit, and Allah inspires him. They come weeping in the evening with their story and a shirt with false blood, and their father answers.
+        - type: safety
+          title: If someone is being hurt
+          text: "This story includes a brother being harmed by his own brothers. If anyone is hurting you or someone you know, or leaving someone out to hurt them, tell a trusted adult. You do not need proof. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
+    - id: chart
+      title: Fill the chart
+      minutes: 13
+      blocks:
+        - type: teachback
+          id: chart
+          prompt: "Write four rows: verses 8 to 10, 11 to 14, 15, and 16 to 18. Fill all four columns."
+          model: |
+            Row 8 to 10: the brothers; complaint, a proposal and a reply; next they go to their father; not told: names. Row 11 to 14: brothers and father; request and worry; next they lead Yusuf off; not told: words of permission. Row 15: Allah inspires Yusuf; next they come to their father; not told: the day. Row 16 to 18: brothers and father; story and answer; not told: feelings.
+          criteria:
+            - "Each row has a verse number."
+            - "My words are restatements and not presented as the Qur'an."
+            - "Each row names at least one thing that is not told."
+  product: "A scene chart of four rows, with speaker, words, what happens next and what is not said."
+  self_check:
+    - "I gave a verse number for every row."
+    - "I wrote only what the verses report about words and deeds."
+    - "I did not write what any brother felt unless a verse shows it."
+    - "I marked gaps as not told here."
+  paper: "Draw the chart by hand with four columns and four rows. The last column is the one to check most carefully."
+checks:
+  a:
+    id: qr-g09.u2.ca
+    title: Check A
+    items:
+      - id: qr-g09.u2.ca.1
+        goal: qr-g09.u2.o5
+        kind: recall
+        rationale: "Recall of the reply in verse 10, lesson 5."
+        type: choice
+        prompt: Among the brothers, what does one of them say about killing Yusuf?
+        options:
+          - { id: not, text: "Do not kill him; put him in the pit if you must act.", correct: true, feedback: "Yes. This is the reply in verse 10." }
+          - { id: wait, text: "Do not kill him; cast him out to another land instead.", feedback: "Another land is the second choice in verse 9, not the reply." }
+          - { id: agree, text: "Do not kill him; leave him at home with our father.", feedback: "The reply does not propose leaving him at home." }
+        unsure: "Think about the reply that follows the proposal."
+        hint: "Recall how the answer to the first plan begins."
+      - id: qr-g09.u2.ca.2
+        goal: qr-g09.u2.o7
+        kind: meaning
+        rationale: "Meaning of beguiled in the father's answer, lesson 7."
+        type: choice
+        prompt: "The father says their minds have \"beguiled\" them into something. What does this mean?"
+        options:
+          - { id: led, text: "Their own selves drew them into doing something.", correct: true, feedback: "Yes. He does not accept their story as it stands." }
+          - { id: clever, text: "Their minds have made them braver than they really are.", feedback: "Beguiled is about being tricked or led, not about courage." }
+          - { id: forget, text: "Their minds have made them forget the way home.", feedback: "Nothing about the road is meant here." }
+        unsure: "Which word means tricked or led?"
+        hint: "Think of what a trick does to a person."
+      - id: qr-g09.u2.ca.3
+        goal: qr-g09.u2.o6
+        kind: source
+        show: "q:12:11-12"
+        rationale: "Reading what the request says, lesson 6."
+        type: choice
+        prompt: According to these verses, why do the brothers say Yusuf should come with them?
+        options:
+          - { id: play, text: "So that he may enjoy himself and play.", correct: true, feedback: "Yes. Verse 12 gives this reason." }
+          - { id: work, text: "So that they may take good care of him.", feedback: "That is their promise. Verse 12 gives a different reason for sending him." }
+          - { id: learn, text: "So that he may see they are his friends.", feedback: "They call themselves good friends, but do not give this as the reason." }
+        unsure: "Look at what comes after \"to-morrow\"."
+        hint: "Find the words after the request to send him."
+      - id: qr-g09.u2.ca.4
+        goal: qr-g09.u2.o8
+        kind: apply
+        rationale: "Following a transition, lesson 8."
+        type: order
+        prompt: "An invented story: put the lines in order using the joining words."
+        items:
+          - { id: a, text: "Sami set off to find the lost key." }
+          - { id: b, text: "Then, when he reached the gate, he saw it lying there." }
+          - { id: c, text: "And he came back to his aunt that evening." }
+        orders: [[a, b, c]]
+        why: "\"Then, when\" picks up the journey, and \"came back\" moves to the evening with his aunt."
+        hint: "Ask which line must happen before a person can reach a gate."
+      - id: qr-g09.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error of claiming to know feelings."
+        type: choice
+        prompt: "An invented report: \"Nadia and Omar told the coach they would wait, and then left early.\" Which note keeps to it?"
+        options:
+          - { id: words, text: "They said they would wait, and then left early.", correct: true, feedback: "Yes. It states what was said and done, and nothing more." }
+          - { id: angry, text: "They were angry with the coach, so they left early.", feedback: "The report does not say how they felt or why they left." }
+          - { id: planned, text: "They had planned to leave before they spoke.", feedback: "The report does not tell us when they decided." }
+        unsure: "Which note adds nothing that you cannot point to?"
+        hint: "Look for words about feelings or plans that the report does not have."
+  b:
+    id: qr-g09.u2.cb
+    title: Check B
+    items:
+      - id: qr-g09.u2.cb.1
+        goal: qr-g09.u2.o6
+        kind: recall
+        rationale: "Recall of the father's worry, lesson 6."
+        type: choice
+        prompt: What danger does the father say he fears for Yusuf?
+        options:
+          - { id: wolf, text: "That a wolf may eat him while they are heedless.", correct: true, feedback: "Yes. This is verse 13." }
+          - { id: road, text: "That a wolf may overpower them, as they are too few.", feedback: "He speaks of their being heedless. Their number comes up in their reply." }
+          - { id: pit, text: "That his brothers may plot against him on the way.", feedback: "A plot is the warning to Yusuf in verse 5, not the fear named in verse 13." }
+        unsure: "Think of the story they tell that evening."
+        hint: "Recall what the father is worried about in his answer to the request."
+      - id: qr-g09.u2.cb.2
+        goal: qr-g09.u2.o8
+        kind: meaning
+        rationale: "Meaning of a transition, lesson 8."
+        type: choice
+        prompt: "In a story, what does a transition such as \"And they came\" do?"
+        options:
+          - { id: move, text: "It moves the story to a new moment or scene.", correct: true, feedback: "Yes. It is a signpost for the reader." }
+          - { id: feel, text: "It tells us what the people in the story were thinking and feeling at that time.", feedback: "A joining phrase marks a move. It does not report thoughts." }
+          - { id: stop, text: "It shows the story has finished.", feedback: "A new scene usually follows it." }
+        unsure: "Think about where the story goes after those words."
+        hint: "Ask what changes after the phrase."
+      - id: qr-g09.u2.cb.3
+        goal: qr-g09.u2.o5
+        kind: source
+        show: "q:12:8-9"
+        rationale: "Reading the aim of the proposal, lesson 5."
+        type: choice
+        prompt: According to these verses, what result do the brothers hope the plan will bring?
+        options:
+          - { id: favour, text: "Their father's favour would be all for them.", correct: true, feedback: "Yes. Verse 9 states this aim, along with being righteous afterwards." }
+          - { id: land, text: "Their father would admit that he was mistaken.", feedback: "Verse 8 calls him mistaken. It is not the result named for the plan." }
+          - { id: leader, text: "They would stay righteous by sparing Yusuf.", feedback: "Verse 9 speaks of being righteous afterwards, not of sparing him." }
+        unsure: "Look at the words after \"so that\"."
+        hint: "Find the purpose clause in verse 9."
+      - id: qr-g09.u2.cb.4
+        goal: qr-g09.u2.o7
+        kind: apply
+        rationale: "Keeping verse and commentary apart, lesson 7."
+        type: sort
+        prompt: "Sort each sentence about verse 18."
+        categories:
+          - { id: verse, label: "Restates the verse" }
+          - { id: comm, label: "Ibn Kathir's explanation" }
+        items:
+          - { id: a, text: "He speaks of comely patience.", category: verse, feedback: "Verse 18 says this." }
+          - { id: b, text: "He would hold firmly to patience until Allah relieved the distress.", category: comm, feedback: "This wording comes from the abridged Ibn Kathir." }
+          - { id: c, text: "Their minds have led them into something.", category: verse, feedback: "This restates his first words." }
+        hint: "Ask whether the words of verse 18 carry the whole sentence."
+      - id: qr-g09.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "An invented note says, \"Lina came to the office crying and said the plant had fallen.\" What can you write?"
+        options:
+          - { id: seen, text: "Lina came crying and reported that the plant had fallen.", correct: true, feedback: "Yes. It keeps what was seen and what she said." }
+          - { id: sorry, text: "Lina cried because she was very sorry about what had happened to the plant.", feedback: "The note does not say why she cried." }
+          - { id: fault, text: "Lina knocked the plant over and was upset.", feedback: "The note does not say who made it fall." }
+        unsure: "Which sentence adds no reason and no blame?"
+        hint: "Check whether each sentence gives a cause the note does not give."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

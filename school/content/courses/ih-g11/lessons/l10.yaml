@@ -1,0 +1,126 @@
+id: ih-g11.u3.l10
+unit: ih-g11.u3
+number: 10
+slug: who-was-naoroji
+title: A writer with a case
+question: Who was Naoroji and what was he arguing?
+outcome:
+  id: ih-g11.u3.o2
+  can: name Naoroji's position and purpose using only what is shown
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: argument, term: argument, plain: "a point of view supported by reasons" }
+  - { id: position, term: position, plain: "where a writer stands on a matter" }
+  - { id: purpose, term: purpose, plain: "what a writer wants the writing to do" }
+sources: ["w:naoroji-poverty-1901"]
+
+steps:
+  - id: open
+    title: Guess from a title
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a fictional reading room, Sami finds a book whose title is Poverty and Un-British Rule in India. He says, "The title already proves what happened." His friend Hana says a title can show a writer's aim.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a title like this most fairly suggest?
+        options:
+          - { id: case, text: "The writer means to argue that something was wrong with the rule.", correct: true, feedback: "Yes. A title can hint at a writer's aim. It does not prove the case." }
+          - { id: proof, text: "Every claim inside the book has already been shown to be true.", feedback: "A title cannot test claims. That needs evidence outside the title." }
+          - { id: neutral, text: "The writer will avoid giving any view of his own on the matter.", feedback: "Words such as Poverty and Un-British point to a view. Expect an argument." }
+        unsure: "Think about what the words Poverty and Un-British would lead a reader to expect."
+        hint: "Ask what a title can tell you, and what only the pages and other evidence can."
+
+  - id: read
+    title: Meet the writer and the words
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Dadabhai Naoroji (1825 to 1917) campaigned on India's costs. On 15 February 1896 (in 1313 AH, converted) he wrote a letter to Lord Welby for a commission examining Indian spending. In 1901 the letter was printed in his book Poverty and Un-British Rule in India.
+
+          He argues that Indians pay for spending on which they have no vote, and are held back from higher posts. On pages 362 and 363 he concludes that "every solemn pledge given for equality of British citizenship" is "flagrantly broken". "Solemn" means serious and formal. "Flagrantly" means openly and badly.
+      - type: gloss
+        term: argument
+      - type: gloss
+        term: position
+      - type: gloss
+        term: purpose
+      - type: text
+        text: |
+          This is his *argument*. His *position* is that of an Indian speaking for Indians' claim to equal treatment. His *purpose* is to persuade the commission to share the costs more fairly. The closing words alone do not tell you how many cases he had in mind.
+      - type: more
+        title: Where these words come from
+        text: |
+          Pages 361 to 363 of the book, part of the letter of 15 February 1896, were read for this course. The book is much longer, and this course does not summarise the rest of it.
+        source: "w:naoroji-poverty-1901"
+      - type: text
+        text: |
+          When you meet a judgement like this, ask three things. Who is speaking? When did he write? What would a reader need to see before agreeing or disagreeing? Asking these does not mean the writer is wrong. It means you know whose view you are holding, and how much of it you have checked yourself.
+      - type: example
+        title: A worked example
+        setup: "A sentence: \"Naoroji says the pledges were broken.\""
+        moves:
+          - { label: Who speaks, text: "Naoroji, writing to a commission in 1896." }
+          - { label: What he claims, text: "Pledges of equality of British citizenship were flagrantly broken." }
+          - { label: What it is, text: "A judgement that argues a case. It is not yet a tested finding." }
+      - type: text
+        text: |
+          Naming the writer keeps a judgement attached to the person who made it. A writer's argument can be careful and strong, and it is still his argument until evidence is weighed.
+
+  - id: try
+    title: Read the writer's side
+    minutes: 4
+    blocks:
+      - type: sort
+        id: shelves
+        evidence: guided
+        prompt: What is shown in this lesson, and what is not?
+        categories:
+          - { id: shown, label: "Shown here" }
+          - { id: not, label: "Not shown here" }
+        items:
+          - { id: i1, text: "Naoroji wrote that solemn pledges of equality were flagrantly broken.", category: shown, feedback: "These are his words as given." }
+          - { id: i2, text: "The letter was later printed in a book in 1901.", category: shown, feedback: "The date of printing is given. It is not the date of writing." }
+          - { id: i3, text: "Every pledge ever made in India was broken.", category: not, feedback: "His words are his claim about pledges of equality. They are not a tested count of all pledges." }
+          - { id: i4, text: "All people in India agreed with him.", category: not, feedback: "Nothing shown tells us what others thought." }
+          - { id: i5, text: "He wrote these words while writing about India's costs.", category: shown, feedback: "The lesson says this is where the passage sits." }
+        hint: "Point to the words in the lesson that support each sentence. If you cannot, it is not shown."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up report by a fictional teacher, Mrs Ward, is called "Broken Lamps: Why Our Library Fails". Inside, she writes that the town council "let every reading room fall dark".
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which note about the report is best?
+        options:
+          - { id: case, text: "Mrs Ward argues that the council failed the reading rooms. Her words are a claim to test.", correct: true, feedback: "Yes. It names the writer, her position and what remains to be checked." }
+          - { id: fact, text: "The council let every reading room fall dark, as the report proves.", feedback: "This turns her argument into a proven fact. Keep it attached to her." }
+          - { id: skip, text: "The report has a strong title, so nothing in it can be used at all.", feedback: "A writer with a view can still give useful claims. They need testing, not throwing away." }
+        unsure: "Ask who is speaking and what she wants the reader to believe."
+        hint: "A good note says whose claim it is and how far it has been checked."
+        retry:
+          prompt: "Another one. A made-up letter by a fictional shopkeeper says, \"The new road rules ruined us all.\" Which note is best?"
+          options:
+            - { id: claim, text: "The shopkeeper claims the rules did great harm. The word all is hers to support.", correct: true, feedback: "Yes. It keeps the claim hers and marks the wide word." }
+            - { id: true, text: "The rules ruined every shop, because a shopkeeper would know.", feedback: "One writer may know her own shop. That does not show what happened to all." }
+            - { id: none, text: "The letter shows that nothing happened to any shop.", feedback: "Doubting a wide claim does not show the opposite." }
+
+recall:
+  - { id: ih-g11.u3.l10.r1, q: "What did Naoroji say about pledges of equality?", a: "In a letter of 1896, printed in his 1901 book, he wrote that every solemn pledge given for equality of British citizenship was flagrantly broken. This is his argument." }
+  - { id: ih-g11.u3.l10.r2, q: "Why keep a writer's name with a judgement?", a: "It shows whose view it is, so that a reader can ask what evidence supports it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a source card for Naoroji with four lines: who, when, what he claims, and what these words do not show. Keep his quoted words short and copy them exactly from the lesson.

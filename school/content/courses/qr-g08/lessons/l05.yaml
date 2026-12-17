@@ -1,0 +1,144 @@
+id: qr-g08.u2.l5
+unit: qr-g08.u2
+number: 5
+slug: do-not-run-ahead
+title: "Do not run ahead"
+question: What does verse 1 ask believers not to do?
+outcome:
+  id: qr-g08.u2.o1
+  can: say what verse 1 asks believers not to do and keep that apart from what a commentary explains
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: forward, term: "forward", plain: "pushing ahead before it is your place to" }
+  - { id: commentary, term: "commentary", plain: "a work that explains the verses of the Qur'an" }
+sources: ["q:49:1", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before the answer comes
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A group is planning a class display. Before the teacher has finished giving the instructions, one pupil says, "I already know what she wants. Let us start cutting." The others pick up the scissors.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verse 49:1 begins a passage on manners. What do you expect it to ask believers not to do?"
+        options:
+          - { id: ahead, text: "Not to push ahead of Allah and His messenger.", correct: true, feedback: "The verse asks exactly this kind of thing. Read it below and notice its own words." }
+          - { id: ask, text: "Not to ask any questions about their faith.", feedback: "Asking to learn is different from running ahead. Look for what the verse names." }
+          - { id: plan, text: "Not to make any plans of their own for the day.", feedback: "The verse does not speak about daily plans. Read whose presence it names." }
+        unsure: "Think about what can go wrong when someone decides before listening."
+        hint: "Ask whom the pupil in the story should have waited for, then ask whom the verse might name."
+
+  - id: read
+    title: Read verse 1
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:1"
+        teach: |
+          This verse speaks to believers. It tells them not to be forward in the presence of Allah and His messenger, to keep their duty to Allah, and that Allah hears and knows.
+        applies: |
+          The verse is about believers before Allah and His messenger. The class display is our own made-up case. The verse gives no rule about scissors or teachers.
+      - type: gloss
+        term: forward
+      - type: text
+        text: |
+          The messenger here is Prophet Muhammad. The verse asks for one thing to be left and one thing to be kept: leave pushing ahead, and keep your duty to Allah.
+
+          A **commentary** can add explanation. Ibn Kathir explains that believers should not hurry to decide before the messenger, but should follow his lead, and should not say what goes against the Qur'an and his way. Ibn Kathir also explains that Allah hears what people say and knows what they mean.
+      - type: gloss
+        term: commentary
+      - type: verse
+        ref: "q:49:1"
+        marks:
+          - { words: [4, 5], label: "The request not to be forward." }
+          - { words: [10, 11], label: "Keep your duty to Allah." }
+          - { words: [14, 15], label: "Hearer, Knower." }
+      - type: more
+        title: Where the explanation comes from
+        text: "This lesson's notes on what Ibn Kathir explains come from an abridged English version of his commentary, restated by an AI. No scholar has checked the restatement."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          When you restate a verse, keep two piles. In the first put what you can point to in its words. In the second put what someone explains about it, and say who. A third kind of sentence is your own idea. It may be a good one, but it must not be passed off as the verse's.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Verse 49:1 says to follow the messenger's lead.\""
+        moves:
+          - { label: Check the verse, text: "Its English says not to be forward before Allah and His messenger, and to keep your duty to Allah." }
+          - { label: Name the helper, text: "The words about following his lead come from Ibn Kathir's explanation." }
+          - { label: Rewrite, text: "Ibn Kathir explains that believers should follow the messenger's lead." }
+
+  - id: try
+    title: Verse or commentary?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Where does each point come from, as this lesson shows it?"
+        categories:
+          - { id: verse, label: "The verse itself" }
+          - { id: ik, label: "Ibn Kathir's explanation" }
+        items:
+          - { id: a, text: "Keep your duty to Allah.", category: verse, feedback: "This is in the verse's own English." }
+          - { id: b, text: "Do not hurry to decide before him.", category: ik, feedback: "This explains what being forward can look like. The lesson names Ibn Kathir for it." }
+          - { id: c, text: "Allah is Hearer and Knower.", category: verse, feedback: "The verse ends with these two names." }
+          - { id: d, text: "Do not say what goes against the Qur'an and his way.", category: ik, feedback: "The lesson gives this as Ibn Kathir's explanation." }
+        hint: "Look back at the English under the verse and ask whether the point is printed there."
+
+  - id: repair
+    title: Fix a common slip
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"Verse 1 tells us never to decide anything for ourselves.\" What is the best reply?"
+        options:
+          - { id: whom, text: "\"It speaks of not pushing ahead of Allah and His messenger.\"", correct: true, feedback: "Yes. The verse names before whom believers should not be forward." }
+          - { id: yes, text: "\"Right, so ask someone else before you choose what to eat or wear.\"", feedback: "The verse does not say this. It names Allah and His messenger, not every small choice." }
+          - { id: old, text: "\"No, it was only about one meeting long ago and asks nothing now.\"", feedback: "The verse speaks to believers and gives a request. This lesson gives no ground for saying it asks nothing now." }
+        unsure: "Read the first sentence of the verse again and find the names in it."
+        hint: "Ask: forward in whose presence?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A boy is about to tell friends what Islam teaches on a question, but he has not checked what the Qur'an or Prophet Muhammad's way says. Using verse 1, what fits best?"
+        options:
+          - { id: find, text: "Hold back, and find out before he speaks.", correct: true, feedback: "Yes. This uses the verse's request, with Ibn Kathir's explanation: do not run ahead." }
+          - { id: say, text: "Say his own idea firmly and correct it if anyone objects.", feedback: "That decides first and checks later. Think about the order the verse asks for." }
+          - { id: vote, text: "Ask his friends to vote and treat the winning idea as the answer.", feedback: "A vote among friends is still running ahead of what he has not yet checked." }
+        unsure: "Think about what should come first: speaking or finding out."
+        hint: "Ask what he does not know yet, and whether his words would get there before it."
+        reason:
+          prompt: "Why does this fit?"
+          options:
+            - { id: order, text: "He lets the guidance lead instead of going in front of it.", correct: true, feedback: "Yes. That is the idea of not being forward." }
+            - { id: quiet, text: "Believers are asked to stay silent on every question of faith.", feedback: "The verse does not ask for that. It asks them not to push ahead." }
+            - { id: safe, text: "Nobody can argue with a person who has not yet spoken.", feedback: "Avoiding argument is not the point the verse makes." }
+        retry:
+          prompt: "A girl wants to announce that something is forbidden because she feels sure it must be. She has not asked anyone who knows. What fits best?"
+          options:
+            - { id: ask, text: "Wait, and ask a teacher or scholar she trusts.", correct: true, feedback: "Yes. Feeling sure is not the same as having found out." }
+            - { id: now, text: "Announce it now, since being careful can never be a mistake.", feedback: "Calling something forbidden without knowing also runs ahead." }
+            - { id: soft, text: "Announce it in a soft voice so that it sounds respectful.", feedback: "A soft voice does not change that she has not checked." }
+
+recall:
+  - { id: qr-g08.u2.l5.r1, q: "What does verse 49:1 ask believers not to do?", a: "Not to be forward in the presence of Allah and His messenger. It also asks them to keep their duty to Allah." }
+  - { id: qr-g08.u2.l5.r2, q: "What does Ibn Kathir explain about this request?", a: "That believers should not hurry to decide before the messenger, should follow his lead and should not say what goes against the Qur'an and his way." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into three columns: "The verse says", "Ibn Kathir explains" and "The verse does not say". Put one point about verse 49:1 in each. For the third column, try a rule someone might wrongly add.
