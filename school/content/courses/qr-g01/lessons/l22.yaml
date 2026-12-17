@@ -1,0 +1,142 @@
+id: qr-g01.u6.l2
+unit: qr-g01.u6
+number: 22
+slug: needs-nothing
+title: Allah needs nothing
+question: Does Allah need anything?
+outcome:
+  id: qr-g01.u6.o2
+  can: say Allah needs nothing and all need Him
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: need
+    term: need
+    plain: something you cannot do without
+sources:
+  - q:112:2
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana is thirsty and asks for water.
+      - type: figure
+        asset: is-g01-water-glass
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Who needs water and food?
+        options:
+          - id: a-shelf
+            text: A shelf
+            feedback: A shelf does not drink.
+            picture: is-g01-shelf
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp does not eat.
+            picture: is-g01-lamp
+          - id: people-like-hana
+            text: People like Hana
+            correct: true
+            feedback: Yes. People need them.
+            picture: is-g01-water-glass
+        unsure: It is okay not to know yet.
+        hint: Who gets thirsty?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana needs water and food. She needs sleep too. Muslims believe Allah needs none of these. Everything He made needs Him. Muslims turn to Him and ask. Hana drinks her water. Then she says thank you.
+      - type: gloss
+        term: need
+      - type: source
+        ref: q:112:2
+        teach: Allah needs nothing. All He made needs Him.
+      - type: example
+        title: Watch how Hana thinks
+        setup: She holds a glass.
+        moves:
+          - label: People
+            text: Hana needs water and sleep.
+          - label: Allah
+            text: Muslims believe He needs nothing.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who needs food to live?
+        options:
+          - id: people
+            text: People
+            correct: true
+            feedback: Yes. We need food.
+            picture: is-g01-table-food
+          - id: a-stone
+            text: A stone
+            feedback: A stone does not eat.
+            picture: is-g01-stone
+          - id: a-door
+            text: A door
+            feedback: A door does not eat.
+            picture: is-g01-closed-door
+        unsure: Think of hungry tummies.
+        hint: Who eats lunch?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What does this ayah teach about Allah?
+        options:
+          - id: he-needs-our-food
+            text: He needs our food
+            feedback: Muslims believe He needs nothing.
+          - id: he-needs-nothing
+            text: He needs nothing
+            correct: true
+            feedback: Yes. All need Him.
+          - id: he-needs-sleep
+            text: He needs sleep
+            feedback: Muslims believe He needs nothing.
+        unsure: Listen to the meaning.
+        hint: Is He like Hana?
+        retry:
+          prompt: Who needs Allah, Muslims believe?
+          options:
+            - id: only-people-who-are-sad
+              text: Only people who are sad
+              feedback: All creation needs Him.
+            - id: nobody
+              text: Nobody
+              feedback: Muslims believe all need Him.
+            - id: everything-he-made
+              text: Everything He made
+              correct: true
+              feedback: Yes. All need Him.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name two things you need each day.
+        criteria:
+          - I named things I need.
+          - I heard that Allah needs nothing.
+recall:
+  - id: qr-g01.u6.l2.r1
+    q: Does Allah need anything?
+    a: No. Muslims believe He does not.
+  - id: qr-g01.u6.l2.r2
+    q: Who needs Allah?
+    a: All He made.
+paper:
+  title: On paper
+  text: Draw two things people need.
+band: 1-2
+adult_note: This is a simple explanation of as-Samad. Ask a teacher for more.

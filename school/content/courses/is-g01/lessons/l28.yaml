@@ -1,0 +1,139 @@
+id: is-g01.u7.l4
+unit: is-g01.u7
+number: 28
+slug: gentle-ways
+title: Gentle ways
+question: What is gentle?
+outcome:
+  id: is-g01.u7.o4
+  can: choose gentle ways
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: gentle
+    term: gentle
+    plain: moving and speaking with care
+sources:
+  - h:bukhari-6024
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A cat is sleeping beside its bowl.
+      - type: figure
+        asset: is-g01-cat-bowl
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The cat is asleep. What should we do?
+        options:
+          - id: let-it-rest
+            text: Let it rest
+            correct: true
+            feedback: Yes. Waking it may upset it.
+          - id: stroke-it-to-wake-it
+            text: Stroke it to wake it
+            feedback: A startled cat may scratch.
+          - id: play-loudly-beside-it
+            text: Play loudly beside it
+            feedback: Noise may wake it.
+        unsure: What helps it rest?
+        hint: Sleeping animals need rest.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gentle means moving and speaking with care. Noor sees the cat asleep. She lets it rest. She puts her toy down softly. She talks in a calm voice. Ask a grown-up before touching animals.
+      - type: gloss
+        term: gentle
+      - type: source
+        ref: h:bukhari-6024
+        teach: Prophet Muhammad said Allah loves gentleness.
+      - type: example
+        title: Try it like Noor
+        setup: A light book is on the floor.
+        moves:
+          - label: Lift
+            text: Noor picks it up with care.
+          - label: Set
+            text: She puts it down softly.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can easily break?
+        options:
+          - id: a-glass-of-water
+            text: A glass of water
+            correct: true
+            feedback: Yes. Handle it with care.
+            picture: is-g01-water-glass
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow is soft.
+            picture: is-g01-pillow
+          - id: a-towel
+            text: A towel
+            feedback: A towel does not break.
+            picture: is-g01-towel
+        unsure: Think of dropping it.
+        hint: Which is made of glass?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A friend is tired. How can you talk?
+        options:
+          - id: in-a-calm-soft-voice
+            text: In a calm, soft voice
+            correct: true
+            feedback: Yes. That is gentle.
+          - id: shouting-close-to-them
+            text: Shouting close to them
+            feedback: Shouting is hard on ears.
+          - id: poking-them-to-listen
+            text: Poking them to listen
+            feedback: Gentle means no poking.
+        unsure: Loud or soft?
+        hint: Think of how tired feels.
+        retry:
+          prompt: How can you close a door gently?
+          options:
+            - id: push-it-slowly-and-softly
+              text: Push it slowly and softly
+              correct: true
+              feedback: Yes. It stays quiet.
+            - id: slam-it-shut
+              text: Slam it shut
+              feedback: Slamming is loud.
+            - id: kick-it-shut
+              text: Kick it shut
+              feedback: Kicking is rough.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put one light thing down gently.
+        criteria:
+          - I moved with care.
+          - I named a gentle way.
+recall:
+  - id: is-g01.u7.l4.r1
+    q: What is gentle?
+    a: Moving and speaking with care.
+  - id: is-g01.u7.l4.r2
+    q: What about a sleeping cat?
+    a: Let it rest.
+paper:
+  title: On paper
+  text: Draw a soft pillow.
+band: 1-2
+adult_note: This lesson shows a drawn cat. Let sleeping animals rest. Show gentleness with objects.

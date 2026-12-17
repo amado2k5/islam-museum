@@ -1,0 +1,148 @@
+id: ih-g01.u1.l1
+unit: ih-g01.u1
+number: 1
+slug: before-breakfast
+title: Before breakfast
+question: What did Rami do before eating?
+outcome:
+  id: ih-g01.u1.o1
+  can: say what comes before in a story
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: before
+    term: before
+    plain: earlier than something else
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami wakes up. Then he eats.
+      - type: figure
+        asset: is-g01-window-morning
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What did Rami do first?
+        options:
+          - id: he-woke-up
+            text: He woke up
+            correct: true
+            feedback: Yes. In this story, waking came first.
+          - id: he-ate
+            text: He ate
+            feedback: Eating came after he woke.
+          - id: he-played
+            text: He played
+            feedback: This story has no play yet.
+        unsure: What happened at the start?
+        hint: Listen for the first thing.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "This is Rami's story. First Rami wakes up. Then he eats bread and fruit. Waking is before eating. Eating is after waking. Say it with me: wake, then eat. Your own morning may be different."
+      - type: gloss
+        term: before
+      - type: text
+        text: The museum puts old stories in order too.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Rami orders
+        setup: Rami thinks about his story.
+        moves:
+          - label: Before
+            text: He wakes up.
+          - label: After
+            text: Then he eats breakfast.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: In the story, what came before eating?
+        options:
+          - id: waking-up
+            text: Waking up
+            correct: true
+            feedback: Yes. Rami woke before he ate.
+            picture: is-g01-window-morning
+          - id: eating-fruit
+            text: Eating fruit
+            feedback: Fruit was part of eating.
+            picture: is-g01-apple
+          - id: playing-ball
+            text: Playing ball
+            feedback: Rami did not play in this story.
+            picture: is-g01-ball
+        unsure: What did Rami do first?
+        hint: Think of the start.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami puts on socks, then shoes. What came first?
+        options:
+          - id: socks
+            text: Socks
+            correct: true
+            feedback: Yes. In Sami's story, socks came first.
+            picture: is-g01-socks
+          - id: shoes
+            text: Shoes
+            feedback: Shoes came after the socks.
+            picture: is-g01-shoes
+          - id: a-coat
+            text: A coat
+            feedback: Sami's story has no coat.
+            picture: is-g01-coat
+        unsure: Which did he put on first?
+        hint: Say Sami's story again.
+        retry:
+          prompt: Maya washes, then dries. What came before drying?
+          options:
+            - id: washing
+              text: Washing
+              correct: true
+              feedback: Yes. Maya washed, then she dried.
+              picture: is-g01-tap
+            - id: sleeping
+              text: Sleeping
+              feedback: Maya did not sleep in this story.
+              picture: is-g01-bed
+            - id: eating
+              text: Eating
+              feedback: Maya did not eat in this story.
+              picture: is-g01-table-food
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a short story with before or after.
+        criteria:
+          - I said what came before.
+          - I said what came after.
+recall:
+  - id: ih-g01.u1.l1.r1
+    q: What does before mean?
+    a: Earlier than something else.
+  - id: ih-g01.u1.l1.r2
+    q: What did Rami do before eating?
+    a: He woke up.
+paper:
+  title: On paper
+  text: Draw waking up, then eating.
+band: 1-2
+adult_note: Real routines differ. Praise your child's own routine too.

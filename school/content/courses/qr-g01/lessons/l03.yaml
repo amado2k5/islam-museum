@@ -1,0 +1,139 @@
+id: qr-g01.u1.l3
+unit: qr-g01.u1
+number: 3
+slug: the-quran
+title: The Qur'an
+question: What is the Qur'an?
+outcome:
+  id: qr-g01.u1.o3
+  can: say whose words Muslims believe the Qur'an is
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: quran
+    term: Qur'an
+    plain: Allah's words, sent to Prophet Muhammad
+sources:
+  - q:12:2
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A book with a plain cover rests on a stand.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. What can this drawing stand for?
+        options:
+          - id: a-shelf-for-books
+            text: A shelf for books
+            feedback: A shelf holds things. Look at the cover.
+            picture: is-g01-shelf
+          - id: a-quiet-corner
+            text: A quiet corner
+            feedback: A corner is a place to sit.
+            picture: qr-g01-quiet-corner
+          - id: a-copy-of-the-qur-an
+            text: A copy of the Qur'an
+            correct: true
+            feedback: Yes. In our drawing it does.
+            picture: qr-g01-book-stand
+        unsure: It is okay not to know yet.
+        hint: It has pages.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran tells Hana about the Qur'an. Muslims believe it is Allah's words. Allah sent them to Prophet Muhammad. Muslims read them and listen to them. A printed copy is called a mushaf. Our drawing only stands for a copy.
+      - type: gloss
+        term: quran
+      - type: source
+        ref: q:12:2
+        teach: Allah says He sent down the Qur'an in Arabic.
+      - type: example
+        title: Watch how Hana learns
+        setup: Gran shows a copy.
+        moves:
+          - label: Hear
+            text: It holds words from Allah, Muslims believe.
+          - label: Say
+            text: Hana says the word Qur'an.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who do Muslims believe sent the Qur'an?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. Muslims believe Allah sent it.
+          - id: a-story-writer
+            text: A story writer
+            feedback: Muslims believe the words are from Allah.
+          - id: a-radio-singer
+            text: A radio singer
+            feedback: A radio can only play sounds.
+        unsure: Listen to the meaning line again.
+        hint: Think of what Gran said.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who received the Qur'an from Allah, Muslims believe?
+        options:
+          - id: a-story-writer
+            text: A story writer
+            feedback: Muslims believe the words came from Allah.
+          - id: prophet-muhammad
+            text: Prophet Muhammad
+            correct: true
+            feedback: Yes. Allah sent it to him.
+          - id: hana-s-neighbour
+            text: Hana's neighbour
+            feedback: Gran named someone else.
+        unsure: Think of the word Prophet.
+        hint: Gran said his name.
+        retry:
+          prompt: What is a mushaf?
+          options:
+            - id: a-kind-of-radio
+              text: A kind of radio
+              feedback: A radio plays sounds.
+            - id: a-quiet-room
+              text: A quiet room
+              feedback: A room is a place.
+            - id: a-printed-copy-of-the-qur-an
+              text: A printed copy of the Qur'an
+              correct: true
+              feedback: Yes. It is a copy we can hold.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say the word Qur'an, or point to the drawing.
+        criteria:
+          - I said or showed it.
+          - I know whose words Muslims believe it is.
+recall:
+  - id: qr-g01.u1.l3.r1
+    q: Whose words do Muslims say it is?
+    a: Allah's words.
+  - id: qr-g01.u1.l3.r2
+    q: What is a mushaf?
+    a: A printed copy of the Qur'an.
+paper:
+  title: On paper
+  text: Draw a closed book on a stand.
+band: 1-2
+adult_note: Show your family's copy yourself, if you have one.

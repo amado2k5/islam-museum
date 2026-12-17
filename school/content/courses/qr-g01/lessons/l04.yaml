@@ -1,0 +1,142 @@
+id: qr-g01.u1.l4
+unit: qr-g01.u1
+number: 4
+slug: care-for-the-book
+title: Care for a copy
+question: How can we care for a copy?
+outcome:
+  id: qr-g01.u1.o4
+  can: choose a clean, dry, safe place
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: mushaf
+    term: mushaf
+    plain: a printed copy of the Qur'an
+sources:
+  - q:7:204
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya and Dad are tidying near their mushaf.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Where could Dad put it?
+        options:
+          - id: on-a-clean-dry-shelf
+            text: On a clean, dry shelf
+            correct: true
+            feedback: Yes. It is safe there.
+            picture: is-g01-shelf
+          - id: beside-a-puddle
+            text: Beside a puddle
+            feedback: Water can spoil pages.
+            picture: qr-g01-puddle
+          - id: under-a-heap-of-toys
+            text: Under a heap of toys
+            feedback: Toys could squash or tear pages.
+            picture: is-g01-toys
+        unsure: It is okay not to know yet.
+        hint: Think of a dry, safe place.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Maya wipes the shelf. It is clean and dry. Then Dad lifts the mushaf. He puts it up there. Many Muslims keep a copy clean and safe. Maya's job is to tidy. Dad's job is to move it.
+      - type: gloss
+        term: mushaf
+      - type: source
+        ref: q:7:204
+        teach: This verse is about listening. Care is a family habit.
+      - type: example
+        title: Watch how they take care
+        setup: The shelf has dust.
+        moves:
+          - label: Wipe
+            text: Maya wipes the shelf.
+          - label: Move
+            text: Dad sets the copy there.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which place keeps pages safe?
+        options:
+          - id: in-a-pile-of-sand
+            text: In a pile of sand
+            feedback: Sand can get into the pages.
+            picture: is-g01-sand
+          - id: a-clean-dry-shelf
+            text: A clean, dry shelf
+            correct: true
+            feedback: Yes. Dry pages stay safe.
+            picture: is-g01-shelf
+          - id: beside-a-spilled-drink
+            text: Beside a spilled drink
+            feedback: A drink can wet the pages.
+            picture: is-g01-spill
+        unsure: Which place would not spoil paper?
+        hint: Look for a dry place.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A drink spills near the mushaf. What now?
+        options:
+          - id: leave-it-and-walk-away
+            text: Leave it and walk away
+            feedback: The pages could get wet.
+          - id: move-it-with-wet-hands
+            text: Move it with wet hands
+            feedback: Wet hands can spoil pages.
+          - id: tell-a-grown-up-who-moves-it
+            text: Tell a grown-up, who moves it
+            correct: true
+            feedback: Yes. A grown-up can keep it dry.
+        unsure: Think of Dad's job.
+        hint: Who can help quickly?
+        retry:
+          prompt: Noor sees toys piled on a book. Why move them?
+          options:
+            - id: the-book-could-get-squashed
+              text: The book could get squashed
+              correct: true
+              feedback: Yes. Pages can bend or tear.
+            - id: toys-are-bad
+              text: Toys are bad
+              feedback: Toys are fine in their own place.
+            - id: books-like-to-sleep
+              text: Books like to sleep
+              feedback: A book does not sleep.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Help a grown-up tidy a safe shelf.
+        criteria:
+          - I helped keep it clean.
+          - I let a grown-up move the copy.
+recall:
+  - id: qr-g01.u1.l4.r1
+    q: Where can a copy rest?
+    a: A clean, dry, safe place.
+  - id: qr-g01.u1.l4.r2
+    q: Who can move it after a spill?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw a clean, dry shelf.
+band: 1-2
+adult_note: The grown-up handles the mushaf. Families follow their own teacher about touching it.

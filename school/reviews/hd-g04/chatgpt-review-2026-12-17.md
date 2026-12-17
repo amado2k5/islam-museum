@@ -2,10 +2,10 @@
 
 An AI review, not a review by a person. ChatGPT was asked not to approve the course, and did not.
 
-- Reviewer: ChatGPT (OpenAI), in the founder's own Chrome; the model shown was "6.2 Sol High".
+- Reviewer: ChatGPT, in the founder's own Chrome; the model shown was "6.2 Sol High".
 - One chat in the founder's account (its address is private and is not recorded here).
-- Review copy: the whole course as one PDF of 348 pages (`school/tools/review-pdf.mjs`; never committed). It first read 321 pages, then the rest when asked, and said it had then read 348 of 348.
-- The text below is the Markdown file it offered in the chat. A typed honorific sign or Arabic script would be shown as a marker. What was done about each finding is in `review-log.json`.
+- Review copy: the whole course as PDF (`school/tools/review-pdf.mjs`; never committed). The whole PDF of 348 pages (it said it read 321, then the rest when asked: 348 of 348), then the revised PDF for its high findings.
+- A typed honorific sign or Arabic script would be shown as a marker. What was done about each finding is in `review-log.json`.
 
 # hd-g04 — strict pre-human review
 
@@ -786,3 +786,34 @@ All raster images embedded in this PDF were extracted and examined. They are war
 ## Human review handoff
 
 Priority: fix high-severity items first, then lesson goals/answer-key conflicts and source fidelity, then age sequencing and assessment. Have a Sunni hadith scholar check excerpt choices, narrator details, Arabic/English meaning, and boundaries; a primary educator check all 32 lessons with age-appropriate prompts, inclusion and timing; a safeguarding reviewer check the wells, animals, privacy/disclosure and food/plant situations; and children try the revised course with an adult observing. All verification and severity judgments here are AI pre-review only. Do not publish as approved.
+
+
+## Second pass, asked for in the same chat
+
+# hd-g04 — Round 2: high findings and new regressions
+17 December 2026 | Revised PDF (351 pages)
+
+**Outcome:** 4 resolved, 3 partly resolved, 0 not resolved; 4 newly identified medium issues. **Not approved.**
+
+**Coverage:** Compared the extracted text of all 351 revised pages (80 records) against the original 348-page PDF. Read the passages relevant to the seven high findings and the changed teaching/assessment wording in context; visually inspected the corrected balance, planting, well-story and safe-help diagrams in the PDF (10 rendered pages). This was a targeted revision audit, **not** a fresh line-by-line review of every unchanged page or live-site test. Original medium/low findings are not reassessed here except where a change introduced a new issue. Page numbers below are physical pages of the revised PDF.
+
+## Seven original high findings
+
+| ID | Status | Current words and assessment |
+|---|---|---|
+| HD-G04-001 | **Resolved** | Adults' guide (p. 6): “We leave out descriptions of punishment.” Child source cards (pp. 81, 119, 137, 279, 293): “Truthfulness leads to goodness, and a person who keeps telling the truth becomes a truthful person. The report also warns against lying.” The descriptions of punishment and the label “liar” are removed from the child-facing report. L13 adds “A mistake is not a label. You can put things right and try again.” The source register explains the omission. |
+| HD-G04-002 | **Partly** | hd-g04.u6.l21–l24 (pp. 193, 199, 205, 211), investigation (216): “Never climb into a well, lean over it or draw water from it.” Excellent placement before the story. However, the detailed “He filled his shoe with water, climbed up and gave the dog a drink” still appears without that adjacent safety line in hd-g04.u6 check A Q3 (219), hd-g04.u7.l27 (242), hd-g04.u7 check A Q3 (256) and hd-g04.u8.l29 (267). Podcast (309): “Never climb into a well” omits leaning and drawing water. **Fix:** repeat the full safety line immediately before each independent report card and in the podcast, or mark and use a shorter child-facing excerpt. |
+| HD-G04-003 | **Resolved** | hd-g04.u6 investigation (216): “Use our own simple signs. The report’s events go in your words”; “Your signs are not in the report. Keep your lines to what it says.” The ordered model uses thirst, drinking, seeing the thirsty dog and giving water, rather than invented bowl/weather details. L21 and summary allow signs or words (197, 227). The well-to-bowl diagram is gone. See new R2-003 for a narrower diagram omission. |
+| HD-G04-004 | **Resolved** | hd-g04.u7 and hd-g04.u7.l25 (228, 231): “A Muslim plants” → “A bird eats / A person eats / An animal eats” → “Charity for the planter.” Both rendered SVGs now visibly join all three eater branches to the charity outcome. The text equivalent also says “A bird, a person or an animal eats.” |
+| HD-G04-005 | **Resolved** | hd-g04.u5.l19 (169–171), picture register hd-g04-pic-scales (344): “Both pans are empty and level”; “Before weighing, check that the two empty pans are level.” The rendered replacement actually shows two empty pans at equal height; the feedback correctly says this check helps but the amount must still be right. |
+| HD-G04-006 | **Partly** | hd-g04.u6.l24 (211–214): “Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up”; diagram: “Stay back / Tell a grown-up / Grown-up helps.” Good. But hd-g04.u7.l27 (243) still says “Do not touch an animal you do not know. Ask an adult first”; hd-g04.u6 check B (224) keys “Ask a grown-up whether to set down water” for a hedgehog; podcast (309) ends “Ask an adult where to put it. Never go near a strange animal alone.” This weaker wording can imply that permission or accompaniment makes approaching safe. **Fix:** use the strict L24 rule in every stand-alone activity and script; the grown-up, not the child, decides whether and how to help an unknown, injured or wild animal. |
+| HD-G04-007 | **Partly** | Adults' guide (6): “A child may decline to answer and tell a trusted adult.” hd-g04.u4.l15 (132): “I do not want to answer. You can get away. Never keep a secret about being hurt or unsafe. Tell a trusted adult. If they do not help, tell another.” L16 (138) repeats safe reporting, and the ladder is fictional (144, 154). However, hd-g04 refreshers (304) still teaches “To be honest is to say what is true and not hide what matters” without a privacy/safety qualification; the ladder feedback (143) says “Saying nothing does not add a truthful step.” **Fix:** include a one-sentence right to decline, leave or seek trusted help in those stand-alone activities and Unit 4 summary. Not answering is not necessarily dishonest. |
+
+## New medium-or-worse problems introduced by the revision
+
+- **HD-G04-R2-001 — Medium | hd-g04.u5.l18 (165), hd-g04.u5.l20 (176–177).** “Which words tell the truth?” now replaces the earlier question about what the seller/buyer should say. In L18, “I enjoyed this book” and “Look at this bright cover!” may both be true; the feedback explicitly acknowledges that the cover may be bright. L20 likewise tests disclosure, not mere literal truth. **Fix:** ask “Which words tell the truth AND make the known fault/mistake clear?” This preserves the two conditions of Bukhari 2079 and removes the new ambiguity.
+- **HD-G04-R2-002 — Medium | hd-g04.u7.l25 (231–232).** The new sorting distractor “A shopkeeper who sells fruit” is keyed “Not named in the report.” A shopkeeper is a person, a category explicitly named in Bukhari 2320. Selling is not the relevant condition, but a shopkeeper eating from the planting fits the report. The item confuses a named category with a particular occupation. **Fix:** ask which three general eater categories the report explicitly lists, or use an unambiguously non-eating distractor. Explain that a shopkeeper who eats is included as a person.
+- **HD-G04-R2-003 — Medium | hd-g04.u6 (191), hd-g04.u6.l21 (194).** The replacement SVG “The story in order” shows only “Man is thirsty / He drinks / Water for the dog.” It omits the man seeing a thirsty dog, the key causal step needed in the adjacent four-event ordering task and the next lesson on why he helped. **Fix:** add a fourth box: “He sees a thirsty dog,” then “He gives it water”; retain the explicitly illustrative signs and safety caption.
+- **HD-G04-R2-004 — Medium | hd-g04 refreshers (304).** Newly revised rejected answer: “Saying you are not sure how it broke, when you saw it fall from your hand.” Feedback: “You do know what happened.” Seeing a cup fall does not necessarily establish exactly when or how it broke. A child may genuinely be uncertain, and should not be trained to claim knowledge beyond what they saw. **Fix:** establish the facts explicitly (“You saw the cup slip from your hand, hit the floor and break”). Allow “I saw it fall; I am not sure about the rest” when uncertainty is genuine.
+
+**Release status:** not approved. Complete the three remaining high repairs and four new assessment/diagram repairs; retain the planned scholarly, teacher, safeguarding and child-user reviews.

@@ -8,10 +8,7 @@ status: pilot
 language: en
 edition: 2026.12-ai.1
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
 headline: Who told it, and what does it say?
 lede: Learn what a report is, tell the truth and care for living things.
 about: 'Eight units, each built around one question. You read a report in the school''s own words, look at a picture and try it yourself. Then you make one thing on paper. Every lesson is open. It is best to do Units 1 to 3 before the later ones.

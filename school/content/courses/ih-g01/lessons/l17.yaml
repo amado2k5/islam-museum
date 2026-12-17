@@ -1,0 +1,153 @@
+id: ih-g01.u5.l1
+unit: ih-g01.u5
+number: 17
+slug: gardens-of-madinah
+title: Palms and gardens
+question: What grew in Madinah?
+outcome:
+  id: ih-g01.u5.o1
+  can: point to date palms
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: palm
+    term: palm
+    plain: a tree with long, feathery leaves
+sources:
+  - h:bukhari-3622
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Green palms stand in rows.
+      - type: figure
+        asset: ih-g01-palm-garden
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which trees are in this picture?
+        options:
+          - id: date-palms
+            text: Date palms
+            correct: true
+            feedback: Yes. These are date palms.
+            picture: ih-g01-palm
+          - id: apple-trees
+            text: Apple trees
+            feedback: These trees have long leaves.
+            picture: is-g01-apple
+          - id: round-leafy-trees
+            text: Round leafy trees
+            feedback: Palms have long leaves.
+            picture: ih-g01-tree
+        unsure: What trees give dates?
+        hint: Look at the long leaves.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Madinah had gardens with date palms. A report tells of a dream. Prophet Muhammad saw a land with palms. That land was Madinah. Palms need water to grow. Say: date palms. Point up to the long green leaves."
+      - type: gloss
+        term: palm
+      - type: source
+        ref: h:bukhari-3622
+        teach: A report tells of a dream with date palms.
+      - type: example
+        title: Watch how Noor looks
+        setup: Noor sees a garden.
+        moves:
+          - label: See
+            text: Tall palm trees.
+          - label: Name
+            text: Dates hang high up.
+      - type: more
+        title: For the grown-up
+        text: Museum records support the history in this lesson.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which grew in Madinah?
+        options:
+          - id: date-palms
+            text: Date palms
+            correct: true
+            feedback: Yes. Many date palms grew there.
+            picture: ih-g01-palm
+          - id: apple-trees
+            text: Apple trees
+            feedback: The lesson told of palms.
+            picture: is-g01-apple
+          - id: round-leafy-trees
+            text: Round leafy trees
+            feedback: The lesson told of palms.
+            picture: ih-g01-tree
+        unsure: Which tree has dates?
+        hint: Think of the green card.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What does a palm need to grow?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes. Plants need water.
+            picture: is-g01-water-glass
+          - id: only-stones
+            text: Only stones
+            feedback: Stones alone do not feed a tree.
+            picture: is-g01-stone
+          - id: only-dark
+            text: Only dark
+            feedback: A palm needs light too.
+            picture: ih-g01-night-sky
+        unsure: What do all plants need?
+        hint: What do you give a plant?
+        retry:
+          prompt: Where did the palms grow in rows?
+          options:
+            - id: in-gardens
+              text: In gardens
+              correct: true
+              feedback: Yes. They grew in gardens.
+              picture: ih-g01-palm-garden
+            - id: on-bare-rock
+              text: On bare rock
+              feedback: Palms need soil and water.
+              picture: is-g01-stone
+            - id: on-the-sea
+              text: On the sea
+              feedback: Palms do not grow on water.
+              picture: ih-g01-boat
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a palm and its leaves.
+        criteria:
+          - I pointed to a palm.
+          - I showed its leaves.
+recall:
+  - id: ih-g01.u5.l1.r1
+    q: What grew in Madinah?
+    a: Date palms.
+  - id: ih-g01.u5.l1.r2
+    q: What do palms need?
+    a: Water.
+paper:
+  title: On paper
+  text: Draw three palm trees in a row.
+band: 1-2
+adult_note: The report is of a dream. It names Yathrib, which is Madinah.

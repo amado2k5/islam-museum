@@ -1,0 +1,144 @@
+id: is-g01.u5.l1
+unit: is-g01.u5
+number: 17
+slug: a-packed-bag
+title: A packed bag
+question: What is Hajj?
+outcome:
+  id: is-g01.u5.o1
+  can: say Hajj is a special journey of worship
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: hajj
+    term: Hajj
+    plain: a special journey of worship to Makkah
+sources:
+  - h:bukhari-8
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A packed bag waits by the door.
+      - type: figure
+        asset: is-g01-suitcase
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might this bag be packed?
+        options:
+          - id: for-a-journey
+            text: For a journey
+            correct: true
+            feedback: Yes. Travellers may pack a bag.
+          - id: for-washing-day
+            text: For washing day
+            feedback: Washing goes in a basket.
+          - id: for-bedtime
+            text: For bedtime
+            feedback: A bag by the door means going.
+        unsure: Where could it go?
+        hint: Look at the door.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Some Muslims travel to Makkah for Hajj. Hajj is a special time of worship. It is one of the five pillars. Grown-ups who are able may go. In Makkah stands the Kaaba. Muslims face it when they pray.
+      - type: gloss
+        term: hajj
+      - type: source
+        ref: h:bukhari-8
+        teach: Hajj is one of the five pillars.
+      - type: example
+        title: Pretend to get ready
+        setup: Hana packs a pretend bag.
+        moves:
+          - label: Choose
+            text: She picks a shirt and water.
+          - label: Say
+            text: This journey is for worship.
+      - type: more
+        title: For the grown-up
+        text: The museum records describe the Ka'bah in Makkah.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which could go in a travel bag?
+        options:
+          - id: a-shirt
+            text: A shirt
+            correct: true
+            feedback: Yes. Travellers need clothes.
+            picture: is-g01-shirt
+          - id: a-pillow
+            text: A pillow
+            feedback: A big pillow takes much room.
+            picture: is-g01-pillow
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp is not needed.
+            picture: is-g01-lamp
+        unsure: Think of a journey.
+        hint: What do people wear?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What makes Hajj special?
+        options:
+          - id: it-is-worship-of-allah
+            text: It is worship of Allah
+            correct: true
+            feedback: Yes. It is one pillar.
+          - id: it-is-any-holiday-trip
+            text: It is any holiday trip
+            feedback: Hajj is a special worship.
+          - id: it-is-just-packing-bags
+            text: It is just packing bags
+            feedback: Packing is only getting ready.
+        unsure: What is Hajj for?
+        hint: Think why they travel.
+        retry:
+          prompt: Who is Hajj for?
+          options:
+            - id: grown-ups-who-are-able
+              text: Grown-ups who are able
+              correct: true
+              feedback: Yes. Those who are able.
+            - id: every-child-this-year
+              text: Every child, this year
+              feedback: It is for grown-ups who are able.
+            - id: only-people-who-live-there
+              text: Only people who live there
+              feedback: People travel there from many places.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Pretend to pack and name Hajj.
+        criteria:
+          - I packed a pretend bag.
+          - I said Hajj is worship.
+recall:
+  - id: is-g01.u5.l1.r1
+    q: What is Hajj?
+    a: A special journey of worship.
+  - id: is-g01.u5.l1.r2
+    q: Who is Hajj for?
+    a: Grown-ups who are able.
+paper:
+  title: On paper
+  text: Draw a packed bag.
+band: 1-2
+adult_note: Pretend packing is fine. No real trip needed.

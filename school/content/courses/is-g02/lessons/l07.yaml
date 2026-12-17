@@ -1,0 +1,174 @@
+id: is-g02.u2.l7
+unit: is-g02.u2
+number: 7
+slug: who-do-believers-trust
+title: Whom believers trust
+question: Whom do believers trust?
+outcome:
+  id: is-g02.u2.o3
+  can: say that believers put their trust in Allah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:64:13
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A kite is stuck. Whom can a believer ask for help?
+    options:
+    - id: a
+      text: Allah, and a grown-up too.
+      correct: true
+      feedback: Yes. Ask Allah and ask a grown-up.
+    - id: b
+      text: Nobody at all.
+      feedback: You can ask for help.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-kite
+  - type: story
+    text: 'Sami''s kite is stuck in a tree.
+
+
+      He asks his uncle for help.
+
+
+      He also trusts Allah.
+
+
+      The verse says, believers trust Allah.
+
+
+      The kite comes down.
+
+
+      Sami does not climb the tree.
+
+
+      Climbing alone is not safe.
+
+
+      He waits with his feet on the ground.
+
+
+      Sami says, "Thank you, Uncle."
+
+
+      He also thanks Allah.
+
+
+      Uncle looks and says what is safe.
+
+
+      Sami stays back and waits.'
+  - type: source
+    ref: q:64:13
+    teach_heading: What it says
+    teach: This verse says believers should put their trust in Allah.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami trusts.
+    moves:
+    - label: Ask
+      text: He asks a grown-up.
+    - label: Trust
+      text: He trusts Allah.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who helped Sami with the kite?
+    options:
+    - id: a
+      text: His uncle helped him.
+      correct: true
+      feedback: Yes. A grown-up helped.
+    - id: b
+      text: Sami did it all alone.
+      feedback: Uncle helped him.
+    - id: c
+      text: A dog helped.
+      feedback: Read the story again. Uncle helped.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about what the lesson said.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You are lost in a shop. What helps?
+    options:
+    - id: a
+      text: Stay in the shop and ask a shop worker.
+      correct: true
+      feedback: Yes. A worker can find your grown-up.
+    - id: b
+      text: Hide alone somewhere.
+      feedback: Never hide. Ask for help.
+    - id: c
+      text: Leave the shop alone.
+      feedback: Stay where you are and ask.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: A heavy bag is too big. What can you do?
+      options:
+      - id: a
+        text: Trust Allah and ask for help.
+        correct: true
+        feedback: Yes. Help is good.
+      - id: b
+        text: Drag it alone.
+        feedback: Ask for help with heavy things.
+      - id: c
+        text: Leave it in the way.
+        feedback: Ask someone to help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name a grown-up you trust.
+  - type: safety
+    title: Stay safe
+    text: If you feel unsafe or lost, tell a trusted grown-up straight away.
+  - type: figure
+    asset: is-g02-shop
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: is-g02.u2.l7.r1
+  q: Whom do believers trust?
+  a: Allah.
+- id: is-g02.u2.l7.r2
+  q: Should you also ask a grown-up?
+  a: Yes.
+paper:
+  title: My helpers
+  text: Draw two things you ask a grown-up to help with.
+adult_note: Talk about safe grown-ups. Tell your child to ask when unsure.

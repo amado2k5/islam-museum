@@ -1,0 +1,139 @@
+id: is-g01.u6.l4
+unit: is-g01.u6
+number: 24
+slug: care-for-a-plant
+title: Care for a plant
+question: How do we care for a plant?
+outcome:
+  id: is-g01.u6.o4
+  can: say what a plant needs
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: plant
+    term: plant
+    plain: a living thing that grows
+sources:
+  - h:bukhari-2320
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A small plant sits in a pot.
+      - type: figure
+        asset: is-g01-plant
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What helps this plant grow?
+        options:
+          - id: water-and-light
+            text: Water and light
+            correct: true
+            feedback: Yes. Both help plants.
+          - id: milk-and-a-blanket
+            text: Milk and a blanket
+            feedback: Plants need water and light.
+          - id: only-a-dark-cupboard
+            text: Only a dark cupboard
+            feedback: Plants need light.
+        unsure: What did we learn?
+        hint: Think of rain and sun.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A plant needs water and light. Noor checks the soil first. Dry soil may need water. A grown-up helps her choose. Too much water can harm it. Caring for living things is good.
+      - type: gloss
+        term: plant
+      - type: source
+        ref: h:bukhari-2320
+        teach: Planting something that feeds others counts as charity.
+      - type: example
+        title: Try it like Noor
+        setup: Noor looks at the pot.
+        moves:
+          - label: Touch
+            text: With a grown-up, she checks soil.
+          - label: Water
+            text: If dry, she adds a little.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one gives a plant light?
+        options:
+          - id: the-sun
+            text: The sun
+            correct: true
+            feedback: Yes. Plants need sunlight.
+            picture: is-g01-sun
+          - id: a-rain-cloud
+            text: A rain cloud
+            feedback: A cloud gives water.
+            picture: is-g01-rain-cloud
+          - id: a-tap
+            text: A tap
+            feedback: A tap gives water.
+            picture: is-g01-tap
+        unsure: What shines?
+        hint: Look up to the sky.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: The soil is wet. Should Noor add more water?
+        options:
+          - id: wait-and-check-later
+            text: Wait and check later
+            correct: true
+            feedback: Yes. Too much can harm.
+          - id: pour-the-whole-jug
+            text: Pour the whole jug
+            feedback: A flood can harm it.
+          - id: pour-until-it-overflows
+            text: Pour until it overflows
+            feedback: Too much can harm it.
+        unsure: Check before watering.
+        hint: Is the soil already wet?
+        retry:
+          prompt: Where can a plant get light?
+          options:
+            - id: near-a-window
+              text: Near a window
+              correct: true
+              feedback: Yes. Windows let light in.
+            - id: inside-a-closed-box
+              text: Inside a closed box
+              feedback: A box is dark.
+            - id: under-the-bed
+              text: Under the bed
+              feedback: It is dark there.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Check a plant with a grown-up.
+        criteria:
+          - I checked the soil.
+          - I named what it needs.
+recall:
+  - id: is-g01.u6.l4.r1
+    q: What does a plant need?
+    a: Water and light.
+  - id: is-g01.u6.l4.r2
+    q: What do we check first?
+    a: The soil.
+paper:
+  title: On paper
+  text: Draw a plant, sun and drop.
+band: 1-2
+adult_note: Use a plant you already have, if any.

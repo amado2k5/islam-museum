@@ -1,0 +1,1566 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "hd-g01",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed.",
+ "how_it_was_settled": "ChatGPT reviewed the first draft; its findings were settled by AI workers of the same model as the signing AI. Gemini reviewed the revised text; its findings were settled the same way. Both were told what had changed and asked to confirm; what they then raised was settled too.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 335,
+  "committed": false,
+  "note": "ChatGPT read the 335-page first draft; Gemini read the revised copy."
+ },
+ "request": "(see reviews/hd-g01: each reviewer was asked to be strict, to read the whole PDF, to judge sources, facts, Sunni scholarship and teaching, to review it as a teacher of children of 6 to 7, including every picture and the boundary with Grade 2, to give each finding an id, severity, location, words at fault, evidence and fix, and not to approve the course)",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g01/chatgpt-review-2026-12-16.md",
+   "passes": "It first said it had read 55 of 335 pages; asked again in the same chat, it said \"335 of 335 pages read in full\". Then a confirmation of the changes in the same chat.",
+   "said_it_did_not": "test the live site or with children, or approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 0,
+    "high": 22,
+    "medium": 129,
+    "low": 1
+   },
+   "decisions": {
+    "fixed": 133,
+    "rejected": 18,
+    "deferred-low": 1
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g01/gemini-review-2026-12-16.md",
+   "passes": "Pages 1 to 306, then 307 to 335 in the same chat (335 of 335 pages), then a confirmation of the changes.",
+   "said_it_did_not": "approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 2,
+    "high": 4,
+    "medium": 6,
+    "low": 3
+   },
+   "decisions": {
+    "fixed": 8,
+    "rejected": 4,
+    "deferred-low": 3
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "HD-G01-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course page: Hadith 1: Good words — `hd-g01` (PDF pp. 3); For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Unit 1: A teaching to tell — `hd-g01.u1` (PDF pp. 8); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 9); Quick refreshers — `hd-g01 refreshers` (PDF pp. 284).",
+   "summary": "No introduction to Prophet Muhammad or hadith",
+   "decision": "fixed",
+   "change": "Introduction added to lesson 1 story, report bridge card and adult guide. The blessing glyph itself is still not explained to the child."
+  },
+  {
+   "id": "HD-G01-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page: Hadith 1: Good words — `hd-g01` (PDF pp. 3); Unit 1: A teaching to tell — `hd-g01.u1` (PDF pp. 8); Unit 2: A happy face — `hd-g01.u2` (PDF pp. 43); Unit 3: Sharing food — `hd-g01.u3` (PDF pp. 77); Unit 4: Peace be on you — `hd-g01.u4` (PDF pp. 111); Unit 5: Good or quiet — `hd-g01.u5` (PDF pp. 145); Unit 6: A kind word helps — `hd-g01.u6` (PDF pp. 180); Unit 7: What I like for you — `hd-g01.u7` (PDF pp. 214); Unit 8: Pick the kind reply — `hd-g01.u8` (PDF pp. 249).",
+   "summary": "Course order and prerequisites not signposted",
+   "decision": "fixed",
+   "change": "Course about text and adult guide suggest taking units in order. No per-unit cue added."
+  },
+  {
+   "id": "HD-G01-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page: Hadith 1: Good words — `hd-g01` (PDF pp. 3); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 9); Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36); Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288).",
+   "summary": "Six-minute timing is untested",
+   "decision": "fixed",
+   "change": "Course time line now says it is a guess and no child was timed. Lesson records still show 6 minutes (set in build.py)."
+  },
+  {
+   "id": "HD-G01-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 9); Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31); Quick refreshers — `hd-g01 refreshers` (PDF pp. 284).",
+   "summary": "Listen, touch and screen-reader behaviour unproven",
+   "decision": "rejected",
+   "reason": "Needs live testing of the site; no course-file change can show it."
+  },
+  {
+   "id": "HD-G01-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6–7); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 44); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 49); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 59); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 112); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 127).",
+   "summary": "Stranger safety overgeneralised",
+   "decision": "fixed",
+   "change": "Adult notes now speak of an agreed helper and the right not to greet; lesson text allows saying no and stepping away."
+  },
+  {
+   "id": "HD-G01-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6–7); Unit 5: Good or quiet — `hd-g01.u5` (PDF pp. 145); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 146); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 151); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 156); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 161); Unit 5 summary — `hd-g01.u5 summary` (PDF pp. 178); Podcast: draft script (no recording exists) — `hd-g01 podcast` (PDF pp. 291).",
+   "summary": "Quiet taught without a speak-up exception",
+   "decision": "fixed",
+   "change": "Speak up and tell lines added to Unit 5 lessons, summary, check and podcast."
+  },
+  {
+   "id": "HD-G01-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 146, 148); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 161–162, 165); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 175); Unit 5 summary — `hd-g01.u5 summary` (PDF pp. 178).",
+   "summary": "Firm boundary words treated as unkind",
+   "decision": "fixed",
+   "change": "Stop is now taught as right when hurt or unsafe, with a check item. Some softer-wording options remain for play settings."
+  },
+  {
+   "id": "HD-G01-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 215); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 220); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 230); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 238); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 243); Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288).",
+   "summary": "Faith report may frighten a child",
+   "decision": "fixed",
+   "change": "Teach line reworded; adult guide and adult note explain complete faith. The shared source record in hadith.yaml is unchanged."
+  },
+  {
+   "id": "HD-G01-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 181–182); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 186–187); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 191–192); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 196–197); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 203); Unit 6 summary — `hd-g01.u6 summary` (PDF pp. 212).",
+   "summary": "Charity reports taught as gifts",
+   "decision": "fixed",
+   "change": "Unit 6 teaches charity given to please Allah; keys, summaries and checks changed. Lesson 21 is retitled; only its slug still says gift."
+  },
+  {
+   "id": "HD-G01-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 182); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 187); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 192); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 203); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 208); Sources used in the course — `source registers` (PDF pp. 294).",
+   "summary": "Daily charity frame of Bukhari 2989 omitted",
+   "decision": "fixed",
+   "change": "Adult note gives the daily thanks frame; story mentions loading riding animals. Source record text unchanged."
+  },
+  {
+   "id": "HD-G01-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 79); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 84); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 261); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 273); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 278); Sources used in the course — `source registers` (PDF pp. 294).",
+   "summary": "Muslim 2625 variant suffix missing",
+   "decision": "fixed",
+   "change": "Adult guide names narrations b and c. The source citation label and links (shared hadith.yaml) are unchanged."
+  },
+  {
+   "id": "HD-G01-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 122–126); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 135); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 141); Unit 4 summary — `hd-g01.u4 summary` (PDF pp. 143).",
+   "summary": "Returning a greeting cited to the wrong report",
+   "decision": "fixed",
+   "change": "Lesson 15 now cites Bukhari 1240. Qur'an 4:86 not used because it is not in the snapshot."
+  },
+  {
+   "id": "HD-G01-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 117–118, 120–121); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 122, 124); Unit 4 summary — `hd-g01.u4 summary` (PDF pp. 143); Quick refreshers — `hd-g01 refreshers` (PDF pp. 286); Podcast: draft script (no recording exists) — `hd-g01 podcast` (PDF pp. 292).",
+   "summary": "Salam never named",
+   "decision": "fixed",
+   "change": "Lesson 14 names salam with greeting and reply; bridge and podcast too."
+  },
+  {
+   "id": "HD-G01-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 113); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 118); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 128); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 139); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 256).",
+   "summary": "Greeting non-Muslims: broad wording",
+   "decision": "fixed",
+   "change": "Adult note separates a kind hello from salam and refers to family. No scholar check."
+  },
+  {
+   "id": "HD-G01-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 45); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 50); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 55); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 60); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 66); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 71).",
+   "summary": "Cheerful face turned into a display rule",
+   "decision": "fixed",
+   "change": "Adult note and feedback allow waves and words and say tired or sad faces are not wrong."
+  },
+  {
+   "id": "HD-G01-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 44–45); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 50); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 59–61); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70); Unit 2 summary — `hd-g01.u2 summary` (PDF pp. 75).",
+   "summary": "Facial expression judged as wrong",
+   "decision": "fixed",
+   "change": "Face questions replaced with greeting and welcome actions."
+  },
+  {
+   "id": "HD-G01-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 10); Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 15); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 266); Sources used in the course — `source registers` (PDF pp. 294).",
+   "summary": "Bukhari 89 excerpt context",
+   "decision": "fixed",
+   "change": "Adult note says the neighbours shared what they learned and saw."
+  },
+  {
+   "id": "HD-G01-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 20); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 25); Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 32); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 37); Sources used in the course — `source registers` (PDF pp. 294).",
+   "summary": "Bukhari 67 speech context removed",
+   "decision": "fixed",
+   "change": "Adult note says the report ends a speech about respecting people."
+  },
+  {
+   "id": "HD-G01-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 19–21, 23); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 24–25); Unit 1 investigation — `hd-g01.u1 investigation` (PDF pp. 29); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 39); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 265–266, 269); Podcast: draft script (no recording exists) — `hd-g01 podcast` (PDF pp. 290).",
+   "summary": "Exact repeat versus retelling confused",
+   "decision": "fixed",
+   "change": "Lesson 4 and lesson 32 separate own words from report words; adult notes explain both."
+  },
+  {
+   "id": "HD-G01-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 20–21, 23); Unit 1 investigation — `hd-g01.u1 investigation` (PDF pp. 29); Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 33); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 39); Quick refreshers — `hd-g01 refreshers` (PDF pp. 284).",
+   "summary": "Every message passed on, including secrets",
+   "decision": "fixed",
+   "change": "Lesson 3 adds private things and worrying secrets."
+  },
+  {
+   "id": "HD-G01-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 147); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 152); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 157); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 162); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 251); Sources used in the course — `source registers` (PDF pp. 293).",
+   "summary": "Last Day formula not introduced",
+   "decision": "fixed",
+   "change": "Adult note says to answer gently and judge nobody. The source box text comes from the shared hadith.yaml and is unchanged."
+  },
+  {
+   "id": "HD-G01-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 15); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 10); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 266).",
+   "summary": "Adult source metadata inside child lessons",
+   "decision": "rejected",
+   "reason": "The source box is built from shared hadith.yaml and site layout; not changed from the course files."
+  },
+  {
+   "id": "HD-G01-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 80, 82); Unit 3 summary — `hd-g01.u3 summary` (PDF pp. 109).",
+   "summary": "Broth report turned into a recipe quiz",
+   "decision": "fixed",
+   "change": "Lesson and check questions now ask why the soup is shared. The report line about adding water stays; broth no longer called warm."
+  },
+  {
+   "id": "HD-G01-024",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 93–94).",
+   "summary": "Two dates shown as four",
+   "decision": "fixed",
+   "change": "Story, choices and feedback now use four dates, two each."
+  },
+  {
+   "id": "HD-G01-025",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 94–97); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 101); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 106); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 215, 219); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 261).",
+   "summary": "Food sharing without permission or allergy check",
+   "decision": "fixed",
+   "change": "Lessons ask a grown-up or teacher first, allow refusal, and adult notes cover rules."
+  },
+  {
+   "id": "HD-G01-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 95, 97); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 215, 219); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225–226); Unit 7 summary — `hd-g01.u7 summary` (PDF pp. 247).",
+   "summary": "Sharing as giving up one's own",
+   "decision": "fixed",
+   "change": "Story says the dates are hers to share; adult note limits sharing to what is yours. No not-enough-food scenario added."
+  },
+  {
+   "id": "HD-G01-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 215–216); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 220–221); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225–226); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 230–231).",
+   "summary": "Wishing what you like, not good for others",
+   "decision": "fixed",
+   "change": "Teach lines now say want good for others as for yourself."
+  },
+  {
+   "id": "HD-G01-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225–228); Unit 7 investigation — `hd-g01.u7 investigation` (PDF pp. 235); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 239); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242); Unit 7 summary — `hd-g01.u7 summary` (PDF pp. 247).",
+   "summary": "Equal counts as the only fairness",
+   "decision": "fixed",
+   "change": "Six-spoon item replaced; adult note says one may need more. Child text still teaches equal shares for equal wishes."
+  },
+  {
+   "id": "HD-G01-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1: A teaching to tell — `hd-g01.u1` (PDF pp. 8); Unit 2: A happy face — `hd-g01.u2` (PDF pp. 43); Unit 3: Sharing food — `hd-g01.u3` (PDF pp. 77); Unit 4: Peace be on you — `hd-g01.u4` (PDF pp. 111); Unit 5: Good or quiet — `hd-g01.u5` (PDF pp. 145); Unit 6: A kind word helps — `hd-g01.u6` (PDF pp. 180); Unit 7: What I like for you — `hd-g01.u7` (PDF pp. 214); Unit 8: Pick the kind reply — `hd-g01.u8` (PDF pp. 249); Quick refreshers — `hd-g01 refreshers` (PDF pp. 284).",
+   "summary": "No Grade 1 to Grade 2 boundary",
+   "decision": "fixed",
+   "change": "One adult-guide sentence states the Grade 1 level. No progression outcomes written."
+  },
+  {
+   "id": "HD-G01-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page: Hadith 1: Good words — `hd-g01` (PDF pp. 3); For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 10); Sources used in the course — `source registers` (PDF pp. 293).",
+   "summary": "No report is quoted overstated",
+   "decision": "fixed",
+   "change": "About text now says short school summaries, not published translations."
+  },
+  {
+   "id": "HD-G01-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Cover and contents — `No record ID on cover` (PDF pp. 1); Sources used in the course — `source registers` (PDF pp. 293–295).",
+   "summary": "Source register holds all courses",
+   "decision": "rejected",
+   "reason": "The register is generated by the site, not by these files."
+  },
+  {
+   "id": "HD-G01-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources used in the course — `source registers` (PDF pp. 293–295).",
+   "summary": "Dataset version and scholar sign-off missing",
+   "decision": "rejected",
+   "reason": "Needs shared source records and a human scholar."
+  },
+  {
+   "id": "HD-G01-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 7); Unit 1 summary — `hd-g01.u1 summary` (PDF pp. 41); Unit 2 summary — `hd-g01.u2 summary` (PDF pp. 75); Unit 3 summary — `hd-g01.u3 summary` (PDF pp. 109); Unit 4 summary — `hd-g01.u4 summary` (PDF pp. 143); Unit 5 summary — `hd-g01.u5 summary` (PDF pp. 178); Unit 6 summary — `hd-g01.u6 summary` (PDF pp. 212); Unit 7 summary — `hd-g01.u7 summary` (PDF pp. 247); Unit 8 summary — `hd-g01.u8 summary` (PDF pp. 282).",
+   "summary": "First-person mistake lines",
+   "decision": "fixed",
+   "change": "Unit errors reworded as something some children think."
+  },
+  {
+   "id": "HD-G01-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 99); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 104); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 138); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 173); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 202); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 207); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 237); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 272); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277).",
+   "summary": "Checks test recognition with absurd options",
+   "decision": "fixed",
+   "change": "Several stems and options changed and answers explained. Format, many easy distractors and the Read a source heading (site) remain."
+  },
+  {
+   "id": "HD-G01-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 99); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 104); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 138); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 173); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 202); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 207); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 237); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 272); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277).",
+   "summary": "Correct feedback only says Yes",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: All 80 check answers now explain why."
+  },
+  {
+   "id": "HD-G01-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 99); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 104); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 138); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 173); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 202); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 207); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 237); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 272); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277).",
+   "summary": "Form B footer asks for another set",
+   "decision": "rejected",
+   "reason": "Footer is site text, not in the course files."
+  },
+  {
+   "id": "HD-G01-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 9); Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 14); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 19); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 24); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 44); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 49); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 54); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 59); Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 78); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 83); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 88); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 93); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 112); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 117); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 122); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 127); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 146); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 151); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 156); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 161); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 181); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 186); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 191); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 196); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 215); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 220); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 230); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 250); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 255); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 260); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 265).",
+   "summary": "Repetitive four-step structure",
+   "decision": "rejected",
+   "reason": "Lesson structure is fixed by the school format and build.py."
+  },
+  {
+   "id": "HD-G01-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 13); Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 18); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 23); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 28); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 48); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 53); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 58); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 63); Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 82); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 87); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 92); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 97); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 116); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 121); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 126); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 131); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 150); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 155); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 160); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 165); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 185); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 190); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 195); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 200); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 219); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 224); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 229); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 234); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 254); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 259); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 264); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 269).",
+   "summary": "Self-check ticks demand proof",
+   "decision": "fixed",
+   "change": "Ticks now say said or showed. No not-yet option (site)."
+  },
+  {
+   "id": "HD-G01-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 investigation — `hd-g01.u1 investigation` (PDF pp. 29); Unit 2 investigation — `hd-g01.u2 investigation` (PDF pp. 64); Unit 3 investigation — `hd-g01.u3 investigation` (PDF pp. 98); Unit 4 investigation — `hd-g01.u4 investigation` (PDF pp. 132); Unit 5 investigation — `hd-g01.u5 investigation` (PDF pp. 166); Unit 6 investigation — `hd-g01.u6 investigation` (PDF pp. 201); Unit 7 investigation — `hd-g01.u7 investigation` (PDF pp. 235); Unit 8 investigation — `hd-g01.u8 investigation` (PDF pp. 270).",
+   "summary": "Investigation template asks for a made thing",
+   "decision": "rejected",
+   "reason": "Product and self-check strings are fixed in build.py; only activity wording changed."
+  },
+  {
+   "id": "HD-G01-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 13); Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 18); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 23); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 28); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 48); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 53); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 58); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 63); Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 82); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 87); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 92); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 97); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 116); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 121); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 126); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 131); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 150); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 155); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 160); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 165); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 185); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 190); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 195); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 200); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 219); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 224); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 229); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 234); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 254); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 259); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 264); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 269).",
+   "summary": "Paper tasks default to drawing",
+   "decision": "fixed",
+   "change": "Draw tasks now offer telling; several replaced by oral or toy tasks. Some unit handouts still ask for drawing."
+  },
+  {
+   "id": "HD-G01-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pictures made with an AI image tool — `picture register` (PDF pp. 320, 322, 331).",
+   "summary": "Cat and drum pictures may trouble some families",
+   "decision": "rejected",
+   "reason": "No replacement artwork made; kept as an accommodation question."
+  },
+  {
+   "id": "HD-G01-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1: A teaching to tell — `hd-g01.u1` (PDF pp. 8); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 9, 11); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 19, 21); Unit 2: A happy face — `hd-g01.u2` (PDF pp. 43); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 59, 61); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 112); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 119); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 122); Unit 5: Good or quiet — `hd-g01.u5` (PDF pp. 145); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 156); Unit 5 investigation — `hd-g01.u5 investigation` (PDF pp. 166); Unit 7: What I like for you — `hd-g01.u7` (PDF pp. 214); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225); Unit 8: Pick the kind reply — `hd-g01.u8` (PDF pp. 249).",
+   "summary": "Generic icons as an arbitrary picture code",
+   "decision": "rejected",
+   "reason": "Needs new artwork; only some wording was matched to existing pictures."
+  },
+  {
+   "id": "HD-G01-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 99); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 104); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 138); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 173); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 202); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 207); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 237); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 272); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277).",
+   "summary": "Picture valence reveals the key",
+   "decision": "rejected",
+   "reason": "Needs new matched artwork and testing with children."
+  },
+  {
+   "id": "HD-G01-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 9–12).",
+   "summary": "Hear, remember, tell example skips remember",
+   "decision": "fixed",
+   "change": "Remember step added. The diagram artwork is unchanged."
+  },
+  {
+   "id": "HD-G01-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 11–12).",
+   "summary": "Impossible forgetting distractors",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Replaced with simple actions."
+  },
+  {
+   "id": "HD-G01-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 12–13).",
+   "summary": "Sleeps on it idiom and inaccurate feedback",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Reworded."
+  },
+  {
+   "id": "HD-G01-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 14, 16–17).",
+   "summary": "Object distractors and confused neighbour pictures",
+   "decision": "fixed",
+   "change": "One question given a plausible wrong option. Other object options and the shared two-houses picture remain."
+  },
+  {
+   "id": "HD-G01-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 14, 18).",
+   "summary": "Child asked to name a real neighbour",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Point to a door in the picture."
+  },
+  {
+   "id": "HD-G01-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 19–22).",
+   "summary": "Toy cannot pass a message",
+   "decision": "fixed",
+   "change": "Story and investigation now take turns with a grown-up. Some object pictures remain."
+  },
+  {
+   "id": "HD-G01-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 23); Unit 1 investigation — `hd-g01.u1 investigation` (PDF pp. 29–30).",
+   "summary": "Abstract mouthful-of-words task",
+   "decision": "fixed",
+   "change": "Paper task and investigation now say and repeat a sentence."
+  },
+  {
+   "id": "HD-G01-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 24–27).",
+   "summary": "Careful-telling pictures do not show actions",
+   "decision": "rejected",
+   "reason": "Not applied, for the reason given here: Needs new artwork."
+  },
+  {
+   "id": "HD-G01-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 25–26).",
+   "summary": "Cup analogy needs labelling and checking",
+   "decision": "fixed",
+   "change": "Story labels it a picture for care and asks who read it."
+  },
+  {
+   "id": "HD-G01-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31–35).",
+   "summary": "Unit 1 check A options implausible",
+   "decision": "fixed",
+   "change": "One stem and the take-his-toy option changed; other options remain."
+  },
+  {
+   "id": "HD-G01-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36–39).",
+   "summary": "Cat instruction has no listener",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Now Gran asks to tell Dad the cat ate."
+  },
+  {
+   "id": "HD-G01-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 44–47).",
+   "summary": "Cheerful question relies on objects",
+   "decision": "fixed",
+   "change": "Options are now greetings. Window picture unchanged."
+  },
+  {
+   "id": "HD-G01-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 49–52).",
+   "summary": "Safety cues shown by lamp, houses, ball",
+   "decision": "rejected",
+   "reason": "Needs new artwork; wording only was made safer elsewhere."
+  },
+  {
+   "id": "HD-G01-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 53); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 58); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 63).",
+   "summary": "Drawing waves and suns as greetings",
+   "decision": "fixed",
+   "change": "Paper tasks changed to waving or saying hello."
+  },
+  {
+   "id": "HD-G01-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 54–57).",
+   "summary": "Small job confused with small object",
+   "decision": "fixed",
+   "change": "Feedback ties it to helping. Door picture and contrast unchanged."
+  },
+  {
+   "id": "HD-G01-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 55, 58).",
+   "summary": "Three deeds claimed, two shown",
+   "decision": "fixed",
+   "change": "Third action added. No sorting task added."
+  },
+  {
+   "id": "HD-G01-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 59–62).",
+   "summary": "Face quiz shows no faces",
+   "decision": "fixed",
+   "change": "Replaced with welcome actions; The drum option in the next item now says bang a drum."
+  },
+  {
+   "id": "HD-G01-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 investigation — `hd-g01.u2 investigation` (PDF pp. 64); Unit 2 summary — `hd-g01.u2 summary` (PDF pp. 75–76).",
+   "summary": "Sun drawing instead of small deed",
+   "decision": "fixed",
+   "change": "Investigation now does a small helpful deed; summary mistake line changed."
+  },
+  {
+   "id": "HD-G01-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65–68).",
+   "summary": "Unit 2 check A generic cues",
+   "decision": "fixed",
+   "change": "Stem and one option reworded; object pictures remain."
+  },
+  {
+   "id": "HD-G01-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70–73).",
+   "summary": "Unit 2 check B face and cushion items",
+   "decision": "fixed",
+   "change": "Face question replaced and cushion offered. Safety picture unchanged."
+  },
+  {
+   "id": "HD-G01-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 78–81).",
+   "summary": "Trivial soup recipient options",
+   "decision": "fixed",
+   "change": "Mislabelled bin and rack options removed; options still easy."
+  },
+  {
+   "id": "HD-G01-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 83–86).",
+   "summary": "Moon as distance comparison; flat shown as houses",
+   "decision": "fixed",
+   "change": "Sun and moon options reworded as far homes. Pictures still show houses and moon."
+  },
+  {
+   "id": "HD-G01-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 87).",
+   "summary": "Tick claims a visit",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Tick changed to showing who lives near."
+  },
+  {
+   "id": "HD-G01-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 88–91).",
+   "summary": "Food choice lacks safety",
+   "decision": "fixed",
+   "change": "Asking first and saying no added. Non-food options remain."
+  },
+  {
+   "id": "HD-G01-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 93–96).",
+   "summary": "Telegraphic sharing items",
+   "decision": "fixed",
+   "change": "Reworded to full sentences with four dates and apples to spare."
+  },
+  {
+   "id": "HD-G01-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3 investigation — `hd-g01.u3 investigation` (PDF pp. 98); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 102).",
+   "summary": "Pretend soup may mean real hot soup",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Empty pot and adult-only hot soup note."
+  },
+  {
+   "id": "HD-G01-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 99–103).",
+   "summary": "Check A tests edible versus not",
+   "decision": "fixed",
+   "change": "First and fourth items now ask about sharing with enough food."
+  },
+  {
+   "id": "HD-G01-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 104–107).",
+   "summary": "Coat as hat; eating alone shamed",
+   "decision": "fixed",
+   "change": "Both reworded. Toy bus distractor remains."
+  },
+  {
+   "id": "HD-G01-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4: Peace be on you — `hd-g01.u4` (PDF pp. 111); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 112–115).",
+   "summary": "Ball shows nobody to greet",
+   "decision": "fixed",
+   "change": "Loud bang wording fixed. Ball picture and known-and-new wording remain."
+  },
+  {
+   "id": "HD-G01-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 116); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 121).",
+   "summary": "Drawing people and speech bubbles",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Replaced with toy practice."
+  },
+  {
+   "id": "HD-G01-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 117–120).",
+   "summary": "Peace explained as quietness",
+   "decision": "fixed",
+   "change": "Salam explained and feedback names the chosen item. Rain and drum options remain."
+  },
+  {
+   "id": "HD-G01-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 122–125).",
+   "summary": "Awkward reply wording",
+   "decision": "fixed",
+   "change": "One natural reply used. The ball analogy is now two turns."
+  },
+  {
+   "id": "HD-G01-076",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 127–130); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 140).",
+   "summary": "Places or adults called safe",
+   "decision": "fixed",
+   "change": "Now a trusted grown-up, saying no and telling; no place called safe."
+  },
+  {
+   "id": "HD-G01-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4 investigation — `hd-g01.u4 investigation` (PDF pp. 132); Unit 4 summary — `hd-g01.u4 summary` (PDF pp. 144).",
+   "summary": "Greeting walk assumes a household",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Take turns with a grown-up or toy."
+  },
+  {
+   "id": "HD-G01-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133–136).",
+   "summary": "Unit 4 check A unrealistic options",
+   "decision": "fixed",
+   "change": "Hide option changed; toys and nobody options remain."
+  },
+  {
+   "id": "HD-G01-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 138–141).",
+   "summary": "Where question answered by condition",
+   "decision": "fixed",
+   "change": "Items replaced with stranger safety and the meaning of salam."
+  },
+  {
+   "id": "HD-G01-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 146–149).",
+   "summary": "Warm and sharp metaphors",
+   "decision": "fixed",
+   "change": "Story uses glad and hurt. Basket picture unchanged."
+  },
+  {
+   "id": "HD-G01-081",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 149–150).",
+   "summary": "Forced compliment and unclear instead",
+   "decision": "fixed",
+   "change": "Adult note says compliments must be true; recall question clarified."
+  },
+  {
+   "id": "HD-G01-082",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 151–154).",
+   "summary": "Trigger changes from drawing to tower",
+   "decision": "fixed",
+   "change": "Same torn drawing used; cross is defined as a term."
+  },
+  {
+   "id": "HD-G01-083",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 153–155).",
+   "summary": "Key answers a different question",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Question and answer now match."
+  },
+  {
+   "id": "HD-G01-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 156–159).",
+   "summary": "All still objects are silent",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Options are now actions."
+  },
+  {
+   "id": "HD-G01-085",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 159–160); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 176).",
+   "summary": "Waiting with no urgent exception",
+   "decision": "fixed",
+   "change": "Story and adult note say hurt or worried, speak up."
+  },
+  {
+   "id": "HD-G01-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 161–164).",
+   "summary": "Elliptical kinder-than questions",
+   "decision": "fixed",
+   "change": "Questions rewritten; firm words added to the story. Pictures unchanged."
+  },
+  {
+   "id": "HD-G01-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 investigation — `hd-g01.u5 investigation` (PDF pp. 166–167); Unit 5 summary — `hd-g01.u5 summary` (PDF pp. 179).",
+   "summary": "Empty bubble means quiet",
+   "decision": "fixed",
+   "change": "Investigation now acts situations and practises asking for help."
+  },
+  {
+   "id": "HD-G01-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168–171).",
+   "summary": "Hush and snatching",
+   "decision": "fixed",
+   "change": "Renamed to say good or pause; pen item asks for it back."
+  },
+  {
+   "id": "HD-G01-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 173–176).",
+   "summary": "Silent ball as noise option",
+   "decision": "fixed",
+   "change": "Changed to a bouncing ball; reading item replaced by a safety item."
+  },
+  {
+   "id": "HD-G01-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 181–184).",
+   "summary": "Ungrammatical gift questions",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Question and options rewritten."
+  },
+  {
+   "id": "HD-G01-091",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 183, 185).",
+   "summary": "Child must infer the effect",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Tick now says why it is kind."
+  },
+  {
+   "id": "HD-G01-092",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 186–190).",
+   "summary": "Lifting before checking weight",
+   "decision": "fixed",
+   "change": "Ask first, adult for heavy or hot, adult note."
+  },
+  {
+   "id": "HD-G01-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 187, 190).",
+   "summary": "Riding animal source and odd drawing task",
+   "decision": "fixed",
+   "change": "Story explains loading animals; paper task reworded."
+  },
+  {
+   "id": "HD-G01-094",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 191–193).",
+   "summary": "Where the stone goes",
+   "decision": "fixed",
+   "change": "Cup feedback gives the reason. Question and picture unchanged."
+  },
+  {
+   "id": "HD-G01-095",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 194–195); Unit 6 investigation — `hd-g01.u6 investigation` (PDF pp. 201); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 205); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 209).",
+   "summary": "Touching hazards unsupervised",
+   "decision": "fixed",
+   "change": "Ask before touching, tell a grown-up for peel, pretend path at home."
+  },
+  {
+   "id": "HD-G01-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 196–199).",
+   "summary": "Cat item rehearses harm",
+   "decision": "fixed",
+   "change": "Now asks what helps a sleeping cat; adult note on animals."
+  },
+  {
+   "id": "HD-G01-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 198–200).",
+   "summary": "Objects as deeds, accidents as misconduct",
+   "decision": "fixed",
+   "change": "Options are choices, adult note on accidents. Plant picture unchanged."
+  },
+  {
+   "id": "HD-G01-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 investigation — `hd-g01.u6 investigation` (PDF pp. 201); Unit 6 summary — `hd-g01.u6 summary` (PDF pp. 212–213).",
+   "summary": "No artifact in path walk",
+   "decision": "fixed",
+   "change": "Activity is now a toy on a pretend path; handout wording fixed. Make-and-tell wrapper is build.py."
+  },
+  {
+   "id": "HD-G01-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 202–205).",
+   "summary": "Charity called a good gift",
+   "decision": "fixed",
+   "change": "Key is charity; pile option is now adding books. Banana picture unchanged."
+  },
+  {
+   "id": "HD-G01-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 207–210).",
+   "summary": "Bike shown as bus",
+   "decision": "fixed",
+   "change": "Now a bus. Stone picture still shared by two options."
+  },
+  {
+   "id": "HD-G01-101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 215–219).",
+   "summary": "Child made to give possessions",
+   "decision": "fixed",
+   "change": "No giving required; spare or offered items."
+  },
+  {
+   "id": "HD-G01-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 220–223).",
+   "summary": "Unnatural paint and care phrases",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Reworded."
+  },
+  {
+   "id": "HD-G01-103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 224).",
+   "summary": "Choosing for a friend",
+   "decision": "fixed",
+   "change": "Ask and listen; toy or grown-up can play the friend."
+  },
+  {
+   "id": "HD-G01-104",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 225–228); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 239–240); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242).",
+   "summary": "Plate picture contradicts counts",
+   "decision": "fixed",
+   "change": "All plate items use four dates, two each."
+  },
+  {
+   "id": "HD-G01-105",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 226–228).",
+   "summary": "Both empty plates also match",
+   "decision": "fixed",
+   "change": "Question now asks for matching plates that have dates."
+  },
+  {
+   "id": "HD-G01-106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 investigation — `hd-g01.u7 investigation` (PDF pp. 235–236).",
+   "summary": "No starting quantity",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Four counters dealt one at a time."
+  },
+  {
+   "id": "HD-G01-107",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 230–233).",
+   "summary": "Harmful wishes rehearsed",
+   "decision": "fixed",
+   "change": "Good wish defined; harmful wishes replaced."
+  },
+  {
+   "id": "HD-G01-108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 234); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 243).",
+   "summary": "Star drawing does not explain wish",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Say a wish to a toy."
+  },
+  {
+   "id": "HD-G01-109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 237–240).",
+   "summary": "Telegraphic check wording",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Stems rewritten."
+  },
+  {
+   "id": "HD-G01-110",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242–245).",
+   "summary": "Shoes and broken toy",
+   "decision": "fixed",
+   "change": "Friend needs dry shoes, ask a grown-up; cup named as cup."
+  },
+  {
+   "id": "HD-G01-111",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 250–254).",
+   "summary": "Fall assumed harmless",
+   "decision": "fixed",
+   "change": "Call a grown-up if hurt; adult note against lifting."
+  },
+  {
+   "id": "HD-G01-112",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 252–253).",
+   "summary": "Abstract why and odd pictures",
+   "decision": "fixed",
+   "change": "Question and feedback name Lina's words. Basket and cloth pictures remain."
+  },
+  {
+   "id": "HD-G01-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 255–258).",
+   "summary": "Class story shows two houses",
+   "decision": "fixed",
+   "change": "Crayons changed to paints to match the picture. Opening picture unchanged."
+  },
+  {
+   "id": "HD-G01-114",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 257–259).",
+   "summary": "Welcome feeling assumed",
+   "decision": "fixed",
+   "change": "May help the child feel welcome; adult note on choice."
+  },
+  {
+   "id": "HD-G01-115",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 260–264).",
+   "summary": "Hunger assumed",
+   "decision": "fixed",
+   "change": "Teacher asks privately, the child may say no."
+  },
+  {
+   "id": "HD-G01-116",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 261); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 273); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 278).",
+   "summary": "Neighbour report applied to a classmate",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Lesson now cites Bukhari 12."
+  },
+  {
+   "id": "HD-G01-117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 265–269).",
+   "summary": "Retelling tests a slogan",
+   "decision": "fixed",
+   "change": "Phrases match the lessons and are said in own words. Sun recognition item remains."
+  },
+  {
+   "id": "HD-G01-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8 investigation — `hd-g01.u8 investigation` (PDF pp. 270–271); Unit 8 summary — `hd-g01.u8 summary` (PDF pp. 283).",
+   "summary": "Folding three pages",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Three cards, draw or act."
+  },
+  {
+   "id": "HD-G01-119",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 272–275).",
+   "summary": "Category answer and unsafe search",
+   "decision": "fixed",
+   "change": "Actual teaching chosen; search with a grown-up."
+  },
+  {
+   "id": "HD-G01-120",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277–280).",
+   "summary": "Arbitrary one-thing constraint",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Stem is now what Gran asks."
+  },
+  {
+   "id": "HD-G01-121",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Quick refreshers — `hd-g01 refreshers` (PDF pp. 284–287).",
+   "summary": "Refreshers trivial, no reply practice",
+   "decision": "fixed",
+   "change": "Neighbour option and greeting example changed. Still mostly elimination."
+  },
+  {
+   "id": "HD-G01-122",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288–289).",
+   "summary": "Exhibition instructions conflict",
+   "decision": "fixed",
+   "change": "Rewritten as one sitting with one reply and two cards."
+  },
+  {
+   "id": "HD-G01-123",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288–289).",
+   "summary": "Rubric judges and labels rushing",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Kind observation rubric."
+  },
+  {
+   "id": "HD-G01-124",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast: draft script (no recording exists) — `hd-g01 podcast` (PDF pp. 290–292).",
+   "summary": "Podcast timing impossible",
+   "decision": "fixed",
+   "change": "Retimed to six minutes; still an unrecorded estimate."
+  },
+  {
+   "id": "HD-G01-125",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast: draft script (no recording exists) — `hd-g01 podcast` (PDF pp. 290–292).",
+   "summary": "Podcast repeats safety and salam gaps",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Script revised."
+  },
+  {
+   "id": "HD-G01-126",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Cover and contents — `No record ID on cover` (PDF pp. 1–2).",
+   "summary": "Contents numbers clipped in PDF",
+   "decision": "rejected",
+   "reason": "PDF export defect, not in the course files."
+  },
+  {
+   "id": "HD-G01-127",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pictures made with an AI image tool — `picture register` (PDF pp. 320–325, 329–335).",
+   "summary": "No per-use picture validation",
+   "decision": "rejected",
+   "reason": "Process change outside the course files."
+  },
+  {
+   "id": "HD-G01-128",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 10–12); Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 15–17); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 20–22); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 24–27).",
+   "summary": "Hints repeat the prompt",
+   "decision": "fixed",
+   "change": "The quoted hints were rewritten; not every hint reviewed."
+  },
+  {
+   "id": "HD-G01-129",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — `hd-g01.u1 check A` (PDF pp. 31–34); Unit 1 check, form B — `hd-g01.u1 check B` (PDF pp. 36–39); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65–68); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 70–73).",
+   "summary": "Check hints give the answer",
+   "decision": "fixed",
+   "change": "Several quoted hints replaced with scene cues; some remain close to the answer."
+  },
+  {
+   "id": "HD-G01-130",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 99–102); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 104–107); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 133–136); Unit 4 check, form B — `hd-g01.u4 check B` (PDF pp. 138–141).",
+   "summary": "Source hints name the answer",
+   "decision": "fixed",
+   "change": "Several replaced; source paragraph still shows the answer by design."
+  },
+  {
+   "id": "HD-G01-131",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 168–171); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 173–176); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 202–205); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 207–210).",
+   "summary": "Vague or duplicate hints",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Quoted hints replaced."
+  },
+  {
+   "id": "HD-G01-132",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 237–240); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 242–245); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 272–275); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277–280).",
+   "summary": "Hints reveal strategy",
+   "decision": "fixed",
+   "change": "Broth hints changed. Counting hint kept as practice."
+  },
+  {
+   "id": "HD-G01-133",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 11); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 21–22); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 26); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 46–47); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 56); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 62); Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 80); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 91); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 93, 95); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 114); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 124); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 148); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 153); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 159); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 163); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 183); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 189); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 193–194); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 198); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 222); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 232–233); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 252); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 257); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 262); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 267).",
+   "summary": "Generic wrong feedback",
+   "decision": "fixed",
+   "change": "Many wrong-answer lines now state the effect; not all."
+  },
+  {
+   "id": "HD-G01-134",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 56); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 198); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 253); Unit 2 check, form A — `hd-g01.u2 check A` (PDF pp. 65); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 169).",
+   "summary": "Accidents shown as misconduct",
+   "decision": "fixed",
+   "change": "Spill and break wording now describes choices; some cup pictures remain."
+  },
+  {
+   "id": "HD-G01-135",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 51–52); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 56); Unit 2 check, form B — `hd-g01.u2 check B` (PDF pp. 73); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 86); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 90); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 93); Unit 3 check, form A — `hd-g01.u3 check A` (PDF pp. 101); Unit 3 check, form B — `hd-g01.u3 check B` (PDF pp. 106); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 112, 115); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 119–120); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 127); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 135–136); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 146, 149); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 151, 153); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 158–159); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 163–164); Unit 5 check, form A — `hd-g01.u5 check A` (PDF pp. 169–170); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 174, 176); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 183); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 188–189); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 193–194); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 198); Unit 6 check, form A — `hd-g01.u6 check A` (PDF pp. 203–205); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 208–210); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 217–218); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 222–223); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 232–233); Unit 7 check, form B — `hd-g01.u7 check B` (PDF pp. 245); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 251–253); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 257–258); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 260–263); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 267–268); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 274–275); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277–280).",
+   "summary": "Pictures contradict actions",
+   "decision": "fixed",
+   "change": "Several options reworded to match the picture; many stand-in pictures need new artwork."
+  },
+  {
+   "id": "HD-G01-136",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Pictures made with an AI image tool — `picture register` (PDF pp. 320, 334).",
+   "summary": "Alt text duplicates captions",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G01-137",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page: Hadith 1: Good words — `hd-g01` (PDF pp. 3, 5); For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288).",
+   "summary": "Print pack, answers and audio unverified",
+   "decision": "rejected",
+   "reason": "Not applied, for the reason given here: Needs live testing."
+  },
+  {
+   "id": "HD-G01-138",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Cover and contents — `No record ID on cover` (PDF pp. 1); Course page: Hadith 1: Good words — `hd-g01` (PDF pp. 3); For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Sources used in the course — `source registers` (PDF pp. 293); Pictures made with an AI image tool — `picture register` (PDF pp. 320).",
+   "summary": "AI-only review is not clearance",
+   "decision": "rejected",
+   "reason": "Needs human reviewers; the drafts stay marked unreviewed."
+  },
+  {
+   "id": "HD-G01-139",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 55); Unit 2 summary — `hd-g01.u2 summary` (PDF pp. 75).",
+   "summary": "Do not think any good is small",
+   "decision": "fixed",
+   "change": "Reworded to do not look down on small good."
+  },
+  {
+   "id": "HD-G01-140",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Unit 1, Lesson 1: Who heard it? — `hd-g01.u1.l1` (PDF pp. 12); Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 17); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 22); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 27); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 47); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 52); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 57); Unit 2, Lesson 8: A kind face — `hd-g01.u2.l4` (PDF pp. 62); Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 81); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 86); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 91); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 96); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 115); Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 120); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 125); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 130); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 149); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 154); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 159); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 164); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 184); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 189); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 194); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 199); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 218); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 223); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 228); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 233); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 253); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 258); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 263); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 268).",
+   "summary": "Optional examples lack hint and unsure",
+   "decision": "rejected",
+   "reason": "Retry format comes from build.py and the site."
+  },
+  {
+   "id": "HD-G01-141",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: Who told it on? — `hd-g01.u1.l2` (PDF pp. 15); Unit 1, Lesson 3: The message game — `hd-g01.u1.l3` (PDF pp. 20); Unit 1, Lesson 4: Tell it carefully — `hd-g01.u1.l4` (PDF pp. 25); Unit 2, Lesson 5: A good thing — `hd-g01.u2.l1` (PDF pp. 45); Unit 2, Lesson 6: Who can get one? — `hd-g01.u2.l2` (PDF pp. 50); Unit 2, Lesson 7: Small good things — `hd-g01.u2.l3` (PDF pp. 55); Unit 3, Lesson 9: We have soup — `hd-g01.u3.l1` (PDF pp. 79); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 84); Unit 3, Lesson 11: What can we give? — `hd-g01.u3.l3` (PDF pp. 89); Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 94); Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 113); Unit 4, Lesson 15: Say it back — `hd-g01.u4.l3` (PDF pp. 123); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 128); Unit 5, Lesson 17: A good word — `hd-g01.u5.l1` (PDF pp. 147); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 152); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 157); Unit 5, Lesson 20: Say this instead — `hd-g01.u5.l4` (PDF pp. 162); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 182); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 187); Unit 6, Lesson 23: A stone on the path — `hd-g01.u6.l3` (PDF pp. 192); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 197); Unit 7, Lesson 25: What I like — `hd-g01.u7.l1` (PDF pp. 216); Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 221); Unit 7, Lesson 27: Fair to share — `hd-g01.u7.l3` (PDF pp. 226); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 231); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 251); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 256); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 261); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 266).",
+   "summary": "Watch titles with no demonstration",
+   "decision": "fixed",
+   "change": "Titles say Hear how; no storyboard added."
+  },
+  {
+   "id": "HD-G01-142",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 14: What can we say? — `hd-g01.u4.l2` (PDF pp. 119); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 134); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 158, 159); Unit 5 check, form B — `hd-g01.u5 check B` (PDF pp. 175); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 252); Unit 8, Lesson 30: A new child — `hd-g01.u8.l2` (PDF pp. 257); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 262); Unit 8 check, form B — `hd-g01.u8 check B` (PDF pp. 277).",
+   "summary": "Wrong-answer feedback reads as agreement",
+   "decision": "fixed",
+   "change": "The quoted lines now name the choice or its effect."
+  },
+  {
+   "id": "HD-G01-143",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 13: Who do we greet? — `hd-g01.u4.l1` (PDF pp. 113, 114); Unit 4 check, form A — `hd-g01.u4 check A` (PDF pp. 135); Unit 6, Lesson 21: A kind gift — `hd-g01.u6.l1` (PDF pp. 182, 183); Unit 6, Lesson 24: Every good deed — `hd-g01.u6.l4` (PDF pp. 197); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 210, 211); Unit 7, Lesson 28: A good wish — `hd-g01.u7.l4` (PDF pp. 231, 232); Unit 8, Lesson 29: A friend falls — `hd-g01.u8.l1` (PDF pp. 251, 252); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 261); Unit 8 check, form A — `hd-g01.u8 check A` (PDF pp. 273, 274).",
+   "summary": "Unsure clues ask untold facts",
+   "decision": "fixed",
+   "change": "The listed prompts were changed or the story now supplies the fact."
+  },
+  {
+   "id": "HD-G01-144",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Quick refreshers — `hd-g01 refreshers` (PDF pp. 284, 285, 286, 287).",
+   "summary": "Refreshers have text-only options",
+   "decision": "fixed",
+   "change": "Choices are spoken inside each question. No pictures."
+  },
+  {
+   "id": "HD-G01-145",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288).",
+   "summary": "Exhibition card text runs together",
+   "decision": "rejected",
+   "reason": "Rendering defect in the export, not in the data."
+  },
+  {
+   "id": "HD-G01-146",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 12: Why share? — `hd-g01.u3.l4` (PDF pp. 95); Unit 8, Lesson 31: No snack — `hd-g01.u8.l3` (PDF pp. 262); Podcast: draft script (no recording exists) — `hd-g01 podcast` (PDF pp. 291).",
+   "summary": "Sharing and kindness as quiet",
+   "decision": "fixed",
+   "change": "Feedback now says share to help, not boast."
+  },
+  {
+   "id": "HD-G01-147",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 26: What my friend likes — `hd-g01.u7.l2` (PDF pp. 221, 224); Unit 7 check, form A — `hd-g01.u7 check A` (PDF pp. 238); Unit 7 summary — `hd-g01.u7 summary` (PDF pp. 247).",
+   "summary": "Friend defined too broadly",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Someone you know and like."
+  },
+  {
+   "id": "HD-G01-148",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "For parents and teachers — `hd-g01 adults' guide` (PDF pp. 6); Unit 3, Lesson 10: Next door — `hd-g01.u3.l2` (PDF pp. 87); Unit 4, Lesson 16: Where can we greet? — `hd-g01.u4.l4` (PDF pp. 128); Unit 5, Lesson 18: When I am cross — `hd-g01.u5.l2` (PDF pp. 155); Unit 5, Lesson 19: Quiet can be good — `hd-g01.u5.l3` (PDF pp. 160); Unit 6, Lesson 22: Help to lift — `hd-g01.u6.l2` (PDF pp. 186, 188, 189, 190); Unit 6 investigation — `hd-g01.u6 investigation` (PDF pp. 201); Unit 6 check, form B — `hd-g01.u6 check B` (PDF pp. 210, 211); Unit 7 investigation — `hd-g01.u7 investigation` (PDF pp. 235); Unit 8, Lesson 32: Say a teaching — `hd-g01.u8.l4` (PDF pp. 269); Final exhibition and self-review rubric — `hd-g01 exhibition` (PDF pp. 288, 289).",
+   "summary": "Tasks assume walking, lifting, speech",
+   "decision": "fixed",
+   "change": "Adult guide accepts any way of answering; ticks, hints and quiet task changed. Some child text still names drawing or hands."
+  },
+  {
+   "id": "HD-G01-GEM-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u4 check A and B, question 3",
+   "summary": "Source questions did not match the report shown (Bukhari 1240)",
+   "decision": "fixed",
+   "change": "Both questions and answer keys rewritten to match Bukhari 1240 (returning the greeting); the shown report stays the lesson 3 source."
+  },
+  {
+   "id": "HD-G01-GEM-002",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u6.l4 retry",
+   "summary": "Sleeping cat scenario against the lesson safety note",
+   "decision": "fixed",
+   "change": "Replaced with tidying shoes by the door; adult note no longer mentions animals."
+  },
+  {
+   "id": "HD-G01-GEM-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Units 1-8 options",
+   "summary": "Absurd distractors",
+   "decision": "fixed",
+   "change": "Most absurd distractors in lessons, checks and two refresher cards replaced with plausible ones and matching reused pictures. Some easy contrasts remain (for example a drum or closed door for unkind acts)."
+  },
+  {
+   "id": "HD-G01-GEM-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Units 1-8 pictures",
+   "summary": "Reused pictures that do not match stories",
+   "decision": "fixed",
+   "change": "Partly: seven Home sentences or pictures changed so they agree (knock or door, ball, bus, lamp). No new pictures made; reuse across lessons and other mismatches (gift for card, bed for baby) remain."
+  },
+  {
+   "id": "HD-G01-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u4.l1 and u4.l4",
+   "summary": "Greeting strangers against safety rule not bridged in the story",
+   "decision": "fixed",
+   "change": "Added to both stories: greet new people with your grown-up beside you."
+  },
+  {
+   "id": "HD-G01-GEM-006",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u5.l1 and u7.l1",
+   "summary": "Faith framing not softened for the child",
+   "decision": "fixed",
+   "change": "Added that kind words or sharing take practice and to try again tomorrow."
+  },
+  {
+   "id": "HD-G01-GEM-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1.l2",
+   "summary": "Typo 'repo report'",
+   "decision": "rejected",
+   "reason": "Not reproducible: no 'repo report' in the course files, output, hadith entries, review HTML or PDF text; all read 'The report goes on to another matter'."
+  },
+  {
+   "id": "HD-G01-GEM-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Sources",
+   "summary": "Scholar edition check pending; summaries abridged",
+   "decision": "fixed",
+   "change": "Partly: adult note now says some reports are shortened. The scholar check is still pending and cannot be done here."
+  },
+  {
+   "id": "HD-G01-GEM-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1.l1 and u1 check B",
+   "summary": "Hint gives answer by position",
+   "decision": "fixed",
+   "change": "Both hints now ask: What do you do so you do not forget?"
+  },
+  {
+   "id": "HD-G01-GEM-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Units 1, 3, 4",
+   "summary": "Overlap with Grade 2 scope",
+   "decision": "rejected",
+   "reason": "Grade 1 syllabus covers reported teaching, kindness and good words, and greetings and neighbours serve those. How Grade 2 deepens them belongs in the syllabus, outside these files."
+  },
+  {
+   "id": "HD-G01-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Course structure",
+   "summary": "Repetitive lesson template and reuse of ten reports",
+   "decision": "rejected",
+   "reason": "The eight-units-of-four shape and four-step lesson are the school's set format; restructuring is not a finding fix. No child has tried it, so fatigue is untested."
+  },
+  {
+   "id": "HD-G01-GEM-012",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Headers and contents",
+   "summary": "File naming and numbering in review PDF",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G01-GEM-013",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Blessing glyph",
+   "summary": "Listen behaviour on the glyph untested",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G01-GEM-014",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Picture register",
+   "summary": "No teacher review; AI prompts ban people",
+   "decision": "rejected",
+   "reason": "Teacher review cannot be done by an AI and stays pending. Made-up, drawn present-day people are allowed, but no new pictures are needed in this pass."
+  },
+  {
+   "id": "HD-G01-GEM-015",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Sources register",
+   "summary": "Unrelated sources in review PDF",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G01-149",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, sharing lessons, podcast",
+   "summary": "Food sharing must respect allergies, school rules and the right to decline",
+   "decision": "fixed",
+   "change": "Sharing stories now name allergy and food-rule checks and say the other person may decline; the Unit 3 repair line and the podcast say the same."
+  },
+  {
+   "id": "HD-G01-150",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Safety lines",
+   "summary": "Say a trusted grown-up in safety lines",
+   "decision": "fixed",
+   "change": "Safety lines, feedback, hints and cautions in the lessons, checks, exhibition and adult notes now say trusted grown-up."
+  },
+  {
+   "id": "HD-G01-151",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Units 4 and 8, bridges, podcast, adults",
+   "summary": "Distinguish friendly greeting from salam; no disputed ruling as universal",
+   "decision": "fixed",
+   "change": "A friendly hello is now set apart from salam; adult notes say saying salam to non-Muslims is debated, and the course gives no ruling."
+  },
+  {
+   "id": "HD-G01-152",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7 (al-Bukhari 13)",
+   "summary": "Finding sharing hard does not mean a child lost faith",
+   "decision": "fixed",
+   "change": "All four Unit 7 lessons carry an adult note saying so, their stories add a child-safe line, and the adults page quotes the report's sense with the same caution."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person."
+ }
+}

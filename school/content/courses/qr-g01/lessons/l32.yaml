@@ -1,0 +1,140 @@
+id: qr-g01.u8.l4
+unit: qr-g01.u8
+number: 32
+slug: share-what-i-learned
+title: Share one theme
+question: What can I share?
+outcome:
+  id: qr-g01.u8.o4
+  can: tell one theme in my own way
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:2
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor wants to tell Gran what she learned.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. What could Noor share?
+        options:
+          - id: a-perfect-recitation-only
+            text: A perfect recitation only
+            feedback: She does not need that.
+          - id: nothing-ever
+            text: Nothing, ever
+            feedback: She has things to share.
+          - id: one-surah-and-its-theme
+            text: One surah and its theme
+            correct: true
+            feedback: Yes. That is a good share.
+        unsure: It is okay not to know yet.
+        hint: Think of your cards.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor picks a card. She says al-Ikhlas teaches that Allah is One. Gran listens. Noor need not use perfect words. She may point or sign. A teacher can help with Arabic later.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:2
+        teach: All praise is for Allah, Lord of all worlds.
+      - type: source
+        ref: q:112:1
+        teach: The first line here is the opening. It is not counted in al-Ikhlas. Ayah one says He is Allah, the One.
+      - type: example
+        title: Watch how Noor shares
+        setup: She picks one card.
+        moves:
+          - label: Choose
+            text: She holds the One card.
+          - label: Tell
+            text: Allah is One, she says.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which tells a theme of al-Fatihah?
+        options:
+          - id: it-praises-allah-and-asks
+            text: It praises Allah and asks
+            correct: true
+            feedback: Yes.
+          - id: it-has-a-blue-cover
+            text: It has a blue cover
+            feedback: A cover is not a theme.
+          - id: noor-sat-on-a-chair
+            text: Noor sat on a chair
+            feedback: That is about Noor.
+        unsure: Think of two cards.
+        hint: A theme is the big idea.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Noor's words are not perfect. What is true?
+        options:
+          - id: she-has-done-wrong
+            text: She has done wrong
+            feedback: Trying is not wrong.
+          - id: she-can-still-share
+            text: She can still share
+            correct: true
+            feedback: Yes. Her way counts.
+          - id: she-has-to-stop
+            text: She has to stop
+            feedback: She may carry on.
+        unsure: Think of Gran.
+        hint: Is this a test?
+        retry:
+          prompt: Who can help Noor learn Arabic later?
+          options:
+            - id: a-loud-radio
+              text: A loud radio
+              feedback: A radio cannot hear your questions.
+            - id: nobody
+              text: Nobody
+              feedback: Help is possible.
+            - id: a-trusted-teacher
+              text: A trusted teacher
+              correct: true
+              feedback: Yes. A grown-up can find one.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell, sign or point to one theme.
+        criteria:
+          - I shared in my way.
+          - I may try again.
+recall:
+  - id: qr-g01.u8.l4.r1
+    q: What can you share?
+    a: One theme.
+  - id: qr-g01.u8.l4.r2
+    q: Must words be perfect?
+    a: No.
+paper:
+  title: On paper
+  text: Draw your favourite card.
+band: 1-2
+adult_note: Praise effort. Do not test or correct Arabic sounds. Passing is fine.

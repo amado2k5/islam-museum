@@ -1,0 +1,139 @@
+id: is-g01.u8.l4
+unit: is-g01.u8
+number: 32
+slug: tell-it
+title: Tell it
+question: Can I tell it myself?
+outcome:
+  id: is-g01.u8.o4
+  can: retell the story in three parts
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: story
+    term: story
+    plain: a tale with parts in order
+sources:
+  - h:bukhari-6021
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Three story cards wait to be told.
+      - type: figure
+        asset: is-g01-story-three
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the heart card show?
+        options:
+          - id: sami-is-glad
+            text: Sami is glad
+            correct: true
+            feedback: Yes. The heart means glad.
+          - id: sami-is-thirsty
+            text: Sami is thirsty
+            feedback: That was at the start.
+          - id: lina-fills-the-cups
+            text: Lina fills the cups
+            feedback: That was in the middle.
+        unsure: How did Sami feel?
+        hint: A heart shows good feeling.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Here is the made-up story. First, Lina has water. Next, she fills two cups. Sami takes one and drinks. Last, Sami is glad. The heart shows he is glad. Now you tell it.
+      - type: gloss
+        term: story
+      - type: source
+        ref: h:bukhari-6021
+        teach: Prophet Muhammad said every good act is charity.
+      - type: example
+        title: Try telling it
+        setup: Three cards lie in a row.
+        moves:
+          - label: Point
+            text: Point to the first card.
+          - label: Say
+            text: Lina has water.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which holds Lina's water at the start?
+        options:
+          - id: a-bottle
+            text: A bottle
+            correct: true
+            feedback: Yes. A full bottle.
+            picture: is-g01-water-bottle
+          - id: a-lunchbox
+            text: A lunchbox
+            feedback: A lunchbox holds food.
+            picture: is-g01-lunchbox
+          - id: a-basket
+            text: A basket
+            feedback: A basket cannot hold water.
+            picture: is-g01-basket
+        unsure: Think of the first card.
+        hint: Which holds water?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What happens in the middle?
+        options:
+          - id: lina-fills-cups-and-gives-one
+            text: Lina fills cups and gives one
+            correct: true
+            feedback: Yes. That is next.
+          - id: sami-says-thank-you
+            text: Sami says thank you
+            feedback: That comes after he drinks.
+          - id: lina-drinks-it-all
+            text: Lina drinks it all
+            feedback: She shares it.
+        unsure: Think of the two cups.
+        hint: What came after the bottle?
+        retry:
+          prompt: Hana starts with Sami being glad. What helps?
+          options:
+            - id: start-with-lina-s-water
+              text: Start with Lina's water
+              correct: true
+              feedback: Yes. Then the rest follows.
+            - id: stop-telling-it
+              text: Stop telling it
+              feedback: She can try again.
+            - id: skip-to-the-end-again
+              text: Skip to the end again
+              feedback: Tell the start first.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell the story in your own way.
+        criteria:
+          - I told the story.
+          - I used three parts.
+recall:
+  - id: is-g01.u8.l4.r1
+    q: What is first?
+    a: Lina has water.
+  - id: is-g01.u8.l4.r2
+    q: What is last?
+    a: Sami is glad.
+paper:
+  title: On paper
+  text: Make your own three cards.
+band: 1-2
+adult_note: Speech, signs or pointing are all fine.

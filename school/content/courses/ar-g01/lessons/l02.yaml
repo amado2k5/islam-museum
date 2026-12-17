@@ -1,0 +1,153 @@
+id: ar-g01.u1.l2
+unit: ar-g01.u1
+number: 2
+slug: meet-ba
+title: Meet ba
+question: What does ba look like?
+outcome:
+  id: ar-g01.u1.o2
+  can: find ba and say its name
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+terms:
+  - id: ba
+    term: ba
+    plain: "the letter: a flat boat, one dot below"
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami opens a box of cards.
+      - type: figure
+        asset: ar-g01-letter-ba
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Count each small mark again.
+            picture: ar-g01-dots-two
+        unsure: Look for small separate marks.
+        hint: Look above, inside and below the shape.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-ba}. It looks like a little flat boat. One dot sits below it. A grown-up says its name aloud. Its sound is like b in ball. Draw its shape in the air.
+      - type: gloss
+        term: ba
+      - type: text
+        text: A grammar book lists ba as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
+      - type: example
+        title: Sami plays match
+        setup: Two cards show the same letter.
+        moves:
+          - label: Pick
+            text: Sami picks one card.
+          - label: Match
+            text: Sami finds its twin.
+          - label: Say
+            text: They say ba together.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows ba?
+        options:
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            correct: true
+            feedback: Yes. That is {w:letter-ba}.
+            picture: ar-g01-letter-ba
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That is ta. A flat boat, two dots above.
+            picture: ar-g01-letter-ta
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That is tha. A flat boat, three dots above.
+            picture: ar-g01-letter-tha
+        unsure: Look back at the first card.
+        hint: Think of a flat boat. Check the dots.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where is the dot on ba?
+        options:
+          - id: below-the-shape
+            text: Below the shape
+            correct: true
+            feedback: Yes. You saw the place.
+            picture: ar-g01-place-below
+          - id: above-the-shape
+            text: Above the shape
+            feedback: Look at ba again.
+            picture: ar-g01-place-above
+          - id: inside-the-shape
+            text: Inside the shape
+            feedback: Look at ba again.
+            picture: ar-g01-place-inside
+        unsure: Look back at the first card.
+        hint: Find the shape first. Then find the marks.
+        retry:
+          prompt: Which card has one dot below?
+          options:
+            - id: a-flat-boat-one-dot-below
+              text: A flat boat, one dot below
+              correct: true
+              feedback: Yes. That is {w:letter-ba}.
+              picture: ar-g01-letter-ba
+            - id: a-tall-straight-line
+              text: A tall straight line
+              feedback: That is alif. A tall straight line.
+              picture: ar-g01-letter-alif
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That is ta. A flat boat, two dots above.
+              picture: ar-g01-letter-ta
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Make ba with string or dough.
+        criteria:
+          - I tried it.
+          - I looked at the shape.
+recall:
+  - id: ar-g01.u1.l2.r1
+    q: What does ba look like?
+    a: A flat boat, one dot below.
+  - id: ar-g01.u1.l2.r2
+    q: How does ba sound?
+    a: Like b in ball.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-ba}. Use any colour.
+band: 1-2
+adult_note: Ba is the name. The sound is a short b.

@@ -1,0 +1,260 @@
+id: is-g01.u2
+number: 2
+slug: unit-2
+title: People who help us
+question: Who helps us every day?
+intro: People help us every day. We notice what they do.
+lessons:
+  - is-g01.u2.l1
+  - is-g01.u2.l2
+  - is-g01.u2.l3
+  - is-g01.u2.l4
+likely_error: Only one kind of family can be thanked.
+repair: Any safe grown-up who helps can be thanked.
+summary_points:
+  - Food, books and rides need helpers.
+  - We can thank Allah and people.
+  - Children can help back in small safe ways.
+key_visual: is-g01-cup
+handout:
+  title: My helpers page
+  task: Show three things a helper did.
+  needs: Paper and crayons, or just pointing.
+investigation:
+  id: is-g01.u2.inv
+  title: Helping hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Look around you with a grown-up. Point to three things someone made or did.
+        - type: figure
+          asset: is-g01-cup
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say who might have helped.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u2.ca
+    title: Check A
+    items:
+      - id: is-g01.u2.ca.1
+        goal: is-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Noor finds clean socks. Who helped?"
+        type: choice
+        prompt: Noor finds clean socks. Who helped?
+        options:
+          - id: someone-who-washed-them
+            text: Someone who washed them
+            correct: true
+            feedback: Yes. A person did it.
+          - id: noor-in-her-sleep
+            text: Noor, in her sleep
+            feedback: Someone else washed them.
+          - id: nobody-did
+            text: Nobody did
+            feedback: Clean socks need washing.
+        unsure: Think of Noor.
+        hint: Who does laundry?
+      - id: is-g01.u2.ca.2
+        goal: is-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is care?"
+        type: choice
+        prompt: What is care?
+        options:
+          - id: looking-after-someone
+            text: Looking after someone
+            correct: true
+            feedback: Yes. Care looks after people.
+          - id: only-saying-hello
+            text: Only saying hello
+            feedback: Care also looks after someone.
+          - id: keeping-all-the-soup
+            text: Keeping all the soup
+            feedback: Care thinks of others.
+        unsure: What did the grown-up do?
+        hint: Think of soup for Sami.
+      - id: is-g01.u2.ca.3
+        goal: is-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The verse says to thank whom?"
+        show: q:31:14
+        type: choice
+        prompt: The verse says to thank whom?
+        options:
+          - id: allah-and-parents
+            text: Allah and parents
+            correct: true
+            feedback: Yes. It names both.
+          - id: only-parents
+            text: Only parents
+            feedback: It names Allah first.
+          - id: only-neighbours
+            text: Only neighbours
+            feedback: It names Allah and parents.
+        unsure: Who is named first?
+        hint: Listen for two names.
+      - id: is-g01.u2.ca.4
+        goal: is-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Gran has a heavy bag. What is safe help?"
+        type: choice
+        prompt: Gran has a heavy bag. What is safe help?
+        options:
+          - id: ask-then-carry-something-light
+            text: Ask, then carry something light
+            correct: true
+            feedback: Yes. Ask first.
+          - id: carry-the-heavy-bag-alone
+            text: Carry the heavy bag alone
+            feedback: It may be too heavy.
+          - id: grab-it-from-her-hand
+            text: Grab it from her hand
+            feedback: Ask before touching.
+        unsure: What did Lina do?
+        hint: Think of asking.
+      - id: is-g01.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A safe helper, not your parent, helps you."
+        type: choice
+        prompt: A safe helper, not your parent, helps you.
+        options:
+          - id: thank-them-too
+            text: Thank them too
+            correct: true
+            feedback: Yes. Helpers can be thanked.
+          - id: thank-only-your-parents
+            text: Thank only your parents
+            feedback: Other helpers count too.
+          - id: thank-them-next-year
+            text: Thank them next year
+            feedback: Thanks can come soon.
+        unsure: What do we say?
+        hint: Did they help you?
+  b:
+    id: is-g01.u2.cb
+    title: Check B
+    items:
+      - id: is-g01.u2.cb.1
+        goal: is-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which one shows someone helped?"
+        type: choice
+        prompt: Which one shows someone helped?
+        options:
+          - id: washed-clothes
+            text: Washed clothes
+            correct: true
+            feedback: Yes. Someone washed them.
+            picture: is-g01-shirt
+          - id: a-plain-rock
+            text: A plain rock
+            feedback: A rock shows no job done.
+            picture: is-g01-stone
+          - id: a-cracked-cup
+            text: A cracked cup
+            feedback: The crack does not show help.
+            picture: is-g01-broken-cup
+        unsure: Think of laundry.
+        hint: Which one was looked after?
+      - id: is-g01.u2.cb.2
+        goal: is-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: A neighbour is a person who what?"
+        type: choice
+        prompt: A neighbour is a person who what?
+        options:
+          - id: lives-near-us
+            text: Lives near us
+            correct: true
+            feedback: Yes. Near us.
+          - id: lives-in-another-country
+            text: Lives in another country
+            feedback: A neighbour is near.
+          - id: only-visits-once-a-year
+            text: Only visits once a year
+            feedback: A neighbour lives close.
+        unsure: Is it near or far?
+        hint: Think of next door.
+      - id: is-g01.u2.cb.3
+        goal: is-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Who does the verse name to thank, with Allah?"
+        show: q:31:14
+        type: choice
+        prompt: Who does the verse name to thank, with Allah?
+        options:
+          - id: parents
+            text: Parents
+            correct: true
+            feedback: Yes. Parents are named.
+          - id: a-neighbour
+            text: A neighbour
+            feedback: Thank neighbours too. It names parents.
+          - id: a-baker
+            text: A baker
+            feedback: The verse names parents.
+        unsure: Hear the line again.
+        hint: Think of home.
+      - id: is-g01.u2.cb.4
+        goal: is-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A light towel fell. What small help is safe?"
+        type: choice
+        prompt: A light towel fell. What small help is safe?
+        options:
+          - id: pick-it-up-and-fold-it
+            text: Pick it up and fold it
+            correct: true
+            feedback: Yes. A light, safe job.
+          - id: kick-it-away
+            text: Kick it away
+            feedback: That does not help.
+          - id: tie-it-to-a-high-shelf
+            text: Tie it to a high shelf
+            feedback: High places are not safe.
+        unsure: What can small hands do?
+        hint: Choose an easy job.
+      - id: is-g01.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A family friend lends you a book. What fits?"
+        type: choice
+        prompt: A family friend lends you a book. What fits?
+        options:
+          - id: thank-them-return-it-later
+            text: Thank them, return it later
+            correct: true
+            feedback: Yes. Lent things go back.
+          - id: thank-them-keep-it-forever
+            text: Thank them, keep it forever
+            feedback: Lent things go back.
+          - id: say-it-is-now-yours
+            text: Say it is now yours
+            feedback: A lent book goes back.
+        unsure: Ask your grown-up.
+        hint: Lending means giving back.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

@@ -1,0 +1,148 @@
+id: hd-g01.u4.l4
+unit: hd-g01.u4
+number: 16
+slug: where-can-we-greet
+title: Where can we greet?
+question: Where can we greet?
+outcome:
+  id: hd-g01.u4.o4
+  can: choose who helps us greet
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: trusted
+    term: trusted
+    plain: someone your family says can help
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya and her grown-up ride the bus.
+      - type: figure
+        asset: is-g01-bus
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where can Maya greet with help?
+        options:
+          - id: at-school
+            text: At school
+            correct: true
+            feedback: Yes. With a teacher near.
+            picture: is-g01-book
+          - id: alone-in-the-road
+            text: Alone in the road
+            feedback: Stay with a trusted grown-up.
+            picture: is-g01-shoes
+          - id: alone-at-the-park
+            text: Alone at the park
+            feedback: Stay with a trusted grown-up.
+            picture: is-g01-ball
+        unsure: Where is she going?
+        hint: Where is someone watching over her?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: We can greet at home or school. We can greet at a shop. A trusted grown-up is near. Feel unsure? You need not greet. Step away and tell your trusted grown-up. We do not go off with strangers. Greet new people with your trusted grown-up beside you.
+      - type: gloss
+        term: trusted
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Greet those you know and others.
+      - type: example
+        title: Hear how Maya chooses
+        setup: A new person says hello.
+        moves:
+          - label: Look
+            text: She looks for her teacher.
+          - label: Choose
+            text: She waves beside her teacher.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who helps Maya with someone new?
+        options:
+          - id: her-trusted-grown-up
+            text: Her trusted grown-up
+            correct: true
+            feedback: Yes. She can ask them.
+            picture: hd-g01-two-houses
+          - id: anyone-passing-by
+            text: Anyone passing by
+            feedback: Ask your trusted grown-up.
+            picture: is-g01-bus
+          - id: nobody-can
+            text: Nobody can
+            feedback: A trusted grown-up can help.
+            picture: is-g01-closed-door
+        unsure: Who came with her?
+        hint: Think of who cares for her.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: In a shop, who is beside you?
+        options:
+          - id: your-trusted-grown-up
+            text: Your trusted grown-up
+            correct: true
+            feedback: Yes. Stay together.
+            picture: is-g01-heart-card
+          - id: nobody-at-all
+            text: Nobody at all
+            feedback: Stay with a trusted grown-up.
+            picture: is-g01-closed-door
+          - id: a-new-person
+            text: A new person
+            feedback: Stay with your trusted grown-up.
+            picture: is-g01-shoes
+        unsure: Who takes you shopping?
+        hint: Think of holding hands.
+        retry:
+          prompt: A new person waves. What now?
+          options:
+            - id: look-to-your-trusted-grown-up
+              text: Look to your trusted grown-up
+              correct: true
+              feedback: Yes. Greet together.
+              picture: is-g01-heart-card
+            - id: walk-off-with-them
+              text: Walk off with them
+              feedback: Never go off alone.
+              picture: is-g01-shoes
+            - id: hide-far-away
+              text: Hide far away
+              feedback: Stay beside your trusted grown-up.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Show who helps you greet.
+        criteria:
+          - I showed who can help.
+          - I know I can say no.
+recall:
+  - id: hd-g01.u4.l4.r1
+    q: Who can help?
+    a: A trusted grown-up.
+  - id: hd-g01.u4.l4.r2
+    q: Feel unsure?
+    a: Step away and tell.
+paper:
+  title: On paper
+  text: Point to a helper in a picture.
+band: 1-2
+adult_note: No place is always safe. Agree who to go to. Your child may say no or step away.

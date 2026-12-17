@@ -1,0 +1,90 @@
+intro: Four short cards to read with a grown-up. Nothing is marked.
+cards:
+  - id: hd-g01.bridge.report
+    title: What is a report?
+    minutes: 2
+    idea: Muslims learn from Prophet Muhammad, the Messenger of Allah. A report, or hadith, tells what he said. It tells what he did or agreed to. People heard it, remembered it and told others.
+    question:
+      id: report
+      prompt: Who passed reports on?
+      options:
+        - id: people
+          text: People who remembered
+          feedback: Yes. People told others.
+          correct: true
+        - id: invent
+          text: People who made things up
+          feedback: A report keeps what was heard.
+        - id: nobody
+          text: Nobody
+          feedback: People did pass them on.
+      unsure: Think of telling a story.
+      hint: Who heard the words?
+    example: A friend hears a word and tells it to you.
+    used_in: Every unit.
+  - id: hd-g01.bridge.care
+    title: Telling with care
+    minutes: 2
+    idea: We say what we heard. If we are not sure, we ask.
+    question:
+      id: care
+      prompt: Not sure? Ask, make it up, or shout?
+      options:
+        - id: ask
+          text: Ask
+          feedback: Yes. Asking is careful.
+          correct: true
+        - id: invent
+          text: Make it up
+          feedback: Asking is better.
+        - id: shout
+          text: Shout
+          feedback: Gentle asking helps.
+      unsure: Think of the message game.
+      hint: Who can help?
+    example: A grown-up checks a message with you.
+    used_in: Unit 1.
+  - id: hd-g01.bridge.neighbour
+    title: Who is a neighbour?
+    minutes: 2
+    idea: A neighbour is someone who lives near you.
+    question:
+      id: neighbour
+      prompt: Who is a neighbour?
+      options:
+        - id: near
+          text: Someone living near
+          feedback: Yes. Someone living near.
+          correct: true
+        - id: far
+          text: Someone far away
+          feedback: A neighbour lives near.
+        - id: visit
+          text: Only a visitor
+          feedback: A neighbour lives near you.
+      unsure: Who lives close?
+      hint: Think of next door.
+    example: A family next door shares soup.
+    used_in: Units 1 and 3.
+  - id: hd-g01.bridge.greeting
+    title: Peace be with you
+    minutes: 2
+    idea: The Muslim greeting is called salam. It wishes peace. A friendly hello is an everyday greeting. A grown-up can say salam and the reply.
+    question:
+      id: greeting
+      prompt: "What does the greeting wish: peace, noise or rain?"
+      options:
+        - id: peace
+          text: Peace
+          feedback: Yes. It wishes peace.
+          correct: true
+        - id: noise
+          text: Noise
+          feedback: The greeting wishes calm.
+        - id: rain
+          text: Rain
+          feedback: The greeting wishes peace.
+      unsure: Listen to the card again.
+      hint: Think of calm.
+    example: Gran says the greeting. You give the reply.
+    used_in: Units 4 and 8.

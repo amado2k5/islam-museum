@@ -1,0 +1,140 @@
+id: qr-g01.u7.l3
+unit: qr-g01.u7
+number: 27
+slug: same-opening
+title: How they begin
+question: How do they both begin?
+outcome:
+  id: qr-g01.u7.o3
+  can: say both begin with the same line here
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:1
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya hears two readings begin.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. How do both surahs begin here?
+        options:
+          - id: with-a-number
+            text: With a number
+            feedback: The line names Allah.
+          - id: with-guide-us
+            text: With guide us
+            feedback: That comes later.
+          - id: in-allah-s-name
+            text: In Allah's name
+            correct: true
+            feedback: Yes. With the same line.
+        unsure: It is okay not to know yet.
+        hint: Listen for a name.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Before al-Fatihah, Maya hears a line. Before al-Ikhlas, she hears it too. It begins in Allah's name. In al-Fatihah we count it. In al-Ikhlas we do not count it. Scholars differ about the opening line. Then each surah goes its own way.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:1
+        teach: In Allah's name, the Most Merciful, the Always Merciful.
+      - type: source
+        ref: q:112:1
+        teach: Before ayah one comes the same opening line.
+      - type: example
+        title: Watch how Maya notices
+        setup: Gran reads both openings.
+        moves:
+          - label: First
+            text: Al-Fatihah has the line.
+          - label: Next
+            text: Al-Ikhlas has it too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Whose name opens both surahs here?
+        options:
+          - id: allah-s-name
+            text: Allah's name
+            correct: true
+            feedback: Yes.
+          - id: gran-s-name
+            text: Gran's name
+            feedback: Gran reads it.
+          - id: no-one-s-name
+            text: No one's name
+            feedback: The line names Allah.
+        unsure: Who is Merciful?
+        hint: Listen to the first words.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What do the two surahs share here?
+        options:
+          - id: the-same-request
+            text: The same request
+            feedback: Only al-Fatihah asks guidance.
+          - id: the-same-opening-line
+            text: The same opening line
+            correct: true
+            feedback: Yes.
+          - id: the-same-number-of-ayahs
+            text: The same number of ayahs
+            feedback: One has seven, one four.
+        unsure: What did Maya hear twice?
+        hint: Think of the very start.
+        retry:
+          prompt: Do we count this line in al-Ikhlas?
+          options:
+            - id: yes-as-ayah-one
+              text: Yes, as ayah one
+              feedback: Not in our copy. Scholars differ about the opening.
+            - id: yes-as-ayah-four
+              text: Yes, as ayah four
+              feedback: Ayah four is about likeness.
+            - id: no-not-here
+              text: No, not here
+              correct: true
+              feedback: Yes. It comes before ayah one.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Listen for the same line twice.
+        criteria:
+          - I heard the same opening.
+          - I said whose name.
+recall:
+  - id: qr-g01.u7.l3.r1
+    q: Do they begin alike here?
+    a: Yes.
+  - id: qr-g01.u7.l3.r2
+    q: Whose name opens them?
+    a: Allah's.
+paper:
+  title: On paper
+  text: Draw two books with one colour start.
+band: 1-2
+adult_note: "In this copy both open with the basmalah. Scholars differ about whether the basmalah is an ayah. The four-or-five count in al-Ikhlas is separate: it concerns lam yalid."

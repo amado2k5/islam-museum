@@ -1,0 +1,168 @@
+id: is-g02.u6.l21
+unit: is-g02.u6
+number: 21
+slug: remember-allah
+title: Remembering Allah
+question: What do Muslims remember in prayer?
+outcome:
+  id: is-g02.u6.o1
+  can: choose that Muslims remember Allah in prayer
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:20:14
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What can we do to remember Allah?
+    options:
+    - id: a
+      text: Say words that praise Him
+      correct: true
+      feedback: Yes. Praise is remembering.
+    - id: b
+      text: Forget them.
+      feedback: That is not remembering.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-prayer-mat
+  - type: story
+    text: 'Salah is a special way to worship Allah.
+
+
+      Muslims remember Allah in salah.
+
+
+      Many stand, bow and kneel.
+
+
+      People who cannot do that pray in other ways.
+
+
+      Omar does not talk loudly.
+
+
+      He sits on a cushion and waits.
+
+
+      His grandmother prays.
+
+
+      Then she sits with a smile.
+
+
+      Omar smiles back.
+
+
+      Quiet times can help us think.
+
+
+      Saying thank you is good.'
+  - type: source
+    ref: q:20:14
+    teach_heading: What it says
+    teach: This verse tells Prophet Musa to worship and remember Allah.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar thinks.
+    moves:
+    - label: See
+      text: Omar sees people praying.
+    - label: Think
+      text: They are remembering Allah.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What do Muslims do in prayer?
+    options:
+    - id: a
+      text: Remember Allah.
+      correct: true
+      feedback: Yes. They remember Him.
+    - id: b
+      text: Play with toys.
+      feedback: Prayer is for remembering.
+    - id: c
+      text: Sleep.
+      feedback: Prayer is not sleep.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks what prayer is for. What do you say?
+    options:
+    - id: a
+      text: To remember Allah.
+      correct: true
+      feedback: Yes. To remember and worship.
+    - id: b
+      text: To win a prize.
+      feedback: No. It is not a game.
+    - id: c
+      text: To get lunch.
+      feedback: No. It is not about food.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+    retry:
+      prompt: Lina is quiet while grandma prays. Why is that kind?
+      options:
+      - id: a
+        text: Grandma is remembering Allah.
+        correct: true
+        feedback: Yes. Quiet is kind.
+      - id: b
+        text: Grandma is sleeping.
+        feedback: She is praying, not sleeping.
+      - id: c
+        text: Grandma is hiding.
+        feedback: She is praying.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "In prayer, Muslims remember Allah."
+  - type: figure
+    asset: is-g02-window-light
+  - type: figure
+    asset: is-g02-garden
+recall:
+- id: is-g02.u6.l21.r1
+  q: What do Muslims remember in prayer?
+  a: Allah.
+- id: is-g02.u6.l21.r2
+  q: What can others do then?
+  a: Be quiet and kind.
+paper:
+  title: Quiet time
+  text: Draw a quiet room with a mat.
+adult_note: Show quiet respect when someone prays.
