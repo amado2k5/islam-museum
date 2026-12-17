@@ -3,6 +3,11 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+
+## Arabic 12, 16 December 2026
+
+`ar-g12` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, settled and signed off by the AI. No teacher of Arabic or scholar has reviewed it. A teacher of Arabic should look first at `content/courses/ar-g12/vocabulary.yaml` (every sentence and vowel mark was written by the AI) and the grammar notes in units 2, 4 and 6.
+
 ## Qur'an 9, 16 December 2026
 
 `qr-g09` ("Follow the story of Yusuf", 32 lessons of 20 minutes) is released in the repository on the same route:

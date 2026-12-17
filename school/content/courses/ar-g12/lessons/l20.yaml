@@ -1,0 +1,125 @@
+id: ar-g12.u5.l20
+unit: ar-g12.u5
+number: 20
+slug: what-you-can-and-cannot-say
+title: What you can and cannot say
+question: What can you say about a word of 20:114, and what not?
+outcome:
+  id: ar-g12.u5.o4
+  can: state what they know about a word of 20:114 and name what needs a scholar
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: certain, term: certainty, plain: "how sure you are, and why" }
+  - { id: ending, term: ending, plain: "letters or vowels at the end of a word that carry part of its meaning or role" }
+  - { id: cite, term: cite, plain: "say exactly where something comes from so that another reader can find it" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: A confident line
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia is preparing a short talk. She writes, "zidnii shows that knowledge comes all at once if you ask." Her friend asks how she knows.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of her line can a word list support?
+        options:
+          - { id: zid, text: "That zidnii is a request to be increased.", correct: true, feedback: "Yes. It gives the word's meaning. It says nothing about how or when." }
+          - { id: once, text: "That the increase comes all at once.", feedback: "Nothing in the word says when or how fast." }
+          - { id: ask, text: "That asking is enough to bring the knowledge.", feedback: "The word is a request. It does not say what follows." }
+        unsure: "Which part is only the meaning of the word?"
+        hint: "Keep to what the word itself asks."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the English shows
+        teach: |
+          Pickthall's English says that Allah, the True King, is exalted. It tells the one addressed, whom his brackets name, Prophet Muhammad, not to hasten with the Qur'an before its revelation has been completed, and to say a prayer asking the Lord to increase him in knowledge.
+        applies: |
+          This lesson only practises saying how sure you are. It gives no explanation of the verse beyond the English shown. What the verse asks of a reader today is a question for a teacher or scholar you trust.
+      - type: gloss
+        term: certain
+      - type: gloss
+        term: ending
+      - type: gloss
+        term: cite
+      - type: text
+        text: |
+          In zidnii the ending *-nii* means *me*, as in tusaaʿidunii, it helps me. So the request is made by the speaker for the speaker. ʿilman ends in *-an*; the course's word list gives *in knowledge*.
+
+          To cite the verse, write: Qur'an 20:114, trans. Pickthall, 1930.
+
+          Certainty comes in steps. You can point to a word's number on the page. You can give what the course's list says. You can report what Pickthall wrote, as his. Past that, say what you would need to check and whom you would ask. *I do not know yet* is a good answer.
+      - type: example
+        title: A worked example
+        setup: "Nadia rewrites her line in three parts."
+        moves:
+          - { label: I can say, text: "zidnii means increase me (Qur'an 20:114, word 16)." }
+          - { label: The next word, text: "ʿilman identifies knowledge as what the increase concerns. Pickthall's English (1930) conveys that." }
+          - { label: I cannot say, text: "Which knowledge, or when it is given. A scholar explains." }
+
+  - id: try
+    title: Sort by certainty
+    minutes: 6
+    blocks:
+      - type: sort
+        id: sort-sure
+        evidence: guided
+        prompt: "Sort these statements about 20:114."
+        categories:
+          - { id: can, label: I can say and show it }
+          - { id: cannot, label: Needs a scholar or more checking }
+        items:
+          - { id: word16, text: "zidnii is word 16 and means increase me.", category: can, feedback: "The page numbers the word and the list gives its meaning." }
+          - { id: prayer, text: "Pickthall's English shows a prayer asking for knowledge.", category: can, feedback: "You can point to it in the English." }
+          - { id: which, text: "The prayer is for one subject and no other.", category: cannot, feedback: "The verse names no subject." }
+          - { id: speed, text: "The increase comes within a set time.", category: cannot, feedback: "No time is given in the text shown." }
+          - { id: ni, text: "The ending -nii means me.", category: can, feedback: "The course's sentence with tusaaʿidunii shows the same ending." }
+        hint: "Could another reader check it from what is shown?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A grammar clue can feel like a full explanation. It is not. Knowing that -nii means me does not tell you why the verse says it or what it asks of anyone. Say the clue, then stop.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Faris reads that ʿallama means taught, then says \"96:4 proves that every pen teaches a lesson.\" What is the honest reply?"
+        options:
+          - { id: sep, text: "The word means taught; what the verse says about the pen needs a scholar.", correct: true, feedback: "Yes. It keeps the word's meaning and does not add a claim." }
+          - { id: yes, text: "He is right, because a word for taught and a word for pen appear together.", feedback: "Words appearing together do not give the claim about every pen." }
+          - { id: none, text: "Nothing can be said about the verse, not even the meaning of its words.", feedback: "The page shows the words and Pickthall's English. Those can be stated." }
+        unsure: "What can you point to, and what did Faris add?"
+        hint: "Compare his claim with the words he read."
+        retry:
+          prompt: "Another one. You are asked what 96:1 asks of a particular person today. What do you say?"
+          options:
+            - { id: scholar, text: "I can show the words and the English; for your own case ask a teacher or scholar.", correct: true, feedback: "Yes. It shares what you know and sends the rest to someone qualified." }
+            - { id: rule, text: "It tells each person to read every day, so you should start to do that this week.", feedback: "That turns a word into a ruling about one person." }
+            - { id: silent, text: "I cannot show you anything, since only a scholar may open the page.", feedback: "Showing the words and English is fine. The ruling is what you leave." }
+
+recall:
+  - { id: ar-g12.u5.l20.r1, q: "What does the ending -nii in zidnii mean?", a: "Me." }
+  - { id: ar-g12.u5.l20.r2, q: "How is this verse cited in the course's style?", a: "Qur'an 20:114, with the translator and year of the English, here Pickthall, 1930." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns: "I can show this" and "A scholar explains". Write two lines in each about 20:114. Read your first column aloud and ask of each line: where could someone check it?

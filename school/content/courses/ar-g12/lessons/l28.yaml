@@ -1,0 +1,124 @@
+id: ar-g12.u7.l28
+unit: ar-g12.u7
+number: 28
+slug: the-fluent-helper
+title: The fluent helper
+question: What may an AI assistant do, and not do?
+outcome:
+  id: ar-g12.u7.o4
+  can: use an AI assistant for questions, then check its answer and say how it was used
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: assistant, term: AI assistant, plain: "a computer program that writes answers to what you type" }
+  - { id: fluent, term: fluent, plain: "smooth and confident to read, whether or not it is right" }
+sources: ["q:96:5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaynab asks an AI assistant what yuthmiru means. It answers at once, in smooth English, and adds a root and a grammar rule. She is about to copy all of it into her glossary.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the smooth style of the answer tell her?
+        options:
+          - { id: right, text: "That it is very likely correct, since it gave a rule too.", feedback: "A rule can be stated confidently and still be wrong." }
+          - { id: nothing, text: "Nothing about whether it is correct. That needs a check.", correct: true, feedback: "Yes. Style and truth are different things." }
+          - { id: wrong, text: "That it is certainly false, as it came so fast.", feedback: "It may well be right. Speed decides neither way." }
+        unsure: "Could a wrong answer be written just as smoothly?"
+        hint: "Ask what would actually show that the meaning is right."
+
+  - id: read
+    title: Read the passage and the limits
+    minutes: 7
+    blocks:
+      - type: words
+        title: Passage 7, the last three sentences
+        entries: [p7s4, p7s5, p7s6]
+      - type: gloss
+        term: assistant
+      - type: gloss
+        term: fluent
+      - type: text
+        text: |
+          Cover the meaning column and read first. An assistant can help you ask better questions: *what else could this word mean, which part of my note is unclear, what should I check?* It cannot certify that Arabic is correct, and a text-only assistant cannot hear you; one that takes sound still cannot show your pronunciation is right. It can invent a source. Check a meaning in a dictionary and, where it matters, with a person who knows Arabic. Then say how you used the assistant.
+      - type: example
+        title: A worked example
+        setup: "Nadia is unsure about lam afham in the fifth sentence."
+        moves:
+          - { label: Ask, text: "She asks what lam does before this verb and how she could check the answer." }
+          - { label: Compare, text: "She compares it with the course meaning, I did not understand, which is unchecked, and looks in a grammar book." }
+          - { label: Report, text: "In this made-up case she writes: an assistant helped me form the question; I checked lam in a grammar book, and she adds its title, section and the date." }
+      - type: source
+        ref: "q:96:5"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse says that He teaches man what man did not know.
+        applies: |
+          The verse does not mention computers. This lesson takes one plain step of its own: a learner starts by not knowing, so saying so and then checking is nothing to hide.
+      - type: safety
+        title: Keep yourself private
+        text: |
+          Do not type names, photos or private details into an assistant. If anything online asks for money, or someone asks to meet you or keep a secret, stop and tell a trusted adult; if they do not help, tell another. Under 18, contact a new person only through a parent, carer or trusted adult who agrees and supervises. You may refuse or leave at any time. In immediate danger, contact local emergency services when it is safe. You can finish this course without meeting anyone.
+
+  - id: try
+    title: Sort the jobs
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-jobs
+        evidence: guided
+        prompt: "Which requests use an assistant well for your notes?"
+        categories:
+          - { id: well, label: A helpful use }
+          - { id: not, label: Not to be trusted to it alone }
+        items:
+          - { id: questions, text: "List questions a new reader might ask about my note.", category: well, feedback: "You can judge each question yourself." }
+          - { id: certify, text: "Confirm that all the vowel marks in my sentence are right.", category: not, feedback: "Only a knowledgeable person can settle this." }
+          - { id: cite, text: "Supply a page number for a book I have not seen.", category: not, feedback: "It may invent one, and you cannot vouch for it." }
+          - { id: unclear, text: "Point out which of my English sentences is hard to follow.", category: well, feedback: "You remain free to keep or change the wording." }
+        hint: "Ask whether you can judge the result yourself."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I asked it twice and got the same answer, so it is checked." Asking again is not a second source: the same tool may repeat the same error. A check goes outside the tool, to a dictionary, a grammar book or a person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An assistant offers Harun a longer Arabic sentence for his talk. It looks fine to him, but he cannot judge it. What is the soundest step?"
+        options:
+          - { id: use, text: "Use the new sentence in his talk, and tell his listeners afterwards that a program wrote it.", feedback: "Saying so is honest, but listeners may still learn an error." }
+          - { id: keep, text: "Keep a course sentence, marked unchecked, or have the new one checked.", correct: true, feedback: "Yes. It adds no new unjudged error, though the course sentences are unchecked drafts too." }
+          - { id: ask, text: "Ask the assistant whether its own sentence is correct.", feedback: "This stays inside the same tool and is not an independent check." }
+        unsure: "Who could tell him whether the sentence is right?"
+        hint: "Ask where a real check would come from."
+        retry:
+          prompt: "Another one. An assistant names a book and a page that support a meaning. What should Aisha do before citing it?"
+          options:
+            - { id: open, text: "Find the book and read the page, or leave it out of her notes.", correct: true, feedback: "Yes. She cites only what she has read." }
+            - { id: trust, text: "Cite it, as a named book and page are a sign of care.", feedback: "Detail can be invented. It must be opened and read." }
+            - { id: half, text: "Cite the book's title but leave out the page number, to be on the safe side here.", feedback: "The book itself may not exist or may not say this." }
+
+recall:
+  - { id: ar-g12.u7.l28.r1, q: "Name one helpful use of an assistant and one thing it cannot settle.", a: "Helpful: suggesting questions about your note. It cannot certify that Arabic is correct." }
+  - { id: ar-g12.u7.l28.r2, q: "What counts as a check on its answer?", a: "Something outside the tool: a dictionary, a grammar book or a person who knows Arabic." }
+
+paper:
+  title: Without a screen
+  text: |
+    No assistant is needed. Write three questions you would ask about your notes on passage 7. Beside each, write where you would check the answer: a dictionary, a book or a person.

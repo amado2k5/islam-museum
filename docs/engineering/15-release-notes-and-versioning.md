@@ -73,6 +73,20 @@ by one writer at a time, in a pull request of its own, before a release; it is
 not run inside the pull request of another change. `--dry-run` prints what it
 would do.
 
+**The fold from the Actions tab.** The founder can fold at any time without a
+checkout: Actions, "Fold release notes" (`.github/workflows/canary-fold.yml`),
+"Run workflow". The workflow checks the waiting notes, runs the same
+`npm run canary:fold`, runs the fold's tests on the result, commits `CANARY.md`
+and the removed notes to a new branch `chore/canary-fold-<date>-run-<id>` and
+opens the pull request against `main`. It never merges and publishes nothing:
+it is not a deploy. With no note waiting, or with a fold pull request already
+open, it changes nothing and says so; with "dry run" ticked it only reports.
+Opening the pull request needs the repository setting "Allow GitHub Actions to
+create and approve pull requests"; while that is off, the run still pushes the
+branch and its summary gives the link that opens the pull request with one
+click. GitHub starts no Validate run for a pull request that a workflow opened,
+which is why the checks run inside the workflow.
+
 **The version on the site.** The deploy still reads the version from the top
 block of `CANARY.md` in the deployed commit. A version step asked for by a note
 therefore shows on the site after the notes are folded, not before.
