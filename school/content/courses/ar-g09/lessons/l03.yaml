@@ -1,0 +1,147 @@
+id: ar-g09.u1.l3
+unit: ar-g09.u1
+number: 3
+slug: from-form-i-to-form-ii
+title: "From form I to form II"
+question: "How does form II change meaning from form I?"
+outcome:
+  id: ar-g09.u1.o3
+  can: compare a form II verb with its form I partner and say how the meaning has moved
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: object, term: object, plain: "the person or thing that the action is done to" }
+  - { id: consider, term: consider, plain: "to think of someone or something as being a certain way" }
+sources: ["w:thatcher-arabic-grammar", "q:96:4", "q:96:5"]
+
+steps:
+  - id: open
+    title: A message
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented village, Samir says something and Karim believes him. A made-up notice later says that Salim passed on a greeting. Huda sees that each verb in these sentences has a shorter partner with the same root. She asks what the change in shape does to the meaning.
+      - type: words
+        title: Two pairs
+        entries: [sadaqa, saddaqa, balagha, ballagha]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "{w:balagha} is he reached. What might {w:ballagha} add?"
+        options:
+          - { id: other, text: "That someone makes a thing reach another.", correct: true, feedback: "Yes. The action now reaches out to carry something to someone." }
+          - { id: not, text: "That the reaching did not happen at all.", feedback: "The doubling does not make a verb negative." }
+          - { id: many, text: "That two people reached each other.", feedback: "Form II does not mean doing something with each other." }
+        unsure: "Think of passing a message. Who gets it, and who moves it?"
+        hint: "Ask who does the action and what it lands on."
+
+  - id: read
+    title: Three usual moves
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Form II often makes someone **do or become** something. A verb that had no **object** can gain one, and a verb with one object can take two. {w:kathura} is it became much. {w:kaththara} is he made something much, so it now has an object.
+
+          Sometimes form II means to **consider** someone to be a certain way. {w:sadaqa} is he told the truth. {w:saddaqa} is he believed someone, that is, took that person as telling the truth. Form II can also make verbs from nouns.
+      - type: gloss
+        term: object
+      - type: gloss
+        term: consider
+      - type: words
+        title: More verbs
+        entries: [kathura, kaththara, sallama-ala]
+      - type: words
+        title: Words in two verses
+        entries: [q-allama, q-yalam]
+      - type: text
+        text: |
+          In the first verse, {w:allama} appears as a form II verb, he taught. In the second, yaʿlam is a present form of the simple verb (form I), in a shape called the jussive, used after the small word lam. It is lam that gives "did not": lam yaʿlam means he did not know. It shares the root ʿ-l-m. The lesson explains only these words.
+      - type: example
+        title: A worked example
+        setup: "Compare {w:sadaqa} with {w:saddaqa}."
+        moves:
+          - { label: Spot the change, text: "The middle d is doubled, so the second is form II." }
+          - { label: Read form I, text: "He told the truth: no one else is acted on." }
+          - { label: Read form II, text: "He believed someone: now there is a person who is considered truthful." }
+      - type: words
+        title: Sentences
+        entries: [u1-s-ballagha, u1-s-saddaqa]
+      - type: more
+        title: Where this comes from
+        text: "The usual meanings of form II follow Thatcher's Arabic grammar of 1911, restated."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: What moved?
+    minutes: 4
+    blocks:
+      - type: case
+        id: choose-move
+        evidence: guided
+        prompt: "Pick a pair and check what the form II verb does."
+        branches:
+          - { id: much, label: "kathura and kaththara", outcome: "Something became much. In form II, someone makes it much: an object appears." }
+          - { id: truth, label: "sadaqa and saddaqa", outcome: "Telling the truth turns into believing someone, that is, considering them truthful." }
+          - { id: reach, label: "balagha and ballagha", outcome: "Reaching turns into making something reach a person: passing it on." }
+
+  - id: repair
+    title: Same root, not same meaning
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Karim reads {w:saddaqa} as "he told the truth", because the root is the same as in {w:sadaqa}. That gives the wrong subject. In the sentence about Samir and Karim, one tells the truth and the other believes him. Read the shape, then the meaning.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "In {w:u1-s-saddaqa}, who does the believing?"
+        options:
+          - { id: karim, text: "Karim, who believes what Samir says.", correct: true, feedback: "Yes. The second verb is form II and its subject is Karim." }
+          - { id: samir, text: "Samir, who believes what Karim says.", feedback: "Samir is the one who told the truth." }
+          - { id: both, text: "Both of them, each believing the other.", feedback: "Form II here does not mean each other." }
+        unsure: "Which name stands right after each verb?"
+        hint: "Match each name to the verb beside it."
+
+  - id: transfer
+    title: A new pair
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented note says that a baker, Salim, did {w:kaththara} to the bread. Which reading fits this form II verb?"
+        options:
+          - { id: make, text: "The baker made more bread.", correct: true, feedback: "Yes. Form II here means making something much." }
+          - { id: was, text: "The bread became plenty by itself.", feedback: "That is the sense of the form I partner." }
+          - { id: thought, text: "The baker counted the bread.", feedback: "Counting is not what this verb says." }
+        reason:
+          prompt: What does form II add here?
+          options:
+            - { id: object, text: "An object that the subject makes much.", correct: true, feedback: "Yes. The subject now acts on something." }
+            - { id: past, text: "A time that is earlier than the past.", feedback: "Both partners are ordinary past verbs." }
+            - { id: group, text: "Two subjects who act on each other.", feedback: "That is not a use of form II." }
+        unsure: "Is someone doing something to the bread?"
+        hint: "Ask who changes the amount."
+        retry:
+          prompt: "An invented note says Karim did {w:saddaqa} to a friend. What happened?"
+          options:
+            - { id: believed, text: "Karim believed his friend.", correct: true, feedback: "Yes. Karim took his friend as telling the truth." }
+            - { id: spoke, text: "Karim told his friend the truth.", feedback: "That is the sense of the form I partner." }
+            - { id: passed, text: "Karim passed news to his friend.", feedback: "That matches another verb pair, about reaching." }
+
+recall:
+  - { id: ar-g09.u1.l3.r1, q: "What can form II add to a verb that had no object?", a: "It can give the verb an object, as in {w:kaththara}: he made something much." }
+  - { id: ar-g09.u1.l3.r2, q: "What does {w:saddaqa} mean, and how does its form I partner differ?", a: "It means he believed someone. {w:sadaqa} means he told the truth." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the three pairs kathura and kaththara, balagha and ballagha, sadaqa and saddaqa. Under each pair write both meanings, then one line saying what moved: who now acts, or what now receives the action.
+
+explore:
+  - title: A greeting
+    text: "Read {w:u1-s-ballagha}. What did Salim do, and which form is the verb?"
+    answer: "Salim passed on the greeting. ballagha is form II of the root b-l-gh."

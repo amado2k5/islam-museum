@@ -243,6 +243,8 @@ blockquote p { margin: 0; }
 .example dl, .example-dl, .words, .register, .lines { margin: 0; display: grid; gap: 0.5rem; }
 .example dt, .example-dl dt, .words dt, .register dt, .lines dt { font-weight: 700; }
 .example dd, .example-dl dd, .words dd, .register dd, .lines dd { margin: 0; }
+/* A long web address in the sources list must wrap on a narrow screen. */
+.register { overflow-wrap: anywhere; }
 .words div { border-block-end: 1px solid var(--line); padding-block-end: 0.5rem; }
 .print-pack .compare, .answers .compare { inline-size: 100%; table-layout: fixed; }
 .compare th, .compare td { overflow-wrap: anywhere; }

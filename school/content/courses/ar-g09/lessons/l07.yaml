@@ -1,0 +1,138 @@
+id: ar-g09.u2.l7
+unit: ar-g09.u2
+number: 7
+slug: who-does-what-to-whom
+title: Who does what to whom
+question: How do forms III and IV show who does what to whom?
+outcome:
+  id: ar-g09.u2.o7
+  can: identify the doer and the one acted on in a sentence with a form III or IV verb
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: doer, term: doer, plain: "the one who carries out the action of the verb" }
+  - { id: acted-on, term: one acted on, plain: "the person or thing the action is done to" }
+sources: ["w:thatcher-arabic-grammar", "q:3:159"]
+
+steps:
+  - id: open
+    title: At the entrance
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up museum has a guide at its entrance. One sentence in the guide's daybook uses a verb built on the root of *he entered*.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before reading. {w:u2-s-adkhala} Who goes in?"
+        options:
+          - { id: visitor, text: "The visitor, who is let in by the guide.", correct: true, feedback: "Yes. The verb is form IV: the guide lets another person enter." }
+          - { id: guide, text: "The guide, who is shown in by the visitor.", feedback: "Look at which person is named first after the verb." }
+          - { id: none, text: "No one, because the verb only asks a question.", feedback: "The sentence tells about something that happened." }
+        unsure: "Which person does the letting, and which one is let in?"
+        hint: "The verb does not mean simply he entered."
+
+  - id: read
+    title: Two parts to find
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: doer
+      - type: gloss
+        term: acted-on
+      - type: text
+        text: |
+          A form III verb usually takes a person as its direct object: someone writes to *him* or races against *him*. A causative form IV verb acts on the one who is made to sit or enter, or on the thing that is sent.
+
+          Read the sentences below. In each one the verb comes first, then the **doer**, then the **one acted on**. Also look at the ends of the words. In these sentences a doer such as *Karīmun* or *l-murshidu* ends in -un or -u. The one acted on often ends in -a or -an.
+
+          You do not need to learn all the endings at once. Find the verb first, then who did it, then who or what it was done to.
+      - type: words
+        title: Four sentences
+        entries: [u2-s-ajlasa, u2-s-adkhala, u2-s-saaada, u2-s-akhbara]
+      - type: text
+        text: |
+          Small endings also help. -hu, or -hi, means *his*, and -hā means *her*. They say whose sister, father or friend is meant. A past verb ending in -at here tells that a woman or girl did it.
+
+          Not every person in a sentence is acted on directly. A word after *ilā*, to, is where something goes. A word with *bi-* in front can tell what the news is about.
+      - type: example
+        title: A worked example
+        setup: "Read the sentence about Salim and a letter."
+        moves:
+          - { label: Verb, text: "{w:arsala} means he sent, a form IV verb." }
+          - { label: Doer, text: "Salīmun comes next and ends in -un. Salim sends." }
+          - { label: Acted on, text: "risālatan, a letter, ends in -an. It is what is sent." }
+          - { label: The rest, text: "ilā ṣadīqihi means to his friend. The friend receives it." }
+      - type: words
+        title: The whole sentence
+        entries: [u2-s-arsala]
+      - type: text
+        text: |
+          Here is one Qur'anic word inside its verse. It means *and consult them*. It is a form III request, and *-hum*, them, marks the people acted on.
+      - type: words
+        title: One word in its verse
+        entries: [q-shawirhum]
+      - type: more
+        title: A limit
+        text: "These clues describe the short sentences shown here. Arabic word order can differ, and endings are often not written in everyday text. The verb meanings follow Thatcher's grammar."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the people
+    minutes: 5
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: "Sort each person by the part they play in the sentence shown."
+        categories:
+          - { id: doer, label: Does the action }
+          - { id: on, label: Is acted on }
+        items:
+          - { id: a, text: "The sister, in {w:u2-s-ajlasa}", category: on, feedback: "Salma does the seating, and her sister is made to sit." }
+          - { id: b, text: "Karim, in {w:u2-s-saaada}", category: doer, feedback: "Karīmun follows the verb and ends in -un: he is the helper." }
+          - { id: c, text: "The father, in {w:u2-s-saaada}", category: on, feedback: "He is the one Karim helps." }
+          - { id: d, text: "Huda, in {w:u2-s-akhbara}", category: doer, feedback: "Huda tells. The verb ends in -at for her." }
+          - { id: e, text: "The teacher, in {w:u2-s-akhbara}", category: on, feedback: "The teacher is told, and the word ends in -a." }
+        hint: "Find the verb, ask who does it, then ask to whom."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Here is a sentence about two boys in a garden. No English is given.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "{w:u2-s-saabaqa} Which word names the one acted on by the verb?"
+        options:
+          - { id: samir, text: "Samīran", correct: true, feedback: "Yes. It comes after the doer and ends in -an: Karim raced against Samir." }
+          - { id: karim, text: "Karīmun", feedback: "This follows the verb and ends in -un. Karim is the doer." }
+          - { id: garden, text: "al-ḥadīqati", feedback: "This follows fī, in. It tells the place." }
+        reason:
+          prompt: "Which clue settles it?"
+          options:
+            - { id: end, text: "It follows the doer and ends in -an.", correct: true, feedback: "Yes. Order and ending agree." }
+            - { id: last, text: "It is the last word of the sentence.", feedback: "The last words tell where it happened." }
+            - { id: name, text: "Any name of a person is acted on.", feedback: "The doer here is also a person's name." }
+        unsure: "Which name is doing the racing in this sentence, and which is raced against?"
+        hint: "Look at each word's ending and at any small word in front of it."
+        retry:
+          prompt: "Another one. {w:u2-s-kaataba} Which word names the one Salim wrote to?"
+          options:
+            - { id: friend, text: "ṣadīqahu", correct: true, feedback: "Yes. It is his friend, the direct object." }
+            - { id: salim, text: "Salīmun", feedback: "Salim is the doer: the word ends in -un." }
+            - { id: verb, text: "kātaba", feedback: "This is the verb, the action itself." }
+
+recall:
+  - { id: ar-g09.u2.l7.r1, q: "In the sentences of this lesson, what usually comes right after the verb?", a: "The doer, the one who carries out the action." }
+  - { id: ar-g09.u2.l7.r2, q: "What two parts do you look for after finding the verb?", a: "The doer and the one acted on. A word after ilā or with bi- plays another part." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:u2-s-arsala} on paper. Label the verb, the doer, the thing sent and the person it goes to. Compare your labels with the worked example. The course cannot check your writing.

@@ -5,6 +5,7 @@
 //
 // Reused, not re-implemented: HONORIFIC, ARABIC_PAREN_UNISOLATED and textFields come from scripts/validate.ts;
 // findBlocked, entityOfPath and parseExceptions (the terrorist-organisation block) from scripts/lib/extremism.ts;
+// the kinds of a release note (CANARY_KINDS) from scripts/lib/canary.ts, the one definition of the note format;
 // the YAML parser, ROOT and CLASSES from scripts/lib.ts. Only the packet-shape rules below are new.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -14,10 +15,10 @@ import { parse } from "yaml";
 import { CLASSES, LANGS, ROOT } from "./lib.js";
 import { ARABIC_PAREN_UNISOLATED, HONORIFIC, textFields } from "./validate.js";
 import { entityOfPath, findBlocked, parseExceptions } from "./lib/extremism.js";
+import { CANARY_KINDS } from "./lib/canary.js";
 
 export const MAX_ENTITIES = 25;
 const ID_RE = /^[a-z_]+\/[a-z0-9-]+$/;
-const CANARY_KINDS = new Set(["Data", "Added", "Changed", "Fixed", "Removed", "Performance", "Tests", "Breaking", "Rolled back"]);
 const PROVENANCE_KEYS = ["generated_by", "model", "run", "source"];
 const ELLIPSIS = /\.{3}|…/;
 
@@ -73,7 +74,7 @@ export function checkPacket(packetDir: string, repo: string = ROOT): PacketResul
   if (manifest.verifier_agent && manifest.author_agent && manifest.verifier_agent === manifest.author_agent) warn("manifest.yaml", "verifier_agent equals author_agent: the pipeline asks for a different agent");
   const canary = manifest.canary;
   if (!canary || typeof canary.text !== "string" || !canary.text.trim()) err("manifest.yaml", "canary.text (the reader-facing release note) is required");
-  else if (!CANARY_KINDS.has(canary.kind)) err("manifest.yaml", `canary.kind must be one of ${[...CANARY_KINDS].join(", ")}, got "${canary.kind}"`);
+  else if (!(CANARY_KINDS as readonly string[]).includes(canary.kind)) err("manifest.yaml", `canary.kind must be one of ${CANARY_KINDS.join(", ")}, got "${canary.kind}"`);
   if (!manifest.ledger?.file || !Array.isArray(manifest.ledger?.lines) || !manifest.ledger.lines.length) err("manifest.yaml", "ledger.file and ledger.lines are required (one ledger file per book or series)");
   const declared: string[] = Array.isArray(manifest.entities) ? manifest.entities : [];
   const declaredNew: string[] = Array.isArray(manifest.new_entities) ? manifest.new_entities : [];

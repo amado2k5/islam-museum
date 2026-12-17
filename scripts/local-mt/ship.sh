@@ -1,6 +1,7 @@
 #!/bin/sh
 # Ships what the local translation threads have written so far: validate, set aside any record the validator refuses,
-# update the counts, commit, push, open the pull request against main and merge it.
+# update the counts, write the release note of the shipment (a new file under canary.d/), commit, push, open the pull
+# request against main and merge it.
 # Run from the repository root, on the Spanish feature branch:   sh scripts/local-mt/ship.sh
 # Since 19 November 2026 every pull request is raised against main only (founder's instruction); release/spanish is retired.
 HOME_DIR="${LOCAL_MT_HOME:-/Volumes/exmicroSD/islam-museum-local-mt}"
@@ -34,9 +35,6 @@ ES=$(find content/es -name '*.md' | wc -l | tr -d ' '); FR=$(find content/fr -na
 python3 - "$ES" "$FR" <<'PY'
 import re, sys, time
 es, fr = int(sys.argv[1]), int(sys.argv[2])
-p = 'CANARY.md'; s = open(p, encoding='utf-8').read()
-s, k = re.subn(r'\*\*First Spanish prose: [\d,]+ records', f'**First Spanish prose: {es:,} records', s, count=1)
-open(p, 'w', encoding='utf-8').write(s)
 p = 'docs/delegation/spanish-progress.md'; s = open(p, encoding='utf-8').read()
 s = re.sub(r'- `content/es/`: [\d,]+ files of about 34,800 \(([^)]*)\)\.', f'- `content/es/`: {es:,} files of about 34,800 (\\1).', s, count=1)
 line = f'- {time.strftime("%Y-%m-%d %H:%M")} local machine translation shipped: `content/es/` {es:,} files, `content/fr/` {fr:,} files; `npm run validate` 0 errors.\n'
@@ -44,9 +42,15 @@ a = '\n## Explicit gaps\n'
 s = s.replace(a, line + a, 1) if s.split(a)[0].endswith('\n') and '### Packet log' in s else s
 open(p, 'w', encoding='utf-8').write(s)
 PY
-git add -- content/es content/fr ':!*.tmp' CANARY.md docs/delegation/spanish-progress.md
+git add -- content/es content/fr ':!*.tmp' docs/delegation/spanish-progress.md
 if git diff --cached --quiet; then echo "nothing new to ship"; exit 0; fi
 N=$(git diff --cached --name-only -- content/es content/fr | wc -l | tr -d ' ')
+# The release note of this shipment: a new file under canary.d/ (never a line in CANARY.md, which only the fold writes).
+if [ "$N" -gt 0 ]; then
+  NOTE=$(sh scripts/local-mt/release_note.sh "es $ES fr $FR" "$N Spanish and French prose files are added or updated, machine-translated from the English text on the founder's Mac by TranslateGemma 27B and checked by script against the English source; not read by a human. Spanish now has $ES prose files and French $FR.") || { echo "RELEASE NOTE NOT WRITTEN: $NOTE"; exit 1; }
+  [ -f "$NOTE" ] || { echo "RELEASE NOTE NOT WRITTEN: $NOTE"; exit 1; }
+  git add -- "$NOTE"
+fi
 git commit -q -m "feat(local-mt): $N records translated locally (content/es $ES files, content/fr $FR files)
 
 Translated from content/en/ on the founder's Mac by TranslateGemma 27B

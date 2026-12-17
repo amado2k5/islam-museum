@@ -1,0 +1,153 @@
+id: ar-g09.u5.l17
+unit: ar-g09.u5
+number: 17
+slug: three-joins-in-a-story
+title: "Three joins in a story"
+question: "How do wa, fa and thumma order events?"
+outcome:
+  id: ar-g09.u5.o17
+  can: choose wa, fa or thumma to join events and say what each one does
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: connector, term: connector, plain: "a small word that joins words or sentences" }
+  - { id: subject, term: subject, plain: "the person or thing that does the action" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A story in pieces
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina is a made-up reporter for a made-up school. Her notes list short events: a boy comes in, he sits down, a pen breaks, someone takes another pen. Read alone, the lines feel like a heap. Her editor says, "Join them, so a reader can follow what happens." Lina needs small words that do this.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: a pen breaks, and because of that someone takes another. Which English join fits best?"
+        options:
+          - { id: so, text: "and so", correct: true, feedback: "Yes. The second event moves the story on from the first. Arabic has a small word often read this way." }
+          - { id: or, text: "or else", feedback: "This offers a choice between two things. Here one event follows the other." }
+          - { id: but, text: "but still", feedback: "This sets one idea against another. Taking a new pen does not go against the breaking." }
+        unsure: "Say the two events aloud with each join. Which sounds like one thing leading on?"
+        hint: "Ask whether the second event follows on, competes, or replaces."
+
+  - id: read
+    title: Three small words
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A **connector** is a small word that joins words or sentences. Three of them help to put events in order. Each has its own job, but they are close neighbours, so read the job before you choose.
+
+          {w:wa} means "and". It joins words or whole sentences. In a story it simply adds the next thing.
+
+          {w:fa} usually shows that the next event follows closely, or follows as a result, as in "and so" or "and then". It is written joined to the next word.
+
+          {w:thumma} means "then", usually after a gap or as a separate later step. It is written on its own.
+
+          Compare the first four model sentences. With {w:wa} and with {w:fa}, the **subject** may stay the same or change. So a new subject does not decide which word you need.
+      - type: gloss
+        term: connector
+      - type: gloss
+        term: subject
+      - type: words
+        title: Model sentences
+        entries: [u5-s-wa, u5-s-fa-one, u5-s-wa-two, u5-s-fa, u5-s-thumma]
+      - type: example
+        title: A worked example
+        setup: "Look at the sentence about the broken pen. Why might it use fa?"
+        moves:
+          - { label: Find the two events, text: "First the pen broke. Then Samir took another pen." }
+          - { label: Check the link, text: "Samir took a new pen because the first one broke. The second event is a result." }
+          - { label: Read the join, text: "fa fits here: the second event grows out of the first, and it can be read as and so." }
+      - type: text
+        text: |
+          To choose, ask two things. Is the next event simply added? Does it follow closely or grow out of the first? If it comes later, after a gap, you have a third word ready.
+
+          These are usual jobs, not strict rules. Read the whole sentence before you decide.
+      - type: more
+        title: Another use of wa
+        text: "Before a sentence that starts with a noun, wa can mean while. This lesson only uses it to add the next thing."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Match the job
+    minutes: 4
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: "Sort each description under the word it fits in this lesson."
+        categories:
+          - { id: wa, label: wa }
+          - { id: fa, label: fa }
+          - { id: thumma, label: thumma }
+        items:
+          - { id: a, text: "Joins two words or two sentences and means and.", category: wa, feedback: "This is the plain job of wa." }
+          - { id: b, text: "Shows a result or a close follow-on, and can be read and so.", category: fa, feedback: "This is how fa is usually used." }
+          - { id: c, text: "Means then, after a gap, and stands on its own.", category: thumma, feedback: "thumma is written separately and means then." }
+          - { id: d, text: "In Huda read the lesson, then wrote it, the middle word.", category: thumma, feedback: "The sentence about Huda uses thumma." }
+          - { id: e, text: "In Karim came in and Samir sat down, the plain join.", category: wa, feedback: "Nothing shows a result or a gap, so wa simply adds." }
+        hint: "Look back at the model sentences."
+
+  - id: repair
+    title: Do not use one word for every join
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to join every event with {w:wa}. Sometimes that is fine. But when one event leads on to another, a reader is helped by {w:fa}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Lina writes: the glass fell, and so Adam swept the floor. Which join shows that the second event follows from the first?"
+        options:
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. fa shows that the sweeping follows from the fall." }
+          - { id: aw, text: "{w:aw}", feedback: "This means or. It offers a choice, but Lina tells what happened next." }
+          - { id: lakin, text: "{w:lakin}", feedback: "This means but. Nothing here goes against the fall." }
+        unsure: "Does the second event choose, contrast or follow?"
+        hint: "Find which words here are about order, not choice or contrast."
+
+  - id: transfer
+    title: A museum tour
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In an invented museum, a guide says: the bell rang, and so the visitors left the hall. Which join suits this report?"
+        options:
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The leaving follows at once, as a result of the bell." }
+          - { id: aw, text: "{w:aw}", feedback: "This would mean that one of the two happened, not that one followed the other." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This means but. Leaving after a bell is not a surprise here." }
+        reason:
+          prompt: "What makes your choice fit?"
+          options:
+            - { id: move, text: "The second event follows from the first one.", correct: true, feedback: "Yes. The bell leads the visitors to leave." }
+            - { id: choose, text: "It offers the reader a choice between two events.", feedback: "Nothing here is a choice: both events happened." }
+            - { id: against, text: "It sets the second event against the first one.", feedback: "The visitors leaving agrees with the bell." }
+        unsure: "Does the second event follow from the first, or compete with it?"
+        hint: "Ask how the two events relate."
+        retry:
+          prompt: "Another one. Huda borrows a book, and some days later she reads it. Which word shows that gap?"
+          options:
+            - { id: thumma, text: "{w:thumma}", correct: true, feedback: "Yes. thumma means then." }
+            - { id: aw, text: "{w:aw}", feedback: "This means or. Huda does both things." }
+            - { id: lakin, text: "{w:lakin}", feedback: "This means but. There is no contrast." }
+
+recall:
+  - { id: ar-g09.u5.l17.r1, q: "What does fa usually show between two events?", a: "That the next event follows closely, or follows as a result." }
+  - { id: ar-g09.u5.l17.r2, q: "Which connector shows a later step and is written separately?", a: "{w:thumma}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent four short events at a made-up library, in English. Write them in order on four lines. In each gap write wa, fa or thumma, and beside each a few words saying why you chose it. Then copy three model sentences in Latin letters and underline the joins.
+
+explore:
+  - title: Same subject, new subject
+    text: "Find a model sentence with fa where one person does both actions, and one where the subject changes. Say what fa shows in both."
+    answer: "Karim came in and then sat down keeps one subject. In the pen sentence the subject changes. In both, fa shows that the second event follows closely or as a result."

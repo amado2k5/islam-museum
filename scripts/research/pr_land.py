@@ -7,16 +7,25 @@ Run from your own worktree on your PR branch after committing:
 
 Steps (repeated up to 6 times until the merge goes through): fetch origin/main; merge it into your branch;
 resolve the files every agent touches the same way, never by hand:
-  CANARY.md, docs/library/enrichment/claims.yaml  -> keep both sides (append-only; also the .gitattributes union rule)
-  docs/coverage.md                                -> take main's, then regenerate it with `npm run coverage`
+  docs/library/enrichment/claims.yaml  -> keep both sides (append-only)
+  docs/coverage.md                     -> take main's, then regenerate it with `npm run coverage`
+  CANARY.md                            -> keep both sides. Only a branch that still edits the file directly (the older
+                                          way) can meet this; a release note is a new file under canary.d/ and never
+                                          conflicts, and only the fold writes CANARY.md
+                                          (docs/engineering/15-release-notes-and-versioning.md)
+  canary.d/<a note>                    -> stop: a note of that name is already on main; rename your own, never edit theirs
 any other conflicting file -> stop and print it (it is another agent's work: three-way merge it yourself, never overwrite);
-then push, open the PR if none exists, and squash-merge it. Never force-pushes, never deploys.
+then check the release notes under canary.d/: none left out of the commit, and every one readable by the check
+`npm run validate` runs (a note that cannot be read stops the validator and the site build for everyone, so it is
+never pushed); push, open the PR if none exists, and squash-merge it. Never force-pushes, never deploys.
 """
 import os
 import re
 import subprocess
 import sys
 import time
+
+import canary_note  # scripts/research/canary_note.py: the check of the release notes under canary.d/
 
 
 def run(*a, check=False):
@@ -36,6 +45,18 @@ def keep_both(path):
     open(path, "w", encoding="utf8").write(t)
 
 
+def notes_not_in_order(root="."):
+    """Why this branch must not be pushed as it is, or None: every file under canary.d/ has to be a note the reader
+    can read (`scripts/canary.ts check`, the check `npm run validate` runs). One bad note on main stops the validator
+    and the site build for every agent."""
+    res = canary_note.check_folder(root)
+    if res["ok"]:
+        return None
+    if not res["ran"]:
+        return "the release notes check (node --import tsx scripts/canary.ts check) could not run, so nothing was pushed:\n" + res["output"]
+    return "the release notes under canary.d/ are not in order, so nothing was pushed; fix your own note (canary.d/README.md):\n" + res["output"]
+
+
 def main():
     args = sys.argv[1:]
     title = args[args.index("--title") + 1] if "--title" in args else None
@@ -45,6 +66,7 @@ def main():
         m = run("git", "merge", "-q", "origin/main", "-m", "Merge origin/main")
         if m.returncode:
             other = []
+            notes = []
             regen = False
             for f in conflicts():
                 if f in ("CANARY.md", "docs/library/enrichment/claims.yaml"):
@@ -54,8 +76,12 @@ def main():
                     run("git", "checkout", "--theirs", f)
                     run("git", "add", f)
                     regen = True
+                elif f.startswith(canary_note.NOTES_DIR + "/"):
+                    notes.append(f)
                 else:
                     other.append(f)
+            if notes:
+                sys.exit("a release note of the same name is already on main: " + ", ".join(notes) + ". Give your own note another name (canary.d/README.md); never edit or overwrite the one on main.")
             if other:
                 sys.exit("conflicts in other agents' files, merge these by hand (three-way, never overwrite): " + ", ".join(other))
             if regen:
@@ -71,6 +97,13 @@ def main():
         fn = subprocess.run(["node", "--import", "tsx", "scripts/check-filenames.ts", "--paths"], input=changed, capture_output=True, text=True)
         if fn.returncode:
             sys.exit("illegal file names in this branch, rename them (docs/agents/workflow.md):\n" + fn.stdout)
+        # A release note is a new file, so it is easy to leave out of the commit: never push the change without it.
+        loose = [l[3:] for l in run("git", "status", "--porcelain", "--", canary_note.NOTES_DIR).stdout.splitlines() if l[:2] == "??"]
+        if loose:
+            sys.exit("release notes that are in no commit, so nothing was pushed: " + ", ".join(loose) + ". Add them to your commit (git add, then commit), or remove the note of a packet you threw out: a change is pushed with its release note (canary.d/README.md).")
+        why = notes_not_in_order()
+        if why:
+            sys.exit(why)
         run("git", "push", "-q", "-u", "origin", "HEAD")
         if run("gh", "pr", "view", "--json", "number").returncode:
             t = title or run("git", "log", "-1", "--format=%s").stdout.strip()

@@ -6,7 +6,7 @@ Producing is separated from landing. Workers never create repo worktrees for lan
 1. ACQUIRE: download, OCR, transcribe. microSD only.
 2. DRAFT: write the records into a packet folder (below). Read the repo read-only from the main checkout <main-checkout> (git fetch is not needed; use `git -C <main checkout> show origin/main:<path>` to read current files, and check slugs and links against origin/main).
 3. VERIFY: a different agent checks the packet against the source (every statistic, name, date, verse reference; links exist; honorifics, ellipses, Arabic parentheses, Qur'an rule), fixes it, runs the scoped check when available (npm run check:packet -- <packet dir>, in the main checkout, read-only), then moves the packet to verified/.
-4. LAND: the lander takes every packet in verified/, applies them to one fresh checkout, writes CANARY.md and ledger lines from the manifests, regenerates coverage, runs the full validate once, opens ONE pull request and merges it, then moves the packets to landed/ (or rejected/ with a REJECT.md saying why; the producing lane fixes and re-verifies).
+4. LAND: the lander takes every packet in verified/, applies them to one fresh checkout, writes one release note per packet under canary.d/ (never CANARY.md, which only the fold writes) and the ledger lines from the manifests, regenerates coverage, runs the full validate once, opens ONE pull request and merges it, then moves the packets to landed/ (or rejected/ with a REJECT.md saying why; the producing lane fixes and re-verifies).
 
 ## Packet layout
 packets/drafting/<lane>-<topic>-<n>/        (move the whole folder to packets/verified/ when verified)

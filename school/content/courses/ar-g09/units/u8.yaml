@@ -1,0 +1,224 @@
+id: ar-g09.u8
+number: 8
+slug: unit-8
+title: The short version
+question: "How do you keep the main points and drop the rest?"
+intro: |
+  A made-up school has a library day, an open day and a letter to report, and little room for each. You learn to pick the main events, join them with small connecting words, check the result against the account and write a short summary of your own.
+lessons: [ar-g09.u8.l29, ar-g09.u8.l30, ar-g09.u8.l31, ar-g09.u8.l32]
+likely_error: "Putting events in a new order or adding one."
+repair: "Point to the sentence of the account behind each part of your summary. Then compare the order, and check who did each action."
+summary_points:
+  - "A summary keeps the main events and drops small details."
+  - "wa joins, fa usually moves the story on, and thumma means then."
+  - "Check each line: is it in the account, in the same order, done by the same people?"
+  - "A summary adds no event, even a likely one."
+key_visual: ar-g09-u8-shrink
+handout:
+  title: A summary check card
+  task: |
+    Draw a card with three rows: In the account? Same order? Same people? Then test these lines about the library day and tick each row: {w:u8-s-1} and {w:u8-wrong-order} Say which line fails and why.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u8.inv
+  title: The noticeboard card
+  minutes: 30
+  brief: "A made-up library has a small card for its noticeboard. Fit the library day onto it in four Arabic sentences, and show with source numbers that nothing was added or moved. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: read
+      title: Read and mark
+      minutes: 8
+      blocks:
+        - type: words
+          title: The account
+          entries: [u8-a-1, u8-a-2, u8-a-3, u8-a-4, u8-a-5, u8-a-6, u8-a-7, u8-a-8]
+        - type: sort
+          id: mark
+          evidence: guided
+          prompt: "Sort these sentences before you choose."
+          categories:
+            - { id: main, label: A main event }
+            - { id: extra, label: A detail }
+          items:
+            - { id: a, text: "{w:u8-a-2}", category: extra, feedback: "It only describes the weather." }
+            - { id: b, text: "{w:u8-a-3}", category: main, feedback: "It is a job the students did." }
+            - { id: c, text: "{w:u8-a-5}", category: main, feedback: "The map matters for what follows." }
+          hint: "Ask whether something happens."
+    - id: choose
+      title: Choose four
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            The card holds four sentences. Choose from the account and from these shorter lines. A shorter line can do the work of two.
+        - type: words
+          title: Shorter lines
+          entries: [u8-s-1, u8-s-2, u8-s-3]
+    - id: write
+      title: Write and check
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Copy your four sentences in order, with English under each. Beside each, write the numbers of the account sentences it comes from."
+          model: |
+            {w:u8-a-1}
+            The students gathered in the library on Thursday morning. From sentence 1.
+
+            {w:u8-s-1}
+            The students put the old books in order, then cleaned the tables. From sentences 3 and 4.
+
+            {w:u8-s-2}
+            Then Huda found an old map. From sentence 5.
+
+            {w:u8-s-3}
+            So the teacher put it on the wall. From sentence 7.
+          criteria:
+            - "There are four sentences and each has its English."
+            - "The source numbers rise from the first line to the last."
+            - "Every line can be traced to the account."
+  product: "A card of four Arabic sentences with English and the source numbers."
+  self_check:
+    - "My card has four sentences in the order of the account."
+    - "I added no event."
+    - "Each action is done by the right person or people."
+    - "I wrote the source numbers beside each line."
+  paper: "Write each sentence you might use on its own strip. Move the strips until four tell the day in order, then copy them onto a card."
+checks:
+  a:
+    id: ar-g09.u8.ca
+    title: Check A
+    items:
+      - id: ar-g09.u8.ca.1
+        goal: ar-g09.u8.o29
+        kind: recall
+        rationale: "Recall of how to spot a detail, from lesson 29."
+        type: choice
+        prompt: "Which kind of sentence can a summary usually drop first?"
+        options:
+          - { id: describe, text: "One that only describes and leads nowhere.", correct: true, feedback: "Yes. Nothing later depends on it." }
+          - { id: needed, text: "One that a later sentence depends on.", feedback: "Cutting it would leave a gap." }
+          - { id: first, text: "One that says who took part at the start.", feedback: "A reader needs to know who acted." }
+        unsure: "Which could go without leaving a gap?"
+        hint: "Think about what the other sentences lean on."
+      - id: ar-g09.u8.ca.2
+        goal: ar-g09.u8.o31
+        kind: meaning
+        rationale: "Meaning of a line that adds an event, from lesson 31."
+        type: choice
+        prompt: "What does this line say? {w:u8-wrong-add}"
+        options:
+          - { id: sold, text: "The teacher sold the map.", correct: true, feedback: "Yes. The library account never says this, so it would be an addition." }
+          - { id: wall, text: "The teacher put the map on the wall.", feedback: "That is another sentence, with a different verb." }
+          - { id: found, text: "The teacher found the map.", feedback: "In the account Huda finds it, and this line has another verb." }
+        unsure: "Look at the first word, the action."
+        hint: "Recall the two faulty lines from the checking lesson."
+      - id: ar-g09.u8.ca.3
+        goal: ar-g09.u8.o30
+        kind: source
+        show: "q:28:25"
+        rationale: "Reads the joined connector on the first Arabic word of a verse, after lesson 30."
+        type: choice
+        prompt: "Look at the first word of the Arabic verse. The English begins with Then. Which course connector is joined to the front of that first word?"
+        options:
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The first word begins with fa. In English it can be Then, as here, or So." }
+          - { id: thumma, text: "{w:thumma}", feedback: "thumma also means then, but it is a separate word and does not begin this verse." }
+          - { id: wa, text: "{w:wa}", feedback: "Look at the first letter again. It is not the letter for wa." }
+        unsure: "The verse starts at the right. Compare its first letter with each choice."
+        hint: "Read the first letter, not the English word."
+      - id: ar-g09.u8.ca.4
+        goal: ar-g09.u8.o32
+        kind: apply
+        rationale: "Choosing a summary of the letter, from lesson 32."
+        type: choice
+        prompt: "A friend asks what the letter to Karim was about. It tells of a visit to a grandfather and learning to plant mint. Which Arabic line fits?"
+        options:
+          - { id: sum, text: "{w:u8-l-sum}", correct: true, feedback: "Yes. It keeps the visit and what was learned." }
+          - { id: home, text: "{w:u8-l-4}", feedback: "This tells only of coming home." }
+          - { id: help, text: "{w:u8-l-2}", feedback: "This tells only of help in the garden." }
+        unsure: "Which line carries both of the things named?"
+        hint: "Look for the visit and the mint."
+      - id: ar-g09.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, a new order, in a new setting."
+        type: order
+        prompt: "An invented report: a team built a bird box, painted it, and hung it on a tree. Put the summary parts back in the report's order."
+        items:
+          - { id: hang, text: "They hung it on a tree." }
+          - { id: build, text: "The team built a bird box." }
+          - { id: paint, text: "They painted it." }
+        orders:
+          - [build, paint, hang]
+        why: "The report gives building first, then painting, then hanging, and a summary keeps that order."
+        hint: "Follow the order of the report."
+  b:
+    id: ar-g09.u8.cb
+    title: Check B
+    items:
+      - id: ar-g09.u8.cb.1
+        goal: ar-g09.u8.o31
+        kind: recall
+        rationale: "Recall of the three checks, from lesson 31."
+        type: choice
+        prompt: "You have asked whether each event is in the account and in the same order. What is the third question?"
+        options:
+          - { id: who, text: "Is each action done by the same people?", correct: true, feedback: "Yes. A summary must not move an action to someone else." }
+          - { id: long, text: "Is each line about the same length?", feedback: "Length does not show whether a line is true to the account." }
+          - { id: new, text: "Does each line use a new connector?", feedback: "Variety does not show whether a line is true to the account." }
+        unsure: "Events, order, and what else could go wrong?"
+        hint: "Think about the people in the account."
+      - id: ar-g09.u8.cb.2
+        goal: ar-g09.u8.o29
+        kind: meaning
+        rationale: "Meaning of the word for event, from lesson 29."
+        type: choice
+        prompt: "What does {w:u8-hadath} mean?"
+        options:
+          - { id: event, text: "An event", correct: true, feedback: "Yes. Something that happens." }
+          - { id: summary, text: "A summary", feedback: "The word for a summary is different." }
+          - { id: mistake, text: "A mistake", feedback: "The word for a mistake is different." }
+        unsure: "Think of the word used for each thing that happens."
+        hint: "It names what an account is made of."
+      - id: ar-g09.u8.cb.3
+        goal: ar-g09.u8.o30
+        kind: source
+        show: "q:12:63"
+        rationale: "Reads the joined connector on the first Arabic word of a verse, after lesson 30."
+        type: choice
+        prompt: "Look at the first word of the Arabic verse. The English begins with So. Which course connector is joined to the front of that first word?"
+        options:
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The first word begins with fa, written joined." }
+          - { id: thumma, text: "{w:thumma}", feedback: "thumma is a separate word and does not begin this verse." }
+          - { id: lakin, text: "{w:lakin}", feedback: "lakin means but, and it is not the start of this word." }
+        unsure: "The verse starts at the right. Compare its first letter with each choice."
+        hint: "Read the first letter of the first word."
+      - id: ar-g09.u8.cb.4
+        goal: ar-g09.u8.o32
+        kind: apply
+        rationale: "Choosing lines for a summary of the open day, using lessons 30 and 32."
+        type: choice
+        prompt: "In the open day news, the fathers and mothers looked at drawings and listened to a story. Which one line reports both?"
+        options:
+          - { id: both, text: "{w:u8-b-sum-2}", correct: true, feedback: "Yes. It holds both actions." }
+          - { id: came, text: "{w:u8-b-sum-1}", feedback: "This reports only that fathers and mothers came." }
+          - { id: home, text: "{w:u8-b-5}", feedback: "This reports only the going home." }
+        unsure: "Look for drawings and a story in one line."
+        hint: "Check each line for both actions."
+      - id: ar-g09.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, an added event, in a new setting."
+        type: sort
+        prompt: "An invented report: Nadia packed a bag, caught a bus and reached the farm. Sort each summary part."
+        categories:
+          - { id: in, label: In the report }
+          - { id: out, label: Added }
+        items:
+          - { id: a, text: "Nadia packed a bag.", category: in, feedback: "The report says this." }
+          - { id: b, text: "Nadia missed the first bus.", category: out, feedback: "The report says nothing about a missed bus." }
+          - { id: c, text: "Nadia reached the farm.", category: in, feedback: "The report says this." }
+          - { id: d, text: "Nadia fed the goats.", category: out, feedback: "Likely on a farm, but the report does not say it." }
+        hint: "Keep only what you can point to."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

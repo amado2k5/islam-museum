@@ -1,0 +1,139 @@
+id: ar-g09.u2.l8
+unit: ar-g09.u2
+number: 8
+slug: sorting-by-shape
+title: Sorting by shape
+question: Can you sort verbs by their shape?
+outcome:
+  id: ar-g09.u2.o8
+  can: sort verbs into forms I to IV by their shape and check the meaning separately
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: root, term: root, plain: "the usually three letters that carry the basic idea of a word family" }
+  - { id: shape, term: shape, plain: "the pattern of added letters and vowels around a root" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two verbs, one visitor
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A visitor to a made-up fair comes in and then brings a friend in. One Arabic sentence tells both actions.
+      - type: words
+        title: The sentence
+        entries: [u2-s-dakhala-adkhala]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before reading. Which verb in the sentence has something added to its root?"
+        options:
+          - { id: second, text: "{w:adkhala}", correct: true, feedback: "Yes. An a stands in front of d, kh and l." }
+          - { id: first, text: "{w:dakhala}", feedback: "This shows only the three root letters with their short vowels." }
+          - { id: neither, text: "Neither, as both verbs are spelled in the same way.", feedback: "Say them slowly. One of them starts with an extra sound." }
+        unsure: "Say both verbs aloud. Which begins with a different sound?"
+        hint: "Compare the first sound of each verb."
+
+  - id: read
+    title: A way to sort
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: root
+      - type: gloss
+        term: shape
+      - type: text
+        text: |
+          A verb can be longer than its root. To name a form, take away what was added and see what is left. The three letters that remain are usually the root. Then ask these questions in turn.
+
+          Is there a long a after the first root letter? That points to **form III**. Is there an a, with a hamza, in front of a root letter that has no vowel? That points to **form IV**. Is the middle root letter doubled? That is **form II**. If nothing is added, it is the simple verb, **form I**.
+      - type: figure
+        asset: ar-g09-u2-two-shapes
+      - type: words
+        title: Simple verbs and their form IV partners
+        entries: [dakhala, adkhala, kharaja, akhraja]
+      - type: words
+        title: Sentences to read
+        entries: [u2-s-kharaja-akhraja, u2-s-saafara]
+      - type: text
+        text: |
+          Sorting by shape answers only one question: which form is it? Meaning is a second question. A form's usual meaning often helps, but it can fail. {w:saafara} is form III by shape and means *he travelled*, with no partner or rival named. A dictionary shows which forms a root has and what each one means.
+
+          The method also needs care with some roots, such as those with a weak or doubled letter. This lesson uses clear examples.
+      - type: text
+        text: |
+          Listen as well as look. In *kassara* the middle sound is held longer. In *sābaqa* the first vowel is long. In *ajlasa* a new sound comes before the root, and the j follows it with no vowel. A teacher or fluent speaker can check how you say them.
+      - type: example
+        title: A worked example
+        setup: "Sort the verb shāhada."
+        moves:
+          - { label: Look for additions, text: "A long a stands after sh, the first root letter." }
+          - { label: Find the root, text: "Without it, three letters remain: sh, h and d." }
+          - { label: Name the form, text: "Form III." }
+          - { label: Check the meaning, text: "The word list says he saw or watched. Do not guess it from the shape." }
+      - type: more
+        title: Where this comes from
+        text: "The patterns follow Thatcher's grammar of 1911. Taking added letters away is a working method drawn from those patterns."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort six verbs
+    minutes: 6
+    blocks:
+      - type: sort
+        id: forms
+        evidence: guided
+        prompt: "Put each verb under its form."
+        categories:
+          - { id: one, label: Form I }
+          - { id: two, label: Form II }
+          - { id: three, label: Form III }
+          - { id: four, label: Form IV }
+        items:
+          - { id: a, text: "{w:kharaja}", category: one, feedback: "Nothing is added to kh, r and j." }
+          - { id: b, text: "{w:akhbara}", category: four, feedback: "An a stands in front of kh, which has no vowel." }
+          - { id: c, text: "{w:saaada}", category: three, feedback: "A long a follows the s." }
+          - { id: d, text: "{w:kassara}", category: two, feedback: "The middle letter s is doubled." }
+          - { id: e, text: "{w:arsala}", category: four, feedback: "An a stands in front of r, s and l." }
+          - { id: f, text: "{w:sabaqa}", category: one, feedback: "Short vowels only, with no added letter." }
+        after: "The shape gives the form. The meaning comes from a word list."
+        hint: "Ask about a long a, a front a and a doubled letter, one at a time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Huda shows Samir a sentence about a journey. Samir sees that its verb is form III.
+      - type: words
+        title: Huda's sentence
+        entries: [u2-s-saafara]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Samir says: it is form III, so Huda must have done this with a partner. What is the best reply?"
+        options:
+          - { id: check, text: "The form is right, but the meaning needs checking.", correct: true, feedback: "Yes. This verb means she travelled, and the sentence names no partner." }
+          - { id: agree, text: "The form is right, so a partner has to be there.", feedback: "A usual meaning is not certain. Read what the sentence names." }
+          - { id: deny, text: "The form is wrong, as no other person is named.", feedback: "The long a after s shows the shape. Meaning does not change the shape." }
+        unsure: "Which part comes from the shape, and which from the word's meaning?"
+        hint: "Separate two questions: what form is it, and what does it say?"
+        retry:
+          prompt: "Another one. Samir says: I see an a in front of akhbara, so I know what it means without a word list. What is the best reply?"
+          options:
+            - { id: check, text: "The shape suggests a kind of meaning; still check.", correct: true, feedback: "Yes. The shape is a clue, and the list gives the meaning." }
+            - { id: agree, text: "That is so, since form IV fixes the whole meaning.", feedback: "The shape cannot say whether someone informs, sends or seats." }
+            - { id: none, text: "The shape tells nothing at all about meaning.", feedback: "It often suggests causing. It is a useful clue, though not proof." }
+
+recall:
+  - { id: ar-g09.u2.l8.r1, q: "What marks show forms II, III and IV?", a: "II doubles the middle root letter, III has a long a after the first, IV adds a hamza with a in front." }
+  - { id: ar-g09.u2.l8.r2, q: "Does knowing the form tell you the exact meaning?", a: "No. It suggests a usual meaning, which you check in a word list or dictionary." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes marked I, II, III and IV. Copy {w:jalasa}, {w:allama}, {w:kaataba} and {w:ajlasa} into the boxes you choose. Under each word, write the clue you used. The course cannot check your writing.

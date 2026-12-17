@@ -1,0 +1,156 @@
+id: ar-g09.u4.l14
+unit: ar-g09.u4
+number: 14
+slug: the-letter-in-the-middle
+title: "The letter in the middle"
+question: "Where does the t sit in form VIII?"
+outcome:
+  id: ar-g09.u4.o14
+  can: find the added t of a form VIII verb after the first root letter and set it aside to reach the root
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: added, term: added letter, plain: "a letter that belongs to the pattern, not to the root" }
+  - { id: reflexive, term: reflexive, plain: "a meaning that turns back on the doer" }
+sources: ["w:thatcher-arabic-grammar", "q:12:17"]
+
+steps:
+  - id: open
+    title: A hidden letter
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Huda is a made-up pupil. She reads the verb for "they gathered" and copies four letters as its root: j, t, m and the throat letter at the end. Her friend Samir says one of those four does not belong. Huda asks how anyone can tell, since it sits inside the word and not at the front.
+      - type: words
+        title: The verb
+        entries: [ijtamaa]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "A root here has three letters. Which of Huda's four do you think is the extra one?"
+        options:
+          - { id: t, text: "The t, which sits just after the j.", correct: true, feedback: "Yes. The t is added by the pattern. The root is j, m and ʿ." }
+          - { id: j, text: "The j, which sits first in her list.", feedback: "The first letter of her list is a real root letter here. It was not added." }
+          - { id: m, text: "The m, which sits third in her list.", feedback: "The m is part of the root here. A pattern letter sits in a fixed place." }
+        unsure: "Which letter have you seen added to many patterns?"
+        hint: "Think about which of the four could be a pattern letter."
+
+  - id: read
+    title: After the first root letter
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Form VIII has the pattern iftaʿala. Read it slowly: a short vowel, the first root letter f, then an **added letter** t, then the other two root letters ʿ and l. So the t comes **after** the first root letter, not before it.
+      - type: figure
+        asset: ar-g09-u4-long-shapes
+      - type: gloss
+        term: added
+      - type: text
+        text: |
+          Form VIII is usually the **reflexive** of form I: the action turns back on the doer. It can also mean doing something for oneself, and sometimes "with one another". {w:ijtamaa} fits that last idea, as people gather together.
+      - type: gloss
+        term: reflexive
+      - type: words
+        title: More form VIII verbs
+        entries: [iqtaraba, intazara, istamaa, iktashafa]
+      - type: text
+        text: |
+          The front of a word can mislead. A verb that begins with in- is not always form VII: the n may be the first root letter, with the t added after it. A dictionary settles it.
+
+          After a few first letters the t changes its sound. This course uses only verbs where it stays t. In the present, the form is yaftaʿilu.
+      - type: example
+        title: A worked example
+        setup: "You meet a verb and want its root."
+        moves:
+          - { label: Read it, text: "{w:iqtaraba} means he came near." }
+          - { label: Drop the start, text: "Set aside the opening vowel. You have q, t, r and b." }
+          - { label: Set the t aside, text: "The t follows the first root letter q, so it is added." }
+          - { label: Name the root, text: "What stays is q, r and b." }
+
+      - type: more
+        title: Where this comes from
+        text: "The pattern and its usual meanings follow Thatcher's grammar, a book from 1911, restated here."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: A Qur'anic word
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Here is one word from the Qur'an, shown inside its whole verse. Look only at the word and its plain sense. It is a form VIII verb. Its front, na-, means "we" and is not part of the root. The course cannot check how you say it.
+      - type: words
+        title: A word in its verse
+        entries: [q-nastabiqu]
+      - type: choice
+        id: find-t
+        evidence: guided
+        prompt: "In the word meaning we race one another, which letters are its root?"
+        options:
+          - { id: sbq, text: "s, b and q.", correct: true, feedback: "Yes. Set aside na- for we and the added t: s, b and q remain." }
+          - { id: stb, text: "s, t and b.", feedback: "This keeps the added t and loses the last root letter." }
+          - { id: nsb, text: "n, s and b.", feedback: "The n belongs to na-, which means we." }
+        unsure: "Which letters say we, and which letter is added by the pattern?"
+        hint: "Take off the person first."
+
+  - id: repair
+    title: Keeping the t
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Huda's mistake is to count every letter she can hear as part of the root. In form VIII, ask what stands second after the opening vowel. If it is a t just after a root letter, try setting it aside and see whether three letters make sense.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Huda looks at {w:istamaa}. What should she write as its root?"
+        options:
+          - { id: smq, text: "s, m and the throat letter ʿ.", correct: true, feedback: "Yes. The t follows the s and is added, so s, m and ʿ are the root." }
+          - { id: stm, text: "s, t and m, the first three letters.", feedback: "The t is the pattern letter. It is not part of the root." }
+          - { id: mq, text: "m and ʿ, after taking off the start sta.", feedback: "That leaves only two letters, so too much was taken off." }
+        unsure: "How many root letters should remain?"
+        hint: "A root here has three letters."
+
+  - id: transfer
+    title: A note in the library
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up note reads {w:u4-s-intazara} Which root does its verb come from?"
+        options:
+          - { id: nzr, text: "n, ẓ and r.", correct: true, feedback: "Yes. The t after the n is added, so the root keeps the n." }
+          - { id: tzr, text: "t, ẓ and r.", feedback: "This treats the n as the added letter and the t as part of the root. It is the other way round." }
+          - { id: ntz, text: "n, t and ẓ.", feedback: "The t is the added letter of form VIII, and the r was left out." }
+        reason:
+          prompt: "Why?"
+          options:
+            - { id: after, text: "Form VIII puts its t after the first root letter.", correct: true, feedback: "Yes. Here the first root letter is n." }
+            - { id: front, text: "Every verb that begins with in- is in form VII.", feedback: "This verb shows that is not so." }
+            - { id: end, text: "The last letter of a verb is never in its root.", feedback: "The last letter here is a root letter." }
+        unsure: "Which letter is added by the pattern of form VIII?"
+        hint: "Look at what follows the first root letter."
+        retry:
+          prompt: "Another note reads {w:iktashafa} Which root does it come from?"
+          options:
+            - { id: kshf, text: "k, sh and f.", correct: true, feedback: "Yes. The t after the k is added." }
+            - { id: ktsh, text: "k, t and sh.", feedback: "This keeps the added t and drops the f." }
+            - { id: tshf, text: "t, sh and f.", feedback: "The k is the first root letter; the t follows it." }
+
+recall:
+  - { id: ar-g09.u4.l14.r1, q: "Where does the t sit in form VIII?", a: "After the first root letter. The pattern is iftaʿala." }
+  - { id: ar-g09.u4.l14.r2, q: "What meaning does form VIII usually have?", a: "Usually the reflexive of form I: the action turns back on the doer, sometimes for oneself or with one another." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the Latin spellings of {w:ijtamaa}, {w:iqtaraba}, {w:intazara} and {w:iktashafa}. Circle the t in each and underline the three root letters. Check your roots: j m ʿ, q r b, n ẓ r, k sh f.
+
+explore:
+  - title: In the present
+    text: "Compare {w:ijtamaa} with {w:ijtamaa-pres}. Where is the t now?"
+    answer: "Still after the first root letter j. The present adds ya- in front and drops the starting vowel."

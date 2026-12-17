@@ -124,7 +124,7 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 - 16 Dec: **`hd-g09` released** in the repository on its AI review (`reviews/hd-g09/`). ChatGPT and Gemini read all of it; no medium or worse finding left open.
 - 16 Dec: **`ih-g09` released** in the repository on its AI review (`reviews/ih-g09/`).
 - 16 Dec: **`qr-g09` released** in the repository on its AI review (`reviews/qr-g09/`); 97 log entries, none medium or worse left open.
-- Next: `ar-g09`.
+- 16 Dec: **`ar-g09` released** in the repository on its AI review (`reviews/ar-g09/`); no medium or worse finding left open. All five Grade 9 courses are released.
 
 
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
@@ -186,6 +186,9 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
   `docs/evidence/2026-12-16/checks-ih-g10.md`. Next: Qur'an (`qr-g10`).
 - Qur'an 10 (`qr-g10`): **released in the repository** on its AI review; `reviews/qr-g10/`,
   `docs/evidence/2026-12-16/checks-qr-g10.md`. Next: Arabic (`ar-g10`).
+- Arabic 10 (`ar-g10`): **released in the repository** on its AI review; `reviews/ar-g10/`,
+  `docs/evidence/2026-12-16/checks-ar-g10.md`. All five Grade 10 courses are now released in the repository. Nothing
+  is deployed.
 
 - Grade 11, 16 December 2026: Arabic 11 (`ar-g11`) **released in the repository** on its AI review; `reviews/ar-g11/`,
   `docs/evidence/2026-12-16/checks-ar-g11.md`. 
@@ -195,3 +198,5 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
 
+
+- Grade 2, 16 December 2026: grade map (`docs/syllabus/g02-overview.md`) and syllabi for `is-g02`, `hd-g02`, `ih-g02`, `qr-g02`, `ar-g02` written (documents only, AI, no teacher or scholar review). Baseline at `1bb20b3e0ef`: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Next: `is-g02` records.

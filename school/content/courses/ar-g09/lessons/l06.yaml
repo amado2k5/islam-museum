@@ -1,0 +1,145 @@
+id: ar-g09.u2.l6
+unit: ar-g09.u2
+number: 6
+slug: making-it-happen
+title: Making it happen
+question: What does an initial hamza add (form IV)?
+outcome:
+  id: ar-g09.u2.o6
+  can: recognise a form IV verb and explain its usual causing meaning
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: form-four, term: form IV, plain: "a verb shape with a hamza and a short a added in front of the root" }
+  - { id: causative, term: causative, plain: "meaning that someone makes or lets something happen" }
+sources: ["w:thatcher-arabic-grammar", "q:12:2", "q:12:63"]
+
+steps:
+  - id: open
+    title: Who sat down?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up classroom, a new pupil stands by the door. The teacher leads the pupil to a chair and has the pupil sit down. The teacher does not sit.
+      - type: words
+        title: The simple verb
+        entries: [jalasa]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before reading. Which verb could tell what the teacher did?"
+        options:
+          - { id: four, text: "{w:ajlasa}", correct: true, feedback: "Yes. It keeps j, l and s and adds something in front." }
+          - { id: one, text: "{w:jalasa}", feedback: "This says he sat. The teacher stayed standing and made another person sit." }
+          - { id: other, text: "{w:adkhala}", feedback: "This has another root. Look for the letters j, l and s." }
+        unsure: "Which verb keeps the letters of the word for he sat, and adds to them?"
+        hint: "The person who acts is not the person who sits."
+
+  - id: read
+    title: The hamza in front
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: form-four
+      - type: gloss
+        term: causative
+      - type: text
+        text: |
+          **Form IV** puts a hamza with a short a in front of the root. The first root letter then has no vowel. The pattern is **afʿala**. This hamza is a full one: it is part of the verb's shape and is pronounced.
+
+          Form IV is usually **causative**. He sat becomes he made someone sit.
+      - type: words
+        title: Form I beside form IV
+        entries: [jalasa, ajlasa, dakhala, adkhala, hadara, ahdara]
+      - type: text
+        text: |
+          Some common form IV verbs are about passing something on: telling, informing and sending.
+      - type: words
+        title: More form IV verbs
+        entries: [akhbara, aalama, arsala, akhraja]
+      - type: text
+        text: |
+          Form II, with its doubled middle letter, can be causative too. The two shapes may differ in shade: one root gives *he taught* in form II and *he informed* in form IV.
+
+          In the present the pattern is **yufʿilu**, with u on the beginning and i on the second root letter.
+      - type: words
+        title: Present forms
+        entries: [ajlasa-pres, adkhala-pres, arsala-pres]
+      - type: text
+        text: |
+          Two Qur'anic words are shown below inside their verses. Look only at the marked word. The first says *We sent it down*. The second is a request, *so send*. Both are form IV.
+      - type: words
+        title: Two words in their verses
+        entries: [q-anzalnahu, q-fa-arsil]
+      - type: example
+        title: A worked example
+        setup: "You know that dakhala means he entered, and you meet adkhala."
+        moves:
+          - { label: Compare, text: "Both have d, kh and l. The second has a added in front." }
+          - { label: Name the shape, text: "A hamza with a in front, then a root letter with no vowel: form IV." }
+          - { label: Try causing, text: "He made or let someone enter: he brought in, he let in." }
+      - type: more
+        title: Where this comes from
+        text: "The shape and its meanings follow Thatcher's Arabic grammar of 1911, restated here. Form IV can also make verbs from nouns."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Does, or makes happen?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: does-causes
+        evidence: guided
+        prompt: "Sort each verb. Is it the simple verb or form IV?"
+        categories:
+          - { id: one, label: "Simple verb (form I)" }
+          - { id: four, label: Form IV }
+        items:
+          - { id: a, text: "{w:kharaja}", category: one, feedback: "Nothing is added in front of kh." }
+          - { id: b, text: "{w:akhraja}", category: four, feedback: "An a is added in front, so he brings something out." }
+          - { id: c, text: "{w:hadara}", category: one, feedback: "He was present. Only the root letters are there." }
+          - { id: d, text: "{w:ahdara}", category: four, feedback: "He brought: he made something be present." }
+          - { id: e, text: "{w:dakhala}", category: one, feedback: "He entered. There is no added hamza." }
+        after: "In these pairs the form IV verb adds someone or something that is moved."
+        hint: "Check whether an a stands in front of the root."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          Karim opens a cupboard in a made-up museum workshop. A box is inside. Karim lifts the box out and puts it on the table. Karim stays where he is.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb tells what Karim did to the box?"
+        options:
+          - { id: out, text: "{w:akhraja}", correct: true, feedback: "Yes. He caused the box to come out: he took it out." }
+          - { id: went, text: "{w:kharaja}", feedback: "This says he went out. It is the box that leaves the cupboard." }
+          - { id: in, text: "{w:adkhala}", feedback: "This is form IV, but it means he brought in. The box is coming out." }
+        reason:
+          prompt: "What does the added a do here?"
+          options:
+            - { id: cause, text: "It shows Karim making something else move.", correct: true, feedback: "Yes. That is the causative meaning." }
+            - { id: self, text: "It shows Karim himself moving out of a room.", feedback: "That would be the simple verb, and Karim stays." }
+            - { id: two, text: "It shows two people moving something together.", feedback: "The story has one person, and the shape does not say two." }
+        unsure: "Who or what moves, and who makes it move?"
+        hint: "First find the root you need, then ask who moves."
+        retry:
+          prompt: "Another one. Salim posts a letter to a friend so that it goes to them. Which verb tells what Salim did?"
+          options:
+            - { id: send, text: "{w:arsala}", correct: true, feedback: "Yes. It means he sent." }
+            - { id: bring, text: "{w:ahdara}", feedback: "This means he brought. The letter leaves Salim and goes by post." }
+            - { id: seat, text: "{w:ajlasa}", feedback: "This means he made someone sit." }
+
+recall:
+  - { id: ar-g09.u2.l6.r1, q: "What is added to make a form IV verb?", a: "A hamza with a short a in front of the root; the first root letter then has no vowel." }
+  - { id: ar-g09.u2.l6.r2, q: "What does form IV usually add to the meaning?", a: "It is usually causative: someone makes or lets something happen." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns. In the left one copy {w:jalasa}, {w:dakhala} and {w:kharaja}. In the right one write the form IV partner of each. Circle what was added. Check your partners: {w:ajlasa}, {w:adkhala}, {w:akhraja}.

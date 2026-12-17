@@ -1,0 +1,136 @@
+id: ar-g09.u7.l27
+unit: ar-g09.u7
+number: 27
+slug: asking-and-answering-in-a-letter
+title: Questions and answers
+question: How do I ask and answer in a letter?
+outcome:
+  id: ar-g09.u7.o27
+  can: ask a yes-or-no question in a letter and match it to an answer
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: yesno, term: yes-or-no question, plain: "a question that can be answered with yes or no" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A question for Samir
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim wants to see a picture of Samir's cat. He writes a line that begins with a tiny word, {w:u7-hal}. Samir has not yet replied.
+      - type: choice
+        id: predict-hal
+        evidence: predict
+        prompt: "What kind of question do you expect a line starting with hal to be?"
+        options:
+          - { id: yesno, text: "One that can be answered with yes or no.", correct: true, feedback: "Yes. hal opens a yes-or-no question." }
+          - { id: where, text: "One that asks where some place can be found.", feedback: "Asking where needs a different question word. Look at how Karim's line is used." }
+          - { id: when, text: "One that asks on which day something happens.", feedback: "A time question needs a word for 'when'. hal does another job." }
+        unsure: "Think about whether Samir could reply with one short word."
+        hint: "Karim wants to know if Samir will do something."
+
+  - id: read
+    title: Ask, then answer
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: yesno
+      - type: words
+        title: Friendly questions and an answer
+        entries: [u7-l1-3, u7-l1-ans, u7-l1-no, u7-l2-3, naam]
+      - type: text
+        text: |
+          This course practises hal for yes-or-no questions; Arabic has other ways too. Put hal at the front, then write a plain sentence. In Karim's line, tursilu means "you send", and ilayya means "to me".
+
+          The answer begins with naʿam, "yes". Then it says what will happen: sa-ursiluhā ilayka ghadan, "I will send it to you tomorrow". The word for "it" points back to the picture, and ilayka means "to you", said to a boy. A no answer begins with lā, "no". Samir could write the line that says he has no picture.
+
+          Salma's question to Huda, about a shared day at a museum, uses a verb that speaks to a girl. It ends in -īna.
+      - type: words
+        title: A formal question
+        entries: [u7-l3-3]
+      - type: text
+        text: |
+          In a formal letter, the writer may ask for permission. This line asks "May I borrow it for another week?" The word "it" means the book named earlier, so name the thing before you use "it". The question also starts with hal.
+      - type: more
+        title: About these forms
+        text: "The verb shapes in these questions follow patterns set out in Thatcher's grammar. The questions themselves are model lines written for this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "Samir reads Karim's question and wants to agree."
+        moves:
+          - { label: Read the question, text: "{w:u7-l1-3}" }
+          - { label: Say yes, text: "Begin with {w:naam}" }
+          - { label: Answer fully, text: "Write {w:u7-l1-ans} so the reader knows what will happen." }
+
+  - id: try
+    title: Question or answer?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-qa
+        evidence: guided
+        prompt: "Is each line a question or an answer?"
+        categories:
+          - { id: question, label: "Question" }
+          - { id: answer, label: "Answer" }
+        items:
+          - { id: cat, text: "{w:u7-l1-3}", category: question, feedback: "It begins with hal and asks about sending a picture." }
+          - { id: yes, text: "{w:u7-l1-ans}", category: answer, feedback: "It begins with naʿam, yes." }
+          - { id: museum, text: "{w:u7-l2-3}", category: question, feedback: "It begins with hal and asks if the reader remembers." }
+          - { id: week, text: "{w:u7-l3-3}", category: question, feedback: "It begins with hal and asks to borrow something longer." }
+        hint: "Look at the first word of each line."
+
+  - id: repair
+    title: Match the reader
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone copies Salma's question to send it to a boy. The verb form in {w:u7-l2-3} speaks to a girl, so it does not fit him. Before copying a line, ask who will read it. If the course has no model for that reader, choose another line that you do have.
+
+          When you answer, begin with yes only if the question was a yes-or-no question, then give the detail. This course cannot check your own Arabic.
+      - type: safety
+        title: Pictures and questions
+        text: |
+          These letters are made up. Do not send them, and put no real photo or private detail in them. In real life, ask a trusted adult before sharing anything private, even with someone you know. Never give in to pressure or keep such a request secret: tell that adult, or another if the first cannot help.
+
+  - id: transfer
+    title: Ask somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: borrow-longer
+        evidence: independent
+        prompt: "A made-up reader still needs a library book next week. Which question should the letter ask?"
+        options:
+          - { id: week, text: "{w:u7-l3-3}", correct: true, feedback: "Yes. It asks to borrow it for one more week." }
+          - { id: cat, text: "{w:u7-l1-3}", feedback: "This asks for a picture of a cat. It does not ask for more time." }
+          - { id: museum, text: "{w:u7-l2-3}", feedback: "This asks a girl about a museum day, not about a book." }
+        reason:
+          prompt: Why is that the right question?
+          options:
+            - { id: fit, text: "It asks for one more week with the book.", correct: true, feedback: "Yes. The need and the question match." }
+            - { id: hal, text: "It is the only line that starts with hal.", feedback: "All three lines start with hal, so the meaning must decide." }
+            - { id: yes, text: "It already says yes to the reader's wish.", feedback: "It is a question. Nobody has answered it yet." }
+        unsure: "Which English meaning mentions more time?"
+        hint: "Compare what each line asks for."
+        retry:
+          prompt: "Another one. A girl wants to remind her friend of a shared day. Which question fits?"
+          options:
+            - { id: ok, text: "{w:u7-l2-3}", correct: true, feedback: "Yes. It asks her friend if she remembers their day." }
+            - { id: cat, text: "{w:u7-l1-3}", feedback: "This asks a friend to send a picture, not to remember a day." }
+            - { id: week, text: "{w:u7-l3-3}", feedback: "This asks to borrow something for longer." }
+
+recall:
+  - { id: ar-g09.u7.l27.r1, q: "What does hal do at the start of a sentence?", a: "It starts a yes-or-no question. It is the marker practised in this course." }
+  - { id: ar-g09.u7.l27.r2, q: "How can an answer of yes begin?", a: "With {w:naam}, followed by what will happen." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:u7-l1-3} and, under it, {w:u7-l1-ans}. Circle the word that starts the question and the word that means yes. Cover the English, say each meaning, then check against the table. Compare your writing with the model, because nothing here can check it.

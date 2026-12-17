@@ -1,0 +1,159 @@
+id: ar-g09.u6.l23
+unit: ar-g09.u6
+number: 23
+slug: where-and-when
+title: "Where and when"
+question: "How do I say where and when?"
+outcome:
+  id: ar-g09.u6.o23
+  can: find the words that say where and when, and keep them only when the item gives them
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: where, term: place words, plain: "words that say where something happens" }
+  - { id: when, term: time words, plain: "words that say when something happens" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Where was she?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar, a made-up pupil, is finishing the lost-cat story for the news board. His friend Noor asks two things: when was the cat found, and where? One sentence holds both answers.
+      - type: words
+        title: The sentence
+        entries: [u6-c-3]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before you read on: which part of this sentence tells when?"
+        options:
+          - { id: eve, text: "The words that mean in the evening.", correct: true, feedback: "Yes. They give the time, and the rest tells who and where." }
+          - { id: lib, text: "The words that mean behind the library.", feedback: "Those words say where, not when." }
+          - { id: kar, text: "The word that names the person, Karim.", feedback: "A name tells who, not when." }
+        unsure: "Which part could answer the question 'at what time'?"
+        hint: "Read the meaning and find a part about the clock or the day."
+
+  - id: read
+    title: Little words and time words
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          A news item often says where and when. **Place words** answer where. **Time words** answer when.
+
+          Some place words are little words in front of a noun. In these sentences, fī means in, khalfa means behind, ʿinda means at, and ilā means to.
+
+          Some time words are words for parts of the day. {w:sabahan} and {w:masaan} mean in the morning and in the evening. {w:amsi} means yesterday, and {w:al-yawm} means today.
+
+          To point at a place already known, you can use {w:hunaka}.
+      - type: gloss
+        term: where
+      - type: gloss
+        term: when
+      - type: example
+        title: A worked example
+        setup: "Take the first sentence of the museum news and look for where and when."
+        moves:
+          - { label: The sentence, text: "It says the ninth-grade students visited the city museum this morning." }
+          - { label: Where, text: "The place is the city museum. It is what was visited." }
+          - { label: When, text: "The last two words mean this morning: the morning of today. The word for morning ends here in -a, not -an, because the word for the day follows and completes it." }
+          - { label: Check, text: "No clock time and no street are given, so none goes into a report." }
+      - type: words
+        title: The whole museum item
+        entries: [u6-b-head, u6-b-1, u6-b-2, u6-b-3]
+      - type: text
+        text: |
+          The place is not always a little word plus a noun. Sometimes it is simply the thing visited. Ask the question, then look for the answer anywhere in the sentence. A sentence may give a time but no place, or a place but no time.
+
+          Little words also join into the next word in Latin spelling, so look carefully. In one sentence you will see wa-fī, which is *and* followed by *in*.
+
+      - type: more
+        title: Where this comes from
+        text: "The course draws its grammar from Thatcher's Arabic grammar, a book from 1911. The words for place and time here are taken from the course's own sentences."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the clues
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-where-when
+        evidence: guided
+        prompt: "Each phrase comes from the three news items. Does it tell where or when?"
+        categories:
+          - { id: where, label: Where }
+          - { id: when, label: When }
+        items:
+          - { id: a, text: "yesterday", category: when, feedback: "It names a day: the one before today." }
+          - { id: b, text: "behind the library", category: where, feedback: "It gives a position." }
+          - { id: c, text: "on Sunday", category: when, feedback: "A day of the week tells when." }
+          - { id: d, text: "at the entrance", category: where, feedback: "It gives the spot where the guide welcomed them." }
+          - { id: e, text: "this morning", category: when, feedback: "It tells the part of the day." }
+          - { id: f, text: "in the street", category: where, feedback: "A street is a place." }
+        hint: "Ask: could this answer 'where?' or 'when?'"
+
+  - id: repair
+    title: A detail that is not there
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Omar writes: Karim found the cat at six o'clock in the evening. The sentence says in the evening, and nothing about six. A tidy detail can still be an invented one. If the item does not give it, leave it out.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which line about the finding should Omar keep?"
+        options:
+          - { id: ok, text: "Karim found her in the evening, behind the library.", correct: true, feedback: "Yes. Every part is in the sentence." }
+          - { id: clock, text: "Karim found her at six, just behind the library.", feedback: "The hour is not in the sentence." }
+          - { id: room, text: "Karim found her in the evening, inside the library.", feedback: "The sentence says behind the library, not inside it." }
+        unsure: "Check the time and the place separately."
+        hint: "Compare each part with the meaning of the sentence."
+
+  - id: transfer
+    title: A note from the club
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A made-up reading club writes a note: we met in the morning. Now you must choose the Arabic time word.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which word gives the time in the club's note?"
+        options:
+          - { id: sab, text: "{w:sabahan}", correct: true, feedback: "Yes. It means in the morning." }
+          - { id: mas, text: "{w:masaan}", feedback: "This is the evening word. The note says morning." }
+          - { id: hun, text: "{w:hunaka}", feedback: "This points to a place, so it cannot give the time." }
+        reason:
+          prompt: "Why does that word fit the note?"
+          options:
+            - { id: time, text: "It names the part of the day the note gives.", correct: true, feedback: "Yes. It answers when, and it matches morning." }
+            - { id: place, text: "It names the place where the club held a meeting.", feedback: "The note gives no place." }
+            - { id: day, text: "It means yesterday, so it shows a past meeting.", feedback: "Yesterday is another word. The note does not say yesterday." }
+        unsure: "Ask first whether the note's clue is a time or a place."
+        hint: "Match the English clue to the list of time words."
+        retry:
+          prompt: "A second note says: the club will meet in the evening. Which word gives the time?"
+          options:
+            - { id: mas, text: "{w:masaan}", correct: true, feedback: "Yes. It means in the evening." }
+            - { id: sab, text: "{w:sabahan}", feedback: "This is the morning word." }
+            - { id: ams, text: "{w:amsi}", feedback: "This means yesterday, not evening." }
+
+recall:
+  - { id: ar-g09.u6.l23.r1, q: "Name two words that say when.", a: "For example {w:sabahan} (in the morning) and {w:amsi} (yesterday)." }
+  - { id: ar-g09.u6.l23.r2, q: "What should you do if an item gives no time?", a: "Say nothing about the time. Do not guess an hour or a day." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled Where and When. From the lost-cat and museum sentences on this page, write each phrase in English in the right box.
+
+explore:
+  - title: One place, one time
+    text: "Write an English report of one news sentence. Then underline the where and circle the when. Which one, if any, is missing?"
+    answer: "Answers vary. For the guide's welcome, for example, there is a place (the entrance) and no time."

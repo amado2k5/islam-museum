@@ -8,7 +8,7 @@ Every content rule in [`../../AGENTS.md`](../../AGENTS.md) applies to a packet e
 
 ## The four changes in force
 
-1. **Release notes.** A worker does not edit `CANARY.md`. It writes one reader-facing entry per packet in the manifest's `canary` field; the lander puts every packet's entry into `CANARY.md`, under the current version block and its kind, in the same pull request as the content. "Every change has its entry in the same commit" still holds.
+1. **Release notes.** A worker does not edit `CANARY.md` and writes no file under `canary.d/`. It writes one reader-facing entry per packet in the manifest's `canary` field; the lander writes every packet's entry as a release note of its own under `canary.d/` (`<date>-<packet id>-<8 hex digits>.md`, the entry under the subhead of its kind), in the same pull request as the content. Nobody but the fold (`npm run canary:fold`) writes `CANARY.md`, the lander included (since 16 December 2026; [`../delegation/canary-writers-proposal.md`](../delegation/canary-writers-proposal.md), [`../engineering/15-release-notes-and-versioning.md`](../engineering/15-release-notes-and-versioning.md)). "Every change has its entry in the same commit" still holds.
 2. **Batch size.** The limit of 25 entities applies **per packet**. A train pull request may carry many packets.
 3. **Validation.** A fast scoped check per packet (`npm run check:packet`), and the full `npm run validate` once per train, before the merge. The error count must be 0.
 4. **Who merges.** Only the lander merges lane content. Lane workers no longer open or merge pull requests, create repository worktrees for content, or edit `CANARY.md`, progress files or ledger files in the repository.
@@ -18,7 +18,7 @@ Every content rule in [`../../AGENTS.md`](../../AGENTS.md) applies to a packet e
 1. **Acquire.** Download, OCR, transcribe. Files stay on the microSD, never in git. Look the item up in `docs/library/harvest-register.yaml` first and never redo finished work.
 2. **Draft.** Write the records into a packet folder (layout below). Read the repository read-only from the main checkout (`git -C <main-checkout> show origin/main:<path>`) and check slugs and links against `origin/main`.
 3. **Verify.** A different agent checks the packet against the source: every statistic, name, date and verse reference, that links exist, honorifics, ellipses, Arabic parentheses and the Qur'an rule. It fixes what it finds, runs the scoped check, and moves the packet folder from `packets/drafting/` to `packets/verified/`.
-4. **Land.** The lander takes every packet in `verified/` (a train), applies them to one fresh checkout, writes `CANARY.md` and ledger lines from the manifests, regenerates the graph and `docs/coverage.md`, runs the full validate once, opens one pull request and merges it. Landed packets move to `packets/landed/`; a packet that cannot land moves to `packets/rejected/` (rejection path below).
+4. **Land.** The lander takes every packet in `verified/` (a train), applies them to one fresh checkout, writes one release note per packet under `canary.d/` and the ledger lines from the manifests, regenerates the graph and `docs/coverage.md`, runs the full validate once, opens one pull request and merges it. Landed packets move to `packets/landed/`; a packet that cannot land moves to `packets/rejected/` (rejection path below).
 
 ## Packet layout
 
@@ -71,7 +71,7 @@ The lander is the only agent that writes lane content to `main` (brief: [`orches
 
 1. Takes all packets in `packets/verified/` in dependency order, in one persistent local-disk worktree, on a fresh branch from a freshly fetched `origin/main`.
 2. Sanity-checks each manifest (at most 25 entities, verifier named, files exist), copies `files/` into the tree, and three-way merges a file whose `base_commit` differs from current `main`.
-3. Adds each canary entry to `CANARY.md` under the current version block, appends the ledger lines to the named ledger file, the `gemini` lines to `docs/delegation/gemini-queue.md`, the exclusions to the named ledger, and applies any register updates.
+3. Writes each packet's canary entry as a note of its own under `canary.d/` and never edits `CANARY.md` (`scripts/research/land_train.py` does it: it names the note `<date>-<packet id>-<8 hex digits>.md`, reads the notes back with the check that `npm run validate` runs before it copies any packet's files, and rejects a packet whose kind is not one of the nine kinds or whose note cannot be read), appends the ledger lines to the named ledger file, the `gemini` lines to `docs/delegation/gemini-queue.md`, the exclusions to the named ledger, and applies any register updates.
 4. Runs `npm run graph`, `npm run coverage` and, once, `npm run validate`. On failure it finds the packet at fault (the error names the file), rejects it with the error text and validates again. The error count must be 0 and is reported.
 5. Commits explicit paths only (message lists the packet ids, with the `AI-Agent`, `AI-Model` and `AI-Editor` trailers), opens one pull request (body: packets, entities, validate result) and merges it. Before the merge it fetches `origin/main` and three-way merges anything that landed; it re-validates when the incoming changes touch the train's files, `scripts/`, `schema/` or `package.json`. It never force-pushes, skips hooks or stages `data/passage` files.
 6. Moves landed packets to `packets/landed/`, appends one line per packet under "Done" on the board, and reports one line per train: pull request number, packets, entities, minutes, rejects.
@@ -80,7 +80,7 @@ Merged is not live: deployment stays the founder's manual step (`workflow.md` se
 
 ## The rejection path
 
-A packet that cannot land (a failed three-way merge, a validate error that names it, a failed sanity check) moves to `packets/rejected/<packet>/` with a `REJECT.md` that says why and what to fix. The producing lane fixes it, has it re-verified and moves it back to `packets/verified/`. The lander never drops another packet's or agent's content to make a train pass, and never decides an exclusion: exclusions are proposals in the manifest for the founder.
+A packet that cannot land (a failed three-way merge, a validate error that names it, a failed sanity check) moves to `packets/rejected/<packet>/` with a `REJECT.md` that says why and what to fix. When it is thrown out of a train after its files were applied, its release note goes with it: delete the one file `canary.d/<date>-<packet id>-<8 hex digits>.md` together with the packet's other files. The producing lane fixes it, has it re-verified and moves it back to `packets/verified/`. The lander never drops another packet's or agent's content to make a train pass, and never decides an exclusion: exclusions are proposals in the manifest for the founder.
 
 ## Never blocked, never idle
 
