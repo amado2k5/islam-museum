@@ -75,13 +75,13 @@ investigation:
         category: 'yes'
         feedback: A city needs water.
       - id: i4
-        text: The name of a real street you know
+        text: A label saying your map shows a real city
         category: 'no'
         feedback: This city is imagined.
       - id: i5
-        text: A copy of a real famous building
+        text: A drawing from your head, called a real famous building
         category: 'no'
-        feedback: We do not draw real buildings from imagination.
+        feedback: A made-up drawing should not be named as a real place.
       hint: 'Ask: is it a made-up part of a city, or a real place?'
   - id: make
     title: Draw your map
@@ -139,7 +139,7 @@ investigation:
   self_check:
   - My map says it is imagined.
   - My key explains each sign.
-  - I drew no real building from imagination.
+  - Nothing on my map claims to be a real place.
   - My map shows water.
   paper: Draw the whole map on one sheet. Write imagined at the top. Make a key box in one corner.
 checks:
@@ -196,7 +196,7 @@ checks:
       - id: say
         text: Say you do not know, and look for a record.
         correct: true
-        feedback: Yes. The verse says not to follow what you have no knowledge of.
+        feedback: Yes. The verse reminds us to be careful about what we claim. A guess is fine if called a guess.
       - id: invent
         text: Make up a canal and call it a fact.
         feedback: That follows something you do not know.
@@ -239,7 +239,7 @@ checks:
       kind: apply
       rationale: A new setting aimed at the likely error.
       type: choice
-      prompt: Your class draws a town on an island that nobody has seen. Which label is best?
+      prompt: Your class makes up a town on an island and draws it. Which label is best?
       options:
       - id: imag
         text: Imagined island town
@@ -251,7 +251,7 @@ checks:
       - id: famous
         text: A famous city you have heard of
         feedback: That gives your drawing a real name it does not have.
-      unsure: Is the island real?
+      unsure: Did your class make the town up, or copy a source that shows it?
       hint: Say what kind of picture it is.
   b:
     id: ih-g05.u3.cb
@@ -323,7 +323,7 @@ checks:
       kind: apply
       rationale: Where people met, lesson 12.
       type: choice
-      prompt: Where did educated people often meet, the records say?
+      prompt: Where did people who read and studied often meet?
       options:
       - id: books
         text: At booksellers' shops

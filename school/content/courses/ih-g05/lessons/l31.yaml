@@ -16,12 +16,13 @@ review:
 terms:
 - id: scale
   term: scale
-  plain: how distances on a map match real distances
+  plain: how size or space on a drawing matches real distance or time
 - id: dashed
   term: dashed line
   plain: a line made of short separate marks
 sources:
 - w:museum-records
+- w:folkerts-early-texts
 steps:
 - id: open
   title: A blank page
@@ -61,9 +62,9 @@ steps:
     term: dashed
   - type: text
     text: |-
-      Draw each stop as a box. Join them with arrows in time order. Write *not to scale* on the page. *Scale* is how distances on a map match real distances.
+      Draw each stop as a box. Join them with arrows in time order. Write *not to scale* on the page. Here the spacing shows no years and no distance.
 
-      Put a *dashed line* around any box where the place is not known. Then add a key that says what the dashed line means.
+      No source used here gives the road between stops. So draw each arrow as a *dashed line*. Then add a key that says what the dashes mean.
 
       A *dashed line* is made of short separate marks. It helps the reader see the unsure part at once.
   - type: figure
@@ -74,21 +75,25 @@ steps:
 
       The boxes are set out to be easy to read. Their places on the page are only a rough guide.
 
-      A reader should be able to tell what is known and what is not, just by looking.
+      A reader should see what is known and what is not, just by looking.
   - type: example
     title: A worked example
-    setup: Aisha draws the Latin stop.
+    setup: Aisha draws the step to the Latin stop.
     moves:
     - label: Box
-      text: A box that says Latin, 12th century.
+      text: A box that says Latin, Segovia, 1145.
     - label: Mark
-      text: A dashed edge, because the place is not known.
+      text: A dashed arrow, because the road is not known.
     - label: Key
-      text: Dashed means place not known.
+      text: Dashed means road not known.
   - type: more
     title: Where this comes from
-    text: The stops and times come from the museum's records. The records do not give a road, so the sketch draws none.
+    text: The stops come from the museum's records. A historian, Menso Folkerts, gives Segovia and 1145. Neither gives a road.
     source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
 - id: try
   title: Build the sketch
   minutes: 2
@@ -101,59 +106,62 @@ steps:
     - id: boxes
       text: Draw a box for each stop.
     - id: arrows
-      text: Join the boxes with arrows in time order.
-    - id: dash
-      text: Make the unknown place dashed.
+      text: Join the boxes with dashed arrows in time order.
     - id: key
       text: Add a key and write "not to scale".
     orders:
     - - boxes
       - arrows
-      - dash
       - key
-    why: Boxes come first. Arrows join them. Then the marks and the key explain the sketch.
+    - - boxes
+      - key
+      - arrows
+    - - key
+      - boxes
+      - arrows
+    why: Boxes come before the arrows that join them. The key can be written at any point.
     hint: You cannot join boxes that are not there yet.
 - id: new
   title: Check a sketch
   minutes: 2
   blocks:
   - type: story
-    text: Yusuf draws a sketch with solid boxes. The Latin box is placed in a town he picked himself. There is no key.
+    text: Yusuf draws solid lines between stops. One line bends through a town he picked himself. There is no key.
   - type: choice
     id: fix
     evidence: independent
     prompt: What is the best fix?
     options:
     - id: dash
-      text: Take off the town, make the box dashed, and add a key.
+      text: Take off the town, use dashed arrows, and add a key.
       correct: true
       feedback: Yes. The sketch then shows what is not known.
     - id: colour
       text: Colour the town bright, so it stands out.
       feedback: Colour makes a guess look more certain.
     - id: erase
-      text: Rub out the Latin stop.
-      feedback: The translation is recorded. Only its place is unknown.
-    unsure: Which change tells the truth about the Latin stop?
+      text: Rub out every line.
+      feedback: The time order is known. Only the road is unknown.
+    unsure: Which change tells the truth about the road?
     hint: Keep what is known. Mark what is not.
     reason:
-      prompt: Why keep the Latin stop?
+      prompt: Why keep arrows at all?
       options:
       - id: rec
-        text: A record gives the translation and the century.
+        text: They show which stop came first.
         correct: true
-        feedback: Right. It is a real stop, with an unknown place.
+        feedback: Right. The dates give the order, not a road.
       - id: pretty
-        text: The sketch looks fuller with more boxes.
-        feedback: Looks are not a reason to keep a stop.
+        text: The sketch looks fuller with more lines.
+        feedback: Looks are not a reason to draw a line.
       - id: town
-        text: The town is surely right.
-        feedback: No record names a town.
+        text: They show the road a copy took.
+        feedback: No source used here gives a road.
     retry:
       prompt: A sketch shows the London stop with a road from Baghdad drawn in thick ink. What should change?
       options:
       - id: arrow
-        text: Use a plain arrow and say it shows time order, not a road.
+        text: Use a dashed arrow and say it shows time order, not a road.
         correct: true
         feedback: Yes. No record gives a road.
       - id: thick
@@ -167,15 +175,15 @@ steps:
     prompt: On paper, draw your route sketch with three stops.
     criteria:
     - My arrows go in time order.
-    - Unknown places are dashed.
+    - Unknown roads or places are dashed.
     - I wrote a key and "not to scale".
 recall:
 - id: ih-g05.u8.l31.r1
-  q: What does a dashed box mean on your sketch?
-  a: The place of that stop is not known.
+  q: What do the dashed arrows mean on your sketch?
+  a: The road between the stops is not known.
 - id: ih-g05.u8.l31.r2
   q: What do the arrows show?
   a: The order of the stops in time, not a road.
 paper:
   title: Without a screen
-  text: Draw three boxes on a page. Join them with arrows. Make the Latin box dashed. Add a key and write "not to scale".
+  text: Draw three boxes on a page. Join them with dashed arrows. Add a key and write "not to scale".

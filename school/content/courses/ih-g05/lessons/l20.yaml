@@ -53,7 +53,7 @@ steps:
   minutes: 4
   blocks:
   - type: text
-    text: Paper was cheaper than papyrus and parchment. It was used first for records and letters. Later it was used for books.
+    text: Paper often cost less than papyrus and parchment. It was used first for records and letters. Later it was used for books.
   - type: gloss
     term: office
   - type: text
@@ -61,7 +61,7 @@ steps:
   - type: figure
     asset: ih-g05-u5-why-paper
   - type: text
-    text: Paper did not make every book cheap. Books could still cost a lot. One estimate says a better book cost about a gold coin called a dinar.
+    text: Paper did not make every book cheap. Books could still cost a lot. One estimate says a better book cost about one dinar, a gold coin. It does not tell us every place or year.
   - type: gloss
     term: estimate
   - type: text
@@ -128,7 +128,7 @@ steps:
       prompt: Which reason fits the records?
       options:
       - id: cheaper
-        text: Paper was cheaper than papyrus and parchment.
+        text: Paper often cost less than papyrus and parchment.
         correct: true
         feedback: Yes. The records say this.
       - id: first
@@ -138,12 +138,12 @@ steps:
         text: Paper books cost nothing to buy.
         feedback: One estimate says a better book could cost about a gold dinar.
     retry:
-      prompt: Another scribe wants proof that a note was not changed. Which report helps?
+      prompt: An official wants changes to be easier to spot. Which report helps?
       options:
       - id: notice
         text: A report says writing on paper could not be rubbed out without being noticed.
         correct: true
-        feedback: Yes. It is a report about one use in government offices.
+        feedback: Yes. It is one report. It does not prove a note was never changed.
       - id: magic
         text: Paper always stops anyone from making any change.
         feedback: The report is narrower. It is about rubbing out being noticed.
@@ -153,7 +153,7 @@ steps:
 recall:
 - id: ih-g05.u5.l20.r1
   q: Why did paper matter for books?
-  a: It was cheaper than papyrus and parchment, so it was easier to use for copying.
+  a: It often cost less than papyrus and parchment, so it was easier to use for copying.
 - id: ih-g05.u5.l20.r2
   q: Did paper make every book cheap?
   a: No. An estimate says a better book could still cost about a gold dinar.

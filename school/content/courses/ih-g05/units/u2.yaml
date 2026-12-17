@@ -82,10 +82,10 @@ investigation:
     blocks:
     - type: teachback
       id: explain
-      prompt: Say or write three sentences about your timeline.
-      model: Muawiya led first, from 661. Abd al-Malik ordered the Dome of the Rock. Al-Walid I built the Great Mosque of Damascus, begun about 706.
+      prompt: Say or write one short sentence for each fact on your timeline.
+      model: 'Muawiya led first, from 661. Abd al-Malik ordered the Dome of the Rock, 691 or 692. A dinar with writing is from about 696, in his time. Al-Walid I had the Great Mosque of Damascus built, begun about 706.'
       criteria:
-      - It names a ruler for at least two facts.
+      - It names the ruler for each fact where the record names one.
       - It does not say one ruler did everything.
       - It uses about for a date that is not sure.
   product: A sketched timeline with four facts.
@@ -93,7 +93,7 @@ investigation:
   - My line runs from 661 to 750.
   - Four facts are on it.
   - Each ruler is the one the record names.
-  paper: Do all the steps on one sheet. Draw the line, add four facts, and write three sentences under it.
+  paper: Do all the steps on one sheet. Draw the line, add four facts, and write one sentence for each fact under it.
 checks:
   a:
     id: ih-g05.u2.ca
@@ -141,21 +141,21 @@ checks:
       goal: ih-g05.u2.o7
       kind: source
       rationale: 'Source use: keeping to what the verse says, with no added claim about coins.'
-      show: q:96:4
+      show: q:96:3-5
       type: choice
-      prompt: Read the verse. A pupil says it tells when Arabic coins began. What is the best reply?
+      prompt: Read the verses, which speak of the Lord. A pupil says it tells when Arabic coins began. What is the best reply?
       options:
       - id: n
-        text: It speaks of teaching by the pen, not of coin dates.
+        text: They speak of teaching by the pen, not of coin dates.
         correct: true
-        feedback: Yes. No coin and no date appear in it.
+        feedback: Yes. No coin and no date appear in them.
       - id: y
         text: It gives the year 77 for the first coin.
-        feedback: No year is in the verse.
+        feedback: No year is in the verses.
       - id: z
-        text: It names Abd al-Malik as the one who teaches.
-        feedback: The verse does not name him.
-      unsure: What does the verse say happens by the pen?
+        text: They name Abd al-Malik as the one who teaches.
+        feedback: The verses speak of the Lord, not of him.
+      unsure: What do the verses say happens by the pen?
       hint: Look for a coin or a year in the words.
     - id: ih-g05.u2.ca.4
       goal: ih-g05.u2.o8
@@ -172,8 +172,8 @@ checks:
         text: The Great Mosque of Damascus.
         feedback: The mosque was described with a courtyard and prayer hall.
       - id: m
-        text: The mosque of Prophet Muhammad in Madinah.
-        feedback: The lesson said only that it was built up.
+        text: The Great Mosque of Kufa.
+        feedback: The lesson did not describe it this way.
       unsure: Which place had eight-sided walkways?
       hint: Think about who ordered each.
     - id: ih-g05.u2.ca.5
@@ -241,21 +241,21 @@ checks:
       goal: ih-g05.u2.o7
       kind: source
       rationale: 'Source use: what the verse shown says and does not say.'
-      show: q:96:4
+      show: q:96:3-5
       type: choice
-      prompt: Read the verse. Which sentence keeps to its words?
+      prompt: Read the verses about the Lord. Which sentence keeps to their words?
       options:
       - id: p
-        text: It speaks of teaching by the pen.
+        text: The Lord teaches by the pen.
         correct: true
         feedback: Yes. These are the words shown.
       - id: c
-        text: It speaks of coins with writing.
-        feedback: The verse shown does not mention coins.
+        text: The Lord teaches by coins with writing.
+        feedback: The verses shown do not mention coins.
       - id: d
-        text: It speaks of the city of Damascus.
+        text: The Lord teaches only in Damascus.
         feedback: No city is named.
-      unsure: Which of the three words appear in the verse?
+      unsure: Which of the three words appear in the verses?
       hint: Look for the word pen.
     - id: ih-g05.u2.cb.4
       goal: ih-g05.u2.o8

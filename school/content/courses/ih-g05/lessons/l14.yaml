@@ -59,13 +59,13 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: The *founder* of Baghdad was Caliph al-Mansur. Work began in 145 AH, or 762 CE. He moved in by 146 AH, or 763. The Round City was finished in 149 AH, or 766.
+    text: The *founder* of Baghdad was Caliph al-Mansur. He had a new city built there. Work began in 145 AH, or 762 CE. He moved in by 146 AH, or 763. The Round City was finished in 149 AH, or 766.
   - type: gloss
     term: founder
   - type: figure
     asset: ih-g05-u4-baghdad-strip
   - type: text
-    text: Its official name was Madinat al-Salam, which means City of Peace. A village called Baghdad was there before.
+    text: A village called Baghdad was there before. The new city's official name was Madinat al-Salam, which means City of Peace. Today we still call the city Baghdad.
   - type: text
     text: The Round City had a ditch, walls and four *gates*. The gates were named for Kufa, Basra, Khurasan and Syria. The palace and the great mosque were in the middle.
   - type: gloss
@@ -140,7 +140,7 @@ steps:
       text: Umar
       feedback: Umar's time saw Kufa and Basra built. Baghdad came later.
     unsure: Look back at the date strip.
-    hint: The strip names the caliph for 762.
+    hint: Find the word founder in the reading.
     reason:
       prompt: Why?
       options:

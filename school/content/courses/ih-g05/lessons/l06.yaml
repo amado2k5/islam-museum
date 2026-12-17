@@ -21,7 +21,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Noor looks at a picture of a stream coming out of mountains. Below it are green orchards. She asks, "Why would a city grow in a place like that?"
+          Noor looks at a made-up picture of a stream coming out of mountains. Below it are green orchards. She asks, "Why would a city grow in a place like that?"
       - type: figure
         asset: ih-g05-pic-river-gardens
       - type: choice
@@ -44,9 +44,9 @@ steps:
 
           It lies where the Barada river leaves the mountains. Water was led through channels to the fields. This made a green *oasis* called the Ghuta.
 
-          It was also on a road that ran north to south across Syria. Nomads came to its market. A *caravan* could stop there between the Euphrates river and the Nile.
+          It was also on a road that ran north to south across Syria. Nomads came to its market. A *caravan* could stop there on a long journey.
 
-          Water, roads and leaders all mattered. Think of each as one reason. A city can have more than one reason to be important.
+          Water helped people grow food. Water, roads and leaders all mattered. Think of each as one reason. A city can have more than one reason to be important.
 
           A sketch helps you hold them in your mind together.
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         asset: ih-g05-u2-damascus
       - type: text
         text: |
-          Why did Syria become the centre? The record gives one main reason. Muawiya had led Syria for over twenty years before he became caliph. Many Arabs lived there.
+          Why did Syria become the centre? Here are reasons the record gives. Muawiya had led Syria for over twenty years before he became caliph. Many Arabs lived there.
 
           Under the Umayyads, Yazid I rebuilt an old canal, still called the Nahr Yazid. Al-Walid I built the Great Mosque.
       - type: example
@@ -93,9 +93,9 @@ steps:
       - type: choice
         id: main
         evidence: guided
-        prompt: The record gives which main reason for Syria being the centre?
+        prompt: Which reason does the record give for Syria being the centre?
         options:
-          - { id: muawiya, text: "Muawiya had led Syria for years, with many Arabs there.", correct: true, feedback: "Yes. That is the main reason given." }
+          - { id: muawiya, text: "Muawiya had led Syria for years, with many Arabs there.", correct: true, feedback: "Yes. The record gives this reason." }
           - { id: sea, text: "Syria had the biggest sea port.", feedback: "The lesson does not say this." }
           - { id: cold, text: "Syria had the coolest weather.", feedback: "The lesson says nothing about the weather." }
         unsure: "Who had led Syria before becoming caliph?"
@@ -135,4 +135,4 @@ recall:
 paper:
   title: Draw the oasis
   text: |
-    On paper, draw mountains, a river leaving them, and a green patch. Add one road running north and south. Write Barada, Ghuta and road. Do not draw buildings. Write "a sketch, not to scale" below it.
+    On paper, draw mountains, a river leaving them, and a green patch. Add one road running north and south. Write Barada, Ghuta and road. Write "a sketch, not to scale" below it.

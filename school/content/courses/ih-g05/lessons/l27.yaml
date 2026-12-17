@@ -61,7 +61,9 @@ steps:
     text: |-
       Kalila and Dimna did not stay in one shape.
 
-      People did not agree on how many *chapters* it had. Some said 17 chapters. Some said 13.
+      This is a story book written by people. This lesson is not about the words of the Quran.
+
+      Reports give different counts of its *chapters*. Some said 17 chapters. Some said 13.
   - type: text
     text: |-
       Ibn al-Nadim, a writer of the 10th century, saw one copy with two added chapters. So one copy could be longer than another.
@@ -92,7 +94,7 @@ steps:
       text: No. We say only that one copy had two added chapters.
   - type: more
     title: Where this comes from
-    text: The museum's record of the book gives these differences. Ibn al-Nadim's report is one writer's account of what he saw.
+    text: The museum's record cites pages 423 to 424 of Ibn al-Nadim's book, the Fihrist. His report is one writer's account.
     source: w:museum-records
 - id: try
   title: Match the change
@@ -101,12 +103,14 @@ steps:
   - type: sort
     id: kinds
     evidence: guided
-    prompt: Is each one a change in the number of parts, or a change in the shape of the writing?
+    prompt: What kind of difference is each one?
     categories:
     - id: parts
       label: Number of parts
     - id: shape
       label: Shape of the writing
+    - id: taken
+      label: Parts taken out
     items:
     - id: i1
       text: One copy had two added chapters.
@@ -121,10 +125,10 @@ steps:
       category: shape
       feedback: Verse changes how the words are set out.
     - id: i4
-      text: Others took out parts to make a shorter book.
-      category: shape
-      feedback: Extracts make a new, shorter piece of writing.
-    hint: Ask whether the sentence is about counting chapters or about rewriting.
+      text: Others chose parts and put them together.
+      category: taken
+      feedback: These are extracts.
+    hint: Ask if it counts chapters, rewrites in verse, or picks parts.
 - id: new
   title: A change elsewhere
   minutes: 2
@@ -190,4 +194,4 @@ recall:
   a: Some said 17 and some said 13.
 paper:
   title: Without a screen
-  text: Fold a small booklet with four pages. Draw a story step on each page. Then make a second booklet with only two pages. Say which is the extract.
+  text: Fold a small booklet with four pages. Draw a story step on each page. Then copy two of those steps, unchanged, into a second booklet. The second booklet is an extract.

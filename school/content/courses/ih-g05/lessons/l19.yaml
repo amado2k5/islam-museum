@@ -64,13 +64,13 @@ steps:
   - type: gloss
     term: workshop
   - type: text
-    text: One *encyclopedia* says that al-Fadl ibn Yahya proposed a paper *workshop* in Baghdad. This was in the time of Harun al-Rashid. It gives the year 178 AH, which is 794 to 795 CE.
+    text: One *encyclopedia*, made in Turkey, says that al-Fadl ibn Yahya proposed a paper *workshop* in Baghdad. This was in the time of Harun al-Rashid. It gives the year 178 AH, which is 794 to 795 CE.
   - type: text
-    text: Another historian agrees only that Baghdad made paper by the late 700s. That historian does not agree on the year or the man.
+    text: The historian Jonathan Bloom also says Baghdad made paper by the late 700s. He does not confirm that year or that man.
   - type: figure
     asset: ih-g05-u5-paper-route
   - type: text
-    text: So the *sketch* is a simple direction. It is not a known road. It names no travellers. Later, paper was made in Damascus, Egypt and North Africa too.
+    text: So the *sketch* is a simple direction. It is not a known road, and not one chain of teachers. It names no travellers. Later, paper was made in Damascus, Egypt and North Africa too.
   - type: text
     text: Look at the two ends of the sketch. China is on the right, in the east. Baghdad is on the left, in the west. That does not mean every sheet stopped at Samarkand. The sketch also does not say how long anything took. Say clearly what it shows first. Then say what it leaves out.
   - type: example
@@ -94,7 +94,7 @@ steps:
   - type: order
     id: route
     evidence: guided
-    prompt: Put the places in the order of the simple sketch, starting in the east.
+    prompt: Put these places in the order the lesson tells, from east to west and then later.
     items:
     - id: china
       text: China
@@ -149,12 +149,12 @@ steps:
       prompt: Another card says, "A workshop was surely started by one man in 794." What is fair?
       options:
       - id: account
-        text: One account says a workshop was proposed then. Others agree only on the late 700s.
+        text: One account says a workshop was proposed then. Another writer confirms only the late 700s.
         correct: true
         feedback: Yes. It names the account and shows the difference.
       - id: agree
         text: Every historian agrees on the man and the year.
-        feedback: Another historian does not agree on the year or the man.
+        feedback: Another historian does not confirm the year or the man.
       - id: none
         text: Nobody ever made paper in Baghdad.
         feedback: Paper was made in Baghdad by the late 700s.

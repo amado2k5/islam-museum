@@ -17,11 +17,9 @@ terms:
 - id: record
   term: record
   plain: a page of facts the museum keeps, with where they come from
-- id: century
-  term: century
-  plain: a stretch of one hundred years
 sources:
 - w:museum-records
+- w:folkerts-early-texts
 steps:
 - id: open
   title: A crowded card
@@ -61,20 +59,18 @@ steps:
     term: record
   - type: text
     text: |-
-      Each card has three lines. Line one is the place. Line two is what happened. Line three is how sure we are.
+      Each card has three lines. Line one is the place. Line two is what happened, and when. Line three is how sure we are.
 
-      We can use short words for how sure. A record gives a date. A report says. We do not know.
+      For how sure, we say who tells us. A museum record says. A historian says. We do not know.
 
-      Use "a record gives a date" when a record names a year or a stretch of time. Use "a report says" when one writer tells it. Use "we do not know" when nothing says.
+      Name the source on the card. A reader can then go and check it. Use "we do not know" when nothing says.
   - type: figure
     asset: ih-g05-u8-stop-card
-  - type: gloss
-    term: century
   - type: text
     text: |-
-      For the Latin stop, the place line says "not known". The second line says Robert of Chester translated the book into Latin. The third says a record gives the 12th *century*.
+      For the Latin stop, the place line says Segovia. Line two says Robert of Chester put the first part into Latin, in 1145. Line three says a historian, Menso Folkerts, says so.
 
-      The place line can be empty of a town and still be honest. A reader can then see the gap and ask about it.
+      Some things stay unknown, such as the road a copy took. Say so, and a reader can ask about it.
   - type: example
     title: A worked example
     setup: Make the card for London.
@@ -82,13 +78,17 @@ steps:
     - label: Place
       text: London.
     - label: Happened
-      text: The Arabic text was printed with an English translation by Frederick Rosen.
+      text: In 1831 the Arabic text was printed with an English translation by Frederic Rosen.
     - label: How sure
-      text: 'A record gives the date: 1831.'
+      text: A museum record says so.
   - type: more
     title: Where this comes from
-    text: The museum's records of the book give each stop.
+    text: The museum's records give the stops. Menso Folkerts, a historian, gives Segovia and 1145.
     source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
 - id: try
   title: Fill the line
   minutes: 2
@@ -110,41 +110,41 @@ steps:
       category: place
       feedback: A city name goes on the place line.
     - id: i2
-      text: A new Arabic edition was made.
+      text: In 1939 a new Arabic edition was made.
       category: happened
       feedback: This tells what took place.
     - id: i3
-      text: 'A record gives the date: 1939.'
+      text: A museum record says so.
       category: sure
       feedback: This says how we know.
     - id: i4
-      text: Place not known.
+      text: Segovia
       category: place
-      feedback: An empty place still gets a line.
+      feedback: This is where the Latin stop was.
     hint: 'Ask: is it where, what, or how we know?'
 - id: new
   title: The hard card
   minutes: 2
   blocks:
   - type: story
-    text: Omar is making a card for the Latin translation. He wants to write a town name so the card is not empty.
+    text: Omar is adding how a copy reached Segovia. He wants to write a town it passed, so there is no gap.
   - type: choice
     id: latin
     evidence: independent
-    prompt: What should Omar write for the place?
+    prompt: What should Omar write about the road?
     options:
     - id: unknown
-      text: Place not known.
+      text: The road is not known.
       correct: true
-      feedback: Yes. The record does not say where it was translated.
+      feedback: Yes. No source used here gives the road.
     - id: rome
-      text: Rome.
-      feedback: That is a guess. The record names no place.
+      text: It went through Rome.
+      feedback: That is a guess. No source here says so.
     - id: london
-      text: London.
+      text: It went through London.
       feedback: London belongs to a different stop, in 1831.
-    unsure: Does a record name a town for the Latin translation?
-    hint: Look at the place line on the worked example and the text.
+    unsure: Does any source name a town on the way?
+    hint: Think about what stays unknown in the text.
     reason:
       prompt: Why is this a good answer?
       options:
@@ -176,15 +176,15 @@ steps:
     prompt: On paper, make three stop cards with three lines each.
     criteria:
     - Each card has a place or says it is not known.
-    - Each card says what happened.
-    - Each card says how sure we are.
+    - Each card says what happened, and when.
+    - Each card says who tells us.
 recall:
 - id: ih-g05.u8.l30.r1
   q: What are the three lines of a stop card?
   a: Place, what happened, and how sure we are.
 - id: ih-g05.u8.l30.r2
   q: What goes on the place line for the Latin translation?
-  a: Place not known.
+  a: Segovia.
 paper:
   title: Without a screen
-  text: 'Cut three cards. On each write three lines: Place, Happened, How sure. Fill them for Baghdad, the Latin translation and London.'
+  text: 'Cut three cards. On each write three lines: Place, Happened and when, How sure. Fill them for Baghdad, the Latin translation and London.'

@@ -22,6 +22,7 @@ terms:
   plain: to carry words from one language into another
 sources:
 - w:museum-records
+- w:iis-kalila-wa-dimna
 steps:
 - id: open
   title: A plain book
@@ -42,10 +43,10 @@ steps:
     - id: tales
       text: A book of animal stories that teach something.
       correct: true
-      feedback: Yes. It is a book of animal tales, and its stories aim to teach good behaviour.
+      feedback: Yes. It is a book of animal tales about choices and advice.
     - id: science
       text: A science book about how jackals live in the wild.
-      feedback: The jackals in this book tell stories. It is not a book of facts about wild animals.
+      feedback: The jackals are characters in stories. It is not a book of facts about wild animals.
     - id: diary
       text: A diary that two children wrote about their pets.
       feedback: Kalila and Dimna are the names of two jackals. They are not children.
@@ -59,14 +60,14 @@ steps:
     term: fable
   - type: text
     text: |-
-      Kalila and Dimna is a book of animal tales and *fables*. Two jackals tell it. The stories aim to teach good behaviour.
+      Kalila and Dimna is a book of animal tales and *fables*. The title names two jackals, who are important characters in some tales.
 
-      Some lessons are about raising children. Others are about how leaders make plans.
+      The stories explore choices and advice. Some are about raising children. Others are about how leaders make plans.
   - type: gloss
     term: translate
   - type: text
     text: |-
-      The book began in India. Later it came into Arabic from a Persian book written in Pahlavi, an older form of Persian.
+      Many of its stories come from India. Later the book came into Arabic from a Persian book written in Pahlavi, an older form of Persian.
 
       A writer called Ibn al-Muqaffa *translated* it into Arabic. He was born in Fars, in Persia, about the year 724. He worked as a secretary in government offices.
   - type: figure
@@ -75,7 +76,7 @@ steps:
     text: |-
       Who first made the book? A writer of the 10th century, Ibn al-Nadim, reports that people disagreed. Some said Indians. Some said Persians. Some said others. Some named a wise man called Barzawayh.
 
-      So we can say the book began in India. We should also say that old writers disagreed.
+      So we can say many stories come from India. Old writers disagreed about who first made the book.
   - type: example
     title: A worked example
     setup: A card says, "Ibn al-Muqaffa made up every story himself." Is that right?
@@ -90,6 +91,10 @@ steps:
     title: Where this comes from
     text: The museum's records describe the book and its translator. They give the Persian step using the Oxford Dictionary of Islam.
     source: w:museum-records
+  - type: more
+    title: About Burzoy
+    text: The Institute of Ismaili Studies writes about the Panchatantra, the two jackals and Burzoy.
+    source: w:iis-kalila-wa-dimna
 - id: try
   title: Sort the cards
   minutes: 2
@@ -105,9 +110,9 @@ steps:
       label: The card does not say it
     items:
     - id: i1
-      text: Two jackals tell the stories.
+      text: The title names two jackals.
       category: 'yes'
-      feedback: The card shows the two tellers.
+      feedback: The card says this.
     - id: i2
       text: The book was translated into Arabic.
       category: 'yes'
@@ -133,7 +138,7 @@ steps:
     prompt: Which sentence tells the story of Kalila and Dimna in the same way?
     options:
     - id: moved
-      text: Stories began in India and were later translated into Arabic.
+      text: Stories from India were later translated into Arabic.
       correct: true
       feedback: 'Yes. This keeps both steps: where it began and that it was translated.'
     - id: stay
@@ -180,10 +185,10 @@ steps:
 recall:
 - id: ih-g05.u7.l25.r1
   q: What is Kalila and Dimna?
-  a: A book of animal tales and fables, told by two jackals, that aims to teach good behaviour.
+  a: A book of animal tales and fables, named after two jackals, about choices and advice.
 - id: ih-g05.u7.l25.r2
   q: Who translated it into Arabic?
   a: Ibn al-Muqaffa, from a Persian book in Pahlavi.
 paper:
   title: Without a screen
-  text: Fold a sheet in half. On one side write "The stories began in India". On the other write "Ibn al-Muqaffa translated them into Arabic". Draw an arrow between them.
+  text: Fold a sheet in half. On one side write "Many stories come from India". On the other write "Ibn al-Muqaffa translated them into Arabic". Draw an arrow between them.

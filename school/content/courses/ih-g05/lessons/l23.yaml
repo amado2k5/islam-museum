@@ -25,6 +25,7 @@ terms:
   plain: the black powder left by smoke
 sources:
 - w:museum-records
+- w:ih-g05-slv-binding
 steps:
 - id: open
   title: No printer
@@ -58,13 +59,11 @@ steps:
   - type: gloss
     term: copyist
   - type: text
-    text: A *copyist* copied books by hand. In Arabic such a person was called a warraq. He often also sold paper, pens and ink. He could be a seller of books and a binder too.
-  - type: text
-    text: One account says a skilled copyist could copy a hundred pages in a day and a night. That is one account, not a rule for every copyist.
+    text: A *copyist* copied books by hand. In Arabic such a person was called a warraq. He often also sold paper, pens and ink. He could be a seller of books and a binder too. Copying took time and care.
   - type: gloss
     term: binder
   - type: text
-    text: A *binder* gathered the folded sheets and glued them. Then he covered them with boards and leather.
+    text: A *binder* gathered the folded sheets. Often he sewed them together with thread. Some binders used glue too. Then he added boards and leather for a cover.
   - type: gloss
     term: soot
   - type: text
@@ -84,11 +83,15 @@ steps:
     - label: Then
       text: She copies the words and gathers the sheets.
     - label: Last
-      text: She glues them and adds a cover.
+      text: She sews them and adds a cover.
   - type: more
     title: Where these facts come from
-    text: The museum's records on copyists, binders and ink give these facts. The order of the steps is our own common sense from them. No historian has checked them for this course.
+    text: The museum's records on copyists, binders and ink give most of these facts. The order of the steps is our own. No historian has checked them for this course.
     source: w:museum-records
+  - type: more
+    title: About the sewing
+    text: Book conservators at a library in Australia describe how Islamic books were sewn.
+    source: w:ih-g05-slv-binding
 - id: try
   title: Order the steps
   minutes: 2
@@ -103,7 +106,7 @@ steps:
     - id: copy
       text: Copy the words onto sheets.
     - id: gather
-      text: Gather and glue the sheets.
+      text: Gather and sew the sheets.
     - id: cover
       text: Add the cover.
     orders:
@@ -123,7 +126,7 @@ steps:
     prompt: Idris has copied all the words onto loose sheets. What comes next?
     options:
     - id: bind
-      text: Gather and glue the sheets, then add a cover.
+      text: Gather and sew the sheets, then add a cover.
       correct: true
       feedback: Yes. The loose sheets need to be joined.
     - id: again
@@ -145,8 +148,8 @@ steps:
         text: A cover is pretty, so it always comes first.
         feedback: A cover cannot hold pages that are not joined.
       - id: ink
-        text: Glue is a kind of ink, so it is for writing.
-        feedback: Glue joins pages. Ink writes words.
+        text: Thread is a kind of ink, so it is for writing.
+        feedback: Thread joins pages. Ink writes words.
     retry:
       prompt: Sami has paper but no ink yet. What should he do first?
       options:
@@ -155,8 +158,8 @@ steps:
         correct: true
         feedback: Yes. Writing needs ink.
       - id: glue
-        text: Glue the blank sheets together at once.
-        feedback: Gluing comes after copying in this order.
+        text: Sew the blank sheets together at once.
+        feedback: Sewing comes after copying in this order.
       - id: sell
         text: Sell the blank paper as a finished book.
         feedback: A blank stack is not a copy of anything.
@@ -165,8 +168,8 @@ recall:
   q: Name two jobs a warraq often did.
   a: Copying books, and selling paper, books, pens or ink.
 - id: ih-g05.u6.l23.r2
-  q: 'Put these in order: cover, copy, gather and glue.'
-  a: Copy, then gather and glue, then the cover.
+  q: 'Put these in order: cover, copy, gather and sew.'
+  a: Copy, then gather and sew, then the cover.
 paper:
   title: A tiny book
-  text: Fold two sheets in half together. Write one short line on each page. Draw a plain cover on the outside. Then say which step came first, and which came last.
+  text: Fold two sheets in half. Put one inside the other. Write one short line on four pages. Leave them loose, or ask a grown-up to help tie them with thread. Draw a plain cover on the outside. Then say which step came first, and which came last.

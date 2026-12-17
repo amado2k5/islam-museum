@@ -63,13 +63,13 @@ steps:
   - type: text
     text: An old story tells how Chinese craftsmen taught paper-making there. The story was written down about two hundred years later.
   - type: text
-    text: A modern *historian*, Jonathan Bloom, doubts this story. He says paper was already known in Central Asia before. So we do not treat the story as certain.
+    text: A *historian* of today, Jonathan Bloom, doubts this story. He says paper was already known in Central Asia before. So we are not sure how paper-making reached Samarkand.
   - type: figure
     asset: ih-g05-u5-sure-story
   - type: text
     text: Honest words help. We can say, "a record says" for one thing. We can say, "an old story tells" for another.
   - type: text
-    text: A story can be told so often that it starts to sound certain. A careful reader asks who wrote it, and when. Someone writing two hundred years later did not see it happen. The historian also points out that paper was already known nearby. A story can still be worth telling. We just tell it with care.
+    text: A careful reader asks who wrote a story, and when. Writing something down later does not prove it wrong. It is one reason to check it. A story can still be worth telling. We just tell it with care.
   - type: example
     title: A worked example
     setup: A friend says, "Chinese craftsmen surely taught Samarkand to make paper."
@@ -94,9 +94,9 @@ steps:
     prompt: Which words fit each sentence?
     categories:
     - id: sure
-      label: The records say
+      label: Our records report it
     - id: story
-      label: An old story tells
+      label: A later story that is doubted
     items:
     - id: s1
       text: Paper was made in China first.
@@ -171,4 +171,4 @@ recall:
   a: It was written down about two hundred years later, and a modern historian doubts it.
 paper:
   title: A two-column note
-  text: 'Fold a sheet down the middle. On the left, write "The records say". On the right, write "An old story tells". Put these under the right heading: Samarkand was famous for paper. Chinese craftsmen taught paper-making there. Add one question you would ask a historian.'
+  text: 'Fold a sheet down the middle. On the left, write "Our records report". On the right, write "A story that is doubted". Put these under the right heading: Samarkand was famous for paper. Chinese craftsmen taught paper-making there. Add one question you would ask a historian.'

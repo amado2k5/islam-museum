@@ -89,7 +89,7 @@ investigation:
     blocks:
     - type: example
       title: A worked example
-      setup: A card for another time.
+      setup: Here is one example card for another time. You do not need to make this one.
       moves:
       - label: Name
         text: Rightly guided caliphs.
@@ -196,10 +196,10 @@ checks:
       - id: rec
         text: Give a reason from the records, such as fertile land.
         correct: true
-        feedback: Yes. It is something you have knowledge of.
+        feedback: Yes. This is a reason you can check in the records.
       - id: guess
         text: Invent a reason that sounds good.
-        feedback: That follows something you do not know.
+        feedback: A guess should not be told as a fact.
       - id: loud
         text: Repeat the loudest voice in class.
         feedback: A loud voice is not knowledge.
@@ -346,8 +346,8 @@ checks:
         correct: true
         feedback: Yes. The first ended as the second began.
       - id: same
-        text: Both clubs met for the same hour.
-        feedback: The hours are different.
+        text: Both clubs met from 3 to 4 o'clock.
+        feedback: Only the first club met then.
       - id: late
         text: The second club met first.
         feedback: 4 to 5 is later than 3 to 4.

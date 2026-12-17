@@ -14,9 +14,9 @@ lessons:
 likely_error: Saying we know exactly where the House of Wisdom stood.
 repair: Say that it is not known.
 summary_points:
-- Translators carried Greek, Syriac, Persian and Sanskrit books into Arabic. Many translators were not Muslims.
-- The House of Wisdom was a library in Baghdad. Its exact place and its organisation are not known.
-- A copyist copied books by hand. A binder joined the sheets and added a cover.
+- Translators carried Greek, Syriac, Persian and Sanskrit books into Arabic. Translators included Muslims and people of other faiths.
+- The House of Wisdom was a library in Baghdad. Its exact place and organisation are not known, and historians still discuss its part in translating.
+- A copyist copied books by hand. A binder joined the sheets, often by sewing, and added a cover.
 - A much later Ottoman record says a library keeper lent books, noted borrowers and watched over pages.
 key_visual: ih-g05-u6-book-path
 handout:
@@ -88,7 +88,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: Draw a tiny shelf on paper. Put your two cards on it. Add a third card with two ways to care for a book. Label the care card "from a later record".
+      text: Draw a tiny shelf on paper with three spaces. Put your translator card and House of Wisdom card in two spaces. In the third, write two ways to care for a book. Label the care card "from a later record".
     - type: selfcheck
       id: shelf
       prompt: Check your shelf.
@@ -156,7 +156,7 @@ checks:
       - id: lang
         text: The difference of your languages and colours.
         correct: true
-        feedback: Yes. The verse names languages and colours.
+        feedback: Yes. The verse names languages and colours as signs. It does not rank any people.
       - id: homes
         text: The difference of your homes and streets.
         feedback: The verse does not name these.
@@ -256,7 +256,7 @@ checks:
       - id: know
         text: What they have no knowledge of.
         correct: true
-        feedback: Yes. The verse begins with this.
+        feedback: Yes. The verse begins with this. In history you may guess, if you say it is a guess.
       - id: book
         text: Anything written in a book.
         feedback: The verse does not say this.

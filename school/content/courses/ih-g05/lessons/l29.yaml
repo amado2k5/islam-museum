@@ -2,7 +2,7 @@ id: ih-g05.u8.l29
 unit: ih-g05.u8
 number: 29
 slug: choose-a-route
-title: Choose a book to trace
+title: Choose three stops
 question: How do you choose a route to trace?
 outcome:
   id: ih-g05.u8.o29
@@ -16,15 +16,16 @@ review:
 terms:
 - id: route
   term: route
-  plain: the way something travels from one place to another
+  plain: the order of places and times where a book turns up
 - id: stop
   term: stop
-  plain: one place or moment on a route
+  plain: one version of the book, at a place and time
 - id: algebra
   term: algebra
   plain: a part of mathematics that works out unknown numbers
 sources:
 - w:museum-records
+- w:folkerts-early-texts
 steps:
 - id: open
   title: Which book?
@@ -32,7 +33,7 @@ steps:
   blocks:
   - type: story
     text: |-
-      Imran wants to trace one book for a class display. He needs three stops. He also wants a date or a time for each.
+      Imran will trace one book for a class display. He needs three stops. He also wants a date or a time for each.
 
       His teacher says a guess is not enough. Each stop must come from a record.
   - type: figure
@@ -73,13 +74,13 @@ steps:
     term: stop
   - type: text
     text: |-
-      Here are four *stops*. First, Baghdad, where it was written. Second, a Latin translation by Robert of Chester in the 12th century. The place is not known.
+      Here are four *stops*. First, Baghdad, where it was written. Second, a Latin translation of its first part by Robert of Chester. A historian dates it to 1145, in Segovia, now in Spain.
 
       Third, London in 1831. The Arabic text was printed there with an English translation. Fourth, Cairo in 1939, with a new Arabic edition.
 
-      An edition is one printing of a book.
+      An edition is one prepared version of a book. It may be printed more than once.
 
-      A stop is not always a place we can name. It can still be a moment in the journey.
+      These are separate versions. We do not know that one copy went from stop to stop.
   - type: figure
     asset: ih-g05-u8-stops
   - type: example
@@ -94,8 +95,12 @@ steps:
       text: Between 813 and 833, in al-Mamun's reign.
   - type: more
     title: Where this comes from
-    text: The museum's records of the book and of algebra give these stops. In 1915 an English version of the Latin was printed in New York.
+    text: The museum's records of the book and of algebra give these stops. Menso Folkerts, a historian, gives Segovia and 1145.
     source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
 - id: try
   title: Sort the stops
   minutes: 2
@@ -124,8 +129,8 @@ steps:
       feedback: We have al-Mamun's reign, not the year.
     - id: i4
       text: The Latin translation
-      category: span
-      feedback: We have a century, not a year.
+      category: year
+      feedback: A historian gives 1145.
     hint: Look for a single year on the strip.
 - id: new
   title: Pick three
@@ -141,7 +146,7 @@ steps:
     - id: good
       text: Baghdad, the Latin translation, and London 1831.
       correct: true
-      feedback: Yes. It starts where the book was written and shows two later stops.
+      feedback: Yes. It starts where the book was written and shows two later stops. Other sets like this work too.
     - id: late
       text: London 1831, Cairo 1939, and a cover colour.
       feedback: A cover colour is not a stop, and it leaves out where the book began.
@@ -189,7 +194,7 @@ recall:
   a: In Baghdad, in al-Mamun's reign, between 813 and 833.
 - id: ih-g05.u8.l29.r2
   q: Name one later stop of the book.
-  a: The Latin translation in the 12th century, London in 1831, or Cairo in 1939.
+  a: The Latin translation of 1145, London in 1831, or Cairo in 1939.
 paper:
   title: Without a screen
   text: Write the four stops on four slips of paper. Put them in time order. Then choose three for your route.

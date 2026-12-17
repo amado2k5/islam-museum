@@ -40,13 +40,13 @@ steps:
     blocks:
       - type: text
         text: |
-          Abd al-Malik ordered the Dome of the Rock in Jerusalem, in 72 AH, 691 or 692 CE. It has a *dome* inside two walkways with eight sides each.
+          Abd al-Malik ordered the building of the Dome of the Rock. It stands in the sacred compound in Jerusalem. Its long writing gives 72 AH, 691 or 692 CE. It has a *dome* inside two walkways with eight sides each.
 
-          It is richly decorated with *mosaic*, with no human figures. It is called the oldest surviving monument of Islamic architecture.
+          It is richly decorated with *mosaic*, with no human figures. It is often called one of the oldest Islamic buildings still standing.
 
-          Al-Walid I built the Great Mosque of Damascus. One source says it was begun about 706 and finished about 715 CE. It has a courtyard and a prayer hall with a dome. Its walls have marble and glass mosaic.
+          Al-Walid I had the Great Mosque of Damascus built. One source says it was begun about 706 and finished about 715 CE. It has a courtyard and a prayer hall with a dome. Its walls have marble and glass mosaic.
 
-          These two places are different. Each has its own ruler, city and date. When you write about them, keep each fact with the right place. A short card with a ruler, a place and a date is a good start.
+          These two places are different from each other. Each has its own ruler, city and date. When you write about them, keep each fact with the right place. A short card with a ruler, a place and a date is a good start. Then add one thing you can say about it.
       - type: gloss
         term: dome
       - type: gloss
@@ -55,8 +55,6 @@ steps:
         asset: ih-g05-u2-buildings
       - type: text
         text: |
-          The mosque of Prophet Muhammad in Madinah was also built up in this time.
-
           We do not draw these real buildings from imagination. If you want to see them, look for real photographs with a grown-up you trust.
       - type: example
         title: A worked example
@@ -110,7 +108,7 @@ steps:
         evidence: independent
         prompt: Which better line should Ali write?
         options:
-          - { id: two, text: "Abd al-Malik ordered one; al-Walid I built another.", correct: true, feedback: "Yes. Two rulers are named for two places." }
+          - { id: two, text: "Abd al-Malik ordered the Dome of the Rock. Al-Walid I had the Damascus mosque built.", correct: true, feedback: "Yes. Two rulers are named for two places." }
           - { id: walid, text: "Al-Walid I ordered every Umayyad building.", feedback: "The Dome of the Rock was ordered by Abd al-Malik." }
           - { id: nobody, text: "Nobody knows who built any of them.", feedback: "The records name rulers for both." }
         reason:

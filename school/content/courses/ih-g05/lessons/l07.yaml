@@ -11,8 +11,8 @@ minutes: 10
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: dinar, term: dinar, plain: "a gold coin" }
-  - { id: dirham, term: dirham, plain: "a silver coin" }
+  - { id: dinar, term: dinar, plain: "a gold coin, in the coins of this story" }
+  - { id: dirham, term: dirham, plain: "a silver coin, in the coins of this story" }
 sources: ["w:museum-records"]
 steps:
   - id: open
@@ -21,7 +21,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Idris holds a plain round token. "Coins can carry pictures or words," his aunt says. "Which would you choose?"
+          Idris holds a plain round token, not a real old coin. "Coins can carry pictures or words," his aunt says. "Which would you choose?"
       - type: figure
         asset: ih-g05-pic-plain-coins
       - type: choice
@@ -42,7 +42,7 @@ steps:
         text: |
           Before the change, people used Byzantine gold coins and Persian silver coins. A gold coin is a *dinar*. A silver coin is a *dirham*.
 
-          Under Abd al-Malik, coins carried Arabic writing instead. He did not invent money. First there were some in-between coins, which showed a standing figure.
+          Under Abd al-Malik, coins changed. He did not invent money. First there were some in-between coins, which showed a standing figure.
 
           Then came a gold dinar with writing and no human figure. One is known from 77 AH, which is about 696 or 697 CE.
 
@@ -55,7 +55,7 @@ steps:
         asset: ih-g05-u2-coin-steps
       - type: text
         text: |
-          The reports give slightly different years: 75, 76 or 77 AH. So it is fair to say "about 696 CE" or "in Abd al-Malik's time".
+          Reports give slightly different years for the change: 75, 76 or 77 AH. So it is fair to say "in Abd al-Malik's time". The dinar dated 77 AH is about 696 CE.
 
           Coins were not the only change. In the time of Abd al-Malik and al-Walid I, government records also began to be kept in Arabic. Some coins carry words from the Qur'an.
       - type: example
@@ -64,7 +64,7 @@ steps:
         moves:
           - { label: Check, text: "Byzantine and Persian coins came before." }
           - { label: Fix, text: "He changed coins so they carried Arabic writing." }
-          - { label: Keep care, text: "Say \"about 696\", since reports differ by a year or two." }
+          - { label: Keep care, text: "Say \"in Abd al-Malik's time\", since reports differ a little." }
       - type: more
         title: A coin in a museum
         source: "w:museum-records"
@@ -91,18 +91,18 @@ steps:
         evidence: guided
         prompt: Reports give 75, 76 and 77 AH. What is the fair way to say it?
         options:
-          - { id: about, text: "About 696 CE, in Abd al-Malik's time.", correct: true, feedback: "Yes. About shows the small doubt." }
+          - { id: about, text: "In Abd al-Malik's time, about 694 to 697 CE.", correct: true, feedback: "Yes. A short span shows the small doubt." }
           - { id: exact, text: "On one exact day, which we know for sure.", feedback: "The records do not give an exact day." }
           - { id: never, text: "We cannot say anything at all.", feedback: "We can say a lot, with the word about." }
-        unsure: "What word shows that a date is close but not certain?"
-        hint: "Think about the word about."
+        unsure: "How can you show that a date is not exact?"
+        hint: "Look for an answer that leaves a little room."
   - id: transfer
     title: Try somewhere new
     minutes: 2
     blocks:
       - type: story
         text: |
-          A display shows two coins. One has a picture of a person. One has only writing.
+          A museum display shows two gold dinars. One has a figure. One has only writing and is labelled 77 AH.
       - type: choice
         id: display
         evidence: independent
@@ -114,7 +114,7 @@ steps:
         reason:
           prompt: Why is that card fair?
           options:
-            - { id: record, text: "It says only what the records report.", correct: true, feedback: "Yes. It adds no guesses." }
+            - { id: record, text: "It says only what the records report.", correct: true, feedback: "Yes. It adds no guesses of its own." }
             - { id: long, text: "It is the longest card.", feedback: "Length does not make a card true." }
             - { id: guess, text: "It guesses something exciting.", feedback: "A fair card does not guess." }
         unsure: "Which card stays close to the records?"
@@ -131,4 +131,4 @@ recall:
 paper:
   title: A coin fact card
   text: |
-    Trace round a coin or a cup to make a circle. Draw wavy lines inside it, not real letters. Under it, write: who led, about when, and what changed. Use "about 696 CE".
+    Trace round a coin or a cup to make a circle. Put a few dots inside it, not letters. Under it, write: who led, about when, and what changed. Use "about 696 CE".

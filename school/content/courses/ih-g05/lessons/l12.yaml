@@ -31,7 +31,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: 'Today Maryam visits a market with her uncle. She sees fruit, cloth and a stall of books.
+    text: 'Today Maryam visits a market with a grown-up she trusts. She sees fruit, cloth and a stall of books.
 
 
       She asks, "Who would I have met in a market long ago?"'
@@ -63,7 +63,7 @@ steps:
   - type: gloss
     term: arcade
   - type: text
-    text: In al-Karkh, different *trades* had their own bazaars, or market streets. There were fruit and vegetable sellers, grocers, money changers and booksellers. As Baghdad grew, merchants from different cities had their own quarters. A market *inspector* watched the markets.
+    text: In al-Karkh, different *trades* had their own bazaars, or market streets. There were fruit and vegetable sellers, grocers, money changers and booksellers. As Baghdad grew, merchants from different cities had their own quarters. A market *inspector* watched the markets. Think of a long street where one stall follows another.
   - type: gloss
     term: trade
   - type: gloss
@@ -85,7 +85,7 @@ steps:
     - label: Goods
       text: These shops sold books.
     - label: People
-      text: Educated people met there.
+      text: People who read and studied met there.
     - label: Careful
       text: It is one account's count, so we say "one account".
   - type: text
@@ -145,7 +145,7 @@ steps:
     - id: book
       text: At a bookseller's shop
       correct: true
-      feedback: Yes. Booksellers' shops were meeting places for educated people.
+      feedback: Yes. Booksellers' shops were places where readers met.
     - id: money
       text: At a money changer's table
       feedback: Money changers dealt with coins. The clue is books.
@@ -192,7 +192,7 @@ recall:
   a: To al-Karkh, south of the Round City.
 - id: ih-g05.u3.l12.r2
   q: Name one way people met at a bookseller's shop.
-  a: Educated people met and talked there.
+  a: People who read and studied met and talked there.
 paper:
   title: Without a screen
   text: 'Make four small cards: fruit, cloth, paper, books. On the back, write who might sell each one. Lay them out as a market.'

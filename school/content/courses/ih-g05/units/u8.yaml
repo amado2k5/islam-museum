@@ -10,12 +10,12 @@ lessons:
 - ih-g05.u8.l31
 - ih-g05.u8.l32
 likely_error: Leaving out what is unsure.
-repair: Mark the unsure stops. Say a gap plainly, such as place not known.
+repair: Mark the unsure stops. Say a gap plainly, such as road not known.
 summary_points:
 - Al-Khwarizmi wrote his algebra book in Baghdad, between 813 and 833.
-- A Latin translation was made in the 12th century, in a place that is not known.
-- Printings followed in London in 1831 and in Cairo in 1939.
-- Each stop card says the place, what happened and how sure we are.
+- A historian says its first part was put into Latin in Segovia, in 1145.
+- Printed versions appeared in London in 1831 and in Cairo in 1939.
+- Each stop card says the place, what happened and who tells us.
 - A route sketch needs a key and a limit.
 key_visual: ih-g05-u8-route-sketch
 handout:
@@ -43,7 +43,7 @@ investigation:
         reveal: Written in Arabic in the reign of al-Mamun, 813 to 833.
       - id: lat
         label: Latin translation
-        reveal: Translated by Robert of Chester in the 12th century. Place not known.
+        reveal: First part translated by Robert of Chester, Segovia, 1145. A historian says so.
       - id: lon
         label: London
         reveal: In 1831 the Arabic text was printed with an English translation.
@@ -66,49 +66,49 @@ investigation:
       - - a
         - b
         - c
-      why: The years go from the ninth century, to the 12th century, to 1831.
+      why: The dates go from al-Mamun's reign, to 1145, to 1831.
       hint: Compare the dates on the cards.
   - id: draw
     title: Draw the sketch
     minutes: 10
     blocks:
     - type: text
-      text: Copy the stops onto your page as boxes. Join them with arrows. Add a key, and write not to scale.
+      text: Copy the stops onto your page as boxes. Join them with arrows. Dash any line for something not known. Add a key, and write not to scale.
     - type: choice
       id: dash
       evidence: independent
-      prompt: Which box should be dashed?
+      prompt: Which part of the sketch should be dashed?
       options:
-      - id: lat
-        text: The Latin translation, because its place is not known.
+      - id: road
+        text: The arrows, because the road between stops is not known.
         correct: true
-        feedback: Yes. Mark the unsure stop.
+        feedback: Yes. Mark what is not known.
       - id: bag
-        text: Baghdad, because it is the first.
+        text: The Baghdad box, because it is the first stop.
         feedback: The book was written in Baghdad. Its place is given.
-      - id: lon
-        text: London, because it is the latest.
-        feedback: The place and year of London are given.
-      unsure: Look for the card that says not known.
-      hint: One card has no place.
+      - id: lat
+        text: The Latin box, because it is far from Baghdad.
+        feedback: A source gives Segovia. Distance does not make a place unknown.
+      unsure: Look for something no card tells you.
+      hint: Ask how a copy got from one card to the next.
       retry:
-        prompt: You add Cairo 1939. Should its box be dashed?
+        prompt: You add Cairo 1939. How should the arrow to it look?
         options:
-        - id: 'no'
-          text: No. The record gives the place and the year.
+        - id: dashed
+          text: Dashed, because no road is given.
           correct: true
-          feedback: Yes. Both are given.
-        - id: 'yes'
-          text: Yes, because it is a new stop.
-          feedback: Being new does not make it unsure.
-        - id: half
-          text: Yes, because it is far from London.
-          feedback: Distance does not make a place unknown.
+          feedback: Yes. The order is known, but not a road.
+        - id: thick
+          text: Solid and thick, because 1939 is recent.
+          feedback: A recent year does not give a road.
+        - id: none
+          text: There should be no Cairo box.
+          feedback: Cairo is a recorded stop.
   product: A route sketch with three stops, a key and one limit.
   self_check:
   - My stops are in time order.
   - Each stop has a date or a stretch of time.
-  - The unknown place is dashed.
+  - The unknown road is dashed.
   - My sketch says not to scale.
   paper: Make three slips for the stops. Lay them on a page, draw arrows, and write a key and one limit underneath.
 checks:
@@ -140,12 +140,12 @@ checks:
       kind: meaning
       rationale: Meaning of how sure, from lesson 30.
       type: choice
-      prompt: A card says "A record gives a date". What is that line about?
+      prompt: A card says "A historian says so". What is that line about?
       options:
       - id: sure
         text: How sure we are.
         correct: true
-        feedback: Yes. It says how we know.
+        feedback: Yes. It says who tells us.
       - id: place
         text: Where it happened.
         feedback: The place has its own line.
@@ -153,14 +153,14 @@ checks:
         text: What colour the card is.
         feedback: The colour is not one of the card lines.
       unsure: Think of the three lines.
-      hint: It tells how we know.
+      hint: It tells who says it.
     - id: ih-g05.u8.ca.3
       goal: ih-g05.u8.o31
       kind: source
       show: q:17:36
-      rationale: Reading a verse about not following what one does not know, shown with the question.
+      rationale: Reading a verse about care with what one does not know, linked to care with claims.
       type: choice
-      prompt: What does this verse tell people not to follow?
+      prompt: Historians take care with claims. What does this verse say not to follow?
       options:
       - id: know
         text: That of which they have no knowledge.
@@ -219,20 +219,20 @@ checks:
     - id: ih-g05.u8.cb.1
       goal: ih-g05.u8.o31
       kind: recall
-      rationale: Recall of the dashed box, from lesson 31.
+      rationale: Recall of the dashed arrow, from lesson 31.
       type: choice
-      prompt: What does a dashed box mean on the route sketch?
+      prompt: What do the dashed arrows mean on the algebra route sketch?
       options:
       - id: unk
-        text: The place is not known.
+        text: The road is not known.
         correct: true
         feedback: Yes. The key says so.
       - id: old
-        text: The stop is very old.
+        text: The road is very old.
         feedback: The dashed line is not about age.
       - id: big
-        text: The place is very big.
-        feedback: The dashed line is not about size.
+        text: The road is very long.
+        feedback: The dashed line is not about distance.
       unsure: Think of the key.
       hint: It marks a gap.
     - id: ih-g05.u8.cb.2
@@ -297,21 +297,21 @@ checks:
         category: happened
         feedback: It tells what took place.
       - id: i3
-        text: A record gives the year 1831.
+        text: A museum record says so.
         category: sure
-        feedback: It says how we know.
+        feedback: It says who tells us.
       hint: 'Ask: where, what, or how we know?'
     - id: ih-g05.u8.cb.5
       goal: transfer
       kind: apply
       rationale: Aimed at the likely error, in a new setting.
       type: choice
-      prompt: Your sketch of a toy boat trip has one stop nobody remembers. What is honest?
+      prompt: On a toy boat trip you stopped once, but nobody remembers where. What is honest?
       options:
       - id: mark
-        text: Show it with a dashed line and write "not sure".
+        text: Draw a dashed box, with a key saying "place not remembered".
         correct: true
-        feedback: Yes. That shows what is unsure.
+        feedback: Yes. The stop stays, and the gap shows.
       - id: solid
         text: Draw it solid like the others.
         feedback: That makes it look certain.

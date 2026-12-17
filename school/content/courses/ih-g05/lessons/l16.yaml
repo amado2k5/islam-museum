@@ -22,9 +22,10 @@ terms:
   plain: the study of the sun, moon and stars
 - id: algebra
   term: algebra
-  plain: a part of mathematics that finds unknown numbers
+  plain: a part of mathematics that works with unknown numbers
 sources:
 - w:museum-records
+- w:ih-g05-erunsal-2023
 steps:
 - id: open
   title: Open the case
@@ -62,15 +63,15 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: In Baghdad there was a library called the House of Wisdom. There, people *translated* medicine books from Byzantine lands and books of wisdom from Persian.
+    text: In Baghdad there was a library called the House of Wisdom. Records say people *translated* medicine books from Byzantine lands and books of wisdom from Persian there. Historians still discuss how big its part in translating was.
   - type: gloss
     term: translate
   - type: text
-    text: Baghdad was also a home of two schools of law, the Hanafi and the Hanbali. An Indian book of *astronomy* reached the court about 770.
+    text: Teachers in Baghdad followed the Hanafi and Hanbali schools of law. There are other Sunni schools of law too. An Indian book of *astronomy* reached the court about 770.
   - type: gloss
     term: astronomy
   - type: text
-    text: Under Caliph al-Mamun, who ruled from 813 to 833, al-Khwarizmi wrote a book of *algebra*. He also wrote about reckoning with Indian numerals, about 820.
+    text: Under Caliph al-Mamun, who ruled from 813 to 833, al-Khwarizmi wrote a book of *algebra*. He also wrote about doing sums with number signs from India, about 820. Here is a question algebra can help with. What number plus 3 makes 8?
   - type: gloss
     term: algebra
   - type: figure
@@ -79,6 +80,10 @@ steps:
     title: Where books met people
     text: Bookshops were sometimes places to meet and talk about writing. Later there were public libraries.
     source: w:museum-records
+  - type: more
+    title: Historians still discuss it
+    text: A review of a modern book, in a Turkish journal of Islamic studies, shows the discussion.
+    source: w:ih-g05-erunsal-2023
 - id: try
   title: Try it together
   minutes: 3
@@ -117,7 +122,7 @@ steps:
     - id: i2
       text: Indian numerals
       category: num
-      feedback: These are used for reckoning.
+      feedback: These are number signs used for sums.
     - id: i3
       text: An astronomy book
       category: sky
@@ -164,7 +169,7 @@ steps:
         feedback: Yes. It finds unknown numbers.
       - id: law
         text: A school of law
-        feedback: The law schools were Hanafi and Hanbali.
+        feedback: Hanafi and Hanbali are schools of law.
       - id: star
         text: The study of stars
         feedback: That is astronomy.

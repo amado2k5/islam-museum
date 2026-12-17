@@ -21,13 +21,13 @@ steps:
     blocks:
       - type: story
         text: |
-          Bilal hears that the Umayyad caliphs led a very wide land. He asks, "Where was the middle of it all?"
+          Bilal hears that the Umayyad caliphs led a very wide land. He asks, "Where did they lead it from?"
       - type: figure
         asset: ih-g05-pic-peg-line
       - type: choice
         id: predict
         evidence: predict
-        prompt: Where do you think the centre was?
+        prompt: Where do you think they led from? We call that place the centre.
         options:
           - { id: syria, text: "In Syria, at Damascus.", correct: true, feedback: "Yes. The capital was at Damascus, in Syria." }
           - { id: east, text: "At the far eastern edge, in Central Asia.", feedback: "The lands reached there, but the centre was not there." }
@@ -44,7 +44,7 @@ steps:
 
           Its centre was in Syria, and the capital was Damascus. At its widest, the land reached from al-Andalus in the far west to Central Asia in the east.
 
-          Over time, many lands from Central Asia to al-Andalus became largely Muslim and Arabic-speaking. It took a long while. It was not simply forced on people, or simply borrowed.
+          Over time, many people in lands from Central Asia to al-Andalus became Muslim or spoke Arabic. It happened step by step, over a long while. It did not happen everywhere at once.
 
           Think of a period like a chapter in a long book. It has a beginning, an end and many people inside it. Knowing the years helps you find it. Then you can look for the right names.
       - type: gloss
@@ -66,10 +66,10 @@ steps:
           - { label: Name the ruler, text: "Abd al-Malik led in those years." }
           - { label: Keep care, text: "Check the record before saying what he did." }
       - type: more
-        title: How later writers speak
+        title: Where these years come from
         source: "w:museum-records"
         text: |
-          Later Muslim tradition mostly speaks critically of the Umayyad family. Some rulers, such as Umar II, are praised. We only report this.
+          The years and places in this lesson come from museum records. No historian has checked them yet.
   - id: try
     title: Match rulers to years
     minutes: 3

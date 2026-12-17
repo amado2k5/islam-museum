@@ -16,8 +16,8 @@ repair: Paper came from the east over time.
 summary_points:
 - Before paper reached them, people wrote on materials such as papyrus, parchment, clay, stone and metal.
 - Paper was made in China first. Samarkand, in Central Asia, became famous for its paper.
-- One account dates a proposed paper workshop in Baghdad to 794 to 795. Others agree only that paper was made there by the late 700s.
-- Paper was cheaper than papyrus and parchment. Books could still cost a lot.
+- One account dates a proposed paper workshop in Baghdad to 794 to 795. Another writer confirms only that paper was made there by the late 700s.
+- Paper often cost less than papyrus and parchment. Books could still cost a lot.
 key_visual: ih-g05-u5-paper-route
 handout:
   title: A paper's journey
@@ -74,7 +74,7 @@ investigation:
       prompt: Which card is fair?
       options:
       - id: fair
-        text: Samarkand was famous for paper. An old story tells who taught it there.
+        text: Samarkand was famous for paper. A story says who taught it there, but we are not sure.
         correct: true
         feedback: Yes. Fame is in the records; the teaching is a story.
       - id: sure
@@ -90,7 +90,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: Find two scraps of used paper, such as a plain sheet and a piece of card. Hold each one up to a window. Feel each one. Write one way they are alike and one way they differ.
+      text: Find two clean scraps, such as a plain sheet and a piece of card. Use scraps with no names or private words. Hold each one towards the light, without climbing. Feel each one. Write or say one way they are alike and one way they differ.
     - type: selfcheck
       id: scraps
       prompt: Check your comparison card.
@@ -153,7 +153,7 @@ checks:
       rationale: 'Source reading: a verse about the pen, shown with the question, linked to writing from lesson 20.'
       show: q:96:4
       type: choice
-      prompt: The verse shown speaks about teaching. By what does it say the Lord teaches?
+      prompt: The verse shown is about your Lord, Allah, and teaching. By what does it say He teaches?
       options:
       - id: pen
         text: By the pen.
@@ -244,7 +244,7 @@ checks:
         feedback: A sketch is not an exact survey.
       - id: photo
         text: A photograph of an old place.
-        feedback: A sketch is drawn by hand and simplified.
+        feedback: A sketch is a simple drawing, made by hand or on a computer.
       unsure: Think about the three boxes.
       hint: Do three boxes show every detail?
     - id: ih-g05.u5.cb.3
@@ -258,7 +258,7 @@ checks:
       - id: know
         text: What they have no knowledge of.
         correct: true
-        feedback: Yes. The verse begins with this.
+        feedback: Yes. The verse begins with this. In history you may guess, if you say it is a guess.
       - id: old
         text: Anything that is old.
         feedback: The verse is about knowledge, not age.
@@ -302,7 +302,7 @@ checks:
         feedback: The records do not say that.
       - id: dear
         text: No, paper made books cost more.
-        feedback: Paper was cheaper than parchment.
+        feedback: Paper often cost less than parchment.
       unsure: 'Remember that there are two ideas: cheaper and still costly.'
       hint: Cheaper is not the same as free.
 updated: '2026-12-16'

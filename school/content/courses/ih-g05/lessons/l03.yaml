@@ -24,7 +24,7 @@ steps:
         text: |
           Amina asks, "How can anyone know what happened in the Umayyad time? It was long ago."
 
-          Her uncle puts a few old things on the table. "Some clues are still here," he says.
+          Her uncle puts a few things on the table. "Clues like these are still here," he says. These are stand-ins, not real old things.
       - type: figure
         asset: ih-g05-pic-clue-table
       - type: choice
@@ -48,6 +48,8 @@ steps:
           One kind is coins. Another is an *inscription*, writing set on a wall or stone. *Archaeology* studies things found in the ground. Writers who were not Muslims also wrote about the time. And there are reports written down later.
 
           Much of the written history was made after the Umayyad time. Some scholars doubt that every detail can be rebuilt from it. Coins, inscriptions and non-Muslim writings usually confirm the basic points.
+
+          Any clue can be wrong. When two separate clues agree, we can trust that point more.
       - type: gloss
         term: evidence
       - type: gloss
@@ -58,7 +60,7 @@ steps:
         asset: ih-g05-u1-clue-kinds
       - type: text
         text: |
-          Here are some real clues. Inside the Dome of the Rock, a long gold writing gives the year 72 AH. A gold coin in a museum is listed as 79 AH. At Kufa, a site studied since 1938, people have found pottery, glass and coins.
+          Here are some real clues. Inside the Dome of the Rock, long writing in gold mosaic gives the year 72 AH. A gold coin in a museum is listed as 79 AH. At Kufa, a site studied since 1938, people have found pottery, glass and coins.
 
           A clue has limits. A coin cannot tell us what one person bought with it.
       - type: example
@@ -84,19 +86,19 @@ steps:
         categories:
           - { id: coin, label: "Coin" }
           - { id: wall, label: "Inscription" }
-          - { id: ground, label: "Archaeology" }
+          - { id: ground, label: "Found at a site" }
         items:
           - { id: i1, text: "A gold dinar listed as 79 AH.", category: coin, feedback: "A dinar is a gold coin." }
           - { id: i2, text: "A long writing inside the Dome of the Rock.", category: wall, feedback: "Writing on a building is an inscription." }
-          - { id: i3, text: "Pottery found at the site of Kufa.", category: ground, feedback: "Things found at a site are studied by archaeology." }
+          - { id: i3, text: "Pottery found at the site of Kufa.", category: ground, feedback: "Archaeology studies it. A coin found at a site would fit two groups." }
           - { id: i4, text: "Glass found at the site of Kufa.", category: ground, feedback: "This is another find from the site." }
-        hint: "Ask where each thing is: money, a wall, or under the ground."
+        hint: "Ask what each clue is, or where it was found."
       - type: choice
         id: check-two
         evidence: guided
         prompt: A later book gives a year, and a coin gives the same year. Why does that help?
         options:
-          - { id: two, text: "Two different kinds of clue agree.", correct: true, feedback: "Yes. When different clues agree, we can trust the point more." }
+          - { id: two, text: "Two different kinds of clue agree.", correct: true, feedback: "Yes. If neither copied the other, we can trust that point more." }
           - { id: prove, text: "It proves every other detail in the book is true.", feedback: "It supports that year only. Other details need their own clues." }
           - { id: coin, text: "Coins are always right and books are always wrong.", feedback: "Both can help. Each has limits." }
         unsure: "Is it better to have one clue or two that agree?"

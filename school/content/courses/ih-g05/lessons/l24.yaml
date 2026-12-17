@@ -57,7 +57,7 @@ steps:
   - type: gloss
     term: keeper
   - type: text
-    text: Much later, Ottoman libraries had a *library keeper*. The Ottomans ruled many centuries after the Abbasid time we study.
+    text: A record about much later times says Ottoman libraries had a *library keeper*. The Ottomans ruled many centuries after the Abbasid time we study.
   - type: text
     text: The keeper guarded books and fetched them for readers. He lent a book for a short time and wrote down who borrowed it.
   - type: gloss
@@ -150,7 +150,7 @@ steps:
       prompt: A friend wants to borrow your class book for a while. What is like the keeper's way?
       options:
       - id: note
-        text: Write down who has it, so it can come back.
+        text: Note who has it, with a made-up name, so it can come back.
         correct: true
         feedback: Yes. The keeper wrote down who borrowed.
       - id: forget

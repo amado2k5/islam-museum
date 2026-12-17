@@ -12,10 +12,10 @@ lessons:
 likely_error: Drawing a single exact road for the book.
 repair: A route on a sketch is a simplification. Show the order of stages, and say what is not known.
 summary_points:
-- Kalila and Dimna is a book of animal tales, told by two jackals.
-- Its stories began in India, though old writers disagreed about who made it.
+- Kalila and Dimna is a book of animal tales, named after two jackals.
+- Many of its stories come from India, though old writers disagreed about who made it.
 - It reached Arabic from a Persian book, translated by Ibn al-Muqaffa.
-- Copies and versions differed, such as in the number of chapters.
+- Copies and versions of this story book differed, such as in the number of chapters.
 - A route sketch can show stages, but not the road, the carriers or exact years.
 key_visual: ih-g05-u7-route-sketch
 handout:
@@ -40,7 +40,7 @@ investigation:
       clues:
       - id: india
         label: Card A
-        reveal: Stories from India. This is most likely, but old writers disagreed.
+        reveal: Stories from India. Many come from the Sanskrit Panchatantra.
       - id: pahlavi
         label: Card B
         reveal: A book in Pahlavi, an older form of Persian.
@@ -83,20 +83,20 @@ investigation:
     - type: choice
       id: mark
       evidence: independent
-      prompt: Where should a note saying "not known" go?
+      prompt: Where should a note saying "road not known" go?
       options:
       - id: carrier
-        text: Beside the arrow from India to Persia, for who carried the stories.
+        text: Beside the arrow from India to Persia, for the road taken.
         correct: true
-        feedback: Yes. The record names no one who carried them.
+        feedback: Yes. No source used here gives a road.
       - id: title
         text: Beside the title, because the book has no name.
         feedback: 'The book has a name: Kalila and Dimna.'
       - id: none
         text: Nowhere, because a chain must look complete.
         feedback: A chain can show its gaps.
-      unsure: Which part of the journey has no name in the record?
-      hint: Think about the people who took the stories along.
+      unsure: Which part of the journey does no card tell you?
+      hint: Think about the way from one land to the next.
       retry:
         prompt: Where else could you write "not known"?
         options:
@@ -165,18 +165,18 @@ checks:
       show: q:96:3-5
       rationale: Reading a verse about teaching with the pen, shown with the question.
       type: choice
-      prompt: What do these verses say the Lord teaches by?
+      prompt: Bounteous means very giving. By what do these verses say the Lord teaches?
       options:
       - id: pen
         text: By the pen.
         correct: true
         feedback: Yes. The verses say this.
       - id: map
-        text: By a map.
-        feedback: The verses shown do not mention a map.
+        text: By speaking only.
+        feedback: The verses shown name the pen.
       - id: door
-        text: By a door.
-        feedback: The verses shown do not mention a door.
+        text: By pictures.
+        feedback: The verses shown do not mention pictures.
       unsure: Read the last lines of the passage.
       hint: Look for something used to write.
     - id: ih-g05.u7.ca.4
@@ -206,9 +206,9 @@ checks:
       prompt: A sketch shows an arrow from one city to another. No road is recorded. What does the arrow mean?
       options:
       - id: order
-        text: Something moved from one stage to the next, by an unknown road.
+        text: One stage came before the next. It shows no road.
         correct: true
-        feedback: Yes. It shows direction, not a road.
+        feedback: Yes. It shows order, not a road.
       - id: road
         text: The travellers walked exactly along that line.
         feedback: No road is recorded.
@@ -265,18 +265,18 @@ checks:
       show: q:96:3-5
       rationale: Reading a verse about reading and teaching, shown with the question.
       type: choice
-      prompt: Which of these does this passage say that the Lord teaches?
+      prompt: Here knew not means did not know. What do these verses say the Lord teaches?
       options:
       - id: man
         text: Man that which he knew not.
         correct: true
         feedback: Yes. The verses say the Lord teaches man what he did not know.
       - id: jackal
-        text: Jackals to tell stories.
-        feedback: The verses shown do not mention jackals.
+        text: Only what man already knows.
+        feedback: The last line speaks of what man did not know.
       - id: city
-        text: Men to build a city.
-        feedback: The verses shown do not mention cities.
+        text: Only how to use a pen.
+        feedback: The last line says more than that.
       unsure: Read the last line.
       hint: Look for who is taught.
     - id: ih-g05.u7.cb.4

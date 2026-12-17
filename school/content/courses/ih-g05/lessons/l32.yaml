@@ -19,6 +19,7 @@ terms:
   plain: something a thing cannot show or do
 sources:
 - w:museum-records
+- w:folkerts-early-texts
 steps:
 - id: open
   title: Sharing time
@@ -28,7 +29,7 @@ steps:
     text: |-
       Hamza is ready to share his route. He holds up his sketch and says, "Here is the whole story of the book."
 
-      His sketch has four boxes and some arrows. His friends lean in to look. One of them asks what the dashed box means.
+      His sketch has four boxes and some arrows. His friends lean in to look. One of them asks what the dashed lines mean.
   - type: figure
     asset: ih-g05-pic-show-table
   - type: choice
@@ -60,14 +61,14 @@ steps:
 
       For the algebra book, you might say this. The book is al-Khwarizmi's book about algebra. It was written in Arabic in Baghdad, between 813 and 833.
 
-      Then name the Latin translation of the 12th century. Then name London in 1831 or Cairo in 1939.
+      Then name the Latin translation, in Segovia in 1145. Then name London in 1831 or Cairo in 1939.
   - type: figure
     asset: ih-g05-u8-talk
   - type: text
     text: |-
-      Here is a limit you can use. The sketch cannot show where the Latin translation was made. Another one: it cannot show the road between the stops.
+      Here is a limit you can use. The sketch cannot show the road between the stops. Another one: it cannot show who carried a copy.
 
-      If you do not know something, say so calmly. A listener can trust a talk that shows its gaps.
+      You can speak, point, write or draw your talk. It is fine to pause. If you do not know something, say so.
   - type: example
     title: A worked example
     setup: Listen to one stop and one limit.
@@ -77,11 +78,15 @@ steps:
     - label: Limit
       text: My sketch shows the order of stops, not the road between them.
     - label: Sure
-      text: A record gives the year 1831.
+      text: A museum record says so.
   - type: more
     title: Where this comes from
-    text: The facts in this talk come from the museum's records of al-Khwarizmi's book. No historian has checked them for this course.
+    text: The facts come from the museum's records and from Menso Folkerts, a historian. No historian has checked this course.
     source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
 - id: try
   title: Sort the sentences
   minutes: 2
@@ -101,7 +106,7 @@ steps:
       category: in
       feedback: The record says this.
     - id: i2
-      text: The Latin place is not known.
+      text: No source here gives the road between stops.
       category: in
       feedback: This is a gap, and it is honest to say it.
     - id: i3
@@ -164,7 +169,7 @@ steps:
         feedback: Paper came from the east over time.
   - type: selfcheck
     id: present
-    prompt: Say your talk aloud once, or to a grown-up you trust.
+    prompt: Give your talk once, in any way you like.
     criteria:
     - I named my book and three stops.
     - I gave a date or estimate for each stop.
@@ -175,7 +180,7 @@ recall:
   a: The book, three stops, a sentence for each, and one limit.
 - id: ih-g05.u8.l32.r2
   q: Say one limit of the algebra route sketch.
-  a: It cannot show the road, or where the Latin translation was made.
+  a: It cannot show the road, or who carried a copy.
 paper:
   title: Without a screen
-  text: Put your sketch and three cards on a table. Point to each stop as you speak. Finish with one limit.
+  text: Put your sketch and three cards on a table. Point to each stop. Speak or write your sentences. Finish with one limit.

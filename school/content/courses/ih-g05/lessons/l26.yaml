@@ -22,6 +22,7 @@ terms:
   plain: an older form of the Persian language
 sources:
 - w:museum-records
+- w:iis-kalila-wa-dimna
 steps:
 - id: open
   title: Three books
@@ -61,19 +62,19 @@ steps:
     text: |-
       The record lets us list four *stages*.
 
-      First, there were stories from India. This is most likely, but old writers disagreed. The record does not name the Indian language.
+      First, there were stories from India. Many come from an old book in Sanskrit, called the Panchatantra.
   - type: gloss
     term: pahlavi
   - type: text
     text: |-
-      Second, there was a book in *Pahlavi*, a form of Persian. Third, Ibn al-Muqaffa put it into Arabic.
+      Second, there was a book in *Pahlavi*, a form of Persian. A research institute says a doctor called Burzoy translated it, in the sixth century. He may be the Barzawayh of the old writers. Third, Ibn al-Muqaffa put it into Arabic.
 
       Fourth, later writers made Arabic verse versions and shortened collections. A verse version tells a story in lines of poetry. A shortened collection keeps only some of the material.
   - type: figure
     asset: ih-g05-u7-stages
   - type: text
     text: |-
-      Some things are not known from the record. It does not say who took the stories from India to Persia. It does not say when they were put into Pahlavi. It does not say where the Arabic translation was made.
+      The museum's record leaves gaps. It gives no road. It does not say where the Arabic translation was made.
 
       These gaps are not mistakes. A careful reader can say, "We do not know," and still follow the order of the stages.
   - type: example
@@ -88,8 +89,12 @@ steps:
       text: The Pahlavi book came first. The Arabic book was translated from it.
   - type: more
     title: Where this comes from
-    text: The museum's record of the book gives these stages. It names no date for the Pahlavi step, so the chain gives none.
+    text: The museum's record gives the stages. The Institute of Ismaili Studies names the Panchatantra and Burzoy.
     source: w:museum-records
+  - type: more
+    title: About Burzoy
+    text: The Institute of Ismaili Studies writes about the Panchatantra, the two jackals and Burzoy.
+    source: w:iis-kalila-wa-dimna
 - id: try
   title: Put them in order
   minutes: 2
@@ -126,30 +131,30 @@ steps:
     prompt: What should Hana do with her guess?
     options:
     - id: mark
-      text: Cross it out, and write "who carried it is not known".
+      text: Cross it out, and write what a source says about Burzoy.
       correct: true
-      feedback: Yes. The record does not say who carried the stories.
+      feedback: Yes. A named source is better than a guess.
     - id: keep
       text: Keep it, because traders often carried things.
-      feedback: It may sound likely, but the record does not say it.
+      feedback: It may sound likely, but no source here says it.
     - id: king
       text: Change it to "A king carried it to Persia."
-      feedback: That is another guess. The record names no carrier.
-    unsure: Ask whether the record names anyone for that step.
-    hint: Look at the list of things that are not known.
+      feedback: That is another guess. No source here says a king carried it.
+    unsure: Ask whether any source names a trader.
+    hint: Look at what a source says about the Pahlavi book.
     reason:
       prompt: Why is that the careful choice?
       options:
       - id: rec
-        text: The record does not say who carried the stories.
+        text: No source used here names a trader.
         correct: true
-        feedback: Right. We leave a gap rather than fill it with a guess.
+        feedback: Right. We write what a source says, not a guess.
       - id: short
         text: A shorter chain looks neater.
         feedback: Neatness is not the reason. The reason is what the record says.
       - id: never
         text: Nobody could ever have carried stories.
-        feedback: Somebody must have passed them on. We just do not know who.
+        feedback: People did pass them on. But a guess is not a source.
     retry:
       prompt: Hana writes by the Arabic box, "Made in Baghdad." What should she do?
       options:
@@ -168,15 +173,15 @@ steps:
     prompt: On paper, draw four boxes joined by arrows. Write one stage in each.
     criteria:
     - My stages are in order.
-    - My first box says India, most likely.
-    - I did not name anyone who carried it.
+    - My first box says stories from India.
+    - I did not add a guess.
 recall:
 - id: ih-g05.u7.l26.r1
   q: Name the three main stages before the later Arabic versions.
   a: Stories from India, then a Pahlavi book, then an Arabic translation.
 - id: ih-g05.u7.l26.r2
   q: Name one thing the record does not say about the journey.
-  a: Who carried the stories to Persia. Also not said is when they became Pahlavi, or where they became Arabic.
+  a: The road it took, or where it was put into Arabic.
 paper:
   title: Without a screen
   text: Cut a strip of paper into four cards. Write one stage on each. Mix them, then lay them in order with arrows between.

@@ -59,11 +59,14 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: Al-Muqaddasi was a *geographer* who lived about a thousand years ago. He wrote that people used the word *misr*, a great city, in different ways.
+    text: Al-Muqaddasi was a *geographer* who lived about a thousand years ago. He wrote that people used the word *misr*, a great city, in different ways. That means one word could have more than one meaning.
   - type: figure
     asset: ih-g05-u3-three-meanings
   - type: text
-    text: 'Some legal scholars meant a town with a Friday mosque, a *governor* and justice. It also had enough to support itself and the land around it.
+    text: 'Here are the three meanings. Read each one and ask what it looks for in a town.
+
+
+      Some legal scholars meant a town with a Friday mosque, a *governor* and justice. It also had enough to support itself and the land around it.
 
 
       In everyday talk, a misr was a big and important town. Al-Muqaddasi himself meant the place where the chief ruler lives and government offices are gathered.'
@@ -74,7 +77,7 @@ steps:
   - type: gloss
     term: governor
   - type: text
-    text: He also lined places up like people at a court. Great cities were like kings. Villages were like foot-soldiers, the people at the far end of the line.
+    text: A town may fit one meaning and not another. So before you call a place a great city, say which meaning you are using. That keeps your answer clear.
   - type: more
     title: How sure are we?
     text: This part of al-Muqaddasi's book is found in one handwritten copy, as an addition. So we hold it with care.
@@ -98,21 +101,21 @@ steps:
   - type: sort
     id: needs
     evidence: guided
-    prompt: Which group fits best? Use your own thinking.
+    prompt: What is each one mostly for? Use your own thinking.
     categories:
     - id: meet
-      label: Places where people meet
+      label: Mostly for gathering
     - id: daily
-      label: Things for daily life
+      label: Mostly for living each day
     items:
     - id: i1
       text: A congregational mosque
       category: meet
-      feedback: People gather there to pray together.
+      feedback: People gather there to pray. It is part of daily life too.
     - id: i2
       text: A market
       category: meet
-      feedback: People meet there to buy and sell.
+      feedback: People meet there to buy and sell. It serves daily life too.
     - id: i3
       text: Water
       category: daily
@@ -190,4 +193,4 @@ recall:
   a: No. People used it in different ways.
 paper:
   title: Without a screen
-  text: 'Cut five slips: mosque, market, water, homes, open ground. Sort them into places to meet and things for daily life. Say why for one slip.'
+  text: 'Cut five slips: mosque, market, water, homes, open ground. Sort them into mostly for gathering and mostly for living. A slip may fit both. Say why for one slip.'
