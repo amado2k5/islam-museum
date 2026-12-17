@@ -441,6 +441,14 @@ No person has checked any of these.
    inside a created place (ChatGPT's doubt).
 5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
 
+## Arabic 7 (`ar-g07`), 16 December 2026: for an Arabic teacher
+
+1. Every form and vowel mark in `vocabulary.yaml`; many are worked out from a 1911 grammar's rules, and some common
+   words were written by an AI with no dictionary page opened (each entry says which).
+2. The Latin spellings are generated from the vowelled Arabic by a script.
+3. The agreement, preposition and command statements are simplified to the forms taught.
+4. The feminine plural command and dual forms are not taught.
+
 ## Islamic History 8 (`ih-g08`), 16 December 2026: for a historian
 
 No person has checked any of these. Arabic works are cited only through the museum's records.

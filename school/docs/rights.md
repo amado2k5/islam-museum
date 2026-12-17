@@ -171,6 +171,13 @@ shown unchanged, with Pickthall's 1930 English (67:22 restored from the printed 
 from al-Jamzuri's Tuhfat al-Atfal (public domain); Ibn Kathir's abridged commentary was read and nothing quoted. No
 recording is used or made.
 
+## Arabic 7 (`ar-g07`), 16 December 2026
+
+Text and drawings are the school's own (CC BY-SA 4.0). The Arabic was written for the course; forms follow Thatcher's
+grammar (1911, marked not in copyright by the archive) and some words Hava's dictionary (1899, taken to be out of
+copyright by its date), restated and not quoted. Verses are the museum's frozen Tanzil records, shown unchanged, with
+Pickthall's 1930 English. No recording is used or made.
+
 ## Hadith 10 (`hd-g10`), 16 December 2026
 
 - **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5; CC BY-SA 4.0. No third-party

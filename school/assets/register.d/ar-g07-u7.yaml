@@ -1,0 +1,38 @@
+# Arabic 7, unit 7 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: ar-g07-u7-route-map
+    kind: diagram
+    file: ar-g07-u7-route-map.svg
+    status: original
+    title: A made-up route map
+    concept: "Following directions from a start point: right and left depend on the way the walker faces."
+    alt_before: "A simple made-up map seen from above. The museum door is at the bottom, with an arrow pointing up. A path goes up to a crossing. From the crossing the left path leads to a library, the path straight on leads to a garden, and the right path leads to a corner. From the corner one path goes up to a mosque and one goes down to a school."
+    text_equivalent:
+      - "The walker starts at the museum door at the bottom and faces up the page."
+      - "Up from the door is a crossing."
+      - "From the crossing, left leads to the library."
+      - "From the crossing, straight on leads to the garden."
+      - "From the crossing, right leads to a corner."
+      - "From the corner, up leads to the mosque and down leads to the school."
+    caption: "A teaching map of a made-up place. Not to scale."
+    misconception: "That it is a real place, or that right always means the right side of the page."
+    rights: "Drawn for this course by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. All places are invented."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width and the routes are clear."
+    used_in: [ar-g07.u7, ar-g07.u7.l28, ar-g07.u7.inv]
+  - id: ar-g07-u7-facing
+    kind: diagram
+    file: ar-g07-u7-facing.svg
+    status: original
+    title: Right and left depend on facing
+    concept: "A walker's right points to different sides of the page when the walker faces different ways."
+    alt_before: "Two panels. In the first, an arrow walker points up the page; the walker's left is on the left of the page and the walker's right is on the right of the page. In the second, the arrow points down the page; the walker's right is on the left of the page and the walker's left is on the right of the page."
+    text_equivalent:
+      - "Panel one: the walker faces up the page. The walker's left is on the page's left. The walker's right is on the page's right."
+      - "Panel two: the walker faces down the page. The walker's right is on the page's left. The walker's left is on the page's right."
+    caption: "A teaching diagram. The arrow shows which way the walker faces."
+    misconception: "That right always means the right side of the page."
+    rights: "Drawn for this course by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [ar-g07.u7.l26, ar-g07.u7.inv]

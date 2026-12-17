@@ -65,6 +65,9 @@ No recording exists. The page layout now puts a surah's opening line on its own 
 
 ## Hadith 7, 16 December 2026
 
+`ar-g07` ("Ask the way", 32 lessons) is released in the repository on the same route, so all five Grade 7 courses
+are. An Arabic teacher should read it before anyone relies on its forms. Deployment is yours.
+
 `qr-g07` ("Tag and explain", 32 lessons) is released in the repository on the same route. A reciter should read it
 before anyone relies on its tajwid statements.
 
