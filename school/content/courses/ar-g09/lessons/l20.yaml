@@ -1,0 +1,160 @@
+id: ar-g09.u5.l20
+unit: ar-g09.u5
+number: 20
+slug: but-or-or
+title: "But, or, and the surprise"
+question: "How do I show a contrast?"
+outcome:
+  id: ar-g09.u5.o20
+  can: show a contrast with lakin or lakinna, offer a choice with aw, and keep them apart from reasons
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: contrast, term: contrast, plain: "a second idea that goes against what you might expect" }
+  - { id: choice-word, term: choice, plain: "two or more things, one of which may be the case" }
+  - { id: accusative, term: accusative, plain: "a case form that an Arabic noun takes in some places in a sentence" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The search
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salim looks everywhere for a key. You expect him to find it after so much searching. He does not. In the same made-up town, the library is small. You might expect few books, yet there are many. Both stories turn against what a listener expects.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: which English word joins these two ideas, a long search and no key?"
+        options:
+          - { id: but, text: "but", correct: true, feedback: "Yes. It prepares the listener for something unexpected." }
+          - { id: because, text: "because", feedback: "This would give a reason. Searching is no reason for not finding." }
+          - { id: or, text: "or", feedback: "This offers a choice. Here both things happened." }
+        unsure: "Say: Salim searched, and then the other idea. Which word shows a surprise?"
+        hint: "Ask whether the second idea explains, chooses or goes against."
+
+  - id: read
+    title: But and or
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A **contrast** is a second idea that goes against what you might expect.
+
+          {w:lakin} means but. A verb or a noun may follow, and it does not change the case of that noun.
+
+          {w:lakinna} also means but. It puts its noun in the **accusative** case, or takes a suffix, which is a part joined to the end of a word. A verb does not come straight after it.
+
+          {w:aw} means or. It is not a contrast. It offers a choice between two things.
+
+          In the first two models, {w:wa} stands in front of the word for but.
+
+          Both words for but have a long a after the l, shown in Latin letters as ā. The usual Arabic spelling does not write an alif for it.
+      - type: gloss
+        term: contrast
+      - type: gloss
+        term: choice-word
+      - type: gloss
+        term: accusative
+      - type: words
+        title: Model sentences
+        entries: [u5-s-lakin, u5-s-lakinna, u5-s-aw]
+      - type: example
+        title: A worked example
+        setup: "Look at the second model: The library is small, but its books are many."
+        moves:
+          - { label: Find the surprise, text: "Small library, many books: the second goes against what you expect." }
+          - { label: Look after the word, text: "A word for books follows, in the accusative: here -a before the suffix -ha." }
+          - { label: Choose the form, text: "That calls for lakinna, not lakin." }
+      - type: text
+        text: |
+          To choose between the two words for but, look at what follows. A verb goes with the first. A suffix, or an accusative noun as in this model, goes with the second. Other nouns do not always show case with -u or -a.
+
+          Now keep jobs apart. A contrast surprises the listener. A reason explains. In the third model, Salma does one of two things, reading or drawing, so no idea goes against another.
+
+          If you are unsure, say the two ideas in English and ask what links them.
+      - type: more
+        title: Where this comes from
+        text: "The forms follow Thatcher's grammar of 1911, restated here. The model sentences were written for this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the links
+    minutes: 4
+    blocks:
+      - type: sort
+        id: links
+        evidence: guided
+        prompt: "Which job does the English join do: contrast, choice or reason?"
+        categories:
+          - { id: contrast, label: Contrast }
+          - { id: choice, label: Choice }
+          - { id: reason, label: Reason }
+        items:
+          - { id: a, text: "The day is sunny, but it is cold.", category: contrast, feedback: "Cold goes against what a sunny day suggests." }
+          - { id: b, text: "You may walk, or you may ride.", category: choice, feedback: "Two options are offered." }
+          - { id: c, text: "We stayed in because it rained.", category: reason, feedback: "The rain explains the staying in." }
+          - { id: d, text: "The road is short, but the walk is slow.", category: contrast, feedback: "A slow walk is not what a short road suggests." }
+          - { id: e, text: "Tea or water, after the walk.", category: choice, feedback: "Either drink may be taken." }
+        hint: "Ask whether the second part explains, offers or surprises."
+
+  - id: repair
+    title: Contrast is not reason
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to use a word for contrast where a reason is meant. If the second part explains the first, use {w:li-anna}, not {w:lakin}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Rami wants to say: the gate is shut because it is late. He used but. What should he use?"
+        options:
+          - { id: liana, text: "{w:li-anna}", correct: true, feedback: "Yes. Lateness explains the shut gate." }
+          - { id: lakin, text: "{w:lakin}", feedback: "This would make lateness go against the shutting, which changes the meaning." }
+          - { id: aw, text: "{w:aw}", feedback: "This offers a choice between two things. No choice is offered." }
+        unsure: "Does the late hour explain the shut gate?"
+        hint: "Ask why the gate is shut."
+
+  - id: transfer
+    title: A museum report
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented report says: the museum room is large, but it fills up quickly. In Arabic, a verb would follow but here. Which word for but fits?"
+        options:
+          - { id: lakin, text: "{w:lakin}", correct: true, feedback: "Yes. A verb follows, so this word fits." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This one comes before an accusative noun or a suffix, not straight before a verb." }
+          - { id: aw, text: "{w:aw}", feedback: "This means or." }
+        reason:
+          prompt: "Why is it a contrast?"
+          options:
+            - { id: surprise, text: "A large room is not expected to fill so fast.", correct: true, feedback: "Yes. The second idea is unexpected." }
+            - { id: cause, text: "Filling fast is why the room is large.", feedback: "A crowd does not change the size of a room." }
+            - { id: pick, text: "The reader may pick one of the two, not both.", feedback: "The report says both are true." }
+        unsure: "Is the word after but a verb or a noun with a suffix?"
+        hint: "Match the form to what comes after it."
+        retry:
+          prompt: "Another one. A sign says: you can sit on the bench or on the mat. Which word joins the two places?"
+          options:
+            - { id: aw, text: "{w:aw}", correct: true, feedback: "Yes. It offers a choice." }
+            - { id: lakin, text: "{w:lakin}", feedback: "This shows contrast, but the sign offers two places." }
+            - { id: liana, text: "{w:li-anna}", feedback: "This gives a reason, not a choice." }
+
+recall:
+  - { id: ar-g09.u5.l20.r1, q: "When do you use lakinna rather than lakin?", a: "Use lakinna with an accusative noun or a suffix. lakin can stand before a verb and does not change the case of a noun." }
+  - { id: ar-g09.u5.l20.r2, q: "Which word means or, and is it a contrast?", a: "{w:aw}. It offers a choice, so it is not a contrast." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three made-up English sentences, one with but, one with or and one with because. Under each, write the word from this lesson or the one before that carries the link. Copy the three model sentences and underline the joining word.
+
+explore:
+  - title: Surprise or not
+    text: "Make two English pairs of ideas, one where but sounds right and one where because sounds right. Explain the difference in a sentence."
+    answer: "For example: it is sunny, but cold, against what you expect. It is cold because it is winter, a reason."

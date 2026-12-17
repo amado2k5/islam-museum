@@ -1,0 +1,120 @@
+# The companion episode for Arabic 9: a script only; no audio exists.
+id: ar-g09.podcast
+episode: AR-G09-EN-01
+course_edition: "2026.12-ai.1"
+title: "One root, one account"
+language: en
+target_minutes: 4
+question: How can a few letters and small words help you follow a short account?
+summary: |
+  Two voices walk through the course: roots and verb families, joining words, news and letters, and how to summarise without changing the account. A script only; no audio exists.
+key_ideas:
+  - One root can make several verbs with related meanings.
+  - Small joining words show order, reason and contrast.
+  - A summary keeps the main events in order and adds nothing.
+pause_questions:
+  - Which verb form doubles the middle root letter?
+  - Which detail of the library day would you drop, and why?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or with a licensed synthetic voice disclosed as such. Nothing is cleared until the founder records the licences.
+chapters:
+  - id: ar-g09.podcast.c1
+    start: "0:00"
+    title: "One root, several verbs"
+    action: "Say the three root letters of kataba."
+    lessons: [ar-g09.u1.l1, ar-g09.u1.l2, ar-g09.u1.l3, ar-g09.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome. In this course we follow short accounts in Arabic and then say them again in fewer sentences. We begin inside the verb."
+      - who: learner
+        text: "What is inside it?"
+      - who: guide
+        text: "Usually three root letters. In {w:kataba}, he wrote, they are k, t and b. The same letters are in {w:maktaba}, a library."
+      - who: learner
+        text: "Can a root make more than one verb?"
+      - who: guide
+        text: "Yes. Form two doubles the middle letter. {w:kasara} means he broke. {w:kassara} means he smashed into pieces. Form two often makes the action stronger, or makes someone do it."
+  - id: ar-g09.podcast.c2
+    start: "0:45"
+    title: "Longer shapes"
+    action: "Say the form six verb for writing to one another."
+    lessons: [ar-g09.u2.l5, ar-g09.u2.l6, ar-g09.u3.l10, ar-g09.u4.l13]
+    lines:
+      - who: learner
+        text: "Are there other shapes?"
+      - who: guide
+        text: "Several. A long a after the first root letter often points the action at a person, as in {w:kaataba}. A hamza at the start often means causing something, as in {w:ajlasa}."
+      - who: learner
+        text: "And a ta at the start?"
+      - who: guide
+        text: "It often turns an action back on the doer, or shows people doing it with each other, as in {w:takaataba}. There are also shapes with an added n, t or sta."
+      - who: learner
+        text: "So the shape tells me the meaning?"
+      - who: guide
+        text: "It gives a clue, not a promise. Check the verb in a dictionary."
+  - id: ar-g09.podcast.c3
+    start: "1:35"
+    title: "Joining events"
+    action: "Say which word means but."
+    lessons: [ar-g09.u5.l17, ar-g09.u5.l18, ar-g09.u5.l19, ar-g09.u5.l20]
+    lines:
+      - who: guide
+        text: "Next come small words. {w:wa} means and. {w:fa} often shows the story moving on, and {w:thumma} means then."
+      - who: learner
+        text: "What if I want to give a reason?"
+      - who: guide
+        text: "One word for because is {w:li-anna}. For contrast, you can use {w:lakin}, which means but."
+      - who: learner
+        text: "Those change what the sentence says."
+      - who: guide
+        text: "They do, so choose by meaning. A reason and a contrast are different."
+  - id: ar-g09.podcast.c4
+    start: "2:15"
+    title: "News and letters"
+    action: "Name the four questions a news item answers."
+    lessons: [ar-g09.u6.l21, ar-g09.u6.l24, ar-g09.u7.l25, ar-g09.u7.l28]
+    lines:
+      - who: learner
+        text: "Where do I use all this?"
+      - who: guide
+        text: "In short news and letters, all invented. A news item tells who, what, where and when. It also keeps what happened apart from what someone said."
+      - who: learner
+        text: "And a letter?"
+      - who: guide
+        text: "It opens, tells news, asks or answers, and closes. The forms change for a man, a woman or a group, and a formal letter closes differently from a note to a friend."
+  - id: ar-g09.podcast.c5
+    start: "3:00"
+    title: "Keep the main points"
+    action: "Drop one detail and say why."
+    lessons: [ar-g09.u8.l29, ar-g09.u8.l30, ar-g09.u8.l31, ar-g09.u8.l32]
+    lines:
+      - who: guide
+        text: "Last, the summary. In our library day, students gather, put the old books in order and clean the tables. Then Huda finds an old map, and the teacher puts it on the wall."
+      - who: learner
+        text: "The weather was lovely too."
+      - who: guide
+        text: "It was, but the story still makes sense without it. Keep the main events in order, and add none."
+      - who: learner
+        text: "Can this page check my Arabic?"
+      - who: guide
+        text: "No. It cannot check your writing or your speech. A teacher or speaker of Arabic can."
+pronunciation:
+  - { term: "kataba", say: "KA-ta-ba" }
+  - { term: "kassara", say: "KAS-sa-ra" }
+  - { term: "thumma", say: "THUM-ma" }
+  - { term: "lakin", say: "LAA-kin" }
+prohibited:
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+  - No real person, place in the news or event from current affairs is added to the invented stories.
+sources:
+  - "w:thatcher-arabic-grammar"
+disclosure: This script was drafted with AI help and has not been reviewed by an Arabic teacher. No recording exists.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

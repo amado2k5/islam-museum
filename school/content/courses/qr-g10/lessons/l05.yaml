@@ -1,0 +1,156 @@
+id: qr-g10.u2.l5
+unit: qr-g10.u2
+number: 5
+slug: a-wonder-among-the-portents
+title: A wonder among the signs?
+question: Is the story a wonder among the signs?
+outcome:
+  id: qr-g10.u2.o5
+  can: say what the question of 18:9 does as it opens the story, and restate 18:9-12
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: portent, term: portent, plain: "Pickthall's word here for a sign; 18:9 speaks of Our portents" }
+  - { id: deem, term: deem, plain: "to think or suppose something is so" }
+  - { id: tarry, term: tarry, plain: "to stay or remain somewhere" }
+sources: ["q:18:9-12", "q:18:26", "w:tafsir-al-tabari-arabic", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: A story that begins with a question
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented guide starts a talk: "Did you think this was the only strange thing in the museum?" Before any facts, the listener is already looking at the question of how strange it is.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might such an opening question do to a listener?
+        options:
+          - { id: frame, text: "Make them weigh how unusual the thing is before hearing about it.", correct: true, feedback: "A good first idea. Now see how 18:9 opens." }
+          - { id: test, text: "Make them give a figure before the guide will continue.", feedback: "The guide does not wait for numbers. Think about the effect on attention." }
+          - { id: end, text: "Tell them that the talk is over and no facts will follow.", feedback: "An opening question usually prepares what comes next." }
+        unsure: "Think of a time a question made you listen more closely."
+        hint: "Ask how your attention changes when a talk opens with a question."
+
+  - id: read
+    title: Verses 9 to 12
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:9-12"
+        teach: |
+          Verse 9 asks whether the one addressed thinks the People of the Cave and the Inscription are a wonder among Allah's signs. Verse 10 tells that the young men fled to the Cave and asked their Lord for mercy and right conduct. Verse 11 says their hearing was sealed there for a number of years. In verse 12 Allah says: We raised them up, that We might know which of the two parties would best reckon how long they had tarried.
+      - type: source
+        ref: "q:18:26"
+        teach: |
+          Allah is Best Aware how long they stayed. So do not read verse 12 as saying that He did not know. Al-Tabari (vol. 17, p. 612) explains verse 12: so that Allah's servants might look into it and come to know which of the two disputing parties counted their stay better.
+      - type: more
+        title: "Al-Tabari, Jami al-Bayan, vol. 17, pp. 600-601"
+        source: "w:tafsir-al-tabari-arabic"
+        text: |
+          Al-Tabari explains verse 9: this story is not the most wondrous of Allah's signs. Creating the heavens and the earth, and the like, are greater.
+      - type: more
+        title: "Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, p. 137"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir gives the same comparison: the story is not the most wondrous of the signs.
+      - type: gloss
+        term: portent
+      - type: gloss
+        term: deem
+      - type: gloss
+        term: tarry
+      - type: figure
+        asset: qr-g10-u2-story
+      - type: words
+        title: How the question opens
+        entries: [am, hasibta]
+      - type: verse
+        ref: "q:18:9"
+        marks:
+          - { words: [1, 2], label: "The words that open the question." }
+      - type: text
+        text: |
+          That is the two commentators' explanation. This course's own observation about the wording is separate: no verse here replies yes or no; the story is told.
+
+          "The Inscription" is Pickthall's rendering of al-Raqim, whose sense is discussed. The passage does not name the two parties or give the years here.
+      - type: example
+        title: A worked example
+        setup: "Look at verse 9."
+        moves:
+          - { label: Who is asked, text: "The one addressed, with thou." }
+          - { label: About what, text: "The People of the Cave and the Inscription." }
+          - { label: What follows, text: "The story itself, not a yes or a no." }
+
+  - id: try
+    title: Order the telling
+    minutes: 4
+    blocks:
+      - type: order
+        id: telling
+        evidence: guided
+        prompt: Put these in the order in which verses 9 to 12 tell them.
+        items:
+          - { id: a, text: "A question is put about the People of the Cave." }
+          - { id: b, text: "The young men flee and pray for mercy." }
+          - { id: c, text: "Their hearing is sealed for some years." }
+          - { id: d, text: "They are raised up." }
+        orders: [[a, b, c, d]]
+        why: "The question in verse 9 comes first, the flight and prayer in verse 10, the sealing in verse 11 and the raising in verse 12."
+        hint: "Think about which event could only happen after another."
+
+  - id: repair
+    title: What a question does not tell
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is easy to treat the question of verse 9 as if it had already said no. The verse asks; it does not supply a reply. You can say what you think it suggests, and say that it is your reading.
+
+          It is also easy to fill in who the two parties are. The verses do not say.
+      - type: selfcheck
+        id: say
+        prompt: Explain the question of verse 9 in your own words.
+        criteria:
+          - "I named who is asked and what the question is about."
+          - "I said it is followed by a story, not by a yes or no."
+          - "I marked my view of its purpose as a reading."
+
+  - id: transfer
+    title: Another opening
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented article begins: Do you think this one bridge is the only surprising thing in our town? It then describes the bridge. What is the question mainly doing?"
+        options:
+          - { id: weigh, text: "Leading the reader to weigh the bridge against other surprising things.", correct: true, feedback: "Yes. It frames what follows rather than waiting for a reply. Others might read it another way, so give your reason." }
+          - { id: fact, text: "Asking the reader to send the article's writer a fact about towns.", feedback: "The article is not after a fact from the reader; it goes straight on to describe." }
+          - { id: permit, text: "Asking the reader for permission to describe the bridge.", feedback: "The words do not ask to be allowed, and the writer goes on to describe." }
+        reason:
+          prompt: What supports your choice?
+          options:
+            - { id: follow, text: "The description follows, so the words are not mainly after a fact.", correct: true, feedback: "Yes. What comes after is strong evidence." }
+            - { id: town, text: "The article is about a particular town and its bridge.", feedback: "The topic does not show what the question does." }
+            - { id: one, text: "The question uses the word one about the bridge.", feedback: "One word is not enough. Look at what happens next." }
+        unsure: "Does the article pause for an answer before going on?"
+        hint: "Ask what the writer does right after asking."
+        retry:
+          prompt: "Another one. An invented cook asks a helper: Have we any flour left? and waits for the helper to check the shelf. What is the question doing?"
+          options:
+            - { id: find, text: "Asking to find something out.", correct: true, feedback: "Yes. The cook waits for the fact." }
+            - { id: frame, text: "Framing a long talk about flour.", feedback: "The cook waits for a check, and no talk follows." }
+            - { id: blame, text: "Pressing the point that the helper wastes flour.", feedback: "Nothing in the scene shows a complaint." }
+
+recall:
+  - { id: qr-g10.u2.l5.r1, q: "How do al-Tabari and Ibn Kathir explain the question of 18:9?", a: "The story is not the most wondrous of Allah's signs; greater ones include the creating of the heavens and the earth." }
+  - { id: qr-g10.u2.l5.r2, q: "What do 18:11 and 18:12 say happened to the young men?", a: "Their hearing was sealed in the Cave for a number of years, and afterwards they were raised up." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the question of verse 9 in your own words at the top of a page. Under it write three short notes, one for each of verses 10, 11 and 12. Draw a box around anything the verses do not tell you, such as how many years.

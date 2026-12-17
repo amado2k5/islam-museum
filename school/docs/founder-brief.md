@@ -3,6 +3,14 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Arabic 9, 16 December 2026
+
+`ar-g09` ("Verb families and linked accounts", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No Arabic teacher has read it, and one should before learners
+rely on it: many verb forms are worked out from Thatcher's patterns, many nouns and the letter phrases come from the
+AI writer's general knowledge (each word list entry says which), and the last three changes were not shown to a
+reviewer again. It goes live only at your next school deploy.
 
 ## Arabic 12, 16 December 2026
 
@@ -134,6 +142,10 @@ Islamic History 10 (`ih-g10`, "Who built it, and who paid?") is released the sam
 draft museum records and no historian has checked them.
 
 Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
+
+Qur'an 10 (`qr-g10`, "Read the questions of surah al-Kahf") is released the same way. It compares al-Tabari and Ibn
+Kathir on four verses. What a scholar should look at first: those restatements and page references, the Arabic glosses
+of single words, and the reading of which questions are rhetorical.
 
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
 the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar

@@ -1,0 +1,216 @@
+id: ar-g09.u5
+number: 5
+slug: unit-5
+title: Linking the account
+question: "Which small word joins two events?"
+intro: |
+  A made-up reporter has a heap of events and no way to join them. In this unit you choose small Arabic words that put events in order, place them before or after each other, give a reason or an aim, and show a surprise or a choice.
+lessons: [ar-g09.u5.l17, ar-g09.u5.l18, ar-g09.u5.l19, ar-g09.u5.l20]
+likely_error: "Using a word for contrast where a reason is meant."
+repair: "Ask what the second part does. If it explains, give a reason with li-anna. If it goes against what you expect, use a word for but. If it offers a second option, use aw."
+summary_points:
+  - "wa adds, fa usually shows a close follow-on or a result, and thumma usually means then, after a gap."
+  - "qabla and baʿda go before noun phrases. qabla an and baʿda an go before verb clauses. lamma is used with a past action; baynama means while."
+  - "li-anna gives a reason. li and likay give an aim."
+  - "lakin and lakinna mean but. aw offers a choice."
+key_visual: ar-g09-u5-link-map
+handout:
+  title: A card of small words
+  task: |
+    Draw four boxes: order, time, reason and aim, contrast and choice. In each, copy its words from the lessons in Latin letters with their English meaning. Put a star beside every word that needs care about what comes after it, and write what that is.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u5.inv
+  title: The joined account
+  minutes: 30
+  brief: "A made-up youth club needs a short account of its open afternoon, written in joined sentences. Work alone on paper. Nothing is collected or marked."
+  steps:
+    - id: order
+      title: Put the day in order
+      minutes: 7
+      blocks:
+        - type: order
+          id: day
+          evidence: guided
+          prompt: "The invented club's afternoon: put these four events in the order that makes sense."
+          items:
+            - { id: open, text: "The club opened its door." }
+            - { id: came, text: "The visitors came in." }
+            - { id: tour, text: "A pupil showed them the books." }
+            - { id: left, text: "The visitors left." }
+          orders: [[open, came, tour, left]]
+          why: "Visitors cannot come in before the door opens, and they cannot leave before they have come."
+          hint: "Ask which event must happen before the others can."
+    - id: before-after
+      title: Join with order and time
+      minutes: 8
+      blocks:
+        - type: sort
+          id: joins
+          evidence: guided
+          prompt: "Which kind of join does each need?"
+          categories:
+            - { id: thing, label: "qabla or baʿda + noun phrase" }
+            - { id: action, label: "qabla an or baʿda an + verb clause" }
+          items:
+            - { id: a, text: "after the lesson", category: thing, feedback: "The lesson is a noun phrase." }
+            - { id: b, text: "before they left", category: action, feedback: "They left has a verb." }
+            - { id: c, text: "before the meal", category: thing, feedback: "The meal is a noun phrase." }
+            - { id: d, text: "after the bell rang", category: action, feedback: "Rang is a verb." }
+          hint: "Ask whether a verb follows before or after."
+    - id: write
+      title: Write the account
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: account
+          prompt: "In English, write five or six sentences about the club's afternoon using the four events. After each joining word, write in brackets the Arabic word from the unit in Latin letters. Use at least one order word, one time word, one reason or aim, and one contrast or choice."
+          model: |
+            The club opened its door, and (wa) the visitors came in. A pupil met them, then (thumma) showed them the books. Before (qabla) the tea, they looked at a map. The room was large, but (lakin) it soon filled up. They stayed because (li-anna) the books were interesting. In the end they left.
+          criteria:
+            - "The events are in an order that makes sense."
+            - "Each join has a word from the unit that does the job of that place."
+            - "No word for but stands where the sentence gives a reason."
+  product: "A short account of five or six English sentences with the Arabic connector in brackets after each join."
+  self_check:
+    - "I used an order word and a time word."
+    - "I used a reason or aim, and a contrast or choice."
+    - "I did not use a word for but where I meant because."
+    - "I checked each word against its lesson."
+  paper: "Write each sentence on a strip, lay the strips in order, and write the connector on the edge where two strips meet."
+checks:
+  a:
+    id: ar-g09.u5.ca
+    title: Check A
+    items:
+      - id: ar-g09.u5.ca.1
+        goal: ar-g09.u5.o17
+        kind: recall
+        rationale: "Recall of fa, from lesson 17."
+        type: choice
+        prompt: "Which connector usually shows that the next event follows closely, or follows as a result?"
+        options:
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. It can be read as and so or and then." }
+          - { id: aw, text: "{w:aw}", feedback: "This offers a choice between things." }
+          - { id: lakin, text: "{w:lakin}", feedback: "This means but and shows contrast." }
+        unsure: "Think of the sentence about the broken pen."
+        hint: "Recall the word that ties a result to what came before."
+      - id: ar-g09.u5.ca.2
+        goal: ar-g09.u5.o18
+        kind: meaning
+        rationale: "Meaning of lamma, from lesson 18."
+        type: choice
+        prompt: "What does this sentence mean? {w:u5-s-lamma}"
+        options:
+          - { id: when, text: "When the teacher came in, the students fell silent.", correct: true, feedback: "Yes. lamma gives when, with a past action." }
+          - { id: while, text: "While the teacher came in, the students fell silent.", feedback: "The word at the front means when or after. While is a different word, baynama." }
+          - { id: before, text: "Before the teacher came in, the students fell silent.", feedback: "Before is a different word, qabla." }
+        unsure: "Which word starts the sentence?"
+        hint: "Find the word for time at the front."
+      - id: ar-g09.u5.ca.3
+        goal: ar-g09.u5.o20
+        kind: source
+        show: "q:7:31"
+        rationale: "Finds the Arabic joining word behind an English but, using lessons 17 and 20. It does not ask what the verse means."
+        type: choice
+        prompt: "The English shown says but be not prodigal. In the Arabic, which small joining word is attached to the front of that part?"
+        options:
+          - { id: wa, text: "{w:wa}", correct: true, feedback: "Yes. The Arabic has wa here, and the translator wrote but." }
+          - { id: lakin, text: "{w:lakin}", feedback: "The English says but, yet this word is not in the Arabic." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This also means but, yet it is not in the Arabic here." }
+        unsure: "Look at the last words before the pause mark, not only at the English."
+        hint: "Find the Arabic word that begins the part about not doing too much."
+      - id: ar-g09.u5.ca.4
+        goal: ar-g09.u5.o19
+        kind: apply
+        rationale: "Choosing a word for an aim, from lesson 19."
+        type: choice
+        prompt: "An invented note: Sara stood on a chair to reach the shelf. Which word gives her aim before the verb?"
+        options:
+          - { id: li, text: "{w:li-subj}", correct: true, feedback: "Yes. It goes before a verb and gives what she wants." }
+          - { id: liana, text: "{w:li-anna}", feedback: "This gives a fact as a reason, and a noun follows it." }
+          - { id: aw, text: "{w:aw}", feedback: "This offers a choice." }
+        unsure: "Is reaching the shelf a fact or an aim?"
+        hint: "Ask whether she wants to do it."
+      - id: ar-g09.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a contrast word for a reason."
+        type: sort
+        prompt: "An invented club letter has these links. Which word kind does each need?"
+        categories:
+          - { id: reason, label: "li-anna, a reason" }
+          - { id: contrast, label: a word for but }
+        items:
+          - { id: a, text: "The hall is closed; the roof is leaking. (the second explains the first)", category: reason, feedback: "A leaking roof explains the closing." }
+          - { id: b, text: "The hall is old; it is very clean. (the second is a surprise)", category: contrast, feedback: "Clean goes against what you might expect." }
+          - { id: c, text: "We are glad; our friend is here. (the second explains the first)", category: reason, feedback: "The friend's presence explains the joy." }
+          - { id: d, text: "The box is small; it is heavy. (the second is a surprise)", category: contrast, feedback: "Heavy is unexpected for a small box." }
+        hint: "Ask whether the second part explains or surprises."
+  b:
+    id: ar-g09.u5.cb
+    title: Check B
+    items:
+      - id: ar-g09.u5.cb.1
+        goal: ar-g09.u5.o18
+        kind: recall
+        rationale: "Recall of qabla an, from lesson 18."
+        type: choice
+        prompt: "Which form stands before a verb to say before?"
+        options:
+          - { id: qablaan, text: "{w:qabla-an}", correct: true, feedback: "Yes. It is followed by a verb." }
+          - { id: qabla, text: "{w:qabla}", feedback: "This is the form for before a noun." }
+          - { id: badaan, text: "{w:bada-an}", feedback: "This means after." }
+        unsure: "Think of the sentence about Salma and the room."
+        hint: "Recall what is added when a verb follows."
+      - id: ar-g09.u5.cb.2
+        goal: ar-g09.u5.o19
+        kind: meaning
+        rationale: "Meaning of a li sentence, from lesson 19."
+        type: choice
+        prompt: "What does this sentence mean? {w:u5-s-likay}"
+        options:
+          - { id: aim, text: "Karim opened the window so that the air could come in.", correct: true, feedback: "Yes. likay gives the aim." }
+          - { id: fact, text: "Karim opened the window because the air had come in.", feedback: "That would give a fact as a reason. The word here gives an aim." }
+          - { id: contrast, text: "Karim opened the window but the air did not come in.", feedback: "There is no word for but in this sentence." }
+        unsure: "Find the word in the middle and recall its job."
+        hint: "Is the air a fact behind the act, or what is wanted?"
+      - id: ar-g09.u5.cb.3
+        goal: ar-g09.u5.o20
+        kind: source
+        show: "q:67:13"
+        rationale: "Finds the Arabic word for a choice in the verse shown, from lesson 20. It does not ask what the verse means."
+        type: choice
+        prompt: "The English shown uses or between two commands. Which joining word stands between them in the Arabic? (Its last vowel may differ where it links to the next word.)"
+        options:
+          - { id: aw, text: "{w:aw}", correct: true, feedback: "Yes. It offers a choice between the two commands." }
+          - { id: fa, text: "{w:fa}", feedback: "This moves a story on, and it does not stand there." }
+          - { id: lakinna, text: "{w:lakinna}", feedback: "This means but, and it does not stand there." }
+        unsure: "Look between the two commands in the Arabic."
+        hint: "Recall the word for a choice between two things."
+      - id: ar-g09.u5.cb.4
+        goal: ar-g09.u5.o17
+        kind: apply
+        rationale: "Choosing an order word for a result, from lesson 17."
+        type: choice
+        prompt: "An invented record: the lamp went out, and so Noor lit a candle at once. Which connector fits?"
+        options:
+          - { id: fa, text: "{w:fa}", correct: true, feedback: "Yes. The candle is a result, and it follows at once." }
+          - { id: aw, text: "{w:aw}", feedback: "This would offer a choice, not an order." }
+          - { id: lakin, text: "{w:lakin}", feedback: "Lighting a candle does not go against the lamp going out." }
+        unsure: "Why did Noor light the candle?"
+        hint: "Look for a result that follows closely."
+      - id: ar-g09.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, with a new setting."
+        type: choice
+        prompt: "An invented coach writes: the game was stopped, but it was raining. She means the rain is why. What should she change?"
+        options:
+          - { id: reason, text: "Use li-anna, because the rain explains the stop.", correct: true, feedback: "Yes. The rain is a reason, not a surprise." }
+          - { id: keep, text: "Keep but, since rain and games do not go well.", feedback: "The link she means is why the game stopped, not a surprise." }
+          - { id: or, text: "Use aw, because there are two things to choose.", feedback: "No choice is offered. Both things happened." }
+        unsure: "Does the rain explain or surprise?"
+        hint: "Ask why the game stopped."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

@@ -1,0 +1,222 @@
+id: ar-g09.u1
+number: 1
+slug: unit-1
+title: One root, many verbs
+question: "How can three letters make several verbs?"
+intro: |
+  Three letters can stand at the heart of several words. In this unit you find the root, meet the simple verb and form II with its doubled middle letter, and see how the meaning moves.
+lessons: [ar-g09.u1.l1, ar-g09.u1.l2, ar-g09.u1.l3, ar-g09.u1.l4]
+likely_error: "Reading every verb with the same root as the same meaning."
+repair: "A shared root links words to one area of meaning. Read the whole shape, then check the meaning of that word."
+summary_points:
+  - "A root is usually three letters that a family of words is built on. This course mainly studies three-letter roots."
+  - "Form I is the simple verb. Form II doubles the middle root letter."
+  - "Form II often strengthens the action or makes someone do or become something."
+  - "To find a three-letter root, start from the plain past form if you know it, set aside added letters, and check in a dictionary."
+key_visual: ar-g09-u1-root-split
+handout:
+  title: A root family card
+  task: |
+    Draw a card for the root k-s-r. Write {w:kasara} and {w:kassara} with their meanings, circle the three root letters in each, and underline the doubled letter (in Latin letters, both copies). Add one line: how did the meaning change?
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u1.inv
+  title: The family file
+  minutes: 30
+  brief: "Build a file of three word families for an invented library club. Work alone, on paper. Nothing is collected or marked, and the course cannot check your Arabic: compare with the models."
+  steps:
+    - id: families
+      title: Sort into families
+      minutes: 7
+      blocks:
+        - type: sort
+          id: roots
+          evidence: guided
+          prompt: "Sort each word by its root."
+          categories:
+            - { id: ktb, label: k-t-b }
+            - { id: ksr, label: k-s-r }
+            - { id: alm, label: ʿ-l-m }
+          items:
+            - { id: a, text: "{w:kitab}", category: ktb, feedback: "k, t and b are all there." }
+            - { id: b, text: "{w:kassara}", category: ksr, feedback: "k, s and r, with the s doubled: ss in Latin letters." }
+            - { id: c, text: "{w:allama}", category: alm, feedback: "ʿ, l and m, with the l doubled." }
+            - { id: d, text: "{w:maktab}", category: ktb, feedback: "The m- is added; k, t and b remain." }
+            - { id: e, text: "{w:kasara-pres}", category: ksr, feedback: "After ya- you read k, s and r." }
+            - { id: f, text: "{w:muallim}", category: alm, feedback: "The m- and the doubling are added; ʿ, l and m remain." }
+          after: "Now you have three families to build on."
+          hint: "Find the three letters that stay."
+    - id: pairs
+      title: Pair form I and form II
+      minutes: 8
+      blocks:
+        - type: teachback
+          id: table
+          prompt: "Make a table of form I and form II for k-s-r and ʿ-l-m. Give one row per root, with columns for form I, form II, the doubled letter and the change of meaning. Use Latin letters, and circle or name the doubled letter."
+          model: |
+            Root | Form I | Form II | Doubled letter | Change
+
+            k-s-r | {w:kasara}, he broke | {w:kassara}, he smashed into pieces | s | the action is stronger
+
+            ʿ-l-m | {w:alima}, he came to know | {w:allama}, he taught | l | someone is made to come to know
+          criteria:
+            - "Each pair shows form I beside form II."
+            - "The doubled letter is circled or named."
+            - "Each pair says how the meaning moved."
+    - id: file
+      title: Finish the file
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: report
+          prompt: "Add one card per family: root, two or three words with meanings, and a sentence on how to find the root in one of them. End with one sentence on why sharing a root is not sharing a meaning."
+          model: |
+            Card 1, root k-t-b: {w:kataba}, he wrote; {w:maktaba}, a library.
+            Card 2, root k-s-r: {w:kasara}, he broke; {w:kassara}, he smashed.
+            Card 3, root ʿ-l-m: {w:alima}, he came to know; {w:allama}, he taught.
+            To find the root of the form II verb, I set aside the doubled copy and keep three letters, the usual length of a root.
+            A library and writing share a root, but one is a place and one is an action.
+          criteria:
+            - "Three cards each show a root and at least two words."
+            - "The root-finding sentence removes only added letters."
+            - "The last sentence shows that meanings can differ."
+  product: "A paper file of three root cards with a form I and form II table."
+  self_check:
+    - "Each card shows one root and words that share it."
+    - "I circled or named the doubled letter in every form II verb."
+    - "I compared my Latin spellings with the models."
+    - "I did not treat words with one root as meaning the same."
+  paper: "Use one sheet folded into three parts, one part for each root, and keep the table on the back."
+checks:
+  a:
+    id: ar-g09.u1.ca
+    title: Check A
+    items:
+      - id: ar-g09.u1.ca.1
+        goal: ar-g09.u1.o1
+        kind: recall
+        rationale: "Recall of the root and simple verb from lesson 1."
+        type: choice
+        prompt: "Which of these is the simple verb (form I)?"
+        options:
+          - { id: one, text: "{w:kasara}", correct: true, feedback: "Yes. It has the three root letters with nothing added." }
+          - { id: two, text: "{w:kassara}", feedback: "The middle letter is doubled, so it is form II." }
+          - { id: noun, text: "{w:kitab}", feedback: "This names a book. It is not a verb." }
+        unsure: "Which one is an action with no doubled letter?"
+        hint: "Recall what the simple verb adds to its root."
+      - id: ar-g09.u1.ca.2
+        goal: ar-g09.u1.o2
+        kind: meaning
+        rationale: "Meaning of the doubling, lesson 2."
+        type: choice
+        prompt: "What does the doubled s in {w:kassara} add to {w:kasara}?"
+        options:
+          - { id: strong, text: "It makes the breaking stronger.", correct: true, feedback: "Yes. It means smashing into pieces." }
+          - { id: self, text: "It turns the breaking on the doer.", feedback: "That is not what this form II verb does." }
+          - { id: past, text: "It moves the breaking into the past.", feedback: "Both verbs are already past." }
+        unsure: "Compare the two English meanings."
+        hint: "Ask what grows from the first verb to the second."
+      - id: ar-g09.u1.ca.3
+        goal: ar-g09.u1.o3
+        kind: source
+        show: "q:96:4"
+        rationale: "Naming the form of the word for teaching in a shown verse, lesson 3."
+        type: choice
+        prompt: "This verse has the word ʿallama, which the English gives as \"teacheth\". Which statement about the word is right?"
+        options:
+          - { id: two, text: "It is form II: the middle l is doubled.", correct: true, feedback: "Yes. The doubling marks form II." }
+          - { id: one, text: "It is form I: no root letter is doubled.", feedback: "The transliteration shows two l letters." }
+          - { id: noun, text: "It is a noun that names a teacher.", feedback: "It is a verb. The English shows an action." }
+        unsure: "Look at how the middle of the word is spelled."
+        hint: "Count the l letters in the transliteration."
+      - id: ar-g09.u1.ca.4
+        goal: ar-g09.u1.o4
+        kind: apply
+        rationale: "Using the root method, lesson 4."
+        type: choice
+        prompt: "What root does {w:darrasa} come from?"
+        options:
+          - { id: drs, text: "d-r-s", correct: true, feedback: "Yes. One r is the added copy." }
+          - { id: ds, text: "d-s-a", feedback: "The last vowel is not a root letter, and one r stays." }
+          - { id: rrs, text: "r-r-s", feedback: "The d is a root letter, and only the copy of r is added." }
+        unsure: "Which letter is doubled?"
+        hint: "Set aside what the pattern adds."
+      - id: ar-g09.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a shared root is not a shared meaning."
+        type: choice
+        prompt: "A new word list puts {w:maktab} under k-t-b. A pupil says it must mean \"he wrote\". What is the best reply?"
+        options:
+          - { id: place, text: "It names a desk or office, though the root is shared.", correct: true, feedback: "Yes. The shape gives a thing or a place, not an action." }
+          - { id: yes, text: "It does, since every k-t-b word tells of the same act.", feedback: "Words with one root can differ in meaning and in kind." }
+          - { id: no, text: "It cannot share the root, since its first letter is m.", feedback: "The m- is added in front of the root." }
+        unsure: "Is this word an action or a thing?"
+        hint: "Ask what kind of word this is, not only its letters."
+  b:
+    id: ar-g09.u1.cb
+    title: Check B
+    items:
+      - id: ar-g09.u1.cb.1
+        goal: ar-g09.u1.o1
+        kind: recall
+        rationale: "Recall of the family idea from lesson 1."
+        type: choice
+        prompt: "Which word shares a root with {w:kataba}?"
+        options:
+          - { id: lib, text: "{w:maktaba}", correct: true, feedback: "Yes. It holds k, t and b." }
+          - { id: sit, text: "{w:jalasa}", feedback: "Its letters are j, l and s." }
+          - { id: boy, text: "{w:u1-walad}", feedback: "Its letters are w, l and d." }
+        unsure: "Look for k, t and b."
+        hint: "Compare the consonants."
+      - id: ar-g09.u1.cb.2
+        goal: ar-g09.u1.o2
+        kind: meaning
+        rationale: "The causing sense of form II, lesson 2."
+        type: choice
+        prompt: "What does form II do in {w:allama}, compared with {w:alima}?"
+        options:
+          - { id: cause, text: "It makes another person come to know.", correct: true, feedback: "Yes. Teaching causes someone to know." }
+          - { id: harder, text: "It makes the subject know more strongly.", feedback: "The second verb is about teaching someone else." }
+          - { id: stop, text: "It makes the subject stop knowing a thing.", feedback: "The doubling does not reverse a meaning." }
+        unsure: "Who learns when someone teaches?"
+        hint: "Ask who is affected by each verb."
+      - id: ar-g09.u1.cb.3
+        goal: ar-g09.u1.o3
+        kind: source
+        show: "q:96:5"
+        rationale: "Comparing two forms of one root in a shown verse, lesson 3."
+        type: choice
+        prompt: "This verse has ʿallama (\"teacheth\") and yaʿlam (in \"knew not\"). Which statement is right?"
+        options:
+          - { id: two, text: "They share a root, and only ʿallama is form II.", correct: true, feedback: "Yes. Both come from ʿ-l-m, and only one doubles the l." }
+          - { id: same, text: "They share a root, and both of them are form II.", feedback: "Only one of them has a doubled l." }
+          - { id: none, text: "They have different roots and different forms.", feedback: "Both hold ʿ, l and m." }
+        unsure: "Which of the two has a doubled letter?"
+        hint: "Compare the root letters, then the middle of each word."
+      - id: ar-g09.u1.cb.4
+        goal: ar-g09.u1.o4
+        kind: apply
+        rationale: "Using the root method with a root letter that looks like an added one, lesson 4."
+        type: choice
+        prompt: "What root does {w:rattaba} come from?"
+        options:
+          - { id: rtb, text: "r-t-b", correct: true, feedback: "Yes. One t is the added copy and the other stays." }
+          - { id: rbb, text: "r-b-a", feedback: "The last vowel is not a root letter, and one t stays." }
+          - { id: ttb, text: "t-t-b", feedback: "The r is a root letter and one t is the added copy." }
+        unsure: "Which letter is doubled?"
+        hint: "A doubling adds one copy."
+      - id: ar-g09.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error in a new pair."
+        type: choice
+        prompt: "An invented post says that {w:saddaqa} means the same as {w:sadaqa}, since the letters match. What is right?"
+        options:
+          - { id: differ, text: "One is telling the truth, the other believing someone.", correct: true, feedback: "Yes. The doubling moves the meaning." }
+          - { id: same, text: "They are equal, because form II never changes meaning.", feedback: "Form II usually changes the meaning." }
+          - { id: other, text: "They are unrelated, because one of them has a doubled letter.", feedback: "They share the root ṣ-d-q." }
+        unsure: "Look at the shape of the second word."
+        hint: "Ask who is truthful and who accepts it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

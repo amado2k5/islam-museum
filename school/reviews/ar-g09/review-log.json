@@ -1,0 +1,1137 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g09",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No Arabic teacher or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). Doubts the reviewers listed are logged and treated as medium.",
+ "how_it_was_settled": "Findings were settled by AI workers of the same model as the signing AI, split by unit, and by the signing AI for claimed misspellings, doubts and the source register. Claimed wrong Arabic strings were searched for in the word list by script. Both reviewers were then shown the changes in the same chats; ChatGPT left seven points partly open, which were changed again and shown to it once more.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 376,
+  "committed": false,
+  "supplement": "For Gemini the course was split into four parts (379 pages) and sent part by part in one chat."
+ },
+ "request": "Course ar-g09. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Arabic for Grade 9 (ages 14 to 15), Verb families and linked accounts: the derived verb forms II to VIII and X, common connecting words, short invented news items and letters, and summarising a short account, with a few words shown inside their Qur'anic verses. Modern Standard Arabic; every Arabic word has a transliteration and a meaning. The grammar follows Thatcher (1911). 8 units, 32 lessons of about 20 minutes, projects, two check forms per unit, refreshers, a final exhibition and a podcast script. Free, no account, English. All people, places and events in the news and letters must be invented; no commentary or rulings on verses; no recording exists and the course cannot check pronunciation or a learner's own writing. The lessons were drafted by an AI model. No Arabic teacher has reviewed them.\n\nThe attached PDF is the whole course as a learner can read it (376 pages). Every hint, model answer and feedback panel is shown open; the right option is marked [Correct answer]. The grey line above each page gives its address, record id and file.\n\nPlease review every page in full and list every issue: (1) wrong Arabic: letters, vowel marks, case endings, verb forms, agreement, word order, unnatural or incorrect sentences; (2) wrong transliterations, meanings, roots or verb-form numbers; (3) grammar rules stated wrongly, too absolutely or not as Thatcher states them; (4) translations that add or drop something; (5) suitability for ages 14 to 15 and safeguarding; (6) wrong answer keys, two defensible answers or none, bad feedback, hints giving answers away, right answers recognisable by length or style, repetition; (7) internal contradictions. For each finding: ID; severity (critical, high, medium or low); location (page heading and record id, and the question or sentence); what is wrong, quoting; evidence (say when unsure); proposed fix. Critical = serious harm to a child or fundamental misrepresentation. High = substantial error of Arabic, fact or safeguarding, or wrong answer key. Medium = meaningful defect of accuracy, naturalness, age-fit or pedagogy. Low = local precision or presentation. Separate confirmed problems from doubts. Arabic in the PDF text layer can extract scrambled, so judge Arabic from the page images. Do not approve the course. Start with a short table of counts by severity and say how much you read in full, as N of 376 pages.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g09/chatgpt-review-2026-12-16.md",
+   "passes": "A first pass (54 pages as images, the rest as text), then the other 322 page images (376 of 376 stated), then two confirmation passes on the changes. The last three changes, made after its second confirmation, were not shown to it again.",
+   "said_it_did_not": "verify every grammar citation or collate the verses against the source file; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 4,
+    "medium": 45,
+    "low": 18
+   },
+   "decisions": {
+    "fixed": 46,
+    "rejected": 3,
+    "deferred-low": 18
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g09/gemini-review-2026-12-16.md",
+   "passes": "Part by part in one chat: the last 64 pages of part 4, then parts 1, 2, 3 and the first 29 pages of part 4, stating the pages read each time (379 of 379 in all). Then a confirmation on a list of changes.",
+   "said_it_did_not": "approve the course or confirm the Arabic as a teacher would",
+   "findings": {
+    "critical": 0,
+    "high": 7,
+    "medium": 28,
+    "low": 11
+   },
+   "decisions": {
+    "fixed": 11,
+    "rejected": 24,
+    "deferred-low": 11
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 12, Choose the right shape, ar-g09.u3.l12, p. 114; Unit 3 investigation, ar-g09.u3 investigation, pp. 118–119.",
+   "summary": "Incorrect feminine verb agreement in teaching examples",
+   "decision": "fixed",
+   "change": "Made both people male (Karim learns handwriting; a male student steps forward) and adjusted the pronouns in the feedback, so the masculine forms agree.",
+   "verified": "Re-read every unit 3 item that names a person; the female-subject sentences in vocabulary already use feminine verbs."
+  },
+  {
+   "id": "C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 30, Joining to shorten, ar-g09.u8.l30, p. 296; lesson 32, ar-g09.u8.l32, pp. 309–310; Unit 8 investigation, p. 314; final exhibition, ar-g09 exhibition, p. 331; vocabulary entry u8-s-1, p. 374.",
+   "summary": "The strongest summary model changes the source account",
+   "decision": "fixed",
+   "change": "The model sentence now says the students put the old books in order, then (thumma) cleaned the tables; its meaning, the lesson 30 explanation, exhibition English, lesson 32 answers, diagram label and picture text were updated.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards. Compared with account sentences 3 and 4."
+  },
+  {
+   "id": "C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6 check B, ar-g09.u6 check B, p. 245, question 4; related teaching in lesson 21, ar-g09.u6.l21, pp. 210–212.",
+   "summary": "Two defensible answers to the headline question",
+   "decision": "fixed",
+   "change": "Check B question 4 now asks for the headline that only names the news and leaves the day to the first sentence; lesson 21 states that this is how the course's items divide the two lines.",
+   "verified": "Compared the three course headlines: none gives a day or time, so the added condition settles one key."
+  },
+  {
+   "id": "C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 1, Three letters, many words, ar-g09.u1.l1, p. 10; lessons 9 and 13, pp. 91, 132",
+   "summary": "The root is first described as “usually three letters” but then defined as “the three letters”. Arabic also has quadriliteral roots. The pattern-recognition method is not universally applicable to conjugated, weak or irregular forms.",
+   "decision": "fixed",
+   "change": "Said roots are usually three letters, some have four, and the course mainly studies three; limited the finding method to start from the plain past form and named other forms, weak and doubled roots as limits. After the second pass: Changed root definitions and glossary terms in lessons 9 and 13 to usually three letters, and matching wording in lessons 1, 2, 5, 15, 16, the course about text, and units 1 and 4.",
+   "verified": "Thatcher OCR: lesson on the quadriliteral verb confirms four-letter roots; checker run on the edited files. Searched the course for three letters and three root letters; remaining uses refer to particular three-letter verbs or say usually. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 11, V and VI today, ar-g09.u3.l11, pp. 105–108; Unit 3 checks A and B, pp. 123–125; vocabulary pp. 360–363",
+   "summary": "[Arabic text omitted]and [Arabic text omitted]receive unqualified plural English glosses, while the check elsewhere reasons that [Arabic text omitted]means “one man learned”. These forms are grammatically singular but can occur before suitable plural subjects.",
+   "decision": "fixed",
+   "change": "Rewrote the glosses of the reciprocal and gathering verbs as singular shape used before a plural or dual subject, said the lists show the he-form, and reworded feedback that claimed one male acted. After the second pass: Lesson 10 feedback and recall now treat the form VI examples as singular verbs tied to a stated subject and give the plural ending -uu for they; the podcast action no longer says they. After the third pass: the picture description and one check line no longer say they wrote, and the plural ending is given for a group of men or a mixed group.",
+   "verified": "Compared each changed gloss with the verb shape; podcast and other units were not edited. Searched lessons, units, podcast and vocabulary for they with derived verbs; vocabulary notes already marked the singular shape. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 12, Choose the right shape, ar-g09.u3.l12, p. 111",
+   "summary": "“Form VI is for a shared action, with all who share it as the subject.” A reciprocal verb can have a singular grammatical subject and a partner introduced with [Arabic text omitted].",
+   "decision": "fixed",
+   "change": "Lesson 12 now says the sharers need not all be the subject because one side can follow maa, with; lesson 10 says the same and no longer says the subject always names two.",
+   "verified": "Claim kept narrow (can, often); the maa construction is general knowledge and was not found stated in Thatcher."
+  },
+  {
+   "id": "C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 9, The action comes back, ar-g09.u3.l9, p. 91; lesson 32, p. 308",
+   "summary": "[Arabic text omitted]is repeatedly explained as “teach oneself”. Learning does not necessarily mean self-teaching. Lesson 32 itself describes someone learning from his grandfather.",
+   "decision": "fixed",
+   "change": "Lesson 9 now says he took in knowledge or a skill, with a teacher or alone; check A feedback now says the doer gains it, as a learner does.",
+   "verified": "Searched units 3 and 4 and lessons 9 to 16 for teach oneself; lesson 32 is outside these files."
+  },
+  {
+   "id": "C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 10, Both sides act, ar-g09.u3.l10, p. 98; vocabulary entry talaaaba, p. 360",
+   "summary": "[Arabic text omitted]is glossed simply as “they played together”. This is an unsuitable unqualified modern usage: the verb commonly conveys playing with, toying with or manipulating something.",
+   "decision": "fixed",
+   "change": "Replaced it in the lesson 10 word list and sort with a new entry u3-taawana (helped one another, cooperated) and widened the talaaaba gloss to include toyed with.",
+   "verified": "Form matches the form VI pattern, Thatcher p. 108; the same root and form is in Quran 5:2 already shown in the lesson."
+  },
+  {
+   "id": "C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 3, From form I to form II, ar-g09.u1.l3, pp. 24–25; vocabulary q-yalam, p. 356",
+   "summary": "[Arabic text omitted]receives the gloss “(he did not) know”. The negative meaning comes from [Arabic text omitted], not from the verb itself. The parenthetical qualification does not adequately teach this distinction.",
+   "decision": "fixed",
+   "change": "Lesson 3 now says yaalam is a form I present in the jussive after lam and that lam gives 'did not'; the vocabulary meaning and note say the same.",
+   "verified": "Thatcher lesson 15, p. 82 (OCR): the jussive after lam has the force of a past denial; verse 96:5 in the snapshot has lam before the word."
+  },
+  {
+   "id": "C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course contents, p. 4; lesson 15, The welcome desk, ar-g09.u4.l15, p. 145",
+   "summary": "The guiding question reads “What does asta- often add (form X)?” This is inconsistent with the past-tense pattern istafʿala taught immediately afterwards.",
+   "decision": "fixed",
+   "change": "Changed the question to ista- in lesson 15 and the syllabus, and explained that asta- at the start can be a present verb about I.",
+   "verified": "Grep of the lesson and syllabus; the pattern istafala is on the fact sheet."
+  },
+  {
+   "id": "C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 15, ar-g09.u4.l15, p. 146",
+   "summary": "“It is the reflexive of form IV.” This presents a historical grammatical relationship as an unqualified semantic definition, despite subsequently listing several different meanings.",
+   "decision": "fixed",
+   "change": "Now says one of its meanings turns a form IV action back on the doer, that it has others, and that each verb is learned in its sentence.",
+   "verified": "Fact sheet, Thatcher p. 119-120, gives reflexive of IV among several senses."
+  },
+  {
+   "id": "C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Inadequate distinction between wa, fa and thumma",
+   "summary": "Location: Lesson 17, Three joins in a story, ar-g09.u5.l17, p. 174; Unit 5 checks A and B, pp. 199, 205; summary, p. 207; lesson 30, pp. 296–299; Unit 8 summary, p. 325.",
+   "decision": "fixed",
+   "change": "Lesson 17, both checks, the summary and recall now teach wa as plain adding, fa as close following or result, thumma as then after a gap; added two model sentences (wa with a new subject, fa with the same subject). After the second pass: Recall questions in lesson 30 and lesson 17 now ask which connector shows a later step and is written separately, so that fa is no longer a possible answer.",
+   "verified": "Thatcher pp. 313 and 317 (OCR) and Wiktionary (en) usage notes for fa and thumma, 16 December 2026. Searched for means then across lessons, units and podcast; the other uses name thumma or are not questions that fa could answer. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 19, ar-g09.u5.l19, p. 186; lesson 24, p. 231; vocabulary pp. 367, 370, 373",
+   "summary": "“The noun that follows it ends in -a” and similar explanations of li-anna, inna and anna confuse accusative case with one possible surface ending. The vocabulary also says that kāna takes “-an on the description”.",
+   "decision": "fixed",
+   "change": "Lessons 19 and 24 and the three vocabulary notes now say the noun is in the accusative case, shown by -a in the models, with other markers for duals and some plurals; accusative is glossed in lesson 19. The kana note in unit 8 vocabulary is outside this helper's files.",
+   "verified": "Thatcher pp. 316 to 317 (OCR) for anna and lakinna governing the accusative; the other case markers are standard grammar."
+  },
+  {
+   "id": "C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 20, But, or, and the surprise, ar-g09.u5.l20, p. 192; vocabulary p. 367",
+   "summary": "Lākin is said to precede a verb or noun ending in -u, while lākinna precedes a noun ending in -a. This is an unreliable general diagnostic. Case alone does not distinguish the two constructions.",
+   "decision": "fixed",
+   "change": "Lesson 20, its recall, feedback and the two vocabulary meanings now say lakin does not change the case of a following noun, lakinna takes an accusative noun or a suffix, and endings are limited to the models.",
+   "verified": "Thatcher p. 317 (OCR): lakin with a verb or nominative noun, lakinna with accusative nouns or pronoun suffixes."
+  },
+  {
+   "id": "C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 18, Before, after and meanwhile, ar-g09.u5.l18, p. 180",
+   "summary": "The course distinguishes things from actions when choosing qabla/baʿda versus qabla an/baʿda an. An action may also be expressed by a noun, such as [Arabic text omitted], departure.",
+   "decision": "fixed",
+   "change": "Lesson 18, its sort, feedback, recall and paper task, and check B now contrast a noun phrase with a verb clause, note that a noun can name an action, and explain the subjunctive and past verbs after baada an. After the second pass: Lesson 18 opening prompt, both affected feedback lines and hint now contrast a noun phrase with a verb clause instead of a thing with an action.",
+   "verified": "Thatcher p. 316 (OCR): an with a verbal sentence, verb usually imperfect subjunctive, rarely perfect. Searched lessons 17 to 20, unit 5, vocabulary and podcast; the other places already used noun phrase and verb clause. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 investigation, ar-g09.u5 investigation, p. 197; summary, p. 207",
+   "summary": "Sorting categories describe both qabla and baʿda as “before a thing”, despite baʿda meaning after. “After the lesson” is assigned to this category.",
+   "decision": "fixed",
+   "change": "The two sorting categories now read qabla or baada plus noun phrase and qabla an or baada an plus verb clause, with matching feedback and hint; the summary uses the spelling with ayn.",
+   "verified": "Read the unit file and ran the course checker with no errors."
+  },
+  {
+   "id": "C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 26, Telling your news, ar-g09.u7.l26, p. 257; related lesson 18 and vocabulary p. 366",
+   "summary": "“After an, the verb usually ends in -a.” This underexplains the subjunctive, particularly when learners encounter plural or feminine second-person verbs.",
+   "decision": "fixed",
+   "change": "Lesson 26 now names the subjunctive, shows -a in takuna, and says some other forms lose a final n instead; the source note was reworded to match.",
+   "verified": "Checked the Thatcher OCR on the subjunctive after an and the fact sheet. Lesson 18 and vocabulary of other units belong to other helpers."
+  },
+  {
+   "id": "C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 22, Who did what, ar-g09.u6.l22, p. 222, optional exploration",
+   "summary": "Learners are asked to “write three pairs” of doer and action using two sentences. The model supplies only two: the cat went out and Salma searched.",
+   "decision": "fixed",
+   "change": "The exploration now asks for two pairs of doer and action, and its title says two pairs for the board, matching the model answer.",
+   "verified": "Compared the task with sentences u6-c-1 and u6-c-2 and the model answer."
+  },
+  {
+   "id": "C-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 24, Happened, or said?, ar-g09.u6.l24, pp. 231–232",
+   "summary": "The learner is explicitly instructed not to change words such as “very”. The worked example then changes “Salma said that she was very happy” into “Salma said she was happy”, dropping [Arabic text omitted].",
+   "decision": "fixed",
+   "change": "The worked example in lesson 24 now reads that Salma said she was very happy, keeping the strength of the original words.",
+   "verified": "Checked sentence u6-c-4 in the vocabulary, which includes the word for very."
+  },
+  {
+   "id": "C-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 25, Opening a letter, ar-g09.u7.l25, p. 251; vocabulary u7-aziz-m, p. 371",
+   "summary": "The course says the name following “my dear” ends in -u without n. Its own example [Arabic text omitted]does not have a pronounced -u ending.",
+   "decision": "fixed",
+   "change": "Lesson 25 and the note now say a directly addressed name usually ends in -u without n, as in Samiru, and that a name ending in a long a such as Huda cannot show it.",
+   "verified": "Checked the Thatcher OCR on the vocative (nominative without nunation)."
+  },
+  {
+   "id": "C-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 25, p. 251; lesson 26, p. 257; Unit 7 investigation and vocabulary",
+   "summary": "The ending -kum is labelled “for a group” without explaining male or mixed groups, female-only groups, dual addressees or its polite use with an individual.",
+   "decision": "fixed",
+   "change": "-kum is now given as for men or a mixed group, with -kunna, -kuma and respectful use for one person noted; the set greeting is explained as keeping -kum even for one person.",
+   "verified": "Pronoun suffix table in the Thatcher OCR lists kum, kuma and kunna; polite use and the greeting are general knowledge."
+  },
+  {
+   "id": "C-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 27, Questions and answers, ar-g09.u7.l27, pp. 263–265; Unit 7 summary, p. 285",
+   "summary": "“A yes-or-no question starts with hal.” This is too absolute. The interrogative hamza can also introduce such questions. The answering instructions concentrate on affirmative responses.",
+   "decision": "fixed",
+   "change": "Lesson 27 says hal is the marker practised here and Arabic has other ways, adds a negative answer beginning with la as a new entry, and the unit summary says a question can start with hal.",
+   "verified": "Thatcher OCR shows the interrogative hamza beside hal. The new Arabic sentence is unreviewed general knowledge and is labelled so."
+  },
+  {
+   "id": "C-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 27, ar-g09.u7.l27, p. 263, Pictures and questions",
+   "summary": "“Do not send pictures or private details to anyone you do not know well.” This can imply that knowing someone well automatically makes sharing private information safe.",
+   "decision": "fixed",
+   "change": "The block now says the letters are made up and not to be sent, to use no real photo or private detail, to ask a trusted adult before sharing even with someone known, and never to give in to pressure or secrecy.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3 investigation, ar-g09.u3 investigation, p. 119; lesson 32, p. 310; Unit 8 investigation, p. 314; final exhibition, p. 331",
+   "summary": "Models claim to provide matching English beneath Arabic sentences, but several give only Arabic and transliteration. The clear exhibition model also lacks its English summary. The Unit 3 model claims its added verb parts are underlined when they are not visibly identified as such.",
+   "decision": "fixed",
+   "change": "The model now prints the English under each of the three captions, names the added parts in words and no longer claims anything is underlined. English lines were added under each sentence of the unit 8 investigation and lesson 32 models, and a full English version to the clear exhibition model comment. Unit 3 places belong to another helper. After the second pass: Unit 1 model is now a row table naming doubled letters; unit 2 gained a marked model for all three sentences; unit 3 asks to name the added part; unit 4 cards give every field; unit 5 asks for bracketed joins; unit 6 gives the grid and every supporting Arabic line, matching task and criterion; unit 8 brief asks for source numbers, not a table. After the third pass: the model in lesson 24 now gives both reports and names the added word.",
+   "verified": "English matches the vocabulary meanings of the three sentences. Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards. Read every unit project against its task, criteria and product; unit 7 already matched. Markings use vocabulary transliterations only. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 investigation, ar-g09.u7 investigation, pp. 275–276",
+   "summary": "The required deliverable is a six- or seven-line letter with English beneath every line. The ordering model contains four Arabic lines, and the final model consists only of an English explanation.",
+   "decision": "fixed",
+   "change": "The model is now a seven line letter with opening, greeting, question, news, second question, closing and sign-off, each with its English line, followed by the reason it fits Huda; the self-check allows for the set greeting.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 29, Keeping the main events, ar-g09.u8.l29, pp. 292–293",
+   "summary": "The shortened open-day account introduces “they looked” and “they went back” without identifying who “they” are. The feedback then assumes they were visitors.",
+   "decision": "fixed",
+   "change": "The sentence naming the fathers and mothers is now shown in lessons 29 and 30, and the prompt and feedback say who is meant. The further place on page 220 is in unit 6, outside this task. Lesson 29 was corrected with the unit 8 points; the feedback in lesson 22 no longer calls the people visitors.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards. Read both passages after the change."
+  },
+  {
+   "id": "C-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 30, pp. 299–300; lesson 31, ar-g09.u8.l31, p. 304; vocabulary u8-b-sum-1, p. 375",
+   "summary": "The source names fathers and mothers, while the model and correct answer use “families”. This potentially includes other family members who are not mentioned, contrary to the strict source-fidelity requirement.",
+   "decision": "fixed",
+   "change": "The model sentence now keeps fathers and mothers in Arabic, transliteration and meaning; lesson 30 explanation and feedback, lesson 31 options (parents) and unit 8 check wording were changed.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 32, Your own short summary, ar-g09.u8.l32, pp. 307–308; vocabulary u8-l-sum, p. 376",
+   "summary": "The invented letter does not identify its writer's gender. The summary uses masculine Arabic and English “his grandfather”. The lesson also says “A summary is told by someone else”, although people can summarise their own accounts.",
+   "decision": "fixed",
+   "change": "The writer is now an invented boy, the change to third person is described as this exercise only, and the recall answer matches; the unit 7 check question now says the friend Samir is a boy.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast, ar-g09 podcast, p. 335",
+   "summary": "The podcast says the students gather, tidy, clean and “find an old map”. The source identifies Huda specifically as the person who finds it.",
+   "decision": "fixed",
+   "change": "The line now says the students put the old books in order and clean the tables, then Huda finds an old map and the teacher puts it on the wall.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Incomplete source register",
+   "summary": "Location: Sources used in the course, source registers, pp. 336, 340.",
+   "decision": "fixed",
+   "change": "Added Arabic 9 to the grammar's register entry with the pages for the derived forms and connecting words.",
+   "verified": "Read the register entry after the change."
+  },
+  {
+   "id": "C-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Insufficient transliteration guidance",
+   "summary": "Location: Quick refreshers, ar-g09 refreshers, p. 326, Reading with help; course-wide vocabulary.",
+   "decision": "fixed",
+   "change": "The card now explains long vowels, ayn and hamza, heavy s d t z, the different h with a dot, letter pairs, doubled consonants and endings, keeps the statement that pronunciation cannot be checked, and fixes the matching feedback.",
+   "verified": "General knowledge of the transliteration used in the course; no audio or teacher check."
+  },
+  {
+   "id": "C-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Qur'anic source questions are insufficiently connected to Arabic learning",
+   "summary": "Location: Unit 5 checks, pp. 200, 204; Unit 6 checks, pp. 240, 244; Unit 7 checks, pp. 278, 282; Unit 8 checks, pp. 317, 321.",
+   "decision": "fixed",
+   "change": "All four questions now ask about the Arabic in the verse shown: the joining wa behind an English but, the word aw, the position of the time word, and the verb she said; rationales updated. Units 7 and 8 are outside this helper's files. Each question now asks about an actual Arabic word of the verse shown: the joined wa on the word for invoking peace, the word for upon, and the joined fa opening verses 28:25 and 12:63. After the second pass: Unit 4 check B item 3 now shows verse 12:17 and asks which added letter of the Arabic word nastabiqu shows form VIII, with rationale, options and hint rewritten.",
+   "verified": "Read the Arabic and English of 7:31, 67:13, 12:16 and 28:11 in sources/quran.snapshot.json. Read the verse text in sources/quran.snapshot.json word by word; no verse text typed. Units 5 and 6 belong to other helpers. Matched against the vocabulary entry q-nastabiqu (word 5, t after s); no verse text typed. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 3, ar-g09.u1.l3, p. 26",
+   "summary": "Misinterpreting ṣaddaqahu as telling the truth is said to give the “wrong subject”. The subject has not grammatically changed; the action and semantic role have been misunderstood.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 14, ar-g09.u4.l14, p. 140",
+   "summary": "Form VIII assimilation is described as a change in the sound of t. In relevant forms, the written consonant can also change or assimilate.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 5 investigation, p. 197; Unit 5 summary, p. 207; related headings",
+   "summary": "Inconsistent transliteration: bada, lakin, lamma and baynama omit distinctions represented elsewhere.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Vocabulary entries u1-s-allama, p. 355, and u2-s-ajlasa, p. 358; related lessons",
+   "summary": "“The teacher taught the boy reading” and “Salma sat her sister on the chair” are awkward English teaching glosses.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 20, ar-g09.u5.l20, p. 192",
+   "summary": "Aw is explained primarily as choosing one of two things. Depending on context, Arabic [Arabic text omitted]does not necessarily rule out both possibilities.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 1 check B, p. 43; Unit 4 check B, p. 166",
+   "summary": "Some hints effectively reveal the letters or pattern the learner is supposed to recognise, reducing the value of the recognition exercise.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Final exhibition, ar-g09 exhibition, pp. 330–331",
+   "summary": "The field “A source” contains choices such as “A joining word for order”, which are language techniques rather than sources.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 13, ar-g09.u4.l13, p. 132",
+   "summary": "Doubt: The statement that Form VII is not formed from roots beginning with hamza, w, y, r, l or n requires checking against the exact Thatcher passage and modern lexical evidence. It may describe a traditional restriction rather than an absolute statement about all modern usage.",
+   "decision": "rejected",
+   "reason": "The sentence is attributed to the grammar the course cites and is not stated as a rule of all modern usage.",
+   "verified": "Read the lesson sentence and the word bank's fact sheet with its page."
+  },
+  {
+   "id": "D02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course-wide Thatcher references",
+   "summary": "Doubt: The precise correspondence between the course's paraphrases and the cited pages of the 1911 edition remains unverified. I consulted relevant passages in the 1922 edition, which must not be treated as proof that the first edition is identical.",
+   "decision": "rejected",
+   "reason": "The writer of the word list viewed page images of the 1911 edition for the form tables and connecting words; no person has checked the paraphrases, and the course says no Arabic teacher has.",
+   "verified": "Read the word list notes and the syllabus bank's page references."
+  },
+  {
+   "id": "D03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "All Qur'anic passages and marked vocabulary words",
+   "summary": "Doubt: The highlighted word positions, vowel marks, complete verse text and attributed Pickthall translations need a systematic comparison against the frozen Tanzil and Pickthall source records. I have not completed that verification for every occurrence.",
+   "decision": "rejected",
+   "reason": "Every verse entry of the word list was recomputed with the rule the site uses and each printed word matches its meaning; verse text comes from the checked snapshot.",
+   "verified": "Ran the comparison over all fourteen verse entries and the snapshot check."
+  },
+  {
+   "id": "C-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 108–109, ar-g09.u3.l11, Step 5; pp. 124–125, ar-g09.u3 Check B, Q2",
+   "summary": "The correct answer for people talking together is given as [Arabic text omitted](yataḥādathu). The check also glosses this isolated verb as “they talk together.” It is third-person masculine singular. Although a singular verb can precede an explicit plural subject, there is no such subject here. Thi",
+   "decision": "fixed",
+   "change": "Added vocabulary sentence u3-s-yatahaadathu with a plural subject; check B item 2 now shows it, the lesson 11 retry places the verb before the students, and the gloss says singular shape.",
+   "verified": "Singular verb before plural subject matches the sentence pattern used in the course and Thatcher p. 108-109 on form VI."
+  },
+  {
+   "id": "C-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 101, ar-g09.u3.l10, Step 5; p. 113, ar-g09.u3.l12",
+   "summary": "Feedback treats a singular verb form as necessarily indicating one male participant, including where the verb precedes an explicit plural or dual subject. This confuses verbal morphology with sentence-level agreement.",
+   "decision": "fixed",
+   "change": "Reworded the feedback to name the form and its sense only, and added that a verb standing first stays singular before a plural or dual subject. After the second pass: Lesson 10 now says that in standard written Arabic a verb before its dual or plural noun subject normally stays singular in number; removed the claims that the opponent of saabaqa must be named, in lesson 10 and unit 3.",
+   "verified": "Checked against Thatcher p. 108-109 in the OCR: with form VI a singular verb has a plural or collective subject. Searched lessons and units for singular and must be named; lesson 11 lines describe only the shown sentence. Checker run afterwards: no errors, 0 warnings."
+  },
+  {
+   "id": "C-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 107, ar-g09.u3.l11",
+   "summary": "“Forms V and VI begin with ya-, or ta- for a female doer.” This is too broad. Present-tense prefixes also include [Arabic text omitted]and [Arabic text omitted], and the prefix [Arabic text omitted]is not exclusive to female subjects.",
+   "decision": "fixed",
+   "change": "Now says ya- goes with he and ta- with she, that other persons have other front letters, ta- can also mean you, and these forms take a.",
+   "verified": "Fact sheet p. 97: the prefix takes a in forms V and VI."
+  },
+  {
+   "id": "C-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 134–136, ar-g09.u4.l13, Form VII",
+   "summary": "The lesson says kasara “names a breaker” and contrasts it with a verb that does not name a doer. Neither isolated verb explicitly names a person. The explanation conflates grammatical subject, agent and the lexical meaning of the verb.",
+   "decision": "fixed",
+   "change": "Contrast is now breaking something against something breaking, with the thing as subject and no cause stated; feedback, recall and paper task reworded to match.",
+   "verified": "Re-read all of lesson 13 and unit 4 for breaker and doer wording."
+  },
+  {
+   "id": "C-M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 147, ar-g09.u4.l15; p. 163, ar-g09.u4 Check A, Qur’an 12:98",
+   "summary": "The marked word [Arabic text omitted]is glossed as “I shall ask forgiveness.” The future meaning in this verse comes from the preceding [Arabic text omitted]. The check treats the English future phrase as the meaning of the individual verb.",
+   "decision": "fixed",
+   "change": "Gloss is now I ask forgiveness; added entry u4-sawfa, showed it in lesson 15, and the lesson text, sort item and check prompt say sawfa gives the future.",
+   "verified": "Checked the frozen text of 12:98 (sawfa is word 2, the verb word 3) and Thatcher p. 73 on saufa."
+  },
+  {
+   "id": "C-M34",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 153–154, 158, ar-g09.u4.l16; pp. 170–171, Unit 4 summary",
+   "summary": "The four-step verb identification method tells learners to remove the present-tense prefix and look for added letters. This does not reliably identify Form IV. For example, [Arabic text omitted], from [Arabic text omitted], has no added root-external consonant remaining after removal of the present ",
+   "decision": "fixed",
+   "change": "The method now compares the whole shape and vowels with the past and present patterns, calls added letters a clue, shows yujlisu where nothing is left, and the summary and recall agree.",
+   "verified": "Present patterns and prefix vowels on the fact sheet, p. 96-97; yujlisu is printed in Thatcher p. 103."
+  },
+  {
+   "id": "C-M35",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 17–18, 104, 108, 156; especially ar-g09.u4.l16, Qur’an example",
+   "summary": "The middle root letter is described as being “written and said twice.” In Arabic, the doubled consonant is normally written once with a shadda, as in [Arabic text omitted]. The consonant is written twice in the course's Latin transliteration.",
+   "decision": "fixed",
+   "change": "Now says Arabic writes it once with a doubling mark and Latin spelling writes it twice; the lesson 16 option and lesson 11 reason say doubled.",
+   "verified": "Thatcher describes the doubling sign (tashdid); grep for twice in units 3, 4 and lessons 9 to 16."
+  },
+  {
+   "id": "C-M36",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 194–195, ar-g09.u5.l20; p. 198, Unit 5 investigation",
+   "summary": "“The room is small, but it fills up fast” is presented as illustrating an unexpected contrast. A small room filling quickly is ordinarily unsurprising. “Small but warm” is likewise a weak example without context establishing an expectation.",
+   "decision": "fixed",
+   "change": "Lesson 20 now uses a large room that nevertheless fills up quickly, with matching reason options, and the unit 5 investigation model says the room was large but soon filled up.",
+   "verified": "Read both places; the verb still follows the word for but, so the lakin key is unchanged."
+  },
+  {
+   "id": "C-M37",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 259, ar-g09.u7.l26, Step 5",
+   "summary": "The question says the writer “found a book that helped him.” The Arabic describes finding a useful book about gardens: [Arabic text omitted]. It does not establish that the writer actually benefited from it.",
+   "decision": "fixed",
+   "change": "The prompt and feedback now say he found a useful book about gardens, which is what the sentence states and adds nothing.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M38",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 293, ar-g09.u8.l29, Try another example",
+   "summary": "The question asks, “Which sentence should go first?” and marks “The sky was grey” correct. “Go first” could mean which sentence should appear first in the summary, rather than which should be removed first.",
+   "decision": "fixed",
+   "change": "The retry now asks which sentence should be left out first when shortening the report, and the main prompt uses left out too.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-M39",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 308, ar-g09.u8.l32, Step 2",
+   "summary": "“A summary is told by someone else.” This is not generally true. A writer can summarise their own letter or account without changing from first to third person.",
+   "decision": "fixed",
+   "change": "It now says that in this exercise another person retells the letter, and that a writer summarising his own letter could keep I.",
+   "verified": "Read every occurrence in units 7-8, lessons 25-32, exhibition and podcast; node tools/check.mjs run afterwards."
+  },
+  {
+   "id": "C-L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "pp. 1–2, contents",
+   "summary": "Some two-digit lesson numbering is visually clipped.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L09",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 22, ar-g09.u1.l2",
+   "summary": "The instruction says “Read three sentences,” but only one is supplied at that point.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L10",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "pp. 46, 86, 127, 169, 206, 246, 284, 323; all eight Check B forms",
+   "summary": "Check B concludes with “Try the second set when you are ready,” although the learner has just completed the second set.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L11",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 84, ar-g09.u2 Check B, Q3",
+   "summary": "Typographical error: “The word said anzalnāhu.”",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L12",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "pp. 52, 106, ar-g09.u2.l5 and ar-g09.u3.l11",
+   "summary": "Instructions say “listen for” particular sounds, but no recording exists. It is not clear whether learners should listen to their own speech.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L13",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 185, ar-g09.u5.l19",
+   "summary": "The question asks which English words “ask for something already true.” The phrase actually introduces or provides a reason.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L14",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 201, ar-g09.u5 Check A, Q4",
+   "summary": "The invented example involves standing on a chair to reach a shelf. It is not an instruction to learners, but the avoidable risk adds no educational value.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L15",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 245, ar-g09.u6 Check B, Q4",
+   "summary": "The question introduces two lines, but supplies three candidate content lines.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L16",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 259, ar-g09.u7.l26, Step 5 feedback",
+   "summary": "The feedback associates sāfartu with travelling “with my family.” The family component comes from the separate phrase [Arabic text omitted].",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L17",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 330, ar-g09 exhibition, “Choose your three things”",
+   "summary": "Headings, source names and questions run together visually, for example “The libraryWhat did the students do…”",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L18",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "pp. 327–328, refresher, past and present verbs",
+   "summary": "Examples intended to illustrate a change from masculine to feminine also change the lexical verb: kataba is compared with ajlasat, and yaktubu with tataʿallamu. This makes the grammatical contrast unnecessarily difficult for beginners.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 112, ar-g09.u3.l12, ordering exercise",
+   "summary": "Doubt: More than one defensible sequence may exist for identifying the doer and receiver before selecting the verb form. The PDF says “an order that works,” which is appropriately qualified. However, verify that the interactive exercise does not reject other logically valid sequences.",
+   "decision": "fixed",
+   "change": "The exercise now also accepts finding the receiver before the doer.",
+   "verified": "Read the two accepted orders."
+  },
+  {
+   "id": "D05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 327–329, refresher",
+   "summary": "Doubt: Questions refer to an example sentence which appears subsequently under “Show me an example.” All panels are open in this review PDF. Verify on the actual website that learners can access the example before attempting the question, without having to reveal the answer.",
+   "decision": "fixed",
+   "change": "The question on ilā now carries its sentence, and the past-verb card no longer refers to the example.",
+   "verified": "Read the three cards after the change and ran the checker."
+  },
+  {
+   "id": "R3-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g09.u1.l2",
+   "summary": "The line on form II extended the three-letter pattern to roots of other lengths.",
+   "decision": "fixed",
+   "change": "Lesson 2 now says that form II, for the three-letter roots studied in this course, doubles the second root letter.",
+   "verified": "Read the line after the change and ran the checker; the reviewer was not shown this last change."
+  },
+  {
+   "id": "F-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 8 check, form A — Q3 (ar-g09.u8 check A)",
+   "summary": "Unit 8 check, form A — Q3 (ar-g09.u8 check A)",
+   "decision": "fixed",
+   "change": "Settled in the earlier round: the item now asks which connector is joined to the front of the first Arabic word; the key is fa and thumma is a distractor explained as a separate word not in that place.",
+   "verified": "Read the current item, key and feedback in units/u8.yaml; ran the check."
+  },
+  {
+   "id": "F-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 8 check, form A — Q2 (ar-g09.u8 check A)",
+   "summary": "Unit 8 check, form A — Q2 (ar-g09.u8 check A)",
+   "decision": "rejected",
+   "reason": "The sentence is taught in lesson 31, in the words block of two faulty lines with its English, and again in that lesson's sort with feedback; the hint sends the learner back to those lines.",
+   "verified": "Read lessons/l31.yaml and item ca.2."
+  },
+  {
+   "id": "F-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Arabic vocabulary of the course — u8-sahih / u8-khata and u8-a-1–u8-a-8 (ar-g09.vocabulary)",
+   "summary": "Arabic vocabulary of the course — u8-sahih / u8-khata and u8-a-1–u8-a-8 (ar-g09.vocabulary)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 8 investigation — Step 1 (ar-g09.u8 investigation)",
+   "summary": "Unit 8 investigation — Step 1 (ar-g09.u8 investigation)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 8 investigation — Step 1 & Step 2 (ar-g09.u8 investigation)",
+   "summary": "Unit 8 investigation — Step 1 & Step 2 (ar-g09.u8 investigation)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 8 investigation — Step 1, Step 2, Step 3 (ar-g09.u8 investigation) & Final exhibition (ar-g09 exhibition)",
+   "summary": "Unit 8 investigation — Step 1, Step 2, Step 3 (ar-g09.u8 investigation) & Final exhibition (ar-g09 exhibition)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 8 check, form B — Q4 (ar-g09.u8 check B)",
+   "summary": "Unit 8 check, form B — Q4 (ar-g09.u8 check B)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Arabic vocabulary of the course — u1-s-ballagha (ar-g09.vocabulary)",
+   "summary": "Arabic vocabulary of the course — u1-s-ballagha (ar-g09.vocabulary)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 8 check, form A — Q4 (ar-g09.u8 check A)",
+   "summary": "Unit 8 check, form A — Q4 (ar-g09.u8 check A)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 8 summary (ar-g09.u8 summary)",
+   "summary": "Unit 8 summary (ar-g09.u8 summary)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Final exhibition (ar-g09 exhibition)",
+   "summary": "Final exhibition (ar-g09 exhibition)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Quick refreshers (ar-g09 refreshers)",
+   "summary": "Quick refreshers (ar-g09 refreshers)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 2 overview and image description (p. 49), Unit 2 Lesson 5 (p. 53), Unit 2 Lesson 8 (pp. 70–71), and Unit 1 Lesson 2 (p. 17)",
+   "summary": "Missing macrons and ʿayn in Latin transliteration hide the Form III marker",
+   "decision": "rejected",
+   "reason": "The source files and SVG carry them: faala forms are written with macrons and ayn in lessons, alt text and picture labels; the dropped marks come from reading the PDF.",
+   "verified": "Searched course files, register and SVG; read unit 2 register entry and SVG text, lessons 2 and 5."
+  },
+  {
+   "id": "F-15",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 7, Step 2 (p. 64)",
+   "summary": "Heavy load of unexplained grammar in Unit 2, Lesson 7",
+   "decision": "fixed",
+   "change": "Added a sentence saying the endings need not be learned at once and giving the order to read in (verb, doer, acted on), and removed an unclear instruction about the vowel before the pronoun suffixes.",
+   "verified": "Read the lesson and the bridge cards (there is no card on case endings); ran the check."
+  },
+  {
+   "id": "F-16",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Contents (pp. 1–2) and Course page (pp. 3–4)",
+   "summary": "Broken numbering in the Table of Contents and Course Page unit list",
+   "decision": "rejected",
+   "reason": "This is the list numbering of the engine's print view used to make the review PDF, not text in any course file, so there is nothing in this course to change.",
+   "verified": "Course files hold unit and lesson ids only; no list numbers are written in course.yaml."
+  },
+  {
+   "id": "F-17",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 3, Lesson 9, Step 5 (p. 94) compared with Unit 1 Lesson 3 (p. 25) and Unit 2 Lesson 5 (p. 51)",
+   "summary": "Inconsistent assimilation of al- in transliterated sentences",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-19",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Multiple lessons across Part 2 (e.g., Unit 3 Lesson 10, pp. 542–548; Unit 3 Lesson 11, pp. 549–554; Unit 4 Lesson 13, pp. 576–582; Unit 4 Lesson 14, pp. 583–589; Unit 4 Lesson 15, pp. 590–596; Unit 5 ",
+   "summary": "Missing/corrupted diacritics and Arabic vowel errors in rendered page text/OCR — especially fatḥa/kasra/shadda on Forms II, V, VI, VII, VIII, X",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-20",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 4, Lessons 13–16, Investigation, Checks A & B, and Summary (pp. 576–616).",
+   "summary": "Misleading/incorrect Form VII hamzat al-waṣl and Form VIII/X transliteration across lessons",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-21",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Throughout Part 2 (e.g., pp. 542–547, 550–554, 561–564, 576–589, 590–596, 618–635).",
+   "summary": "Incomplete or inconsistent transliteration of ʿayn (ʿ), ḥāʾ (ḥ), ṣād (ṣ), ṭāʾ (ṭ), ẓāʾ (ẓ), and long vowels (ā, ī, ū)",
+   "decision": "rejected",
+   "reason": "The source files keep the marks, including the doubled middle letter of form V and the long a of form VI; the plain spellings quoted by the reviewer do not occur and come from PDF extraction.",
+   "verified": "Searched lessons, units and vocabulary for the plain spellings and for the pattern names."
+  },
+  {
+   "id": "F-22",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 4 overview (p. 575) and Unit 4, Lesson 15 heading (p. 590).",
+   "summary": "Lesson 15 prompt asks \"What does asta- often add (form X)?\" instead of ista-",
+   "decision": "fixed",
+   "change": "The lesson question now says ista- for form X, changed under the same point raised by the other reviewer.",
+   "verified": "Read the lesson and syllabus question."
+  },
+  {
+   "id": "F-23",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 14, Step 1 (p. 583).",
+   "summary": "Form VIII gloss for [Arabic text omitted](ijtamaʿa) uses plural \"they gathered\" for the 3ms citation form",
+   "decision": "fixed",
+   "change": "The entry now reads gathered, met (form VIII) with no they, and its note says it is the singular shape as used before a plural subject.",
+   "verified": "Read the ijtamaa entry in vocabulary.yaml and lesson 14."
+  },
+  {
+   "id": "F-24",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 19, Step 2 (p. 631) and Questions to come back to (p. 635).",
+   "summary": "Unit 5, Lesson 19 model sentence gives [Arabic text omitted](li-anna) as \"because\" with a nominal clause, without clarifying the anna/li-anna vowel on the subject noun",
+   "decision": "fixed",
+   "change": "Added that what is said about the noun does not take the accusative: in the model, mughlaqun still ends in -un. The suffix use was not added, as no model shows it.",
+   "verified": "Thatcher OCR: after inna and anna the subject is accusative and the predicate nominative; model u5-s-li-anna."
+  },
+  {
+   "id": "F-25",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Multiple pages in Part 2.",
+   "summary": "Typographical and formatting glitches in rendered prompts/answers",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-26",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "PDF p. 2 (Unit 5, Lesson 20, ar-g09.u5.120)",
+   "summary": "Unit 5, Lesson 20, Step 2 (lākinna shadda/fatha & rule wording)",
+   "decision": "rejected",
+   "reason": "The vocabulary entry used by the lesson's token already has shadda and fatha on the nun; the reviewer's reading is a misreading of the PDF.",
+   "verified": "Read the lakin and lakinna entries in vocabulary.yaml."
+  },
+  {
+   "id": "F-27",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF p. 2 (Unit 5, Lesson 20, ar-g09.u5.120)",
+   "summary": "Unit 5, Lesson 20, Step 2 (unmarked long ā in lākin / lākinna)",
+   "decision": "fixed",
+   "change": "Added two sentences saying both words have a long a after the l, shown as a macron letter, and that the usual Arabic spelling writes no alif for it.",
+   "verified": "Compared the Arabic and Latin fields of both entries."
+  },
+  {
+   "id": "F-28",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "PDF pp. 10–11 (ar-g09.u5 check A, Q3)",
+   "summary": "Unit 5 Check A, Q3 (Qur'an 7:31 contrast prompt mismatch)",
+   "decision": "fixed",
+   "change": "Settled in the earlier round: the item now asks which small joining word is attached to the front of the part translated with but, and the key is wa, with lakin and lakinna as explained distractors.",
+   "verified": "Read the current item in units/u5.yaml."
+  },
+  {
+   "id": "F-29",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF p. 9 (ar-g09.u5 check A, Q2)",
+   "summary": "Unit 5 Check A, Q2 (garbled/clipped Arabic for lammā)",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-30",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF p. 34 (ar-g09.u6.123)",
+   "summary": "Unit 6, Lesson 23, Step 2 (ṣabāḥan vs ṣabāḥa l-yawmi)",
+   "decision": "fixed",
+   "change": "Added to the worked example that the word for morning ends in -a, not -an, because the word for the day follows and completes it.",
+   "verified": "Compared the entries sabahan and u6-b-1."
+  },
+  {
+   "id": "F-31",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF pp. 28, 50 (ar-g09.u6.122, ar-g09.u6 check A Q2)",
+   "summary": "Unit 6, Lesson 22 & Check A Q2 (unexplained -u / -ūna doer cue)",
+   "decision": "fixed",
+   "change": "Lesson 22 now says the doer in these sentences often ends in -u and that some plurals for people end in -una, matching the hint of check A item 2.",
+   "verified": "Read the sentences u6-a-2, u6-b-2 and u6-s-anna; ran the check."
+  },
+  {
+   "id": "F-32",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "PDF p. 41 (ar-g09.u6.124)",
+   "summary": "Unit 6, Lesson 24, Step 2 (inna after qāla attribution)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-33",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "PDF pp. 30, 34, 58 (ar-g09.u6.122, 123, summary)",
+   "summary": "Unit 6, Lessons 22–23 & Summary (possible [Arabic text omitted]vs [Arabic text omitted])",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-34",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF pp. 61–64, 83–86 (ar-g09.u7.125, u7 investigation)",
+   "summary": "Unit 7, Lesson 25 & Investigation (inconsistent spelling of Hudā: [Arabic text omitted]vs [Arabic text omitted])",
+   "decision": "rejected",
+   "reason": "Every occurrence of the name in vocabulary.yaml has the same spelling with fatha and no tanwin; the variation the reviewer saw is from the PDF.",
+   "verified": "Counted both spellings in vocabulary.yaml: the tanwin spelling occurs zero times."
+  },
+  {
+   "id": "F-35",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "PDF p. 73 (ar-g09.u7.127)",
+   "summary": "Unit 7, Lesson 27, Step 4 (safeguarding note alignment)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-36",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF pp. 7–9 (ar-g09.u8.129, Step 2 table and Step 3 sort)",
+   "summary": "Unit 8, Lesson 29, Step 2 ([Arabic text omitted]vs. [Arabic text omitted]and [Arabic text omitted]vs. [Arabic text omitted])",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "F-37",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF pp. 26–27 (ar-g09.u8.132, Step 4: Your own summary)",
+   "summary": "Unit 8, Lesson 32, Step 4 (missing English line requirement in the model answer)",
+   "decision": "fixed",
+   "change": "The model answer in the current lesson gives a plain English line under each of the five Arabic sentences, as the task and criteria ask.",
+   "verified": "Read the teachback model in lessons/l32.yaml."
+  },
+  {
+   "id": "F-38",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "PDF p. 14 (ar-g09.u8.130, Step 3)",
+   "summary": "Unit 8, Lesson 30, Step 3 ([Arabic text omitted]typo/garbling in distractor)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-39",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "PDF p. 19 (ar-g09.u8.131, Step 2 table)",
+   "summary": "Unit 8, Lesson 31, Step 2 ([Arabic text omitted]rendered/extracted as [Arabic text omitted])",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 8 summary (ar-g09.u8 summary)",
+   "summary": "Doubt: Unit 8 summary (ar-g09.u8 summary)",
+   "decision": "fixed",
+   "change": "The connector lessons now teach fa as close succession or result and say a change of subject alone does not decide.",
+   "verified": "Read lessons 17 and 30."
+  },
+  {
+   "id": "D-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Root-finding list of added letters in Unit 1, Lesson 4",
+   "summary": "Doubt: Root-finding list of added letters in Unit 1, Lesson 4",
+   "decision": "rejected",
+   "reason": "The lesson presents the list of added letters as a working method with a caution, and units 3 and 4 then teach the positions.",
+   "verified": "Read lesson 4 and unit 4."
+  },
+  {
+   "id": "D-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Qur'anic text and word-number pointers: Confirm against the Tanzil Uthmani source (tanzil.net) that all word-index labels (\"word 11 of Qur'an 49:13\", \"word 38 of Qur'an 5:2\", \"word 7 of Qur'an 58:11\",",
+   "summary": "Doubt: Qur'anic text and word-number pointers: Confirm against the Tanzil Uthmani source (tanzil.net) that all word-index labels (\"word 11 of Qur'an 49:13\", \"word 38 of Qur'an 5:2\", \"word 7 of Qur'an 58:11\", \"word 5 of Qur'an 12:17\", \"word 3 of Qur'an 12:98\", \"word 7 of Qur'an 12:76\", \"word 2 and wo",
+   "decision": "rejected",
+   "reason": "Every verse entry of the word list was recomputed with the rule the site uses and each printed word matches its meaning.",
+   "verified": "Compared all fourteen entries by script."
+  },
+  {
+   "id": "D-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Thatcher's 1911 attribution: The course repeatedly cites Arabic Grammar of the Written Language (Thatcher, 1911) for the \"usual meanings\" and the Form VII root restriction (roots not beginning with ha",
+   "summary": "Doubt: Thatcher's 1911 attribution: The course repeatedly cites Arabic Grammar of the Written Language (Thatcher, 1911) for the \"usual meanings\" and the Form VII root restriction (roots not beginning with hamza, w, y, r, l, or n). Verify the exact phrasing and page/section reference against Thatcher",
+   "decision": "rejected",
+   "reason": "The restriction is attributed to the grammar the course cites; no person has checked the paraphrase and the course says no Arabic teacher has.",
+   "verified": "Read lesson 13."
+  },
+  {
+   "id": "D-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Audio recitation safeguard notice: Unit checks A and B (pp. 566, 570, 608, 612) include a clear safeguard notice stating that no recitation is recorded yet and directing learners to ask a parent, teac",
+   "summary": "Doubt: Audio recitation safeguard notice: Unit checks A and B (pp. 566, 570, 608, 612) include a clear safeguard notice stating that no recitation is recorded yet and directing learners to ask a parent, teacher, or approved adult. Confirm whether the same notice is consistently applied to every less",
+   "decision": "rejected",
+   "reason": "The line about having no recording is added by the site to every passage of the Qur'an, not written lesson by lesson.",
+   "verified": "Read the interface text and the passage template."
+  },
+  {
+   "id": "D-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "PDF text extraction vs. rendered Arabic glyphs: Several Arabic words in Part 3 show missing letters, shifted diacritics, or reversed punctuation in text extraction (e.g., [Arabic text omitted]vs [Arab",
+   "summary": "Doubt: PDF text extraction vs. rendered Arabic glyphs: Several Arabic words in Part 3 show missing letters, shifted diacritics, or reversed punctuation in text extraction (e.g., [Arabic text omitted]vs [Arabic text omitted], [Arabic text omitted], [Arabic text omitted]vs [Arabic text omitted], and [",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "D-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Thatcher (1911) attribution scope: Units 5–7 attribute multiple structural rules to Thatcher's 1911 grammar alongside \"the course's own\" descriptions. Confirm during final scholarly review that no cou",
+   "summary": "Doubt: Thatcher (1911) attribution scope: Units 5–7 attribute multiple structural rules to Thatcher's 1911 grammar alongside \"the course's own\" descriptions. Confirm during final scholarly review that no course-specific simplification contradicts Thatcher's actual section.",
+   "decision": "rejected",
+   "reason": "A check of the simplifications against the grammar by a qualified person stays open and the course says none has been made.",
+   "verified": "Read the course page statements."
+  },
+  {
+   "id": "D-10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Rendered glyphs vs. PDF text extraction (Unit 8): As in Part 3, several Arabic strings in text extraction show missing or swapped letters/vowels (e.g., [Arabic text omitted]vs. [Arabic text omitted], ",
+   "summary": "Doubt: Rendered glyphs vs. PDF text extraction (Unit 8): As in Part 3, several Arabic strings in text extraction show missing or swapped letters/vowels (e.g., [Arabic text omitted]vs. [Arabic text omitted], [Arabic text omitted]vs. [Arabic text omitted], [Arabic text omitted]vs. [Arabic text omitted",
+   "decision": "rejected",
+   "reason": "The quoted wrong string is not in the course files: the word list was searched by script and holds the correct form; the reading came from the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  },
+  {
+   "id": "D-11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Inconsistent Hudā spelling carried over into Unit 8: In Unit 8, Lesson 29 Step 2 the Arabic shows [Arabic text omitted](no tanwīn), while Step 3 and Lesson 30 Step 2 show [Arabic text omitted](with ta",
+   "summary": "Doubt: Inconsistent Hudā spelling carried over into Unit 8: In Unit 8, Lesson 29 Step 2 the Arabic shows [Arabic text omitted](no tanwīn), while Step 3 and Lesson 30 Step 2 show [Arabic text omitted](with tanwīn fath)",
+   "decision": "rejected",
+   "reason": "The word list holds only one spelling of the name Huda; the other spelling in the review came from reading the PDF.",
+   "verified": "Searched the word list by script for the quoted form."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

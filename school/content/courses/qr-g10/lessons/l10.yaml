@@ -1,0 +1,117 @@
+id: qr-g10.u3.l10
+unit: qr-g10.u3
+number: 10
+slug: how-the-sleepers-were-disclosed
+title: Disclosed to the city
+question: How are they found?
+outcome:
+  id: qr-g10.u3.o10
+  can: state what 18:21 says and name things it does not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: disclose, term: disclosed, plain: "Pickthall's word for bringing the sleepers to other people's notice" }
+  - { id: dispute, term: dispute, plain: "a disagreement in which people argue about what is so or what to do" }
+sources: ["q:18:21"]
+
+steps:
+  - id: open
+    title: A find
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil finds an old box in a shed. She says, "Someone's grandfather made this, and he was a carpenter." Her friend asks, "Does the box say that?" It has a carved leaf on the lid and nothing else.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: when a verse says that people were disclosed to a city, what is it likely to tell you next?"
+        options:
+          - { id: purpose, text: "Why, and what people did about it.", correct: true, feedback: "A fair guess. Check which of these verse 21 gives." }
+          - { id: names, text: "The names of the sleepers.", feedback: "Perhaps you expect names. See whether the verse gives any." }
+          - { id: date, text: "The date of the finding.", feedback: "Look for a date as you read." }
+        unsure: "Think about what a report of a surprising find usually goes on to say."
+        hint: "Ask what a listener would most want to hear after the find."
+
+  - id: read
+    title: Verse 21
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:21"
+        teach: |
+          In the same way Allah made the sleepers known. Pickthall adds in brackets "to the people of the city". The purpose given is that they might know Allah's promise is true and that there is no doubt about the Hour. The people disputed their case among themselves. Some said to build a building over them, and that their Lord knows best about them. Those who won their point said they would build a place of worship over them.
+        applies: |
+          This lesson reports what the verse says people said. It draws no rule about buildings from it.
+      - type: gloss
+        term: disclose
+      - type: gloss
+        term: dispute
+      - type: verse
+        ref: "q:18:21"
+        marks:
+          - { words: [4, 5, 6, 7, 8], label: "The purpose, that they might know the promise of Allah is true." }
+          - { words: [22, 23, 24], label: "Words that leave knowledge of the sleepers with their Lord." }
+      - type: text
+        text: |
+          Notice who speaks. The verse first tells what Allah did and why. Then it reports what people said. The words "their Lord knoweth best concerning them" are inside what those people said, so mark them as reported speech.
+      - type: example
+        title: A worked example
+        setup: "Check the claim \"The verse says how many sleepers there were.\""
+        moves:
+          - { label: Look for it, text: "Read verse 21 for a number of sleepers." }
+          - { label: Result, text: "No number of sleepers is given in this verse." }
+          - { label: Say it this way, text: "\"Verse 21 does not give a number.\" Another verse takes up the question of number." }
+      - type: text
+        text: |
+          Three habits help with a verse like this. First, separate the purpose from the event: the sleepers are made known, and the reason given is so that people might know something. Second, separate what the passage says from what people inside it say. Third, keep your silence where the verse is silent. A reader who adds a city name or a year has stopped reporting and started guessing.
+
+  - id: try
+    title: Stated or not
+    minutes: 5
+    blocks:
+      - type: sort
+        id: stated
+        evidence: guided
+        prompt: Does verse 21 say this, or not?
+        categories:
+          - { id: says, label: "Verse 21 says it" }
+          - { id: not, label: "Verse 21 does not say it" }
+        items:
+          - { id: i1, text: "There is no doubt concerning the Hour.", category: says, feedback: "It is given as part of the purpose." }
+          - { id: i2, text: "The people disputed among themselves.", category: says, feedback: "The verse reports the dispute." }
+          - { id: i3, text: "The name of the city.", category: not, feedback: "The city is mentioned in Pickthall's brackets, without a name." }
+          - { id: i4, text: "Which year the sleepers were found.", category: not, feedback: "No year appears in the verse." }
+          - { id: i5, text: "Some proposed building over them.", category: says, feedback: "This is one of the sayings the verse reports." }
+        hint: "Put your finger on the words. If you cannot, the verse does not say it."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented notice reads: \"The library book was found on a bus. Some readers said it should be repaired.\" Which sentence keeps to the notice?"
+        options:
+          - { id: keep, text: "A book was found on a bus, and some readers proposed repairing it.", correct: true, feedback: "Yes. It reports the find and keeps the proposal as the readers' words." }
+          - { id: damage, text: "A damaged book was found on a bus and must now be repaired.", feedback: "The notice gives a proposal, not a duty. It does not describe any damage." }
+          - { id: owner, text: "A rider left the book on a bus, and readers want it repaired.", feedback: "The notice does not say who left it." }
+        unsure: "Which parts of each sentence can you point to in the notice?"
+        hint: "Ask which words add something the notice never states."
+        retry:
+          prompt: "Another one. \"A path was reopened. Walkers argued over a new sign. Those who won said they would paint it green.\" Which is safe to say?"
+          options:
+            - { id: keep, text: "The winners of the argument said they would paint the sign green.", correct: true, feedback: "Yes. It reports what they said they would do." }
+            - { id: done, text: "The sign was painted green by the walkers who won the argument.", feedback: "The report says they would paint it. It does not say it was done." }
+            - { id: best, text: "Green was the best colour, so the walkers who won chose it.", feedback: "The notice does not judge the colour." }
+
+recall:
+  - { id: qr-g10.u3.l10.r1, q: "What purpose does 18:21 give for disclosing the sleepers?", a: "That people might know Allah's promise is true and that there is no doubt about the Hour." }
+  - { id: qr-g10.u3.l10.r2, q: "Name two things 18:21 does not tell.", a: "For example, the name of the city and the year; it also gives no number of sleepers." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into two halves headed "says" and "does not say". Write three entries in each for verse 21. For the reported sayings, add "the people said" in front.

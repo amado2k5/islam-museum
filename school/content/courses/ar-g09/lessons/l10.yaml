@@ -1,0 +1,147 @@
+id: ar-g09.u3.l10
+unit: ar-g09.u3
+number: 10
+slug: one-another
+title: "Both sides act"
+question: "What does form VI say about doing something together?"
+outcome:
+  id: ar-g09.u3.o10
+  can: "read a form VI verb as people acting on one another, and tell it from forms III and V"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: subject, term: subject, plain: "the word or words for who does the action" }
+  - { id: another, term: one another, plain: "each one does it, and each one receives it" }
+  - { id: collective, term: collective, plain: "one word that stands for a group" }
+sources: ["w:thatcher-arabic-grammar", "q:49:13", "q:5:2"]
+
+steps:
+  - id: open
+    title: Letters both ways
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, Salim and Karim live on different streets. First one sends a letter. Then the other replies, and this goes on all month. A helper at the library wants one short caption for both of them.
+      - type: words
+        title: One side, then both sides
+        entries: [kaataba, takaataba]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which verb might fit a caption saying that both friends write to each other?"
+        options:
+          - { id: six, text: "{w:takaataba}", correct: true, feedback: "Yes. This singular verb shows writing both ways; a subject of two goes with it." }
+          - { id: three, text: "{w:kaataba}", feedback: "Form III aims the writing at someone. It does not show a reply." }
+          - { id: one, text: "{w:kataba}", feedback: "This says only that someone wrote. It does not point at another person." }
+        unsure: "Which meaning has two sides in it?"
+        hint: "Read the meaning column of the table."
+
+  - id: read
+    title: One another
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Form III has a long ā after the first root letter. It often aims the action at a person: {w:kaataba} is he wrote to someone.
+
+          A form III verb can also show an attempt, as {w:saabaqa} does: he raced against someone.
+
+          Form VI puts ta- in front of form III. Its pattern is tafāʿala. It is usually the form III action shared: each one does it and each one receives it. English says **one another** or each other.
+
+          Here the **subject** names two or more. In standard written Arabic, a verb that comes before its dual or plural noun subject normally stays singular in number. A **collective** can be a subject too. When the verb alone says they, for men or a mixed group, its past ends in -ū.
+
+          The two sides need not both be the subject. Arabic can also name one side after maʿa, with.
+      - type: gloss
+        term: subject
+      - type: gloss
+        term: another
+      - type: gloss
+        term: collective
+      - type: words
+        title: Form VI verbs to know
+        entries: [takaataba, taqaabala, tasaabaqa, tahaadatha, u3-taawana]
+      - type: example
+        title: A worked example
+        setup: "The caption reads {w:u3-s-taqaabala}"
+        moves:
+          - { label: Find the shape, text: "The verb has ta- in front and a long ā: tafāʿala." }
+          - { label: Find the subject, text: "Salim and Karim are both named, joined by wa, and." }
+          - { label: Read it, text: "They met each other. Each one met, and each one was met." }
+      - type: words
+        title: Form VI words in two verses
+        entries: [q-li-taarafu, q-taawanu]
+      - type: text
+        text: |
+          In these two words, look for ta- and the long ā. The plain sense of the first is so that you may know one another. The second is and help one another.
+      - type: more
+        title: Another use of form VI
+        text: "Thatcher's grammar also gives form VI verbs with the sense of pretending to be something."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: One side or both
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sides
+        evidence: guided
+        prompt: "Does the verb aim at someone (III) or share the action (VI)?"
+        categories:
+          - { id: three, label: Form III }
+          - { id: six, label: Form VI }
+        items:
+          - { id: a, text: "{w:saabaqa}", category: three, feedback: "A long ā, but no ta-: he raced against someone." }
+          - { id: b, text: "{w:tasaabaqa}", category: six, feedback: "ta- and a long ā: the shared shape, for racing one another." }
+          - { id: c, text: "{w:saaada}", category: three, feedback: "No ta- in front: he helped someone." }
+          - { id: d, text: "{w:tahaadatha}", category: six, feedback: "ta- and a long ā: the shared shape, for talking together." }
+          - { id: e, text: "{w:shaahada}", category: three, feedback: "No ta- in front: he saw or watched." }
+          - { id: f, text: "{w:u3-taawana}", category: six, feedback: "ta- and a long ā: helped one another." }
+        hint: "Look for ta- before the first root letter."
+
+  - id: repair
+    title: Not form V
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Form V also starts with ta-, so the two can be confused. Check the middle. Form V doubles the middle letter. Form VI has a long ā after the first root letter. When two people act on each other, expect the long ā of form VI, not the doubling of form V.
+
+          Then check the meaning. A shape gives a likely sense, not a certain one.
+
+  - id: transfer
+    title: A new caption
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Some invented children in a park each try to run faster than the others. Which verb fits a caption that begins with the verb and then names al-awlādu, the children?"
+        options:
+          - { id: six, text: "{w:tasaabaqa}", correct: true, feedback: "Yes. Before al-awlādu it says the children raced one another." }
+          - { id: three, text: "{w:saabaqa}", feedback: "Form III aims the race at an opponent. It does not say the children raced each other." }
+          - { id: five, text: "{w:taqaddama}", feedback: "Form V: came forward. It has no sense of racing each other." }
+        reason:
+          prompt: "What made you choose?"
+          options:
+            - { id: share, text: "All the children act, and each acts towards the others.", correct: true, feedback: "Yes. That shared action is what form VI usually says." }
+            - { id: more, text: "There are many children, and only form VI allows many.", feedback: "Other forms can have many doers. What matters is that they act on each other." }
+            - { id: place, text: "The action happens in a park, which is an outdoor place.", feedback: "The place does not choose the form of the verb." }
+        unsure: "Is the action aimed one way, or shared?"
+        hint: "Ask who does the action and who receives it."
+        retry:
+          prompt: "Another one. Invented students sit and talk with each other after class. Which verb fits before ṭ-ṭullābu, the students?"
+          options:
+            - { id: six, text: "{w:tahaadatha}", correct: true, feedback: "Yes. Before ṭ-ṭullābu it says the students talked together." }
+            - { id: four, text: "{w:akhbara}", feedback: "This means told someone. The talk goes one way." }
+            - { id: five, text: "{w:tadhakkara}", feedback: "This means remembered. It is not about talking together." }
+
+recall:
+  - { id: ar-g09.u3.l10.r1, q: "What is the shape of a form VI verb in the past?", a: "ta- in front and a long ā after the first root letter: tafāʿala." }
+  - { id: ar-g09.u3.l10.r2, q: "What does {w:takaataba} say that {w:kaataba} does not?", a: "That the writing goes both ways. The verb is singular; the plural for a group of men, or a mixed group, ends in -ū." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two diagrams. For {w:kaataba}, draw one arrow from a box marked A to a box marked B. For {w:takaataba}, draw arrows both ways. Label each drawing with the form number. Then copy {w:u3-s-takaataba} in Latin letters under the second drawing.

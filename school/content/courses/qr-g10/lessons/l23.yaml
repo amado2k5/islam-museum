@@ -1,0 +1,121 @@
+id: qr-g10.u6.l23
+unit: qr-g10.u6
+number: 23
+slug: the-book-that-counts-small-and-great
+title: The Book laid down
+question: What do they say at the Book?
+outcome:
+  id: qr-g10.u6.o3
+  can: read the question of 18:49 as a cry inside the Day passage of 18:47-49, and say why it is not a request for facts
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: exclaim, term: exclamation, plain: "words that burst out in surprise or alarm" }
+  - { id: record, term: record, plain: "something written down that keeps what was done" }
+sources: ["q:18:47-49"]
+
+steps:
+  - id: open
+    title: A question in alarm
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Some questions come out when a person is startled. "What is this?" may ask for a name, or it may show shock. To tell which, look at what comes around it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: someone asks 'What sort of list is this, that leaves nothing out?' What is the question mostly showing?"
+        options:
+          - { id: shock, text: "Alarm at how complete it is.", correct: true, feedback: "A good guess. The words after 'that' already describe the list." }
+          - { id: name, text: "A wish to learn the list's name.", feedback: "The question goes on to describe the list, so a name is not the main need." }
+          - { id: copy, text: "A request for a copy.", feedback: "Nothing is requested. Listen to the second half." }
+        unsure: "Which part of the sentence tells you something the speaker already knows?"
+        hint: "Ask whether the question answers part of itself."
+
+  - id: read
+    title: Read 18:47-49
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:47-49"
+        teach: |
+          These verses speak of a Day when the hills are removed and all are gathered, none left out. They are set before the Lord in ranks and told that they have now come to Him as He created them the first time, though they had thought He set no meeting for them. Then the Book is placed. The guilty are fearful of what is in it. They cry woe to themselves (the Arabic has this cry; Pickthall does not give it separately) and ask what kind of Book this is that leaves nothing small or great without counting it. They find all that they did before them, and the Lord wrongs no one.
+        applies: |
+          The passage speaks of its own scene. It gives no time for it, and it does not let a reader decide who among living people will be counted how. Reading the question as a cry of alarm is this course's reading, drawn from the fear described just before it and the words that follow it.
+      - type: gloss
+        term: exclaim
+      - type: gloss
+        term: record
+      - type: verse
+        ref: "q:18:49"
+        marks:
+          - { words: [10, 11, 12], label: "The question about the Book." }
+          - { words: [13, 14, 15, 16, 17, 18, 19], label: "What they already say about it: it leaves nothing small or great uncounted." }
+      - type: example
+        title: A worked example
+        setup: "Read the question with its neighbours."
+        moves:
+          - { label: Before, text: "The guilty are fearful of what is in the Book." }
+          - { label: The question, text: "What kind of Book is this?" }
+          - { label: Its own answer, text: "It has counted every small and great thing." }
+          - { label: After, text: "They find what they did, and no one is wronged." }
+
+  - id: try
+    title: What kind of question?
+    minutes: 4
+    blocks:
+      - type: choice
+        id: kind
+        evidence: guided
+        prompt: "Which reading fits the question of 18:49 best, from its surroundings?"
+        options:
+          - { id: alarm, text: "A cry of alarm at a complete record.", correct: true, feedback: "Yes. They are fearful, and the question itself says what alarms them. This is a reading from the context." }
+          - { id: fact, text: "A polite search for the Book's title.", feedback: "The verse says they are fearful, and no title is asked for." }
+          - { id: favour, text: "A request that someone read it to them.", feedback: "No request is in the words; they are already seeing what they did." }
+        unsure: "Read the words just before the question. What state are the speakers in?"
+        hint: "Ask how the speakers are described and what the rest of their sentence says."
+
+  - id: repair
+    title: Keep it where it is
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          These verses can feel heavy. They also say that the Lord wrongs no one. They do not invite a reader to say which living person is among the guilty; no person can see that. If a verse leaves you worried about yourself, talk to a parent or carer, or a teacher; they can help you ask a qualified scholar. Do not meet or message an adult you do not know on your own.
+
+  - id: transfer
+    title: A new cry
+    minutes: 3
+    blocks:
+      - type: choice
+        id: ledger
+        evidence: independent
+        prompt: "In an invented story, a clerk opens a ledger and says, 'What sort of ledger is this? Every coin I spent is in it!' What is the question doing?"
+        options:
+          - { id: shock, text: "Showing shock at how complete the ledger is.", correct: true, feedback: "Yes. The sentence after the question says what startled the clerk." }
+          - { id: kind, text: "Asking which shop sold this ledger.", feedback: "Nothing about a shop is asked. Follow the second sentence." }
+          - { id: help, text: "Asking someone to add more coins.", feedback: "No action is requested." }
+        reason:
+          prompt: Which clue is strongest?
+          options:
+            - { id: next, text: "The next words name what has startled him.", correct: true, feedback: "Yes. The surrounding words settle what the question does." }
+            - { id: form, text: "It ends with a question mark.", feedback: "The mark shows the form only." }
+        unsure: "What does the clerk already see?"
+        hint: "Ask what the words around the question report."
+        retry:
+          prompt: "Another. A gardener says, 'What kind of frost is this, that spared not one bud!' What is the question doing?"
+          options:
+            - { id: shock, text: "Crying out at the damage.", correct: true, feedback: "Yes. The rest of the sentence gives the reason for the cry." }
+            - { id: weather, text: "Asking for a forecast.", feedback: "The frost has already happened." }
+            - { id: buy, text: "Asking to buy buds.", feedback: "Nothing is requested." }
+
+recall:
+  - { id: qr-g10.u6.l23.r1, q: "What do the guilty say the Book has done?", a: "Counted everything, small or great, leaving nothing." }
+  - { id: qr-g10.u6.l23.r2, q: "What does 18:49 say about the Lord's treatment of people?", a: "That He wrongs no one." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the question of 18:49 in your own words. Draw a line before it and after it, and on each line note one thing the verse says. Then finish: "I think the question shows..., because...". Check: your reason should come from the words around the question.

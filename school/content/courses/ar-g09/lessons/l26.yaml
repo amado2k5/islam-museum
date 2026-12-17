@@ -1,0 +1,126 @@
+id: ar-g09.u7.l26
+unit: ar-g09.u7
+number: 26
+slug: telling-news-in-a-letter
+title: Telling your news
+question: How do I tell my news in a letter?
+outcome:
+  id: ar-g09.u7.o26
+  can: tell simple news in the middle of a letter and say what each line means
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: body, term: body of a letter, plain: "the middle part, after the greeting, where the writer gives news" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: After the greeting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim has greeted his friend Samir. Now the middle of the page is empty. He has news about something he learned, but he is not sure how to begin.
+      - type: choice
+        id: predict-next
+        evidence: predict
+        prompt: "What could Karim write right after 'How are you?' in a friendly letter?"
+        options:
+          - { id: wish, text: "A line saying he is well and hopes Samir is too.", correct: true, feedback: "Yes. It answers the kind question politely and leads into the news." }
+          - { id: end, text: "A line saying goodbye and signing his name.", feedback: "That closes a letter. Karim has not given his news yet." }
+          - { id: title, text: "A line giving a title such as director of a library.", feedback: "A title fits a formal letter. Samir is a friend." }
+        unsure: "Think of how a short talk goes after 'How are you?'"
+        hint: "The letter is not finished yet."
+
+  - id: read
+    title: Lines for the middle
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: body
+      - type: words
+        title: News for a friend
+        entries: [u7-l1-1, u7-l1-2, u7-l2-1, u7-l2-2]
+      - type: text
+        text: |
+          Look at the first line. It says "I am well" and then "I hope". The small word an means "that". After an, the present verb usually takes the form called the subjunctive. In takūna, "you are", it shows as a final -a. Some other forms lose a final n instead. This line speaks to a boy.
+
+          Verbs that tell your own past news often end in -tu, which here means "I". So taʿallamtu is "I learned" and sāfartu is "I travelled". In the second letter, the writer goes on to describe the place she visited.
+      - type: words
+        title: News in a formal letter
+        entries: [u7-l3-1, u7-l3-2]
+      - type: text
+        text: |
+          A formal writer first says who he is, then states his matter. Here wajadtu is "I found". The word for "your library" ends in -kum, the plural "your" for men or a mixed group. Here it shows respect to one person.
+      - type: more
+        title: Where this comes from
+        text: "The note that an is nearly always followed by the subjunctive follows Thatcher's grammar, restated in simple words."
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "Salma wants to tell Huda about a trip."
+        moves:
+          - { label: Say what happened, text: "{w:u7-l2-1}" }
+          - { label: Add a detail, text: "{w:u7-l2-2}" }
+          - { label: Check, text: "The first line ends its verb in -tu, so it is Salma's own action." }
+
+  - id: try
+    title: Build the letter in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-salma
+        evidence: guided
+        prompt: "Put Salma's lines in the order a letter usually follows."
+        items:
+          - { id: dear, text: "{w:u7-aziza-f}" }
+          - { id: ask, text: "{w:u7-kayfa-f}" }
+          - { id: trip, text: "{w:u7-l2-1}" }
+          - { id: place, text: "{w:u7-l2-2}" }
+        orders:
+          - [dear, ask, trip, place]
+        why: "The name comes first, then the question about the reader. The news follows, and the detail about the place comes after the trip that led there."
+        hint: "One line talks about a place 'there'. It needs the trip before it."
+
+  - id: repair
+    title: Say only what the line says
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A reader translates {w:u7-l2-1} as "I travelled with my friends to a big city." Two things are wrong. The line says with my family, not friends, and a small town, not a big city.
+
+          Read the line word by word against its English meaning. Keep every part, and add nothing. Do the same when you write: tell only the news you have.
+
+          Also check who did it. The ending -tu points to the writer, so the reader did not travel. This course cannot check your own Arabic, so compare with the model lines.
+
+  - id: transfer
+    title: Choose the news line
+    minutes: 3
+    blocks:
+      - type: choice
+        id: director-news
+        evidence: independent
+        prompt: "A made-up writer tells a library director that he found a useful book about gardens. Which line does this?"
+        options:
+          - { id: found, text: "{w:u7-l3-2}", correct: true, feedback: "Yes. It says he found a useful book about gardens in the director's library." }
+          - { id: student, text: "{w:u7-l3-1}", feedback: "This says who the writer is. It does not mention a book." }
+          - { id: maps, text: "{w:u7-l1-2}", feedback: "This tells a friend about learning to draw maps, not about a book." }
+        unsure: "Find the line whose English speaks of finding something."
+        hint: "Check the object of the news: what was found, learned or visited?"
+        retry:
+          prompt: "Another one. A writer wants to say that she travelled with her family. Which line fits?"
+          options:
+            - { id: ok, text: "{w:u7-l2-1}", correct: true, feedback: "Yes. sāfartu means I travelled, with my family." }
+            - { id: garden, text: "{w:u7-l2-2}", feedback: "This describes a garden. It does not say anyone travelled." }
+            - { id: maps, text: "{w:u7-l1-2}", feedback: "This is about learning to draw maps." }
+
+recall:
+  - { id: ar-g09.u7.l26.r1, q: "What does the ending -tu usually show in a news line such as sāfartu?", a: "That the writer did it: I travelled." }
+  - { id: ar-g09.u7.l26.r2, q: "Why does a formal writer use -kum for 'your'?", a: "The plural 'your' shows respect, even to one person." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:u7-l2-1} and {w:u7-l2-2} on paper. Under each, write its English in your own words, then compare with the meaning in the table. Underline the part that shows who travelled. This course cannot check your writing, so check it against the model yourself.

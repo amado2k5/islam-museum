@@ -1,0 +1,127 @@
+id: qr-g10.u7.l26
+unit: qr-g10.u7
+number: 26
+slug: how-can-you-bear-without-knowing
+title: Patience and not knowing
+question: How canst thou bear?
+outcome:
+  id: qr-g10.u7.o2
+  can: read the question of 18:68 as a pressed point and state the term set in 18:70
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: pressed, term: pressed point, plain: "a question used to make a point, not to collect an answer" }
+  - { id: patience, term: patience, plain: "holding steady when something is hard or not yet explained" }
+sources: ["q:18:67-70"]
+
+steps:
+  - id: open
+    title: Two kinds of "how"
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented questions. "How do I get to the hall?" wants directions. "How can you judge a book you have not opened?" mostly says something: you cannot judge it well yet.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: the servant asks Moses how he can bear what he does not know. What kind of question is this likely to be?"
+        options:
+          - { id: press, text: "A point pressed: not knowing makes patience hard.", correct: true, feedback: "A reasonable first guess. Check it against the verses before and after." }
+          - { id: info, text: "A request for Moses to describe his way of being patient.", feedback: "Verse 67 has already stated what the servant expects. Read it and see whether he is waiting to be told." }
+          - { id: help, text: "A request for help, since the servant cannot be patient.", feedback: "Look at whose patience the question is about." }
+        unsure: "Say the question as a plain statement. Does it still make sense?"
+        hint: "Ask whether the speaker has already said what he expects."
+
+  - id: read
+    title: Verses 67 to 70
+    minutes: 7
+    blocks:
+      - type: safety
+        title: You may still say no
+        text: |
+          This story does not teach obeying anyone without question. You may always question, refuse an unsafe request, leave, and tell a trusted adult, then another if the first does not help. In immediate danger, call your local emergency services.
+      - type: source
+        ref: "q:18:67-70"
+        teach: |
+          In a restatement: the servant tells Moses, a prophet, that he cannot bear with him. Then he asks how Moses can bear with something whose knowledge he cannot fully take in. Moses replies that, if Allah wills, the servant will find him patient, and that he will not go against him in anything. The servant says that if Moses follows him, he must not ask about anything until the servant himself speaks of it.
+        applies: |
+          Verse 67 states the point. Verse 68 gives it again as a question with its reason. This is why the course reads verse 68 as pressing a point. That reading is ours, and it rests on the verses around it.
+      - type: verse
+        ref: "q:18:68"
+        marks:
+          - { words: [1], label: "And how: the word that opens the question." }
+      - type: words
+        entries: [wakayfa]
+      - type: gloss
+        term: pressed
+      - type: gloss
+        term: patience
+      - type: text
+        text: |
+          Notice that Moses answers. A pressed point can still receive a reply, and this one does. He does not describe a method; he makes a promise and adds "Allah willing". The question marks are those of the English as this course shows it, whose punctuation was not compared with the 1930 printing.
+      - type: example
+        title: A worked example
+        setup: "Test whether a question is pressing a point."
+        moves:
+          - { label: Before, text: "Verse 67: you cannot bear with me." }
+          - { label: The question, text: "Verse 68: how can you bear what you do not fully know?" }
+          - { label: Judgement, text: "The answer is already stated, so it presses the point. This is a judgement from the context." }
+
+  - id: try
+    title: Put the exchange in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: exchange
+        evidence: guided
+        prompt: Put the four moves of verses 67 to 70 in order.
+        items:
+          - { id: a, text: "The servant says Moses cannot bear with him." }
+          - { id: b, text: "He asks how Moses can bear what he does not fully know." }
+          - { id: c, text: "Moses says he will be found patient, if Allah wills." }
+          - { id: d, text: "The servant says not to ask until he mentions the matter." }
+        orders: [[a, b, c, d]]
+        why: "Verses 67, 68, 69 and 70 give these four moves in turn."
+        hint: "A promise answers a doubt, and a term follows the promise."
+      - type: selfcheck
+        id: terms
+        prompt: Check your statement of the term in verse 70.
+        criteria:
+          - "I said who must not ask: Moses, if he follows."
+          - "I said until when: until the servant himself mentions it."
+          - "I did not turn it into a rule for all teaching."
+      - type: text
+        text: |
+          The term belongs to this journey and these two people. It is not a general rule that learners may never ask questions.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A reader says, "Verse 70 shows that a good student never asks anything." What is the best correction?
+        options:
+          - { id: own, text: "It is a term set for this journey, not a rule for every learner.", correct: true, feedback: "Yes. The verse speaks to Moses in the case that he follows the servant." }
+          - { id: none, text: "There is no term; Moses may ask whenever he likes.", feedback: "Verse 70 does set a term." }
+          - { id: ever, text: "Moses is told he may never ask about anything, even later.", feedback: "The word \"till\" shows a time will come when the matter is mentioned." }
+        unsure: "Who is being spoken to in verse 70, and about what?"
+        hint: "Ask whether the verse names everyone or one listener in one situation."
+        retry:
+          prompt: "Another one. An invented guide says, \"How can you judge the climb before you have seen the top?\" What is the guide doing?"
+          options:
+            - { id: a, text: "Making the point that it is too early to judge.", correct: true, feedback: "Yes. The question carries its answer in it." }
+            - { id: b, text: "Asking the listener for a method of judging climbs.", feedback: "Nothing suggests the guide wants a method." }
+            - { id: c, text: "Forbidding the listener to ever judge a climb.", feedback: "\"Before you have seen\" is about timing, not for ever." }
+
+recall:
+  - { id: qr-g10.u7.l26.r1, q: "What reason does verse 68 give for the doubt about patience?", a: "Moses does not fully know the thing he would have to bear with." }
+  - { id: qr-g10.u7.l26.r2, q: "Why does this course read verse 68 as pressing a point?", a: "Verse 67 has already stated that Moses cannot bear, and verse 68 repeats it as a question with its reason. This is a judgement from context." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write verse 68 in your own words as a question, then again as a statement. Underneath, write one sentence on what the question adds and mark it "my reading".

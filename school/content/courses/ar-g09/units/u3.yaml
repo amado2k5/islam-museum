@@ -1,0 +1,253 @@
+id: ar-g09.u3
+number: 3
+slug: unit-3
+title: "What ta- adds"
+question: What does the added ta- do?
+intro: |
+  A small ta- in front of a verb changes who the action reaches. In this unit you meet form V, which often turns a form II action back on the doer, and form VI, where people act on one another. Then you read both in the present and choose the form a sentence needs.
+lessons: [ar-g09.u3.l9, ar-g09.u3.l10, ar-g09.u3.l11, ar-g09.u3.l12]
+likely_error: "Using form V where two people act on each other."
+repair: "Ask who acts and who receives. When each acts on the other, look for form VI, with ta- and a long ā. A doubled middle letter with ta- is form V."
+summary_points:
+  - "Form V, tafaʿʿala, is usually the form II action turned back on the doer."
+  - "Form VI, tafāʿala, usually says that two or more act on one another."
+  - "In the present, V and VI are yatafaʿʿalu and yatafāʿalu: the prefix and the second root letter take a."
+  - "Pattern meanings are usual, not certain. Check the meaning of each verb."
+key_visual: ar-g09-u3-two-pairs
+handout:
+  title: Two ta- cards
+  task: |
+    Fold a sheet into two cards, V and VI. On each, write the pattern, one verb in the past and the present, and its meaning, all in Latin letters. Use {w:taallama} with {w:taallama-pres}, and {w:taqaabala} with {w:taqaabala-pres}. Underline ta-. Circle the doubled letter on one card and the long ā on the other.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u3.inv
+  title: Captions for a study day
+  minutes: 30
+  brief: "An invented study club needs captions for its notice board. Work alone, on paper: sort verbs by shape, choose verbs for scenes, move two into the present, and write three captions. Nothing is collected or marked."
+  steps:
+    - id: trays
+      title: Sort by shape
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The club has a pile of verb cards. Some begin with ta- and some do not. Before writing any caption, sort the cards by shape.
+        - type: sort
+          id: inv-shapes
+          evidence: guided
+          prompt: "Sort each past verb into its form."
+          categories:
+            - { id: two, label: Form II }
+            - { id: five, label: Form V }
+            - { id: six, label: Form VI }
+          items:
+            - { id: a, text: "{w:nazzafa}", category: two, feedback: "A doubled ẓ and no ta-." }
+            - { id: b, text: "{w:taallama}", category: five, feedback: "ta- and a doubled l." }
+            - { id: c, text: "{w:tasaabaqa}", category: six, feedback: "ta- and a long ā." }
+            - { id: d, text: "{w:rattaba}", category: two, feedback: "A doubled t and no ta- in front." }
+            - { id: e, text: "{w:taqaddama}", category: five, feedback: "ta- and a doubled d." }
+            - { id: f, text: "{w:taqaabala}", category: six, feedback: "ta- and a long ā." }
+          hint: "Look in front of the word, then in its middle."
+    - id: scenes
+      title: Match scenes to verbs
+      minutes: 7
+      blocks:
+        - type: sort
+          id: inv-scenes
+          evidence: guided
+          prompt: "For each invented scene, is the action passed on, turned back on the doer, or shared?"
+          categories:
+            - { id: passed, label: Passed to another }
+            - { id: back, label: Back on the doer }
+            - { id: shared, label: Shared among them }
+          items:
+            - { id: a, text: "A tutor teaches a new member.", category: passed, feedback: "The knowledge goes to someone else: form II fits." }
+            - { id: b, text: "A member picks up the skill herself.", category: back, feedback: "She gains it: form V fits." }
+            - { id: c, text: "Two members write notes to each other.", category: shared, feedback: "Both write and both receive: form VI fits." }
+            - { id: d, text: "Several members race against one another.", category: shared, feedback: "Each races the others: form VI fits." }
+          hint: "Ask who receives what the doer does."
+    - id: now
+      title: Move two into the present
+      minutes: 7
+      blocks:
+        - type: teachback
+          id: inv-now
+          prompt: "Write the present of {w:taallama} and of {w:tahaadatha} in Latin letters. Name the added part and say which vowels the prefix and second root letter take."
+          model: |
+            {w:taallama-pres} and {w:tahaadatha-pres}. The added part is ya-. The prefix takes a, and so does the second root letter. The ta- of the form stays in both.
+          criteria:
+            - "Both present verbs begin with ya-."
+            - "The ta- of the form is still there."
+            - "The answer says that the two vowels are a."
+    - id: write
+      title: Write three captions
+      minutes: 8
+      blocks:
+        - type: choice
+          id: inv-pick
+          evidence: independent
+          prompt: "The board needs a caption for children who raced one another. Which verb goes before al-awlādu?"
+          options:
+            - { id: six, text: "{w:tasaabaqa}", correct: true, feedback: "Yes. The race is shared." }
+            - { id: three, text: "{w:saabaqa}", feedback: "This aims the race at an opponent, not at one another." }
+            - { id: five, text: "{w:tafarraqa}", feedback: "This means split up, not raced." }
+          unsure: "Who races whom?"
+          hint: "Ask whether the action goes one way or between them."
+          retry:
+            prompt: "The board needs a caption for Karim learning handwriting. Which verb fits?"
+            options:
+              - { id: five, text: "{w:taallama}", correct: true, feedback: "Yes. The learner gains the knowledge." }
+              - { id: two, text: "{w:allama}", feedback: "This means taught someone else." }
+              - { id: six, text: "{w:takaataba}", feedback: "This is the form of writing to one another." }
+        - type: teachback
+          id: inv-captions
+          prompt: "Write three captions in Latin letters: one with a form V verb, one with form VI, and one present caption. Add plain English under each."
+          model: |
+            V: {w:u3-s-tasallama} English: Karim received the letter. Added: ta- and a doubled l. VI: {w:u3-s-takaataba} English: The two friends wrote to each other. Added: ta- and a long ā. Present: {w:u3-s-yataallamu} English: The children learn drawing. Added: ya-, before ta- and a doubled l. Compare yours with these; the page cannot check your own Arabic.
+          criteria:
+            - "One caption has a verb with ta- and a doubled letter."
+            - "One caption has a shared action with a long ā."
+            - "One caption is in the present."
+  product: "A sheet with sorted verbs, two present forms, and three captions with English."
+  self_check:
+    - "I told V from VI by the middle of the word, not only by ta-."
+    - "My form VI caption has two or more who act on one another."
+    - "My present verbs begin ya- or ta- with a, not yu-."
+    - "I compared my captions with model sentences."
+  paper: "Copy the verbs onto slips, sort them into three piles, then write the present forms and captions underneath."
+checks:
+  a:
+    id: ar-g09.u3.ca
+    title: Check A
+    items:
+      - id: ar-g09.u3.ca.1
+        goal: ar-g09.u3.o11
+        kind: recall
+        rationale: "Recall of the present pattern of form V, from lesson 11."
+        type: choice
+        prompt: "Which is the present pattern of form V?"
+        options:
+          - { id: five, text: "yatafaʿʿalu", correct: true, feedback: "Yes. ya- and ta-, with a doubled middle letter and a." }
+          - { id: six, text: "yatafāʿalu", feedback: "This has a long ā. It is the form VI pattern." }
+          - { id: two, text: "yufaʿʿilu", feedback: "This begins yu-. It is the form II pattern." }
+        unsure: "Which form doubles the middle letter and adds ta-?"
+        hint: "Look for ta- and doubling together."
+      - id: ar-g09.u3.ca.2
+        goal: ar-g09.u3.o9
+        kind: meaning
+        rationale: "Meaning of reflexive form V, from lesson 9."
+        type: choice
+        prompt: "Form V is usually the reflexive of form II. What does this mean?"
+        options:
+          - { id: back, text: "The action of form II comes back to the doer.", correct: true, feedback: "Yes. The doer gains it, as a learner does." }
+          - { id: again, text: "The action of form II is done a second time over.", feedback: "Reflexive is not about doing something again." }
+          - { id: other, text: "The action of form II is passed to a third person.", feedback: "That would push the action further away, not back." }
+        unsure: "Think of taught and learned."
+        hint: "Ask where the action ends up."
+      - id: ar-g09.u3.ca.3
+        goal: ar-g09.u3.o10
+        kind: source
+        show: "q:49:13"
+        rationale: "Reads the form VI word in a verse by its shape, from lesson 10. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The English meaning has \"know one another\". The Arabic word there is li-taʿārafū. Which form says one another?"
+        options:
+          - { id: six, text: "Form VI, with ta- and a long ā.", correct: true, feedback: "Yes. Each knows and is known." }
+          - { id: five, text: "Form V, with ta- and a doubled letter.", feedback: "This word has a long ā and no doubling in the middle." }
+          - { id: three, text: "Form III, with a long ā and no ta-.", feedback: "The word has ta- before the first root letter." }
+        unsure: "Look for ta- and then for a long vowel."
+        hint: "Check both the front and the middle of the word."
+      - id: ar-g09.u3.ca.4
+        goal: ar-g09.u3.o12
+        kind: apply
+        rationale: "Choosing a form from who acts and who receives, lesson 12."
+        type: choice
+        prompt: "In an invented scene, two neighbours meet each other at the gate. Which verb goes before their two names?"
+        options:
+          - { id: six, text: "{w:taqaabala}", correct: true, feedback: "Yes. Each meets and is met." }
+          - { id: five, text: "{w:taqaddama}", feedback: "Form V: came forward. It has no meeting in it." }
+          - { id: three, text: "{w:shaahada}", feedback: "Form III: watched. The action goes one way." }
+        unsure: "Who does the meeting?"
+        hint: "Ask whether the action goes both ways."
+      - id: ar-g09.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A museum caption about two guides reads taʿallama. The writer means that they taught each other. What is the best comment?"
+        options:
+          - { id: shape, text: "The verb means learned, so it misses the two-way idea.", correct: true, feedback: "Yes. A two-way action needs a verb of shared action, not this one." }
+          - { id: fine, text: "The verb starts with ta-, so it already means they shared it.", feedback: "ta- alone does not show sharing. taʿallama is form V." }
+          - { id: tense, text: "The verb is past, so it needs a present form to show sharing.", feedback: "Tense does not decide whether an action is shared." }
+        unsure: "What does taʿallama mean on its own?"
+        hint: "Check the verb's shape and meaning, not only its first letters."
+  b:
+    id: ar-g09.u3.cb
+    title: Check B
+    items:
+      - id: ar-g09.u3.cb.1
+        goal: ar-g09.u3.o10
+        kind: recall
+        rationale: "Recall of the form VI shape, from lesson 10."
+        type: choice
+        prompt: "Which pattern is form VI in the past?"
+        options:
+          - { id: six, text: "tafāʿala", correct: true, feedback: "Yes. ta- and a long ā." }
+          - { id: five, text: "tafaʿʿala", feedback: "This doubles the middle letter. It is form V." }
+          - { id: three, text: "fāʿala", feedback: "This has no ta-. It is form III." }
+        unsure: "Which one has both ta- and a long ā?"
+        hint: "Recall the two added parts."
+      - id: ar-g09.u3.cb.2
+        goal: ar-g09.u3.o11
+        kind: meaning
+        rationale: "Meaning of the present of form VI, lesson 11."
+        type: choice
+        prompt: "In {w:u3-s-yatahaadathu} what does the verb tell you about the time and the action?"
+        options:
+          - { id: now, text: "It happens now or regularly, and they talk together.", correct: true, feedback: "Yes. ya- marks the present and the long ā the shared action." }
+          - { id: past, text: "It happened before, and they talked together.", feedback: "The past is taḥādatha, without ya-." }
+          - { id: one, text: "It happens now, and one person teaches another.", feedback: "The verb is about talking together, not teaching." }
+        unsure: "What does the ya- at the start show?"
+        hint: "Read the start of the word, then its shape."
+      - id: ar-g09.u3.cb.3
+        goal: ar-g09.u3.o9
+        kind: source
+        show: "q:58:11"
+        rationale: "Reads the form V word in a verse by its shape, lessons 9 and 11. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The English meaning has \"Make room!\". The Arabic word there is tafassaḥū. Which signs show form V?"
+        options:
+          - { id: both, text: "ta- in front and a doubled middle letter.", correct: true, feedback: "Yes. Both signs are in the word." }
+          - { id: long, text: "ta- in front and a long ā after the first letter.", feedback: "That is form VI. This word has no long ā there." }
+          - { id: yu, text: "yu- in front and i after the middle letter.", feedback: "That is the present of forms II, III or IV." }
+        unsure: "Look at the front and the middle of the word."
+        hint: "Compare the word with the patterns of V and VI."
+      - id: ar-g09.u3.cb.4
+        goal: ar-g09.u3.o12
+        kind: apply
+        rationale: "Choosing between forms II and V, lesson 12."
+        type: choice
+        prompt: "In an invented scene, a coach teaches a new player a rule. Which verb fits?"
+        options:
+          - { id: two, text: "{w:allama}", correct: true, feedback: "Yes. The knowledge passes to someone else." }
+          - { id: five, text: "{w:taallama}", feedback: "This means learned. The coach is giving, not taking in." }
+          - { id: six, text: "{w:tahaadatha}", feedback: "This means talked together. It does not say anyone was taught." }
+        unsure: "Who gains the knowledge?"
+        hint: "Follow the knowledge from one person to the other."
+      - id: ar-g09.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, sorting new scenes."
+        type: sort
+        prompt: "Sort each invented scene by the form it usually calls for."
+        categories:
+          - { id: five, label: Form V }
+          - { id: six, label: Form VI }
+        items:
+          - { id: a, text: "A girl remembers a date by herself.", category: five, feedback: "One doer, and the action stays with her." }
+          - { id: b, text: "Two shopkeepers send letters back and forth.", category: six, feedback: "Each writes and each receives." }
+          - { id: c, text: "A boy learns a song on his own.", category: five, feedback: "He takes the knowledge in himself." }
+          - { id: d, text: "Two friends chat with each other.", category: six, feedback: "The talk is shared." }
+        hint: "Ask whether two sides act on each other."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

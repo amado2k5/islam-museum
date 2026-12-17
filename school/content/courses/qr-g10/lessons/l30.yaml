@@ -1,0 +1,115 @@
+id: qr-g10.u8.l30
+unit: qr-g10.u8
+number: 30
+slug: the-barrier-between-the-mountains
+title: A request and a barrier
+question: What did he do between the mountains?
+outcome:
+  id: qr-g10.u8.o2
+  can: state the request, the reply and the barrier in 18:93-98
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: tribute, term: tribute, plain: "a payment offered to someone in return for their help" }
+  - { id: barrier, term: barrier, plain: "something built to keep one side from crossing to the other" }
+sources: ["q:18:93-96", "q:18:97-98"]
+
+steps:
+  - id: open
+    title: An offer of payment
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented village, people say to a builder, "Shall we pay you to build a wall here?" It is a question, but it is also an offer and a request.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: when people ask, \"May we pay you so that you set a barrier?\", what do they want?"
+        options:
+          - { id: help, text: "His help, offering payment for it.", correct: true, feedback: "A fair first reading. Check it against verse 94." }
+          - { id: fact, text: "To learn the price of iron.", feedback: "They offer payment for a barrier. Look for what they want built." }
+          - { id: refuse, text: "To tell him to leave their land.", feedback: "They ask him to do something for them." }
+        unsure: "Say the question as a request, starting with \"Please\"."
+        hint: "Ask what the speakers hope will happen next."
+
+  - id: read
+    title: Request and reply
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:18:93-96"
+        teach: |
+          A restatement: between two mountains he found a folk who could scarcely understand speech. They said that Gog and Magog were spoiling the land, and asked whether they might pay him tribute to set a barrier between them. He answered that what his Lord had given him was better, and asked them to help with strength of men. He would set a bank between the two sides. He asked for pieces of iron, and when the gap between the cliffs was levelled, he said to blow, and then to bring molten copper to pour on it.
+      - type: gloss
+        term: tribute
+      - type: gloss
+        term: barrier
+      - type: text
+        text: |
+          Note the reply. He calls what his Lord gave him better than their tribute, and asks for their strength. The verses name Gog and Magog and say no more about who they are. This course does not identify them or the place.
+      - type: example
+        title: A worked example
+        setup: "Trace request, reply and building."
+        moves:
+          - { label: Request, text: "Verse 94: pay, on condition of a barrier." }
+          - { label: Reply, text: "Verse 95: what my Lord gave is better; help me with strength." }
+          - { label: Work, text: "Verse 96: iron, then fire, then molten copper." }
+      - type: order
+        id: build
+        evidence: guided
+        prompt: Put the steps of verse 96 in order.
+        items:
+          - { id: iron, text: "Pieces of iron are brought." }
+          - { id: level, text: "The gap between the cliffs is levelled." }
+          - { id: blow, text: "He says to blow, and it becomes a fire." }
+          - { id: copper, text: "Molten copper is poured on it." }
+        orders: [[iron, level, blow, copper]]
+        why: "Verse 96 gives them in this order."
+        hint: "Pouring comes after the fire."
+
+  - id: after
+    title: What he says afterwards
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:18:97-98"
+        teach: |
+          They could not climb over it or pierce it. He said that this was a mercy from his Lord, and that when the promise of his Lord came to pass, He would lay it low, for that promise is true. The verse does not say when, and the course says nothing about it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence keeps to verses 94 and 95?
+        options:
+          - { id: strength, text: "He turned from the tribute and asked for their help with work.", correct: true, feedback: "Yes. He says what he has is better, and asks for strength." }
+          - { id: took, text: "He took the tribute first and then asked for more help.", feedback: "Verse 95 does not say he took it." }
+          - { id: alone, text: "He told them to stay away while he built it alone.", feedback: "He asks them to help him with strength." }
+        unsure: "Read verse 95 again. What does he call better than tribute?"
+        hint: "Compare what is offered with what he asks for."
+        reason:
+          prompt: What does he say the barrier is, in verse 98?
+          options:
+            - { id: mercy, text: "A mercy from his Lord.", correct: true, feedback: "Yes. Verse 98 says so." }
+            - { id: own, text: "A work that will stand for ever.", feedback: "He says it will be laid low when the promise comes to pass." }
+            - { id: pay, text: "A repayment for the tribute.", feedback: "No tribute is said to have been taken." }
+        retry:
+          prompt: "Another one. An invented helper is offered money to mend a bridge and says, \"Keep it; lend me your hands.\" What did the helper ask for?"
+          options:
+            - { id: a, text: "Help with the work.", correct: true, feedback: "Yes. The money is declined and labour is asked for." }
+            - { id: b, text: "A larger sum of money.", feedback: "The helper says to keep the money." }
+            - { id: c, text: "Nothing at all from them.", feedback: "The helper asks for their hands." }
+
+recall:
+  - { id: qr-g10.u8.l30.r1, q: "What did the people ask for in 18:94, and what did they offer?", a: "A barrier between them and Gog and Magog, offering tribute." }
+  - { id: qr-g10.u8.l30.r2, q: "What did Dhu'l-Qarneyn say about the barrier in 18:98?", a: "It is a mercy from his Lord, and it will be laid low when his Lord's promise comes to pass." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three boxes: request, reply, work. Fill them from verses 94 to 96 in your own words. Under them write one line from verse 98.

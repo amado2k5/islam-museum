@@ -1,0 +1,153 @@
+id: ar-g09.u5.l19
+unit: ar-g09.u5
+number: 19
+slug: because-or-in-order-to
+title: "Because, or in order to?"
+question: "How do I give a reason?"
+outcome:
+  id: ar-g09.u5.o19
+  can: tell a reason from a purpose and pick li-anna, li or likay
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: reason, term: reason, plain: "why something happens or is so" }
+  - { id: purpose, term: purpose, plain: "what someone wants to get by doing something" }
+  - { id: accusative, term: accusative, plain: "a case form that an Arabic noun takes in some places in a sentence" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The closed door
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up story, Samir stops at a door and does not go in. Huda walks to the library with a book in mind. A friend asks two questions that sound alike: "Why did Samir stay out?" and "What did Huda go for?" Arabic answers them with different small words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: which English words ask for something already true that explains an event?"
+        options:
+          - { id: because, text: "because the door is closed", correct: true, feedback: "Yes. It tells a fact that explains why." }
+          - { id: order, text: "in order to read a book", feedback: "This tells what someone wants to do next, not a fact behind an event." }
+          - { id: then, text: "then she read a book", feedback: "This tells what happened next, not why." }
+        unsure: "Which phrase could answer the question why did this happen?"
+        hint: "Look for the phrase that explains, not the one that aims or follows."
+
+  - id: read
+    title: Reason and purpose
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A **reason** tells why something is so. A **purpose** tells what someone wants by doing it. English can blur them, so ask which you mean.
+
+          For a reason, use {w:li-anna}, "because". The noun that follows it is in the **accusative** case. In the model that shows as -a. Duals and some plurals show it in other ways. What is said about that noun does not take it: in the model, mughlaqun, closed, still ends in -un.
+
+          For a purpose, two words are useful. {w:li-subj} is joined to the front of a verb and means "so that" or "in order to". {w:likay} means "in order that". In both the verb takes the subjunctive, a form of the present verb used after some small words.
+      - type: gloss
+        term: reason
+      - type: gloss
+        term: purpose
+      - type: gloss
+        term: accusative
+      - type: words
+        title: Model sentences
+        entries: [u5-s-li-anna, u5-s-li-subj, u5-s-likay]
+      - type: example
+        title: A worked example
+        setup: "Read the three model sentences and ask of each: fact or aim?"
+        moves:
+          - { label: The door, text: "The closed door is a fact that explains why Samir did not go in. So li-anna." }
+          - { label: The library, text: "Reading is what Huda wants to do there. So li before the verb." }
+          - { label: The window, text: "Air coming in is what Karim wants. So likay." }
+      - type: text
+        text: "The course cannot check your own Arabic sentences. Compare them with the models."
+      - type: text
+        text: |
+          Here is a quick test. Can you answer why did it happen with your words? Then you have a reason. Can you answer what was it for? Then you have a purpose.
+
+          One warning about English: the same sentence can sometimes be read both ways. Choose the reading you mean before you choose the Arabic word. In the first model the door is a fact. In the other two, someone wants something to follow.
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar of 1911 gives these words and says the verb after li or likay takes the subjunctive. The course restates it and writes its own sentences."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Fact or aim
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fact-or-aim
+        evidence: guided
+        prompt: "Each phrase finishes a sentence. Is it a reason or a purpose?"
+        categories:
+          - { id: reason, label: A reason }
+          - { id: purpose, label: A purpose }
+        items:
+          - { id: a, text: "...because the shop is shut.", category: reason, feedback: "A shut shop is a fact that explains." }
+          - { id: b, text: "...so that the plant can get light.", category: purpose, feedback: "Light for the plant is what is wanted." }
+          - { id: c, text: "...because the path is wet.", category: reason, feedback: "A wet path is a fact." }
+          - { id: d, text: "...in order to find a book.", category: purpose, feedback: "Finding a book is the aim." }
+        after: "Reasons take li-anna. Purposes take li or likay."
+        hint: "Ask whether the phrase names a fact or something wanted."
+
+  - id: repair
+    title: Because is not for an aim
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Lina writes that Huda went to the library because to read. The idea is an aim, so {w:li-subj} or {w:likay} fits, and {w:li-anna} does not.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which sentence gives Huda's aim in going to the library?"
+        options:
+          - { id: li, text: "{w:u5-s-li-subj}", correct: true, feedback: "Yes. li before the verb gives the aim of reading." }
+          - { id: anna, text: "{w:u5-s-li-anna}", feedback: "This explains why Samir stayed out. It is about a fact, not Huda's aim." }
+          - { id: lakinna, text: "{w:u5-s-lakinna}", feedback: "This contrasts a small library with its many books. It gives no aim." }
+        unsure: "Which sentence shows someone wanting to do something?"
+        hint: "Find the sentence where a person goes for something."
+
+  - id: transfer
+    title: A club notice
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented notice says: the match is off, because the field is flooded. Which word joins the two parts?"
+        options:
+          - { id: liana, text: "{w:li-anna}", correct: true, feedback: "Yes. A flooded field is a reason, and a noun follows." }
+          - { id: likay, text: "{w:likay}", feedback: "This would say the match is off in order to flood the field." }
+          - { id: li, text: "{w:li-subj}", feedback: "This goes before a verb and gives an aim. The notice gives a fact." }
+        reason:
+          prompt: "What kind of link is it?"
+          options:
+            - { id: fact, text: "A fact that explains why the match is off.", correct: true, feedback: "Yes. It explains, it does not aim." }
+            - { id: aim, text: "Something the organisers want the match to do.", feedback: "No one wants a flooded field here." }
+            - { id: next, text: "An event that simply happened after the match.", feedback: "The flood is why the match is off, not a later event." }
+        unsure: "Would the flood be wanted by anyone?"
+        hint: "Decide between a fact and an aim before you choose."
+        retry:
+          prompt: "Another one. Adam opens the curtain to let in light. Which word gives his aim?"
+          options:
+            - { id: likay, text: "{w:likay}", correct: true, feedback: "Yes. Light is what he wants." }
+            - { id: liana, text: "{w:li-anna}", feedback: "This would give light as a fact that explains the opening, but it is his aim." }
+            - { id: lamma, text: "{w:lamma}", feedback: "This speaks of time, not aim." }
+
+recall:
+  - { id: ar-g09.u5.l19.r1, q: "What is the difference between a reason and a purpose?", a: "A reason is a fact that explains. A purpose is what someone wants to get by acting." }
+  - { id: ar-g09.u5.l19.r2, q: "Which word means because, and which case does its noun take?", a: "{w:li-anna}. The noun takes the accusative, shown by -a in the model." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write four English sentences about a made-up market, two with a reason and two with a purpose. Underline the joining words and write li-anna, li or likay beside each.
+
+explore:
+  - title: Two readings
+    text: "Find an English sentence with so that or because in a made-up story of your own. Turn it from a reason into an aim and say what changed."
+    answer: "For example, the shop is shut because it is late gives a reason. She closes the shop so that she can rest gives an aim. The second tells what someone wants."

@@ -1,0 +1,263 @@
+id: ar-g09.u2
+number: 2
+slug: unit-2
+title: Forms III and IV
+question: How does a verb point to another person?
+intro: |
+  A root can take new shapes. In this unit you meet two of them. Form III has a long a after the first root letter and often turns an action towards a person. Form IV adds a hamza in front and often means causing something. You read short sentences and sort verbs by shape.
+lessons: [ar-g09.u2.l5, ar-g09.u2.l6, ar-g09.u2.l7, ar-g09.u2.l8]
+likely_error: "Treating a pattern's usual meaning as a rule that never fails."
+repair: "Name the shape first. Then check the meaning in a word list or dictionary, and read what the sentence itself says."
+summary_points:
+  - "Form III has a long a after the first root letter. It usually points to a person or shows an attempt."
+  - "Form IV adds a hamza with a in front of the root. It is usually causative."
+  - "In the sentences of this unit, find the verb, then the doer, then the one acted on."
+  - "A shape is a clue to meaning, not proof. For example, a form III verb can mean he travelled."
+key_visual: ar-g09-u2-two-shapes
+handout:
+  title: A shape card
+  task: |
+    Fold a sheet into three. Head the parts "Form I", "Form III" and "Form IV". In each, copy one verb of this unit in Latin letters and circle what was added. Under the form III and IV parts, write what the shape usually adds, with the word "usually". Add one example where you must check the meaning.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u2.inv
+  title: The shape sorter's notebook
+  minutes: 30
+  brief: "Sort verbs by shape, then read sentences to see who acts and who is acted on, and finish a notebook page. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: sort
+      title: Sort the shapes
+      minutes: 8
+      blocks:
+        - type: sort
+          id: first-sort
+          evidence: guided
+          prompt: "Sort these verbs. Then copy the three lists onto your page."
+          categories:
+            - { id: one, label: Form I }
+            - { id: three, label: Form III }
+            - { id: four, label: Form IV }
+          items:
+            - { id: a, text: "{w:jalasa}", category: one, feedback: "Only the three root letters." }
+            - { id: b, text: "{w:ajlasa}", category: four, feedback: "An a is added in front." }
+            - { id: c, text: "{w:kaataba}", category: three, feedback: "A long a follows the first letter." }
+            - { id: d, text: "{w:dakhala}", category: one, feedback: "Nothing is added." }
+            - { id: e, text: "{w:saabaqa}", category: three, feedback: "A long a follows the s." }
+            - { id: f, text: "{w:akhraja}", category: four, feedback: "An a is added in front." }
+          hint: "Look right after the first root letter, then in front of it."
+    - id: pairs
+      title: Partners
+      minutes: 7
+      blocks:
+        - type: teachback
+          id: partners
+          prompt: "Copy {w:jalasa} and {w:ajlasa}, then {w:kataba} and {w:kaataba}. For each pair, write what was added and how the meaning changed."
+          model: |
+            In the first pair an a with a hamza is added in front: he sat becomes he made someone sit. In the second a long a is added after k: he wrote becomes he wrote to someone.
+          criteria:
+            - "It names what was added in each pair."
+            - "It gives both meanings of each pair."
+            - "It does not say the shape always means this."
+    - id: read
+      title: Who and whom
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Copy these sentences, leaving space under each. Under each one write V for the verb, D for the doer and A for the one acted on. In these sentences the doer follows the verb.
+
+            1. {w:u2-s-adkhala}
+
+            2. {w:u2-s-saaada}
+
+            3. {w:u2-s-saabaqa}
+        - type: teachback
+          id: marks
+          prompt: "For all three sentences, write out the V, the D and the A in Latin letters. Then compare."
+          model: |
+            {w:u2-s-adkhala}
+            V: adkhala. D: l-murshidu, the guide. A: z-zāʾira, the visitor.
+
+            {w:u2-s-saaada}
+            V: yusāʿidu. D: Karīmun. A: abāhu, his father. The garden is the place, so it gets no letter.
+
+            {w:u2-s-saabaqa}
+            V: sābaqa. D: Karīmun. A: Samīran. The garden is the place, so it gets no letter.
+          criteria:
+            - "Each sentence has one V, one D and one A."
+            - "Each D is the one who does the action."
+            - "No place is marked as the one acted on."
+        - type: choice
+          id: check-one
+          evidence: guided
+          prompt: "In the second sentence, who is acted on?"
+          options:
+            - { id: father, text: "Karim's father", correct: true, feedback: "Yes. He is the one helped." }
+            - { id: karim, text: "Karim himself", feedback: "Karim is the helper, the doer." }
+            - { id: garden, text: "The garden", feedback: "The garden is the place, after fī." }
+          unsure: "Who gives the help, and who gets it?"
+          hint: "Find the verb and ask to whom it is done."
+    - id: page
+      title: Judge a claim
+      minutes: 7
+      blocks:
+        - type: choice
+          id: claim
+          evidence: independent
+          prompt: "A classmate writes: every form III verb means doing something against a rival. Using your notebook and {w:saaada}, what do you write beside it?"
+          options:
+            - { id: limit, text: "Not every one: this one means he helped.", correct: true, feedback: "Yes. One clear example is enough to show the claim is too wide." }
+            - { id: yes, text: "True: helping is a kind of contest too.", feedback: "Helping someone is not competing with them." }
+            - { id: not, text: "False: it is form I, so it does not count.", feedback: "The long a after s shows form III." }
+          unsure: "What does your example verb mean?"
+          hint: "Test the claim with the meaning of one verb."
+          retry:
+            prompt: "Another claim: a verb of form IV can never be about sending a thing. Which example tests it?"
+            options:
+              - { id: send, text: "{w:arsala}", correct: true, feedback: "Yes. It is form IV and means he sent." }
+              - { id: sit, text: "{w:jalasa}", feedback: "This is form I, so it cannot test a claim about form IV." }
+              - { id: write, text: "{w:kaataba}", feedback: "This is form III." }
+  product: "One notebook page: three sorted lists of verbs, two pairs explained, three sentences marked, and your reply to the claim."
+  self_check:
+    - "Each verb in my lists has a clue written or circled."
+    - "In every sentence I marked the verb, the doer and the one acted on."
+    - "My notes say usually, not always, about what a form means."
+    - "My reply to the claim uses an example."
+  paper: "The sorting can be done on paper: copy the six verbs in Latin letters, draw three boxes marked I, III and IV, and write each verb in its box."
+checks:
+  a:
+    id: ar-g09.u2.ca
+    title: Check A
+    items:
+      - id: ar-g09.u2.ca.1
+        goal: ar-g09.u2.o5
+        kind: recall
+        rationale: "Recall of the form III shape, from lesson 5."
+        type: choice
+        prompt: "What marks the shape of a form III verb?"
+        options:
+          - { id: long, text: "A long a after the first root letter.", correct: true, feedback: "Yes. It is written with alif." }
+          - { id: front, text: "An added a in front of the first letter.", feedback: "That marks form IV." }
+          - { id: double, text: "A doubling of the middle root letter.", feedback: "That marks form II." }
+        unsure: "Think of the word for he wrote to someone."
+        hint: "Picture where something was added to the root."
+      - id: ar-g09.u2.ca.2
+        goal: ar-g09.u2.o6
+        kind: meaning
+        rationale: "Meaning of a form IV verb, from lesson 6."
+        type: choice
+        prompt: "{w:jalasa} means he sat. What does {w:ajlasa} mean?"
+        options:
+          - { id: seat, text: "He made someone sit.", correct: true, feedback: "Yes. Form IV here is causative." }
+          - { id: with, text: "He sat beside someone.", feedback: "That is not what the added a in front shows." }
+          - { id: now, text: "He is sitting now.", feedback: "The added a does not change the time." }
+        unsure: "What does the added a in front usually do?"
+        hint: "Ask whether the doer or someone else ends up sitting."
+      - id: ar-g09.u2.ca.3
+        goal: ar-g09.u2.o7
+        kind: source
+        show: "q:3:159"
+        rationale: "Reading who is acted on in one word of the verse, from lesson 7. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The English has consult with them. The Arabic is wa-shāwirhum, a form III request. Which part of it stands for them, the people acted on?"
+        options:
+          - { id: hum, text: "The ending -hum", correct: true, feedback: "Yes. It names the people consulted." }
+          - { id: wa, text: "The beginning wa-", feedback: "This means and. It joins this request to what came before." }
+          - { id: aa, text: "The long ā after sh", feedback: "This is the mark of the form III shape, not a word for them." }
+        unsure: "Break the word into the small word, the verb and the ending."
+        hint: "Look for the part that comes after the verb."
+      - id: ar-g09.u2.ca.4
+        goal: ar-g09.u2.o8
+        kind: apply
+        rationale: "Sorting verbs by shape, from lesson 8."
+        type: sort
+        prompt: "Sort each verb by its shape."
+        categories:
+          - { id: one, label: Form I }
+          - { id: three, label: Form III }
+          - { id: four, label: Form IV }
+        items:
+          - { id: a, text: "{w:shaahada}", category: three, feedback: "A long a follows the first letter." }
+          - { id: b, text: "{w:adkhala}", category: four, feedback: "An a is added in front." }
+          - { id: c, text: "{w:kharaja}", category: one, feedback: "Nothing is added." }
+          - { id: d, text: "{w:ahdara}", category: four, feedback: "An a is added in front of h, d and r." }
+        hint: "Check in front of the root and right after its first letter."
+      - id: ar-g09.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a usual meaning taken as certain."
+        type: choice
+        prompt: "A label in a made-up travel museum uses {w:saafara}. A pupil says it must mean he did something to another person, since it is form III. What should the pupil do?"
+        options:
+          - { id: check, text: "Look up the verb, as the usual meaning may not hold.", correct: true, feedback: "Yes. This verb means he travelled." }
+          - { id: keep, text: "Keep the claim, as form III always points to someone.", feedback: "It usually does, but not always." }
+          - { id: drop, text: "Call it form I, as no other person is involved in it.", feedback: "The long a after s makes the shape form III." }
+        unsure: "Is a usual meaning the same as a certain one?"
+        hint: "Think about how sure a shape can make you."
+  b:
+    id: ar-g09.u2.cb
+    title: Check B
+    items:
+      - id: ar-g09.u2.cb.1
+        goal: ar-g09.u2.o6
+        kind: recall
+        rationale: "Recall of the form IV shape, from lesson 6."
+        type: choice
+        prompt: "What is added to a root to make a form IV verb?"
+        options:
+          - { id: front, text: "A hamza and short a in front.", correct: true, feedback: "Yes. The first root letter then has no vowel." }
+          - { id: long, text: "A long a after the first letter.", feedback: "That is form III." }
+          - { id: double, text: "A doubling of the middle letter.", feedback: "That is form II." }
+        unsure: "Think of the verb for he let someone in."
+        hint: "Ask where the addition sits."
+      - id: ar-g09.u2.cb.2
+        goal: ar-g09.u2.o5
+        kind: meaning
+        rationale: "Meaning of a form III verb, from lesson 5."
+        type: choice
+        prompt: "{w:sabaqa} means he went ahead of. What does {w:saabaqa} mean?"
+        options:
+          - { id: race, text: "He raced against someone.", correct: true, feedback: "Yes. It shows an attempt involving another person." }
+          - { id: cause, text: "He made someone go ahead.", feedback: "That would be a causative idea. This shape has a long a after s." }
+          - { id: now, text: "He is going ahead of someone.", feedback: "The long a does not show present time." }
+        unsure: "Recall what the long a often turns an action into."
+        hint: "Think of an attempt involving a second person."
+      - id: ar-g09.u2.cb.3
+        goal: ar-g09.u2.o8
+        kind: source
+        show: "q:12:2"
+        rationale: "Naming the form of one word in a verse by its shape, from lessons 6 and 8. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The word said anzalnāhu means We sent it down. Which clue shows that its verb is form IV?"
+        options:
+          - { id: front, text: "The a added before n, the first root letter.", correct: true, feedback: "Yes. An a in front, then a root letter with no vowel." }
+          - { id: long, text: "The long ā just before the ending -hu.", feedback: "That ā belongs to the ending for We. It is not after the first root letter." }
+          - { id: end, text: "The ending -hu, which stands for the word it.", feedback: "This names what is acted on. It does not show the form." }
+        unsure: "Which letters are the root here: n, z and l. What stands before them?"
+        hint: "Set aside the endings and look at the start."
+      - id: ar-g09.u2.cb.4
+        goal: ar-g09.u2.o7
+        kind: apply
+        rationale: "Finding the doer and the one acted on, from lesson 7."
+        type: choice
+        prompt: "Read {w:u2-s-ajlasa} Who is made to sit?"
+        options:
+          - { id: sister, text: "Salma's sister", correct: true, feedback: "Yes. She is the one acted on." }
+          - { id: salma, text: "Salma herself", feedback: "Salma is the doer: she seats another person." }
+          - { id: both, text: "Both of the girls", feedback: "The verb acts on one person, the sister." }
+        unsure: "Which name follows the verb, and what does that person do?"
+        hint: "Find the doer first."
+      - id: ar-g09.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new setting."
+        type: choice
+        prompt: "A game card says: any verb of form IV means making someone do something with their body. Which verb is the best test of this claim?"
+        options:
+          - { id: tell, text: "{w:akhbara}", correct: true, feedback: "Yes. It is form IV and means he told: no one is made to move." }
+          - { id: seat, text: "{w:ajlasa}", feedback: "Seating someone fits the claim, so it cannot show a gap in it." }
+          - { id: sit, text: "{w:jalasa}", feedback: "This is form I, so it cannot test a claim about form IV." }
+        unsure: "Look for a form IV verb whose meaning does not fit the card."
+        hint: "A test needs the right form and a meaning that may not fit."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

@@ -1,0 +1,118 @@
+id: qr-g10.u5.l19
+unit: qr-g10.u5
+number: 19
+slug: the-words-he-should-have-said
+title: The words that were missing
+question: What should have been said?
+outcome:
+  id: qr-g10.u5.o3
+  can: state what the comrade says in 18:39-41, keeping what is certain apart from what is only possible
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: possibility, term: possibility, plain: "something that may happen but is not said to be sure" }
+  - { id: restate, term: restate, plain: "to say the same thing in your own words, adding nothing" }
+sources: ["q:18:39-41"]
+
+steps:
+  - id: open
+    title: A better thing to say
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The comrade does not only question. He also tells the man what he could have said when he walked into his garden. Then he speaks of what may come.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: the man said his garden would not perish. What might a reply put in place of that?"
+        options:
+          - { id: will, text: "Words that tie the garden to the will of Allah.", correct: true, feedback: "A good guess. Verse 39 will show whether it holds." }
+          - { id: more, text: "Words saying the garden should be larger.", feedback: "The dispute is not about size. Think about what he claimed would last." }
+          - { id: none, text: "A list of the garden's trees.", feedback: "A list would not answer a claim about lasting." }
+        unsure: "Which part of his claim was about the future?"
+        hint: "Ask what he treated as sure."
+
+  - id: read
+    title: Read 18:39-41
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:39-41"
+        teach: |
+          In verse 39 the comrade says: if only, on entering your garden, you had said that what Allah wills comes to pass, and that there is no strength except in Allah. He adds, "though" the other sees him as having less wealth and fewer children; in Arabic this is an "if" sentence, not a bare statement. In verses 40 and 41 he says it may be that his Lord will give him something better than that garden, and send on the garden a bolt from heaven so that it becomes a smooth hillside, or that its water will sink into the earth beyond searching.
+        applies: |
+          Watch the words "it may be" and "or". The comrade speaks of what could happen. He does not say which will happen, or when.
+      - type: gloss
+        term: possibility
+      - type: gloss
+        term: restate
+      - type: verse
+        ref: "q:18:39"
+        marks:
+          - { words: [6, 7, 8], label: "First phrase: what Allah wills." }
+          - { words: [9, 10, 11, 12], label: "Second phrase: there is no strength except in Allah." }
+      - type: example
+        title: A worked example
+        setup: "Restate verses 40 and 41 without turning a possibility into a certainty."
+        moves:
+          - { label: Too strong, text: "His garden will be destroyed by a bolt." }
+          - { label: Too weak, text: "The comrade says nothing about the garden." }
+          - { label: Faithful, text: "It may be that a bolt is sent on it, or that its water sinks away." }
+
+  - id: try
+    title: Sure or possible?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sure
+        evidence: guided
+        prompt: "In 18:39-41, is each line said as a fact, or as something that may be?"
+        categories:
+          - { id: fact, label: Said as so }
+          - { id: may, label: Said as possible }
+        items:
+          - { id: i1, text: "There is no strength save in Allah.", category: fact, feedback: "It is stated plainly in verse 39." }
+          - { id: i2, text: "My Lord will give me better than your garden.", category: may, feedback: "Verse 40 begins 'Yet it may be'." }
+          - { id: i3, text: "The garden's water will sink into the earth.", category: may, feedback: "It comes as an alternative in verse 41, under the same 'it may be'." }
+          - { id: i4, text: "What Allah wills comes to pass.", category: fact, feedback: "It is stated plainly among the words of verse 39 that the man could have said." }
+        hint: "Find where the words about possibility begin, and how far they reach."
+
+  - id: repair
+    title: Not a recipe
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone might think that saying the words of verse 39 keeps every garden safe. The verses do not promise that. The comrade says what the man should have said, because the man had spoken as though nothing could take his garden. If you wonder how to use such words in your own life, ask a parent, a teacher or a qualified scholar.
+
+  - id: transfer
+    title: A fresh case
+    minutes: 3
+    blocks:
+      - type: choice
+        id: boat
+        evidence: independent
+        prompt: "In an invented story, an adviser says to a boat owner: 'It may be that a storm damages your boat, or that the river runs low.' Which restatement is faithful?"
+        options:
+          - { id: may, text: "Either harm could come; neither is announced as sure.", correct: true, feedback: "Yes. You kept both the possibility and the choice between two." }
+          - { id: both, text: "A storm and low water are both going to happen.", feedback: "The adviser said 'it may be' and 'or'. This turns both into certainties." }
+          - { id: safe, text: "The boat is safe, since nothing is certain to happen.", feedback: "Not being certain of harm is not the same as being certain of safety." }
+        unsure: "Keep the two small words 'may' and 'or' in your sentence."
+        hint: "Ask how sure the speaker said he was."
+        retry:
+          prompt: "Another. 'It may be that the frost takes the buds, or that the rains fail.' Which restatement is faithful?"
+          options:
+            - { id: may, text: "One trouble or the other might come.", correct: true, feedback: "Yes. Possibility and alternative are both kept." }
+            - { id: sure, text: "The buds are certain to be lost.", feedback: "The speaker did not say it was certain." }
+            - { id: none, text: "No trouble of any kind will come.", feedback: "The speaker allowed that trouble might come." }
+
+recall:
+  - { id: qr-g10.u5.l19.r1, q: "According to the comrade, what could the man have said on entering his garden?", a: "That what Allah wills comes to pass, and that there is no strength save in Allah." }
+  - { id: qr-g10.u5.l19.r2, q: "Which words show that verses 40 and 41 speak of possibility?", a: "'It may be', with 'or' offering another possibility." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the four statements from the sorting task in your own words onto slips of paper. Make two piles, "said as so" and "said as possible", and write the verse number on each slip. Check: only the two about what may happen to the man or the garden belong in the second pile.

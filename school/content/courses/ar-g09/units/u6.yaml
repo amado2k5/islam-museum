@@ -1,0 +1,255 @@
+id: ar-g09.u6
+number: 6
+slug: unit-6
+title: Short news
+question: "How does a short news item answer who, what, where and when?"
+intro: |
+  A new school garden, a museum visit and a lost cat: three made-up news items. In this unit you read a headline and a first sentence, find who did what, find where and when, and keep what happened apart from what someone said.
+lessons: [ar-g09.u6.l21, ar-g09.u6.l22, ar-g09.u6.l23, ar-g09.u6.l24]
+likely_error: "Adding a detail or an opinion the item does not give."
+repair: "Check each thing you write against the sentences. If no word in the item gives it, leave it out. Keep a person's view beside that person's name."
+summary_points:
+  - "A headline names the news briefly; the first sentence usually says who did what, and may say when."
+  - "Find the verb, then the doer, then what or whom it was done to."
+  - "Place words answer where; time words answer when. Leave out any detail the item does not give."
+  - "Words after he said or she said are that person's report, not proof."
+key_visual: ar-g09-u6-news-grid
+handout:
+  title: A news grid
+  task: |
+    Draw a grid with five rows: headline, who, did what, where and when, who said what. Fill it in for the museum item: {w:u6-b-head}, {w:u6-b-1}, {w:u6-b-2}, {w:u6-b-3}, {w:u6-b-4}. Write in English. Leave a box empty, with a dash, when the item does not give it.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g09.u6.inv
+  title: The lost-cat news desk
+  minutes: 30
+  brief: "Turn the made-up lost-cat story into a checked news card. Work alone, on paper. Nothing is collected or marked, and the course cannot check your Arabic: compare with the model."
+  steps:
+    - id: top
+      title: Headline and first sentence
+      minutes: 7
+      blocks:
+        - type: words
+          title: The top of the story
+          entries: [u6-c-head, u6-c-1]
+        - type: sort
+          id: parts
+          evidence: guided
+          prompt: "Which line gives each piece: the headline or the first sentence?"
+          categories:
+            - { id: head, label: Headline }
+            - { id: first, label: First sentence }
+          items:
+            - { id: a, text: "A small cat", category: head, feedback: "The headline calls her a small cat." }
+            - { id: b, text: "Salma's name", category: first, feedback: "Only the first sentence names Salma." }
+            - { id: c, text: "Sunday", category: first, feedback: "The day is in the first sentence." }
+            - { id: d, text: "Returning home", category: head, feedback: "The headline says she returns to her home." }
+          hint: "Read each line once, looking for the piece."
+    - id: who
+      title: Who did what
+      minutes: 7
+      blocks:
+        - type: words
+          title: The middle of the story
+          entries: [u6-c-2, u6-c-3]
+        - type: choice
+          id: doers
+          evidence: guided
+          prompt: "Which pair of reports matches the two sentences?"
+          options:
+            - { id: ok, text: "Salma searched; then Karim found the cat.", correct: true, feedback: "Yes. Each action has its own doer." }
+            - { id: swap, text: "Karim searched; then Salma found the cat.", feedback: "The names have changed places." }
+            - { id: cat, text: "The cat searched; then Karim saw Salma.", feedback: "The cat is not the searcher, and Salma is not the one found." }
+          unsure: "Match each verb to a name."
+          hint: "Take one sentence at a time."
+    - id: grid
+      title: Where, when and said
+      minutes: 9
+      blocks:
+        - type: words
+          title: The end of the story
+          entries: [u6-c-4]
+        - type: teachback
+          id: card
+          prompt: "Make a grid with rows for who, did what, where, when, and who said what. Write one line for each row, from all the lost-cat sentences, in English. Put a dash in any box the item leaves empty."
+          model: |
+            Who: Salma's cat; Salma; Karim.
+
+            Did what: the cat went out of the house; Salma searched for her; Karim found her.
+
+            Where: out of the house; in the street and the market; behind the library.
+
+            When: she went out on Sunday; she was found in the evening. The item does not say on which day.
+
+            Who said what: Salma said that she was very happy.
+          criteria:
+            - "Each action has the right doer."
+            - "No hour, colour or reason has been added."
+            - "Salma's happiness is written under what she said."
+    - id: write
+      title: Write the card
+      minutes: 7
+      blocks:
+        - type: teachback
+          id: story
+          prompt: "Write a news card: a headline and three sentences in English. Under each sentence, copy the Latin spelling of every Arabic sentence from the item that supports it."
+          model: |
+            Headline: A small cat returns home.
+            {w:u6-c-head}
+
+            1. Salma's cat left the house on Sunday.
+            {w:u6-c-1}
+
+            2. Salma searched in the street and the market, and in the evening Karim found her behind the library.
+            {w:u6-c-2}
+            {w:u6-c-3}
+
+            3. Salma said she was very happy.
+            {w:u6-c-4}
+          criteria:
+            - "The headline is short and adds nothing."
+            - "Every English sentence has its supporting Arabic under it."
+            - "What was said is marked as said."
+  product: "A news card with a headline, three English sentences, each with its supporting Arabic in Latin spelling."
+  self_check:
+    - "My headline is short and adds nothing."
+    - "Each action has the right person."
+    - "I added no hour, colour or reason."
+    - "Words someone said are marked as said."
+  paper: "Draw the grid on one side of a sheet and write the card on the other. Tick each box against the sentences."
+checks:
+  a:
+    id: ar-g09.u6.ca
+    title: Check A
+    items:
+      - id: ar-g09.u6.ca.1
+        goal: ar-g09.u6.o21
+        kind: recall
+        rationale: "Recall of the two jobs, from lesson 21."
+        type: choice
+        prompt: "What does the first sentence of a news item usually do?"
+        options:
+          - { id: who, text: "It says who did what, and may say when.", correct: true, feedback: "Yes. That is how the story starts." }
+          - { id: name, text: "It names the news in two or three words.", feedback: "That is the job of the headline." }
+          - { id: view, text: "It gives the writer's view of the news.", feedback: "A news item does not add the writer's view." }
+        unsure: "Compare it with the headline."
+        hint: "Think of what the reader needs after the title."
+      - id: ar-g09.u6.ca.2
+        goal: ar-g09.u6.o22
+        kind: meaning
+        rationale: "Meaning of a sentence with a doer and a receiver, from lesson 22."
+        type: choice
+        prompt: "Read {w:u6-s-anna} Who told whom?"
+        options:
+          - { id: tea, text: "The teacher told the students.", correct: true, feedback: "Yes. The teacher is the doer and the students were told." }
+          - { id: stu, text: "The students told the teacher.", feedback: "This turns the doer and the receiver round." }
+          - { id: mus, text: "The museum told the students.", feedback: "The museum is what the news is about, not the teller." }
+        unsure: "Find the verb for telling, then who does it."
+        hint: "Look at which noun ends in -u after the verb."
+      - id: ar-g09.u6.ca.3
+        goal: ar-g09.u6.o23
+        kind: source
+        show: "q:12:16"
+        rationale: "Finds the time word in the Arabic verse by its ending and the English shown, from lessons 22 and 23. It asks nothing about the verse beyond its plain sense."
+        type: choice
+        prompt: "Count the Arabic words from the right. Which one answers when? It ends with the same sound as {w:masaan}."
+        options:
+          - { id: third, text: "The third word of the verse", correct: true, feedback: "Yes. It gives the time, which the English puts last: in the evening." }
+          - { id: second, text: "The second word of the verse", feedback: "This ends in -hum, meaning their: it is the word for their father." }
+          - { id: fourth, text: "The fourth word of the verse", feedback: "This tells how they came, weeping. It does not end like the time word." }
+        unsure: "Say the end of each word and compare it with the course's word for evening."
+        hint: "Look for the same last vowels as in the word for in the evening."
+      - id: ar-g09.u6.ca.4
+        goal: ar-g09.u6.o24
+        kind: apply
+        rationale: "Separating report from event, from lesson 24."
+        type: sort
+        prompt: "Sort these into what happened and what was said."
+        categories:
+          - { id: happened, label: What happened }
+          - { id: spoken, label: What someone said }
+        items:
+          - { id: a, text: "Karim said the park is quiet.", category: spoken, feedback: "Karim is reported as saying it." }
+          - { id: b, text: "The club opened a new room.", category: happened, feedback: "This is an action." }
+          - { id: c, text: "Huda said the room is lovely.", category: spoken, feedback: "Huda is reported as saying it." }
+          - { id: d, text: "The pupils painted the wall.", category: happened, feedback: "This is an action." }
+        hint: "Look for a saying verb."
+      - id: ar-g09.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: adding a detail or opinion."
+        type: choice
+        prompt: "A made-up item says only: a club opened a new room today, and the room has ten chairs. Which report adds nothing?"
+        options:
+          - { id: ok, text: "A club opened a room with ten chairs today.", correct: true, feedback: "Yes. Every part is in the item." }
+          - { id: nice, text: "A club opened a bright room of ten chairs today.", feedback: "Bright is not in the item." }
+          - { id: who, text: "A teacher opened a room with ten chairs today.", feedback: "The item says a club, not a teacher." }
+        unsure: "Check each word against the item."
+        hint: "Look for any word the item does not supply."
+  b:
+    id: ar-g09.u6.cb
+    title: Check B
+    items:
+      - id: ar-g09.u6.cb.1
+        goal: ar-g09.u6.o22
+        kind: recall
+        rationale: "Recall of how to find the doer, from lesson 22."
+        type: choice
+        prompt: "To find who did what, which step comes first in the method from this unit?"
+        options:
+          - { id: verb, text: "Find the verb, then ask who did it.", correct: true, feedback: "Yes. The action leads you to the doer." }
+          - { id: last, text: "Take the last word as the doer of it.", feedback: "The last word can be a place, or even the thing done to." }
+          - { id: name, text: "Take the first name you can find there.", feedback: "A name may be the one something was done to." }
+        unsure: "Think of the garden sentence."
+        hint: "Which word tells what happened?"
+      - id: ar-g09.u6.cb.2
+        goal: ar-g09.u6.o23
+        kind: meaning
+        rationale: "Meaning of place and time words, from lesson 23."
+        type: choice
+        prompt: "A pupil writes {w:sabahan} beside an action. What does it tell the reader?"
+        options:
+          - { id: morn, text: "That the action was done in the morning.", correct: true, feedback: "Yes. It gives the time of day." }
+          - { id: eve, text: "That the action was done in the evening.", feedback: "That is the other time-of-day word." }
+          - { id: there, text: "That the action was done over there.", feedback: "A different word points to a place." }
+        unsure: "Is it a time or a place?"
+        hint: "Recall the pair of words for parts of the day."
+      - id: ar-g09.u6.cb.3
+        goal: ar-g09.u6.o24
+        kind: source
+        show: "q:28:11"
+        rationale: "Finds the Arabic saying verb that marks spoken words, from lessons 22 and 24. It asks nothing about the verse beyond its plain sense."
+        type: choice
+        prompt: "Which saying verb from this unit is in the Arabic, after the first letter, to show that spoken words follow?"
+        options:
+          - { id: shesaid, text: "{w:qaalat}", correct: true, feedback: "Yes. It means she said, so the words after it are speech." }
+          - { id: hesaid, text: "{w:qaala}", feedback: "This means he said. The verse has the form for a woman or girl." }
+          - { id: found, text: "{w:wajada}", feedback: "This means he found. It does not signal speech." }
+        unsure: "Look at the very start of the Arabic, just after the joining letter."
+        hint: "The English shown tells you who spoke."
+      - id: ar-g09.u6.cb.4
+        goal: ar-g09.u6.o21
+        kind: apply
+        rationale: "Telling a headline from a first sentence in the course's way, from lesson 21."
+        type: choice
+        prompt: "A made-up editor wants a headline that only names the news and leaves the day to the first sentence. Which line?"
+        options:
+          - { id: short, text: "A new room for the chess club.", correct: true, feedback: "Yes. It is short and names the news." }
+          - { id: sent, text: "The chess club opened its new room today.", feedback: "This gives the day and tells the event: a first sentence here." }
+          - { id: said, text: "Omar said that he liked the new room.", feedback: "This reports one person's view, not the name of the news." }
+        unsure: "Which line names the news without telling the story?"
+        hint: "Look at length and job."
+      - id: ar-g09.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error with an opinion."
+        type: choice
+        prompt: "A made-up note reads: Adam said the lesson was long. Which report keeps it fair?"
+        options:
+          - { id: ok, text: "Adam said that the lesson was long.", correct: true, feedback: "Yes. The view stays with Adam." }
+          - { id: fact, text: "The lesson was long for the pupils.", feedback: "Adam's view is now stated as a fact about others." }
+          - { id: more, text: "Adam said the lesson was far too long.", feedback: "Far too adds strength that the note does not have." }
+        unsure: "Who gave the view, and in what words?"
+        hint: "Keep the speaker and the strength of the words."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
