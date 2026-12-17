@@ -8,114 +8,185 @@ outcome:
   id: ih-g04.u1.o4
   can: tell a record, a report and a guess apart
 minutes: 10
-updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
 terms:
-  - { id: record, term: record, plain: "a written entry that keeps facts and says where they come from" }
-  - { id: report, term: report, plain: "something a named person told, written down in a collection" }
-  - { id: guess, term: guess, plain: "an idea that nobody has checked" }
-sources: ["w:ih04-caliphs", "h:bukhari-3668-g04"]
+- id: record
+  term: record
+  plain: a written entry that keeps facts and says where they come from
+- id: report
+  term: report
+  plain: something a named person told, written down in a collection
+- id: guess
+  term: guess
+  plain: an idea that nobody has checked
+sources:
+- w:ih04-caliphs
+- h:bukhari-3668-g04
 steps:
-  - id: open
-    title: An old key
-    minutes: 2
-    blocks:
-      - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
-      - type: story
-        text: |
-          Here is a pretend story. A child finds an old key in a box. Someone says it opened a palace. No one can show where that idea came from.
-      - type: choice
-        id: predict
-        evidence: predict
-        prompt: What is the palace idea, so far?
-        options:
-          - { id: guess, text: "A guess, because nobody has checked it.", correct: true, feedback: "Yes. It may be true, but nobody has shown it." }
-          - { id: fact, text: "A fact, because the key looks very old.", feedback: "Looking old does not show what the key opened." }
-          - { id: false, text: "Surely false, because no palace is near.", feedback: "We cannot say it is false either. We do not know yet." }
-        unsure: "Has anyone shown where the idea comes from?"
-        hint: "Ask who checked it."
-  - id: read
-    title: Three ways of saying
-    minutes: 3
-    blocks:
-      - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
-      - type: source
-        ref: "w:ih04-caliphs"
-        teach: |
-          A museum record is a written entry. The record for Abu Bakr gives his years as leader as about 632 to 634. It also says which books it used.
-      - type: source
-        ref: "h:bukhari-3668-g04"
-        teach: |
-          A report in Sahih al-Bukhari (number 3668), narrated by Aishah, tells of that day.
-          It says that Abu Bakr spoke calmly after Prophet Muhammad passed away.
-      - type: gloss
-        term: record
-      - type: gloss
-        term: report
-      - type: gloss
-        term: guess
-      - type: text
-        text: |
-          A record and a report tell us where words come from. A guess does not. We can wonder about a guess, but we label it.
-      - type: figure
-        asset: ih-g04-u1-know-cards
-      - type: text
-        text: |
-          Words about long ago can come from many places. Some come from a written entry. Some come from a named person who told them. Others are only ideas. When you hear a sentence, ask who said it and where it is written. If nobody can show that, call it a guess.
-  - id: sort
-    title: Label each sentence
-    minutes: 2
-    blocks:
-      - type: example
-        title: A worked example
-        setup: "A pretend sentence says: maybe the old school had a blue door."
-        moves:
-          - { label: Look for a source, text: "No book, list or person is named." }
-          - { label: Look for clue words, text: "The word maybe shows nobody is sure." }
-          - { label: Label it, text: "It is a guess." }
-      - type: sort
-        id: kinds
-        evidence: guided
-        prompt: Is each sentence a record, a report or a guess?
-        categories:
-          - { id: record, label: Record }
-          - { id: report, label: Report }
-          - { id: guess, label: Guess }
-        items:
-          - { id: a, text: "The museum entry gives about 632 to 634 for Abu Bakr as leader.", category: record, feedback: "This is what the written museum entry says." }
-          - { id: b, text: "Aishah narrates that Abu Bakr spoke calmly, in Bukhari 3668.", category: report, feedback: "It names the collection and the narrator." }
-          - { id: c, text: "Maybe Abu Bakr wore a green coat that day.", category: guess, feedback: "No source is named, and it says maybe." }
-          - { id: d, text: "Perhaps it was raining while people talked.", category: guess, feedback: "Nothing we read says anything about rain." }
-        hint: "Look for a museum entry, a named narrator, or a maybe."
-  - id: try
-    title: Your turn
-    minutes: 3
-    blocks:
-      - type: choice
-        id: apply
-        evidence: independent
-        prompt: Which sentence is a report?
-        options:
-          - { id: rep, text: "Aishah tells that Abu Bakr spoke calmly, in Bukhari 3668.", correct: true, feedback: "Yes. A named narrator and collection are given." }
-          - { id: idea, text: "I think the people met in a very large room.", feedback: "I think shows this is a guess." }
-          - { id: all, text: "Everyone knows the story, so it needs no source.", feedback: "A crowd saying it does not give a source." }
-        reason:
-          prompt: What makes it a report?
-          options:
-            - { id: named, text: "It names who told it and where it is written.", correct: true, feedback: "Yes. You could go and look." }
-            - { id: long, text: "It is about something from long ago.", feedback: "A guess can be about long ago too." }
-        unsure: "Which sentence names a person and a book?"
-        hint: "Look for a narrator."
-        retry:
-          prompt: "Another one. A classmate says, maybe the key is from a palace. What is this?"
-          options:
-            - { id: g, text: "A guess.", correct: true, feedback: "Yes. Maybe shows that nobody has checked." }
-            - { id: r, text: "A report.", feedback: "No narrator or collection is named." }
-            - { id: m, text: "A museum record.", feedback: "It is not a written museum entry." }
+- id: open
+  title: An old key
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g04-pic-writing-tools
+    caption: A picture to look at.
+  - type: story
+    text: 'Here is a pretend story. A child finds an old key in a box. Someone says it opened a palace. No one can show where that idea came from.
+
+      '
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the palace idea, so far?
+    options:
+    - id: guess
+      text: A guess, because nobody has checked it.
+      correct: true
+      feedback: Yes. It may be true, but nobody has shown it.
+    - id: fact
+      text: A fact, because the key looks very old.
+      feedback: Looking old does not show what the key opened.
+    - id: false
+      text: Surely false, because no palace is near.
+      feedback: We cannot say it is false either. We do not know yet.
+    unsure: Has anyone shown where the idea comes from?
+    hint: Ask who checked it.
+- id: read
+  title: Three ways of saying
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-pic-library-shelf
+    caption: A picture to look at.
+  - type: text
+    text: A museum record is a written entry. The record for Abu Bakr gives his years as leader as about 632 to 634. It also says which books it used.
+  - type: more
+    title: Where this comes from
+    text: These facts are from the Islam Museum records, told in simple words.
+    source: w:ih04-caliphs
+  - type: source
+    ref: h:bukhari-3668-g04
+    teach: 'A report in Sahih al-Bukhari (number 3668), narrated by Aishah, tells of that day.
+
+      It says that Abu Bakr spoke calmly after Prophet Muhammad passed away.
+
+      '
+  - type: gloss
+    term: record
+  - type: gloss
+    term: report
+  - type: gloss
+    term: guess
+  - type: text
+    text: 'A record and a report tell us where words come from. A guess does not. We can wonder about a guess, but we label it.
+
+      '
+  - type: figure
+    asset: ih-g04-u1-know-cards
+  - type: text
+    text: 'Words about long ago can come from many places. Some come from a written entry. Some come from a named person who told them. Others are only ideas. When you hear a sentence, ask who said it and where it is written. If nobody can show that, call it a guess.
+
+      '
+- id: sort
+  title: Label each sentence
+  minutes: 2
+  blocks:
+  - type: example
+    title: A worked example
+    setup: 'A pretend sentence says: maybe the old school had a blue door.'
+    moves:
+    - label: Look for a source
+      text: No book, list or person is named.
+    - label: Look for clue words
+      text: The word maybe shows nobody is sure.
+    - label: Label it
+      text: It is a guess.
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: Is each sentence a record, a report or a guess?
+    categories:
+    - id: record
+      label: Record
+    - id: report
+      label: Report
+    - id: guess
+      label: Guess
+    items:
+    - id: a
+      text: The museum entry gives about 632 to 634 for Abu Bakr as leader.
+      category: record
+      feedback: This is what the written museum entry says.
+    - id: b
+      text: Aishah narrates that Abu Bakr spoke calmly, in Bukhari 3668.
+      category: report
+      feedback: It names the collection and the narrator.
+    - id: c
+      text: Maybe Abu Bakr wore a green coat that day.
+      category: guess
+      feedback: No source is named, and it says maybe.
+    - id: d
+      text: Perhaps it was raining while people talked.
+      category: guess
+      feedback: Nothing we read says anything about rain.
+    hint: Look for a museum entry, a named narrator, or a maybe.
+- id: try
+  title: Your turn
+  minutes: 3
+  blocks:
+  - type: choice
+    id: apply
+    evidence: independent
+    prompt: Which sentence is a report?
+    options:
+    - id: rep
+      text: Aishah tells that Abu Bakr spoke calmly, in Bukhari 3668.
+      correct: true
+      feedback: Yes. A named narrator and collection are given.
+    - id: idea
+      text: I think the people met in a very large room.
+      feedback: I think shows this is a guess.
+    - id: all
+      text: Everyone knows the story, so it needs no source.
+      feedback: A crowd saying it does not give a source.
+    reason:
+      prompt: What makes it a report?
+      options:
+      - id: named
+        text: It names who told it and where it is written.
+        correct: true
+        feedback: Yes. You could go and look.
+      - id: long
+        text: It is about something from long ago.
+        feedback: A guess can be about long ago too.
+    unsure: Which sentence names a person and a book?
+    hint: Look for a narrator.
+    retry:
+      prompt: Another one. A classmate says, maybe the key is from a palace. What is this?
+      options:
+      - id: g
+        text: A guess.
+        correct: true
+        feedback: Yes. Maybe shows that nobody has checked.
+      - id: r
+        text: A report.
+        feedback: No narrator or collection is named.
+      - id: m
+        text: A museum record.
+        feedback: It is not a written museum entry.
 recall:
-  - { id: ih-g04.u1.l4.r1, q: "What is a guess?", a: "An idea that nobody has checked." }
-  - { id: ih-g04.u1.l4.r2, q: "What two things does a report name in this lesson?", a: "Who told it, the narrator, and the collection where it is written." }
+- id: ih-g04.u1.l4.r1
+  q: What is a guess?
+  a: An idea that nobody has checked.
+- id: ih-g04.u1.l4.r2
+  q: What two things does a report name in this lesson?
+  a: Who told it, the narrator, and the collection where it is written.
 paper:
   title: Three labelled cards
-  text: |
-    Make three cards: record, report, guess. Write one sentence from this lesson on each. Mix them and put each under its label.
+  text: 'Make three cards: record, report, guess. Write one sentence from this lesson on each. Mix them and put each under its label.
+
+    '

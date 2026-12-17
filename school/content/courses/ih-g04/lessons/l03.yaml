@@ -8,102 +8,160 @@ outcome:
   id: ih-g04.u1.o3
   can: choose what a leader should listen to, using Abu Bakr's request
 minutes: 10
-updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
 terms:
-  - { id: speech, term: speech, plain: "words said to many people at once" }
-  - { id: straight, term: set straight, plain: "help someone see and fix a mistake" }
-sources: ["w:ih04-caliphs"]
+- id: speech
+  term: speech
+  plain: words said to many people at once
+- id: straight
+  term: set straight
+  plain: help someone see and fix a mistake
+sources:
+- w:ih04-caliphs
 steps:
-  - id: open
-    title: A new captain
-    minutes: 2
-    blocks:
-      - { type: figure, asset: is-g04-pic-home-lamp, caption: "A picture to look at." }
-      - type: story
-        text: |
-          Here is a pretend story. A new team captain makes a plan. One player sees a mistake in it. The player is not sure whether to say so.
-      - type: choice
-        id: predict
-        evidence: predict
-        prompt: What would help the captain most?
-        options:
-          - { id: tell, text: "Hearing about the mistake, said politely.", correct: true, feedback: "Yes. Then the captain can fix the plan." }
-          - { id: hide, text: "Never hearing that anything is wrong.", feedback: "Then the mistake stays in the plan." }
-          - { id: cheer, text: "Hearing only that the plan is wonderful.", feedback: "Kind words are nice, but they cannot fix a mistake." }
-        unsure: "Think about the plan. How could it get better?"
-        hint: "What does the captain need to know?"
-  - id: read
-    title: His first speech
-    minutes: 3
-    blocks:
-      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
-      - type: source
-        ref: "w:ih04-caliphs"
-        teach: |
-          The museum records Abu Bakr's first speech as leader. Historians such as al-Tabari passed it on. In it, he said he had been put in charge, though he was not the best. He asked people to help him when he did right. He asked them to set him straight if he went wrong.
-      - type: gloss
-        term: speech
-      - type: gloss
-        term: straight
-      - type: figure
-        asset: ih-g04-u1-ask-card
-      - type: text
-        text: |
-          So a leader can listen to two things. One is an offer of help. The other is a warning about a mistake. Both help the leader do the job well.
-      - type: text
-        text: |
-          Abu Bakr did not say he was better than everyone. He asked for help. A leader who asks for help can learn what others see. A warning may feel hard to hear. Still, it can stop a mistake before it grows. That is why this request matters.
-  - id: sort
-    title: Which would help?
-    minutes: 2
-    blocks:
-      - type: example
-        title: A worked example
-        setup: "A pretend baker leads a small kitchen team."
-        moves:
-          - { label: Hear help, text: "A helper offers to knead the dough." }
-          - { label: Hear a warning, text: "Another says the oven is not yet warm." }
-          - { label: Use both, text: "The baker thanks them and fixes the plan." }
-      - type: choice
-        id: listen
-        evidence: guided
-        prompt: A pretend leader picks a picnic day when the hall is closed. What should be heard?
-        options:
-          - { id: warn, text: "A member saying, I think the hall is closed that day.", correct: true, feedback: "Yes. This is a polite warning about a mistake." }
-          - { id: flatter, text: "A member saying, Every plan you make is perfect.", feedback: "That does not help to find the closed hall." }
-          - { id: mock, text: "A member laughing at the leader for the mistake.", feedback: "Laughing does not set things straight. Calm words do." }
-        reason:
-          prompt: Why is that worth hearing?
-          options:
-            - { id: fix, text: "It can help the leader fix a mistake.", correct: true, feedback: "Yes. That is what Abu Bakr asked for." }
-            - { id: loud, text: "It is the loudest thing anyone says.", feedback: "Loudness does not make words helpful." }
-        unsure: "Which words could change the plan for the better?"
-        hint: "Remember the two things Abu Bakr asked for."
-  - id: try
-    title: Your turn
-    minutes: 3
-    blocks:
-      - type: choice
-        id: apply
-        evidence: independent
-        prompt: What did Abu Bakr ask people to do if he went wrong?
-        options:
-          - { id: right, text: "Set him straight.", correct: true, feedback: "Yes. He asked people to help him fix it." }
-          - { id: quiet, text: "Stay silent and copy him.", feedback: "He asked for the opposite. He wanted help with mistakes." }
-          - { id: leave, text: "Stop helping him at once.", feedback: "He asked to be set straight, not left alone." }
-        unsure: "Look at the card with two paths."
-        hint: "Follow the path marked: if I go wrong."
-        retry:
-          prompt: "Another one. What did he ask people to do when he did right?"
-          options:
-            - { id: help, text: "Help him.", correct: true, feedback: "Yes. He asked for help when he did right." }
-            - { id: fight, text: "Argue with every choice.", feedback: "He asked for help when he did right." }
-            - { id: watch, text: "Only watch and say nothing.", feedback: "He invited people to take part by helping." }
+- id: open
+  title: A new captain
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g04-pic-home-lamp
+    caption: A picture to look at.
+  - type: story
+    text: 'Here is a pretend story. A new team captain makes a plan. One player sees a mistake in it. The player is not sure whether to say so.
+
+      '
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help the captain most?
+    options:
+    - id: tell
+      text: Hearing about the mistake, said politely.
+      correct: true
+      feedback: Yes. Then the captain can fix the plan.
+    - id: hide
+      text: Never hearing that anything is wrong.
+      feedback: Then the mistake stays in the plan.
+    - id: cheer
+      text: Hearing only that the plan is wonderful.
+      feedback: Kind words are nice, but they cannot fix a mistake.
+    unsure: Think about the plan. How could it get better?
+    hint: What does the captain need to know?
+- id: read
+  title: His first speech
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-pic-stepping-stones
+    caption: A picture to look at.
+  - type: text
+    text: The museum records Abu Bakr's first speech as leader. Historians such as al-Tabari passed it on. In it, he said he had been put in charge, though he was not the best. He asked people to help him when he did right. He asked them to set him straight if he went wrong.
+  - type: more
+    title: Where this comes from
+    text: These facts are from the Islam Museum records, told in simple words.
+    source: w:ih04-caliphs
+  - type: gloss
+    term: speech
+  - type: gloss
+    term: straight
+  - type: figure
+    asset: ih-g04-u1-ask-card
+  - type: text
+    text: 'So a leader can listen to two things. One is an offer of help. The other is a warning about a mistake. Both help the leader do the job well.
+
+      '
+  - type: text
+    text: 'Abu Bakr did not say he was better than everyone. He asked for help. A leader who asks for help can learn what others see. A warning may feel hard to hear. Still, it can stop a mistake before it grows. That is why this request matters.
+
+      '
+- id: sort
+  title: Which would help?
+  minutes: 2
+  blocks:
+  - type: example
+    title: A worked example
+    setup: A pretend baker leads a small kitchen team.
+    moves:
+    - label: Hear help
+      text: A helper offers to knead the dough.
+    - label: Hear a warning
+      text: Another says the oven is not yet warm.
+    - label: Use both
+      text: The baker thanks them and fixes the plan.
+  - type: choice
+    id: listen
+    evidence: guided
+    prompt: A pretend leader picks a picnic day when the hall is closed. What should be heard?
+    options:
+    - id: warn
+      text: A member saying, I think the hall is closed that day.
+      correct: true
+      feedback: Yes. This is a polite warning about a mistake.
+    - id: flatter
+      text: A member saying, Every plan you make is perfect.
+      feedback: That does not help to find the closed hall.
+    - id: mock
+      text: A member laughing at the leader for the mistake.
+      feedback: Laughing does not set things straight. Calm words do.
+    reason:
+      prompt: Why is that worth hearing?
+      options:
+      - id: fix
+        text: It can help the leader fix a mistake.
+        correct: true
+        feedback: Yes. That is what Abu Bakr asked for.
+      - id: loud
+        text: It is the loudest thing anyone says.
+        feedback: Loudness does not make words helpful.
+    unsure: Which words could change the plan for the better?
+    hint: Remember the two things Abu Bakr asked for.
+- id: try
+  title: Your turn
+  minutes: 3
+  blocks:
+  - type: choice
+    id: apply
+    evidence: independent
+    prompt: What did Abu Bakr ask people to do if he went wrong?
+    options:
+    - id: right
+      text: Set him straight.
+      correct: true
+      feedback: Yes. He asked people to help him fix it.
+    - id: quiet
+      text: Stay silent and copy him.
+      feedback: He asked for the opposite. He wanted help with mistakes.
+    - id: leave
+      text: Stop helping him at once.
+      feedback: He asked to be set straight, not left alone.
+    unsure: Look at the card with two paths.
+    hint: 'Follow the path marked: if I go wrong.'
+    retry:
+      prompt: Another one. What did he ask people to do when he did right?
+      options:
+      - id: help
+        text: Help him.
+        correct: true
+        feedback: Yes. He asked for help when he did right.
+      - id: fight
+        text: Argue with every choice.
+        feedback: He asked for help when he did right.
+      - id: watch
+        text: Only watch and say nothing.
+        feedback: He invited people to take part by helping.
 recall:
-  - { id: ih-g04.u1.l3.r1, q: "What two things did Abu Bakr ask of people?", a: "Help him when he did right. Set him straight if he went wrong." }
-  - { id: ih-g04.u1.l3.r2, q: "Why should a leader hear about a mistake?", a: "So that the mistake can be fixed." }
+- id: ih-g04.u1.l3.r1
+  q: What two things did Abu Bakr ask of people?
+  a: Help him when he did right. Set him straight if he went wrong.
+- id: ih-g04.u1.l3.r2
+  q: Why should a leader hear about a mistake?
+  a: So that the mistake can be fixed.
 paper:
   title: Two-path card
-  text: |
-    Draw two paths from one box. Label them: help me, and set me straight. Add one pretend example to each path.
+  text: 'Draw two paths from one box. Label them: help me, and set me straight. Add one pretend example to each path.
+
+    '
