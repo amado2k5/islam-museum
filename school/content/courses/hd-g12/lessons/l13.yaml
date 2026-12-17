@@ -1,0 +1,115 @@
+id: hd-g12.u4.l13
+unit: hd-g12.u4
+number: 13
+slug: the-name-that-is-not-there
+title: The name that is not there
+question: What is a link missing from a chain?
+outcome:
+  id: hd-g12.u4.o13
+  can: explain in plain words what is unnamed in a mursal report, without saying what that proves
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: chain, term: chain, plain: "the list of people who passed a report on, one to the next" }
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad as a believer and died as one" }
+  - { id: mursal, term: mursal, plain: "a report that a Successor (a person who met Companions but not Prophet Muhammad) gives from him without naming who was between them" }
+sources: ["h:tirmidhi-2318"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mona writes down a chain: a man born after the time of Prophet Muhammad says that Prophet Muhammad said something. She pauses. How could he know?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is missing from such a chain, as written?
+        options:
+          - { id: between, text: "The name of whoever heard it and passed it to him.", correct: true, feedback: "Keep this guess. There is a step that the chain does not fill in." }
+          - { id: book, text: "The number of the report in a printed collection.", feedback: "A number helps you find a report. The question is about people." }
+          - { id: false, text: "Nothing, since he would not say it unless it were so.", feedback: "His honesty is one matter. Who told him is another, and it is not written." }
+        unsure: "Think about how words could travel from one lifetime to a later one."
+        hint: "Ask who could have stood between the two."
+  - id: read
+    title: Read about one chain
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: companion
+      - type: source
+        ref: "h:tirmidhi-2318"
+        teach: "Jami al-Tirmidhi 2318 reports that leaving what does not concern one is part of the excellence of a person's Islam. Ali ibn al-Husayn, a man of a later generation, relates it and names no Companion between himself and Prophet Muhammad."
+        applies: "Al-Tirmidhi also says that others report it this way, and that to him this is more correct than a chain through Abu Salamah."
+      - type: gloss
+        term: mursal
+      - type: text
+        text: |
+          The chain as read is: Qutaybah, from Malik, from al-Zuhri, from Ali ibn al-Husayn. Then comes Prophet Muhammad, with no name in between.
+
+          Such a report is commonly called mursal when the person is a Successor, someone of the generation after the Companions; scholars have also used the word more widely. More than one name may be missing. The gap is a fact about the chain on the page. It is not, by itself, a verdict that the teaching is false, and a learner does not give one.
+
+          Some argue that a gap should not trouble a reader if the teaching is good. Others would say that a chain is how we ask who heard it. Both points matter, and neither lets you fill the name in. Your honest note says which name is missing, where you read the chain, and that an open dataset is not a printed scholarly edition.
+      - type: figure
+        asset: hd-g12-u4-two-chains
+  - id: model
+    title: Say what is missing
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own plain-words account of Tirmidhi 2318."
+        moves:
+          - { label: Who is named, text: "Ali ibn al-Husayn and those after him, down to the collector." }
+          - { label: What is not, text: "No Companion is named between him and Prophet Muhammad." }
+          - { label: Whose remark, text: "Al-Tirmidhi prefers this chain to the one through Abu Salamah." }
+          - { label: Stop, text: "I record this. I do not decide whether the chain is sound." }
+      - type: order
+        id: walk
+        evidence: guided
+        prompt: Put this chain in order, starting with the person the collector heard it from and moving back in time.
+        items:
+          - { id: q, text: "Qutaybah" }
+          - { id: m, text: "Malik" }
+          - { id: z, text: "al-Zuhri" }
+          - { id: a, text: "Ali ibn al-Husayn" }
+        orders:
+          - [q, m, z, a]
+        why: "Each name received it from the next. After Ali ibn al-Husayn, no further name is given before Prophet Muhammad."
+        hint: "The one with the gap after him stands furthest from the collector."
+        unsure: "Look again at the chain in the reading."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented family saying comes with this note: Karim heard it from his aunt, who says that her great-grandmother said it. The great-grandmother died before the aunt was born.
+      - type: choice
+        id: family
+        evidence: independent
+        prompt: Which note is fair?
+        options:
+          - { id: gap, text: "Someone between the two women is unnamed.", correct: true, feedback: "Yes. It states the gap and does not say whether the saying is true." }
+          - { id: untrue, text: "The saying must have been invented by the aunt.", feedback: "A gap does not show that anyone invented anything." }
+          - { id: fine, text: "The chain is complete, as both of them are family.", feedback: "Being related does not mean one of them heard the other." }
+        unsure: "Could the aunt have heard the older woman herself?"
+        hint: "Check which people in the note could have met."
+        retry:
+          prompt: "A club record says a founder's words were written by a member who joined long after the founder had died. Nobody else is named. Which note is fair?"
+          options:
+            - { id: missing, text: "Whoever passed the words to that member is not named.", correct: true, feedback: "Yes. It reports what is missing without judging it." }
+            - { id: forged, text: "The member forged the words, as no meeting was possible.", feedback: "The member may have received them from someone. The record does not say." }
+            - { id: proven, text: "A written record removes the need to name anyone else.", feedback: "Writing keeps words from that date on. It does not fill the earlier step." }
+
+recall:
+  - { id: hd-g12.u4.l13.r1, q: "In Tirmidhi 2318, what is not named?", a: "A Companion between Ali ibn al-Husayn and Prophet Muhammad." }
+  - { id: hd-g12.u4.l13.r2, q: "Does the gap by itself show that the teaching is false?", a: "No. It is a fact about the chain. Judging the chain is for people trained to do it." }
+paper:
+  title: Draw the gap
+  text: "Draw the chain of Tirmidhi 2318 as boxes from Qutaybah to Ali ibn al-Husayn. Add a dashed box before Prophet Muhammad and label it not named. Under it write two sentences: what is missing, and what you are not saying."

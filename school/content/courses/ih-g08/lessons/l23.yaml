@@ -1,0 +1,112 @@
+id: ih-g08.u6.l23
+unit: ih-g08.u6
+number: 23
+slug: scholars-and-a-new-ruler
+title: Scholars and a new ruler
+question: What did Askia Muhammad's reign bring?
+outcome:
+  id: ih-g08.u6.o3
+  can: report what the records say Askia Muhammad did for scholars and schools, without saying learning began with him
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: reign, term: reign, plain: "the years when a person rules" }
+  - { id: patron, term: patron, plain: "someone who supports people such as scholars or builders" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A bold headline
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class magazine has a draft headline: "Askia Muhammad brought learning to Timbuktu." The editor asks you to check it before it is printed.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you look for first?
+        options:
+          - { id: before, text: "Any sign of learning in the city before his reign.", correct: true, feedback: "Good. If learning was there earlier, the headline needs to change." }
+          - { id: praise, text: "A record that praises him with the strongest words possible.", feedback: "Praise can be true and still not show that nothing came before him." }
+          - { id: length, text: "How many years he ruled, since a long reign proves it.", feedback: "The length of a reign does not show what was there before it." }
+        unsure: "The word brought means something was not there before. How could you test that?"
+        hint: "Ask what would make the headline false."
+  - id: read
+    title: Before and during
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          *Before.* The museum's record dates the Djinguereber mosque to about 1327. A modern history says the Sankore mosque was raised about 730 AH (about 1330 CE), and calls it one of the great schools of learning. A building date does not show when teaching began. But the record also speaks of scholars in the city under Sonni Ali, before 1493.
+
+          *During.* Askia Muhammad began to *reign* in 1493, after defeating Sonni Ali's son, and ruled until 1528. The museum's record, using encyclopaedia articles, says he allied himself with the scholars of Timbuktu, founded schools, and that his reign opened a golden age of Muslim scholarship there.
+      - type: gloss
+        term: reign
+      - type: text
+        text: |
+          He was a *patron* of those scholars. The records also report that he made the Hajj, the pilgrimage to Makkah. They date it to 1496, or 1497 to 1498.
+      - type: gloss
+        term: patron
+      - type: more
+        title: How sure is this?
+        text: "Golden age is a judgement, taken here from the record's sources. It praises a time of scholarship. It does not count scholars or books, and the museum's record gives no such numbers for his reign."
+        source: "w:museum-records"
+      - type: text
+        text: |
+          Askia Muhammad had been a general under Sonni Ali. So the new reign grew out of the Songhay state that already held the city.
+
+          A ruler can add to something that is already there. He can support its scholars and open new schools. That is different from starting it. A fair sentence keeps both: what was there before, and what the records say he did.
+      - type: figure
+        asset: ih-g08-u6-dated-records
+      - type: example
+        title: A worked example
+        setup: "Repair the sentence \"He built the first school in Timbuktu.\""
+        moves:
+          - { label: Test, text: "The record says he founded schools. It does not say his was the first." }
+          - { label: Earlier sign, text: "The city already had scholars under Sonni Ali." }
+          - { label: Repair, text: "\"He founded schools in a city that already had scholars.\"" }
+  - id: try
+    title: Before or during
+    minutes: 4
+    blocks:
+      - type: sort
+        id: before-during
+        evidence: guided
+        prompt: "Use the dates above. Sort each item by when the records put it."
+        categories:
+          - { id: before, label: Before 1493 }
+          - { id: during, label: In his reign }
+        items:
+          - { id: a, text: "The Sankore mosque is raised.", category: before, feedback: "A modern history dates it to about 1330." }
+          - { id: b, text: "He founds schools.", category: during, feedback: "The record names this as part of his reign." }
+          - { id: c, text: "The Djinguereber mosque is built.", category: before, feedback: "The record dates it to about 1327." }
+          - { id: d, text: "His pilgrimage to Makkah.", category: during, feedback: "Both dates given, 1496 and 1497 to 1498, fall inside 1493 to 1528." }
+        hint: "Compare each date with 1493."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: library
+        evidence: independent
+        prompt: "An invented record says: \"A queen paid many teachers and opened two schools. The town already had a school in her grandmother's time.\" Which headline is fair?"
+        options:
+          - { id: grew, text: "The queen supported teachers and added schools to a town that already had one.", correct: true, feedback: "Yes. It reports her support and keeps what came before." }
+          - { id: first, text: "The queen gave the town its first school and its first teachers ever.", feedback: "The record says a school was there in her grandmother's time." }
+          - { id: none, text: "The queen made no difference, because a school already stood in the town.", feedback: "Coming after an earlier school does not cancel what she did." }
+        unsure: "What did she do? What was there already? Keep both."
+        hint: "Test each headline against both sentences of the record."
+        retry:
+          prompt: "Another invented record: \"A mayor built a second bridge. The old bridge was still in use.\" Which headline is fair?"
+          options:
+            - { id: added, text: "The mayor added a bridge to a river that already had one.", correct: true, feedback: "Yes. Both facts are kept." }
+            - { id: first, text: "The mayor was the first person to let people cross the river.", feedback: "The old bridge already let them cross." }
+            - { id: replaced, text: "The mayor's new bridge ended the use of the old one.", feedback: "The record says the old one was still in use." }
+recall:
+  - { id: ih-g08.u6.l23.r1, q: "What do the records say Askia Muhammad did for learning in Timbuktu?", a: "He allied himself with its scholars and founded schools. His reign is said to have opened a golden age of Muslim scholarship." }
+  - { id: ih-g08.u6.l23.r2, q: "Why is it wrong to say learning in Timbuktu began with him?", a: "The city already had scholars under Sonni Ali, before 1493. A modern history also calls Sankore, a mosque it dates to about 1330, a great school." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a line down a page. Head the left side "Before 1493" and the right side "1493 to 1528". Write two things on each side. Then write a headline that stays true for both sides.

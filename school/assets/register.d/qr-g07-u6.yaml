@@ -1,0 +1,41 @@
+# Unit 6 pictures of Qur'an 7. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: qr-g07-u6-known-map
+    kind: diagram
+    file: qr-g07-u6-known-map.svg
+    status: original
+    title: Question, answer and what is left open
+    concept: "A theme map of al-Mulk 25 to 27: the question of when, the answer about who knows, and the warning."
+    alt_before: "A diagram with three boxes from top to bottom, joined by arrows. The first reads: 25, a question, when? The second reads: 26, the answer, knowledge with Allah only, a plain warner. The third reads: 27, the warning, when they see it near. A dashed box at the side reads: the time, not told."
+    text_equivalent:
+      - "Top box: verse 25, a question: when?"
+      - "Middle box: verse 26, the answer: the knowledge is with Allah only, and the messenger is a plain warner."
+      - "Bottom box: verse 27, the warning, for when they see it near."
+      - "A dashed box beside them says that the time is not told."
+    caption: "A teaching diagram of the order of verses 25 to 27. The short labels are not a translation."
+    misconception: "That the labels are the words of the verses, or that the dashed box hides a date that can be worked out."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the three short labels; a teacher to confirm they can be read at phone width."
+    used_in: [qr-g07.u6, qr-g07.u6.l22]
+  - id: qr-g07-u6-tag-flow
+    kind: diagram
+    file: qr-g07-u6-tag-flow.svg
+    status: original
+    title: From the next letter to the rule
+    concept: "A flow chart that goes from a nun sakinah or tanwin, followed by the next letter, to one of the four rules."
+    alt_before: "A flow chart. The top box reads: nun sakinah or tanwin, then look at the next letter. Five rows follow. Throat letters lead to izhar, clear. Ya, nun, mim, waw lead to idgham with a nasal sound. Lam, ra lead to idgham without one. Ba leads to iqlab, change. All other letters lead to ikhfa, hide."
+    text_equivalent:
+      - "Start with a nun sakinah or tanwin and look at the next letter, reading on."
+      - "A throat letter: izhar, clear."
+      - "Ya, nun, mim or waw: idgham with a nasal sound."
+      - "Lam or ra: idgham without a nasal sound."
+      - "Ba: iqlab, a change to a mim sound."
+      - "Any other letter: ikhfa, hidden."
+    caption: "A teaching diagram. It shows how to choose a rule, not how the rule sounds. Merging does not happen inside one word."
+    misconception: "That a chart can tell a learner whether a recitation is sound, or that the rules apply across a stop."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a qualified teacher of recitation to check the letter groups and labels; a teacher to check reading at phone width."
+    needs_human: "The letter groups and the nasal-sound notes must be checked by a qualified teacher of recitation before release."
+    used_in: [qr-g07.u6.l24]

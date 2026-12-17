@@ -1,0 +1,184 @@
+id: hd-g10.u4.l13
+unit: hd-g10.u4
+number: 13
+slug: five-marks-of-a-sound-report
+title: What a sound report needs
+question: What must a sound report have, according to Ibn al-Salah?
+outcome:
+  id: hd-g10.u4.o13
+  can: match each of Ibn al-Salah's conditions for a sound report to what it rules out
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: sound
+  term: sound report
+  plain: 'the strongest of the three kinds Ibn al-Salah names: sound, good and weak'
+- id: connected
+  term: connected chain
+  plain: a chain in which each link is joined to the next, with none missing
+- id: accurate
+  term: accurate narrator
+  plain: one who keeps and passes on what was received without getting it wrong
+sources:
+- w:ibn-al-salah-muqaddima
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: Lina reads that a report is "sound". She asks what that word promises. Her friend says, "Easy. It means a good person told it."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which do you predict a scholar's definition of a sound report asks for?
+    options:
+    - id: several
+      text: Several things about the chain and the report together.
+      correct: true
+      feedback: Yes. A definition can set more than one condition, as this one does.
+    - id: one
+      text: Only that the person who tells it today is a good person.
+      feedback: A good teller today does not show what happened in the links before.
+    - id: liked
+      text: Only that many people who hear it find it wise and useful.
+      feedback: How listeners feel does not describe the chain.
+    unsure: Picture a relay of messengers. What could go wrong besides one of them being dishonest?
+    hint: Think of the whole path, not only one person on it.
+- id: read
+  title: Read his definition
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: sound
+  - type: gloss
+    term: connected
+  - type: gloss
+    term: accurate
+  - type: text
+    text: Ibn al-Salah wrote a well-known book on the terms of hadith scholars. He says that reports are *sound*, good or weak. A sound report, in his definition, has a *connected chain*, passed by an upright and *accurate narrator* from another such narrator, all the way to its end. It is also neither irregular nor carrying a hidden defect.
+  - type: text
+    text: Each part shuts out a problem. A connected chain shuts out sent and broken chains, where a link is missing. Upright and accurate narrators shut out narrators with faults. The last two shut out irregular reports and reports with a hidden defect.
+  - type: text
+    text: 'He is stating conditions that scholars test. Reading the list does not let you test them: that needs knowledge of narrators and of many copies of reports.'
+  - type: text
+    text: 'Notice the word "and". The conditions come together: one failed condition is enough to keep a report out of the sound kind on his definition. A chain can have excellent narrators and still have a gap. It can be complete and still carry a hidden problem. So ask about each part separately, and then say which part, if any, is not met.'
+  - type: example
+    title: A worked example
+    setup: 'Invented note: "Every narrator is upright and careful, but one link between two of them is missing."'
+    moves:
+    - label: Which condition?
+      text: The chain is not connected.
+    - label: What it rules out
+      text: It does not meet his definition of sound.
+    - label: Careful wording
+      text: '"On his definition it is not sound, because a link is missing."'
+  - type: more
+    title: Where this comes from
+    text: The definition is in Ibn al-Salah's book usually called the Muqaddima. The course restates it from the Arabic and quotes nothing.
+    source: w:ibn-al-salah-muqaddima
+- id: try
+  title: Match conditions and problems
+  minutes: 5
+  blocks:
+  - type: sort
+    id: match
+    evidence: guided
+    prompt: Which condition rules each invented problem out?
+    categories:
+    - id: joined
+      label: Connected chain
+    - id: people
+      label: Upright and accurate narrators
+    - id: sane
+      label: Neither irregular nor hidden defect
+    items:
+    - id: i1
+      text: A link is missing between two people in the chain.
+      category: joined
+      feedback: A missing link breaks the connection.
+    - id: i2
+      text: A narrator was often careless and mixed things up.
+      category: people
+      feedback: This is a fault in a narrator's accuracy.
+    - id: i3
+      text: A narrator is known to have lied.
+      category: people
+      feedback: This is a fault in a narrator's uprightness.
+    - id: i4
+      text: A specialist finds a concealed flaw that harms the report.
+      category: sane
+      feedback: This is a hidden defect.
+    - id: i5
+      text: The report is irregular when set beside what others report.
+      category: sane
+      feedback: This is an irregular report.
+    hint: 'Ask what the problem is about: a gap, a person, or something wrong with the report as a whole.'
+- id: repair
+  title: Repair the friend's answer
+  minutes: 3
+  blocks:
+  - type: text
+    text: Lina's friend looked at only one person. The definition looks at every link and then at the report itself.
+  - type: choice
+    id: repair-friend
+    evidence: guided
+    prompt: Which answer should replace "a good person told it"?
+    options:
+    - id: full
+      text: Each narrator upright and accurate, chain connected, not irregular, no hidden defect.
+      correct: true
+      feedback: Yes. That keeps every part of his definition.
+    - id: half
+      text: Each narrator upright, chain connected, and many people accepting it.
+      feedback: It leaves out accuracy and the two problems, and adds popularity.
+    - id: less
+      text: A connected chain is enough, whoever the narrators happen to be.
+      feedback: A joined chain with a careless narrator still has a fault.
+    unsure: How many parts did the definition have?
+    hint: Check each option against every part you read.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: An invented museum says a label is reliable only if each person who copied it was careful, none is missing, and it matches the other copies. A label has careful copiers, but one step is left out, so nobody is named between the second copy and the fourth. What can you say?
+    options:
+    - id: gap
+      text: 'It fails one condition: a link is missing, though the copiers named were careful.'
+      correct: true
+      feedback: Yes. One failed condition is enough to say the standard is not met.
+    - id: pass
+      text: It passes, because most of its copiers were careful people.
+      feedback: The rule asks for every part, not most.
+    - id: 'false'
+      text: It shows that the text on the label was made up by someone.
+      feedback: A missing link leaves a gap in knowledge. It does not show invention.
+    unsure: Which of the museum's conditions is affected?
+    hint: Compare each condition with what you know about the label.
+    retry:
+      prompt: 'The same museum has a second label: every copier known and careful, but it says something no other copy says. What can you say?'
+      options:
+      - id: match
+        text: It fails the matching condition, although nothing is missing.
+        correct: true
+        feedback: Yes. Name the condition that is not met.
+      - id: fine
+        text: It passes, because a chain with no gaps settles everything.
+        feedback: No gap is only one of the three conditions.
+      - id: liar
+        text: Its copiers must all have been dishonest people.
+        feedback: A difference does not show dishonesty. It shows a mismatch.
+recall:
+- id: hd-g10.u4.l13.r1
+  q: According to Ibn al-Salah, what must a sound report have?
+  a: A connected chain of upright and accurate narrators to its end, and it must be neither irregular nor have a hidden defect.
+- id: hd-g10.u4.l13.r2
+  q: What does the condition of a connected chain rule out?
+  a: Chains with a missing link, such as sent or broken ones.
+paper:
+  title: Without a screen
+  text: 'Make five small cards: connected, upright, accurate, not irregular, no hidden defect. Make three cards of invented problems. Lay each problem beside the card it breaks. Turn the cards over and say the definition from memory.'

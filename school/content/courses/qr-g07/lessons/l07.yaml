@@ -1,0 +1,144 @@
+id: qr-g07.u2.l7
+unit: qr-g07.u2
+number: 7
+slug: the-nun-is-still-heard
+title: The nun is still there
+question: What is ikhfa, the hidden sound?
+outcome:
+  id: qr-g07.u2.o3
+  can: explain ikhfa as a sound that is neither fully clear nor merged, with a nasal sound, and find its letters
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: ikhfa, term: ikhfa, plain: "hiding: the nun is neither fully clear nor merged into the next letter" }
+  - { id: nasal, term: nasal sound, plain: "a sound that comes through the nose, called ghunnah" }
+  - { id: nextletter, term: next letter, plain: "the letter that comes straight after the nun or tanwin when you do not stop" }
+sources: ["q:67:16", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil hears the word "hiding" and says, "So I just leave the nun out." A nun with no vowel is called nun sakinah. Tanwin is the added n sound shown by a doubled vowel mark. Both can meet the next letter in different ways.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect "hiding" the n sound to mean?
+        options:
+          - { id: partly, text: "The sound is still there, but it is neither clear nor merged.", correct: true, feedback: "Yes. Keep this idea and check it below." }
+          - { id: gone, text: "The sound is dropped, and the next letter is said on its own.", feedback: "That is a natural guess from the English word. Read what ikhfa keeps." }
+          - { id: quiet, text: "The sound is said clearly, only in a much quieter voice.", feedback: "Quietness is not the point. Read what makes this sound different from a clear one." }
+        unsure: "Think of a sound that you only partly hear."
+        hint: "Ask whether something hidden has gone, or is still there."
+
+  - id: read
+    title: Read the rule
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Ikhfa happens when a nun sakinah or a tanwin is followed, without a stop, by one of fifteen letters. The n is neither fully clear nor merged, and a nasal sound is heard. The nun is still there. Listen with a teacher or a recitation your family uses.
+      - type: text
+        text: |
+          The other three rules help you see what ikhfa is not. In izhar, before six throat letters, the n is said clearly. In idgham, before ya, ra, mim, lam, waw or nun, it merges into the next letter. In iqlab, before ba, it turns into a hidden mim sound with a nasal sound. Ikhfa sits between saying it clearly and merging it.
+
+          If you stop before the next letter, none of these rules applies there. So look first at whether the reader carries on, and only then at the letter.
+      - type: gloss
+        term: ikhfa
+      - type: gloss
+        term: nasal
+      - type: gloss
+        term: nextletter
+      - type: words
+        title: The fifteen letters of ikhfa
+        entries: [l-ta, l-tha, l-jim, l-dal, l-dhal, l-zay, l-sin, l-shin, l-sad, l-dad, l-ta-heavy, l-za, l-fa, l-qaf, l-kaf]
+      - type: figure
+        asset: qr-g07-u2-letter-groups
+      - type: verse
+        ref: "q:67:16"
+        numbered: true
+        marks:
+          - { words: [2, 3], label: "A nun sakinah ends word 2, and word 3 begins with fa." }
+        teach: |
+          Word 2 ends with a nun that has no vowel. Word 3 begins with fa, one of the fifteen, so this is ikhfa. In this printed text the nun is written without a small sukun mark.
+      - type: example
+        title: A worked example
+        setup: "You meet a nun sakinah or a tanwin in verse 67:16, words 2 and 3."
+        moves:
+          - { label: Find, text: "A nun with no vowel at the end of word 2." }
+          - { label: Look ahead, text: "Word 3 starts with fa." }
+          - { label: Decide, text: "Fa is in the list of fifteen, so tag ikhfa." }
+      - type: more
+        title: The source of the four rules
+        text: "A short poem by al-Jamzuri, Tuhfat al-Atfal, sets out the four rules and their letters. The school restates it in plain words."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Sort by the next letter
+    minutes: 4
+    blocks:
+      - type: sort
+        id: groups
+        evidence: guided
+        prompt: "A nun sakinah or tanwin comes just before each letter. Is it ikhfa?"
+        categories:
+          - { id: yes, label: Ikhfa }
+          - { id: no, label: Another rule }
+        items:
+          - { id: fa, text: "{w:l-fa}", category: yes, feedback: "Fa is one of the fifteen." }
+          - { id: ba, text: "{w:l-ba}", category: no, feedback: "Before ba the rule is iqlab: the n turns into a mim sound." }
+          - { id: qaf, text: "{w:l-qaf}", category: yes, feedback: "Qaf is one of the fifteen." }
+          - { id: ayn, text: "{w:l-ayn}", category: no, feedback: "Ayn is a throat letter, so the rule is izhar, clear." }
+          - { id: ya, text: "{w:l-ya}", category: no, feedback: "Ya is one of the six that merge, so the rule is idgham." }
+          - { id: ta, text: "{w:l-ta}", category: yes, feedback: "Ta is one of the fifteen." }
+        hint: "Ask whether the letter is a throat letter, a merging letter, ba, or none of these."
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A friend says, \"Ikhfa means leaving out the nun.\" What is a good reply?"
+        options:
+          - { id: kept, text: "No. The nun stays, not fully clear, with a nasal sound.", correct: true, feedback: "Yes. Hidden does not mean missing." }
+          - { id: clear, text: "No. The nun is said clearly, just as before a throat letter.", feedback: "That describes izhar. Ikhfa is neither clear nor merged." }
+          - { id: yes, text: "Yes. Only the next letter is heard, and it is made longer.", feedback: "Then the nun would be gone. In ikhfa a nasal sound is still heard." }
+        unsure: "Think about what a listener should still be able to hear."
+        hint: "Ask what remains of the nun."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A tanwin is followed, without stopping, by {w:l-kaf}. What happens?"
+        options:
+          - { id: hide, text: "Ikhfa: the n is neither fully clear nor merged, with a nasal sound.", correct: true, feedback: "Yes. Kaf is one of the fifteen, and tanwin follows the same four rules." }
+          - { id: drop, text: "Ikhfa: the n sound is left out, and the nasal sound goes with it.", feedback: "Ikhfa keeps a nasal sound. Hidden does not mean removed." }
+          - { id: clear, text: "Izhar: the n is said clearly, with no change before this letter.", feedback: "Izhar is for the six throat letters. Look for kaf in the lists." }
+        reason:
+          prompt: Why is it that rule?
+          options:
+            - { id: list, text: "Kaf is one of the fifteen letters that call for ikhfa.", correct: true, feedback: "Yes. The next letter decides." }
+            - { id: nun, text: "Ikhfa applies only to a written nun, and kaf is like one.", feedback: "Tanwin follows the same rules as a nun sakinah." }
+            - { id: any, text: "Any letter that is not ba or a throat letter calls for it.", feedback: "Six letters also merge: ya, ra, mim, lam, waw and nun." }
+        unsure: "Find the letter in the list of fifteen."
+        hint: "Ask which group the next letter belongs to."
+        retry:
+          prompt: "Another one. A nun sakinah is followed, without stopping, by {w:l-sin}. What happens?"
+          options:
+            - { id: hide, text: "Ikhfa: the nun is partly hidden and a nasal sound is heard.", correct: true, feedback: "Yes. Sin is one of the fifteen." }
+            - { id: merge, text: "Idgham: the nun merges fully into the sin with no nasal sound.", feedback: "Merging without a nasal sound is before lam and ra only." }
+            - { id: turn, text: "Iqlab: the nun turns into a mim sound before the sin.", feedback: "Iqlab happens before ba only." }
+
+recall:
+  - { id: qr-g07.u2.l7.r1, q: "What happens to the n sound in ikhfa?", a: "It is neither fully clear nor merged, and a nasal sound is heard." }
+  - { id: qr-g07.u2.l7.r2, q: "How many letters call for ikhfa, and what decides the rule?", a: "Fifteen. The next letter decides the rule." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the four rule names at the top of a sheet: izhar, idgham, iqlab, ikhfa. Under each, write which next letters call for it. Draw a ring around the ikhfa group. Then write one sentence that says what stays when the nun is hidden.

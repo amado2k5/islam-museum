@@ -1,0 +1,245 @@
+id: qr-g07.u4
+number: 4
+slug: unit-4
+title: Two walkers, and merging
+question: What picture does verse 22 give, and when does a nun merge?
+intro: |
+  A verse compares a walker who gropes on his face with one who walks upright on a beaten road. In this unit you restate that likeness with care, then learn when a nun with no vowel or a tanwin merges into the next letter, with a nasal sound or without it.
+lessons: [qr-g07.u4.l13, qr-g07.u4.l14, qr-g07.u4.l15, qr-g07.u4.l16]
+likely_error: "Merging inside a single word, or merging before any letter."
+repair: "Check both things: is the next letter ya, ra, mim, lam, waw or nun, and are the two letters in different words? If the reader stops, no rule applies."
+summary_points:
+  - "Verse 67:22 asks who is more rightly guided: one who goes groping on his face, or one who walks upright on a beaten road. Ibn Kathir explains it as a likeness of a disbeliever and a believer."
+  - "A nun with no vowel or a tanwin merges before ya, ra, mim, lam, waw and nun in the next word."
+  - "Ya, nun, mim and waw keep a nasal sound, called ghunnah. Lam and ra do not."
+  - "Merging does not happen inside one word, and a reader who stops applies no rule."
+key_visual: qr-g07-u4-merge-checks
+handout:
+  title: A merging checklist
+  task: |
+    Fold a sheet in two. On one half, restate verse 67:22 in your own words without adding to it, and label any commentary. On the other half, write the four checks for merging and tag words 10 and 11 of verse 67:23 and words 5 and 6 of verse 67:20.
+  needs: Paper, a pen and a printed Qur'an.
+investigation:
+  id: qr-g07.u4.inv
+  title: A card for two walkers
+  minutes: 20
+  brief: "A class wants a card about verse 22 that restates it with care and tags where nuns and tanwin merge in it."
+  steps:
+    - id: walkers
+      title: The likeness
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:67:22"
+          teach: |
+            The verse asks who is more rightly guided: one who goes groping on his face, or one who walks upright on a beaten road. Write one sentence for your card.
+        - type: sort
+          id: card-sentences
+          evidence: guided
+          prompt: Which sentences keep to the verse?
+          categories:
+            - { id: keep, label: Keeps to the verse }
+            - { id: add, label: Adds something }
+          items:
+            - { id: a, text: "It asks which of two walkers is better guided.", category: keep, feedback: "The verse asks this." }
+            - { id: b, text: "One walker goes upright on a beaten road.", category: keep, feedback: "These are the verse's details." }
+            - { id: c, text: "The walkers are two named people from a town.", category: add, feedback: "No names or town appear." }
+            - { id: d, text: "The walker who gropes is carrying a heavy load.", category: add, feedback: "No load is mentioned." }
+          hint: "Ask whether you can point to each detail in the verse."
+    - id: merge
+      title: Find the merging
+      minutes: 8
+      blocks:
+        - type: verse
+          ref: "q:67:22"
+          numbered: true
+          teach: |
+            Ya and mim both merge with a nasal sound. Find the pairs where the next word starts with one of them.
+        - type: sort
+          id: pairs
+          evidence: guided
+          prompt: Sort each pair of words.
+          categories:
+            - { id: nasal, label: Merges with a nasal sound }
+            - { id: none, label: Does not merge }
+          items:
+            - { id: a, text: "Words 1 and 2: a nun with no vowel, then ya.", category: nasal, feedback: "Ya keeps a nasal sound." }
+            - { id: b, text: "Words 9 and 10: a tanwin, then ayn.", category: none, feedback: "Ayn is not a merging letter." }
+            - { id: c, text: "Words 11 and 12: a tanwin, then mim.", category: nasal, feedback: "Mim keeps a nasal sound." }
+          hint: "Ask: is the next letter ya, nun, mim or waw?"
+    - id: card
+      title: Make the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "Write your card: one sentence about the two walkers, one label for Ibn Kathir's explanation, and the three merging pairs in verse 22 with their tags."
+          model: |
+            The verse asks who is more rightly guided: a groping walker, or one upright on a beaten road. Ibn Kathir explains it as a likeness of a disbeliever and a believer. Merging with a nasal sound: words 1 and 2, words 7 and 8 and words 11 and 12.
+          criteria:
+            - "The sentence about the verse adds nothing."
+            - "The commentary's explanation is named as such."
+            - "Each merging pair has a word number and a tag."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "A classmate adds to your card: \"Words 3 and 4 also merge, because a tanwin always merges.\" What do you do?"
+          options:
+            - { id: fix, text: "Remove it, as word 4 begins with ayn, which is not a merging letter.", correct: true, feedback: "Yes. A tanwin merges only before one of the six." }
+            - { id: keep, text: "Keep it, since every tanwin in this verse joins the word after it.", feedback: "Check the letter that follows. Ayn is a throat letter." }
+            - { id: soft, text: "Change it to merging with no nasal sound, to be on the safe side.", feedback: "Only lam and ra merge without a nasal sound, and word 4 begins with neither." }
+          unsure: "Name the first letter of word 4."
+          hint: "Ask whether word 4 begins with one of the six."
+          retry:
+            prompt: "Another line says: \"Words 7 and 8 do not merge, since there is no sukun mark.\" What do you do?"
+            options:
+              - { id: fix, text: "Change it, since a bare nun with no vowel before ya still merges.", correct: true, feedback: "Yes. In this text a merging nun is usually written bare." }
+              - { id: keep, text: "Keep it, since merging needs a written mark on the nun itself.", feedback: "The next letter decides, not a mark on the nun." }
+              - { id: drop, text: "Delete words 7 and 8, since no word there holds a nun at all.", feedback: "Word 7 does end in a nun with no vowel. Word 8 begins with ya." }
+  product: "A card with one careful sentence on the walkers, one labelled explanation and the three merging pairs of verse 22."
+  self_check:
+    - "My sentence about the verse adds nothing."
+    - "I named who explains the likeness."
+    - "Each merging pair has its word numbers and its tag."
+    - "I did not say which real person is which walker."
+  paper: "Copy verse 67:22 from a printed Qur'an, number its words and write the card on half a sheet."
+checks:
+  a:
+    id: qr-g07.u4.ca
+    title: Check A
+    items:
+      - id: qr-g07.u4.ca.1
+        goal: qr-g07.u4.o2
+        kind: recall
+        rationale: "Recall of the four letters that merge with a nasal sound, from lesson 14."
+        type: choice
+        prompt: "Which four letters merge with a nasal sound?"
+        options:
+          - { id: four, text: "Ya, nun, mim and waw.", correct: true, feedback: "Yes. These four keep the nasal sound." }
+          - { id: lr, text: "Lam, ra, mim and waw.", feedback: "Lam and ra merge without a nasal sound." }
+          - { id: throat, text: "Ya, nun, ayn and kha.", feedback: "Ayn and kha are throat letters." }
+        unsure: "Which letters of the six take no nasal sound?"
+        hint: "Ask which two of the six drop the nasal sound."
+      - id: qr-g07.u4.ca.2
+        goal: qr-g07.u4.o1
+        kind: meaning
+        rationale: "Meaning of the likeness in verse 22, from lesson 13."
+        type: choice
+        prompt: "What is a likeness, as used for the two walkers?"
+        options:
+          - { id: compare, text: "A comparison that helps you understand one thing through another.", correct: true, feedback: "Yes. The two walkers help us think about being guided." }
+          - { id: record, text: "A record of two real journeys that people made on one road.", feedback: "The verse does not report two real journeys. It compares." }
+          - { id: rule, text: "A rule about the way a believer must walk on a road each day.", feedback: "The verse is not giving rules for walking." }
+        unsure: "Why would someone speak of walking when the point is guidance?"
+        hint: "Ask what the walking is used to show."
+      - id: qr-g07.u4.ca.3
+        goal: qr-g07.u4.o4
+        kind: source
+        show: "q:67:23"
+        rationale: "Finding and tagging a case in a shown verse, from lesson 16."
+        type: choice
+        prompt: "In the verse shown, word 10 ends in a tanwin and word 11 follows. Which tag is right?"
+        options:
+          - { id: nasal, text: "Merging with a nasal sound, as word 11 begins with mim.", correct: true, feedback: "Yes. Mim keeps the nasal sound." }
+          - { id: bare, text: "Merging with no nasal sound, as word 11 begins with mim.", feedback: "Mim is one of the four that keep it." }
+          - { id: clear, text: "No merging, as word 11 begins with a new word of its own.", feedback: "Merging needs two words. Check the letter too." }
+        unsure: "Find word 11 and name its first letter."
+        hint: "Ask which letter comes next, then which group it is in."
+      - id: qr-g07.u4.ca.4
+        goal: qr-g07.u4.o3
+        kind: apply
+        rationale: "Applying the three checks to a mixed set, from lesson 15."
+        type: sort
+        prompt: "You carry on in each case. Does it merge?"
+        categories:
+          - { id: yes, label: Merges }
+          - { id: no, label: Does not merge }
+        items:
+          - { id: a, text: "A tanwin, then ra at the start of the next word.", category: yes, feedback: "Ra is one of the six, in a new word." }
+          - { id: b, text: "A nun with no vowel, then waw inside the same word.", category: no, feedback: "Inside one word there is no merging." }
+          - { id: c, text: "A nun with no vowel, then ba at the start of the next word.", category: no, feedback: "Ba is not one of the six." }
+          - { id: d, text: "A tanwin, then nun at the start of the next word.", category: yes, feedback: "Nun is one of the six." }
+        hint: "Ask: which letter, and one word or two?"
+      - id: qr-g07.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: merging before any letter."
+        type: choice
+        prompt: "A pupil writes: every tanwin merges into the letter that follows it. Which case shows this is wrong?"
+        options:
+          - { id: ayn, text: "A tanwin before ayn in the next word: the n is said clearly.", correct: true, feedback: "Yes. Ayn is not one of the six." }
+          - { id: mim, text: "A tanwin before mim in the next word: a nasal sound is heard.", feedback: "That one does merge, so it does not show the claim wrong." }
+          - { id: lam, text: "A tanwin before lam in the next word: no nasal sound is heard.", feedback: "That also merges, only without the nasal sound." }
+        unsure: "Look for a letter that is not one of the six."
+        hint: "Ask which case does not merge at all."
+  b:
+    id: qr-g07.u4.cb
+    title: Check B
+    items:
+      - id: qr-g07.u4.cb.1
+        goal: qr-g07.u4.o3
+        kind: recall
+        rationale: "Recall of the six merging letters, from lesson 15."
+        type: choice
+        prompt: "Which list holds all six merging letters?"
+        options:
+          - { id: six, text: "Ya, ra, mim, lam, waw, nun.", correct: true, feedback: "Yes. These are the six." }
+          - { id: ba, text: "Ya, ra, mim, lam, ba, nun.", feedback: "Ba belongs to another rule." }
+          - { id: ha, text: "Ya, ra, mim, lam, waw, kha.", feedback: "Kha is a throat letter." }
+        unsure: "Think of the four with a nasal sound, then the two without."
+        hint: "Ask which letters in each list are throat letters or ba."
+      - id: qr-g07.u4.cb.2
+        goal: qr-g07.u4.o2
+        kind: meaning
+        rationale: "Meaning of ghunnah, from lesson 14."
+        type: choice
+        prompt: "What is ghunnah?"
+        options:
+          - { id: nose, text: "A nasal sound, one that comes through the nose.", correct: true, feedback: "Yes. It is heard when merging with ya, nun, mim or waw." }
+          - { id: pause, text: "A short pause that the reader makes at a verse end.", feedback: "That is a stop, and no rule applies across it." }
+          - { id: mark, text: "A small round mark written above the letter nun.", feedback: "That mark is the sukun. Ghunnah is a sound." }
+        unsure: "Is it something you see or something you hear?"
+        hint: "Ask whether it is a mark, a pause or a sound."
+      - id: qr-g07.u4.cb.3
+        goal: qr-g07.u4.o1
+        kind: source
+        show: "q:67:22"
+        rationale: "Reading verse 22 for what it says, from lesson 13."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: asks, text: "It asks who is more rightly guided, of two walkers it describes.", correct: true, feedback: "Yes. It asks a question about two ways of going." }
+          - { id: tells, text: "It tells that the upright walker reaches the end of the road first.", feedback: "Nothing about reaching an end is said." }
+          - { id: says, text: "It says that the groping walker will never find any road at all.", feedback: "The verse says no such thing about his future." }
+        unsure: "Read the verse again. Is it a question or a report?"
+        hint: "Ask what each statement adds that the verse does not give."
+      - id: qr-g07.u4.cb.4
+        goal: qr-g07.u4.o4
+        kind: apply
+        rationale: "Tagging cases from verses 16 to 23, from lesson 16."
+        type: sort
+        prompt: "Tag each pair from verses 17, 20 and 22."
+        categories:
+          - { id: with, label: Merges with a nasal sound }
+          - { id: without, label: Merges without a nasal sound }
+          - { id: none, label: Does not merge }
+        items:
+          - { id: a, text: "Verse 17, words 6 and 7: a nun with no vowel, then ya.", category: with, feedback: "Ya keeps a nasal sound." }
+          - { id: b, text: "Verse 20, words 5 and 6: a tanwin, then lam.", category: without, feedback: "Lam takes no nasal sound." }
+          - { id: c, text: "Verse 22, words 3 and 4: a tanwin, then ayn.", category: none, feedback: "Ayn is a throat letter." }
+          - { id: d, text: "Verse 22, words 7 and 8: a nun with no vowel, then ya.", category: with, feedback: "Ya again." }
+        hint: "Name the next letter, then its group."
+      - id: qr-g07.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: merging inside one word."
+        type: choice
+        prompt: "In a new word, a nun with no vowel is followed at once by ya, inside the same word. A pupil wants to merge it. What is the best reply?"
+        options:
+          - { id: one, text: "No merging, because the two letters are in a single word.", correct: true, feedback: "Yes. Merging is between two words." }
+          - { id: yes, text: "Merge it, because ya is one of the six merging letters.", feedback: "The letter alone is not enough. Check the word break." }
+          - { id: half, text: "Merge it, but leave out the nasal sound inside a word.", feedback: "There is no merging inside one word, with or without the sound." }
+        unsure: "How many words are the two letters in?"
+        hint: "Ask where the word break falls."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }

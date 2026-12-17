@@ -93,6 +93,7 @@ Five courses in the order `is-g07`, `hd-g07`, `ih-g07`, `qr-g07`, `ar-g07`, one 
 - `is-g07`: **released in the repository** on its AI review; `reviews/is-g07/`, `docs/evidence/2026-12-16/checks-is-g07.md`.
 - `hd-g07`: **released in the repository** on its AI review; `reviews/hd-g07/`, `docs/evidence/2026-12-16/checks-hd-g07.md`.
 - `ih-g07`: **released in the repository** on its AI review; `reviews/ih-g07/`, `docs/evidence/2026-12-16/checks-ih-g07.md`.
+- `qr-g07`: **released in the repository** on its AI review; `reviews/qr-g07/`, `docs/evidence/2026-12-16/checks-qr-g07.md`.
 - Next: `ih-g07`, then `qr-g07` and `ar-g07` (the Arabic and verse-word mechanism is now on `main`, D28).
 
 ## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
@@ -103,7 +104,10 @@ for the Grade 6 session's mechanisms on `main`.
 - Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
   `docs/evidence/2026-12-16/checks-is-g08.md`. Merged as amado2k5/islam-museum#11674.
 - Hadith 8 (`hd-g08`): **released in the repository** on its AI review; `reviews/hd-g08/`,
-  `docs/evidence/2026-12-16/checks-hd-g08.md`. Next: Islamic History (`ih-g08`).
+  `docs/evidence/2026-12-16/checks-hd-g08.md`. Merged as amado2k5/islam-museum#11689.
+- Islamic History 8 (`ih-g08`): **released in the repository** on its AI review; `reviews/ih-g08/`,
+  `docs/evidence/2026-12-16/checks-ih-g08.md`. Next: Qur'an (`qr-g08`), then Arabic (`ar-g08`), with the
+  vocabulary and verse-words mechanism now on `main` (D28).
 
 
 ## Next action
@@ -153,3 +157,12 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 
 - Grade 11, 16 December 2026: Hadith 11 (`hd-g11`) **released in the repository** on its AI review; `reviews/hd-g11/`,
   `docs/evidence/2026-12-16/checks-hd-g11.md`. Next: Islamic History (`ih-g11`).
+
+
+- Hadith 10 (`hd-g10`): **released in the repository** on its AI review; `reviews/hd-g10/`,
+  `docs/evidence/2026-12-16/checks-hd-g10.md`. Next: Islamic History (`ih-g10`).
+- 16 Dec, two-digit grades: nothing more is needed for `g10`, `g11` or `g12` than amado2k5/islam-museum#11670 (decision
+  D29 gives the band; routes, checker and fixtures already take any grade number). The Grade 11 and 12 sessions can
+  write with `main` as it is.
+
+- `hd-g12` **released in the repository** on its AI review; `reviews/hd-g12/`, `docs/evidence/2026-12-16/checks-hd-g12.md`.
