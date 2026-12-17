@@ -113,3 +113,17 @@ Each of these changes code that the build in use also runs, or needs a decision,
 - What each job needs: read from `build-exp.yml`, `package.json`, `site/package.json`, `scripts/git-dates.ts`, `scripts/build-graph.ts` (`repoStats`), `scripts/export-api.ts`, `scripts/derive.ts`, `site/src/pages/feed.xml.ts`, `deploy-lang-env.yml`, `deploy-shared-env.yml`.
 - Checked on the day: `scripts/build-fast.test.ts` and the three tests that read the workflow folder pass; `actionlint` reports nothing on the new files beyond the `queue` key (which `build-exp.yml` uses too) and two style notes.
 - Not checked: the workflow itself, which has not run; the full `npm test` and `npm run validate` were left to the Validate workflow of the pull request.
+
+## Lost runners again, and a guard (17 December 2026)
+
+Of 224 language jobs in the last 30 finished `build-fast.yml` runs, 7 ended with a lost runner, in the 12 GB swap
+setup above. In run 50107924882 the `es` job's log stops while pages were still being written, with the loss at about
+the time Pagefind would have started; the log's tail was not uploaded, so that is inferred. Healthy jobs fall to about
+1.8 GB of free memory at Pagefind and use 2 to 3 GB of swap. Swap gives room, but nothing kept the runner's own agent
+alive while the machine paged.
+
+`scripts/ci/guarded.sh` now wraps the Pagefind step: its memory is throttled (`memory.high`) from 3 GB below the
+machine's total, and the runner's processes are protected from the out-of-memory killer. Tried on an `ubuntu-latest`
+runner (the group, the limit, the environment and the exit code). **Not yet tried on a real language build:** whether
+it stops the losses, and how much slower Pagefind is under the limit, will show in the next runs. Look for the line
+`guarded:` in a language job.

@@ -414,7 +414,8 @@ jobs:
             fast=$!
             trap 'pkill -P "$fast" 2>/dev/null || true; kill "$fast" 2>/dev/null || true' EXIT
             rm -rf "dist/pagefind-$BUILD_LANG"
-            npm --prefix site run build:lang:search
+            # Guarded: throttled before it can starve the runner, which has been lost at this step.
+            bash scripts/ci/guarded.sh npm --prefix site run build:lang:search
           )
           npm run books
           report
