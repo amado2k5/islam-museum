@@ -1,0 +1,241 @@
+id: ar-g10.u2
+number: 2
+slug: unit-2
+title: The pronoun that points back
+question: Why is there an extra pronoun?
+intro: |
+  A relative clause is a small sentence, so it often needs something inside it that stands for the noun. In this unit you find that pronoun, see when the verb ending already does the job, and use it after in and to say whose. No Arabic teacher has checked the language.
+lessons: [ar-g10.u2.l5, ar-g10.u2.l6, ar-g10.u2.l7, ar-g10.u2.l8]
+likely_error: "Leaving out the pointing pronoun."
+repair: "Ask what inside the clause stands for the noun."
+summary_points:
+  - "A relative clause often holds a pronoun pointing back to the noun; formal Arabic may omit a clear object pronoun, but this course writes it."
+  - "When the noun is the grammatical subject and the verb ending shows it, or the clause is a place phrase, no pronoun is added."
+  - "After fī, in, the pronoun joins on: fīhi means in it."
+  - "A pronoun on a noun says whose: ummuhā means her mother."
+key_visual: ar-g10-u2-points-back
+handout:
+  title: The pointing arrow
+  task: |
+    Write the noun the lamp card names on the left of a page and its clause on the right. Do the same for the map card and the book card. Draw an arrow from the pointing ending back to the noun, or write "the verb shows it" where there is no added ending.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u2.inv
+  title: A note on one object in four sentences
+  minutes: 30
+  brief: "Write a note on the lamp in the made-up exhibit, using four of the course's sentences. Mark, in each one, what stands for the lamp."
+  steps:
+    - id: read
+      title: Read the four sentences
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            These four sentences are all about a lamp. Two of them have no relative clause.
+        - type: inspect
+          id: table
+          prompt: Open each sentence and read its meaning.
+          clues:
+            - { id: a, label: Its age, reveal: "{w:s14} (The lamp is old.)" }
+            - { id: b, label: What it does, reveal: "{w:s1} (This is the lamp that lights the hall.)" }
+            - { id: c, label: Who made it, reveal: "{w:s10} (This is a lamp that a craftsman made.)" }
+            - { id: d, label: Where it went, reveal: "{w:s16} (The worker put the lamp on the table.)" }
+    - id: mark
+      title: Find what stands for the lamp
+      minutes: 10
+      blocks:
+        - type: sort
+          id: how
+          evidence: guided
+          prompt: "For each sentence: does an added ending stand for the lamp, does the verb alone show it, or is there no relative clause?"
+          categories:
+            - { id: ending, label: "An added ending" }
+            - { id: verb, label: "The verb shows it" }
+            - { id: none, label: "No relative clause" }
+          items:
+            - { id: age, text: "The lamp is old.", category: none, feedback: "It is a plain statement with no clause." }
+            - { id: does, text: "This is the lamp that lights the hall.", category: verb, feedback: "The lamp is the subject of the verb." }
+            - { id: maker, text: "This is a lamp that a craftsman made.", category: ending, feedback: "The -hu on ṣanaʿahu stands for the lamp." }
+            - { id: table, text: "The worker put the lamp on the table.", category: none, feedback: "It tells what happened; no clause hangs on the lamp." }
+          hint: "Ask whether there is a clause, and if so what its verb is about."
+    - id: note
+      title: Write the note
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "Take {w:s10}"
+          moves:
+            - { label: Clause, text: "ṣanaʿahu ḥirafiyyun: a craftsman made it." }
+            - { label: Pointer, text: "-hu stands for the lamp." }
+            - { label: Why, text: "The craftsman is the subject of made, so the lamp is not." }
+        - type: teachback
+          id: explain
+          prompt: "Write your note: copy the four sentences in the order you choose, in Latin letters and, where you can, one of them in Arabic script from its word entry. Mark any pointing ending. Then explain why one sentence has an added ending and another does not."
+          model: "1. {w:s14} No relative clause. 2. {w:s1} Relative clause; the lamp is the subject, so the verb shows it. 3. {w:s10} Clause after a lamp; -hu on ṣanaʿahu stands for the lamp, because the craftsman is the subject. 4. {w:s16} No relative clause."
+          criteria:
+            - "It copies four sentences from the course."
+            - "It names the ending that stands for the lamp."
+            - "It says what the subject of the verb is in each clause."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "A learner writes a note on the map and leaves -hā off the verb in the map sentence. What should you tell them?"
+          options:
+            - { id: missing, text: "Add -hā: this course writes it, though formal Arabic may omit a clear one.", correct: true, feedback: "Yes. The map is not the subject, and this course writes the pointing pronoun." }
+            - { id: none, text: "Nothing: Arabic never uses a pronoun for an object.", feedback: "It often does, and this course always writes it." }
+            - { id: word, text: "Change allatī to alladhī, because -hā is gone.", feedback: "The relative pronoun follows the map, which is feminine. It does not depend on -hā." }
+          unsure: "Ask what inside the clause stands for the map."
+          hint: "Ask who drew and what was drawn."
+          retry:
+            prompt: "A learner leaves fīhi out of the box sentence, so the keys follow alladhī at once. What goes wrong?"
+            options:
+              - { id: missing, text: "Nothing now says the keys are in the box.", correct: true, feedback: "Yes. The preposition with its pronoun carries in it." }
+              - { id: fine, text: "Nothing, since a clear pronoun may always be left out.", feedback: "The pronoun that may be left out is an object pronoun of a verb. Here fīhi says in it." }
+              - { id: old, text: "The box is no longer said to be old.", feedback: "Old is carried by qadīmun, which is still there." }
+  product: "A note on the lamp in four sentences, with the pointing ending marked and explained."
+  self_check:
+    - "My note has four sentences from the course, about one object."
+    - "I marked any ending that stands for the lamp."
+    - "For each clause I said what the verb's subject is."
+  paper: "Copy the four transliterations on slips of paper. Put them in an order that reads well and draw an arrow from each pointing ending to the lamp."
+checks:
+  a:
+    id: ar-g10.u2.ca
+    title: Check A
+    items:
+      - id: ar-g10.u2.ca.1
+        goal: ar-g10.u2.o5
+        kind: recall
+        rationale: "Recall of what the pointing pronoun stands for, from lesson 5."
+        type: choice
+        prompt: "What does the pointing pronoun in a relative clause stand for?"
+        options:
+          - { id: noun, text: "The noun named before the relative pronoun.", correct: true, feedback: "Yes. It keeps a place for that noun inside the clause." }
+          - { id: rel, text: "The relative pronoun at the start of the clause.", feedback: "The relative pronoun links the clause; the pronoun stands for a noun." }
+          - { id: speaker, text: "The person who is speaking the sentence.", feedback: "The speaker is shown by forms like the -tu in qaraʾtu, not by this." }
+        unsure: "Think of the -hā in the map card."
+        hint: "Ask what the ending refers to."
+      - id: ar-g10.u2.ca.2
+        goal: ar-g10.u2.o8
+        kind: meaning
+        rationale: "Meaning of a pronoun on a noun, from lesson 8."
+        type: choice
+        prompt: "In {w:s6} (The girl student whose mother is a teacher is here.), what does ummuhā mean?"
+        options:
+          - { id: hermum, text: "her mother, pointing back to the girl student", correct: true, feedback: "Yes. The ending says whose mother." }
+          - { id: mothers, text: "mothers, meaning more than one mother", feedback: "One mother is meant. The ending says whose." }
+          - { id: amum, text: "a mother, with no link to anyone", feedback: "The ending on the word ties it to the girl student." }
+        unsure: "Look at the ending of the word."
+        hint: "Ask what the ending adds to the word mother."
+      - id: ar-g10.u2.ca.3
+        goal: ar-g10.u2.o6
+        kind: source
+        show: "q:96:1"
+        rationale: "Applying the verb-shows-it rule to a verse, from lesson 6."
+        type: choice
+        prompt: "In this verse the Lord is named, then alladhī, then a verb rendered createth. Why is no extra pronoun added for the Lord?"
+        options:
+          - { id: doer, text: "The Lord is the subject of the verb, which shows it.", correct: true, feedback: "Yes. The noun described is the subject of the verb." }
+          - { id: verse, text: "Verses of the Qur'an never use pronouns.", feedback: "That claim is not true and was never taught. Ask what the subject of the verb is." }
+          - { id: rel, text: "Alladhī is itself the pronoun that points back.", feedback: "Alladhī links the clause. The rule here is about the verb's subject." }
+        unsure: "Ask what the verb is about."
+        hint: "Think of the lamp card and why it added nothing."
+      - id: ar-g10.u2.ca.4
+        goal: ar-g10.u2.o7
+        kind: apply
+        rationale: "Building the order of a clause with fīhi, from lesson 7."
+        type: order
+        prompt: "Build: The box in which the keys are is old."
+        items:
+          - { id: keys, text: "al-mafātīḥu (the keys)" }
+          - { id: box, text: "al-ṣundūqu (the box)" }
+          - { id: old, text: "qadīmun (old)" }
+          - { id: in-it, text: "fīhi (in it)" }
+          - { id: rel, text: "alladhī (which)" }
+        orders:
+          - [box, rel, in-it, keys, old]
+        why: "The box, then the relative pronoun, then in it the keys, then what is said about the box."
+        hint: "Start with the thing described and end with what is said about it."
+      - id: ar-g10.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new clause, aimed at leaving out the pronoun."
+        type: choice
+        prompt: "A card says: the pen that a teacher bought. The pen is not the subject. In the pattern this course writes, what does the clause have?"
+        options:
+          - { id: pron, text: "A pronoun standing for the pen.", correct: true, feedback: "Yes. The teacher is the subject, so the pen gets a pronoun." }
+          - { id: none, text: "Nothing, since Arabic never writes one for an object.", feedback: "Formal Arabic may leave out a clear object pronoun, but this course writes it." }
+          - { id: noun, text: "The word pen repeated in full.", feedback: "A short pronoun does this job, not the noun again." }
+        unsure: "Ask what the subject of bought is."
+        hint: "Ask what in the clause stands for the pen."
+  b:
+    id: ar-g10.u2.cb
+    title: Check B
+    items:
+      - id: ar-g10.u2.cb.1
+        goal: ar-g10.u2.o7
+        kind: recall
+        rationale: "Recall of fīhi, from lesson 7."
+        type: choice
+        prompt: "What does fīhi mean in a clause about a box?"
+        options:
+          - { id: init, text: "in it", correct: true, feedback: "Yes. The preposition in and a pronoun for the box." }
+          - { id: from, text: "from it", feedback: "From is min. This word begins with fī." }
+          - { id: its, text: "its own", feedback: "This word says where, with in." }
+        unsure: "Think of the keys."
+        hint: "Ask what fī means."
+      - id: ar-g10.u2.cb.2
+        goal: ar-g10.u2.o5
+        kind: meaning
+        rationale: "Reading the pointing ending, from lesson 5."
+        type: choice
+        prompt: "In {w:s5} (This is the book that I read yesterday.), what does the -hu in qaraʾtuhu stand for?"
+        options:
+          - { id: book, text: "the book", correct: true, feedback: "Yes. It points back to the noun before alladhī." }
+          - { id: i, text: "the reader", feedback: "The reader is shown by another part of the verb." }
+          - { id: yest, text: "yesterday", feedback: "Yesterday is its own word, amsi." }
+        unsure: "Ask what was read."
+        hint: "Ask what was read."
+      - id: ar-g10.u2.cb.3
+        goal: ar-g10.u2.o6
+        kind: source
+        show: "q:96:4"
+        rationale: "Verb-shows-it rule in a second verse, from lesson 6."
+        type: choice
+        prompt: "In this verse the one who teaches is the noun being described, the subject of taught. What follows for the clause?"
+        options:
+          - { id: none, text: "The verb shows its subject, so nothing extra is added.", correct: true, feedback: "Yes. It is the same pattern as the lamp card." }
+          - { id: add, text: "An extra pronoun must be added for the one who teaches.", feedback: "An extra pronoun is for a noun that is not the subject." }
+          - { id: pen, text: "The pen becomes the subject and needs no relative pronoun.", feedback: "The pen is what teaching is done by, not who teaches." }
+        unsure: "Ask who is teaching."
+        hint: "Decide whether the noun described is the subject of the verb."
+      - id: ar-g10.u2.cb.4
+        goal: ar-g10.u2.o8
+        kind: apply
+        rationale: "Saying whose with a pronoun on a noun, from lesson 8."
+        type: choice
+        prompt: "In English: the girl student whose mother is a teacher. Which Arabic clause says whose?"
+        options:
+          - { id: her, text: "ummuhā muʿallimatun: her mother is a teacher", correct: true, feedback: "Yes. The -hā ties the mother to the girl student." }
+          - { id: bare, text: "muʿallimatun: a teacher", feedback: "Nothing there names a mother or links her to the girl student." }
+          - { id: here, text: "hunā: here", feedback: "This says where, not whose." }
+        unsure: "Ask which words carry the link."
+        hint: "Look for a noun with her on it."
+      - id: ar-g10.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: deciding whether a new clause needs an added pronoun."
+        type: sort
+        prompt: "In this course's pattern, which of these new clauses need an added pronoun for the noun before them?"
+        categories:
+          - { id: need, label: "Needs one" }
+          - { id: no, label: "The verb shows it" }
+        items:
+          - { id: a, text: "the visitor who arrived", category: no, feedback: "The visitor is the subject of arrived." }
+          - { id: b, text: "the key that the director lost", category: need, feedback: "The director is the subject; the key is not." }
+          - { id: c, text: "the letter that I wrote", category: need, feedback: "I am the subject; the letter is not." }
+          - { id: d, text: "the student who read", category: no, feedback: "The student is the subject of read." }
+        hint: "For each, find the subject of the verb."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
