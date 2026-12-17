@@ -1,0 +1,161 @@
+id: ih-g03.u3.l12
+unit: ih-g03.u3
+number: 12
+slug: help-that-lets-someone-try
+title: Help to try
+question: How can a friend help without doing all?
+outcome:
+  id: ih-g03.u3.o4
+  can: choose help that lets someone try for themselves
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: try
+  term: try
+  plain: to have a go at something yourself
+- id: guide
+  term: guide
+  plain: to show someone the way
+sources:
+- h:bukhari-2049-g03
+steps:
+- id: open
+  title: Tying a parcel
+  minutes: 2
+  blocks:
+  - type: story
+    text: Nabil is learning to tie a parcel. His aunt could tie it for him. She holds one end instead. "Now you try," she says.
+  - type: figure
+    asset: is-g03-letters-parcel
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does his aunt hold one end?
+    options:
+    - id: a
+      text: So Nabil can try with some help
+      correct: true
+      feedback: Yes. She helps but lets him try.
+    - id: b
+      text: So the parcel stays untied
+      feedback: She wants it to be tied.
+    - id: c
+      text: So she can do every step
+      feedback: She says it is his turn.
+    unsure: Listen to what she says.
+    hint: She wants Nabil to do something.
+- id: read
+  title: Read about guiding
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Good help can let a person *try*. To try is to have a go yourself. A friend can *guide* you. To guide is to show the way.
+
+
+      Think of the newcomer in the report. His friend offered him a big share. The newcomer thanked him. He asked to see the market. Then his friend could help by showing him the way.
+
+
+      Help can be a word, a sign or a hand. The best help fits the need. It leaves a turn for the other person. Then both can feel glad about the job.'
+  - type: source
+    ref: h:bukhari-2049-g03
+    teach_heading: What the report tells us
+    teach: This report tells of a kind offer and a request. The newcomer asked to be shown the market.
+    applies: Asking for directions is a way of getting help. It leaves room to try.
+  - type: gloss
+    term: try
+  - type: gloss
+    term: guide
+  - type: example
+    title: Watch how
+    setup: Kit cannot find the paints.
+    moves:
+    - label: Too much help
+      text: A friend paints the picture for Kit.
+    - label: Good help
+      text: A friend shows the shelf, and Kit paints.
+- id: picture
+  title: Sort the help
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show ways to help. Some leave room to try.
+  - type: figure
+    asset: ih-g03-u3-try
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Does this help let the other person try?
+    categories:
+    - id: try
+      label: Lets them try
+    - id: all
+      label: Does it all for them
+    items:
+    - id: ia
+      text: Showing how to hold the brush
+      category: try
+      feedback: Yes. Then they paint.
+    - id: ib
+      text: Pointing to the right shelf
+      category: try
+      feedback: They still get the book themselves.
+    - id: ic
+      text: Writing their whole story
+      category: all
+      feedback: Then they do not get a turn.
+    hint: Ask who does the last step.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sia cannot zip her bag. Which help lets her try?
+    options:
+    - id: a
+      text: Show her where to hold, then wait.
+      correct: true
+      feedback: Yes. She gets a turn with a hint.
+    - id: b
+      text: Zip it up and walk away.
+      feedback: Sia has no turn.
+    - id: c
+      text: Laugh at the bag.
+      feedback: That gives no help.
+    unsure: Who should pull the zip?
+    hint: Good help leaves a turn.
+    reason:
+      prompt: Why is that good help?
+      options:
+      - id: a
+        text: She learns by having a go.
+        correct: true
+        feedback: Yes. A turn helps her learn.
+      - id: b
+        text: It is the fastest way.
+        feedback: Fast help may give no turn.
+    retry:
+      prompt: Ravi cannot find the red blocks. What helps him try?
+      options:
+      - id: a
+        text: Say which box, and let him look.
+        correct: true
+        feedback: Yes. He still does the finding.
+      - id: b
+        text: Build his tower for him.
+        feedback: He gets no turn.
+recall:
+- id: ih-g03.u3.l12.r1
+  q: What does it mean to guide?
+  a: To show someone the way.
+- id: ih-g03.u3.l12.r2
+  q: How can help leave room to try?
+  a: Show how, then let them have a go.
+paper:
+  title: My helping plan
+  text: Draw two tools. Write how you could show a friend to use one. Then leave room for their turn.

@@ -1,0 +1,152 @@
+id: ih-g03.u3.l9
+unit: ih-g03.u3
+number: 9
+slug: a-bond-of-brotherhood
+title: Paired as brothers
+question: What is a bond of brotherhood?
+outcome:
+  id: ih-g03.u3.o1
+  can: say that newcomers and helpers were paired like brothers
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: bond
+  term: bond
+  plain: a strong tie between people
+- id: brotherhood
+  term: brotherhood
+  plain: a tie where people care for each other like brothers
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Reading partners
+  minutes: 2
+  blocks:
+  - type: story
+    text: At school, the teacher makes reading partners. Each new pupil gets one. "You will look out for each other," she says. Yara smiles at her partner.
+  - type: figure
+    asset: is-g03-two-cups
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might the teacher make partners?
+    options:
+    - id: a
+      text: So each new pupil has someone beside them
+      correct: true
+      feedback: Yes. A partner can help a newcomer.
+    - id: b
+      text: So new pupils sit alone
+      feedback: Partners mean nobody has to be alone.
+    - id: c
+      text: So nobody has to speak
+      feedback: Partners can talk and help.
+    unsure: Think about a child on a first day.
+    hint: A partner is someone beside you.
+- id: read
+  title: Read about the pairs
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'In Madinah, Prophet Muhammad made a *bond* between people. A bond is a strong tie. He paired the newcomers with the Ansar. Each pair was called brothers. This was a *brotherhood*.
+
+
+      The pairs were to help and comfort each other. A helper shared from his wealth and home. It was more than a kind word.
+
+
+      The word brother shows a close tie. It means more than meeting once. The two people were meant to care for each other. Such a tie asks for patience and kindness.'
+  - type: more
+    title: From the museum records
+    text: The pairing was made in the house of Anas ibn Malik. About ninety men took part. Half were newcomers and half were helpers.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Kofi is new. Ravi is his partner.
+    moves:
+    - label: The tie
+      text: They are partners for the term.
+    - label: What it means
+      text: Ravi helps Kofi, and Kofi helps back.
+  - type: text
+    text: A tie like this can grow over time. People learn each other's needs. Then they can help in a fitting way. A new friend does not have to know everything.
+- id: picture
+  title: Look at the pair
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows one pair and the tie between them.
+  - type: figure
+    asset: ih-g03-u3-pair
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who was paired with a newcomer?
+    options:
+    - id: a
+      text: One of the Ansar
+      correct: true
+      feedback: Yes. A helper and a newcomer made a pair.
+    - id: b
+      text: A date palm
+      feedback: A palm is a tree.
+    - id: c
+      text: Nobody
+      feedback: Newcomers were given brothers.
+    unsure: Look at the two cards beside the bond.
+    hint: Which group already lived there?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is most like a bond of brotherhood?
+    options:
+    - id: a
+      text: Two partners help each other all term.
+      correct: true
+      feedback: Yes. A bond lasts and both care.
+    - id: b
+      text: Two children pass in a hallway.
+      feedback: They do not look out for each other.
+    - id: c
+      text: A child watches from far away.
+      feedback: Watching is not a tie.
+    unsure: A bond is strong and both care.
+    hint: Look for care that lasts.
+    reason:
+      prompt: Why is that like a bond?
+      options:
+      - id: a
+        text: They care for each other over time.
+        correct: true
+        feedback: Yes. That makes a tie.
+      - id: b
+        text: They wear the same colour.
+        feedback: Colour does not make a tie.
+    retry:
+      prompt: Which shows a strong tie?
+      options:
+      - id: a
+        text: Friends who help when one is stuck
+        correct: true
+        feedback: Yes. That is a caring tie.
+      - id: b
+        text: Friends who never speak again
+        feedback: That tie is not kept up.
+recall:
+- id: ih-g03.u3.l9.r1
+  q: What is a bond?
+  a: A strong tie between people.
+- id: ih-g03.u3.l9.r2
+  q: Who was paired with the newcomers?
+  a: The Ansar, the helpers.
+paper:
+  title: A pair of names
+  text: Draw two cups side by side. Write Ansar on one and Muhajirun on the other. Say what joins them.

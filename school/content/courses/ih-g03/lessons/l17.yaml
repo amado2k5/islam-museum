@@ -1,0 +1,169 @@
+id: ih-g03.u5.l17
+unit: ih-g03.u5
+number: 17
+slug: what-people-did-at-the-mosque
+title: Inside the mosque
+question: What did people do at the mosque?
+outcome:
+  id: ih-g03.u5.o1
+  can: say that people prayed, learned and met at the mosque
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: mosque
+  term: mosque
+  plain: a place where Muslims pray
+- id: assembly
+  term: assembly
+  plain: people who gather to talk or decide
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A busy building
+  minutes: 2
+  blocks:
+  - type: story
+    text: Adam looks at a drawing of a simple building. It has mud walls and a leaf roof. "Was it only for praying?" he asks. His grandma smiles. "Let us find out what people did there," she says. Adam looks again at the roof.
+  - type: figure
+    asset: ih-g03-palm-hut
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think Adam will find?
+    options:
+    - id: many
+      text: People did more than one thing there.
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: one
+      text: People only slept there all day.
+      feedback: Keep reading to check. A mosque is first a place of prayer.
+    - id: none
+      text: Nobody ever went inside it.
+      feedback: People built it to use it. Read on.
+    unsure: Think about how a building can be used.
+    hint: A hall can be used in several ways.
+- id: read
+  title: Read about the mosque
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *mosque* is a place where Muslims pray. Prophet Muhammad and his Companions built one in Madinah.
+
+      The museum's records say it was not only for prayer. People learned there. People also met there. Groups that once quarrelled could come together there.
+
+      An *assembly* is people who gather to talk or decide. The mosque was a place for assemblies too.
+
+      Think of the picture of the building. It is simple. Yet many things could happen in one simple place.
+
+      Praying, learning and meeting are three different uses. One building can have all three. You can name them on your fingers.
+  - type: gloss
+    term: mosque
+  - type: gloss
+    term: assembly
+  - type: more
+    title: What the museum's records say
+    text: The mosque was used for prayer, learning and meeting. It was also a place to plan things for the town.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Lina hears that people sat together and talked about the town.
+    moves:
+    - label: What kind of use
+      text: This is meeting.
+    - label: Why
+      text: They gathered to talk.
+- id: picture
+  title: Three uses
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three cards. Each card names one use of the mosque.
+  - type: figure
+    asset: ih-g03-u5-uses
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each moment into one use.
+    categories:
+    - id: pray
+      label: Prayer
+    - id: learn
+      label: Learning
+    - id: meet
+      label: Meeting
+    items:
+    - id: bow
+      text: People bow to Allah together.
+      category: pray
+      feedback: Bowing to Allah is part of prayer.
+    - id: lesson
+      text: Someone explains something new to listeners.
+      category: learn
+      feedback: Explaining something new helps people learn.
+    - id: talk
+      text: People gather to talk about the town.
+      category: meet
+      feedback: Talking about the town is meeting.
+    hint: Ask what the people are doing.
+    unsure: Which card has the same idea?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A group sits with a teacher to learn words. Which use is this?
+    options:
+    - id: learn
+      text: Learning
+      correct: true
+      feedback: Yes. They are finding out new things.
+    - id: meet
+      text: Making a plan for the town
+      feedback: They are learning words, not making a town plan.
+    - id: sell
+      text: Selling food
+      feedback: Nothing is being sold here.
+    unsure: Think about what the teacher helps them do.
+    hint: A teacher helps people find out new things.
+    reason:
+      prompt: Why is it this use?
+      options:
+      - id: new
+        text: They find out something new.
+        correct: true
+        feedback: Yes. That is what learning means.
+      - id: roof
+        text: They sit under a roof.
+        feedback: People sit under roofs for many uses.
+    retry:
+      prompt: Neighbours gather to decide where a path should go. Which use?
+      options:
+      - id: meet
+        text: Meeting
+        correct: true
+        feedback: Yes. They gather to decide.
+      - id: pray
+        text: Prayer
+        feedback: They are deciding about a path, not praying.
+      - id: sleep
+        text: Sleeping
+        feedback: People who decide together are awake and talking.
+recall:
+- id: ih-g03.u5.l17.r1
+  q: Name one use of the mosque besides prayer.
+  a: Learning, or meeting.
+- id: ih-g03.u5.l17.r2
+  q: What is an assembly?
+  a: People who gather to talk or decide.
+paper:
+  title: Three little drawings
+  text: Draw three boxes. Label them prayer, learning and meeting. Draw one thing in each. Write one sentence about your favourite box.

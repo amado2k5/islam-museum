@@ -1,0 +1,161 @@
+id: ih-g03.u4.l16
+unit: ih-g03.u4
+number: 16
+slug: drawing-or-photograph
+title: What a drawing shows
+question: Is this drawing a photograph?
+outcome:
+  id: ih-g03.u4.o4
+  can: say one thing a drawing can show and one thing it cannot show
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: drawing
+  term: drawing
+  plain: a picture made by a hand or a computer
+- id: photograph
+  term: photograph
+  plain: a picture taken with a camera
+sources:
+- h:bukhari-446-g03
+steps:
+- id: open
+  title: A careful look
+  minutes: 2
+  blocks:
+  - type: story
+    text: Elif looks at a picture of a mud-brick building. "Is this a photo of the first mosque?" she asks. Her dad says, "Let us think carefully."
+  - type: figure
+    asset: ih-g03-palm-hut
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Is this picture a photograph of that mosque?
+    options:
+    - id: a
+      text: No, it is a drawing made to help us imagine.
+      correct: true
+      feedback: Yes. It was made now, not then.
+    - id: b
+      text: Yes, it was taken long ago.
+      feedback: Cameras did not exist then.
+    - id: c
+      text: Yes, it shows every brick.
+      feedback: A drawing cannot know every brick.
+    unsure: Think about cameras long ago.
+    hint: Who could have taken a photo then?
+- id: read
+  title: Read about pictures
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *photograph* is a picture taken with a camera. There were no cameras in the time of Prophet Muhammad. So nobody has a photo of that mosque.
+
+
+      Our picture is a *drawing*. A computer made it. It shows no real place. It can help you imagine mud bricks and palm leaves. It cannot show the true size or shape.
+
+
+      Some things we know from words. Some things we only imagine. A careful learner keeps them apart. We can say which part comes from the report. We can say which part is our own idea.'
+  - type: source
+    ref: h:bukhari-446-g03
+    teach_heading: What the report tells us
+    teach: Abdullah ibn Umar told this report. It names mud bricks, palm leaves and palm trunks.
+    applies: The words come from the report. The picture is our drawing of them.
+  - type: gloss
+    term: drawing
+  - type: gloss
+    term: photograph
+  - type: example
+    title: Watch how
+    setup: Max draws a dinosaur.
+    moves:
+    - label: It can show
+      text: He can show a long neck.
+    - label: It cannot show
+      text: It cannot prove the dinosaur's colour.
+- id: picture
+  title: Sort what we know
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards help you sort what a picture can tell.
+  - type: figure
+    asset: ih-g03-u4-check
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Do we know this from the report, or not?
+    categories:
+    - id: know
+      label: From the report
+    - id: not
+      label: Not from the report
+    items:
+    - id: ia
+      text: Palm leaves made the roof
+      category: know
+      feedback: Yes. The report says so.
+    - id: ib
+      text: The bricks were mud
+      category: know
+      feedback: The report says mud bricks.
+    - id: ic
+      text: The exact colour of the door
+      category: not
+      feedback: The report does not tell any colour.
+    hint: Think about the words in the report.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A drawing shows five pillars. What can you say?
+    options:
+    - id: a
+      text: The artist chose five. We do not know the number.
+      correct: true
+      feedback: Yes. The report gives no number.
+    - id: b
+      text: There were surely five pillars.
+      feedback: A drawing cannot prove a number.
+    - id: c
+      text: There were no pillars at all.
+      feedback: The report says palm trunk pillars.
+    unsure: Does the report give a number?
+    hint: Think of what the words do and do not say.
+    reason:
+      prompt: Why can we not be sure of the number?
+      options:
+      - id: a
+        text: The report does not give a number.
+        correct: true
+        feedback: Yes. The drawing is not proof.
+      - id: b
+        text: Drawings are always wrong.
+        feedback: A drawing can help with some things.
+    retry:
+      prompt: A drawing shows a blue door. What can you say?
+      options:
+      - id: a
+        text: The colour was chosen by the artist.
+        correct: true
+        feedback: Yes. No source here gives a colour.
+      - id: b
+        text: The door was surely blue.
+        feedback: A drawing cannot prove this.
+recall:
+- id: ih-g03.u4.l16.r1
+  q: Is our mosque picture a photograph?
+  a: No. It is a drawing made to help us imagine.
+- id: ih-g03.u4.l16.r2
+  q: Name one thing the report tells us.
+  a: The mosque was made of mud bricks.
+paper:
+  title: Know or imagine
+  text: Draw the mosque. Put a tick by parts the report names. Put a question mark by parts you chose.

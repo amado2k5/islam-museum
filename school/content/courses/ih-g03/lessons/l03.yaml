@@ -1,0 +1,159 @@
+id: ih-g03.u1.l3
+unit: ih-g03.u1
+number: 3
+slug: who-came-from-makkah
+title: People who moved
+question: Who came from Makkah?
+outcome:
+  id: ih-g03.u1.o3
+  can: say that the Muhajirun were Muslims who moved from Makkah to Madinah
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: muhajirun
+  term: Muhajirun
+  plain: Muslims who moved from Makkah to Madinah
+- id: newcomer
+  term: newcomer
+  plain: a person who has just arrived
+sources:
+- q:59:9
+- w:museum-records
+steps:
+- id: open
+  title: Look at the bags
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ida sees two cloth bags by a wall. A water skin rests beside them. "Someone is moving," she says. Her aunt nods. "What might a person miss after moving?"
+  - type: figure
+    asset: ih-g03-bags
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do these bags make you think of?
+    options:
+    - id: a
+      text: Someone going to a new place
+      correct: true
+      feedback: Yes. Bags can be a sign of moving.
+    - id: b
+      text: Someone baking bread
+      feedback: The bags and water skin are for carrying things.
+    - id: c
+      text: Someone painting a wall
+      feedback: The wall is only where the bags rest.
+    unsure: Think about when people pack bags.
+    hint: What do you do with a bag on a long road?
+- id: read
+  title: Read about the move
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Some Muslims lived in Makkah. They left and moved to Madinah. They are called the *Muhajirun*. The word means those who moved.
+
+
+      They went in small groups. Prophet Muhammad and Abu Bakr came later. In Madinah they were *newcomers*. They had left their city behind. Many needed a place to stay.
+
+
+      Moving means going from one home place to another. A person may walk, or ride on an animal. The Muhajirun made a long move. Then they had to start again. They needed places to stay. They needed help to learn the town. The Ansar could help with that. Moving can take many days.'
+  - type: more
+    title: From the museum records
+    text: The Hijrah is the move from Makkah to Madinah. Muslims count their calendar years from it.
+    source: w:museum-records
+  - type: source
+    ref: q:59:9
+    teach_heading: What the verse tells us
+    teach: The verse also speaks about people who moved for safety. Those already in the city loved them.
+  - type: gloss
+    term: muhajirun
+  - type: gloss
+    term: newcomer
+  - type: example
+    title: Watch how
+    setup: A girl moves to a new street.
+    moves:
+    - label: What happened
+      text: She has moved.
+    - label: What we call her
+      text: She is a newcomer on the street.
+- id: picture
+  title: Order the move
+  minutes: 2
+  blocks:
+  - type: text
+    text: This strip shows a move in order.
+  - type: figure
+    asset: ih-g03-u1-move
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the move in order.
+    items:
+    - id: sa
+      text: They lived in Makkah.
+    - id: sb
+      text: They travelled on the road.
+    - id: sc
+      text: They arrived in Madinah.
+    orders:
+    - - sa
+      - sb
+      - sc
+    why: First they lived in Makkah. Then they travelled. Then they arrived.
+    hint: Start with where they lived before moving.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which person is like one of the Muhajirun?
+    options:
+    - id: a
+      text: Yusuf moved to a new town.
+      correct: true
+      feedback: Yes. He is a newcomer who moved.
+    - id: b
+      text: Sara has always lived on one street.
+      feedback: She did not move anywhere.
+    - id: c
+      text: Adam waits to greet a new pupil.
+      feedback: Adam is welcoming. He did not move.
+    unsure: The word means those who moved.
+    hint: Look for someone who went somewhere new.
+    reason:
+      prompt: Why did you choose that person?
+      options:
+      - id: a
+        text: That person moved.
+        correct: true
+        feedback: Yes. Moving is the key idea.
+      - id: b
+        text: That person has bags at home.
+        feedback: Many people have bags. Moving matters here.
+    retry:
+      prompt: Who is a newcomer at a club?
+      options:
+      - id: a
+        text: A child on the first day
+        correct: true
+        feedback: Yes. That child has just arrived.
+      - id: b
+        text: The child who joined long ago
+        feedback: That child is not new now.
+recall:
+- id: ih-g03.u1.l3.r1
+  q: Who were the Muhajirun?
+  a: Muslims who moved from Makkah to Madinah.
+- id: ih-g03.u1.l3.r2
+  q: What does newcomer mean?
+  a: A person who has just arrived.
+paper:
+  title: Pack a bag
+  text: Draw a bag. Write the word Muhajirun. Say what the word means.

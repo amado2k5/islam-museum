@@ -1,0 +1,134 @@
+id: ih-g03.u4.l15
+unit: ih-g03.u4
+number: 15
+slug: how-a-team-builds
+title: Many hands
+question: How does a team build?
+outcome:
+  id: ih-g03.u4.o3
+  can: put the jobs of a building team in a sensible order
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: team
+  term: team
+  plain: a group working together on one thing
+- id: job
+  term: job
+  plain: one piece of work
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Falling blocks
+  minutes: 2
+  blocks:
+  - type: story
+    text: Five children want to make a small wall from blocks. Everyone starts at once. Blocks fall down. "Let us give out jobs," says Lina.
+  - type: figure
+    asset: ih-g03-mud-bricks
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help the team?
+    options:
+    - id: a
+      text: Each child takes a clear job.
+      correct: true
+      feedback: Yes. Jobs help a team work well.
+    - id: b
+      text: All children grab the same block.
+      feedback: Then the other blocks wait.
+    - id: c
+      text: One child hides the blocks.
+      feedback: Then nobody can build.
+    unsure: Why did the blocks fall?
+    hint: Think about who does what.
+- id: read
+  title: Read about the team
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *team* is a group working together on one thing. A *job* is one piece of work.
+
+
+      Prophet Muhammad and his companions built the mosque together. The land was made ready. Bricks and stones were carried. Prophet Muhammad carried them too. The Helpers and the newcomers both worked.
+
+
+      In a team, one person can fetch. Another can stack. Another can check. The work moves faster when people help each other. Teamwork also means being patient while others do their part. That is good teamwork.'
+  - type: more
+    title: From the museum records
+    text: Old ruins were made level. Then walls went up with mud brick. Palm trunks held a roof of palm leaves.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: A class plants a garden.
+    moves:
+    - label: First
+      text: Clear the ground.
+    - label: Next
+      text: Dig small holes.
+    - label: Then
+      text: Put in the seeds and water them.
+  - type: text
+    text: Many jobs need an order. A roof needs something to rest on. So walls and posts go up first. Teams often talk about the order before they start. Each person can do a part.
+- id: picture
+  title: Order the jobs
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show jobs for building. Look for what must come first.
+  - type: figure
+    asset: ih-g03-u4-team
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the building jobs in order.
+    items:
+    - id: sa
+      text: Make the ground level.
+    - id: sb
+      text: Put up walls and posts.
+    - id: sc
+      text: Lay leaves on top for a roof.
+    orders:
+    - - sa
+      - sb
+      - sc
+    why: The ground comes first. Walls and posts come before the roof.
+    hint: What does a roof need under it?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: order
+    id: own
+    evidence: independent
+    prompt: A team makes a paper hut. Put the jobs in order.
+    items:
+    - id: sa
+      text: Cut out the walls.
+    - id: sb
+      text: Stand the walls up.
+    - id: sc
+      text: Put the roof on top.
+    orders:
+    - - sa
+      - sb
+      - sc
+    why: Cut first, then stand the walls, then add the roof.
+    hint: What must you do before you can stand a wall?
+recall:
+- id: ih-g03.u4.l15.r1
+  q: Who helped build the mosque?
+  a: Prophet Muhammad, the Helpers and the newcomers.
+- id: ih-g03.u4.l15.r2
+  q: Why do walls come before a roof?
+  a: The roof needs something to rest on.
+paper:
+  title: Team jobs card
+  text: Draw three jobs for building a toy house. Number them in order.

@@ -1,0 +1,161 @@
+id: ih-g03.u2.l5
+unit: ih-g03.u2
+number: 5
+slug: what-the-helpers-had
+title: Palm trees in the town
+question: What did the Helpers have?
+outcome:
+  id: ih-g03.u2.o1
+  can: say that the Helpers had palm trees, and sort things a town may share
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: date-palm
+  term: date palm
+  plain: a tree that grows dates
+- id: report
+  term: report
+  plain: an account of what someone said or did
+sources:
+- h:bukhari-2325-g03
+steps:
+- id: open
+  title: A sweet date
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ilyas holds a sweet brown date. He looks at a picture of tall palm trees. Bunches of dates hang high up. "Who looked after trees like these in Madinah?" he asks.
+  - type: figure
+    asset: ih-g03-palms
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think grew in Madinah?
+    options:
+    - id: a
+      text: Date palm trees
+      correct: true
+      feedback: Yes. A report speaks of palm trees there.
+    - id: b
+      text: Trees made of glass
+      feedback: Palm trees are living plants, not glass.
+    - id: c
+      text: No plants at all
+      feedback: Madinah had plants and water.
+    unsure: Look at what Ilyas holds.
+    hint: His snack grows on a tree.
+- id: read
+  title: Read about the palms
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *date palm* is a tall tree. Dates grow on it. Palm trees need water and care. A person has to look after them. Then there can be fruit to eat.
+
+
+      In Madinah the Helpers had palm trees. Remember, the Helpers are the Ansar. The newcomers from Makkah had just arrived. They had left their city behind.
+
+
+      Dates are sweet fruit. People can eat them and share them. A tree can feed more than one person.'
+  - type: source
+    ref: h:bukhari-2325-g03
+    teach_heading: What the report tells us
+    teach: Abu Hurayrah told this report. It speaks of the Helpers and their palm trees. They offered to share with the newcomers.
+    applies: A *report* is an account of what someone said or did. This one is about sharing.
+  - type: gloss
+    term: date-palm
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Mia has a box of crayons. Leo has none.
+    moves:
+    - label: What Mia has
+      text: She has crayons.
+    - label: What Mia may share
+      text: She can lend Leo a colour.
+- id: picture
+  title: Sort things and jobs
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show some things in the story. Think about which are trees or fruit.
+  - type: figure
+    asset: ih-g03-u2-garden
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is it a thing to share, or a job to do?
+    categories:
+    - id: thing
+      label: A thing to share
+    - id: job
+      label: A job to do
+    items:
+    - id: ia
+      text: Palm trees
+      category: thing
+      feedback: Yes. The Helpers had palm trees to share.
+    - id: ib
+      text: Dates
+      category: thing
+      feedback: Yes. Dates are fruit that people can share.
+    - id: ic
+      text: Watering the trees
+      category: job
+      feedback: Watering is work, so it is a job.
+    hint: Ask if you can hold it or if you do it.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which one did the Helpers have to share in the report?
+    options:
+    - id: a
+      text: Palm trees
+      correct: true
+      feedback: Yes. They offered to share their palm trees.
+    - id: b
+      text: A ship
+      feedback: The report does not speak of a ship.
+    - id: c
+      text: A school bus
+      feedback: There is no bus in the report.
+    unsure: Think of what grows dates.
+    hint: It is a kind of tree.
+    reason:
+      prompt: Why can a palm tree help people?
+      options:
+      - id: a
+        text: It gives fruit they can eat.
+        correct: true
+        feedback: Yes. Dates are food.
+      - id: b
+        text: It can walk to their homes.
+        feedback: A tree stays where it grows.
+    retry:
+      prompt: A garden has an apple tree. What can the gardener share?
+      options:
+      - id: a
+        text: Apples
+        correct: true
+        feedback: Yes. Apples are the fruit of the tree.
+      - id: b
+        text: The sky
+        feedback: Nobody can give away the sky.
+recall:
+- id: ih-g03.u2.l5.r1
+  q: What did the Helpers have to share?
+  a: Palm trees.
+- id: ih-g03.u2.l5.r2
+  q: What grows on a date palm?
+  a: Dates.
+paper:
+  title: My palm tree
+  text: Draw one date palm. Add some dates. Write one thing a palm tree needs.

@@ -1,0 +1,284 @@
+id: ih-g03.u3
+number: 3
+slug: unit-3
+title: Brothers and sisters in the town
+question: How did the community join people together?
+intro: Newcomers were paired with helpers as brothers. One newcomer asked to see the market. See how good help lets a person try.
+lessons:
+- ih-g03.u3.l9
+- ih-g03.u3.l10
+- ih-g03.u3.l11
+- ih-g03.u3.l12
+likely_error: Thinking help means doing it all for someone.
+repair: Good help lets a person try too.
+summary_points:
+- Prophet Muhammad paired newcomers with helpers as brothers.
+- Pairs gave support to people who had left their city.
+- One newcomer thanked his friend and asked to see the market.
+- Good help can leave room to try.
+key_visual: ih-g03-u3-pair
+handout:
+  title: Two tools, two jobs
+  task: Draw two tools. Under each, write a job a friend could show. Say how the other person gets a turn.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g03.u3.inv
+  title: Two helpful tools
+  minutes: 15
+  brief: Draw two tools for two friends and their tasks. Do not draw people.
+  steps:
+  - id: pick
+    title: Pick good help
+    minutes: 6
+    blocks:
+    - type: figure
+      asset: ih-g03-tools
+    - type: sort
+      id: help
+      evidence: guided
+      prompt: Which help lets a friend try?
+      categories:
+      - id: try
+        label: Lets them try
+      - id: all
+        label: Does it all
+      items:
+      - id: ia
+        text: Show how to hold the rope
+        category: try
+        feedback: Yes. The friend still ties it.
+      - id: ib
+        text: Hand over the basket and point
+        category: try
+        feedback: The friend carries it with a hint.
+      - id: ic
+        text: Do every knot yourself
+        category: all
+        feedback: The friend gets no turn.
+      hint: Who does the work?
+  - id: draw
+    title: Draw the tools
+    minutes: 9
+    blocks:
+    - type: figure
+      asset: ih-g03-market
+    - type: teachback
+      id: tell
+      prompt: Draw two tools and two tasks. Say how each task leaves room to try.
+      model: A hoe digs soil. I show how to hold it, then my friend digs.
+      criteria:
+      - I drew two tools.
+      - Each tool has a task.
+      - I said how the friend gets a turn.
+  product: A drawing of two tools with two tasks.
+  self_check:
+  - I drew two tools and no people.
+  - Each tool has a task.
+  - Each task leaves room to try.
+  paper: Draw two tools. Write one task by each. Add how a friend could show the way.
+checks:
+  a:
+    id: ih-g03.u3.ca
+    title: Check A
+    items:
+    - id: ih-g03.u3.ca.1
+      goal: ih-g03.u3.o1
+      kind: recall
+      rationale: Meaning of the pairing.
+      type: choice
+      prompt: Who were paired as brothers in Madinah?
+      options:
+      - id: a
+        text: Newcomers and helpers
+        correct: true
+        feedback: Yes. The Muhajirun and the Ansar.
+      - id: b
+        text: Two date palms
+        feedback: Palms are trees.
+      - id: c
+        text: Only strangers on the road
+        feedback: The pairs were in Madinah.
+      unsure: Think of the two groups.
+      hint: One moved and one lived there.
+    - id: ih-g03.u3.ca.2
+      goal: ih-g03.u3.o2
+      kind: meaning
+      rationale: Meaning of support.
+      type: choice
+      prompt: What does support mean?
+      options:
+      - id: a
+        text: Help that holds a person up
+        correct: true
+        feedback: Yes. It helps a person in need.
+      - id: b
+        text: A race to win
+        feedback: Support is not a race.
+      - id: c
+        text: A wall with no door
+        feedback: It is about help.
+      unsure: Think of a newcomer in need.
+      hint: It is a kind of help.
+    - id: ih-g03.u3.ca.3
+      goal: ih-g03.u3.o3
+      kind: source
+      rationale: What the newcomer asked.
+      show: h:bukhari-2049-g03
+      type: choice
+      prompt: In this report, what did the newcomer ask to be shown?
+      options:
+      - id: a
+        text: The market
+        correct: true
+        feedback: Yes. He asked for the market.
+      - id: b
+        text: A boat
+        feedback: A boat is not in the report.
+      - id: c
+        text: A school
+        feedback: The report names another place.
+      unsure: It is a place to buy and sell.
+      hint: Think of stalls.
+    - id: ih-g03.u3.ca.4
+      goal: ih-g03.u3.o4
+      kind: apply
+      rationale: Room to try.
+      type: choice
+      prompt: A friend cannot fold a paper boat. Which help lets them try?
+      options:
+      - id: a
+        text: Fold one side and let them fold the other.
+        correct: true
+        feedback: Yes. They get a turn.
+      - id: b
+        text: Fold the whole boat for them.
+        feedback: They get no turn.
+      - id: c
+        text: Take the paper away.
+        feedback: That gives no help.
+      unsure: Who folds?
+      hint: Leave them a part.
+    - id: ih-g03.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Partner who knows.
+      type: choice
+      prompt: A new child cannot find the coat hooks. What helps?
+      options:
+      - id: a
+        text: Pair them with a child who knows.
+        correct: true
+        feedback: Yes. That is support nearby.
+      - id: b
+        text: Ask them to stand outside.
+        feedback: That gives no help.
+      - id: c
+        text: Hide the hooks.
+        feedback: Then nobody finds them.
+      unsure: Who can show the way?
+      hint: Choose someone who knows.
+  b:
+    id: ih-g03.u3.cb
+    title: Check B
+    items:
+    - id: ih-g03.u3.cb.1
+      goal: ih-g03.u3.o2
+      kind: recall
+      rationale: Why pairs.
+      type: choice
+      prompt: Why did a newcomer need support?
+      options:
+      - id: a
+        text: They had left their city with no house.
+        correct: true
+        feedback: Yes. They needed a place and help.
+      - id: b
+        text: They had too many houses.
+        feedback: They came with no houses.
+      - id: c
+        text: They never left Makkah.
+        feedback: They had moved to Madinah.
+      unsure: What did they leave behind?
+      hint: Think of bags on a road.
+    - id: ih-g03.u3.cb.2
+      goal: ih-g03.u3.o1
+      kind: meaning
+      rationale: Meaning of bond.
+      type: choice
+      prompt: What is a bond?
+      options:
+      - id: a
+        text: A strong tie between people
+        correct: true
+        feedback: Yes. It joins them.
+      - id: b
+        text: A kind of market
+        feedback: A market is a place.
+      - id: c
+        text: A palm leaf
+        feedback: A leaf is part of a tree.
+      unsure: Think of pairs.
+      hint: It joins people.
+    - id: ih-g03.u3.cb.3
+      goal: ih-g03.u3.o3
+      kind: source
+      rationale: Friend offered half.
+      show: h:bukhari-2049-g03
+      type: choice
+      prompt: What did the friend offer, in this report?
+      options:
+      - id: a
+        text: Half of his wealth
+        correct: true
+        feedback: Yes. That was the offer.
+      - id: b
+        text: One empty box
+        feedback: The offer was much bigger.
+      - id: c
+        text: Nothing at all
+        feedback: The friend made a kind offer.
+      unsure: It was a large share.
+      hint: Think of money and things.
+    - id: ih-g03.u3.cb.4
+      goal: ih-g03.u3.o4
+      kind: apply
+      rationale: Learning to do.
+      type: choice
+      prompt: A pupil asks, "Show me how to water plants." What is good help?
+      options:
+      - id: a
+        text: Show once, then let them water.
+        correct: true
+        feedback: Yes. Show and then give a turn.
+      - id: b
+        text: Water every plant alone.
+        feedback: The pupil gets no turn.
+      - id: c
+        text: Say nothing and leave.
+        feedback: That gives no help.
+      unsure: What did the pupil ask?
+      hint: They want to learn.
+    - id: ih-g03.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Caring pair.
+      type: choice
+      prompt: Two children share a book all week. Which shows a bond?
+      options:
+      - id: a
+        text: They help each other with hard words.
+        correct: true
+        feedback: Yes. Both care for each other.
+      - id: b
+        text: They pull the book apart.
+        feedback: That is not care.
+      - id: c
+        text: One never looks at the other.
+        feedback: A bond joins people.
+      unsure: Look for care both ways.
+      hint: Both are helping.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

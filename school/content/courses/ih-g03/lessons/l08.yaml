@@ -1,0 +1,164 @@
+id: ih-g03.u2.l8
+unit: ih-g03.u2
+number: 8
+slug: sharing-today
+title: Ways to share today
+question: What can sharing look like today?
+outcome:
+  id: ih-g03.u2.o4
+  can: choose a safe way to share and say why it is kind
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: share
+  term: share
+  plain: to let another person have part of something
+- id: allergy
+  term: allergy
+  plain: when a food or thing makes a body ill
+sources:
+- q:59:9
+steps:
+- id: open
+  title: Orange slices
+  minutes: 2
+  blocks:
+  - type: story
+    text: Femi has a box of orange slices. A new girl has no snack today. Femi wants to share. First he stops to think.
+  - type: figure
+    asset: is-g03-food-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Femi do first?
+    options:
+    - id: a
+      text: Ask a grown-up if sharing food is safe
+      correct: true
+      feedback: Yes. Some foods can make some children ill.
+    - id: b
+      text: Push a slice into her hand
+      feedback: She may not be able to eat it.
+    - id: c
+      text: Hide the box in his bag
+      feedback: Then there is nothing to share.
+    unsure: Think about foods that can hurt some people.
+    hint: Someone he trusts can help him check.
+- id: read
+  title: Read about sharing
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To *share* is to let another have part of something. You can share things. You can share time and help too.
+
+
+      You can show a game. You can lend a pencil. You can help carry books. Food needs extra care. Some children have an *allergy*. That means a food can make them ill. So ask a grown-up first.
+
+
+      Some gifts are not things at all. You can give a kind answer. You can wait while someone finishes.'
+  - type: source
+    ref: q:59:9
+    teach_heading: What the verse tells us
+    teach: The verse speaks of people in Madinah who put others before themselves. They did this even when they had little.
+    applies: Sharing can start with something small. Kind help counts too.
+  - type: gloss
+    term: share
+  - type: gloss
+    term: allergy
+  - type: safety
+    title: Stay safe
+    text: Ask a grown-up you trust before you share food. Keep your own safety things with you.
+  - type: example
+    title: Watch how
+    setup: Priya has two pencils. Dan has none.
+    moves:
+    - label: Notice
+      text: Priya sees that Dan needs one.
+    - label: Offer
+      text: She asks if he would like to borrow one.
+- id: picture
+  title: Sort the ideas
+  minutes: 3
+  blocks:
+  - type: text
+    text: These cards show ways to share that need no food.
+  - type: figure
+    asset: ih-g03-u2-ways
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which needs a grown-up to check first?
+    categories:
+    - id: ask
+      label: Check with a grown-up first
+    - id: go
+      label: Fine to do at school
+    items:
+    - id: ia
+      text: Giving a new child a nut bar
+      category: ask
+      feedback: Yes. Food can cause an allergy.
+    - id: ib
+      text: Showing where the books are
+      category: go
+      feedback: This is a safe way to help.
+    - id: ic
+      text: Lending a ruler
+      category: go
+      feedback: This is a safe and useful way to share.
+    hint: Think about which one goes into a body.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Jin is new and wants to join a game. Which is a kind way to share?
+    options:
+    - id: a
+      text: Make room and explain the rules.
+      correct: true
+      feedback: Yes. You share the game and your knowledge.
+    - id: b
+      text: Give Jin an unknown sweet.
+      feedback: Food needs a grown-up to check first.
+    - id: c
+      text: Play on and say nothing.
+      feedback: Jin still does not know how to join.
+    unsure: What does Jin need to join?
+    hint: Think of sharing space and help.
+    reason:
+      prompt: Why is that a kind way?
+      options:
+      - id: a
+        text: It helps Jin join in safely.
+        correct: true
+        feedback: Yes. Jin gets a place and the rules.
+      - id: b
+        text: It means Jin must never ask again.
+        feedback: Jin may still ask questions.
+    retry:
+      prompt: A classmate has no glue. What can you do safely?
+      options:
+      - id: a
+        text: Lend your glue for a while.
+        correct: true
+        feedback: Yes. A simple way to share.
+      - id: b
+        text: Put your glue out of reach.
+        feedback: Then they still have none.
+recall:
+- id: ih-g03.u2.l8.r1
+  q: Name one way to share that is not food.
+  a: Lending a pencil, or showing a game.
+- id: ih-g03.u2.l8.r2
+  q: What do you do before you share food?
+  a: Ask a grown-up you trust.
+paper:
+  title: My sharing card
+  text: Draw one thing or one skill you could share. Write one sentence about why it is kind.

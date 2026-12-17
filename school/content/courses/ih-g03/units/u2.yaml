@@ -1,0 +1,285 @@
+id: ih-g03.u2
+number: 2
+slug: unit-2
+title: A welcome that shares
+question: How did people share with newcomers?
+intro: The Helpers had palm trees. The newcomers had none. See how both sides gave something and shared the fruit.
+lessons:
+- ih-g03.u2.l5
+- ih-g03.u2.l6
+- ih-g03.u2.l7
+- ih-g03.u2.l8
+likely_error: Thinking sharing means one side gives and one takes.
+repair: 'Both sides gave something: trees and work.'
+summary_points:
+- The Helpers had date palm trees.
+- They asked about dividing the trees.
+- The newcomers would care for them, and both shared the fruit.
+- Ask a grown-up before sharing food.
+key_visual: ih-g03-u2-both
+handout:
+  title: A date basket plan
+  task: Draw a basket of dates. Draw who gives the trees and who does the work. Say how both enjoy the fruit.
+  needs: Paper and crayons.
+investigation:
+  id: ih-g03.u2.inv
+  title: A sharing plan for a basket
+  minutes: 15
+  brief: Make a plan on paper to share a basket of dates. Both sides give something.
+  steps:
+  - id: jobs
+    title: Sort the gifts
+    minutes: 6
+    blocks:
+    - type: figure
+      asset: ih-g03-palms
+    - type: sort
+      id: gave
+      evidence: guided
+      prompt: Which side gave which?
+      categories:
+      - id: h
+        label: The Helpers
+      - id: n
+        label: The newcomers
+      items:
+      - id: ia
+        text: Palm trees to share
+        category: h
+        feedback: Yes. The Helpers had the trees.
+      - id: ib
+        text: Work on the trees
+        category: n
+        feedback: The newcomers would do this.
+      - id: ic
+        text: Watering the palms
+        category: n
+        feedback: This is part of caring for trees.
+      hint: Who had the trees at the start?
+  - id: plan
+    title: Make the plan
+    minutes: 9
+    blocks:
+    - type: figure
+      asset: is-g03-dates-bowl
+    - type: teachback
+      id: tell
+      prompt: Draw a basket of pretend dates. Say your plan for two groups.
+      model: One group gives the trees. The other group cares for them. Both share the dates.
+      criteria:
+      - I named what each side gives.
+      - Both sides get some dates.
+      - I can say why it is fair.
+  product: A drawing of a basket with a sharing plan.
+  self_check:
+  - My plan says who gives what.
+  - Both sides give something.
+  - Both sides enjoy the dates.
+  - My plan does not use real food.
+  paper: Draw a basket of dates. Write two helpful jobs. Say how the dates are shared.
+checks:
+  a:
+    id: ih-g03.u2.ca
+    title: Check A
+    items:
+    - id: ih-g03.u2.ca.1
+      goal: ih-g03.u2.o1
+      kind: recall
+      rationale: The palms.
+      type: choice
+      prompt: What did the Helpers have that they could share?
+      options:
+      - id: a
+        text: Palm trees
+        correct: true
+        feedback: Yes. They had date palm trees.
+      - id: b
+        text: A school
+        feedback: The report does not speak of a school.
+      - id: c
+        text: Snow
+        feedback: Snow is not in the report.
+      unsure: Think of dates.
+      hint: It grows fruit.
+    - id: ih-g03.u2.ca.2
+      goal: ih-g03.u2.o3
+      kind: meaning
+      rationale: Meaning of fair.
+      type: choice
+      prompt: What makes a plan fair?
+      options:
+      - id: a
+        text: It is good and right for everyone in it.
+        correct: true
+        feedback: Yes. That is what fair means.
+      - id: b
+        text: One person gets everything.
+        feedback: That leaves others out.
+      - id: c
+        text: Nobody does any work.
+        feedback: Then nothing gets done.
+      unsure: Think about both sides.
+      hint: Look for everyone.
+    - id: ih-g03.u2.ca.3
+      goal: ih-g03.u2.o2
+      kind: source
+      rationale: Source on the plan.
+      show: h:bukhari-2325-g03
+      type: choice
+      prompt: In this report, who would care for the trees?
+      options:
+      - id: a
+        text: The newcomers
+        correct: true
+        feedback: Yes. That was the plan.
+      - id: b
+        text: Nobody
+        feedback: The trees needed care.
+      - id: c
+        text: A child from today
+        feedback: The report is from long ago.
+      unsure: Read the plan again.
+      hint: Who had just arrived?
+    - id: ih-g03.u2.ca.4
+      goal: ih-g03.u2.o4
+      kind: apply
+      rationale: Safe sharing.
+      type: choice
+      prompt: You want to share a cake at school. What first?
+      options:
+      - id: a
+        text: Ask a grown-up you trust.
+        correct: true
+        feedback: Yes. They can check it is safe.
+      - id: b
+        text: Hand it out quietly.
+        feedback: Someone may not be able to eat it.
+      - id: c
+        text: Leave it on a chair.
+        feedback: Nobody checks if it is safe.
+      unsure: Think about allergies.
+      hint: Who can check?
+    - id: ih-g03.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Both give.
+      type: choice
+      prompt: Two children make a card. Which shows both giving?
+      options:
+      - id: a
+        text: One draws and one writes the words.
+        correct: true
+        feedback: Yes. Each gives a part.
+      - id: b
+        text: One does it all while one waits.
+        feedback: Only one gives.
+      - id: c
+        text: Both leave the paper blank.
+        feedback: Then nothing is made.
+      unsure: Look for two parts.
+      hint: Each child has a job.
+  b:
+    id: ih-g03.u2.cb
+    title: Check B
+    items:
+    - id: ih-g03.u2.cb.1
+      goal: ih-g03.u2.o2
+      kind: recall
+      rationale: First request.
+      type: order
+      prompt: Put the talk in order.
+      items:
+      - id: sa
+        text: Helpers ask to divide the trees
+      - id: sb
+        text: The answer is no
+      - id: sc
+        text: Both agree on a new plan
+      orders:
+      - - sa
+        - sb
+        - sc
+      why: The request came first. Then the answer. Then the plan.
+      hint: Which part is a question?
+    - id: ih-g03.u2.cb.2
+      goal: ih-g03.u2.o1
+      kind: meaning
+      rationale: Meaning of date palm.
+      type: choice
+      prompt: What is a date palm?
+      options:
+      - id: a
+        text: A tree that grows dates
+        correct: true
+        feedback: Yes. Dates grow on it.
+      - id: b
+        text: A day on a calendar
+        feedback: That is a different meaning of date.
+      - id: c
+        text: A kind of hut
+        feedback: A palm is a living tree.
+      unsure: Think of the palm garden.
+      hint: Its fruit is sweet.
+    - id: ih-g03.u2.cb.3
+      goal: ih-g03.u2.o3
+      kind: source
+      rationale: Both share fruit.
+      show: h:bukhari-2325-g03
+      type: choice
+      prompt: What does this report say both sides would share?
+      options:
+      - id: a
+        text: The fruit
+        correct: true
+        feedback: Yes. They would share the fruit.
+      - id: b
+        text: Only the trees' shade
+        feedback: The report speaks of fruit.
+      - id: c
+        text: A boat
+        feedback: There is no boat.
+      unsure: Think of what grows on a palm.
+      hint: It is something to eat.
+    - id: ih-g03.u2.cb.4
+      goal: ih-g03.u2.o4
+      kind: apply
+      rationale: Sharing skill.
+      type: choice
+      prompt: A new child cannot find the library. What can you share?
+      options:
+      - id: a
+        text: Your help showing the way
+        correct: true
+        feedback: Yes. Help is a way to share.
+      - id: b
+        text: Your lunch without asking
+        feedback: Food needs a grown-up first.
+      - id: c
+        text: Nothing at all
+        feedback: You can share what you know.
+      unsure: What does the child need?
+      hint: Think of knowledge.
+    - id: ih-g03.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Fair work.
+      type: choice
+      prompt: Ana has soil. Raf has seeds. What is fair?
+      options:
+      - id: a
+        text: They plant together and both enjoy the flowers.
+        correct: true
+        feedback: Yes. Each gives, and each enjoys.
+      - id: b
+        text: Ana keeps the flowers alone.
+        feedback: Raf gave seeds too.
+      - id: c
+        text: Raf gives seeds and may not look.
+        feedback: That leaves Raf out.
+      unsure: Who gives what?
+      hint: Both should enjoy it.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

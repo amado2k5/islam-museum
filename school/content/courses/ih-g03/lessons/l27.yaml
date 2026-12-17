@@ -1,0 +1,160 @@
+id: ih-g03.u7.l27
+unit: ih-g03.u7
+number: 27
+slug: what-they-promised
+title: What they promised
+question: What did they promise?
+outcome:
+  id: ih-g03.u7.o3
+  can: choose the promises to help each other and settle disagreements
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: disagreement
+  term: disagreement
+  plain: when people do not think the same
+- id: settle
+  term: settle
+  plain: find a way to end a problem
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: One ball, two ideas
+  minutes: 2
+  blocks:
+  - type: story
+    text: Jad and Rima sit under a big tree. They want the same ball. Jad wants to play catch. Rima wants to kick it. "We do not agree," says Rima. Their friend says, "Let us settle it fairly." Jad stops and thinks for a moment.
+  - type: figure
+    asset: is-g03-shade-tree
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could help them?
+    options:
+    - id: talk
+      text: Talk and find a fair way
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: grab
+      text: Grab the ball and run
+      feedback: That would leave the other child upset.
+    - id: quit
+      text: Stop being friends for good
+      feedback: There are kinder ways. Read on.
+    unsure: Think of how friends solve a problem.
+    hint: Words can help people agree.
+- id: read
+  title: Read about the promises
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *disagreement* is when people do not think the same. To *settle* it means to find a way to end the problem.
+
+      The museum's records speak of the agreement in Madinah. The neighbours would help each other. If they disagreed, they would take it to Prophet Muhammad.
+
+      The lesson says no more than this.
+
+      Problems happen, even between good friends. What matters is how they are solved.
+
+      First, each person can say what they want. Next, they can listen. Then they can look for a fair way. Talking calmly gives each person a turn. A grown-up you trust can help too.
+  - type: gloss
+    term: disagreement
+  - type: gloss
+    term: settle
+  - type: more
+    title: What the museum's records say
+    text: The agreement said the neighbours would help each other. They would take their disagreements to Prophet Muhammad.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Two players both want the first turn.
+    moves:
+    - label: Disagreement
+      text: They want different things.
+    - label: Settle it
+      text: They ask a grown-up to help them choose.
+- id: picture
+  title: Promises on cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show ideas from the agreement.
+  - type: figure
+    asset: ih-g03-u7-promises
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which promise fits the cards?
+    options:
+    - id: help
+      text: Help each other and settle disagreements
+      correct: true
+      feedback: Yes. Both ideas are in the cards.
+    - id: win
+      text: Always win every argument
+      feedback: The cards speak of settling, not winning.
+    - id: alone
+      text: Never help anyone
+      feedback: One card says help each other.
+    unsure: Read all three cards.
+    hint: Look for words about helping.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Two children in a team disagree about a poster colour. What keeps a promise to settle it?
+    options:
+    - id: ask
+      text: Listen to each other and find a fair way
+      correct: true
+      feedback: Yes. That helps end the problem.
+    - id: rip
+      text: Rip the poster
+      feedback: That ends the work, not the problem.
+    - id: hide
+      text: One hides the other's crayons
+      feedback: Hiding things makes the problem bigger.
+    unsure: What does settle mean?
+    hint: Settle means finding a way to end it.
+    reason:
+      prompt: Why?
+      options:
+      - id: end
+        text: It helps end the problem fairly.
+        correct: true
+        feedback: Yes. That is settling it.
+      - id: loud
+        text: The loudest child wins.
+        feedback: Being loud does not make it fair.
+    retry:
+      prompt: Friends disagree about which story to read. What helps?
+      options:
+      - id: turns
+        text: Read one now and one next time
+        correct: true
+        feedback: Yes. Both get a turn.
+      - id: shout
+        text: Shout until one gives up
+        feedback: Shouting does not settle it fairly.
+      - id: leave
+        text: Leave the book in the rain
+        feedback: That hurts the book and helps nobody.
+recall:
+- id: ih-g03.u7.l27.r1
+  q: What did the neighbours promise?
+  a: To help each other.
+- id: ih-g03.u7.l27.r2
+  q: What does settle mean?
+  a: Find a way to end a problem.
+paper:
+  title: Fair way
+  text: Draw two children's things, like two hats. Write one fair way to share them. Say it aloud.

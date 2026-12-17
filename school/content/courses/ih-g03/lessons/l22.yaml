@@ -1,0 +1,160 @@
+id: ih-g03.u6.l22
+unit: ih-g03.u6
+number: 22
+slug: work-with-your-hands
+title: Work with your hands
+question: Why is honest work good?
+outcome:
+  id: ih-g03.u6.o2
+  can: say what a report tells about food earned by your own work
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: earn
+  term: earn
+  plain: get something by doing work
+- id: honest
+  term: honest
+  plain: true and fair, not tricking anyone
+sources:
+- h:bukhari-2072-g03
+steps:
+- id: open
+  title: Tools on the ground
+  minutes: 2
+  blocks:
+  - type: story
+    text: Amira sees a hoe, a basket and a rope. "These are for work," she says. Her grandpa nods. "A person can grow food or carry goods with them. I will tell you a report about working." Amira picks up her pencil to draw them.
+  - type: figure
+    asset: ih-g03-tools
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the report say about work?
+    options:
+    - id: good
+      text: Food earned by your own work is good.
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: never
+      text: Nobody should ever work.
+      feedback: The tools are here for working. Read on.
+    - id: trick
+      text: Tricking others is good work.
+      feedback: Tricking is not fair. Read on.
+    unsure: Think about why people use tools.
+    hint: The story talks about working with tools.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      To *earn* means to get something by doing work. *Honest* work is true and fair. It tricks nobody.
+
+      Prophet Muhammad praised food earned by working with your own hands. He also spoke of Prophet Dawud. Prophet Dawud ate from his own work.
+
+      A child can learn this too. You can help with a small job and do it well.
+
+      Work can be big or small. Someone might grow food, make a basket or carry water.
+
+      Honest work does not trick people. It gives them what was promised. That is why people can trust it.
+  - type: gloss
+    term: earn
+  - type: gloss
+    term: honest
+  - type: source
+    ref: h:bukhari-2072-g03
+    teach_heading: What the report tells us
+    teach: Prophet Muhammad praised food earned by working with your own hands. He said Prophet Dawud ate from his own work.
+  - type: example
+    title: Watch how
+    setup: A man grows beans and eats some of them.
+    moves:
+    - label: His work
+      text: He grew them with his own hands.
+    - label: The report
+      text: Food like this is praised.
+- id: picture
+  title: Work, earn, eat
+  minutes: 3
+  blocks:
+  - type: text
+    text: Follow the cards. Work comes first, then earning, then eating.
+  - type: figure
+    asset: ih-g03-u6-work
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which food was earned by own work?
+    options:
+    - id: grow
+      text: Bread a woman earned by weaving baskets
+      correct: true
+      feedback: Yes. She used her own hands.
+    - id: took
+      text: A fruit taken without asking
+      feedback: Taking without asking is not honest work.
+    - id: found
+      text: A sweet found on the floor
+      feedback: Finding it is not working for it.
+    unsure: Look at the first card. What did the person do?
+    hint: Look for work done with the person's own hands.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lee waters a neighbour's plants and gets a small coin. Which is true?
+    options:
+    - id: earned
+      text: Lee earned the coin by working.
+      correct: true
+      feedback: Yes. Lee did a job and got something back.
+    - id: gift
+      text: Lee got the coin without doing anything.
+      feedback: Lee watered the plants first.
+    - id: took
+      text: Lee took the coin secretly.
+      feedback: The story does not say Lee hid anything.
+    unsure: What did Lee do first?
+    hint: Earn means get by working.
+    reason:
+      prompt: Why is it earned?
+      options:
+      - id: work
+        text: Lee worked for it.
+        correct: true
+        feedback: Yes. Work came first.
+      - id: lucky
+        text: Lee was just lucky.
+        feedback: Luck is not the same as earning.
+    retry:
+      prompt: Rana paints a fence with care and is paid. Which is true?
+      options:
+      - id: earned
+        text: She earned her pay.
+        correct: true
+        feedback: Yes. She did the work herself.
+      - id: free
+        text: She did nothing for it.
+        feedback: She painted the fence first.
+      - id: trick
+        text: She tricked someone.
+        feedback: She did the job with care.
+recall:
+- id: ih-g03.u6.l22.r1
+  q: What did Prophet Muhammad praise?
+  a: Food earned by working with your own hands.
+- id: ih-g03.u6.l22.r2
+  q: Who else ate from his own work?
+  a: Prophet Dawud.
+paper:
+  title: My helping hands
+  text: Trace your hand on paper. Write one small job inside it. Say why doing it well matters.

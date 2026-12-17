@@ -1,0 +1,160 @@
+id: ih-g03.u8.l30
+unit: ih-g03.u8
+number: 30
+slug: arrive-then-build
+title: Arrive, then build
+question: 'Which event came first: arriving or building?'
+outcome:
+  id: ih-g03.u8.o2
+  can: put arriving in Madinah before building the mosque
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: before
+  term: before
+  plain: earlier than something else
+- id: after
+  term: after
+  plain: later than something else
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Bricks in a stack
+  minutes: 2
+  blocks:
+  - type: story
+    text: Dina sees a neat stack of mud bricks. "A wall comes later," she says. "First you need the bricks and a place to build." Her uncle asks, "And what must happen before people build in a new town?" She draws an arrow with her finger.
+  - type: figure
+    asset: ih-g03-mud-bricks
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do travellers do before they build in a new town?
+    options:
+    - id: arrive
+      text: Arrive there
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: leave
+      text: Leave it forever
+      feedback: Then they could not build in it.
+    - id: sleep
+      text: Sleep on a far road
+      feedback: Sleeping far away does not build anything.
+    unsure: Think about where the building will be.
+    hint: You cannot build in a town you have not reached.
+- id: read
+  title: Read the order
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      *Before* means earlier. *After* means later.
+
+      The museum's records say Prophet Muhammad arrived in Madinah. Soon after, he and his Companions built the mosque.
+
+      So arriving came before building. Building came after arriving. A strip can show this with two cards side by side and an arrow.
+
+      Think of a strip with two cards. The left card shows arriving. The right card shows building.
+
+      The arrow points from the first card to the second. It helps your eyes follow the order. Some things must happen first. Other things can only happen later. A strip helps you check.
+  - type: gloss
+    term: before
+  - type: gloss
+    term: after
+  - type: more
+    title: What the museum's records say
+    text: Soon after arriving in Madinah, Prophet Muhammad and his Companions built a mosque.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Theo puts on socks and then shoes.
+    moves:
+    - label: Before
+      text: Socks came before shoes.
+    - label: After
+      text: Shoes came after socks.
+- id: picture
+  title: Two cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: These two cards are side by side. They are not yet in order.
+  - type: figure
+    asset: ih-g03-u8-two
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card goes on the left?
+    options:
+    - id: arrive
+      text: Arrive in Madinah
+      correct: true
+      feedback: Yes. It happened first.
+    - id: build
+      text: Build the mosque
+      feedback: Building came after arriving.
+    - id: neither
+      text: Neither card
+      feedback: One of them does come first.
+    unsure: Ask which one must happen first.
+    hint: The town must be reached first.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A class reaches a garden, then plants a seed. Which came first?
+    options:
+    - id: reach
+      text: Reaching the garden
+      correct: true
+      feedback: Yes. They had to be there to plant.
+    - id: plant
+      text: Planting the seed
+      feedback: Planting came after reaching.
+    - id: same
+      text: Both at exactly the same time
+      feedback: The story says then, so one came later.
+    unsure: Look for the word then.
+    hint: The word then shows what came later.
+    reason:
+      prompt: Why?
+      options:
+      - id: there
+        text: You must be there before you plant there.
+        correct: true
+        feedback: Yes. That sets the order.
+      - id: small
+        text: Seeds are small.
+        feedback: Size does not set the order.
+    retry:
+      prompt: Ali gets to the library, then picks a book. Which is after?
+      options:
+      - id: pick
+        text: Picking a book
+        correct: true
+        feedback: Yes. It happened later.
+      - id: get
+        text: Getting to the library
+        feedback: That happened earlier.
+      - id: walk
+        text: Staying at home
+        feedback: The story says Ali got to the library.
+recall:
+- id: ih-g03.u8.l30.r1
+  q: 'Which came first: arriving or building the mosque?'
+  a: Arriving.
+- id: ih-g03.u8.l30.r2
+  q: What does after mean?
+  a: Later than something else.
+paper:
+  title: Two card strip
+  text: Cut two paper cards. Write Arrive on one and Build on the other. Put them in order with an arrow.

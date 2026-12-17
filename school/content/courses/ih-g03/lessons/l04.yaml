@@ -1,0 +1,164 @@
+id: ih-g03.u1.l4
+unit: ih-g03.u1
+number: 4
+slug: a-kind-welcome
+title: Open the door
+question: What does a kind welcome look like?
+outcome:
+  id: ih-g03.u1.o4
+  can: choose a kind welcome for a newcomer and say why it helps
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: welcome
+  term: welcome
+  plain: a friendly way to greet someone who arrives
+- id: share
+  term: share
+  plain: to let another person have part of something
+sources:
+- q:59:9
+steps:
+- id: open
+  title: At the door
+  minutes: 2
+  blocks:
+  - type: story
+    text: A new girl, Mina, stands by the classroom door. She holds her bag close. Zaid sees her. He wonders what could help.
+  - type: figure
+    asset: hd-g03-two-doors
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help Mina feel welcome?
+    options:
+    - id: a
+      text: Zaid says hello and shows her a seat.
+      correct: true
+      feedback: Yes. That helps her know where to go.
+    - id: b
+      text: Zaid looks at his book and waits.
+      feedback: Mina still does not know where to go.
+    - id: c
+      text: Zaid tells her to find out alone.
+      feedback: That leaves her with no help.
+    unsure: Think about what a new person does not know yet.
+    hint: Which act gives her help?
+- id: read
+  title: Read about welcome
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *welcome* is a friendly way to greet someone who arrives. The Ansar welcomed the Muhajirun in Madinah. To *share* is to let another have part of something.
+
+
+      A welcome can be words. It can also be actions. A newcomer may need a seat, a drink or a guide.
+
+
+      A kind welcome notices what a person needs. It does not have to be big. A small act can help. A smile can be a start. So can a clear answer to a question.'
+  - type: source
+    ref: q:59:9
+    teach_heading: What the verse tells us
+    teach: The verse says the people in the city loved those who came. They put them first, even when they had little.
+    applies: Their welcome was more than a smile. They were ready to share.
+  - type: gloss
+    term: welcome
+  - type: gloss
+    term: share
+  - type: example
+    title: Watch how
+    setup: A new boy joins the game.
+    moves:
+    - label: Greet
+      text: Ali says hello and asks him to join.
+    - label: Help
+      text: Ali explains how the game works.
+  - type: safety
+    title: Stay safe
+    text: Welcome new children at school or a club. With an adult you do not know, find a grown-up you trust.
+- id: picture
+  title: Sort the acts
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show three parts of a welcome.
+  - type: figure
+    asset: ih-g03-u1-welcome
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is it a welcome or not?
+    categories:
+    - id: 'yes'
+      label: Welcome
+    - id: 'no'
+      label: Not a welcome
+    items:
+    - id: ia
+      text: Making space on the bench
+      category: 'yes'
+      feedback: Yes. It gives the newcomer a place.
+    - id: ib
+      text: Showing where the water is
+      category: 'yes'
+      feedback: Yes. It helps with a need.
+    - id: ic
+      text: Turning away without a word
+      category: 'no'
+      feedback: This gives the newcomer no help.
+    hint: Ask if the act helps the new person.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Omar is new at the club. Which welcome is kind?
+    options:
+    - id: a
+      text: '"Sit here. I can show you around."'
+      correct: true
+      feedback: Yes. It gives a seat and help.
+    - id: b
+      text: '"We already have enough people."'
+      feedback: That tells Omar there is no space for him.
+    - id: c
+      text: '"Watch from over there all day."'
+      feedback: That keeps Omar apart from the others.
+    unsure: Which words open the way for Omar?
+    hint: Look for words that offer help.
+    reason:
+      prompt: Why is that welcome kind?
+      options:
+      - id: a
+        text: It helps with what a newcomer needs.
+        correct: true
+        feedback: Yes. A new person needs a place and a guide.
+      - id: b
+        text: It uses the most words.
+        feedback: A short welcome can be kind too.
+    retry:
+      prompt: Hana has no crayons on her first day. What helps?
+      options:
+      - id: a
+        text: Offer to share yours.
+        correct: true
+        feedback: Yes. Sharing meets her need.
+      - id: b
+        text: Hide your box.
+        feedback: Hana would still have no crayons.
+recall:
+- id: ih-g03.u1.l4.r1
+  q: What is a welcome?
+  a: A friendly way to greet someone who arrives.
+- id: ih-g03.u1.l4.r2
+  q: What did the Ansar do for newcomers?
+  a: They loved them and shared with them.
+paper:
+  title: A welcome card
+  text: Make a card for a pretend new classmate. Write one kind sentence. Draw one thing you could show them.

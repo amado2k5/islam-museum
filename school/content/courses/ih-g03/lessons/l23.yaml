@@ -1,0 +1,164 @@
+id: ih-g03.u6.l23
+unit: ih-g03.u6
+number: 23
+slug: a-new-start
+title: A new start
+question: How did a newcomer start work?
+outcome:
+  id: ih-g03.u6.o3
+  can: order the steps of a newcomer asking for the market
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: newcomer
+  term: newcomer
+  plain: someone who has just arrived
+- id: offer
+  term: offer
+  plain: say you are willing to give something
+sources:
+- h:bukhari-2049-g03
+steps:
+- id: open
+  title: A road into town
+  minutes: 2
+  blocks:
+  - type: story
+    text: Layla looks at a sandy road between hills. "Someone new may come along it," she says. "What would a newcomer do first?" Her teacher says, "There is a report about one. Let us hear it." Layla thinks about being new somewhere.
+  - type: figure
+    asset: ih-g03-road
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might a newcomer ask for?
+    options:
+    - id: market
+      text: To be shown where to trade
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: hide
+      text: A place to hide from everyone
+      feedback: A newcomer may want to join the town.
+    - id: nothing
+      text: Nothing at all, ever
+      feedback: The report tells of something he asked.
+    unsure: Think about the first days somewhere new.
+    hint: A new person may want to find out where things happen.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *newcomer* is someone who has just arrived. In this report, a newcomer had a friend. The friend made an *offer*. He offered half of what he owned.
+
+      The newcomer thanked his friend. He did not take the half. He asked to be shown the market instead.
+
+      A market is where people trade. So asking for it was a way to make a start.
+
+      Being new can feel strange. Asking a question is a good way to begin.
+
+      The newcomer did not take what his friend offered. He still said thank you. Both kindness and effort fit together.
+  - type: gloss
+    term: newcomer
+  - type: gloss
+    term: offer
+  - type: source
+    ref: h:bukhari-2049-g03
+    teach_heading: What the report tells us
+    teach: A friend offered a newcomer half of what he owned. The newcomer thanked him. He asked to be shown the market instead.
+  - type: example
+    title: Watch how
+    setup: A friend offers to do all of Ali's puzzle.
+    moves:
+    - label: Ali says
+      text: Thank you.
+    - label: Then Ali asks
+      text: Show me where to start.
+- id: picture
+  title: Put the start in order
+  minutes: 3
+  blocks:
+  - type: text
+    text: The four cards are mixed up. Think about which came first.
+  - type: figure
+    asset: ih-g03-u6-start
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: offer
+      text: A friend offers half.
+    - id: ask
+      text: He asks to see the market.
+    - id: new
+      text: A newcomer is in town.
+    - id: thank
+      text: The newcomer says thank you.
+    orders:
+    - - new
+      - offer
+      - thank
+      - ask
+    why: He arrives. His friend offers. He thanks his friend. Then he asks for the market.
+    hint: Start with him being new. The thank you answers the offer.
+    unsure: Which step must happen before he can say thank you?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend offers to carry all of Omar's new things. Omar wants to learn. What fits the report?
+    options:
+    - id: ask
+      text: Say thank you, and ask to be shown how
+      correct: true
+      feedback: Yes. He is thankful and still wants to try.
+    - id: grab
+      text: Say nothing and walk away
+      feedback: The newcomer in the report said thank you.
+    - id: all
+      text: Let the friend do everything
+      feedback: That leaves no chance to learn.
+    unsure: What did the newcomer say and ask?
+    hint: He was thankful, and he asked about a place.
+    reason:
+      prompt: Why does it fit?
+      options:
+      - id: both
+        text: He is thankful and wants to learn.
+        correct: true
+        feedback: Yes. Both happen in this choice.
+      - id: rude
+        text: He thinks help is bad.
+        feedback: The newcomer thanked his friend. Help is not bad.
+    retry:
+      prompt: A neighbour offers Nora a finished drawing. She wants to draw. What fits?
+      options:
+      - id: learn
+        text: Thank them and ask how to start
+        correct: true
+        feedback: Yes. Nora is kind and still tries.
+      - id: tear
+        text: Tear up the drawing
+        feedback: That would be unkind to the neighbour.
+      - id: copy
+        text: Say the drawing is hers
+        feedback: That would not be honest.
+recall:
+- id: ih-g03.u6.l23.r1
+  q: What did the friend offer?
+  a: Half of what he owned.
+- id: ih-g03.u6.l23.r2
+  q: What did the newcomer ask to see?
+  a: The market.
+paper:
+  title: Four boxes
+  text: Fold paper into four boxes. Draw each step with simple shapes and things. Number the boxes from one to four.

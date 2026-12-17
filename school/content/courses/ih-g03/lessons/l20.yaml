@@ -1,0 +1,165 @@
+id: ih-g03.u5.l20
+unit: ih-g03.u5
+number: 20
+slug: a-town-like-a-family
+title: Like one family
+question: What helps a town feel like one family?
+outcome:
+  id: ih-g03.u5.o4
+  can: choose a kind act and say why it helps a town
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: refuge
+  term: refuge
+  plain: a safe place for someone who needs one
+- id: neighbour
+  term: neighbour
+  plain: someone who lives or sits near you
+sources:
+- q:59:9
+- h:bukhari-2486-g03
+steps:
+- id: open
+  title: A basket at the door
+  minutes: 2
+  blocks:
+  - type: story
+    text: Maya and her class read about a new town. She sees a basket with bread and fruit. "That looks like a welcome," she says. Her teacher asks, "What else helps a town feel close?" The class talks it over.
+  - type: figure
+    asset: is-g03-food-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help a town feel close?
+    options:
+    - id: kind
+      text: People doing kind things for each other
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: walls
+      text: People staying far apart
+      feedback: Staying apart makes it hard to know each other.
+    - id: keep
+      text: Each person keeping all they have
+      feedback: Then nobody shares. Read on.
+    unsure: Think of a time people were kind.
+    hint: A close town is about how people treat each other.
+- id: read
+  title: Read the verse and report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A verse praises people who loved those who came to them for *refuge*. They even put the newcomers before themselves. They did this even when they had little.
+
+      A report tells of families who shared food on one cloth. Prophet Muhammad praised them.
+
+      Both show care. A *neighbour* can share, welcome, listen and help. Small acts can make a town feel like one family.
+
+      Think of a town where people notice one another. A new person arrives and someone says hello. Someone else shows the way. That is care.
+
+      You do not need a lot to be kind. You can give a little time.
+  - type: gloss
+    term: refuge
+  - type: gloss
+    term: neighbour
+  - type: source
+    ref: q:59:9
+    teach_heading: What the verse tells us
+    teach: These words praise people who loved the newcomers. They put the newcomers first, even when they had little.
+  - type: source
+    ref: h:bukhari-2486-g03
+    teach_heading: What the report tells us
+    teach: Some families shared food when it ran short. They measured it out equally. Prophet Muhammad praised them.
+  - type: example
+    title: Watch how
+    setup: A new child moves in next door.
+    moves:
+    - label: Kind act
+      text: Say hello with a grown-up you trust.
+    - label: Why it helps
+      text: The child feels noticed.
+- id: picture
+  title: Kind acts around a town
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the circle. The middle says Kind town. Kind acts join it.
+  - type: figure
+    asset: ih-g03-u5-family
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which act fits the circle best?
+    options:
+    - id: listen
+      text: Listening to a new neighbour
+      correct: true
+      feedback: Yes. Listening is one of the kind acts.
+    - id: laugh
+      text: Laughing at how someone talks
+      feedback: That can make a person feel left out.
+    - id: shut
+      text: Keeping a game to yourself
+      feedback: That leaves others out.
+    unsure: Read the small circles.
+    hint: Look for an act that makes someone feel welcome.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A new girl joins a club. What is the kind choice?
+    options:
+    - id: show
+      text: Show her where the things are
+      correct: true
+      feedback: Yes. That helps her feel at home.
+    - id: wait
+      text: Wait until she works it out alone
+      feedback: She may feel lost and left out.
+    - id: tell
+      text: Tell her the club is full
+      feedback: That pushes her away.
+    unsure: Picture her first day.
+    hint: Which act helps her join in?
+    reason:
+      prompt: Why does it help?
+      options:
+      - id: belong
+        text: It helps her feel she belongs.
+        correct: true
+        feedback: Yes. A small kind act can do that.
+      - id: win
+        text: It helps someone win a prize.
+        feedback: Kindness is not about a prize.
+    retry:
+      prompt: A neighbour drops some books. What is the kind choice?
+      options:
+      - id: pick
+        text: Help pick them up
+        correct: true
+        feedback: Yes. A helping hand shows care.
+      - id: walk
+        text: Walk past quickly
+        feedback: The neighbour is left to manage alone.
+      - id: count
+        text: Count how many fell
+        feedback: Counting does not help the neighbour.
+recall:
+- id: ih-g03.u5.l20.r1
+  q: Whom does the verse praise?
+  a: People who loved and helped the newcomers.
+- id: ih-g03.u5.l20.r2
+  q: Name one act that helps a town feel close.
+  a: Sharing, welcoming, listening or helping.
+paper:
+  title: My kind act
+  text: Draw a small town with two houses. Draw one kind act between them. Write one sentence that says why it helps.

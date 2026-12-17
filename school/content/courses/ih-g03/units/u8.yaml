@@ -1,0 +1,294 @@
+id: ih-g03.u8
+number: 8
+slug: unit-8
+title: Build an event strip
+question: What came first, and what came next?
+intro: An event strip shows order. In this unit you read one and build one. You also say when we are not sure.
+lessons:
+- ih-g03.u8.l29
+- ih-g03.u8.l30
+- ih-g03.u8.l31
+- ih-g03.u8.l32
+likely_error: Thinking every order is certain.
+repair: If the records do not say, we say we are not sure.
+summary_points:
+- Read a strip from left to right.
+- The journey came first, and the mosque was built after arriving.
+- We are not sure which of the pairing or agreement came first.
+- Cooperation means working together.
+key_visual: ih-g03-u8-strip
+handout:
+  title: My event strip
+  task: Draw four cards. Put the journey first. Label each card. Write one sentence about cooperation.
+  needs: Paper and a pencil. Scissors are optional.
+investigation:
+  id: ih-g03.u8.inv
+  title: Build a four-card strip
+  minutes: 15
+  brief: Make an event strip of Madinah with four cards and labels.
+  steps:
+  - id: sort
+    title: Choose what is sure
+    minutes: 5
+    blocks:
+    - type: text
+      text: Sort these sentences before you draw.
+    - type: sort
+      id: sure
+      evidence: guided
+      prompt: Which sentences are sure?
+      categories:
+      - id: 'yes'
+        label: Our records tell us
+      - id: 'no'
+        label: We are not sure
+      items:
+      - id: journey
+        text: The journey came before the mosque.
+        category: 'yes'
+        feedback: The mosque was built after arriving.
+      - id: soon
+        text: The mosque was built soon after arriving.
+        category: 'yes'
+        feedback: The record says this.
+      - id: pair
+        text: The pairing came before the agreement.
+        category: 'no'
+        feedback: Our records do not settle it.
+      - id: pact
+        text: The agreement came before the pairing.
+        category: 'no'
+        feedback: Our records do not settle it.
+      hint: Ask what the record tells.
+      unsure: Do we know this order?
+  - id: make
+    title: Make your strip
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: ih-g03-u8-four
+    - type: teachback
+      id: tell
+      prompt: Make your four cards. Tell someone or yourself about the first card. Then add one sentence about cooperation.
+      model: My first card is the journey to Madinah. Then people built the mosque together. Working together is cooperation.
+      criteria:
+      - The journey is first of four cards.
+      - There is a label on each card.
+      - There is one sentence about cooperation.
+  product: A four-card event strip with labels and one sentence about cooperation.
+  self_check:
+  - My strip has four cards.
+  - The journey is first.
+  - I marked a pair I am not sure about.
+  - I wrote one sentence about cooperation.
+  paper: Fold a long strip into four boxes. Write Journey, Mosque, Pairing and Agreement. Put a question mark between the last two.
+checks:
+  a:
+    id: ih-g03.u8.ca
+    title: Check A
+    items:
+    - id: ih-g03.u8.ca.1
+      goal: ih-g03.u8.o1
+      kind: recall
+      rationale: Reading a strip, from lesson 29.
+      type: choice
+      prompt: Which way do you read this strip?
+      options:
+      - id: lr
+        text: From left to right
+        correct: true
+        feedback: Yes. That is how we read it.
+      - id: rl
+        text: From right to left
+        feedback: This strip is read the other way.
+      - id: any
+        text: In any order
+        feedback: Then the order would be lost.
+      unsure: Think of the arrows.
+      hint: Where does the first card sit?
+    - id: ih-g03.u8.ca.2
+      goal: ih-g03.u8.o2
+      kind: meaning
+      rationale: Meaning of before from lesson 30.
+      type: choice
+      prompt: What does before mean?
+      options:
+      - id: early
+        text: Earlier than something else
+        correct: true
+        feedback: Yes. That is before.
+      - id: late
+        text: Later than something else
+        feedback: That is after.
+      - id: same
+        text: At the same time
+        feedback: Before means one came earlier.
+      unsure: Think of socks and shoes.
+      hint: Which came first?
+    - id: ih-g03.u8.ca.3
+      goal: ih-g03.u8.o2
+      kind: source
+      rationale: Using the mosque report.
+      show: h:bukhari-446-g03
+      type: choice
+      prompt: What was the roof of the mosque made of?
+      options:
+      - id: leaf
+        text: Palm leaves
+        correct: true
+        feedback: Yes. The report says so.
+      - id: glass
+        text: Glass
+        feedback: The report does not say glass.
+      - id: gold
+        text: Gold
+        feedback: The report does not say gold.
+      unsure: Read the report again.
+      hint: It grows on a tree.
+    - id: ih-g03.u8.ca.4
+      goal: ih-g03.u8.o3
+      kind: apply
+      rationale: Unsure order in a new case.
+      type: choice
+      prompt: Two drawings have no dates. No one recalls which was first. What do you say?
+      options:
+      - id: unsure
+        text: I am not sure.
+        correct: true
+        feedback: Yes. That is honest.
+      - id: first
+        text: The left one was first.
+        feedback: Its place does not tell when it was made.
+      - id: made
+        text: Both were made on one day.
+        feedback: Nothing says that.
+      unsure: What tells the order?
+      hint: Nothing here shows the order.
+    - id: ih-g03.u8.ca.5
+      goal: ih-g03.u8.o4
+      kind: apply
+      rationale: Ordering events.
+      type: order
+      prompt: Put the journey first. Then add the other cards.
+      items:
+      - id: mosque
+        text: The mosque is built
+      - id: journey
+        text: The journey to Madinah
+      - id: pair
+        text: Brothers are paired
+      orders:
+      - - journey
+        - mosque
+        - pair
+      - - journey
+        - pair
+        - mosque
+      why: The journey comes first. The others came after it.
+      hint: Which one brought people to the town?
+      unsure: Think about where the others happened.
+  b:
+    id: ih-g03.u8.cb
+    title: Check B
+    items:
+    - id: ih-g03.u8.cb.1
+      goal: ih-g03.u8.o1
+      kind: recall
+      rationale: The Hijrah, from lesson 29.
+      type: choice
+      prompt: What is the Hijrah?
+      options:
+      - id: move
+        text: The move from Makkah to Madinah
+        correct: true
+        feedback: Yes. That is the Hijrah.
+      - id: market
+        text: A market stall
+        feedback: A stall is something else.
+      - id: tree
+        text: A kind of palm
+        feedback: A palm is a tree.
+      unsure: Think of the journey card.
+      hint: It is about moving.
+    - id: ih-g03.u8.cb.2
+      goal: ih-g03.u8.o3
+      kind: meaning
+      rationale: Why we say not sure, from lesson 31.
+      type: choice
+      prompt: When do we say we are not sure?
+      options:
+      - id: when
+        text: When our sources do not tell the order
+        correct: true
+        feedback: Yes. Then we do not guess.
+      - id: tired
+        text: When we feel sleepy
+        feedback: Being tired does not change the record.
+      - id: never
+        text: Never, because we always know
+        feedback: Sometimes records do not settle it.
+      unsure: Think of the two cards with no arrow.
+      hint: What is missing?
+    - id: ih-g03.u8.cb.3
+      goal: ih-g03.u8.o4
+      kind: source
+      rationale: The verse about helpers.
+      show: q:59:9
+      type: choice
+      prompt: Which card could this verse help explain?
+      options:
+      - id: welcome
+        text: Helping newcomers
+        correct: true
+        feedback: Yes. It praises love for them.
+      - id: roof
+        text: Building a palm roof
+        feedback: The verse is about love for newcomers.
+      - id: scale
+        text: Weighing grain
+        feedback: The verse does not speak of scales.
+      unsure: Read the English words.
+      hint: Look for who is loved.
+    - id: ih-g03.u8.cb.4
+      goal: ih-g03.u8.o2
+      kind: apply
+      rationale: Order in a new case.
+      type: choice
+      prompt: A class walks to a pond, then draws it. Which was first?
+      options:
+      - id: walk
+        text: Walking to the pond
+        correct: true
+        feedback: Yes. It came first.
+      - id: draw
+        text: Drawing the pond
+        feedback: The word then shows it came later.
+      - id: same
+        text: Both at once
+        feedback: The word then shows an order.
+      unsure: Look for the word then.
+      hint: Which must happen first?
+    - id: ih-g03.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Addresses the likely error.
+      type: choice
+      prompt: Jo says, "Every old order is certain." What helps?
+      options:
+      - id: some
+        text: Some orders we know, and some we do not.
+        correct: true
+        feedback: Yes. We say which is which.
+      - id: all
+        text: Yes, always guess one.
+        feedback: A guess can mislead people.
+      - id: none
+        text: We know nothing at all.
+        feedback: Some orders are told by records.
+      unsure: Think of the journey card.
+      hint: Are all orders equal?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

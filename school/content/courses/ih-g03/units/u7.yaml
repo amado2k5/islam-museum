@@ -1,0 +1,294 @@
+id: ih-g03.u7
+number: 7
+slug: unit-7
+title: Agreeing to live together
+question: How did people agree to live together?
+intro: Neighbours can make promises. In this unit you meet an agreement in Madinah. You think about why promises help.
+lessons:
+- ih-g03.u7.l25
+- ih-g03.u7.l26
+- ih-g03.u7.l27
+- ih-g03.u7.l28
+likely_error: Thinking everyone in Madinah had the same faith.
+repair: Neighbours of different faiths made promises to each other.
+summary_points:
+- An agreement is a promise both sides keep.
+- Muslims and Jewish neighbours were in the agreement.
+- They agreed to help each other.
+- A kept promise can grow trust.
+key_visual: ih-g03-u7-agreement
+handout:
+  title: Three promise lines
+  task: Write three lines for a made-up team. Each line says one promise. Check that both sides have a part.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g03.u7.inv
+  title: A team agreement
+  minutes: 15
+  brief: Write a three-line agreement for a made-up team.
+  steps:
+  - id: sort
+    title: Choose the lines
+    minutes: 5
+    blocks:
+    - type: text
+      text: Sort these lines before you write.
+    - type: sort
+      id: lines
+      evidence: guided
+      prompt: Which lines belong in an agreement?
+      categories:
+      - id: 'yes'
+        label: A promise to keep
+      - id: 'no'
+        label: Not a promise
+      items:
+      - id: turns
+        text: We will take turns.
+        category: 'yes'
+        feedback: Both sides can keep this.
+      - id: help
+        text: We will help each other.
+        category: 'yes'
+        feedback: This is a shared promise.
+      - id: talk
+        text: We will talk when we disagree.
+        category: 'yes'
+        feedback: This helps settle problems.
+      - id: like
+        text: I like red.
+        category: 'no'
+        feedback: Liking a colour is not a promise.
+      - id: rain
+        text: It might rain.
+        category: 'no'
+        feedback: This is a guess about weather.
+      hint: Ask if someone promises to do something.
+      unsure: Does the line say what people will do?
+  - id: make
+    title: Write your three lines
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: ih-g03-u7-agreement
+    - type: teachback
+      id: tell
+      prompt: Write three promises for a made-up team. Read them to someone or to yourself.
+      model: We will take turns. We will help each other. We will talk when we disagree.
+      criteria:
+      - There are three lines.
+      - Each line is a promise.
+      - Both sides have a part.
+  product: Three written promises for a made-up team.
+  self_check:
+  - I wrote three lines.
+  - Each line is a promise.
+  - My team is made up.
+  - Both sides have a part.
+  paper: Write We will at the start of three lines. Finish each line. Draw a star at the end.
+checks:
+  a:
+    id: ih-g03.u7.ca
+    title: Check A
+    items:
+    - id: ih-g03.u7.ca.1
+      goal: ih-g03.u7.o1
+      kind: recall
+      rationale: Meaning of agreement from lesson 25.
+      type: choice
+      prompt: What is an agreement?
+      options:
+      - id: both
+        text: A promise both sides keep
+        correct: true
+        feedback: Yes. That is an agreement.
+      - id: toy
+        text: A toy for two
+        feedback: An agreement is not a toy.
+      - id: one
+        text: A rule only one person knows
+        feedback: Both sides need to know it.
+      unsure: Think of two sides.
+      hint: Who keeps the promise?
+    - id: ih-g03.u7.ca.2
+      goal: ih-g03.u7.o2
+      kind: meaning
+      rationale: Meaning of faith from lesson 26.
+      type: choice
+      prompt: What is a faith?
+      options:
+      - id: believe
+        text: What a person believes and follows
+        correct: true
+        feedback: Yes. That is a faith.
+      - id: house
+        text: The house a person lives in
+        feedback: A house is a building.
+      - id: coat
+        text: A coat a person wears
+        feedback: A coat is clothing.
+      unsure: Think of the two groups.
+      hint: It is about belief.
+    - id: ih-g03.u7.ca.3
+      goal: transfer
+      kind: source
+      rationale: Caring for newcomers from the verse.
+      show: q:59:9
+      type: choice
+      prompt: Which idea is in this verse?
+      options:
+      - id: love
+        text: Loving people who came for refuge
+        correct: true
+        feedback: Yes. The verse praises this.
+      - id: keep
+        text: Keeping all you have
+        feedback: The verse praises putting others first.
+      - id: far
+        text: Staying away from new people
+        feedback: The verse speaks of love for them.
+      unsure: Read the English words.
+      hint: Look for love.
+    - id: ih-g03.u7.ca.4
+      goal: ih-g03.u7.o3
+      kind: apply
+      rationale: Settling disagreements from lesson 27.
+      type: choice
+      prompt: Two friends disagree about a game. What helps settle it?
+      options:
+      - id: talk
+        text: Listen and find a fair way
+        correct: true
+        feedback: Yes. That ends the problem.
+      - id: run
+        text: Run away with the ball
+        feedback: The problem stays.
+      - id: shout
+        text: Shout louder
+        feedback: Shouting does not settle it.
+      unsure: Think of the word settle.
+      hint: What could end the problem fairly?
+    - id: ih-g03.u7.ca.5
+      goal: ih-g03.u7.o4
+      kind: apply
+      rationale: Why promises help, from lesson 28.
+      type: choice
+      prompt: Neighbours promise to feed each other's cat. Why is this useful?
+      options:
+      - id: rely
+        text: Each can rely on help when away.
+        correct: true
+        feedback: Yes. The cat gets fed.
+      - id: dog
+        text: It turns the cat into a dog.
+        feedback: A promise cannot do that.
+      - id: none
+        text: Now nobody needs to feed it.
+        feedback: Someone still feeds the cat.
+      unsure: Picture one neighbour away.
+      hint: Who feeds the cat then?
+  b:
+    id: ih-g03.u7.cb
+    title: Check B
+    items:
+    - id: ih-g03.u7.cb.1
+      goal: ih-g03.u7.o2
+      kind: recall
+      rationale: Who was in the agreement, from lesson 26.
+      type: choice
+      prompt: Who was in the agreement in Madinah?
+      options:
+      - id: both
+        text: Muslims and Jewish neighbours
+        correct: true
+        feedback: Yes. Both were in it.
+      - id: mus
+        text: Muslims only
+        feedback: Other neighbours were in it too.
+      - id: none
+        text: Nobody at all
+        feedback: People did agree.
+      unsure: Think of the two cards.
+      hint: There were two groups.
+    - id: ih-g03.u7.cb.2
+      goal: ih-g03.u7.o3
+      kind: meaning
+      rationale: Meaning of settle from lesson 27.
+      type: choice
+      prompt: What does settle mean here?
+      options:
+      - id: end
+        text: Find a way to end a problem
+        correct: true
+        feedback: Yes. That is settle.
+      - id: sit
+        text: Sit down to rest
+        feedback: That is another meaning, not this one.
+      - id: start
+        text: Start a new fight
+        feedback: Settling ends a problem.
+      unsure: Think of two children and one ball.
+      hint: It happens after a disagreement.
+    - id: ih-g03.u7.cb.3
+      goal: transfer
+      kind: source
+      rationale: Newcomers from the verse.
+      show: q:59:9
+      type: choice
+      prompt: What did the people in this verse do for newcomers?
+      options:
+      - id: first
+        text: Put them before themselves
+        correct: true
+        feedback: Yes. Even when they had little.
+      - id: send
+        text: Sent them away
+        feedback: The verse praises love for them.
+      - id: pay
+        text: Charged them money
+        feedback: The verse does not say that.
+      unsure: Read the English words.
+      hint: Look for preferring others.
+    - id: ih-g03.u7.cb.4
+      goal: ih-g03.u7.o1
+      kind: apply
+      rationale: An agreement in a new case.
+      type: choice
+      prompt: Two groups promise to share a yard on different days. Both do. What is this?
+      options:
+      - id: agree
+        text: An agreement
+        correct: true
+        feedback: Yes. Both sides keep a promise.
+      - id: accident
+        text: An accident
+        feedback: They planned it.
+      - id: secret
+        text: A secret
+        feedback: Both groups know it.
+      unsure: Count the sides.
+      hint: Did both keep their word?
+    - id: ih-g03.u7.cb.5
+      goal: ih-g03.u7.o4
+      kind: apply
+      rationale: Trust from lesson 28.
+      type: choice
+      prompt: Nina keeps her promise many times. What may grow?
+      options:
+      - id: trust
+        text: Trust
+        correct: true
+        feedback: Yes. People can rely on her.
+      - id: grass
+        text: Grass
+        feedback: A promise does not grow grass.
+      - id: rain
+        text: Rain
+        feedback: A promise does not make rain.
+      unsure: Think of the circle picture.
+      hint: It is about relying on someone.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
