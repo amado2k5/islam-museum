@@ -1,0 +1,135 @@
+id: ar-g06.u6.l22
+unit: ar-g06.u6
+number: 22
+slug: above-under-between-beside
+title: "Above, under, between, beside"
+question: "Where is it: above, under, between or beside?"
+outcome:
+  id: ar-g06.u6.o22
+  can: "say that something is above, under, between or beside other things"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: phrase, term: phrase, plain: "a few words that work together but may not be a whole sentence" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A table of objects
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A table stands in a paper museum. A lamp hangs over it. A carpet lies below it. A picture hangs next to the door.
+
+          A visitor asks where each thing is.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which of these needs two other things to make sense?"
+        options:
+          - { id: between, text: "between", correct: true, feedback: "Yes. Something is between one thing and another." }
+          - { id: under, text: "under", feedback: "One thing is enough: under the table." }
+          - { id: above, text: "above", feedback: "One thing is enough: above the table." }
+        unsure: "Try to finish each word with just one thing."
+        hint: "Make a short English phrase with each word."
+  - id: read
+    title: Four position words
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          You can use these words for a lamp, a carpet or a picture.
+      - type: text
+        text: |
+          Here are four position words. {w:fawqa} is "above". {w:tahta} is "under". {w:bijanibi} is "beside". {w:bayna} is "between".
+
+          Each comes before the thing it points to, and that noun is in the genitive, the form used after such words. The singular nouns in these exercises show it with -i after al-, or -in without it. The word for table starts with a sun letter. So al is heard as at, and you write aṭ-ṭāwilati.
+
+          Between needs two things. When the two are named one by one, they are joined with {w:wa}, "and".
+      - type: gloss
+        term: phrase
+      - type: example
+        title: A worked example
+        setup: "Say: The lamp is above the table."
+        moves:
+          - { label: Thing, text: "al-miṣbāḥu, the lamp." }
+          - { label: Phrase, text: "{w:u6-fawqa-tawila}" }
+          - { label: Sentence, text: "{w:u6-misbah-fawqa}." }
+      - type: text
+        text: |
+          The phrase with between has both things in it: {w:u6-bayna-bab-shubbak}. The word for window also starts with a sun letter.
+
+          A phrase tells where. Put the thing first to make a sentence.
+      - type: words
+        title: Phrases for this lesson
+        entries: [u6-fawqa-tawila, u6-tahta-tawila, u6-bijanib-bab, u6-bayna-bab-shubbak, misbah, bisat, sura]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911) gives bayna on page 51, taḥta on page 300, fawqa on page 301 and bi-jānibi on page 390."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Place the objects
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A position word never stands alone in a sentence here. It needs the thing that follows it. Think of it as a small arrow from one object to another.
+
+          Above and under are a pair. Say which object you mean first. The lamp is above the table, and the table is under the lamp. Both sentences can be true, but they start with different things.
+      - type: choice
+        id: carpet
+        evidence: guided
+        prompt: "The carpet lies below the table. Which sentence says this?"
+        options:
+          - { id: under, text: "{w:u6-bisat-tahta}", correct: true, feedback: "Yes. It says the carpet is under the table." }
+          - { id: lamp, text: "{w:u6-misbah-fawqa}", feedback: "This is about the lamp, and it is above." }
+          - { id: pic, text: "{w:u6-sura-bijanib}", feedback: "This is about the picture beside the door." }
+        unsure: "Find the word for under, then check the thing."
+        hint: "Which thing is asked about, and where is it?"
+      - type: sort
+        id: need
+        evidence: guided
+        prompt: How many things follow each position word?
+        categories:
+          - { id: one, label: "One thing" }
+          - { id: two, label: "Two things" }
+        items:
+          - { id: s1, text: "fawqa", category: one, feedback: "Above one thing." }
+          - { id: s2, text: "bayna", category: two, feedback: "Between two things, joined by wa when named one by one." }
+          - { id: s3, text: "taḥta", category: one, feedback: "Under one thing." }
+          - { id: s4, text: "bi-jānibi", category: one, feedback: "Beside one thing." }
+        hint: "Think of the English meaning of each."
+  - id: transfer
+    title: A new room
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A visitor may not know your words yet. Speak slowly, one object at a time, and point as you say the phrase. Then the visitor can match each word to a place.
+      - type: text
+        text: |
+          To check a sentence, look at your picture again. Point to the first object. Then point to the second. Say the position word between them. If your finger does not fit the word, change the word.
+      - type: choice
+        id: newroom
+        evidence: independent
+        prompt: "In a new room a picture hangs right next to the door. A visitor asks where it is. Which answer is right?"
+        options:
+          - { id: beside, text: "{w:u6-sura-bijanib}", correct: true, feedback: "Yes. Beside fits \"next to\"." }
+          - { id: between, text: "{w:u6-bayna-bab-shubbak}", feedback: "This means between the door and the window. No window was mentioned." }
+          - { id: below, text: "{w:u6-bisat-tahta}", feedback: "This is about a carpet under a table." }
+        unsure: "Which position word means next to?"
+        hint: "Match \"next to\" to one meaning, then check the things."
+        retry:
+          prompt: "A new one. A chair stands with the door on one side and the window on the other. Which phrase tells where the chair is?"
+          options:
+            - { id: bayna, text: "{w:u6-bayna-bab-shubbak}", correct: true, feedback: "Yes. It names both things: between the door and the window." }
+            - { id: beside, text: "{w:u6-bijanib-bab}", feedback: "This names only the door and leaves out the window." }
+            - { id: under, text: "{w:u6-tahta-tawila}", feedback: "That means under the table. No table was mentioned." }
+recall:
+  - { id: ar-g06.u6.l22.r1, q: "What do fawqa and taḥta mean?", a: "Above and under." }
+  - { id: ar-g06.u6.l22.r2, q: "Which position word needs two things, and what joins them?", a: "bayna, between. When the two things are named one by one, wa, and, joins them." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a table. Draw a lamp above it and a carpet below it. Draw a door with a picture beside it. Write one sentence in Latin letters for each of the three objects. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check your sentences.
