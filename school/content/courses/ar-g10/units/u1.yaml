@@ -1,0 +1,238 @@
+id: ar-g10.u1
+number: 1
+slug: unit-1
+title: Who and which
+question: How do I say which one I mean?
+intro: |
+  A made-up exhibit holds a lamp, a box, a map, a key, a pen, a book and a sand clock. In this unit you learn to say which one you mean with alladhi and allati, find the noun a clause describes, and meet the same word in two verses of the Qur'an. No Arabic teacher has checked the language.
+lessons: [ar-g10.u1.l1, ar-g10.u1.l2, ar-g10.u1.l3, ar-g10.u1.l4]
+likely_error: "Choosing alladhi for a feminine noun."
+repair: "Look at the noun before the relative word and check whether it is masculine or feminine."
+summary_points:
+  - "Alladhi follows one masculine noun; allati follows one feminine noun or a plural of things."
+  - "The noun comes first, then the relative word, then a clause that says which one is meant."
+  - "Lift out the clause to check which noun it describes: the nearest noun at the end is not always the one."
+  - "Alladhi is word 4 of verse 96:1 and word 1 of verse 96:4."
+key_visual: ar-g10-u1-choose
+handout:
+  title: Which-one strip
+  task: |
+    Draw three boxes in a row and label them Noun, Relative word and Clause. Under Noun write the lamp, the map and the book. Under Relative word write alladhi or allati. Under Clause write what the course's sentences say about each: lights the hall, a student drew it, I read it yesterday.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u1.inv
+  title: A card of five which-one sentences
+  minutes: 30
+  brief: "Make one card for the made-up exhibit that holds five sentences, each saying which thing or person it means. You copy the sentences from the course and mark how each one works."
+  steps:
+    - id: gather
+      title: Read the five sentences
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Here are five sentences the course has written. Each names something and then says which one.
+        - type: inspect
+          id: table
+          prompt: Open each sentence and read its meaning.
+          clues:
+            - { id: a, label: Lamp, reveal: "{w:s1} (This is the lamp that lights the hall.)" }
+            - { id: b, label: Map, reveal: "{w:s2} (This is the map that a student drew.)" }
+            - { id: c, label: Box, reveal: "{w:s3} (The box in which the keys are is old.)" }
+            - { id: d, label: Letter writer, reveal: "{w:s4} (I saw the man who wrote the letter.)" }
+            - { id: e, label: Book, reveal: "{w:s5} (This is the book that I read yesterday.)" }
+    - id: sort
+      title: Sort by the noun
+      minutes: 8
+      blocks:
+        - type: sort
+          id: which
+          evidence: guided
+          prompt: "Which relative word does each noun take?"
+          categories:
+            - { id: m, label: "alladhi" }
+            - { id: f, label: "allati" }
+          items:
+            - { id: lamp, text: "the lamp", category: m, feedback: "A lamp is masculine." }
+            - { id: map, text: "the map", category: f, feedback: "A map is feminine." }
+            - { id: box, text: "the box", category: m, feedback: "A box is masculine." }
+            - { id: man, text: "the man", category: m, feedback: "A man is masculine." }
+            - { id: book, text: "the book", category: m, feedback: "A book is masculine." }
+          hint: "Think of the noun, not of who made the thing."
+    - id: card
+      title: Write the card
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "Take {w:s2}"
+          moves:
+            - { label: Noun before, text: "al-kharitatu, the map (feminine)." }
+            - { label: Relative word, text: "llati (allati)." }
+            - { label: Clause, text: "rasamaha talibun: a student drew it." }
+        - type: teachback
+          id: explain
+          prompt: "Copy the five sentences onto your card, in transliteration or in Arabic. Next to each, write the noun before, the relative word and the clause. Then explain why one of the five needs allati."
+          model: "Only the map card needs allati, because the map is feminine. The nouns before the other four relative words (lamp, box, man, book) are masculine, so they take alladhi."
+          criteria:
+            - "It names the noun before each relative word."
+            - "It separates the relative word from the clause."
+            - "It gives the noun's gender as the reason for allati."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "A new label begins: the clock that ... The noun is sa'atun. A friend writes alladhi. What should you tell the friend?"
+          options:
+            - { id: f, text: "Use allati, since a clock is a feminine noun.", correct: true, feedback: "Yes. The noun before decides." }
+            - { id: m, text: "Keep alladhi, since a clock is only a thing.", feedback: "Things have a group too. Look at the noun." }
+            - { id: none, text: "Drop the word, since clocks take none.", feedback: "With 'the clock' a relative word is needed." }
+          unsure: "Ask what group the noun is in."
+          hint: "Look at the noun before the relative word."
+          retry:
+            prompt: "Another label begins: the pen that ... The noun is qalamun. A friend writes allati. What should you say?"
+            options:
+              - { id: m, text: "Use alladhi, since a pen is masculine.", correct: true, feedback: "Yes. A pen is a masculine noun." }
+              - { id: f, text: "Keep allati, since a student may use it.", feedback: "Who uses it does not decide. Look at the noun." }
+              - { id: none, text: "Drop the word, since pens take none.", feedback: "With 'the pen' a relative word is needed." }
+  product: "A card of five which-one sentences, each marked with its noun, relative word and clause."
+  self_check:
+    - "Each of my five sentences has a noun before its relative word."
+    - "Every feminine noun has allati and every masculine noun has alladhi."
+    - "I checked my copy against the course's sentence, letter by letter or sound by sound."
+  paper: "Copy the five transliterations on slips of paper, lay them on a sheet, and draw a ring round each noun before the relative word."
+checks:
+  a:
+    id: ar-g10.u1.ca
+    title: Check A
+    items:
+      - id: ar-g10.u1.ca.1
+        goal: ar-g10.u1.o2
+        kind: recall
+        rationale: "Recall of which word goes with a feminine noun, from lesson 2."
+        type: choice
+        prompt: "Which relative word follows one feminine noun that has 'the'?"
+        options:
+          - { id: f, text: "allati", correct: true, feedback: "Yes. One feminine noun takes allati." }
+          - { id: m, text: "alladhi", feedback: "That is the word for one masculine noun." }
+          - { id: none, text: "no word at all", feedback: "With 'the', the clause is linked by a relative word." }
+        unsure: "Picture the map card."
+        hint: "Ask which word the map card uses."
+      - id: ar-g10.u1.ca.2
+        goal: ar-g10.u1.o1
+        kind: meaning
+        rationale: "What alladhi does when it joins two reports, from lesson 1."
+        type: choice
+        prompt: "In {w:s1} (This is the lamp that lights the hall.), what does alladhi do?"
+        options:
+          - { id: join, text: "It hooks what the lamp does to the lamp.", correct: true, feedback: "Yes. It ties the clause to the noun before." }
+          - { id: and, text: "It adds a second, separate fact after and.", feedback: "A joining word would only add. This word says which lamp." }
+          - { id: ask, text: "It asks a question about which lamp it is.", feedback: "The sentence is a statement, not a question." }
+        unsure: "Ask what the second half tells you about."
+        hint: "Ask what would be lost if the two halves were only set side by side."
+      - id: ar-g10.u1.ca.3
+        goal: ar-g10.u1.o4
+        kind: source
+        show: "q:96:1"
+        rationale: "Finding alladhi in a verse and the words before it, from lesson 4."
+        type: choice
+        prompt: "In this verse, Pickthall's Who matches alladhi. Which words does Who follow on from?"
+        options:
+          - { id: lord, text: "thy Lord", correct: true, feedback: "Yes. The words just before Who name the Lord." }
+          - { id: read, text: "Read", feedback: "Read is a command at the start. Look just before Who." }
+          - { id: name, text: "In the name", feedback: "These words say how to read. Look for the words that sit just before Who." }
+        unsure: "Find the word Who and look one step back."
+        hint: "Ask which words stand right before the relative word."
+      - id: ar-g10.u1.ca.4
+        goal: ar-g10.u1.o3
+        kind: apply
+        rationale: "Saying which noun a clause describes, from lesson 3."
+        type: choice
+        prompt: "In {w:e2} (The label beside the box is in Arabic.), which noun does the part after allati describe?"
+        options:
+          - { id: label, text: "The label, which stands before allati.", correct: true, feedback: "Yes. The words beside the box say which label." }
+          - { id: box, text: "The box, which is named after allati.", feedback: "The box helps say where. Look before the relative word." }
+          - { id: arabic, text: "Arabic, which is named at the very end.", feedback: "Arabic is what the label is in. It is not the thing being picked out." }
+        unsure: "Look for the noun right before allati."
+        hint: "Ask what the card is mainly about."
+      - id: ar-g10.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new noun, aimed at the unit's likely error."
+        type: choice
+        prompt: "A new card begins: the table that ... The noun is tawilatun. Which word follows it?"
+        options:
+          - { id: f, text: "allati, as the noun is feminine.", correct: true, feedback: "Yes. It follows the pattern of this course's feminine nouns." }
+          - { id: m, text: "alladhi, as the noun is a thing.", feedback: "Being a thing does not decide the word. Check the noun's group." }
+          - { id: none, text: "No word, as the noun is a thing.", feedback: "With 'the table' a relative word is needed." }
+        unsure: "Look at the shape of the noun."
+        hint: "Ask which group the noun itself belongs to."
+  b:
+    id: ar-g10.u1.cb
+    title: Check B
+    items:
+      - id: ar-g10.u1.cb.1
+        goal: ar-g10.u1.o1
+        kind: recall
+        rationale: "Recall of what follows a relative word, from lesson 1."
+        type: choice
+        prompt: "What comes after alladhi in a sentence that uses it?"
+        options:
+          - { id: clause, text: "A clause that says which one is meant.", correct: true, feedback: "Yes. It is a small sentence of its own." }
+          - { id: noun, text: "The noun that the word stands for.", feedback: "The noun comes before the relative word." }
+          - { id: end, text: "Nothing, because it ends the sentence.", feedback: "The relative word links something on; it does not end." }
+        unsure: "Think of the lamp card."
+        hint: "Ask what the word joins to the noun."
+      - id: ar-g10.u1.cb.2
+        goal: ar-g10.u1.o2
+        kind: meaning
+        rationale: "Why the map card takes allati, from lesson 2."
+        type: choice
+        prompt: "In {w:s2} (This is the map that a student drew.), why is llati used rather than lladhi?"
+        options:
+          - { id: map, text: "Because the map is a feminine noun.", correct: true, feedback: "Yes. The word matches the noun before." }
+          - { id: student, text: "Because the student who drew is male.", feedback: "The student is inside the clause. The word matches the noun before it." }
+          - { id: thing, text: "Because every object takes this word.", feedback: "The lamp and the box are objects too, and they take alladhi." }
+        unsure: "Compare the map card with the lamp card."
+        hint: "Ask which noun stands before the relative word."
+      - id: ar-g10.u1.cb.3
+        goal: ar-g10.u1.o4
+        kind: source
+        show: "q:96:4"
+        rationale: "Locating the relative word in a second verse, from lesson 4."
+        type: choice
+        prompt: "In this verse, Pickthall renders the relative word as Who. Where does it stand?"
+        options:
+          - { id: first, text: "At the start of the verse.", correct: true, feedback: "Yes. It is the first word of this verse." }
+          - { id: end, text: "At the end of the verse.", feedback: "The verse ends with the words about the pen." }
+          - { id: middle, text: "Between teaching and the pen.", feedback: "Read the rendering from its first word." }
+        unsure: "Look at the first English word."
+        hint: "Ask where Who appears in the rendering."
+      - id: ar-g10.u1.cb.4
+        goal: ar-g10.u1.o3
+        kind: apply
+        rationale: "Saying which noun a clause describes, from lesson 3."
+        type: choice
+        prompt: "In {w:s5} (This is the book that I read yesterday.), which noun does the clause describe?"
+        options:
+          - { id: book, text: "The book, which comes before lladhi.", correct: true, feedback: "Yes. The clause says which book." }
+          - { id: yesterday, text: "Yesterday, which comes after lladhi.", feedback: "Yesterday says when the reading happened." }
+          - { id: reader, text: "The reader, who did the reading.", feedback: "The reader is inside the clause, as the one who acts." }
+        unsure: "Look at the word just before lladhi."
+        hint: "Ask which noun the clause tells you about."
+      - id: ar-g10.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new noun, aimed at the unit's likely error."
+        type: sort
+        prompt: "Which relative word goes after each of these nouns with 'the'?"
+        categories:
+          - { id: m, label: "alladhi" }
+          - { id: f, label: "allati" }
+        items:
+          - { id: hall, text: "qa'atun (a hall)", category: f, feedback: "A hall is feminine here." }
+          - { id: door, text: "babun (a door)", category: m, feedback: "A door is masculine." }
+          - { id: table, text: "tawilatun (a table)", category: f, feedback: "A table is feminine." }
+          - { id: key, text: "miftahun (a key)", category: m, feedback: "A key is masculine." }
+        hint: "Look at the noun itself."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,127 @@
+id: ar-g10.u1.l3
+unit: ar-g10.u1
+number: 3
+slug: the-noun-before-the-clause
+title: "The noun before"
+question: "What goes before the clause?"
+outcome:
+  id: ar-g10.u1.o3
+  can: "say which noun a relative clause describes"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: antecedent, term: "noun before", plain: "the noun just ahead of the relative word, which the clause describes" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A box and some keys
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up museum card says in English: "The box in which the keys are is old." A visitor asks a friend, "What is old, the box or the keys?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What does the card say is old?"
+        options:
+          - { id: box, text: "The box, which the description is about.", correct: true, feedback: "Yes. The keys are only mentioned to say which box." }
+          - { id: keys, text: "The keys, which are nearest to the word old.", feedback: "Nearness can trick. Take out the description and read what is left." }
+          - { id: both, text: "Both the box and the keys, as a pair.", feedback: "Only one of them is called old. Which noun is the description hanging from?" }
+        unsure: "Remove 'in which the keys are' and read the rest."
+        hint: "Ask what the sentence is mainly about."
+
+  - id: read
+    title: Where the clause hangs
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: antecedent
+      - type: words
+        title: Words for this lesson
+        entries: [alladhi, sunduq, s3, s5]
+      - type: text
+        text: |
+          Here is the card in Arabic: {w:s3} It means: The box in which the keys are is old.
+
+          The word alladhi stands straight after {w:sunduq}, here as as-sunduqu, the box. So the clause describes the box. The keys, l-mafatihu, are inside the clause. They help to say which box. The last word, qadimun, old, is what the card says about the box.
+
+          A second card is {w:s5} It means: This is the book that I read yesterday. The noun before alladhi is the book, so the clause tells you which book. Yesterday belongs to the reading, not to the book.
+
+          Each clause is a sentence of its own. In the second card, the small ending -hu in qara'tuhu means it, and points back to the book.
+      - type: example
+        title: A worked example
+        setup: "Find the noun that the clause describes in {w:s2} (This is the map that a student drew.)"
+        moves:
+          - { label: Find the relative word, text: "Here it is llati." }
+          - { label: Look before it, text: "The word just before is al-kharitatu, the map." }
+          - { label: Check the meaning, text: "The clause says a student drew it, so the map is being described." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Mark the noun
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          For each sentence, find the relative word, then the noun before it. Then sort the words that follow into what is described and what is only part of the description.
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Which things are described by a clause, and which only appear inside one?"
+        categories:
+          - { id: described, label: "Described by the clause" }
+          - { id: inside, label: "Only inside the clause" }
+        items:
+          - { id: box, text: "as-sunduqu, the box, in the card about the keys", category: described, feedback: "It stands just before alladhi." }
+          - { id: keys, text: "l-mafatihu, the keys, in the card about the box", category: inside, feedback: "The keys are part of the description that follows alladhi." }
+          - { id: map, text: "l-kharitatu, the map, in the card about a student", category: described, feedback: "It stands just before allati." }
+          - { id: student, text: "talibun, a student, in the card about the map", category: inside, feedback: "The student is inside the clause, as the one who drew." }
+          - { id: yesterday, text: "amsi, yesterday, in the card about the book", category: inside, feedback: "Yesterday tells when the reading happened, inside the clause." }
+        hint: "For each word, ask on which side of the relative word it stands."
+
+  - id: repair
+    title: Nearest is not enough
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is to take the noun closest to the end of the sentence. In {w:s3} the keys come late, but the card is about the box.
+
+          To test yourself, lift out the whole clause. "The box is old" still makes sense. "The keys are old" does not match the card.
+
+  - id: elsewhere
+    title: A new card to read
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A card by a letter says: {w:s4} It means: I saw the man who wrote the letter.
+      - type: choice
+        id: which
+        evidence: independent
+        prompt: "Which noun does the clause after alladhi describe?"
+        options:
+          - { id: man, text: "The man, who stands just before alladhi.", correct: true, feedback: "Yes. The clause says which man was seen." }
+          - { id: letter, text: "The letter, which comes at the end of the card.", feedback: "The letter is inside the clause: it is what was written." }
+          - { id: speaker, text: "The speaker, who says I saw at the start.", feedback: "The speaker does the seeing. Look at the word right before the relative word." }
+        unsure: "Find alladhi and look one word back."
+        hint: "Ask which word the relative word touches on its earlier side."
+        retry:
+          prompt: "A card says: {w:s6} It means: The girl whose mother is a teacher is here. Which noun does the clause describe?"
+          options:
+            - { id: girl, text: "The girl, who stands just before allati.", correct: true, feedback: "Yes. The clause about her mother says which girl." }
+            - { id: mother, text: "The mother, who is called a teacher.", feedback: "The mother is inside the clause. Look before the relative word." }
+            - { id: teacher, text: "A teacher, who is in the middle of the card.", feedback: "The word teacher describes the mother, inside the clause." }
+
+recall:
+  - { id: ar-g10.u1.l3.r1, q: "Where is the noun that a relative clause describes?", a: "Just before the relative word." }
+  - { id: ar-g10.u1.l3.r2, q: "What can you do to check which noun a clause describes?", a: "Lift out the clause and see whether the rest of the sentence still matches the meaning." }
+paper:
+  title: "Two boxes on paper"
+  text: "Copy the transliteration as-sunduqu lladhi fihi l-mafatihu qadimun. Draw a ring round the noun the clause describes and a box round the clause, from lladhi to l-mafatihu. Then write in English what is old."

@@ -1,0 +1,137 @@
+id: ar-g10.u3.l11
+unit: ar-g10.u3
+number: 11
+slug: girls-and-women-allati
+title: The label writers
+question: "A group of girls or women?"
+outcome:
+  id: ar-g10.u3.o11
+  can: "choose the relative word for a group of girls or women"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: feminine, term: feminine, plain: "the grammar group that nouns such as girl belong to" }
+  - { id: clause, term: relative clause, plain: "a small sentence inside a bigger one that says which one is meant" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Who wrote the labels?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up museum club, the labels for the sand clock and the pen were written by a group of girls. A thank-you card should say which girls are meant: the girls who wrote the labels.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which word do you expect for who, when it describes a group of girls?"
+        options:
+          - { id: women, text: "{w:allatina}: a group of women or girls", correct: true, feedback: "Yes. Arabic has a separate word for a group of women or girls." }
+          - { id: one, text: "{w:allati}: one feminine, or a plural of things", feedback: "This word serves one girl, or several things. A group of girls has its own word." }
+          - { id: group, text: "{w:alladhina}: a group of people", feedback: "Arabic has a more exact word for a group made up of women or girls." }
+        unsure: "Read the meaning next to each word and ask which one fits several girls."
+        hint: "Ask whether the group is people, things or women in particular."
+
+  - id: read
+    title: The word for women and girls
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: feminine
+      - type: gloss
+        term: clause
+      - type: words
+        title: Words for this lesson
+        entries: [allatina, allati, s9]
+      - type: text
+        text: |
+          For a group of women or girls, the relative word is {w:allatina}. Its Latin letters differ from those of {w:allati} only in the long first vowel, so compare the two in the word table, and always read the meaning.
+
+          Here is the card: {w:s9} The noun is *at-talibatu*, the girls. Our simple letters also write one girl student in a similar way, so read the meaning again. The clause is *katabna l-bitaqati*, wrote the labels. The verb already shows that the girls did the writing. The last word, *nashitatun*, says that they are active.
+      - type: example
+        title: A worked example
+        setup: "Take the card {w:s9} and check each part."
+        moves:
+          - { label: The noun, text: "At-talibatu, the girls: more than one, and feminine." }
+          - { label: The relative word, text: "Llati here is the word for a group of women or girls." }
+          - { label: The clause, text: "Katabna l-bitaqati: wrote the labels." }
+          - { label: The news, text: "Nashitatun: are active." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 gives the relative words, including the plural for women, in lesson 31. This course restates it in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which word, which noun?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: "Choose the most exact word for each description."
+        categories:
+          - { id: women, label: "allaati for a group of women or girls" }
+          - { id: onething, label: "allati for one feminine or a plural of things" }
+          - { id: people, label: "alladhina for a group of people" }
+        items:
+          - { id: i1, text: "the girls who wrote the labels", category: women, feedback: "A group made up of girls takes the word for women and girls." }
+          - { id: i2, text: "the one girl student who drew the map", category: onething, feedback: "One feminine noun takes allati." }
+          - { id: i3, text: "the maps that the students drew", category: onething, feedback: "A plural of things also takes allati, the word for one feminine." }
+          - { id: i4, text: "the visitors who arrived in the morning", category: people, feedback: "This is the visitors sentence from the course: a group of people takes alladhina." }
+        hint: "For each, ask: how many, and people or things?"
+      - type: order
+        id: card
+        evidence: guided
+        prompt: "Rebuild the card: the girls who wrote the labels are active."
+        items:
+          - { id: a, text: "at-talibatu (the girls)" }
+          - { id: b, text: "llati (who, women or girls)" }
+          - { id: c, text: "katabna l-bitaqati (wrote the labels)" }
+          - { id: d, text: "nashitatun (are active)" }
+        orders:
+          - [a, b, c, d]
+        why: "Noun, relative word, clause, then what is said about the noun."
+        hint: "Ask what the card is about, then which ones."
+
+  - id: repair
+    title: Two words, one spelling in Latin
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The easy slip here is to read allaati and think only of one feminine noun, or of things. When you see it, stop and ask what the noun before it is. Is it one girl, several maps, or several girls? Only the last one uses the word for women and girls.
+
+          Your guide is the noun and the verb in the clause, not the Latin spelling.
+
+  - id: elsewhere
+    title: A new card
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A second card is planned for a group of girls who drew a map for the hall.
+      - type: choice
+        id: drew
+        evidence: independent
+        prompt: "Which relative word belongs after the girls on this card?"
+        options:
+          - { id: women, text: "{w:allatina}: a group of women or girls", correct: true, feedback: "Yes. The noun is a group of girls." }
+          - { id: one, text: "{w:allati}: one feminine, or a plural of things", feedback: "The card is about several girls, who are people, not one girl or several things." }
+          - { id: male, text: "{w:alladhani}: two masculine", feedback: "That word is for two masculine nouns. The card is about girls." }
+        unsure: "Say who the noun is and how many there are."
+        hint: "Look at the noun before the clause and ask what it names."
+        retry:
+          prompt: "Now the card is about one girl who drew the map. Which word belongs after her?"
+          options:
+            - { id: one, text: "{w:allati}: one feminine, or a plural of things", correct: true, feedback: "Yes. One girl is one feminine noun." }
+            - { id: women, text: "{w:allatina}: a group of women or girls", feedback: "There is only one girl here." }
+            - { id: male, text: "{w:alladhi}: one masculine", feedback: "The noun is a girl, so it takes the feminine word." }
+
+recall:
+  - { id: ar-g10.u3.l11.r1, q: "Which relative word goes with a group of women or girls?", a: "Allati, the word for women and girls, which is spelled differently in Arabic from allati for one feminine." }
+  - { id: ar-g10.u3.l11.r2, q: "Which question should you ask when you see allati?", a: "What is the noun before it: one girl, several things or several girls?" }
+paper:
+  title: Sort on paper
+  text: "Write these on four slips: one girl, a group of girls, several maps, a group of visitors. Put each slip under the relative word that fits, then check against the word tables in this lesson."

@@ -1,0 +1,237 @@
+id: ar-g10.u4
+number: 4
+slug: unit-4
+title: Endings for subject and object
+question: How does an ending show a job?
+intro: |
+  In Arabic the end of a noun often shows its job. In this unit you meet the subject form in -u and -un, the object form in -a and -an, and a way to find the job of any word in a short sentence. No Arabic teacher has checked the language.
+lessons: [ar-g10.u4.l13, ar-g10.u4.l14, ar-g10.u4.l15, ar-g10.u4.l16]
+likely_error: "Putting -u on the object."
+repair: "Ask who does and who receives. The receiver takes the object form."
+summary_points:
+  - "The subject form ends in -u when definite and -un when indefinite."
+  - "The subject and predicate of a sentence with no verb, and the doer of a verb, take the subject form."
+  - "The object of a verb takes the object form: -a when definite, -an when indefinite."
+  - "To find a job, look for a verb, ask who does and who receives, then check the ending."
+key_visual: ar-g10-u4-ending-chart
+handout:
+  title: Endings by job
+  task: |
+    Draw a table with three columns: job, with al, without al. Add rows for the subject form, the object form and the form after words such as fi. Fill the endings -u, -un, -a, -an, -i and -in. Under each row write one word from a lesson sentence that shows it, or leave the space empty if no lesson sentence does.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u4.inv
+  title: A chart of endings by job
+  minutes: 30
+  brief: "Make a chart that shows which ending goes with which job, readable with no colour, and test it on sentences from the exhibit."
+  steps:
+    - id: sentences
+      title: Read the sentences
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The club wants a chart a visitor can read in black and white. You will collect endings from four sentences.
+        - type: inspect
+          id: table
+          prompt: Open each sentence and read it.
+          clues:
+            - { id: a, label: Sentence A, reveal: "{w:s14} (the lamp is old)" }
+            - { id: b, label: Sentence B, reveal: "{w:s15} (the visitor read the label)" }
+            - { id: c, label: Sentence C, reveal: "{w:s19} (I saw a visitor in the hall)" }
+            - { id: d, label: Sentence D, reveal: "{w:s16} (the worker put the lamp on the table)" }
+    - id: collect
+      title: Collect the endings
+      minutes: 9
+      blocks:
+        - type: sort
+          id: endings
+          evidence: guided
+          prompt: Put each word under its ending.
+          categories:
+            - { id: u, label: "-u or -un" }
+            - { id: a, label: "-a or -an" }
+            - { id: i, label: "-i" }
+          items:
+            - { id: w1, text: "al-misbahu (sentence A)", category: u, feedback: "Subject of a sentence with no verb." }
+            - { id: w2, text: "l-bitaqata (sentence B)", category: a, feedback: "The thing read." }
+            - { id: w3, text: "za'iran (sentence C)", category: a, feedback: "An indefinite object." }
+            - { id: w4, text: "l-qa'ati (sentence C)", category: i, feedback: "After fi." }
+            - { id: w5, text: "l-'amilu (sentence D)", category: u, feedback: "The doer." }
+            - { id: w6, text: "t-tawilati (sentence D)", category: i, feedback: "After 'ala." }
+          hint: "Read the last letters of each word."
+    - id: chart
+      title: Draw and explain your chart
+      minutes: 13
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One row of the chart, for the object form."
+          moves:
+            - { label: Job, text: "Receives the action." }
+            - { label: With al, text: "-a, as in l-bitaqata." }
+            - { label: Without al, text: "-an, as in za'iran." }
+        - type: teachback
+          id: explain
+          prompt: "Draw your chart with words or shapes, not colour, for the subject form and the object form. Then explain it in two sentences and compare with the model."
+          model: "Subject form: -u with al, -un without; used for the doer and for both parts of a sentence with no verb, as in al-misbahu qadimun. Object form: -a with al, -an without; used for what receives the action, as in l-bitaqata and za'iran."
+          criteria:
+            - "It shows both forms without using colour."
+            - "It shows the endings with and without al."
+            - "It names a job for each form."
+        - type: choice
+          id: test
+          evidence: independent
+          prompt: "A classmate's chart row for the object form shows -u. In the sentence the visitor read the label, which word proves it wrong?"
+          options:
+            - { id: label, text: "l-bitaqata, because the label is read and ends in -a.", correct: true, feedback: "Yes. It is the object and it ends in -a." }
+            - { id: visitor, text: "z-za'iru, because it ends in -u and reads.", feedback: "That word is the doer, so it cannot show what an object does." }
+            - { id: verb, text: "qara'a, because it ends in -a.", feedback: "That is a verb, not a noun receiving an action." }
+          unsure: "Which word receives the reading?"
+          hint: "Find the object first, then look at its ending."
+          retry:
+            prompt: "Another row shows -u for the doer in an I saw sentence. In sentence C, which word ends in -an?"
+            options:
+              - { id: obj, text: "za'iran, the visitor who is seen", correct: true, feedback: "Yes. It is the indefinite object." }
+              - { id: hall, text: "l-qa'ati, the hall", feedback: "That ends in -i after fi." }
+              - { id: verb, text: "ra'aytu, I saw", feedback: "That is the verb, with the doer inside it." }
+  product: "A colour-free chart of the subject and object forms with a short explanation."
+  self_check:
+    - "My chart can be read in black and white."
+    - "It shows endings with and without al."
+    - "Each form has a job beside it."
+    - "My object row does not use -u."
+  paper: "Draw the chart on paper with boxes, using a solid line for the subject form and a dashed line for the object form."
+checks:
+  a:
+    id: ar-g10.u4.ca
+    title: Check A
+    items:
+      - id: ar-g10.u4.ca.1
+        goal: ar-g10.u4.o13
+        kind: recall
+        rationale: "Recall of the subject-form endings, lesson 13."
+        type: choice
+        prompt: "Which pair are the subject-form endings, definite then indefinite?"
+        options:
+          - { id: u, text: "-u and -un", correct: true, feedback: "Yes." }
+          - { id: a, text: "-a and -an", feedback: "Those mark the object form." }
+          - { id: i, text: "-i and -in", feedback: "Those mark the form after words such as fi." }
+        unsure: "Recall the endings for the lamp in the lamp is old."
+        hint: "Ask which form the doer takes, then think of its two endings."
+      - id: ar-g10.u4.ca.2
+        goal: ar-g10.u4.o14
+        kind: meaning
+        rationale: "Meaning of the object ending, lesson 14."
+        type: choice
+        prompt: "In {w:s15} (the visitor read the label), what does the -a on l-bitaqata show?"
+        options:
+          - { id: rec, text: "The label receives the reading.", correct: true, feedback: "Yes. It is the object of the verb." }
+          - { id: do, text: "The label does the reading.", feedback: "The doer is in the subject form, with -u." }
+          - { id: desc, text: "The label is being described as old.", feedback: "No describing word is in this sentence." }
+        unsure: "Ask what was read."
+        hint: "Find the action and ask what it happens to."
+      - id: ar-g10.u4.ca.3
+        goal: ar-g10.u4.o16
+        kind: source
+        show: "q:96:5"
+        rationale: "Finding who does and who receives in a translated verse, the unit's method."
+        type: choice
+        prompt: "This verse speaks of teaching. In its English, which one is being taught?"
+        options:
+          - { id: man, text: "man, the human being", correct: true, feedback: "Yes. The verse says man is taught." }
+          - { id: one, text: "the one who teaches", feedback: "The one who teaches is the doer, not the receiver." }
+          - { id: not, text: "that which he knew not", feedback: "That names what is taught, not who is taught." }
+        unsure: "Read the English and ask who learns."
+        hint: "Ask who does the teaching, then ask who gets it."
+      - id: ar-g10.u4.ca.4
+        goal: ar-g10.u4.o15
+        kind: apply
+        rationale: "Choosing the -an ending for a new indefinite object, lesson 15."
+        type: choice
+        prompt: "The word table gives miftahun, a key. Which form belongs in: I found a key?"
+        options:
+          - { id: an, text: "miftahan", correct: true, feedback: "Yes. An indefinite object takes -an." }
+          - { id: un, text: "miftahun", feedback: "That is the subject form. The key is what was found." }
+          - { id: a, text: "miftaha", feedback: "-a alone goes with a definite object." }
+        unsure: "Is the key being found, and is it particular?"
+        hint: "Ask for the job first, then whether the noun has 'the'."
+      - id: ar-g10.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: the subject ending on an object."
+        type: choice
+        prompt: "A card for the made-up exhibit must say the director opened the box, and the word for box is the object. A learner writes s-sunduqu for the box. What is wrong?"
+        options:
+          - { id: a, text: "The box receives the action, so it should end in -a.", correct: true, feedback: "Yes. The object form of a definite noun is -a." }
+          - { id: i, text: "The box follows the director, so it should end in -i.", feedback: "Order alone does not call for -i. It follows words such as fi." }
+          - { id: ok, text: "Nothing: a definite noun always keeps -u.", feedback: "The ending depends on the job, not on being definite." }
+        unsure: "Ask what was opened."
+        hint: "Find the doer and receiver before you look at the ending."
+  b:
+    id: ar-g10.u4.cb
+    title: Check B
+    items:
+      - id: ar-g10.u4.cb.1
+        goal: ar-g10.u4.o15
+        kind: recall
+        rationale: "Recall of the indefinite object ending, lesson 15."
+        type: choice
+        prompt: "An object with no al ends in which ending?"
+        options:
+          - { id: an, text: "-an", correct: true, feedback: "Yes." }
+          - { id: un, text: "-un", feedback: "That is the indefinite subject form." }
+          - { id: in, text: "-in", feedback: "That is the form after words such as fi, with no al." }
+        unsure: "Think of the word for a visitor in I saw a visitor."
+        hint: "Ask what job an object is and whether it has 'the'."
+      - id: ar-g10.u4.cb.2
+        goal: ar-g10.u4.o13
+        kind: meaning
+        rationale: "Meaning of the subject form, lesson 13."
+        type: choice
+        prompt: "In {w:s14} (the lamp is old), why does qadimun end in -un?"
+        options:
+          - { id: pred, text: "It is the predicate of a sentence with no verb, and has no al.", correct: true, feedback: "Yes. Both reasons together give -un." }
+          - { id: obj, text: "It receives an action from the lamp, and has no al.", feedback: "There is no action here." }
+          - { id: after, text: "It comes after a word such as fi, and has no al.", feedback: "No such word comes before it, and that form ends in -in." }
+        unsure: "What does the sentence say about the lamp?"
+        hint: "Ask whether the sentence has a verb."
+      - id: ar-g10.u4.cb.3
+        goal: ar-g10.u4.o16
+        kind: source
+        show: "q:96:4"
+        rationale: "Finding the doer in a translated verse, the unit's method."
+        type: choice
+        prompt: "The verse speaks of the one who teaches by the pen. What job does that one have in the teaching?"
+        options:
+          - { id: doer, text: "Does the teaching.", correct: true, feedback: "Yes. The one described is the doer of the teaching." }
+          - { id: rec, text: "Is being taught.", feedback: "The verse describes the one who teaches, not a learner." }
+          - { id: pen, text: "Is the tool used for teaching.", feedback: "The pen is the means named, not the one who teaches." }
+        unsure: "Read the English: who does what?"
+        hint: "Ask who carries out the action."
+      - id: ar-g10.u4.cb.4
+        goal: ar-g10.u4.o14
+        kind: apply
+        rationale: "Marking the object in a new sentence, lesson 14."
+        type: choice
+        prompt: "In {w:s23} (I thanked the teachers), who receives the thanking?"
+        options:
+          - { id: tea, text: "The teachers, who are thanked.", correct: true, feedback: "Yes. They receive the action." }
+          - { id: me, text: "The speaker, who does the thanking.", feedback: "The speaker does it." }
+          - { id: none, text: "No one, because there is no object.", feedback: "Someone is thanked." }
+        unsure: "Ask who is thanked."
+        hint: "Find the doer, then ask who the action reaches."
+      - id: ar-g10.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new sentence."
+        type: choice
+        prompt: "A made-up sign must say the student carried the map. Which pair of endings fits the student and the map, in that order?"
+        options:
+          - { id: ua, text: "-u and -a", correct: true, feedback: "Yes. The student does it and the map receives it." }
+          - { id: uu, text: "-u and -u", feedback: "That puts the doer's ending on the map, the likely error." }
+          - { id: au, text: "-a and -u", feedback: "That swaps the doer and the receiver." }
+        unsure: "Ask who does and who receives."
+        hint: "Give a job to each noun before choosing endings."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

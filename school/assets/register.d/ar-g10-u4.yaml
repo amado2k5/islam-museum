@@ -1,0 +1,21 @@
+# Arabic 10, Unit 4 picture. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g10-u4-ending-chart
+    kind: diagram
+    file: ar-g10-u4-ending-chart.svg
+    status: original
+    title: Endings by job
+    concept: "A noun's ending shows its job: subject form or object form, with or without al."
+    alt_before: "A table with two rows and two columns. The top row, with a solid border, is the subject form: with al the ending is -u, without al it is -un. The lower row, with a dashed border, is the object form: with al -a, without al -an. Beside the rows are the jobs: does it, or receives it."
+    text_equivalent:
+      - "Subject form: -u with al, -un without al."
+      - "The subject form is for the doer and both parts of a sentence with no verb."
+      - "Object form: -a with al, -an without al."
+      - "The object form is for what receives the action."
+    caption: "A teaching diagram. It shows singular nouns only; other endings come in other lessons."
+    misconception: "That the ending belongs to the noun itself, rather than to its job in the sentence."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material."
+    reviewer: "Pending: no scholar or teacher has checked it; a teacher should check the labels and phone-width reading."
+    needs_human: "No scholar or Arabic teacher has checked the grammar labels in this picture."
+    used_in: [ar-g10.u4, ar-g10.u4.l13, ar-g10.u4.l14]

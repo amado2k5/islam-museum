@@ -1,0 +1,125 @@
+id: ar-g10.u7.l26
+unit: ar-g10.u7
+number: 26
+slug: asking-to-visit-a-museum
+title: Asking for a visit
+question: "How do I make a request?"
+outcome:
+  id: ar-g10.u7.o26
+  can: write a polite request to visit a museum using the two request lines
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: request, term: request, plain: "asking politely for something, without ordering" }
+  - { id: polite-plural, term: polite plural, plain: "a plural \"you\" used to one reader to show respect" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: An order or a request
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Nadia, wants to visit a museum. One draft of her letter says, "Tell me the time." A second says, "I am writing to you to ask to visit."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which draft asks, and which one orders?
+        options:
+          - { id: second, text: "The second asks. The first gives an order.", correct: true, feedback: "Yes. The second says why the writer writes, and leaves the reader free to answer." }
+          - { id: first, text: "The first asks. The second gives an order.", feedback: "Read them again. Which one tells the reader what to do?" }
+          - { id: both, text: "Both ask in the same way.", feedback: "One states a wish to be answered. The other simply tells the reader to act." }
+        unsure: "Imagine hearing each line from a stranger."
+        hint: "Ask which line tells the reader to do something."
+
+  - id: read
+    title: Two request lines
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: request
+      - type: gloss
+        term: polite-plural
+      - type: words
+        title: Words for this lesson
+        entries: [l3, l4, mathaf]
+      - type: text
+        text: |
+          The first request line says why you write: {w:l3} It means "I am writing to you to ask to visit the museum."
+
+          The second asks for a time: {w:l4} It means "I hope you will tell me a suitable time."
+
+          Both lines use a plural *you* even though one director reads the letter. In the first line you can see it in the ending -kum of ilaykum, "to you". This is the polite plural. It sets a respectful distance.
+
+          Both lines are formulas. They are common modern wordings written from an AI's knowledge. No reference was opened for them and no Arabic teacher has checked them.
+      - type: example
+        title: A worked example
+        setup: "Nadia has written the address line and the greeting. She now needs to ask for a visit."
+        moves:
+          - { label: State the purpose, text: "aktubu ilaykum li-atluba ziyarata l-mathafi (I am writing to you to ask to visit the museum)." }
+          - { label: Ask for a time, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)." }
+          - { label: Check the tone, text: "Both lines ask; neither one orders, and both use the plural you." }
+      - type: more
+        title: Where the endings come from
+        text: "Thatcher's grammar of 1911 is the course's source for case endings, such as the -i on a word after a preposition. It is not the source for the letter formulas."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which line does which job
+    minutes: 4
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: Put each line under its job.
+        categories:
+          - { id: why, label: Says why you write }
+          - { id: time, label: Asks for a time }
+          - { id: other, label: Not a request }
+        items:
+          - { id: a, text: "aktubu ilaykum li-atluba ziyarata l-mathafi (I am writing to you to ask to visit the museum)", category: why, feedback: "It opens with the purpose of the letter." }
+          - { id: b, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)", category: time, feedback: "It asks the reader to name a time." }
+          - { id: c, text: "tahiyyatan tayyibatan wa-ba'du (With good greetings, and now to the matter)", category: other, feedback: "This greets the reader. It asks for nothing." }
+          - { id: d, text: "as-sayyidu l-mudiru l-muhtaramu (Dear respected Director)", category: other, feedback: "This names the reader. It asks for nothing." }
+        hint: "For each line, ask what it wants from the reader."
+
+  - id: repair
+    title: Ask, then stay safe
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Writing to a director as if to a friend, or ordering a reply, is the slip to watch for. Keep the plural you, and use a line that asks.
+      - type: safety
+        title: Real letters need an adult
+        text: "These letters are practice between invented people. Never arrange to meet or message an adult you do not know. If a real letter should be sent, a parent or carer sends it and handles the reply."
+
+  - id: elsewhere
+    title: A different museum
+    minutes: 4
+    blocks:
+      - type: choice
+        id: another
+        evidence: independent
+        prompt: "In a made-up story, Omar wants to ask a museum for a visit and then learn when to come. Which pair of lines does both?"
+        options:
+          - { id: pair, text: "The line about visiting, then the line about a suitable time.", correct: true, feedback: "Yes. The first states the purpose and the second asks for a time." }
+          - { id: greets, text: "The address line, then the line of greeting.", feedback: "These open the letter but ask for nothing." }
+          - { id: order, text: "A line telling the director to open on Monday.", feedback: "That orders the reader and does not use a request line." }
+        unsure: "Find the two lines that ask."
+        hint: "Ask what Omar wants from the reader."
+        retry:
+          prompt: "Another made-up pupil, Huda, writes: \"I am writing to you to ask to visit the museum.\" She now wants to know when. Which line should follow?"
+          options:
+            - { id: time, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)", correct: true, feedback: "Yes. It asks politely for a time." }
+            - { id: greet, text: "tahiyyatan tayyibatan wa-ba'du (With good greetings, and now to the matter)", feedback: "The greeting belongs before the request, not after it." }
+            - { id: name, text: "as-sayyidu l-mudiru l-muhtaramu (Dear respected Director)", feedback: "The reader has already been named at the top." }
+
+recall:
+  - { id: ar-g10.u7.l26.r1, q: "What does the first request line, with li-atluba, ask for?", a: "To visit the museum. It says why the writer is writing." }
+  - { id: ar-g10.u7.l26.r2, q: "What is the polite plural?", a: "A plural you used to one reader to show respect, as in ilaykum." }
+paper:
+  title: Ask on paper
+  text: "Copy the two request lines in Latin letters with their meanings. Underline the part of the first line that shows the plural you (ilaykum). Then say each meaning aloud in your own English."

@@ -1,0 +1,140 @@
+id: ar-g10.u4.l15
+unit: ar-g10.u4
+number: 15
+slug: indefinite-object-an
+title: A visitor in the hall
+question: "What happens to an indefinite object?"
+outcome:
+  id: ar-g10.u4.o15
+  can: "read the -an of an indefinite object"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: indefinite, term: indefinite noun, plain: "a noun that names one of a kind, such as a visitor" }
+  - { id: objform, term: object form, plain: "the form of a noun that receives the action" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new note
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A guide at the made-up museum writes a note: I saw a visitor in the hall. The word for visitor, as the word table gives it, is {w:zair}, ending in -un.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "In the note, the visitor is the one seen. What ending do you expect on the word for a visitor?"
+        options:
+          - { id: an, text: "-an", correct: true, feedback: "Yes. An indefinite object ends in -an." }
+          - { id: un, text: "-un", feedback: "That is the subject form, as in the word table. Here the visitor is seen." }
+          - { id: a, text: "-a", feedback: "That is the object ending for a definite noun. This visitor is only a visitor." }
+        unsure: "Think about the noun's job and whether it has al."
+        hint: "Ask what the job is, then whether the noun is a particular one."
+
+  - id: read
+    title: The -an ending
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: indefinite
+      - type: gloss
+        term: objform
+      - type: words
+        title: Words for this lesson
+        entries: [s19, s15, s10, zair]
+      - type: text
+        text: |
+          An object with no *al* ends in *-an*. Here is the note: {w:s19} The word *za'iran*, a visitor, is what is seen. It ends in -an.
+
+          Compare: {w:zair} is the same word in the subject form, with -un. In {w:s15} the object *l-bitaqata* is definite, so it ends in -a without the -n. Where the noun is definite there is no -n at the end.
+
+          The sentence about the visitor also says where: *fi l-qa'ati*, in the hall. After *fi* the noun takes another form, ending in -i.
+
+          So there are three pairs of endings to know for one thing or person: -un, -an and -in without *al*, and -u, -a and -i with it. This lesson works on -an. Read the noun first, then find its job, and only then check the ending.
+      - type: example
+        title: A worked example
+        setup: "Read {w:s19}"
+        moves:
+          - { label: Find the action, text: "Ra'aytu: I saw." }
+          - { label: Ask what was seen, text: "Za'iran: a visitor, with no al, so -an." }
+          - { label: Note the place, text: "Fi l-qa'ati: in the hall, ending in -i after fi." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 sets out the case endings in lessons 6 and 7. This course restates the point in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Read the ending
+    minutes: 5
+    blocks:
+      - type: sort
+        id: ends
+        evidence: guided
+        prompt: "What does each ending tell you? Sort the words from the sentences."
+        categories:
+          - { id: an, label: "Indefinite object (-an)" }
+          - { id: a, label: "Definite object (-a)" }
+          - { id: s, label: "Subject form" }
+        items:
+          - { id: i1, text: "za'iran (in: I saw a visitor)", category: an, feedback: "A visitor with no al, and the one seen." }
+          - { id: i2, text: "l-bitaqata (in: the visitor read the label)", category: a, feedback: "Definite, and read." }
+          - { id: i3, text: "z-za'iru (in: the visitor read the label)", category: s, feedback: "The visitor does the reading." }
+          - { id: i4, text: "misbahun (in: this is a lamp that a craftsman made)", category: s, feedback: "It is what the sentence says this is, so it takes the subject form." }
+        hint: "Check the last letters, then ask what job the word has."
+      - type: order
+        id: note
+        evidence: guided
+        prompt: "Rebuild the note: I saw a visitor in the hall."
+        items:
+          - { id: a, text: "ra'aytu (I saw)" }
+          - { id: b, text: "za'iran (a visitor)" }
+          - { id: c, text: "fi l-qa'ati (in the hall)" }
+        orders:
+          - [a, b, c]
+        why: "The verb carries 'I', then the object, then the place."
+        hint: "Ask what was seen before you ask where."
+
+  - id: repair
+    title: -an is not a new job
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Readers sometimes treat -an as a new word or a new job. It is the same object job as -a, only for a noun without *al*.
+
+          Check the front of the word. With *al*, expect -a. Without it, expect -an.
+
+  - id: elsewhere
+    title: The box
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A visitor writes in English: I saw a box. The word for a box in the table is {w:sunduq}. The visitor asks for the right ending.
+      - type: choice
+        id: box
+        evidence: independent
+        prompt: "Which form of the word for a box belongs in: I saw a box?"
+        options:
+          - { id: an, text: "sunduqan", correct: true, feedback: "Yes. It receives the seeing and has no al." }
+          - { id: un, text: "sunduqun", feedback: "That is the subject form. Here the box is seen." }
+          - { id: in, text: "sunduqin", feedback: "That form follows words such as fi. No such word comes before it here." }
+          - { id: a, text: "sunduqa", feedback: "An object ending in -a alone belongs to a noun with al." }
+        unsure: "Ask what the box receives and whether it is particular."
+        hint: "Two questions: what job, and is it 'the' or 'a'?"
+        retry:
+          prompt: "Now: I read a book. The table gives kitabun for a book. Which form belongs after I read?"
+          options:
+            - { id: an, text: "kitaban", correct: true, feedback: "Yes. It is read and it is only a book." }
+            - { id: un, text: "kitabun", feedback: "This is the subject form." }
+            - { id: a, text: "l-kitaba", feedback: "That would mean the book. The sentence says a book." }
+
+recall:
+  - { id: ar-g10.u4.l15.r1, q: "Which ending does an indefinite object take?", a: "-an." }
+  - { id: ar-g10.u4.l15.r2, q: "What does fi do to the noun after it?", a: "The noun takes the third form, such as -i in l-qa'ati." }
+paper:
+  title: Three columns
+  text: "Make three columns headed -un, -an and -a. Write one word from this lesson under each, with its meaning and its job, then cover the headings and name each job."

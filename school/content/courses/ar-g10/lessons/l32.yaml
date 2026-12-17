@@ -1,0 +1,123 @@
+id: ar-g10.u8.l32
+unit: ar-g10.u8
+number: 32
+slug: what-a-label-does-not-tell
+title: What the card leaves out
+question: "What can a visitor not learn from the label?"
+outcome:
+  id: ar-g10.u8.o32
+  can: say what a label does not tell a visitor
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "something a sentence says is so" }
+  - { id: unknown, term: unknown, plain: "something the sentence does not say, so you cannot tell from it" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A curious visitor
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A visitor stops before the made-up lamp. The card says a craftsman made it. The visitor asks, "Who was he, and when?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should an honest guide say?
+        options:
+          - { id: unsaid, text: "The card does not say who or when.", correct: true, feedback: "Yes. A guide can say what is known and what is not." }
+          - { id: guess, text: "It was surely made long ago.", feedback: "Nothing on the card says when. A guess should not sound like a fact." }
+          - { id: name, text: "A well-known craftsman made it.", feedback: "The card gives no name and no fame." }
+        unsure: "Look for the word on the card that answers each question."
+        hint: "Ask which parts of the question the card answers."
+
+  - id: read
+    title: What is said, what is not
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: unknown
+      - type: words
+        title: Words for this lesson
+        entries: [s10, e1, misbah, saa]
+      - type: text
+        text: |
+          Read the lamp card: {w:s10} It means "This is a lamp that a craftsman made." Its claims are few: it is a lamp, and a craftsman made it. Misbah is indefinite, so no relative word is used; the -hu on sana'ahu points back to the lamp. We cannot learn the craftsman's name, the date or the place.
+
+          The sand clock card: {w:e1} "This is a sand clock that the students use." We learn that students use it. We cannot learn who the students are, how often, or what for.
+
+          Saying what you do not know is part of an honest label. It stops a visitor from believing something nobody said.
+      - type: text
+        text: |
+          Before you answer a visitor, point to the words on the card that support your answer. If you cannot find any, the card has not told you. You can say so plainly, and it is no failing of yours.
+      - type: example
+        title: A worked example
+        setup: "A visitor asks about the sand clock: \"Is it very old?\""
+        moves:
+          - { label: Find the claims, text: "It is a sand clock, and students use it." }
+          - { label: Test the question, text: "Neither claim says how old it is." }
+          - { label: Answer, text: "\"The card does not say how old it is.\"" }
+      - type: more
+        title: The source for the form
+        text: "Thatcher's grammar of 1911 is the course's source for the rule that an indefinite noun takes no relative word. The exhibit was invented for this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Told or not told
+    minutes: 4
+    blocks:
+      - type: sort
+        id: facts
+        evidence: guided
+        prompt: "Use the lamp card, s10. Does it tell a visitor each thing?"
+        categories:
+          - { id: told, label: The card says it }
+          - { id: not-told, label: The card does not say it }
+        items:
+          - { id: a, text: "This object is a lamp.", category: told, feedback: "The word misbahun says it." }
+          - { id: b, text: "A craftsman made it.", category: told, feedback: "sana'ahu hirafiyyun says it." }
+          - { id: c, text: "The craftsman's name.", category: not-told, feedback: "No name appears." }
+          - { id: d, text: "The year it was made.", category: not-told, feedback: "No date appears." }
+          - { id: e, text: "The town it came from.", category: not-told, feedback: "No place appears." }
+        hint: "Look for a word that states each thing."
+
+  - id: repair
+    title: Do not fill the gaps
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to fill gaps so that a card sounds richer. Do not. If you want to say more, find out first; until then write what you know and leave the rest out. You can add one plain sentence such as "The maker's name is not known."
+
+  - id: elsewhere
+    title: The map card
+    minutes: 4
+    blocks:
+      - type: choice
+        id: map
+        evidence: independent
+        prompt: "The map card says {w:s2} (This is the map that a student drew.). Which question can it not answer?"
+        options:
+          - { id: place, text: "Which place does the map show?", correct: true, feedback: "Yes. The card says who drew it, not what it shows." }
+          - { id: drew, text: "What kind of person drew it?", feedback: "The card says a student drew it." }
+          - { id: what, text: "What kind of object is it?", feedback: "The card calls it a map." }
+        unsure: "Check each question against the words of the card."
+        hint: "Ask which question has no word to answer it."
+        retry:
+          prompt: "The sand clock card says students use it. Which question can it not answer?"
+          options:
+            - { id: often, text: "How often is it used?", correct: true, feedback: "Yes. The card does not say." }
+            - { id: who, text: "What kind of people use it?", feedback: "The card says students use it." }
+            - { id: kind, text: "What sort of clock is it?", feedback: "The card calls it a sand clock." }
+
+recall:
+  - { id: ar-g10.u8.l32.r1, q: "Why does the lamp card use no relative word?", a: "The noun misbah is indefinite." }
+  - { id: ar-g10.u8.l32.r2, q: "What should a guide say when the card does not answer a question?", a: "That the card does not say, without guessing." }
+paper:
+  title: Known and not known
+  text: "Make two lists for the sand clock card: what it says, and three things it does not say. Then write one honest sentence in English that a guide could add."

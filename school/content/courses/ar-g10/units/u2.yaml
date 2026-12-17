@@ -1,0 +1,241 @@
+id: ar-g10.u2
+number: 2
+slug: unit-2
+title: The pronoun that points back
+question: Why is there an extra pronoun?
+intro: |
+  A relative clause is a small sentence, so it often needs something inside it that stands for the noun. In this unit you find that pronoun, see when the verb already does the job, and use it after in and to say whose. No Arabic teacher has checked the language.
+lessons: [ar-g10.u2.l5, ar-g10.u2.l6, ar-g10.u2.l7, ar-g10.u2.l8]
+likely_error: "Leaving out the pointing pronoun."
+repair: "Ask what inside the clause stands for the noun."
+summary_points:
+  - "A relative clause is a sentence of its own, and a pronoun inside it points back to the noun."
+  - "When the noun is the doer and the verb already shows it, no pronoun is added."
+  - "After fi, in, the pronoun joins on: fihi means in it."
+  - "A pronoun on a noun says whose: ummuha means her mother."
+key_visual: ar-g10-u2-points-back
+handout:
+  title: The pointing arrow
+  task: |
+    Write the noun the lamp card names on the left of a page and its clause on the right. Do the same for the map card and the book card. Draw an arrow from the pointing ending back to the noun, or write "the verb shows it" where there is no ending.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u2.inv
+  title: A note on one object in four sentences
+  minutes: 30
+  brief: "Write a note on the lamp in the made-up exhibit, using four of the course's sentences. Mark, in each one, what stands for the lamp."
+  steps:
+    - id: read
+      title: Read the four sentences
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            These four sentences are all about a lamp. One of them has no relative clause.
+        - type: inspect
+          id: table
+          prompt: Open each sentence and read its meaning.
+          clues:
+            - { id: a, label: Its age, reveal: "{w:s14} (The lamp is old.)" }
+            - { id: b, label: What it does, reveal: "{w:s1} (This is the lamp that lights the hall.)" }
+            - { id: c, label: Who made it, reveal: "{w:s10} (This is a lamp that a craftsman made.)" }
+            - { id: d, label: Where it went, reveal: "{w:s16} (The worker put the lamp on the table.)" }
+    - id: mark
+      title: Find what stands for the lamp
+      minutes: 10
+      blocks:
+        - type: sort
+          id: how
+          evidence: guided
+          prompt: "In which sentence is the lamp stood for by an added ending, by the verb alone, or not by a clause at all?"
+          categories:
+            - { id: ending, label: "An added ending" }
+            - { id: verb, label: "The verb shows it" }
+            - { id: none, label: "No relative clause" }
+          items:
+            - { id: age, text: "The lamp is old.", category: none, feedback: "It is a plain statement with no clause." }
+            - { id: does, text: "This is the lamp that lights the hall.", category: verb, feedback: "The lamp is the doer." }
+            - { id: maker, text: "This is a lamp that a craftsman made.", category: ending, feedback: "The -hu on sana'ahu stands for the lamp." }
+            - { id: table, text: "The worker put the lamp on the table.", category: none, feedback: "It tells what happened; no clause hangs on the lamp." }
+          hint: "Ask whether there is a clause, and if so who acts in it."
+    - id: note
+      title: Write the note
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "Take {w:s10}"
+          moves:
+            - { label: Clause, text: "sana'ahu hirafiyyun: a craftsman made it." }
+            - { label: Pointer, text: "-hu stands for the lamp." }
+            - { label: Why, text: "The craftsman made it, so the lamp is not the doer." }
+        - type: teachback
+          id: explain
+          prompt: "Write your note: copy the four sentences in the order you choose. Then explain in two or three sentences why one of them has an added ending and another does not."
+          model: "In the craftsman sentence the lamp is not the doer, so -hu stands for it in the clause. In the sentence about lighting the hall the lamp is the doer, and the verb already shows it."
+          criteria:
+            - "It copies four sentences from the course."
+            - "It names the ending that stands for the lamp."
+            - "It says who does the action in each clause."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "A learner writes a note on the map and leaves -ha off the verb in the map sentence. What is the problem?"
+          options:
+            - { id: missing, text: "Nothing in the clause now stands for the map.", correct: true, feedback: "Yes. The map is not the doer, so it needs a pronoun." }
+            - { id: none, text: "Nothing, as English also leaves out it.", feedback: "Arabic keeps a place for the noun inside the clause." }
+            - { id: word, text: "The relative word must now be alladhi.", feedback: "The relative word follows the map, which is feminine. The gap is elsewhere." }
+          unsure: "Ask what inside the clause stands for the map."
+          hint: "Ask who drew and what was drawn."
+          retry:
+            prompt: "A learner leaves the -hu off the verb in the book sentence. What is the problem?"
+            options:
+              - { id: missing, text: "Nothing in the clause now stands for the book.", correct: true, feedback: "Yes. I am the doer, so the book needs a pronoun." }
+              - { id: fine, text: "Nothing, since I is already shown by the verb.", feedback: "The verb shows who read, not what was read." }
+              - { id: yesterday, text: "The word yesterday now means the book.", feedback: "Amsi only says when." }
+  product: "A note on the lamp in four sentences, with the pointing ending marked and explained."
+  self_check:
+    - "My note has four sentences from the course, about one object."
+    - "I marked any ending that stands for the lamp."
+    - "For each clause I said who does the action."
+  paper: "Copy the four transliterations on slips of paper. Put them in an order that reads well and draw an arrow from each pointing ending to the lamp."
+checks:
+  a:
+    id: ar-g10.u2.ca
+    title: Check A
+    items:
+      - id: ar-g10.u2.ca.1
+        goal: ar-g10.u2.o5
+        kind: recall
+        rationale: "Recall of what the pointing pronoun stands for, from lesson 5."
+        type: choice
+        prompt: "What does the pointing pronoun in a relative clause stand for?"
+        options:
+          - { id: noun, text: "The noun named before the relative word.", correct: true, feedback: "Yes. It keeps a place for that noun inside the clause." }
+          - { id: rel, text: "The relative word at the start of the clause.", feedback: "The relative word links the clause; the pronoun stands for a noun." }
+          - { id: speaker, text: "The person who is speaking the sentence.", feedback: "The speaker is shown by forms like the -tu in qara'tu, not by this." }
+        unsure: "Think of the -ha in the map card."
+        hint: "Ask what the ending refers to."
+      - id: ar-g10.u2.ca.2
+        goal: ar-g10.u2.o8
+        kind: meaning
+        rationale: "Meaning of a pronoun on a noun, from lesson 8."
+        type: choice
+        prompt: "In {w:s6} (The girl whose mother is a teacher is here.), what does ummuha mean?"
+        options:
+          - { id: hermum, text: "her mother, pointing back to the girl", correct: true, feedback: "Yes. The ending says whose mother." }
+          - { id: mothers, text: "mothers, meaning more than one mother", feedback: "One mother is meant. The ending says whose." }
+          - { id: amum, text: "a mother, with no link to anyone", feedback: "The ending on the word ties it to the girl." }
+        unsure: "Look at the ending of the word."
+        hint: "Ask what the ending adds to the word mother."
+      - id: ar-g10.u2.ca.3
+        goal: ar-g10.u2.o6
+        kind: source
+        show: "q:96:1"
+        rationale: "Applying the verb-shows-it rule to a verse, from lesson 6."
+        type: choice
+        prompt: "In this verse the Lord is named, then alladhi, then a verb rendered createth. Why is no extra pronoun added for the Lord?"
+        options:
+          - { id: doer, text: "The Lord is the doer, so the verb shows it.", correct: true, feedback: "Yes. The one who creates is the noun described." }
+          - { id: verse, text: "Verses of the Qur'an never use pronouns.", feedback: "That claim is not true and was never taught. Ask who does the action." }
+          - { id: rel, text: "Alladhi is itself the pronoun that points back.", feedback: "Alladhi links the clause. The rule here is about who does the action." }
+        unsure: "Ask who does the creating."
+        hint: "Think of the lamp card and why it added nothing."
+      - id: ar-g10.u2.ca.4
+        goal: ar-g10.u2.o7
+        kind: apply
+        rationale: "Building the order of a clause with fihi, from lesson 7."
+        type: order
+        prompt: "Build: The box in which the keys are is old."
+        items:
+          - { id: keys, text: "l-mafatihu (the keys)" }
+          - { id: box, text: "as-sunduqu (the box)" }
+          - { id: old, text: "qadimun (old)" }
+          - { id: in-it, text: "fihi (in it)" }
+          - { id: rel, text: "lladhi (which)" }
+        orders:
+          - [box, rel, in-it, keys, old]
+        why: "The box, then the relative word, then in it the keys, then what is said about the box."
+        hint: "Start with the thing described and end with what is said about it."
+      - id: ar-g10.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new clause, aimed at leaving out the pronoun."
+        type: choice
+        prompt: "A card says: the pen that a teacher bought. The pen is not the doer. What must the Arabic clause have?"
+        options:
+          - { id: pron, text: "A pronoun standing for the pen.", correct: true, feedback: "Yes. The teacher buys, so the pen needs a place in the clause." }
+          - { id: none, text: "Nothing extra, just like English.", feedback: "Arabic keeps a place for the noun when it is not the doer." }
+          - { id: noun, text: "The word pen repeated in full.", feedback: "A short pronoun does this job, not the noun again." }
+        unsure: "Ask who does the buying."
+        hint: "Ask what in the clause stands for the pen."
+  b:
+    id: ar-g10.u2.cb
+    title: Check B
+    items:
+      - id: ar-g10.u2.cb.1
+        goal: ar-g10.u2.o7
+        kind: recall
+        rationale: "Recall of fihi, from lesson 7."
+        type: choice
+        prompt: "What does fihi mean in a clause about a box?"
+        options:
+          - { id: init, text: "in it", correct: true, feedback: "Yes. The preposition in and a pronoun for the box." }
+          - { id: from, text: "from it", feedback: "From is min. This word begins with fi." }
+          - { id: its, text: "its own", feedback: "This word says where, with in." }
+        unsure: "Think of the keys."
+        hint: "Ask what fi means."
+      - id: ar-g10.u2.cb.2
+        goal: ar-g10.u2.o5
+        kind: meaning
+        rationale: "Reading the pointing ending, from lesson 5."
+        type: choice
+        prompt: "In {w:s5} (This is the book that I read yesterday.), what does the -hu in qara'tuhu stand for?"
+        options:
+          - { id: book, text: "the book", correct: true, feedback: "Yes. It points back to the noun before alladhi." }
+          - { id: i, text: "the reader", feedback: "The reader is shown by another part of the verb." }
+          - { id: yest, text: "yesterday", feedback: "Yesterday is its own word, amsi." }
+        unsure: "Ask what was read."
+        hint: "Ask what was read."
+      - id: ar-g10.u2.cb.3
+        goal: ar-g10.u2.o6
+        kind: source
+        show: "q:96:4"
+        rationale: "Verb-shows-it rule in a second verse, from lesson 6."
+        type: choice
+        prompt: "In this verse the one who teaches is the noun being described. What follows for the clause?"
+        options:
+          - { id: none, text: "The verb shows the doer, so nothing extra stands for it.", correct: true, feedback: "Yes. It is the same pattern as the lamp card." }
+          - { id: add, text: "An extra pronoun must be added for the one who teaches.", feedback: "An extra pronoun is for a noun that is not the doer." }
+          - { id: pen, text: "The pen becomes the doer and needs no relative word.", feedback: "The pen is what teaching is done by, not who teaches." }
+        unsure: "Ask who is teaching."
+        hint: "Decide whether the noun described is the one acting."
+      - id: ar-g10.u2.cb.4
+        goal: ar-g10.u2.o8
+        kind: apply
+        rationale: "Saying whose with a pronoun on a noun, from lesson 8."
+        type: choice
+        prompt: "In English: the girl whose mother is a teacher. Which Arabic clause says whose?"
+        options:
+          - { id: her, text: "ummuha mu'allimatun: her mother is a teacher", correct: true, feedback: "Yes. The -ha ties the mother to the girl." }
+          - { id: bare, text: "mu'allimatun: a teacher", feedback: "Nothing there names a mother or links her to the girl." }
+          - { id: here, text: "huna: here", feedback: "This says where, not whose." }
+        unsure: "Ask which words carry the link."
+        hint: "Look for a noun with her on it."
+      - id: ar-g10.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: deciding whether a new clause needs an added pronoun."
+        type: sort
+        prompt: "Which new clauses need an added pronoun for the noun before them?"
+        categories:
+          - { id: need, label: "Needs one" }
+          - { id: no, label: "The verb shows it" }
+        items:
+          - { id: a, text: "the visitor who arrived", category: no, feedback: "The visitor arrived, so he is the doer." }
+          - { id: b, text: "the key that the director lost", category: need, feedback: "The director lost it; the key is not the doer." }
+          - { id: c, text: "the letter that I wrote", category: need, feedback: "I wrote it; the letter is not the doer." }
+          - { id: d, text: "the student who read", category: no, feedback: "The student did the reading." }
+        hint: "For each, ask who does the action."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

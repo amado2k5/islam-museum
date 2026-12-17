@@ -1,0 +1,125 @@
+id: ar-g10.u5.l19
+unit: ar-g10.u5
+number: 19
+slug: the-key-of-the-directors-box
+title: Three nouns in a row
+question: Three nouns in a row?
+outcome:
+  id: ar-g10.u5.o3
+  can: read a chain of three nouns and give each one its ending
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: chain, term: chain, plain: "nouns in a row where each pair shows possession" }
+  - { id: link, term: link, plain: "the middle noun, which is second in one pair and first in the next" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A tag on a key
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A small tag hangs on a key in the invented exhibit. It reads {w:s18} It means: the key of the director's box is small. Omar reads it and counts three nouns before the word for small: a key, a box and a director. He wants to know which of them carries the word for the.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of the three nouns carries the word for the?
+        options:
+          - { id: dir, text: "l-mudiri, the director", correct: true, feedback: "Yes. Only the last noun of the chain carries it." }
+          - { id: key, text: "miftahu, the key", feedback: "Look at how this word begins: there is no al- or l- in front." }
+          - { id: box, text: "sunduqi, the box", feedback: "Look at how this word begins: it starts with s, with nothing in front." }
+        unsure: "Look at the start of each of the three nouns."
+        hint: "Look at how each noun begins."
+
+  - id: read
+    title: Pair by pair
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: link
+      - type: words
+        title: Words for this lesson
+        entries: [miftah, sunduq, mudir, saghir, s18]
+      - type: text
+        text: |
+          Read the chain as two pairs. The first pair is key and box. The second pair is box and director. The box sits in both pairs, so it is the link.
+
+          The link does two things. As the second noun of the first pair it takes the third form, sunduqi. As the first noun of the second pair it has no word for the and no -n.
+      - type: figure
+        asset: ar-g10-u5-chain
+      - type: example
+        title: A worked example
+        setup: "Read {w:s18} It means: the key of the director's box is small."
+        moves:
+          - { label: First noun, text: "miftahu: no al-, no -n, -u because the chain is the subject." }
+          - { label: Link, text: "sunduqi: -i as a second noun, and nothing in front as a first noun." }
+          - { label: Last noun, text: "l-mudiri: it has al- and takes -i." }
+          - { label: The word after, text: "saghirun says what the key is." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher explains joined nouns and the ending each one takes. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          Work from the end of the chain if it helps. The director is last, so he simply takes -i and keeps al-. Then ask what the box does for the director, and what the key does for the box. Each step is one ordinary pair. A long chain is only several pairs sharing their middle words, so no new rule is needed.
+
+  - id: try
+    title: Read it in order
+    minutes: 5
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: "What ending does each word have in the tag, and why?"
+        categories:
+          - { id: subj, label: "Subject form" }
+          - { id: third, label: "Third form" }
+        items:
+          - { id: key, text: "miftahu (the key)", category: subj, feedback: "It begins the chain, and the chain is the subject." }
+          - { id: box, text: "sunduqi (the box)", category: third, feedback: "It is the second noun of the first pair." }
+          - { id: dir, text: "l-mudiri (the director)", category: third, feedback: "It is the second noun of the second pair." }
+          - { id: small, text: "saghirun (small)", category: subj, feedback: "It is the predicate, the word that says something about the subject." }
+        hint: "Ask whether the word follows a noun of possession."
+
+  - id: repair
+    title: The middle noun
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely slip is to give the middle noun the word for the, because English says the director's box and a box sounds definite. In the Arabic chain the middle noun is also a first noun, so it has no al- and no -n.
+
+          Another slip is to read the last noun as the one that is small. The word for small belongs with the key, the first noun of the chain.
+
+  - id: elsewhere
+    title: A new chain
+    minutes: 4
+    blocks:
+      - type: choice
+        id: chain-choice
+        evidence: independent
+        prompt: "Which phrase means the door of the director's hall?"
+        options:
+          - { id: right, text: "babu qa'ati l-mudiri", correct: true, feedback: "Yes. Only the director has al-, and both later nouns take -i." }
+          - { id: two, text: "babu l-qa'ati l-mudiri", feedback: "The middle noun is also a first noun, so it takes no word for the." }
+          - { id: nom, text: "babu qa'atu l-mudiri", feedback: "The hall is the second noun of a pair, so it takes -i." }
+        unsure: "Split the chain into two pairs."
+        hint: "Ask what the middle noun is in each pair."
+        retry:
+          prompt: "Which phrase means the card of the director's book?"
+          options:
+            - { id: right, text: "bitaqatu kitabi l-mudiri", correct: true, feedback: "Yes. The book is second in one pair and first in the next." }
+            - { id: nom, text: "bitaqatu kitabu l-mudiri", feedback: "The book is the second noun of a pair, so it takes -i." }
+            - { id: the, text: "bitaqatu l-kitabi l-mudiri", feedback: "The middle noun takes no word for the." }
+
+recall:
+  - { id: ar-g10.u5.l19.r1, q: "In a chain of three nouns, which one carries the word for the in this lesson's tag?", a: "Only the last one, the director." }
+  - { id: ar-g10.u5.l19.r2, q: "What two jobs does the middle noun do?", a: "It is the second noun of one pair, taking -i, and the first noun of the next, taking no al- or -n." }
+paper:
+  title: Draw the chain
+  text: "Write miftahu, sunduqi and l-mudiri in three boxes joined by lines. Above each line write whose or of what. Under each box write its ending."

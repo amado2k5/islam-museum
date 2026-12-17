@@ -1,0 +1,127 @@
+id: ar-g10.u7.l28
+unit: ar-g10.u7
+number: 28
+slug: replying-to-an-exhibition-invitation
+title: An invitation arrives
+question: "How do I answer an invitation?"
+outcome:
+  id: ar-g10.u7.o28
+  can: read an invitation to an exhibition and reply with thanks in the polite plural
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: invitation, term: invitation, plain: "a letter that asks you to come to something" }
+  - { id: reply, term: reply, plain: "the letter you send back in answer" }
+  - { id: relative-clause, term: relative clause, plain: "a small sentence that says which noun you mean" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card in the post
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up family receives a card. It says in Arabic that the writers are pleased to invite them to an exhibition. Lina wants to answer politely.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a good first move in a reply?
+        options:
+          - { id: thank, text: "Thank the writer for the letter.", correct: true, feedback: "Yes. A reply can start by saying the letter arrived and thanking for it." }
+          - { id: invite, text: "Send back the same invitation.", feedback: "That only repeats their words. A reply answers them." }
+          - { id: ask, text: "Start with a demand for more details.", feedback: "Questions may come later. First acknowledge what was sent." }
+        unsure: "Think about what you say when someone invites you."
+        hint: "Ask what you would say first to someone who invited you."
+
+  - id: read
+    title: The card and the answer
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: invitation
+      - type: gloss
+        term: reply
+      - type: gloss
+        term: relative-clause
+      - type: words
+        title: Words for this lesson
+        entries: [l7, l8, allati, maarad]
+      - type: text
+        text: |
+          The card says: {w:l7} It means "We are pleased to invite you to the exhibition." The -kum in nad'uwakum, "invite you", is the polite plural.
+
+          The reply begins: {w:l8} It means "Thank you for your letter that reached us yesterday."
+
+          This sentence has a *relative clause*. {w:allati} is used because risala, the letter, is feminine. The clause, wasalatna amsi, says which letter: the one that reached us yesterday. Here the letter is the doer, and the verb shows it, so no extra pointing pronoun is needed. The -na on wasalatna is "us".
+
+          Both lines are common modern formulas written from an AI's knowledge. No reference was opened for them and no Arabic teacher has checked them.
+      - type: text
+        text: |
+          Read the reply aloud in English before you copy it. It does two things: it thanks, and it says which letter is meant, so the writers know that their card has reached you.
+      - type: example
+        title: A worked example
+        setup: "Lina answers the card."
+        moves:
+          - { label: Name the invitation, text: "She has read yasurruna an nad'uwakum ila l-ma'ridi (We are pleased to invite you to the exhibition)." }
+          - { label: Thank, text: "She writes ashkurukum 'ala risalatikumu llati wasalatna amsi (Thank you for your letter that reached us yesterday)." }
+          - { label: Close, text: "She adds the thanks and the respectful line at the end." }
+      - type: more
+        title: Relative clauses
+        text: "Thatcher's grammar of 1911 is the course's source for alladhi, allati and the clause they begin. It is not the source for these letter lines."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the two letters
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which-letter
+        evidence: guided
+        prompt: Does each line belong to the invitation or to the reply?
+        categories:
+          - { id: invite, label: Invitation }
+          - { id: answer, label: Reply }
+        items:
+          - { id: a, text: "yasurruna an nad'uwakum ila l-ma'ridi (We are pleased to invite you to the exhibition)", category: invite, feedback: "It asks the reader to come." }
+          - { id: b, text: "ashkurukum 'ala risalatikumu llati wasalatna amsi (Thank you for your letter that reached us yesterday)", category: answer, feedback: "It answers a letter that has arrived." }
+          - { id: c, text: "We are glad to have you come to our show.", category: invite, feedback: "These English words ask someone to come." }
+          - { id: d, text: "Your letter arrived, and thank you for it.", category: answer, feedback: "These English words respond to a letter." }
+        hint: "Ask whether the line asks someone to come or answers a letter."
+
+  - id: repair
+    title: Keep the respect
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          An invitation can feel friendly, and it is tempting to answer with "Great, see you!" In a formal reply, keep the thanks, the plural you and a respectful close. Any real answer to a real invitation is for a parent or carer to send.
+
+  - id: elsewhere
+    title: A new card
+    minutes: 4
+    blocks:
+      - type: choice
+        id: new-card
+        evidence: independent
+        prompt: "A made-up museum writes to a school club that it is pleased to invite them. Which opening of the reply fits?"
+        options:
+          - { id: thanks, text: "Thank them for the letter that reached you.", correct: true, feedback: "Yes. That is what the second line of this lesson does, in the polite plural." }
+          - { id: time, text: "Ask them to tell you a suitable time.", feedback: "That asks for a time but does not yet thank them for their letter." }
+          - { id: again, text: "Invite them to the same exhibition.", feedback: "They invited you. A reply answers that." }
+        unsure: "Look for the line that answers a letter."
+        hint: "Ask what a reply acknowledges first."
+        retry:
+          prompt: "In a new made-up reply, which word joins \"your letter\" to \"reached us yesterday\"?"
+          options:
+            - { id: allati, text: "allati, because risala is feminine", correct: true, feedback: "Yes. The noun is feminine and definite, so allati is used." }
+            - { id: alladhi, text: "alladhi, because a letter is a thing", feedback: "Look at the noun before: risala is feminine." }
+            - { id: none, text: "no word, because the letter is definite", feedback: "A definite noun takes a relative word. Only an indefinite noun does without one." }
+
+recall:
+  - { id: ar-g10.u7.l28.r1, q: "What does the line that begins yasurruna do?", a: "It invites: we are pleased to invite you to the exhibition." }
+  - { id: ar-g10.u7.l28.r2, q: "Why is it risalatikumu llati and not alladhi?", a: "Risala is feminine, so the relative word is allati." }
+paper:
+  title: Answer a card
+  text: "Copy the invitation line and the reply line with their meanings. Underline allati in the reply and draw an arrow back to the noun it describes."

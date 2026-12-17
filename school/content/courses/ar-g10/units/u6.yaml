@@ -1,0 +1,344 @@
+id: ar-g10.u6
+number: 6
+slug: unit-6
+title: When endings change
+question: What do inna, kana, plurals and pairs do?
+intro: Some words at the front of a sentence change one ending, and groups and pairs have their own endings. In this unit you use inna and kana, then choose -una or -ina and -ani or -ayni by asking what job a word does. No Arabic teacher has checked the language.
+lessons:
+- ar-g10.u6.l21
+- ar-g10.u6.l22
+- ar-g10.u6.l23
+- ar-g10.u6.l24
+likely_error: Mixing -una and -ina.
+repair: Ask whether the word is subject.
+summary_points:
+- After inna the subject takes the object form and the predicate keeps the subject form.
+- After kana the subject keeps the subject form and the predicate takes the object form.
+- A sound masculine plural ends in -una as subject and in -ina otherwise.
+- A pair ends in -ani as subject and in -ayni otherwise.
+key_visual: ar-g10-u6-four-changes
+handout:
+  title: Four changes on one page
+  task: 'Draw four boxes: inna, kana, plural, pair. In each box write which word changes and to what. Under each box copy one course sentence in transliteration (s20, s21, s23, s25) and underline the changed word.'
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u6.inv
+  title: A correction sheet
+  minutes: 30
+  brief: Five lines on a draft list from the invented museum each have one wrong ending. Find the rule for each and write a correction sheet.
+  steps:
+  - id: lines
+    title: Read the draft
+    minutes: 7
+    blocks:
+    - type: story
+      text: A draft list has reached you before it is printed. Each line gives what the writer meant and one word as the writer put it. One word in every line has the wrong ending.
+    - type: inspect
+      id: draft
+      prompt: Open each line.
+      clues:
+      - id: a
+        label: Line A
+        reveal: 'Meant: truly, the lamp is old. After inna the writer put l-misbahu.'
+      - id: b
+        label: Line B
+        reveal: 'Meant: the museum was closed. After kana the writer put mughlaqun.'
+      - id: c
+        label: Line C
+        reveal: 'Meant: I thanked the teachers. The writer put l-mu''allimuna.'
+      - id: d
+        label: Line D
+        reveal: 'Meant: the teachers work in the museum. The writer put l-mu''allimina.'
+      - id: e
+        label: Line E
+        reveal: 'Meant: I read two books. The writer put kitabani.'
+  - id: rules
+    title: Find the rule
+    minutes: 10
+    blocks:
+    - type: sort
+      id: which
+      evidence: guided
+      prompt: Which question settles each line?
+      categories:
+      - id: front
+        label: Which front word?
+      - id: job
+        label: Who acts and who receives?
+      items:
+      - id: a
+        text: Line A (the word after inna)
+        category: front
+        feedback: inna decides the subject's form.
+      - id: b
+        text: Line B (the word for closed after kana)
+        category: front
+        feedback: kana decides the predicate's form.
+      - id: c
+        text: Line C (the teachers who were thanked)
+        category: job
+        feedback: The teachers receive the thanking.
+      - id: d
+        text: Line D (the teachers who work)
+        category: job
+        feedback: The teachers do the working.
+      - id: e
+        text: Line E (two books that were read)
+        category: job
+        feedback: The books receive the reading.
+      hint: Look for inna or kana at the front of the line.
+  - id: sheet
+    title: Write the sheet
+    minutes: 13
+    blocks:
+    - type: teachback
+      id: fix
+      prompt: For each of the five lines, write the word that should replace the wrong one, and one reason. Write on paper, then compare.
+      model: 'A: l-misbaha, because inna gives the subject the object form. B: mughlaqan, because kana gives the predicate the object form. C: l-mu''allimina, the object. D: l-mu''allimuna, the doer. E: kitabayni, the object pair. Check line by line.'
+      criteria:
+      - Each correction changes only the wrong word.
+      - Each reason names inna, kana or the job of the word.
+      - The plural and the pair endings are chosen by job.
+    - type: choice
+      id: last
+      evidence: independent
+      prompt: A new line says the museum was open, with maftuhun after kana. What should you do?
+      options:
+      - id: an
+        text: Change maftuhun to maftuhan.
+        correct: true
+        feedback: Yes. The predicate after kana takes the object form.
+      - id: subj
+        text: Change the word for museum instead.
+        feedback: After kana the subject keeps the subject form.
+      - id: keep
+        text: Keep the line as it is.
+        feedback: Look at the job of the word after kana.
+      unsure: Ask which word is said about the museum.
+      hint: Name the predicate first.
+      retry:
+        prompt: A new line says truly, the door is closed, with mughlaqan after inna. What should you do?
+        options:
+        - id: un
+          text: Change mughlaqan to mughlaqun.
+          correct: true
+          feedback: Yes. After inna the predicate keeps the subject form.
+        - id: a
+          text: Keep it, since inna asks for -an.
+          feedback: inna changes the subject, not the predicate.
+        - id: subj
+          text: Change the word for door to the subject form.
+          feedback: After inna the subject takes the object form.
+  product: A correction sheet with five corrected words and five reasons.
+  self_check:
+  - Each correction changes one word only.
+  - For inna and kana I named the subject and predicate.
+  - For plurals and pairs I asked what job the word does.
+  - I can say each reason without looking at the model.
+  paper: Write the five lines on the left of a page. Cross out the wrong word, write the right one above it and add the reason on the right.
+checks:
+  a:
+    id: ar-g10.u6.ca
+    title: Check A
+    items:
+    - id: ar-g10.u6.ca.1
+      goal: ar-g10.u6.o1
+      kind: recall
+      rationale: Recall of the forms after inna, from lesson 1.
+      type: choice
+      prompt: What does inna do to the subject and predicate?
+      options:
+      - id: s
+        text: The subject takes the object form; the predicate does not change.
+        correct: true
+        feedback: Yes. Only the subject changes.
+      - id: p
+        text: The predicate takes the object form; the subject does not change.
+        feedback: That describes kana.
+      - id: b
+        text: Both words take the object form, as inna reaches both.
+        feedback: inna changes one of them only.
+      unsure: Compare with kana.
+      hint: Ask which word inna changes.
+    - id: ar-g10.u6.ca.2
+      goal: ar-g10.u6.o2
+      kind: meaning
+      rationale: Meaning of kana with a sentence, from lesson 2.
+      type: choice
+      prompt: What does {w:s21} tell you?
+      options:
+      - id: was
+        text: The museum was closed at an earlier time.
+        correct: true
+        feedback: Yes. kana means was.
+      - id: is
+        text: The museum is certainly closed now.
+        feedback: That reading belongs to a present statement; here kana means was.
+      - id: close
+        text: Someone should close the museum.
+        feedback: It states something; it gives no order.
+      unsure: Look at the first word.
+      hint: Think about what the first word means.
+    - id: ar-g10.u6.ca.3
+      goal: ar-g10.u6.o3
+      kind: source
+      show: q:2:3
+      rationale: Reading who acts in a verse's English meaning, linked with the subject form of a plural, from lesson 3.
+      type: choice
+      prompt: In the meaning shown, what job does the group who is spoken of do with believe, establish and spend?
+      options:
+      - id: act
+        text: They are the ones doing these things.
+        correct: true
+        feedback: Yes. When a group does the action in Arabic, it takes the subject form.
+      - id: recv
+        text: The things are done to them.
+        feedback: The verbs believe, establish and spend are done by the group.
+      - id: own
+        text: They are what is owned by another word.
+        feedback: Nothing here shows possession.
+      unsure: Ask who believes and who spends.
+      hint: Ask who performs the verbs.
+    - id: ar-g10.u6.ca.4
+      goal: ar-g10.u6.o4
+      kind: apply
+      rationale: Choosing a dual form, from lesson 4.
+      type: choice
+      prompt: A card needs two boxes as the thing someone moved. Which form?
+      options:
+      - id: ayni
+        text: sunduqayni
+        correct: true
+        feedback: Yes. They receive the action.
+      - id: ani
+        text: sunduqani
+        feedback: -ani is for the subject.
+      - id: una
+        text: sunduquna
+        feedback: -una is a plural ending for more than two, used for people.
+      unsure: Ask who moves what.
+      hint: Is the pair the doer or the thing moved?
+    - id: ar-g10.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Applying the job question to a new sentence, from the whole unit.
+      type: choice
+      prompt: In a new note the teachers received a letter from the director. Which form of teachers goes after the word for to, ila?
+      options:
+      - id: ina
+        text: l-mu'allimina
+        correct: true
+        feedback: Yes. After a preposition the plural takes -ina.
+      - id: una
+        text: l-mu'allimuna
+        feedback: -una is for the subject.
+      - id: ani
+        text: l-mu'allimani
+        feedback: That is the form for two, not a group.
+      unsure: Look at the word before the noun.
+      hint: Ask what stands before it.
+  b:
+    id: ar-g10.u6.cb
+    title: Check B
+    items:
+    - id: ar-g10.u6.cb.1
+      goal: ar-g10.u6.o2
+      kind: recall
+      rationale: Recall of the forms after kana, from lesson 2.
+      type: choice
+      prompt: After kana, which word takes the object form?
+      options:
+      - id: pred
+        text: The predicate.
+        correct: true
+        feedback: Yes. The subject keeps the subject form.
+      - id: subj
+        text: The subject.
+        feedback: That is what inna does.
+      - id: both
+        text: Both of them.
+        feedback: Only one of them changes.
+      unsure: Compare with inna.
+      hint: Ask what kana says something about.
+    - id: ar-g10.u6.cb.2
+      goal: ar-g10.u6.o1
+      kind: meaning
+      rationale: Meaning of inna sentence, from lesson 1.
+      type: choice
+      prompt: What does {w:s20} say?
+      options:
+      - id: old
+        text: Truly, the lamp is old.
+        correct: true
+        feedback: Yes. inna puts weight on the statement.
+      - id: was
+        text: The lamp was old before.
+        feedback: That would need kana, meaning was.
+      - id: ask
+        text: Is the lamp old?
+        feedback: It states; it does not ask.
+      unsure: Look at the first word.
+      hint: Ask what inna means.
+    - id: ar-g10.u6.cb.3
+      goal: ar-g10.u6.o3
+      kind: source
+      show: q:96:5
+      rationale: Reading who receives in a verse's meaning, linked with the object form, from the unit's job question.
+      type: choice
+      prompt: In the meaning shown, who receives the teaching?
+      options:
+      - id: man
+        text: man
+        correct: true
+        feedback: Yes. In Arabic the one who receives the action takes the object form.
+      - id: he
+        text: The one who teaches.
+        feedback: That one does the teaching.
+      - id: that
+        text: The thing that was not known.
+        feedback: That is what was taught; the question is who received it.
+      unsure: Find the word after teacheth.
+      hint: Ask to whom the teaching is given.
+    - id: ar-g10.u6.cb.4
+      goal: ar-g10.u6.o4
+      kind: apply
+      rationale: Choosing a dual form, from lesson 4.
+      type: choice
+      prompt: A card needs two keys as the subject of a sentence. Which form?
+      options:
+      - id: ani
+        text: miftahani
+        correct: true
+        feedback: Yes. They are the subject.
+      - id: ayni
+        text: miftahayni
+        feedback: -ayni is for the other two jobs.
+      - id: ina
+        text: miftahina
+        feedback: That is not the ending used for two.
+      unsure: Ask what job the pair has.
+      hint: Is it the subject?
+    - id: ar-g10.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Applying the job question to a plural, from the whole unit.
+      type: choice
+      prompt: A new label says the teachers open the doors. Which form of teachers is the doer?
+      options:
+      - id: una
+        text: l-mu'allimuna
+        correct: true
+        feedback: Yes. The doer takes the subject form.
+      - id: ina
+        text: l-mu'allimina
+        feedback: -ina is not used for a doer.
+      - id: ani
+        text: l-mu'allimayni
+        feedback: That is a pair in the other form, not a group of doers.
+      unsure: Ask who opens.
+      hint: Find who acts.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,124 @@
+id: ar-g10.u2.l6
+unit: ar-g10.u2
+number: 6
+slug: when-the-verb-shows-the-noun
+title: "When the verb is enough"
+question: "When does the verb already show it?"
+outcome:
+  id: ar-g10.u2.o6
+  can: "compare s4 and s5 and say why one has a pointing ending and the other does not"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: doer, term: "doer", plain: "the one who does the action of a verb" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: One has it, one does not
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra lays two cards side by side. Card one: "I saw the man who wrote the letter." Card two: "This is the book that I read." In Arabic, the second clause carries an added ending for it, and the first does not.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What might be different about the man in card one?"
+        options:
+          - { id: doer, text: "He is the one who does the action in the clause.", correct: true, feedback: "Yes. When the noun is the doer, the verb already shows it." }
+          - { id: person, text: "He is a person, and people never need a pronoun.", feedback: "The rule is not about people. Ask who does what in each clause." }
+          - { id: longer, text: "His clause is longer, so it needs no pronoun.", feedback: "Length does not matter. Ask who does the action." }
+        unsure: "In each clause, ask who is doing something."
+        hint: "In card two, who does the reading?"
+
+  - id: read
+    title: Who does the action
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: doer
+      - type: words
+        title: Words for this lesson
+        entries: [s4, s5]
+      - type: text
+        text: |
+          Card one is {w:s4} The clause is kataba r-risalata, wrote the letter. The man is the *doer* of the writing. The verb kataba already shows him, as he, so nothing more is added.
+
+          Card two is {w:s5} The clause is qara'tuhu amsi, I read it yesterday. Here the doer is I, and the verb shows I. The book is not the doer: it is what was read. So the ending -hu is needed to stand for it.
+
+          So ask one question of any clause: is the noun before alladhi the one who does the action? If it is, the verb shows it. If it is not, a pronoun in the clause stands for it.
+      - type: example
+        title: A worked example
+        setup: "Decide for {w:s1} (This is the lamp that lights the hall.)"
+        moves:
+          - { label: Ask who acts, text: "The lamp lights the hall, so the lamp is the doer." }
+          - { label: Check the verb, text: "yudi'u already shows it." }
+          - { label: Decide, text: "No added pronoun; l-qa'ata, the hall, is what gets lit." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the clauses
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          For each item, look at the clause and ask who acts. Then decide whether the noun before it is the doer.
+      - type: sort
+        id: acts
+        evidence: guided
+        prompt: "Is the noun before the relative word the doer of the verb?"
+        categories:
+          - { id: doer, label: "Doer: the verb shows it" }
+          - { id: other, label: "Not the doer: a pronoun stands for it" }
+        items:
+          - { id: man, text: "the man, in: the man who wrote the letter", category: doer, feedback: "He wrote, so the verb kataba shows him." }
+          - { id: book, text: "the book, in: the book that I read", category: other, feedback: "I read it. The book receives the action, so -hu is added." }
+          - { id: map, text: "the map, in: the map that a student drew", category: other, feedback: "A student drew it, so -ha stands for the map." }
+          - { id: lamp, text: "the lamp, in: the lamp that lights the hall", category: doer, feedback: "The lamp does the lighting, so the verb shows it." }
+        hint: "Turn each clause into a plain report and ask who does the action in it."
+
+  - id: repair
+    title: Do not add one by habit
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Once you learn to add a pointing pronoun, you may add one everywhere. In {w:s4} the ending on kataba would not stand for the man: he is already the one writing. The letter is what was written.
+
+          So do not guess from the English. Ask who does the action and who receives it, and then decide.
+
+  - id: elsewhere
+    title: Which card needs one
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A visitor brings three cards: {w:s1} {w:s2} {w:s5}
+      - type: choice
+        id: which
+        evidence: independent
+        prompt: "In which card does the verb alone show the noun, with no added pronoun for it?"
+        options:
+          - { id: s1, text: "The lamp card: the lamp lights the hall.", correct: true, feedback: "Yes. The lamp is the doer, so the verb is enough." }
+          - { id: s2, text: "The map card: a student drew the map.", feedback: "The map is not the doer; the student is. Look for the ending on the verb." }
+          - { id: s5, text: "The book card: I read the book.", feedback: "I am the doer. The book is what was read, so an ending stands for it." }
+        unsure: "For each card, ask who does the action."
+        hint: "Find the card where the noun before is the one acting."
+        retry:
+          prompt: "Two more cards: {w:s4} {w:s10} In which one does an added ending stand for the noun being described?"
+          options:
+            - { id: s10, text: "The lamp a craftsman made: -hu stands for the lamp.", correct: true, feedback: "Yes. The craftsman did the making, so the lamp needs an ending." }
+            - { id: s4, text: "The man who wrote: an ending stands for the man.", feedback: "The man is the doer, and the verb shows him." }
+            - { id: both, text: "Both cards, since each has a verb after the noun.", feedback: "A verb alone does not mean a pronoun is added. Ask who acts." }
+
+recall:
+  - { id: ar-g10.u2.l6.r1, q: "When does a clause need no added pronoun for the noun?", a: "When the noun is the doer and the verb already shows it." }
+  - { id: ar-g10.u2.l6.r2, q: "Why does the book card have -hu?", a: "The book is not the doer; I am, so -hu stands for the book." }
+paper:
+  title: "Who acts"
+  text: "Write the two transliterations: ra'aytu r-rajula lladhi kataba r-risalata, and hadha huwa l-kitabu lladhi qara'tuhu amsi. Under each, write who does the action inside the clause, and circle any ending that stands for the noun before."

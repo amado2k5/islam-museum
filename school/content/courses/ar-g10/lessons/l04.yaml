@@ -1,0 +1,131 @@
+id: ar-g10.u1.l4
+unit: ar-g10.u1
+number: 4
+slug: alladhi-in-surah-al-alaq
+title: "Alladhi in two verses"
+question: "Where does alladhi appear in the Qur'an?"
+outcome:
+  id: ar-g10.u1.o4
+  can: "point to alladhi in 96:1 and 96:4 and say which words it follows on from"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verse, term: "ayah", plain: "one numbered verse of the Qur'an" }
+  - { id: meaning-by, term: "rendering", plain: "a translator's way of putting the meaning into another language" }
+sources: ["q:96:1", "q:96:3", "q:96:4", "w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A word you know
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar has learned alladhi from museum cards. His teacher's sheet shows the opening of Surah al-Alaq in Arabic with an English rendering, and asks him to find the same word there.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Pickthall renders verse 1 as 'Read: In the name of thy Lord Who createth'. Which English word is likely to match alladhi?"
+        options:
+          - { id: who, text: "Who, which hooks what follows to the words before.", correct: true, feedback: "Yes. It does the job alladhi did on the cards: it ties a description on." }
+          - { id: read, text: "Read, which tells the hearer what to do first.", feedback: "Read is a command. A relative word joins a description to a noun." }
+          - { id: name, text: "name, which tells how the reading is done.", feedback: "Name is a noun. Look for the word that links a description on." }
+        unsure: "Think of the English words that stand for a noun and add a description."
+        hint: "Ask which English word could be swapped with that or which."
+
+  - id: read
+    title: The first verse
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: verse
+      - type: gloss
+        term: meaning-by
+      - type: verse
+        ref: "q:96:1"
+        marks:
+          - { words: [3], label: "rabbika, which Pickthall gives as thy Lord." }
+          - { words: [4], label: "alladhi, Who." }
+        teach: "The verse commands reading in the name of the Lord. After the word for Lord comes alladhi, then a verb that Pickthall renders createth."
+      - type: text
+        text: |
+          Word A comes just before word B. Word B is the word you know, alladhi. What follows it, createth, describes the Lord named before it. This is the pattern of the museum cards: the noun, then the relative word, then the clause.
+
+          Arabic uses the one-masculine form, alladhi, after this noun. That is a point of grammar about the form of the words, and no more than that.
+
+          The verb itself shows who does the creating, so no extra pronoun is needed. You meet that rule again in lesson 6.
+      - type: example
+        title: A worked example
+        setup: "Find the relative word in this verse and say what it follows."
+        moves:
+          - { label: Find it, text: "The marked word B is alladhi." }
+          - { label: Look before it, text: "Word A is the word for thy Lord." }
+          - { label: Read after it, text: "Createth says which Lord is meant." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: A second verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:96:3"
+        teach: "This verse says: read, and thy Lord is the most bounteous."
+      - type: source
+        ref: "q:96:4"
+        teach: "This verse says of that Lord: the one who teaches by the pen."
+        applies: "Here the relative word opens the verse. In Pickthall's English it carries on from the end of verse 3, which names thy Lord."
+      - type: choice
+        id: open-word
+        evidence: guided
+        prompt: "In verse 96:4, where is alladhi?"
+        options:
+          - { id: first, text: "It is the first word of the verse.", correct: true, feedback: "Yes. Pickthall begins the verse with Who." }
+          - { id: after-pen, text: "It comes after the words about the pen.", feedback: "The words about the pen belong to the description, so they come later." }
+          - { id: none, text: "The verse has no relative word at all.", feedback: "Read how Pickthall begins the verse." }
+        unsure: "Look at how the English of the verse begins."
+        hint: "Match the first English word of the rendering with the first Arabic word."
+
+  - id: repair
+    title: Verses can run on
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to search only inside one verse for the noun. In verse 4 the word Who has no noun before it in that verse. The noun is named in verse 3.
+
+          A second slip is to think alladhi is only for museum things. It is the same Arabic word for one masculine, whether the noun is a lamp or a word for Lord. The Qur'an words are here to read and notice, not to rearrange.
+
+  - id: elsewhere
+    title: Say what it follows
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Omar writes a note on the two verses. He wants to be exact about which words the Who of verse 4 carries on from, going by the rendering shown.
+      - type: choice
+        id: carries
+        evidence: independent
+        prompt: "Which words does the Who of verse 4 carry on from?"
+        options:
+          - { id: lord, text: "thy Lord, in verse 3 just before it.", correct: true, feedback: "Yes. Verse 3 names thy Lord, and verse 4 adds who teaches by the pen." }
+          - { id: pen, text: "the pen, named in verse 4 after it.", feedback: "The pen comes after Who, inside the description. It is not what is described." }
+          - { id: man, text: "man, named in verse 5 after it.", feedback: "Verse 5 comes later. A relative word follows on from what is before it." }
+        unsure: "Read verse 3 and then verse 4 without stopping."
+        hint: "Ask what was named last before the word Who."
+        retry:
+          prompt: "A card says {w:s1} (This is the lamp that lights the hall.) Which word does lladhi follow on from?"
+          options:
+            - { id: lamp, text: "l-misbahu, the lamp, just before it.", correct: true, feedback: "Yes. The noun before is what the clause describes." }
+            - { id: hall, text: "l-qa'ata, the hall, at the end of it.", feedback: "The hall is inside the clause. It is what is lit." }
+            - { id: this, text: "hadha, this, at the start of it.", feedback: "Look at the word right before the relative word." }
+
+recall:
+  - { id: ar-g10.u1.l4.r1, q: "Which word number is alladhi in verse 96:1?", a: "Word 4; it follows the word Pickthall gives as thy Lord." }
+  - { id: ar-g10.u1.l4.r2, q: "Where is alladhi in verse 96:4, and what does it carry on from?", a: "It is the first word of the verse, and in Pickthall's English it carries on from thy Lord in verse 3." }
+paper:
+  title: "Notes from the verses"
+  text: "On paper, write the two English renderings you read, 96:1 and 96:4. Under each, circle the English word that matches alladhi and draw an arrow back to the words it follows. Do not copy the Arabic by hand unless you want to."

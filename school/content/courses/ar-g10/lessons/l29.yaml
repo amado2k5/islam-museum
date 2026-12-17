@@ -1,0 +1,129 @@
+id: ar-g10.u8.l29
+unit: ar-g10.u8
+number: 29
+slug: planning-an-exhibit-label
+title: What a label says
+question: "What goes on a label?"
+outcome:
+  id: ar-g10.u8.o29
+  can: plan a label that names an object and says which one is meant
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: label, term: label, plain: "a short card beside an object that says what it is" }
+  - { id: exhibit, term: exhibit, plain: "an object shown for visitors to look at" }
+  - { id: relative-clause, term: relative clause, plain: "a small sentence that says which noun you mean" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A case with two maps
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          This course has made up a small exhibit: a lamp, a box, a map, a key, a pen, a book and a sand clock. Suppose two maps lie side by side and one card says only "A map".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with a card that says only "A map"?
+        options:
+          - { id: which, text: "It does not tell the visitor which map it is.", correct: true, feedback: "Yes. With two maps, a visitor needs a way to tell them apart." }
+          - { id: long, text: "It is too long for a visitor to read.", feedback: "Two words are very short. Think about what the visitor cannot find out." }
+          - { id: wrong, text: "A map is not something to put on show.", feedback: "Maps are often shown. The trouble is with what the card leaves out." }
+        unsure: "Imagine you are asked to point to the map the card means."
+        hint: "Ask what a visitor standing before two maps needs to know."
+
+  - id: read
+    title: Name it and say which
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: label
+      - type: gloss
+        term: exhibit
+      - type: gloss
+        term: relative-clause
+      - type: words
+        title: Words for this lesson
+        entries: [s2, e2, allati, kharita, bitaqa]
+      - type: text
+        text: |
+          A good *label* does two jobs. It names the object, and it says which one is meant.
+
+          Here is one: {w:s2} It means "This is the map that a student drew." The name is kharita, a map. The part after {w:allati} is a relative clause: it says which map. It uses allati because kharita is feminine. The -ha on rasamaha points back to the map.
+
+          Another card places a thing: {w:e2} It means "The label beside the box is in Arabic." Here allati again follows a feminine noun, bitaqa.
+
+          The objects and facts of this exhibit are made up for the course. A label should hold only what the writer knows.
+      - type: text
+        text: |
+          Before you write, look at the object and ask what a visitor standing before it could get wrong. Your clause should answer that doubt and no other.
+      - type: figure
+        asset: ar-g10-u8-label-plan
+      - type: example
+        title: A worked example
+        setup: "Plan a card for the map that a student drew."
+        moves:
+          - { label: Name the object, text: "kharita, a map." }
+          - { label: Say which one, text: "The one a student drew, joined with allati because kharita is feminine." }
+          - { label: Write it, text: "hadhihi hiya l-kharitatu llati rasamaha talibun, with its English under it." }
+      - type: more
+        title: The source for the clause
+        text: "Thatcher's grammar of 1911 is the course's source for allati and the clause it begins. The exhibit and its facts were invented for this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Order your plan
+    minutes: 4
+    blocks:
+      - type: order
+        id: plan
+        evidence: guided
+        prompt: "Order the steps for writing a card: first find out what the object is, then what sets it apart, then write the Arabic, then put its English under it."
+        items:
+          - { id: english, text: "Put the English meaning under it" }
+          - { id: apart, text: "Decide what sets this object apart" }
+          - { id: name, text: "Name the object" }
+          - { id: arabic, text: "Write the Arabic sentence" }
+        orders:
+          - [name, apart, arabic, english]
+        why: "You cannot say which one until you know what it is, and the English matches a finished Arabic line."
+        hint: "Start with the thing itself."
+
+  - id: repair
+    title: Look at the noun first
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A frequent slip is to reach for alladhi every time. Look at the noun before the clause. For a feminine noun such as kharita or bitaqa, use allati. Do not add a fact to make a card more interesting. If you only know that a student drew the map, say that and stop.
+
+  - id: elsewhere
+    title: A new object
+    minutes: 4
+    blocks:
+      - type: choice
+        id: lamp
+        evidence: independent
+        prompt: "A card must say which lamp is meant: the one that lights the hall. Misbah, a lamp, is masculine. Which relative word starts the clause?"
+        options:
+          - { id: alladhi, text: "alladhi", correct: true, feedback: "Yes. A definite masculine noun takes alladhi, as in al-misbahu lladhi." }
+          - { id: allati, text: "allati", feedback: "allati is for a feminine noun or a plural of things. Misbah is one masculine lamp." }
+          - { id: none, text: "no relative word at all", feedback: "The lamp is definite, \"the lamp\", so a relative word is needed." }
+        unsure: "Ask the gender of the noun before the clause."
+        hint: "Look at the noun, not the object."
+        retry:
+          prompt: "A new card must say which box is meant: the one that holds the keys. Sunduq, a box, is masculine. Which word starts the clause?"
+          options:
+            - { id: alladhi, text: "alladhi", correct: true, feedback: "Yes. A definite masculine noun takes alladhi." }
+            - { id: allati, text: "allati", feedback: "The noun is sunduq, masculine. allati does not fit it." }
+            - { id: man, text: "man", feedback: "man means whoever and does not describe a box." }
+
+recall:
+  - { id: ar-g10.u8.l29.r1, q: "What two jobs does a good label do?", a: "It names the object and says which one is meant." }
+  - { id: ar-g10.u8.l29.r2, q: "Why does the card about the map use allati?", a: "The noun kharita is feminine." }
+paper:
+  title: Draft two cards
+  text: "Pick the map and the box. For each, write in Latin letters the sentence of the lesson or the unit that names it, and its English. Mark the noun and the relative word."

@@ -1,0 +1,344 @@
+id: ar-g10.u5
+number: 5
+slug: unit-5
+title: Prepositions and possession
+question: When does a word take -i?
+intro: Some words change their ending because of what stands before them. In this unit you use fi, 'ala, ila and min, join two and three nouns, and check a label for its endings. No Arabic teacher has checked the language.
+lessons:
+- ar-g10.u5.l17
+- ar-g10.u5.l18
+- ar-g10.u5.l19
+- ar-g10.u5.l20
+likely_error: Giving the first noun of an idafa 'the'.
+repair: Drop al- from the first noun.
+summary_points:
+- A noun after fi, 'ala, ila or min takes -i with the word for the, and -in without it.
+- In a pair of possession the first noun has no al- and no -n, and the second noun takes the third form.
+- In a chain of nouns a middle noun is second in one pair and first in the next.
+- Check a label by asking what stands before each noun and what job it does.
+key_visual: ar-g10-u5-two-reasons
+handout:
+  title: Why -i? A check sheet
+  task: 'Make two columns: after a preposition, and second noun of a pair. Put at least three words from the course sentences under each. Then write one label for your own made-up object and say in one line why each -i is there.'
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u5.inv
+  title: Five labels for the exhibit
+  minutes: 30
+  brief: Five things in the invented exhibit need labels. Find the preposition or possession in each, give the endings and write the five labels on cards.
+  steps:
+  - id: gather
+    title: Collect your pieces
+    minutes: 8
+    blocks:
+    - type: story
+      text: The exhibit has a lamp on a table, a box, a hall and a door. You will write one label for each place or thing, using the course words. Open each sentence below and notice which words end in -i.
+    - type: inspect
+      id: pieces
+      prompt: Open each course sentence and find the small word or the pair.
+      clues:
+      - id: a
+        label: On a table
+        reveal: '{w:s16} (the worker put the lamp on the table)'
+      - id: b
+        label: The door
+        reveal: '{w:s17} (the door of the museum is open)'
+      - id: c
+        label: A hall
+        reveal: '{w:s19} (I saw a visitor in the hall)'
+      - id: d
+        label: A key
+        reveal: '{w:s18} (the key of the director''s box is small)'
+      - id: e
+        label: An invitation
+        reveal: '{w:l7} (we are pleased to invite you to the exhibition)'
+  - id: reason
+    title: Give each -i a reason
+    minutes: 10
+    blocks:
+    - type: sort
+      id: why
+      evidence: guided
+      prompt: Why does each word take the third form?
+      categories:
+      - id: prep
+        label: A preposition
+      - id: pair
+        label: Second noun of a pair
+      items:
+      - id: table
+        text: t-tawilati (the table)
+        category: prep
+        feedback: It follows 'ala, on.
+      - id: museum
+        text: l-mathafi in babu l-mathafi
+        category: pair
+        feedback: It is the second noun of the pair.
+      - id: hall
+        text: l-qa'ati in fi l-qa'ati
+        category: prep
+        feedback: It follows fi, in.
+      - id: director
+        text: l-mudiri in sunduqi l-mudiri
+        category: pair
+        feedback: It is the second noun of the pair.
+      - id: show
+        text: l-ma'ridi in ila l-ma'ridi
+        category: prep
+        feedback: It follows ila, to.
+      hint: 'Look at the word just before: is it a small word or a noun?'
+  - id: make
+    title: Write your five labels
+    minutes: 12
+    blocks:
+    - type: teachback
+      id: labels
+      prompt: 'Write five labels on paper: for a table, a museum door, a hall, an exhibition and a box. Use fi, ''ala, ila or min, or a pair of nouns. Write the Arabic by copying the words table, or in Latin letters, with an English line under each.'
+      model: 'On the table: ''ala t-tawilati. The door of the museum: babu l-mathafi. In the hall: fi l-qa''ati. To the exhibition: ila l-ma''ridi. From a box: min sunduqin. Each noun after a preposition, and each second noun of a pair, takes -i or -in.'
+      criteria:
+      - Each noun after a preposition ends in -i or -in.
+      - In each pair the first noun has no al- and no -n.
+      - Each label has an English line that keeps the meaning.
+    - type: choice
+      id: fix
+      evidence: independent
+      prompt: A sixth card reads al-miftahu s-sunduqi and is meant to say the key of the box. What is wrong?
+      options:
+      - id: first
+        text: The first noun should lose al-.
+        correct: true
+        feedback: Yes. The first noun of a pair takes no word for the.
+      - id: second
+        text: The second noun should end in -u.
+        feedback: The second noun is right to end in -i.
+      - id: none
+        text: Nothing is wrong with the card.
+        feedback: Look at the start of the first noun.
+      unsure: Check the first noun of the pair.
+      hint: Ask what the first noun of a pair loses.
+      retry:
+        prompt: Another card reads fi l-mathafu. What is wrong?
+        options:
+        - id: i
+          text: The noun should end in -i.
+          correct: true
+          feedback: Yes. A noun after fi takes the third form.
+        - id: al
+          text: The noun should lose al-.
+          feedback: A noun after a preposition may keep the word for the.
+        - id: none
+          text: Nothing is wrong with it.
+          feedback: -u is the subject form, and a preposition stands before it.
+  product: Five label cards with an English line under each.
+  self_check:
+  - Every noun after a preposition ends in -i or -in.
+  - In every pair the first noun has no al- and no -n.
+  - I can say why each -i is there.
+  - My English keeps the meaning, not word for word.
+  paper: Cut five slips. Write the English on one side and the label on the other. Shuffle, then check each label from the English side.
+checks:
+  a:
+    id: ar-g10.u5.ca
+    title: Check A
+    items:
+    - id: ar-g10.u5.ca.1
+      goal: ar-g10.u5.o3
+      kind: recall
+      rationale: Recall of how a chain of nouns carries al-, from lesson 3.
+      type: choice
+      prompt: In a chain of three nouns such as the key of the director's box, which noun carries the word for the?
+      options:
+      - id: last
+        text: The last noun in the chain.
+        correct: true
+        feedback: Yes. The earlier nouns are each first of a pair and take no al-.
+      - id: first
+        text: The first noun in the chain.
+        feedback: The first noun of a pair takes no word for the.
+      - id: mid
+        text: The middle noun in the chain.
+        feedback: The middle noun is also a first noun, so it has no al-.
+      unsure: Split the chain into pairs.
+      hint: Ask which nouns are first in a pair.
+    - id: ar-g10.u5.ca.2
+      goal: ar-g10.u5.o2
+      kind: meaning
+      rationale: Meaning of a two-noun phrase, from lesson 2.
+      type: choice
+      prompt: What does babu l-mathafi mean?
+      options:
+      - id: door
+        text: the door of the museum
+        correct: true
+        feedback: Yes. The second noun shows of what.
+      - id: mus
+        text: the museum of the door
+        feedback: 'The order is first noun then owner: the first noun is the thing named.'
+      - id: and
+        text: a door and a museum
+        feedback: Two nouns side by side here make a pair of possession, not a list.
+      unsure: Ask which noun is being named.
+      hint: Ask which noun is owned by which.
+    - id: ar-g10.u5.ca.3
+      goal: ar-g10.u5.o1
+      kind: source
+      show: q:96:4
+      rationale: Connects the preposition idea to a verse's English meaning, from lesson 1.
+      type: choice
+      prompt: In the meaning shown, which English words say what the teaching is done with?
+      options:
+      - id: pen
+        text: by the pen
+        correct: true
+        feedback: Yes. The words by the pen say what is used. Arabic puts a small word before such a noun.
+      - id: who
+        text: Who teacheth
+        feedback: Those words name who teaches, not what is used.
+      - id: man
+        text: the whole verse shown
+        feedback: Only part of it says what is used.
+      unsure: Look for the words that begin with by.
+      hint: Ask what is used to teach.
+    - id: ar-g10.u5.ca.4
+      goal: ar-g10.u5.o4
+      kind: apply
+      rationale: Checking a draft label, from lesson 4.
+      type: choice
+      prompt: A draft label shows 'ala t-tawilatu. What should a checker write?
+      options:
+      - id: i
+        text: '''ala t-tawilati'
+        correct: true
+        feedback: Yes. After 'ala the noun takes -i.
+      - id: a
+        text: '''ala t-tawilata'
+        feedback: -a is the object form, and here 'ala stands before the noun.
+      - id: same
+        text: '''ala t-tawilatu, unchanged'
+        feedback: -u is the subject form, not the form after a preposition.
+      unsure: Look at what comes before the noun.
+      hint: Name the word before the noun.
+    - id: ar-g10.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Applying the no-al- rule in a new pair, from the whole unit.
+      type: choice
+      prompt: Which phrase means the pen of the teacher?
+      options:
+      - id: ok
+        text: qalamu l-mu'allimi
+        correct: true
+        feedback: Yes. No al- on the first noun and -i on the second.
+      - id: al
+        text: al-qalamu l-mu'allimi
+        feedback: The first noun of a pair takes no al-.
+      - id: nom
+        text: qalamu l-mu'allimu
+        feedback: The second noun of a pair takes the third form.
+      unsure: Think about each noun's place in the pair.
+      hint: Check the first noun's start, then the second noun's end.
+  b:
+    id: ar-g10.u5.cb
+    title: Check B
+    items:
+    - id: ar-g10.u5.cb.1
+      goal: ar-g10.u5.o3
+      kind: recall
+      rationale: Recall of the link noun, from lesson 3.
+      type: choice
+      prompt: What does the middle noun in a chain of three do?
+      options:
+      - id: both
+        text: It is second in one pair and first in the next.
+        correct: true
+        feedback: Yes. It takes -i and takes no al-.
+      - id: first
+        text: It is only the first noun of a new pair.
+        feedback: It is also the second noun of the pair before it.
+      - id: pred
+        text: It says something about the first noun.
+        feedback: A predicate is a different job from the noun in a chain.
+      unsure: Read the chain in two pairs.
+      hint: Ask which pairs the middle noun is in.
+    - id: ar-g10.u5.cb.2
+      goal: ar-g10.u5.o2
+      kind: meaning
+      rationale: Meaning of a pair, from lesson 2.
+      type: choice
+      prompt: What does miftahu s-sunduqi mean?
+      options:
+      - id: key
+        text: the key of the box
+        correct: true
+        feedback: Yes. The first noun is the thing named, the second shows of what.
+      - id: box
+        text: the box of the key
+        feedback: That swaps which noun is being named.
+      - id: in
+        text: the key is in the box
+        feedback: There is no word for in here, only a pair of nouns.
+      unsure: Ask which noun is being named.
+      hint: Look for a small word; if none, think of possession.
+    - id: ar-g10.u5.cb.3
+      goal: ar-g10.u5.o1
+      kind: source
+      show: q:96:1
+      rationale: Connects a possessive phrase in a verse's English meaning with pairs, from lessons 1 and 2.
+      type: choice
+      prompt: In the meaning shown, which words show whose name is meant?
+      options:
+      - id: lord
+        text: of thy Lord
+        correct: true
+        feedback: Yes. They say whose name it is. Arabic can show this by putting two nouns side by side.
+      - id: read
+        text: 'Read:'
+        feedback: That word is a command, not a sign of whose.
+      - id: who
+        text: Who createth
+        feedback: Those words describe the Lord, not whose the name is.
+      unsure: Look for the word of.
+      hint: Ask whose name is spoken of.
+    - id: ar-g10.u5.cb.4
+      goal: ar-g10.u5.o4
+      kind: apply
+      rationale: Checking a draft label, from lesson 4.
+      type: choice
+      prompt: A draft shows al-miftahu l-mu'allimi for the key of the teacher. What is the fix?
+      options:
+      - id: drop
+        text: Take al- off the first noun.
+        correct: true
+        feedback: Yes. The first noun of a pair has no word for the.
+      - id: nom
+        text: Give the second noun -u.
+        feedback: The second noun is already in the right form.
+      - id: keep
+        text: Keep the card as it is.
+        feedback: Look at the start of the first noun.
+      unsure: Check each noun against the rule for pairs.
+      hint: Which noun is first in the pair?
+    - id: ar-g10.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Applying preposition endings to a new phrase, from the whole unit.
+      type: choice
+      prompt: Which phrase means in a letter?
+      options:
+      - id: in
+        text: fi risalatin
+        correct: true
+        feedback: Yes. After fi the noun takes the third form, -in without the word for the.
+      - id: un
+        text: fi risalatun
+        feedback: -un is the subject form.
+      - id: an
+        text: fi risalatan
+        feedback: -an is the object form.
+      unsure: Think of a noun without the word for the.
+      hint: Ask which form follows a preposition.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

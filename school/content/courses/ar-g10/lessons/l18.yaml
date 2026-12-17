@@ -1,0 +1,123 @@
+id: ar-g10.u5.l18
+unit: ar-g10.u5
+number: 18
+slug: the-door-of-the-museum
+title: The door of the museum
+question: What is an idafa?
+outcome:
+  id: ar-g10.u5.o2
+  can: build a two-noun phrase of possession with the right endings and no extra the
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: idafa, term: idafa, plain: "two nouns side by side, the second showing whose or of what the first is" }
+  - { id: first-noun, term: first noun, plain: "the first of the pair; it has no word for the and no -n" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two signs
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Layla is making a sign for the invented museum. In English she wants: the door of the museum. She knows {w:bab} (a door) and {w:mathaf} (a museum). Her friend says she should put the word for the in front of both, because the English phrase uses the word the twice.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The course sentence is {w:s17} (The door of the museum is open.) Which word has no word for the?"
+        options:
+          - { id: door, text: "babu, the door", correct: true, feedback: "Yes. The first noun of the pair has no al- in front." }
+          - { id: mus, text: "l-mathafi, the museum", feedback: "This word carries l-, a form of al-, in front of it." }
+          - { id: both, text: "Both of them have it.", feedback: "Look closely at the start of each word." }
+        unsure: "Look at the first letters of each word in Latin script."
+        hint: "Look at how each noun begins."
+
+  - id: read
+    title: Two nouns together
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: idafa
+      - type: gloss
+        term: first-noun
+      - type: words
+        title: Words for this lesson
+        entries: [bab, mathaf, maftuh, s17]
+      - type: text
+        text: |
+          An idafa puts two nouns side by side. Arabic needs no word for of. The second noun shows whose or of what.
+
+          The first noun loses two things: it has no word for the in front, and no -n at the end. The second noun takes the third form, -i or -in. So a door, {w:bab}, becomes babu before l-mathafi.
+
+          The first noun keeps the ending its own job needs. Here the pair is the subject, so babu ends in -u. The word after it, maftuhun, says something about the pair.
+      - type: example
+        title: A worked example
+        setup: "Read {w:s17} It means: the door of the museum is open."
+        moves:
+          - { label: First noun, text: "babu: no al-, no -n, and -u because it is the subject." }
+          - { label: Second noun, text: "l-mathafi: third form, -i." }
+          - { label: The rest, text: "maftuhun says what the door is like." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher describes how two nouns are joined in this way and which ending each takes. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          An idafa can stand wherever a single noun stands. It can be the subject, as here, or follow a preposition, as in a card about something inside a hall. Only the first noun changes its own ending with the job. The second noun keeps the third form every time, because it is the second noun of the pair. So learn the two parts of the job separately.
+
+  - id: try
+    title: Build the sentence
+    minutes: 5
+    blocks:
+      - type: order
+        id: door-order
+        evidence: guided
+        prompt: "Build the sentence: the door of the museum is open. Use the clues: the possessive pair comes first, and the word for open comes last."
+        items:
+          - { id: open, text: "maftuhun (open)" }
+          - { id: door, text: "babu (door)" }
+          - { id: museum, text: "l-mathafi (of the museum)" }
+        orders:
+          - [door, museum, open]
+        why: "The first noun of the pair comes before the second, and the word that says something about them follows."
+        hint: "Ask which noun owns which."
+
+  - id: repair
+    title: One the is enough
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is al-babu l-mathafi, with the word for the on the first noun. In an idafa the first noun never takes it. Drop al- from the first noun and keep the second as it is.
+
+          A second slip is to give the second noun -u because it looks like a name. It is the second noun of a pair, so it takes the third form.
+
+  - id: elsewhere
+    title: A new label
+    minutes: 4
+    blocks:
+      - type: choice
+        id: key-box
+        evidence: independent
+        prompt: "Which phrase means the key of the box?"
+        options:
+          - { id: right, text: "miftahu s-sunduqi", correct: true, feedback: "Yes. The first noun has no word for the or -n, and the second takes -i." }
+          - { id: the, text: "al-miftahu s-sunduqi", feedback: "The first noun of a pair does not take al-." }
+          - { id: nun, text: "miftahun s-sunduqi", feedback: "The first noun of a pair has no -n." }
+        unsure: "Think about what the first noun loses."
+        hint: "Check the start and the end of the first noun."
+        retry:
+          prompt: "Which phrase means the door of the hall?"
+          options:
+            - { id: right, text: "babu l-qa'ati", correct: true, feedback: "Yes. babu has no al-, and l-qa'ati takes -i." }
+            - { id: nom, text: "babu l-qa'atu", feedback: "The second noun takes the third form, not -u." }
+            - { id: the, text: "al-babu l-qa'ati", feedback: "Drop al- from the first noun." }
+
+recall:
+  - { id: ar-g10.u5.l18.r1, q: "What does the first noun of an idafa lose?", a: "The word for the in front of it, and the -n at the end." }
+  - { id: ar-g10.u5.l18.r2, q: "Which form does the second noun take?", a: "The third form: -i or -in." }
+paper:
+  title: Cut and check
+  text: "Write the two nouns of the door of the museum on two slips. Put them side by side. Cross out any al- or -n on the first slip and circle the ending on the second."

@@ -1,0 +1,255 @@
+id: ar-g10.u3
+number: 3
+slug: unit-3
+title: Groups, pairs and no relative word
+question: How do the words change with number?
+intro: |
+  Who-words change with number. In this unit you use the form for two men, the form for a group of people and the form for a group of women or girls. You also learn when Arabic uses no who-word at all. No Arabic teacher has checked the language.
+lessons: [ar-g10.u3.l9, ar-g10.u3.l10, ar-g10.u3.l11, ar-g10.u3.l12]
+likely_error: "Using alladhi with an indefinite noun."
+repair: "Look at the noun first. No 'the', no relative word."
+summary_points:
+  - "Two masculine people or things in the subject form take alladhani, and a dual noun ends in -ani or -ayni."
+  - "A group of people takes alladhina. A group of women or girls takes its own word, also written allati in simple letters."
+  - "One feminine noun, or a plural of things, takes allati."
+  - "An indefinite noun takes no relative word, but the clause still has its pointing pronoun."
+key_visual: ar-g10-u3-number-board
+handout:
+  title: One, two, many, a
+  task: |
+    Draw four boxes and label them: one, two, many people, a (indefinite). In each box copy one sentence from the course in Latin letters: the lamp that lights the hall, the two visitors who drew the map, the visitors who arrived in the morning, and this is a lamp that a craftsman made. Circle the relative word in each, or write none.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u3.inv
+  title: A class list of one, two and many
+  minutes: 30
+  brief: "A made-up club wants a list that shows how the who-word changes. Sort four cards from the exhibit and build a list for one, two, many and a."
+  steps:
+    - id: cards
+      title: Read the cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The list will hang beside the exhibit table. Each card is one sentence from the course.
+        - type: inspect
+          id: table
+          prompt: Open each card and read it.
+          clues:
+            - { id: a, label: Card A, reveal: "{w:s1} (this is the lamp that lights the hall)" }
+            - { id: b, label: Card B, reveal: "{w:s7} (the two visitors who drew the map are present)" }
+            - { id: c, label: Card C, reveal: "{w:s8} (the visitors who arrived in the morning entered the hall)" }
+            - { id: d, label: Card D, reveal: "{w:s10} (this is a lamp that a craftsman made)" }
+        - type: sort
+          id: number
+          evidence: guided
+          prompt: Put each card under the row of the list it belongs to.
+          categories:
+            - { id: one, label: One definite thing }
+            - { id: two, label: Two }
+            - { id: many, label: Many people }
+            - { id: a, label: Indefinite }
+          items:
+            - { id: ca, text: "Card A", category: one, feedback: "One lamp, definite, with a relative word." }
+            - { id: cb, text: "Card B", category: two, feedback: "Two visitors, with the dual relative word." }
+            - { id: cc, text: "Card C", category: many, feedback: "A group of visitors." }
+            - { id: cd, text: "Card D", category: a, feedback: "A lamp, with no relative word." }
+          hint: "Look at the noun before the clause and count."
+    - id: words
+      title: Match the who-words
+      minutes: 7
+      blocks:
+        - type: sort
+          id: who
+          evidence: guided
+          prompt: "Which who-word, if any, goes with each noun?"
+          categories:
+            - { id: one, label: "alladhi" }
+            - { id: two, label: "alladhani" }
+            - { id: many, label: "alladhina" }
+            - { id: none, label: "no word" }
+          items:
+            - { id: i1, text: "one lamp that is definite", category: one, feedback: "One masculine, definite." }
+            - { id: i2, text: "two male visitors, definite", category: two, feedback: "Exactly two masculine." }
+            - { id: i3, text: "a group of visitors, definite", category: many, feedback: "A group of people." }
+            - { id: i4, text: "a lamp, indefinite", category: none, feedback: "No 'the', no relative word." }
+          hint: "Ask: is the noun definite, and if so, how many?"
+    - id: list
+      title: Make your list
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A row for one feminine noun, using a card from the course: {w:s2}"
+          moves:
+            - { label: Row, text: "One definite thing." }
+            - { label: Who-word, text: "Llati, for one feminine noun." }
+            - { label: Noun, text: "L-kharitatu, the map." }
+        - type: teachback
+          id: build
+          prompt: "Write your list with four rows. In each row put the card's sentence, the noun, and the who-word or the word none. Then check it against the model."
+          model: |
+            One: {w:s1} noun l-misbahu, word lladhi. Two: {w:s7} noun az-za'irani, word lladhani. Many: {w:s8} noun az-zuwwaru, word lladhina. Indefinite: {w:s10} noun misbahun, word none.
+          criteria:
+            - "Every row has a noun and either a who-word or none."
+            - "The indefinite row has no relative word."
+            - "The two-row uses the dual word."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "Your friend adds a row: \"a box that has pens in it\" with alladhi. What do you say?"
+          options:
+            - { id: no, text: "A box is indefinite, so no relative word goes there.", correct: true, feedback: "Yes. The sentence with sunduqun uses none." }
+            - { id: yes, text: "It is right, because a box is one masculine thing.", feedback: "The number and gender fit, but the noun is indefinite." }
+            - { id: two, text: "It should be alladhani, because there are pens.", feedback: "The clause describes one box, not the pens." }
+          unsure: "Is it a particular box or any box?"
+          hint: "Look at the noun before you pick the word."
+          retry:
+            prompt: "Another row: \"the girls who wrote the labels\" with alladhina. What do you say?"
+            options:
+              - { id: fix, text: "Use the word for women and girls, spelled like allati in simple letters.", correct: true, feedback: "Yes. A group of girls takes that word." }
+              - { id: keep, text: "Keep it, because girls are a group of people.", feedback: "Arabic has a more exact word for a group of women or girls." }
+              - { id: none, text: "Remove the word, because the noun is indefinite.", feedback: "The girls are definite here, with al." }
+  product: "A list card with four rows: one, two, many and indefinite."
+  self_check:
+    - "Each row has a sentence from the course."
+    - "The indefinite row has no relative word."
+    - "I counted before choosing each word."
+    - "My two-row uses alladhani."
+  paper: "Copy the four card sentences on four slips. Lay them under headings one, two, many and a, then write the who-word or none under each."
+checks:
+  a:
+    id: ar-g10.u3.ca
+    title: Check A
+    items:
+      - id: ar-g10.u3.ca.1
+        goal: ar-g10.u3.o9
+        kind: recall
+        rationale: "Recall of the dual relative word from lesson 9."
+        type: choice
+        prompt: "Which word goes with two masculine nouns in the subject form?"
+        options:
+          - { id: two, text: "alladhani", correct: true, feedback: "Yes. This is the word for two masculine in the subject form." }
+          - { id: many, text: "alladhina", feedback: "That serves a group of people, not exactly two." }
+          - { id: one, text: "alladhi", feedback: "That serves one masculine noun." }
+        unsure: "Count the two, then think about the form that goes with that number."
+        hint: "Ask how many the word is meant to point at."
+      - id: ar-g10.u3.ca.2
+        goal: ar-g10.u3.o12
+        kind: meaning
+        rationale: "Meaning of a clause after an indefinite noun, from lesson 12."
+        type: choice
+        prompt: "In {w:s10} (this is a lamp that a craftsman made), why does no who-word follow misbahun?"
+        options:
+          - { id: indef, text: "The noun is indefinite, meaning a lamp rather than the lamp.", correct: true, feedback: "Yes. An indefinite noun takes no relative word." }
+          - { id: made, text: "The craftsman is not named, so there is no one to point at.", feedback: "The clause describes the lamp, not the craftsman." }
+          - { id: pron, text: "The -hu ending is a who-word, so another is not needed.", feedback: "The -hu is a pointing pronoun. The definite-noun sentences also have pronouns and still take a who-word." }
+        unsure: "Look at how the noun begins and ends."
+        hint: "Ask what kind of noun comes before the clause."
+      - id: ar-g10.u3.ca.3
+        goal: ar-g10.u3.o10
+        kind: source
+        show: "q:2:3"
+        rationale: "Reading a verse that opens with alladhina, lesson 10."
+        type: choice
+        prompt: "This verse opens with alladhina. What does that opening tell you about who is being described?"
+        options:
+          - { id: group, text: "A group of people, and the words after it say what they do.", correct: true, feedback: "Yes. Alladhina is the word for a group of people." }
+          - { id: two, text: "Exactly two people, and the words after it say what they do.", feedback: "Two masculine take a different word, alladhani." }
+          - { id: thing, text: "A set of things, and the words after it say what they are like.", feedback: "A plural of things takes allati. The verse speaks of people who believe and worship." }
+        unsure: "Recall what each who-word is for."
+        hint: "Ask which number and which kind of noun this word serves."
+      - id: ar-g10.u3.ca.4
+        goal: ar-g10.u3.o11
+        kind: apply
+        rationale: "Choosing the word for a group of girls in a new setting, lesson 11."
+        type: choice
+        prompt: "A sign will speak of the girls who cleaned the hall. Which word follows the noun for the girls?"
+        options:
+          - { id: women, text: "{w:allatina}: for a group of women or girls", correct: true, feedback: "Yes. A group of girls takes this word." }
+          - { id: one, text: "{w:allati}: for one feminine or a plural of things", feedback: "There are several girls, who are people, not one girl or things." }
+          - { id: group, text: "{w:alladhani}: for two masculine", feedback: "The noun is feminine and not limited to two." }
+        unsure: "Read each meaning and compare it with the noun."
+        hint: "Ask what kind of noun the clause describes and how many."
+      - id: ar-g10.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a relative word added to an indefinite noun."
+        type: choice
+        prompt: "A card must say: a key that the director lost. A learner puts alladhi after the word for a key. What is the best repair?"
+        options:
+          - { id: drop, text: "Drop alladhi, since the key is indefinite.", correct: true, feedback: "Yes. The clause starts at once after an indefinite noun." }
+          - { id: swap, text: "Change it to alladhina, since there may be more keys.", feedback: "The card speaks of one key, and the problem is definiteness." }
+          - { id: keep, text: "Keep it, since a clause always needs a who-word.", feedback: "Only a definite noun takes a relative word." }
+        unsure: "Is it the key or a key?"
+        hint: "Check the noun for 'the' before you decide."
+  b:
+    id: ar-g10.u3.cb
+    title: Check B
+    items:
+      - id: ar-g10.u3.cb.1
+        goal: ar-g10.u3.o11
+        kind: recall
+        rationale: "Recall of the word for women and girls, lesson 11."
+        type: choice
+        prompt: "Which noun group takes the relative word {w:allatina}?"
+        options:
+          - { id: women, text: "A group of women or girls", correct: true, feedback: "Yes. That is what this word is for." }
+          - { id: things, text: "A group of maps or keys", feedback: "A plural of things takes allati, the word also used for one feminine." }
+          - { id: mixed, text: "Two male visitors to the hall", feedback: "Two masculine take alladhani." }
+        unsure: "Think about which who-word was new in lesson 11."
+        hint: "Ask what kind of noun each description names."
+      - id: ar-g10.u3.cb.2
+        goal: ar-g10.u3.o9
+        kind: meaning
+        rationale: "Meaning of the dual sentence, lesson 9."
+        type: choice
+        prompt: "What does {w:s7} say?"
+        options:
+          - { id: right, text: "The two visitors who drew the map are present.", correct: true, feedback: "Yes. The dual endings and the dual who-word show two." }
+          - { id: many, text: "The many visitors who drew the map are present.", feedback: "The endings -ani and the word alladhani mark exactly two." }
+          - { id: drawn, text: "The map drawn by two visitors is now present.", feedback: "The sentence is about the visitors, and says they are present." }
+        unsure: "Look at the first noun and how it ends."
+        hint: "Ask what the sentence is about and how many."
+      - id: ar-g10.u3.cb.3
+        goal: ar-g10.u3.o10
+        kind: source
+        show: "q:2:3"
+        rationale: "Reading the verse for what the group does, lesson 10."
+        type: choice
+        prompt: "According to this verse, which list shows what the people described do?"
+        options:
+          - { id: three, text: "Believe in the Unseen, establish worship, and spend of what was bestowed on them.", correct: true, feedback: "Yes. These are the three things in the English shown." }
+          - { id: two, text: "Believe in the Unseen, establish worship, and keep what they have been given.", feedback: "The verse says they spend out of what was bestowed on them." }
+          - { id: other, text: "Read about the Unseen, teach worship, and count what was bestowed on them.", feedback: "Read the English again: it speaks of believing, establishing and spending." }
+        unsure: "Go through the English one part at a time."
+        hint: "Ask what the verse says they do, and check each verb."
+      - id: ar-g10.u3.cb.4
+        goal: ar-g10.u3.o12
+        kind: apply
+        rationale: "Deciding whether a clause needs a who-word, lesson 12."
+        type: sort
+        prompt: "Which of these need a relative word after the noun?"
+        categories:
+          - { id: yes, label: "Needs one" }
+          - { id: no, label: "Needs none" }
+        items:
+          - { id: i1, text: "the map that a student drew", category: yes, feedback: "The map is definite." }
+          - { id: i2, text: "a map that a student drew", category: no, feedback: "A map is indefinite." }
+          - { id: i3, text: "the box that has keys in it", category: yes, feedback: "The box is definite." }
+          - { id: i4, text: "a box that has pens in it", category: no, feedback: "A box is indefinite." }
+        hint: "Ask whether each noun is 'the' or 'a'."
+      - id: ar-g10.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, from a new setting with several items."
+        type: choice
+        prompt: "A menu at a made-up fair says: a stall that sells tea. Which order of words is right in Arabic?"
+        options:
+          - { id: clause, text: "The noun for a stall, then the clause at once.", correct: true, feedback: "Yes. A stall is indefinite, so no who-word comes between." }
+          - { id: word, text: "The noun for a stall, then alladhi, then the clause.", feedback: "Alladhi goes with a definite noun, and this is only a stall." }
+          - { id: before, text: "Alladhi first, then the noun for a stall, then the clause.", feedback: "A relative word comes after its noun, and here none is needed." }
+        unsure: "Is the stall a particular one?"
+        hint: "Look at the English word before the noun."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

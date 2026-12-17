@@ -1,0 +1,224 @@
+id: ar-g10.u8
+number: 8
+slug: unit-8
+title: The bilingual exhibit guide
+question: "How do I make labels two people can use?"
+intro: |
+  A label in two languages serves two readers, so both sides must tell them the same thing. In this unit you plan labels for a made-up exhibit, compare Arabic with English, proofread endings and say what a label leaves unknown. The facts about the objects are only the sentences of the course. No Arabic teacher has checked them.
+lessons: [ar-g10.u8.l29, ar-g10.u8.l30, ar-g10.u8.l31, ar-g10.u8.l32]
+likely_error: "Translating word by word."
+repair: "Keep the meaning of the whole sentence, then check the ending of each word."
+summary_points:
+  - "A label names an object and says which one is meant."
+  - "The Arabic and English sides should carry the same facts, with nothing added or lost."
+  - "Proofread endings by asking the job: subject, object, or after a preposition or in a pair."
+  - "An honest guide says what the card does not tell."
+key_visual: ar-g10-u8-label-plan
+handout:
+  title: A label card
+  task: |
+    Cut or draw a card and split it in two. Put an Arabic sentence of the course on one side, in Latin letters or Arabic script, and its English on the other. Under it write one thing the card does not tell. Make cards for the lamp (s1), the box (s3), the map (s2) and the sand clock (e1).
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g10.u8.inv
+  title: A guide of four bilingual labels
+  minutes: 30
+  brief: "Make a small guide for the course's invented exhibit: four labels, each with Arabic and English that match, and one note about what a label does not tell."
+  steps:
+    - id: choose
+      title: Choose four objects
+      minutes: 7
+      blocks:
+        - type: words
+          title: Sentences to use
+          entries: [s1, s2, s3, s5, e1, s10]
+        - type: inspect
+          id: objects
+          prompt: Look at what each sentence is about before choosing four.
+          clues:
+            - { id: lamp, label: Lamp, reveal: "s1 says it lights the hall. s10 says a craftsman made a lamp." }
+            - { id: box, label: Box, reveal: "s3 says the box with the keys is old." }
+            - { id: map, label: Map, reveal: "s2 says a student drew it." }
+            - { id: book, label: Book, reveal: "s5 says someone read it yesterday." }
+            - { id: clock, label: Sand clock, reveal: "e1 says the students use it." }
+    - id: match
+      title: Match the two sides
+      minutes: 13
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A label for the box."
+          moves:
+            - { label: Arabic, text: "as-sunduqu lladhi fihi l-mafatihu qadimun." }
+            - { label: English, text: "The box that holds the keys is old." }
+            - { label: Endings, text: "The subject takes -u, and qadimun, which says something about it, takes -un." }
+        - type: choice
+          id: check
+          evidence: guided
+          prompt: "A draft English side for the map card says \"This map was drawn by a famous student.\" What needs changing?"
+          options:
+            - { id: fame, text: "Remove \"famous\".", correct: true, feedback: "Yes. The Arabic says only that a student drew it." }
+            - { id: drawn, text: "Change \"drawn\" to \"bought\".", feedback: "The Arabic says drew, not bought." }
+            - { id: none, text: "Nothing.", feedback: "One word claims something the Arabic does not." }
+          unsure: "Compare each word with the Arabic meaning."
+          hint: "Ask which word is extra."
+    - id: finish
+      title: Proofread and note the gaps
+      minutes: 10
+      blocks:
+        - type: selfcheck
+          id: review
+          prompt: Check each of your four labels.
+          criteria:
+            - "Both sides say the same facts."
+            - "A relative word, where there is one, agrees with the noun before it."
+            - "A label with an indefinite noun has no relative word."
+            - "Each noun's ending fits its job."
+        - type: teachback
+          id: gap
+          prompt: "Pick one label and say in two or three sentences what it does not tell a visitor."
+          model: "The lamp card says a craftsman made the lamp. It does not give the craftsman's name, the date or the place."
+          criteria:
+            - "It names what the card does say."
+            - "It names at least one thing the card does not say."
+            - "It does not guess the answer."
+  product: "Four two-sided label cards with matching Arabic and English, and one short note about something a label does not tell."
+  self_check:
+    - "I kept the meaning, not the word order, in the English."
+    - "I added no fact that the Arabic sentence does not say."
+    - "I checked the ending of each noun by its job."
+    - "I wrote down one thing a visitor cannot learn."
+  paper: "Draw four boxes, each split into an Arabic half and an English half. Copy the sentences in Latin letters from the word list, then write the gap note under the guide."
+checks:
+  a:
+    id: ar-g10.u8.ca
+    title: Check A
+    items:
+      - id: ar-g10.u8.ca.1
+        goal: ar-g10.u8.o29
+        kind: recall
+        rationale: "Recall of the jobs of a label, from lesson 29."
+        type: choice
+        prompt: "Besides naming the object, what else should a good label do?"
+        options:
+          - { id: which, text: "Say which one is meant.", correct: true, feedback: "Yes. A visitor needs to tell it apart." }
+          - { id: praise, text: "Say that it is very beautiful.", feedback: "Praise is an opinion, not the second job." }
+          - { id: price, text: "Say what it cost.", feedback: "Nothing in the unit asks for a price." }
+        unsure: "Think of two similar objects side by side."
+        hint: "Ask what a visitor needs when two look alike."
+      - id: ar-g10.u8.ca.2
+        goal: ar-g10.u8.o31
+        kind: meaning
+        rationale: "Reading an ending by job, from lesson 31."
+        type: choice
+        prompt: "In {w:s15} (The visitor read the label.), what does the -a on l-bitaqata show?"
+        options:
+          - { id: object, text: "The label receives the action.", correct: true, feedback: "Yes. It is the object of reading." }
+          - { id: doer, text: "The label does the reading.", feedback: "The doer is z-za'iru, with -u." }
+          - { id: prep, text: "The label follows a preposition.", feedback: "There is no preposition in this sentence." }
+        unsure: "Ask who reads and what is read."
+        hint: "Ask what job the word has."
+      - id: ar-g10.u8.ca.3
+        goal: ar-g10.u8.o30
+        kind: source
+        show: "q:96:4"
+        rationale: "Keeping the meaning without adding, from lesson 30."
+        type: choice
+        prompt: "Which restatement keeps the meaning shown and adds nothing?"
+        options:
+          - { id: keep, text: "It speaks of one who teaches by means of the pen.", correct: true, feedback: "Yes. It keeps who, teaches and the pen, and adds nothing." }
+          - { id: child, text: "It speaks of one who teaches children to write.", feedback: "Children and writing are not in the words shown." }
+          - { id: buy, text: "It speaks of one who gives a pen to a pupil.", feedback: "Giving a pen is not what the words say." }
+        unsure: "Match each phrase of the restatement with the words shown."
+        hint: "Look for a word that the meaning does not contain."
+      - id: ar-g10.u8.ca.4
+        goal: ar-g10.u8.o32
+        kind: apply
+        rationale: "Saying what a label does not tell, from lesson 32."
+        type: choice
+        prompt: "A card says {w:s17} (The door of the museum is open.). Which question can it not answer?"
+        options:
+          - { id: hour, text: "At what hour will it close?", correct: true, feedback: "Yes. Nothing about closing is said." }
+          - { id: state, text: "Is the door open or shut?", feedback: "The card says it is open." }
+          - { id: whose, text: "Which building's door is it?", feedback: "The card says it is the museum's." }
+        unsure: "Check each question against the card."
+        hint: "Ask which question has no word to answer it."
+      - id: ar-g10.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Applying meaning-first translation to a new card, aimed at word-by-word translation."
+        type: choice
+        prompt: "For {w:s6} (The girl whose mother is a teacher is here.), which English side is best?"
+        options:
+          - { id: whose, text: "The girl whose mother is a teacher is here.", correct: true, feedback: "Yes. It keeps the meaning in natural English." }
+          - { id: literal, text: "The girl who her mother teacher here.", feedback: "That follows the Arabic shape word by word." }
+          - { id: swap, text: "The teacher whose daughter is here is a girl.", feedback: "The people's roles have been swapped." }
+        unsure: "Say who is here, and whose mother is a teacher."
+        hint: "Ask who the sentence is about."
+  b:
+    id: ar-g10.u8.cb
+    title: Check B
+    items:
+      - id: ar-g10.u8.cb.1
+        goal: ar-g10.u8.o31
+        kind: recall
+        rationale: "Recall of the pair rule, from lesson 31."
+        type: choice
+        prompt: "What is true of the first noun of a possessive pair?"
+        options:
+          - { id: bare, text: "It has no al- and no -n.", correct: true, feedback: "Yes, as in babu l-mathafi." }
+          - { id: al, text: "It always begins with al-.", feedback: "The first noun of a pair has no al-." }
+          - { id: third, text: "It always ends in -i.", feedback: "Its ending follows its own job; the second noun takes -i." }
+        unsure: "Think of the words for the door of the museum."
+        hint: "Look at the start and end of babu."
+      - id: ar-g10.u8.cb.2
+        goal: ar-g10.u8.o29
+        kind: meaning
+        rationale: "What the relative clause on a label does, from lesson 29."
+        type: choice
+        prompt: "In {w:e2} (The label beside the box is in Arabic.), what does the part after llati do?"
+        options:
+          - { id: which, text: "Says which label is meant.", correct: true, feedback: "Yes: the one beside the box." }
+          - { id: who, text: "Says who wrote the label.", feedback: "No writer is mentioned." }
+          - { id: old, text: "Says how old the box is.", feedback: "No age is mentioned." }
+        unsure: "Look at the words after llati."
+        hint: "Ask what question those words answer."
+      - id: ar-g10.u8.cb.3
+        goal: ar-g10.u8.o32
+        kind: source
+        show: "q:96:5"
+        rationale: "Saying what a sentence alone does not tell, from lesson 32."
+        type: choice
+        prompt: "Which question does this English sentence by itself not answer?"
+        options:
+          - { id: list, text: "Which particular things were taught?", correct: true, feedback: "Yes. The sentence speaks of what man did not know but names no items here." }
+          - { id: whom, text: "Who received the teaching?", feedback: "The sentence says man." }
+          - { id: known, text: "Did he know it before the teaching?", feedback: "The sentence says he did not know it." }
+        unsure: "Check each question against the words shown."
+        hint: "Ask which question the words leave open."
+      - id: ar-g10.u8.cb.4
+        goal: ar-g10.u8.o30
+        kind: apply
+        rationale: "Spotting an added fact in a new pair, from lesson 30."
+        type: choice
+        prompt: "The Arabic is {w:s24} (These are two useful books.). A draft says \"These are two useful old books.\" What is wrong?"
+        options:
+          - { id: add, text: "It adds a fact about age.", correct: true, feedback: "Yes. The Arabic does not say old." }
+          - { id: number, text: "It changes the number of books.", feedback: "Both sides say two." }
+          - { id: praise, text: "It drops the word useful.", feedback: "Useful is still there." }
+        unsure: "Compare the two sides word by word for facts."
+        hint: "Ask which word has no partner."
+      - id: ar-g10.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Meaning-first translation of a new card, aimed at word-by-word translation."
+        type: choice
+        prompt: "For {w:s11} (In the museum is a box that has pens in it.), which English side is natural and faithful?"
+        options:
+          - { id: good, text: "There is a box of pens in the museum.", correct: true, feedback: "Yes. It keeps box, pens and museum in natural English." }
+          - { id: literal, text: "In the museum box in it pens.", feedback: "That copies the Arabic order and is not English." }
+          - { id: lost, text: "The pens in the museum are old.", feedback: "The box is gone and \"old\" was added." }
+        unsure: "Say what the sentence tells a visitor, then write it in English."
+        hint: "Ask what a visitor should learn."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

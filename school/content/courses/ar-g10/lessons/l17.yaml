@@ -1,0 +1,126 @@
+id: ar-g10.u5.l17
+unit: ar-g10.u5
+number: 17
+slug: the-noun-after-fi-ala-ila-min
+title: After a small word
+question: After a preposition?
+outcome:
+  id: ar-g10.u5.o1
+  can: use fi, 'ala, ila and min and give the noun after them the right ending
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: preposition, term: preposition, plain: "a small word such as in, on, to or from that comes before a noun" }
+  - { id: third-form, term: third form, plain: "the ending -i, or -in, that a noun takes after a preposition" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card half written
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the invented exhibit, Sami is writing a card about where things are. The first line reads {w:s16} It means: the worker put the lamp on the table. Sami notices that the word for table ends differently from the word for lamp, and he wants to know why before he copies it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which word in the sentence takes its ending because of the small word 'ala, on?
+        options:
+          - { id: table, text: "t-tawilati, the table", correct: true, feedback: "Yes. It comes straight after 'ala and ends in -i." }
+          - { id: lamp, text: "l-misbaha, the lamp", feedback: "The lamp comes before 'ala. It is what the worker put, so it has another job." }
+          - { id: worker, text: "l-'amilu, the worker", feedback: "The worker does the putting. Look for the word that stands after 'ala." }
+        unsure: "Find the small word first, then look at what stands next to it."
+        hint: "Ask which word stands right after the small word."
+
+  - id: read
+    title: Four small words
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: preposition
+      - type: gloss
+        term: third-form
+      - type: words
+        title: Words for this lesson
+        entries: [fi, ala, ila, min, s16]
+      - type: text
+        text: |
+          The four words are {w:fi} (in), {w:ala} (on), {w:ila} (to) and {w:min} (from). Each one stands in front of a noun. The noun after it takes the third form.
+
+          With the word for the, the ending is -i. Without it, the ending is -in. So a table after 'ala can be t-tawilati, the table, or tawilatin, a table. The small word itself does not change.
+      - type: example
+        title: A worked example
+        setup: "Take {w:s16} It means: the worker put the lamp on the table."
+        moves:
+          - { label: Find the small word, text: "It is 'ala, on." }
+          - { label: Look at the next noun, text: "t-tawilati: it takes -i because of 'ala." }
+          - { label: Check the others, text: "l-'amilu does the action and ends in -u. l-misbaha receives it and ends in -a." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher sets out the three case endings. This course restates the rules in its own words. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          Here is why it matters. A card that keeps the old ending still looks like a list of words, but the reader cannot tell how the words belong together. The ending is one of the ways the sentence shows it. When you copy a noun after a small word, change its ending at the same moment, and read the pair aloud or in your head as one piece.
+
+  - id: try
+    title: Which words take -i
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Read these two course sentences before you sort. {w:s22} means: the teachers work in the museum. {w:s19} means: I saw a visitor in the hall.
+      - type: sort
+        id: after-word
+        evidence: guided
+        prompt: Does each word take its ending because of a preposition?
+        categories:
+          - { id: prep, label: "After a preposition" }
+          - { id: other, label: "Another job" }
+        items:
+          - { id: mathaf, text: "l-mathafi (the museum, in the first sentence here)", category: prep, feedback: "It stands after fi." }
+          - { id: qaa, text: "l-qa'ati (the hall)", category: prep, feedback: "It stands after fi." }
+          - { id: zair, text: "za'iran (a visitor)", category: other, feedback: "It is who was seen, the object, so it takes -an." }
+          - { id: lamp, text: "l-misbaha (the lamp, in the card about the worker)", category: other, feedback: "It is what the worker put, so it takes -a." }
+          - { id: table, text: "t-tawilati (the table)", category: prep, feedback: "It stands after 'ala." }
+        hint: "For each word, look at what comes just before it."
+
+  - id: repair
+    title: Do not copy the old ending
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to carry over the ending the noun had somewhere else. A list may show a museum as mathafun, its subject form. After fi it must change: fi l-mathafi, in the museum.
+
+          To check, find the small word, then read the noun that follows. If that noun has the word for the, look for -i. If it has not, look for -in.
+
+  - id: elsewhere
+    title: A new sign
+    minutes: 4
+    blocks:
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: "A sign needs the words 'to the hall'. Which is right?"
+        options:
+          - { id: i, text: "ila l-qa'ati", correct: true, feedback: "Yes. The noun after ila takes -i with the word for the." }
+          - { id: u, text: "ila l-qa'atu", feedback: "-u is the subject form. The word ila calls for the third form." }
+          - { id: a, text: "ila l-qa'ata", feedback: "-a is the object form. A noun after ila is not an object of a verb here." }
+        unsure: "Ask which form follows a preposition."
+        hint: "Look at what kind of word stands in front of the noun."
+        retry:
+          prompt: "A card needs 'from a box', without the word for the. Which is right?"
+          options:
+            - { id: in, text: "min sunduqin", correct: true, feedback: "Yes. Without the word for the, the third form is -in." }
+            - { id: un, text: "min sunduqun", feedback: "-un is the subject form. After min the noun changes." }
+            - { id: an, text: "min sunduqan", feedback: "-an is the object form, not the form after a preposition." }
+
+recall:
+  - { id: ar-g10.u5.l17.r1, q: "What do fi, 'ala, ila and min mean?", a: "In, on, to and from." }
+  - { id: ar-g10.u5.l17.r2, q: "What ending does a noun take after a preposition?", a: "The third form: -i with the word for the, -in without it." }
+paper:
+  title: Four places on paper
+  text: "Draw a table, a hall, a box and a museum. Under each, write one phrase with fi, 'ala, ila or min, using the course words. Underline the ending you gave the noun and check it against the rule."
