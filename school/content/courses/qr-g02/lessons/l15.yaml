@@ -1,0 +1,184 @@
+id: qr-g02.u4.l15
+unit: qr-g02.u4
+number: 15
+slug: ask-to-be-safe
+title: Keep us safe
+question: What do we ask Him?
+outcome:
+  id: qr-g02.u4.o3
+  can: choose asking to be kept safe
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:113:1
+- q:113:2
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What do you ask for when you feel unsure?
+    options:
+    - id: a
+      text: To be safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: To win a game
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'In al-Falaq we ask to be kept safe.
+
+
+      Safe means protected from harm.
+
+
+      We can ask Allah to protect us.
+
+
+      We also take care.
+
+
+      Grown-ups help us too.
+
+
+      Omar stops at the road with Dad.
+
+
+      He asks Allah in his heart.
+
+
+      He waits until Dad says go.
+
+
+      Care and asking go together.
+
+
+      It is okay to feel worried.
+
+
+      You can tell a grown-up you trust.'
+  - type: figure
+    asset: is-g02-shoes
+  - type: figure
+    asset: is-g02-door
+  - type: verse
+    ref: q:113:2
+    numbered: true
+    teach: Evil here means harm. We ask safety from harm.
+  - type: example
+    title: Watch how
+    setup: Watch how to stay safe.
+    moves:
+    - label: Ask
+      text: Ask Allah.
+    - label: Stop
+      text: Wait at the edge.
+    - label: Cross
+      text: Go when Dad says.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:113:1
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the choices.
+    categories:
+    - id: safe
+      label: Careful
+    - id: 'no'
+      label: Not careful
+    items:
+    - id: i1
+      text: Stopping with Dad at the road
+      category: safe
+      feedback: Yes.
+    - id: i2
+      text: Running ahead of Dad
+      category: 'no'
+      feedback: Wait for Dad first.
+    - id: i3
+      text: Telling a grown-up
+      category: safe
+      feedback: Yes.
+    hint: Is it careful?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What do we ask in al-Falaq?
+    options:
+    - id: a
+      text: To be kept safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: To get more sleep
+      feedback: The surah asks for safety.
+    - id: c
+      text: To win a game
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
+    retry:
+      prompt: Near a road, what is wise?
+      options:
+      - id: a
+        text: Stop and wait for your grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Cross when a friend does
+        feedback: Wait for your own grown-up.
+      - id: c
+        text: Look only one way
+        feedback: Stop and wait for your grown-up.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Please keep me safe."
+  - type: safety
+    title: Stay safe
+    text: At roads, stop. Cross only when your grown-up says.
+recall:
+- id: qr-g02.u4.l15.r1
+  q: What do we ask?
+  a: To be kept safe.
+- id: qr-g02.u4.l15.r2
+  q: Name a way to be careful.
+  a: Stop and wait for a grown-up.
+paper:
+  title: Holding hands
+  text: Draw two shoes side by side.
+adult_note: Keep the talk calm and short.

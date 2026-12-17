@@ -1,0 +1,279 @@
+id: qr-g02.u3
+number: 3
+slug: unit-3
+title: More families
+question: Which other letters share a shape?
+intro: More pairs share shapes. Look for the dot.
+lessons:
+- qr-g02.u3.l9
+- qr-g02.u3.l10
+- qr-g02.u3.l11
+- qr-g02.u3.l12
+likely_error: Thinking the dot can go anywhere.
+repair: Each letter has its own dot place.
+summary_points:
+- Dal and dhal look like bends.
+- Ra and zay slide down.
+- Sin and shin have teeth.
+- Sad and dad have loops.
+key_visual: qr-g02-letter-sin
+handout:
+  title: Shape trace
+  task: Trace shapes on paper with a finger.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: qr-g02.u3.inv
+  title: Pair hunt
+  minutes: 10
+  brief: Match pairs of letters.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami traces bends.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: Which has a dot?
+      options:
+      - id: a
+        text: dhal
+        picture: qr-g02-letter-dhal
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: dal
+        picture: qr-g02-letter-dal
+        feedback: 'That is dal: a bend, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above each bend.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina counts teeth.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which has three dots?
+      options:
+      - id: a
+        text: shin
+        picture: qr-g02-letter-shin
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: sin
+        picture: qr-g02-letter-sin
+        feedback: 'That is sin: teeth and no dots.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above the teeth.
+  product: Matched pairs.
+  self_check:
+  - I matched bends.
+  - I matched teeth.
+  - I drew one pair.
+  paper: Draw one pair.
+checks:
+  a:
+    id: qr-g02.u3.ca
+    title: Check A
+    items:
+    - id: qr-g02.u3.ca.1
+      goal: qr-g02.u3.o1
+      kind: recall
+      rationale: Checks sort dal and dhal.
+      type: choice
+      prompt: Which bend has a dot?
+      options:
+      - id: a
+        text: dhal
+        picture: qr-g02-letter-dhal
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: dal
+        picture: qr-g02-letter-dal
+        feedback: 'That is dal: a bend, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above both.
+    - id: qr-g02.u3.ca.2
+      goal: qr-g02.u3.o2
+      kind: meaning
+      rationale: Checks sort ra and zay.
+      type: choice
+      prompt: Which slide has a dot?
+      options:
+      - id: a
+        text: zay
+        picture: qr-g02-letter-zay
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ra
+        picture: qr-g02-letter-ra
+        feedback: 'That is ra: a slide, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above both.
+    - id: qr-g02.u3.ca.3
+      goal: qr-g02.u3.o3
+      kind: source
+      rationale: Checks sort sin and shin.
+      show: q:1:5
+      type: choice
+      prompt: Ask a grown-up. Which teeth letter is inside?
+      options:
+      - id: a
+        text: sin
+        picture: qr-g02-letter-sin
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: shin
+        picture: qr-g02-letter-shin
+        feedback: 'That is shin: teeth and three dots.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Find the teeth. Look just above them.
+    - id: qr-g02.u3.ca.4
+      goal: qr-g02.u3.o4
+      kind: apply
+      rationale: Checks sort sad and dad.
+      type: choice
+      prompt: Which teeth letter has three dots?
+      options:
+      - id: a
+        text: shin
+        picture: qr-g02-letter-shin
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: sin
+        picture: qr-g02-letter-sin
+        feedback: 'That is sin: teeth and no dots.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above each one.
+    - id: qr-g02.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new loop has a dot. Which?
+      options:
+      - id: a
+        text: dad
+        picture: qr-g02-letter-dad
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: sad
+        picture: qr-g02-letter-sad
+        feedback: 'That is sad: a long loop, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the two loops.
+  b:
+    id: qr-g02.u3.cb
+    title: Check B
+    items:
+    - id: qr-g02.u3.cb.1
+      goal: qr-g02.u3.o1
+      kind: recall
+      rationale: Checks sort dal and dhal.
+      type: choice
+      prompt: Which loop has no dot?
+      options:
+      - id: a
+        text: sad
+        picture: qr-g02-letter-sad
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: dad
+        picture: qr-g02-letter-dad
+        feedback: 'That is dad: a long loop, one dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above both.
+    - id: qr-g02.u3.cb.2
+      goal: qr-g02.u3.o2
+      kind: meaning
+      rationale: Checks sort ra and zay.
+      type: choice
+      prompt: Do ra and zay join the next letter?
+      options:
+      - id: a
+        text: 'No'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Yes, always
+        feedback: Ra and zay leave a gap after them.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the gap after them.
+    - id: qr-g02.u3.cb.3
+      goal: qr-g02.u3.o3
+      kind: source
+      rationale: Checks sort sin and shin.
+      show: q:1:6
+      type: choice
+      prompt: Ask a grown-up. Which loop is inside?
+      options:
+      - id: a
+        text: sad
+        picture: qr-g02-letter-sad
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: dad
+        picture: qr-g02-letter-dad
+        feedback: 'That is dad: a long loop, one dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Find the loop. Look just above it.
+    - id: qr-g02.u3.cb.4
+      goal: qr-g02.u3.o4
+      kind: apply
+      rationale: Checks sort sad and dad.
+      type: choice
+      prompt: Which has no dot, ra or zay?
+      options:
+      - id: a
+        text: ra
+        picture: qr-g02-letter-ra
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: zay
+        picture: qr-g02-letter-zay
+        feedback: 'That is zay: a slide with a dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Look above both.
+    - id: qr-g02.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend mixes dal and dhal. What helps?
+      options:
+      - id: a
+        text: Look for the dot
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Guess from the shape
+        feedback: Look at the dots as well.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: What differs between them?
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json

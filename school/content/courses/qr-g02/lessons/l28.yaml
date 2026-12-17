@@ -1,0 +1,168 @@
+id: qr-g02.u7.l28
+unit: qr-g02.u7
+number: 28
+slug: nas-message
+title: Al-Nas message
+question: Can you tell its message?
+outcome:
+  id: qr-g02.u7.o4
+  can: 'say: ask Allah to keep us safe'
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:1-6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What does al-Nas ask?
+    options:
+    - id: a
+      text: Ask Allah to keep us safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ask for sweet food
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Listen for the word refuge.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-six-verses
+  - type: story
+    text: 'Al-Nas has six short verses.
+
+
+      It asks the Lord, King and God of people.
+
+
+      It asks safety from harmful whispering.
+
+
+      We can follow it with a finger.
+
+
+      Lina listens to all six.
+
+
+      She waits until the end.
+
+
+      She says, "Ask Allah to keep us safe."
+
+
+      Her mum says, "Yes."
+
+
+      They smile.
+
+
+      We can tell it in calm words.
+
+
+      It is a surah we can return to.'
+  - type: figure
+    asset: qr-g02-names-three
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: source
+    ref: q:114:1-6
+    teach_heading: In plain words
+    teach: All six verses. A grown-up recites them slowly.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina tells it.
+    moves:
+    - label: Listen
+      text: Six verses.
+    - label: Say
+      text: Ask Allah to keep us safe.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the surah in order.
+    items:
+    - id: i1
+      text: Lord, King, God
+    - id: i2
+      text: The whisperer
+    - id: i3
+      text: Jinn and people
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Names, whisperer, then who.
+    hint: How does the surah begin?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is the message?
+    options:
+    - id: a
+      text: Ask Allah to keep us safe from harmful whispering
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ask Allah for more friends
+      feedback: The surah asks for safety.
+    - id: c
+      text: Ask Allah for a new day
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
+    retry:
+      prompt: A friend asks what al-Nas says. What do you say?
+      options:
+      - id: a
+        text: It asks Allah to keep us safe
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It asks Allah for food
+        feedback: It asks for safety.
+      - id: c
+        text: It asks Allah for a sunny day
+        feedback: It asks for safety.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell the message of al-Nas.
+recall:
+- id: qr-g02.u7.l28.r1
+  q: How many verses?
+  a: Six.
+- id: qr-g02.u7.l28.r2
+  q: What does it ask?
+  a: Safety from harmful whispering.
+paper:
+  title: Safe circle
+  text: Draw a circle with a small lamp.
+adult_note: Recite together and ask for the message.

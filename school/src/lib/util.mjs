@@ -8,6 +8,9 @@ import YAML from "yaml";
 export const SCHOOL = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const REPO = join(SCHOOL, "..");
 
+/** The hash that goes into a file's name: ten characters, or more until one of them is a letter. The host keeps a file
+ *  for a year only when its name carries such a hash, and reads ten digits as a date or a count. */
+export const nameHash = (hex) => hex.slice(0, Math.max(10, hex.search(/[a-f]/) + 1));
 export const sha256 = (data) => createHash("sha256").update(data).digest("hex");
 
 /** HTML-escape text for element content and double-quoted attributes. */

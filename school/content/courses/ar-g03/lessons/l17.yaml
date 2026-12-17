@@ -1,0 +1,163 @@
+id: ar-g03.u5.l17
+unit: ar-g03.u5
+number: 17
+slug: greet-and-reply
+title: Two doors, one hello
+question: How do we greet?
+outcome:
+  id: ar-g03.u5.o1
+  can: match the greeting to its reply, and say both with a helper
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: greeting
+  term: greeting
+  plain: words you say when you meet someone
+- id: reply
+  term: reply
+  plain: what you say back
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami and Lina live behind two doors, side by side. Flowers grow between them. One morning, both doors open. Sami wants to say hello. He has not said a word yet.
+  - type: figure
+    asset: hd-g03-two-doors
+    caption: Two front doors, side by side.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Sami do first?
+    options:
+    - id: hello
+      text: Say hello to Lina.
+      correct: true
+      feedback: Yes. A greeting shows that you have noticed someone.
+    - id: away
+      text: Walk past and say nothing.
+      feedback: That is fine sometimes. In this story Sami wants to say hello.
+    - id: bye
+      text: Say goodbye at once.
+      feedback: Goodbye comes at the end. They have only just met.
+    unsure: What do people often say when they meet?
+    hint: Think about the very first moment.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *greeting* is what you say when you meet someone. A *reply* is what you say back. In this course, the greeting is {w:salam}. It means hello, and peace be on you.
+
+      The reply is {w:salam-reply}. It means and peace be on you. It gives the good wish back. It is a set greeting for one person or more. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Words for meeting
+    entries:
+    - salam
+    - salam-reply
+  - type: gloss
+    term: greeting
+  - type: gloss
+    term: reply
+  - type: example
+    title: Watch how
+    setup: Lina opens her door. Sami is there.
+    moves:
+    - label: Sami greets
+      text: '{w:salam}'
+    - label: Lina replies
+      text: '{w:salam-reply}'
+    - label: What happens
+      text: Both people have shared a kind wish.
+  - type: text
+    text: A greeting is for anyone. A child can greet a grown-up or a friend. You never have to talk to a stranger. A grown-up can greet a child too. Many people use these words in many places. Say the greeting slowly the first time. You can also point to its card.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows two cards. The first card is the greeting. The second card is the reply.
+  - type: figure
+    asset: ar-g03-u5-greet
+    caption: First the greeting, then the reply.
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the meeting in order.
+    items:
+    - id: meet
+      text: Two people meet.
+    - id: greet
+      text: One says {w:salam}.
+    - id: back
+      text: The other says {w:salam-reply}.
+    orders:
+    - - meet
+      - greet
+      - back
+    why: People meet first. Then comes the greeting, and after it the reply.
+    hint: You need someone to greet before you can reply.
+    unsure: Which word starts the talk, and which answers it?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina hears {w:salam} at the school gate. What can she say back?
+    options:
+    - id: reply
+      text: '{w:salam-reply}'
+      correct: true
+      feedback: Yes. That is the reply to the greeting.
+    - id: thanks
+      text: '{w:shukran}'
+      feedback: That means thank you. Which words answer a greeting?
+    - id: 'no'
+      text: '{w:la}'
+      feedback: That means no. A greeting needs a kind reply.
+    unsure: Look at the two cards in the strip.
+    hint: The reply gives the good wish back.
+    reason:
+      prompt: Why does this fit?
+      options:
+      - id: back
+        text: It gives the wish of peace back.
+        correct: true
+        feedback: Yes. The reply answers the greeting.
+      - id: end
+        text: It is a way to end a lesson.
+        feedback: Think about what Lina just heard. She is answering it.
+    retry:
+      prompt: Sami greets his teacher first. Which words does he say?
+      options:
+      - id: salam
+        text: '{w:salam}'
+        correct: true
+        feedback: Yes. That starts the greeting.
+      - id: reply
+        text: '{w:salam-reply}'
+        feedback: That answers a greeting. Sami speaks first.
+      - id: naam
+        text: '{w:naam}'
+        feedback: That means yes. Sami wants to say hello.
+recall:
+- id: ar-g03.u5.l17.r1
+  q: Which words start a greeting in this lesson?
+  a: '{w:salam}'
+- id: ar-g03.u5.l17.r2
+  q: What is the reply?
+  a: '{w:salam-reply}'
+paper:
+  title: Two greeting cards
+  text: Draw two cards. Write as-salaamu ʿalaykum on one. Write wa-ʿalaykumu s-salaam on the other. Put them in order. You can also copy the Arabic word.

@@ -1,0 +1,90 @@
+intro: Four short cards for a quick reminder. Each asks one question. You can skip a card or try it again. Nothing is marked.
+cards:
+- id: ar-g03.bridge.long
+  title: Long sounds
+  minutes: 2
+  idea: An alif, waw or ya can make a short sound longer. {w:long-a} is longer than {w:ba-a}. A grown-up or teacher can say both.
+  question:
+    id: long
+    prompt: Which one has the long a?
+    options:
+    - id: l
+      text: '{w:long-a}'
+      correct: true
+      feedback: Yes. It has an alif.
+    - id: s
+      text: '{w:ba-a}'
+      feedback: That has only the small sign. It is short.
+    - id: u
+      text: '{w:ba-u}'
+      feedback: That has a u sign. Look for the alif.
+    unsure: Look for a letter after ba.
+    hint: The alif stretches the sound.
+  example: '{w:bab} has a long a sound.'
+  used_in: Units 1 and 2.
+- id: ar-g03.bridge.words
+  title: I and you
+  minutes: 2
+  idea: '{w:ana} means I. {w:anta} means you, to a boy. {w:anti} means you, to a girl.'
+  question:
+    id: words
+    prompt: Which word means I?
+    options:
+    - id: a
+      text: '{w:ana}'
+      correct: true
+      feedback: Yes. It is for yourself.
+    - id: m
+      text: '{w:anta}'
+      feedback: That means you, to a boy.
+    - id: f
+      text: '{w:anti}'
+      feedback: That means you, to a girl.
+    unsure: Think of yourself.
+    hint: The speaker means only the speaker.
+  example: '{w:s-ana-sami} means I am Sami.'
+  used_in: Units 3, 4, 7 and 8.
+- id: ar-g03.bridge.greet
+  title: Greeting
+  minutes: 2
+  idea: A greeting is what you say when you meet. {w:salam} greets. {w:salam-reply} replies.
+  question:
+    id: greet
+    prompt: Which words answer a greeting?
+    options:
+    - id: r
+      text: '{w:salam-reply}'
+      correct: true
+      feedback: Yes. That is the reply.
+    - id: g
+      text: '{w:salam}'
+      feedback: That starts a greeting.
+    - id: t
+      text: '{w:shukran}'
+      feedback: That means thank you.
+    unsure: Who speaks second?
+    hint: The reply comes after the greeting.
+  example: Lina says {w:salam}. Sami says {w:salam-reply}.
+  used_in: Units 5 and 8.
+- id: ar-g03.bridge.class
+  title: Class words
+  minutes: 2
+  idea: In class, {w:iqra} means read and {w:uktub} means write. These are the forms for a boy.
+  question:
+    id: class
+    prompt: Which word means write, to a boy?
+    options:
+    - id: w
+      text: '{w:uktub}'
+      correct: true
+      feedback: Yes.
+    - id: r
+      text: '{w:iqra}'
+      feedback: That means read.
+    - id: l
+      text: '{w:isma}'
+      feedback: That means listen.
+    unsure: Which word goes with a pencil?
+    hint: A pencil helps with this.
+  example: A teacher says {w:iqrai} to Lina. She reads.
+  used_in: Unit 6.

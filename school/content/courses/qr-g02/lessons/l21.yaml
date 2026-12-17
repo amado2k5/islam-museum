@@ -1,0 +1,179 @@
+id: qr-g02.u6.l21
+unit: qr-g02.u6
+number: 21
+slug: lord-of-people
+title: Lord of people
+question: Who is the Lord of people?
+outcome:
+  id: qr-g02.u6.o1
+  can: say Allah is Lord of all people
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:1
+- q:17:70
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Who cares for all people?
+    options:
+    - id: a
+      text: Allah, their Lord
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only their parents
+      feedback: Parents care. The surah speaks of Allah.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Who made all people?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-names-lord
+  - type: story
+    text: 'Al-Nas means people.
+
+
+      The surah asks the Lord of people.
+
+
+      It asks Him to keep us safe.
+
+
+      Lord means the One who made us.
+
+
+      He cares for us.
+
+
+      All people belong to Him.
+
+
+      Near and far, old and young.
+
+
+      Omar sees many people at the market.
+
+
+      He thinks, "Allah is Lord of all."
+
+
+      We can be kind to all of them.
+
+
+      A grown-up can talk about this.'
+  - type: figure
+    asset: is-g02-shop
+  - type: figure
+    asset: is-g02-home
+  - type: verse
+    ref: q:114:1
+    numbered: true
+    teach: Mankind means all people. The top words open the surah.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar thinks.
+    moves:
+    - label: See
+      text: Many people.
+    - label: Think
+      text: Allah is their Lord.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:17:70
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: True or not true?
+    categories:
+    - id: 'yes'
+      label: 'True'
+    - id: 'no'
+      label: Not true
+    items:
+    - id: i1
+      text: Allah is Lord of children
+      category: 'yes'
+      feedback: Yes, He is Lord of all.
+    - id: i2
+      text: Allah is Lord of grown-ups only
+      category: 'no'
+      feedback: He is Lord of children too.
+    - id: i3
+      text: We can be kind to everyone
+      category: 'yes'
+      feedback: Yes, kindness is for all.
+    hint: Think of the word all.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does al-Nas mean?
+    options:
+    - id: a
+      text: People
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Daybreak
+      feedback: Daybreak is in al-Falaq. Try again.
+    - id: c
+      text: Night
+      feedback: Night is the dark time.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Ask a grown-up to read verse one.
+    retry:
+      prompt: Who is the Lord of people?
+      options:
+      - id: a
+        text: Allah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A king on a throne
+        feedback: The verse means Allah, not a person.
+      - id: c
+        text: The oldest grown-up
+        feedback: A grown-up is a person. The verse means Allah.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Allah is the Lord of people."
+recall:
+- id: qr-g02.u6.l21.r1
+  q: What does al-Nas mean?
+  a: People.
+- id: qr-g02.u6.l21.r2
+  q: Who is their Lord?
+  a: Allah.
+paper:
+  title: All together
+  text: Draw many dots in a circle.
+adult_note: Talk about kindness to all people.

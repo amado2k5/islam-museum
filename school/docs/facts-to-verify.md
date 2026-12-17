@@ -549,3 +549,10 @@ No person has checked any of these.
 4. The sketch maps: directions only, not a surveyed route.
 5. The older summary `bukhari-3932` (used by another course) says the mosque was built on offered land; report 3906 says it was bought.
 6. The safety lines, for a safeguarding reader.
+
+## Qur'an 2 (`qr-g02`), 17 December 2026: for a teacher and a scholar
+
+1. Letter names, shapes and dot places, and the Latin spellings in the vocabulary: no Arabic teacher has checked them.
+2. The plain-words summaries of 1:1-7, 7:204, 41:37, 72:11, 113 and 114.
+3. 113:4 is now shown whole with Pickthall's words; whether a 7 year old should see that English line, and what an adult should say, for a scholar and a teacher.
+4. The safety lines, for a safeguarding reader.

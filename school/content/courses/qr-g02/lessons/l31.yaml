@@ -1,0 +1,180 @@
+id: qr-g02.u8.l31
+unit: qr-g02.u8
+number: 31
+slug: follow-nas
+title: Follow al-Nas
+question: Can you follow al-Nas?
+outcome:
+  id: qr-g02.u8.o3
+  can: follow al-Nas and say its message
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:1-6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Whom does al-Nas ask to keep us safe?
+    options:
+    - id: a
+      text: The Lord of people
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The morning sun
+      feedback: The sun is made. We ask Allah.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about verse one.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-six-verses
+  - type: story
+    text: 'Now follow al-Nas.
+
+
+      It has six verses.
+
+
+      Start with the Lord of people.
+
+
+      Move your finger right to left.
+
+
+      Listen for al-nas.
+
+
+      Lift a finger when you hear it.
+
+
+      At the end say the message.
+
+
+      Ask Allah to keep us safe.
+
+
+      Omar follows it with Gran.
+
+
+      He remembers the word.
+
+
+      Each verse has its own number.
+
+
+      If you get lost, that is fine.
+
+
+      Find the number and start again.
+
+
+      You do not need to rush.
+
+
+      Ask a grown-up to read it again.'
+  - type: figure
+    asset: qr-g02-three-verses
+  - type: figure
+    asset: qr-g02-finger-end
+  - type: source
+    ref: q:114:1-6
+    teach_heading: In plain words
+    teach: All six verses. Start below the opening words.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar follows.
+    moves:
+    - label: Follow
+      text: Six verses.
+    - label: Tell
+      text: Safety from harmful whispering.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Start at verse one
+    - id: i2
+      text: Listen for al-nas
+    - id: i3
+      text: Say the message
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Start, listen, tell.
+    hint: What do you do before listening?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does al-Nas ask?
+    options:
+    - id: a
+      text: Safety from harmful whispering
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: More food
+      feedback: The surah asks for safety.
+    - id: c
+      text: A sunny day
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
+    retry:
+      prompt: A surah ends. What helps you remember?
+      options:
+      - id: a
+        text: Say the message
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Close it and rush off
+        feedback: First tell the message.
+      - id: c
+        text: Talk about lunch
+        feedback: First tell the message.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the message of al-Nas.
+recall:
+- id: qr-g02.u8.l31.r1
+  q: How many verses?
+  a: Six.
+- id: qr-g02.u8.l31.r2
+  q: What word comes often?
+  a: al-nas, people.
+paper:
+  title: People dots
+  text: Draw many dots for many people.
+adult_note: Follow together and listen.
