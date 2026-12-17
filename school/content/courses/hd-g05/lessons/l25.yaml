@@ -1,0 +1,140 @@
+id: hd-g05.u7.l25
+unit: hd-g05.u7
+number: 25
+slug: keep-every-part
+title: The missing piece
+question: What must a paraphrase keep?
+outcome:
+  id: hd-g05.u7.o25
+  can: paraphrase a short report and keep every part of it
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+  - { id: paraphrase, term: paraphrase, plain: "to say the meaning of something in your own words" }
+  - { id: part, term: part, plain: "one piece of the meaning that the whole needs" }
+sources: ["h:bukhari-6013"]
+
+steps:
+  - id: open
+    title: A puzzle with a gap
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana is doing a puzzle at the table. Three pieces fit together. One piece is still lying on its own.
+
+          Her brother says it looks finished enough. Hana shakes her head. Without that piece, the picture is not whole. Retelling a report is a bit like this. Every piece of meaning needs a place.
+      - type: figure
+        asset: hd-g05-pic-puzzle-pieces
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You retell a report and leave one piece out. What might happen?
+        options:
+          - { id: change, text: "The listener may get a different meaning.", correct: true, feedback: "Yes. A missing piece can change what people understand." }
+          - { id: same, text: "Nothing changes, because shorter always means the same.", feedback: "Short can be good. But a shorter retelling can also lose something that matters." }
+          - { id: better, text: "The report becomes more correct.", feedback: "Leaving something out does not make it more correct. Think about the puzzle." }
+        unsure: Think about the puzzle. What does one missing piece do to the picture?
+        hint: Think about a friend who only hears half of a message.
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-6013"
+        teach: |
+          Jarir ibn Abdullah narrated this report. It is in Sahih al-Bukhari, number 6013. It says that Prophet Muhammad taught this. Someone who does not show mercy will not be shown mercy.
+      - type: gloss
+        term: paraphrase
+      - type: text
+        text: |
+          To *paraphrase*, you read slowly first. Then you close the book and say the meaning in your own words. You do not copy it.
+
+          This short report has two parts. One part is about the person who does not show mercy. The other part is about what that person does not receive.
+      - type: gloss
+        term: part
+      - type: safety
+        title: A kind reminder
+        text: |
+          This report asks us to be kind. We do not use it to judge a person. If someone hurts you, it is not your fault. Tell a grown-up you trust.
+      - type: text
+        text: |
+          Why keep both parts? A friend who hears only one part may think the report says something else. A paraphrase can be short, but it cannot lose a part.
+      - type: figure
+        asset: hd-g05-u7-two-parts
+      - type: example
+        title: A worked example
+        setup: "Omar wants to paraphrase report 6013 for his class."
+        moves:
+          - { label: First try, text: "Mercy is good. This sounds nice, but both parts are gone." }
+          - { label: Find the parts, text: "Who is it about? What happens to that person?" }
+          - { label: Better try, text: "A person who gives no mercy to others will not receive mercy." }
+
+  - id: try
+    title: Find the parts
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Read each retelling slowly. Look for the two parts, not for the same words. Different words are welcome when the meaning stays.
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Which retellings keep both parts of report 6013?
+        categories:
+          - { id: both, label: Keeps both parts }
+          - { id: lost, label: Loses a part }
+        items:
+          - { id: i1, text: "If you give no mercy, mercy will not be given to you.", category: both, feedback: "Both parts are here: not giving mercy, and not receiving it." }
+          - { id: i2, text: "Mercy is a very good thing.", category: lost, feedback: "This is kind, but it drops both parts of the report." }
+          - { id: i3, text: "Some people do not show mercy.", category: lost, feedback: "The first part is here. What happens to that person is missing." }
+          - { id: i4, text: "Whoever is not merciful will not receive mercy.", category: both, feedback: "The two parts are both kept, in new words." }
+        hint: Ask two things. Who is it about, and what happens to them?
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "Lina writes: people should be merciful. What is missing from her paraphrase?"
+        options:
+          - { id: result, text: "Both parts: not showing mercy, and not being shown it.", correct: true, feedback: "Yes. Her line is advice. It drops both parts of the report." }
+          - { id: name, text: "The names of all her classmates.", feedback: "The report names no classmates. Look at the two parts again." }
+          - { id: nothing, text: "Nothing, because her sentence is about mercy.", feedback: "Being on the same topic is not enough. A paraphrase keeps the same meaning." }
+        unsure: Compare her sentence with the two boxes in the diagram.
+        hint: Put her words next to the two parts and see which box stays empty.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: note
+        evidence: independent
+        prompt: "A class note says: If you do not return the ball, the next group cannot play. Which paraphrase keeps both parts?"
+        options:
+          - { id: both, text: "When the ball is not brought back, the group after you misses their game.", correct: true, feedback: "Yes. It keeps the action and what follows from it." }
+          - { id: ball, text: "The ball is important to the class.", feedback: "This drops the action and what happens next." }
+          - { id: half, text: "Someone does not return the ball.", feedback: "This keeps the first part only. The next group has gone missing." }
+        reason:
+          prompt: Why is your choice a good paraphrase?
+          options:
+            - { id: kept, text: "It keeps both parts in new words.", correct: true, feedback: "Yes. New words, same parts." }
+            - { id: short, text: "It is the shortest one.", feedback: "Short is not the test. The meaning is the test." }
+            - { id: copy, text: "It copies every word of the note.", feedback: "A paraphrase uses new words. It does not copy." }
+        unsure: Count the parts in the class note first.
+        hint: The note has a thing someone does not do, and something that follows.
+        retry:
+          prompt: "A new one. A label says: When the lid is left off, the glue dries out. Which paraphrase keeps both parts?"
+          options:
+            - { id: both, text: "Glue with no lid on it will go dry.", correct: true, feedback: "Yes. The cause and the result are both there." }
+            - { id: lid, text: "Glue pots have lids.", feedback: "Both parts of the message are gone." }
+            - { id: dry, text: "Glue is sometimes dry.", feedback: "The reason it dries has been left out." }
+
+recall:
+  - { id: hd-g05.u7.l25.r1, q: "What does it mean to paraphrase?", a: "To say the meaning of something in your own words." }
+  - { id: hd-g05.u7.l25.r2, q: "What are the two parts of report 6013?", a: "A person who does not show mercy, and that this person will not be shown mercy." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes side by side. In the first, write who report 6013 is about. In the second, write what it says happens. Then join your two boxes into one sentence of your own.

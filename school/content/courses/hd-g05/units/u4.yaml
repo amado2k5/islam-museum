@@ -1,0 +1,310 @@
+id: hd-g05.u4
+number: 4
+slug: unit-4
+title: Mercy in action
+question: What is mercy in action?
+intro: Mercy is care you can see. In this unit you retell two reports about children and hearts. You find who mercy is for. Then you use the idea in a made-up home.
+lessons:
+- hd-g05.u4.l13
+- hd-g05.u4.l14
+- hd-g05.u4.l15
+- hd-g05.u4.l16
+likely_error: Thinking mercy is only for children.
+repair: The report names people in general.
+summary_points:
+- Mercy is kind care, shown in what a person does.
+- Report 7376 speaks of mercy to people, not only to children.
+- A careful retelling keeps what the report says and adds nothing.
+key_visual: hd-g05-u4-mercy-circle
+handout:
+  title: My mercy map
+  task: 'Draw a made-up day in three parts: morning, afternoon and evening. In each part, show one kind act for a different person.'
+  needs: Paper and coloured pencils.
+investigation:
+  id: hd-g05.u4.inv
+  title: A mercy map of a made-up day
+  minutes: 20
+  brief: Follow a made-up child through one day. Find the chances for kind care and draw them on a map.
+  steps:
+  - id: day
+    title: Meet the day
+    minutes: 5
+    blocks:
+    - type: story
+      text: In the morning, Sami's little sister cannot tie her shoe. At noon, an older neighbour carries bags. At night, his father is tired.
+    - type: inspect
+      id: spots
+      prompt: Open each part of the day.
+      clues:
+      - id: m
+        label: Morning
+        reveal: The sister is trying and getting upset.
+      - id: n
+        label: Noon
+        reveal: The neighbour has two bags and a door to open.
+      - id: e
+        label: Night
+        reveal: The father sits down and closes his eyes.
+  - id: choose
+    title: Choose kind acts
+    minutes: 5
+    blocks:
+    - type: sort
+      id: acts
+      evidence: guided
+      prompt: Which acts show care?
+      categories:
+      - id: care
+        label: Shows care
+      - id: not
+        label: Not yet
+      items:
+      - id: i1
+        text: Kneel and help with the shoe.
+        category: care
+        feedback: It helps her now.
+      - id: i2
+        text: With your grown-up near, hold the door for the neighbour.
+        category: care
+        feedback: It is safe and useful.
+      - id: i3
+        text: Shout while father rests.
+        category: not
+        feedback: It does not care for his need.
+      - id: i4
+        text: Speak softly near father.
+        category: care
+        feedback: Quiet can be kind.
+      hint: Ask whether the act helps the person.
+  - id: draw
+    title: Draw the map
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: One stop on a map.
+      moves:
+      - label: Person
+        text: A new pupil.
+      - label: Act
+        text: Show the way to the water tap.
+      - label: Why
+        text: Mercy is for people, and this helps one.
+    - type: teachback
+      id: say
+      prompt: 'Explain your map: who receives mercy, and why?'
+      model: My map shows care for my sister, a neighbour and my father. Report 7376 speaks of mercy to people, not only children.
+      criteria:
+      - It names people of different ages.
+      - Each act is safe for a child.
+      - It uses the idea of a report without adding to it.
+  product: A map of one made-up day with three kind acts.
+  self_check:
+  - My map has three stops.
+  - The people are not all children.
+  - Every act is safe.
+  - I named no real person.
+  paper: Draw a long path across a page. Mark morning, noon and night. Write or draw one kind act at each mark.
+checks:
+  a:
+    id: hd-g05.u4.ca
+    title: Check A
+    items:
+    - id: hd-g05.u4.ca.1
+      goal: hd-g05.u4.o13
+      kind: recall
+      rationale: Recall of report 5997, lesson 13.
+      type: choice
+      prompt: In report 5997, how many children did the man say he had?
+      options:
+      - id: ten
+        text: Ten
+        correct: true
+        feedback: Yes. He said he had never kissed one of them.
+      - id: two
+        text: Two
+        feedback: The report gives a larger number.
+      - id: none
+        text: None
+        feedback: He spoke about his own children.
+      unsure: Remember what the man said first.
+      hint: Think back to how the man described his family.
+    - id: hd-g05.u4.ca.2
+      goal: hd-g05.u4.o14
+      kind: meaning
+      rationale: Meaning of mercy, lesson 14.
+      type: choice
+      prompt: Which is an example of mercy shown in action?
+      options:
+      - id: help
+        text: Helping someone who has dropped their books.
+        correct: true
+        feedback: Yes. It is care you can see.
+      - id: think
+        text: Thinking kindly but doing nothing at all.
+        feedback: A kind thought is a start. Mercy in action does something.
+      - id: win
+        text: Winning a game against a friend.
+        feedback: Winning is not care for the friend.
+      unsure: Look for an act that helps.
+      hint: Mercy shows in what a person does.
+    - id: hd-g05.u4.ca.3
+      goal: hd-g05.u4.o15
+      kind: source
+      show: h:bukhari-7376
+      rationale: Reading report 7376, lesson 15.
+      type: choice
+      prompt: Read the report. Whom does it name as receiving mercy from us?
+      options:
+      - id: people
+        text: People
+        correct: true
+        feedback: Yes. The report speaks of mercy to people.
+      - id: children
+        text: Only children
+        feedback: The report uses a wider word.
+      - id: rich
+        text: Only rich people
+        feedback: The report says nothing about money.
+      unsure: Read the report again and find the last part.
+      hint: Look for one word about who.
+    - id: hd-g05.u4.ca.4
+      goal: hd-g05.u4.o16
+      kind: apply
+      rationale: Applying mercy at home, lesson 16.
+      type: choice
+      prompt: In a made-up home, Grandma cannot find her glasses. What shows mercy?
+      options:
+      - id: look
+        text: Help her look for them.
+        correct: true
+        feedback: Yes. It helps with her need.
+      - id: laugh
+        text: Laugh because she forgot.
+        feedback: Laughing can hurt.
+      - id: ignore
+        text: Carry on and say nothing.
+        feedback: This leaves her without help.
+      unsure: Think about what she needs.
+      hint: Which act helps her?
+    - id: hd-g05.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the idea that mercy is only for children.
+      type: choice
+      prompt: Ben says, "Mercy is for little ones. The older cleaner does not need it." What is a careful answer?
+      options:
+      - id: people
+        text: The report speaks of people, so the cleaner counts too.
+        correct: true
+        feedback: Yes. Mercy is for people in general.
+      - id: agree
+        text: Ben is right, because mercy is only for children.
+        feedback: Report 7376 speaks of people.
+      - id: adult
+        text: Only adults need mercy, not children.
+        feedback: People includes children too.
+      unsure: Think of the word in report 7376.
+      hint: Does the word people leave anyone out?
+  b:
+    id: hd-g05.u4.cb
+    title: Check B
+    items:
+    - id: hd-g05.u4.cb.1
+      goal: hd-g05.u4.o13
+      kind: recall
+      rationale: Recall of the teaching in report 5997.
+      type: choice
+      prompt: What did Prophet Muhammad say about one who shows no mercy?
+      options:
+      - id: none
+        text: That person is shown none.
+        correct: true
+        feedback: Yes. This is the teaching in report 5997.
+      - id: rich
+        text: That person becomes rich.
+        feedback: The report says nothing about money.
+      - id: two
+        text: That person is shown double mercy.
+        feedback: The report says that person is shown no mercy.
+      unsure: Think of how the two halves match.
+      hint: It links showing with being shown.
+    - id: hd-g05.u4.cb.2
+      goal: hd-g05.u4.o14
+      kind: meaning
+      rationale: Meaning of the report 5998 answer.
+      type: choice
+      prompt: Report 5998 speaks of mercy in the heart. Which idea fits it best?
+      options:
+      - id: matters
+        text: Mercy is something precious that matters greatly.
+        correct: true
+        feedback: Yes. The answer treats it as very important.
+      - id: know
+        text: Mercy is a small thing that hardly matters.
+        feedback: The answer in the report treats mercy as something important.
+      - id: kiss
+        text: Kissing is the only way to care.
+        feedback: The report does not say that.
+      unsure: Think about why the answer was so strong.
+      hint: Do not judge any home.
+    - id: hd-g05.u4.cb.3
+      goal: hd-g05.u4.o15
+      kind: source
+      show: h:bukhari-6013
+      rationale: Using report 6013, lesson 15.
+      type: choice
+      prompt: Read the report. Which sentence matches it?
+      options:
+      - id: link
+        text: Showing mercy and being shown mercy are linked.
+        correct: true
+        feedback: Yes. This is its idea.
+      - id: children
+        text: Mercy is only about children.
+        feedback: The report does not name children.
+      - id: friends
+        text: Mercy is only for friends.
+        feedback: The report gives no such limit.
+      unsure: Keep to the words of the report.
+      hint: It has two halves that go together.
+    - id: hd-g05.u4.cb.4
+      goal: hd-g05.u4.o16
+      kind: apply
+      rationale: Applying mercy at home with a reason.
+      type: choice
+      prompt: A made-up brother is nervous about his first day. What shows mercy?
+      options:
+      - id: listen
+        text: Sit with him and listen to his worry.
+        correct: true
+        feedback: Yes. Listening is a kind act.
+      - id: tease
+        text: Tease him so he gets braver.
+        feedback: Teasing can make a worry bigger.
+      - id: leave
+        text: Tell him it is silly and walk away.
+        feedback: This leaves him alone.
+      unsure: What would help him feel less alone?
+      hint: Look for care, not teasing.
+    - id: hd-g05.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the idea that mercy is only for children.
+      type: choice
+      prompt: A club wants to be kind to "people". Which plan fits?
+      options:
+      - id: all
+        text: Kind acts for new members, older helpers and young members.
+        correct: true
+        feedback: Yes. It covers people of different ages.
+      - id: young
+        text: Kind acts only for the youngest members.
+        feedback: This leaves many people out.
+      - id: leaders
+        text: Kind acts only for the club leaders.
+        feedback: This also leaves many people out.
+      unsure: Who counts as people?
+      hint: Choose the plan that leaves no group out.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

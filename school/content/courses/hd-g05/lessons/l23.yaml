@@ -1,0 +1,152 @@
+id: hd-g05.u6.l23
+unit: hd-g05.u6
+number: 23
+slug: jabir-tells-it
+title: Jabir tells it
+question: Who was Jabir in this report?
+outcome:
+  id: hd-g05.u6.o23
+  can: name the narrator of a report and say what was promised to him
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- {id: narrator, term: narrator, plain: a person who tells a report to others}
+- {id: claim, term: claim, plain: something a person says is due to them}
+sources:
+- h:bukhari-2683
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up pupil, Lulu, tells the class about a promise made to her. She was there, so she can say what she was told.
+  - type: figure
+    asset: hd-g05-pic-three-heaps
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Jabir narrates a report about a promise. What part do you think he had in it?
+    options:
+    - id: him
+      text: The promise was made to him.
+      correct: true
+      feedback: Read on to check.
+    - id: giver
+      text: He was the one who made the promise.
+      feedback: That is a fair guess. Read who said he would give.
+    - id: none
+      text: He only read about it long afterwards.
+      feedback: The report has him speak about what he was told.
+    unsure: Think of Lulu, who was part of her own story.
+    hint: A narrator may be inside the report.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2683
+    teach: A report in Sahih al-Bukhari (number 2683) has Jabir ibn Abdullah as its narrator. After Prophet Muhammad died, Abu Bakr asked people with a claim or a promise from him to come.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: claim
+  - type: text
+    text: |-
+      Jabir says he went. He told Abu Bakr that Prophet Muhammad had promised to give him money. Jabir showed how much by spreading his hands three times.
+
+      Abu Bakr counted it out for him. He handed him five hundred, then five hundred, then five hundred.
+
+      So in this report, Jabir has two parts. He is the narrator, who tells it. He is also the person who was promised.
+  - type: figure
+    asset: hd-g05-u6-role-card
+  - type: example
+    title: A worked example
+    setup: Bilal answers two questions about the report.
+    moves:
+    - label: Who tells it?
+      text: Jabir ibn Abdullah, the narrator.
+    - label: What was promised to him?
+      text: Money, shown with his hands three times.
+    - label: Who gave it?
+      text: Abu Bakr.
+  - type: text
+    text: Report 2296 in the same book tells of this promise too. A reference helps you know which one you are reading.
+  - type: text
+    text: |-
+      When you retell it, keep the two parts apart. Saying who tells a report is not the same as saying who made a promise in it.
+
+      Jabir is both the narrator and the person promised. Abu Bakr is the person who kept the promise. Al-Bukhari is the man who collected the report into his book.
+- id: try
+  title: Match the parts
+  minutes: 2
+  blocks:
+  - type: sort
+    id: roles
+    evidence: guided
+    prompt: Which person does each line fit?
+    categories:
+    - {id: jabir, label: Jabir}
+    - {id: bakr, label: Abu Bakr}
+    items:
+    - {id: a, text: He tells the report to others., category: jabir, feedback: Jabir is the narrator.}
+    - {id: b, text: He asks people with a promise to come., category: bakr, feedback: Abu Bakr asked them.}
+    - {id: c, text: He was promised money., category: jabir, feedback: The promise was made to Jabir.}
+    - {id: d, text: He counts and hands over the money., category: bakr, feedback: Abu Bakr counted it for Jabir.}
+    hint: One of them receives, and one of them gives.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A made-up card says, "Sahih al-Bukhari, number 2683. Narrator: Abu Bakr." A friend asks you to check it.'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What should you change?
+    options:
+    - id: jabir
+      text: Write Jabir ibn Abdullah as the narrator.
+      correct: true
+      feedback: Yes. Abu Bakr is in the report, but Jabir narrates it.
+    - id: pm
+      text: Write Prophet Muhammad as the narrator, since he made the promise.
+      feedback: He made the promise. Jabir is the one who tells the report.
+    - id: none
+      text: Change nothing, because Abu Bakr speaks in the report.
+      feedback: Speaking inside a report does not make someone its narrator.
+    unsure: Remember the role card.
+    hint: Who tells us what happened?
+    reason:
+      prompt: How do you know?
+      options:
+      - id: tells
+        text: The narrator is the one who tells the report.
+        correct: true
+        feedback: Yes. That is what the word means here.
+      - id: gives
+        text: The narrator is always the one who gives money.
+        feedback: Giving is not the job of a narrator.
+      - id: first
+        text: The narrator is the first name you think of.
+        feedback: A guess is not a check. Look at the report.
+    retry:
+      prompt: Another one. A card says, "Jabir promised money to Prophet Muhammad." What is right?
+      options:
+      - id: turn
+        text: Prophet Muhammad promised money to Jabir.
+        correct: true
+        feedback: Yes. The promise went to Jabir.
+      - id: bakr
+        text: Jabir promised money to Abu Bakr.
+        feedback: Jabir received money. He did not promise it.
+      - id: same
+        text: The card is right as it stands.
+        feedback: It turns the promise round.
+recall:
+- {id: hd-g05.u6.l23.r1, q: 'Who is the narrator of report 2683?', a: Jabir ibn Abdullah.}
+- {id: hd-g05.u6.l23.r2, q: 'What had Prophet Muhammad promised Jabir?', a: To give him money.}
+paper:
+  title: Without a screen
+  text: 'Make a card with three lines: Narrator, Promised, Kept by. Fill in each line. Add the reference Sahih al-Bukhari, number 2683.'

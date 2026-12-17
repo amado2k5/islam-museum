@@ -1,0 +1,161 @@
+id: hd-g05.u6.l21
+unit: hd-g05.u6
+number: 21
+slug: promise-or-wish
+title: Promise or wish?
+question: What is a promise?
+outcome:
+  id: hd-g05.u6.o21
+  can: tell a promise apart from a wish
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- {id: promise, term: promise, plain: your word that you will do something}
+- {id: wish, term: wish, plain: a hope that something will happen}
+- {id: agreement, term: agreement, plain: something that two sides have said yes to}
+sources:
+- q:17:34
+- q:16:91
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two made-up pupils talk about a pot of seeds. Tala says she hopes it gets water. Ziad says he will water it on Monday.
+  - type: figure
+    asset: hd-g05-pic-watering-pots
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who do you think made a promise?
+    options:
+    - id: ziad
+      text: Ziad, who said what he will do.
+      correct: true
+      feedback: Yes. Read on to see why.
+    - id: tala
+      text: Tala, who spoke about the water first.
+      feedback: Speaking first does not make it a promise. Did she say she would do anything?
+    - id: both
+      text: Both, because both spoke kindly about the pot.
+      feedback: Both were kind. Look for who took on a job.
+    unsure: Look at the words each one used.
+    hint: Who said they would do something?
+- id: read
+  title: Read two verses
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:17:34
+    teach: This verse first protects the money of an orphan until the child is grown up. An orphan is a child whose father or parents have died. Then it says to keep the covenant, which means a serious promise. It says people will be asked about it.
+  - type: source
+    ref: q:16:91
+    teach: In plain words, keep your covenant, your serious promise, with Allah. An oath is a very serious promise that calls on Allah. Do not break your oaths after making them firm. Allah knows what you do.
+  - type: gloss
+    term: promise
+  - type: gloss
+    term: agreement
+  - type: gloss
+    term: wish
+  - type: figure
+    asset: hd-g05-u6-wish-or-promise
+  - type: text
+    text: |-
+      A wish says what you hope for. A promise says what you will do. You can wish for sun, but you cannot promise it.
+
+      A good promise is about something you are able to do. A clear one says what, and often when.
+
+      Saying "I will try" is honest when you are not sure. "I will probably see rain" is only a guess.
+  - type: text
+    text: Those verses speak of serious promises and oaths. Our everyday cases are our own examples.
+  - type: safety
+    title: Safe promises only
+    text: Never keep a promise that could hurt someone. No promise should hide harm. Tell a grown-up you trust.
+  - type: example
+    title: A worked example
+    setup: Huda tests the sentence, "I will bring your book on Sunday."
+    moves:
+    - label: What will be done
+      text: Bring the book.
+    - label: Who will do it
+      text: Huda.
+    - label: When
+      text: On Sunday.
+    - label: Result
+      text: It is a promise, and it is one she can keep.
+- id: try
+  title: Sort the sentences
+  minutes: 2
+  blocks:
+  - type: text
+    text: Before you sort, ask two things about each sentence. Does it name a job? Can the speaker really do that job? A hope about the weather or a game result is still only a hope. It can be kind to say it.
+  - type: sort
+    id: which
+    evidence: guided
+    prompt: Is each sentence a wish or a promise?
+    categories:
+    - {id: wish, label: A wish}
+    - {id: promise, label: A promise}
+    items:
+    - {id: a, text: I hope the rain stops., category: wish, feedback: Nobody can do this. It is a hope.}
+    - {id: b, text: I will put the chairs away after lunch., category: promise, feedback: It says what will be done and when.}
+    - {id: c, text: I hope you feel better soon., category: wish, feedback: 'It is a kind hope, not a job.'}
+    - {id: d, text: I will lend you my ruler tomorrow., category: promise, feedback: The speaker takes on something they can do.}
+    hint: Ask whether the speaker takes on a job.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up friend, Kareem, has a party to plan. He wants to be sure about one thing.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which sentence is a promise that can be kept?
+    options:
+    - id: cups
+      text: I will bring ten paper cups on Friday.
+      correct: true
+      feedback: Yes. It is a clear job that a person can do.
+    - id: sun
+      text: I promise it will be sunny on Friday.
+      feedback: Nobody can promise the weather. This should be a wish.
+    - id: hope
+      text: I hope somebody brings cups on Friday.
+      feedback: This is a hope. No one has taken the job.
+    unsure: 'Ask of each: who will do something?'
+    hint: Can the speaker really make it happen?
+    reason:
+      prompt: Why is it a good promise?
+      options:
+      - id: able
+        text: The speaker can do it, and says what and when.
+        correct: true
+        feedback: Yes. That makes it clear and possible.
+      - id: big
+        text: It offers the biggest thing anyone could offer.
+        feedback: A promise does not need to be big.
+      - id: kind
+        text: It sounds friendly, so it must be a promise.
+        feedback: A wish can sound friendly too.
+    retry:
+      prompt: Another one. Which of these should be said as a wish?
+      options:
+      - id: team
+        text: Our team will win on Saturday.
+        correct: true
+        feedback: Yes. You cannot make sure of a win, so hope for it.
+      - id: boots
+        text: I will clean my own boots on Saturday.
+        feedback: This is a job the speaker can do.
+      - id: note
+        text: I will give your note to the coach.
+        feedback: This is something the speaker can do.
+recall:
+- {id: hd-g05.u6.l21.r1, q: 'How is a promise different from a wish?', a: A promise says what you will do. A wish says what you hope will happen.}
+- {id: hd-g05.u6.l21.r2, q: 'What does verse 34 of surah 17 say about a covenant?', a: 'To keep it, and that people will be asked about it.'}
+paper:
+  title: Without a screen
+  text: Fold a paper into two columns. Head them Wish and Promise. Write two sentences in each column. Put a ring round the words I hope and I will.
