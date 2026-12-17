@@ -1,0 +1,181 @@
+id: qr-g02.u6.l22
+unit: qr-g02.u6
+number: 22
+slug: king-of-people
+title: King of people
+question: Who is the King of people?
+outcome:
+  id: qr-g02.u6.o2
+  can: say Allah is King
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:1-2
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Who is above all as King?
+    options:
+    - id: a
+      text: Allah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A grown-up
+      feedback: Grown-ups help. The verse speaks of Allah.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about verse two.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-names-king
+  - type: story
+    text: 'Verse two calls Allah the King of people.
+
+
+      King means He rules over all.
+
+
+      He is not like a person.
+
+
+      We do not draw Him.
+
+
+      We say His names with respect.
+
+
+      Lina hears verse two.
+
+
+      She repeats one word.
+
+
+      Her mother nods.
+
+
+      Mankind means all people.
+
+
+      We can listen to the words quietly.
+
+
+      Then we can say what we learned.
+
+
+      A grown-up can help with hard words.
+
+
+      Listen again if you wish.'
+  - type: figure
+    asset: is-g02-closed-quran
+    caption: A closed book. Here it stands for the Qur'an.
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: source
+    ref: q:114:1-2
+    teach_heading: In plain words
+    teach: Verse two calls Him the King of mankind.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina repeats.
+    moves:
+    - label: Hear
+      text: The verse.
+    - label: Say
+      text: Allah is King.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which verse says it?
+    categories:
+    - id: one
+      label: Verse one
+    - id: two
+      label: Verse two
+    items:
+    - id: i1
+      text: Lord of mankind
+      category: one
+      feedback: Yes, verse one.
+    - id: i2
+      text: King of mankind
+      category: two
+      feedback: Yes, verse two.
+    - id: i3
+      text: I seek refuge
+      category: one
+      feedback: Yes, verse one asks.
+    hint: A grown-up can read both verses.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word comes in verse two?
+    options:
+    - id: a
+      text: King
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Teacher
+      feedback: Verse two says King.
+    - id: c
+      text: Friend
+      feedback: Verse two says King.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Listen to verse two.
+    retry:
+      prompt: Can we draw Allah?
+      options:
+      - id: a
+        text: No, we do not
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Yes, with a crown
+        feedback: Muslims do not draw Allah.
+      - id: c
+        text: Yes, on a card
+        feedback: Muslims do not draw Allah.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Allah is King."
+recall:
+- id: qr-g02.u6.l22.r1
+  q: What is Allah in verse two?
+  a: King of people.
+- id: qr-g02.u6.l22.r2
+  q: Do we draw Him?
+  a: No.
+paper:
+  title: King word
+  text: Draw three dots in order.
+adult_note: Say the verse calmly and show respect.

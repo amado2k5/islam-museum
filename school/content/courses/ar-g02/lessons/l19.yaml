@@ -1,0 +1,198 @@
+id: ar-g02.u5.l19
+unit: ar-g02.u5
+number: 19
+slug: word-cup
+title: A word for cup
+question: Can you read a word for cup?
+outcome:
+  id: ar-g02.u5.o3
+  can: match the word to the cup
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which holds water?
+    options:
+    - id: a
+      text: A cup
+      picture: is-g02-cup-water
+      correct: true
+      feedback: Yes. A cup holds water.
+    - id: b
+      text: A door
+      picture: is-g02-door
+      feedback: A door does not hold water.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of a drink.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-cup-water
+  - type: story
+    text: 'The word for cup is short.
+
+
+      It has kaf, waw and ba.
+
+
+      Waw sits in the middle.
+
+
+      You drink from a cup.
+
+
+      Omar pours water.
+
+
+      He says the word.
+
+
+      He puts the card by the cup.
+
+
+      His dad smiles.
+
+
+      Kaf comes first, on the right.
+
+
+      Then comes waw, then ba.
+
+
+      Waw does not join the next letter.
+
+
+      So ba stands alone.
+
+
+      Omar looks for the little gap.
+
+
+      Dad says the word slowly with him.
+
+
+      Then Omar tries it on his own.
+
+
+      It is fine to listen again.'
+  - type: figure
+    asset: ar-g02-wc-kub
+  - type: words
+    title: Words to see
+    entries:
+    - kub
+    - bayt
+    - bab
+    - kitab
+  - type: example
+    title: Watch how
+    setup: Watch how Omar matches.
+    moves:
+    - label: Word
+      text: '{w:kub}'
+    - label: Picture
+      text: A cup.
+    - label: Match
+      text: Card next to cup.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: cup
+      label: Cup
+    - id: home
+      label: House
+    items:
+    - id: i1
+      text: '{w:kub}'
+      category: cup
+      feedback: Yes. That is the cup word.
+    - id: i2
+      text: '{w:bayt}'
+      category: home
+      feedback: Yes. That is the house word.
+    - id: i3
+      text: The picture of a cup
+      category: cup
+      feedback: Yes. You matched it.
+    hint: What do you drink from?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means a cup?
+    options:
+    - id: a
+      text: '{w:kub}'
+      correct: true
+      feedback: Yes. That is the cup word.
+    - id: b
+      text: '{w:bab}'
+      feedback: That is the door word. Read the question again.
+    - id: c
+      text: '{w:kitab}'
+      feedback: That is the book word. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look for waw.
+    retry:
+      prompt: A picture shows a cup. Which word?
+      options:
+      - id: a
+        text: '{w:kub}'
+        correct: true
+        feedback: Yes. That is the cup word.
+      - id: b
+        text: '{w:bayt}'
+        feedback: That is the house word. Read the question again.
+      - id: c
+        text: '{w:bab}'
+        feedback: That is the door word. Read the question again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for cup.
+recall:
+- id: ar-g02.u5.l19.r1
+  q: What is the word for cup?
+  a: '{w:kub}'
+- id: ar-g02.u5.l19.r2
+  q: What is it for?
+  a: Drinking.
+paper:
+  title: Cup card
+  text: Draw a cup and its word.
+adult_note: A glass or a cup both fit. Say the word at a meal.

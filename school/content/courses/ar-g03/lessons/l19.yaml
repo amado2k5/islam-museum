@@ -1,0 +1,170 @@
+id: ar-g03.u5.l19
+unit: ar-g03.u5
+number: 19
+slug: ask-politely
+title: A please for a crayon
+question: How do we ask politely?
+outcome:
+  id: ar-g03.u5.o3
+  can: choose the right form of please for a boy or a girl
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: request
+  term: request
+  plain: words that ask for something
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A box of crayons sits open on the table. Sami has one and Lina has two. Sami would like to use a blue one. He wants to ask nicely.
+  - type: figure
+    asset: is-g03-crayons
+    caption: An open box of crayons.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How could Sami ask?
+    options:
+    - id: please
+      text: Ask and add a please.
+      correct: true
+      feedback: Yes. The word please makes a request gentle.
+    - id: grab
+      text: Take it and say nothing.
+      feedback: Lina may want it too. What could Sami say first?
+    - id: shout
+      text: Shout for it.
+      feedback: A loud voice can upset people. What is a gentle way?
+    unsure: Think of a gentle way to ask.
+    hint: One small word can make asking kind.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *request* asks for something. The word please makes it gentle. Arabic please here is a phrase of two words. To a boy, it is {w:fadlak}. To a girl, it is {w:fadlik}.
+
+      Look at the end of each phrase. The end changes with the person you speak to. You choose by who is listening. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Please
+    entries:
+    - fadlak
+    - fadlik
+  - type: gloss
+    term: request
+  - type: example
+    title: Watch how
+    setup: Sami wants a crayon from Lina.
+    moves:
+    - label: Who is listening
+      text: Lina, a girl.
+    - label: The form
+      text: '{w:fadlik}'
+    - label: Then
+      text: Lina passes the crayon. Sami says {w:shukran}.
+  - type: text
+    text: Please does not mean the other person must say yes. A kind asker waits for the answer. A grown-up or teacher can help you hear the two endings. Use a calm voice. Then give the other person time to answer you. After the help, you can say thank you.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+  - type: text
+    text: A grown-up can say the full form shown. Daily talk may drop the last short sound.
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture has two cards. One card is for a boy. The other is for a girl.
+  - type: figure
+    asset: ar-g03-u5-please
+    caption: Two forms of please.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Who is this please for?
+    categories:
+    - id: boy
+      label: A boy
+    - id: girl
+      label: A girl
+    items:
+    - id: a
+      text: '{w:fadlak}'
+      category: boy
+      feedback: It ends with ka.
+    - id: b
+      text: '{w:fadlik}'
+      category: girl
+      feedback: It ends with ki.
+    - id: c
+      text: Sami is asked for a book.
+      category: boy
+      feedback: Sami is a boy in our story.
+    - id: d
+      text: Lina is asked for a book.
+      category: girl
+      feedback: Lina is a girl in our story.
+    hint: 'Look at the end: ka or ki.'
+    unsure: Who is being spoken to?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina wants Sami to pass the glue. Which please does she use?
+    options:
+    - id: ka
+      text: '{w:fadlak}'
+      correct: true
+      feedback: Yes. Sami is a boy, so it ends with ka.
+    - id: ki
+      text: '{w:fadlik}'
+      feedback: That form is for a girl. Who is Lina speaking to?
+    - id: th
+      text: '{w:shukran}'
+      feedback: That means thank you. Lina is asking first.
+    unsure: Who is listening to Lina?
+    hint: Look for the person she speaks to.
+    reason:
+      prompt: Why that form?
+      options:
+      - id: listener
+        text: The listener, Sami, is a boy.
+        correct: true
+        feedback: Yes. The listener chooses the form.
+      - id: speaker
+        text: The speaker, Lina, is a girl.
+        feedback: Check who is being asked, not who asks.
+    retry:
+      prompt: Sami asks Lina for a ruler. Which please?
+      options:
+      - id: ki
+        text: '{w:fadlik}'
+        correct: true
+        feedback: Yes. Lina is a girl.
+      - id: ka
+        text: '{w:fadlak}'
+        feedback: That form is for a boy. Who is Sami asking?
+      - id: 'no'
+        text: '{w:la}'
+        feedback: That means no. Sami is asking.
+recall:
+- id: ar-g03.u5.l19.r1
+  q: What is please to a boy?
+  a: '{w:fadlak}'
+- id: ar-g03.u5.l19.r2
+  q: What is please to a girl?
+  a: '{w:fadlik}'
+paper:
+  title: Please cards
+  text: Make two cards. Write min fadlika on one and min fadliki on the other. Draw a crayon on each. You can also copy the Arabic word.

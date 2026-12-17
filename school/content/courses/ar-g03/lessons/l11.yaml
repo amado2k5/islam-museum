@@ -1,0 +1,161 @@
+id: ar-g03.u3.l11
+unit: ar-g03.u3
+number: 11
+slug: anti-means-you-girl
+title: Anti means you
+question: How do you say you to a girl?
+outcome:
+  id: ar-g03.u3.o3
+  can: say anti when a made-up speaker talks to a girl
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: In the classroom
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami and Lina are made-up children. They play school in an empty classroom. Sami's puppet turns to Lina's puppet. It wants to say you. Lina's puppet is a girl.
+  - type: figure
+    asset: ar-g03-classroom
+    caption: A classroom for the game.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Sami knows anta for a boy. What might happen for a girl?
+    options:
+    - id: change
+      text: The word changes a little at the end.
+      correct: true
+      feedback: Yes. Arabic has another form for a girl.
+    - id: same
+      text: The word stays just the same.
+      feedback: Arabic does not use one word here.
+    - id: gone
+      text: No word is needed.
+      feedback: In this game, the puppet wants to say the word you.
+    unsure: Think about the word for a boy.
+    hint: For one person, Arabic has two forms of you.
+- id: read
+  title: Meet anti
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Say {w:anti} to one girl or woman. It means you. It ends with a short i sound.
+
+
+      Compare it with {w:anta}. The start sounds alike. Only the end changes. Listen to a grown-up or teacher say both. Then you say both.'
+  - type: words
+    title: Two words for you
+    entries:
+    - anta
+    - anti
+  - type: text
+    text: Listen closely to the last sound of each word. In anta, you hear a short a. In anti, you hear a short i. That small change is easy to miss. So say each word slowly. Then ask who the puppet is talking to. A boy listener gets anta. A girl listener gets anti. Your helper can check your sounds.
+  - type: more
+    title: Where this comes from
+    text: Both words are listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Sami's puppet talks to Lina's puppet.
+    moves:
+    - label: Who is it to
+      text: It speaks to a girl puppet.
+    - label: Choose the word
+      text: It chooses anti.
+    - label: Say it
+      text: Listen for the i at the end.
+- id: picture
+  title: Two cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the two cards. One is for a boy listener. One is for a girl listener.
+  - type: figure
+    asset: ar-g03-u3-anti-ending
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each listener under the right word.
+    categories:
+    - id: a
+      label: anta
+    - id: i
+      label: anti
+    items:
+    - id: s1
+      text: Omar, a made-up boy
+      category: a
+      feedback: Speak to a boy with anta.
+    - id: s2
+      text: Lina, a made-up girl
+      category: i
+      feedback: Speak to a girl with anti.
+    - id: s3
+      text: Yusuf, a made-up boy
+      category: a
+      feedback: Speak to a boy with anta.
+    - id: s4
+      text: Nora, a made-up girl
+      category: i
+      feedback: Speak to a girl with anti.
+    hint: Look at who is listening.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A puppet speaks to a girl puppet. Which word means you?
+    options:
+    - id: anti
+      text: '{w:anti}'
+      correct: true
+      feedback: Yes. It is for a girl or woman.
+    - id: anta
+      text: '{w:anta}'
+      feedback: Anta is for a boy or man.
+    - id: ana
+      text: '{w:ana}'
+      feedback: Ana means I.
+    unsure: Who is listening?
+    hint: Listen for the end sound.
+    reason:
+      prompt: Why?
+      options:
+      - id: girl
+        text: The listener is a girl.
+        correct: true
+        feedback: Yes. The listener decides the word.
+      - id: two
+        text: Any word for you fits anyone.
+        feedback: For one person there are two forms, so the listener matters.
+    retry:
+      prompt: A helper says anti to a puppet. What kind of puppet is it?
+      options:
+      - id: g
+        text: A girl puppet
+        correct: true
+        feedback: Yes. Anti is for a girl or woman.
+      - id: b
+        text: A boy puppet
+        feedback: A boy puppet would hear anta.
+recall:
+- id: ar-g03.u3.l11.r1
+  q: Which word means you to a girl?
+  a: Anti.
+- id: ar-g03.u3.l11.r2
+  q: What sound ends anti?
+  a: A short i.
+paper:
+  title: Two arrow cards
+  text: Draw two arrows with anta and anti. A helper points to a toy boy or girl. You hold up the right arrow.

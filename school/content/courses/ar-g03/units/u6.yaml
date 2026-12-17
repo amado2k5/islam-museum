@@ -1,0 +1,286 @@
+id: ar-g03.u6
+number: 6
+slug: unit-6
+title: Classroom words
+question: Which words do we hear in class?
+intro: In class you may hear words that ask you to read, write, listen or look. Act them out.
+lessons:
+- ar-g03.u6.l21
+- ar-g03.u6.l22
+- ar-g03.u6.l23
+- ar-g03.u6.l24
+likely_error: Thinking one command form fits a boy and a girl.
+repair: Teachers use different endings. The ending depends on who is spoken to.
+summary_points:
+- '{w:iqra} or {w:iqrai} means read.'
+- '{w:uktub} or {w:uktubi} means write.'
+- '{w:isma} or {w:ismai} means listen.'
+- '{w:unzur} or {w:unzuri} means look.'
+- The first form is for a boy, the second for a girl.
+key_visual: ar-g03-u6-act
+handout:
+  title: Action words
+  task: 'Copy a word for read, write, listen and look: {w:iqra}, {w:uktub}, {w:isma}, {w:unzur}. Draw each action.'
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g03.u6.inv
+  title: Action cards
+  minutes: 15
+  brief: Draw an action card for each classroom word. Use them in a game.
+  steps:
+  - id: choose
+    title: Match words and actions
+    minutes: 5
+    blocks:
+    - type: text
+      text: 'To a boy: {w:iqra}, {w:uktub}, {w:isma}, {w:unzur}. To a girl, such as Lina: {w:iqrai}, {w:uktubi}, {w:ismai}, {w:unzuri}.'
+    - type: choice
+      id: match
+      evidence: guided
+      prompt: Which action shows {w:isma}?
+      options:
+      - id: e
+        text: A hand by your ear.
+        correct: true
+        feedback: Yes. It means listen.
+      - id: b
+        text: An open book.
+        feedback: That goes with read.
+      - id: p
+        text: A pencil moving.
+        feedback: That goes with write.
+      unsure: What does the word mean?
+      hint: It is about ears.
+  - id: draw
+    title: Draw and play
+    minutes: 8
+    blocks:
+    - type: text
+      text: Draw one action on each card. Write both forms below. Then play with a grown-up you trust.
+    - type: text
+      text: The grown-up says a word to Sami or Lina. Act it or point to its card.
+  product: Four action cards.
+  self_check:
+  - Each card shows one action.
+  - Each card has its word.
+  - I tried the game with a grown-up.
+  paper: Fold paper into four boxes. Draw and label one action in each.
+checks:
+  a:
+    id: ar-g03.u6.ca
+    title: Check A
+    items:
+    - id: ar-g03.u6.ca.1
+      goal: ar-g03.u6.o4
+      kind: recall
+      rationale: Acting out the word for listen.
+      type: choice
+      prompt: A teacher says {w:isma} to Sami. What does Sami do?
+      options:
+      - id: a
+        text: Sami listens.
+        correct: true
+        feedback: Yes. The word asks a boy to listen.
+      - id: b
+        text: Sami writes.
+        feedback: The word for write is different.
+      - id: c
+        text: Sami looks.
+        feedback: The word for look is different.
+      unsure: What did the bell ask you to do?
+      hint: Think of the story with the bell.
+    - id: ar-g03.u6.ca.2
+      goal: ar-g03.u6.o2
+      kind: meaning
+      rationale: Meaning of uktubii.
+      type: choice
+      prompt: What does {w:uktubi} mean?
+      options:
+      - id: a
+        text: Write, to a girl.
+        correct: true
+        feedback: Yes. It ends with a long i.
+      - id: b
+        text: Write, to a boy.
+        feedback: The boy form has no long i.
+      - id: c
+        text: Listen, to a girl.
+        feedback: Listen starts with is.
+      unsure: Look at the start and the end.
+      hint: Think of the pencil, and who hears the word.
+    - id: ar-g03.u6.ca.3
+      goal: ar-g03.u6.o1
+      kind: source
+      rationale: The verse opens with the word Read.
+      show: q:96:1
+      type: choice
+      prompt: You need not read the Arabic. After the opening line, the meaning says Read. In class, which word tells a boy to read?
+      options:
+      - id: a
+        text: '{w:iqra}'
+        correct: true
+        feedback: Yes. It means read.
+      - id: b
+        text: '{w:isma}'
+        feedback: That means listen.
+      - id: c
+        text: '{w:uktub}'
+        feedback: That means write.
+      unsure: What action is in the English line?
+      hint: Think of the story with the open book.
+    - id: ar-g03.u6.ca.4
+      goal: ar-g03.u6.o3
+      kind: apply
+      rationale: Listen or look.
+      type: sort
+      prompt: Which part do you use?
+      categories:
+      - id: ear
+        label: Ears
+      - id: eye
+        label: Eyes
+      items:
+      - id: s1
+        text: '{w:isma}'
+        category: ear
+        feedback: It means listen.
+      - id: s2
+        text: '{w:unzur}'
+        category: eye
+        feedback: It means look.
+      - id: s3
+        text: '{w:unzuri}'
+        category: eye
+        feedback: It is look, for a girl.
+      hint: Think what each word asks you to do.
+    - id: ar-g03.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new classroom scene.
+      type: choice
+      prompt: A teacher says {w:iqrai} to Lina. What does Lina do?
+      options:
+      - id: a
+        text: She reads.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: She writes.
+        feedback: Writing has another word.
+      - id: c
+        text: She goes home.
+        feedback: The word is about reading.
+      unsure: What does the word ask?
+      hint: Books go with it.
+  b:
+    id: ar-g03.u6.cb
+    title: Check B
+    items:
+    - id: ar-g03.u6.cb.1
+      goal: ar-g03.u6.o2
+      kind: recall
+      rationale: Write, from lesson 22.
+      type: choice
+      prompt: Which word means write, to a boy?
+      options:
+      - id: a
+        text: '{w:uktub}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:iqra}'
+        feedback: That means read.
+      - id: c
+        text: '{w:isma}'
+        feedback: That means listen.
+      unsure: Think of a pencil.
+      hint: Think of the story with the pencil.
+    - id: ar-g03.u6.cb.2
+      goal: ar-g03.u6.o3
+      kind: meaning
+      rationale: Meaning of look.
+      type: choice
+      prompt: What does {w:unzur} mean?
+      options:
+      - id: a
+        text: Look.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Listen.
+        feedback: Listen is ismaʿ.
+      - id: c
+        text: Read.
+        feedback: Read is iqraʾ.
+      unsure: Which part of you does this use?
+      hint: Think of the window in the story.
+    - id: ar-g03.u6.cb.3
+      goal: ar-g03.u6.o1
+      kind: source
+      rationale: A second verse that says Read.
+      show: q:96:3
+      type: choice
+      prompt: The verse uses the man form of Read. Now, in our class, a teacher tells Lina to read. Which word does the teacher use?
+      options:
+      - id: a
+        text: '{w:iqrai}'
+        correct: true
+        feedback: Yes. It has a long i.
+      - id: b
+        text: '{w:iqra}'
+        feedback: That form is for a boy.
+      - id: c
+        text: '{w:uktubi}'
+        feedback: That means write.
+      unsure: Who is the teacher speaking to now?
+      hint: Think about the form for Lina.
+    - id: ar-g03.u6.cb.4
+      goal: ar-g03.u6.o4
+      kind: apply
+      rationale: Act out listen.
+      type: choice
+      prompt: A grown-up says {w:ismai} to Lina. What does Lina act?
+      options:
+      - id: a
+        text: Listening.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Writing.
+        feedback: That is uktubii.
+      - id: c
+        text: Reading.
+        feedback: That is iqraʾii.
+      unsure: Which body part?
+      hint: Think of ears.
+    - id: ar-g03.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Choose the form for a boy or a girl.
+      type: sort
+      prompt: Is the word for a boy or a girl?
+      categories:
+      - id: b
+        label: Boy form
+      - id: g
+        label: Girl form
+      items:
+      - id: s1
+        text: '{w:uktub}'
+        category: b
+        feedback: No long i at the end.
+      - id: s2
+        text: '{w:uktubi}'
+        category: g
+        feedback: Long i at the end.
+      - id: s3
+        text: '{w:isma}'
+        category: b
+        feedback: No long i at the end.
+      - id: s4
+        text: '{w:ismai}'
+        category: g
+        feedback: Long i at the end.
+      hint: Look at how each word ends.
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }

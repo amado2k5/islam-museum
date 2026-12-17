@@ -1,0 +1,168 @@
+id: ar-g03.u6.l24
+unit: ar-g03.u6
+number: 24
+slug: act-out-the-word
+title: An empty classroom
+question: Can you act out the word?
+outcome:
+  id: ar-g03.u6.o4
+  can: match read, write, listen and look to an action or card
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: action
+  term: action
+  plain: something you do
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: The classroom is bright and empty. There are small desks and a blank board. Sami pretends to be a teacher. He says {w:iqrai} to Lina.
+  - type: figure
+    asset: ar-g03-classroom
+    caption: A classroom with desks, a board and a window.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Lina do?
+    options:
+    - id: book
+      text: Pretend to open a book.
+      correct: true
+      feedback: Yes. That acts out read.
+    - id: nap
+      text: Move a pretend pencil.
+      feedback: That acts out write. Sami said a word for read.
+    - id: hop
+      text: Put a hand by her ear.
+      feedback: That acts out listen. What does a reader hold?
+    unsure: What does a reader do with hands and eyes?
+    hint: Think about a book.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      An *action* is something you do. You can act out each class word. Read is {w:iqra}. Write is {w:uktub}. Listen is {w:isma}. Look is {w:unzur}.
+
+      These are the forms for a boy. To a girl, say {w:iqrai}, {w:uktubi}, {w:ismai} and {w:unzuri}. Who is spoken to chooses the form.
+  - type: words
+    title: Four class words
+    entries:
+    - iqra
+    - uktub
+    - isma
+    - unzur
+  - type: gloss
+    term: action
+  - type: example
+    title: Watch how
+    setup: Sami says {w:uktubi} to Lina.
+    moves:
+    - label: Lina hears
+      text: Write.
+    - label: Lina acts
+      text: She moves a pretend pencil.
+    - label: Check
+      text: Sami says yes or asks her to try again.
+  - type: text
+    text: Play this with a grown-up you trust. Take turns saying the word and acting it. The school cannot play a sound, so the grown-up helps you say it. If you act the wrong thing, that is fine. Listen again and try once more. Nobody keeps a score. You can point to a card instead of acting. Notice one word to practise again. Use your helper any time.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows three steps. Hear, think and then act.
+  - type: figure
+    asset: ar-g03-u6-act
+    caption: The three steps of the game.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: A teacher says each word to Sami. Which action fits?
+    categories:
+    - id: book
+      label: Pretend book
+    - id: pen
+      label: Pretend pencil
+    - id: ear
+      label: Hand by ear
+    items:
+    - id: a
+      text: '{w:iqra}'
+      category: book
+      feedback: It means read.
+    - id: b
+      text: '{w:uktub}'
+      category: pen
+      feedback: It means write.
+    - id: c
+      text: '{w:isma}'
+      category: ear
+      feedback: It means listen.
+    hint: Think of each word in English first.
+    unsure: What does each word ask you to do?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A grown-up says {w:unzur} to Sami. Which action fits?
+    options:
+    - id: look
+      text: Point to your eyes and look around.
+      correct: true
+      feedback: Yes. It means look.
+    - id: write
+      text: Move a pretend pencil.
+      feedback: That is write. Which word did you hear?
+    - id: read
+      text: Open a pretend book.
+      feedback: That is read. This word is about your eyes.
+    unsure: Which part of your body does this word use?
+    hint: Think of the window and the bell lesson.
+    reason:
+      prompt: Why that action?
+      options:
+      - id: mean
+        text: The word means look.
+        correct: true
+        feedback: Yes. The meaning chooses the action.
+      - id: first
+        text: It is the first word on the list.
+        feedback: The order of a list does not tell us. The meaning does.
+    retry:
+      prompt: A grown-up says {w:ismai} to Lina. What does she act?
+      options:
+      - id: ear
+        text: Hand by her ear, to listen.
+        correct: true
+        feedback: Yes. It means listen.
+      - id: eye
+        text: Point to her eyes.
+        feedback: That is for look. This word is for ears.
+      - id: pen
+        text: Move a pretend pencil.
+        feedback: That is for write.
+recall:
+- id: ar-g03.u6.l24.r1
+  q: Which word means write to a boy?
+  a: '{w:uktub}'
+- id: ar-g03.u6.l24.r2
+  q: Which word means read to a girl?
+  a: '{w:iqrai}'
+paper:
+  title: Action cards
+  text: Make four small cards. Draw one action on each. Play the game with a grown-up. You can also copy the Arabic word.

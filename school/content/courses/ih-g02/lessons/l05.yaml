@@ -1,0 +1,172 @@
+id: ih-g02.u2.l5
+unit: ih-g02.u2
+number: 5
+slug: who-is-muhammad
+title: Who is Prophet Muhammad?
+question: Who is Prophet Muhammad?
+outcome:
+  id: ih-g02.u2.o1
+  can: say Muslims follow Prophet Muhammad, a messenger
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms:
+- id: messenger
+  term: messenger
+  plain: one who brings a message from Allah
+sources:
+- h:bukhari-3-ihg02
+- w:museum-mecca-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Muslims follow one messenger. Who is he?
+    options:
+    - id: a
+      text: Prophet Muhammad.
+      correct: true
+      feedback: Yes. Muslims follow him.
+    - id: b
+      text: Ismail.
+      feedback: Ismail lived long before this story.
+    unsure: That is fine. Hear the story again.
+    hint: Think who lived in Makkah in our story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Prophet Muhammad lived in Makkah.
+
+
+      Muslims believe Allah sent him with a message.
+
+
+      A messenger brings a message from Allah.
+
+
+      Muslims love him and follow his teaching.
+
+
+      A report tells what his wife Khadijah said.
+
+
+      She said he helped people who needed help.
+
+
+      Later he travelled to Madinah.
+
+
+      In our school, we do not draw prophets.
+
+
+      We tell their stories with words and places.
+
+
+      Now a made-up story of today.
+
+
+      Lina listens to the story with Mum.
+
+
+      She points to the Makkah dot.'
+  - type: figure
+    asset: ih-g02-chat-bubbles
+  - type: gloss
+    term: messenger
+  - type: example
+    title: Watch how
+    setup: Watch how Lina listens today.
+    moves:
+    - label: Hear
+      text: She hears the story about Makkah.
+    - label: Say
+      text: She says, "A messenger brings a message."
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-mecca-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Where did Prophet Muhammad live first in our story?
+    options:
+    - id: a
+      text: In Makkah.
+      picture: ih-g02-map-makkah
+      correct: true
+      feedback: Yes. Makkah comes first.
+    - id: b
+      text: In Madinah.
+      picture: ih-g02-map-madinah
+      feedback: He travelled there later.
+    unsure: That is fine. Hear the story again.
+    hint: Think where our story began.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does a messenger bring?
+    options:
+    - id: a
+      text: A message.
+      correct: true
+      feedback: Yes. A message from Allah.
+    - id: b
+      text: A boat.
+      feedback: A messenger brings a message.
+    unsure: That is fine. Hear the story again.
+    hint: The word messenger has the word message in it.
+    retry:
+      prompt: A new friend asks about Prophet Muhammad. What can you say?
+      options:
+      - id: a
+        text: Muslims follow him.
+        correct: true
+        feedback: Yes. You told it simply.
+      - id: b
+        text: He lived only in Madinah.
+        feedback: He lived first in Makkah.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Prophet Muhammad lived in Makkah."
+recall:
+- id: ih-g02.u2.l5.r1
+  q: What does a messenger bring?
+  a: A message from Allah.
+- id: ih-g02.u2.l5.r2
+  q: Where did he live first?
+  a: In Makkah.
+paper:
+  title: Speech picture
+  text: Draw two speech bubbles for a message.
+adult_note: Say that in our school we do not draw prophets.

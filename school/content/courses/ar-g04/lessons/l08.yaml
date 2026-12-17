@@ -1,0 +1,132 @@
+id: ar-g04.u2.l8
+unit: ar-g04.u2
+number: 8
+slug: guess-then-check
+title: Guess, then check
+question: Can I guess a new word's kind?
+outcome:
+  id: ar-g04.u2.o4
+  can: guess a word's kind from its ending and then check it against a word list
+minutes: 10
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+  - { id: guess, term: guess, plain: "your first idea, made from a clue" }
+  - { id: word-list, term: word list, plain: "a list that shows each word and its kind" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil gets a new card: {w:sarir}, a bed. The pupil wants to choose a box before looking it up.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should the pupil do first?"
+        options:
+          - { id: end, text: "Look at the end of the word and make a guess.", correct: true, feedback: "Yes. The ending gives a clue for a first guess." }
+          - { id: use, text: "Think what a bed is used for, and choose.", feedback: "What a thing is used for does not decide the kind of its word." }
+          - { id: size, text: "Say masculine at once, because many words are.", feedback: "Many is not all. The word itself can give a clue." }
+        unsure: "Which part of a word gave a clue about its kind?"
+        hint: "What can you see at the end of a word?"
+
+  - id: read
+    title: Two steps
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ar-g04-pic-bed, caption: "A bed. Guess the kind of its word, then check." }
+      - type: text
+        text: |
+          You will meet new words that you have not sorted before. You can still make a start. Look at the ending, and say your first idea. Then look for the word in a list. The word table says masculine or feminine beside each meaning. It has the final say. If your idea was different, change it. That is how people learn.
+      - type: text
+        text: |
+          The round ta is a common sign of a feminine word. Some feminine words lack it. So we guess from the ending, then check. A clue can be wrong.
+      - type: gloss
+        term: guess
+      - type: gloss
+        term: word-list
+      - type: figure
+        asset: ar-g04-u2-guess-check
+      - type: words
+        title: Words for this lesson
+        entries: [sarir, madrasah, shajarah, tabaq, kub, dar]
+      - type: example
+        title: A worked example
+        setup: "The new card is {w:sarir}, a bed."
+        moves:
+          - { label: Guess, text: "There is no atun at the end, so guess masculine." }
+          - { label: Check, text: "The word list says a bed is masculine. The guess was right." }
+      - type: more
+        title: Where this comes from
+        text: "The rules here follow Thatcher's Arabic grammar of 1911. It covers noun kinds, this, in and on."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Read the word list
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Guess before you look at the list. Then compare. A guess that was wrong still helps you notice the ending.
+      - type: text
+        text: |
+          Here is a small word list. A school and a tree are feminine. A plate and a cup are masculine. A home is feminine.
+      - type: sort
+        id: check-list
+        evidence: guided
+        prompt: Which box does each word go in? Guess first, then check the list.
+        categories:
+          - { id: f, label: Feminine }
+          - { id: m, label: Masculine }
+        items:
+          - { id: s1, text: "{w:madrasah}, a school", category: f, feedback: "It ends in atun, and the list agrees." }
+          - { id: s2, text: "{w:tabaq}, a plate", category: m, feedback: "It has no atun, and the list agrees." }
+          - { id: s3, text: "{w:shajarah}, a tree", category: f, feedback: "It ends in atun, and the list agrees." }
+          - { id: s4, text: "{w:kub}, a cup", category: m, feedback: "It has no atun, and the list agrees." }
+        hint: "First ask about the ending, then look for the word in the list."
+
+  - id: transfer
+    title: A guess that needs a check
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Think about a word like the one for home. The ending alone would lead you to one box. The list may say something else. Decide what a careful learner does next.
+      - type: story
+        text: |
+          A new card says {w:dar}, a home. It has no round ta. Your first guess is masculine.
+      - type: choice
+        id: check-dar
+        evidence: independent
+        prompt: "What do you do next?"
+        options:
+          - { id: check, text: "Check the word list, which says a home is feminine.", correct: true, feedback: "Yes. The check can change the guess." }
+          - { id: keep, text: "Keep the guess, since the ending decides.", feedback: "The ending is only a clue. The word list says something else here." }
+          - { id: skip, text: "Add a round ta to make it fit a box.", feedback: "We do not change a word to fit a clue. Look it up." }
+        unsure: "What is the second step after a guess?"
+        hint: "Ask what you do after a guess, and where the word is listed."
+        reason:
+          prompt: "Why do we check after guessing?"
+          options:
+            - { id: some, text: "Some feminine words have no round ta.", correct: true, feedback: "Yes. So a guess from the ending can miss." }
+            - { id: never, text: "The ending is never useful.", feedback: "It is useful for many words. It just does not catch all." }
+            - { id: more, text: "Only words for people can be checked.", feedback: "Words for things are in the list too." }
+        retry:
+          prompt: "Now the card says {w:shams}, a sun, with no round ta. What do you do after guessing masculine?"
+          options:
+            - { id: check, text: "Check it. The sun is one of the feminine exceptions.", correct: true, feedback: "Yes. The check corrects the guess." }
+            - { id: keep, text: "Keep masculine, because there is no round ta.", feedback: "The ending is only a clue. Think of the three exceptions." }
+            - { id: skip, text: "Write a round ta on the card, then choose feminine.", feedback: "A check does not add letters. It tells the kind the word already has." }
+
+recall:
+  - { id: ar-g04.u2.l8.r1, q: "What are the two steps for a new word?", a: "Guess from the ending, then check a word list." }
+  - { id: ar-g04.u2.l8.r2, q: "Can the guess be wrong?", a: "Yes. Some feminine words have no round ta." }
+
+paper:
+  title: A guess chart
+  text: |
+    Make three columns: word, guess and check. Add bed, tree, plate and home. Fill in the guess first. Then fill in the check.

@@ -1,0 +1,193 @@
+id: qr-g02.u8.l32
+unit: qr-g02.u8
+number: 32
+slug: which-message
+title: Your message today
+question: Which message is yours today?
+outcome:
+  id: qr-g02.u8.o4
+  can: follow one verse and tell the surah's message
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:1:5
+- q:113:1
+- q:114:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You choose one surah. What do you do?
+    options:
+    - id: a
+      text: Follow it and tell its message
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only look at its name
+      feedback: Follow it, then tell its message.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about following and telling.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-closed-quran
+    caption: A closed book. Here it stands for the Qur'an.
+  - type: story
+    text: 'Today you choose one surah.
+
+
+      You may choose al-Fatihah.
+
+
+      You may choose al-Falaq or al-Nas.
+
+
+      Follow one verse with a grown-up.
+
+
+      Then tell the surah''s message.
+
+
+      Al-Fatihah: praise and ask for guidance.
+
+
+      Al-Falaq: ask to be kept safe.
+
+
+      Al-Nas: ask safety from harmful whispering.
+
+
+      Sami chooses al-Falaq.
+
+
+      He tells it with joy.
+
+
+      There is no wrong surah to choose.
+
+
+      Take your time with each verse.'
+  - type: figure
+    asset: qr-g02-path
+    caption: Only a picture to help us think.
+  - type: figure
+    asset: is-g02-dawn
+  - type: verse
+    ref: q:1:5
+    numbered: true
+    teach: Thee means You. We speak to Allah.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami shows it.
+    moves:
+    - label: Choose
+      text: Al-Falaq.
+    - label: Follow
+      text: With Dad.
+    - label: Tell
+      text: Ask to be kept safe.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:113:1
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:114:1
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match the message.
+    categories:
+    - id: fat
+      label: al-Fatihah
+    - id: fal
+      label: al-Falaq
+    - id: nas
+      label: al-Nas
+    items:
+    - id: i1
+      text: Praise Allah and ask guidance
+      category: fat
+      feedback: Yes.
+    - id: i2
+      text: Safety from dark and envy
+      category: fal
+      feedback: Yes, that is al-Falaq.
+    - id: i3
+      text: Safety from harmful whispering
+      category: nas
+      feedback: Yes, that is al-Nas.
+    hint: A grown-up can read each one.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which surah asks for guidance?
+    options:
+    - id: a
+      text: al-Fatihah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: al-Nas
+      feedback: Al-Nas asks the Lord of people.
+    - id: c
+      text: al-Falaq
+      feedback: Al-Falaq asks the Lord of daybreak.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the straight path.
+    retry:
+      prompt: Which surah names daybreak in verse one?
+      options:
+      - id: a
+        text: al-Falaq
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: al-Fatihah
+        feedback: Al-Fatihah praises Allah and asks guidance.
+      - id: c
+        text: al-Nas
+        feedback: Al-Nas asks the Lord of people.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Follow your surah and tell its message.
+recall:
+- id: qr-g02.u8.l32.r1
+  q: Name one surah and its message.
+  a: 'Al-Falaq: ask Allah to keep us safe.'
+- id: qr-g02.u8.l32.r2
+  q: Can you follow with a finger?
+  a: Yes, with a grown-up.
+paper:
+  title: My surah
+  text: Draw a lamp, morning sky or path.
+adult_note: 'Draw everyday things only: no Allah, prophets, angels or unseen beings.'

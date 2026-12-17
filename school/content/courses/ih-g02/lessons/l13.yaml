@@ -1,0 +1,169 @@
+id: ih-g02.u4.l13
+unit: ih-g02.u4
+number: 13
+slug: some-unkind
+title: Some were unkind
+question: Were some people unkind?
+outcome:
+  id: ih-g02.u4.o1
+  can: say why believers needed safety, and who to tell
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3905-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Someone says something mean to you. What can you do?
+    options:
+    - id: a
+      text: Go to a trusted adult.
+      correct: true
+      feedback: Yes. A grown-up can help you.
+    - id: b
+      text: Keep it all to yourself.
+      feedback: You do not have to handle it alone.
+    unsure: That is fine. Hear the story again.
+    hint: Think who keeps you safe.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+    caption: A home of today.
+  - type: story
+    text: 'Some believers were treated badly because of their faith.
+
+
+      They needed a safe place.
+
+
+      A long report tells of this.
+
+
+      It also tells of the later journey to Madinah.
+
+
+      Now a made-up story of today.
+
+
+      Sami hears a mean word at play.
+
+
+      He feels upset, and that is fine.
+
+
+      He moves away to his teacher.
+
+
+      He tells the teacher what happened.
+
+
+      The teacher listens and helps him.
+
+
+      Sami does not have to answer back.
+
+
+      He did not need to face it alone.'
+  - type: figure
+    asset: ih-g02-map-places
+  - type: example
+    title: Watch how
+    setup: Watch how Sami gets help today.
+    moves:
+    - label: Move
+      text: He moves to a safe place.
+    - label: Tell
+      text: He tells his teacher.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Why did some believers need a safe place?
+    options:
+    - id: a
+      text: They were treated badly.
+      correct: true
+      feedback: Yes. They needed to be safe.
+    - id: b
+      text: They wanted to shop.
+      feedback: The reason was being treated badly.
+    unsure: That is fine. Hear the story again.
+    hint: Think about how they were treated.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A child is unkind to your friend. What helps?
+    options:
+    - id: a
+      text: Get a trusted grown-up.
+      correct: true
+      feedback: Yes. A grown-up can help.
+    - id: b
+      text: Face the child by yourself.
+      feedback: Get an adult instead.
+    unsure: That is fine. Hear the story again.
+    hint: Think who can stop it safely.
+    retry:
+      prompt: The grown-up you told does not help. What can you do?
+      options:
+      - id: a
+        text: Tell another trusted grown-up.
+        correct: true
+        feedback: Yes. Keep telling until helped.
+      - id: b
+        text: Stop telling anyone.
+        feedback: Tell another grown-up.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name a grown-up to tell.
+  - type: figure
+    asset: ih-g02-chat-bubbles
+  - type: safety
+    title: Stay safe
+    text: Move away if you can. Tell a trusted grown-up. Then tell another if needed.
+  - type: figure
+    asset: is-g02-home
+    caption: A home of today.
+recall:
+- id: ih-g02.u4.l13.r1
+  q: Why did believers need a safe place?
+  a: They were treated badly.
+- id: ih-g02.u4.l13.r2
+  q: Who can you tell?
+  a: A trusted grown-up.
+paper:
+  title: Help card
+  text: Draw a card with a helper's name or a star.
+adult_note: Say clearly that no child must accept unkind treatment.

@@ -1,0 +1,148 @@
+id: qr-g05.u8.l30
+unit: qr-g05.u8
+number: 30
+slug: two-references
+title: Two bookmarks
+question: How do you show it in two verses?
+outcome:
+  id: qr-g05.u8.o30
+  can: give two verse references for a repeated idea
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
+terms:
+  - { id: reference, term: reference, plain: "the numbers that tell where a verse is" }
+sources: ["q:94:5", "q:94:6", "q:93:6", "q:93:9"]
+
+steps:
+  - id: open
+    title: Show the place
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yara tells a friend that something comes twice in a book. The friend asks where. Yara puts two ribbons at the two places.
+      - type: figure
+        asset: qr-g05-pic-book-ribbons
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What helps another person check a repeated idea?
+        options:
+          - { id: two, text: "Two references, one for each place.", correct: true, feedback: "Yes. A reader can look at both." }
+          - { id: loud, text: "Saying it in a loud voice.", feedback: "A loud voice does not show where to look." }
+          - { id: memory, text: "Saying you remember it well.", feedback: "Memory can help, but a reference lets others check." }
+        unsure: Think of Yara's two ribbons.
+        hint: One ribbon for one place.
+
+  - id: read
+    title: Read two places
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          A *reference* gives the surah, then the verse. So 94:5 means surah 94, verse 5.
+      - type: verse
+        ref: "q:94:5"
+        marks:
+          - { words: [4], label: "The word for ease." }
+        teach: |
+          This verse says that with hardship comes ease.
+      - type: verse
+        ref: "q:94:6"
+        marks:
+          - { words: [4], label: "The word for ease again." }
+        teach: |
+          This verse says it again. The two verses are very close, but not the same. Verse 5 has a small joined part at the start, meaning so.
+      - type: text
+        text: |
+          Now you have two places for ease: 94:5 and 94:6. For care you could use 93:6 and 93:9.
+
+          A teacher or reciter can check how you sound. This course cannot play a recitation or hear you.
+      - type: figure
+        asset: qr-g05-u8-two-refs
+      - type: text
+        text: |
+          The care verses are different from each other. One remembers shelter given. The other asks for gentle care.
+      - type: source
+        ref: "q:93:6"
+        teach: |
+          Allah reminds Prophet Muhammad of shelter given to him as an orphan.
+      - type: source
+        ref: "q:93:9"
+        teach: |
+          Allah asks him not to treat an orphan harshly.
+      - type: text
+        text: |
+          Think of the ribbons. A reference does the same job with numbers. It saves another reader from searching the whole book.
+
+          Read both verses before you write them down. Check that each one really says the idea. A verse that only sits near it does not count.
+
+          Verse 94:5 and verse 94:6 sit side by side. That makes them easy to compare. The two verses for care are a little apart in al-Duha.
+
+          Write the numbers clearly, with the surah first.
+      - type: example
+        title: A worked example
+        setup: "Ali shows care in two verses."
+        moves:
+          - { label: Idea, text: "Care for an orphan." }
+          - { label: References, text: "93:6 and 93:9." }
+          - { label: Check, text: "Both verses speak of an orphan." }
+
+  - id: try
+    title: Choose good pairs
+    minutes: 3
+    blocks:
+      - type: choice
+        id: pair
+        evidence: guided
+        prompt: Which pair shows that ease returns?
+        options:
+          - { id: right, text: "94:5 and 94:6.", correct: true, feedback: "Yes. Both say ease with hardship." }
+          - { id: mix, text: "94:5 and 93:9.", feedback: "93:9 is about an orphan, not about ease." }
+          - { id: once, text: "94:5 and 94:5.", feedback: "The same verse twice is still only one place." }
+        unsure: Both verses must say the idea.
+        hint: Look for two different verses that each say it.
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put Ali's way of working in order. He starts with an idea.
+        items:
+          - { id: name, text: "Name your idea." }
+          - { id: find, text: "Find two verses that show it." }
+          - { id: check, text: "Read both again to check." }
+        orders: [[name, find, check]]
+        why: "Ali picked his idea first, then searched, then checked. Some readers find the idea while reading."
+        hint: What must you know before you can search?
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: recipe
+        evidence: independent
+        prompt: "You say a recipe mentions salt twice. What should you give a friend?"
+        options:
+          - { id: lines, text: "The two lines where salt appears.", correct: true, feedback: "Yes. Your friend can check both." }
+          - { id: one, text: "Just the first line.", feedback: "One place cannot show that something comes twice." }
+          - { id: title, text: "The name of the recipe only.", feedback: "That does not point to the two places." }
+        unsure: What would your friend need to check it?
+        hint: Show each place.
+        retry:
+          prompt: "A new one. You say a timetable lists art twice. What do you give?"
+          options:
+            - { id: days, text: "The two days and times where art appears.", correct: true, feedback: "Yes. Two places, two pointers." }
+            - { id: word, text: "The word art.", feedback: "The word alone does not show where." }
+            - { id: like, text: "That you enjoy art.", feedback: "That is about you, not about the timetable." }
+
+recall:
+  - { id: qr-g05.u8.l30.r1, q: "What does 94:5 mean as a reference?", a: "Surah 94, verse 5." }
+  - { id: qr-g05.u8.l30.r2, q: "Give two references for ease with hardship.", a: "94:5 and 94:6." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut two strips of paper as ribbons. Write 94:5 on one and 94:6 on the other. Under each, write its meaning in your own words.

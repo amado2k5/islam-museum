@@ -25,6 +25,8 @@ export function assertSite(site) {
   return site;
 }
 
+export const SETTLE_MS = 120_000;
+
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
 /** Runs every check and returns { ok, checks: [{ name, ok, detail }] }. */
@@ -54,6 +56,21 @@ export async function smoke({ site, robots = "noindex", releaseId = null, waitSe
   if (releaseId) check(`the live release is ${releaseId}`, channel?.current === releaseId, seen);
   if (!channel) return { ok: false, checks };
 
+  // A Worker just deployed takes a little while to answer everywhere: for a few seconds the one before it, with its
+  // own settings, can still reply. So the rest is asked again until it passes, within the same wait and at most
+  // SETTLE_MS. A host that is really wrong still fails.
+  const settled = Math.min(deadline, now() + SETTLE_MS);
+  const first = checks.length;
+  for (;;) {
+    checks.length = first;
+    await hostChecks({ get, check, robots, channel });
+    if (checks.every((c) => c.ok) || now() >= settled) break;
+    await sleep(10_000);
+  }
+  return { ok: checks.every((c) => c.ok), checks };
+}
+
+async function hostChecks({ get, check, robots, channel }) {
   const root = await get("/");
   check("/ redirects (308) to /en/", root.status === 308 && root.headers.get("location") === HOME, `HTTP ${root.status}, location ${root.headers.get("location")}`);
 
@@ -84,7 +101,6 @@ export async function smoke({ site, robots = "noindex", releaseId = null, waitSe
     check(`${asset} answers 200 and is kept for a year`, file.status === 200 && file.headers.get("cache-control") === IMMUTABLE, `HTTP ${file.status}, cache-control: ${file.headers.get("cache-control")}`);
     await file.body?.cancel?.();
   }
-  return { ok: checks.every((c) => c.ok), checks };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {

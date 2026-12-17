@@ -1,0 +1,178 @@
+id: ih-g02.u5.l18
+unit: ih-g02.u5
+number: 18
+slug: welcomers
+title: Welcoming helpers
+question: Who welcomed believers in Madinah?
+outcome:
+  id: ih-g02.u5.o2
+  can: say the Helpers welcomed the believers
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms:
+- id: ansar
+  term: Helpers
+  plain: the people of Madinah who welcomed believers
+sources:
+- q:59:9
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A new child arrives at your class. What is kind?
+    options:
+    - id: a
+      text: Say hello with your teacher.
+      correct: true
+      feedback: Yes. A kind start.
+    - id: b
+      text: Turn away from them.
+      feedback: A hello helps a new child.
+    unsure: That is fine. Hear the story again.
+    hint: Think what helps someone feel at home.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-grandfather-chair
+    caption: A chair of today.
+  - type: story
+    text: 'People in Madinah welcomed the believers who came.
+
+
+      These hosts are called the Helpers, or Ansar.
+
+
+      A verse of the Qur''an praises their generous welcome.
+
+
+      It says they loved those who moved to them.
+
+
+      Now a made-up story of today.
+
+
+      Sami sees a new boy at school.
+
+
+      He asks his teacher what he can share.
+
+
+      The teacher says he may share a spare crayon.
+
+
+      Sami keeps the food he needs for lunch.
+
+
+      The new boy says thank you.'
+  - type: figure
+    asset: is-g02-paper
+    caption: Paper and crayons of today.
+  - type: source
+    ref: q:59:9
+    teach_heading: In easy words
+    teach: This verse praises people who welcomed others generously.
+  - type: gloss
+    term: ansar
+  - type: example
+    title: Watch how
+    setup: Watch how Sami welcomes today.
+    moves:
+    - label: Ask
+      text: He asks his teacher first.
+    - label: Share
+      text: He shares a spare crayon.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: good
+      label: Welcoming
+    - id: 'no'
+      label: Not welcoming
+    items:
+    - id: i1
+      text: Saying hello with a grown-up
+      category: good
+      feedback: Yes. It is a kind start.
+    - id: i2
+      text: Offering a spare chair
+      category: good
+      feedback: Yes. A place to sit.
+    - id: i3
+      text: Turning away
+      category: 'no'
+      feedback: It may feel unkind.
+    hint: Think how a new person might feel.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did the Helpers do?
+    options:
+    - id: a
+      text: They welcomed those who came.
+      correct: true
+      feedback: Yes. That is their welcome.
+    - id: b
+      text: They sent them away.
+      feedback: The verse praises their welcome.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the word welcome.
+    retry:
+      prompt: A new neighbour moves in. What is kind?
+      options:
+      - id: a
+        text: Say hello with your family.
+        correct: true
+        feedback: Yes. Your grown-up leads.
+      - id: b
+        text: Go to their home alone.
+        feedback: Stay with your grown-up.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Welcome" with your grown-up.
+  - type: figure
+    asset: ih-g02-chat-bubbles
+  - type: safety
+    title: Stay safe
+    text: Only your grown-up decides who comes into your home.
+  - type: figure
+    asset: is-g02-grandfather-chair
+    caption: A chair of today.
+recall:
+- id: ih-g02.u5.l18.r1
+  q: What are the hosts in Madinah called?
+  a: The Helpers, or Ansar.
+- id: ih-g02.u5.l18.r2
+  q: What did they do?
+  a: They welcomed the believers.
+paper:
+  title: Welcome mat
+  text: Draw a welcome mat.
+adult_note: Plan a small welcome together, led by you.

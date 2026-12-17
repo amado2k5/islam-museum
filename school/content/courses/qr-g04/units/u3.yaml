@@ -1,0 +1,419 @@
+id: "qr-g04.u3"
+number: 3
+slug: "unit-3"
+title: "What al-Fil tells"
+question: "What does al-Fil say?"
+intro: "Al-Fil is a short surah with five verses. In this unit you read them and say what they say. You keep your words calm and add no scenes. The surah tells of stones and what became of those people. You can pause, or read it with a grown-up."
+lessons: [
+ "qr-g04.u3.l9",
+ "qr-g04.u3.l10",
+ "qr-g04.u3.l11",
+ "qr-g04.u3.l12"
+]
+likely_error: "Thinking you should picture the whole story."
+repair: "The surah says what Allah did. We do not add scenes or details of our own."
+summary_points: [
+ "Verse 1 asks you to notice how your Lord dealt with the owners of the Elephant.",
+ "Verse 2 says He brought their plan to nothing.",
+ "Verses 3 and 4 speak of flying creatures that pelted them with stones of baked clay.",
+ "Verse 5 says He made them like crops that had been eaten.",
+ "A good summary stays with the words of the surah."
+]
+key_visual: "qr-g04-u3-five-steps"
+handout: {
+ "title": "My summary card",
+ "task": "Fold a sheet. Write the name al-Fil at the top. Write two sentences about what the surah says. Draw no scene.",
+ "needs": "Paper and a pencil."
+}
+investigation: {
+ "id": "qr-g04.u3.inv",
+ "title": "A summary card",
+ "minutes": 15,
+ "brief": "Make a small card that tells al-Fil in your own words. Use words only.",
+ "steps": [
+  {
+   "id": "read",
+   "title": "Read and sort",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "source",
+     "ref": "q:105:1-5",
+     "teach": "Read all five verses. Look for the question, the plan, what was sent and the end."
+    },
+    {
+     "type": "order",
+     "id": "parts",
+     "evidence": "guided",
+     "prompt": "Put these in the order of the surah.",
+     "items": [
+      {
+       "id": "end",
+       "text": "The end, with the crops."
+      },
+      {
+       "id": "ask",
+       "text": "The question."
+      },
+      {
+       "id": "plan",
+       "text": "The plan."
+      },
+      {
+       "id": "sent",
+       "text": "What was sent."
+      }
+     ],
+     "orders": [
+      [
+       "ask",
+       "plan",
+       "sent",
+       "end"
+      ]
+     ],
+     "why": "The surah asks, then speaks of the plan, what was sent and the end.",
+     "hint": "The question comes first."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write your card",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "example",
+     "title": "A worked example",
+     "setup": "Here is a card about a lost key, in two sentences.",
+     "moves": [
+      {
+       "label": "First sentence",
+       "text": "The key was lost under the stairs."
+      },
+      {
+       "label": "Second sentence",
+       "text": "A careful look found it again."
+      }
+     ]
+    },
+    {
+     "type": "teachback",
+     "id": "card",
+     "prompt": "Write two sentences that tell what al-Fil says.",
+     "model": "Your Lord dealt with the owners of the Elephant. He brought their plan to nothing.",
+     "criteria": [
+      "It has two short sentences.",
+      "Each sentence is in the verses.",
+      "No scene or extra detail is added."
+     ]
+    }
+   ]
+  }
+ ],
+ "product": "A small card with two sentences about al-Fil.",
+ "self_check": [
+  "My card has two sentences.",
+  "Each one is in the verses.",
+  "I added no scene, number or date."
+ ],
+ "paper": "Use the handout or any small sheet."
+}
+checks: {
+ "a": {
+  "id": "qr-g04.u3.ca",
+  "title": "Check A",
+  "items": [
+   {
+    "id": "qr-g04.u3.ca.1",
+    "goal": "qr-g04.u3.o1",
+    "kind": "recall",
+    "rationale": "Recall of the opening question in lesson 9.",
+    "type": "choice",
+    "prompt": "What does verse 1 ask the listener to notice?",
+    "options": [
+     {
+      "id": "lord",
+      "text": "How your Lord dealt with the owners of the Elephant.",
+      "correct": true,
+      "feedback": "Yes. Verse 1 asks this."
+     },
+     {
+      "id": "age",
+      "text": "How the listener saw it happen.",
+      "feedback": "The verse does not say the listener saw it."
+     },
+     {
+      "id": "rain",
+      "text": "What the owners of the Elephant were called.",
+      "feedback": "The verse gives no names."
+     }
+    ],
+    "unsure": "What does the verse ask about?",
+    "hint": "Look for the doer in the verse."
+   },
+   {
+    "id": "qr-g04.u3.ca.2",
+    "goal": "qr-g04.u3.o2",
+    "kind": "meaning",
+    "rationale": "Meaning of naught from lesson 10.",
+    "type": "choice",
+    "prompt": "What does it mean to bring a plan to nothing?",
+    "options": [
+     {
+      "id": "fail",
+      "text": "The plan does not reach its aim.",
+      "correct": true,
+      "feedback": "Yes. Nothing comes of it."
+     },
+     {
+      "id": "grow",
+      "text": "The plan becomes bigger.",
+      "feedback": "Nothing is the opposite of growth."
+     },
+     {
+      "id": "copy",
+      "text": "The plan is written down again.",
+      "feedback": "Writing it down is not bringing it to nothing."
+     }
+    ],
+    "unsure": "Think about the word nothing.",
+    "hint": "Ask what happens to the aim."
+   },
+   {
+    "id": "qr-g04.u3.ca.3",
+    "goal": "qr-g04.u3.o3",
+    "kind": "source",
+    "rationale": "Reading verses 3 and 4 from lesson 11.",
+    "type": "choice",
+    "prompt": "Read the verses. What did the flying creatures pelt with?",
+    "options": [
+     {
+      "id": "clay",
+      "text": "Stones of baked clay.",
+      "correct": true,
+      "feedback": "Yes. Verse 4 names them."
+     },
+     {
+      "id": "water",
+      "text": "Sand.",
+      "feedback": "Verse 4 speaks of stones."
+     },
+     {
+      "id": "leaf",
+      "text": "Hailstones.",
+      "feedback": "Verse 4 names another kind of stone. Read it again."
+     }
+    ],
+    "unsure": "Read verse 4 slowly.",
+    "hint": "Look for what was thrown.",
+    "show": "q:105:3-4"
+   },
+   {
+    "id": "qr-g04.u3.ca.4",
+    "goal": "qr-g04.u3.o4",
+    "kind": "apply",
+    "rationale": "Using the two-sentence message from lesson 12 in a new case.",
+    "type": "choice",
+    "prompt": "A friend asks what al-Fil is about in one breath. Which reply is fair?",
+    "options": [
+     {
+      "id": "fair",
+      "text": "Your Lord brought the plan of the owners of the Elephant to nothing.",
+      "correct": true,
+      "feedback": "Yes. It keeps the main points."
+     },
+     {
+      "id": "long",
+      "text": "It is about how to make a good plan.",
+      "feedback": "The verses speak of a plan that failed."
+     },
+     {
+      "id": "other",
+      "text": "It is about winter and summer journeys.",
+      "feedback": "That is another surah."
+     }
+    ],
+    "unsure": "Which reply is in the verses?",
+    "hint": "Ask what verse 2 adds to verse 1."
+   },
+   {
+    "id": "qr-g04.u3.ca.5",
+    "goal": "transfer",
+    "kind": "apply",
+    "rationale": "Aimed at the likely error of picturing the whole story.",
+    "type": "choice",
+    "prompt": "A pupil wants to add names and a date to a summary. What is a better plan?",
+    "options": [
+     {
+      "id": "words",
+      "text": "Write what the verses say, and add no scene.",
+      "correct": true,
+      "feedback": "Yes. The words are enough."
+     },
+     {
+      "id": "more",
+      "text": "Add them if a friend remembers them.",
+      "feedback": "A memory is not what these verses say."
+     },
+     {
+      "id": "guess",
+      "text": "Guess them and write them in small letters.",
+      "feedback": "Small guesses are still additions."
+     }
+    ],
+    "unsure": "What does the surah itself give?",
+    "hint": "Ask where each part of the summary comes from."
+   }
+  ]
+ },
+ "b": {
+  "id": "qr-g04.u3.cb",
+  "title": "Check B",
+  "items": [
+   {
+    "id": "qr-g04.u3.cb.1",
+    "goal": "qr-g04.u3.o4",
+    "kind": "recall",
+    "rationale": "Recall of verse 5 from lesson 12.",
+    "type": "choice",
+    "prompt": "What does verse 5 compare them to?",
+    "options": [
+     {
+      "id": "crops",
+      "text": "Crops that had been eaten.",
+      "correct": true,
+      "feedback": "Yes. That is the comparison in verse 5."
+     },
+     {
+      "id": "trees",
+      "text": "Green fields.",
+      "feedback": "Verse 5 speaks of crops."
+     },
+     {
+      "id": "sand",
+      "text": "Fallen leaves.",
+      "feedback": "Verse 5 speaks of eaten crops."
+     }
+    ],
+    "unsure": "Think about the last verse.",
+    "hint": "It is something that grows in fields."
+   },
+   {
+    "id": "qr-g04.u3.cb.2",
+    "goal": "qr-g04.u3.o1",
+    "kind": "meaning",
+    "rationale": "Meaning of the question form from lesson 9.",
+    "type": "choice",
+    "prompt": "Why might the surah begin with a question?",
+    "options": [
+     {
+      "id": "notice",
+      "text": "To make the listener notice and think.",
+      "correct": true,
+      "feedback": "Yes. It calls attention to what the Lord did."
+     },
+     {
+      "id": "unsure",
+      "text": "Because nothing is known.",
+      "feedback": "The surah goes on to tell what was done."
+     },
+     {
+      "id": "name",
+      "text": "To ask the listener to guess a story.",
+      "feedback": "The surah tells what was done. No guessing is needed."
+     }
+    ],
+    "unsure": "What does a question do to you?",
+    "hint": "Think of the worked note about the gardener."
+   },
+   {
+    "id": "qr-g04.u3.cb.3",
+    "goal": "qr-g04.u3.o2",
+    "kind": "source",
+    "rationale": "Reading verse 2 from lesson 10.",
+    "type": "choice",
+    "prompt": "Read the verse. What happened to their plan?",
+    "options": [
+     {
+      "id": "nothing",
+      "text": "It was brought to nothing.",
+      "correct": true,
+      "feedback": "Yes. The verse says so."
+     },
+     {
+      "id": "win",
+      "text": "It was only delayed.",
+      "feedback": "Delayed is not the same as naught."
+     },
+     {
+      "id": "saved",
+      "text": "It was changed into another plan.",
+      "feedback": "The verse speaks of no new plan."
+     }
+    ],
+    "unsure": "Find the word naught.",
+    "hint": "What does the old word naught mean?",
+    "show": "q:105:2"
+   },
+   {
+    "id": "qr-g04.u3.cb.4",
+    "goal": "qr-g04.u3.o3",
+    "kind": "apply",
+    "rationale": "Naming what was sent, in a new card.",
+    "type": "choice",
+    "prompt": "Which card is fair to verse 3?",
+    "options": [
+     {
+      "id": "swarm",
+      "text": "Flying creatures in swarms were sent.",
+      "correct": true,
+      "feedback": "Yes. It adds nothing."
+     },
+     {
+      "id": "count",
+      "text": "Seven birds were sent.",
+      "feedback": "The verse gives no number."
+     },
+     {
+      "id": "walk",
+      "text": "One flying creature was sent.",
+      "feedback": "Verse 3 speaks of swarms."
+     }
+    ],
+    "unsure": "Look for numbers that are not there.",
+    "hint": "Use only the words of the verse."
+   },
+   {
+    "id": "qr-g04.u3.cb.5",
+    "goal": "transfer",
+    "kind": "apply",
+    "rationale": "Aimed at the likely error with a different claim.",
+    "type": "choice",
+    "prompt": "A poster says the surah tells the colour of the elephants. What is right?",
+    "options": [
+     {
+      "id": "none",
+      "text": "The surah names the owners of the Elephant and gives no colour.",
+      "correct": true,
+      "feedback": "Yes. We do not add details."
+     },
+     {
+      "id": "grey",
+      "text": "Yes, they are grey, as elephants often are.",
+      "feedback": "Common knowledge is not what the surah says."
+     },
+     {
+      "id": "red",
+      "text": "Yes, baked clay tells us their colour.",
+      "feedback": "Baked clay is about the stones, not the elephants."
+     }
+    ],
+    "unsure": "Is a colour in any verse?",
+    "hint": "Check each verse for a colour."
+   }
+  ]
+ }
+}
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }

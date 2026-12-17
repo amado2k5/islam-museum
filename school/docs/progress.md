@@ -299,3 +299,28 @@ confirmation pass), signed off by an AI. No historian or teacher has reviewed it
 person to look at: the added sources (Folkerts 2001, Di Branco 2012, a page summary of State Library Victoria, the
 Emirate of Cordoba page), the al-Hasan wording, and the House of Wisdom hedges. The museum record for the algebra
 book lacks Segovia 1145.
+- Grade 2, 17 December 2026: Islamic History 2 (`ih-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 302 pages); `reviews/ih-g02/`. 140 findings and notes: 132 fixed, 7 rejected with reasons, 1 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Qur'an (`qr-g02`).
+
+
+**Grade 3, Arabic (`ar-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/ar-g03/`); neither checked the revised copy. No Arabic teacher has checked it and no child has tried it. Not deployed. With this all five Grade 3 courses are released in the repository.
+
+**Grade 3, closing notes, 17 December 2026.** All five Grade 3 courses are released in the repository (not deployed). The Latin spelling rule chosen for `ar-g03` while settling its reviews: long vowels doubled (aa, ii, uu), ʿ for ayn, ʾ for hamza inside or at the end of a word, no dotted letters; an Arabic teacher should confirm it. Diagrams redrawn after the AI reviews say in the picture register that the new version was not reviewed. Open for a person: Arabic forms and spellings (`ar-g03`); tafsir-level wording in `qr-g03` (yatim, "We", al-Kawthar's river report) and the huwa note in `ar-g03.u4`; the reports summarised in `hd-g03` and `ih-g03`; and a trial with children for reading level and lesson length.
+
+## Grade 5, `qr-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Qur'ann 5: 32 lessons, AI-made pictures and SVG diagrams; reviewed by ChatGPT and Gemini (whole PDF, then a confirmation
+pass), signed off by an AI. No teacher, scholar or reciter has reviewed it and no child has tried it. For a person
+to look at: the commentary points on surahs 93 and 94, the pause-sign meanings, and the descriptions of the shaddah
+and sukun shapes. Left for site code: contents clipping in the review PDF and run-together exhibition cards.
+- Grade 2, 17 December 2026: Qur'an 2 (`qr-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 312 pages; Gemini after being given its last ten pages as a second file); `reviews/qr-g02/`. 99 findings: 78 fixed, 14 rejected with reasons, 7 low ones deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Arabic (`ar-g02`).
+
+## Grade 4, qr-g04 released, 17 December 2026
+
+- `qr-g04` **released in the repository** on its AI review; `reviews/qr-g04/`, `docs/evidence/2026-12-16/checks-qr-g04.md`. Next: `ar-g04`.
+- Grade 2, 17 December 2026: Arabic 2 (`ar-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 333 pages; Gemini after being given its last twelve pages as a second file); `reviews/ar-g02/`. 126 findings: 108 fixed, 15 rejected with reasons, 3 low ones deferred. No Arabic teacher or scholar has reviewed it and no child has tried it. All five Grade 2 courses are now released in the repository; nothing is live until the founder deploys.
+
+
+## Grade 4, ar-g04 released, 17 December 2026
+
+- `ar-g04` **released in the repository** on its AI review; `reviews/ar-g04/`, `docs/evidence/2026-12-16/checks-ar-g04.md`. All five Grade 4 courses are now released.
+- Grade 2, 17 December 2026: pictures added so that every lesson of the Grade 2 courses has at least three different ones (`is-g02` one lesson, `hd-g02` 24, `ih-g02` 21; 13 new drawings, the rest shown again). Made after the two reviews: ChatGPT and Gemini did not see these additions.

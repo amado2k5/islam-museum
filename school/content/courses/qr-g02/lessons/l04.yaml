@@ -1,0 +1,183 @@
+id: qr-g02.u1.l4
+unit: qr-g02.u1
+number: 4
+slug: straight-path
+title: The straight path
+question: What does al-Fatihah ask for?
+outcome:
+  id: qr-g02.u1.o4
+  can: choose the straight path
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms:
+- id: guide
+  term: guide
+  plain: show the right way
+sources:
+- q:1:6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You want to choose well. What can you ask?
+    options:
+    - id: a
+      text: Ask Allah to show the right way
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ask for a long rest
+      feedback: Choosing well needs guidance.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about choosing.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-path
+    caption: Only a picture to help us think.
+  - type: story
+    text: 'Near the end, al-Fatihah asks.
+
+
+      It asks for the straight path.
+
+
+      This means the right way to live.
+
+
+      It is a picture to help us think.
+
+
+      We ask Allah to show the way.
+
+
+      Kind acts belong on a good way.
+
+
+      Sami sees his little sister cry.
+
+
+      He thinks about the good way.
+
+
+      He gives her a turn.
+
+
+      Asking for guidance is wise.
+
+
+      So we ask Allah to show us.
+
+
+      Then we try to do good.
+
+
+      We can ask a grown-up too.'
+  - type: figure
+    asset: is-g02-home
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet place to listen.
+  - type: gloss
+    term: guide
+  - type: verse
+    ref: q:1:6
+    numbered: true
+    teach: This line asks Allah to show us the straight path.
+  - type: example
+    title: Watch how
+    setup: Watch how to ask.
+    moves:
+    - label: Think
+      text: I want the good way.
+    - label: Ask
+      text: Please guide us.
+    - label: Do
+      text: I do a kind thing.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put Sami's story in order.
+    items:
+    - id: i1
+      text: Think about the good way
+    - id: i2
+      text: Ask Allah to guide
+    - id: i3
+      text: Do a kind thing
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Think, ask, do.
+    hint: What comes before asking?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does al-Fatihah ask Allah to do?
+    options:
+    - id: a
+      text: Guide us
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Give us food
+      feedback: Listen for what it asks.
+    - id: c
+      text: Let us sleep
+      feedback: Al-Fatihah asks to be guided.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about the right way.
+    retry:
+      prompt: A friend asks which way is kind. What helps?
+      options:
+      - id: a
+        text: Ask Allah and choose kindness
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Just copy your friends
+        feedback: Think about what is kind.
+      - id: c
+        text: Wait and do nothing
+        feedback: You can ask and then act.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Please guide me."
+recall:
+- id: qr-g02.u1.l4.r1
+  q: What does it ask for?
+  a: The straight path.
+- id: qr-g02.u1.l4.r2
+  q: What is the path?
+  a: The right way.
+paper:
+  title: Path picture
+  text: Draw a straight path to a house.
+adult_note: Ask your child for one good choice today.

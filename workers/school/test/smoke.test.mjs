@@ -76,6 +76,17 @@ test("fails when the host is open and should be closed, or closed and should be 
   });
 });
 
+test("asks again while the Worker deployed before still answers, and passes once the new one does", async () => {
+  await withHost("release", { ROBOTS: "allow" }, async (site) => {
+    let old = 2, clock = 0;
+    const stale = async (url, init) => (url.endsWith("/robots.txt") && old-- > 0 ? new Response("User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } }) : fetch(url, init));
+    const result = await smoke({ site, robots: "allow", releaseId: RELEASE, waitSeconds: 600, fetch: stale, sleep: async (ms) => { clock += ms; }, now: () => clock });
+    assert.ok(result.ok, JSON.stringify(result.checks.filter((c) => !c.ok)));
+    assert.equal(clock, 20_000);
+    assert.equal(result.checks.filter((c) => c.name === "/robots.txt opens the site").length, 1);
+  });
+});
+
 test("fails when another release is live than the one just published, after waiting as long as it was told to", async () => {
   await withHost("preview", {}, async (site) => {
     const sleeps = [];

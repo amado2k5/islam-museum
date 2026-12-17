@@ -1,0 +1,168 @@
+id: ih-g02.u6.l23
+unit: ih-g02.u6
+number: 23
+slug: do-not-grieve
+title: Do not be sad
+question: What words does the verse tell us?
+outcome:
+  id: ih-g02.u6.o3
+  can: 'retell in easy words: do not be sad, Allah is with us'
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:9:40
+- h:bukhari-3905-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend is worried. What can you say?
+    options:
+    - id: a
+      text: I am here with you.
+      correct: true
+      feedback: Yes. Kind and near.
+    - id: b
+      text: There is nothing to say.
+      feedback: Kind words can help.
+    unsure: That is fine. Hear the story again.
+    hint: Think what helps you feel better.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-cave
+    caption: A made-up cave, not the real one.
+  - type: story
+    text: 'The two men were in the cave of Thawr.
+
+
+      The Qur''an tells what was said there.
+
+
+      In easy words: do not be sad. Allah is with us.
+
+
+      It means Allah knows and helps them.
+
+
+      The verse says Allah sent down calm.
+
+
+      It is fine to feel sad or worried.
+
+
+      Now a made-up story of today.
+
+
+      Sami''s friend is worried about speaking in class.
+
+
+      Sami sits near him.
+
+
+      He says, "I am here."
+
+
+      The friend can tell the teacher too.'
+  - type: figure
+    asset: ih-g02-map-places
+  - type: source
+    ref: q:9:40
+    teach_heading: In easy words
+    teach: Prophet Muhammad told his friend not to be sad.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami comforts today.
+    moves:
+    - label: See
+      text: His friend is worried.
+    - label: Say
+      text: He says, "I am here."
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did he tell his friend in the cave?
+    options:
+    - id: a
+      text: Do not be sad.
+      correct: true
+      feedback: Yes. In easy words.
+    - id: b
+      text: Run very fast.
+      feedback: The words were calm.
+    unsure: That is fine. Hear the story again.
+    hint: Think of calm words, not hurry.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend is scared to speak in class. What helps?
+    options:
+    - id: a
+      text: Stay near and speak kindly.
+      correct: true
+      feedback: Yes. That is kind.
+    - id: b
+      text: Push them to stand up.
+      feedback: Let them take their time.
+    unsure: That is fine. Hear the story again.
+    hint: Think what a scared friend needs.
+    retry:
+      prompt: Your cousin feels sad. What can you say?
+      options:
+      - id: a
+        text: I am with you.
+        correct: true
+        feedback: Yes. Staying near helps.
+      - id: b
+        text: Stop being sad now.
+        feedback: It is fine to feel sad.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "It is fine to feel worried."
+  - type: figure
+    asset: ih-g02-chat-bubbles
+  - type: figure
+    asset: ih-g02-cave
+    caption: A made-up cave, not the real one.
+recall:
+- id: ih-g02.u6.l23.r1
+  q: What easy words did we hear?
+  a: Do not be sad. Allah is with us.
+- id: ih-g02.u6.l23.r2
+  q: Is it fine to feel worried?
+  a: Yes.
+paper:
+  title: Calm words
+  text: Draw two speech bubbles.
+adult_note: Say "with us" means Allah knows and helps, not a place.

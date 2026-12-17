@@ -1,0 +1,127 @@
+id: qr-g04.u5.l20
+unit: qr-g04.u5
+number: 20
+slug: two-gifts
+title: Food and safety
+question: What two gifts are named?
+outcome:
+  id: qr-g04.u5.o4
+  can: name food and safety as the two gifts, with verse 4 as the reason
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+  - { id: hunger, term: hunger, plain: "the feeling of needing food" }
+  - { id: safety, term: safety, plain: "being looked after, away from harm and fear" }
+sources: ["q:106:4"]
+
+steps:
+  - id: open
+    title: Two good things
+    minutes: 2
+    blocks:
+      - { type: figure, asset: is-g04-pic-shared-table, caption: "A general picture of food. The verse names no special food." }
+      - type: story
+        text: |
+          Hana helps to lay a small table. Her uncle says the last verse of Surah Quraysh names two good things. He asks her to listen for both.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which pair might the last verse name?
+        options:
+          - { id: pair, text: "Food and safety.", correct: true, feedback: "Yes. Now check it in the verse." }
+          - { id: toys, text: "Journeys and caravans.", feedback: "Those belong to verse 2. Think about the last verse." }
+          - { id: shoes, text: "Money and safety.", feedback: "One of these may fit. Check both words in the verse." }
+        unsure: "Think of two things that people need each day."
+        hint: "What do people need so that they can live well?"
+
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:106:4"
+        teach: |
+          This verse tells about the Lord. He fed them against hunger and made them safe from fear.
+        applies: |
+          So the two gifts are food and safety. These are about Quraysh in the surah. Muslims thank Allah for good things.
+      - type: gloss
+        term: hunger
+      - type: gloss
+        term: safety
+      - type: figure
+        asset: qr-g04-u5-two-gifts
+      - type: text
+        text: |
+          The verse joins the gifts to the verse before it. The Lord who gave them is the One to worship.
+      - type: example
+        title: A worked example
+        setup: "Hana answers: what two gifts are named?"
+        moves:
+          - { label: First words, text: "Fed them against hunger. That gift is food." }
+          - { label: Next words, text: "Safe from fear. That gift is safety." }
+          - { label: Her answer, text: "The Lord gave food and safety." }
+      - type: text
+        text: |
+          Hunger means needing food. Safety means being kept away from harm. The verse names both as gifts from the Lord.
+
+          When you name a gift, point to the words that name it. That makes your answer easy to check.
+
+          Some people do not have enough food or safety today. That is why these gifts matter so much. If you want, think of one good thing you enjoyed.
+      - type: safety
+        title: If you need help
+        text: "If you feel hungry or unsafe, tell a trusted adult straight away. You do not need proof. If that person cannot help, tell another."
+
+  - id: try
+    title: Match the words
+    minutes: 2
+    blocks:
+      - type: sort
+        id: gifts
+        evidence: guided
+        prompt: Which gift does each idea belong to?
+        categories:
+          - { id: food, label: "Food" }
+          - { id: safe, label: "Safety" }
+        items:
+          - { id: a, text: "Fed against hunger.", category: food, feedback: "Feeding is about food." }
+          - { id: b, text: "Made safe from fear.", category: safe, feedback: "Safe is about safety." }
+          - { id: c, text: "A meal when you are hungry.", category: food, feedback: "A meal is food." }
+          - { id: d, text: "A calm place to rest.", category: safe, feedback: "A calm place is about being safe." }
+        hint: "Does the idea fill a tummy, or keep someone from harm?"
+
+  - id: transfer
+    title: Use the verse as a reason
+    minutes: 3
+    blocks:
+      - type: choice
+        id: reason-card
+        evidence: independent
+        prompt: Which two gifts does verse 4 name?
+        options:
+          - { id: right, text: "Food and safety.", correct: true, feedback: "Yes. Fed them, and made them safe." }
+          - { id: journey, text: "Winter and summer.", feedback: "Those are seasons from verse 2. Verse 4 names other things." }
+          - { id: house, text: "A house and a caravan.", feedback: "These words come from earlier verses, or your ideas. Read verse 4." }
+        reason:
+          prompt: Pick the best reason card.
+          options:
+            - { id: verse, text: "The verse says fed them and made them safe from fear.", correct: true, feedback: "Right. The reason is in the verse." }
+            - { id: like, text: "I like food and safety best.", feedback: "Liking them is good, but it is not why the verse names them." }
+            - { id: all, text: "Journeys bring food, so the verse must mean journeys.", feedback: "Journeys are in verse 2. Use the words of verse 4." }
+        unsure: "Find the word about hunger and the word about fear."
+        hint: "What does the verse say about hunger and about fear?"
+        retry:
+          prompt: "Sami says the gifts are food and money. What should he change?"
+          options:
+            - { id: safe, text: "Change money to safety.", correct: true, feedback: "Yes. The verse says made them safe from fear." }
+            - { id: food, text: "Change food to shoes.", feedback: "Food is right. It is the other word that needs a change." }
+            - { id: nothing, text: "Change nothing.", feedback: "The verse says nothing about money here." }
+
+recall:
+  - { id: qr-g04.u5.l20.r1, q: "Name the two gifts in verse 4.", a: "Food, against hunger, and safety, from fear." }
+  - { id: qr-g04.u5.l20.r2, q: "Who gave these gifts in the surah?", a: "The Lord of this House." }
+
+paper:
+  title: A gift card
+  text: |
+    Draw two boxes. Write food in one and safety in the other. Draw something small in each box. Write verse 106:4 under them.

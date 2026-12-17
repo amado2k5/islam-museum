@@ -1,0 +1,213 @@
+id: qr-g05.u2
+number: 2
+slug: unit-2
+title: Signs in the line
+question: What do the small signs tell a reader?
+intro: |
+  Some verses carry small pause signs. In this unit you find a sign, then learn three of them: jim, qli and sli. A teacher or reciter checks how you sound.
+lessons: [qr-g05.u2.l5, qr-g05.u2.l6, qr-g05.u2.l7, qr-g05.u2.l8]
+likely_error: "Guessing what a sign means."
+repair: "Look it up or ask a teacher."
+summary_points:
+  - "A pause sign stands between two words and is not read aloud."
+  - "At the jim sign, stopping and going on are equally good."
+  - "At the qli sign, stopping is better. At the sli sign, going on is better."
+  - "There are other signs too. Check before you act on a new one."
+key_visual: qr-g05-u2-three-signs
+handout:
+  title: My sign cards
+  task: |
+    Fold a sheet into three boxes. Write jim, qli and sli on them. Under each, write what it says about stopping and one verse.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g05.u2.inv
+  title: Match the signs
+  minutes: 15
+  brief: "Copy the pause signs onto cards and match each to what it says."
+  steps:
+    - id: find
+      title: Find a sign
+      minutes: 5
+      blocks:
+        - type: verse
+          ref: "q:31:19"
+          marks:
+            - { words: [6], label: "A pause sign comes just after this word." }
+        - type: choice
+          id: which
+          evidence: guided
+          prompt: Where does the sign stand in verse 19 of surah 31?
+          options:
+            - { id: six, text: "After word 6.", correct: true, feedback: "Yes. It stands between words 6 and 7." }
+            - { id: one, text: "After word 1.", feedback: "Look further left in the verse." }
+            - { id: end, text: "After the last word.", feedback: "The end of a verse is something else." }
+          unsure: "Find the marked word."
+          hint: "Count words from the right."
+    - id: cards
+      title: Jim at work
+      minutes: 5
+      blocks:
+        - type: sort
+          id: jim
+          evidence: guided
+          prompt: What fits the jim sign?
+          categories:
+            - { id: yes, label: "Fits jim" }
+            - { id: no, label: "Does not fit" }
+          items:
+            - { id: a, text: "A reader may stop.", category: yes, feedback: "Yes. A stop is allowed." }
+            - { id: b, text: "A reader may go on.", category: yes, feedback: "Yes. Going on is equally good." }
+            - { id: c, text: "A reader must say the sign aloud.", category: no, feedback: "A sign is not a word." }
+          hint: "Ask if the sign prefers one choice."
+    - id: make
+      title: Make the cards
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: cards
+          prompt: "Make three sign cards and three meaning cards. Copy each sign from its verse: 31:19, 2:263 and 28:11."
+          model: |
+            The jim card says stop or go on, equally. The qli card says going on is allowed, but stopping is better. The sli card says a stop is allowed, but going on is better.
+          criteria:
+            - "There are three sign cards and three meaning cards."
+            - "Each meaning card says something different."
+            - "Each sign card shows a shape copied from its verse."
+  product: "Three sign cards and three meaning cards."
+  self_check:
+    - "My jim card says either choice is equal."
+    - "My qli card says stopping is better."
+    - "My sli card says going on is better."
+  paper: "Cut six small cards. Copy a sign onto three. Write meanings on three. Mix and match."
+checks:
+  a:
+    id: qr-g05.u2.ca
+    title: Check A
+    items:
+      - id: qr-g05.u2.ca.1
+        goal: qr-g05.u2.o5
+        kind: recall
+        rationale: "Recall of what a pause sign is, lesson 5."
+        type: choice
+        prompt: What is a pause sign?
+        options:
+          - { id: guide, text: "A small mark that guides a reader about stopping.", correct: true, feedback: "Yes. It helps with where to rest." }
+          - { id: word, text: "A short word read aloud.", feedback: "It is not a word." }
+          - { id: number, text: "The number of a verse.", feedback: "A verse number counts verses." }
+        unsure: "Think about what stands between two words."
+        hint: "Ask what it helps a reader decide."
+      - id: qr-g05.u2.ca.2
+        goal: qr-g05.u2.o6
+        kind: meaning
+        rationale: "Meaning of jim, lesson 6."
+        type: choice
+        prompt: What does jim say?
+        options:
+          - { id: eq, text: "Stopping and going on are equally good.", correct: true, feedback: "Yes. Neither is better." }
+          - { id: stop, text: "Stopping is better.", feedback: "That is qli." }
+          - { id: on, text: "Going on is better.", feedback: "That is sli." }
+        unsure: "Think of two open doors."
+        hint: "Ask if one choice is preferred."
+      - id: qr-g05.u2.ca.3
+        goal: qr-g05.u2.o7
+        kind: source
+        show: "q:2:263"
+        rationale: "Using the qli sign with the verse shown, lesson 7."
+        type: choice
+        prompt: A pause sign stands after word 8 of this verse. What is best at it?
+        options:
+          - { id: stop, text: "To stop there.", correct: true, feedback: "Yes. Qli prefers the stop." }
+          - { id: on, text: "To go straight on.", feedback: "Going on is allowed, but not preferred." }
+          - { id: skip, text: "To leave out the rest of the verse.", feedback: "Every word is read." }
+        unsure: "Which choice does qli prefer?"
+        hint: "Compare its shape with your sign cards."
+      - id: qr-g05.u2.ca.4
+        goal: qr-g05.u2.o8
+        kind: apply
+        rationale: "Using sli, lesson 8."
+        type: choice
+        prompt: A reader has breath to spare at a sli sign. What is best?
+        options:
+          - { id: on, text: "Go on.", correct: true, feedback: "Yes. Sli prefers going on." }
+          - { id: stop, text: "Stop, since it is always better.", feedback: "Sli prefers going on." }
+          - { id: back, text: "Go back to the start of the surah.", feedback: "The sign says nothing about going back." }
+        unsure: "Which way did the river walk go?"
+        hint: "Ask which choice sli favours."
+      - id: qr-g05.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at guessing a sign's meaning."
+        type: choice
+        prompt: A pupil sees a sign that is not jim, qli or sli. What should the pupil do?
+        options:
+          - { id: ask, text: "Look it up or ask a teacher.", correct: true, feedback: "Yes. There are other signs, and each has its meaning." }
+          - { id: same, text: "Treat it like jim.", feedback: "Another sign may say something else." }
+          - { id: make, text: "Make up a meaning.", feedback: "A guess can become a habit." }
+        unsure: "Did this unit teach every sign?"
+        hint: "Think about what to do when you do not know."
+  b:
+    id: qr-g05.u2.cb
+    title: Check B
+    items:
+      - id: qr-g05.u2.cb.1
+        goal: qr-g05.u2.o5
+        kind: recall
+        rationale: "Recall that the sign is not spoken, lesson 5."
+        type: choice
+        prompt: Do you read a pause sign aloud?
+        options:
+          - { id: no, text: "No. It is a sign, not a word.", correct: true, feedback: "Yes. It only guides." }
+          - { id: yes, text: "Yes, as a letter.", feedback: "It is not read out." }
+          - { id: end, text: "Only at the end of a verse.", feedback: "It is never read out." }
+        unsure: "Is it a word?"
+        hint: "Ask what a road sign is for."
+      - id: qr-g05.u2.cb.2
+        goal: qr-g05.u2.o6
+        kind: meaning
+        rationale: "Meaning of equal, lesson 6."
+        type: choice
+        prompt: A sign treats two choices as equal. What does that mean?
+        options:
+          - { id: eq, text: "Neither choice is better.", correct: true, feedback: "Yes. You may take either." }
+          - { id: one, text: "Only one is allowed.", feedback: "Equal leaves both open." }
+          - { id: none, text: "Neither is allowed.", feedback: "Both are allowed." }
+        unsure: "Think of two doors of one size."
+        hint: "Ask if there is a favourite."
+      - id: qr-g05.u2.cb.3
+        goal: qr-g05.u2.o7
+        kind: source
+        show: "q:31:19"
+        rationale: "Telling jim from qli with a verse shown, lesson 7."
+        type: choice
+        prompt: Look at the sign after word 6. How is a qli sign different from it?
+        options:
+          - { id: better, text: "This is jim, both equal. Qli prefers stopping.", correct: true, feedback: "Yes. Only qli has a favourite." }
+          - { id: same, text: "This is sli. Qli means the same as it.", feedback: "Compare the shape with your cards. Their meanings differ." }
+          - { id: swap, text: "This is jim, both equal. Qli prefers going on.", feedback: "Going on is what sli prefers." }
+        unsure: "Which sign has a favourite?"
+        hint: "Compare what each sign prefers."
+      - id: qr-g05.u2.cb.4
+        goal: qr-g05.u2.o8
+        kind: apply
+        rationale: "Sli with a short breath, lesson 8."
+        type: choice
+        prompt: A reader is out of breath at a sli sign. What is allowed?
+        options:
+          - { id: rest, text: "To stop, though going on is better.", correct: true, feedback: "Yes. A stop is still allowed." }
+          - { id: no, text: "No stop at all.", feedback: "Sli allows a stop." }
+          - { id: qli, text: "A stop is better than going on.", feedback: "That is qli." }
+        unsure: "Does sli forbid a rest?"
+        hint: "Think about allowed and better."
+      - id: qr-g05.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at guessing from shape."
+        type: choice
+        prompt: "A friend says, \"This mark looks like a stop to me.\" What is a good reply?"
+        options:
+          - { id: check, text: "\"Let us check what it means before we act.\"", correct: true, feedback: "Yes. Looks alone do not tell the meaning." }
+          - { id: ok, text: "\"Your guess is as good as any.\"", feedback: "Each sign has a set meaning." }
+          - { id: ignore, text: "\"Ignore every small mark.\"", feedback: "Some marks guide where to rest." }
+        unsure: "How can you be sure?"
+        hint: "Ask what can be checked."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

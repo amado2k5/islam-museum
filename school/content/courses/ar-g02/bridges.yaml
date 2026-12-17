@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: ar-g02.bridge.right
+  title: Right to left
+  minutes: 2
+  idea: Arabic is written from right to left.
+  question:
+    id: right
+    prompt: Where does Arabic start?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes. It starts on the right.
+    - id: b
+      text: On the left
+      feedback: Arabic starts on the right.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the arrow.
+  example: Sami starts on the right.
+  used_in: All units
+- id: ar-g02.bridge.letter
+  title: A letter
+  minutes: 2
+  idea: Arabic has 28 letters. Each has a name.
+  question:
+    id: letter
+    prompt: What do we call ba?
+    options:
+    - id: a
+      text: A letter
+      correct: true
+      feedback: Yes. Ba is a letter.
+    - id: b
+      text: A mark
+      feedback: Ba is a letter.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the card.
+  example: Lina points to ba.
+  used_in: Units 1 to 4
+- id: ar-g02.bridge.dot
+  title: A dot
+  minutes: 2
+  idea: Dots help tell letters apart.
+  question:
+    id: dot
+    prompt: What tells ba from ta?
+    options:
+    - id: a
+      text: The dots
+      correct: true
+      feedback: Yes. Ba has one, ta has two.
+    - id: b
+      text: The colour
+      feedback: Look at the dots.
+    unsure: That is fine. Read the idea again.
+    hint: Look closely.
+  example: Ba has one dot.
+  used_in: Units 1 to 4
+- id: ar-g02.bridge.word
+  title: A word
+  minutes: 2
+  idea: Letters make words. Some join on. Some do not.
+  question:
+    id: word
+    prompt: Does every letter join the next one?
+    options:
+    - id: a
+      text: 'No'
+      correct: true
+      feedback: Yes. Some never join on.
+    - id: b
+      text: 'Yes'
+      feedback: Alif never joins the next letter.
+    unsure: That is fine. Read the idea again.
+    hint: Think of alif.
+  example: The door word has a gap.
+  used_in: Units 2 to 8

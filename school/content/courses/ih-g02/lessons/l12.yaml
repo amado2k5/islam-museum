@@ -1,0 +1,173 @@
+id: ih-g02.u3.l12
+unit: ih-g02.u3
+number: 12
+slug: small-to-more
+title: From few to more
+question: Did the group start big or small?
+outcome:
+  id: ih-g02.u3.o4
+  can: say the group began small, then more joined
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:museum-khadija-ihg02
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Each day one more child joins. What happens?
+    options:
+    - id: a
+      text: The group gets bigger.
+      correct: true
+      feedback: Yes. It grows.
+    - id: b
+      text: The group stays at one.
+      feedback: More have joined, so it grows.
+    unsure: That is fine. Hear the story again.
+    hint: Count what you have after a few days.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-groups
+  - type: story
+    text: 'At first only a few people believed.
+
+
+      Later there were more believers.
+
+
+      In time, some crossed the sea to Abyssinia.
+
+
+      Some people in Madinah believed too.
+
+
+      Not everyone in Makkah believed.
+
+
+      The picture shows groups of dots.
+
+
+      The dots are only an example, not numbers of people.
+
+
+      Now a made-up story of today.
+
+
+      Lina makes a pile of big blocks.
+
+
+      She starts with one block.
+
+
+      She adds a few more.
+
+
+      Then she adds many more.'
+  - type: figure
+    asset: is-g02-blocks
+    caption: Toy blocks of today.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina builds the pile.
+    moves:
+    - label: One
+      text: She puts down one block.
+    - label: More
+      text: She adds more blocks.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-khadija-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the piles in order.
+    items:
+    - id: i1
+      text: One block
+    - id: i2
+      text: A few blocks
+    - id: i3
+      text: Many blocks
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: One, then a few, then many.
+    hint: Think which pile has the fewest.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: In our story, did the group start small?
+    options:
+    - id: a
+      text: Yes, with only a few.
+      correct: true
+      feedback: Yes. It started small.
+    - id: b
+      text: No, with a huge crowd.
+      feedback: It began with only a few.
+    unsure: That is fine. Hear the story again.
+    hint: Think who believed at first.
+    retry:
+      prompt: A club has two children. One more joins each week. What happens?
+      options:
+      - id: a
+        text: It slowly gets bigger.
+        correct: true
+        feedback: Yes. More keep joining.
+      - id: b
+        text: It gets smaller each week.
+        feedback: More join, so it grows.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "It began small."
+  - type: figure
+    asset: is-g02-five-stones
+  - type: figure
+    asset: ih-g02-groups
+recall:
+- id: ih-g02.u3.l12.r1
+  q: Did the group start big or small?
+  a: Small.
+- id: ih-g02.u3.l12.r2
+  q: Name one early believer.
+  a: Khadijah or Abu Bakr.
+paper:
+  title: Growing dots
+  text: Draw one dot, then three, then many.
+adult_note: Count beans into bigger piles together.

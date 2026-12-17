@@ -1,0 +1,264 @@
+id: ih-g02.u1
+number: 1
+slug: unit-1
+title: Makkah long ago
+question: What did the verses tell of long ago?
+intro: Our story starts in Makkah. Verses tell of a valley and a House.
+lessons:
+- ih-g02.u1.l1
+- ih-g02.u1.l2
+- ih-g02.u1.l3
+- ih-g02.u1.l4
+likely_error: Thinking the verse says the valley had crops.
+repair: The verse speaks of a valley without crops.
+summary_points:
+- Our story begins in Makkah.
+- A verse speaks of a valley without crops.
+- Ibrahim and Ismail raised the base of the House.
+- A picture map shows places.
+key_visual: ih-g02-map-two
+handout:
+  title: Dry valley
+  task: Draw a dry valley between two hills.
+  needs: Paper and a pencil. An adult or helper. Pointing and speaking are fine.
+investigation:
+  id: ih-g02.u1.inv
+  title: Make a valley
+  minutes: 10
+  brief: Use paper and a pencil. Make a dry valley and a base.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina draws two hills with low land between them.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: What grows there easily?
+      options:
+      - id: a
+        text: Very little
+        correct: true
+        feedback: Yes. Plants need water.
+      - id: b
+        text: Rows of fruit trees
+        feedback: Fruit trees need lots of water.
+      unsure: That is fine. Think about the story again.
+      hint: Think what plants need.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar draws a low row of stones.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order for a made-up wall.
+      items:
+      - id: i1
+        text: One stone
+      - id: i2
+        text: A low base
+      - id: i3
+        text: More stones on top
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: First a stone, then a base, then more.
+      hint: Think what comes before more stones.
+  product: A drawing of a valley and a base.
+  self_check:
+  - I drew a valley.
+  - I drew a low base.
+  - I said a place name.
+  paper: Draw the valley and the base.
+checks:
+  a:
+    id: ih-g02.u1.ca
+    title: Check A
+    items:
+    - id: ih-g02.u1.ca.1
+      goal: ih-g02.u1.o1
+      kind: recall
+      rationale: Checks point to Makkah on a picture map.
+      type: choice
+      prompt: Where does our story begin?
+      options:
+      - id: a
+        text: In Makkah
+        correct: true
+        feedback: Yes. It starts in Makkah.
+      - id: b
+        text: On the sea
+        feedback: The sea is not where it starts.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the first dot.
+    - id: ih-g02.u1.ca.2
+      goal: ih-g02.u1.o2
+      kind: source
+      rationale: Checks say Prophet Ibrahim asked Allah for fruit for his family.
+      show: q:14:37
+      type: choice
+      prompt: In easy words, no crops grew there. Point to that.
+      options:
+      - id: a
+        text: A dry valley
+        correct: true
+        feedback: Yes. No crops grew.
+      - id: b
+        text: Rows of fruit trees
+        feedback: Those are crops.
+      unsure: That is fine. Think about the story again.
+      hint: Think what a crop is.
+    - id: ih-g02.u1.ca.3
+      goal: ih-g02.u1.o3
+      kind: meaning
+      rationale: Checks say they raised the base of the House.
+      type: choice
+      prompt: What are foundations?
+      options:
+      - id: a
+        text: The strong base of a building
+        correct: true
+        feedback: Yes. They hold the rest.
+      - id: b
+        text: The very top of a roof
+        feedback: Foundations are at the bottom.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the bottom of a wall.
+    - id: ih-g02.u1.ca.4
+      goal: ih-g02.u1.o4
+      kind: apply
+      rationale: Checks draw a dry valley with few plants and no crops.
+      type: choice
+      prompt: A friend says the valley had big farms. What fits?
+      options:
+      - id: a
+        text: The verse says no crops
+        correct: true
+        feedback: Yes. That is what it says.
+      - id: b
+        text: The verse says big farms
+        feedback: The verse says no crops.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the word crops.
+    - id: ih-g02.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A made-up garden is dry. You have a jug. What helps?
+      options:
+      - id: a
+        text: Water the plants
+        picture: is-g02-water-jug
+        correct: true
+        feedback: Yes. Plants need water.
+      - id: b
+        text: Only toys
+        picture: is-g02-toy-car
+        feedback: A toy does not water plants.
+      unsure: That is fine. Think about the story again.
+      hint: Think what plants drink.
+  b:
+    id: ih-g02.u1.cb
+    title: Check B
+    items:
+    - id: ih-g02.u1.cb.1
+      goal: ih-g02.u1.o1
+      kind: recall
+      rationale: Checks point to Makkah on a picture map.
+      type: choice
+      prompt: Which town comes first in our story?
+      options:
+      - id: a
+        text: Makkah
+        correct: true
+        feedback: Yes. The story starts there.
+      - id: b
+        text: Madinah
+        feedback: Madinah comes later.
+      unsure: That is fine. Think about the story again.
+      hint: Think where the story began.
+    - id: ih-g02.u1.cb.2
+      goal: ih-g02.u1.o2
+      kind: meaning
+      rationale: Checks say Prophet Ibrahim asked Allah for fruit for his family.
+      type: choice
+      prompt: What kind of valley did the verse tell of?
+      options:
+      - id: a
+        text: One without crops
+        correct: true
+        feedback: Yes. No crops grew there.
+      - id: b
+        text: One full of farms
+        feedback: The verse says no crops.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the word crops.
+    - id: ih-g02.u1.cb.3
+      goal: ih-g02.u1.o3
+      kind: source
+      rationale: Checks say they raised the base of the House.
+      show: q:2:127
+      type: choice
+      prompt: In easy words, they raised the foundations. Point.
+      options:
+      - id: a
+        text: A low base of stones
+        correct: true
+        feedback: Yes. The base came up.
+      - id: b
+        text: A boat on water
+        feedback: The verse tells of building.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the bottom of a wall.
+    - id: ih-g02.u1.cb.4
+      goal: ih-g02.u1.o4
+      kind: apply
+      rationale: Checks draw a dry valley with few plants and no crops.
+      type: choice
+      prompt: Draw few plants in a dry place. Which fits?
+      options:
+      - id: a
+        text: One small bush
+        correct: true
+        feedback: Yes. Little grows there.
+      - id: b
+        text: Many fruit trees
+        feedback: That needs lots of water.
+      unsure: That is fine. Think about the story again.
+      hint: Think of little water.
+    - id: ih-g02.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Two children agree to build one wall. What helps?
+      options:
+      - id: a
+        text: Build it together
+        correct: true
+        feedback: Yes. They agreed.
+      - id: b
+        text: One takes all the blocks
+        feedback: The other cannot build.
+      unsure: That is fine. Think about the story again.
+      hint: Think of what they agreed.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json

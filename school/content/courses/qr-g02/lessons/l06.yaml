@@ -1,0 +1,199 @@
+id: qr-g02.u2.l6
+unit: qr-g02.u2
+number: 6
+slug: hook-letters
+title: Little hooks
+question: Which letters look like hooks?
+outcome:
+  id: qr-g02.u2.o2
+  can: sort jim, ha, kha
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:1:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: figure
+    asset: qr-g02-family-hooks
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at these hooks. What makes them different?
+    options:
+    - id: a
+      text: Where the dot is
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The ink colour
+      feedback: Colour does not name a letter.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Look closely at each hook.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-family-hooks
+  - type: story
+    text: 'Jim, ha and kha share a hook shape.
+
+
+      On their own, they look alike.
+
+
+      Jim has a dot inside the hook.
+
+
+      Ha has no dot.
+
+
+      Kha has a dot on top.
+
+
+      Another letter is also called ha.
+
+
+      This one is the hook ha.
+
+
+      Inside a word, shapes can change.
+
+
+      Omar traces the hook.
+
+
+      He puts a dot inside jim.
+
+
+      Look at the hook shape first.
+
+
+      Then look inside and above it.
+
+
+      A grown-up can say each sound.'
+  - type: figure
+    asset: qr-g02-forms-jim
+  - type: figure
+    asset: qr-g02-dot-counts
+  - type: words
+    title: Words to see
+    entries:
+    - jim
+    - ha
+    - kha
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: Words three and four have the hook ha.
+  - type: example
+    title: Watch how
+    setup: Watch how to find them.
+    moves:
+    - label: Shape
+      text: A hook.
+    - label: Dot
+      text: In, none, or top.
+    - label: Name
+      text: Say it.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the hooks.
+    categories:
+    - id: dot
+      label: Has a dot
+    - id: none
+      label: No dot
+    items:
+    - id: i1
+      text: jim
+      category: dot
+      feedback: Yes.
+      picture: qr-g02-letter-jim
+    - id: i2
+      text: ha
+      category: none
+      feedback: Yes.
+      picture: qr-g02-letter-ha
+    - id: i3
+      text: kha
+      category: dot
+      feedback: Yes.
+      picture: qr-g02-letter-kha
+    hint: Look inside and above.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which of these hooks has no dot?
+    options:
+    - id: a
+      text: ha
+      picture: qr-g02-letter-ha
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: jim
+      picture: qr-g02-letter-jim
+      feedback: 'That is jim: a dot inside the hook.'
+    - id: c
+      text: kha
+      picture: qr-g02-letter-kha
+      feedback: 'That is kha: a dot on top.'
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Look in and over each hook.
+    retry:
+      prompt: Which of these hooks has a dot on top?
+      options:
+      - id: a
+        text: kha
+        picture: qr-g02-letter-kha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: jim
+        picture: qr-g02-letter-jim
+        feedback: 'That is jim: a dot inside the hook.'
+      - id: c
+        text: ha
+        picture: qr-g02-letter-ha
+        feedback: 'That is hook ha: it has no dot.'
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to jim, ha and kha.
+recall:
+- id: qr-g02.u2.l6.r1
+  q: Which hook letter has no dot?
+  a: ha.
+- id: qr-g02.u2.l6.r2
+  q: Where is jim's dot?
+  a: Inside the hook.
+paper:
+  title: Three hooks
+  text: Draw three hooks and place dots.
+adult_note: Trace each shape with your child.

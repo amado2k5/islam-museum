@@ -1,0 +1,181 @@
+id: ih-g02.u8.l30
+unit: ih-g02.u8
+number: 30
+slug: makkah-event
+title: What happened in Makkah?
+question: What happened in Makkah?
+outcome:
+  id: ih-g02.u8.o2
+  can: say one thing that happened in Makkah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3-ihg02
+- h:bukhari-3905-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which of these happened in Makkah?
+    options:
+    - id: a
+      text: Khadijah gave him kind words.
+      correct: true
+      feedback: Yes. That was in Makkah.
+    - id: b
+      text: He stayed at Abu Ayyub's house.
+      feedback: That came later in Madinah.
+    unsure: That is fine. Hear the story again.
+    hint: Think what happened before the journey.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Our story began in Makkah.
+
+
+      Prophet Muhammad lived there.
+
+
+      Khadijah comforted him with kind words.
+
+
+      Some believers there were treated badly.
+
+
+      Some of them left for a safer place.
+
+
+      The journey to Madinah came later.
+
+
+      Now a made-up story of today.
+
+
+      Lina makes a card for Makkah.
+
+
+      She wants to remember what happened there.
+
+
+      She draws two speech bubbles.
+
+
+      She adds a map dot.
+
+
+      Then she says the place aloud.
+
+
+      Her dad listens to her.'
+  - type: figure
+    asset: ih-g02-chat-bubbles
+  - type: example
+    title: Watch how
+    setup: Watch how Lina matches today.
+    moves:
+    - label: Card
+      text: She draws kind words.
+    - label: Place
+      text: She says, "Makkah."
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match each thing to its town.
+    categories:
+    - id: mak
+      label: Makkah
+    - id: mad
+      label: Madinah
+    items:
+    - id: i1
+      text: Khadijah gives comfort
+      category: mak
+      feedback: Yes. In Makkah.
+    - id: i2
+      text: A mosque is built
+      category: mad
+      feedback: Yes. In Madinah.
+    - id: i3
+      text: He comes home worried
+      category: mak
+      feedback: Yes. In Makkah.
+    hint: Think if it was before or after the journey.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where did Khadijah comfort him in our story?
+    options:
+    - id: a
+      text: In Makkah.
+      picture: ih-g02-map-makkah
+      correct: true
+      feedback: Yes. At home in Makkah.
+    - id: b
+      text: In Madinah.
+      picture: ih-g02-map-madinah
+      feedback: This was earlier, in Makkah.
+    unsure: That is fine. Hear the story again.
+    hint: Think where their story began.
+    retry:
+      prompt: Which place do you go first on the sketch map?
+      options:
+      - id: a
+        text: Makkah.
+        picture: ih-g02-map-makkah
+        correct: true
+        feedback: Yes. The story begins there.
+      - id: b
+        text: Madinah.
+        picture: ih-g02-map-madinah
+        feedback: Madinah comes last.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one thing from Makkah.
+recall:
+- id: ih-g02.u8.l30.r1
+  q: Where did Khadijah comfort him?
+  a: In Makkah.
+- id: ih-g02.u8.l30.r2
+  q: Where did the story start?
+  a: Makkah.
+paper:
+  title: Makkah card
+  text: Draw speech bubbles on a card.
+adult_note: Ask your child to say one thing about Makkah.

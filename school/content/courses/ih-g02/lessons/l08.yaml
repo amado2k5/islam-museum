@@ -1,0 +1,173 @@
+id: ih-g02.u2.l8
+unit: ih-g02.u2
+number: 8
+slug: khadijah
+title: Khadijah
+question: Who was Khadijah?
+outcome:
+  id: ih-g02.u2.o4
+  can: say she was the wife of Prophet Muhammad and comforted him
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend feels worried. What can help?
+    options:
+    - id: a
+      text: Stay and listen kindly.
+      correct: true
+      feedback: Yes. Listening helps.
+    - id: b
+      text: Walk away from them.
+      feedback: A worried friend may need company.
+    unsure: That is fine. Hear the story again.
+    hint: Think what you would like from a friend.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet room of today.
+  - type: story
+    text: 'Khadijah was the wife of Prophet Muhammad.
+
+
+      First, Allah sent him a message in a cave.
+
+
+      That cave is called Hira.
+
+
+      He came home worried.
+
+
+      Khadijah spoke kind words to him.
+
+
+      She said Allah would never let him down.
+
+
+      She said he helped people who needed help.
+
+
+      Hira is not the cave of the later journey.
+
+
+      Now a made-up story of today.
+
+
+      Lina sees that her cousin is worried.
+
+
+      She says, "I am here."
+
+
+      Her cousin can ask a grown-up too.'
+  - type: figure
+    asset: is-g02-home
+    caption: A home of today.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina comforts today.
+    moves:
+    - label: Sit
+      text: She sits near her cousin.
+    - label: Say
+      text: She says, "I am here."
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Allah sends the message in Hira
+    - id: i2
+      text: He comes home worried
+    - id: i3
+      text: Khadijah speaks kind words
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: The message came, he went home, she comforted him.
+    hint: Think where he was before he came home.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did Khadijah do?
+    options:
+    - id: a
+      text: She gave him kind words.
+      correct: true
+      feedback: Yes. She comforted him.
+    - id: b
+      text: She told him to forget it.
+      feedback: She reminded him of the good he did.
+    unsure: That is fine. Hear the story again.
+    hint: Think how she treated him.
+    retry:
+      prompt: A made-up child is worried. What can you do?
+      options:
+      - id: a
+        text: Speak kindly and tell a grown-up.
+        correct: true
+        feedback: Yes. A grown-up can help.
+      - id: b
+        text: Say it is silly to worry.
+        feedback: That may make it feel worse.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one kind thing to someone.
+  - type: figure
+    asset: ih-g02-chat-bubbles
+  - type: safety
+    title: Stay safe
+    text: If someone is very upset, tell a trusted grown-up.
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet room of today.
+recall:
+- id: ih-g02.u2.l8.r1
+  q: Who was Khadijah?
+  a: The wife of Prophet Muhammad.
+- id: ih-g02.u2.l8.r2
+  q: What did she give him?
+  a: Kind words.
+paper:
+  title: Kind words
+  text: Draw two speech bubbles with a smile.
+adult_note: Say Hira and the journey cave are two different caves.

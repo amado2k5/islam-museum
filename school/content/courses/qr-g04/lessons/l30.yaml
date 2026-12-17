@@ -1,0 +1,187 @@
+id: qr-g04.u8.l30
+unit: qr-g04.u8
+number: 30
+slug: al-fil-in-two-sentences
+title: Al-Fil in two lines
+question: Can I summarise al-Fil?
+outcome:
+  id: qr-g04.u8.o2
+  can: say the message of al-Fil in two sentences
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+- id: summary
+  term: summary
+  plain: a short telling of the main points
+- id: plan
+  term: plan
+  plain: what someone means to do
+sources:
+- q:105:1-5
+steps:
+- id: open
+  title: A short telling
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Mariam wants to tell her uncle what al-Fil says. He has only a short moment.
+
+
+      She needs to say it in two sentences.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What makes a good short telling?
+    options:
+    - id: a
+      text: The main things the surah says, with nothing added.
+      correct: true
+      feedback: Yes. A short telling keeps what matters and invents nothing.
+    - id: b
+      text: Every detail she can imagine.
+      feedback: Imagined details are not in the surah.
+    - id: c
+      text: Only the first word of the surah.
+      feedback: One word does not give the message.
+    unsure: Which choice keeps to the surah?
+    hint: Think about what must stay.
+- id: read
+  title: Read al-Fil
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:105:1-5
+    teach_heading: What this means
+    teach: The surah asks how your Lord dealt with the owners of the Elephant. He brought their plan to
+      nothing. He sent flying creatures that threw stones of baked clay. He made them like eaten crops.
+    applies: We keep to these verses. We do not add scenes. You can pause at any time and talk to a parent or teacher.
+  - type: gloss
+    term: summary
+  - type: gloss
+    term: plan
+  - type: figure
+    asset: qr-g04-u8-fil-two
+    caption: One box for the plan, one for what Allah did.
+  - type: text
+    text: A *summary* is short. It keeps the main points. Here they are the *plan* that failed and what
+      Allah did.
+  - type: example
+    title: Building the two sentences
+    setup: Mariam makes her summary.
+    moves:
+    - label: One
+      text: Allah brought the plan of the owners of the Elephant to nothing.
+    - label: Two
+      text: He sent flying creatures against them.
+    - label: Check
+      text: She checks that both come from the verses.
+- id: try
+  title: Keep or leave out
+  minutes: 2
+  blocks:
+  - type: text
+    text: Some lines sound lively but are not in the surah. A good summary leaves them out. Ask of each
+      line, where does the surah say this?
+  - type: sort
+    id: keep
+    evidence: guided
+    prompt: Which belongs in a summary of al-Fil?
+    categories:
+    - id: keep
+      label: Keep it
+    - id: out
+      label: Leave it out
+    items:
+    - id: i1
+      text: Their plan was brought to nothing.
+      category: keep
+      feedback: The surah says this.
+    - id: i2
+      text: Flying creatures were sent against them.
+      category: keep
+      feedback: The surah says this.
+    - id: i3
+      text: The sun was hot that day.
+      category: out
+      feedback: The surah does not say this.
+    - id: i4
+      text: The creatures were bright blue.
+      category: out
+      feedback: The surah gives no colour.
+    hint: Look back at the passage for each line.
+- id: new
+  title: Pick the best
+  minutes: 3
+  blocks:
+  - { type: figure, asset: qr-g04-pic-folded-paper, caption: "A place for your two sentences." }
+  - type: text
+    text: Now pick the two sentences that keep to the surah.
+  - type: text
+    text: 'Read each choice slowly. Find each idea in verses 1 to 5. Leave out places, times or colours
+      that the surah does not give.
+
+
+      A short telling can still be true and clear.'
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Which summary is best?
+    options:
+    - id: a
+      text: Allah brought their plan to nothing. He sent flying creatures against them.
+      correct: true
+      feedback: Yes. It is short and keeps to the verses.
+    - id: b
+      text: The owners of the Elephant made a plan. It worked for them.
+      feedback: Verse 2 says the plan was brought to nothing.
+    - id: c
+      text: Flying creatures are clever. People should always look up.
+      feedback: This does not tell what the surah says about the plan.
+    unsure: Which one is found in the verses?
+    hint: Check each sentence against the surah.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: It keeps the main points and adds nothing.
+        correct: true
+        feedback: Yes. That is a good summary.
+      - id: b
+        text: It is the longest choice.
+        feedback: A summary is short.
+      - id: c
+        text: It has the most exciting words.
+        feedback: Exciting words do not make it true.
+    retry:
+      prompt: Which of these should not go in a summary of al-Fil?
+      options:
+      - id: a
+        text: The time of day when it happened.
+        correct: true
+        feedback: Yes. The surah gives no time of day.
+      - id: b
+        text: Their plan came to nothing.
+        feedback: This is a main point.
+      - id: c
+        text: Flying creatures were sent.
+        feedback: This is a main point.
+  - type: teachback
+    id: own
+    prompt: Now say or write your own two sentences about al-Fil.
+    model: Allah brought the plan of the owners of the Elephant to nothing. He sent flying creatures against
+      them.
+    criteria:
+    - I used two sentences.
+    - Each point is in the surah.
+    - I added no scene of my own.
+recall:
+- id: qr-g04.u8.l30.r1
+  q: What is a summary?
+  a: A short telling of the main points.
+- id: qr-g04.u8.l30.r2
+  q: What happened to their plan?
+  a: Allah brought it to nothing.
+paper:
+  title: A summary card
+  text: Fold a sheet into two parts. Write one sentence in each part. Keep to what al-Fil says.

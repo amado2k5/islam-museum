@@ -1,0 +1,1291 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g05",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "Findings were settled by AI workers of the same model as the signing AI, split by unit and one for course-wide findings, each given the findings, its records and the shared decisions. Where two workers disagreed the signing AI took the record that was changed. The signing AI merged the decisions, checked that every finding had exactly one, and ran the checker and tests.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 380,
+  "committed": false,
+  "supplement": "a revised 385-page PDF, sent to both reviewers for a confirmation pass; not committed"
+ },
+ "request": "qr-g05 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is the Qur'an course for Grade 5 (children of about 10 to 11), \"Stops, starts and ease\": 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, four refreshers, a final task and a podcast script. It is free, self-paced, needs no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised Sunni practices differ, lessons should say so and give no ruling of their own. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them and no child has tried them. Some pictures were made with an AI image tool.\n\nThe attached PDF is the whole course as a learner can read it (380 pages; it may be sent in parts). Every hint, model answer and feedback panel is shown open. The right option is marked \"[Correct answer]\". The grey line above each page gives its address, record id and file.\n\nPlease review the WHOLE PDF and list every issue: (a) verse boundaries, word numbers, the meaning of each pause sign, and every restatement of a verse; Qur'an and hadith references and restatements (wrong references, restatements that add to, soften or distort, misattributions); (b) facts; (c) Sunni scholarship, recognised differences, rulings in the school's voice; (d) wording; (e) answer keys (none or two defensible answers, hints that give the answer away) and consistency.\n\nAlso review it as a teacher of children of 10 to 11 would, lesson by lesson: (1) any sentence, word or idea a child of that age cannot follow when reading alone; (2) any lesson too long, or asking a skill the child does not have (reading alone, writing, typing, dates, maps, abstract comparison); (3) anything frightening, shaming, or a ruling about the child's own duty; (4) look at every picture: does it help the task, could a child misread it, does any show writing or anything a Muslim family might object to; (5) does it begin from what Grade 4 ends with (sukun and shaddah; al-Fil and Quraysh; reading words together) and stop before what Grade 6 teaches (al-'Asr, al-Humazah, al-Mulk 1-14, three tajwid sound patterns); (6) what would a child of this age enjoy here, and where would they give up? A finding about age, fear, shame or a picture is not \"low\" by default: rate it by what it would do to a child.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix. Do not approve the course. State at the end how many pages you read in full, as \"N of N pages\", and what you did not check.\n\nNumber your findings QR-G05-001 onwards (ChatGPT) or G-01 onwards (Gemini).\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g05/chatgpt-review-2026-12-16.md",
+   "passes": "Read all 380 pages (\"380 of 380\"). A confirmation pass compared all 385 pages of the revised PDF and checked the changed places.",
+   "said_it_did_not": "the live site, recitation or audio, any trial with children; the confirmation did not reread every page",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 28,
+    "medium": 84,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 105,
+    "rejected": 7,
+    "deferred-low": 4
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g05/gemini-review-2026-12-16.md",
+   "passes": "Read all 380 pages after one follow-up; a confirmation pass on the revised 385 pages.",
+   "said_it_did_not": "the rendered Arabic glyphs (it read extracted text), pictures at full resolution",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 1,
+    "high": 4,
+    "medium": 10,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 1,
+    "rejected": 14,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "QR-G05-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 9–14, Lesson 1, `qr-g05.u1.l1`, especially pp. 10–13; pp. 22–27, Lesson 3, `qr-g05.u1.l3`; pp. 35–42, `qr-g05.u1 investigation` and `qr-g05.u1 check A`; pp. 43–48, check B and summary.",
+   "summary": "Lessons speak of a verse-end number that the page does not show",
+   "decision": "fixed",
+   "change": "Lessons 1 and 3 and check A now say the reference number sits above each verse and a verse ends after its last word; word numbers are labelled as word counts; the verse-end diagram and register entry reworded. No Arabic altered."
+  },
+  {
+   "id": "QR-G05-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 8, Unit 1 diagram, `qr-g05.u1`; pp. 22–27, Lesson 3, `qr-g05.u1.l3`, including recap; pp. 44–45, check B, `qr-g05.u1 check B`; pp. 47–48, summary, `qr-g05.u1 summary`.",
+   "summary": "Restarting at the next word is taught as an unconditional rule",
+   "decision": "fixed",
+   "change": "Unit 1 summary and lesson 3 recall now limit it to these lessons and say a teacher may ask a reader to go back; the lost-place text allows reading a little again; check B question is marked as this exercise."
+  },
+  {
+   "id": "QR-G05-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 7, adults' guide, `qr-g05 adults' guide`; p. 18, Lesson 2, `qr-g05.u1.l2`; p. 42, check A Q5, `qr-g05.u1 check A`; p. 46, check B Q5, `qr-g05.u1 check B`; p. 47, summary.",
+   "summary": "Breath-driven stopping sounds like a mistake",
+   "decision": "fixed",
+   "change": "Unit 1 repair and lesson 2 now say a reader may always stop for breath; the distractor about never breathing and the tired-reader distractor were replaced; lesson 4 feedback now points to a teacher for where to restart. Adults' guide now says a child may always stop to breathe or rest; the podcast leads with the same permission. Unit 1 text is left to its own helper."
+  },
+  {
+   "id": "QR-G05-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 9–14, Lesson 1, `qr-g05.u1.l1`, Step 3 and Step 4.",
+   "summary": "Verse-end task hint gives the method and follow-up needs no text",
+   "decision": "fixed",
+   "change": "Lesson 1 now shows verse 94:2 for the retry, asks for the word after which it ends, offers the verse-number confusion as a distractor, and uses a less leading hint."
+  },
+  {
+   "id": "QR-G05-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 10–13, Lesson 1, `qr-g05.u1.l1`; pp. 16–17, Lesson 2, `qr-g05.u1.l2`; pp. 23–25, Lesson 3; pp. 29–32, Lesson 4.",
+   "summary": "Archaic Pickthall words are hard for children",
+   "decision": "fixed",
+   "change": "Plain glosses added beside the restatements: bosom and dilate (lesson 1), toil (lesson 2), forsaken (lesson 4). The attributed translation is unchanged."
+  },
+  {
+   "id": "QR-G05-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 11, 17, 25, 31, 32, Lesson 1/2/3/4, `qr-g05.u1.l1`–`l4`.",
+   "summary": "Paraphrase of 94:7 and 94:8 drops timing and hope",
+   "decision": "fixed",
+   "change": "Lessons 2 and 3 now say keep working hard when a task is done, and turn to his Lord with hope, spoken to Prophet Muhammad."
+  },
+  {
+   "id": "QR-G05-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 15–21, Lesson 2, `qr-g05.u1.l2`, steps 2–4.",
+   "summary": "Lesson 2 may be too long for ten minutes",
+   "decision": "rejected",
+   "reason": "An untested estimate. Core words and minutes are within the Grade 5 limits, verses 1 to 4 repeat lesson 1, and the drawing is the without-a-screen alternative, not an extra task."
+  },
+  {
+   "id": "QR-G05-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 22–27, Lesson 3, `qr-g05.u1.l3`, Steps 1–4.",
+   "summary": "Restart question and lost-place advice are too broad",
+   "decision": "fixed",
+   "change": "Lesson 3 asks which word is next to read when Yusra knows she finished a verse; the lost-place text now allows rereading a little and asking a teacher."
+  },
+  {
+   "id": "QR-G05-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 29–30, Lesson 4, `qr-g05.u1.l4`; pp. 88–92, Lesson 9, `qr-g05.u3.l9`.",
+   "summary": "Definition of oath is too general",
+   "decision": "fixed",
+   "change": "Lessons 4 and 9 now define an oath as serious words that swear by something to stress what comes next, and say Allah swears by the morning and night."
+  },
+  {
+   "id": "QR-G05-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 32, Lesson 4, `qr-g05.u1.l4`; p. 86, Unit 3, `qr-g05.u3`.",
+   "summary": "93:4 flattened into general optimism",
+   "decision": "fixed",
+   "change": "Lesson 4, lesson 11, the unit 3 summary and the two-promises diagram now name Ibn Kathir's reading that the life to come is better for Prophet Muhammad."
+  },
+  {
+   "id": "QR-G05-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 33, Lesson 4, `qr-g05.u1.l4`, another example.",
+   "summary": "Half-thought example stays unfinished after the feedback",
+   "decision": "fixed",
+   "change": "Lesson 4 retry option is now 'Because the garden gate was open...' with feedback that one waits to hear what happened because of it."
+  },
+  {
+   "id": "QR-G05-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 35–38, Unit 1 investigation, `qr-g05.u1 investigation`.",
+   "summary": "Investigation joining line appears only in the self-check",
+   "decision": "fixed",
+   "change": "Unit 1 investigation question now asks the child to draw the line joining the two boxes, and calls the product a paper diagram rather than a map."
+  },
+  {
+   "id": "QR-G05-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 39–46, Unit 1 checks A/B, `qr-g05.u1 check A`, `qr-g05.u1 check B`.",
+   "summary": "Unit 1 checks are weak with implausible distractors",
+   "decision": "fixed",
+   "change": "Check B verse-end item now offers the verse-number versus word-count confusion, two other distractors were made plausible, and the check A hint no longer supplies the answer."
+  },
+  {
+   "id": "QR-G05-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit overviews and course time",
+   "summary": "Unclear what the minutes count",
+   "decision": "fixed",
+   "change": "Course time note now says the 10 hours counts one check per unit and the second check is for another try. It stays marked as unmeasured."
+  },
+  {
+   "id": "QR-G05-018",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 49–85, Unit 2, `qr-g05.u2`, lessons `qr-g05.u2.l5`–`l8`, investigation, checks A/B and summary.",
+   "summary": "Sign lessons teach names rather than the printed shapes",
+   "decision": "fixed",
+   "change": "Lessons 6, 7 and 8 and the unit 2 investigation now have the child find each sign above its numbered word and copy its shape; signs render correctly in the PDF and Qur'an characters are not typed separately."
+  },
+  {
+   "id": "QR-G05-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 51–53, Lesson 5, `qr-g05.u2.l5`; p. 57, Lesson 6, `qr-g05.u2.l6`; pp. 63–64, Lesson 7; p. 69, Lesson 8; p. 73, investigation; p. 94, Lesson 10, `qr-g05.u3.l10`.",
+   "summary": "Mark letters and word numbers may be read as Qur'an text",
+   "decision": "fixed",
+   "change": "Lessons 5 and 10 now say the letter A and small numbers are added by the course, are not Qur'an text, and are not read aloud. The annotation layout itself is site-wide code. Adults' guide now says small numbers, underlines and letters are study marks, not Qur'an text, and are not read aloud. The annotation rendering itself is site-wide code."
+  },
+  {
+   "id": "QR-G05-020",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 52, Lesson 5, `qr-g05.u2.l5`, teaching diagram.",
+   "summary": "Sign-spot diagram lacks word 7",
+   "decision": "fixed",
+   "change": "The diagram was redrawn with seven boxes right to left and the diamond between boxes 6 and 7; the alt text was updated."
+  },
+  {
+   "id": "QR-G05-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 50–55, Lesson 5, `qr-g05.u2.l5`; p. 80, check B Q1; p. 84, summary.",
+   "summary": "Read-aloud question omits the word pause",
+   "decision": "fixed",
+   "change": "Lesson 5 retry prompt now asks about a pause sign standing between two words, so other marks are not included."
+  },
+  {
+   "id": "QR-G05-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 51, 52, 57, 64, 81, 31:19 examples; relevant records `qr-g05.u2.l5`, `l6`, `l7`, check B.",
+   "summary": "'Ass' needs a gloss wherever 31:19 appears",
+   "decision": "fixed",
+   "change": "Lessons 5 and 6 gloss it as an old word for donkey, and lesson 5 says it is not a name for people. The translation is unchanged."
+  },
+  {
+   "id": "QR-G05-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 56–61, Lesson 6, `qr-g05.u2.l6`; p. 57, 17:35.",
+   "summary": "17:35 wording is hard for children",
+   "decision": "fixed",
+   "change": "Lesson 6 now says give the full amount and use a fair scale, and glosses 'meet' as an old word for right."
+  },
+  {
+   "id": "QR-G05-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 56–61, Lesson 6, `qr-g05.u2.l6`, “Try reading the verse once with the stop, and once without it”; pp. 68–72, Lesson 8.",
+   "summary": "Child is asked to perform two recitations unaided",
+   "decision": "fixed",
+   "change": "Lesson 6 now says a teacher or reciter can read the verse with a stop and without one; the child is no longer asked to perform it."
+  },
+  {
+   "id": "QR-G05-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 63–66, Lesson 7, `qr-g05.u2.l7`, 2:263.",
+   "summary": "Forgiveness has no safety boundary and 'patient' is imprecise",
+   "decision": "fixed",
+   "change": "Lesson 7 adds a safety block (forgiving does not mean accepting harm or secrecy) and says forbearing instead of patient."
+  },
+  {
+   "id": "QR-G05-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 63, Lesson 7, `qr-g05.u2.l7`; p. 77, check A, `qr-g05.u2 check A`, 2:263.",
+   "summary": "Division mark at the start of 2:263 is not explained",
+   "decision": "fixed",
+   "change": "Lesson 7 now says the flower shape at the start marks a part of the Qur'an and is not a word or a pause sign."
+  },
+  {
+   "id": "QR-G05-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 65, Lesson 7, `qr-g05.u2.l7`; pp. 71–72, Lesson 8, `qr-g05.u2.l8`; p. 82, Unit 2 check B.",
+   "summary": "Sign preference could push a child who needs breath",
+   "decision": "fixed",
+   "change": "Lesson 7 feedback no longer dismisses breath, and lesson 8 says stop if you need breath and no longer refers to the end of a line."
+  },
+  {
+   "id": "QR-G05-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 69–70, Lesson 8, `qr-g05.u2.l8`, 28:11.",
+   "summary": "Reason given for sli in 28:11 is an inference",
+   "decision": "fixed",
+   "change": "Lesson 8 replaced the inferred reason with: both parts tell one account, this text prefers going on here, and other stories may have other signs."
+  },
+  {
+   "id": "QR-G05-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 73–75, Unit 2 investigation, `qr-g05.u2 investigation`.",
+   "summary": "Card matching is trivial",
+   "decision": "fixed",
+   "change": "Unit 2 investigation now makes separate sign cards, copied from the verses, and meaning cards to be matched."
+  },
+  {
+   "id": "QR-G05-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 76–83, Unit 2 checks A/B, `qr-g05.u2 check A`, `qr-g05.u2 check B`.",
+   "summary": "Checks announce the sign so recognition is not tested",
+   "decision": "fixed",
+   "change": "Unit 2 check A item 3 and check B item 3 no longer name the sign; the child recognises it from the verse shown and the options were rewritten."
+  },
+  {
+   "id": "QR-G05-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 87–92, Lesson 9, `qr-g05.u3.l9`, Step 4 and without-screen task.",
+   "summary": "Lesson 9 drawing tasks and 'both ends' wording",
+   "decision": "fixed",
+   "change": "The screen task now also asks what Allah swears by; 'both ends' was removed and morning hours are said not to be only sunrise."
+  },
+  {
+   "id": "QR-G05-032",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 93–95, Lesson 10, `qr-g05.u3.l10`, Step 1 and heading.",
+   "summary": "Lesson 10 opening compares 93:3 with a caregiver leaving the room",
+   "decision": "fixed",
+   "change": "Story, prediction and title replaced with a note of two short lines and a question about what follows an oath; a line supports a child who feels lonely."
+  },
+  {
+   "id": "QR-G05-033",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 99–104, Lesson 11, `qr-g05.u3.l11`; pp. 107–110, Lesson 12, `qr-g05.u3.l12`; pp. 120–121 check B, `qr-g05.u3 check B`; pp. 123–124 summary, `qr-g05.u3 summary`.",
+   "summary": "Hereafter reading is missing from worked answers and diagram",
+   "decision": "fixed",
+   "change": "Lesson 11 worked example and card feedback, unit 3 summary, check B feedback and the diagram now give Ibn Kathir's life-to-come reading; the no-promise-to-the-child warning stays."
+  },
+  {
+   "id": "QR-G05-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 101–104, Lesson 11, `qr-g05.u3.l11`.",
+   "summary": "Card antecedent, 'until' and followers wording unclear",
+   "decision": "fixed",
+   "change": "Lesson 11 card names Prophet Muhammad; 'until he is content' became 'so that he is content'; the commentary note separates gifts to him from good for his followers."
+  },
+  {
+   "id": "QR-G05-035",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 107–110, Lesson 12, `qr-g05.u3.l12`, Step 3/4 retelling; p. 113–114, Unit 3 investigation, `qr-g05.u3 investigation`; p. 117, check A Q4, `qr-g05.u3 check A`; p. 121, check B Q4.",
+   "summary": "Full retellings drop parts of verses 3 and 5",
+   "decision": "fixed",
+   "change": "Lesson 12 options and unit 3 investigation and check A now keep 'forsaken or hated', the still night and contentment, name the addressee, and label the three-item order as part of the ideas."
+  },
+  {
+   "id": "QR-G05-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 108, Lesson 12, `qr-g05.u3.l12`, Step 3.",
+   "summary": "'If a word is not in the verses, leave it out' contradicts paraphrase",
+   "decision": "fixed",
+   "change": "Lesson 12 now allows other words for the same meaning and forbids adding a new claim, event or person."
+  },
+  {
+   "id": "QR-G05-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 105–110, Lesson 12, `qr-g05.u3.l12`; pp. 111–114, investigation.",
+   "summary": "Wordless drawings of all five meanings invite depictions",
+   "decision": "fixed",
+   "change": "Lesson 12 strip and unit 3 handout now draw only morning and night, use words for the other three and say not to draw Allah or any person; the investigation line names Prophet Muhammad."
+  },
+  {
+   "id": "QR-G05-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 111–114, Unit 3 investigation, `qr-g05.u3 investigation`.",
+   "summary": "First drawing is never requested; option adds a field",
+   "decision": "fixed",
+   "change": "Unit 3 investigation step 1 now asks for the drawing after the question, and the correct option is a sun in the sky described as the child's own picture."
+  },
+  {
+   "id": "QR-G05-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 120–122, Unit 3 check B, `qr-g05.u3 check B`, Q5.",
+   "summary": "Lost child in a forest and wolf distractor are frightening",
+   "decision": "fixed",
+   "change": "Unit 3 check B item 5 replaced with a calm poster about a kite tale, with plausible distractors."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 1 lessons 1-2, numbered verse 94:1",
+   "summary": "Word numbers said to be missing and opening line confused with verse 1",
+   "decision": "rejected",
+   "reason": "The numbers are drawn under each word by the page styles and appear on the rendered page, so text extraction misses them; the opening line has its own line and note. Verse-end wording was clarified under QR-G05-004."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "Unit 2 lessons 5-8",
+   "summary": "Pause sign glyphs said to be missing or garbled",
+   "decision": "rejected",
+   "reason": "The course session viewed the PDF pages and the signs render correctly; the stray letters come from text extraction. The snapshot text holds the Tanzil signs unchanged."
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 2 lesson 7, 2:263",
+   "summary": "2:263 said to print a wrong last word and counting is confused",
+   "decision": "rejected",
+   "reason": "Checked quran.snapshot.json: the verse reads correctly and matches the passage record; the reported word is a text-extraction effect. Word 8 is correct with the division mark not counted."
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Units 3, 4 and 7, marked verses including 93:3",
+   "summary": "Stray letters said to appear inside marked verses",
+   "decision": "rejected",
+   "reason": "The snapshot text of 93:3 and 93:5 is clean; the marks are drawn by page styles as a small letter A, which text extraction merges with the Arabic. A note now tells the child the letter is added. Text-extraction effect: rendered PDF pages for 93:10 and 93:11 show only the [A] marker badge beside the word, and the snapshot text holds no extra letters. Text-extraction effect of the mark tags: the Tanzil snapshot text for 93:3, 93:5, 93:10 and 93:11 is clean, with no stray letters."
+  },
+  {
+   "id": "G-06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 1 lesson 4, unit 3 lessons 11-12 and check B, 93:4",
+   "summary": "93:4 said to be misspelled",
+   "decision": "rejected",
+   "reason": "Checked quran.snapshot.json: 93:4 is the frozen Tanzil string, matching the passage record; the difference is a text-extraction effect of its special letter forms. Qur'an text is never edited."
+  },
+  {
+   "id": "QR-G05-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 126–131, Lesson 13, `qr-g05.u4.l13`; pp. 132–138, Lesson 14 and Unit 4 summary.",
+   "summary": "Orphan gloss and 'each verse asks a question' wording",
+   "decision": "fixed",
+   "change": "L13 now says Pickthall puts verses 6 to 8 as questions whose answer is yes. The orphan gloss is kept: it is plain English and matches the case Ibn Kathir describes."
+  },
+  {
+   "id": "QR-G05-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 127–131, Lesson 13, `qr-g05.u4.l13`; pp. 163–164 summary.",
+   "summary": "'Not knowing the way' is ambiguous",
+   "decision": "fixed",
+   "change": "L13 now says he was found wandering and guided, then gives the commentaries' reading about the revealed teaching. The sort item and the three-gifts diagram and alt text are reworded too."
+  },
+  {
+   "id": "QR-G05-042",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 127–131, Lesson 13, `qr-g05.u4.l13`; pp. 132–138, Lesson 14, `qr-g05.u4.l14`; p. 151–152 investigation; p. 6 adults' guide.",
+   "summary": "Bereaved child may be distressed; no skip or escalation",
+   "decision": "fixed",
+   "change": "L14 gained a note that the child may stop or talk to a grown-up, escalation wording in the safety block, and made-up framing. Unit 4 card 2 can be skipped. The adults' guide is course-level and was not touched. Adults' guide now allows pausing or skipping, saying no and moving away, telling another adult, and getting urgent help. Unit 4 lesson text is left to its helper."
+  },
+  {
+   "id": "QR-G05-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 132, Lesson 14, `qr-g05.u4.l14`, opening; p. 134, diagram and worked example.",
+   "summary": "New-club-child examples are not about orphans",
+   "decision": "fixed",
+   "change": "The L14 worked example now says the child may not be an orphan and that kindness to anyone fits the care asked for."
+  },
+  {
+   "id": "QR-G05-044",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 139, Lesson 15, `qr-g05.u4.l15`, open front door image; pp. 141–144 same lesson, language; p. 153 investigation; p. 160 check B Q3.",
+   "summary": "Open door image and keys may suggest welcoming strangers",
+   "decision": "fixed",
+   "change": "L15 says the door is a sign, not a rule about real doors; safety block allows a firm no and moving away; hint and check B replies are now about a classmate; picture caption changed. Picture not regenerated."
+  },
+  {
+   "id": "QR-G05-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 140–141, Lesson 15, `qr-g05.u4.l15`, vocabulary.",
+   "summary": "'Beggar' gloss garbled and may be used as a label",
+   "decision": "fixed",
+   "change": "L15 gloss reworded so it reads correctly, and the text says beggar is not a name to call anyone; say a person who asks for help or asks a question."
+  },
+  {
+   "id": "QR-G05-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 146–150, Lesson 16, `qr-g05.u4.l16`; p. 148 sorting; p. 149 application; pp. 163–164 summary.",
+   "summary": "Some thanks examples name no giver",
+   "decision": "fixed",
+   "change": "L16 sort item and retry, and Unit 4 check B answer, now thank Allah, matching verse 93:11 about the Lord's bounty."
+  },
+  {
+   "id": "QR-G05-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 151–154, Unit 4 investigation, `qr-g05.u4 investigation`; p. 164, Unit 4 summary handout.",
+   "summary": "Investigation asks for three cards but writes one",
+   "decision": "fixed",
+   "change": "Unit 4 investigation now tells the child to write cards 1 and 3 with a reason; the handout cites verses 6, 9 or 10; 'the vulnerable' is replaced by the shelter of verse 6."
+  },
+  {
+   "id": "QR-G05-048",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 156–157, Unit 4 check A, `qr-g05.u4 check A`, Q3.",
+   "summary": "Negated question makes the answer read as an order",
+   "decision": "fixed",
+   "change": "Check A item 3 now asks which sentence says what the verse teaches; the right answer is 'Do not drive the one who asks away', with new wrong options and a strategy hint."
+  },
+  {
+   "id": "QR-G05-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 166–171, Lesson 17, `qr-g05.u5.l17`, Step 2, Step 3, recap.",
+   "summary": "Heart explanation presented as the exact meaning",
+   "decision": "fixed",
+   "change": "L17 now attributes the explanation to Ibn Kathir (filled with light, made spacious, read in the abridgement) and calls heart and window pictures."
+  },
+  {
+   "id": "QR-G05-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 170, Lesson 17, `qr-g05.u5.l17`, another example.",
+   "summary": "'Did I not save you a seat?' lacks context",
+   "decision": "fixed",
+   "change": "The L17 retry now has the helper smile and point to the saved seat, so the meaning of the question is fixed by the scene."
+  },
+  {
+   "id": "QR-G05-051",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 172–177, Lesson 18, `qr-g05.u5.l18`; p. 190, Unit 5 investigation, `qr-g05.u5 investigation`.",
+   "summary": "Made-up sack story and drawing not separated from the verse",
+   "decision": "fixed",
+   "change": "L18 says the story is made up and not a picture of what the verses describe; the drawing is a sack on a stool with no people; Ibn Kathir is now listed and shown."
+  },
+  {
+   "id": "QR-G05-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 174–176, Lesson 18, `qr-g05.u5.l18`.",
+   "summary": "Verse 2 'whole idea' feedback and punctuation model",
+   "decision": "fixed",
+   "change": "L18 says verse 2 makes sense alone and verse 3 adds to it; the pupil's claim, the two-line note and the 'our own summary' order item are reworded."
+  },
+  {
+   "id": "QR-G05-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 178–183, Lesson 19, `qr-g05.u5.l19`, especially p. 179.",
+   "summary": "English question mark used as evidence",
+   "decision": "fixed",
+   "change": "L19 now says Pickthall puts the question mark because he reads verses 1 to 4 as linked, not that the mark proves it."
+  },
+  {
+   "id": "QR-G05-054",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 184–189, Lesson 20, `qr-g05.u5.l20`, Step 2–4.",
+   "summary": "Picture of 'with' may imply relief is always visible; no escalation",
+   "decision": "fixed",
+   "change": "L20 now says the verses give no timetable and relief may not be noticed straight away; the safety block adds telling another adult and calling for help in danger; recall answer reworded."
+  },
+  {
+   "id": "QR-G05-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 184–189, Lesson 20, `qr-g05.u5.l20`, Step 4 another example and picture.",
+   "summary": "Broken-arm example implies a health outcome",
+   "decision": "fixed",
+   "change": "The L20 retry is now about learning to tie a knot, with no health outcome and no promised day."
+  },
+  {
+   "id": "QR-G05-056",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 190–192, Unit 5 investigation, `qr-g05.u5 investigation`.",
+   "summary": "'Bag on a back' needs a person, against 'draw no people'",
+   "decision": "fixed",
+   "change": "L18 paper task and Unit 5 investigation now draw a full sack on a stool and then set down, stated as signs only, with no people."
+  },
+  {
+   "id": "QR-G05-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 197–198, Unit 5 check B, `qr-g05.u5 check B`, Q1/2.",
+   "summary": "'Thy' feedback and heavy-present distractor",
+   "decision": "fixed",
+   "change": "Unit 5 check B says thy is old English for your and the commentaries name the Prophet; the present distractor is now a kind greeting."
+  },
+  {
+   "id": "QR-G05-058",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 204–209, Lesson 21, `qr-g05.u6.l21`, p. 206 word comparison diagram; pp. 228–230 investigation, `qr-g05.u6 investigation`; pp. 231, 235 checks; pp. 239–240 summary.",
+   "summary": "Word diagram hides the shared part of word 1",
+   "decision": "fixed",
+   "change": "L21 text, paper task, diagram and register text now show 'lo' in both rows with 'so' joined only in verse 5. No Arabic is typed."
+  },
+  {
+   "id": "QR-G05-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 204, 210, Lessons 21/22, `qr-g05.u6.l21`, `l22`, two-lamp illustration.",
+   "summary": "Lamp mark may look like damage or a switch",
+   "decision": "fixed",
+   "change": "L21 story now says the mark is a made-up sign of a small difference and the lamp is not broken. The picture was not regenerated."
+  },
+  {
+   "id": "QR-G05-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 211–215, Lesson 22, `qr-g05.u6.l22`.",
+   "summary": "'Words stay the same' contradicts L21; two-eases reading",
+   "decision": "fixed",
+   "change": "L22 says the main words stay the same, and the Ma'arif block adds that its reading is not a count of days."
+  },
+  {
+   "id": "QR-G05-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 214, Lesson 22, `qr-g05.u6.l22`, Q “A song says ‘Come home safe’ twice.”",
+   "summary": "Song repetition intent cannot be known",
+   "decision": "fixed",
+   "change": "The L22 retry is now a note written on purpose with 'Come home safe' at start and end, with new options and no song."
+  },
+  {
+   "id": "QR-G05-062",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 216–221, Lesson 23, `qr-g05.u6.l23`; pp. 228–230 investigation; pp. 232–237 checks; pp. 239–240 summary; pp. 250–255, Lesson 26, `qr-g05.u7.l26`.",
+   "summary": "Verses 7 and 8 may read as a duty to keep busy",
+   "decision": "fixed",
+   "change": "L23 says the other reading Ma'arif mentions is not set out, and that the modern examples are not part of the verse or a timetable; Unit 6 summary and investigation add care. The unverified after-prayer reading was not added; L26 belongs to units 7-8. Lesson 26 and the podcast now give Ibn Kathir's worship reading, say this is no timetable and rest is normal; unit 7 summary adds turning to the Lord. Unit 6 is left to its helper."
+  },
+  {
+   "id": "QR-G05-063",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 222–227, Lesson 24, `qr-g05.u6.l24`, especially p. 223.",
+   "summary": "Fasting definition and no statement about not fasting",
+   "decision": "fixed",
+   "change": "L24 now says the lesson compares words and does not tell the child to fast. A dawn-to-sunset limit was not added, because the cited verse 2:185 does not state it."
+  },
+  {
+   "id": "QR-G05-064",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 223–224, Lesson 24, `qr-g05.u6.l24`.",
+   "summary": "Summary of 2:185 omits major clauses",
+   "decision": "fixed",
+   "change": "L24 now says it looks at one short part, and that the whole verse also speaks of guidance, completing the days, praising Allah and thanks."
+  },
+  {
+   "id": "QR-G05-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 222–227, Lesson 24, `qr-g05.u6.l24`, 2:185; p. 227 paper task.",
+   "summary": "2:185 comparison is heavy for emerging readers",
+   "decision": "fixed",
+   "change": "L24 narrows the task to one short part, says the child need not read it all alone, and says the words are not written exactly the same. The verse is still shown whole."
+  },
+  {
+   "id": "QR-G05-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 228–230, Unit 6 investigation, `qr-g05.u6 investigation`.",
+   "summary": "Investigation steps never copy words onto the card",
+   "decision": "fixed",
+   "change": "Unit 6 investigation now says to write each shared word on both rows, to write 'no date given', and to copy the chosen line onto the back."
+  },
+  {
+   "id": "QR-G05-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 237–238, Unit 6 check B, `qr-g05.u6 check B`, Q5.",
+   "summary": "Cutting only 'end at lunch' leaves a promise",
+   "decision": "fixed",
+   "change": "Unit 6 check B answer now cuts the whole clause 'so your hard day will end at lunch', with matching feedback."
+  },
+  {
+   "id": "G-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Lesson 24, 2:185",
+   "summary": "Ease in 2:185 printed with alif maqsura",
+   "decision": "rejected",
+   "reason": "Text-extraction effect: the frozen snapshot text of 2:185 ends the word for ease correctly, with a fatha and no alif maqsura. Qur'an text is never edited."
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Lessons 14 and 15",
+   "summary": "Same verse block shown twice",
+   "decision": "deferred-low",
+   "reason": "Low severity finding, not acted on in this pass under the brief; the repeat comes from a verse block followed by a source block."
+  },
+  {
+   "id": "QR-G05-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Review PDF contents",
+   "summary": "Contents numbers clipped from entry 10",
+   "decision": "rejected",
+   "reason": "Site-wide review PDF template code, not a file of this course; helpers may not change school/tools or src."
+  },
+  {
+   "id": "QR-G05-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course page, adults, Lesson 1",
+   "summary": "Prerequisite wording too weak",
+   "decision": "fixed",
+   "change": "Course page and adults' guide now name joined words, right to left, vowel marks, sukun, shaddah, and suggest a short surah check first. No Arabic typed."
+  },
+  {
+   "id": "QR-G05-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course page, unit and lesson records",
+   "summary": "Any-order wording hides that lessons build on each other",
+   "decision": "fixed",
+   "change": "Course page now says lessons build on earlier ones and newcomers go in order. The open-navigation strings are site-wide and unchanged."
+  },
+  {
+   "id": "QR-G05-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 25",
+   "summary": "'Both also start' could mean both surahs start with a question",
+   "decision": "fixed",
+   "change": "Now says the two passages, 93:6 and 94:1, start with that question and that al-Duha itself opens with an oath. The syllabus question is kept."
+  },
+  {
+   "id": "QR-G05-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 26",
+   "summary": "Care and effort categories overlap",
+   "decision": "fixed",
+   "change": "Sort now asks which passage names each action, with verse ranges on the labels; 94:8 feedback names turning to Allah; paper labels match."
+  },
+  {
+   "id": "QR-G05-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 27",
+   "summary": "Word-ending wording, signature analogy and counting question",
+   "decision": "fixed",
+   "change": "Now says the part meaning your stays and a vowel before it changes; analogy is about returning words; counting question replaced by why the places link."
+  },
+  {
+   "id": "QR-G05-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 28",
+   "summary": "Basket category is not a theme; one verse cannot show recurrence",
+   "decision": "fixed",
+   "change": "Text separates a group name from a theme said as an idea; the worked example now gives two verses (93:6 and 93:9). The syllabus outcome is kept."
+  },
+  {
+   "id": "QR-G05-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 investigation",
+   "summary": "Venn diagram has no al-Sharh-only example",
+   "decision": "fixed",
+   "change": "Added an al-Sharh-only category and item (name raised, 94:4); brief names three places and allows saying or pointing."
+  },
+  {
+   "id": "QR-G05-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 check A, item 4",
+   "summary": "First verse of the question not identified",
+   "decision": "fixed",
+   "change": "Prompt now names 93:9 as the starting verse, so 93:6 is the one other answer."
+  },
+  {
+   "id": "QR-G05-074",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course lede, Unit 8 diagram, final task",
+   "summary": "Outcome promises an idea across both surahs but assesses within one",
+   "decision": "fixed",
+   "change": "Course lede and final task now say an idea that returns within one surah, with shared ideas compared; diagram says neither word is in both surahs."
+  },
+  {
+   "id": "QR-G05-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 29 transfer",
+   "summary": "Counting a repeated word does not show a repeated idea",
+   "decision": "fixed",
+   "change": "Transfer and retry now use one idea in different words; the predict option says the idea comes more than once."
+  },
+  {
+   "id": "QR-G05-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 30",
+   "summary": "Joined 'so' wording, separate care meanings and rigid method order",
+   "decision": "fixed",
+   "change": "Says verse 5 has a small joined part meaning so; adds how the two care verses differ; ordering task is now Ali's method and notes other routes."
+  },
+  {
+   "id": "QR-G05-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 31 and its diagram",
+   "summary": "Extra words versus new claims; diagram order conflicts",
+   "decision": "fixed",
+   "change": "Story says a new claim changes a verse; diagram and register now put I think before the reason; own thought must add no claims about Allah or Prophet Muhammad; gate prompt reworded."
+  },
+  {
+   "id": "QR-G05-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 32 and Unit 8 check B",
+   "summary": "Single lines marked as passing all four checks",
+   "decision": "fixed",
+   "change": "Each sorted line now names the one check it is tested on; the card question checks references only; the full answer now says Allah gave shelter."
+  },
+  {
+   "id": "QR-G05-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8 investigation",
+   "summary": "Care branch lacks 93:6 source and a worked example",
+   "decision": "fixed",
+   "change": "Added the 93:6 source block and a care example; brief says choose only one and it may be said aloud. The self-check already names the idea."
+  },
+  {
+   "id": "QR-G05-080",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 8 check A, item 3",
+   "summary": "Reference printed in the heading gives the answer",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "QR-G05-081",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 8 summary",
+   "summary": "'Restate the verses only' seems to forbid own thought",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "QR-G05-082",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Refreshers, card 2",
+   "summary": "Sukun and shaddah never shown",
+   "decision": "fixed",
+   "change": "Card now sends the child to 94:5, where the first word has a shaddah and the third a sukun. No Arabic typed and no sound rule added."
+  },
+  {
+   "id": "QR-G05-083",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final task",
+   "summary": "Asker pair mixed into orphan care",
+   "decision": "fixed",
+   "change": "Removed the 93:10 card; the task now offers exactly 94:5 with 94:6 or 93:6 with 93:9, one case card and an optional object card."
+  },
+  {
+   "id": "QR-G05-084",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Final task models and rubric",
+   "summary": "Clear model comment wrong; rubric allowed inaccurate restating",
+   "decision": "fixed",
+   "change": "Both models and the rubric rewritten: both levels need fair restating, two matching references and a marked action; strong adds how the verses link."
+  },
+  {
+   "id": "QR-G05-085",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final task",
+   "summary": "Heavy load and forced change of a sentence",
+   "decision": "fixed",
+   "change": "Allows two sittings and spoken answers; a sentence is changed only if a check is not met."
+  },
+  {
+   "id": "QR-G05-086",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Podcast",
+   "summary": "Breath advice, unnamed signs and verse-number wording",
+   "decision": "fixed",
+   "change": "Leads with taking a breath when needed, names jim, qli and sli and points to Unit 2, and describes the reference above a verse."
+  },
+  {
+   "id": "QR-G05-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast",
+   "summary": "Selective summary, dropped assurances and 'no added words'",
+   "decision": "fixed",
+   "change": "Says no added claims; says parts of al-Duha, adds 'does not hate him' and 93:4-5 with Ibn Kathir's reading (source added); 'with' and worship reading clarified."
+  },
+  {
+   "id": "QR-G05-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast",
+   "summary": "Stranger and distress guidance lacks escalation",
+   "decision": "fixed",
+   "change": "Adds no going anywhere with a stranger, saying no and moving away, telling another adult, emergency help, and keeping the answer to yourself."
+  },
+  {
+   "id": "QR-G05-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources page",
+   "summary": "No course-specific evidence index for adults",
+   "decision": "rejected",
+   "reason": "A per-course evidence index is a site-wide feature of the Sources page; lessons already list their own sources and the register notes the Qur'an 5 readings and their limits."
+  },
+  {
+   "id": "QR-G05-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Review PDF and verse annotations",
+   "summary": "Clipped contents, small marks and labels inside the Arabic line",
+   "decision": "rejected",
+   "reason": "Layout and annotation rendering are site-wide PDF and site code. A study-mark note was added to the adults' guide under QR-G05-019."
+  },
+  {
+   "id": "QR-G05-091",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Glossary lines",
+   "summary": "'Word X means' boilerplate reads oddly",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "QR-G05-092",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources register, Jazariyya and Tanzil entries",
+   "summary": "Register omits Qur'an 5 from the poem's use and says two signs",
+   "decision": "fixed",
+   "change": "The register now says the Jazariyya poem and the Tanzil pause-mark page are used by Qur'an 5 and names its three signs."
+  },
+  {
+   "id": "QR-G05-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons 8, 13, 32 pictures",
+   "summary": "Pictures do not match stories",
+   "decision": "fixed",
+   "change": "Lesson 32 story now matches the two-ribbon book picture. Lessons 8 and 13 belong to the other unit helpers."
+  },
+  {
+   "id": "QR-G05-094",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson footers, Lesson 30 paper task",
+   "summary": "Doubled 'Without a screen' label and ease-only paper task",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "QR-G05-095",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course, lessons, final task",
+   "summary": "Ten-minute lessons unlikely for many learners",
+   "decision": "fixed",
+   "change": "Adults' guide now says a lesson may take longer, can be split, answered aloud, and drawing can wait. Timing stays described as unmeasured."
+  },
+  {
+   "id": "QR-G05-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Adults' guide privacy",
+   "summary": "Privacy wording could read as a blanket claim",
+   "decision": "fixed",
+   "change": "Adds that clearing browser data removes remembered progress and that the Listen voice belongs to the device or browser with its own terms."
+  },
+  {
+   "id": "QR-G05-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "All unit checks",
+   "summary": "Some items answerable by elimination or counting",
+   "decision": "fixed",
+   "change": "Strengthened items in Units 7-8: lesson 27 counting question, lesson 29 transfer, unit 7 check A item 4 and lesson 32 lines. No new item bank; earlier units left to their helpers."
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Contents and lesson lists",
+   "summary": "Numbering looks corrupted",
+   "decision": "rejected",
+   "reason": "Site-wide review PDF numbering template, not a file of this course."
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "All lessons with Qur'an blocks",
+   "summary": "Long repeated recitation notice",
+   "decision": "rejected",
+   "reason": "The notice is a site-wide string shown under Qur'an blocks; course files cannot change it."
+  },
+  {
+   "id": "G-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Lesson summaries",
+   "summary": "Doubled 'Without a screen' label",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "G-11",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Lesson 30",
+   "summary": "Stray letters after 94:5",
+   "decision": "rejected",
+   "reason": "Text-extraction effect of the Mark A tag: the Tanzil snapshot for 94:5 ends cleanly after the word for ease."
+  },
+  {
+   "id": "G-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 8 lessons",
+   "summary": "Duplicated navigation and label text",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "G-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Lessons 30 and 32",
+   "summary": "Lesson 32 reuses the ribbon picture with a bag story",
+   "decision": "fixed",
+   "change": "Lesson 32 story is now about two ribbons in a book, matching the picture; no new picture made."
+  },
+  {
+   "id": "G-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Sources page",
+   "summary": "Unverified notes remain before publishing",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "G-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Picture register",
+   "summary": "Some titles start with 'I see'",
+   "decision": "deferred-low",
+   "reason": "Low severity: recorded but not acted on in this round, per the settling rules."
+  },
+  {
+   "id": "QR-G05-001-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "contents, entries 10-19",
+   "summary": "Initial digit clipped in the review-copy contents",
+   "decision": "rejected",
+   "reason": "This is the contents layout of the printed review copy, made by site-wide build code and styles. No qr-g05 file controls it; reported for the course session."
+  },
+  {
+   "id": "QR-G05-002/082-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "adults, bridges, L1",
+   "summary": "Recognition of sukun and shaddah in joined words not established",
+   "decision": "fixed",
+   "change": "Lesson 1 now shows 94:3 with the shaddah word and sukun word marked, asking the child to point and read right to left. The refresher card describes both shapes and points to 94:3. Grade 4 text was not reused."
+  },
+  {
+   "id": "QR-G05-004-c",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "L1, U1 summary and check",
+   "summary": "Leftover directions to a number after the last word",
+   "decision": "fixed",
+   "change": "Glossary now says the place just after the last word. L1 says reaching the last word is the end of the verse, with numbered markers in printed copies noted separately. Matching hints in L1 and Unit 1 checks reworded."
+  },
+  {
+   "id": "QR-G05-005/006-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U1 diagram, summary, adults",
+   "summary": "Restart instruction unconditional; breath stop called a mistake",
+   "decision": "fixed",
+   "change": "Unit 1 diagram now says next verse, find its first word, with a teacher in its text equivalent. The common mistake is now reading past a good stop when a breath will be needed, and the repair leads with permission to breathe."
+  },
+  {
+   "id": "QR-G05-013/033-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U3 and L12 five-verses diagram",
+   "summary": "Diagram reduces 93:4 to later is better with no recipient",
+   "decision": "fixed",
+   "change": "The diagram is headed Allah's words to Prophet Muhammad; box 4 says better for him, with an Ibn Kathir footnote on the life to come; box 5 names his Lord giving. Alt and text equivalent match. The two-promises diagram already did this."
+  },
+  {
+   "id": "QR-G05-018/030-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U2 diagram and checks",
+   "summary": "No enlarged specimen of each pause glyph for recognition",
+   "decision": "rejected",
+   "reason": "A glyph drawn in the school's SVG would be typed Arabic in another font, which house rules forbid and which need not match the mushaf. Each sign is shown in its verse block, lessons point to the word, and check A3 and B3 require recognising it."
+  },
+  {
+   "id": "QR-G05-034-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L11 restatement card",
+   "summary": "Card turns contentment into the object given and drops the Giver",
+   "decision": "fixed",
+   "change": "Card now reads: Allah tells Prophet Muhammad that later is better for him. His Lord will give to him, so he is content. The attributed feedback stays."
+  },
+  {
+   "id": "QR-G05-045-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L15 glossary and verse note",
+   "summary": "Beggar glossed as anyone who asks, including to learn",
+   "decision": "fixed",
+   "change": "Gloss now gives the older English sense, a person asking for money or food because of need. The note says the Arabic word means someone who asks, and the commentators' wider readings follow."
+  },
+  {
+   "id": "QR-G05-060-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L22 read more",
+   "summary": "One hardship and two eases read as exactly two events",
+   "decision": "fixed",
+   "change": "Checked Ma'arif on 94:5 (quran.com, commentary 168): twofold means manifold ease. The note now says one hardship and many kinds of ease, not exactly two events or a date."
+  },
+  {
+   "id": "QR-G05-062-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L23 worked example and diagram",
+   "summary": "Worked restatement presents ordinary activity as the meaning of 94:7",
+   "decision": "fixed",
+   "change": "Teaching text, predict and guided options, worked example, recall, paper task and diagram now tie the effort to worship as the commentators explain (Ma'arif 94:7 re-read). The everyday example is labelled ours, not a rule."
+  },
+  {
+   "id": "QR-G05-063-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L24 fasting note",
+   "summary": "Fasting lacks dawn-to-sunset context; advice mixes religion and health",
+   "decision": "fixed",
+   "change": "Added two attributed notes from Sahih al-Bukhari 1919 and 1954 (already registered): the fast starts at dawn and ends at sunset. Religious questions now go to a parent and religious teacher, health questions to a health worker."
+  },
+  {
+   "id": "QR-G05-065-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L24 verse 2:185",
+   "summary": "Long verse is a heavy load; wants clause excerpts beside it",
+   "decision": "rejected",
+   "reason": "The school shows whole verses only and never part of one, as its Tanzil source entry states, so clause excerpts are not possible. The lesson already marks words 31 and 35, gives the meaning in plain words and says not to read it all alone."
+  },
+  {
+   "id": "QR-G05-071-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L28 diagram, recall, paper",
+   "summary": "Theme outcome accepts only one reference",
+   "decision": "fixed",
+   "change": "Outcome, diagram step 4, recall and paper task now ask for two verses, with help allowed. The basket opening stays as a plain picture of grouping; the worked example already shows two places."
+  },
+  {
+   "id": "QR-G05-078-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L32 final choice",
+   "summary": "Complete model omits who was sheltered and as an orphan",
+   "decision": "fixed",
+   "change": "The correct option now says Allah gave Prophet Muhammad shelter as an orphan and tells him not to treat an orphan harshly, with the marked thought kept."
+  },
+  {
+   "id": "QR-G05-079-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "U8 investigation self-check",
+   "summary": "Model self-check does not name the recurring idea",
+   "decision": "fixed",
+   "change": "First criterion now reads: I named the idea that comes back and gave two references. Three criteria are kept because the heading above them is a fixed site string that says three things."
+  },
+  {
+   "id": "QR-G05-083/090-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition cards, L15 displays",
+   "summary": "Cards run together; 93:10 shown twice without a label",
+   "decision": "fixed",
+   "change": "L15 now says the first display is a study copy and the second is the same verse 10 for reading. Not changed: card layout and the heading Choose your three things, which are site code and site strings; reported for the course session."
+  },
+  {
+   "id": "QR-G05-086-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "podcast, Small signs",
+   "summary": "Categorical none may sound like there are no marks at all",
+   "decision": "fixed",
+   "change": "Question now asks about these three pause signs inside a verse; the answer says not in the text shown, the vowel and other reading marks are still there, and other verses teach the signs."
+  },
+  {
+   "id": "QR-G05-092-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources register, Tanzil pause marks",
+   "summary": "Entry says two signs restated but Qur'an 5 teaches three",
+   "decision": "fixed",
+   "change": "Appended to the entry's status that the count of two leaves out Qur'an 5, which restates three entries: jim, qli and sli. The old rights sentence was not rewritten, as sources allow additions only."
+  },
+  {
+   "id": "QR-G05-093-c",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "L8 and L13 stories",
+   "summary": "Stories mention a bench and drawing the pictures do not show",
+   "decision": "fixed",
+   "change": "L8 now speaks of a place where you could rest. L13's story now has Aya by a lit lamp at a window at night, remembering a friend's help, matching the picture."
+  },
+  {
+   "id": "G-M01-c",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "L24 paper task",
+   "summary": "Raw math formatting around the number 6",
+   "decision": "rejected",
+   "reason": "Text-extraction effect. The record reads al-Sharh 5 and 6 in plain text with no dollar signs or math markup, and the course session found it absent from the rendered page."
+  },
+  {
+   "id": "G-M02-c",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "verse blocks with study marks",
+   "summary": "Study letters and stray marks appear inside Arabic verses",
+   "decision": "rejected",
+   "reason": "Checked the record and renderer: the verse text is the unchanged snapshot, and study letters are CSS-generated labels (words.css), not characters in the string. The stray forms are extraction effects; the adults' guide explains the letters."
+  },
+  {
+   "id": "G-M03-c",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "L1 verse 94:1",
+   "summary": "Text mentions word numbers that are not shown",
+   "decision": "rejected",
+   "reason": "The L1 block is set numbered: true, which the stylesheet renders as small word numbers. The course session checked that they appear on the rendered page; the report comes from text extraction."
+  },
+  {
+   "id": "G-M04-c",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "L30 verses 94:5-6",
+   "summary": "Study-mark artifacts inside verse text",
+   "decision": "rejected",
+   "reason": "Same as G-M02: the Arabic comes unchanged from the snapshot and the letter A is a CSS-generated label beside the marked word, not part of the verse string. The stray characters are extraction effects."
+  },
+  {
+   "id": "G-M05-c",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "picture register and notes",
+   "summary": "AI appears as capital A with lowercase l",
+   "decision": "rejected",
+   "reason": "Searched course records, picture registers, sources and interface strings: no literal Al stands for AI. It is how the sans-serif capital I was read from the PDF."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

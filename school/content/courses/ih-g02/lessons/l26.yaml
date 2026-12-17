@@ -1,0 +1,184 @@
+id: ih-g02.u7.l26
+unit: ih-g02.u7
+number: 26
+slug: greeted-in-madinah
+title: Warm greetings
+question: What did people do when he came?
+outcome:
+  id: ih-g02.u7.o2
+  can: say people came to greet him, and Abu Ayyub had him stay
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:museum-hijra-ihg02
+- h:bukhari-3932-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A visitor comes to your home. Who opens the door?
+    options:
+    - id: a
+      text: A grown-up.
+      correct: true
+      feedback: Yes. Grown-ups decide who comes in.
+    - id: b
+      text: Any child alone.
+      feedback: Wait for your grown-up.
+    unsure: That is fine. Hear the story again.
+    hint: Think who decides who comes in.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-cup-water
+    caption: A glass of water of today.
+  - type: story
+    text: 'People in Madinah came to greet Prophet Muhammad.
+
+
+      They welcomed those who came to them.
+
+
+      One man, Abu Ayyub, had him stay in his house.
+
+
+      Now a made-up story of today.
+
+
+      Grandpa comes to visit Omar.
+
+
+      Mum opens the door and lets him in.
+
+
+      Omar can say hello or wave.
+
+
+      He may stay beside Mum if he likes.
+
+
+      Mum brings a cup of water.
+
+
+      Omar shows Grandpa a soft seat.
+
+
+      Grandpa sits and rests.'
+  - type: figure
+    asset: is-g02-door
+    caption: A door of today.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar welcomes today.
+    moves:
+    - label: Wait
+      text: Mum opens the door.
+    - label: Greet
+      text: He waves hello beside Mum.
+    - label: Seat
+      text: He shows a chair.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-hijra-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3932-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the welcomes.
+    categories:
+    - id: 'yes'
+      label: A welcome
+    - id: 'no'
+      label: Not a welcome
+    items:
+    - id: i1
+      text: Waving beside a grown-up
+      category: 'yes'
+      feedback: Yes. A wave is a welcome.
+    - id: i2
+      text: Offering water with a grown-up
+      category: 'yes'
+      feedback: Yes. Guests can be thirsty.
+    - id: i3
+      text: Saying something mean
+      category: 'no'
+      feedback: Mean words do not welcome.
+    hint: Think how a guest would feel.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where did Abu Ayyub have him stay?
+    options:
+    - id: a
+      text: In his house.
+      correct: true
+      feedback: Yes. In his own house.
+    - id: b
+      text: In a ship.
+      feedback: He stayed in a house.
+    unsure: That is fine. Hear the story again.
+    hint: Think of where people live.
+    retry:
+      prompt: A known visitor comes. What may you do?
+      options:
+      - id: a
+        text: Wave beside your grown-up.
+        correct: true
+        feedback: Yes. That is enough.
+      - id: b
+        text: Open the door alone.
+        feedback: Your grown-up does that.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "My grown-up opens the door."
+  - type: figure
+    asset: is-g02-home
+    caption: A home of today.
+  - type: safety
+    title: Stay safe
+    text: Only your grown-up decides who comes in. You may stay close.
+  - type: figure
+    asset: is-g02-cup-water
+    caption: A glass of water of today.
+recall:
+- id: ih-g02.u7.l26.r1
+  q: What did people do when he came?
+  a: They came to greet him.
+- id: ih-g02.u7.l26.r2
+  q: Who had him stay?
+  a: Abu Ayyub.
+paper:
+  title: Welcome picture
+  text: Draw a cup and a chair.
+adult_note: Say that your child may greet by waving only.

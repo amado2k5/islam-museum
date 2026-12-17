@@ -1,0 +1,180 @@
+id: ih-g02.u6.l22
+unit: ih-g02.u6
+number: 22
+slug: the-cave
+title: Waiting in the cave
+question: Where did they wait?
+outcome:
+  id: ih-g02.u6.o2
+  can: say they waited three nights in the cave of Thawr
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms:
+- id: thawr
+  term: Thawr
+  plain: the hill with the cave of the journey
+sources:
+- h:bukhari-3905-ihg02
+- q:9:40
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: It is raining hard. What is wise?
+    options:
+    - id: a
+      text: Wait with your grown-up.
+      correct: true
+      feedback: Yes. Waiting can be wise.
+    - id: b
+      text: Run ahead alone.
+      feedback: Stay with your grown-up.
+    unsure: That is fine. Hear the story again.
+    hint: Think who keeps you safe in rain.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-cave
+    caption: A made-up cave, not the real one.
+  - type: story
+    text: 'On the way, the two men stopped in a cave.
+
+
+      It was called the cave of Thawr.
+
+
+      This is not the cave of Hira.
+
+
+      A report says they stayed there three nights.
+
+
+      A verse of the Qur''an speaks of the two in the cave.
+
+
+      After that, they went on towards Madinah.
+
+
+      Now a made-up story of today.
+
+
+      Lina and Gran are walking home.
+
+
+      It starts to rain.
+
+
+      They wait in a shop doorway.
+
+
+      The rain stops.
+
+
+      Then they walk on together.'
+  - type: gloss
+    term: thawr
+  - type: example
+    title: Watch how
+    setup: Watch how Lina waits today.
+    moves:
+    - label: Stop
+      text: Rain begins.
+    - label: Wait
+      text: She waits with Gran.
+    - label: Go
+      text: The rain stops.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:9:40
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the journey in order.
+    items:
+    - id: i1
+      text: Leave Makkah
+      picture: ih-g02-map-makkah
+    - id: i2
+      text: Wait in the cave
+      picture: ih-g02-cave
+    - id: i3
+      text: Go on to Madinah
+      picture: ih-g02-map-madinah
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: They left, waited, then went on.
+    hint: Think where the journey began.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: How long did they stay in the cave?
+    options:
+    - id: a
+      text: Three nights.
+      correct: true
+      feedback: Yes. The report says three nights.
+    - id: b
+      text: One whole year.
+      feedback: It was much shorter.
+    unsure: That is fine. Hear the story again.
+    hint: Think of a small number of nights.
+    retry:
+      prompt: A made-up walker finds a cave. What helps?
+      options:
+      - id: a
+        text: Stay out and stay with a grown-up.
+        correct: true
+        feedback: Yes. Caves can be unsafe.
+      - id: b
+        text: Go in alone to look.
+        feedback: Caves are not places to play.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to the cave card and say "Thawr."
+  - type: safety
+    title: Stay safe
+    text: Never go into a real cave.
+recall:
+- id: ih-g02.u6.l22.r1
+  q: Where did they stop?
+  a: In the cave of Thawr.
+- id: ih-g02.u6.l22.r2
+  q: How long?
+  a: Three nights.
+paper:
+  title: Cave card
+  text: Draw a cave shape on a flat card.
+adult_note: Keep this a paper card. Do not act out the cave.

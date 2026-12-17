@@ -1,0 +1,172 @@
+id: ih-g02.u3.l10
+unit: ih-g02.u3
+number: 10
+slug: close-friend
+title: A close friend
+question: Who was a close friend?
+outcome:
+  id: ih-g02.u3.o2
+  can: say Abu Bakr was a close friend
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3905-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A good friend stays to help. What might they do?
+    options:
+    - id: a
+      text: Stay and help you.
+      correct: true
+      feedback: Yes. That is what a friend can do.
+    - id: b
+      text: Run off without you.
+      feedback: A friend stays to help.
+    unsure: That is fine. Hear the story again.
+    hint: Think what you like a friend to do.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-places
+  - type: story
+    text: 'Abu Bakr was a close friend of Prophet Muhammad.
+
+
+      A friend like this stays to help.
+
+
+      Later, they would travel to Madinah.
+
+
+      We will hear that journey soon.
+
+
+      Now a made-up story of today.
+
+
+      Omar walks to school with Dad and a friend.
+
+
+      His friend drops a book.
+
+
+      Omar stops and picks it up.
+
+
+      Then he waits for his friend.
+
+
+      Omar is being a helpful friend today.
+
+
+      He did not need to be asked.
+
+
+      His friend says thank you.
+
+
+      They walk on together.'
+  - type: figure
+    asset: is-g02-books
+    caption: Books of today.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar is a friend today.
+    moves:
+    - label: Help
+      text: He picks up the book.
+    - label: Wait
+      text: He waits for his friend.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who was the close friend of Prophet Muhammad?
+    options:
+    - id: a
+      text: Abu Bakr.
+      correct: true
+      feedback: Yes. Abu Bakr was his friend.
+    - id: b
+      text: Ismail.
+      feedback: Ismail lived long before this story.
+    unsure: That is fine. Hear the story again.
+    hint: Think who later travelled with him.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your friend drops things. What helps?
+    options:
+    - id: a
+      text: Help pick them up.
+      correct: true
+      feedback: Yes. That is helping.
+    - id: b
+      text: Tell them to hurry.
+      feedback: A friend helps first.
+    unsure: That is fine. Hear the story again.
+    hint: Think what you would like a friend to do.
+    retry:
+      prompt: A made-up friend is tired on a walk. What helps?
+      options:
+      - id: a
+        text: Stop and tell your grown-up.
+        correct: true
+        feedback: Yes. A grown-up can help.
+      - id: b
+        text: Walk on ahead.
+        feedback: A friend stays near.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name one thing a friend can do.
+  - type: figure
+    asset: is-g02-bag
+    caption: A bag of today.
+  - type: safety
+    title: Stay safe
+    text: If a friend needs help, tell a trusted grown-up.
+  - type: figure
+    asset: ih-g02-map-places
+recall:
+- id: ih-g02.u3.l10.r1
+  q: Who was the close friend?
+  a: Abu Bakr.
+- id: ih-g02.u3.l10.r2
+  q: What does a good friend do?
+  a: Stays to help.
+paper:
+  title: Two books
+  text: Draw two books side by side.
+adult_note: Talk about how a friend can ask a grown-up for help.

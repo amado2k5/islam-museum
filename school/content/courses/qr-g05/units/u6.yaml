@@ -1,0 +1,335 @@
+id: qr-g05.u6
+number: 6
+slug: unit-6
+title: Ease with hardship
+question: Why does an idea come twice?
+intro: Verses 5 and 6 of al-Sharh say the same idea twice. You will find the shared words, think about why a repeat helps, and see what comes after a task. Then you read verse 185 of surah 2 beside it.
+lessons:
+- qr-g05.u6.l21
+- qr-g05.u6.l22
+- qr-g05.u6.l23
+- qr-g05.u6.l24
+likely_error: Promising that every hard thing ends soon.
+repair: The verse speaks of ease with hardship. It gives no date. A grown-up you trust can help with hard things.
+summary_points:
+- Verses 5 and 6 share the ideas of with, hardship and ease.
+- Commentators explain that the repeat confirms the idea.
+- Verses 7 and 8 speak to Prophet Muhammad about effort after a task and turning to his Lord.
+- Verse 185 of surah 2 also speaks of ease and hardship, in a different setting.
+key_visual: qr-g05-u6-overview
+handout:
+  title: A repeat, a reason and a step
+  task: Write "with hardship comes ease" twice, one under the other. Circle the shared words. Write one reason for the repeat. Then write one good next step after a task.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g05.u6.inv
+  title: The repeat card
+  minutes: 20
+  brief: Make a card that shows which words come back in verses 5 and 6. Add why a repeat helps and what it does not promise.
+  steps:
+  - id: one
+    title: Mark the matches
+    minutes: 8
+    blocks:
+    - type: story
+      text: Verses 5 and 6 of al-Sharh say that with hardship comes ease, twice. Take a sheet of paper and make two rows. As you sort, write each shared word on both rows.
+    - type: sort
+      id: m
+      evidence: guided
+      prompt: Which ideas go in both rows?
+      categories:
+      - id: both
+        label: Both rows
+      - id: first
+        label: Only the first row
+      items:
+      - id: i1
+        text: With.
+        category: both
+        feedback: Both verses have it.
+      - id: i2
+        text: Hardship.
+        category: both
+        feedback: Both verses have it.
+      - id: i3
+        text: Ease.
+        category: both
+        feedback: Both verses have it.
+      - id: i4
+        text: The joined "so" at the start.
+        category: first
+        feedback: Only verse 5 begins with it.
+      hint: Think of the start of each verse.
+  - id: two
+    title: Add a reason
+    minutes: 7
+    blocks:
+    - type: text
+      text: Under the two rows, write one reason a repeat can help. Commentators say it makes the idea firm. Then write the words no date given.
+    - type: choice
+      id: r
+      evidence: guided
+      prompt: Which line belongs on the card?
+      options:
+      - id: firm
+        text: The repeat makes the idea firm.
+        correct: true
+        feedback: Yes. This is a fair reason.
+      - id: date
+        text: The repeat says when hardship ends.
+        feedback: No date is given.
+      - id: gone
+        text: The repeat means there is no hardship.
+        feedback: The verses speak of hardship.
+      unsure: What does saying something twice do?
+      hint: Choose the line that adds no time.
+  - id: three
+    title: Where next
+    minutes: 5
+    blocks:
+    - type: choice
+      id: t
+      evidence: independent
+      prompt: Choose a line about verses 7 and 8, then copy it on the back. Which fits? It is not a rule for your day.
+      options:
+      - id: next
+        text: Put effort into a next good thing and turn to my Lord.
+        correct: true
+        feedback: Yes. Effort and turning to Allah.
+      - id: stop
+        text: Stop trying after one task.
+        feedback: Verse 7 speaks of going on.
+      - id: show
+        text: Show off my finished work.
+        feedback: The verses do not say this.
+      unsure: Think of the words toil and Lord.
+      hint: 'Keep both parts: effort and turning to Allah.'
+      retry:
+        prompt: You add a note that verse 185 speaks of ease. Which note is fair?
+        options:
+        - id: fair
+          text: Verse 185 speaks of fasting and says Allah wants ease for you.
+          correct: true
+          feedback: Yes. It keeps the setting.
+        - id: copy
+          text: Verse 185 is the same as verses 5 and 6.
+          feedback: The words and settings differ.
+        - id: rule
+          text: Verse 185 tells me what to do today.
+          feedback: This lesson gives no rule. Ask a grown-up you trust.
+  product: A repeat card with two rows, one reason and a next step.
+  self_check:
+  - My rows share with, hardship and ease.
+  - I wrote a reason without a date.
+  - I did not promise that hard things end soon.
+  - My next step has effort and turns to my Lord.
+  paper: Fold one sheet in half. Use the front for the rows and reason, and the back for the next step.
+checks:
+  a:
+    id: qr-g05.u6.ca
+    title: Check A
+    items:
+    - id: qr-g05.u6.ca.1
+      goal: qr-g05.u6.o21
+      kind: recall
+      rationale: Recall of the shared words from lesson 21.
+      type: choice
+      prompt: Which three ideas come in both verse 5 and verse 6?
+      options:
+      - id: three
+        text: With, hardship and ease.
+        correct: true
+        feedback: Yes. These are the words that come back.
+      - id: rest
+        text: Rest, hardship and joy.
+        feedback: Verses 5 and 6 do not speak of rest or joy.
+      - id: load
+        text: Load, back and ease.
+        feedback: The load is in verses 2 and 3.
+      unsure: Think of the two lamps and their rows of words.
+      hint: The small joining word is one of them.
+    - id: qr-g05.u6.ca.2
+      goal: qr-g05.u6.o22
+      kind: meaning
+      rationale: Meaning of the repeat from lesson 22.
+      type: choice
+      prompt: What do commentators say the repeat in verses 5 and 6 does?
+      options:
+      - id: firm
+        text: It confirms the idea and makes it firm.
+        correct: true
+        feedback: Yes. Ibn Kathir explains it this way.
+      - id: date
+        text: It tells the day a hardship ends.
+        feedback: No date is in the verses.
+      - id: mistake
+        text: It is a slip that should be cut.
+        feedback: The repeat is part of the verses and has a purpose.
+      unsure: Think of Dad saying the door will be open.
+      hint: Ask what saying something again does to it.
+    - id: qr-g05.u6.ca.3
+      goal: qr-g05.u6.o23
+      kind: source
+      show: q:94:7-8
+      rationale: Source reading of verses 7 and 8.
+      type: choice
+      prompt: Read verses 7 and 8. Which sentence fits them?
+      options:
+      - id: toil
+        text: After one task, keep putting in effort and turn to your Lord.
+        correct: true
+        feedback: Yes. It keeps both verses.
+      - id: stop
+        text: After one task, never do anything again.
+        feedback: Verse 7 speaks of going on with effort.
+      - id: brag
+        text: After one task, make everyone notice you.
+        feedback: No verse says this.
+      unsure: Which words in the English speak of effort?
+      hint: Look for both toil and the Lord.
+    - id: qr-g05.u6.ca.4
+      goal: qr-g05.u6.o24
+      kind: apply
+      rationale: Comparing verse 185 with al-Sharh in a new setting.
+      type: choice
+      prompt: A pupil wants to compare verse 185 with al-Sharh. What is a good first step?
+      options:
+      - id: list
+        text: List what is alike and what differs.
+        correct: true
+        feedback: Yes. Comparing means checking both.
+      - id: swap
+        text: Copy verse 185 over the verses of al-Sharh.
+        feedback: Do not mix them. Keep each as it is.
+      - id: skip
+        text: Choose one and ignore the other.
+        feedback: Comparing needs both.
+      unsure: What does compare mean?
+      hint: A compare has two sides.
+    - id: qr-g05.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the unit likely error: promising an end date.'
+      type: choice
+      prompt: Your cousin says, "The verses promise my cold will be gone by Saturday." What is careful?
+      options:
+      - id: nodate
+        text: The verses speak of ease with hardship and give no date.
+        correct: true
+        feedback: Yes. If you feel unwell, tell a grown-up.
+      - id: 'yes'
+        text: Yes, and it will end on Saturday.
+        feedback: Nobody can read a day in these verses.
+      - id: noease
+        text: No, the verses say nothing about ease.
+        feedback: They speak of ease twice.
+      unsure: Is there a day in the verses?
+      hint: Check for a day or time.
+  b:
+    id: qr-g05.u6.cb
+    title: Check B
+    items:
+    - id: qr-g05.u6.cb.1
+      goal: qr-g05.u6.o21
+      kind: recall
+      rationale: Recall of the one difference between the verses.
+      type: choice
+      prompt: How do verses 5 and 6 differ?
+      options:
+      - id: so
+        text: Verse 5 begins with a joined "so" that verse 6 does not have.
+        correct: true
+        feedback: Yes. The rest of the idea matches.
+      - id: ease
+        text: Verse 6 has no word for ease.
+        feedback: Both verses name ease.
+      - id: same
+        text: They do not differ at all.
+        feedback: Look at the first word of each verse.
+      unsure: Compare the first words.
+      hint: Pickthall writes But in one of them.
+    - id: qr-g05.u6.cb.2
+      goal: qr-g05.u6.o22
+      kind: meaning
+      rationale: Sorting fair and unfair reasons for a repeat.
+      type: sort
+      prompt: Which reasons are fair?
+      categories:
+      - id: fair
+        label: A fair reason
+      - id: far
+        label: Says too much
+      items:
+      - id: p1
+        text: It makes the idea firm.
+        category: fair
+        feedback: Commentators give this.
+      - id: p2
+        text: It helps a listener remember.
+        category: fair
+        feedback: A repeat gives a second chance to hear.
+      - id: p3
+        text: It means hardship never comes back.
+        category: far
+        feedback: The verses do not say that.
+      hint: Ask what a repeat can and cannot do.
+    - id: qr-g05.u6.cb.3
+      goal: qr-g05.u6.o23
+      kind: source
+      show: q:94:7
+      rationale: Source reading of verse 7 with a care note.
+      type: choice
+      prompt: Read verse 7. Which sentence is careful?
+      options:
+      - id: toil
+        text: It asks Prophet Muhammad to keep up effort when free from a task.
+        correct: true
+        feedback: Yes. It says whom it speaks to.
+      - id: rest
+        text: It bans all rest for children.
+        feedback: The verse does not speak of children or ban rest.
+      - id: food
+        text: It gives a list of meals.
+        feedback: No food is mentioned.
+      unsure: Whom does the verse speak to?
+      hint: Watch for words added to the verse.
+    - id: qr-g05.u6.cb.4
+      goal: qr-g05.u6.o24
+      kind: apply
+      rationale: Alike and different between the two places.
+      type: choice
+      prompt: Verse 185 and al-Sharh both mention ease. What differs?
+      options:
+      - id: set
+        text: Verse 185 speaks about fasting, illness and travel.
+        correct: true
+        feedback: Yes. The setting is different.
+      - id: none
+        text: Nothing differs.
+        feedback: The verses are longer and about a different subject.
+      - id: ease
+        text: Only al-Sharh speaks of ease.
+        feedback: Verse 185 speaks of ease too.
+      unsure: What subject does verse 185 speak about?
+      hint: Look for a month named in it.
+    - id: qr-g05.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the unit likely error in a new setting.
+      type: choice
+      prompt: A card says, "With hardship comes ease, so your hard day will end at lunch." What should change?
+      options:
+      - id: cut
+        text: Cut all of "so your hard day will end at lunch".
+        correct: true
+        feedback: Yes. The verses give no end time for your day.
+      - id: keep
+        text: Keep all of it.
+        feedback: '"At lunch" is a promise the verses do not make.'
+      - id: ease
+        text: Cut "ease" from the card.
+        feedback: Ease is in the verses.
+      unsure: Which part is in the verses?
+      hint: Find the part that names a time.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

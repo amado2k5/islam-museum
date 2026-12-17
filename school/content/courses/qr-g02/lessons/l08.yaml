@@ -1,0 +1,185 @@
+id: qr-g02.u2.l8
+unit: qr-g02.u2
+number: 8
+slug: spot-ba
+title: Find ba in a word
+question: Can you spot a letter in a word?
+outcome:
+  id: qr-g02.u2.o4
+  can: find ba in a word from al-Fatihah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:1:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where do you look for a letter?
+    options:
+    - id: a
+      text: Inside the word
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only in the picture
+      feedback: Letters live inside words too.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Where do letters live?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-forms-ba
+  - type: story
+    text: 'The first word of al-Fatihah starts with ba.
+
+
+      Ba on its own is a boat.
+
+
+      It has one dot below.
+
+
+      It joins to the next letter.
+
+
+      A joined ba is shorter.
+
+
+      Look at the shape and the dot.
+
+
+      Lina finds the dot under the first letter.
+
+
+      She says, "It is ba!"
+
+
+      Her mother recites the word.
+
+
+      Lina follows along.
+
+
+      Finding letters is a game.
+
+
+      Look at one letter at a time.'
+  - type: figure
+    asset: qr-g02-dot-ba
+  - type: figure
+    asset: qr-g02-magnifier
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: The first word begins with the letter ba.
+  - type: example
+    title: Watch how
+    setup: Watch how to spot it.
+    moves:
+    - label: Start
+      text: At the right.
+    - label: Look
+      text: For a boat with one dot.
+    - label: Say
+      text: ba.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort what you look for.
+    categories:
+    - id: ba
+      label: Looks like ba
+    - id: 'no'
+      label: Not ba
+    items:
+    - id: i1
+      text: Boat with one dot under
+      category: ba
+      feedback: Yes. That is ba.
+    - id: i2
+      text: Boat with two dots above
+      category: 'no'
+      feedback: That is ta.
+    - id: i3
+      text: Hook with one dot inside
+      category: 'no'
+      feedback: That is jim, a hook.
+    hint: Look at the shape and the dot.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which letter starts the first word?
+    options:
+    - id: a
+      text: ba
+      picture: qr-g02-letter-ba
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: ta
+      picture: qr-g02-letter-ta
+      feedback: 'That is ta: two dots above.'
+    - id: c
+      text: jim
+      picture: qr-g02-letter-jim
+      feedback: 'That is jim: a dot inside the hook.'
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Arabic starts on one side.
+    retry:
+      prompt: You see a boat with one dot below. What is it?
+      options:
+      - id: a
+        text: ba
+        picture: qr-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ta
+        picture: qr-g02-letter-ta
+        feedback: 'That is ta: two dots above.'
+      - id: c
+        text: tha
+        picture: qr-g02-letter-tha
+        feedback: 'That is tha: three dots above.'
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to ba in the first word.
+recall:
+- id: qr-g02.u2.l8.r1
+  q: Which letter starts the first word?
+  a: ba.
+- id: qr-g02.u2.l8.r2
+  q: Where is its dot?
+  a: Below.
+paper:
+  title: Find it
+  text: Draw ba three times.
+adult_note: Point to the dot as you say the word.

@@ -1,0 +1,141 @@
+id: qr-g05.u1.l1
+unit: qr-g05.u1
+number: 1
+slug: where-a-verse-ends
+title: Where the line rests
+question: Where does a verse end?
+outcome:
+  id: qr-g05.u1.o1
+  can: find the end of each verse in the first four verses of al-Sharh
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
+terms:
+  - { id: surah, term: surah, plain: "a chapter of the Qur'an, with a name and a number" }
+  - { id: ayah, term: ayah, plain: "a verse, one numbered part of a surah" }
+  - { id: verse-end, term: verse end, plain: "the place just after the last word of a verse" }
+sources: ["q:94:1-4"]
+
+steps:
+  - id: open
+    title: A place to rest
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina reads slowly with a finger under the words. The page has many words in one long row. She wonders where one verse stops and the next one starts.
+      - type: figure
+        asset: qr-g05-pic-garden-bench
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can show Lina where a verse ends?
+        options:
+          - { id: number, text: "The verse numbers, which count the verses one by one.", correct: true, feedback: "Yes. Each verse has its own number." }
+          - { id: line, text: "The place where the line of writing runs out.", feedback: "A line can end in the middle of a verse. The screen's width decides it." }
+          - { id: long, text: "The longest word she can see.", feedback: "The length of a word does not tell where a verse ends." }
+        unsure: "Look for something that counts the verses one by one."
+        hint: "Think about what tells verse 1 apart from verse 2."
+      - type: text
+        text: |
+          A page of the Qur'an can look busy at first. Words sit close together, and lines follow one another.
+          You only need to find one clue at a time. Today the clue is where each verse ends.
+
+  - id: read
+    title: Four verses
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: surah
+      - type: gloss
+        term: ayah
+      - type: gloss
+        term: verse-end
+      - type: text
+        text: |
+          Al-Sharh is surah 94. You will look at its first four verses. In them, Allah speaks to Prophet Muhammad. Each verse has a number.
+      - type: source
+        ref: "q:94:1-4"
+        teach_heading: What these verses say
+        teach: |
+          Verse 1 asks if Allah has not opened and eased his heart. Verses 2 and 3 tell of a heavy load, taken off him. Verse 4 asks about his name, raised high. Bosom means heart or chest. Dilate means open wide.
+      - type: text
+        text: |
+          Here, a number such as 94:1 sits above each verse. A verse ends after its last word. The opening line above verse 1 is not counted.
+      - type: figure
+        asset: qr-g05-u1-verse-ends
+      - type: example
+        title: A worked example
+        setup: "A friend asks, \"Where does verse 1 of surah 94 end?\""
+        moves:
+          - { label: Find, text: "Find surah 94 and its first verse." }
+          - { label: Follow, text: "Follow the words from right to left." }
+          - { label: Stop, text: "Verse 1 ends after its last word, on the left." }
+
+  - id: try
+    title: Count the words
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:94:3"
+        marks:
+          - { words: [1], label: "This word has a shaddah." }
+          - { words: [3], label: "This word has a sukun." }
+        teach: |
+          First, point to two marks you know. Then follow the joined words from right to left. A teacher can help.
+      - type: verse
+        ref: "q:94:1"
+        numbered: true
+        teach: |
+          Small numbers under the words count words, not verses. Count from the right. The verse ends after the last word.
+      - type: choice
+        id: last-word
+        evidence: guided
+        prompt: In verse 1, where is the verse end?
+        options:
+          - { id: after4, text: "After word 4, the last word.", correct: true, feedback: "Yes. Verse 1 has four words, so it ends after word 4." }
+          - { id: after1, text: "After word 1.", feedback: "Three more words follow word 1 in this verse." }
+          - { id: before1, text: "Before word 1.", feedback: "That is where the verse begins, not where it ends." }
+        unsure: "Count the words until there are no more."
+        hint: "Look along the whole verse, from the right."
+      - type: text
+        text: |
+          Do not rush. A finger under the word helps your eyes stay in place.
+          When you reach the last word, that is the end of this verse.
+          Many printed copies also show a numbered marker at a verse end.
+
+  - id: use
+    title: A new verse
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:94:4"
+        numbered: true
+      - type: verse
+        ref: "q:94:2"
+        numbered: true
+      - type: choice
+        id: new-verse
+        evidence: independent
+        prompt: A classmate wants to stop at the end of verse 4. Where should the finger rest?
+        options:
+          - { id: last, text: "After word 3, the last word of verse 4.", correct: true, feedback: "Yes. A verse ends after its last word." }
+          - { id: first, text: "After word 4, because this is verse 4.", feedback: "The 4 counts verses, not words. Count the words in this verse." }
+          - { id: screen, text: "Wherever the line breaks on the screen.", feedback: "A line break can change with the screen. The verse number does not." }
+        unsure: "Find the last word of the verse."
+        hint: "Ask what stays the same on every screen."
+        retry:
+          prompt: "Another one. Look at verse 2 above. Where does it end?"
+          options:
+            - { id: a, text: "After word 3.", correct: true, feedback: "Yes. No more words follow word 3." }
+            - { id: b, text: "After word 2, because this is verse 2.", feedback: "The 2 counts verses. Another word follows word 2." }
+            - { id: c, text: "Where the line breaks.", feedback: "Line breaks move when the screen changes." }
+
+recall:
+  - { id: qr-g05.u1.l1.r1, q: "Where does a verse end?", a: "The place after its last word." }
+  - { id: qr-g05.u1.l1.r2, q: "Which surah did you look at?", a: "Al-Sharh, surah 94." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes in a column. Number them 1 to 4, one for each verse. Put a small circle at the end of each box. That circle stands for a verse end.

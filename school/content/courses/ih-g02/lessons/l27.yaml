@@ -1,0 +1,190 @@
+id: ih-g02.u7.l27
+unit: ih-g02.u7
+number: 27
+slug: a-mosque
+title: A mosque in Madinah
+question: What was built in Madinah?
+outcome:
+  id: ih-g02.u7.o3
+  can: say a mosque was built, after asking about its land
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms:
+- id: mosque
+  term: mosque
+  plain: a place where Muslims pray together
+sources:
+- h:bukhari-3932-ihg02
+- h:bukhari-3906
+- w:museum-prophets-mosque-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A family wants to use a friend's room. What first?
+    options:
+    - id: a
+      text: Ask the friend.
+      correct: true
+      feedback: Yes. Asking comes first.
+    - id: b
+      text: Use it without asking.
+      feedback: Ask before using it.
+    unsure: That is fine. Hear the story again.
+    hint: Think what you do before using something.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-bricks
+    caption: A drawing of bricks. It is not a mosque.
+  - type: story
+    text: 'In Madinah, a mosque was built.
+
+
+      A mosque is where Muslims pray together.
+
+
+      The mosque needed land.
+
+
+      Prophet Muhammad asked the owners about its price.
+
+
+      A report tells that he helped carry the bricks.
+
+
+      Now a made-up story of today.
+
+
+      Sami wants to use his sister''s paints.
+
+
+      He asks her first.
+
+
+      She says yes.
+
+
+      Sami says thank you.
+
+
+      Later he helps tidy them away.
+
+
+      Asking first was a good step.'
+  - type: figure
+    asset: ih-g02-paint-box
+  - type: gloss
+    term: mosque
+  - type: example
+    title: Watch how
+    setup: Watch how Sami asks today.
+    moves:
+    - label: Ask
+      text: He asks to use the paints.
+    - label: Thank
+      text: He says thank you.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3932-ihg02
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3906
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-prophets-mosque-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: good
+      label: Kind
+    - id: 'no'
+      label: Not kind
+    items:
+    - id: i1
+      text: Asking about the price
+      category: good
+      feedback: Yes. Asking is kind.
+    - id: i2
+      text: Asking before borrowing
+      category: good
+      feedback: Yes. Asking comes first.
+    - id: i3
+      text: Taking without asking
+      category: 'no'
+      feedback: Ask first.
+    hint: Think who should be asked first.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did Prophet Muhammad do about the land?
+    options:
+    - id: a
+      text: He asked the owners.
+      correct: true
+      feedback: Yes. He asked them.
+    - id: b
+      text: He took it in silence.
+      feedback: He asked the owners first.
+    unsure: That is fine. Hear the story again.
+    hint: Think what you do before using something.
+    retry:
+      prompt: You want a friend's toy. What is good?
+      options:
+      - id: a
+        text: Ask and wait for yes.
+        correct: true
+        feedback: Yes. Asking is good.
+      - id: b
+        text: Take it while they are busy.
+        feedback: Wait and ask.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Ask before you take something.
+  - type: figure
+    asset: ih-g02-map-madinah
+  - type: figure
+    asset: ih-g02-bricks
+    caption: A drawing of bricks. It is not a mosque.
+recall:
+- id: ih-g02.u7.l27.r1
+  q: What was built?
+  a: A mosque.
+- id: ih-g02.u7.l27.r2
+  q: What did he ask about?
+  a: The price of the land.
+paper:
+  title: Bricks
+  text: Draw some bricks in rows.
+adult_note: Tell how you ask before borrowing.
