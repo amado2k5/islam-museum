@@ -195,3 +195,5 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
 
+
+**Grade 3, 16 December 2026.** The grade map (`docs/syllabus/g03-overview.md`) and the five syllabi (`is-g03`, `hd-g03`, `ih-g03`, `qr-g03`, `ar-g03`) are written. Next: `is-g03` lessons; pictures wait for the engine for Grades 1 to 5.
