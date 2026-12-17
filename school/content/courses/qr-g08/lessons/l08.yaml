@@ -1,0 +1,143 @@
+id: qr-g08.u2.l8
+unit: qr-g08.u2
+number: 8
+slug: waiting-outside
+title: "Calling and waiting"
+question: What would have been better in verses 4 and 5?
+outcome:
+  id: qr-g08.u2.o4
+  can: say what verses 4 and 5 describe, what would have been better and how the passage ends the point
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: apartments, term: "private apartments", plain: "private rooms" }
+  - { id: patience, term: "patience", plain: "waiting calmly without pushing" }
+sources: ["q:49:4-5", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: At a closed door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil wants to show a teacher his finished model. The door of the teachers' room is closed. He could call loudly through it, or he could wait until she comes out.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verses 4 and 5 speak of people calling to Prophet Muhammad from behind private rooms. What do you expect to be called better?"
+        options:
+          - { id: wait, text: "Waiting until he came out to them.", correct: true, feedback: "Yes. Read the verses to find it in their words." }
+          - { id: call, text: "Calling more politely until he answered.", feedback: "Look for what verse 5 says they could have done instead of calling." }
+          - { id: leave, text: "Going away and not speaking to him at all.", feedback: "The verse expects him to come out to them. It does not ask them to give up." }
+        unsure: "Think about what a person can do at a closed door."
+        hint: "Ask what choice leaves the other person free to decide when to come."
+
+  - id: read
+    title: Read verses 4 and 5
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:4-5"
+        teach: |
+          Verse 4 speaks of those who call him from behind the private apartments and says that most of them have no sense. Verse 5 says that if they had waited patiently until he came out to them, it would have been better for them, and that Allah is Forgiving, Merciful.
+        applies: |
+          These verses speak of callers and Prophet Muhammad. The closed door in the story is our own case, and the verses state no rule about teachers' rooms.
+      - type: gloss
+        term: apartments
+      - type: gloss
+        term: patience
+      - type: text
+        text: |
+          Ibn Kathir explains that the private rooms were those of his household.
+
+          Notice two careful words. Verse 4 says **most of them**, not all of them. Verse 5 says waiting **would have been better**, and then speaks of Allah's forgiveness and mercy. A reader should keep both: the fault is named, and mercy is named too.
+
+          The course names no one as the person these verses are about. What matters here is what they say.
+      - type: text
+        text: |
+          Now look back over the five verses. The first asks believers not to run ahead. The second and third speak of voices. The fourth and fifth speak of calling and waiting. All five concern manners, and the messenger appears in each, and the sketch below puts them in order in the school's own short words.
+      - type: figure
+        asset: qr-g08-u2-five-verses
+        state: before
+      - type: more
+        title: Where the explanation comes from
+        text: "This lesson's notes on what Ibn Kathir explains come from an abridged English version of his commentary, restated by an AI. No scholar has checked the restatement."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Verse 4 says that all the callers had no sense.\""
+        moves:
+          - { label: Check, text: "The English says most of them." }
+          - { label: Spot the change, text: "\"All\" is wider than \"most\"." }
+          - { label: Rewrite, text: "Verse 4 says that most of those who called him from behind the private rooms had no sense." }
+
+  - id: try
+    title: Keep or change?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: keep
+        evidence: guided
+        prompt: "Sort these restatements of verses 4 and 5."
+        categories:
+          - { id: ok, label: "Stays with the verses" }
+          - { id: no, label: "Changes what they say" }
+        items:
+          - { id: a, text: "Waiting until he came out would have been better for them.", category: ok, feedback: "This is what verse 5 says." }
+          - { id: b, text: "Every one of the callers had no sense.", category: no, feedback: "The verse says most of them." }
+          - { id: c, text: "Allah is Forgiving and Merciful.", category: ok, feedback: "Verse 5 ends with this." }
+          - { id: d, text: "Those callers could never be forgiven.", category: no, feedback: "The verses end by speaking of Allah's forgiveness. This says the opposite." }
+        hint: "Watch the words that say how many, and how the second verse ends."
+
+  - id: repair
+    title: Fix a common slip
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"Verses 4 and 5 mean that nobody may ever knock on a door or call anyone.\" What is the best reply?"
+        options:
+          - { id: scope, text: "\"They speak of calls to him from behind the rooms of his household.\"", correct: true, feedback: "Yes. The verses do not set a rule for every door." }
+          - { id: yes, text: "\"Yes, so you should always wait in silence, even if somebody needs help now.\"", feedback: "The verses do not say this. If someone needs help, get it at once." }
+          - { id: no, text: "\"No, the verses say that calling out in that way was fine.\"", feedback: "Verse 5 says waiting would have been better, so the verses do not call it fine." }
+        unsure: "Say who is calling and whom they call."
+        hint: "Ask what scene the verses describe."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A group discussion asks, \"What can we fairly take from verses 4 and 5 for our own manners?\" Which contribution is careful?"
+        options:
+          - { id: mine, text: "\"The verses praise waiting in that case. I choose to learn patience from it.\"", correct: true, feedback: "Yes. It says what the verses say and marks the lesson drawn from them as the speaker's own." }
+          - { id: law, text: "\"The verses command everyone to wait outside every closed door until it opens.\"", feedback: "That turns a passage about him into a general command it does not state." }
+          - { id: judge, text: "\"Anyone who calls through a door today has no sense, just as verse 4 says.\"", feedback: "Verse 4 speaks of particular callers, and even of them says most." }
+        unsure: "Look for the speaker who separates the verse from their own idea."
+        hint: "Ask who says where the verse stops and their own thought begins."
+        reason:
+          prompt: "What makes it careful?"
+          options:
+            - { id: two, text: "It keeps the verses and the speaker's own lesson apart.", correct: true, feedback: "Yes. A listener can check each part." }
+            - { id: strict, text: "It picks out the strictest rule that it can possibly find.", feedback: "Stricter is not more faithful. Faithful means saying what is there." }
+            - { id: none, text: "It avoids saying anything about the verses at all.", feedback: "It does say what the verses praise." }
+        retry:
+          prompt: "Another group asks what to take from verse 5's ending. Which contribution is careful?"
+          options:
+            - { id: mercy, text: "\"It names Allah as Forgiving and Merciful after naming what was better.\"", correct: true, feedback: "Yes. It reports the order of the verse and adds nothing." }
+            - { id: free, text: "\"Since Allah forgives, it really made no difference at all whether they waited.\"", feedback: "The verse says waiting would have been better." }
+            - { id: blame, text: "\"The ending shows that the callers were left without any hope.\"", feedback: "Forgiveness and mercy are named. This says the opposite." }
+
+recall:
+  - { id: qr-g08.u2.l8.r1, q: "According to verse 49:5, what would have been better for the callers?", a: "To have had patience until he came out to them." }
+  - { id: qr-g08.u2.l8.r2, q: "Verse 49:4 says this of how many of the callers, and how does verse 49:5 end?", a: "Most of them. Verse 5 ends by saying that Allah is Forgiving, Merciful." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "Verse 4" and "Verse 5" as two headings. Under each, write one sentence restating it. Circle the word in your first sentence that says how many callers are meant.

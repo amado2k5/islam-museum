@@ -1,0 +1,137 @@
+id: ar-g06.u4.l16
+unit: ar-g06.u4
+number: 16
+slug: a-root-in-a-verse
+title: A root in a verse
+question: Where can you meet a root in the Qur'an?
+outcome:
+  id: ar-g06.u4.o16
+  can: find a word from the root k-t-b in a verse shown whole
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms: []
+sources: ["q:2:2", "w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A root you know
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your friend knows the word {w:kitab} from a sign in a paper museum. Today you will look for its root in one verse of the Qur'an. You will study one word, not the meaning of the whole verse.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The word you know is kitāb. Which three root letters will you look for?"
+        options:
+          - { id: ktb, text: "k, t and b.", correct: true, feedback: "Yes. These are the root letters of kitāb." }
+          - { id: kit, text: "k, i and t.", feedback: "i is a vowel. A root here is three consonants." }
+          - { id: tab, text: "t, a and b.", feedback: "The k is a root letter too, and a is a vowel." }
+        unsure: "Take the vowels out of kitāb."
+        hint: "Keep the consonants only."
+
+  - id: read
+    title: The verse and one word
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:2:2"
+        marks:
+          - words: [2]
+            label: "Read al-kitābu. It holds the root k-t-b."
+        teach: |
+          The second word is al-kitābu. It begins with al-, meaning *the*, and then k, t and b. Pickthall's English uses *the Scripture* for it. In today's words: "whereof" means about which, "unto" means to, and "ward off (evil)" means keep evil away. In the word list, kitāb means a book. This lesson studies this word only. It does not explain the verse.
+      - type: text
+        text: |
+          The Qur'an is written in its own spelling with extra signs. The everyday spelling of the word we study is {w:kitab} (a vocabulary form, not part of the verse). The writing in this copy of the verse is not quite like the word list. The long ā in this word is shown as a small mark above the line, and in the word list it is a full letter. The root letters k, t and b are the same.
+
+          Words do not explain a verse on their own. For what a verse means, ask a parent, carer, teacher or another adult your parent or carer approves, who can help you find a scholar.
+      - type: text
+        text: |
+          The verse is shown whole, with its English meaning by Pickthall. You do not need to read all the Arabic. Look at the letter A under one word.
+      - type: example
+        title: A worked example
+        setup: "You want to find k-t-b in the marked word."
+        moves:
+          - { label: Skip the article, text: "Set aside al- at the start." }
+          - { label: Skip vowels, text: "Set aside i, a and the ending -u." }
+          - { label: Name it, text: "k, t and b are left: the root you know." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar gives kitāb as a book and describes the article al-."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Where is it?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: which
+        evidence: guided
+        prompt: "Look at the marked word in the verse. Which number is it?"
+        keep_order: true
+        options:
+          - { id: one, text: "The first word.", feedback: "The first word is before the marked one. Look for the letter A." }
+          - { id: two, text: "The second word.", correct: true, feedback: "Yes. It is marked A, and it is word 2." }
+          - { id: last, text: "The last word.", feedback: "The last word is not marked. Find the letter A." }
+        unsure: "Look for the underline and the letter A, and then the number listed below."
+        hint: "The marked word is listed below the verse with its number."
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A pupil says, "Now I know what the whole verse means, because I found one root." One root helps with one word. It is not enough to explain a verse.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What can you truly say after this lesson?"
+        options:
+          - { id: word, text: "One marked word holds the root k-t-b.", correct: true, feedback: "Yes. This is what you found, and no more." }
+          - { id: all, text: "Every word in the verse is from k-t-b.", feedback: "Only the marked word was shown to hold k, t and b." }
+          - { id: meaning, text: "The root tells the full meaning of the verse.", feedback: "A root is a clue about one word. A verse's meaning needs teachers and scholars." }
+        unsure: "Think about what you actually looked at."
+        hint: "Say only what you checked."
+
+  - id: transfer
+    title: A card for the collection
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You have a new card box. One card holds a word from the same root as al-kitābu. The others do not.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which card shares the root of the marked word?"
+        options:
+          - { id: maktab, text: "{w:maktab}", correct: true, feedback: "Yes. It holds k, t and b." }
+          - { id: qalam, text: "{w:qalam}", feedback: "A pen is used to write, but its letters are q, l and m." }
+          - { id: bab, text: "{w:bab}", feedback: "A door has b, but no k or t." }
+        reason:
+          prompt: What makes two words share a root?
+          options:
+            - { id: letters, text: "They hold the same root letters in the same order.", correct: true, feedback: "Yes. A root is about letters in order, and dictionaries help check." }
+            - { id: idea, text: "They are both about writing.", feedback: "A pen is about writing too, but its letters are different." }
+            - { id: sound, text: "They both begin with a vowel.", feedback: "Vowels do not make a root." }
+        unsure: "Find k, t and b on each card."
+        hint: "Look at the consonants, not the meaning."
+        retry:
+          prompt: "Another one. Which of these cards shares the root of al-kitābu?"
+          options:
+            - { id: kutub, text: "{w:kutub}", correct: true, feedback: "Yes. It holds k, t and b." }
+            - { id: dars, text: "{w:dars}", feedback: "A lesson may be written down, but its letters are d, r and s." }
+            - { id: qamar, text: "{w:qamar}", feedback: "Its letters are q, m and r." }
+
+recall:
+  - { id: ar-g06.u4.l16.r1, q: "Which word in Qur'an 2:2, studied in this unit, holds the root k-t-b?", a: "The second word, al-kitābu." }
+  - { id: ar-g06.u4.l16.r2, q: "Does finding one root explain a whole verse?", a: "No. It helps with one word. Ask a parent, carer or teacher about the meaning of the verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a card write "Qur'an 2:2, word 2: al-kitābu". Under it write "root: k-t-b" and then "kitāb, a book". Keep the card in a clean place.

@@ -1,0 +1,144 @@
+id: qr-g08.u2.l6
+unit: qr-g08.u2
+number: 6
+slug: voices-before-the-messenger
+title: "Voices"
+question: What does verse 2 say about voices?
+outcome:
+  id: qr-g08.u2.o2
+  can: restate the two things verse 2 says about voices, the person they concern and the warning given
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: perceive, term: "perceive", plain: "to notice" }
+  - { id: vain, term: "rendered vain", plain: "made to come to nothing" }
+sources: ["q:49:2", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A loud moment
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two friends are calling across a noisy yard. One shouts to be heard, and the other shouts back. Neither thinks anything of it, because this is how they often talk to each other.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verse 49:2 is about voices. What do you expect it to say?"
+        options:
+          - { id: him, text: "Speak to Prophet Muhammad differently from how you shout to each other.", correct: true, feedback: "The verse makes this comparison. Read it and find the words." }
+          - { id: all, text: "Never raise your voice in any place, at any time, or to any person at all.", feedback: "The verse names one person whose voice and presence matter here. Look for him." }
+          - { id: none, text: "Voice does not matter if the words themselves are polite.", feedback: "The verse does speak about how loud the voice is, not only the words." }
+        unsure: "Think about whether people speak the same way to everyone."
+        hint: "Ask who is being spoken to, and what the verse might compare that with."
+
+  - id: read
+    title: Read verse 2
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:2"
+        teach: |
+          This verse tells believers not to lift their voices above the voice of Prophet Muhammad, and not to shout when speaking to him as they shout to one another. It warns that their works could be rendered vain while they do not perceive it.
+        applies: |
+          The verse is about manners toward Prophet Muhammad. The noisy yard is our own made-up case, and the verse states no rule about yards or games.
+      - type: gloss
+        term: perceive
+      - type: gloss
+        term: vain
+      - type: text
+        text: |
+          There are two requests. The first is about **height**: no voice above his. The second is about **manner**: do not call to him the way you call to each other.
+
+          Then comes a reason. Something serious could happen without the speaker noticing. So "I did not notice" does not make the matter small.
+
+          Ibn Kathir explains that believers are being taught to respect him and to speak to him with honour and calm.
+      - type: more
+        title: Where the explanation comes from
+        text: "This lesson's notes on what Ibn Kathir explains come from an abridged English version of his commentary, restated by an AI. No scholar has checked the restatement."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          Notice what stays outside the verse. It gives no number for how loud is too loud, and it names no game, street or classroom. If you want to speak about those places, say that the idea is your own.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Verse 2 says that loud people lose their good deeds.\""
+        moves:
+          - { label: Find the person, text: "The verse speaks of voices toward Prophet Muhammad, not of all loud people." }
+          - { label: Keep the warning, text: "It says works could be rendered vain without the person noticing." }
+          - { label: Rewrite, text: "Verse 2 warns believers not to raise their voices above his or shout to him, so that their works are not lost." }
+      - type: safety
+        title: If shouting frightens you
+        text: |
+          If someone's shouting makes you feel afraid or unsafe, tell a trusted adult. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. You may report even one incident, without proof and without confronting anyone first.
+
+  - id: try
+    title: What is in the verse?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: inverse
+        evidence: guided
+        prompt: "Which statements does verse 2 itself make?"
+        categories:
+          - { id: in, label: "The verse says it" }
+          - { id: out, label: "The verse does not say it" }
+        items:
+          - { id: a, text: "Do not lift your voices above his.", category: in, feedback: "This is the first request." }
+          - { id: b, text: "Libraries must be silent.", category: out, feedback: "The verse says nothing about libraries." }
+          - { id: c, text: "Works could be lost without your noticing.", category: in, feedback: "This is the warning at the end of the verse." }
+          - { id: d, text: "A person with a loud voice has a bad heart.", category: out, feedback: "The verse judges no one by the voice they were given, and we may not judge hearts." }
+        hint: "Point to the words in the English that carry each statement. If you cannot, think again."
+
+  - id: repair
+    title: Fix a common slip
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"Verse 2 means nobody may ever shout, even to warn of danger.\" What is the best reply?"
+        options:
+          - { id: who, text: "\"Read whom it is about. It does not state a rule for every shout.\"", correct: true, feedback: "Yes. A call to warn someone of danger is not what this verse speaks about." }
+          - { id: yes, text: "\"Yes, so stay completely quiet if a friend is about to step into danger.\"", feedback: "The verse does not say this. Do warn people who are in danger." }
+          - { id: skip, text: "\"The verse has nothing to teach anyone who reads it today.\"", feedback: "That goes too far the other way. The verse speaks to believers about respect for the messenger." }
+        unsure: "Find the person named in the first request."
+        hint: "Ask whose voice the verse mentions."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "During a team game, a pupil says, \"Verse 2 forbids you to shout for the ball.\" Which answer stays with the verse?"
+        options:
+          - { id: scope, text: "It speaks of voices toward Prophet Muhammad and gives no rule about games.", correct: true, feedback: "Yes. You may still think about good manners, but that would be your own point, not this verse's rule." }
+          - { id: forbid, text: "It forbids shouting in games, because every raised voice can spoil good deeds.", feedback: "The warning belongs to voices toward him. Do not move it to every voice." }
+          - { id: allow, text: "It allows any shouting anywhere, as long as the game is friendly.", feedback: "The verse gives no such permission. It simply speaks about something else." }
+        unsure: "Ask what the verse is about before asking about the game."
+        hint: "Name the person in the verse, then check whether he is part of this scene."
+        reason:
+          prompt: "What mistake would the other reading make?"
+          options:
+            - { id: add, text: "It adds a rule the verse does not state.", correct: true, feedback: "Yes. A verse about manners with the messenger is stretched over something else." }
+            - { id: long, text: "It reads the verse too slowly and carefully.", feedback: "Careful reading would have noticed whom the verse names." }
+            - { id: tr, text: "It uses an English meaning instead of guessing one.", feedback: "Reading the English is sensible. The mistake is in stretching it." }
+        retry:
+          prompt: "A girl says, \"Verse 2 is why our family must whisper at dinner.\" Which answer stays with the verse?"
+          options:
+            - { id: fam, text: "A family may choose quiet meals, but this verse does not require them.", correct: true, feedback: "Yes. The family's custom and the verse's request are two different things." }
+            - { id: must, text: "The verse does require them, since dinner is a time for manners.", feedback: "The verse does not mention meals or families." }
+            - { id: ban, text: "The verse forbids quiet meals, since people should speak up to one another.", feedback: "It compares shouting to one another with speaking to him; it orders no one to speak up." }
+
+recall:
+  - { id: qr-g08.u2.l6.r1, q: "What two things about voices does verse 49:2 ask believers not to do?", a: "Not to lift their voices above the voice of Prophet Muhammad, and not to shout when speaking to him as they shout to one another." }
+  - { id: qr-g08.u2.l6.r2, q: "What warning does the verse give?", a: "That their works could be rendered vain while they do not perceive it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short lines about verse 49:2: who is asked, about whom, and what the warning is. Then write one claim that stretches the verse too far, and correct it in one sentence.

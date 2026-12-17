@@ -1,0 +1,147 @@
+id: qr-g08.u2.l7
+unit: qr-g08.u2
+number: 7
+slug: lowered-voices
+title: "Lowered voices"
+question: What does verse 3 promise, and to whom?
+outcome:
+  id: qr-g08.u2.o3
+  can: say what verse 3 promises and whom it describes, without judging anyone's heart
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: subdue, term: "subdue", plain: "to lower or hold down" }
+  - { id: taqwa, term: "taqwa", plain: "being mindful of Allah; the English calls it righteousness here" }
+sources: ["q:49:3", "w:tafsir-ibn-kathir-abridged", "h:muslim-2564"]
+
+steps:
+  - id: open
+    title: After the warning
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A reader has just finished verse 2, with its warning about raised voices. She stops and wonders, "Does the passage say anything about people who do the opposite?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you expect verse 3 to say about people who lower their voices before the messenger?"
+        options:
+          - { id: hope, text: "Something hopeful is promised to them.", correct: true, feedback: "Yes. Read the verse to see what is promised." }
+          - { id: warn, text: "They receive a second warning about their words.", feedback: "Look at the direction of the verse: it turns from what to avoid to those who do well." }
+          - { id: none, text: "Nothing is said, since quiet people need no reply.", feedback: "The next verse does speak of them. Read it." }
+        unsure: "Think about how a warning is often followed."
+        hint: "Ask what the passage might say to someone who has taken the warning seriously."
+
+  - id: read
+    title: Read verse 3
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:3"
+        teach: |
+          This verse speaks of those who lower their voices in the presence of the messenger of Allah. It says that Allah has proven their hearts for righteousness, and that they will have forgiveness and an immense reward.
+        applies: |
+          The verse describes a manner before the messenger. It does not say that every quiet person in any room is one of those it describes.
+      - type: gloss
+        term: subdue
+      - type: gloss
+        term: taqwa
+      - type: text
+        text: |
+          Ask two questions of the verse. **To whom?** Those who subdue their voices in the presence of the messenger. **What is promised?** Forgiveness and a great reward.
+
+          The verse also says something about their hearts. Ibn Kathir explains that Allah has tested and purified them for **taqwa**. That is said by Allah, who knows hearts. We cannot look at a classmate's quiet voice and decide what is in that person's heart.
+      - type: more
+        title: Where the explanation comes from
+        text: "This lesson's notes on what Ibn Kathir explains come from an abridged English version of his commentary, restated by an AI. No scholar has checked the restatement."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          Verse 2 warned that works could be lost. Verse 3 turns to people who do the opposite and speaks of what they receive. Reading the two side by side shows a warning and a hope about the same matter: how a believer's voice sounds before the messenger.
+
+          A faithful restatement keeps all three parts of verse 3: the people, what is said of their hearts, and the promise.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Verse 3 promises a reward to shy people.\""
+        moves:
+          - { label: To whom, text: "Those who lower their voices in the presence of the messenger." }
+          - { label: Compare, text: "Being shy is not the same as choosing to lower your voice out of respect for him." }
+          - { label: Rewrite, text: "Verse 3 promises forgiveness and a great reward to those who lower their voices before the messenger, whose hearts Allah has tested for righteousness." }
+
+  - id: try
+    title: Build the sentence
+    minutes: 3
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put these parts in the order verse 3 gives them in English."
+        items:
+          - { id: who, text: "People who lower their voices before the messenger" }
+          - { id: heart, text: "Their hearts, proven by Allah for righteousness" }
+          - { id: promise, text: "Forgiveness and an immense reward for them" }
+        orders: [[who, heart, promise]]
+        why: "The verse first names the people, then says what Allah has done with their hearts, then says what they will have."
+        hint: "Read the English again and notice where each part begins."
+
+  - id: repair
+    title: Fix a common slip
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"I can tell whose heart is good: just listen for who is quiet.\" What is the best reply?"
+        options:
+          - { id: allah, text: "\"Allah knows hearts. A quiet voice does not let us judge one.\"", correct: true, feedback: "Yes. The verse is about what Allah knows and promises, not a test for us to use on others." }
+          - { id: yes, text: "\"That works, because verse 3 is a way of sorting classmates.\"", feedback: "The verse gives no way to sort people around you." }
+          - { id: loud, text: "\"Not quite: it is really the loudest pupils who have the good hearts.\"", feedback: "That turns the guess upside down but is still judging a heart." }
+        unsure: "Who in the verse does the proving of hearts?"
+        hint: "Ask who is able to know what a heart holds."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A poster for a school corridor reads, \"Verse 49:3: whisper and you will be rewarded.\" What should the writer change?"
+        options:
+          - { id: who, text: "Name those it describes: people who lower their voices before him.", correct: true, feedback: "Yes. The poster dropped the words that show whom the verse is about." }
+          - { id: louder, text: "Change \"whisper\" to \"speak softly\" and keep all of the rest just as it is.", feedback: "The softer word still leaves out before whom. That is the bigger gap." }
+          - { id: more, text: "Add that loud pupils will not be forgiven.", feedback: "The verse says nothing of the kind. Do not add it." }
+        unsure: "Compare the poster with the verse word by word."
+        hint: "Ask which part of the verse has gone missing from the poster."
+        reason:
+          prompt: "Why does the change matter?"
+          options:
+            - { id: scope, text: "Without it, the promise moves to a new setting.", correct: true, feedback: "Yes. A restatement should not widen the verse." }
+            - { id: short, text: "A poster looks much better with a longer sentence on it.", feedback: "Length is not the reason. What the sentence claims is." }
+            - { id: num, text: "Verse numbers should never appear on a poster.", feedback: "Giving the number helps a reader check. Keep it." }
+        retry:
+          prompt: "A card reads, \"Verse 49:3: quiet people have pure hearts.\" What should the writer change?"
+          options:
+            - { id: fix, text: "Say whom the verse describes and judge no heart.", correct: true, feedback: "Yes. The verse speaks of a manner before the messenger, and hearts are known to Allah." }
+            - { id: most, text: "Write \"most quiet people\" so that the claim is safer.", feedback: "Adding \"most\" still judges hearts and still loses whom the verse describes." }
+            - { id: keep, text: "Keep it, since verse 3 mentions both voices and hearts.", feedback: "Both words appear, but the sentence joins them in a way the verse does not." }
+
+explore:
+  - title: Hearts and deeds
+    text: |
+      A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says that Allah does not look at your appearance or wealth, but at your hearts and deeds.
+
+      We use one idea here: what counts with Allah is not the outward look. Why is this a reason to be careful about judging others?
+    source: "h:muslim-2564"
+    answer: "Because the report speaks of what Allah looks at. We can see looks and hear voices, but we cannot see another person's heart."
+
+recall:
+  - { id: qr-g08.u2.l7.r1, q: "Whom does verse 49:3 describe?", a: "Those who lower their voices in the presence of the messenger of Allah." }
+  - { id: qr-g08.u2.l7.r2, q: "What does verse 49:3 promise them?", a: "Forgiveness and an immense reward." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed "To whom" and "What is promised" and fill them for verse 49:3. Under them, write one thing the verse does not let you decide about another person.

@@ -1,0 +1,143 @@
+id: qr-g08.u3.l11
+unit: qr-g08.u3
+number: 11
+slug: no-mark-and-short-breath
+title: No mark, short breath
+question: What if there is no mark, or you run out of breath?
+outcome:
+  id: qr-g08.u3.o3
+  can: say what a page without a mark does not tell you, and what Ibn al-Jazari's poem says to do after being forced to stop at an unsuitable place
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: forced, term: forced stop, plain: "a pause you make because you cannot go on, for example when your breath runs out" }
+  - { id: kinds, term: kinds of stop, plain: "the groups a poem on recitation uses to describe stops, by how what follows is tied to what came before" }
+sources: ["q:49:6", "q:49:2", "w:muqaddima-jazariyya", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: A long verse with no sign
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is reading verse 49:6. It has no stop mark inside it. Partway through, his breath runs out and he has to pause. His teacher says that place is unsuitable for a stop.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect he should do next?
+        options:
+          - { id: back, text: "Go back a little and start again from before.", correct: true, feedback: "That is what you will read about. Now see why." }
+          - { id: skip, text: "Carry on from the very next word as if nothing happened.", feedback: "Think about whether the words on each side of his pause belong together." }
+          - { id: quit, text: "Give up the verse, since a pause without a mark spoils it.", feedback: "Running out of breath happens. Think about how he can mend it." }
+        unsure: "Think about how you restart a sentence when you are interrupted."
+        hint: "Ask how the two halves of a broken sentence can be joined again."
+
+  - id: read
+    title: What the poem says
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A poem on recitation by Ibn al-Jazari says that, after learning to pronounce letters, a reader needs to know where to stop and start. It names three **kinds of stop**: complete, where nothing that follows is tied to what came before; sufficient, where it is tied in meaning; and good, where it is tied to what follows in wording too: you may stop there, but do not start again from the next word unless the stop is the end of a verse.
+
+          The poem calls a stop anywhere else poor. It is made only if **forced**, and then the reader goes back and starts from before. You may not be able to judge which places are poor; a teacher can. Sorting a real place into these kinds needs a qualified teacher, so this course does not do it.
+      - type: more
+        title: About the poem
+        text: "Ibn al-Jazari's poem on recitation is restated here in plain words. An AI read it. No reciter or teacher has checked how the school restates it."
+        source: "w:muqaddima-jazariyya"
+      - type: more
+        title: Where the meanings come from
+        text: "Tanzil, whose text the school uses, has a page on its pause marks. The school restates two entries from it. Other marks exist in other places and do not occur in these thirteen verses. An AI read the page."
+        source: "w:tanzil-pause-marks"
+      - type: gloss
+        term: forced
+      - type: gloss
+        term: kinds
+      - type: verse
+        ref: "q:49:6"
+        numbered: true
+        teach: |
+          This verse tells believers that if a wrongdoer brings them news, they should check it, so that they do not harm people in ignorance and then regret what they did.
+      - type: text
+        text: |
+          No mark does not mean that stopping is forbidden. It also does not tell you that a place is a good one to pause. The page is silent, so ask a teacher.
+      - type: example
+        title: A worked example
+        setup: "A pupil's breath runs out inside verse 49:6, at a place her teacher calls unsuitable."
+        moves:
+          - { label: Pause, text: "She pauses and breathes. She was forced." }
+          - { label: Return, text: "She goes back to an earlier word and reads on." }
+          - { label: Ask, text: "She asks the teacher where to restart and plan a breath." }
+
+  - id: try
+    title: Choose what to do
+    minutes: 3
+    blocks:
+      - type: case
+        id: breath
+        evidence: guided
+        prompt: "Your friend runs out of breath in verse 49:6, at a place a teacher calls unsuitable. What do you suggest?"
+        branches:
+          - { id: back, label: "Breathe, go back and start from before", outcome: "This follows the poem. A teacher can help your friend find a good place to restart." }
+          - { id: on, label: "Breathe and carry on from the next word", outcome: "The poem says that after a forced stop at a poor place the reader starts from before. Think again about going back." }
+          - { id: push, label: "Hurry to the end without any breath", outcome: "Straining is not needed. A forced pause at a poor place can be mended by going back." }
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mixup
+        evidence: guided
+        prompt: "A classmate says, \"Verse 49:6 has no mark, so stopping anywhere inside it is forbidden.\" What is a good reply?"
+        options:
+          - { id: forced, text: "\"No mark is not a ban. If forced to stop at a poor place, go back.\"", correct: true, feedback: "Yes. The poem says how to mend a poor forced stop; a teacher can say which places are poor." }
+          - { id: agree, text: "\"Right. A verse without a mark must be read in one breath by everyone, however long it is.\"", feedback: "The poem speaks of a reader who is forced to stop. No one is asked to strain." }
+          - { id: free, text: "\"No. With no mark, each place is as good as any other for a pause.\"", feedback: "The poem speaks of kinds of stop, and some are poor. The missing mark does not make places equal." }
+        unsure: "What does the poem say about a forced stop?"
+        hint: "Ask what a missing sign can and cannot tell you."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:49:2"
+        teach_heading: What this verse says
+        teach: |
+          This verse tells believers not to lift their voices above the voice of Prophet Muhammad, and not to shout when speaking to him as they shout to one another, so that their deeds are not made vain without their noticing.
+        applies: |
+          The lesson uses this verse only because it has no stop mark.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A girl reading verse 49:2 is forced to pause at a place her teacher calls unsuitable. Which plan fits the poem?"
+        options:
+          - { id: back, text: "Start again from before the pause, then ask a teacher about it.", correct: true, feedback: "Yes. Going back mends a forced stop at a poor place, and a teacher can guide the next try." }
+          - { id: next, text: "Continue from the next word, since no mark tells her to go back.", feedback: "The advice to go back comes from the poem and does not need a printed mark." }
+          - { id: label, text: "Decide herself that it was a complete stop and carry straight on.", feedback: "Sorting a place into a kind needs a qualified teacher." }
+        reason:
+          prompt: "Why this plan?"
+          options:
+            - { id: poem, text: "After a forced stop at a poor place, the poem has the reader start from before.", correct: true, feedback: "Yes. That is the step the poem gives." }
+            - { id: mark, text: "A verse with no mark has a sili mark that is not printed.", feedback: "No source says that. A missing mark is just missing." }
+            - { id: hear, text: "A page can tell her afterwards whether the pause sounded right.", feedback: "A page cannot hear her." }
+        unsure: "Recall the two things the poem says about a forced stop."
+        hint: "Ask where a reader restarts after being forced to pause."
+        retry:
+          prompt: "A teacher says a boy was forced to stop at a poor place in verse 49:2. He restarted at the next word. What should he try?"
+          options:
+            - { id: before, text: "Restart from an earlier word, and ask where to begin.", correct: true, feedback: "Yes. The poem says to start from before." }
+            - { id: same, text: "Do the same again, since the words were all read once.", feedback: "Reading each word once is not the point. The poem says to start from before." }
+            - { id: never, text: "Stop reading that verse, as a pause cannot be mended.", feedback: "It can: he can go back and read on." }
+
+recall:
+  - { id: qr-g08.u3.l11.r1, q: "After a forced stop at an unsuitable place, what does the poem say a reader does?", a: "Goes back and starts from before. A teacher can say which places are unsuitable." }
+  - { id: qr-g08.u3.l11.r2, q: "Does a place without a mark count as forbidden for stopping?", a: "No. The page simply gives no guidance there, so ask a qualified teacher." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short lines headed Pause, Go back and Ask. Under each, say what a reader does when breath runs out at a place a teacher calls unsuitable. Then write one question you would ask a teacher about verse 49:6. Write no names.

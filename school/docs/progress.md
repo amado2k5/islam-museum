@@ -83,7 +83,7 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 - Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
 - Islamic History (`ih-g06`): **released in the repository** on its AI review; `reviews/ih-g06/`, `docs/evidence/2026-12-16/checks-ih-g06.md`.
 - Qur'an (`qr-g06`): **released in the repository** on its AI review; `reviews/qr-g06/`, `docs/evidence/2026-12-16/checks-qr-g06.md`.
-- Next: Arabic (`ar-g06`).
+- Arabic (`ar-g06`): **released in the repository** on its AI review; `reviews/ar-g06/`, `docs/evidence/2026-12-16/checks-ar-g06.md`. All five Grade 6 courses are released in the repository.
 
 ## Grade 7 (second session of 16 December 2026, Claude Sonnet 5.5)
 
@@ -94,6 +94,7 @@ Five courses in the order `is-g07`, `hd-g07`, `ih-g07`, `qr-g07`, `ar-g07`, one 
 - `hd-g07`: **released in the repository** on its AI review; `reviews/hd-g07/`, `docs/evidence/2026-12-16/checks-hd-g07.md`.
 - `ih-g07`: **released in the repository** on its AI review; `reviews/ih-g07/`, `docs/evidence/2026-12-16/checks-ih-g07.md`.
 - `qr-g07`: **released in the repository** on its AI review; `reviews/qr-g07/`, `docs/evidence/2026-12-16/checks-qr-g07.md`.
+- `ar-g07`: **released in the repository** on its AI review; `reviews/ar-g07/`, `docs/evidence/2026-12-16/checks-ar-g07.md`. All five Grade 7 courses are released.
 - Next: `ih-g07`, then `qr-g07` and `ar-g07` (the Arabic and verse-word mechanism is now on `main`, D28).
 
 ## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
@@ -163,5 +164,17 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - 16 Dec, two-digit grades: nothing more is needed for `g10`, `g11` or `g12` than amado2k5/islam-museum#11670 (decision
   D29 gives the band; routes, checker and fixtures already take any grade number). The Grade 11 and 12 sessions can
   write with `main` as it is.
+
+- `hd-g12` **released in the repository** on its AI review; `reviews/hd-g12/`, `docs/evidence/2026-12-16/checks-hd-g12.md`.
+
+- Grade 11, 16 December 2026: Islamic History 11 (`ih-g11`) **released in the repository** on its AI review; `reviews/ih-g11/`,
+  `docs/evidence/2026-12-16/checks-ih-g11.md`. 
+
+- `ih-g12` **released in the repository** on its AI review; `reviews/ih-g12/`, `docs/evidence/2026-12-16/checks-ih-g12.md`.
+
+- Grade 8: `qr-g08` **released in the repository** on its AI review; `reviews/qr-g08/`,
+  `docs/evidence/2026-12-16/checks-qr-g08.md`. Next: `ar-g08`.
+
+
 - Islamic History 10 (`ih-g10`): **released in the repository** on its AI review; `reviews/ih-g10/`,
   `docs/evidence/2026-12-16/checks-ih-g10.md`. Next: Qur'an (`qr-g10`).

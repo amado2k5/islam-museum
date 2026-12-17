@@ -1,0 +1,156 @@
+id: ar-g07.u1.l3
+unit: ar-g07.u1
+number: 3
+slug: asking-the-new-helper
+title: "Asking the new helper"
+question: "How do I speak to one boy or one girl?"
+outcome:
+  id: ar-g07.u1.o3
+  can: speak to one boy or one girl with the right present form
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: ending, term: ending, plain: "the sounds at the back of a word" }
+  - { id: spoken, term: spoken to, plain: "said straight to a person, as you" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new helper
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up library has two new helpers, a boy and a girl. The librarian asks each of them what they are doing, using you. Listen for how the question changes. One of them is asked about writing, then the other, and the words the librarian chooses are not quite the same.
+      - type: words
+        title: Two ways to say you write
+        entries: [you-m-write, you-f-write]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The first word speaks to a boy and the second to a girl. Guess: what changes for the girl?"
+        options:
+          - { id: tail, text: "The end of the word changes and grows longer.", correct: true, feedback: "Yes. The front stays ta- and the word now ends in -īna." }
+          - { id: front, text: "The front of the word is swapped for a new one.", feedback: "Read both spellings from the start. Their first letters match." }
+          - { id: core, text: "The inner sounds of the word are all changed.", feedback: "The inner sounds are the same, because both words are about writing." }
+        unsure: "Which letters appear in the second word but not the first?"
+        hint: "Compare the two spellings from the back."
+
+  - id: read
+    title: To a boy and to a girl
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          When a verb is **spoken to** someone, it means *you*. To one boy or man, a present verb begins with **ta-**. To one girl or woman, it begins with **ta-** and has the **ending** **-īna**.
+
+          The words {w:anta} (to a boy or man) and {w:anti} (to a girl or woman) mean you. The verb can stand without them.
+
+          The inner sounds keep the action. So to speak to a girl instead of a boy, you do not learn a new verb. You keep the front and the middle, and end the word with -īna.
+      - type: gloss
+        term: spoken
+      - type: gloss
+        term: ending
+      - type: words
+        title: Another pair
+        entries: [you-m-go, you-f-go]
+      - type: figure
+        asset: ar-g07-u1-ta-fork
+      - type: text
+        text: |
+          The form for a boy looks just like the form for *she*. Only the situation tells you which is meant. If a word is said straight to a boy, it means you. If it tells about a girl or woman, it means she. From a word alone, you cannot know which.
+
+          So treat two things separately. What you observe is the spelling: a ta- front and no -īna. What you infer is who is meant, and that needs a clue such as who is listening. If there is no clue, say so and find one out.
+      - type: example
+        title: A worked example
+        setup: "The librarian wants to say to a girl: you are going."
+        moves:
+          - { label: Who is spoken to?, text: "One girl." }
+          - { label: Build the word, text: "Use ta- at the front and end with -īna." }
+          - { label: Say it, text: "{w:you-f-go}." }
+      - type: more
+        title: Where this comes from
+        text: "The two forms follow the printed table of present forms in Thatcher's grammar (1911). The course restates the pattern."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: A word on its own
+    minutes: 4
+    blocks:
+      - type: case
+        id: slip
+        evidence: guided
+        prompt: "You meet the word {w:you-m-write}. Choose what else you know, and see what you can fairly say."
+        branches:
+          - { id: face, label: "A librarian tells a boy, face to face, what he himself is doing.", outcome: "The action is his own and the words are said to him, so it means you write." }
+          - { id: absent, label: "A librarian says it to you about a girl who is away.", outcome: "It tells about her, so it means she writes. The same spelling does a second job." }
+          - { id: paper, label: "You find it alone on a scrap of paper.", outcome: "You can say it is about writing and has a ta- front with no -īna. You cannot say whether it means you (to a boy) or she. To check, find out who wrote it and for whom, or ask a teacher." }
+      - type: sort
+        id: who-hears
+        evidence: guided
+        prompt: "A librarian speaks straight to one listener each time. To a boy or to a girl?"
+        categories:
+          - { id: boy, label: Spoken to a boy }
+          - { id: girl, label: Spoken to a girl }
+        items:
+          - { id: a, text: "{w:you-f-write}", category: girl, feedback: "It has the ending -īna." }
+          - { id: b, text: "{w:you-m-go}", category: boy, feedback: "ta- with no -īna." }
+          - { id: c, text: "{w:you-f-go}", category: girl, feedback: "ta- with -īna." }
+          - { id: d, text: "{w:you-m-write}", category: boy, feedback: "ta- with no -īna, spoken to a boy." }
+        after: "Once you know the listener is one person, the ending settles boy or girl."
+        hint: "Read each word to its last letters."
+
+  - id: repair
+    title: One form for everyone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Omar uses the boy form with everyone. When he says {w:you-m-go} straight to a girl, the word does not fit her. He should use the form that ends in -īna.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Omar asks a girl whether she is going. He says it straight to her. Which verb fits?"
+        options:
+          - { id: f, text: "{w:you-f-go}", correct: true, feedback: "Yes. ta- at the front and -īna at the back." }
+          - { id: m, text: "{w:you-m-go}", feedback: "Spoken straight to a girl, this lacks the -īna ending." }
+          - { id: we, text: "{w:we-go}", feedback: "This begins with na- and means we go. Omar is asking about her." }
+        unsure: "Who is Omar speaking to? Which ending does that need?"
+        hint: "Find the listener first."
+
+  - id: transfer
+    title: At the museum door
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A guide at a museum door says to Huda, a girl: you are writing. Which verb does the guide use?"
+        options:
+          - { id: f, text: "{w:you-f-write}", correct: true, feedback: "Yes. It speaks to one girl." }
+          - { id: m, text: "{w:you-m-write}", feedback: "Said to Huda, this is missing the -īna ending." }
+          - { id: i, text: "{w:i-write}", feedback: "This means I write. The guide is talking to Huda about her." }
+        reason:
+          prompt: Why does that verb fit?
+          options:
+            - { id: heard, text: "One girl is being spoken to, so it ends in -īna.", correct: true, feedback: "Yes. The listener decides the ending." }
+            - { id: guide, text: "The guide is the speaker, so it ends in -īna.", feedback: "The speaker does not decide this ending. The listener does." }
+            - { id: door, text: "The writing is at the door, so it ends in -īna.", feedback: "Place does not change the ending." }
+        unsure: "Who is the word said to?"
+        hint: "The person who hears it decides the form."
+        retry:
+          prompt: "Another one. The guide says to Karim, a boy: you are going. Which verb?"
+          options:
+            - { id: m, text: "{w:you-m-go}", correct: true, feedback: "Yes. ta- and no -īna, spoken to a boy." }
+            - { id: f, text: "{w:you-f-go}", feedback: "The -īna ending is for a girl or woman." }
+            - { id: he, text: "{w:go-he}", feedback: "This begins with ya- and tells about him. The guide is speaking to him." }
+
+recall:
+  - { id: ar-g07.u1.l3.r1, q: "How do the present forms for speaking to one boy and to one girl differ?", a: "Both begin with ta-. The girl form also ends in -īna." }
+  - { id: ar-g07.u1.l3.r2, q: "What can a ta- verb with no -īna mean?", a: "You, said to one boy or man, or she, said about a girl or woman. The situation tells which." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a paper in half. On one side write "to a boy" and copy {w:you-m-go}. On the other write "to a girl" and copy {w:you-f-go}. Underline where the two ends differ. Then, under the boy side, write what else that word could mean.

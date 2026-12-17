@@ -1,0 +1,245 @@
+id: ar-g07.u7
+number: 7
+slug: unit-7
+title: Ask the way
+question: How do people ask for and give directions?
+intro: |
+  A visitor wants the mosque, and a helper gives the way. In this unit you ask where a place is, tell someone to turn right or left or go straight on, and follow a short route on a made-up map.
+lessons: [ar-g07.u7.l25, ar-g07.u7.l26, ar-g07.u7.l27, ar-g07.u7.l28]
+likely_error: "Mixing right and left."
+repair: "Right and left belong to the walker. Find which way the walker faces, or turn the paper until the walker heads up, and then choose yamīnan or shimālan."
+summary_points:
+  - "Ask where with ayna first, then the place. An answer can use huwa or hiya and a place word."
+  - "Turn right is inʿaṭif yamīnan and turn left is inʿaṭif shimālan. A girl hears inʿaṭifī."
+  - "Go straight on with idhhab ilā l-amāmi, and name the end of the walk with ilā."
+  - "After every turn, find the walker's new facing before the next line."
+key_visual: ar-g07-u7-route-map
+handout:
+  title: Give the way
+  task: |
+    Draw a made-up map with a start, a crossing and three places. Write a question with {w:ayna}, then four lines of directions from the start to one place, using only words from this unit. Draw an arrow on the map after each turn. Swap with a partner and follow each other's lines with a coin.
+  needs: Paper, a pen and a coin.
+investigation:
+  id: ar-g07.u7.inv
+  title: The visitor and the map
+  minutes: 20
+  brief: "A made-up visitor at the museum door asks for places. Work out the questions, turn the walker the right way, and write a short route for one place."
+  steps:
+    - id: ask
+      title: Ask and answer
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A visitor at the museum desk asks for two places. A helper has a map.
+        - type: sort
+          id: qa-sort
+          evidence: guided
+          prompt: Which lines ask where, and which lines answer?
+          categories:
+            - { id: ask, label: Asks }
+            - { id: answer, label: Answers }
+          items:
+            - { id: a, text: "{w:ayna-masjid}", category: ask, feedback: "It begins with ayna, where." }
+            - { id: b, text: "{w:it-is-beside}", category: answer, feedback: "It says it is beside the library." }
+            - { id: c, text: "{w:ayna-madrasa}", category: ask, feedback: "It begins with ayna." }
+            - { id: d, text: "{w:it-f-behind}", category: answer, feedback: "It says it is behind the mosque." }
+          hint: "Look at the first word of each line."
+    - id: sides
+      title: Turn the walker
+      minutes: 10
+      blocks:
+        - type: figure
+          asset: ar-g07-u7-facing
+        - type: choice
+          id: walker-up
+          evidence: guided
+          prompt: "A boy walks up the page and hears {w:turn-left}. Which side of the page does he turn to?"
+          options:
+            - { id: left, text: "The left side of the page.", correct: true, feedback: "Yes. Facing up, his left and the page's left agree." }
+            - { id: right, text: "The right side of the page.", feedback: "This would happen only if he faced down the page." }
+            - { id: none, text: "Neither side, until he first turns round.", feedback: "A turn command needs no turning round first." }
+          unsure: "Picture yourself walking away from the bottom of the sheet."
+          hint: "Which way does he face?"
+        - type: choice
+          id: walker-down
+          evidence: guided
+          prompt: "A boy walks down the page and hears {w:turn-left}. Which side of the page does he turn to?"
+          options:
+            - { id: right, text: "The right side of the page.", correct: true, feedback: "Yes. Facing down, his left points to the right of the page." }
+            - { id: left, text: "The left side of the page.", feedback: "That is where his left points when he walks up the page." }
+            - { id: down, text: "The bottom of the page.", feedback: "He is already facing the bottom. A turn changes the side." }
+          unsure: "Turn the sheet until he walks up it."
+          hint: "His left, not the page's left."
+        - type: teachback
+          id: report
+          prompt: "Write or say how you know which side the boy turns to when he walks down the page. Say what you can see and what you work out."
+          model: |
+            I can see the walker's arrow pointing down and the command to turn to the walker's left. I work out that, facing down, his left is on the right of the page.
+          criteria:
+            - "It says which way the walker faces."
+            - "It keeps what is seen apart from what is worked out."
+            - "It gives the side of the page."
+    - id: route
+      title: Write a route
+      minutes: 5
+      blocks:
+        - type: figure
+          asset: ar-g07-u7-route-map
+        - type: choice
+          id: write-route
+          evidence: independent
+          prompt: "A girl at the museum door wants the library. Which three lines do you give her?"
+          options:
+            - { id: ok, text: "{w:go-forward-f}, then {w:turn-left-f}, then {w:go-forward-f}.", correct: true, feedback: "Yes. To the crossing, turn to her left, and on to the library." }
+            - { id: right, text: "{w:go-forward-f}, then {w:turn-right-f}, then {w:go-forward-f}.", feedback: "Facing up, this turns to the right of the page, away from the library." }
+            - { id: boy, text: "{w:go-forward}, then {w:turn-left}, then {w:go-forward}.", feedback: "The route is right, but these forms speak to a boy." }
+          unsure: "Who is being told, and where does the library lie from the crossing?"
+          hint: "Check the endings, then the side."
+          retry:
+            prompt: "Another one. A boy at the door wants the garden. Which lines?"
+            options:
+              - { id: ok, text: "{w:go-forward}, then {w:go-forward} again.", correct: true, feedback: "Yes. To the crossing, then straight on to the garden." }
+              - { id: turn, text: "{w:go-forward}, then {w:turn-left}.", feedback: "That turns towards the library." }
+              - { id: girl, text: "{w:go-forward-f}, then {w:go-forward-f}.", feedback: "These speak to a girl." }
+  product: "A short route of three or four lines on the made-up map, with an arrow drawn after each turn."
+  self_check:
+    - "I used the walker's own right and left."
+    - "My command endings match the person I am telling."
+    - "My route ends at a place I named."
+  paper: "Copy the map and each command onto slips. Lay the slips in order and move a coin along the map as you read each one."
+checks:
+  a:
+    id: ar-g07.u7.ca
+    title: Check A
+    items:
+      - id: ar-g07.u7.ca.1
+        goal: ar-g07.u7.o1
+        kind: recall
+        rationale: "Recall of the question word from lesson 25."
+        type: choice
+        prompt: "Which word starts a question that asks where something is?"
+        options:
+          - { id: ayna, text: "{w:ayna}", correct: true, feedback: "Yes. ayna means where." }
+          - { id: thumma, text: "{w:thumma}", feedback: "This means then. It links one step to the next." }
+          - { id: ila, text: "{w:ila}", feedback: "This means to. It names a place you go towards." }
+        unsure: "Think of the first word of the question about the mosque."
+        hint: "Ask which word can begin a question about a place."
+      - id: ar-g07.u7.ca.2
+        goal: ar-g07.u7.o2
+        kind: meaning
+        rationale: "Meaning of the turning command from lesson 26."
+        type: choice
+        prompt: "What does {w:turn-right-f} ask of the person who hears it?"
+        options:
+          - { id: girl, text: "A girl is asked to turn to her own right.", correct: true, feedback: "Yes. The -i shows a girl, and yamīnan is to her right." }
+          - { id: boy, text: "A boy is asked to turn to his own right.", feedback: "The boy form has no -i on inʿaṭif." }
+          - { id: page, text: "A girl is asked to move to the page's right.", feedback: "The side is the walker's own, not the page's." }
+        unsure: "Look at the end of the first word, then at the last word."
+        hint: "Two clues: the ending and the side word."
+      - id: ar-g07.u7.ca.3
+        goal: ar-g07.u7.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Reads the English shown with a verse for the command in it, after lesson 27."
+        type: choice
+        prompt: "Read the English of this verse. Which statement keeps to what it says about walking?"
+        options:
+          - { id: paths, text: "It tells a group to walk in the paths of the earth.", correct: true, feedback: "Yes. The verse says so to walk in the paths of the earth." }
+          - { id: straight, text: "It tells a group to walk only straight ahead on the earth.", feedback: "The verse does not say straight ahead." }
+          - { id: one, text: "It tells one boy to walk to a named place on the earth.", feedback: "No place is named, and the English does not speak of one boy." }
+        unsure: "Find the part of the English that speaks of walking."
+        hint: "Check each statement against the words about walking."
+      - id: ar-g07.u7.ca.4
+        goal: ar-g07.u7.o4
+        kind: apply
+        rationale: "Following a route from lesson 28 on a new start."
+        type: choice
+        prompt: "A walker faces up the page at a crossing. A library is left, a garden ahead and a market right. The line is {w:turn-right}. Where does that path go?"
+        options:
+          - { id: market, text: "To the market.", correct: true, feedback: "Yes. Facing up, the walker's right is the right of the page." }
+          - { id: library, text: "To the library.", feedback: "The library is on the left of the page." }
+          - { id: garden, text: "To the garden.", feedback: "The garden is straight ahead, and the line says turn." }
+        unsure: "Which side is the walker's right when facing up?"
+        hint: "Use the facing first."
+      - id: ar-g07.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a walker facing down."
+        type: choice
+        prompt: "A walker comes down the page to a crossing. A school is on the page's left and a mosque on the page's right. She wants the school. Which line do you give?"
+        options:
+          - { id: right, text: "{w:turn-right-f}", correct: true, feedback: "Yes. Facing down, her right points to the left of the page." }
+          - { id: left, text: "{w:turn-left-f}", feedback: "Facing down, her left points to the right of the page, to the mosque." }
+          - { id: on, text: "{w:go-forward-f}", feedback: "Going straight on passes the crossing and reaches neither place." }
+        unsure: "Turn the sheet until she walks up it. Where is the school now?"
+        hint: "Find her own right and left first."
+  b:
+    id: ar-g07.u7.cb
+    title: Check B
+    items:
+      - id: ar-g07.u7.cb.1
+        goal: ar-g07.u7.o2
+        kind: recall
+        rationale: "Recall of the side words from lesson 26."
+        type: choice
+        prompt: "Which word means to the left?"
+        options:
+          - { id: shimal, text: "{w:shimal}", correct: true, feedback: "Yes. shimālan is to the left." }
+          - { id: yamin, text: "{w:yamin}", feedback: "This is to the right." }
+          - { id: amam, text: "{w:amama}", feedback: "This means in front of, not a side." }
+        unsure: "Think of the two turn commands and their last words."
+        hint: "Pick the word at the end of the left turn."
+      - id: ar-g07.u7.cb.2
+        goal: ar-g07.u7.o1
+        kind: meaning
+        rationale: "Meaning of an answer from lesson 25."
+        type: choice
+        prompt: "A helper says {w:it-is-beside}. What does the answer tell you?"
+        options:
+          - { id: beside, text: "A masculine thing is next to the library.", correct: true, feedback: "Yes. huwa is masculine and bijānibi is beside." }
+          - { id: behind, text: "A feminine thing is behind the mosque.", feedback: "That is the other answer, with hiya and khalfa." }
+          - { id: front, text: "A masculine thing is in front of the library.", feedback: "bijānibi means beside, not in front of." }
+        unsure: "Look at the first word, then at the place word."
+        hint: "Read the parts one at a time."
+      - id: ar-g07.u7.cb.3
+        goal: ar-g07.u7.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Uses the verse shown to tell a group command, after lesson 27."
+        type: choice
+        prompt: "In this verse the word {w:q-famshu} asks for walking. Which statement fits the form and the English?"
+        options:
+          - { id: group, text: "It is said to a group and ends in -u.", correct: true, feedback: "Yes. It is a command to a group." }
+          - { id: boy, text: "It is said to one boy and has no ending.", feedback: "A boy command has no ending, but this one ends in -u." }
+          - { id: girl, text: "It is said to one girl and ends in -i.", feedback: "The girl form ends in -i. Look at the end of the word." }
+        unsure: "Look at the last letters of the word in Latin spelling."
+        hint: "Recall which ending each listener takes."
+      - id: ar-g07.u7.cb.4
+        goal: ar-g07.u7.o4
+        kind: apply
+        rationale: "Ordering the steps of a route, from lesson 28."
+        type: order
+        prompt: "A walker starts facing up. She walks to a crossing, turns to her right, walks to a corner and turns to her left. Put her three turning and walking lines in order after the first step."
+        items:
+          - { id: right, text: "{w:turn-right-f}" }
+          - { id: walk, text: "{w:go-forward-f}" }
+          - { id: left, text: "{w:turn-left-f}" }
+        orders:
+          - [right, walk, left]
+        why: "After the first walk she turns right, then walks to the corner, then turns left."
+        hint: "Follow the sentence in the question step by step."
+      - id: ar-g07.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error in a new setting, with two changes of facing."
+        type: choice
+        prompt: "A boy walks from left to right across the page. A hall is at the top of the page and a garden at the bottom. He wants the hall. Which line do you give him?"
+        options:
+          - { id: left, text: "{w:turn-left}", correct: true, feedback: "Yes. Facing right across the page, his left points to the top." }
+          - { id: right, text: "{w:turn-right}", feedback: "His right points to the bottom of the page, where the garden is." }
+          - { id: girl, text: "{w:turn-left-f}", feedback: "The side is right, but this form speaks to a girl." }
+        unsure: "Turn the sheet until he walks up it."
+        hint: "Facing first, then the side, then the ending."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }

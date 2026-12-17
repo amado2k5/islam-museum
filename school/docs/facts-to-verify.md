@@ -441,6 +441,14 @@ No person has checked any of these.
    inside a created place (ChatGPT's doubt).
 5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
 
+## Arabic 7 (`ar-g07`), 16 December 2026: for an Arabic teacher
+
+1. Every form and vowel mark in `vocabulary.yaml`; many are worked out from a 1911 grammar's rules, and some common
+   words were written by an AI with no dictionary page opened (each entry says which).
+2. The Latin spellings are generated from the vowelled Arabic by a script.
+3. The agreement, preposition and command statements are simplified to the forms taught.
+4. The feminine plural command and dual forms are not taught.
+
 ## Islamic History 8 (`ih-g08`), 16 December 2026: for a historian
 
 No person has checked any of these. Arabic works are cited only through the museum's records.
@@ -451,4 +459,34 @@ No person has checked any of these. Arabic works are cited only through the muse
 - **Songhay:** that Umar was the city's chief; 1468 and 1469.
 - **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
 - **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
+
+## Arabic 6 (`ar-g06`), 16 December 2026: for an Arabic teacher
+
+No person has checked any of these.
+
+- **Forms worked out from a rule:** every verb table except that of kataba, most imperatives, madkhal and makhraj,
+  the doer words and the sentences of the word list. Each entry of `vocabulary.yaml` says how it was built.
+- **Explanations:** case endings (unit 1), the helping vowel of commands and the article, masculine and feminine,
+  the future with sa-.
+- **Words:** shubbak for window (Thatcher; Wiktionary marks the sense dialectal and gives nafidha), maktub for a
+  letter, murshid for a museum guide.
+- **Latin letters:** long vowels and emphatic letters as typed by an AI.
+- **Sources:** Thatcher (1911) and Hava (1899) are old; Wright and Lane were not opened; Hans Wehr was not opened.
+
+## Islamic History 11 (`ih-g11`), 16 December 2026
+
+- **Documents:** the Algiers, 1858 and later-account quotations were read in online copies, not the printed pages;
+  the English of the French quotations is the school's own translation.
+- **Dates:** Hijri years are mostly the course's own conversions, marked converted; several museum records rest on
+  Wikipedia and Wikidata, and the books they cite were not opened.
+- **Course framing:** the definitions of document, account and colonial rule; all fictional cases.
+
+## Qur'an 8 (`qr-g08`), 16 December 2026: for a reciter and a scholar
+
+1. The three kinds of stop, the poor stop and going back, restated from Ibn al-Jazari (unit 3).
+2. "No stop is obligatory or forbidden except for a reason", and what the two marks in 49:1 to 13 allow.
+3. The word numbers of the stop marks and the plain restatements of 49:1 to 13, above all 49:9 and 49:12.
+4. The commentary attributed to Ibn Kathir, read in an English abridgement only.
+5. Al-Nawawi's chapter on speech about a person that is allowed (the start of the Arabic was read on Wikisource).
+6. The reports Muslim 2564 and 2589 and Bukhari 5269, 6018 and 6064, read in an open dataset only.
 

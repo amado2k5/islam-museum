@@ -1,0 +1,239 @@
+id: ih-g12.u4
+number: 4
+slug: unit-4
+title: Muslim societies today
+question: Where do Muslims live?
+intro: |
+  A quiz answer, two posters, a smooth summary from an AI assistant and an essay that begins too small. In this unit you read Pew Research Center's figures for Muslims by region and age, and argue with them without saying more than they show.
+lessons: [ih-g12.u4.l13, ih-g12.u4.l14, ih-g12.u4.l15, ih-g12.u4.l16]
+likely_error: "Thinking that Muslims live mainly in the Middle East."
+repair: "In 2020, Asia-Pacific held 59% of the world's Muslims, and the Middle East and North Africa 20.5% (Pew, 2025). Check the figure before the picture."
+summary_points:
+  - "Pew (2025) gives about 2.02 billion Muslims in 2020, with 59% of them in Asia-Pacific."
+  - "A share and a number answer different questions. Ask what a percentage is of."
+  - "The Middle East and North Africa was 94.2% Muslim; Asia-Pacific was 26.1% but had far more Muslims."
+  - "A median age of 24.1, against 30.6 for the world, says where the middle of a group is, not any one person's age."
+  - "A strong argument states the other view and says how far its own claim reaches."
+key_visual: ih-g12-u4-where
+handout:
+  title: Count and share
+  task: |
+    Make a table for the six regions in lesson 14's chart. Put the number of Muslims in one column and the share of the region in the next. Circle the largest in each column. Under the table, write two sentences: one about a number and one about a share.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u4.inv
+  title: The quiz poster
+  minutes: 30
+  brief: "A made-up club poster makes claims about where Muslims live. Test them against Pew's figures, then write a corrected poster."
+  steps:
+    - id: claims
+      title: Test the claims
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Poster notes. Pew Research Center (2025), 2020: share of the world's Muslims, Asia-Pacific 59%, Middle East and North Africa 20.5%, sub-Saharan Africa 18.2%, Europe 2.2%, North America 0.3%. Indonesia had about 239 million Muslims and Pakistan about 227 million.
+        - type: sort
+          id: poster-claims
+          evidence: guided
+          prompt: Which poster claims agree with the figures?
+          categories:
+            - { id: yes, label: Agrees }
+            - { id: no, label: Disagrees }
+          items:
+            - { id: asia, text: "Asia-Pacific had more than half of the world's Muslims.", category: yes, feedback: "59% is more than half." }
+            - { id: mena, text: "Most Muslims lived in the Middle East and North Africa.", category: no, feedback: "It had 20.5% of the world's Muslims." }
+            - { id: pair, text: "Indonesia had more Muslims than Pakistan did.", category: yes, feedback: "About 239 million against about 227 million." }
+            - { id: europe, text: "Europe held a fifth of the world's Muslims.", category: no, feedback: "It held 2.2%." }
+          hint: "Find the figure for each claim before deciding."
+    - id: shares
+      title: Count or share
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Also from Pew for 2020: the Middle East and North Africa, 414,110,000 Muslims, 94.2% of its people; Asia-Pacific, 1,187,660,000, 26.1%; sub-Saharan Africa, 368,640,000, 32.8%.
+        - type: order
+          id: by-share
+          evidence: guided
+          prompt: Order these three regions by the share of each region's people who were Muslim, highest first.
+          items:
+            - { id: asia, text: "Asia-Pacific" }
+            - { id: mena, text: "Middle East and North Africa" }
+            - { id: ssa, text: "Sub-Saharan Africa" }
+          orders:
+            - [mena, ssa, asia]
+          why: "94.2%, then 32.8%, then 26.1%."
+          hint: "Use the percentages of each region's people, not the counts."
+    - id: poster
+      title: Write the new poster
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: poster-text
+          prompt: "Write a poster of about 100 words saying where Muslims lived in 2020. Give the publisher and year, one number, one share, and the strongest reason someone might still picture the Middle East first."
+          model: |
+            In 2020, according to Pew Research Center (2025), there were about 2.02 billion Muslims. Asia-Pacific held 59% of them. The Middle East and North Africa had 414,110,000, or 94.2% of its people, so it is where Muslims are the highest share. That high share may explain why someone pictures it first, but a share is not the same as a total.
+          criteria:
+            - "It names the publisher and the year."
+            - "It keeps a number and a share apart."
+            - "It states the strongest reason for the other picture and answers it."
+        - type: choice
+          id: headline
+          evidence: independent
+          prompt: "Which headline should the new poster carry?"
+          options:
+            - { id: fair, text: "Most Muslims lived in Asia-Pacific in 2020", correct: true, feedback: "Yes. It states the region, the year and the measure." }
+            - { id: whole, text: "The Muslim world lives in Asia, and nowhere else", feedback: "Other regions also had many Muslims." }
+            - { id: share, text: "Asia-Pacific was the most Muslim region in 2020", feedback: "By share of its people, it was lower than the Middle East and North Africa." }
+          unsure: "Is the headline about a number of people or a share of a region?"
+          hint: "Ask what each headline is measuring."
+          retry:
+            prompt: "Another one. In a made-up league, 70 of 100 members live in the north, where few residents join. Which headline is fair?"
+            options:
+              - { id: most, text: "Most league members live in the north", correct: true, feedback: "Yes. 70 of 100 members is most of them." }
+              - { id: north, text: "Most northern residents are league members", feedback: "Few residents join. Members and residents are different wholes." }
+              - { id: none, text: "The league has no members outside the north", feedback: "30 members live elsewhere." }
+  product: "A corrected poster of about 100 words with a publisher, a year, a number, a share and an answer to the other view."
+  self_check:
+    - "The year and publisher are on the poster."
+    - "Each percentage says what it is a percentage of."
+    - "I did not say that a region is all Muslim or all of the Muslims."
+    - "I gave the strongest reason for the other picture."
+  paper: "Draw a bar for each of the five percentages of the world's Muslims, then write the poster beneath them."
+checks:
+  a:
+    id: ih-g12.u4.ca
+    title: Check A
+    items:
+      - id: ih-g12.u4.ca.1
+        goal: ih-g12.u4.o1
+        kind: recall
+        rationale: "Recall of the region with most Muslims, from lesson 13."
+        type: choice
+        prompt: "According to Pew (2025), which region had most of the world's Muslims in 2020?"
+        options:
+          - { id: asia, text: "Asia-Pacific", correct: true, feedback: "Yes. It had 59%." }
+          - { id: mena, text: "Middle East and North Africa", feedback: "It had 20.5% of the world's Muslims." }
+          - { id: ssa, text: "Sub-Saharan Africa", feedback: "It had 18.2%." }
+        unsure: "One region had more than half."
+        hint: "Ask which share of the world total is biggest."
+      - id: ih-g12.u4.ca.2
+        goal: ih-g12.u4.o3
+        kind: meaning
+        rationale: "Meaning of median age, from lesson 15."
+        type: choice
+        prompt: "What does a median age of 24 mean?"
+        options:
+          - { id: split, text: "At least half are 24 or younger, and at least half are 24 or older.", correct: true, feedback: "Yes. Some may be exactly 24." }
+          - { id: most, text: "Most of the people in the group are about 24 years old.", feedback: "The median does not say that many share that age." }
+          - { id: cap, text: "Few people in the group are much older than 24 years.", feedback: "Many are older than 24, and some may be far older." }
+        unsure: "Line a group up by age and find the middle."
+        hint: "Ask what a middle point does to a group."
+      - id: ih-g12.u4.ca.3
+        goal: ih-g12.u4.o4
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading 49:13 for what it says, from lesson 16."
+        type: choice
+        prompt: "An essay says this verse shows which nation is the noblest. Which statement keeps to what the verse says?"
+        options:
+          - { id: conduct, text: "The noblest in God's sight is the one who is best in conduct.", correct: true, feedback: "Yes. Conduct is what the verse names." }
+          - { id: origin, text: "The noblest is the one who belongs to the largest nation or tribe.", feedback: "The verse says nothing of size." }
+          - { id: none, text: "No person is nobler than any other, whatever their conduct may be.", feedback: "The verse does name a noblest: the best in conduct." }
+        unsure: "Find the sentence about who is noblest."
+        hint: "Look for what the verse says decides it."
+      - id: ih-g12.u4.ca.4
+        goal: ih-g12.u4.o2
+        kind: apply
+        rationale: "Count against share, from lesson 14."
+        type: choice
+        prompt: "In a made-up survey, City X has 900 cyclists among 1,000 adults. City Y has 2,000 cyclists among 20,000 adults. Which is right?"
+        options:
+          - { id: both, text: "Y has more cyclists, and X has the higher share of adults who cycle.", correct: true, feedback: "Yes. 2,000 is more, while 90% is higher than 10%." }
+          - { id: xmore, text: "X has more cyclists, because nearly all of its adults cycle there.", feedback: "900 is fewer than 2,000." }
+          - { id: yshare, text: "Y has the higher share, because its number of cyclists is larger.", feedback: "Y's share is 2,000 of 20,000, which is 10%." }
+        unsure: "Work out the count and the share for each city."
+        hint: "Ask what each percentage is measured against."
+      - id: ih-g12.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: taking one picture for the whole."
+        type: choice
+        prompt: "A made-up orchestra began in the west. Today 60 of its 100 players live in the east. Someone says, \"It is a western orchestra, so most players are western.\" What is fair?"
+        options:
+          - { id: count, text: "The counts show that most players now live in the east.", correct: true, feedback: "Yes. Where it began does not set where players live today." }
+          - { id: keep, text: "The claim holds, because the place where it began decides it.", feedback: "Origin and present numbers are different facts." }
+          - { id: all, text: "The orchestra has no tie to the west, as the players moved away.", feedback: "Where it began is still a fact about it, and 40 live elsewhere than the east." }
+        unsure: "Which fact is about today?"
+        hint: "Ask what was counted and when."
+  b:
+    id: ih-g12.u4.cb
+    title: Check B
+    items:
+      - id: ih-g12.u4.cb.1
+        goal: ih-g12.u4.o3
+        kind: recall
+        rationale: "Recall of the two median ages, from lesson 15."
+        type: choice
+        prompt: "What median ages does Pew give for Muslims and for the world's people as a whole?"
+        options:
+          - { id: right, text: "24.1 and 30.6", correct: true, feedback: "Yes. Muslims were younger on this measure." }
+          - { id: swap, text: "30.6 and 24.1", feedback: "The order is the other way round." }
+          - { id: other, text: "24 and 25", feedback: "25 is not one of the two median ages given." }
+        unsure: "Which group was younger?"
+        hint: "Ask which number belongs to which group."
+      - id: ih-g12.u4.cb.2
+        goal: ih-g12.u4.o2
+        kind: meaning
+        rationale: "Meaning of majority, from lesson 14."
+        type: choice
+        prompt: "What does it mean to say that a group is a majority in a region?"
+        options:
+          - { id: half, text: "It is more than half of the people in that region.", correct: true, feedback: "Yes. It is a matter of share." }
+          - { id: large, text: "It has a very large number of members in that region.", feedback: "A large number can be a small share." }
+          - { id: world, text: "It holds the biggest part of that group found in the world.", feedback: "That compares regions, not the people within one." }
+        unsure: "Think of the two percentages in lesson 14."
+        hint: "Ask what the group is compared with."
+      - id: ih-g12.u4.cb.3
+        goal: ih-g12.u4.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to qualifying a claim, from lesson 16."
+        type: choice
+        prompt: "A student is about to say how every Muslim lives, from figures that only count people. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you do not know; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and what is asked about." }
+          - { id: num, text: "Follow what numbers tell you, since numbers are all that will be asked about.", feedback: "The verse speaks of knowledge and names hearing, sight and heart." }
+          - { id: quiet, text: "Do not speak of other people at all, even when you do have knowledge.", feedback: "The verse is about following what one does not know." }
+        unsure: "What does the first sentence tell us not to do?"
+        hint: "Match each statement with the verse's two sentences."
+      - id: ih-g12.u4.cb.4
+        goal: ih-g12.u4.o1
+        kind: apply
+        rationale: "Checking a regional claim with Pew's figures, from lesson 13."
+        type: choice
+        prompt: "A talk says Europe had more Muslims than sub-Saharan Africa in 2020. Which reply uses Pew's figures correctly?"
+        options:
+          - { id: no, text: "No: Europe held 2.2% of the world's Muslims and sub-Saharan Africa 18.2%.", correct: true, feedback: "Yes. Both figures are shares of the same whole, so they compare." }
+          - { id: yes, text: "Yes: Europe has more people, so it must have more Muslims as well.", feedback: "The size of a region is not the number of its Muslims." }
+          - { id: share, text: "Yes: Europe was 6.0% Muslim, which is more than the 2.2% elsewhere.", feedback: "This mixes a share of a region with a share of the world total." }
+        unsure: "Compare two shares that have the same whole."
+        hint: "Ask what each percentage is a percentage of."
+      - id: ih-g12.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a made-up essay."
+        type: sort
+        prompt: "An essay says, \"Gardeners are mostly from the hill villages.\" A made-up count: 30 gardeners in the hills and 270 in the plain. Sort the replies."
+        categories:
+          - { id: fair, label: Fair reply }
+          - { id: unfair, label: Not fair }
+        items:
+          - { id: plain, text: "The count shows far more gardeners in the plain.", category: fair, feedback: "270 is more than 30." }
+          - { id: tenth, text: "In this count, one gardener in ten is from the hills.", category: fair, feedback: "30 of 300 is a tenth." }
+          - { id: never, text: "Nobody from the hills gardens.", category: unfair, feedback: "30 do." }
+          - { id: skill, text: "Plain gardeners are better at gardening than hill ones.", category: unfair, feedback: "Numbers say nothing of skill." }
+        hint: "Ask what was counted and nothing more."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }

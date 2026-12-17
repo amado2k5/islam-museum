@@ -1,0 +1,233 @@
+id: qr-g08.u2
+number: 2
+slug: unit-2
+title: Manners with the messenger
+question: What do verses 1 to 5 ask about how to behave?
+intro: |
+  Verses 1 to 5 of surah al-Hujurat teach manners toward Prophet Muhammad, beginning with a call to believers. In this unit you read them one request at a time, note what a commentary adds, and practise saying only what each verse says.
+lessons: [qr-g08.u2.l5, qr-g08.u2.l6, qr-g08.u2.l7, qr-g08.u2.l8]
+likely_error: "Turning a verse about manners with the messenger into a rule it does not state."
+repair: "Ask of every claim: whom does the verse name, and which of its words carries this point? Mark anything you add as your own."
+summary_points:
+  - "Verse 1 asks believers not to be forward in the presence of Allah and His messenger, and to keep their duty to Allah."
+  - "Verse 2 asks them not to lift their voices above the voice of Prophet Muhammad or shout to him as to one another, lest their works be lost without their noticing."
+  - "Verse 3 promises forgiveness and a great reward to those who lower their voices before him, whose hearts Allah has tested for righteousness."
+  - "Verses 4 and 5 say that most of those who called him had no sense, that waiting until he came out would have been better for them, and that Allah is Forgiving, Merciful."
+key_visual: qr-g08-u2-five-verses
+handout:
+  title: Says, explains, does not say
+  task: |
+    Draw three columns: "The verse says", "Ibn Kathir explains" and "The verse does not say". Make a row for each of verses 1 to 5. Fill the first column from the English of each verse. Use the second only where a lesson names Ibn Kathir. In the third, write one rule someone might wrongly add.
+  needs: Paper, a pen and the English meaning of verses 49:1 to 5.
+investigation:
+  id: qr-g08.u2.inv
+  title: A fair card for five verses
+  minutes: 20
+  brief: "A study group wants a card about manners in verses 1 to 5. It must not put words into a verse that the verse does not say."
+  steps:
+    - id: first
+      title: Verse 1
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:49:1"
+          teach: "Believers are told not to be forward in the presence of Allah and His messenger, to keep their duty to Allah, and that Allah hears and knows."
+        - type: choice
+          id: card-one
+          evidence: guided
+          prompt: "Which line about verse 1 may go on the card?"
+          options:
+            - { id: says, text: "Do not push ahead of Allah and His messenger.", correct: true, feedback: "Yes. It stays with the verse." }
+            - { id: wide, text: "Never give an opinion until an adult asks you for it.", feedback: "The verse names Allah and His messenger, not adults in general." }
+            - { id: cut, text: "Keep your duty to Allah only when other people can hear you.", feedback: "The verse sets no such limit, and it says Allah hears and knows." }
+          unsure: "Which line can you point to in the English?"
+          hint: "Ask which line adds nothing new."
+    - id: second
+      title: Verse 2
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:49:2"
+          teach: "Believers are told not to lift their voices above the voice of Prophet Muhammad or shout to him as to one another, lest their works be lost without their noticing."
+        - type: choice
+          id: card-two
+          evidence: guided
+          prompt: "Which line about verse 2 may go on the card?"
+          options:
+            - { id: him, text: "Do not raise your voice above his.", correct: true, feedback: "Yes. It keeps the person the verse is about." }
+            - { id: all, text: "Do not raise your voice above anybody's.", feedback: "This widens the verse to everyone." }
+            - { id: heart, text: "A loud voice shows that a heart is not sincere.", feedback: "The verse does not say this, and we may not judge hearts." }
+          unsure: "Look for the person the verse names."
+          hint: "Ask whether the line kept or dropped whom the verse speaks of."
+    - id: column
+      title: The column of extras
+      minutes: 5
+      blocks:
+        - type: sort
+          id: extras
+          evidence: guided
+          prompt: "Where does each sentence belong on the card?"
+          categories:
+            - { id: says, label: "The verses say it" }
+            - { id: not, label: "The verses do not say it" }
+          items:
+            - { id: a, text: "Keep your duty to Allah.", category: says, feedback: "Verse 1 says this." }
+            - { id: b, text: "Debates between pupils are forbidden.", category: not, feedback: "Neither verse speaks of debates." }
+            - { id: c, text: "Do not shout to him as you shout to one another.", category: says, feedback: "Verse 2 says this." }
+            - { id: d, text: "Older people must always speak first.", category: not, feedback: "Neither verse says anything about age." }
+          hint: "Find the words in verse 1 or 2 before you place a sentence in the first pile."
+    - id: finish
+      title: Add verses 3 to 5
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:49:3-5"
+          teach: "Verse 3 promises forgiveness and a great reward to those who lower their voices before the messenger, whose hearts Allah has tested for righteousness. Verses 4 and 5 say that most of those who called him from behind the private rooms had no sense, that waiting until he came out would have been better for them, and that Allah is Forgiving, Merciful."
+        - type: teachback
+          id: card-say
+          prompt: "Finish the card with one line each for verses 3, 4 and 5, and one rule that these verses do not state."
+          model: |
+            Verse 3: those who lower their voices before the messenger, whose hearts Allah has tested for righteousness, are promised forgiveness and a great reward. Verse 4: most of those who called him from behind the private rooms had no sense. Verse 5: waiting until he came out would have been better, and Allah is Forgiving, Merciful. Not stated: a rule about knocking on every door.
+          criteria:
+            - "Each line keeps the person the verse speaks of."
+            - "Words such as most are not changed to all."
+            - "The added rule is clearly marked as not in the verses."
+  product: "A card with one faithful line for each of verses 1 to 5 and one rule the verses do not state."
+  self_check:
+    - "Each line can be pointed to in the English of its verse."
+    - "No line widens a verse about the messenger into a rule for everyone."
+    - "Anything from a commentary is named as Ibn Kathir's explanation."
+  paper: "Number five lines 1 to 5 and write your own restatement on each. Under them write: \"These verses do not say\" and finish the sentence."
+checks:
+  a:
+    id: qr-g08.u2.ca
+    title: Check A
+    items:
+      - id: qr-g08.u2.ca.1
+        goal: qr-g08.u2.o1
+        kind: recall
+        rationale: "Recall of the request in verse 1, from lesson 5."
+        type: choice
+        prompt: "What does verse 49:1 ask believers not to do?"
+        options:
+          - { id: ahead, text: "Be forward before Allah and His messenger.", correct: true, feedback: "Yes. It also asks them to keep their duty to Allah." }
+          - { id: ask, text: "Ask questions when they do not understand.", feedback: "The verse does not forbid asking to learn." }
+          - { id: meet, text: "Meet together without telling anyone first.", feedback: "The verse says nothing about meetings." }
+        unsure: "Think about the word for pushing ahead."
+        hint: "Ask in whose presence the verse speaks."
+      - id: qr-g08.u2.ca.2
+        goal: qr-g08.u2.o2
+        kind: meaning
+        rationale: "Meaning of the warning in verse 2, from lesson 6."
+        type: choice
+        prompt: "What does it mean that works could be rendered vain while you perceive not?"
+        options:
+          - { id: lost, text: "Good deeds could be lost without your noticing.", correct: true, feedback: "Yes. That is why the matter is not small." }
+          - { id: proud, text: "You could become proud of your deeds and boast.", feedback: "Vain here does not mean proud of yourself. It means coming to nothing." }
+          - { id: seen, text: "Other people might not see the good you have done.", feedback: "The words speak of the deeds coming to nothing and of your not noticing." }
+        unsure: "Vain here means coming to nothing."
+        hint: "Ask what happens to the works, and who fails to notice."
+      - id: qr-g08.u2.ca.3
+        goal: qr-g08.u2.o3
+        kind: source
+        show: "q:49:3"
+        rationale: "Reading whom the promise is for, from lesson 7."
+        type: choice
+        prompt: "Whom does this verse describe as having forgiveness and immense reward?"
+        options:
+          - { id: low, text: "Those who lower their voices before the messenger.", correct: true, feedback: "Yes. The verse names them first." }
+          - { id: shy, text: "Those who are too shy to say a word to anyone.", feedback: "The verse speaks of lowering voices before him, not of shyness." }
+          - { id: rec, text: "Those who recite in a soft voice at home.", feedback: "The verse does not mention reciting or home." }
+        unsure: "Find the words that come before the promise."
+        hint: "Ask where these people are when they lower their voices."
+      - id: qr-g08.u2.ca.4
+        goal: qr-g08.u2.o4
+        kind: apply
+        rationale: "Restating verses 4 and 5 faithfully, from lesson 8."
+        type: choice
+        prompt: "A pupil is writing one line on verses 4 and 5 for a display. Which line should she use?"
+        options:
+          - { id: ok, text: "Most callers had no sense; waiting was better; Allah is Forgiving, Merciful.", correct: true, feedback: "Yes. It keeps the judgement on most callers, what was better, and the forgiveness and mercy." }
+          - { id: all, text: "All of those who called him were without sense and without any hope.", feedback: "The verses say most of them, and speak of forgiveness and mercy." }
+          - { id: rule, text: "Calling out to any person from outside a room is forbidden.", feedback: "The verses speak of calls to him, and state no rule for every person." }
+        unsure: "Which line adds nothing and drops nothing important?"
+        hint: "Check how many, to whom, and how the passage ends the point."
+      - id: qr-g08.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a rule the verse does not state."
+        type: choice
+        prompt: "A club leader says verse 49:2 proves that members must never speak louder than the leader. What is the fairest reply?"
+        options:
+          - { id: named, text: "The verse names Prophet Muhammad, not club leaders.", correct: true, feedback: "Yes. A club may set its own rule, but this verse does not set it." }
+          - { id: rank, text: "It applies to leaders too, since each one is in charge of others.", feedback: "Being in charge does not place someone in the verse." }
+          - { id: size, text: "It applies only to clubs that meet to study religion.", feedback: "The verse does not speak of clubs of any kind." }
+        unsure: "Whose voice does the verse mention?"
+        hint: "Ask whether the verse names the person the leader puts there."
+  b:
+    id: qr-g08.u2.cb
+    title: Check B
+    items:
+      - id: qr-g08.u2.cb.1
+        goal: qr-g08.u2.o2
+        kind: recall
+        rationale: "Recall of the requests in verse 2, from lesson 6."
+        type: choice
+        prompt: "Besides not lifting voices above his, what does verse 49:2 ask believers not to do?"
+        options:
+          - { id: shout, text: "Shout to him as they shout to one another.", correct: true, feedback: "Yes. The verse compares the two ways of speaking." }
+          - { id: speak, text: "Speak to him at all unless he speaks first.", feedback: "The verse speaks of how loudly, not of staying silent." }
+          - { id: friend, text: "Talk among themselves while friends are near.", feedback: "The verse says nothing about talking among friends." }
+        unsure: "Think of the comparison in the verse."
+        hint: "Ask what the verse compares speaking to him with."
+      - id: qr-g08.u2.cb.2
+        goal: qr-g08.u2.o1
+        kind: meaning
+        rationale: "Meaning of being forward, from lesson 5."
+        type: choice
+        prompt: "In verse 49:1, which action is closest to being forward?"
+        options:
+          - { id: rush, text: "Deciding before hearing what guides you.", correct: true, feedback: "Yes. Ibn Kathir explains it as not hurrying to decide before him." }
+          - { id: walk, text: "Walking in front of others in a narrow place.", feedback: "Forward here is not about where your feet are in a queue." }
+          - { id: brave, text: "Speaking clearly when you are asked a question.", feedback: "Answering when asked is not pushing ahead." }
+        unsure: "Think of running ahead of guidance."
+        hint: "Ask what comes too early."
+      - id: qr-g08.u2.cb.3
+        goal: qr-g08.u2.o4
+        kind: source
+        show: "q:49:4-5"
+        rationale: "Reading what would have been better, from lesson 8."
+        type: choice
+        prompt: "According to these verses, what would have been better for the callers?"
+        options:
+          - { id: wait, text: "Patience until he came out to them.", correct: true, feedback: "Yes. Verse 5 says so." }
+          - { id: group, text: "Calling together so that he would hear sooner.", feedback: "Verse 5 speaks of patience, not of calling harder." }
+          - { id: enter, text: "Going into the rooms to find him there.", feedback: "The verse speaks of waiting until he came out." }
+        unsure: "Find the word patience."
+        hint: "Ask what verse 5 says they could have done."
+      - id: qr-g08.u2.cb.4
+        goal: qr-g08.u2.o3
+        kind: apply
+        rationale: "Using verse 3 without judging hearts, from lesson 7."
+        type: choice
+        prompt: "After reading verse 3, a pupil wants to rank friends by how quietly they talk. What should he be told?"
+        options:
+          - { id: no, text: "The verse gives no way to judge a friend's heart.", correct: true, feedback: "Yes. It speaks of what Allah knows, about a manner before the messenger." }
+          - { id: yes, text: "Ranking is fair if he listens to each friend for a week.", feedback: "More listening still cannot show what is in a heart." }
+          - { id: one, text: "He may rank them if he keeps the list to himself.", feedback: "Keeping it private does not make the judgement the verse's." }
+        unsure: "Who knows hearts?"
+        hint: "Ask what a voice can show and what it cannot."
+      - id: qr-g08.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A notice in a reading room says, \"Quiet, as verse 49:2 commands all readers.\" How should it be corrected?"
+        options:
+          - { id: own, text: "Ask for quiet as the room's rule, without claiming the verse sets it.", correct: true, feedback: "Yes. The room can have its rule, and the verse is left saying what it says." }
+          - { id: soft, text: "Keep the verse number on the notice, and change \"commands\" to \"advises\".", feedback: "The verse still does not speak of readers or reading rooms." }
+          - { id: more, text: "Add verse 49:3 so that quiet readers are promised a reward.", feedback: "That stretches a second verse in the same way." }
+        unsure: "Whom is verse 2 about?"
+        hint: "Ask whether a reading room appears in the verse."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

@@ -1,0 +1,156 @@
+id: ih-g12.u1.l2
+unit: ih-g12.u1
+number: 2
+slug: the-figure-on-the-poster
+title: The figure on the poster
+question: Who counted, and how?
+outcome:
+  id: ih-g12.u1.o2
+  can: give a figure with its publisher, its year and what it counts
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: publisher, term: publisher, plain: "the body that puts a report or page out under its name" }
+  - { id: definition, term: definition, plain: "a statement of exactly what a figure counts and what it leaves out" }
+  - { id: share, term: share, plain: "the part of a whole, often written as a percentage" }
+sources: ["w:ih12-destatis-migrants", "w:ih12-pew-migrants"]
+
+steps:
+  - id: open
+    title: A bare number
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusuf is making a poster. In large letters he writes "304 MILLION MIGRANTS". His study partner Hana asks three things: who says so, about which year, and counting whom?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is missing from the poster's line?
+        options:
+          - id: three
+            text: Who published it, which year it describes and what it counts.
+            correct: true
+            feedback: "Yes. Without these a reader cannot check it or compare it."
+          - id: exact
+            text: The exact figure down to the last person, so that it looks precise.
+            feedback: "A rounded figure is fine if you say about. More digits do not show where it came from."
+          - id: feel
+            text: A sentence on how migrants felt, so that the number has a meaning.
+            feedback: "A count does not show feelings. First say what the count is."
+        unsure: "Imagine a reader who wants to check the line. Where would they start?"
+        hint: "Ask what Hana asked him."
+
+  - id: read
+    title: Read the labels
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          According to Destatis, the German Federal Statistical Office, citing figures from the United Nations department known as UN DESA, there were about 304 million international migrants in 2024. That was 3.7% of the world's people. The count covers people of all religions.
+
+          Here there are two names. UN DESA is where the figures come from. Destatis is the page that reports them. Name both, so a reader can follow the trail.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-destatis-migrants"
+        text: "A page of Destatis, a government statistics office, citing UN DESA."
+      - type: text
+        text: |
+          Pew Research Center, a research institute, reported in 2024 that about 80 million migrants in 2020 were Muslim. That was 29% of all migrants, while Muslims were about 25% of the world's people.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-pew-migrants"
+        text: "From Pew Research Center, Muslim migrants around the world, 2024."
+      - type: text
+        text: |
+          Notice the two different wholes. 3.7% is a part of all people in 2024. 29% is a part of all migrants in 2020. They are not the same kind of figure, so read each with its own year and its own group.
+      - type: gloss
+        term: publisher
+      - type: gloss
+        term: share
+      - type: gloss
+        term: definition
+      - type: text
+        text: |
+          The words "international migrant" need a definition. Destatis says a person's country of birth is used where it is known, and citizenship otherwise. Pew counts people living outside their country of birth: the number living abroad at one time, not the number who moved in a year. An honest writer looks it up in the report before comparing it with another figure.
+      - type: example
+        title: A worked example
+        setup: "Fix the poster line."
+        moves:
+          - { label: What, text: "About 304 million international migrants, all religions." }
+          - { label: When, text: "The year 2024." }
+          - { label: Who, text: "According to Destatis, citing UN DESA." }
+
+  - id: try
+    title: Pick the full line
+    minutes: 4
+    blocks:
+      - type: choice
+        id: full-line
+        evidence: guided
+        prompt: Which line states the Pew figure fully and fairly?
+        options:
+          - id: full
+            text: "According to Pew (2024), about 80 million migrants in 2020 were Muslim."
+            correct: true
+            feedback: "Yes. It names the publisher, both years and the group counted."
+          - id: now
+            text: "According to Pew, about 80 million migrants are Muslim today."
+            feedback: "The figure is for 2020. A report from 2024 does not make it a count of today."
+          - id: all
+            text: "In 2020 there were about 80 million international migrants (Pew, 2024)."
+            feedback: "80 million is the number of Muslim migrants, not of all migrants."
+        unsure: "Check the year counted, the year published and the group."
+        hint: "Compare each line with the sentence about Pew, word by word."
+
+  - id: repair
+    title: Numbers do not speak alone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A figure does not speak for itself. It needs a publisher, a year and a definition. Two years can appear: the year counted and the year published. Keep them apart. If you cannot find one of the three, say that it is missing. A plain note such as "definition not found" is more useful to a reader than a confident guess.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up newsletter says, \"Our library now has 12,000 readers.\" It gives no date and no explanation of \"reader\". What should Sami do before using it?"
+        options:
+          - id: ask
+            text: Find the year and what counts as a reader, or say that these are not given.
+            correct: true
+            feedback: "Yes. A card holder and a weekly visitor are not the same thing."
+          - id: use
+            text: Use it as it stands, since a library is sure to know how many readers it has.
+            feedback: "It may know, but the line does not say when or what was counted."
+          - id: round
+            text: Change it to about 10,000, so that he cannot be far wrong.
+            feedback: "Changing a figure without a reason invents a new one."
+        reason:
+          prompt: Why?
+          options:
+            - { id: meaning, text: "Without a year and a definition, readers cannot tell what it measures.", correct: true, feedback: "Yes. That is what makes a figure usable." }
+            - { id: small, text: "Small organisations often count wrongly, so every one of their figures is doubtful.", feedback: "Size is not the point. The line leaves out what was measured." }
+            - { id: odd, text: "A figure with a comma in it is probably an estimate.", feedback: "A comma tells you nothing about how it was counted." }
+        unsure: "What would two people need to know to mean the same by reader?"
+        hint: "Run Hana's questions over the newsletter line."
+        retry:
+          prompt: "Another one. A made-up page says, \"Attendance rose to 500.\" Which question matters most?"
+          options:
+            - { id: ofwhat, text: "Attendance at what, in which period, and according to whom?", correct: true, feedback: "Yes. These give the definition, the time and the source." }
+            - { id: happy, text: "Were the people who attended pleased with it?", feedback: "Worth asking another day, but it does not tell you what 500 measures." }
+            - { id: more, text: "Could the writer have wanted the number to look bigger than it was?", feedback: "A guess about motive does not help you read the figure." }
+
+recall:
+  - { id: ih-g12.u1.l2.r1, q: "What three things does a figure need before you can use it?", a: "A publisher, a year and a definition of what it counts." }
+  - { id: ih-g12.u1.l2.r2, q: "According to Destatis, citing UN DESA, about how many international migrants were there in 2024?", a: "About 304 million, or 3.7% of the world's people, of all religions." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three boxes headed Who, When and What is counted. Invent a bare number about a made-up town. Fill the boxes, writing "not given" where you must. Then rewrite the number as one full sentence.
