@@ -10,7 +10,7 @@ lessons:
   - ar-g01.u5.l3
   - ar-g01.u5.l4
 likely_error: Ayn and ghayn are the same letter.
-repair: Ghayn has one dot above. Ayn has none.
+repair: "No. Ayn and ghayn are two different letters. Ghayn has one dot above. Ayn has none."
 summary_points:
   - I can find loop za and ayn.
   - I can find ghayn and fa.
@@ -283,5 +283,5 @@ checks:
             picture: ar-g01-letter-za-heavy
         unsure: Look at your letter cards again.
         hint: Think of an open curl. Check the dots.
-updated: 2026-12-16
-review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
+updated: 2026-12-17
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Codex (AI), 17 December 2026; unit repair wording only", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }
