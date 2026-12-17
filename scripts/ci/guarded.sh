@@ -7,13 +7,18 @@
 #   bash scripts/ci/guarded.sh <command> [arguments...]
 set -euo pipefail
 total=$(awk '/^MemTotal/ {print int($2 / 1024)}' /proc/meminfo)
-caps=(-p "MemoryHigh=$((total - 3072))M" -p CPUWeight=50)
+high=$((total - 3072))
 for pid in $(pgrep -f 'Runner\.(Listener|Worker)' || true); do
   echo -900 | sudo -n tee "/proc/$pid/oom_score_adj" > /dev/null 2>&1 || true
 done
-if sudo -n systemd-run --scope --quiet "${caps[@]}" true 2> /dev/null; then
-  echo "guarded: memory throttled from $((total - 3072)) MB of $total MB, half CPU weight"
-  exec sudo -n -E systemd-run --scope --quiet --uid="$(id -u)" --gid="$(id -g)" "${caps[@]}" -- env "PATH=$PATH" "HOME=$HOME" nice -n 5 "$@"
+# This shell moves into a group of its own and the command inherits it: the user and the environment stay as they are.
+group=/sys/fs/cgroup/guarded-$$
+if sudo -n mkdir "$group" 2> /dev/null \
+  && echo "${high}M" | sudo -n tee "$group/memory.high" > /dev/null 2>&1 \
+  && echo $$ | sudo -n tee "$group/cgroup.procs" > /dev/null 2>&1; then
+  echo 50 | sudo -n tee "$group/cpu.weight" > /dev/null 2>&1 || true
+  echo "guarded: memory throttled from $high MB of $total MB"
+else
+  echo "::warning::guarded.sh could not set a memory limit here; running without one"
 fi
-echo "::warning::guarded.sh could not set a memory limit here; running without one"
 exec nice -n 5 "$@"
