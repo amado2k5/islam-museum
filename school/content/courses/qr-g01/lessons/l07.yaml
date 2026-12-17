@@ -1,0 +1,139 @@
+id: qr-g01.u2.l3
+unit: qr-g01.u2
+number: 7
+slug: which-comes-first
+title: The first surah
+question: Which surah is number one?
+outcome:
+  id: qr-g01.u2.o3
+  can: say al-Fatihah is surah number one
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: surah
+    term: surah
+    plain: a named chapter of the Qur'an
+sources:
+  - q:1:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami sees Gran open her copy.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Which surah is number one?
+        options:
+          - id: it-has-no-number
+            text: It has no number
+            feedback: Each surah has a number.
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes. It is number one.
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It is number 112, near the end.
+        unsure: It is okay not to know yet.
+        hint: It opens the Qur'an.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran shows Rami the list of surahs. Al-Fatihah is surah number one. Al-Ikhlas is number 112. It is near the end. Rami lines up three blocks. He points to the first one. It stands for al-Fatihah.
+      - type: gloss
+        term: surah
+      - type: source
+        ref: q:1:1
+        teach: Al-Fatihah is surah number one in a copy.
+      - type: example
+        title: Watch how Rami shows order
+        setup: Three blocks stand in a row.
+        moves:
+          - label: Start
+            text: He points to the first block.
+          - label: Name
+            text: He says al-Fatihah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Rami starts the row here. Which mark is first?
+        options:
+          - id: the-middle-box
+            text: The middle box
+            feedback: That one is in the middle.
+            picture: qr-g01-middle-place
+          - id: a-box-near-the-end
+            text: A box near the end
+            feedback: That one comes later.
+            picture: qr-g01-near-end
+          - id: the-first-box
+            text: The first box
+            correct: true
+            feedback: Yes. That box is first.
+            picture: qr-g01-first-place
+        unsure: Count the boxes from the start.
+        hint: Our row starts on the left.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which surah is number one in the copy?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes. It opens the copy.
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It comes near the end.
+          - id: neither-one
+            text: Neither one
+            feedback: One of our two is first.
+        unsure: What did Gran show?
+        hint: Think of Rami's first block.
+        retry:
+          prompt: Where is al-Ikhlas in the list?
+          options:
+            - id: it-is-not-there
+              text: It is not there
+              feedback: It is in the list.
+            - id: near-the-end
+              text: Near the end
+              correct: true
+              feedback: Yes. It is number 112.
+            - id: at-the-very-start
+              text: At the very start
+              feedback: Al-Fatihah is at the start.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Line up three toys. Point to the first.
+        criteria:
+          - I pointed to the first.
+          - I said al-Fatihah.
+recall:
+  - id: qr-g01.u2.l3.r1
+    q: Which surah is number one?
+    a: Al-Fatihah.
+  - id: qr-g01.u2.l3.r2
+    q: Where is al-Ikhlas?
+    a: Near the end.
+paper:
+  title: On paper
+  text: Draw a row. Colour the first box.
+band: 1-2
+adult_note: This is the order in a written copy. It is not the order of revelation.

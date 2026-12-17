@@ -1,0 +1,174 @@
+id: is-g03.u3.l11
+unit: is-g03.u3
+number: 11
+slug: allah-knows-everything
+title: The grain under the soil
+question: What does it mean that Allah knows everything?
+outcome:
+  id: is-g03.u3.o3
+  can: say that Allah knows all things, seen and hidden
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: hidden
+  term: hidden
+  plain: not easy to see, or not seen at all
+- id: knows
+  term: knows everything
+  plain: nothing is missed or left out
+sources:
+- q:6:59
+- q:2:271
+steps:
+- id: open
+  title: Where did it go?
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zara looks at tall wheat. She can see the grains at the top. One tiny grain drops into dark soil. The soil covers it. "I cannot see it now," she says. Her uncle says, "Muslims believe Allah knows where it is."
+  - type: figure
+    asset: is-g03-grain
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can anyone nearby see the dropped grain now?
+    options:
+    - id: nobody
+      text: No, it is hidden in the soil.
+      correct: true
+      feedback: Yes. The soil covers it, so nobody nearby sees it.
+    - id: zara
+      text: Yes, Zara sees it clearly.
+      feedback: She looks and cannot find it. Read the story again.
+    - id: uncle
+      text: Yes, her uncle is holding it.
+      feedback: The grain fell into the soil. Nobody is holding it.
+    unsure: Where did the grain go?
+    hint: Think about what covers it.
+- id: read
+  title: Read about knowing
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Muslims believe Allah *knows everything*. That means nothing is missed. Some things people see. Some things are *hidden* from them.
+
+      A flower is easy to see. A seed under soil is hidden. Muslims believe Allah knows both.
+
+      Allah knows what you need, and Allah is merciful. A worry or a mistake is no reason for fear. Some things are private. If a secret worries you, or someone hurts you, tell a trusted grown-up.
+
+      The verse uses old words. "Invisible" means what people cannot see. A "record" keeps things written down. You may skip it or ask a grown-up you trust.
+  - type: source
+    ref: q:6:59
+    teach_heading: What the verse says
+    teach: |
+      This verse says Allah knows what is on land and in the sea. Not one leaf falls without Allah knowing it. It names a grain in the dark earth too.
+  - type: source
+    ref: q:2:271
+    teach_heading: One more verse
+    teach: |
+      This verse is about giving. Almsgiving means charity. It ends by saying Allah knows what people do.
+  - type: gloss
+    term: knows
+  - type: gloss
+    term: hidden
+  - type: example
+    title: Watch how
+    setup: A leaf falls behind a high wall.
+    moves:
+    - label: Who sees it
+      text: Maybe no person sees it.
+    - label: What Muslims say
+      text: '"Allah knows about that leaf."'
+- id: picture
+  title: Seen and hidden
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows four things. Think about who nearby could see each one.
+  - type: figure
+    asset: is-g03-u3-seen-hidden
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is it easy to see, or hidden from people?
+    categories:
+    - id: seen
+      label: Easy to see
+    - id: hid
+      label: Hidden from people
+    items:
+    - id: s1
+      text: A leaf falls in front of you.
+      category: seen
+      feedback: You can watch it fall.
+    - id: s2
+      text: A seed lies under the soil.
+      category: hid
+      feedback: The soil covers it.
+    - id: s3
+      text: You wave to a friend across the path.
+      category: seen
+      feedback: A wave is easy to see.
+    - id: s4
+      text: Who left a gift when nobody was there.
+      category: hid
+      feedback: The gift shows, but nobody saw who left it.
+    after: Muslims believe Allah knows all four.
+    hint: Ask whether a person could watch it.
+    unsure: Would a person standing near know about it?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Omar picks up litter when nobody is looking. What do Muslims say?
+    options:
+    - id: knows
+      text: Allah knows what he did.
+      correct: true
+      feedback: Yes. Hidden acts are known to Allah.
+    - id: none
+      text: Only people who watched can know it.
+      feedback: People may miss it. Muslims believe Allah knows.
+    - id: seen
+      text: It only counts if a friend sees.
+      feedback: The lesson says Allah knows hidden things too.
+    reason:
+      prompt: Why can Muslims say this?
+      options:
+      - id: all
+        text: They believe Allah knows all things.
+        correct: true
+        feedback: Yes. Seen and hidden are both known.
+      - id: loud
+        text: Omar will tell everyone later.
+        feedback: The belief does not depend on Omar telling anyone.
+    unsure: Who did the lesson say knows hidden things?
+    hint: Think about who can know hidden things.
+    retry:
+      prompt: Sara thinks a kind thing quietly and then helps. Nobody watches. What is true for Muslims?
+      options:
+      - id: knows
+        text: Allah knows about it.
+        correct: true
+        feedback: Yes. Nothing is missed.
+      - id: lost
+        text: It is lost, like the grain.
+        feedback: The grain is hidden from Zara. Muslims believe Allah knows where it is.
+recall:
+- id: is-g03.u3.l11.r1
+  q: What does it mean that Allah knows everything?
+  a: Nothing is missed or hidden from Allah.
+- id: is-g03.u3.l11.r2
+  q: Name one hidden thing from the lesson.
+  a: A grain or seed under the soil.
+paper:
+  title: Seen and hidden
+  text: |
+    Draw one thing you can see. Draw one thing that is hidden. Label each one.

@@ -235,6 +235,10 @@ Grade 1, 17 December 2026: **`is-g01` released** on the AI review route (D20): C
 Grade 1, 17 December 2026: **`hd-g01` released** on the AI review route (D20); log in `reviews/hd-g01/review-log.json`.
 
 Grade 1, 17 December 2026: **`ih-g01` released** on the AI review route (D20); log in `reviews/ih-g01/review-log.json`.
+
+Grade 1, 17 December 2026: **`qr-g01` released** on the AI review route (D20); log in `reviews/qr-g01/review-log.json`.
+
+Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); log in `reviews/ar-g01/review-log.json`.
 - Grade 2, 16 December 2026: the engine for Grades 1 to 5 is on `main` and merged into `school/grade2-islamic-studies`. `is-g02` records are written (32 lessons, 8 units) and check clean except for pictures not yet registered. Picture bank for `is-g02`: 70 pictures from ChatGPT plus 14 SVG drawings (made-up people appear in present-day story scenes only). ChatGPT asked the account to slow down once ("try again in 2 minutes"), so generation now runs in one chat with pauses. Next: convert, register, check, review, sign off `is-g02`.
 
 - Grade 2, 17 December 2026: Islamic Studies 2 (`is-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", each said it read all 334 pages); `reviews/is-g02/`, 69 ChatGPT pictures and 18 drawings. 189 findings: 165 fixed, 17 rejected with reasons, 7 low ones deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Hadith (`hd-g02`).
@@ -247,3 +251,5 @@ Grade 1, 17 December 2026: **`ih-g01` released** on the AI review route (D20); l
 - `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.
 
 - Note for `is-g04`: the two whole-site browser crawls did not finish on this machine under load; see `evidence/2026-12-16/checks-is-g04.md`.
+
+**Grade 3, Islamic Studies (`is-g03`), released in the repository on 16 December 2026.** 8 units, 32 lessons, 19 pictures made with ChatGPT and 30 SVG diagrams. ChatGPT and Gemini reviewed the whole course; findings and decisions are in `reviews/is-g03/review-log.json`. No teacher or scholar has reviewed it and no child has tried it. Not deployed.

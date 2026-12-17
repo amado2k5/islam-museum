@@ -1,0 +1,143 @@
+id: qr-g01.u7.l2
+unit: qr-g01.u7
+number: 26
+slug: says-one
+title: Which teaches One?
+question: Which surah says Allah is the One?
+outcome:
+  id: qr-g01.u7.o2
+  can: choose al-Ikhlas for Allah is the One
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:112:1
+  - q:112:4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami hears a short surah.
+      - type: figure
+        asset: qr-g01-quiet-corner
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Which surah says He is Allah, the One?
+        options:
+          - id: neither-one
+            text: Neither one
+            feedback: One of the two says it.
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: It praises and asks.
+        unsure: It is okay not to know yet.
+        hint: It has four ayahs.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran shows a new card, the One card. She reads a short surah. Rami hears, He is Allah, the One. He hears that nothing is like Him. He picks the al-Ikhlas card. Al-Fatihah is a different surah. Both speak about Allah.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:112:1
+        teach: The first line here is the opening. It is not counted in al-Ikhlas. Ayah one says He is Allah, the One.
+      - type: source
+        ref: q:112:4
+        teach: Nothing and no one is like Him.
+      - type: example
+        title: Watch how Rami picks
+        setup: Gran reads a few lines.
+        moves:
+          - label: Hear
+            text: He hears the word One.
+          - label: Pick
+            text: He takes the al-Ikhlas card.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Nothing is like Him. Which surah?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: Think of the short one.
+          - id: neither
+            text: Neither
+            feedback: One of them says it.
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+        unsure: Which one says One?
+        hint: It is its last ayah.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which card goes with al-Ikhlas?
+        options:
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. It stands for that theme.
+            picture: qr-g01-card-one
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise lines.
+            picture: qr-g01-card-praise
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for requests.
+            picture: qr-g01-card-ask
+        unsure: It is not about asking.
+        hint: Think of its theme.
+        retry:
+          prompt: Which surah has four ayahs and says One?
+          options:
+            - id: both-the-same
+              text: Both the same
+              feedback: Their counts differ.
+            - id: al-ikhlas
+              text: Al-Ikhlas
+              correct: true
+              feedback: Yes.
+            - id: al-fatihah
+              text: Al-Fatihah
+              feedback: It has seven.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to the al-Ikhlas name card.
+        criteria:
+          - I chose al-Ikhlas.
+          - I said Allah is One.
+recall:
+  - id: qr-g01.u7.l2.r1
+    q: Which says He is the One?
+    a: Al-Ikhlas.
+  - id: qr-g01.u7.l2.r2
+    q: How many ayahs?
+    a: Four.
+paper:
+  title: On paper
+  text: Draw four circles.
+band: 1-2
+adult_note: Both surahs speak of one God. Al-Ikhlas says it most directly.
