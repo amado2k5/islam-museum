@@ -9,7 +9,7 @@ import { checkSite } from "../src/lib/schema.mjs";
 import { buildSite } from "../src/build.mjs";
 import { SCHOOL } from "../src/lib/util.mjs";
 import { GRADE_LIMITS, limitsFor, longSentences } from "../src/lib/grades.mjs";
-import { PICTURE_LIMITS, generatedPictureProblems } from "../src/lib/pictures.mjs";
+import { PICTURE_LIMITS, PROMPT_ENDING, generatedPictureProblems, promptEndsWell } from "../src/lib/pictures.mjs";
 import { arabicProblems } from "../src/lib/words.mjs";
 import { makeRoot, tempDir, htmlPages } from "./helpers.mjs";
 import { addYoungCourse, addPicture, webpHeader, PICTURE_ENTRY } from "./young.mjs";
@@ -72,7 +72,27 @@ test("a picture that is too large, too heavy, not WebP or unrecorded is refused"
   assert.match(spoiled(Buffer.from("not a picture at all, only some text"), PICTURE_ENTRY), /is not a WebP file/);
   const { generated, ...bare } = PICTURE_ENTRY;
   assert.match(spoiled(webpHeader(900, 600), bare), /needs its generated record/);
-  assert.match(spoiled(webpHeader(900, 600), { ...PICTURE_ENTRY, generated: { ...generated, prompt: "A table." } }), /must end with the sentences/);
+  assert.match(spoiled(webpHeader(900, 600), { ...PICTURE_ENTRY, generated: { ...generated, prompt: "A table." } }), /must be the exact prompt/);
+});
+
+const frame = (banned) => `Draw one picture for a young children's school lesson.
+Subject: one white plate with three brown dates, in the middle.
+Style: a flat, friendly children's-book illustration on a warm cream paper background. Landscape, 3:2.
+It must not contain: ${banned}; any letters, numbers, words, Arabic or other
+writing, or marks that look like writing; any logo, flag, map, border, frame or watermark; anything
+frightening. Animals, if any, are drawn simply and naturally, not as cartoon characters. It is a drawing, not
+a photograph.`;
+const withPrompt = (prompt) => { const r = makeRoot(); addPicture(r, { ...PICTURE_ENTRY, generated: { ...PICTURE_ENTRY.generated, prompt } }); return checkSite(loadSite({ root: r }), { partial: true }).errors; };
+
+test("a recorded prompt may end as the school's picture frame does, or with the fixed sentences", () => {
+  for (const prompt of [frame("any person, face, hand or body part"), frame("any real or recognisable person"), `Three dates on a plate. ${PROMPT_ENDING}`]) assert.deepEqual(withPrompt(prompt), [], prompt);
+});
+
+test("a prompt with neither ending is refused", () => {
+  assert.match(withPrompt("Three dates on a plate. It is a drawing, not a photograph.").join("\n"), /must be the exact prompt/);
+  assert.equal(promptEndsWell(frame("anything frightening")), false, "the list names no person");
+  assert.equal(promptEndsWell(frame("any person").replace(/writing/g, "text")), false, "the list does not name writing");
+  assert.equal(promptEndsWell(`${frame("any person")} Add a label.`), false, "something follows the frame");
 });
 
 test("a letter entry holds one letter, and a word is not a letter", () => {
