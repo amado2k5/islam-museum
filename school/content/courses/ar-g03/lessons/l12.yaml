@@ -1,0 +1,163 @@
+id: ar-g03.u3.l12
+unit: ar-g03.u3
+number: 12
+slug: i-or-you
+title: I or you?
+question: Which word fits?
+outcome:
+  id: ar-g03.u3.o4
+  can: choose ana, anta or anti for a picture card
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Cards on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Nora is a made-up girl. She has a set of cards on a desk. One card shows a mirror. One card shows an arrow. Her aunt asks her to choose a word.
+  - type: figure
+    asset: ar-g03-desk
+    caption: A desk for card games.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which card might go with the word I?
+    options:
+    - id: m
+      text: The mirror card
+      correct: true
+      feedback: Yes. A mirror shows yourself.
+    - id: a
+      text: The arrow card
+      feedback: An arrow points out to someone else.
+    - id: n
+      text: No card at all
+      feedback: One card does stand for I.
+    unsure: Which card shows yourself?
+    hint: Think about looking into glass.
+- id: read
+  title: Choose with care
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Are you speaking about yourself? Say {w:ana}. Are you speaking to one boy? Say {w:anta}. To one girl, say {w:anti}.
+
+
+      For one person, Arabic has two words for you. Talking about someone else needs other words. Unit 4 shows them.'
+  - type: words
+    title: Three words
+    entries:
+    - ana
+    - anta
+    - anti
+  - type: text
+    text: You can check your choice with two questions. Is the word about me? If it is, use ana. Am I talking straight to someone? Then pick anta or anti. Go slowly. The mirror and the arrows can remind you. It is fine to change your mind. Ask your helper to say each word again.
+  - type: more
+    title: Where this comes from
+    text: These words are listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Nora picks a card with an arrow to a girl.
+    moves:
+    - label: Ask who
+      text: The arrow points to a girl.
+    - label: Ask if I
+      text: It is not about Nora herself.
+    - label: Choose
+      text: She says anti.
+- id: picture
+  title: Picture cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: Read the three cards. Ask your helper to say each word. Then sort the cards below.
+  - type: figure
+    asset: ar-g03-u3-three-picks
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which word fits each card?
+    categories:
+    - id: n
+      label: ana
+    - id: a
+      label: anta
+    - id: i
+      label: anti
+    items:
+    - id: s1
+      text: A mirror card
+      category: n
+      feedback: A mirror is about yourself.
+    - id: s2
+      text: An arrow to a boy puppet
+      category: a
+      feedback: You to a boy is anta.
+    - id: s3
+      text: An arrow to a girl puppet
+      category: i
+      feedback: You to a girl is anti.
+    hint: Ask who the word is about.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A puppet points at its own chest. Which word fits?
+    options:
+    - id: n
+      text: '{w:ana}'
+      correct: true
+      feedback: Yes. It talks about itself.
+    - id: a
+      text: '{w:anta}'
+      feedback: Anta points to a boy listener.
+    - id: i
+      text: '{w:anti}'
+      feedback: Anti points to a girl listener.
+    unsure: Where does the puppet point?
+    hint: Which card shows yourself?
+    reason:
+      prompt: Why?
+      options:
+      - id: self
+        text: It is about the speaker.
+        correct: true
+        feedback: Yes. Ana means I.
+      - id: boy
+        text: All puppets use anta.
+        feedback: Anta is only for a boy listener.
+    retry:
+      prompt: A puppet turns to a boy puppet and points. Which word?
+      options:
+      - id: a
+        text: '{w:anta}'
+        correct: true
+        feedback: Yes. You, to a boy.
+      - id: n
+        text: '{w:ana}'
+        feedback: Ana would be about itself.
+      - id: i
+        text: '{w:anti}'
+        feedback: Anti is for a girl.
+recall:
+- id: ar-g03.u3.l12.r1
+  q: Which word is for you to a boy?
+  a: Anta.
+- id: ar-g03.u3.l12.r2
+  q: Which word means I?
+  a: Ana.
+paper:
+  title: Three cards
+  text: Draw a mirror and two arrows with ana, anta and anti. Play spot the mistake. A helper uses one wrongly, and you fix it.

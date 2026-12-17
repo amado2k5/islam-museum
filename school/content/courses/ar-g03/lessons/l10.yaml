@@ -1,0 +1,154 @@
+id: ar-g03.u3.l10
+unit: ar-g03.u3
+number: 10
+slug: anta-means-you-boy
+title: Anta means you
+question: How do you say you to a boy?
+outcome:
+  id: ar-g03.u3.o2
+  can: say anta when a made-up speaker talks to a boy
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A game with puppets
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina and Sami are made-up children. They play with two puppets at a desk. Lina's puppet turns to Sami's puppet. It wants to say you. Sami's puppet is a boy.
+  - type: figure
+    asset: is-g03-school-bag
+    caption: A school bag for puppet play.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which word might Arabic need here?
+    options:
+    - id: boy
+      text: A word for you that fits a boy.
+      correct: true
+      feedback: Yes. Arabic has a form for talking to a boy.
+    - id: i
+      text: The word for I.
+      feedback: Lina is not talking about herself.
+    - id: he
+      text: The word for he.
+      feedback: He is for talking about someone. Lina speaks to him.
+    unsure: Is Lina's puppet talking to someone, or about them?
+    hint: It speaks right to the puppet.
+- id: read
+  title: Meet anta
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Say {w:anta} to one boy or man. It means you. It ends with a short a sound.
+
+
+      Arabic has another word for one girl. It has others for more people. So you pick the word by who you speak to. Your own name does not matter. Ask a grown-up or teacher to say the word.'
+  - type: words
+    title: You, to a boy
+    entries:
+    - anta
+    - ana
+  - type: text
+    text: It helps to think about who listens. Imagine a puppet that faces another puppet. The first one is the speaker. The second one is the listener. When the listener is a boy, the speaker can say anta. The puppets are only pretend. No real names are needed. Ask your helper to play the game with you.
+  - type: more
+    title: Where this comes from
+    text: Both words are listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Lina's puppet talks to Sami's puppet.
+    moves:
+    - label: Who is it to
+      text: It speaks to a boy puppet.
+    - label: Choose the word
+      text: It chooses anta.
+    - label: Say it
+      text: You means anta here.
+- id: picture
+  title: Follow the arrow
+  minutes: 3
+  blocks:
+  - type: text
+    text: Read the three steps in the picture. The speaker says ana for I. The boy hears anta for you.
+  - type: figure
+    asset: ar-g03-u3-anta-arrow
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Sami is spoken to. Which word means you?
+    options:
+    - id: anta
+      text: '{w:anta}'
+      correct: true
+      feedback: Yes. Sami is a boy.
+    - id: ana
+      text: '{w:ana}'
+      feedback: Ana means I, the speaker.
+    - id: anti
+      text: '{w:anti}'
+      feedback: Anti is for a girl or woman.
+    unsure: Who is being spoken to?
+    hint: Think about the word for a boy.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A puppet talks to a boy puppet named Omar. Which word fits?
+    options:
+    - id: anta
+      text: '{w:anta}'
+      correct: true
+      feedback: Yes. It talks to a boy.
+    - id: anti
+      text: '{w:anti}'
+      feedback: Anti is for a girl or woman.
+    - id: huwa
+      text: '{w:huwa}'
+      feedback: Huwa means he, not you.
+    unsure: Is it talking to Omar or about him?
+    hint: The word is for you, to a boy.
+    reason:
+      prompt: Why that word?
+      options:
+      - id: to
+        text: It is said to a boy.
+        correct: true
+        feedback: Yes. The listener decides the form.
+      - id: from
+        text: The speaker is a boy.
+        feedback: The word depends on the listener, not the speaker.
+    retry:
+      prompt: A teacher puppet talks to Omar, a boy puppet. Which word means you?
+      options:
+      - id: anta
+        text: '{w:anta}'
+        correct: true
+        feedback: Yes. The listener is a boy.
+      - id: ana
+        text: '{w:ana}'
+        feedback: Ana means I.
+      - id: hiya
+        text: '{w:hiya}'
+        feedback: Hiya means she.
+recall:
+- id: ar-g03.u3.l10.r1
+  q: What does anta mean?
+  a: You, to a boy or man.
+- id: ar-g03.u3.l10.r2
+  q: What does ana mean?
+  a: I.
+paper:
+  title: Arrow card
+  text: Draw an arrow on a card. Write anta under it. Play a turn game. Point the card at a toy and say anta.

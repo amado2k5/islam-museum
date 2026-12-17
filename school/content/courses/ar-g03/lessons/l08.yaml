@@ -1,0 +1,160 @@
+id: ar-g03.u2.l8
+unit: ar-g03.u2
+number: 8
+slug: read-three-long-words
+title: Read three long words
+question: Can you read three long words?
+outcome:
+  id: ar-g03.u2.o4
+  can: read three long words with a helper
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: At the desk
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sana is a made-up girl. She sits at a desk with her helper. On the desk lie three word cards. Each word has one long sound. Sana wants to read all three today.
+  - type: figure
+    asset: ar-g03-desk
+    caption: A desk for reading together.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Sana do first with a new card?
+    options:
+    - id: look
+      text: Look for the letter that makes a sound long.
+      correct: true
+      feedback: Yes. It helps her know which sound to hold.
+    - id: guess
+      text: Guess and hurry to the next card.
+      feedback: Guessing can slip past the long sound.
+    - id: shut
+      text: Close her eyes while reading.
+      feedback: She needs to see the letters.
+    unsure: What tells a reader how long a sound is?
+    hint: Think about alif, waw and ya.
+- id: read
+  title: Read with a helper
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Here are three cards. The word {w:bab} has a long a. The word {w:tut} has a long u. The word {w:fil} has a long i.
+
+
+      Ask a grown-up or teacher to say each word. Then say it after them. Point to the long letter as you hold the sound.'
+  - type: words
+    title: Three cards
+    entries:
+    - bab
+    - tut
+    - fil
+  - type: text
+    text: Long words are easier in small pieces. Start at the right side of the word. Read one letter and its sign. Move left to the next letter. Most Arabic letters join to the next one. Alif and waw do not. When you meet a helper letter, hold the sound. It is fine to try again. Your helper can say the word as often as you need.
+  - type: more
+    title: Where the meanings come from
+    text: The word meanings were checked in the Arabic entries of Wiktionary. Anyone can edit it.
+    source: w:wiktionary-arabic
+  - type: more
+    title: Long vowels
+    text: Thatcher's Arabic grammar of 1911 explains long vowels.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Sana reads {w:tut}.
+    moves:
+    - label: Find the long letter
+      text: The waw follows a damma.
+    - label: Listen
+      text: Her helper says the word slowly.
+    - label: Say it
+      text: She holds the u, then says t.
+- id: picture
+  title: Three steps
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows three steps for reading. Use them on each card. Keep your finger under the word.
+  - type: figure
+    asset: ar-g03-u2-read-steps
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the reading steps in order.
+    items:
+    - id: i1
+      text: Find the letter that makes a sound long.
+    - id: i2
+      text: Listen to your helper say the word.
+    - id: i3
+      text: Say the word after your helper.
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First you find the long letter. Then you hear it. Then you say it.
+    hint: Think about what helps you before you speak.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sana reads {w:dik}. Which sound does she hold?
+    options:
+    - id: i
+      text: The i sound
+      correct: true
+      feedback: Yes. A ya follows the kasra.
+    - id: a
+      text: The a sound
+      feedback: There is no alif in this word.
+    - id: u
+      text: The u sound
+      feedback: There is no waw in this word.
+    unsure: Find the long letter in the word.
+    hint: The letter has dots below it.
+    reason:
+      prompt: Why that sound?
+      options:
+      - id: ya
+        text: A ya follows a kasra.
+        correct: true
+        feedback: Yes. That ya makes the i long.
+      - id: last
+        text: It is at the end of the word.
+        feedback: The place alone does not choose the sound.
+    retry:
+      prompt: A card says {w:kitab}. Which sound is held?
+      options:
+      - id: a
+        text: The a sound
+        correct: true
+        feedback: Yes. An alif follows a fatha.
+      - id: i
+        text: The i sound
+        feedback: The kasra here is short. The alif comes later.
+      - id: u
+        text: The u sound
+        feedback: There is no waw in this word.
+recall:
+- id: ar-g03.u2.l8.r1
+  q: What does tuut mean?
+  a: Mulberries, a fruit.
+- id: ar-g03.u2.l8.r2
+  q: What sound is long in fiil?
+  a: The i sound.
+paper:
+  title: Read to someone
+  text: Copy the Arabic for baab, tuut and fiil from this lesson. Start at the right. Cover the Latin letters. Point to each long letter.

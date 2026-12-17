@@ -1,0 +1,296 @@
+id: ar-g03.u3
+number: 3
+slug: unit-3
+title: I and you
+question: How do we say I and you?
+intro: Do Units 1 and 2 first. For one person, Arabic has one you for a boy, one for a girl.
+lessons:
+- ar-g03.u3.l9
+- ar-g03.u3.l10
+- ar-g03.u3.l11
+- ar-g03.u3.l12
+likely_error: Thinking there is one word for you.
+repair: To one boy or man, say anta. To one girl or woman, say anti.
+summary_points:
+- '{w:ana} means I, for a boy or a girl.'
+- '{w:anta} means you, to one boy or man.'
+- '{w:anti} means you, to one girl or woman.'
+key_visual: ar-g03-u3-anti-ending
+handout:
+  title: Puppet talk
+  task: Draw two puppets as simple shapes. Write ana, anta and anti beside them.
+  needs: Paper and coloured pencils.
+investigation:
+  id: ar-g03.u3.inv
+  title: Mirror and arrow cards
+  minutes: 15
+  brief: Make cards for I and you. Use a mirror and arrows. Then play with two toys.
+  steps:
+  - id: choose
+    title: Pick the words
+    minutes: 5
+    blocks:
+    - type: choice
+      id: mir
+      evidence: guided
+      prompt: A card shows a mirror. Which word goes on it?
+      options:
+      - id: n
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes. A mirror shows yourself.
+      - id: a
+        text: '{w:anta}'
+        feedback: Anta is for a boy listener.
+      - id: i
+        text: '{w:anti}'
+        feedback: Anti is for a girl listener.
+      unsure: Who is in a mirror?
+      hint: A mirror shows the speaker.
+  - id: make
+    title: Make the arrows
+    minutes: 10
+    blocks:
+    - type: text
+      text: Draw a mirror card and two arrow cards. Label them. Then two toys take turns using the cards.
+    - type: sort
+      id: cards
+      evidence: guided
+      prompt: Which label goes on each card?
+      categories:
+      - id: n
+        label: ana
+      - id: a
+        label: anta
+      - id: i
+        label: anti
+      items:
+      - id: s1
+        text: The mirror card
+        category: n
+        feedback: A mirror means I.
+      - id: s2
+        text: The arrow to a boy puppet
+        category: a
+        feedback: You to a boy is anta.
+      - id: s3
+        text: The arrow to a girl puppet
+        category: i
+        feedback: You to a girl is anti.
+      hint: Who is the word about?
+  product: 'Three cards: a mirror and two arrows, each labelled.'
+  self_check:
+  - My mirror card says ana.
+  - My arrow cards say anta and anti.
+  - My cards use simple shapes.
+  - I pointed to the Arabic word for each.
+  paper: Draw three boxes on one sheet. Draw one mirror and two arrows and label each.
+checks:
+  a:
+    id: ar-g03.u3.ca
+    title: Check A
+    items:
+    - id: ar-g03.u3.ca.1
+      goal: ar-g03.u3.o1
+      kind: recall
+      rationale: Recall of ana from lesson 9.
+      type: choice
+      prompt: Which word means I?
+      options:
+      - id: n
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes. Ana means I.
+      - id: a
+        text: '{w:anta}'
+        feedback: Anta means you to a boy.
+      - id: h
+        text: '{w:huwa}'
+        feedback: Huwa means he.
+      unsure: Think of the mirror card.
+      hint: It is about yourself.
+    - id: ar-g03.u3.ca.2
+      goal: ar-g03.u3.o2
+      kind: meaning
+      rationale: Meaning of anta, from lesson 10.
+      type: choice
+      prompt: Who do you say anta to?
+      options:
+      - id: b
+        text: A boy or man you are talking to.
+        correct: true
+        feedback: Yes. Anta is for him.
+      - id: g
+        text: A girl or woman you are talking to.
+        feedback: A girl hears anti.
+      - id: s
+        text: Yourself.
+        feedback: Yourself is ana.
+      unsure: Think about the listener.
+      hint: Anta ends with a short a.
+    - id: ar-g03.u3.ca.3
+      goal: transfer
+      kind: source
+      rationale: Finding I in a verse meaning.
+      show: q:109:4
+      type: choice
+      prompt: "Look only at the start of the meaning, And I. Which course word means I?"
+      options:
+      - id: a
+        text: "{w:ana}"
+        correct: true
+        feedback: "Yes. Ana means I."
+      - id: b
+        text: "{w:anta}"
+        feedback: "That means you, to a boy or man."
+      - id: c
+        text: "{w:anti}"
+        feedback: "That means you, to a girl or woman."
+      unsure: "Which word does a speaker use for itself?"
+      hint: "Think of the mirror card."
+    - id: ar-g03.u3.ca.4
+      goal: ar-g03.u3.o3
+      kind: apply
+      rationale: Choosing anti from a new situation.
+      type: choice
+      prompt: A puppet speaks to a girl puppet. Which word?
+      options:
+      - id: i
+        text: '{w:anti}'
+        correct: true
+        feedback: Yes. It is for a girl.
+      - id: a
+        text: '{w:anta}'
+        feedback: Anta is for a boy.
+      - id: n
+        text: '{w:ana}'
+        feedback: Ana is for the speaker.
+      unsure: Who listens?
+      hint: Look at the end sound.
+    - id: ar-g03.u3.ca.5
+      goal: ar-g03.u3.o4
+      kind: apply
+      rationale: Choosing among three words, from lesson 12.
+      type: choice
+      prompt: A puppet points to itself. Which word?
+      options:
+      - id: n
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes. It talks about itself.
+      - id: a
+        text: '{w:anta}'
+        feedback: That is for a boy listener.
+      - id: i
+        text: '{w:anti}'
+        feedback: That is for a girl listener.
+      unsure: Where does it point?
+      hint: It points to its own chest.
+  b:
+    id: ar-g03.u3.cb
+    title: Check B
+    items:
+    - id: ar-g03.u3.cb.1
+      goal: ar-g03.u3.o1
+      kind: recall
+      rationale: Recall of ana with a new speaker.
+      type: choice
+      prompt: Lina wants to say I. Which word?
+      options:
+      - id: n
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes. Ana means I.
+      - id: i
+        text: '{w:anti}'
+        feedback: Anti is you to a girl.
+      - id: y
+        text: '{w:hiya}'
+        feedback: Hiya means she.
+      unsure: Is she talking about herself?
+      hint: A girl and boy use the same word.
+    - id: ar-g03.u3.cb.2
+      goal: ar-g03.u3.o2
+      kind: meaning
+      rationale: Meaning of anti.
+      type: choice
+      prompt: What does anti mean?
+      options:
+      - id: g
+        text: You, to a girl or woman
+        correct: true
+        feedback: Yes. That is anti.
+      - id: b
+        text: You, to a boy or man
+        feedback: That is anta.
+      - id: i
+        text: I
+        feedback: That is ana.
+      unsure: Compare it with anta.
+      hint: It ends with a short i.
+    - id: ar-g03.u3.cb.3
+      goal: transfer
+      kind: source
+      rationale: Finding you in a verse meaning.
+      show: q:88:21
+      type: choice
+      prompt: "Thou is an old word for you, said to one person. Which word means you, to a man?"
+      options:
+      - id: a
+        text: "{w:anta}"
+        correct: true
+        feedback: "Yes. Anta means you, to a boy or man."
+      - id: b
+        text: "{w:anti}"
+        feedback: "That is for a girl or woman."
+      - id: c
+        text: "{w:ana}"
+        feedback: "Ana means I."
+      unsure: "Is the word you or I?"
+      hint: "Think about the arrow to a boy puppet."
+    - id: ar-g03.u3.cb.4
+      goal: ar-g03.u3.o3
+      kind: apply
+      rationale: Choosing anta from a new situation.
+      type: choice
+      prompt: A puppet talks to a boy puppet named Yusuf. Which word?
+      options:
+      - id: a
+        text: '{w:anta}'
+        correct: true
+        feedback: Yes. He is a boy listener.
+      - id: i
+        text: '{w:anti}'
+        feedback: Anti is for a girl.
+      - id: n
+        text: '{w:ana}'
+        feedback: Ana is for the speaker.
+      unsure: Who is the listener?
+      hint: Think about who listens.
+    - id: ar-g03.u3.cb.5
+      goal: ar-g03.u3.o4
+      kind: apply
+      rationale: Sorting by listener.
+      type: sort
+      prompt: Which word does each listener get?
+      categories:
+      - id: a
+        label: anta
+      - id: i
+        label: anti
+      items:
+      - id: s1
+        text: Karim, a made-up boy
+        category: a
+        feedback: A boy hears anta.
+      - id: s2
+        text: Sana, a made-up girl
+        category: i
+        feedback: A girl hears anti.
+      - id: s3
+        text: Omar, a made-up boy
+        category: a
+        feedback: A boy hears anta.
+      hint: Look at who listens.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }

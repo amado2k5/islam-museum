@@ -1,0 +1,156 @@
+id: ar-g03.u3.l9
+unit: ar-g03.u3
+number: 9
+slug: ana-means-i
+title: Ana means I
+question: How do you say I?
+outcome:
+  id: ar-g03.u3.o1
+  can: say ana when a made-up person means I
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A card with a chair
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami is a made-up boy. He sits on a wooden chair in a game. He wants to tell a puppet about himself. He points to his own chest. He needs one Arabic word.
+  - type: figure
+    asset: ar-g03-chair
+    caption: Sami has a chair like this.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which English word does Sami need?
+    options:
+    - id: i
+      text: I
+      correct: true
+      feedback: Yes. He is talking about himself.
+    - id: you
+      text: you
+      feedback: You is for the person you speak to.
+    - id: we
+      text: we
+      feedback: We means more than one person, with the speaker.
+    unsure: Who is Sami talking about?
+    hint: He points to his own chest.
+- id: read
+  title: Meet ana
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The word {w:ana} means I. A boy says it. A girl says it too. Sami says ana. Lina says ana. It is the same word for both.
+
+
+      It ends with an alif. Say its end as your teacher does.
+
+
+      In English, I often starts a sentence. Arabic can do the same. Ask a grown-up or teacher to say {w:ana}.'
+  - type: words
+    title: The word for I
+    entries:
+    - ana
+  - type: text
+    text: Try a little game with a toy puppet. The puppet points to its own chest. It says ana. A second puppet does the same. Both puppets use the same word. Each one speaks about itself. That is the job of this word. It does not change for a boy or a girl.
+  - type: more
+    title: Where this comes from
+    text: The word is listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Lina, a made-up girl, wants to say I.
+    moves:
+    - label: Who speaks
+      text: Lina speaks about herself.
+    - label: Choose the word
+      text: She chooses ana.
+    - label: Say it
+      text: Her helper says it, then Lina says it.
+- id: picture
+  title: Mirror and arrow
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the two cards. A mirror shows yourself. An arrow points to someone else. Use the cards to choose.
+  - type: figure
+    asset: ar-g03-u3-mirror-arrow
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card goes with {w:ana}?
+    options:
+    - id: m
+      text: The mirror card
+      correct: true
+      feedback: Yes. Ana means I, about yourself.
+    - id: a
+      text: The arrow card
+      feedback: The arrow points to you, another person.
+    - id: b
+      text: Neither card
+      feedback: One card does stand for I.
+    unsure: Ana is about the speaker.
+    hint: A mirror shows the one who looks.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina points to herself and wants to say I. Which word fits?
+    options:
+    - id: ana
+      text: '{w:ana}'
+      correct: true
+      feedback: Yes. Ana means I.
+    - id: anta
+      text: '{w:anta}'
+      feedback: Anta means you, to a boy or man.
+    - id: anti
+      text: '{w:anti}'
+      feedback: Anti means you, to a girl or woman.
+    unsure: Who is Lina pointing to?
+    hint: Think about the word for the speaker.
+    reason:
+      prompt: Why that word?
+      options:
+      - id: self
+        text: Lina talks about herself.
+        correct: true
+        feedback: Yes. The speaker uses ana.
+      - id: girl
+        text: Every girl uses anti about herself.
+        feedback: Anti is for the person you talk to.
+    retry:
+      prompt: Sami wants to say I am here. Which word starts it?
+      options:
+      - id: ana
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes. Ana is the word for I.
+      - id: huwa
+        text: '{w:huwa}'
+        feedback: Huwa means he.
+      - id: nahnu
+        text: '{w:nahnu}'
+        feedback: Nahnu means we.
+recall:
+- id: ar-g03.u3.l9.r1
+  q: What does ana mean?
+  a: I.
+- id: ar-g03.u3.l9.r2
+  q: Can a boy and a girl both say ana?
+  a: Yes.
+paper:
+  title: A mirror card
+  text: Draw a simple mirror on a card. Write ana under it. Do not draw a face. Say ana to a grown-up.
