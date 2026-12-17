@@ -1,0 +1,180 @@
+id: ih-g04.u4.l16
+unit: ih-g04.u4
+number: 16
+slug: four-leaders-jobs
+title: Jobs of leaders
+question: How did the four serve?
+outcome:
+  id: ih-g04.u4.o4
+  can: compare two jobs that leaders did
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: serve
+  term: serve
+  plain: to do work that helps others
+- id: compare
+  term: compare
+  plain: to say how two things are alike and different
+sources:
+- w:ih04-caliphs
+- h:bukhari-4987-g04
+steps:
+- id: open
+  title: Two helpers
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ih-g04-pic-helpers-table, caption: "Two different jobs help one garden." }
+  - type: story
+    text: |-
+      In a pretend club, one helper made the list of members. Another copied the rules for new rooms.
+
+      They did different work, but both wanted the club to run well.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do their jobs share?
+    options:
+    - id: help
+      text: Both jobs help the whole club.
+      correct: true
+      feedback: Yes. Both serve others. Now look at the caliphs.
+    - id: same
+      text: They are exactly the same job.
+      feedback: A list and copying rules are different tasks.
+    - id: none
+      text: Neither job helps anyone.
+      feedback: Both help people in the club.
+    unsure: Who gains from each job?
+    hint: Think about who uses the list and the rules.
+- id: read
+  title: Two jobs
+  minutes: 4
+  blocks:
+  - type: text
+    text: |-
+      The four caliphs led one after another: Abu Bakr, Umar, Uthman, Ali. They did not lead at the same time. Other Muslims understand who should have led differently, and older grades explain it.
+
+      To serve means to help others. The museum record says Umar set up registers. A register is a written list, such as a list of payments.
+  - type: source
+    ref: h:bukhari-4987-g04
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells of Uthman. A Companion named Hudhayfah was worried by disagreements over recitation. Uthman had copies of the Qur'an made and sent one to each province.
+    applies: Here is a second job. It was done so that disagreements would not divide people.
+  - type: text
+    text: |-
+      Comparing helps us see more than one side. We ask two questions: what is alike, and what is different?
+
+      Both jobs needed care. A register must be kept in order. A copy must match the pages it came from.
+
+      But one was about people and payments. The other was about copies of the Qur'an.
+
+      A good comparison names both sides.
+  - type: gloss
+    term: serve
+  - type: gloss
+    term: compare
+  - type: more
+    title: Where these facts come from
+    text: The order of the caliphs and the registers come from the Islam Museum's records.
+    source: w:ih04-caliphs
+  - type: figure
+    asset: ih-g04-u4-four-in-row
+  - type: figure
+    asset: ih-g04-u4-two-jobs
+  - type: example
+    title: A worked example
+    setup: Compare two helpers in a club.
+    moves:
+    - label: Same
+      text: Both help the club.
+    - label: Different
+      text: One made a list. One copied rules.
+- id: try
+  title: Alike or different?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: jobs
+    evidence: guided
+    prompt: Sort each line about Umar and Uthman.
+    categories:
+    - id: alike
+      label: Alike
+    - id: diff
+      label: Different
+    items:
+    - id: i1
+      text: Both jobs served the community.
+      category: alike
+      feedback: Both helped many people.
+    - id: i2
+      text: Both were done by a caliph.
+      category: alike
+      feedback: Umar and Uthman were caliphs.
+    - id: i3
+      text: One made registers. One had copies written.
+      category: diff
+      feedback: The work was not the same.
+    - id: i4
+      text: One was about lists. One was about the Qur'an.
+      category: diff
+      feedback: They were about different things.
+    hint: Ask if the line is true of both jobs or splits them.
+- id: new
+  title: Compare two new jobs
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend gardener waters plants. Another labels seed boxes. What is the best comparison?
+    options:
+    - id: both
+      text: Both help the garden, but they do different work.
+      correct: true
+      feedback: Yes. This says how they are alike and different.
+    - id: onlysame
+      text: They are the same job.
+      feedback: Watering and labelling differ.
+    - id: onlydiff
+      text: They have nothing in common.
+      feedback: Both help the garden.
+    unsure: Find one likeness and one difference.
+    hint: A good comparison says both.
+    reason:
+      prompt: Why is that a good comparison?
+      options:
+      - id: two
+        text: It names one likeness and one difference.
+        correct: true
+        feedback: Yes. Comparing looks at both.
+      - id: long
+        text: It says which gardener did the harder job.
+        feedback: Picking a winner is not saying how they are alike and different.
+      - id: nice
+        text: It tells everything about watering.
+        feedback: That describes one job. A comparison looks at two.
+    retry:
+      prompt: Another one. One child keeps the class books. Another waters the plant.
+      options:
+      - id: both
+        text: Both serve the class, with different work.
+        correct: true
+        feedback: Yes. Alike and different.
+      - id: same
+        text: Both do exactly the same work.
+        feedback: The work differs.
+      - id: none
+        text: Neither helps the class.
+        feedback: Both help.
+recall:
+- id: ih-g04.u4.l16.r1
+  q: Did the four caliphs lead at the same time?
+  a: No. They led one after another.
+- id: ih-g04.u4.l16.r2
+  q: Name two jobs that served people.
+  a: Umar set up registers. Uthman had copies of the Qur'an written.
+paper:
+  title: Compare two jobs
+  text: Draw two circles that overlap. In the middle, write what two jobs share. Write one difference in each side.
