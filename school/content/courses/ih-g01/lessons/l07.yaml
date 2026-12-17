@@ -56,9 +56,12 @@ steps:
         text: Today we press a switch. Long ago there was no switch. People used oil lamps. A small flame gave a soft light. Museums keep very old lamps. A lamp helped people see at night.
       - type: gloss
         term: lamp
-      - type: source
-        ref: w:museum-records
-        teach: Museum records show very old lamps.
+      - type: text
+        text: Museum records show very old lamps.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Rami compares
         setup: Rami sees two lamps.

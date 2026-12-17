@@ -56,9 +56,12 @@ steps:
         text: A place is somewhere you can be. A home is a place. A garden is a place. Places have things in them. We see houses, trees and roads. We can draw a place. Point to one place near you.
       - type: gloss
         term: place
-      - type: source
-        ref: w:museum-records
-        teach: A museum writes down places people lived.
+      - type: text
+        text: A museum writes down places people lived.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Lina looks
         setup: Lina looks outside.

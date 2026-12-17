@@ -56,9 +56,12 @@ steps:
         text: Look at this new letter. It is {w:letter-za-heavy}. The loop and stick now have a dot. One dot sits above it. A grown-up says its name aloud. English has no sound like this one. Draw its shape in the air with one finger.
       - type: gloss
         term: heavy-za
-      - type: source
-        ref: w:thatcher-arabic-grammar
-        teach: A grammar book lists heavy za as a letter.
+      - type: text
+        text: A grammar book lists heavy za as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
       - type: example
         title: Watch how Noor finds heavy za
         setup: Some cards lie in a row.

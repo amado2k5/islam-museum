@@ -56,9 +56,12 @@ steps:
         text: Lina finds {w:letter-alif} first. It is tall and straight. She finds {w:letter-ba} next. It has one dot below. Then she finds {w:letter-mim}, a knot with tail. She turns to her toy friend. She says {w:salam}. You can play this too.
       - type: gloss
         term: friend
-      - type: source
-        ref: w:thatcher-arabic-grammar
-        teach: The same grammar book gives letters and greetings.
+      - type: text
+        text: The same grammar book gives letters and greetings.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
       - type: example
         title: Watch how Lina plays
         setup: Three cards lie on the rug.

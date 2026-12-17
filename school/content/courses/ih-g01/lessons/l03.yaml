@@ -56,9 +56,12 @@ steps:
         text: Lina grows a bean. First she puts it in soil. Next she gives it water. Last a small plant grows. First, next, last. Say the three words. Point as you say them.
       - type: gloss
         term: last
-      - type: source
-        ref: w:museum-records
-        teach: Order helps us tell what happened.
+      - type: text
+        text: Order helps us tell what happened.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Lina orders
         setup: Lina has three cards.

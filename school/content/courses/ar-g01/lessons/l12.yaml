@@ -56,9 +56,12 @@ steps:
         text: Look at this new letter. It is {w:letter-sin}. It has small bumps in a row. It has no dots at all. A grown-up says its name aloud. It sounds like the s in sun. Draw its shape in the air with one finger.
       - type: gloss
         term: sin
-      - type: source
-        ref: w:thatcher-arabic-grammar
-        teach: A grammar book lists sin as a letter.
+      - type: text
+        text: A grammar book lists sin as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
       - type: example
         title: Watch how Maya finds sin
         setup: Some cards lie in a row.

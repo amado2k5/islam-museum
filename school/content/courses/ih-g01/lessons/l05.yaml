@@ -56,9 +56,12 @@ steps:
         text: Some things are new. Some things are old. A new book is crisp and clean. An old book has soft, worn pages. Long ago was before you were born. Museums keep old things.
       - type: gloss
         term: old
-      - type: source
-        ref: w:museum-records
-        teach: A museum keeps old things to learn from.
+      - type: text
+        text: A museum keeps old things to learn from.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Sami sorts
         setup: Sami has two books.

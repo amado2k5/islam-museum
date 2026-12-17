@@ -56,9 +56,12 @@ steps:
         text: Hana plays with her blocks. Then play time ends. After playing, she tidies up. She puts blocks in a box. Play is before. Tidying is after. Now the floor is clear. Then she smiles. She can play again later.
       - type: gloss
         term: after
-      - type: source
-        ref: w:museum-records
-        teach: Stories have a before and an after.
+      - type: text
+        text: Stories have a before and an after.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Hana tidies
         setup: Hana has finished playing.

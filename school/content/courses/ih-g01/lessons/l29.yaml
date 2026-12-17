@@ -56,9 +56,12 @@ steps:
         text: "Our story has three cards. The start is Makkah. Prophet Muhammad was born there. He lived there first. So we put Makkah first. Say: first, Makkah. Find the hills card. Put it at the start."
       - type: gloss
         term: start
-      - type: source
-        ref: w:museum-records
-        teach: Museum records start the story in Makkah.
+      - type: text
+        text: Museum records start the story in Makkah.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Maya starts
         setup: Maya has three cards.

@@ -56,9 +56,12 @@ steps:
         text: Look at this new letter. It is {w:letter-ra}. It slides down like a little tail. It has no dots at all. A grown-up says its name aloud. It is a tapped r, unlike English r. Draw its shape in the air with one finger.
       - type: gloss
         term: ra
-      - type: source
-        ref: w:thatcher-arabic-grammar
-        teach: A grammar book lists ra as a letter.
+      - type: text
+        text: A grammar book lists ra as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
       - type: example
         title: Watch how Noor finds ra
         setup: Some cards lie in a row.

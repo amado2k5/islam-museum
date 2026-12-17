@@ -56,9 +56,12 @@ steps:
         text: Look at this new letter. It is {w:letter-kaf}. It is tall, with a small mark inside. It has no dots at all. A grown-up says its name aloud. It sounds like the k in kite. Draw its shape in the air with one finger.
       - type: gloss
         term: kaf
-      - type: source
-        ref: w:thatcher-arabic-grammar
-        teach: A grammar book lists kaf as a letter.
+      - type: text
+        text: A grammar book lists kaf as a letter.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
       - type: example
         title: Watch how Lina finds kaf
         setup: Some cards lie in a row.

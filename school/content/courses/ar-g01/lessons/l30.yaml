@@ -56,9 +56,12 @@ steps:
         text: Mum says {w:salam}. Omar says {w:wa-alaykum}. It means, and on you be peace. Now both have wished peace. It is like passing a ball. One sends it, one sends it back. Say the answer with your grown-up.
       - type: gloss
         term: reply
-      - type: source
-        ref: w:thatcher-arabic-grammar
-        teach: A grammar book gives this answer too.
+      - type: text
+        text: A grammar book gives this answer too.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:thatcher-arabic-grammar
       - type: example
         title: Watch how Omar replies
         setup: Mum greets Omar in the kitchen.

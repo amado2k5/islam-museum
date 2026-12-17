@@ -56,9 +56,12 @@ steps:
         text: "Rami wakes up before breakfast. Then he eats bread and fruit. Waking is first. Eating comes next. Before means earlier. After means later. Say it with me: wake, then eat. Which one do you do first?"
       - type: gloss
         term: before
-      - type: source
-        ref: w:museum-records
-        teach: The museum puts old stories in order too.
+      - type: text
+        text: The museum puts old stories in order too.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
       - type: example
         title: Watch how Rami orders
         setup: Rami thinks about his morning.
