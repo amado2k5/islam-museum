@@ -13,13 +13,13 @@ likely_error: Thinking all a sounds are the same length.
 repair: A letter alif after a fatha makes the a sound long.
 summary_points:
 - Fatha sits above, kasra below, and damma above as a curl.
-- An alif after a fatha makes the a long.
-- Bab means a door and kitab means a book.
+- 'An alif after a fatha makes the a long: {w:long-a}.'
+- '{w:bab} means a door. {w:kitab} means a book.'
 - A grown-up or teacher helps you say the sounds.
 key_visual: ar-g03-u1-alif-joins
 handout:
   title: Short and long lines
-  task: Draw a short line and write ba. Draw a long line and write baa. Say each one to your helper.
+  task: Draw a short line and write ba. Draw a long line and write baa. Say each, or point as a helper says it.
   needs: Paper and a pencil.
 investigation:
   id: ar-g03.u1.inv
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: Ask your helper to say {w:ba-a} and {w:long-a}. Listen two times.
+      text: Ask your helper to say {w:ba-a} and {w:long-a}. Listen two times. No helper? Look for the alif instead.
     - type: choice
       id: which
       evidence: guided
@@ -44,7 +44,7 @@ investigation:
         feedback: Yes. The alif makes it last.
       - id: s
         text: '{w:ba-a}'
-        feedback: This one is quick, so it gets the short line.
+        feedback: This one is short, so it gets the short line.
       unsure: Which has an alif?
       hint: The alif stretches the sound.
   - id: draw
@@ -66,7 +66,7 @@ investigation:
       - id: s1
         text: '{w:ba-a}'
         category: s
-        feedback: A quick sound needs a short line.
+        feedback: A short sound needs a short line.
       - id: s2
         text: '{w:long-a}'
         category: l
@@ -74,14 +74,15 @@ investigation:
       - id: s3
         text: '{w:bab}'
         category: l
-        feedback: Bab has an alif after its first b.
+        feedback: Baab has an alif after its first b.
       hint: Look for an alif.
   product: A card with a short line and a long line, labelled.
   self_check:
   - My short line is for ba.
   - My long line is for baa.
-  - I said both sounds with a helper.
-  paper: Fold paper into two parts. Draw a line in each part. Label one ba and one baa.
+  - I said both sounds, or pointed to them.
+  - I found the Arabic alif on a card.
+  paper: On one sheet, draw two lines. Label one ba and one baa. No scissors are needed.
 checks:
   a:
     id: ar-g03.u1.ca
@@ -92,7 +93,7 @@ checks:
       kind: recall
       rationale: Recall of the vowel signs from lesson 1.
       type: choice
-      prompt: Which sign sits below a letter?
+      prompt: Which of our three signs sits below a letter?
       options:
       - id: k
         text: Kasra
@@ -131,7 +132,7 @@ checks:
       rationale: A long a in a new word from a verse.
       show: q:18:64
       type: choice
-      prompt: "The meaning starts with He said. Find the first word, on the right. What does its alif do?"
+      prompt: "Ask a grown-up to point to the first word, on the right. What does its alif do?"
       options:
       - id: a
         text: "It makes the first a sound longer."
@@ -174,13 +175,13 @@ checks:
       - id: door
         text: A door
         correct: true
-        feedback: Yes. Bab means a door.
+        feedback: Yes. Baab means a door.
       - id: book
         text: A book
-        feedback: A book is kitab.
+        feedback: A book is kitaab.
       - id: pupil
         text: A boy pupil
-        feedback: A boy pupil is talib.
+        feedback: A pupil who is a boy is taalib.
       unsure: Remember the first long word.
       hint: You open it to go in.
   b:
@@ -223,7 +224,7 @@ checks:
       - id: k
         text: It has a kasra.
         feedback: Baa has a fatha and an alif.
-      unsure: Say ba and baa slowly.
+      unsure: Think of ba and baa.
       hint: Which takes more time?
     - id: ar-g03.u1.cb.3
       goal: transfer
@@ -231,7 +232,7 @@ checks:
       rationale: A long a near the end of a word in a verse.
       show: q:55:7
       type: choice
-      prompt: "Look at the last word, on the left. It has an alif. Which sound is stretched?"
+      prompt: "Ask a grown-up to point to the last word. Which sound does its alif stretch?"
       options:
       - id: a
         text: "An a sound."
@@ -250,7 +251,7 @@ checks:
       kind: apply
       rationale: Sorting by length with new words.
       type: choice
-      prompt: Which one has only short sounds?
+      prompt: Which one has no long aa?
       options:
       - id: n
         text: '{w:nahnu}'
@@ -258,12 +259,12 @@ checks:
         feedback: Yes. It has no alif.
       - id: b
         text: '{w:bab}'
-        feedback: Bab has an alif.
+        feedback: Baab has an alif.
       - id: k
         text: '{w:kitab}'
-        feedback: Kitab has an alif.
-      unsure: Which word lacks a tall alif?
-      hint: Look for the word with no alif.
+        feedback: Kitaab has an alif.
+      unsure: Say each word with your helper.
+      hint: A long aa needs a helper letter.
     - id: ar-g03.u1.cb.5
       goal: ar-g03.u1.o4
       kind: apply
@@ -274,13 +275,13 @@ checks:
       - id: k
         text: '{w:kitab}'
         correct: true
-        feedback: Yes. Kitab means a book.
+        feedback: Yes. Kitaab means a book.
       - id: b
         text: '{w:bab}'
-        feedback: Bab means a door.
+        feedback: Baab means a door.
       - id: t
         text: '{w:talib}'
-        feedback: Talib means a boy pupil.
+        feedback: Taalib means a pupil, in the form for a boy.
       unsure: Think of reading.
       hint: It has pages.
 updated: '2026-12-16'

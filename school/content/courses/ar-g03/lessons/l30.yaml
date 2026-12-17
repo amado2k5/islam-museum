@@ -54,18 +54,20 @@ steps:
     text: |-
       A *name* is what we call a person. Line two is ana and a made-up name. You know {w:ana}. It means I.
 
-      Say {w:ana} {w:sami}. It means I am Sami. Or say {w:ana} {w:lina}. It means I am Lina. Arabic needs no word for am. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      Say {w:s-ana-sami}. It means I am Sami. Or say {w:s-ana-lina}. It means I am Lina. This simple sentence needs no word for am. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: Line two
     entries:
     - ana
     - sami
     - lina
+    - s-ana-sami
+    - s-ana-lina
   - type: gloss
     term: name
   - type: example
     title: Watch how
-    setup: Lina acts as a made-up girl called Lina.
+    setup: Lina shows how to say the name line.
     moves:
     - label: Word one
       text: '{w:ana}'
@@ -134,7 +136,7 @@ steps:
       feedback: Huwa means he. The child speaks about himself.
     - id: s
       text: '{w:salam} {w:sami}'
-      feedback: That greets Sami. Line two says who is speaking.
+      feedback: This begins with a greeting. Line two begins with ana.
     unsure: Who is speaking?
     hint: The speaker uses the word for I.
     reason:
@@ -159,7 +161,7 @@ steps:
         feedback: Hiya means she. Lina speaks about herself.
       - id: s
         text: '{w:shukran} {w:lina}'
-        feedback: That thanks Lina.
+        feedback: That is thanks, not a name line.
 recall:
 - id: ar-g03.u8.l30.r1
   q: What does ana mean?
@@ -169,4 +171,4 @@ recall:
   a: No. A made-up name is perfect.
 paper:
   title: Line two
-  text: Draw an envelope. Write ana and a made-up name inside it.
+  text: Draw an envelope. Write ana and a made-up name inside. Start Arabic on the right.

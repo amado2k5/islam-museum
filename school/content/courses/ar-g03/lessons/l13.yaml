@@ -6,9 +6,9 @@ title: Huwa means he
 question: How do you say he?
 outcome:
   id: ar-g03.u4.o1
-  can: say huwa when talking about a made-up boy
+  can: choose huwa for a made-up boy, and say it with a helper
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -32,7 +32,7 @@ steps:
     prompt: Who is Lina talking about?
     options:
     - id: sami
-      text: Sami, who is not there.
+      text: Sami, the boy she tells about.
       correct: true
       feedback: Yes. She talks about him.
     - id: self
@@ -41,14 +41,14 @@ steps:
     - id: puppet
       text: The puppet, to its face.
       feedback: That would be you, not he.
-    unsure: Is Sami in the room?
+    unsure: Who is she telling the puppet about?
     hint: She tells the puppet about someone.
 - id: read
   title: Meet huwa
   minutes: 3
   blocks:
   - type: text
-    text: 'The word {w:huwa} means he. Use it to talk about a boy or man. You do not talk to him. You talk about him.
+    text: 'The word {w:huwa} means he. In these lessons, use it for a boy or man. You talk about him, not to him.
 
 
       Compare {w:anta}. It means you, to a boy. Ask a grown-up or teacher to say both words.'
@@ -59,7 +59,9 @@ steps:
     - anta
     - sami
   - type: text
-    text: Think of two puppets talking about a third one. The third one is far across the room. The puppets do not speak to him. They speak about him. So they use huwa. The word you choose depends on who you mean. It does not depend on who you are. A made-up puppet makes a good practice friend. Your helper can play it too.
+    text: Think of two puppets talking about a third one. The third one can be near or far. The puppets do not speak to him. They speak about him. So they use huwa. The word you choose depends on who you mean. It does not depend on who you are. A made-up puppet makes a good practice friend. Your helper can play it too.
+  - type: text
+    text: Arabic uses huwa in other ways too. The Qur'an uses it for Allah. Muslims believe Allah is not a man or a boy.
   - type: more
     title: Where this comes from
     text: The word is listed in Thatcher's Arabic grammar of 1911, page 31.
@@ -155,4 +157,4 @@ recall:
   a: About him.
 paper:
   title: A name card
-  text: Write Sami, a made-up name, on a card. Under it write huwa. Tell a grown-up one thing about him.
+  text: Write Sami, a made-up name, on a card. Under it write huwa. Tell a grown-up one thing about him. You can also copy the Arabic word.

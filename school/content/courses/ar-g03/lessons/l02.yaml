@@ -25,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Lina is a made-up girl. She walks into a classroom and sees a blank board. Her teacher says two sounds. First comes a quick ba. Then comes a slow baa. Lina hears that the second one lasts longer. She wants to know why. A letter on the board may help her find out.
+    text: Lina is a made-up girl. She walks into a classroom and sees a blank board. Her teacher says two sounds. First comes a short ba. Then comes a long baa. Lina hears that the second one lasts longer. She wants to know why. A letter on the board may help her find out.
   - type: figure
     asset: ar-g03-classroom
     caption: A classroom with a blank board.
@@ -44,7 +44,7 @@ steps:
     - id: loud
       text: It was only said louder.
       feedback: Loud and long are different. Lina heard a longer sound.
-    unsure: Say a quick sound, then a slow one.
+    unsure: Think of a short sound, then a long one.
     hint: Think about how long the sound lasted.
 - id: read
   title: Meet the alif
@@ -54,7 +54,10 @@ steps:
     text: 'The letter {w:alif} is a tall straight line. Sometimes it follows a letter with a fatha. Then the a sound stretches. We call that a *long sound*.
 
 
-      Look at {w:ba-a}. It is quick. Now look at {w:long-a}. The alif makes it long. The first letter is still b. Only the time of the vowel changes. In our Latin letters, two a letters show it: baa.'
+      Look at {w:ba-a}. It is short. Now look at {w:long-a}. The alif makes it long. The b stays the same. Hold the a about twice as long. It is one long sound, not two. In our Latin letters, two a letters show it: baa.
+
+
+      Arabic is read from right to left.'
   - type: words
     title: Short and long
     entries:
@@ -95,7 +98,7 @@ steps:
       feedback: Yes. The alif after the fatha stretches the a.
     - id: s
       text: '{w:ba-a}'
-      feedback: This has only a fatha. The a is quick.
+      feedback: This has only a fatha. The a is short.
     - id: i
       text: '{w:ba-i}'
       feedback: This has a sign below. It says a short i.
@@ -107,7 +110,7 @@ steps:
   blocks:
   - type: safety
     title: Ask a helper
-    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it. No helper today? Look and point. Say it another day.
   - type: choice
     id: own
     evidence: independent
@@ -119,7 +122,7 @@ steps:
       feedback: Yes. An alif follows the first b.
     - id: bu
       text: '{w:ba-u}'
-      feedback: This has a damma and no alif. Its sound is quick.
+      feedback: This has a damma and no alif. Its sound is short.
     unsure: Find the letter alif.
     hint: Look for the tall line after a letter with fatha.
     reason:

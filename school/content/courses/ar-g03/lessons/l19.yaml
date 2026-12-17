@@ -2,13 +2,13 @@ id: ar-g03.u5.l19
 unit: ar-g03.u5
 number: 19
 slug: ask-politely
-title: Can I have a crayon?
+title: A please for a crayon
 question: How do we ask politely?
 outcome:
   id: ar-g03.u5.o3
   can: choose the right form of please for a boy or a girl
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -37,7 +37,7 @@ steps:
     - id: please
       text: Ask and add a please.
       correct: true
-      feedback: Yes. Please makes a request gentle.
+      feedback: Yes. The word please makes a request gentle.
     - id: grab
       text: Take it and say nothing.
       feedback: Lina may want it too. What could Sami say first?
@@ -52,9 +52,9 @@ steps:
   blocks:
   - type: text
     text: |-
-      A *request* asks for something. A please makes it gentle. To a boy, please is {w:fadlak}. To a girl, please is {w:fadlik}.
+      A *request* asks for something. The word please makes it gentle. Arabic please here is a phrase of two words. To a boy, it is {w:fadlak}. To a girl, it is {w:fadlik}.
 
-      Look at the end of each word. The end changes with the person you speak to. You choose by who is listening. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      Look at the end of each phrase. The end changes with the person you speak to. You choose by who is listening. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: Please
     entries:
@@ -78,6 +78,8 @@ steps:
     title: Where the words come from
     text: The words were checked in an open dictionary. No Arabic teacher has checked them.
     source: w:wiktionary-arabic
+  - type: text
+    text: A grown-up can say the full form shown. Daily talk may drop the last short sound.
 - id: picture
   title: Use the picture
   minutes: 3
@@ -113,7 +115,7 @@ steps:
       text: Lina is asked for a book.
       category: girl
       feedback: Lina is a girl in our story.
-    hint: 'Listen to the end: ka or ki.'
+    hint: 'Look at the end: ka or ki.'
     unsure: Who is being spoken to?
 - id: try
   title: Try a new one
@@ -168,4 +170,4 @@ recall:
   a: '{w:fadlik}'
 paper:
   title: Please cards
-  text: Make two cards. Write min fadlika on one and min fadliki on the other. Draw a crayon on each.
+  text: Make two cards. Write min fadlika on one and min fadliki on the other. Draw a crayon on each. You can also copy the Arabic word.

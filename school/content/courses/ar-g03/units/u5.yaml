@@ -12,10 +12,11 @@ lessons:
 likely_error: Thinking greetings are only for adults.
 repair: A greeting is for anyone. A child can greet too.
 summary_points:
-- as-salamu alaykum greets. wa-alaykumu s-salam replies.
-- shukran means thank you.
-- Please is min fadlika to a boy and min fadliki to a girl.
-- naam means yes and la means no.
+- '{w:salam} greets.'
+- '{w:salam-reply} replies.'
+- '{w:shukran} means thank you.'
+- 'Please: {w:fadlak} to a boy, {w:fadlik} to a girl.'
+- '{w:naam} means yes, and {w:la} means no.'
 key_visual: ar-g03-u5-greet
 handout:
   title: My polite words
@@ -32,7 +33,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: Pick four words you learned in this unit. Try {w:salam}, {w:shukran}, {w:fadlak} and {w:naam}.
+      text: 'Pick four words or phrases from this unit. Greeting or reply: {w:salam} or {w:salam-reply}. Thanks: {w:shukran}. Please: {w:fadlak} or {w:fadlik}. Yes or no: {w:naam} or {w:la}.'
     - type: choice
       id: pick
       evidence: guided
@@ -48,22 +49,22 @@ investigation:
       - id: g
         text: '{w:salam}'
         feedback: That is a greeting.
-      unsure: Which word shows you are glad?
+      unsure: Which word do you say after help?
       hint: Think of thanks.
   - id: make
     title: Make the cards
     minutes: 7
     blocks:
     - type: text
-      text: Cut or fold paper into four parts. Write one word on each. Draw a small picture beside it.
+      text: Fold paper into four parts, or use scraps. Write one card on each. Draw a small picture.
     - type: text
       text: Ask a grown-up or teacher to say each word with you.
   product: Four polite word cards.
   self_check:
-  - Each card has one word.
+  - Each card has one word or phrase.
   - Each card has a drawing.
   - I can say what each word means.
-  paper: Draw four boxes. Write one word in each and draw beside it.
+  paper: Draw four boxes. Write one word or phrase in each. Draw beside it.
 checks:
   a:
     id: ar-g03.u5.ca
@@ -87,7 +88,7 @@ checks:
         text: '{w:la}'
         feedback: That means no.
       unsure: Which words come back?
-      hint: The reply starts with wa.
+      hint: The reply gives the good wish back.
     - id: ar-g03.u5.ca.2
       goal: ar-g03.u5.o4
       kind: meaning
@@ -113,7 +114,7 @@ checks:
       rationale: A verse about giving thanks, linked to thank you.
       show: q:2:152
       type: choice
-      prompt: "The meaning says Give thanks. Which course word means thank you?"
+      prompt: "You need not read the Arabic. The verse uses a different word about giving thanks. In everyday talk, which word means thank you?"
       options:
       - id: a
         text: "{w:shukran}"
@@ -126,7 +127,7 @@ checks:
         text: "{w:fadlak}"
         feedback: "That means please, to a boy."
       unsure: "Which word do you say after help?"
-      hint: "It starts with shu."
+      hint: "Think of the story with the basket."
     - id: ar-g03.u5.ca.4
       goal: ar-g03.u5.o3
       kind: apply
@@ -145,18 +146,18 @@ checks:
         text: '{w:naam}'
         feedback: That means yes.
       unsure: Who is listening?
-      hint: Look for ki or ka.
+      hint: Think about who hears it.
     - id: ar-g03.u5.ca.5
       goal: transfer
       kind: apply
       rationale: Yes and no used for a new question.
       type: sort
-      prompt: Which answer is true? The cup is empty.
+      prompt: The cup has no water. Which answer is true?
       categories:
       - id: y
-        label: naam, yes
+        label: naʿam, yes
       - id: n
-        label: la, no
+        label: laa, no
       items:
       - id: s1
         text: Is the cup empty?
@@ -207,7 +208,7 @@ checks:
         feedback: Yes. It is a short no.
       - id: b
         text: Yes.
-        feedback: Yes is naam.
+        feedback: Yes is naʿam.
       - id: c
         text: Thank you.
         feedback: Thank you is shukran.
@@ -219,7 +220,7 @@ checks:
       rationale: A verse with the word Peace, linked to greeting.
       show: q:97:5
       type: choice
-      prompt: "The meaning has the word Peace. Which greeting wishes peace?"
+      prompt: "You need not read the Arabic. The verse speaks of peace. Our greeting uses the same idea. Which phrase wishes peace?"
       options:
       - id: a
         text: "{w:salam}"
@@ -231,8 +232,8 @@ checks:
       - id: c
         text: "{w:fadlak}"
         feedback: "That means please, to a boy."
-      unsure: "Which words say hello?"
-      hint: "It starts with as-salamu."
+      unsure: "Which phrase do people say on meeting?"
+      hint: "Think of the two front doors."
     - id: ar-g03.u5.cb.4
       goal: ar-g03.u5.o3
       kind: apply
@@ -251,7 +252,7 @@ checks:
         text: '{w:la}'
         feedback: That means no.
       unsure: Who is listening?
-      hint: The end is ka or ki.
+      hint: Think about who hears it.
     - id: ar-g03.u5.cb.5
       goal: transfer
       kind: apply
@@ -274,7 +275,7 @@ checks:
         - t
       why: Greet, reply, help, then thank.
       hint: Thanks come after the help.
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

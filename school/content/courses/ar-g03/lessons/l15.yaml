@@ -6,9 +6,9 @@ title: Nahnu means we
 question: How do you say we?
 outcome:
   id: ar-g03.u4.o3
-  can: say nahnu when a made-up speaker means a group that includes them
+  can: choose nahnu for a group that includes the made-up speaker
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -22,7 +22,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Karim is a made-up boy. He and two puppets sit by bowls on a cloth. Karim wants to talk about all of them. He includes himself too. He needs a word for we.
+    text: Karim is a made-up boy. He and two puppets sit by many bowls on a cloth. Karim wants to talk about all of them. He includes himself too. He needs a word for we.
   - type: figure
     asset: hd-g03-sharing-cloth
     caption: Bowls on one cloth.
@@ -78,7 +78,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: The middle shows the word. Around it are the people in the group. The speaker is one of them.
+    text: The middle shows the word. Around it is the group. Karim, the speaker, is in it.
   - type: figure
     asset: ar-g03-u4-nahnu-ring
   - type: choice
@@ -87,17 +87,17 @@ steps:
     prompt: Who is in the ring with the speaker?
     options:
     - id: f
-      text: The friends
+      text: Two puppets
       correct: true
-      feedback: Yes. The group is the speaker with friends.
+      feedback: Yes. The group is Karim and two puppets.
     - id: 'no'
       text: Nobody at all
       feedback: Then there would be no group for we.
     - id: tree
       text: A tree
-      feedback: The ring shows people.
+      feedback: The ring shows Karim and two puppets.
     unsure: Read each circle around the middle.
-    hint: There is more than one other person.
+    hint: Count the circles around the middle.
 - id: try
   title: Try a new one
   minutes: 2
@@ -154,4 +154,4 @@ recall:
   a: Yes.
 paper:
   title: A group picture
-  text: Draw three dots in a circle. Write nahnu in the middle. Do not draw faces. Say the word to a grown-up.
+  text: Draw three dots in a circle. Write nahnu in the middle. Faces are not needed. Say the word to a grown-up. You can also copy the Arabic word.

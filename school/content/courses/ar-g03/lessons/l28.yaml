@@ -75,9 +75,9 @@ steps:
     - label: Second card
       text: '{w:talib}, a boy pupil.'
     - label: Read them
-      text: '{w:huwa} {w:talib}: he is a boy pupil.'
+      text: '{w:s-huwa-talib}: he is a boy pupil.'
   - type: text
-    text: Arabic needs no word for is here. The two words stand together. You may use your own made-up child too. Read your cards aloud. Then swap one card and see if the sentence still fits. A boy word goes with huwa. A girl word goes with hiya.
+    text: This simple sentence needs no word for is. The two words stand together. You may use your own made-up child too. Read your cards aloud. Then change both cards to a new pair that matches. A boy word goes with huwa. A girl word goes with hiya.
   - type: more
     title: Where the words come from
     text: The words were checked in an open dictionary. No Arabic teacher has checked them.
@@ -127,7 +127,7 @@ steps:
       feedback: Those cards are about a boy pupil.
     - id: t
       text: '{w:hiya} {w:muallim}'
-      feedback: Muallim is a man teacher. Mona is a girl pupil.
+      feedback: Muʿallim is for a man who teaches. Mona is a girl pupil.
     unsure: Is Mona a boy or a girl? What does she do?
     hint: Both cards should fit a girl.
     reason:
@@ -152,14 +152,14 @@ steps:
         feedback: Those cards are about a girl.
       - id: t
         text: '{w:huwa} {w:muallima}'
-        feedback: Muallima is a woman teacher.
+        feedback: Muʿallima is for a woman who teaches.
 recall:
 - id: ar-g03.u7.l28.r1
   q: Which card says he?
   a: '{w:huwa}'
 - id: ar-g03.u7.l28.r2
   q: Which cards say she is a girl pupil?
-  a: '{w:hiya} {w:taliba}'
+  a: '{w:s-hiya-taliba}'
 paper:
   title: Make a sentence strip
-  text: Cut two cards. Write a who word on one and a what word on the other.
+  text: Use two pieces of paper. Write the who word on the right one.

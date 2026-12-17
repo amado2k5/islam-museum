@@ -6,9 +6,9 @@ title: Two doors, one hello
 question: How do we greet?
 outcome:
   id: ar-g03.u5.o1
-  can: say or read the greeting and its reply
+  can: match the greeting to its reply, and say both with a helper
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -43,7 +43,7 @@ steps:
       feedback: Yes. A greeting shows that you have noticed someone.
     - id: away
       text: Walk past and say nothing.
-      feedback: Lina may think Sami did not see her. What could he say?
+      feedback: That is fine sometimes. In this story Sami wants to say hello.
     - id: bye
       text: Say goodbye at once.
       feedback: Goodbye comes at the end. They have only just met.
@@ -57,7 +57,7 @@ steps:
     text: |-
       A *greeting* is what you say when you meet someone. A *reply* is what you say back. In this course, the greeting is {w:salam}. It means hello, and peace be on you.
 
-      The reply is {w:salam-reply}. It means and peace be on you. It gives the good wish back. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      The reply is {w:salam-reply}. It means and peace be on you. It gives the good wish back. It is a set greeting for one person or more. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: Words for meeting
     entries:
@@ -78,7 +78,7 @@ steps:
     - label: What happens
       text: Both people have shared a kind wish.
   - type: text
-    text: A greeting is for anyone. A child can greet a grown-up or a friend. A grown-up can greet a child too. Many people use these words in many places. Say the greeting slowly the first time. Then listen for the reply.
+    text: A greeting is for anyone. A child can greet a grown-up or a friend. You never have to talk to a stranger. A grown-up can greet a child too. Many people use these words in many places. Say the greeting slowly the first time. You can also point to its card.
   - type: more
     title: Where the words come from
     text: The words were checked in an open dictionary. No Arabic teacher has checked them.
@@ -130,7 +130,7 @@ steps:
       text: '{w:la}'
       feedback: That means no. A greeting needs a kind reply.
     unsure: Look at the two cards in the strip.
-    hint: The reply begins with wa, which means and.
+    hint: The reply gives the good wish back.
     reason:
       prompt: Why does this fit?
       options:
@@ -163,4 +163,4 @@ recall:
   a: '{w:salam-reply}'
 paper:
   title: Two greeting cards
-  text: Draw two cards. Write as-salamu alaykum on one. Write wa-alaykumu s-salam on the other. Put them in order.
+  text: Draw two cards. Write as-salaamu ʿalaykum on one. Write wa-ʿalaykumu s-salaam on the other. Put them in order. You can also copy the Arabic word.

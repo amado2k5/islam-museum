@@ -6,9 +6,9 @@ title: The full and the empty cup
 question: Can you answer yes or no?
 outcome:
   id: ar-g03.u5.o4
-  can: choose naam or la to answer a question
+  can: choose naʿam or laa to answer a question
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -37,7 +37,7 @@ steps:
     - id: 'no'
       text: No, it is not full.
       correct: true
-      feedback: Yes. The empty cup has no water.
+      feedback: Right. The empty cup has no water.
     - id: 'yes'
       text: Yes, it is full.
       feedback: Look at the empty cup. Is there water in it?
@@ -52,7 +52,7 @@ steps:
   blocks:
   - type: text
     text: |-
-      An *answer* is what you say after a question. In Arabic, yes is {w:naam}. No is {w:la}. Each one is very short.
+      An *answer* is what you say after a question. In Arabic, yes is {w:naam}. No is {w:la}. Each one is very short. Naʿam has a throat sound in the middle. It is not a long a.
 
       Look first, then answer. Your answer should be true. If you are not sure, you can ask again. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
@@ -93,14 +93,14 @@ steps:
     prompt: Which answer is true about the cups?
     categories:
     - id: y
-      label: naam, yes
+      label: naʿam, yes
     - id: n
-      label: la, no
+      label: laa, no
     items:
     - id: a
       text: Is one cup full?
       category: y
-      feedback: One cup has water.
+      feedback: One cup is filled near the top.
     - id: b
       text: Is one cup empty?
       category: y
@@ -127,7 +127,7 @@ steps:
     - id: la
       text: '{w:la}'
       correct: true
-      feedback: Yes. It is a book, not a pencil.
+      feedback: Right. It is a book, not a pencil.
     - id: naam
       text: '{w:naam}'
       feedback: Sami holds a book. Is it a pencil?
@@ -142,7 +142,7 @@ steps:
       - id: book
         text: A book is not a pencil.
         correct: true
-        feedback: Yes. The true answer is no.
+        feedback: Right. The true answer is no.
       - id: both
         text: He should agree with his friend.
         feedback: An answer should be true, even between friends.
@@ -168,4 +168,4 @@ recall:
   a: '{w:la}'
 paper:
   title: A yes and no game
-  text: Draw a cup of water. Write two questions about it. Answer one with naam and one with la.
+  text: Draw a cup of water. Write two questions about it. Answer one with naʿam and one with laa. You can also copy the Arabic word.

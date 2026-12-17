@@ -40,15 +40,15 @@ steps:
       feedback: Arabic does not use one word here.
     - id: gone
       text: No word is needed.
-      feedback: You still need a word for you.
+      feedback: In this game, the puppet wants to say the word you.
     unsure: Think about the word for a boy.
-    hint: Arabic has two forms for you.
+    hint: For one person, Arabic has two forms of you.
 - id: read
   title: Meet anti
   minutes: 3
   blocks:
   - type: text
-    text: 'Say {w:anti} to a girl or a woman. It means you. It ends with a short i sound.
+    text: 'Say {w:anti} to one girl or woman. It means you. It ends with a short i sound.
 
 
       Compare it with {w:anta}. The start sounds alike. Only the end changes. Listen to a grown-up or teacher say both. Then you say both.'
@@ -141,7 +141,7 @@ steps:
         feedback: Yes. The listener decides the word.
       - id: two
         text: Any word for you fits anyone.
-        feedback: Arabic has two forms, so the listener matters.
+        feedback: For one person there are two forms, so the listener matters.
     retry:
       prompt: A helper says anti to a puppet. What kind of puppet is it?
       options:
@@ -161,4 +161,4 @@ recall:
   a: A short i.
 paper:
   title: Two arrow cards
-  text: Draw two arrows. Write anta by one and anti by the other. Say both with a grown-up.
+  text: Draw two arrows with anta and anti. A helper points to a toy boy or girl. You hold up the right arrow.

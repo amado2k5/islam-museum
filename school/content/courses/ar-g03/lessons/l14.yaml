@@ -6,9 +6,9 @@ title: Hiya means she
 question: How do you say she?
 outcome:
   id: ar-g03.u4.o2
-  can: say hiya when talking about a made-up girl, and know it is not hello
+  can: choose hiya for a made-up girl, and know it is not hello
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -22,14 +22,14 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Lina is a made-up girl. A boy tells his friend about her. They sit under a leafy tree. He says a word that sounds like an English hello. Yet it does not mean hello.
+    text: Lina is a made-up girl. A boy tells his friend about her. They sit under a leafy tree. He says hiya. In English that can be a hello. This Arabic word is different.
   - type: figure
     asset: is-g03-shade-tree
     caption: A bench under a tree.
   - type: choice
     id: predict
     evidence: predict
-    prompt: The word sounds like hiya. What could it mean?
+    prompt: What could the Arabic word hiya mean here?
     options:
     - id: she
       text: It could mean she.
@@ -37,12 +37,12 @@ steps:
       feedback: Yes. Arabic hiya means she.
     - id: hi
       text: It must mean hello.
-      feedback: It sounds like a greeting, but Arabic words have their own meanings.
+      feedback: It looks like a greeting, but Arabic words have their own meanings.
     - id: cat
       text: It names a cat.
       feedback: The boy talks about a girl.
     unsure: The boy is talking about Lina.
-    hint: A sound alike does not mean the same.
+    hint: Think about who the boy is telling about.
 - id: read
   title: Meet hiya
   minutes: 3
@@ -51,7 +51,7 @@ steps:
     text: 'The word {w:hiya} means she. Use it to talk about a girl or woman. It is not a greeting.
 
 
-      Compare it with {w:huwa}, which means he. They look and sound a little alike. Ask a grown-up or teacher to say them both.'
+      Compare it with {w:huwa}, which means he. Arabic hiya has two short parts: hi and ya. Ask a grown-up or teacher to say them both.'
   - type: words
     title: She and he
     entries:
@@ -59,7 +59,7 @@ steps:
     - huwa
     - lina
   - type: text
-    text: Words that sound like English can trick our ears. So check the meaning, not only the sound. Arabic hiya is about a girl or woman. It is used to talk about her. You do not use it to greet anyone. If you want to greet, ask your helper for a greeting. Keep hiya for she. Keep huwa for he.
+    text: Check the meaning, not only the Latin letters. Arabic hiya is about a girl or woman. It is used to talk about her. You do not use it to greet anyone. If you want to greet, ask your helper for a greeting. Keep hiya for she. Keep huwa for he.
   - type: more
     title: Where this comes from
     text: Both words are listed in Thatcher's Arabic grammar of 1911, page 31.
@@ -93,11 +93,11 @@ steps:
       feedback: Yes. It talks about a girl or woman.
     - id: h
       text: Hello
-      feedback: It sounds like a hello, but it means she.
+      feedback: It looks like a hello, but it means she.
     - id: y
       text: You
       feedback: You is anta or anti.
-    unsure: Read the word card again.
+    unsure: Look at the word card again.
     hint: Which English word is for a girl you talk about?
 - id: try
   title: Try a new one
@@ -155,4 +155,4 @@ recall:
   a: No.
 paper:
   title: He and she cards
-  text: Write huwa on one card and hiya on another. Add made-up names. Read them to a grown-up.
+  text: Write huwa on one card and hiya on another. Add made-up names. Read them to a grown-up. You can also copy the Arabic word.

@@ -25,36 +25,39 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Amina is a made-up girl. She looks out of a window as the sun comes up. Her uncle tells a tale about a rooster. He says the Arabic word for it. The word has a long i.
+    text: Amina is a made-up girl. She looks out of a window as the sun comes up. Her uncle tells her about a rooster that crows at sunrise. We cannot see one here. He says one sound in its Arabic name is a long i.
   - type: figure
     asset: is-g03-sunrise-window
     caption: Sunrise from an open window.
   - type: choice
     id: predict
     evidence: predict
-    prompt: Which sound do you think is stretched?
+    prompt: Think of Grade 2. Which small sign gives an i sound?
     options:
     - id: i
-      text: The i sound.
+      text: kasra
       correct: true
-      feedback: Yes. Her uncle said the word has a long i.
+      feedback: Yes. Kasra sits below a letter and says i.
     - id: a
-      text: The a sound.
-      feedback: That would be a long a. Listen to the story again.
+      text: fatha
+      feedback: Fatha sits above and says a.
     - id: u
-      text: The u sound.
-      feedback: Waw stretches u. This word has a long i.
-    unsure: Read the last sentence of the story.
-    hint: The story names the long sound.
+      text: damma
+      feedback: Damma is a curl above and says u.
+    unsure: Think of the three small signs.
+    hint: One sign sits below the letter.
 - id: read
   title: Meet the ya
   minutes: 3
   blocks:
   - type: text
-    text: 'The letter {w:ya} has two dots below it. Sometimes it comes after a letter with kasra. If it has no sign, it stretches the i. That is a *long sound*.
+    text: 'The letter {w:ya} has two dots below it. Sometimes it comes after a letter with kasra. In our practice words, a ya with no sign after kasra stretches the i. That is a *long sound*.
 
 
-      The word {w:dik} means a rooster. The word {w:fil} means an elephant. Ya sometimes says y instead. In {w:hiya}, the ya has its own sign.'
+      The word {w:dik} means a rooster. The word {w:fil} means an elephant. In {w:dik}, the d does not join to the ya. That gap is right.
+
+
+      Ya sometimes says y instead. In {w:hiya}, the ya has its own vowel sign. Other patterns come later.'
   - type: words
     title: Long i words
     entries:
@@ -99,7 +102,7 @@ steps:
       feedback: Yes. A ya with no sign follows the kasra.
     - id: s
       text: '{w:ba-i}'
-      feedback: This has only a kasra. The i is quick.
+      feedback: This has only a kasra. The i is short.
     - id: u
       text: '{w:long-u}'
       feedback: This is long, but it is a long u.
@@ -154,7 +157,7 @@ recall:
   q: What does ya stretch after a kasra?
   a: The i sound.
 - id: ar-g03.u2.l6.r2
-  q: What does fil mean?
+  q: What does fiil mean?
   a: An elephant.
 paper:
   title: Two dots below

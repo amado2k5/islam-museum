@@ -48,10 +48,10 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'Say {w:anta} to a boy or a man. It means you. It ends with a short a sound.
+    text: 'Say {w:anta} to one boy or man. It means you. It ends with a short a sound.
 
 
-      Arabic has another word for talking to a girl. So you pick the word by who you speak to. Your own name does not matter. Ask a grown-up or teacher to say the word.'
+      Arabic has another word for one girl. It has others for more people. So you pick the word by who you speak to. Your own name does not matter. Ask a grown-up or teacher to say the word.'
   - type: words
     title: You, to a boy
     entries:
@@ -78,7 +78,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: Read the three steps in the picture. The speaker uses ana. The boy spoken to is anta.
+    text: Read the three steps in the picture. The speaker says ana for I. The boy hears anta for you.
   - type: figure
     asset: ar-g03-u3-anta-arrow
   - type: choice
@@ -133,7 +133,7 @@ steps:
         text: The speaker is a boy.
         feedback: The word depends on the listener, not the speaker.
     retry:
-      prompt: A teacher puppet asks a boy puppet about you. Which word?
+      prompt: A teacher puppet talks to Omar, a boy puppet. Which word means you?
       options:
       - id: anta
         text: '{w:anta}'
@@ -154,4 +154,4 @@ recall:
   a: I.
 paper:
   title: Arrow card
-  text: Draw an arrow on a card. Write anta under it. Point the arrow at a toy. Say anta with a grown-up.
+  text: Draw an arrow on a card. Write anta under it. Play a turn game. Point the card at a toy and say anta.

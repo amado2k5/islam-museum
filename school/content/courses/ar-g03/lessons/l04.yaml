@@ -52,7 +52,7 @@ steps:
     text: 'Here are three words with a long a. Ask a grown-up or teacher to say each one first. Then you say it after them.
 
 
-      The word {w:bab} means a door. The word {w:kitab} means a book. The word {w:talib} means a boy pupil. Hold each long a. Then look for the alif inside each word. It stands right after a letter with fatha. It helps you hold the sound.'
+      The word {w:bab} means a door. The word {w:kitab} means a book. The word {w:talib} means a pupil. This form is for a boy. Hold each long a. Then look for the alif inside each word. It stands right after a letter with fatha. It helps you hold the sound. We say these words with no ending vowel.'
   - type: words
     title: Three long a words
     entries:
@@ -72,7 +72,7 @@ steps:
     setup: Nora reads {w:kitab}.
     moves:
     - label: Start at the right
-      text: Say ki, the first letter with kasra.
+      text: Say ki, which is k with kasra.
     - label: Stretch
       text: Say taa. The alif makes it long.
     - label: Finish
@@ -93,18 +93,18 @@ steps:
     - id: book
       text: An open book
       correct: true
-      feedback: Yes. Kitab means a book.
+      feedback: Yes. Kitaab means a book.
       picture: is-g03-big-book
     - id: door
       text: An open door
-      feedback: That picture fits bab, a door.
+      feedback: That picture fits baab, a door.
       picture: is-g03-shoes-door
     - id: desk
       text: A desk and chair
-      feedback: Kitab does not mean a desk.
+      feedback: Kitaab does not mean a desk.
       picture: ar-g03-desk
-    unsure: Check the card that says kitab.
-    hint: One card gives the meaning of kitab.
+    unsure: Check the card that says kitaab.
+    hint: One card gives the meaning of kitaab.
 - id: try
   title: Try a new one
   minutes: 2
@@ -120,17 +120,17 @@ steps:
     - id: door
       text: A door
       correct: true
-      feedback: Yes. Bab means a door.
+      feedback: Yes. Baab means a door.
     - id: book
       text: A book
-      feedback: A book is kitab.
+      feedback: A book is kitaab.
     - id: chair
       text: A chair
-      feedback: That is not the meaning of bab.
+      feedback: That is not the meaning of baab.
     unsure: Remember the first word you met.
     hint: It is something you open and walk through.
     reason:
-      prompt: Why is the a in bab long?
+      prompt: Why is the a in baab long?
       options:
       - id: alif
         text: An alif follows the fatha.
@@ -145,20 +145,20 @@ steps:
       - id: talib
         text: '{w:talib}'
         correct: true
-        feedback: Yes. Talib means a boy pupil.
+        feedback: Yes. Taalib means a pupil. This form is for a boy.
       - id: bab
         text: '{w:bab}'
-        feedback: Bab means a door.
+        feedback: Baab means a door.
       - id: kitab
         text: '{w:kitab}'
-        feedback: Kitab means a book.
+        feedback: Kitaab means a book.
 recall:
 - id: ar-g03.u1.l4.r1
-  q: What does bab mean?
+  q: What does baab mean?
   a: A door.
 - id: ar-g03.u1.l4.r2
   q: Which word means a book?
-  a: Kitab.
+  a: Kitaab.
 paper:
   title: Draw and say
-  text: Draw a door and a book. Write bab under the door and kitab under the book. Say both to a grown-up.
+  text: Draw a door and a book. Under each, copy its Arabic word from this lesson. Start at the right. Cover the Latin letters and point to each alif.

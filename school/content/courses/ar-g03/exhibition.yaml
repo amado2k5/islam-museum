@@ -1,17 +1,17 @@
 id: ar-g03.exhibition
 title: An introduction card for a made-up child
-minutes: 25
+minutes: 15
 intro: |-
   This is the last piece of the course. You make a two-line introduction card for a made-up child.
 
-  You draw the child and write a greeting and a name. Say it to a grown-up, or write it on paper. Nobody collects your work, and there is nothing to upload. Do not send recordings or personal details to strangers.
+  You write a greeting and a name line. Arabic goes from right to left. You may add a drawing. Say the lines to a grown-up, or write them. Nobody collects your work, and there is nothing to upload. Do not send recordings or personal details to strangers.
 steps:
 - title: Choose a child.
   text: Invent a child with a name such as Sami or Lina. Do not use your own name.
-- title: Draw the child.
-  text: Make a simple drawing on the card. It does not need to be perfect.
+- title: Draw if you like.
+  text: A drawing is your choice. A shape or an object is fine.
 - title: Write two lines.
-  text: Line one is the greeting. Line two is ana and the made-up name.
+  text: Line one is the greeting. Line two is ana and the made-up name. You may copy the Arabic.
 - title: Share it.
   text: Say it to a grown-up who can help with the sounds. Or read it on paper.
 cards:
@@ -31,7 +31,7 @@ cards:
   - id: src-thanks
     label: A kind end
     ref: w:wiktionary-arabic
-    prompt: You may add {w:shukran}.
+    prompt: You may add {w:shukran}. It is an extra.
   places:
   - id: door
     label: At a door
@@ -62,15 +62,15 @@ example:
   theme: A card for a made-up child in a classroom.
   source: 'Line one: {w:salam}.'
   place: A drawing of the child beside a desk.
-  case: 'Line two: {w:ana} {w:sami}.'
+  case: 'Line two: {w:s-ana-sami}.'
   link: The greeting opens the card, and the name line says who is speaking.
 models:
 - level: clear
-  label: '{w:salam}. {w:ana} {w:sami}.'
+  label: '{w:salam}. {w:s-ana-sami}.'
   comment: Clear. A greeting, then ana and a made-up name.
 - level: strong
-  label: '{w:salam}. {w:ana} {w:lina}. {w:shukran}.'
-  comment: Strong. Both lines, a drawing and a kind thank you.
+  label: '{w:salam}. {w:s-ana-lina}. {w:shukran}.'
+  comment: Strong. Both lines are right. The drawing and thank you are extras.
 rubric:
 - criterion: Greeting
   look: Line one is missing.
@@ -80,15 +80,15 @@ rubric:
   look: Line two does not start with ana.
   clear: My second line has ana and a made-up name.
   strong: I can say what it means.
-- criterion: Drawing
-  look: There is no drawing.
-  clear: I drew a made-up child.
-  strong: My drawing shows where the child is.
-- criterion: Honesty
-  look: I say the sounds are right with nobody listening.
-  clear: I know a grown-up or teacher must listen.
-  strong: I tried again after a helper listened.
-paper: Fold a sheet in half. Draw a made-up child on one side. Write your two lines on the other side.
+- criterion: Reading the card
+  look: I cannot yet say which line is the greeting.
+  clear: I can point to each line and say its meaning.
+  strong: I can find where each Arabic line starts, on the right.
+- criterion: How I checked
+  look: I have not looked back at the word cards.
+  clear: I matched my lines to the word cards.
+  strong: A helper listened, or I checked my writing again.
+paper: Fold a sheet in half. Write your two lines on one side. Draw on the other side if you like.
 updated: '2026-12-16'
 review:
   status: draft

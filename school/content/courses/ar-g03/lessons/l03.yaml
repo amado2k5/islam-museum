@@ -40,21 +40,21 @@ steps:
       feedback: Yes. Baa is held longer, so it fits the long line.
     - id: short
       text: The short line.
-      feedback: The short line fits a quick sound like ba.
+      feedback: The short line fits a short sound like ba.
     - id: none
       text: No line can show a sound.
       feedback: A line can show how long a sound lasts.
-    unsure: Say ba and baa slowly to yourself.
+    unsure: Think of ba and baa.
     hint: Which sound takes more time?
 - id: read
   title: Sort by length
   minutes: 3
   blocks:
   - type: text
-    text: 'Some words here have a long a sound. In the writing, an alif follows a letter with fatha. Other words have only short sounds.
+    text: 'Here, longer means a longer a sound, not more letters. Some words here have a long a sound. In the writing, an alif follows a letter with fatha. Other words have only short sounds.
 
 
-      Do not count how many letters a word has. Look for the alif that stretches a fatha. A word can be small and still hold a long sound. A *long sound* is held for more time.'
+      Do not count how many letters a word has. Look for the alif that stretches a fatha. A word can be small and still hold a long sound. A *long sound* is held for more time. You do not need every word''s meaning yet.'
   - type: words
     title: Listen and look
     entries:
@@ -94,7 +94,7 @@ steps:
     - id: l
       label: Long a
     - id: s
-      label: Only short sounds
+      label: No long aa here
     items:
     - id: s1
       text: '{w:bab}'
@@ -131,7 +131,7 @@ steps:
       feedback: Yes. It has an alif after a fatha.
     - id: h
       text: '{w:huwa}'
-      feedback: Both of its sounds are short.
+      feedback: Both of its vowels are short.
     - id: n
       text: '{w:nahnu}'
       feedback: It has no alif, so there is no long a.
@@ -146,7 +146,7 @@ steps:
         feedback: Yes. That is what makes the a long.
       - id: more
         text: It looks like the widest word.
-        feedback: A wide word can still have only short sounds.
+        feedback: A wide word can still have no long aa.
     retry:
       prompt: Which one needs a long line? {w:ba-a} or {w:long-a}
       options:
@@ -156,14 +156,14 @@ steps:
         feedback: Yes. It has an alif, so the sound is long.
       - id: s
         text: '{w:ba-a}'
-        feedback: This one is quick. It has no alif.
+        feedback: This one is short. It has no alif.
 recall:
 - id: ar-g03.u1.l3.r1
   q: What tells you an a sound is long?
   a: An alif after a letter with fatha.
 - id: ar-g03.u1.l3.r2
-  q: Is the a in bab long or short?
+  q: Is the a in baab long or short?
   a: Long.
 paper:
   title: Two lines, two sounds
-  text: Write ba next to a short line. Write baa next to a long line. Say both to a grown-up or teacher.
+  text: Write ba next to a short line. Write baa next to a long line. Say both, or point to each as a helper says them.

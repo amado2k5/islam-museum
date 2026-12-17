@@ -3,28 +3,28 @@ number: 3
 slug: unit-3
 title: I and you
 question: How do we say I and you?
-intro: You meet words for I and you. Arabic has one word for you to a boy, and one for a girl.
+intro: Do Units 1 and 2 first. For one person, Arabic has one you for a boy, one for a girl.
 lessons:
 - ar-g03.u3.l9
 - ar-g03.u3.l10
 - ar-g03.u3.l11
 - ar-g03.u3.l12
 likely_error: Thinking there is one word for you.
-repair: Arabic has anta for a boy or man, and anti for a girl or woman.
+repair: To one boy or man, say anta. To one girl or woman, say anti.
 summary_points:
-- Ana means I, for a boy or a girl.
-- Anta means you, to a boy or man.
-- Anti means you, to a girl or woman.
+- '{w:ana} means I, for a boy or a girl.'
+- '{w:anta} means you, to one boy or man.'
+- '{w:anti} means you, to one girl or woman.'
 key_visual: ar-g03-u3-anti-ending
 handout:
   title: Puppet talk
-  task: Draw two puppets as simple shapes with no faces. Write ana, anta and anti beside them.
+  task: Draw two puppets as simple shapes. Write ana, anta and anti beside them.
   needs: Paper and coloured pencils.
 investigation:
   id: ar-g03.u3.inv
   title: Mirror and arrow cards
   minutes: 15
-  brief: Make cards for I and you. Use a mirror and arrows, never faces.
+  brief: Make cards for I and you. Use a mirror and arrows. Then play with two toys.
   steps:
   - id: choose
     title: Pick the words
@@ -52,7 +52,7 @@ investigation:
     minutes: 10
     blocks:
     - type: text
-      text: Draw a mirror card and two arrow cards. Label them.
+      text: Draw a mirror card and two arrow cards. Label them. Then two toys take turns using the cards.
     - type: sort
       id: cards
       evidence: guided
@@ -82,8 +82,9 @@ investigation:
   self_check:
   - My mirror card says ana.
   - My arrow cards say anta and anti.
-  - I drew no faces.
-  paper: Fold paper into three parts. Draw one mirror and two arrows and label each.
+  - My cards use simple shapes.
+  - I pointed to the Arabic word for each.
+  paper: Draw three boxes on one sheet. Draw one mirror and two arrows and label each.
 checks:
   a:
     id: ar-g03.u3.ca
@@ -133,7 +134,7 @@ checks:
       rationale: Finding I in a verse meaning.
       show: q:109:4
       type: choice
-      prompt: "The meaning begins And I. Which course word means I?"
+      prompt: "Look only at the start of the meaning, And I. Which course word means I?"
       options:
       - id: a
         text: "{w:ana}"
@@ -146,7 +147,7 @@ checks:
         text: "{w:anti}"
         feedback: "That means you, to a girl or woman."
       unsure: "Which word does a speaker use for itself?"
-      hint: "It starts with ana."
+      hint: "Think of the mirror card."
     - id: ar-g03.u3.ca.4
       goal: ar-g03.u3.o3
       kind: apply
@@ -233,7 +234,7 @@ checks:
       rationale: Finding you in a verse meaning.
       show: q:88:21
       type: choice
-      prompt: "In this meaning, thou is an old word for you. Which word matches thou art, to a man?"
+      prompt: "Thou is an old word for you, said to one person. Which word means you, to a man?"
       options:
       - id: a
         text: "{w:anta}"
@@ -246,7 +247,7 @@ checks:
         text: "{w:ana}"
         feedback: "Ana means I."
       unsure: "Is the word you or I?"
-      hint: "The word for a man ends with a short a."
+      hint: "Think about the arrow to a boy puppet."
     - id: ar-g03.u3.cb.4
       goal: ar-g03.u3.o3
       kind: apply
@@ -265,7 +266,7 @@ checks:
         text: '{w:ana}'
         feedback: Ana is for the speaker.
       unsure: Who is the listener?
-      hint: A boy hears a short a ending.
+      hint: Think about who listens.
     - id: ar-g03.u3.cb.5
       goal: ar-g03.u3.o4
       kind: apply

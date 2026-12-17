@@ -10,16 +10,17 @@ lessons:
 - ar-g03.u6.l23
 - ar-g03.u6.l24
 likely_error: Thinking one command form fits a boy and a girl.
-repair: Say that teachers use different endings. Learn the one shown.
+repair: Teachers use different endings. The ending depends on who is spoken to.
 summary_points:
-- iqra means read and uktub means write, to a boy.
-- isma means listen and unzur means look, to a boy.
-- Forms for a girl end with a long i.
-- A grown-up helps you hear the words.
+- '{w:iqra} or {w:iqrai} means read.'
+- '{w:uktub} or {w:uktubi} means write.'
+- '{w:isma} or {w:ismai} means listen.'
+- '{w:unzur} or {w:unzuri} means look.'
+- The first form is for a boy, the second for a girl.
 key_visual: ar-g03-u6-act
 handout:
   title: Action words
-  task: Write read, write, listen and look in Latin letters. Draw an action beside each.
+  task: 'Copy a word for read, write, listen and look: {w:iqra}, {w:uktub}, {w:isma}, {w:unzur}. Draw each action.'
   needs: Paper and a pencil.
 investigation:
   id: ar-g03.u6.inv
@@ -32,7 +33,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: The words are {w:iqra}, {w:uktub}, {w:isma} and {w:unzur}.
+      text: 'To a boy: {w:iqra}, {w:uktub}, {w:isma}, {w:unzur}. To a girl, such as Lina: {w:iqrai}, {w:uktubi}, {w:ismai}, {w:unzuri}.'
     - type: choice
       id: match
       evidence: guided
@@ -55,9 +56,9 @@ investigation:
     minutes: 8
     blocks:
     - type: text
-      text: Draw one action on each card. Write the word below. Then play with a grown-up you trust.
+      text: Draw one action on each card. Write both forms below. Then play with a grown-up you trust.
     - type: text
-      text: The grown-up says a word. You act it.
+      text: The grown-up says a word to Sami or Lina. Act it or point to its card.
   product: Four action cards.
   self_check:
   - Each card shows one action.
@@ -86,12 +87,12 @@ checks:
       - id: c
         text: Sami looks.
         feedback: The word for look is different.
-      unsure: Think of an ear drawing.
-      hint: It goes with ears.
+      unsure: What did the bell ask you to do?
+      hint: Think of the story with the bell.
     - id: ar-g03.u6.ca.2
       goal: ar-g03.u6.o2
       kind: meaning
-      rationale: Meaning of uktubi.
+      rationale: Meaning of uktubii.
       type: choice
       prompt: What does {w:uktubi} mean?
       options:
@@ -106,14 +107,14 @@ checks:
         text: Listen, to a girl.
         feedback: Listen starts with is.
       unsure: Look at the start and the end.
-      hint: It starts with uk.
+      hint: Think of the pencil, and who hears the word.
     - id: ar-g03.u6.ca.3
       goal: ar-g03.u6.o1
       kind: source
       rationale: The verse opens with the word Read.
       show: q:96:1
       type: choice
-      prompt: This verse begins with the word Read. Which course word means read, to a boy?
+      prompt: You need not read the Arabic. After the opening line, the meaning says Read. In class, which word tells a boy to read?
       options:
       - id: a
         text: '{w:iqra}'
@@ -126,7 +127,7 @@ checks:
         text: '{w:uktub}'
         feedback: That means write.
       unsure: What action is in the English line?
-      hint: It goes with a book.
+      hint: Think of the story with the open book.
     - id: ar-g03.u6.ca.4
       goal: ar-g03.u6.o3
       kind: apply
@@ -151,7 +152,7 @@ checks:
         text: '{w:unzuri}'
         category: eye
         feedback: It is look, for a girl.
-      hint: Listen starts with is.
+      hint: Think what each word asks you to do.
     - id: ar-g03.u6.ca.5
       goal: transfer
       kind: apply
@@ -193,7 +194,7 @@ checks:
         text: '{w:isma}'
         feedback: That means listen.
       unsure: Think of a pencil.
-      hint: It starts with uk.
+      hint: Think of the story with the pencil.
     - id: ar-g03.u6.cb.2
       goal: ar-g03.u6.o3
       kind: meaning
@@ -207,19 +208,19 @@ checks:
         feedback: Yes.
       - id: b
         text: Listen.
-        feedback: Listen is isma.
+        feedback: Listen is ismaʿ.
       - id: c
         text: Read.
-        feedback: Read is iqra.
-      unsure: Which drawing goes with it?
-      hint: It goes with the eye.
+        feedback: Read is iqraʾ.
+      unsure: Which part of you does this use?
+      hint: Think of the window in the story.
     - id: ar-g03.u6.cb.3
       goal: ar-g03.u6.o1
       kind: source
       rationale: A second verse that says Read.
       show: q:96:3
       type: choice
-      prompt: The verse says Read. A girl is asked to do that. Which word is for her?
+      prompt: The verse uses the man form of Read. Now, in our class, a teacher tells Lina to read. Which word does the teacher use?
       options:
       - id: a
         text: '{w:iqrai}'
@@ -231,14 +232,14 @@ checks:
       - id: c
         text: '{w:uktubi}'
         feedback: That means write.
-      unsure: Look at the girl form.
-      hint: It ends with a long i.
+      unsure: Who is the teacher speaking to now?
+      hint: Think about the form for Lina.
     - id: ar-g03.u6.cb.4
       goal: ar-g03.u6.o4
       kind: apply
       rationale: Act out listen.
       type: choice
-      prompt: A grown-up says {w:ismai}. What do you act?
+      prompt: A grown-up says {w:ismai} to Lina. What does Lina act?
       options:
       - id: a
         text: Listening.
@@ -246,10 +247,10 @@ checks:
         feedback: Yes.
       - id: b
         text: Writing.
-        feedback: That is uktubi.
+        feedback: That is uktubii.
       - id: c
         text: Reading.
-        feedback: That is iqrai.
+        feedback: That is iqraʾii.
       unsure: Which body part?
       hint: Think of ears.
     - id: ar-g03.u6.cb.5
@@ -280,8 +281,8 @@ checks:
         text: '{w:ismai}'
         category: g
         feedback: Long i at the end.
-      hint: Listen to the end.
-updated: '2026-12-16'
+      hint: Look at how each word ends.
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

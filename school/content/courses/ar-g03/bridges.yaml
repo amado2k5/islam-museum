@@ -41,8 +41,8 @@ cards:
       text: '{w:anti}'
       feedback: That means you, to a girl.
     unsure: Think of yourself.
-    hint: It is the shortest of the three.
-  example: '{w:ana} {w:sami} means I am Sami.'
+    hint: The speaker means only the speaker.
+  example: '{w:s-ana-sami} means I am Sami.'
   used_in: Units 3, 4, 7 and 8.
 - id: ar-g03.bridge.greet
   title: Greeting
@@ -63,7 +63,7 @@ cards:
       text: '{w:shukran}'
       feedback: That means thank you.
     unsure: Who speaks second?
-    hint: The reply starts with wa.
+    hint: The reply comes after the greeting.
   example: Lina says {w:salam}. Sami says {w:salam-reply}.
   used_in: Units 5 and 8.
 - id: ar-g03.bridge.class
@@ -84,7 +84,7 @@ cards:
     - id: l
       text: '{w:isma}'
       feedback: That means listen.
-    unsure: Think of a pencil.
-    hint: It starts with uk.
+    unsure: Which word goes with a pencil?
+    hint: A pencil helps with this.
   example: A teacher says {w:iqrai} to Lina. She reads.
   used_in: Unit 6.

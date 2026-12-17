@@ -3,12 +3,12 @@ unit: ar-g03.u6
 number: 21
 slug: what-iqra-means
 title: The big open book
-question: What does iqra mean?
+question: What does iqraʾ mean?
 outcome:
   id: ar-g03.u6.o1
   can: match the word read to a book and pick the boy or girl form
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -25,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: A big book lies open on the table. It has a ribbon to mark the page. A teacher points to it and speaks one Arabic word. Sami looks down at the book.
+    text: A big book lies open on the table. It is a pretend book with blank pages. It has a ribbon. A teacher points to it and speaks one Arabic word. Sami looks down at the book.
   - type: figure
     asset: is-g03-big-book
     caption: An open book with a ribbon.
@@ -39,11 +39,11 @@ steps:
       correct: true
       feedback: Yes. A book is for reading.
     - id: sing
-      text: Jump up and sing.
-      feedback: A jump does not fit a quiet open book.
+      text: Write in the book.
+      feedback: No pencil is in this story. What do we do with a page?
     - id: eat
-      text: Have a snack.
-      feedback: Snacks do not go with books. What do we do with a page?
+      text: Listen to a bell.
+      feedback: No bell is here. The teacher points to a book.
     unsure: What do you do with an open book?
     hint: Think about the page the teacher points at.
 - id: read
@@ -54,7 +54,7 @@ steps:
     text: |-
       A *command* tells someone to do something. It can sound kind and gentle. In class, read is {w:iqra} for a boy. For a girl, it is {w:iqrai}.
 
-      The girl form ends with a long i. Teachers use different endings for boys and girls. Learn the form your teacher uses with you. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      Choose the form by who is spoken to. In these words the girl form ends in a long i. We learn both, to speak to others. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: Read
     entries:
@@ -122,27 +122,27 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A teacher says {w:iqra}. Which thing should Sami pick up?
+    prompt: A teacher says {w:iqra} to Sami. Which action should Sami do?
     options:
     - id: book
-      text: A book.
+      text: Read a page.
       correct: true
       feedback: Yes. This word means read.
     - id: pencil
-      text: A pencil.
-      feedback: A pencil is for writing. This word means read.
+      text: Write a page.
+      feedback: Writing has another word. This word means read.
     - id: cup
-      text: A cup.
-      feedback: A cup is for drinking. What is read?
+      text: Have a drink.
+      feedback: This word is not about drinking. What does it mean?
     unsure: What does the word mean?
     hint: Look back at the words card.
     reason:
-      prompt: Why a book?
+      prompt: Why that action?
       options:
       - id: read
         text: The word means read.
         correct: true
-        feedback: Yes. Reading goes with a book.
+        feedback: Yes. The word tells Sami to read.
       - id: open
         text: A book is the biggest thing.
         feedback: Size does not tell us. The meaning of the word does.
@@ -161,11 +161,11 @@ steps:
         feedback: The word is about a book, not sleep.
 recall:
 - id: ar-g03.u6.l21.r1
-  q: What does iqra mean?
+  q: What does iqraʾ mean?
   a: Read, said to a boy.
 - id: ar-g03.u6.l21.r2
   q: What is read to a girl?
   a: '{w:iqrai}'
 paper:
   title: A reading card
-  text: Draw an open book. Write iqra and iqrai under it. Point to the word your teacher would say to Lina.
+  text: Draw an open book. Write iqraʾ and iqraʾii under it. Point to the word a teacher says to Lina. You can also copy the Arabic word.

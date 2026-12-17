@@ -8,7 +8,7 @@ outcome:
   id: ar-g03.u4.o4
   can: match huwa, hiya or nahnu to a made-up person on a name card
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -48,7 +48,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A boy you talk about is {w:huwa}. A girl you talk about is {w:hiya}. A group with you in it is {w:nahnu}.
+    text: 'To talk about a boy, use {w:huwa}. To talk about a girl, use {w:hiya}. For a group with the speaker, use {w:nahnu}.
 
 
       The cards say Sami is a boy. They say Lina is a girl. They are made-up children.'
@@ -103,10 +103,10 @@ steps:
       category: s
       feedback: Talk about a girl with hiya.
     - id: s3
-      text: Sami and me
+      text: Sami and I
       category: n
-      feedback: A group with me in it is we.
-    hint: Look for a boy, a girl or a group with you.
+      feedback: The speaker is in this group, so we.
+    hint: Look for a boy, a girl or a group with the speaker.
 - id: try
   title: Try a new one
   minutes: 2
@@ -128,7 +128,7 @@ steps:
       feedback: Huwa is for a boy.
     - id: n
       text: '{w:nahnu}'
-      feedback: You are not in this group.
+      feedback: Nahnu means a group with the speaker. This is one girl.
     unsure: Who is on the card?
     hint: One girl, talked about.
     reason:
@@ -163,4 +163,4 @@ recall:
   a: Nahnu.
 paper:
   title: Make name cards
-  text: Make two cards with made-up names. Write huwa or hiya on the back. Play a matching game.
+  text: Make two cards with made-up names. Write huwa or hiya on the back. Play a matching game. You can also copy the Arabic word.

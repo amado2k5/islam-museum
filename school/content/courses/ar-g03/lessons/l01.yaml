@@ -57,10 +57,10 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'You may have met these signs in Grade 2. Let us remember them. A letter shows one sound, like b. A small sign adds a short vowel sound.
+    text: 'You may have met these signs in Grade 2. Let us remember them. In these three examples, the letter says b. Each small sign adds a short vowel.
 
 
-      The *fatha* sits above the letter and says a. The *kasra* sits below and says i. The *damma* looks like a tiny curl above and says u.'
+      The *fatha* sits above the letter and says a. The *kasra* sits below and says i. The *damma* looks like a tiny curl above and says u. Of these three, only kasra sits below.'
   - type: words
     title: One letter, three sounds
     entries:
@@ -110,15 +110,15 @@ steps:
     - id: s1
       text: '{w:ba-a}'
       category: f
-      feedback: ba has a sign above. It is fatha.
+      feedback: The sign is above the letter. It is fatha.
     - id: s2
       text: '{w:ba-i}'
       category: k
-      feedback: bi has a sign below. It is kasra.
+      feedback: The sign is below the letter. It is kasra.
     - id: s3
       text: '{w:ba-u}'
       category: dm
-      feedback: bu has a small curl above. It is damma.
+      feedback: There is a small curl above. It is damma.
     hint: Check where the sign sits and which sound you hear.
 - id: try
   title: Try a new one
@@ -130,12 +130,12 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Lina sees a sign below a letter. Which sign is it?
+    prompt: Lina sees one of our signs below a letter. Which is it?
     options:
     - id: k
       text: kasra
       correct: true
-      feedback: Yes. Only kasra sits below the letter.
+      feedback: Yes. Of our three signs, only kasra sits below.
     - id: f
       text: fatha
       feedback: Fatha sits above the letter. Look at where this sign is.
@@ -169,11 +169,11 @@ steps:
         feedback: The a sound comes from fatha, a straight stroke above.
 recall:
 - id: ar-g03.u1.l1.r1
-  q: Which sign sits below a letter?
+  q: Which of our three signs sits below?
   a: Kasra. It gives the sound i.
 - id: ar-g03.u1.l1.r2
   q: What sound does fatha give?
   a: A short a.
 paper:
   title: Draw the three places
-  text: Draw three small squares. Put a mark above, below, and curled above. Write a, i or u under each. Say one sound to a grown-up.
+  text: Draw three small squares. Put a mark above, below, and curled above. Write a, i or u under each. Say one sound, or point and ask.

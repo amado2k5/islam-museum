@@ -22,7 +22,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Sami is a made-up boy. He sits on a wooden chair in a game. He wants to tell a puppet about himself. He points to his own chest. He needs one Arabic word for I.
+    text: Sami is a made-up boy. He sits on a wooden chair in a game. He wants to tell a puppet about himself. He points to his own chest. He needs one Arabic word.
   - type: figure
     asset: ar-g03-chair
     caption: Sami has a chair like this.
@@ -49,6 +49,9 @@ steps:
   blocks:
   - type: text
     text: 'The word {w:ana} means I. A boy says it. A girl says it too. Sami says ana. Lina says ana. It is the same word for both.
+
+
+      It ends with an alif. Say its end as your teacher does.
 
 
       In English, I often starts a sentence. Arabic can do the same. Ask a grown-up or teacher to say {w:ana}.'
@@ -107,7 +110,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Lina points to herself and says hello. Which word fits?
+    prompt: Lina points to herself and wants to say I. Which word fits?
     options:
     - id: ana
       text: '{w:ana}'

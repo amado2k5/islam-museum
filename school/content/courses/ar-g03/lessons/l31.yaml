@@ -2,7 +2,7 @@ id: ar-g03.u8.l31
 unit: ar-g03.u8
 number: 31
 slug: end-kindly
-title: A parcel on the step
+title: After the two lines
 question: How do you end kindly?
 outcome:
   id: ar-g03.u8.o3
@@ -25,10 +25,10 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: A small wrapped parcel sits on a doorstep. It is tied with string. Lina has said her two lines to the class. They have listened well.
+    text: Picture a class in this room. Lina, a made-up girl, says her two lines. The class listens well.
   - type: figure
-    asset: is-g03-letters-parcel
-    caption: A small parcel tied with string.
+    asset: ar-g03-classroom
+    caption: A classroom with desks and a board.
   - type: choice
     id: predict
     evidence: predict
@@ -54,7 +54,7 @@ steps:
     text: |-
       The *end* is the last part. A kind end can be {w:shukran}. It means thank you.
 
-      Lina says {w:salam}. Then she says {w:ana} {w:lina}. After that she says {w:shukran}. Her two lines stay two lines. The thank you comes after them. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      Lina says {w:salam}. Then she says {w:s-ana-lina}. After that she says {w:shukran}. Her two lines stay two lines. The thank you comes after them. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: A kind end
     entries:
@@ -71,11 +71,11 @@ steps:
     - label: Line one
       text: '{w:salam}'
     - label: Line two
-      text: '{w:ana} {w:lina}'
+      text: '{w:s-ana-lina}'
     - label: Kind end
       text: '{w:shukran}'
   - type: text
-    text: You may stop after line two. A thank you is a kind extra. Nobody has to say it, but many people like to hear it. Smile as you say it. Then wait a moment so the others can answer. Your two lines can be short and still be kind. A quiet voice is fine if people can hear you. Practise the three parts a few times.
+    text: You may stop after line two. A thank you is a kind extra. Nobody has to say it, but many people like to hear it. You can smile if you like. You can also show a card silently. Your two lines can be short and still be kind. A quiet voice is fine. Writing the words is fine too. Practise the three parts a few times.
   - type: more
     title: Where the words come from
     text: The words were checked in an open dictionary. No Arabic teacher has checked them.
@@ -168,4 +168,4 @@ recall:
   a: The greeting.
 paper:
   title: Three cards
-  text: 'Make three cards: greeting, name line and thank you. Put them in order.'
+  text: 'Make a greeting card and a name card. A thank-you card is extra.'

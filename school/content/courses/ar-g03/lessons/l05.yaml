@@ -25,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Yusuf is a made-up boy. He sees a basket of fruit on a table. His grandmother names a fruit, mulberries, in Arabic. The word has a long u in the middle. Yusuf tries to hold the sound.
+    text: Yusuf is a made-up boy. He sees a basket of fruit on a table. His grandmother names another fruit, mulberries, in Arabic. They are not in this picture. The word has a long u in the middle. Yusuf tries to hold the sound.
   - type: figure
     asset: is-g03-food-basket
     caption: A basket of food.
@@ -42,8 +42,8 @@ steps:
       text: Saying it very loudly.
       feedback: A loud sound is not the same as a long one.
     - id: fast
-      text: Saying it quickly.
-      feedback: A quick sound is short. Yusuf wants a long one.
+      text: Saying it very fast.
+      feedback: A fast sound is short. Yusuf wants a long one.
     unsure: Think about what you saw alif do.
     hint: A writing helper can stretch a sound.
 - id: read
@@ -51,10 +51,10 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'The letter {w:waw} looks like a small loop with a tail. Sometimes it comes after a letter with damma. If it has no sign, it stretches the u. That gives a *long sound*.
+    text: 'The letter {w:waw} looks like a small loop with a tail. Sometimes it comes after a letter with damma. In our practice words, a waw with no sign after damma stretches the u. That gives a *long sound*.
 
 
-      The word {w:tut} means mulberries. Waw sometimes says w instead. In {w:huwa}, the waw has its own sign, so it says w.'
+      The word {w:tut} means mulberries. Waw sometimes says w instead. In {w:huwa}, the waw has its own vowel sign, so it says w. Other patterns come later.'
   - type: words
     title: Short and long
     entries:
@@ -99,7 +99,7 @@ steps:
       feedback: Yes. A waw with no sign follows the damma.
     - id: s
       text: '{w:ba-u}'
-      feedback: This has only a damma. The u is quick.
+      feedback: This has only a damma. The u is short.
     - id: a
       text: '{w:long-a}'
       feedback: This is long, but it is a long a.

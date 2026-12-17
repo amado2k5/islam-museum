@@ -6,7 +6,7 @@ title: Two words make a sentence
 question: How do we say I am a pupil?
 outcome:
   id: ar-g03.u7.o1
-  can: say or read ana talib or ana taliba for a made-up pupil
+  can: say or read ana taalib or ana taaliba for a made-up pupil
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -42,11 +42,11 @@ steps:
       correct: true
       feedback: Yes. He sits at a desk to learn.
     - id: teacher
-      text: That he is a doctor.
-      feedback: A doctor helps sick people. Where is Sami sitting?
+      text: That he is a teacher.
+      feedback: A teacher helps others learn. Sami is the one learning here.
     - id: chair
-      text: That he is a chair.
-      feedback: A chair is for sitting. Sami is a person.
+      text: That he is going home.
+      feedback: Sami has just sat down in the classroom.
     unsure: Who sits at a school desk to learn?
     hint: Look at the desk in the picture.
 - id: read
@@ -59,7 +59,7 @@ steps:
 
       Sami says {w:s-ana-talib}. That means I am a boy pupil. Lina says {w:s-ana-taliba}. That means I am a girl pupil.
 
-      Arabic needs no word for am. It just puts two words side by side. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      In this simple sentence, Arabic needs no word for am. Two words stand side by side. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: Words for a pupil
     entries:
@@ -83,7 +83,7 @@ steps:
     - label: The sentence
       text: '{w:s-ana-taliba}'
   - type: text
-    text: The end of the pupil word changes. A boy pupil is {w:talib}. A girl pupil is {w:taliba}. The word ana stays the same. You can practise with made-up children like Sami and Lina. Say each sentence slowly. Then point to the desk. The word ana comes first in both sentences.
+    text: Look at the end of the pupil word. The girl word has a little round letter. A boy pupil is {w:talib}. A girl pupil is {w:taliba}. The word ana stays the same. You can practise with made-up children like Sami and Lina. Say each sentence slowly. Then point to the desk. The word ana comes first in both sentences.
   - type: more
     title: Where the words come from
     text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
@@ -100,7 +100,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Who might say each sentence?
+    prompt: Which pupil is each card about?
     categories:
     - id: b
       label: Sami, a boy
@@ -108,13 +108,13 @@ steps:
       label: Lina, a girl
     items:
     - id: a
-      text: '{w:s-ana-talib}'
+      text: '{w:ana} {w:talib}'
       category: b
-      feedback: It ends with talib.
+      feedback: It ends with taalib.
     - id: c
-      text: '{w:s-ana-taliba}'
+      text: '{w:ana} {w:taliba}'
       category: g
-      feedback: It ends with taliba.
+      feedback: It ends with taaliba.
     - id: d
       text: '{w:talib}'
       category: b
@@ -135,11 +135,11 @@ steps:
     prompt: Omar is a made-up boy. How does he say he is a pupil?
     options:
     - id: b
-      text: '{w:s-ana-talib}'
+      text: '{w:ana} {w:talib}'
       correct: true
-      feedback: Yes. Omar is a boy, so he says talib.
+      feedback: Yes. Omar is a boy, so he says taalib.
     - id: g
-      text: '{w:s-ana-taliba}'
+      text: '{w:ana} {w:taliba}'
       feedback: That sentence is for a girl pupil.
     - id: h
       text: '{w:huwa}'
@@ -160,11 +160,11 @@ steps:
       prompt: Huda is a made-up girl. How does she say she is a pupil?
       options:
       - id: g
-        text: '{w:s-ana-taliba}'
+        text: '{w:ana} {w:taliba}'
         correct: true
-        feedback: Yes. She says taliba.
+        feedback: Yes. She says taaliba.
       - id: b
-        text: '{w:s-ana-talib}'
+        text: '{w:ana} {w:talib}'
         feedback: That sentence is for a boy pupil.
       - id: s
         text: '{w:shukran}'
@@ -178,4 +178,4 @@ recall:
   a: No. Two words stand side by side.
 paper:
   title: Pupil cards
-  text: Write ana talib on one card. Write ana taliba on another. Draw a desk on each.
+  text: Write ana taalib on one card. Write ana taaliba on another. You may copy the Arabic.

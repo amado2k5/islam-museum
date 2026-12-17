@@ -12,9 +12,9 @@ lessons:
 likely_error: Thinking hiya means hello.
 repair: Arabic hiya means she. It is not a greeting.
 summary_points:
-- Huwa means he.
-- Hiya means she, not hello.
-- Nahnu means we, and the speaker is in the group.
+- '{w:huwa} means he.'
+- '{w:hiya} means she, not hello.'
+- '{w:nahnu} means we, and the speaker is in the group.'
 key_visual: ar-g03-u4-name-cards
 handout:
   title: Name cards
@@ -51,7 +51,7 @@ investigation:
         category: s
         feedback: Hiya means she.
       - id: s3
-        text: Omar, Amina and I
+        text: Omar, Amina and I, the speaker
         category: n
         feedback: I am in this group, so we.
       hint: Look for boy, girl or a group with I.
@@ -60,7 +60,7 @@ investigation:
     minutes: 10
     blocks:
     - type: text
-      text: Draw three name cards. Use made-up names and no faces.
+      text: 'Make three cards: Sami, Lina, and Sami and I. No faces are needed.'
     - type: choice
       id: we
       evidence: guided
@@ -82,8 +82,8 @@ investigation:
   self_check:
   - I used made-up names.
   - Each card has the right word.
-  - I did not draw faces.
-  paper: Cut three cards. Write a made-up name and a word on each.
+  - My third card includes the speaker.
+  paper: Draw three boxes. Write Sami, Lina, and Sami and I. Add each word.
 checks:
   a:
     id: ar-g03.u4.ca
@@ -121,11 +121,11 @@ checks:
         feedback: Yes. It means she.
       - id: h
         text: Hello
-        feedback: It sounds like hello but means she.
+        feedback: It looks like a hello, but it means she.
       - id: w
         text: We
         feedback: We is nahnu.
-      unsure: Do not trust the English sound.
+      unsure: Do not trust the English spelling.
       hint: It talks about a girl.
     - id: ar-g03.u4.ca.3
       goal: transfer
@@ -133,12 +133,12 @@ checks:
       rationale: Matching huwa to He in a verse meaning.
       show: q:112:1
       type: choice
-      prompt: "The verse uses the word {w:huwa}. Which word in the meaning matches it?"
+      prompt: "You need not read the Arabic. Here huwa is about Allah. Which English word matches huwa?"
       options:
       - id: a
         text: "He"
         correct: true
-        feedback: "Yes. Huwa means he."
+        feedback: "Yes. Here He is about Allah. Muslims believe Allah is not a man."
       - id: b
         text: "Say"
         feedback: "Say asks someone to speak. Huwa means he."
@@ -146,7 +146,7 @@ checks:
         text: "One"
         feedback: "One tells a number. Huwa means he."
       unsure: "Think what huwa means."
-      hint: "It points to who is spoken about."
+      hint: "Find the word for someone who is spoken about."
     - id: ar-g03.u4.ca.4
       goal: ar-g03.u4.o3
       kind: apply
@@ -182,7 +182,7 @@ checks:
         feedback: Hiya is for a girl.
       - id: n
         text: '{w:nahnu}'
-        feedback: You are not in the group.
+        feedback: Nahnu includes the speaker. Here you talk about one boy.
       unsure: Who is on the card?
       hint: One boy, talked about.
   b:
@@ -233,7 +233,7 @@ checks:
       rationale: Finding we in a verse meaning.
       show: q:12:44
       type: choice
-      prompt: "Several people speak here. They say we. Which course word means we?"
+      prompt: "You need not read the Arabic. These people answer about dreams and say we. Which course word means we?"
       options:
       - id: a
         text: "{w:nahnu}"
@@ -246,7 +246,7 @@ checks:
         text: "{w:hiya}"
         feedback: "Hiya means she."
       unsure: "The speakers are in the group."
-      hint: "It starts with na."
+      hint: "Think of the speaker together with others."
     - id: ar-g03.u4.cb.4
       goal: ar-g03.u4.o3
       kind: apply
@@ -289,11 +289,11 @@ checks:
         category: s
         feedback: She is talked about.
       - id: s3
-        text: Karim, Nora and I
+        text: Karim, Nora and I, the speaker
         category: n
         feedback: I am in the group.
       hint: Look for a boy, a girl or a group.
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026

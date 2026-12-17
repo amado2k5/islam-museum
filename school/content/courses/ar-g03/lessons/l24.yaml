@@ -6,9 +6,9 @@ title: An empty classroom
 question: Can you act out the word?
 outcome:
   id: ar-g03.u6.o4
-  can: show the action for read, write, listen and look
+  can: match read, write, listen and look to an action or card
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -25,25 +25,25 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: The classroom is bright and empty. There are small desks and a blank board. Sami pretends to be a teacher. Lina waits to hear a word.
+    text: The classroom is bright and empty. There are small desks and a blank board. Sami pretends to be a teacher. He says {w:iqrai} to Lina.
   - type: figure
     asset: ar-g03-classroom
     caption: A classroom with desks, a board and a window.
   - type: choice
     id: predict
     evidence: predict
-    prompt: Sami says read in Arabic. What could Lina do?
+    prompt: What could Lina do?
     options:
     - id: book
       text: Pretend to open a book.
       correct: true
       feedback: Yes. That acts out read.
     - id: nap
-      text: Lie down to sleep.
-      feedback: Sleeping does not show reading.
+      text: Move a pretend pencil.
+      feedback: That acts out write. Sami said a word for read.
     - id: hop
-      text: Hop on one foot.
-      feedback: Hopping does not show reading. What does a reader hold?
+      text: Put a hand by her ear.
+      feedback: That acts out listen. What does a reader hold?
     unsure: What does a reader do with hands and eyes?
     hint: Think about a book.
 - id: read
@@ -54,7 +54,7 @@ steps:
     text: |-
       An *action* is something you do. You can act out each class word. Read is {w:iqra}. Write is {w:uktub}. Listen is {w:isma}. Look is {w:unzur}.
 
-      These are the boy forms. For a girl, say {w:iqrai}, {w:uktubi}, {w:ismai} and {w:unzuri}. Teachers use different endings. Learn the one shown to you.
+      These are the forms for a boy. To a girl, say {w:iqrai}, {w:uktubi}, {w:ismai} and {w:unzuri}. Who is spoken to chooses the form.
   - type: words
     title: Four class words
     entries:
@@ -66,7 +66,7 @@ steps:
     term: action
   - type: example
     title: Watch how
-    setup: Sami says {w:uktub}.
+    setup: Sami says {w:uktubi} to Lina.
     moves:
     - label: Lina hears
       text: Write.
@@ -75,7 +75,7 @@ steps:
     - label: Check
       text: Sami says yes or asks her to try again.
   - type: text
-    text: Play this with a grown-up you trust. Take turns saying the word and acting it. The school cannot play a sound, so the grown-up helps you say it. If you act the wrong thing, that is fine. Listen again and try once more. Nobody keeps a score. Swap places when you finish, so both of you say words. Count how many words you can act without any help.
+    text: Play this with a grown-up you trust. Take turns saying the word and acting it. The school cannot play a sound, so the grown-up helps you say it. If you act the wrong thing, that is fine. Listen again and try once more. Nobody keeps a score. You can point to a card instead of acting. Notice one word to practise again. Use your helper any time.
   - type: more
     title: Where the words come from
     text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
@@ -92,7 +92,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Which action fits the word?
+    prompt: A teacher says each word to Sami. Which action fits?
     categories:
     - id: book
       label: Pretend book
@@ -122,7 +122,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: A grown-up says {w:unzur}. Which action fits?
+    prompt: A grown-up says {w:unzur} to Sami. Which action fits?
     options:
     - id: look
       text: Point to your eyes and look around.
@@ -135,7 +135,7 @@ steps:
       text: Open a pretend book.
       feedback: That is read. This word is about your eyes.
     unsure: Which part of your body does this word use?
-    hint: It goes with the eye drawing.
+    hint: Think of the window and the bell lesson.
     reason:
       prompt: Why that action?
       options:
@@ -168,4 +168,4 @@ recall:
   a: '{w:iqrai}'
 paper:
   title: Action cards
-  text: Make four small cards. Draw one action on each. Play the game with a grown-up.
+  text: Make four small cards. Draw one action on each. Play the game with a grown-up. You can also copy the Arabic word.

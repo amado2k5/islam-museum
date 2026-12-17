@@ -3,7 +3,7 @@ number: 8
 slug: unit-8
 title: A two-line introduction
 question: Can you make a two-line introduction?
-intro: Greet, then say ana and a made-up name. Thank the listener if you like.
+intro: Greet, then say ana and a made-up name. A thank you is an extra.
 lessons:
 - ar-g03.u8.l29
 - ar-g03.u8.l30
@@ -12,20 +12,20 @@ lessons:
 likely_error: Thinking the name must be your own.
 repair: A made-up name is perfect.
 summary_points:
-- Line one is a greeting.
-- Line two is ana and a made-up name.
-- shukran is a kind end.
+- 'Line one is {w:salam}.'
+- 'Line two is ana and a made-up name, like {w:s-ana-sami}.'
+- '{w:shukran} is an extra kind end.'
 - Nobody needs your real name.
 key_visual: ar-g03-u8-two-lines
 handout:
   title: My introduction card
-  task: Write two lines on a card for a made-up child. Draw the child.
+  task: Write two lines for a made-up child. Draw if you like.
   needs: Paper and a pencil.
 investigation:
   id: ar-g03.u8.inv
   title: A card for a made-up child
   minutes: 15
-  brief: Write a two-line introduction on a card. Add a drawing.
+  brief: Write a two-line introduction on a card. A drawing is your choice.
   steps:
   - id: plan
     title: Choose a made-up child
@@ -51,19 +51,19 @@ investigation:
       unsure: Which comes first?
       hint: Say hello first.
   - id: write
-    title: Write and draw
+    title: Write the card
     minutes: 8
     blocks:
     - type: text
-      text: Write line one, then line two. Draw your made-up child.
+      text: Write line one, then line two. Arabic starts on the right. Draw if you like.
     - type: text
       text: Say the lines to a grown-up you trust, or read them on paper.
-  product: An introduction card with a drawing.
+  product: An introduction card for a made-up child.
   self_check:
   - Line one is a greeting.
   - Line two starts with ana.
   - The name is made up.
-  paper: Fold a paper in half. Draw on one side and write two lines on the other.
+  paper: Fold a paper in half. Write two lines inside. You may copy the Arabic.
 checks:
   a:
     id: ar-g03.u8.ca
@@ -87,13 +87,13 @@ checks:
         text: '{w:shukran}'
         feedback: That is a kind end.
       unsure: Line one says hello.
-      hint: It wishes peace.
+      hint: People say it when they meet.
     - id: ar-g03.u8.ca.2
       goal: ar-g03.u8.o2
       kind: meaning
       rationale: Meaning of line two.
       type: choice
-      prompt: What does {w:ana} {w:lina} mean?
+      prompt: What does {w:s-ana-lina} mean?
       options:
       - id: a
         text: I am Lina.
@@ -106,14 +106,14 @@ checks:
         text: Hello, Lina.
         feedback: A greeting uses other words.
       unsure: What does ana mean?
-      hint: It means I.
+      hint: The speaker is talking about only the speaker.
     - id: ar-g03.u8.ca.3
       goal: ar-g03.u8.o3
       kind: source
       rationale: A verse about thanking, linked to a kind end.
       show: q:16:114
       type: choice
-      prompt: "The meaning says thank. Which course word makes a kind end?"
+      prompt: "The English says thank. The verse uses a different word. Which word do we use to thank someone?"
       options:
       - id: a
         text: "{w:shukran}"
@@ -126,26 +126,26 @@ checks:
         text: "{w:iqra}"
         feedback: "That means read."
       unsure: "Which word thanks?"
-      hint: "It comes at the end of your lines."
+      hint: "Think of the extra kind end."
     - id: ar-g03.u8.ca.4
       goal: ar-g03.u8.o4
       kind: apply
-      rationale: Order the card.
-      type: order
-      prompt: Put the introduction in order.
-      items:
-      - id: one
-        text: '{w:salam}'
-      - id: two
-        text: '{w:ana} {w:sami}'
-      - id: end
-        text: '{w:shukran}'
-      orders:
-      - - one
-        - two
-        - end
-      why: Greet, name, then thank.
-      hint: Thank you comes last.
+      rationale: Order of the two lines.
+      type: choice
+      prompt: Which card has the two lines in the right order?
+      options:
+      - id: a
+        text: '{w:salam}. {w:s-ana-sami}.'
+        correct: true
+        feedback: Yes. Greet, then name.
+      - id: b
+        text: '{w:ana} {w:sami}. {w:salam}.'
+        feedback: The greeting comes before the name.
+      - id: c
+        text: '{w:shukran}. {w:s-ana-sami}.'
+        feedback: Thank you is not the greeting.
+      unsure: What do you say first?
+      hint: Think about meeting someone.
     - id: ar-g03.u8.ca.5
       goal: transfer
       kind: apply
@@ -205,7 +205,7 @@ checks:
       - id: c
         text: Please.
         feedback: Please asks for something.
-      unsure: It shows you are glad.
+      unsure: Someone has helped you.
       hint: Think of a kind end.
     - id: ar-g03.u8.cb.3
       goal: ar-g03.u8.o1
@@ -213,7 +213,7 @@ checks:
       rationale: A verse with the word Peace, linked to line one.
       show: q:97:5
       type: choice
-      prompt: "The meaning has the word Peace. Which words with peace make line one?"
+      prompt: "The English has the word Peace. The verse is not our greeting. Which greeting also wishes peace?"
       options:
       - id: a
         text: "{w:salam}"
@@ -223,10 +223,10 @@ checks:
         text: "{w:shukran}"
         feedback: "That thanks, so it fits the end."
       - id: c
-        text: "{w:ana} {w:lina}"
+        text: "{w:s-ana-lina}"
         feedback: "Those words name Lina. They are line two."
       unsure: "Line one is a greeting."
-      hint: "It starts with as-salamu."
+      hint: "People say it when they meet."
     - id: ar-g03.u8.cb.4
       goal: ar-g03.u8.o4
       kind: apply
@@ -239,7 +239,7 @@ checks:
       - id: two
         label: Line two
       - id: end
-        label: Kind end
+        label: Extra kind end
       items:
       - id: s1
         text: '{w:salam}'
@@ -262,7 +262,7 @@ checks:
       prompt: Which card is a full introduction for a made-up child?
       options:
       - id: a
-        text: '{w:salam}. {w:ana} {w:sami}.'
+        text: '{w:salam}. {w:s-ana-sami}.'
         correct: true
         feedback: Yes.
       - id: b

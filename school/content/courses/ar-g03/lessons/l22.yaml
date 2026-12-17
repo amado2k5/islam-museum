@@ -8,7 +8,7 @@ outcome:
   id: ar-g03.u6.o2
   can: match the word write to a pencil and pick the boy or girl form
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -25,25 +25,25 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: A yellow pencil and a small eraser lie on a blank sheet. A teacher says one Arabic word to Lina. Lina picks up the pencil and smiles. She knows what to do.
+    text: A yellow pencil and a small eraser lie on a blank sheet. A teacher says {w:uktubi} to Lina. Lina picks up the pencil. She knows what to do.
   - type: figure
     asset: ar-g03-pencil
     caption: A pencil and an eraser on paper.
   - type: choice
     id: predict
     evidence: predict
-    prompt: What will Lina do with the pencil?
+    prompt: What did the teacher ask Lina to do?
     options:
     - id: write
       text: Write on the paper.
       correct: true
-      feedback: Yes. A pencil is for writing or drawing.
+      feedback: Yes. In this story, Lina picks up the pencil to write.
     - id: drink
-      text: Drink from it.
-      feedback: A pencil cannot hold a drink. What does it make?
+      text: Read a book.
+      feedback: No book is in this story. What is in her hand?
     - id: sit
-      text: Sit on it.
-      feedback: That is what a chair is for. What makes marks?
+      text: Listen to a bell.
+      feedback: No bell rings here. What is in her hand?
     unsure: What does a pencil make?
     hint: Think about the blank sheet.
 - id: read
@@ -54,7 +54,7 @@ steps:
     text: |-
       A word has a *form*, the shape it takes. Write is {w:uktub} to a boy. To a girl, it is {w:uktubi}.
 
-      See how the girl form ends with a long i. Read has a long i for a girl too. Teachers use different endings, so listen for the one for you. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      See how the girl form ends with a long i. Read has a long i for a girl too. The form depends on who is spoken to. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: Write
     entries:
@@ -157,4 +157,4 @@ recall:
   a: '{w:uktubi}'
 paper:
   title: A writing card
-  text: Draw a pencil. Write uktub and uktubi beside it. Say which one is for a girl.
+  text: Draw a pencil. Write uktub and uktubii beside it. Point to the one for a girl. You can also copy the Arabic word.

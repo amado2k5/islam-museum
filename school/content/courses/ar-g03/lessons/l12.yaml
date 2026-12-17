@@ -48,10 +48,10 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'Ask who the word is about. If it is yourself, say {w:ana}. If you speak to a boy, say {w:anta}. If you speak to a girl, say {w:anti}.
+    text: 'Are you speaking about yourself? Say {w:ana}. Are you speaking to one boy? Say {w:anta}. To one girl, say {w:anti}.
 
 
-      Arabic has two words for you. One word does not fit both.'
+      For one person, Arabic has two words for you. Talking about someone else needs other words. Unit 4 shows them.'
   - type: words
     title: Three words
     entries:
@@ -59,7 +59,7 @@ steps:
     - anta
     - anti
   - type: text
-    text: You can check your choice with two questions. Is the word about me? If it is, use ana. If not, is the listener a boy or a girl? Then pick anta or anti. Go slowly. The mirror and the arrows can remind you. It is fine to change your mind. Ask your helper to say each word again.
+    text: You can check your choice with two questions. Is the word about me? If it is, use ana. Am I talking straight to someone? Then pick anta or anti. Go slowly. The mirror and the arrows can remind you. It is fine to change your mind. Ask your helper to say each word again.
   - type: more
     title: Where this comes from
     text: These words are listed in Thatcher's Arabic grammar of 1911, page 31.
@@ -163,4 +163,4 @@ recall:
   a: Ana.
 paper:
   title: Three cards
-  text: Draw a mirror and two arrows. Write ana, anta and anti. Use them in a puppet game.
+  text: Draw a mirror and two arrows with ana, anta and anti. Play spot the mistake. A helper uses one wrongly, and you fix it.

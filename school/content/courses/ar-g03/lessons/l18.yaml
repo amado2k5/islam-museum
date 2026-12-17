@@ -8,7 +8,7 @@ outcome:
   id: ar-g03.u5.o2
   can: say or read shukran when someone gives or helps
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -16,7 +16,7 @@ review:
 terms:
 - id: thanks
   term: thanks
-  plain: words that show you are glad for help
+  plain: words that show you value a gift or help
 sources:
 - w:wiktionary-arabic
 steps:
@@ -25,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: A neighbour brings a basket to Lina's class. It holds flat bread and fruit. There is a ribbon on it. Lina wants to show she is glad.
+    text: A neighbour brings a basket to Lina's class. It holds flat bread and fruit. There is a ribbon on it. Lina wants to thank the neighbour.
   - type: figure
     asset: is-g03-food-basket
     caption: A basket with bread, fruit and a jar.
@@ -37,10 +37,10 @@ steps:
     - id: glad
       text: Words that mean thank you.
       correct: true
-      feedback: Yes. Thanks show that you are glad.
+      feedback: Yes. Thanks show that you value the kindness.
     - id: 'no'
       text: Words that mean no.
-      feedback: No would turn the gift away. Lina is glad about it.
+      feedback: Saying no is allowed. In this story, Lina is glad about the gift.
     - id: hi
       text: Only her own name.
       feedback: Her name does not show that she is glad.
@@ -52,7 +52,7 @@ steps:
   blocks:
   - type: text
     text: |-
-      *Thanks* are words that show you are glad. In Arabic, thank you is {w:shukran}. You can say it for a gift. You can say it for help too.
+      *Thanks* are words that show you value kindness. In Arabic, thank you is {w:shukran}. You can say it for a gift. You can say it for help too. The mark near its end gives an n sound. You will learn that mark later.
 
       A small help counts. Someone may hold a door. Someone may pass you a crayon. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
@@ -72,7 +72,7 @@ steps:
     - label: Why it fits
       text: The word shows she is glad.
   - type: text
-    text: A thank you does not have to be long. One word can be enough. Anyone can say it, young or old. A grown-up can thank a child as well. Smile when you say it. The other person can hear that you are glad. A quiet thank you still counts.
+    text: A thank you does not have to be long. One word can be enough. Anyone can say it, young or old. A grown-up can thank a child as well. You can smile if you like. You can also wave or write it. A quiet thank you still counts. Check with a grown-up you trust before taking a gift.
   - type: more
     title: Where the words come from
     text: The words were checked in an open dictionary. No Arabic teacher has checked them.
@@ -163,4 +163,4 @@ recall:
   a: When someone gives you something or helps you.
 paper:
   title: A thank you card
-  text: Fold a paper in half. Draw a basket, a pencil or a flower. Write shukran under it.
+  text: Fold a paper in half. Draw a basket, a pencil or a flower. Write shukran under it. You can also copy the Arabic word.

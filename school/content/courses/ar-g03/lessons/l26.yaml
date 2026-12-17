@@ -6,7 +6,7 @@ title: The teacher's chair
 question: How do we say he is a teacher?
 outcome:
   id: ar-g03.u7.o2
-  can: say or read huwa muallim about a made-up man
+  can: say or read huwa muʿallim about a made-up man
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -54,7 +54,7 @@ steps:
     text: |-
       A *teacher* helps others learn. In Arabic, a man teacher is {w:muallim}. You know {w:huwa}. It means he.
 
-      Put them side by side: {w:s-huwa-muallim}. It means he is a teacher. There is no word for is here. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+      Put them side by side: {w:s-huwa-muallim}. It means he is a teacher. This simple sentence needs no word for is. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
     title: He is a teacher
     entries:
@@ -74,7 +74,7 @@ steps:
     - label: The sentence
       text: '{w:s-huwa-muallim}'
   - type: text
-    text: Huwa is for a he. Do not use it about yourself. To talk about yourself, use ana. The names in this course are made up. Say the two words slowly, one after the other. Ask your helper to listen. You can also say them about a made-up man in a story. Then write the two words on your paper.
+    text: In our examples, huwa is for a boy or man. Do not use it about yourself. To talk about yourself, use ana. The names in this course are made up. Say the two words slowly, one after the other. Ask your helper to listen. You can also say them about a made-up man in a story. Then write the two words on your paper.
   - type: more
     title: Where the words come from
     text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
@@ -84,26 +84,25 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: The picture has two cards. They go in order, one after the other.
+    text: The picture shows who first, then what. Arabic goes from right to left.
   - type: figure
     asset: ar-g03-u7-teacher-he
-    caption: First the pronoun, then the job.
-  - type: order
+    caption: Who first, then what.
+  - type: choice
     id: guided
     evidence: guided
-    prompt: Build the sentence from the start.
-    items:
+    prompt: Mr Karim teaches. Which Arabic sentence talks about him?
+    options:
     - id: h
-      text: huwa
-    - id: m
-      text: muallim
-    - id: s
-      text: The sentence is done.
-    orders:
-    - - h
-      - m
-      - s
-    why: First say who, then say what he is. After that the sentence is finished.
+      text: '{w:huwa} {w:muallim}'
+      correct: true
+      feedback: Yes. It starts with he, then says teacher.
+    - id: f
+      text: '{w:hiya} {w:muallima}'
+      feedback: That sentence is about a woman.
+    - id: a
+      text: '{w:ana} {w:talib}'
+      feedback: That is a boy speaking about himself.
     hint: Say who before you say the job.
     unsure: Which word means he?
 - id: try
@@ -116,11 +115,11 @@ steps:
     prompt: A made-up man called Yusuf teaches swimming. What can you say about him?
     options:
     - id: h
-      text: '{w:s-huwa-muallim}'
+      text: '{w:huwa} {w:muallim}'
       correct: true
       feedback: Yes. It means he is a teacher.
     - id: a
-      text: '{w:s-ana-talib}'
+      text: '{w:ana} {w:talib}'
       feedback: That is about yourself, as a pupil.
     - id: s
       text: '{w:shukran}'
@@ -141,14 +140,14 @@ steps:
       prompt: A made-up man called Mr Ali helps children learn. Which sentence fits?
       options:
       - id: h
-        text: '{w:s-huwa-muallim}'
+        text: '{w:huwa} {w:muallim}'
         correct: true
         feedback: Yes. He is a teacher.
       - id: g
-        text: '{w:s-hiya-muallima}'
+        text: '{w:hiya} {w:muallima}'
         feedback: That is about a woman.
       - id: a
-        text: '{w:s-ana-taliba}'
+        text: '{w:ana} {w:taliba}'
         feedback: That is a girl speaking about herself.
 recall:
 - id: ar-g03.u7.l26.r1
@@ -159,4 +158,4 @@ recall:
   a: '{w:s-huwa-muallim}'
 paper:
   title: A sentence strip
-  text: Draw two boxes. Write huwa in one and muallim in the other. Read them from your first box.
+  text: Draw two boxes. Write huwa in the right one. Write muʿallim in the left one.

@@ -6,9 +6,9 @@ title: A bell and a window
 question: How do we say listen and look?
 outcome:
   id: ar-g03.u6.o3
-  can: match listen to an ear drawing and look to an eye drawing
+  can: match listen to ears and look to eyes
 minutes: 10
-updated: '2026-12-16'
+updated: '2026-12-17'
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -16,10 +16,10 @@ review:
 terms:
 - id: listen
   term: listen
-  plain: to use your ears
+  plain: to pay attention to a sound
 - id: look
   term: look
-  plain: to use your eyes
+  plain: to turn your eyes and attention to something
 sources:
 - w:thatcher-arabic-grammar
 steps:
@@ -42,11 +42,11 @@ steps:
       correct: true
       feedback: Yes. A bell makes a sound to hear.
     - id: taste
-      text: To taste it.
-      feedback: A bell is not food. What does it make?
+      text: To draw it.
+      feedback: Grandma rang it. What does a ringing bell make?
     - id: write
-      text: To write on it.
-      feedback: We write on paper. A bell makes a sound.
+      text: To put it away.
+      feedback: She has just rung it. What does she ask for?
     unsure: What do you notice about a ringing bell?
     hint: Grandma spoke about ears.
 - id: read
@@ -55,7 +55,7 @@ steps:
   blocks:
   - type: text
     text: |-
-      To *listen* is to use your ears. To *look* is to use your eyes. In class, listen is {w:isma} to a boy. It is {w:ismai} to a girl.
+      To *listen* is to pay attention to a sound. To *look* is to turn your eyes to something. In class, listen is {w:isma} to a boy. It is {w:ismai} to a girl.
 
       Look is {w:unzur} to a boy. It is {w:unzuri} to a girl. The girl forms end with a long i. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
   - type: words
@@ -77,10 +77,10 @@ steps:
       text: He uses his ears.
     - label: The word
       text: '{w:isma}'
-    - label: The drawing
-      text: An ear.
+    - label: Think of
+      text: Ears.
   - type: text
-    text: Teachers use different endings for boys and girls. Learn the one your teacher says to you. An ear drawing can help you recall listen. Say each word with a helper. Then point to your ear or your eye. This shows what you heard. Then swap, so you give the word and your helper points.
+    text: The form depends on whether you speak to a boy or girl. An ear drawing can help you recall listen. Say each word with a helper. Then point to your ear, your eye or a card. This shows what you heard. Then swap, so you give the word and your helper points.
   - type: more
     title: Where the words come from
     text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
@@ -90,19 +90,19 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: The picture has two cards. One is about ears, and one is about eyes.
+    text: The picture has two cards. One says ears, and one says eyes.
   - type: figure
     asset: ar-g03-u6-listen-look
-    caption: The ear goes with listen. The eye goes with look.
+    caption: Listen goes with ears. Look goes with eyes.
   - type: sort
     id: guided
     evidence: guided
-    prompt: Does the word go with the ear or the eye?
+    prompt: Does the word go with ears or eyes?
     categories:
     - id: ear
-      label: Ear drawing
+      label: Ears
     - id: eye
-      label: Eye drawing
+      label: Eyes
     items:
     - id: a
       text: '{w:isma}'
@@ -120,7 +120,7 @@ steps:
       text: '{w:unzuri}'
       category: eye
       feedback: It is look, for a girl.
-    hint: Listen words start with is. Look words start with un.
+    hint: Say each word with your helper. What does it ask for?
     unsure: What does the word ask you to do?
 - id: try
   title: Try a new one
@@ -142,7 +142,7 @@ steps:
       text: Write a letter.
       feedback: That word was for write. This one is for look.
     unsure: What does the word ask?
-    hint: It goes with the eye drawing.
+    hint: Think of the open window.
     reason:
       prompt: Why that action?
       options:
@@ -152,7 +152,7 @@ steps:
         feedback: Yes. Looking uses eyes.
       - id: ears
         text: The word means listen, so she uses her ears.
-        feedback: Check the word card. This one goes with the eye.
+        feedback: Check the word card again. What does it ask her to do?
     retry:
       prompt: The bell rings and a teacher says {w:isma} to Sami. What does he do?
       options:
@@ -175,4 +175,4 @@ recall:
   a: '{w:unzuri}'
 paper:
   title: Ear and eye cards
-  text: Draw an ear and an eye. Write isma and unzur under them.
+  text: Draw an ear and an eye. Write ismaʿ and unzur under them. You can also copy the Arabic word.
