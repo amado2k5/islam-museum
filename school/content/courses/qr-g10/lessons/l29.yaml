@@ -1,0 +1,109 @@
+id: qr-g10.u8.l29
+unit: qr-g10.u8
+number: 29
+slug: dhul-qarneyn-and-three-roads
+title: Three roads
+question: What is told of Dhu'l-Qarneyn?
+outcome:
+  id: qr-g10.u8.o1
+  can: order the events of 18:83-92 and say what the verses do not tell
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sequence, term: sequence, plain: "the order in which things happen" }
+  - { id: gap, term: gap, plain: "something a passage does not tell" }
+sources: ["q:18:83-88", "q:18:89-92"]
+
+steps:
+  - id: open
+    title: A question from others
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented class, someone asks about a traveller from an old story. The teacher says, "I will tell you something of him." The word "something" matters: a part is promised, not every detail.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: verse 83 says people will ask about Dhu'l-Qarneyn. What might the reply offer?"
+        options:
+          - { id: part, text: "An account of him that serves as a reminder.", correct: true, feedback: "A good guess. Read verse 83 for the word Pickthall uses." }
+          - { id: all, text: "A full life story from birth to death.", feedback: "Wait and see how much the verses tell." }
+          - { id: none, text: "A refusal to say anything about him.", feedback: "Verse 83 says something will be recited." }
+        unsure: "Read verse 83 once you reach it. What does the speaker offer to do?"
+        hint: "Think about what \"I shall recite\" announces."
+
+  - id: read
+    title: The first two roads
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:18:83-88"
+        teach: |
+          A restatement: people will ask about Dhu'l-Qarneyn, and Prophet Muhammad is told to answer that a remembrance of him will be recited. Allah made him strong in the land and gave him a road to everything. He followed a road until he reached the setting-place of the sun, where he found it setting in a muddy spring, with a people there. He was told to punish or show kindness. He said the wrongdoer would be punished, and again by his Lord, while the one who believes and does right would have good reward and a mild command.
+      - type: text
+        text: |
+          The verses name no town, country or year, and this course adds none. Read each sentence and ask two things: what does it tell me, and what does it leave out? A careful reader keeps the two apart, even when the missing part is interesting.
+
+  - id: read-more
+    title: The road to the rising place
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:18:89-92"
+        teach: |
+          Then he followed a road until he reached the rising-place of the sun. He found it rising on a people for whom no shelter from it had been appointed. So it was, and Allah knew all about him. Then he followed a road again.
+      - type: gloss
+        term: sequence
+      - type: gloss
+        term: gap
+      - type: example
+        title: A worked example
+        setup: "Separate what is told from what is not."
+        moves:
+          - { label: Told, text: "He reaches the setting-place and finds a people." }
+          - { label: Not told, text: "The name of that people or of the place." }
+          - { label: How to say it, text: "\"The verses do not name it.\"" }
+      - type: order
+        id: road
+        evidence: guided
+        prompt: Put these events in order.
+        items:
+          - { id: ask, text: "People ask about Dhu'l-Qarneyn." }
+          - { id: west, text: "He reaches the setting-place of the sun." }
+          - { id: east, text: "He reaches the rising-place of the sun." }
+          - { id: again, text: "He follows a road once more." }
+        orders: [[ask, west, east, again]]
+        why: "Verse 83, then 86, then 90, then 92."
+        hint: "Count the \"then he followed a road\" turns."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A retelling says, "He met a people by the sunrise who had no shelter from it, in a land whose name the verses give." What should change?
+        options:
+          - { id: name, text: "Remove the claim about a name, as none is given.", correct: true, feedback: "Yes. Verse 90 speaks of a people and the rising-place only." }
+          - { id: shelter, text: "Remove the part about shelter, as it is not said.", feedback: "Verse 90 speaks of shelter. Read it again." }
+          - { id: west, text: "Change \"sunrise\" to \"sunset\", since he never went east.", feedback: "Verse 90 is about the rising-place." }
+        unsure: "Check each part of the sentence against verse 90."
+        hint: "Find which part you cannot point to in a verse."
+        retry:
+          prompt: "Another one. An invented account says, \"A messenger crossed two rivers and stopped at a village.\" A reader adds its year. What should the reader do?"
+          options:
+            - { id: a, text: "Say the account does not give a year.", correct: true, feedback: "Yes. Leave the gap as a gap." }
+            - { id: b, text: "Choose a likely year and write it as fact.", feedback: "A guess written as fact changes what the account says." }
+            - { id: c, text: "Delete the account for having no year.", feedback: "An account can be worth reading without every detail." }
+
+recall:
+  - { id: qr-g10.u8.l29.r1, q: "In order, which two places does Dhu'l-Qarneyn reach in 18:86 and 18:90?", a: "The setting-place of the sun, then the rising-place of the sun." }
+  - { id: qr-g10.u8.l29.r2, q: "Name two things the passage 18:83-92 does not tell.", a: "For example, the names of the places or peoples, and when this happened." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with a mark for each road in verses 85, 89 and 92. Under the first two, write what he finds. Beside the line, list two things the verses do not tell.

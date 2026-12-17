@@ -1,0 +1,130 @@
+id: qr-g10.u6.l24
+unit: qr-g10.u6
+number: 24
+slug: the-choice-asked-after-the-iblis-account
+title: A question about whom to follow
+question: Will ye choose him?
+outcome:
+  id: qr-g10.u6.o4
+  can: read the question of 18:50 as pressing a point, and follow what 18:54-59 go on to say
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ally, term: protecting friend, plain: "someone taken as a supporter and guardian" }
+  - { id: warner, term: warner, plain: "one who gives notice of a danger" }
+sources: ["q:18:50", "q:18:54-59"]
+
+steps:
+  - id: open
+    title: A question with its reason attached
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A question may carry its own reason against saying yes. In 18:50 a short account is followed at once by a question to the listeners.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: a friend asks, 'Will you trust him, when he works against you?' What answer does the question lean towards?"
+        options:
+          - { id: no, text: "No, do not trust him.", correct: true, feedback: "A good guess: the reason against is inside the question." }
+          - { id: yes, text: "Yes, trust him at once.", feedback: "The words 'when he works against you' weigh the other way." }
+          - { id: open, text: "Either answer equally.", feedback: "A question that states a reason against one side does not leave them equal." }
+        unsure: "Read the part after 'when'. Which answer does it support?"
+        hint: "Ask what reason the question itself supplies."
+
+  - id: read
+    title: Read 18:50 and 18:54-59
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:18:50"
+        teach: |
+          Allah told the angels to fall prostrate before Adam; they did, except Iblis, who was of the jinn and rebelled against his Lord's command. The verse then asks whether you will take him and his seed as protecting friends instead of Allah, when they are your enemy, and calls that an evil exchange for wrong-doers.
+      - type: verse
+        ref: "q:18:50"
+        marks:
+          - { words: [16], label: "The question: will you then take him?" }
+          - { words: [21, 22, 23], label: "The reason inside it: they are an enemy to you." }
+      - type: source
+        ref: "q:18:54-59"
+        teach: |
+          Verse 54 says many comparisons have been shown to people in the Qur'an, yet man is very contentious. Verse 55 asks in effect what keeps people from believing and seeking forgiveness, unless they wait for what came to earlier people or for punishment. Verse 56 says messengers are sent to give good news and to warn, while those who disbelieve argue with falsehood and mock.
+        applies: |
+          These verses speak of those they describe. A reader cannot label a classmate or a present community with them.
+      - type: text
+        text: |
+          Verse 57 asks who does greater wrong than one who is reminded of his Lord's revelations, turns away and forgets what he has sent ahead; it speaks of coverings on their hearts and deafness in their ears, so that they will not be led aright. Verse 58 says the Lord is Forgiving and full of mercy; He does not hasten their punishment, but they have an appointed term they cannot escape. Verse 59 says townships were destroyed when they did wrong, at a fixed time.
+      - type: gloss
+        term: ally
+      - type: gloss
+        term: warner
+      - type: example
+        title: A worked example
+        setup: "Say why the question of 18:50 presses a point."
+        moves:
+          - { label: Account, text: "Iblis rebelled against the command." }
+          - { label: Question, text: "Will you take him as a protector?" }
+          - { label: Reason, text: "He and his seed are your enemy." }
+          - { label: Verdict in the verse, text: "An evil exchange." }
+
+  - id: try
+    title: Mercy and warning together
+    minutes: 3
+    blocks:
+      - type: sort
+        id: both
+        evidence: guided
+        prompt: "Which of these does 18:56-58 present as warning, and which as good news or mercy?"
+        categories:
+          - { id: warn, label: Warning }
+          - { id: mercy, label: Good news or mercy }
+        items:
+          - { id: i1, text: "Messengers come as warners.", category: warn, feedback: "Verse 56 names warning as part of their role." }
+          - { id: i2, text: "Messengers come bearing good news.", category: mercy, feedback: "Verse 56 names good news too." }
+          - { id: i3, text: "The Lord is Forgiving, full of mercy.", category: mercy, feedback: "Verse 58 says this." }
+        hint: "Ask whether each line is about danger or about hope."
+
+  - id: repair
+    title: Keep both sides
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Reading only the warnings misses half the passage. Verse 56 joins good news with warning, and verse 58 speaks of forgiveness and mercy before it speaks of an appointed term.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: guide
+        evidence: independent
+        prompt: "In an invented story, a guide asks a traveller, 'Will you follow the man who hid your map, when he wants you lost?' What does the question do?"
+        options:
+          - { id: press, text: "Urges a no, giving its reason.", correct: true, feedback: "Yes. The reason against following is built into the question." }
+          - { id: learn, text: "Seeks to learn which road he likes.", feedback: "No road is being asked about. Notice the reason inside the question." }
+          - { id: allow, text: "Gives him leave to go with the man.", feedback: "The words 'he wants you lost' speak against going." }
+        reason:
+          prompt: Which words carry the reason?
+          options:
+            - { id: lost, text: "'when he wants you lost'", correct: true, feedback: "Yes. They say why the answer should be no." }
+            - { id: map, text: "'the man'", feedback: "This names the person but gives no reason." }
+        unsure: "Which answer would the guide be surprised to hear?"
+        hint: "Ask what the asker expects, and what in the words shows it."
+        retry:
+          prompt: "Another. 'Will you lend your key to one who broke your lock?' What does it do?"
+          options:
+            - { id: press, text: "Urges a no by recalling what was done.", correct: true, feedback: "Yes. The reason sits inside the question." }
+            - { id: size, text: "Asks the size of the key.", feedback: "Size is not mentioned." }
+            - { id: ask, text: "Requests the key for the speaker.", feedback: "The speaker asks about lending to someone else." }
+
+recall:
+  - { id: qr-g10.u6.l24.r1, q: "What reason does 18:50 give against taking Iblis and his seed as protecting friends?", a: "They are an enemy to you." }
+  - { id: qr-g10.u6.l24.r2, q: "Which two tasks of the messengers does 18:56 name?", a: "Bearing good news and warning." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a strip for 18:50 with four boxes: account, question, reason, verdict. Then list two things from 18:54-59, one about warning and one about mercy, with verse numbers. Check: your reason box should say that they are an enemy.

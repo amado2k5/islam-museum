@@ -1,0 +1,229 @@
+id: qr-g10.u5
+number: 5
+slug: unit-5
+title: The two men and the gardens
+question: What does the second man's question challenge?
+intro: |
+  In 18:32-44 one man has two gardens and makes claims beside them. His comrade answers with a question, a statement of his own faith and words about what may come. Then the fruit is lost. You follow who says what, and which claim each reply is aimed at.
+lessons: [qr-g10.u5.l17, qr-g10.u5.l18, qr-g10.u5.l19, qr-g10.u5.l20]
+likely_error: "Thinking that the lesson of the story is that wealth is bad."
+repair: "Say what the man claimed, not what wealth is. The verses call the gardens something assigned to him; what they report about him are his words and what followed."
+summary_points:
+  - "In 18:32-36 one man is given two gardens; he tells his comrade he has more wealth and men, and doubts that the garden will perish or the Hour come."
+  - "In 18:37-38 the comrade's question presses a point about the One who created the man, and the comrade states his own faith."
+  - "In 18:39-41 the comrade says what the man could have said, and speaks of what may happen, not of what will."
+  - "In 18:42-44 the fruit is lost and the man wishes he had ascribed no partner to his Lord; the verses do not name how the loss came."
+key_visual: qr-g10-u5-gardens
+handout:
+  title: A dialogue map
+  task: |
+    Draw two columns, one for the man with the gardens and one for his comrade. In verse order, write each speaker's claim or reply from 18:34-42 in your own words, with the verse number. Draw an arrow from each reply to the claim it answers. Mark anything that is only possible with "may".
+  needs: A sheet of paper and a pen.
+investigation:
+  id: qr-g10.u5.inv
+  title: Claim and reply
+  minutes: 30
+  brief: "Build a dialogue map of 18:32-44: each speaker's claim, the reply it gets, and what the passage reports afterwards."
+  steps:
+    - id: gather
+      title: Gather the claims
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:18:34-36"
+          teach: "The man with the gardens says he has more wealth and men, that he does not think this will ever perish or the Hour come, and that if he is brought back to his Lord he will find better."
+        - type: source
+          ref: "q:18:37-41"
+          teach: "The comrade asks whether he disbelieves in the One who created him, states his own faith, says what the man could have said, and speaks of what may come."
+        - type: sort
+          id: whose
+          evidence: guided
+          prompt: "Who says each thing?"
+          categories:
+            - { id: man, label: The man with the gardens }
+            - { id: com, label: His comrade }
+          items:
+            - { id: i1, text: "I have more wealth than you.", category: man, feedback: "Verse 34." }
+            - { id: i2, text: "I do not think this will ever perish.", category: man, feedback: "Verse 35." }
+            - { id: i3, text: "I give my Lord no partner.", category: com, feedback: "Verse 38." }
+            - { id: i4, text: "It may be that the water sinks into the earth.", category: com, feedback: "Verse 41." }
+          hint: "Find the verse for each line and see who is speaking there."
+    - id: map
+      title: Draw the map
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example with an invented pair
+          setup: "Map a short exchange before mapping the passage."
+          moves:
+            - { label: Claim, text: "My tower will never lean." }
+            - { label: Reply, text: "Did you not build it on sand?" }
+            - { label: What it challenges, text: "The claim that it will never lean." }
+        - type: teachback
+          id: map
+          prompt: "Write your map: for at least three claims, give the speaker, the verse, the reply and which claim the reply answers. Then add what happens in 18:42."
+          model: |
+            The man says he has more wealth and men (18:34) and that he does not think the garden will perish (18:35). The comrade asks whether he disbelieves in his Creator (18:37) and says what he could have said on entering the garden, that there is no strength except in Allah (18:39). He says a better gift and loss of the garden may come (18:40-41). In 18:42 the fruit is beset and the man wishes he had ascribed no partner to his Lord.
+          criteria:
+            - "Each line has a speaker and a verse number."
+            - "Possible events are marked as possible, and nothing is added to the verses."
+            - "At least one reply is linked to the claim it answers."
+    - id: challenge
+      title: What does the question challenge?
+      minutes: 8
+      blocks:
+        - type: choice
+          id: aim
+          evidence: independent
+          prompt: "The comrade's question of 18:37 is best read as challenging what?"
+          options:
+            - { id: conf, text: "The man's confidence as he spoke of lasting gardens and doubted the Hour.", correct: true, feedback: "A reasonable reading: the question follows those words and recalls who created him. It is a reading, so say so on your map." }
+            - { id: size, text: "The number of vines and palms that the man had claimed to own.", feedback: "The question does not mention the gardens at all. It speaks of creation." }
+            - { id: men, text: "The count of the men who were said to be on his side.", feedback: "The question does not count men. Look at what it names." }
+          unsure: "Read the question, then the words just before it. What had been said?"
+          hint: "Ask what the question is about and what came immediately before."
+          retry:
+            prompt: "Another. A man boasts that his fort will stand for ever; a friend asks, 'Did you not quarry its stones yourself?' What is challenged?"
+            options:
+              - { id: last, text: "The claim that the fort will stand for ever.", correct: true, feedback: "Yes. The question reminds him how it was made." }
+              - { id: stone, text: "The colour of the stones that he quarried.", feedback: "Colour is not mentioned." }
+              - { id: friend, text: "The friend's right to speak about forts.", feedback: "Nothing questions that." }
+  product: "A dialogue map of 18:32-44 with speakers, claims, replies and verse numbers."
+  self_check:
+    - "Every entry names a speaker and a verse."
+    - "I marked what is possible separately from what happened."
+    - "I wrote what the man claimed, not an opinion about wealth."
+  paper: "Use two columns on paper. Follow the handout; then add one line at the bottom saying what the question of 18:37 challenges and that this is a reading."
+checks:
+  a:
+    id: qr-g10.u5.ca
+    title: Check A
+    items:
+      - id: qr-g10.u5.ca.1
+        goal: qr-g10.u5.o1
+        kind: recall
+        rationale: "Lesson 17: who speaks of wealth."
+        type: choice
+        prompt: "In the parable, who says that he has more wealth and is stronger in men?"
+        options:
+          - { id: owner, text: "The one given the gardens, speaking to his comrade.", correct: true, feedback: "Yes, verse 34." }
+          - { id: com, text: "The comrade, speaking to the one given the gardens.", feedback: "The comrade speaks of having less. Verse 34 gives the boast to the other." }
+          - { id: narr, text: "The passage itself, praising the one with the gardens.", feedback: "The words are spoken by a character, not given as praise." }
+        unsure: "Think of which man had something to point to."
+        hint: "Ask who is speaking in verse 34 and to whom."
+      - id: qr-g10.u5.ca.2
+        goal: qr-g10.u5.o3
+        kind: meaning
+        rationale: "Lesson 19: possibility in verses 40-41."
+        type: choice
+        prompt: "What does the comrade's 'it may be' do to what he says about the garden?"
+        options:
+          - { id: poss, text: "It presents what follows as something that could happen.", correct: true, feedback: "Yes. It is not announced as certain." }
+          - { id: sure, text: "It presents what follows as something fixed to happen.", feedback: "A fixed event would not be introduced with 'may'." }
+          - { id: past, text: "It presents what follows as something already past.", feedback: "He speaks of what has not yet come." }
+        unsure: "How sure is someone who says something may happen?"
+        hint: "Ask how strong the speaker's claim is."
+      - id: qr-g10.u5.ca.3
+        goal: qr-g10.u5.o4
+        kind: source
+        show: "q:18:42"
+        rationale: "Lesson 20: what the verse tells."
+        type: choice
+        prompt: "Which statement can be drawn from the verse shown, without adding to it?"
+        options:
+          - { id: regret, text: "His fruit was beset, and he wished he had ascribed no partner to his Lord.", correct: true, feedback: "Yes. Both parts are in the verse." }
+          - { id: bolt, text: "A bolt from heaven struck, and he wished he had ascribed no partner to his Lord.", feedback: "The verse does not name a bolt. That was mentioned earlier as a possibility." }
+          - { id: fled, text: "His fruit was beset, and he left the garden to look for his comrade.", feedback: "The verse reports him wringing his hands, not leaving." }
+        unsure: "Check each part of each sentence against the verse."
+        hint: "Ask which words in each option you can point to."
+      - id: qr-g10.u5.ca.4
+        goal: qr-g10.u5.o2
+        kind: apply
+        rationale: "Lesson 18 applied to a new dialogue."
+        type: choice
+        prompt: "Invented: one says, 'My lamp will never go out.' The other says, 'Did you not fill it with oil yourself this morning? I know oil runs out.' What is the question doing?"
+        options:
+          - { id: press, text: "Reminding the speaker of a fact that weighs against his claim.", correct: true, feedback: "Yes. It carries a known fact and is followed by a statement." }
+          - { id: find, text: "Finding out from the speaker who filled the lamp this morning.", feedback: "The question already says who filled it." }
+          - { id: offer, text: "Offering to fill the lamp for the speaker on the next morning.", feedback: "No offer is made." }
+        unsure: "Does the asker wait for news?"
+        hint: "Ask whether the asker already knows the answer."
+      - id: qr-g10.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer against the error that the property is the fault."
+        type: choice
+        prompt: "Invented: a story shows a woman with a fine house who says, 'I am better than you, and this house will never fall.' Which summary keeps to the method of this unit?"
+        options:
+          - { id: claims, text: "Her claims are the thing to examine; the house is something she has.", correct: true, feedback: "Yes. You judge the words, not the property." }
+          - { id: house, text: "Her house is the fault, so anyone with a fine house is at fault.", feedback: "Nothing says owning a house is wrong." }
+          - { id: none, text: "Her claims do not matter, because only the size of the house counts.", feedback: "The claims are exactly what a reader can weigh." }
+        unsure: "Which part of her words reaches beyond what she owns?"
+        hint: "Ask what she concludes, and what she merely has."
+  b:
+    id: qr-g10.u5.cb
+    title: Check B
+    items:
+      - id: qr-g10.u5.cb.1
+        goal: qr-g10.u5.o3
+        kind: recall
+        rationale: "Lesson 19: the words of verse 39."
+        type: choice
+        prompt: "Which pair of statements does the comrade say the man could have made on entering his garden?"
+        options:
+          - { id: will, text: "What Allah wills comes to pass, and strength is only in Allah.", correct: true, feedback: "Yes, verse 39." }
+          - { id: keep, text: "This garden will not perish, and the Hour will not come.", feedback: "These are close to what the man himself said, not what the comrade offers." }
+          - { id: share, text: "My fruit is plenty, and I will share it with my comrade.", feedback: "The verses say nothing of sharing here." }
+        unsure: "Think about what would answer a claim of lasting."
+        hint: "Ask which words the comrade puts in place of the man's own."
+      - id: qr-g10.u5.cb.2
+        goal: qr-g10.u5.o2
+        kind: meaning
+        rationale: "Lesson 18: what pressing means."
+        type: choice
+        prompt: "What does it mean to call a question in a dialogue 'pressing'?"
+        options:
+          - { id: point, text: "It is used mainly to push a point to the listener.", correct: true, feedback: "Yes, and the context shows it." }
+          - { id: hurry, text: "It is one that has to be answered without any delay.", feedback: "Here the word is about pushing a point, not about haste." }
+          - { id: info, text: "It is one that seeks a fact the asker does not yet know.", feedback: "That is a request for information." }
+        unsure: "Think of the comrade's question. What is it for?"
+        hint: "Ask what the asker wants the listener to do with it."
+      - id: qr-g10.u5.cb.3
+        goal: qr-g10.u5.o1
+        kind: source
+        show: "q:18:35"
+        rationale: "Lesson 17: reading a verse about the man."
+        type: choice
+        prompt: "According to the verse shown, what did the man say as he entered his garden?"
+        options:
+          - { id: perish, text: "He did not think all this would ever perish.", correct: true, feedback: "Yes. The verse reports it." }
+          - { id: thank, text: "He thanked his Lord for all that he had given.", feedback: "No thanks are reported in this verse." }
+          - { id: sell, text: "He would sell the garden and keep the money.", feedback: "Selling is not mentioned." }
+        unsure: "Read the last sentence of the verse."
+        hint: "Ask which words are inside the man's own speech."
+      - id: qr-g10.u5.cb.4
+        goal: qr-g10.u5.o4
+        kind: apply
+        rationale: "Lesson 20: not adding a cause."
+        type: choice
+        prompt: "Invented: a neighbour warns that a well 'may run dry'. Later a note says only, 'The well is empty.' What can be said?"
+        options:
+          - { id: empty, text: "The well is empty, and the note does not say why.", correct: true, feedback: "Yes. You report the result without adding a cause." }
+          - { id: warn, text: "The well ran dry, exactly as the neighbour said it would.", feedback: "The neighbour said it might, and the note gives no cause." }
+          - { id: full, text: "The well is probably full, since a warning proves nothing.", feedback: "The note says it is empty." }
+        unsure: "What does the note say on its own?"
+        hint: "Ask whether the note repeats the warning or only gives a result."
+      - id: qr-g10.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: claim and possession in a new setting."
+        type: choice
+        prompt: "Invented: a student of an old story writes, 'The man had gardens, so the story is against gardens.' Which repair is best?"
+        options:
+          - { id: words, text: "Ask what the man claimed about them, and how the story answers it.", correct: true, feedback: "Yes. The claims and replies carry the point." }
+          - { id: count, text: "Ask how large the gardens were, and compare them with others.", feedback: "Size does not show what the story is about." }
+          - { id: drop, text: "Ask nothing further, since the gardens were plainly the problem.", feedback: "Nothing shows the gardens themselves are called a problem." }
+        unsure: "What did the man add to simply having gardens?"
+        hint: "Ask what the story reports the man saying."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

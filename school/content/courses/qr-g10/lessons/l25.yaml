@@ -1,0 +1,124 @@
+id: qr-g10.u7.l25
+unit: qr-g10.u7
+number: 25
+slug: asking-to-follow-and-learn
+title: A request to learn
+question: May I follow thee?
+outcome:
+  id: qr-g10.u7.o1
+  can: say what Moses asks of the servant and why the servant warns him, from 18:60-70
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: request, term: request, plain: "asking someone to let you have or do something" }
+  - { id: condition, term: condition, plain: "something that must be kept for an agreement to hold" }
+sources: ["q:18:60-66", "q:18:67-70", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented case, a pupil has studied geometry for years. She meets someone who knows how to repair old clocks and asks, "May I watch you work and learn from you?" She already knows a lot. She is still asking to be taught.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess, to check as you read: when one person asks \"May I follow you?\", what is the question mainly doing?"
+        options:
+          - { id: ask, text: "Asking permission to join and to learn.", correct: true, feedback: "A good first guess. Check it against verse 66 and the reply that follows." }
+          - { id: test, text: "Testing whether the other person knows anything.", feedback: "A question can test someone. Read verse 66 and see what reason the speaker gives." }
+          - { id: order, text: "Giving an order in a polite form of words.", feedback: "An order does not wait for an answer. Watch what the other person says next." }
+        unsure: "Think of a time when someone must agree before something can happen."
+        hint: "Ask who has the power to say yes or no."
+
+  - id: read
+    title: The meeting
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:60-66"
+        teach: |
+          A restatement: Moses, a prophet, says he will not give up until he reaches the place where two waters meet, though he march for ages. He travels with a companion whom Pickthall calls his servant. At the meeting place they forget their fish. Later they retrace their steps. There they find one of Allah's slaves, given mercy and taught knowledge from Allah. In this course "the servant" means this second man. Verse 66 gives the request: may Moses follow him, so that he may be taught right conduct from what the servant has been taught?
+        applies: |
+          Notice the reason inside the question. It asks to follow in order to learn. The verses do not say where this meeting happened or when.
+      - type: verse
+        ref: "q:18:66"
+        marks:
+          - { words: [4], label: "A word that opens a yes-or-no question." }
+          - { words: [5], label: "Shall I follow you: the request itself." }
+      - type: words
+        entries: [hal-attabiuka, attabiuka]
+      - type: gloss
+        term: request
+      - type: more
+        title: "Who is the servant?"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Verse 65 does not name him. Ibn Kathir, in Tafsir al-Quran al-Azim (vol. 5, p. 175), says he is al-Khidr, as authentic reports indicate. So the name comes from that explanation, not from the verse itself.
+
+  - id: warning
+    title: The warning and the terms
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:18:67-70"
+        teach: |
+          The servant replies that Moses cannot bear with him. He asks how Moses could be patient with something he does not fully know. Moses answers that, if Allah wills, he will be found patient and will not disobey. The servant then sets a term: if you follow me, ask me about nothing until I myself mention it.
+      - type: gloss
+        term: condition
+      - type: text
+        text: |
+          The warning gives a reason: a gap in knowledge. It is not an insult, and it does not refuse Moses. It tells him what following will ask of him.
+      - type: example
+        title: A worked example
+        setup: "Trace the request and the reply."
+        moves:
+          - { label: Request, text: "Verse 66: may I follow you, to be taught?" }
+          - { label: Warning, text: "Verses 67 and 68: you will not bear it, since you lack knowledge of it." }
+          - { label: Promise and term, text: "Verses 69 and 70: patience, if Allah wills; then no asking until the servant speaks of it." }
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Put each restated line with the person who says it.
+        categories:
+          - { id: moses, label: Moses }
+          - { id: servant, label: The servant }
+        items:
+          - { id: i1, text: "May I follow you so that you teach me?", category: moses, feedback: "Verse 66: this is the request." }
+          - { id: i2, text: "You cannot be patient with me.", category: servant, feedback: "Verse 67 is the servant's reply." }
+          - { id: i3, text: "If Allah wills, you will find me patient.", category: moses, feedback: "Verse 69 is the promise of Moses." }
+          - { id: i4, text: "Do not ask me about anything until I mention it.", category: servant, feedback: "Verse 70 sets the term." }
+        hint: "Ask who is seeking to learn and who is setting the term."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: An invented summary says, "Moses asked to follow, and the servant sent him away." Which correction matches verses 67 to 70?
+        options:
+          - { id: term, text: "The servant warned him, and then set a term for following.", correct: true, feedback: "Yes. Verse 70 begins from the case that Moses does go with him." }
+          - { id: agree, text: "The servant agreed at once and asked him for no patience.", feedback: "Verses 67 and 68 speak of patience before anything else." }
+          - { id: silent, text: "The servant gave no reply, so Moses went along unasked.", feedback: "The servant replies in verses 67, 68 and 70." }
+        unsure: "Read verse 70 again. What does its opening \"if\" allow?"
+        hint: "Ask whether a term for following makes sense for someone who has been sent away."
+        retry:
+          prompt: "Another one. An invented coach says to a newcomer, \"This may be hard for you. If you join, watch first and ask after.\" What has the coach done?"
+          options:
+            - { id: a, text: "Allowed joining, with a warning and a term.", correct: true, feedback: "Yes. The words leave the door open and say what joining asks." }
+            - { id: b, text: "Refused the newcomer because of the warning.", feedback: "A warning about difficulty is not a refusal. \"If you join\" leaves joining open." }
+            - { id: c, text: "Promised that the work will be easy to learn.", feedback: "The coach says it may be hard." }
+
+recall:
+  - { id: qr-g10.u7.l25.r1, q: "What does Moses ask in verse 66, and why?", a: "To follow the servant so that he may be taught right conduct from what the servant has been taught." }
+  - { id: qr-g10.u7.l25.r2, q: "What term does the servant set in verse 70?", a: "If Moses follows him, he is not to ask about anything until the servant himself mentions it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Moses" and "the servant". Under each, write in your own words what that person says in verses 66 to 70. Circle the term. Then write one sentence on why the servant warns Moses, and check it against verse 68.

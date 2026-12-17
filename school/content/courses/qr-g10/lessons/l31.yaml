@@ -1,0 +1,116 @@
+id: qr-g10.u8.l31
+unit: qr-g10.u8
+number: 31
+slug: who-loses-most-by-their-works
+title: Shall We inform you?
+question: Shall We inform you?
+outcome:
+  id: qr-g10.u8.o3
+  can: read the question of 18:103 and say how verses 104 to 106 answer it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: announce, term: announcing question, plain: "a question that draws attention to news that follows at once" }
+  - { id: reckon, term: reckon, plain: "Pickthall's word for think or suppose" }
+sources: ["q:18:102-106"]
+
+steps:
+  - id: open
+    title: A question with its answer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented speaker says, "Shall I tell you what went wrong?" and goes on to tell it without waiting. The question gets the listeners ready.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: after \"Shall We inform you\", what is likely to come next?"
+        options:
+          - { id: news, text: "The information itself.", correct: true, feedback: "Likely. Check verse 104." }
+          - { id: reply, text: "A long reply from the listeners.", feedback: "Look at whether a reply is reported before verse 104." }
+          - { id: other, text: "A change to an unrelated story.", feedback: "The question names a topic: who loses most. Watch for it." }
+        unsure: "What do you expect after someone says, \"Shall I tell you?\""
+        hint: "Ask what the question offers."
+
+  - id: read
+    title: Verses 102 to 106
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:18:102-106"
+        teach: |
+          A restatement: verse 102 asks whether the disbelievers reckon they can take Allah's servants as protecting friends beside Him, and says hell is prepared as their welcome. Then comes the order to say: shall we tell you who will be the greatest losers by their works? They are those whose effort goes astray in this life while they reckon they do good work. They disbelieve in their Lord's revelations and in meeting Him, so their works are vain and are given no weight on the Day of Resurrection. Their reward is hell because they disbelieved and made a joke of Allah's revelations and messengers.
+      - type: verse
+        ref: "q:18:103"
+        marks:
+          - { words: [2], label: "A word that opens a yes-or-no question." }
+          - { words: [3], label: "Shall We tell you: the offer to inform." }
+      - type: words
+        entries: [hal-nunabbi, nunabbiukum]
+      - type: gloss
+        term: announce
+      - type: gloss
+        term: reckon
+      - type: text
+        text: |
+          Notice the two different moves. Verse 102 puts a question about what the disbelievers reckon, and goes on to speak of hell. Verse 103 offers to tell, and verse 104 tells. The course reads both as pressing or announcing a point, not as waiting for an answer.
+
+          The verses describe those they describe. They are not a label for a classmate, a neighbour or any present group. Judging a person is not the learner's task.
+      - type: safety
+        title: If this worries you
+        text: |
+          If verses about loss or hell leave you worried about yourself or someone close, talk with a parent, a teacher or a qualified scholar you trust.
+
+  - id: try
+    title: Find the answer
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Test how the question works."
+        moves:
+          - { label: Question, text: "Verse 103: who are the greatest losers by their works?" }
+          - { label: Answer begins, text: "Verse 104: those whose effort goes astray while they think they do well." }
+          - { label: Reading, text: "No reply is waited for; this course reads the question as announcing news." }
+      - type: choice
+        id: kind
+        evidence: guided
+        prompt: What is the best description of the question of verse 103?
+        options:
+          - { id: announce, text: "It announces news, and the next verses give it.", correct: true, feedback: "Yes. Verse 104 answers straight away." }
+          - { id: ask, text: "It asks listeners for their own list of losers.", feedback: "No list from them is reported; the answer is given." }
+          - { id: request, text: "It asks permission to leave the matter alone.", feedback: "It offers to tell, and then tells." }
+        unsure: "Look at the first words of verse 104."
+        hint: "Ask who supplies the answer."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A reader says, "Verse 104 means I can now spot which people around me are losers." What is the best reply?
+        options:
+          - { id: not, text: "The verse describes a kind of person; it gives no right to label anyone.", correct: true, feedback: "Yes. The passage does not send the listener out to judge people." }
+          - { id: yes, text: "That is right, because people who think they do well are easy to see.", feedback: "The verse says nothing of you being able to see into anyone." }
+          - { id: none, text: "The verse says nothing about anyone's effort, so the idea fails.", feedback: "Verse 104 does speak of effort that goes astray." }
+        unsure: "What does the passage ask the listener to do, and what does it not ask?"
+        hint: "Ask whether the verse hands the reader a job of judging."
+        retry:
+          prompt: "Another one. An invented announcement says, \"Do you know who finished last? Those who never began.\" What kind of question opens it?"
+          options:
+            - { id: a, text: "One that draws attention to the answer given next.", correct: true, feedback: "Yes. The answer follows at once." }
+            - { id: b, text: "One that waits for the crowd to vote.", feedback: "No vote is waited for." }
+            - { id: c, text: "One that asks to be excused.", feedback: "Nothing asks permission here." }
+
+recall:
+  - { id: qr-g10.u8.l31.r1, q: "Who are the greatest losers by their works, as 18:104 describes them?", a: "Those whose effort goes astray in the life of the world while they think they do good work." }
+  - { id: qr-g10.u8.l31.r2, q: "How is the question of 18:103 answered?", a: "At once, in the following verses; the course reads it as announcing news." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the question of verse 103 at the top of a sheet in your own words. Below it, list what verses 104 to 106 say in answer. Mark your judgement of what kind of question it is, with one clue.

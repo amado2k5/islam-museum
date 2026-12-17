@@ -1,0 +1,118 @@
+id: qr-g10.exhibition
+title: Two readings, one verse
+minutes: 60
+intro: 'This is the last piece of the course. You write an exhibit label for one verse that the course
+  reads with two commentators, 18:9, 18:25, 18:46 or 18:82, and add one question from surah al-Kahf explained
+  from its context. You work alone, on paper. Nothing is collected or uploaded. Nobody qualified has checked
+  what the course says about tafsir.
+
+  '
+steps:
+- title: Choose your cards.
+  text: Pick one verse card, one layout card and one case card. Open the verse on its lesson page or in
+    the print pack. About 5 minutes.
+- title: Give the verse.
+  text: Write the reference and copy a few words of Pickthall's English exactly. Label them translation.
+    Never write Qur'an words from memory. About 10 minutes.
+- title: Two explanations.
+  text: In two boxes, write what each commentator says in your own words, with volume and page as the
+    lesson gives them, and what each prefers. About 20 minutes.
+- title: The limit of the verse.
+  text: Write one line saying what the verse itself does not say. Then add one question from the surah,
+    who asks it and whether it seeks an answer. About 15 minutes.
+- title: Compare and revise.
+  text: Read the two models and the checklist, check each reference again, rewrite one line, then try
+    your case card. About 10 minutes.
+cards:
+  sources:
+  - id: src-raqim
+    label: The Inscription
+    ref: q:18:9
+    prompt: What could al-Raqim be, and who prefers what?
+  - id: src-years
+    label: Three hundred and nine
+    ref: q:18:25
+    prompt: Whose words are these, according to each reading?
+  - id: src-deeds
+    label: Enduring good deeds
+    ref: q:18:46
+    prompt: Which deeds are meant, according to the explanations?
+  - id: src-treasure
+    label: The treasure
+    ref: q:18:82
+    prompt: Wealth or written knowledge? What decides for the one who prefers wealth?
+  places:
+  - id: two-boxes
+    label: Two boxes
+    prompt: One box for each commentator, side by side.
+    caution: Equal boxes do not mean equal weight. Say what each prefers.
+  - id: list-views
+    label: A list of views
+    prompt: Each view on its own line, with who reports it.
+    caution: A list can hide which view a commentator chose.
+  - id: arrows
+    label: Verse in the middle
+    prompt: The verse in the centre with the views around it.
+    caution: A line from a view to the verse is your claim. Give its reference.
+  cases:
+  - id: case-one
+    label: Only one view
+    prompt: An invented label gives a single meaning for al-Raqim and no names. What does it need?
+  - id: case-mix
+    label: Commentary in quotation marks
+    prompt: An invented label puts a commentator's explanation inside quotation marks as if it were the
+      verse. How would you repair it?
+  - id: case-sure
+    label: Too sure
+    prompt: An invented label says both commentators agree on everything. What would you check?
+  - id: case-guess
+    label: An added place
+    prompt: An invented label says where the cave was. What would you do?
+example:
+  theme: What were the enduring good deeds of 18:46?
+  source: '18:46. Label: wealth and children are an ornament of this world''s life, and the enduring good
+    deeds are better with your Lord.'
+  place: 'A list of views. Label: each view with its source.'
+  case: 'Too sure. Label: I write which view each commentator reports and which al-Tabari chooses.'
+  link: Al-Tabari (vol. 18, pp. 31-35) lists the five prayers, words of praise, good speech and all good
+    deeds, and chooses all good deeds. Ibn Kathir (vol. 5, pp. 161-163) lists views and reports that choice.
+models:
+- level: clear
+  label: '18:82. Translation: "and there was beneath it a treasure belonging to them". Al-Tabari (vol.
+    18, pp. 87-89): some said knowledge, some wealth; he chooses wealth. Ibn Kathir (vol. 5, pp. 184-185):
+    wealth is the apparent sense. The verse does not say how much. Question: 18:72, the servant asks whether
+    he had not said it, to press that Moses could not bear.'
+  comment: 'Clear: two commentators with places, their choices and one limit.'
+- level: strong
+  label: '18:82. Translation: "and there was beneath it a treasure belonging to them". Al-Tabari (vol.
+    18, pp. 87-89) reports knowledge written down and buried wealth, and prefers wealth because the usual
+    meaning of the Arabic word is stored money. Ibn Kathir (vol. 5, pp. 184-185) calls wealth the apparent
+    sense and notes al-Tabari''s choice. So they agree, though one gives a reason from language. The verse
+    does not say the amount or whose it was before. Question: 18:72, pressed, because the servant had
+    already answered it in 18:68.'
+  comment: 'Strong: the reason for each choice and how the question works.'
+rubric:
+- criterion: Explanations
+  look: Only one view, or no names.
+  clear: Two commentators with volume and page.
+  strong: I also give each one's reason.
+- criterion: Layers
+  look: Translation and commentary mixed.
+  clear: Each is labelled and apart.
+  strong: I say how each explanation relates to the verse's words.
+- criterion: The question
+  look: I do not say who asks.
+  clear: I say who asks and whether an answer is sought.
+  strong: I show it from the verses around.
+- criterion: Limits
+  look: My label sounds complete.
+  clear: It says one thing the verse does not say.
+  strong: It also says what I could not check.
+paper: 'Print this page, or copy one card from each list by hand. Put the reference at the top of a sheet,
+  the translation under it, two boxes for the two commentators and a last line: what the verse does not
+  say.'
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

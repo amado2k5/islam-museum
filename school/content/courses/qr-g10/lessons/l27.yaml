@@ -1,0 +1,121 @@
+id: qr-g10.u7.l27
+unit: qr-g10.u7
+number: 27
+slug: did-i-not-tell-you-twice
+title: The reminder, twice
+question: Did I not tell thee?
+outcome:
+  id: qr-g10.u7.o3
+  can: compare the reminders of 18:72 and 18:75 and notice the word added the second time
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reminder, term: reminder, plain: "words that bring back something said before" }
+  - { id: objection, term: objection, plain: "saying why you think an act is wrong" }
+sources: ["q:18:71-77", "q:18:72", "q:18:75"]
+
+steps:
+  - id: open
+    title: A second reminder
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case: a friend says, "Didn't I say the path was muddy?" Later, after another slip, the same friend says, "Didn't I say to you the path was muddy?" Two words are added. The second reminder is aimed more directly at the listener.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: what is a question beginning \"Did I not tell you\" likely to do?"
+        options:
+          - { id: recall, text: "Bring back an earlier warning.", correct: true, feedback: "A good start. Check what the warning was in verse 67." }
+          - { id: ask, text: "Find out whether the speaker ever said it.", feedback: "Would the speaker need to ask someone else whether he had spoken?" }
+          - { id: new, text: "Give a new command that was never mentioned.", feedback: "\"Did I not tell\" looks back, not forward." }
+        unsure: "Finish this: \"Did I not tell you...\" What must come from before?"
+        hint: "Look at the tense: is the speaker looking back or ahead?"
+
+  - id: read
+    title: Three events
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:71-77"
+        teach: |
+          A restatement: on a ship the servant makes a hole, and Moses, a prophet, objects. The servant asks whether he had not said that Moses could not bear with him. Moses asks not to be blamed for forgetting. Then they meet a lad, and the servant slays him; Moses objects strongly. The servant repeats the reminder. Moses says that if he asks again, the servant need not keep company with him. In a town whose people refuse them food, the servant repairs a falling wall. Moses remarks that payment could have been taken for it.
+      - type: safety
+        title: Read this first
+        text: |
+          The killing in verse 74 belongs to this account, where the servant later says he did not act on his own command (18:82). Nobody may do anything like it. If anyone is in danger or has been hurt, tell a trusted adult straight away.
+      - type: gloss
+        term: reminder
+      - type: gloss
+        term: objection
+      - type: text
+        text: |
+          Moses objects with a question each of the first two times. The third time he makes a remark, not a question.
+
+  - id: compare
+    title: The added word
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:18:72"
+        teach: |
+          The first reminder, after the ship: did I not say you could not bear with me?
+      - type: source
+        ref: "q:18:75"
+        teach: |
+          The second reminder, after the lad. Pickthall's English is the same as in verse 72, but the Arabic has one more word, meaning "to you".
+      - type: verse
+        ref: "q:18:75"
+        marks:
+          - { words: [4], label: "The added word, meaning \"to you\"." }
+      - type: words
+        entries: [alam, aqul]
+      - type: example
+        title: A worked example
+        setup: "Compare the two reminders."
+        moves:
+          - { label: Same, text: "Both ask whether the warning was not given, and both repeat that Moses could not bear." }
+          - { label: Different, text: "Verse 75 adds the word for \"to you\"." }
+          - { label: Reading, text: "The second sounds more direct. That is this course's judgement; the word itself only means \"to you\"." }
+      - type: choice
+        id: added
+        evidence: guided
+        prompt: Why can a reader of the English alone miss the difference?
+        options:
+          - { id: same, text: "Pickthall gives both verses the same words.", correct: true, feedback: "Yes. The added word shows in the Arabic text." }
+          - { id: none, text: "There is no difference in either text.", feedback: "The Arabic of verse 75 has one word more here." }
+          - { id: far, text: "The two verses are about different speakers.", feedback: "The servant says both." }
+        unsure: "Lay the two English sentences side by side, then look at the marked verse."
+        hint: "Ask where the extra word can be seen."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A note says, "All three times, Moses asked the servant a question about what he did." Which is right?
+        options:
+          - { id: two, text: "Twice he objects with a question; the third time he remarks on payment.", correct: true, feedback: "Yes. Compare verses 71, 74 and 77." }
+          - { id: one, text: "He questions only the hole in the ship and stays silent after that.", feedback: "Verse 74 has a second question and verse 77 a remark." }
+          - { id: all, text: "The note is right, since each of the three verses ends in a question mark.", feedback: "Read the end of verse 77: it is a sentence about payment." }
+        unsure: "Find what Moses says in verses 71, 74 and 77."
+        hint: "Check the form of each of his sentences."
+        retry:
+          prompt: "Another one. An invented speaker says, \"I said it might rain,\" and later, \"I said to you it might rain.\" What changed?"
+          options:
+            - { id: a, text: "The second names the listener.", correct: true, feedback: "Yes. The claim is the same and the address is added." }
+            - { id: b, text: "The second withdraws the first claim.", feedback: "The claim about rain stays." }
+            - { id: c, text: "The second is about a different day.", feedback: "Nothing in the words changes the day." }
+
+recall:
+  - { id: qr-g10.u7.l27.r1, q: "What is the one difference in wording between the reminders of 18:72 and 18:75?", a: "Verse 75 adds a word meaning \"to you\". Pickthall's English does not show it." }
+  - { id: qr-g10.u7.l27.r2, q: "What does Moses say about the wall in verse 77?", a: "That the servant could have taken payment for repairing it. It is a remark, not a question." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with three rows: ship, lad, wall. For each, write what the servant does, what Moses says, and whether it is a question. Under the table write which word is added in verse 75.

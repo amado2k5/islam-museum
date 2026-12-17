@@ -1,0 +1,117 @@
+id: qr-g10.u8.l32
+unit: qr-g10.u8
+number: 32
+slug: what-the-last-verse-of-al-kahf-asks
+title: The last words
+question: What does the last verse ask of the listener?
+outcome:
+  id: qr-g10.u8.o4
+  can: restate 18:107-110 and name the two things the last verse asks of whoever hopes to meet the Lord
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mortal, term: mortal, plain: "a human being, who will die" }
+  - { id: inspired, term: inspired, plain: "Pickthall's word here for receiving a message from Allah" }
+sources: ["q:18:107-108", "q:18:109", "q:18:110"]
+
+steps:
+  - id: open
+    title: How an ending works
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented letter full of questions ends with two plain requests. The ending tells the reader what to do with all that came before.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: how might a surah that has asked many questions close?"
+        options:
+          - { id: ask, text: "With something the listener is asked to do.", correct: true, feedback: "A good guess. Test it on verse 110." }
+          - { id: more, text: "With a new puzzle left for later.", feedback: "Read verse 110 and see whether it leaves a puzzle." }
+          - { id: count, text: "With a count of all the questions asked.", feedback: "Look for a count; you will not find one in verses 107 to 110." }
+        unsure: "Think of how a talk you heard ended: with a question or a request?"
+        hint: "Ask what an ending usually leaves you to do."
+
+  - id: read
+    title: Gardens and the sea
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:18:107-108"
+        teach: |
+          A restatement: those who believe and do good works have the Gardens of Paradise as their welcome, to abide there with no wish to be moved.
+      - type: source
+        ref: "q:18:109"
+        teach: |
+          The order is to say: if the sea were ink for the words of my Lord, the sea would be used up before those words ran out, even if another like it were brought to help.
+      - type: text
+        text: |
+          Verse 109 is a statement, not a question. It speaks of how the words of the Lord do not run out. The sea is used to picture that: however much ink there is, it ends first. After many questions across the surah, the closing verses mostly tell and ask, rather than wonder.
+
+  - id: last
+    title: Verse 110
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:110"
+        teach: |
+          Again the order is to say: I am only a mortal like you; it is inspired in me that your God is only One God. Then it speaks to anyone who hopes to meet the Lord: let that person do righteous work, and let no one share in the worship due to the Lord.
+      - type: gloss
+        term: mortal
+      - type: gloss
+        term: inspired
+      - type: text
+        text: |
+          The course understands the speaker who is told to say this to be Prophet Muhammad. The last part is not a question. It names a hope and two things that go with it.
+      - type: example
+        title: A worked example
+        setup: "Find the parts of the last request."
+        moves:
+          - { label: Who, text: "Whoever hopes to meet the Lord." }
+          - { label: First, text: "Do righteous work." }
+          - { label: Second, text: "Give no one a share in the worship due to the Lord." }
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Sort these by whether verse 110 asks them of the listener.
+        categories:
+          - { id: asks, label: Asked of the listener }
+          - { id: says, label: Said by the speaker about himself or the message }
+        items:
+          - { id: i1, text: "Do righteous work.", category: asks, feedback: "It is one of the two things asked." }
+          - { id: i2, text: "I am only a mortal like you.", category: says, feedback: "The speaker says this about himself." }
+          - { id: i3, text: "Give no one a share in worship of the Lord.", category: asks, feedback: "The second thing asked." }
+          - { id: i4, text: "Your God is only One God.", category: says, feedback: "This is the message said to be inspired." }
+        hint: "Ask which lines tell a person to do or not do something."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A summary says, "The surah ends by asking the listener a hard question and leaving it open." What should be changed?
+        options:
+          - { id: ends, text: "It ends with a statement and a request, not an open question.", correct: true, feedback: "Yes. Verse 110 states and then asks for action." }
+          - { id: open, text: "Nothing; the last verse ends with a question mark.", feedback: "Look at the end of verse 110: it is not a question." }
+          - { id: story, text: "It ends with the story of the barrier, so no request is made.", feedback: "The barrier is earlier, in verses 94 to 98." }
+        unsure: "Read verse 110's last sentence aloud. Is it a question?"
+        hint: "Check what kind of sentence comes last."
+        retry:
+          prompt: "Another one. An invented notice ends, \"Whoever hopes to join, bring your own pen and arrive early.\" What does it ask?"
+          options:
+            - { id: a, text: "Two actions from those who hope to join.", correct: true, feedback: "Yes. A hope is named and two things are asked." }
+            - { id: b, text: "A reply to whether anyone owns a pen.", feedback: "Nothing is asked for in reply." }
+            - { id: c, text: "Nothing, since it begins with \"Whoever\".", feedback: "It goes on to ask for two things." }
+
+recall:
+  - { id: qr-g10.u8.l32.r1, q: "What two things does 18:110 ask of whoever hopes to meet the Lord?", a: "To do righteous work, and to give no one a share in the worship due to the Lord." }
+  - { id: qr-g10.u8.l32.r2, q: "What does 18:109 say about the sea and the words of the Lord?", a: "Even if the sea were ink, it would be used up before the words ran out, even with another like it to help." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write verse 110 as three short points in your own words: what the speaker says about himself, the message, and the two things asked. Then write one sentence on why you think the surah can close without a question, and mark it "my reading".

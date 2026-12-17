@@ -1,0 +1,128 @@
+id: qr-g10.u7.l28
+unit: qr-g10.u7
+number: 28
+slug: the-treasure-under-the-wall
+title: The treasure under the wall
+question: What was the treasure?
+outcome:
+  id: qr-g10.u7.o4
+  can: compare al-Tabari and Ibn Kathir on the treasure of 18:82, with citations, and say what the verse does not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: interpretation, term: interpretation, plain: "an explanation of what something means" }
+  - { id: citation, term: citation, plain: "the details that let a reader find where a claim comes from" }
+sources: ["q:18:78-82", "w:tafsir-al-tabari-arabic", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: One word, two ideas
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented letter, someone writes, "Grandmother left us a treasure." One cousin pictures coins. Another pictures her notebooks of recipes. The letter needs more before anyone can be sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: can a reader always tell from the word \"treasure\" alone what is meant?"
+        options:
+          - { id: no, text: "Not always; the passage and the usual meaning must be weighed.", correct: true, feedback: "A sensible start. Now see what two commentators weighed." }
+          - { id: coin, text: "Yes; the word can never mean anything but gold coins.", feedback: "The invented letter shows a reader may wonder. Keep the question open for now." }
+          - { id: free, text: "No, so any meaning a reader likes is as good as another.", feedback: "Readers can still give reasons. Reasons make one reading stronger than a mere wish." }
+        unsure: "Think of another word that can mean more than one thing."
+        hint: "Ask what else besides the word could help."
+
+  - id: read
+    title: The explanations in the story
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:18:78-82"
+        teach: |
+          A restatement: the servant says this is the parting, and he will tell Moses the meaning of what he could not bear. The ship belonged to poor workers; a king was taking every ship by force. The lad's parents were believers, and the servant says they feared he would press them into rebellion and disbelief. The wall belonged to two orphan boys, with their treasure beneath it, and their father had been righteous. The Lord intended them to grow and bring it out. The servant adds that he did not do it on his own command.
+      - type: safety
+        title: Not to be copied
+        text: |
+          Verse 82 gives the servant's words: he did not act on his own command. Nobody may do anything like what is told here. If anyone is in danger, tell a trusted adult.
+      - type: verse
+        ref: "q:18:82"
+        marks:
+          - { words: [10], label: "A treasure: the word the commentators weigh." }
+      - type: words
+        entries: [kanzun]
+      - type: text
+        text: |
+          Read the three explanations in order: the ship, the lad, then the wall. The servant gives a reason for each act, and he gives the wall's reason last. Hold on to what the verse itself says before you turn to the commentators: two orphan boys, a treasure that is theirs, a righteous father, and the Lord's intention that they bring it out when grown.
+      - type: gloss
+        term: interpretation
+
+  - id: compare
+    title: Two commentators
+    minutes: 6
+    blocks:
+      - type: more
+        title: "Al-Tabari"
+        source: "w:tafsir-al-tabari-arabic"
+        text: |
+          Jami al-Bayan, vol. 18, pp. 87-89. The explanations are knowledge written down, or buried wealth. Al-Tabari chooses wealth, because that is the usual meaning of the Arabic word.
+      - type: more
+        title: "Ibn Kathir"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Tafsir al-Quran al-Azim, vol. 5, pp. 184-185. Ibn Kathir calls wealth the apparent sense of the passage and reports al-Tabari's choice.
+      - type: gloss
+        term: citation
+      - type: example
+        title: A worked example
+        setup: "Set the two accounts side by side."
+        moves:
+          - { label: Both discuss, text: "Knowledge written down, or buried wealth." }
+          - { label: Al-Tabari prefers, text: "Wealth, from the usual meaning of the word (vol. 18, pp. 87-89)." }
+          - { label: Ibn Kathir says, text: "Wealth is the apparent sense; he reports al-Tabari's choice (vol. 5, pp. 184-185)." }
+          - { label: The verse does not say, text: "What the treasure was made of or how much it was." }
+      - type: sort
+        id: sort-claims
+        evidence: guided
+        prompt: Where does each claim come from?
+        categories:
+          - { id: verse, label: The verse }
+          - { id: tabari, label: Al-Tabari }
+          - { id: kathir, label: Ibn Kathir }
+        items:
+          - { id: i1, text: "The treasure belonged to the two orphan boys.", category: verse, feedback: "Verse 82 says it was theirs." }
+          - { id: i2, text: "Wealth is meant, since that is the word's usual meaning.", category: tabari, feedback: "That reason is al-Tabari's." }
+          - { id: i3, text: "Wealth is the apparent sense of the passage.", category: kathir, feedback: "That is how Ibn Kathir puts it." }
+          - { id: i4, text: "Their father had been righteous.", category: verse, feedback: "The verse says so." }
+        hint: "Ask whether you can find it in the verse's words; if not, whose reason is it?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence is a fair report of 18:82 and the two commentaries?
+        options:
+          - { id: fair, text: "Both point to wealth, and another view is also recorded.", correct: true, feedback: "Yes. It keeps the other view visible and does not claim the verse names the contents." }
+          - { id: fixed, text: "The verse states that the treasure was gold coins, and both repeat this.", feedback: "The verse says \"treasure\". It does not name gold or coins." }
+          - { id: split, text: "Al-Tabari holds it was knowledge, and Ibn Kathir holds it was wealth.", feedback: "Al-Tabari chooses wealth. Check his choice again." }
+        unsure: "Write down what each commentator prefers before you choose."
+        hint: "Ask what each commentator prefers and whether the other view is still shown."
+        retry:
+          prompt: "Another one. Two invented editors read \"a chest of value\". One says money, noting that is the usual sense; the other says money is the plainest reading and records the first editor's view. Which report is fair?"
+          options:
+            - { id: a, text: "Both favour money; the text itself does not list the contents.", correct: true, feedback: "Yes. It reports their choices and the limit of the text." }
+            - { id: b, text: "The text proves money, so no other reading could be raised.", feedback: "A preference, even a shared one, is not the same as the text naming the contents." }
+            - { id: c, text: "The two editors disagree about what the chest held.", feedback: "Both favour money. Read their views again." }
+
+recall:
+  - { id: qr-g10.u7.l28.r1, q: "What are the two explanations of the treasure in 18:82, and which does al-Tabari choose?", a: "Knowledge written down, or buried wealth. He chooses wealth, from the usual meaning of the Arabic word (vol. 18, pp. 87-89)." }
+  - { id: qr-g10.u7.l28.r2, q: "What does Ibn Kathir say about wealth?", a: "That it is the apparent sense of the passage; he also reports al-Tabari's choice (vol. 5, pp. 184-185)." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card with four lines: the two explanations; what al-Tabari prefers, with volume and page; what Ibn Kathir says, with volume and page; what the verse does not say. Check each line against this lesson.

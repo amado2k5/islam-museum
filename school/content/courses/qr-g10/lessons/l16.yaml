@@ -1,0 +1,124 @@
+id: qr-g10.u4.l16
+unit: qr-g10.u4
+number: 16
+slug: two-resting-places-compared
+title: Two closing lines
+question: How are two ends set side by side?
+outcome:
+  id: qr-g10.u4.o16
+  can: compare the closing words of 18:29 and 18:31 and say what the comparison shows
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: contrast, term: contrast, plain: "a difference made clear by placing two things together" }
+  - { id: closing, term: closing words, plain: "the last words of a verse or passage" }
+sources: ["q:18:29-31"]
+
+steps:
+  - id: open
+    title: Endings that answer each other
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented poem has two stanzas. One ends, "and cold was the night." The other ends, "and warm was the hearth." Because the last words match in shape, a listener hears them answer each other.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: if two verses end with similar wording, what is a listener likely to notice?"
+        options:
+          - { id: differ, text: "The difference between the two words that change.", correct: true, feedback: "A good guess. Now compare the endings themselves." }
+          - { id: same, text: "Nothing, since the endings are similar.", feedback: "Similar shape often draws the ear to what differs." }
+          - { id: order, text: "Only which verse comes first.", feedback: "Order matters, but the changed words matter too." }
+        unsure: "Say the two invented endings aloud. Which words do you stress?"
+        hint: "Ask what stays the same and what changes."
+
+  - id: read
+    title: Closing words
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:29-31"
+        teach: |
+          Verse 29 ends by calling the drink calamitous and the resting-place ill. Verse 31 ends by calling the reward blest and the resting-place fair. In between, verse 30 speaks of those who believe and do good works.
+      - type: gloss
+        term: contrast
+      - type: gloss
+        term: closing
+      - type: verse
+        ref: "q:18:29"
+        marks:
+          - { words: [25, 26, 27, 28], label: "The ending about the drink and the resting-place." }
+      - type: verse
+        ref: "q:18:31"
+        marks:
+          - { words: [25, 26, 27, 28], label: "The ending about the reward and the resting-place." }
+      - type: text
+        text: |
+          You can compare the two on the page. The last Arabic word of each verse is written the same way. In English, Pickthall writes "resting-place" at the end of both. The judgements beside it are opposite: "ill" in one, "fair" in the other.
+
+          This shows a contrast that the passage itself builds. It does not tell you anything about a particular person, and it does not say when or how anything will happen.
+      - type: example
+        title: A worked example
+        setup: "Make a comparison in three steps."
+        moves:
+          - { label: Same, text: "Both endings speak of a resting-place." }
+          - { label: Different, text: "One resting-place is ill and the other fair." }
+          - { label: What it shows, text: "The two ends are set side by side so that each stands out against the other." }
+      - type: text
+        text: |
+          Comparing wording is a tool for careful reading. It shows how the passage is put together. It cannot tell you more than the words say, so keep your claim to what you can point to.
+      - type: text
+        text: |
+          A good comparison has three parts: what the two share, where they differ, and what you may conclude. Keep the conclusion small. Here you may say that the passage sets two ends side by side and names them in opposite ways. You may not say more than that about the places, about time, or about any living person.
+      - type: figure
+        asset: qr-g10-u4-two-endings
+
+  - id: try
+    title: Match the endings
+    minutes: 5
+    blocks:
+      - type: sort
+        id: endings
+        evidence: guided
+        prompt: Does each phrase end verse 29 or verse 31?
+        categories:
+          - { id: v29, label: "Ends verse 29" }
+          - { id: v31, label: "Ends verse 31" }
+        items:
+          - { id: i1, text: "Blest the reward.", category: v31, feedback: "This belongs to the ending about the Gardens." }
+          - { id: i2, text: "Calamitous the drink.", category: v29, feedback: "This belongs to the warning." }
+          - { id: i3, text: "Ill the resting-place.", category: v29, feedback: "\"Ill\" goes with the warning." }
+          - { id: i4, text: "Fair the resting-place.", category: v31, feedback: "\"Fair\" goes with the reward." }
+        hint: "Ask whether the phrase praises or condemns."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented pair of lines reads: \"Sour was the well, and poor the camp.\" \"Sweet was the spring, and good the camp.\" What does the repeated word \"camp\" help you do?"
+        options:
+          - { id: compare, text: "Compare the two places through the words that differ around it.", correct: true, feedback: "Yes. The shared word gives a fixed point for the contrast." }
+          - { id: equal, text: "Treat the two places as equally good, because one word is shared.", feedback: "The words around it are opposites." }
+          - { id: ignore, text: "Ignore the other words, since the repeated word carries the meaning.", feedback: "The difference is carried by the other words." }
+        unsure: "Cross out the shared word. What is left in each line?"
+        hint: "Ask what stays fixed and what changes."
+        retry:
+          prompt: "Another one. \"Long was the road and hard the climb.\" \"Short was the path and hard the climb.\" What is the same, and what differs?"
+          options:
+            - { id: right, text: "The hard climb is shared; the road and the path differ in length.", correct: true, feedback: "Yes. The shared ending holds while the opening words change." }
+            - { id: wrong, text: "The climbs differ, and the road and the path are the same length.", feedback: "The climb is called hard both times." }
+            - { id: none, text: "Nothing is shared, because the first words are not alike.", feedback: "Look at the last three words of each line." }
+
+recall:
+  - { id: qr-g10.u4.l16.r1, q: "What word ends both 18:29 and 18:31 in Pickthall's English?", a: "Resting-place." }
+  - { id: qr-g10.u4.l16.r2, q: "What judgements stand beside it?", a: "Ill in 18:29 and fair in 18:31." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the two closing sentences one above the other. Underline the word they share and box the two words that differ.

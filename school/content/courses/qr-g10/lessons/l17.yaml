@@ -1,0 +1,124 @@
+id: qr-g10.u5.l17
+unit: qr-g10.u5
+number: 17
+slug: the-man-with-two-gardens-speaks
+title: A boast beside the gardens
+question: Who speaks of wealth?
+outcome:
+  id: qr-g10.u5.o1
+  can: follow the story of 18:32-36 and say who speaks of wealth, to whom, and what he claims
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: parable, term: parable, plain: "a story told to make a point clear" }
+  - { id: claim, term: claim, plain: "something a speaker puts forward as true" }
+sources: ["q:18:32-36", "q:18:34"]
+
+steps:
+  - id: open
+    title: Two gardens
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Surah al-Kahf now sets a new story before the listener: two men, and two gardens that belong to one of them. In this story people talk, and what they say matters as much as what they own.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before reading: when a person in a story lists what he owns while talking to someone, what would you check first?"
+        options:
+          - { id: why, text: "What he concludes from it.", correct: true, feedback: "A useful thing to check. Owning something and drawing a conclusion from it are two different acts." }
+          - { id: size, text: "Whether the amounts are large.", feedback: "Size tells you about the property. It does not yet tell you what the speaker thinks it shows." }
+          - { id: end, text: "Whether he keeps it all.", feedback: "That may come later. First ask what he is saying now, and to whom." }
+        unsure: "Think of two sentences: 'I have a garden' and 'So it will always be mine'. Which one says more?"
+        hint: "Ask what a speaker wants the listener to accept."
+
+  - id: read
+    title: Read 18:32-36
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:32-36"
+        teach: |
+          Verses 32 and 33 describe what one man was given: two gardens of grapes, date-palms around them, tillage between them and a river. Each garden gave its fruit. In verse 34 he tells his comrade that he has more wealth and is stronger in men. In verses 35 and 36 he enters his garden, says he does not think it will ever perish or that the Hour will come, and says that if he is brought back to his Lord he will surely find something better.
+        applies: |
+          The story is given as a similitude, a comparison to think with. The verses name no place, people or time, so this course names none.
+      - type: gloss
+        term: parable
+      - type: gloss
+        term: claim
+      - type: figure
+        asset: qr-g10-u5-gardens
+      - type: verse
+        ref: "q:18:34"
+        marks:
+          - { words: [9, 10, 11], label: "The claim about wealth: the speaker has more than his comrade." }
+          - { words: [12, 13], label: "The claim about people: he is stronger in men." }
+      - type: example
+        title: A worked example
+        setup: "Separate what the narrator reports from what a character claims."
+        moves:
+          - { label: Reported, text: "Each garden gave its fruit (verse 33)." }
+          - { label: Claimed by the man, text: "I think not that all this will ever perish (verse 35, Pickthall)." }
+          - { label: Comment in the passage, text: "He said it while he wronged himself (verse 35)." }
+
+  - id: try
+    title: Put the story in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: story
+        evidence: guided
+        prompt: Put these moments in the order the verses tell them.
+        items:
+          - { id: m1, text: "One man is given two gardens with a river." }
+          - { id: m2, text: "He tells his comrade he has more wealth and men." }
+          - { id: m3, text: "He enters his garden and says he does not think it will perish." }
+          - { id: m4, text: "He says that if he is brought back to his Lord he will find better." }
+        orders: [[m1, m2, m3, m4]]
+        why: "Verses 32 and 33 give the gardens, verse 34 the words to the comrade, verse 35 the entry and verse 36 the words about return."
+        hint: "Ask which moment each later one depends on."
+
+  - id: repair
+    title: What was said, not what wealth is
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A quick reader may say, "The point is that wealth is bad." The verses describe the gardens as something assigned to the man, and they do not call them bad. What they report are his claims: that he is above his comrade, that the garden will not perish, and that better will await him. Judge the claims by what the passage says, not the property.
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: choice
+        id: orchard
+        evidence: independent
+        prompt: "In an invented story, a farmer says, 'My orchard is larger than yours, so nothing can ever go wrong for me.' Which reply keeps to the method of this lesson?"
+        options:
+          - { id: split, text: "The size is one statement; 'nothing can go wrong' is a further claim.", correct: true, feedback: "Yes. You separated what he has from what he concludes." }
+          - { id: bad, text: "Owning a large orchard is the mistake; a smaller one would be fine.", feedback: "This judges the property. Nothing in the method says size is a fault. Look at the word 'so'." }
+          - { id: true, text: "He owns a large orchard, so what he says about it must be right.", feedback: "Owning something does not show that a prediction about it is true." }
+        reason:
+          prompt: Which words show the further claim?
+          options:
+            - { id: never, text: "'so nothing can ever go wrong'", correct: true, feedback: "Yes. It moves from what he has to what will happen." }
+            - { id: larger, text: "'My orchard is larger than yours'", feedback: "This compares sizes. The leap comes after it." }
+        unsure: "Cut the sentence at the word 'so'. What is on each side?"
+        hint: "Ask which part could be checked today and which part is about the future."
+        retry:
+          prompt: "Another invented case. A shopkeeper says, 'I sell more than you, so people will always come to me.' What is the further claim?"
+          options:
+            - { id: always, text: "That people will always come.", correct: true, feedback: "Yes. It is a statement about the future drawn from present sales." }
+            - { id: more, text: "That the shop sells more now.", feedback: "This is the starting comparison, not the conclusion drawn from it." }
+            - { id: shop, text: "That having a shop is wrong.", feedback: "The shopkeeper says nothing of the kind." }
+
+recall:
+  - { id: qr-g10.u5.l17.r1, q: "In 18:34, what two things does the man say he has more of?", a: "Wealth, and strength in men." }
+  - { id: qr-g10.u5.l17.r2, q: "What does he say in 18:35-36 about his garden and about return?", a: "He does not think it will ever perish or that the Hour will come; and if he is brought back to his Lord, he expects something better." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Reported about him" and "Claimed by him". Using 18:32-36, write three short lines in each, with the verse number. Check: the gardens, their fruit and the river belong in the first column; his words in verses 34 to 36 belong in the second.

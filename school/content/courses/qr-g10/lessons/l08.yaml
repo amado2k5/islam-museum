@@ -1,0 +1,156 @@
+id: qr-g10.u2.l8
+unit: qr-g10.u2
+number: 8
+slug: two-explanations-of-al-raqim
+title: What is al-Raqim?
+question: What is al-Raqim?
+outcome:
+  id: qr-g10.u2.o8
+  can: compare what al-Tabari and Ibn Kathir say about al-Raqim in 18:9, with volume and page citations, and say what the verse does not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: commentator, term: commentator, plain: "a scholar who writes an explanation of the Qur'an" }
+  - { id: prefer, term: prefer, plain: "to choose one view as the more likely, while still knowing others exist" }
+  - { id: citation, term: citation, plain: "a note saying where a statement can be found, such as volume and page" }
+sources: ["q:18:9", "w:tafsir-al-tabari-arabic", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: A word that needs explaining
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented student reads that the People of the Cave are named together with the Inscription, al-Raqim. She cannot tell from the verse what it is. She decides to check two commentaries and to write down who says what.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If two scholars discuss a word the verse does not define, what do you expect to find?
+        options:
+          - { id: several, text: "Several possible explanations, perhaps with a preference.", correct: true, feedback: "A sensible expectation. Check it in what follows." }
+          - { id: one, text: "One explanation that no scholar has ever questioned.", feedback: "That is possible for some words, but check before you assume it." }
+          - { id: none, text: "No explanations, since the verse says nothing more.", feedback: "Commentators often discuss what a verse leaves unexplained." }
+        unsure: "Think about how you would explain a word you found unclear."
+        hint: "Ask what a scholar does when a word can be understood in more than one way."
+
+  - id: read
+    title: The verse and two commentaries
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:9"
+        teach: |
+          The verse asks whether the one addressed thinks the People of the Cave and the Inscription are a wonder among Allah's signs. It names al-Raqim and does not explain it.
+      - type: gloss
+        term: commentator
+      - type: gloss
+        term: prefer
+      - type: gloss
+        term: citation
+      - type: words
+        title: The word in question
+        entries: [raqim]
+      - type: text
+        text: |
+          Between them the two commentaries set out several explanations: a valley, a town, the mountain, or a written tablet or book. Both carry a report that Ibn Abbas said he did not know what it was.
+      - type: more
+        title: "Al-Tabari, Jami al-Bayan, vol. 17, pp. 600-603"
+        source: "w:tafsir-al-tabari-arabic"
+        text: |
+          Al-Tabari, in the Shakir edition, reports the views and prefers that al-Raqim is something written.
+      - type: more
+        title: "Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 137-138"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir, in the Salama edition, calls the sense of something written the apparent one, and notes that it is al-Tabari's choice.
+      - type: text
+        text: |
+          Notice the difference between reporting and preferring. A commentator can pass on a view without holding it. The preference for something written is al-Tabari's; Ibn Kathir calls that sense apparent and records that it was al-Tabari's choice.
+
+          The verse itself does not say what al-Raqim is. A careful card says that as well.
+
+          Why keep volume and page? A reader can then open the same place and check that you reported each commentator fairly. Without them, your sentence has to be taken on trust.
+      - type: example
+        title: A worked example
+        setup: "Write one line of a card."
+        moves:
+          - { label: Claim, text: "Al-Tabari prefers something written." }
+          - { label: Citation, text: "Jami al-Bayan, vol. 17, pp. 600-603." }
+          - { label: Limit, text: "The verse does not say what al-Raqim is." }
+
+  - id: try
+    title: Whose statement is it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: whose
+        evidence: guided
+        prompt: Sort each statement by where it comes from.
+        categories:
+          - { id: verse, label: "The verse" }
+          - { id: tabari, label: "Al-Tabari" }
+          - { id: kathir, label: "Ibn Kathir" }
+        items:
+          - { id: i1, text: "The word al-Raqim is named beside the People of the Cave.", category: verse, feedback: "Verse 9 names both together." }
+          - { id: i2, text: "Prefers that al-Raqim is something written (vol. 17).", category: tabari, feedback: "This is al-Tabari's preference." }
+          - { id: i3, text: "Calls the written sense the apparent one (vol. 5).", category: kathir, feedback: "Ibn Kathir calls it apparent and notes it is al-Tabari's choice." }
+          - { id: i4, text: "Asks whether these are a wonder among Allah's signs.", category: verse, feedback: "That is the question of 18:9 itself." }
+          - { id: i5, text: "Records that the written sense was the choice of al-Tabari.", category: kathir, feedback: "Ibn Kathir says this was al-Tabari's choice." }
+        hint: "Ask of each statement who could have said it: the verse or one of the commentators, and which volume."
+
+  - id: repair
+    title: Do not hide the other views
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to copy only the preferred view and drop the rest. Then a reader cannot see that there were other explanations, or that a report says Ibn Abbas did not know.
+
+          Write each view, say who reports it, and then say what each commentator prefers. Do not give a verdict of your own between them.
+      - type: figure
+        asset: qr-g10-u2-card
+      - type: selfcheck
+        id: card
+        prompt: Check a two-explanation card for al-Raqim.
+        criteria:
+          - "It gives volume and page for both commentaries."
+          - "It says what each prefers or calls apparent."
+          - "It says the verse does not define al-Raqim."
+
+  - id: transfer
+    title: Judge a summary
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented summary says: The Qur'an tells us that al-Raqim is something written, as al-Tabari shows. Which repair is needed?"
+        options:
+          - { id: split, text: "Say that the verse does not define it, and that the written sense is al-Tabari's preference.", correct: true, feedback: "Yes. It separates the verse from the commentator." }
+          - { id: drop, text: "Say that al-Raqim is certainly a town, because a town is the easiest of these to picture.", feedback: "A town is one of the views discussed, and nothing shown makes it certain." }
+          - { id: both, text: "Say that al-Tabari and Ibn Kathir disagree completely about what the word means.", feedback: "Ibn Kathir calls the written sense apparent. Nothing shown says they disagree completely." }
+        reason:
+          prompt: What went wrong in the summary?
+          options:
+            - { id: merge, text: "A commentator's preference was stated as the verse's statement.", correct: true, feedback: "Yes. The words the Qur'an tells us claim too much." }
+            - { id: name, text: "It named al-Tabari, and a summary should never name a commentator.", feedback: "Naming the source is good. The trouble is what it was said to show." }
+            - { id: short, text: "It was far too short to be of any use to a careful reader.", feedback: "A short summary can be accurate. This one merges two voices." }
+        unsure: "Which part of the summary can you point to in the verse?"
+        hint: "Ask who is speaking at each part of the summary."
+        retry:
+          prompt: "Another one. An invented card says: Ibn Kathir reports no other view of al-Raqim except his own. Which repair is needed?"
+          options:
+            - { id: more, text: "Say that other views are discussed and the written sense is called apparent.", correct: true, feedback: "Yes. A preference does not erase the other views." }
+            - { id: verse, text: "Say that the verse itself chooses between the views of the commentators.", feedback: "The verse does not explain al-Raqim at all." }
+            - { id: none, text: "Say that neither of the two commentators has any preference about it at all.", feedback: "Al-Tabari prefers something written, and Ibn Kathir calls that the apparent sense." }
+
+recall:
+  - { id: qr-g10.u2.l8.r1, q: "What does al-Tabari prefer about al-Raqim, and where?", a: "He prefers that it is something written: Jami al-Bayan, vol. 17, pp. 600-603." }
+  - { id: qr-g10.u2.l8.r2, q: "What does Ibn Kathir say of that view, and where?", a: "He calls it the apparent sense and notes that it is al-Tabari's choice: Tafsir al-Quran al-Azim, vol. 5, pp. 137-138." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns headed al-Tabari and Ibn Kathir. Write the explanations discussed, each column's preference and the volume and pages. Across the bottom write: the verse itself does not say what al-Raqim is.

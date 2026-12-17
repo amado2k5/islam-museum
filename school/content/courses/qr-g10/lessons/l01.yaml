@@ -1,0 +1,140 @@
+id: qr-g10.u1.l1
+unit: qr-g10.u1
+number: 1
+slug: the-first-words-of-al-kahf
+title: The first praise
+question: What does the surah praise first?
+outcome:
+  id: qr-g10.u1.o1
+  can: say what 18:1-3 say about the Book and about the news it brings
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: scripture, term: Scripture, plain: "a book that is revealed; in these verses, the Book given to His slave" }
+  - { id: crookedness, term: crookedness, plain: "being bent or twisted; the verse says the Book has none" }
+sources: ["q:18:1-3"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented student, Sami, opens surah al-Kahf, the eighteenth surah of the Qur'an. He plans to read it in groups of verses, and to ask at each group: who speaks, about whom, and why?
+
+          He starts with the opening words and makes a guess before he reads on.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A surah opens with praise. Before you read, what do you expect the praise to be joined to?
+        options:
+          - { id: gift, text: "A reason for the praise, such as something that has been given.", correct: true, feedback: "A reasonable guess. Read verse 1 and see what follows the praise." }
+          - { id: order, text: "An order to the listener to go and do something at once.", feedback: "Praise is often followed by a reason. Read verse 1 to see whether an order comes first." }
+          - { id: story, text: "The start of the story that gives the surah its name.", feedback: "The story of the Cave comes later. Read what comes straight after the praise." }
+        unsure: "When you praise something, what do you usually say next?"
+        hint: "Ask what usually comes after words of praise."
+
+  - id: read
+    title: Verses 1 to 3
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:1-3"
+        teach: |
+          The surah opens with praise to Allah, Who revealed the Scripture to His slave and placed no crookedness in it. Verse 2 calls it straight and gives two purposes: to warn of a stern punishment from Allah, and to bring the believers who do good works the news of a fair reward. Verse 3 adds that they stay in that reward for ever.
+      - type: gloss
+        term: scripture
+      - type: gloss
+        term: crookedness
+      - type: text
+        text: |
+          The first praise is for Allah, and the verse gives the reason at once: He revealed the Book. The course reads His slave as Prophet Muhammad, to whom the Qur'an was revealed.
+
+          Look at how the description is built. First something is denied: there is no crookedness in the Book. Then something is affirmed: it is straight. The two sayings point the same way.
+
+          Next come two tasks, a warning and good news. The good news has a named group: believers who do good works. Verse 3 is short, but it tells how long the reward lasts.
+
+          When you restate a passage, keep its parts in their places. Do not move a detail from the news to the warning.
+      - type: example
+        title: A worked example
+        setup: "Break verse 2 into parts you can check."
+        moves:
+          - { label: The Book, text: "It is straight." }
+          - { label: First task, text: "To give warning of stern punishment from Allah." }
+          - { label: Second task, text: "To bring news of a fair reward." }
+          - { label: Who gets the news, text: "The believers who do good works." }
+
+  - id: try
+    title: Put each part in its place
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Sort each statement by what it is about in verses 1 to 3.
+        categories:
+          - { id: book, label: "The Book itself" }
+          - { id: warn, label: "The warning" }
+          - { id: news, label: "The good news" }
+        items:
+          - { id: i1, text: "It has no crookedness in it.", category: book, feedback: "Verse 1 says this of the Scripture." }
+          - { id: i2, text: "It speaks of a stern punishment from Allah.", category: warn, feedback: "This is the warning named in verse 2." }
+          - { id: i3, text: "It goes to believers who do good works.", category: news, feedback: "Verse 2 names them as the ones who receive the news." }
+          - { id: i4, text: "It is straight.", category: book, feedback: "Verse 2 opens by saying the Book is straight." }
+          - { id: i5, text: "What it promises lasts for ever.", category: news, feedback: "Verse 3 says they abide in the reward for ever." }
+        hint: "For each statement, ask which words of the three verses carry it."
+
+  - id: repair
+    title: Keep to the text
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A careless retelling says the surah opens by praising good people. It does not. Verse 1 praises Allah. The believers who do good works appear in verse 2, as the ones who receive good news.
+
+          Words about punishment are part of what the passage says. Restate them as they stand. They are not a judgement for you to pass on a person you know.
+      - type: selfcheck
+        id: own-words
+        prompt: Say verses 1 to 3 in your own words, then check.
+        criteria:
+          - "I said that the praise is for Allah, and why."
+          - "I kept the warning and the good news apart."
+          - "I added nothing that the three verses do not say."
+
+  - id: transfer
+    title: A new retelling
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: 'An invented summary reads: the surah begins by praising Allah for the Book, which is straight and was sent only to give warnings. What should be repaired?'
+        options:
+          - { id: news, text: "Add the good news, because the verses give the Book a second task.", correct: true, feedback: "Yes. Verse 2 names a warning and also news of a fair reward for believers who do good works." }
+          - { id: bent, text: "Say the Book is partly straight, because a warning is stern.", feedback: "Verse 1 says there is no crookedness in it. A stern warning does not change that." }
+          - { id: cave, text: "Add the people of the Cave, because the surah is named for them.", feedback: "They are not in verses 1 to 3. A summary of these verses should not bring them in." }
+        reason:
+          prompt: Which words show what is missing?
+          options:
+            - { id: two, text: "Verse 2 speaks of warning and also of bringing news.", correct: true, feedback: "Yes. Both tasks stand in the same verse." }
+            - { id: praise, text: "Verse 1 opens the whole surah with praise to Allah.", feedback: "That is true, and the summary already has it. It does not show what was left out." }
+            - { id: ever, text: "Verse 3 is the shortest verse of these three.", feedback: "Length does not tell what a summary has missed." }
+        unsure: "Read the summary beside verse 2, one part at a time."
+        hint: "Ask whether the summary's word only is supported by all three verses."
+        retry:
+          prompt: "Another one. An invented note says verses 1 to 3 promise that every person will receive the fair reward. What should be repaired?"
+          options:
+            - { id: group, text: "Name who the news is for: the believers who do good works.", correct: true, feedback: "Yes. Verse 2 names that group. The note widened it." }
+            - { id: none, text: "Say that no reward is mentioned anywhere in these verses.", feedback: "Verse 2 does mention a fair reward, and verse 3 says it lasts." }
+            - { id: short, text: "Say that the reward lasts for a limited number of years.", feedback: "Verse 3 says they abide in it for ever." }
+
+recall:
+  - { id: qr-g10.u1.l1.r1, q: "Why is Allah praised in 18:1, and what is denied of the Book?", a: "He revealed the Scripture to His slave. The verse denies that there is any crookedness in it." }
+  - { id: qr-g10.u1.l1.r2, q: "What two tasks does 18:2 give the Book, and for whom is the news?", a: "To warn of stern punishment from Allah and to bring news of a fair reward. The news is for believers who do good works." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes: the Book, the warning, the good news. From verses 1 to 3, write under each box what the verses say. Then cover your boxes and say the three verses again in your own words.

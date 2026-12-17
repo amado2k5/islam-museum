@@ -1,0 +1,135 @@
+id: qr-g10.u1.l2
+unit: qr-g10.u1
+number: 2
+slug: grief-over-their-footsteps
+title: A grief that is named
+question: What grief does 18:6 speak of?
+outcome:
+  id: qr-g10.u1.o2
+  can: restate 18:4-6 and say who is addressed and who is spoken about
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: addressed, term: addressed, plain: "spoken to directly; in English here, often shown by thou" }
+  - { id: statement, term: statement, plain: "Pickthall's word in 18:6 for what these people may not believe" }
+sources: ["q:18:4-6"]
+
+steps:
+  - id: open
+    title: Who is being spoken to?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented teacher leaves a message on a board: "Do not worry so much about those who did not come." One person is spoken to. Other people are spoken about. A careful reader keeps the two apart.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: In that message, which people are spoken about rather than spoken to?
+        options:
+          - { id: absent, text: "The ones who did not come.", correct: true, feedback: "Yes. They are the subject of the sentence's concern, but the words are not said to them." }
+          - { id: reader, text: "The one who is told not to worry.", feedback: "That person is the one addressed: the words are said to them." }
+          - { id: teacher, text: "The teacher who wrote the message.", feedback: "The teacher is the writer. Ask who the message is about." }
+        unsure: "Ask who is meant to read the words and change something."
+        hint: "Separate the person who hears from the people who are mentioned."
+
+  - id: read
+    title: Verses 4 to 6
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:4-6"
+        teach: |
+          Verse 4 gives the Book a further task: to warn those who say that Allah has chosen a son. Verse 5 says they have no knowledge of this, nor had their fathers, calls the saying a dreadful one and says they speak only a lie. Verse 6 turns to Prophet Muhammad: it may be that, if they do not believe in this statement, he will torment himself with grief over their footsteps.
+      - type: gloss
+        term: addressed
+      - type: gloss
+        term: statement
+      - type: text
+        text: |
+          Verse 6 changes direction. Verses 4 and 5 speak about people who say a certain thing. Verse 6 speaks to Prophet Muhammad, and Pickthall puts his name in brackets to show it.
+
+          The grief in verse 6 is his. It is over those people turning away: the verse speaks of their footsteps and of their not believing. The verse does not say that they grieve.
+
+          Verse 6 is not a question in this English. It states what may happen. Keep that in mind, because this unit will soon look at sentences that ask.
+
+          This course restates these verses as they stand. It does not use them to compare religions or to judge anyone living near you.
+      - type: example
+        title: A worked example
+        setup: "Ask two questions of verse 6."
+        moves:
+          - { label: Who is addressed, text: "Prophet Muhammad." }
+          - { label: Who is spoken about, text: "Those who may not believe in this statement." }
+          - { label: Whose grief, text: "The grief of the one addressed." }
+
+  - id: try
+    title: Spoken to or spoken about
+    minutes: 4
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: Sort each item by the part it has in verses 4 to 6.
+        categories:
+          - { id: to, label: "About the one addressed" }
+          - { id: about, label: "About those spoken of" }
+        items:
+          - { id: i1, text: "May be tormented by grief.", category: to, feedback: "Verse 6 says this of the one addressed." }
+          - { id: i2, text: "Say that Allah has chosen a son.", category: about, feedback: "Verse 4 reports this of those who are warned." }
+          - { id: i3, text: "Have no knowledge of what they say.", category: about, feedback: "Verse 5 says this of them and of their fathers." }
+          - { id: i4, text: "Is named in brackets in Pickthall's English.", category: to, feedback: "Verse 6 reads thou (Muhammad)." }
+        hint: "For each item, ask whether the verse says it to someone or of someone."
+
+  - id: repair
+    title: Keep the grief where the verse puts it
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A reader may say that verse 6 is about people who are sad. It is not. The sorrow belongs to the one addressed, and it is over others who may not believe.
+
+          The verse tells of the depth of that grief. It does not give a plan for what anyone should do to those people.
+      - type: selfcheck
+        id: restate
+        prompt: Restate verses 4 to 6 aloud or in your head, then check.
+        criteria:
+          - "I said who says what in verses 4 and 5."
+          - "I said that verse 6 speaks to Prophet Muhammad."
+          - "I put the grief with the one addressed."
+
+  - id: transfer
+    title: A new message
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented coach writes to a captain: You may be worn out with sorrow if the others do not return to practice. Who may feel the sorrow?"
+        options:
+          - { id: captain, text: "The captain, who is the one the words are written to.", correct: true, feedback: "Yes. The sorrow is tied to you, and the others are the reason for it." }
+          - { id: others, text: "The others, who have not returned to practice.", feedback: "They are the reason for the sorrow. The sentence does not say that they feel it." }
+          - { id: coach, text: "The coach, who is the writer of the whole message.", feedback: "The writer may care too, but the sentence speaks of the person addressed." }
+        reason:
+          prompt: How does the same reading apply to 18:6?
+          options:
+            - { id: same, text: "The one addressed grieves over what others may do.", correct: true, feedback: "Yes. The verse has the same two sides." }
+            - { id: swap, text: "Those who turn away grieve over the one addressed.", feedback: "This swaps the two sides. Read who is called thou." }
+            - { id: all, text: "All readers grieve, whoever the words are said to.", feedback: "The verse speaks to one person. Do not widen it." }
+        unsure: "Find the word you in the message. What is said about that person?"
+        hint: "Ask who the words are said to, and what is said of that person."
+        retry:
+          prompt: "Another one. A note reads: Your sister says she may lose sleep if her plants die. Who may lose sleep?"
+          options:
+            - { id: sister, text: "The sister.", correct: true, feedback: "Yes. The note reports what she says about herself." }
+            - { id: reader, text: "The person reading the note.", feedback: "The note is addressed to you, but the sleep spoken of is hers." }
+            - { id: plants, text: "The plants themselves.", feedback: "The plants are the reason for the worry." }
+
+recall:
+  - { id: qr-g10.u1.l2.r1, q: "Whom does 18:4 warn, and what does 18:5 say about their saying?", a: "Those who say Allah has chosen a son. They have no knowledge of it, nor had their fathers; it is a dreadful word and they speak only a lie." }
+  - { id: qr-g10.u1.l2.r2, q: "Who is addressed in 18:6, and what may happen to him?", a: "Prophet Muhammad. He may torment himself with grief over their footsteps if they do not believe in this statement." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles. In one write the person addressed in verse 6. In the other write those spoken about in verses 4 to 6. Under each, list what the verses say of them. Draw an arrow for the grief and label which way it points.

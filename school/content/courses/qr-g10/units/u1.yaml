@@ -1,0 +1,317 @@
+id: qr-g10.u1
+number: 1
+slug: unit-1
+title: Questions and how to read them
+question: How can a question say something?
+intro: 'A question can ask for a fact, ask for help, or press a point. You read the first verses of surah al-Kahf and then three of its questions, and you learn to say which job each does and how sure you are.
+
+  '
+lessons:
+- qr-g10.u1.l1
+- qr-g10.u1.l2
+- qr-g10.u1.l3
+- qr-g10.u1.l4
+likely_error: Thinking that every question wants an answer.
+repair: Say what the verses before and after do with the question, and whether anyone waits for a reply or answers it.
+summary_points:
+- Surah al-Kahf opens by praising Allah, Who revealed the Book and put no crookedness in it.
+- 18:6 speaks of the grief of Prophet Muhammad over those who may not believe.
+- 18:7 gives a purpose for the earth's ornament, a test of conduct; 18:8 says it will become barren.
+- A question may ask to find out, make a request, or press a point. The verses around it help you decide.
+key_visual: qr-g10-u1-kinds
+handout:
+  title: My question log
+  task: 'Rule five columns: verse, who asks, whom, what happens next, kind. Log the questions of 18:19, 18:37 and 18:66. Under the table, defend one row in three sentences and say how sure you are.'
+  needs: Paper and a pen.
+investigation:
+  id: qr-g10.u1.inv
+  title: A question log
+  minutes: 30
+  brief: 'Make a log of questions from surah al-Kahf: the verse, who asks, whom, and what kind of question it is. Say why, and say how sure you are.'
+  steps:
+  - id: columns
+    title: Set up the log
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Rule a page into five columns: verse, who asks, whom, what happens next, and kind of question. Kinds: asks to find out, asks permission or help, presses a point. The last column needs a reason.'
+    - type: example
+      title: A worked row
+      setup: An invented row from a school scene.
+      moves:
+      - label: Verse or line
+        text: A pupil asks, at the start of a test, How long do we have?
+      - label: Who, whom, next
+        text: The pupil asks the teacher, who tells the time.
+      - label: Kind
+        text: Asks to find out, because the teacher answers with a fact.
+  - id: log
+    title: Log three questions
+    minutes: 12
+    blocks:
+    - type: source
+      ref: q:18:19
+      teach: One of the woken sleepers asks how long they stayed. Others answer, and some say their Lord knows best.
+    - type: source
+      ref: q:18:37
+      teach: A companion asks a man whether he disbelieves in the One Who created him.
+    - type: source
+      ref: q:18:66
+      teach: Prophet Moses asks a servant of Allah whether he may follow him to be taught.
+    - type: sort
+      id: log-sort
+      evidence: guided
+      prompt: Which column entry fits each verse?
+      categories:
+      - id: find
+        label: Asks to find out
+      - id: ask
+        label: Asks permission
+      - id: push
+        label: Presses a point
+      items:
+      - id: a
+        text: 18:19, how long they stayed
+        category: find
+        feedback: The others answer, so it is taken as wanting to know.
+      - id: b
+        text: 18:37, disbelief in the Creator
+        category: push
+        feedback: On this course's reading it challenges rather than asks for news.
+      - id: c
+        text: 18:66, following the servant
+        category: ask
+        feedback: Moses asks to be allowed to follow.
+      hint: Look at what each speaker hopes will happen next.
+  - id: finish
+    title: Finish and defend one row
+    minutes: 10
+    blocks:
+    - type: teachback
+      id: defend
+      prompt: 'Choose one row and explain your kind in three sentences: who asks and whom, what comes next, how sure you are.'
+      model: In 18:37 the companion asks the man who doubts. He does not wait for a reply and goes on to say what he holds in the next verse. So I read it as pressing a point, though a reader could argue he also wants the man to think and answer.
+      criteria:
+      - It names who asks and whom.
+      - It uses what comes before or after.
+      - It says how sure I am.
+  product: A log with three rows and one defended row in your own words.
+  self_check:
+  - Every row has a verse, a speaker and a hearer.
+  - Each kind has a reason from the verses around it.
+  - I did not assume that every question wants an answer.
+  paper: Copy the five column headings on paper and fill three rows from the verses 18:19, 18:37 and 18:66. Then write your three-sentence defence of one row underneath.
+checks:
+  a:
+    id: qr-g10.u1.ca
+    title: Check A
+    items:
+    - id: qr-g10.u1.ca.1
+      goal: qr-g10.u1.o1
+      kind: recall
+      rationale: Recall of what 18:1 praises and why, from lesson 1.
+      type: choice
+      prompt: In 18:1, why is Allah praised?
+      options:
+      - id: book
+        text: He revealed the Scripture to His slave and put no crookedness in it.
+        correct: true
+        feedback: Yes. The praise is joined to the Book and its straightness.
+      - id: cave
+        text: He kept the People of the Cave safe in their refuge for a number of years.
+        feedback: The Cave comes later in the surah. Read what verse 1 joins to the praise.
+      - id: warn
+        text: He sent a warning to the people before any book was revealed to them.
+        feedback: Verse 2 mentions warning as a task of the Book, not as something before it.
+      unsure: Think about what the first words of the surah are about.
+      hint: Ask what verse 1 names as given, and what it says about it.
+    - id: qr-g10.u1.ca.2
+      goal: qr-g10.u1.o2
+      kind: meaning
+      rationale: Meaning of 18:6 and who is addressed, from lesson 2.
+      type: choice
+      prompt: 18:6 speaks of grief. What does it say about it?
+      options:
+      - id: one
+        text: The one addressed may torment himself with grief over those who may not believe.
+        correct: true
+        feedback: Yes. The grief belongs to the one spoken to.
+      - id: them
+        text: Those who do not believe will torment themselves with grief over their choice.
+        feedback: The verse places the grief with the one addressed, not with them.
+      - id: both
+        text: The believers grieve because the reward they are promised is delayed.
+        feedback: The verse does not speak of a delayed reward.
+      unsure: Who is called thou in this verse, and what is said of that person?
+      hint: Ask who the words are said to, and whose feeling is mentioned.
+    - id: qr-g10.u1.ca.3
+      goal: qr-g10.u1.o3
+      kind: source
+      rationale: Reading 18:7 for the purpose it gives, from lesson 3.
+      show: q:18:7
+      type: choice
+      prompt: Read the verse. What purpose does it give for the ornament in the earth?
+      options:
+      - id: try
+        text: To try people and show which of them is best in conduct.
+        correct: true
+        feedback: Yes. The verse says so.
+      - id: keep
+        text: To let people keep what is beautiful without any test.
+        feedback: The verse names a test. Read to the end.
+      - id: rank
+        text: To show which of them has gathered the most beautiful things.
+        feedback: The verse compares conduct, not possessions.
+      unsure: Look for the part that begins with that We may.
+      hint: Ask what the verse compares people by.
+    - id: qr-g10.u1.ca.4
+      goal: qr-g10.u1.o4
+      kind: apply
+      rationale: Applying the three jobs of a question to a new scene, from lesson 4.
+      type: choice
+      prompt: 'An invented tired parent says to a child who is still up late: Do you think tomorrow will wait for you? and points to the bedroom. What is the question doing?'
+      options:
+      - id: push
+        text: Pressing that it is time to sleep, without expecting an answer.
+        correct: true
+        feedback: Yes. The pointing shows what is wanted, and no reply is needed.
+      - id: find
+        text: Asking the child for a fact about what tomorrow will bring.
+        feedback: The parent points to the bedroom rather than waiting for a fact.
+      - id: ask
+        text: Asking the child for permission to go to bed early.
+        feedback: It is the child who is being told to go; the parent asks for no permission.
+      unsure: What does the parent want to happen after speaking?
+      hint: Ask what the speaker does, and whether an answer is needed.
+    - id: qr-g10.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer against the unit's likely error that every question wants an answer.
+      type: sort
+      prompt: Sort these invented questions by what they are doing.
+      categories:
+      - id: find
+        label: Asks to find out
+      - id: ask
+        label: Asks permission or help
+      - id: push
+        label: Presses a point
+      items:
+      - id: i1
+        text: 'A boy at a counter asks: How much is this pencil? and waits to hear.'
+        category: find
+        feedback: He waits for a fact.
+      - id: i2
+        text: 'A girl asks a driver: May I leave my bag here? and waits for a yes or no.'
+        category: ask
+        feedback: She asks to be allowed.
+      - id: i3
+        text: 'A coach says to a team that ignored the rules: Do rules mean nothing to you? and walks off.'
+        category: push
+        feedback: He does not wait, so the words make a point.
+      hint: For each one, ask what happens after the speaker has spoken.
+  b:
+    id: qr-g10.u1.cb
+    title: Check B
+    items:
+    - id: qr-g10.u1.cb.1
+      goal: qr-g10.u1.o1
+      kind: recall
+      rationale: Recall of the two tasks in 18:2, from lesson 1.
+      type: choice
+      prompt: Which pair matches the two tasks 18:2 gives the Book?
+      options:
+      - id: both
+        text: To warn of stern punishment and to bring news of a fair reward to believers who do good.
+        correct: true
+        feedback: Yes. The two tasks stand in one verse.
+      - id: story
+        text: To tell the story of the Cave and to count the years the youths slept in it.
+        feedback: The story comes later and is not named as a task in verse 2.
+      - id: law
+        text: To give rules for trading and to record the names of the peoples of earlier times.
+        feedback: Neither rule nor record is named in the verse.
+      unsure: What two things does the verse say the Book is for?
+      hint: Ask which pair you could point to in verse 2.
+    - id: qr-g10.u1.cb.2
+      goal: qr-g10.u1.o2
+      kind: meaning
+      rationale: Meaning of 18:5 about knowledge, from lesson 2.
+      type: choice
+      prompt: 18:5 speaks of those who say Allah has chosen a son. What does it say about their knowledge?
+      options:
+      - id: none
+        text: They have no knowledge of it, and neither had their fathers.
+        correct: true
+        feedback: Yes. The verse says both.
+      - id: some
+        text: They have some knowledge, which their fathers passed on to them.
+        feedback: The verse denies this of them and of their fathers.
+      - id: later
+        text: They will gain knowledge of it at a later time in their lives.
+        feedback: The verse says nothing about gaining it later.
+      unsure: Think about what the verse says of them and then of an earlier generation.
+      hint: Ask whether the verse grants them knowledge or denies it, and who else it mentions.
+    - id: qr-g10.u1.cb.3
+      goal: qr-g10.u1.o3
+      kind: source
+      rationale: Reading 18:8 for what it adds, from lesson 3.
+      show: q:18:8
+      type: choice
+      prompt: Read the verse. What does it say will happen?
+      options:
+      - id: bare
+        text: All that is in the earth will be made a barren mound.
+        correct: true
+        feedback: Yes. The verse states this.
+      - id: more
+        text: All that is in the earth will be made more beautiful.
+        feedback: The verse speaks of barrenness, not of more beauty.
+      - id: kept
+        text: All that is in the earth will be kept by those who did well.
+        feedback: The verse does not say anyone keeps it.
+      unsure: Find the word that describes the mound.
+      hint: Ask what state the verse says things will be in.
+    - id: qr-g10.u1.cb.4
+      goal: qr-g10.u1.o4
+      kind: apply
+      rationale: Applying the three jobs of a question, from lesson 4.
+      type: choice
+      prompt: 'In an invented story a neighbour asks: Would you carry this box upstairs for me? and holds it out. What is the question doing?'
+      options:
+      - id: ask
+        text: Asking for help.
+        correct: true
+        feedback: Yes. It asks for something to be done.
+      - id: find
+        text: Finding out whether there is an upstairs in the building.
+        feedback: The neighbour holds out the box, which shows the aim is help.
+      - id: push
+        text: Pressing that the box has been in the way for too long.
+        feedback: Nothing in the scene shows a complaint.
+      unsure: What would count as a good response to these words?
+      hint: Ask what the speaker wants the hearer to do.
+    - id: qr-g10.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer against the unit's likely error that every question wants an answer.
+      type: choice
+      prompt: An invented student says every question in a story must have an answer somewhere in it. Which reply keeps to what the lesson showed?
+      options:
+      - id: some
+        text: Some questions press a point, so no answer need follow them.
+        correct: true
+        feedback: Yes. Read what comes before and after to see which kind it is.
+      - id: all
+        text: Every question is answered, but the answer may be hidden.
+        feedback: A pressed point does not need an answer, so this claims too much.
+      - id: none
+        text: No question in any story is ever given an answer by anyone.
+        feedback: Some questions are answered, such as one that asks to find something out.
+      unsure: Think of a question someone asked without waiting for a reply.
+      hint: Ask what a speaker may be doing other than looking for information.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

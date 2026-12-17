@@ -1,0 +1,150 @@
+id: qr-g10.u1.l4
+unit: qr-g10.u1
+number: 4
+slug: what-a-question-can-do
+title: Three jobs for a question
+question: What can a question do?
+outcome:
+  id: qr-g10.u1.o4
+  can: sort a question into asking for information, making a request or pressing a point, using the verses around it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: information, term: information question, plain: "a question that asks to find something out" }
+  - { id: request, term: request, plain: "a question that asks for permission or for help" }
+  - { id: pressed, term: pressed point, plain: "a question that pushes an idea at the hearer without waiting to be told an answer" }
+sources: ["q:18:19", "q:18:36-38", "q:18:66-67"]
+
+steps:
+  - id: open
+    title: Not every question wants an answer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Three invented sentences: "What time is it?" "Could you pass the salt?" "Is this how you treat a guest?" All end with a question mark. They do not all want the same thing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of the three sentences is least likely to want to be told a fact?
+        options:
+          - { id: guest, text: "The one about treating a guest.", correct: true, feedback: "A good guess: it pushes a complaint at the hearer. Now test the idea on verses." }
+          - { id: time, text: "The one about the hour of day.", feedback: "That asks to find something out. Look for the one that pushes a point." }
+          - { id: salt, text: "The one about passing salt.", feedback: "That asks for help, with polite question words. Look for the one that complains." }
+        unsure: "Say each sentence aloud. Which one could be a telling-off?"
+        hint: "Ask of each one what the speaker hopes will happen next."
+
+  - id: read
+    title: Three questions in al-Kahf
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:19"
+        teach: |
+          Verse 19: the sleepers in the Cave are woken. One asks how long they have stayed. Some say a day or part of a day; others say their Lord knows best how long they stayed.
+      - type: source
+        ref: "q:18:36-38"
+        teach: |
+          In verse 36 a man doubts that the Hour will come. In verse 37 his companion asks whether he disbelieves in the One Who created him. In verse 38 the companion goes on to state what he himself holds.
+      - type: source
+        ref: "q:18:66-67"
+        teach: |
+          Prophet Moses asks a servant of Allah whether he may follow him, to be taught right conduct. The servant replies that Moses will not be able to bear with him.
+      - type: figure
+        asset: qr-g10-u1-kinds
+      - type: gloss
+        term: information
+      - type: gloss
+        term: request
+      - type: gloss
+        term: pressed
+      - type: words
+        title: Words that ask
+        entries: [kam, labithtum, akafarta, hal-attabiuka, attabiuka]
+      - type: verse
+        ref: "q:18:66"
+        marks:
+          - { words: [4, 5], label: "The words that open and make the request." }
+      - type: text
+        text: |
+          The question marks in the English are Pickthall's punctuation. To decide what a question does, read what comes before and after. Calling a question pressed is this course's reading, and another reader might argue for something else, so give your reason.
+      - type: example
+        title: A worked example
+        setup: "Look at verse 19."
+        moves:
+          - { label: Who asks, text: "One of those woken in the Cave." }
+          - { label: Whom, text: "His companions." }
+          - { label: What follows, text: "They answer, and then say their Lord knows best." }
+          - { label: Kind, text: "It asks to find out, even though the answer is uncertain." }
+
+  - id: try
+    title: Sort three questions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: What is each question doing?
+        categories:
+          - { id: find, label: "Asks to find out" }
+          - { id: ask, label: "Asks permission or help" }
+          - { id: push, label: "Presses a point" }
+        items:
+          - { id: i1, text: "The question about how long they stayed (18:19).", category: find, feedback: "The others try to answer it, so it is taken as a wish to know." }
+          - { id: i2, text: "The question about disbelieving in the Creator (18:37).", category: push, feedback: "On this course's reading, the speaker is challenging his companion, then states his own belief." }
+          - { id: i3, text: "The question about following the servant (18:66).", category: ask, feedback: "Moses asks to be allowed to follow and be taught." }
+        hint: "For each, ask what the speaker wants to happen after the words."
+
+  - id: repair
+    title: Every question wants an answer?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is to think that each question waits for information. Some do. Others ask for something, and others push a point. Look at the verses before and after to see which.
+
+          Say it honestly: an answer such as "this looks like a pressed point, because the speaker does not wait" is stronger than "it must be".
+      - type: selfcheck
+        id: reason
+        prompt: Choose one of the three questions and give your reason.
+        criteria:
+          - "I named who asks and whom."
+          - "I used a verse before or after the question."
+          - "I said how sure I am."
+
+  - id: transfer
+    title: A new scene
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In an invented story, a friend hears that another left the lamp on all night again, and says: Do you think electricity is free? Then he turns it off and walks away. What is the question doing?"
+        options:
+          - { id: push, text: "Pressing a point about wasting, without waiting for a reply.", correct: true, feedback: "Yes. He does not wait, and the action after it shows what he means." }
+          - { id: find, text: "Finding out from his friend whether electricity costs money.", feedback: "He acts at once without waiting, which suggests he does not need to be told." }
+          - { id: ask, text: "Asking his friend for permission to switch the lamp off.", feedback: "He switches it off without waiting for a yes, and the words ask for nothing to be allowed." }
+        reason:
+          prompt: What helped you decide?
+          options:
+            - { id: around, text: "What happens around the question.", correct: true, feedback: "Yes. The action and the earlier habit show what it is for." }
+            - { id: mark, text: "That it ends with a question mark.", feedback: "All three kinds can carry a question mark." }
+            - { id: long, text: "That the sentence is short.", feedback: "Length does not show what a question does." }
+        unsure: "Look at what he does next. Does he wait for a reply?"
+        hint: "Ask what the speaker does while the other person has a chance to reply."
+        retry:
+          prompt: "Another one. An invented visitor stands at a locked library door and asks a worker: Could you let me in to return this book? The worker looks for a key. What is the question doing?"
+          options:
+            - { id: ask, text: "Asking for help.", correct: true, feedback: "Yes. It asks for something to be done, and the worker acts to do it." }
+            - { id: find, text: "Finding out whether the worker is able to open doors.", feedback: "The visitor wants to get in, not a fact about the worker's abilities." }
+            - { id: push, text: "Pressing the point that the library should never be locked.", feedback: "Nothing in the scene shows a complaint." }
+
+recall:
+  - { id: qr-g10.u1.l4.r1, q: "Name the three jobs a question can do in this lesson.", a: "Asking to find out, making a request for permission or help, and pressing a point." }
+  - { id: qr-g10.u1.l4.r2, q: "Why do the verses around a question matter?", a: "They show who asks, whom, whether an answer follows and what the speaker does next, which helps you say what the question does." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: find out, request, press a point. Write one invented question under each. Then place the questions of 18:19, 18:37 and 18:66 in the columns, with one reason each.

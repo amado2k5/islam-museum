@@ -1,0 +1,120 @@
+id: qr-g10.u5.l20
+unit: qr-g10.u5
+number: 20
+slug: the-ruined-garden-and-the-regret
+title: After the fruit was lost
+question: What happened to the garden?
+outcome:
+  id: qr-g10.u5.o4
+  can: put the events of 18:42-44 in order and say what the verses do and do not tell about the cause
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: regret, term: regret, plain: "being sorry about what one did or did not do" }
+  - { id: trellis, term: trellis, plain: "a frame that holds up a climbing plant such as a vine" }
+sources: ["q:18:42-44"]
+
+steps:
+  - id: open
+    title: The turn in the story
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The comrade has spoken of what may come. The next verse begins with the fruit. Before reading, think about what a man might do when the thing he called lasting is gone.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: what would be the strongest sign that the man now sees his claim differently?"
+        options:
+          - { id: words, text: "He says he wishes he had acted differently.", correct: true, feedback: "A reasonable guess. See what verse 42 reports." }
+          - { id: new, text: "He plants a larger garden straight away.", feedback: "That would not show what he thinks of his earlier words. Read on." }
+          - { id: quiet, text: "He leaves without a word.", feedback: "Silence would tell us little. See whether the passage gives him words." }
+        unsure: "What could show a change of mind to a reader?"
+        hint: "Ask what lets a reader know what a character now thinks."
+
+  - id: read
+    title: Read 18:42-44
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:42-44"
+        teach: |
+          Verse 42 says his fruit was beset with destruction. He began to wring his hands for all he had spent on the garden, now ruined on its trellises, and to say he wished he had ascribed no partner to his Lord. Verse 43 says he had no troop to help him against Allah, and could not save himself. Verse 44 says that protection in this case is only from Allah, the True, who is best for reward and for consequence.
+        applies: |
+          The verses tell of the loss and of the man's words. They do not say that it came by the bolt or the sinking water that the comrade mentioned, so we should not add that.
+      - type: gloss
+        term: regret
+      - type: gloss
+        term: trellis
+      - type: verse
+        ref: "q:18:42"
+        marks:
+          - { words: [15, 16, 17, 18, 19], label: "The man's wish: that he had ascribed no partner to his Lord." }
+      - type: example
+        title: A worked example
+        setup: "Ask what a verse says about a cause."
+        moves:
+          - { label: Possible earlier, text: "A bolt from heaven, or water sinking (verses 40 and 41)." }
+          - { label: Reported later, text: "The fruit was beset and the garden ruined (verse 42)." }
+          - { label: Not stated, text: "Which of those, if either, was the means." }
+
+  - id: try
+    title: Order the ending
+    minutes: 4
+    blocks:
+      - type: order
+        id: ending
+        evidence: guided
+        prompt: "Put the ending in the order the verses tell it."
+        items:
+          - { id: e1, text: "His fruit is beset with destruction." }
+          - { id: e2, text: "He wrings his hands and wishes he had ascribed no partner." }
+          - { id: e3, text: "The passage says he had no troop to help him against Allah." }
+          - { id: e4, text: "The passage says protection here is only from Allah, the True." }
+        orders: [[e1, e2, e3, e4]]
+        why: "Verse 42 gives the loss and the wish, verse 43 the lack of help and verse 44 the statement about protection."
+        hint: "Follow the verse numbers: loss comes before the reaction."
+
+  - id: repair
+    title: A story is not a reading of someone's loss
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The passage tells why this man's story matters inside the parable. It gives no reader a way to decide why a real person has lost something. Losses happen for many reasons that we cannot judge.
+      - type: safety
+        title: If someone has lost something
+        text: |
+          Do not tell a person who has lost a home, work or a harvest that it was a punishment. Be kind and offer help. If someone is in danger or deeply upset, tell a trusted adult.
+
+  - id: transfer
+    title: A new report
+    minutes: 3
+    blocks:
+      - type: choice
+        id: cause
+        evidence: independent
+        prompt: "In an invented story, a friend warned, 'Your shed may lose its roof in a wind.' Later we read only, 'The shed was wrecked, and the owner wished he had listened.' What can we say?"
+        options:
+          - { id: wreck, text: "The shed was wrecked, but the text does not name the cause.", correct: true, feedback: "Yes. You reported the outcome without adding a cause." }
+          - { id: wind, text: "The wind took off the roof, exactly as the friend had said.", feedback: "The later report does not mention wind. A warning is not a report of what happened." }
+          - { id: none, text: "Nothing happened, since no cause is given.", feedback: "The text does say the shed was wrecked." }
+        unsure: "List only what the second sentence says."
+        hint: "Ask whether the warning and the report say the same thing."
+        retry:
+          prompt: "Another. A warning says, 'The jar may crack in the frost.' Later we read only, 'The jar was found broken.' What can we say?"
+          options:
+            - { id: broken, text: "It broke; how it broke is not told.", correct: true, feedback: "Yes. The report gives the result, not the cause." }
+            - { id: frost, text: "Frost cracked it, as was warned.", feedback: "The report says nothing about frost." }
+            - { id: whole, text: "It is still whole.", feedback: "The report says it was broken." }
+
+recall:
+  - { id: qr-g10.u5.l20.r1, q: "What does the man wish in 18:42?", a: "That he had ascribed no partner to his Lord." }
+  - { id: qr-g10.u5.l20.r2, q: "Do verses 42 to 44 say that a bolt from heaven ruined the garden?", a: "No. They report the loss without naming the means." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row for verses 42, 43 and 44. Write one short sentence in each. Under the boxes, write "Not told:" and one thing the three verses leave out. Check: your boxes should follow the verse order.
