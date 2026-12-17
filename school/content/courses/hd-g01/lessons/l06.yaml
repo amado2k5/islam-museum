@@ -1,0 +1,151 @@
+id: hd-g01.u2.l2
+unit: hd-g01.u2
+number: 6
+slug: who-can-get-one
+title: Who can get one?
+question: Who can get a smile?
+outcome:
+  id: hd-g01.u2.o2
+  can: choose who to greet kindly, safely
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: greet
+    term: greet
+    plain: say hello in a kind way
+sources:
+  - h:muslim-2626
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami is at home with his grown-up.
+      - type: figure
+        asset: is-g01-lamp
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who can Sami greet warmly?
+        options:
+          - id: his-grown-up
+            text: His grown-up
+            correct: true
+            feedback: Yes. A warm hello.
+            picture: is-g01-heart-card
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: A cup cannot be greeted.
+            picture: is-g01-broken-cup
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe cannot hear hello.
+            picture: is-g01-shoes
+        unsure: Who is with Sami?
+        hint: Someone who cares for him.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: We can greet a grown-up. We can greet a friend. We can greet a helper. With your grown-up, greet someone new. A kind face can reach many people. Some people do not smile. That is all right.
+      - type: gloss
+        term: greet
+      - type: source
+        ref: h:muslim-2626
+        teach: A report says Prophet Muhammad taught this. Show a cheerful face.
+      - type: example
+        title: Watch how Sami greets
+        setup: A helper brings a bag.
+        moves:
+          - label: Stay
+            text: Sami stays by his grown-up.
+          - label: Greet
+            text: He gives a friendly wave.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Where does Sami stand for someone new?
+        options:
+          - id: beside-his-grown-up
+            text: Beside his grown-up
+            correct: true
+            feedback: Yes. That is safe.
+            picture: hd-g01-two-houses
+          - id: far-away-alone
+            text: Far away alone
+            feedback: Stay near a grown-up.
+            picture: is-g01-closed-door
+          - id: under-the-bed
+            text: Under the bed
+            feedback: Stay with your grown-up.
+            picture: is-g01-bed
+        unsure: Who helps you meet people?
+        hint: Think of staying safe.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who can get a kind hello?
+        options:
+          - id: a-friend
+            text: A friend
+            correct: true
+            feedback: Yes. Friends like hello.
+            picture: is-g01-ball
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon cannot hear.
+            picture: is-g01-spoon
+          - id: a-sock
+            text: A sock
+            feedback: A sock cannot hear.
+            picture: is-g01-socks
+        unsure: Think of play time.
+        hint: Who can hear you?
+        retry:
+          prompt: The helper at school waves. What now?
+          options:
+            - id: wave-back
+              text: Wave back
+              correct: true
+              feedback: Yes. That is kind.
+              picture: is-g01-heart-card
+            - id: kick-a-ball
+              text: Kick a ball
+              feedback: A wave is kinder.
+              picture: is-g01-ball
+            - id: hide-the-bag
+              text: Hide the bag
+              feedback: A wave is kinder.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Greet one person you trust.
+        criteria:
+          - I greeted someone.
+          - I stayed near my grown-up.
+recall:
+  - id: hd-g01.u2.l2.r1
+    q: Who can we greet?
+    a: Friends and grown-ups we trust.
+  - id: hd-g01.u2.l2.r2
+    q: What does greet mean?
+    a: Say hello kindly.
+paper:
+  title: On paper
+  text: Draw a friend and a wave shape.
+band: 1-2
+adult_note: Greet new people only with your grown-up beside you.

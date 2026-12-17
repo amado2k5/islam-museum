@@ -1,0 +1,290 @@
+id: hd-g01.u8
+number: 8
+slug: unit-8
+title: Pick the kind reply
+question: Which reply is kind?
+intro: We hear small stories. We pick a kind reply.
+lessons:
+  - hd-g01.u8.l1
+  - hd-g01.u8.l2
+  - hd-g01.u8.l3
+  - hd-g01.u8.l4
+likely_error: There is only one kind reply.
+repair: Many replies can be kind.
+summary_points:
+  - We can pick a kind reply.
+  - We can say why it helps.
+  - Many replies can be kind.
+key_visual: is-g01-speech-bubble
+handout:
+  title: My kind reply book
+  task: "Draw three pages: a fall, a greeting, a snack."
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u8.inv
+  title: A tiny book
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Fold paper into three pages. Draw a kind reply on each.
+        - type: figure
+          asset: is-g01-speech-bubble
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Tell each story to a grown-up.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u8.ca
+    title: Check A
+    items:
+      - id: hd-g01.u8.ca.1
+        goal: hd-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Your friend falls. What is kind?"
+        type: choice
+        prompt: Your friend falls. What is kind?
+        options:
+          - id: are-you-all-right
+            text: Are you all right?
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: ha-ha
+            text: Ha ha
+            feedback: That may hurt.
+            picture: is-g01-drum
+          - id: go-away
+            text: Go away
+            feedback: Care is kinder.
+            picture: is-g01-closed-door
+        unsure: What did Lina ask?
+        hint: Think how they feel.
+      - id: hd-g01.u8.ca.2
+        goal: hd-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does welcome mean?"
+        type: choice
+        prompt: What does welcome mean?
+        options:
+          - id: make-them-feel-wanted
+            text: Make them feel wanted
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: shut-them-out
+            text: Shut them out
+            feedback: Welcome is warm.
+            picture: is-g01-closed-door
+          - id: be-very-loud
+            text: Be very loud
+            feedback: Welcome is warm.
+            picture: is-g01-drum
+        unsure: What did Noor do?
+        hint: Think of a new child.
+      - id: hd-g01.u8.ca.3
+        goal: hd-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report ask about food?"
+        show: h:muslim-2625
+        type: choice
+        prompt: What does the report ask about food?
+        options:
+          - id: share-with-neighbours
+            text: Share with neighbours
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-soup-pot
+          - id: hide-it-all
+            text: Hide it all
+            feedback: It asks for sharing.
+            picture: is-g01-closed-door
+          - id: throw-it
+            text: Throw it
+            feedback: It asks for sharing.
+            picture: is-g01-broken-cup
+        unsure: What did Hana do?
+        hint: Think of the broth.
+      - id: hd-g01.u8.ca.4
+        goal: hd-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which story did Maya tell?"
+        type: choice
+        prompt: Which story did Maya tell?
+        options:
+          - id: a-report-she-learned
+            text: A report she learned
+            correct: true
+            feedback: Yes.
+            picture: is-g01-book
+          - id: a-drum-song
+            text: A drum song
+            feedback: She told a teaching.
+            picture: is-g01-drum
+          - id: a-shoe-list
+            text: A shoe list
+            feedback: She told a teaching.
+            picture: is-g01-shoes
+        unsure: What did she choose?
+        hint: Think of the telling.
+      - id: hd-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend's kite is lost. What is kind?"
+        type: choice
+        prompt: A friend's kite is lost. What is kind?
+        options:
+          - id: let-us-look-together
+            text: Let us look together
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: too-bad
+            text: Too bad
+            feedback: Kind words help.
+            picture: is-g01-rain-cloud
+          - id: not-my-kite
+            text: Not my kite
+            feedback: Helping is kind.
+            picture: is-g01-closed-door
+        unsure: What would help you?
+        hint: They feel sad.
+  b:
+    id: hd-g01.u8.cb
+    title: Check B
+    items:
+      - id: hd-g01.u8.cb.1
+        goal: hd-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Sami trips. Why ask if he is fine?"
+        type: choice
+        prompt: Sami trips. Why ask if he is fine?
+        options:
+          - id: it-shows-care
+            text: It shows care
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: it-makes-noise
+            text: It makes noise
+            feedback: It shows care.
+            picture: is-g01-drum
+          - id: it-wins-a-game
+            text: It wins a game
+            feedback: It shows care.
+            picture: is-g01-ball
+        unsure: What did Lina do?
+        hint: Think of feelings.
+      - id: hd-g01.u8.cb.2
+        goal: hd-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a reason?"
+        type: choice
+        prompt: What is a reason?
+        options:
+          - id: why-you-choose-it
+            text: Why you choose it
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: a-kind-of-bread
+            text: A kind of bread
+            feedback: A reason is why.
+            picture: is-g01-bread
+          - id: a-blue-shoe
+            text: A blue shoe
+            feedback: A reason is why.
+            picture: is-g01-shoes
+        unsure: Why was it kind?
+        hint: Think of why.
+      - id: hd-g01.u8.cb.3
+        goal: hd-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Who does the report ask us to remember?"
+        show: h:muslim-2625
+        type: choice
+        prompt: Who does the report ask us to remember?
+        options:
+          - id: our-neighbours
+            text: Our neighbours
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-two-houses
+          - id: only-toys
+            text: Only toys
+            feedback: It speaks of neighbours.
+            picture: is-g01-toys
+          - id: only-shoes
+            text: Only shoes
+            feedback: It speaks of neighbours.
+            picture: is-g01-shoes
+        unsure: Who lives near you?
+        hint: Think of the broth.
+      - id: hd-g01.u8.cb.4
+        goal: hd-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: You can only tell one thing. Which?"
+        type: choice
+        prompt: You can only tell one thing. Which?
+        options:
+          - id: a-teaching-in-your-words
+            text: A teaching in your words
+            correct: true
+            feedback: Yes.
+            picture: is-g01-book
+          - id: a-shout
+            text: A shout
+            feedback: Tell it gently.
+            picture: is-g01-drum
+          - id: a-made-up-rule
+            text: A made-up rule
+            feedback: Tell what you heard.
+            picture: is-g01-paint
+        unsure: What did Maya do?
+        hint: Tell what you learned.
+      - id: hd-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran is tired. What is a kind reply?"
+        type: choice
+        prompt: Gran is tired. What is a kind reply?
+        options:
+          - id: rest-well-gran
+            text: Rest well, Gran
+            correct: true
+            feedback: Yes.
+            picture: is-g01-pillow
+          - id: play-loudly-now
+            text: Play loudly now
+            feedback: Gran needs rest.
+            picture: is-g01-drum
+          - id: get-up-fast
+            text: Get up fast
+            feedback: Gran needs rest.
+            picture: is-g01-clock-face
+        unsure: Think of a good wish.
+        hint: What does she need?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

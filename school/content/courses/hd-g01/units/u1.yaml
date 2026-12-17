@@ -1,0 +1,290 @@
+id: hd-g01.u1
+number: 1
+slug: unit-1
+title: A teaching to tell
+question: What is a reported teaching?
+intro: A report tells what someone heard and passed on. We learn about that.
+lessons:
+  - hd-g01.u1.l1
+  - hd-g01.u1.l2
+  - hd-g01.u1.l3
+  - hd-g01.u1.l4
+likely_error: I can change it when I tell it.
+repair: Say what you heard. Ask if you are not sure.
+summary_points:
+  - People heard Prophet Muhammad teach.
+  - They remembered and told others.
+  - We tell it with care.
+key_visual: hd-g01-news-steps
+handout:
+  title: Hear, remember, tell
+  task: Draw three boxes. Show hear, remember and tell.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u1.inv
+  title: The whisper game
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Sit with a grown-up and three toys. Whisper a short message to each toy.
+        - type: figure
+          asset: hd-g01-news-steps
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say the message again. Did it stay the same?
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u1.ca
+    title: Check A
+    items:
+      - id: hd-g01.u1.ca.1
+        goal: hd-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What comes first?"
+        type: choice
+        prompt: What comes first?
+        options:
+          - id: hearing
+            text: Hearing
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: sleeping
+            text: Sleeping
+            feedback: Think of news.
+            picture: is-g01-bed
+          - id: kicking
+            text: Kicking
+            feedback: Think of news.
+            picture: is-g01-ball
+        unsure: What comes before telling?
+        hint: How does news arrive?
+      - id: hd-g01.u1.ca.2
+        goal: hd-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Who is a neighbour?"
+        type: choice
+        prompt: Who is a neighbour?
+        options:
+          - id: someone-living-near
+            text: Someone living near
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-two-houses
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon is a thing.
+            picture: is-g01-spoon
+          - id: a-cloud
+            text: A cloud
+            feedback: A cloud is in the sky.
+            picture: is-g01-rain-cloud
+        unsure: Who lives near you?
+        hint: Think of next door.
+      - id: hd-g01.u1.ca.3
+        goal: hd-g01.u1.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Whom does the report ask us to tell?"
+        show: h:bukhari-67
+        type: choice
+        prompt: Whom does the report ask us to tell?
+        options:
+          - id: those-not-there
+            text: Those not there
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-news-steps
+          - id: only-toys
+            text: Only toys
+            feedback: The report speaks of people.
+            picture: is-g01-toys
+          - id: nobody
+            text: Nobody
+            feedback: It asks us to tell.
+            picture: is-g01-closed-door
+        unsure: What did we play?
+        hint: Who missed it?
+      - id: hd-g01.u1.ca.4
+        goal: hd-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Maya heard a rule. How can she tell?"
+        type: choice
+        prompt: Maya heard a rule. How can she tell?
+        options:
+          - id: with-care
+            text: With care
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: with-shouting
+            text: With shouting
+            feedback: Gentle and careful is best.
+            picture: is-g01-drum
+          - id: with-guesses
+            text: With guesses
+            feedback: Keep what she heard.
+            picture: is-g01-paint
+        unsure: What helps a message stay true?
+        hint: Think of the full cup.
+      - id: hd-g01.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami missed story time. What can Lina do?"
+        type: choice
+        prompt: Sami missed story time. What can Lina do?
+        options:
+          - id: tell-him-kindly
+            text: Tell him kindly
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: keep-it-hidden
+            text: Keep it hidden
+            feedback: He could hear it too.
+            picture: is-g01-closed-door
+          - id: take-his-toy
+            text: Take his toy
+            feedback: That does not help.
+            picture: is-g01-toys
+        unsure: What did the neighbours do?
+        hint: He did not hear it.
+  b:
+    id: hd-g01.u1.cb
+    title: Check B
+    items:
+      - id: hd-g01.u1.cb.1
+        goal: hd-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What do we do after hearing?"
+        type: choice
+        prompt: What do we do after hearing?
+        options:
+          - id: remember
+            text: Remember
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-news-steps
+          - id: forget
+            text: Forget
+            feedback: We try to keep it.
+            picture: is-g01-closed-door
+          - id: spill
+            text: Spill
+            feedback: That is not about words.
+            picture: is-g01-spill
+        unsure: What comes before telling?
+        hint: Keep it in mind.
+      - id: hd-g01.u1.cb.2
+        goal: hd-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What did the neighbours share?"
+        type: choice
+        prompt: What did the neighbours share?
+        options:
+          - id: news-they-heard
+            text: News they heard
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: old-shoes
+            text: Old shoes
+            feedback: They shared news.
+            picture: is-g01-shoes
+          - id: paint
+            text: Paint
+            feedback: They shared news.
+            picture: is-g01-paint
+        unsure: What did Umar bring back?
+        hint: Think of one day each.
+      - id: hd-g01.u1.cb.3
+        goal: hd-g01.u1.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report ask listeners to do?"
+        show: h:bukhari-67
+        type: choice
+        prompt: What does the report ask listeners to do?
+        options:
+          - id: pass-words-on
+            text: Pass words on
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-news-steps
+          - id: kicking-balls
+            text: Kicking balls
+            feedback: It is about words.
+            picture: is-g01-ball
+          - id: washing-cups
+            text: Washing cups
+            feedback: It is about words.
+            picture: is-g01-cup
+        unsure: What did you say to the toy?
+        hint: Think of the whisper.
+      - id: hd-g01.u1.cb.4
+        goal: hd-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Rami is not sure. What can he do?"
+        type: choice
+        prompt: Rami is not sure. What can he do?
+        options:
+          - id: ask
+            text: Ask
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: make-it-up
+            text: Make it up
+            feedback: Asking is better.
+            picture: is-g01-paint
+          - id: hide
+            text: Hide
+            feedback: Asking is better.
+            picture: is-g01-closed-door
+        unsure: Who knows the words?
+        hint: Someone can help him.
+      - id: hd-g01.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran says: feed the cat. What now?"
+        type: choice
+        prompt: "Gran says: feed the cat. What now?"
+        options:
+          - id: pass-on-the-words
+            text: Pass on the words
+            correct: true
+            feedback: Yes.
+            picture: is-g01-cat-bowl
+          - id: change-the-words
+            text: Change the words
+            feedback: Keep her words.
+            picture: is-g01-paint
+          - id: say-nothing
+            text: Say nothing
+            feedback: Others need to hear.
+            picture: is-g01-closed-door
+        unsure: How do we tell carefully?
+        hint: Keep her words.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

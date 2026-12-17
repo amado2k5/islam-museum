@@ -1,0 +1,151 @@
+id: hd-g01.u2.l3
+unit: hd-g01.u2
+number: 7
+slug: small-good-things
+title: Small good things
+question: Are small good things good?
+outcome:
+  id: hd-g01.u2.o3
+  can: sort small good deeds
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: deed
+    term: deed
+    plain: something that you do
+sources:
+  - h:muslim-2626
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana holds a small spoon.
+      - type: figure
+        asset: is-g01-spoon
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is setting a spoon small and good?
+        options:
+          - id: yes-it-is
+            text: Yes, it is
+            correct: true
+            feedback: Yes. Small help is good.
+            picture: is-g01-spoon
+          - id: no-too-small
+            text: No, too small
+            feedback: Small good things count.
+            picture: is-g01-empty-plate
+          - id: only-big-jobs
+            text: Only big jobs
+            feedback: Small jobs count too.
+            picture: is-g01-table
+        unsure: What does a spoon do?
+        hint: Does it help anyone?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana puts one spoon on the table. It is a small job. It still helps. A nod is small. A kind word is small. A cheerful face is small. All of these are good deeds.
+      - type: gloss
+        term: deed
+      - type: source
+        ref: h:muslim-2626
+        teach: A report says Prophet Muhammad taught this. Do not think any good is small.
+      - type: example
+        title: Watch how Hana counts
+        setup: She did three small things.
+        moves:
+          - label: Spoon
+            text: She set one spoon.
+          - label: Hello
+            text: She said a warm hello.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a small good deed?
+        options:
+          - id: hold-a-door
+            text: Hold a door
+            correct: true
+            feedback: Yes. That helps.
+            picture: is-g01-closed-door
+          - id: break-a-cup
+            text: Break a cup
+            feedback: That does not help.
+            picture: is-g01-broken-cup
+          - id: spill-milk
+            text: Spill milk
+            feedback: That does not help.
+            picture: is-g01-spill
+        unsure: What did Hana do?
+        hint: Which one helps someone?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is a good deed too?
+        options:
+          - id: pick-up-a-cloth
+            text: Pick up a cloth
+            correct: true
+            feedback: Yes. That helps.
+            picture: is-g01-cloth
+          - id: hide-the-cloth
+            text: Hide the cloth
+            feedback: That does not help.
+            picture: is-g01-closed-door
+          - id: tear-the-book
+            text: Tear the book
+            feedback: That does not help.
+            picture: is-g01-book
+        unsure: Think of a tidy room.
+        hint: Does it help the home?
+        retry:
+          prompt: Is a tiny help still good?
+          options:
+            - id: yes-it-counts
+              text: Yes, it counts
+              correct: true
+              feedback: Yes. Every good counts.
+              picture: is-g01-heart-card
+            - id: no-never
+              text: No, never
+              feedback: Do not think it small.
+              picture: is-g01-closed-door
+            - id: only-for-adults
+              text: Only for adults
+              feedback: Children can do good too.
+              picture: is-g01-coat
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Do one tiny good deed.
+        criteria:
+          - I did one small good thing.
+          - I told a grown-up.
+recall:
+  - id: hd-g01.u2.l3.r1
+    q: Is small good still good?
+    a: Yes.
+  - id: hd-g01.u2.l3.r2
+    q: What is a deed?
+    a: Something you do.
+paper:
+  title: On paper
+  text: Draw three small good things.
+band: 1-2
+adult_note: Name small kind acts you saw today.

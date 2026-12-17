@@ -1,0 +1,151 @@
+id: hd-g01.u7.l2
+unit: hd-g01.u7
+number: 26
+slug: what-my-friend-likes
+title: What my friend likes
+question: What does my friend like?
+outcome:
+  id: hd-g01.u7.o2
+  can: choose something for a friend
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: friend
+    term: friend
+    plain: someone you care about
+sources:
+  - h:bukhari-13
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor's friend loves to paint.
+      - type: figure
+        asset: is-g01-paint
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might Noor give?
+        options:
+          - id: some-paint-time
+            text: Some paint time
+            correct: true
+            feedback: Yes. It suits her friend.
+            picture: is-g01-paint
+          - id: a-loud-drum
+            text: A loud drum
+            feedback: Her friend loves painting.
+            picture: is-g01-drum
+          - id: a-dirty-sock
+            text: A dirty sock
+            feedback: That is not a gift.
+            picture: is-g01-socks
+        unsure: Think of colours.
+        hint: What does the friend love?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Noor likes painting. Her friend likes it too. Noor shares the paints. Not every friend likes the same things. So Noor asks: what do you like? Then she gives that."
+      - type: gloss
+        term: friend
+      - type: source
+        ref: h:bukhari-13
+        teach: A report says Prophet Muhammad taught this. Wish good for your friends.
+      - type: example
+        title: Watch how Noor asks
+        setup: A new friend comes to play.
+        moves:
+          - label: Ask
+            text: What do you like?
+          - label: Share
+            text: She shares what her friend likes.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: How can Noor find out?
+        options:
+          - id: ask-her-friend
+            text: Ask her friend
+            correct: true
+            feedback: Yes. Asking helps.
+            picture: is-g01-speech-bubble
+          - id: guess-and-grab
+            text: Guess and grab
+            feedback: Asking is kinder.
+            picture: is-g01-toys
+          - id: do-nothing
+            text: Do nothing
+            feedback: Asking helps.
+            picture: is-g01-closed-door
+        unsure: What did Noor do?
+        hint: Words help here.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Your friend likes balls. What can you do?
+        options:
+          - id: play-ball-together
+            text: Play ball together
+            correct: true
+            feedback: Yes. A shared joy.
+            picture: is-g01-ball
+          - id: hide-the-ball
+            text: Hide the ball
+            feedback: Sharing is kind.
+            picture: is-g01-closed-door
+          - id: give-a-spoon
+            text: Give a spoon
+            feedback: They like balls.
+            picture: is-g01-spoon
+        unsure: Think of playing.
+        hint: What do they enjoy?
+        retry:
+          prompt: A friend likes plants. What fits?
+          options:
+            - id: water-one-together
+              text: Water one together
+              correct: true
+              feedback: Yes. A shared care.
+              picture: is-g01-plant
+            - id: pull-it-out
+              text: Pull it out
+              feedback: Care for plants.
+              picture: is-g01-broken-cup
+            - id: give-paint
+              text: Give paint
+              feedback: They like plants.
+              picture: is-g01-paint
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Ask a friend what they like.
+        criteria:
+          - I asked a friend.
+          - I chose something for them.
+recall:
+  - id: hd-g01.u7.l2.r1
+    q: How can we find out?
+    a: Ask them.
+  - id: hd-g01.u7.l2.r2
+    q: What is a friend?
+    a: Someone you care about.
+paper:
+  title: On paper
+  text: Draw a friend's favourite thing.
+band: 1-2
+adult_note: "Ask: what would your friend enjoy?"

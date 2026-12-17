@@ -1,0 +1,151 @@
+id: hd-g01.u4.l4
+unit: hd-g01.u4
+number: 16
+slug: where-can-we-greet
+title: Where can we greet?
+question: Where can we greet?
+outcome:
+  id: hd-g01.u4.o4
+  can: sort safe places to greet
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: safe
+    term: safe
+    plain: free from harm
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya and her grown-up go to school.
+      - type: figure
+        asset: is-g01-bus
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where can Maya greet with help?
+        options:
+          - id: at-school
+            text: At school
+            correct: true
+            feedback: Yes. With a grown-up near.
+            picture: is-g01-book
+          - id: alone-in-the-road
+            text: Alone in the road
+            feedback: Stay with a grown-up.
+            picture: is-g01-shoes
+          - id: under-the-bed
+            text: Under the bed
+            feedback: Nobody is there to greet.
+            picture: is-g01-bed
+        unsure: Where is she going?
+        hint: Where is someone watching over her?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: We can greet at home. We can greet at school. We can greet at a shop. A grown-up is with us. In the road, we hold hands. We do not go off alone.
+      - type: gloss
+        term: safe
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Greet those you know and others.
+      - type: example
+        title: Watch how Maya sorts
+        setup: She thinks about places.
+        moves:
+          - label: Home
+            text: "Home, with Gran near: yes."
+          - label: Alone
+            text: "Alone in the road: no."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which place is safe?
+        options:
+          - id: home-with-gran
+            text: Home with Gran
+            correct: true
+            feedback: Yes. Gran is there.
+            picture: hd-g01-two-houses
+          - id: alone-far-away
+            text: Alone far away
+            feedback: Stay near a grown-up.
+            picture: is-g01-bus
+          - id: alone-at-night
+            text: Alone at night
+            feedback: Stay near a grown-up.
+            picture: is-g01-moon-night
+        unsure: Where is Gran?
+        hint: Who is beside you?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: In a shop, who is beside you?
+        options:
+          - id: your-grown-up
+            text: Your grown-up
+            correct: true
+            feedback: Yes. Stay together.
+            picture: is-g01-heart-card
+          - id: nobody-at-all
+            text: Nobody at all
+            feedback: Stay with a grown-up.
+            picture: is-g01-closed-door
+          - id: only-a-ball
+            text: Only a ball
+            feedback: A ball cannot help.
+            picture: is-g01-ball
+        unsure: Who takes you shopping?
+        hint: Think of holding hands.
+        retry:
+          prompt: A new person waves. What now?
+          options:
+            - id: look-to-your-grown-up
+              text: Look to your grown-up
+              correct: true
+              feedback: Yes. Greet together.
+              picture: is-g01-heart-card
+            - id: walk-off-with-them
+              text: Walk off with them
+              feedback: Never go off alone.
+              picture: is-g01-shoes
+            - id: hide-far-away
+              text: Hide far away
+              feedback: Stay beside your grown-up.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one safe place to greet.
+        criteria:
+          - I named a safe place.
+          - I said who is with me.
+recall:
+  - id: hd-g01.u4.l4.r1
+    q: Where can we greet?
+    a: At home or school, safely.
+  - id: hd-g01.u4.l4.r2
+    q: Who stays near?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw a safe place and a greeting.
+band: 1-2
+adult_note: Always greet new people together.

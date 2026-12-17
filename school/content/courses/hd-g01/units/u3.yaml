@@ -1,0 +1,290 @@
+id: hd-g01.u3
+number: 3
+slug: unit-3
+title: Sharing food
+question: How can we share food?
+intro: Food is good to share. We do it with a grown-up.
+lessons:
+  - hd-g01.u3.l1
+  - hd-g01.u3.l2
+  - hd-g01.u3.l3
+  - hd-g01.u3.l4
+likely_error: I give food alone to anyone.
+repair: Children share food with a grown-up's help.
+summary_points:
+  - We can add water and share soup.
+  - A neighbour lives near us.
+  - Sharing food is a kind deed.
+key_visual: hd-g01-soup-pot
+handout:
+  title: My sharing bowls
+  task: Draw a pot and two bowls. Show who shares.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u3.inv
+  title: The pretend pot
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Use a pot and bowls with a grown-up. Pretend to pour soup in each bowl.
+        - type: figure
+          asset: hd-g01-soup-pot
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say who you would share with.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u3.ca
+    title: Check A
+    items:
+      - id: hd-g01.u3.ca.1
+        goal: hd-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What did Dad add to the soup?"
+        type: choice
+        prompt: What did Dad add to the soup?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes.
+            picture: is-g01-water-glass
+          - id: sand
+            text: Sand
+            feedback: Sand is not food.
+            picture: is-g01-sand
+          - id: paint
+            text: Paint
+            feedback: Paint is not food.
+            picture: is-g01-paint
+        unsure: What makes more soup?
+        hint: Think of a jug.
+      - id: hd-g01.u3.ca.2
+        goal: hd-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a neighbour?"
+        type: choice
+        prompt: What is a neighbour?
+        options:
+          - id: someone-living-near
+            text: Someone living near
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-two-houses
+          - id: a-toy
+            text: A toy
+            feedback: A toy is a thing.
+            picture: is-g01-toys
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon is a thing.
+            picture: is-g01-spoon
+        unsure: Who lives close?
+        hint: Think of next door.
+      - id: hd-g01.u3.ca.3
+        goal: hd-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report ask us to give?"
+        show: h:bukhari-12
+        type: choice
+        prompt: What does the report ask us to give?
+        options:
+          - id: food
+            text: Food
+            correct: true
+            feedback: Yes.
+            picture: is-g01-bread
+          - id: stones
+            text: Stones
+            feedback: It speaks of food.
+            picture: is-g01-stone
+          - id: socks
+            text: Socks
+            feedback: It speaks of food.
+            picture: is-g01-socks
+        unsure: What did Hana share?
+        hint: Think of the table.
+      - id: hd-g01.u3.ca.4
+        goal: hd-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina has one snack and two friends?"
+        type: choice
+        prompt: Lina has one snack and two friends?
+        options:
+          - id: break-it-and-share
+            text: Break it and share
+            correct: true
+            feedback: Yes.
+            picture: is-g01-bread
+          - id: hide-it
+            text: Hide it
+            feedback: Sharing is kind.
+            picture: is-g01-closed-door
+          - id: throw-it
+            text: Throw it
+            feedback: Food is precious.
+            picture: is-g01-broken-cup
+        unsure: What did Maya do?
+        hint: Both friends are there.
+      - id: hd-g01.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You made too much soup. What now?"
+        type: choice
+        prompt: You made too much soup. What now?
+        options:
+          - id: share-with-neighbours
+            text: Share with neighbours
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-soup-pot
+          - id: pour-it-away
+            text: Pour it away
+            feedback: Others could enjoy it.
+            picture: is-g01-spill
+          - id: hide-the-pot
+            text: Hide the pot
+            feedback: Others could enjoy it.
+            picture: is-g01-closed-door
+        unsure: What did Dad do?
+        hint: Who lives near?
+  b:
+    id: hd-g01.u3.cb
+    title: Check B
+    items:
+      - id: hd-g01.u3.cb.1
+        goal: hd-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who can get some broth?"
+        type: choice
+        prompt: Who can get some broth?
+        options:
+          - id: a-neighbour
+            text: A neighbour
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-two-houses
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe does not eat.
+            picture: is-g01-shoes
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp does not eat.
+            picture: is-g01-lamp
+        unsure: Think of next door.
+        hint: Who lives near?
+      - id: hd-g01.u3.cb.2
+        goal: hd-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is broth?"
+        type: choice
+        prompt: What is broth?
+        options:
+          - id: a-thin-warm-soup
+            text: A thin warm soup
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-soup-pot
+          - id: a-kind-of-hat
+            text: A kind of hat
+            feedback: Broth is food.
+            picture: is-g01-coat
+          - id: a-toy
+            text: A toy
+            feedback: Broth is food.
+            picture: is-g01-toys
+        unsure: What did Dad make?
+        hint: Think of the pot.
+      - id: hd-g01.u3.cb.3
+        goal: hd-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report say to share?"
+        show: h:bukhari-12
+        type: choice
+        prompt: What does the report say to share?
+        options:
+          - id: food
+            text: Food
+            correct: true
+            feedback: Yes.
+            picture: is-g01-table-food
+          - id: stones
+            text: Stones
+            feedback: It speaks of food.
+            picture: is-g01-stone
+          - id: old-shoes
+            text: Old shoes
+            feedback: It speaks of food.
+            picture: is-g01-shoes
+        unsure: What did Hana give?
+        hint: Think of the table.
+      - id: hd-g01.u3.cb.4
+        goal: hd-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A friend visits at snack time. What now?"
+        type: choice
+        prompt: A friend visits at snack time. What now?
+        options:
+          - id: share-some-fruit
+            text: Share some fruit
+            correct: true
+            feedback: Yes.
+            picture: is-g01-apple
+          - id: eat-alone-behind-doors
+            text: Eat alone behind doors
+            feedback: Sharing is kind.
+            picture: is-g01-closed-door
+          - id: give-a-stone
+            text: Give a stone
+            feedback: A stone is not food.
+            picture: is-g01-stone
+        unsure: What did Hana do?
+        hint: Which can be eaten?
+      - id: hd-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You want to give a neighbour food. Who helps?"
+        type: choice
+        prompt: You want to give a neighbour food. Who helps?
+        options:
+          - id: your-grown-up
+            text: Your grown-up
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: no-one
+            text: No one
+            feedback: Ask a grown-up.
+            picture: is-g01-closed-door
+          - id: a-toy-bus
+            text: A toy bus
+            feedback: A toy cannot help.
+            picture: is-g01-bus
+        unsure: Who goes with Noor?
+        hint: Think of safety.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,151 @@
+id: hd-g01.u1.l2
+unit: hd-g01.u1
+number: 2
+slug: who-told-it-on
+title: Who told it on?
+question: Who told it on?
+outcome:
+  id: hd-g01.u1.o2
+  can: say that neighbours can share news
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: neighbour
+    term: neighbour
+    plain: someone who lives near you
+sources:
+  - h:bukhari-89
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two homes stand side by side.
+      - type: figure
+        asset: hd-g01-two-houses
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who lives next door?
+        options:
+          - id: a-neighbour
+            text: A neighbour
+            correct: true
+            feedback: Yes. A neighbour lives near.
+            picture: hd-g01-two-houses
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon does not live there.
+            picture: is-g01-spoon
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe cannot live there.
+            picture: is-g01-shoes
+        unsure: Think of the next home.
+        hint: Someone lives near you.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A man named Umar had a neighbour. One day Umar went to Prophet Muhammad. The next day his neighbour went. Each one told the other the news. So both could learn. Neighbours helped each other.
+      - type: gloss
+        term: neighbour
+      - type: source
+        ref: h:bukhari-89
+        teach: A report says two neighbours shared news. They heard Prophet Muhammad.
+      - type: example
+        title: Watch how they take turns
+        setup: Two neighbours want to learn.
+        moves:
+          - label: One day
+            text: Umar goes and listens.
+          - label: Next day
+            text: His neighbour goes and listens.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who told Umar the news?
+        options:
+          - id: his-neighbour
+            text: His neighbour
+            correct: true
+            feedback: Yes. His neighbour told him.
+            picture: hd-g01-two-houses
+          - id: a-ball
+            text: A ball
+            feedback: A ball cannot talk.
+            picture: is-g01-ball
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp cannot tell news.
+            picture: is-g01-lamp
+        unsure: Who took the other day?
+        hint: He lived near Umar.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: How did they share the job?
+        options:
+          - id: they-took-turns
+            text: They took turns
+            correct: true
+            feedback: Yes. One day each.
+            picture: hd-g01-news-steps
+          - id: nobody-went
+            text: Nobody went
+            feedback: Both of them went.
+            picture: is-g01-closed-door
+          - id: they-hid-the-news
+            text: They hid the news
+            feedback: They told each other.
+            picture: is-g01-shelf
+        unsure: What happened the next day?
+        hint: Think of one day each.
+        retry:
+          prompt: Maya learns a song. Who can she tell?
+          options:
+            - id: a-friend-nearby
+              text: A friend nearby
+              correct: true
+              feedback: Yes. A friend can hear it.
+              picture: hd-g01-two-houses
+            - id: a-stone
+              text: A stone
+              feedback: A stone cannot hear.
+              picture: is-g01-stone
+            - id: a-sock
+              text: A sock
+              feedback: A sock cannot hear.
+              picture: is-g01-socks
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a home near you. Or draw one.
+        criteria:
+          - I named a neighbour or drew one.
+          - I said how news is shared.
+recall:
+  - id: hd-g01.u1.l2.r1
+    q: Who is a neighbour?
+    a: Someone who lives near.
+  - id: hd-g01.u1.l2.r2
+    q: What did they share?
+    a: The news.
+paper:
+  title: On paper
+  text: Draw two homes side by side.
+band: 1-2
+adult_note: Talk about someone who lives near you.

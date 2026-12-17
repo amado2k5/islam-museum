@@ -1,0 +1,151 @@
+id: hd-g01.u3.l4
+unit: hd-g01.u3
+number: 12
+slug: why-share
+title: Why share?
+question: Why share with others?
+outcome:
+  id: hd-g01.u3.o4
+  can: pick a glad reason for sharing
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: share
+    term: share
+    plain: let others have some too
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya has two dates.
+      - type: figure
+        asset: is-g01-dates
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Maya do with them?
+        options:
+          - id: share-one
+            text: Share one
+            correct: true
+            feedback: Yes. One for each.
+            picture: is-g01-dates
+          - id: throw-both
+            text: Throw both
+            feedback: Food is for eating.
+            picture: is-g01-broken-cup
+          - id: bury-them
+            text: Bury them
+            feedback: Food is for eating.
+            picture: is-g01-sand
+        unsure: What did we learn about giving?
+        hint: A friend is near.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Maya has two dates. Her friend has none. Maya gives one to her friend. Now both have one. Sharing can make friends glad. Maya feels glad too. That is a warm reason to share.
+      - type: gloss
+        term: share
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Give food to others.
+      - type: example
+        title: Watch how Maya shares
+        setup: There are two dates.
+        moves:
+          - label: Count
+            text: One for Maya, one more.
+          - label: Give
+            text: Her friend gets one date.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Why might Maya share?
+        options:
+          - id: so-her-friend-has-some
+            text: So her friend has some
+            correct: true
+            feedback: Yes. A kind reason.
+            picture: is-g01-heart-card
+          - id: so-food-is-lost
+            text: So food is lost
+            feedback: Sharing is not losing.
+            picture: is-g01-spill
+          - id: to-make-noise
+            text: To make noise
+            feedback: Sharing is quiet kindness.
+            picture: is-g01-drum
+        unsure: How did her friend feel?
+        hint: Her friend had none.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: How many dates does each get?
+        options:
+          - id: one-each
+            text: One each
+            correct: true
+            feedback: Yes. One and one.
+            picture: hd-g01-fair-plates
+          - id: none
+            text: None
+            feedback: Both get one.
+            picture: is-g01-empty-plate
+          - id: all-for-maya
+            text: All for Maya
+            feedback: She shared one.
+            picture: is-g01-lunchbox
+        unsure: Maya had two.
+        hint: Count them slowly.
+        retry:
+          prompt: Sami has two apples. Friend has none?
+          options:
+            - id: give-one-apple
+              text: Give one apple
+              correct: true
+              feedback: Yes. That is sharing.
+              picture: is-g01-apple
+            - id: keep-both-hidden
+              text: Keep both hidden
+              feedback: Sharing is kind.
+              picture: is-g01-closed-door
+            - id: kick-them
+              text: Kick them
+              feedback: Food is for eating.
+              picture: is-g01-ball
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Share something small with a grown-up.
+        criteria:
+          - I shared something.
+          - I said a glad reason.
+recall:
+  - id: hd-g01.u3.l4.r1
+    q: Why share?
+    a: So others have some too.
+  - id: hd-g01.u3.l4.r2
+    q: What is share?
+    a: Let others have some.
+paper:
+  title: On paper
+  text: Draw two dates, one for each friend.
+band: 1-2
+adult_note: Let your child choose a reason freely.

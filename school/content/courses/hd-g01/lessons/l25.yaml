@@ -1,0 +1,151 @@
+id: hd-g01.u7.l1
+unit: hd-g01.u7
+number: 25
+slug: what-i-like
+title: What I like
+question: What do I like?
+outcome:
+  id: hd-g01.u7.o1
+  can: choose a liked thing, then give one
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: like
+    term: like
+    plain: enjoy something
+sources:
+  - h:bukhari-13
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina likes red apples.
+      - type: figure
+        asset: is-g01-apple
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina do for a friend?
+        options:
+          - id: offer-one-apple
+            text: Offer one apple
+            correct: true
+            feedback: Yes. She shares what she likes.
+            picture: is-g01-apple
+          - id: offer-a-stone
+            text: Offer a stone
+            feedback: She likes apples.
+            picture: is-g01-stone
+          - id: hide-the-apples
+            text: Hide the apples
+            feedback: She can share.
+            picture: is-g01-closed-door
+        unsure: What would she give?
+        hint: Think of what she likes.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina likes apples. She likes a soft cushion. She likes a kind word. These feel good to her. Her friend may like them too. So she shares an apple. She gives a kind word.
+      - type: gloss
+        term: like
+      - type: source
+        ref: h:bukhari-13
+        teach: A report says Prophet Muhammad taught this. Wish others what you like.
+      - type: example
+        title: Watch how Lina thinks
+        setup: She likes something good.
+        moves:
+          - label: Think
+            text: What do I like?
+          - label: Give
+            text: Could my friend like it?
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does Lina like?
+        options:
+          - id: apples
+            text: Apples
+            correct: true
+            feedback: Yes. She likes apples.
+            picture: is-g01-apple
+          - id: sand
+            text: Sand
+            feedback: The story said apples.
+            picture: is-g01-sand
+          - id: paint
+            text: Paint
+            feedback: The story said apples.
+            picture: is-g01-paint
+        unsure: What fruit was it?
+        hint: Think of the story.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami likes stories. What can he do?
+        options:
+          - id: share-a-story
+            text: Share a story
+            correct: true
+            feedback: Yes. Others may enjoy it.
+            picture: is-g01-book
+          - id: lock-the-book
+            text: Lock the book
+            feedback: Sharing is kind.
+            picture: is-g01-closed-door
+          - id: tear-the-pages
+            text: Tear the pages
+            feedback: We care for books.
+            picture: is-g01-broken-cup
+        unsure: How could a friend enjoy it?
+        hint: What does he enjoy?
+        retry:
+          prompt: Rami likes a warm blanket. A friend is cold?
+          options:
+            - id: offer-a-blanket
+              text: Offer a blanket
+              correct: true
+              feedback: Yes. The same good.
+              picture: is-g01-blanket
+            - id: hide-the-blanket
+              text: Hide the blanket
+              feedback: Share the good.
+              picture: is-g01-closed-door
+            - id: offer-a-spoon
+              text: Offer a spoon
+              feedback: A spoon is not warm.
+              picture: is-g01-spoon
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one thing you like. Give one.
+        criteria:
+          - I named a thing I like.
+          - I thought of a friend.
+recall:
+  - id: hd-g01.u7.l1.r1
+    q: What do we wish for others?
+    a: The good we like.
+  - id: hd-g01.u7.l1.r2
+    q: What is like?
+    a: Enjoy something.
+paper:
+  title: On paper
+  text: Draw a thing you like.
+band: 1-2
+adult_note: Let your child choose. No choice is silly.

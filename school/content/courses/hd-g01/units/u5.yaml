@@ -1,0 +1,290 @@
+id: hd-g01.u5
+number: 5
+slug: unit-5
+title: Good or quiet
+question: What words should we say?
+intro: Words can be kind. Sometimes quiet is kind too.
+lessons:
+  - hd-g01.u5.l1
+  - hd-g01.u5.l2
+  - hd-g01.u5.l3
+  - hd-g01.u5.l4
+likely_error: I can never be quiet or cross.
+repair: Feeling cross is all right. Choose good words or quiet.
+summary_points:
+  - Say a good word.
+  - Or stay quiet for a while.
+  - Feeling cross is all right.
+key_visual: hd-g01-quiet-bubble
+handout:
+  title: Say good or hush
+  task: Draw one bubble with a kind word picture. Draw one empty.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u5.inv
+  title: Good or quiet
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw two speech bubbles. Put a heart in one. Leave one empty.
+        - type: figure
+          asset: hd-g01-quiet-bubble
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Tell a grown-up when each helps.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u5.ca
+    title: Check A
+    items:
+      - id: hd-g01.u5.ca.1
+        goal: hd-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which is a good word?"
+        type: choice
+        prompt: Which is a good word?
+        options:
+          - id: well-done
+            text: Well done
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: go-away
+            text: Go away
+            feedback: That may hurt.
+            picture: is-g01-closed-door
+          - id: ha-ha
+            text: Ha ha
+            feedback: That may hurt.
+            picture: is-g01-drum
+        unsure: What did Lina say?
+        hint: Which feels warm?
+      - id: hd-g01.u5.ca.2
+        goal: hd-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does cross mean?"
+        type: choice
+        prompt: What does cross mean?
+        options:
+          - id: a-bit-angry
+            text: A bit angry
+            correct: true
+            feedback: Yes.
+            picture: is-g01-rain-cloud
+          - id: very-sleepy
+            text: Very sleepy
+            feedback: Cross is a bit angry.
+            picture: is-g01-bed
+          - id: very-hungry
+            text: Very hungry
+            feedback: Cross is a bit angry.
+            picture: is-g01-empty-plate
+        unsure: How did Rami feel?
+        hint: Think of a torn drawing.
+      - id: hd-g01.u5.ca.3
+        goal: hd-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report say to do?"
+        show: h:bukhari-6018
+        type: choice
+        prompt: What does the report say to do?
+        options:
+          - id: say-good-or-hush
+            text: Say good or hush
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-quiet-bubble
+          - id: shout-more
+            text: Shout more
+            feedback: It speaks of good words.
+            picture: is-g01-drum
+          - id: break-things
+            text: Break things
+            feedback: It speaks of words.
+            picture: is-g01-broken-cup
+        unsure: What can we do instead?
+        hint: Think of two choices.
+      - id: hd-g01.u5.ca.4
+        goal: hd-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Your friend snatched your pen. What now?"
+        type: choice
+        prompt: Your friend snatched your pen. What now?
+        options:
+          - id: ask-kindly-or-pause
+            text: Ask kindly or pause
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-quiet-bubble
+          - id: shout-a-bad-word
+            text: Shout a bad word
+            feedback: Pause first.
+            picture: is-g01-drum
+          - id: throw-the-paper
+            text: Throw the paper
+            feedback: Pause first.
+            picture: is-g01-paint
+        unsure: What did Sami do?
+        hint: Breathe before you speak.
+      - id: hd-g01.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You see a tall tower fall. What helps?"
+        type: choice
+        prompt: You see a tall tower fall. What helps?
+        options:
+          - id: say-let-us-rebuild
+            text: Say let us rebuild
+            correct: true
+            feedback: Yes.
+            picture: is-g01-toys
+          - id: laugh-at-them
+            text: Laugh at them
+            feedback: Kind words help.
+            picture: is-g01-drum
+          - id: kick-it-more
+            text: Kick it more
+            feedback: Kind words help.
+            picture: is-g01-ball
+        unsure: What is a good word?
+        hint: How would they feel?
+  b:
+    id: hd-g01.u5.cb
+    title: Check B
+    items:
+      - id: hd-g01.u5.cb.1
+        goal: hd-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is a kind thing to do?"
+        type: choice
+        prompt: What is a kind thing to do?
+        options:
+          - id: speak-gently
+            text: Speak gently
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: be-rude
+            text: Be rude
+            feedback: Gentle is better.
+            picture: is-g01-rain-cloud
+          - id: grab-things
+            text: Grab things
+            feedback: Gentle is better.
+            picture: is-g01-toys
+        unsure: What did Lina say?
+        hint: Think of soft words.
+      - id: hd-g01.u5.cb.2
+        goal: hd-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is quiet?"
+        type: choice
+        prompt: What is quiet?
+        options:
+          - id: little-or-no-noise
+            text: Little or no noise
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-quiet-bubble
+          - id: a-big-bang
+            text: A big bang
+            feedback: Quiet is not noisy.
+            picture: is-g01-drum
+          - id: a-red-ball
+            text: A red ball
+            feedback: Quiet is about sound.
+            picture: is-g01-ball
+        unsure: What helps a baby sleep?
+        hint: Think of bedtime.
+      - id: hd-g01.u5.cb.3
+        goal: hd-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: When is quiet a good choice?"
+        show: h:bukhari-6018
+        type: choice
+        prompt: When is quiet a good choice?
+        options:
+          - id: when-words-might-hurt
+            text: When words might hurt
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-quiet-bubble
+          - id: never-at-all
+            text: Never at all
+            feedback: Quiet can be good.
+            picture: is-g01-closed-door
+          - id: only-at-school
+            text: Only at school
+            feedback: It helps anywhere.
+            picture: is-g01-book
+        unsure: What did Rami do?
+        hint: Think of cross times.
+      - id: hd-g01.u5.cb.4
+        goal: hd-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: You want to say go away. What instead?"
+        type: choice
+        prompt: You want to say go away. What instead?
+        options:
+          - id: i-need-some-time
+            text: I need some time
+            correct: true
+            feedback: Yes.
+            picture: hd-g01-quiet-bubble
+          - id: i-do-not-like-you
+            text: I do not like you
+            feedback: That may hurt.
+            picture: is-g01-rain-cloud
+          - id: move-now
+            text: Move now
+            feedback: Softer words help.
+            picture: is-g01-drum
+        unsure: What did Sami swap?
+        hint: Ask kindly for space.
+      - id: hd-g01.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend is reading. You want to sing."
+        type: choice
+        prompt: A friend is reading. You want to sing.
+        options:
+          - id: wait-and-stay-quiet
+            text: Wait and stay quiet
+            correct: true
+            feedback: Yes.
+            picture: is-g01-book
+          - id: sing-very-loud
+            text: Sing very loud
+            feedback: Quiet helps them read.
+            picture: is-g01-drum
+          - id: take-the-book
+            text: Take the book
+            feedback: Waiting is kind.
+            picture: is-g01-broken-cup
+        unsure: What did Noor do?
+        hint: What helps them read?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

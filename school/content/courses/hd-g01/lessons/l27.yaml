@@ -1,0 +1,151 @@
+id: hd-g01.u7.l3
+unit: hd-g01.u7
+number: 27
+slug: fair-to-share
+title: Fair to share
+question: Is it fair to share?
+outcome:
+  id: hd-g01.u7.o3
+  can: share equally between two
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: equal
+    term: equal
+    plain: the same number for each
+sources:
+  - h:bukhari-13
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: There are four dates for two friends.
+      - type: figure
+        asset: hd-g01-fair-plates
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dates for each friend?
+        options:
+          - id: two-each
+            text: Two each
+            correct: true
+            feedback: Yes. Two and two.
+            picture: hd-g01-fair-plates
+          - id: all-for-one
+            text: All for one
+            feedback: Both should get some.
+            picture: hd-g01-unfair-plates
+          - id: none
+            text: None
+            feedback: Both should get some.
+            picture: is-g01-empty-plate
+        unsure: Count them slowly.
+        hint: Give one, then one.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami has four dates. His friend is here. Sami would like two. So his friend gets two. He gives one, one, one, one. Both plates match. That feels fair.
+      - type: gloss
+        term: equal
+      - type: source
+        ref: h:bukhari-13
+        teach: A report says Prophet Muhammad taught this. Wish for others what you like.
+      - type: example
+        title: Watch how Sami shares
+        setup: He has four dates.
+        moves:
+          - label: One by one
+            text: A date here, a date there.
+          - label: Check
+            text: Two and two. Fair.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which plates are fair?
+        options:
+          - id: the-same-on-both
+            text: The same on both
+            correct: true
+            feedback: Yes. Equal plates.
+            picture: hd-g01-fair-plates
+          - id: one-big-pile
+            text: One big pile
+            feedback: One gets less.
+            picture: hd-g01-unfair-plates
+          - id: both-empty
+            text: Both empty
+            feedback: Both should have some.
+            picture: is-g01-empty-plate
+        unsure: Which match?
+        hint: Count each plate.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Six spoons for two bowls?
+        options:
+          - id: three-each
+            text: Three each
+            correct: true
+            feedback: Yes. Three and three.
+            picture: hd-g01-fair-plates
+          - id: six-for-one
+            text: Six for one
+            feedback: Both need spoons.
+            picture: hd-g01-unfair-plates
+          - id: none-at-all
+            text: None at all
+            feedback: Both need spoons.
+            picture: is-g01-empty-plate
+        unsure: Put one, then one.
+        hint: Give one each time.
+        retry:
+          prompt: Two apples for two friends?
+          options:
+            - id: one-each
+              text: One each
+              correct: true
+              feedback: Yes. That is fair.
+              picture: is-g01-apple
+            - id: both-for-me
+              text: Both for me
+              feedback: Your friend likes apples too.
+              picture: hd-g01-unfair-plates
+            - id: neither-gets-one
+              text: Neither gets one
+              feedback: Both can enjoy one.
+              picture: is-g01-empty-plate
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Share things equally between two.
+        criteria:
+          - I shared equally.
+          - I counted both.
+recall:
+  - id: hd-g01.u7.l3.r1
+    q: What is equal?
+    a: The same for each.
+  - id: hd-g01.u7.l3.r2
+    q: What is fair here?
+    a: Two and two.
+paper:
+  title: On paper
+  text: Draw two plates that match.
+band: 1-2
+adult_note: Use spoons or dates to share fairly.

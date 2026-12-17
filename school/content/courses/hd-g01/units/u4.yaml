@@ -1,0 +1,290 @@
+id: hd-g01.u4
+number: 4
+slug: unit-4
+title: Peace be on you
+question: How do Muslims greet?
+intro: Many Muslims greet with a wish for peace. We try it.
+lessons:
+  - hd-g01.u4.l1
+  - hd-g01.u4.l2
+  - hd-g01.u4.l3
+  - hd-g01.u4.l4
+likely_error: A child greets strangers alone.
+repair: Greet with your grown-up beside you.
+summary_points:
+  - Muslims often greet with a wish for peace.
+  - We can reply with a kind greeting.
+  - We greet safely with a grown-up.
+key_visual: hd-g01-two-houses
+handout:
+  title: My greeting door
+  task: Draw a door and two speech bubbles.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u4.inv
+  title: A greeting walk
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Walk at home with a grown-up. Greet each person you meet at home.
+        - type: figure
+          asset: hd-g01-two-houses
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw your favourite greeting.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u4.ca
+    title: Check A
+    items:
+      - id: hd-g01.u4.ca.1
+        goal: hd-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who do we greet, with a grown-up?"
+        type: choice
+        prompt: Who do we greet, with a grown-up?
+        options:
+          - id: known-and-new-people
+            text: Known and new people
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: only-toys
+            text: Only toys
+            feedback: People like greetings.
+            picture: is-g01-toys
+          - id: nobody
+            text: Nobody
+            feedback: Greetings are kind.
+            picture: is-g01-closed-door
+        unsure: Who did he meet?
+        hint: Think of Sami.
+      - id: hd-g01.u4.ca.2
+        goal: hd-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does the greeting wish?"
+        type: choice
+        prompt: What does the greeting wish?
+        options:
+          - id: peace
+            text: Peace
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: noise
+            text: Noise
+            feedback: It wishes peace.
+            picture: is-g01-drum
+          - id: rain
+            text: Rain
+            feedback: It wishes peace.
+            picture: is-g01-rain-cloud
+        unsure: What did Gran say?
+        hint: Think of calm.
+      - id: hd-g01.u4.ca.3
+        goal: hd-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report say to offer?"
+        show: h:bukhari-12
+        type: choice
+        prompt: What does the report say to offer?
+        options:
+          - id: a-greeting-of-peace
+            text: A greeting of peace
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: a-stone
+            text: A stone
+            feedback: It speaks of greetings.
+            picture: is-g01-stone
+          - id: a-sock
+            text: A sock
+            feedback: It speaks of greetings.
+            picture: is-g01-socks
+        unsure: What did Noor give back?
+        hint: Think of the door.
+      - id: hd-g01.u4.ca.4
+        goal: hd-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A neighbour says hello. What now?"
+        type: choice
+        prompt: A neighbour says hello. What now?
+        options:
+          - id: reply-kindly
+            text: Reply kindly
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: say-nothing-and-hide
+            text: Say nothing and hide
+            feedback: A reply is kind.
+            picture: is-g01-closed-door
+          - id: shout
+            text: Shout
+            feedback: Gentle is kinder.
+            picture: is-g01-drum
+        unsure: What is a reply?
+        hint: They are waiting.
+      - id: hd-g01.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A new child waits at school. What now?"
+        type: choice
+        prompt: A new child waits at school. What now?
+        options:
+          - id: greet-with-a-grown-up
+            text: Greet with a grown-up
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: ignore-them
+            text: Ignore them
+            feedback: A greeting welcomes.
+            picture: is-g01-closed-door
+          - id: take-their-bag
+            text: Take their bag
+            feedback: A greeting welcomes.
+            picture: is-g01-basket
+        unsure: Who can help you?
+        hint: Make them welcome.
+  b:
+    id: hd-g01.u4.cb
+    title: Check B
+    items:
+      - id: hd-g01.u4.cb.1
+        goal: hd-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which is a kind greeting?"
+        type: choice
+        prompt: Which is a kind greeting?
+        options:
+          - id: peace-be-with-you
+            text: Peace be with you
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: go-away
+            text: Go away
+            feedback: A greeting welcomes.
+            picture: is-g01-closed-door
+          - id: bang
+            text: Bang
+            feedback: Words are kinder.
+            picture: is-g01-drum
+        unsure: What did Gran say?
+        hint: Which welcomes?
+      - id: hd-g01.u4.cb.2
+        goal: hd-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is peace?"
+        type: choice
+        prompt: What is peace?
+        options:
+          - id: being-calm-and-safe
+            text: Being calm and safe
+            correct: true
+            feedback: Yes.
+            picture: is-g01-moon-night
+          - id: being-loud
+            text: Being loud
+            feedback: Peace is calm.
+            picture: is-g01-drum
+          - id: being-broken
+            text: Being broken
+            feedback: Peace is calm.
+            picture: is-g01-broken-cup
+        unsure: What did we wish?
+        hint: Think of a quiet night.
+      - id: hd-g01.u4.cb.3
+        goal: hd-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Who does the report say to greet?"
+        show: h:bukhari-12
+        type: choice
+        prompt: Who does the report say to greet?
+        options:
+          - id: known-and-new-people
+            text: Known and new people
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: only-toys
+            text: Only toys
+            feedback: It speaks of people.
+            picture: is-g01-toys
+          - id: no-one
+            text: No one
+            feedback: It asks us to greet.
+            picture: is-g01-closed-door
+        unsure: Whom did Sami greet?
+        hint: Think of Sami.
+      - id: hd-g01.u4.cb.4
+        goal: hd-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Where is greeting safe?"
+        type: choice
+        prompt: Where is greeting safe?
+        options:
+          - id: with-your-grown-up-near
+            text: With your grown-up near
+            correct: true
+            feedback: Yes.
+            picture: is-g01-heart-card
+          - id: alone-in-the-road
+            text: Alone in the road
+            feedback: Stay near a grown-up.
+            picture: is-g01-shoes
+          - id: hiding-far-away
+            text: Hiding far away
+            feedback: Stay near a grown-up.
+            picture: is-g01-closed-door
+        unsure: Where did Maya greet?
+        hint: Who looks after you?
+      - id: hd-g01.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran's friend greets you. What can you do?"
+        type: choice
+        prompt: Gran's friend greets you. What can you do?
+        options:
+          - id: wish-her-peace
+            text: Wish her peace
+            correct: true
+            feedback: Yes.
+            picture: is-g01-speech-bubble
+          - id: turn-your-back
+            text: Turn your back
+            feedback: A reply is kind.
+            picture: is-g01-closed-door
+          - id: kick-a-ball
+            text: Kick a ball
+            feedback: A reply is kind.
+            picture: is-g01-ball
+        unsure: What is a reply?
+        hint: She greeted you.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

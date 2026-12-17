@@ -1,0 +1,151 @@
+id: hd-g01.u6.l2
+unit: hd-g01.u6
+number: 22
+slug: help-lift
+title: Help to lift
+question: How can we help lift?
+outcome:
+  id: hd-g01.u6.o2
+  can: choose helping a friend carry
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: help
+    term: help
+    plain: do something to make it easier
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami sees a friend with a basket.
+      - type: figure
+        asset: is-g01-basket
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Sami do?
+        options:
+          - id: help-to-carry-it
+            text: Help to carry it
+            correct: true
+            feedback: Yes. That helps.
+            picture: is-g01-basket
+          - id: walk-past-quickly
+            text: Walk past quickly
+            feedback: He could help.
+            picture: is-g01-shoes
+          - id: tip-it-over
+            text: Tip it over
+            feedback: That does not help.
+            picture: is-g01-spill
+        unsure: What would help his friend?
+        hint: The basket looks heavy.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "A friend has a full basket. Sami asks: can I help? They hold it together. Now it is easier. Long ago, riding animals carried bags. Helping lift a bag was a gift. It still is today."
+      - type: gloss
+        term: help
+      - type: source
+        ref: h:bukhari-2989
+        teach: A report says Prophet Muhammad taught this. Helping someone lift is a gift.
+      - type: example
+        title: Watch how Sami helps
+        setup: A friend has two bags.
+        moves:
+          - label: Ask
+            text: Can I help you carry?
+          - label: Lift
+            text: They share the light bag.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does Sami ask first?
+        options:
+          - id: can-i-help
+            text: Can I help?
+            correct: true
+            feedback: Yes. Ask first.
+            picture: is-g01-speech-bubble
+          - id: give-it-to-me
+            text: Give it to me!
+            feedback: Asking is kinder.
+            picture: is-g01-drum
+          - id: why-so-slow
+            text: Why so slow?
+            feedback: Asking is kinder.
+            picture: is-g01-clock-face
+        unsure: What did Sami say?
+        hint: Ask in a gentle way.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is safe for Sami to carry?
+        options:
+          - id: a-small-light-bag
+            text: A small light bag
+            correct: true
+            feedback: Yes. Light things.
+            picture: is-g01-lunchbox
+          - id: a-heavy-pot
+            text: A heavy pot
+            feedback: Grown-ups lift heavy things.
+            picture: is-g01-soup
+          - id: a-huge-bed
+            text: A huge bed
+            feedback: That is too heavy.
+            picture: is-g01-bed
+        unsure: What can you hold easily?
+        hint: Think of small arms.
+        retry:
+          prompt: Gran carries shopping. What can you do?
+          options:
+            - id: carry-a-light-item
+              text: Carry a light item
+              correct: true
+              feedback: Yes. A kind help.
+              picture: is-g01-apple
+            - id: ask-for-sweets
+              text: Ask for sweets
+              feedback: Helping is kinder.
+              picture: is-g01-empty-plate
+            - id: run-ahead
+              text: Run ahead
+              feedback: Stay and help.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Carry one light thing for someone.
+        criteria:
+          - I helped carry.
+          - I chose a light thing.
+recall:
+  - id: hd-g01.u6.l2.r1
+    q: How can we help?
+    a: Carry with them.
+  - id: hd-g01.u6.l2.r2
+    q: What do we ask?
+    a: Can I help?
+paper:
+  title: On paper
+  text: Draw two friends' basket.
+band: 1-2
+adult_note: Only let your child lift light things.

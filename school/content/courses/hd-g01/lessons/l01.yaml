@@ -1,0 +1,151 @@
+id: hd-g01.u1.l1
+unit: hd-g01.u1
+number: 1
+slug: who-heard-it
+title: Who heard it?
+question: Who heard it?
+outcome:
+  id: hd-g01.u1.o1
+  can: put hear, remember and tell in order
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: report
+    term: report
+    plain: words that tell what someone said or did
+sources:
+  - h:bukhari-89
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami hears good news. He wants to tell Gran.
+      - type: figure
+        asset: hd-g01-news-steps
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Sami do first?
+        options:
+          - id: he-hears-it
+            text: He hears it
+            correct: true
+            feedback: Yes. Hearing comes first.
+            picture: is-g01-speech-bubble
+          - id: he-goes-to-sleep
+            text: He goes to sleep
+            feedback: Sleeping does not pass news on.
+            picture: is-g01-bed
+          - id: he-plays-ball
+            text: He plays ball
+            feedback: Playing does not come first here.
+            picture: is-g01-ball
+        unsure: How does news reach you?
+        hint: Think about news.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Long ago, people listened to Prophet Muhammad. They kept his words in mind. Later they told other people. Words passed on like this are reports. Two neighbours took turns to go to him. Each one brought back the news.
+      - type: gloss
+        term: report
+      - type: source
+        ref: h:bukhari-89
+        teach: A report says two neighbours took turns. Each heard Prophet Muhammad teach.
+      - type: example
+        title: Watch the three steps
+        setup: Two neighbours share one job.
+        moves:
+          - label: Hear
+            text: One neighbour goes and listens.
+          - label: Tell
+            text: He tells the other neighbour.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What comes after hearing?
+        options:
+          - id: remember-it
+            text: Remember it
+            correct: true
+            feedback: Yes. Keep it in mind.
+            picture: hd-g01-news-steps
+          - id: forget-it
+            text: Forget it
+            feedback: We try to keep it.
+            picture: is-g01-closed-door
+          - id: hide-it
+            text: Hide it
+            feedback: Good news is for sharing.
+            picture: is-g01-shelf
+        unsure: What happens before telling?
+        hint: You want to keep it.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What do we do last?
+        options:
+          - id: tell-it
+            text: Tell it
+            correct: true
+            feedback: Yes. We tell it on.
+            picture: is-g01-speech-bubble
+          - id: break-it
+            text: Break it
+            feedback: Words are not broken like cups.
+            picture: is-g01-broken-cup
+          - id: kick-it
+            text: Kick it
+            feedback: Words are not a ball.
+            picture: is-g01-ball
+        unsure: What did the neighbour do?
+        hint: Gran is waiting.
+        retry:
+          prompt: Lina hears a rule. What next?
+          options:
+            - id: she-remembers-it
+              text: She remembers it
+              correct: true
+              feedback: Yes. She keeps it in mind.
+              picture: is-g01-heart-card
+            - id: she-drops-it
+              text: She drops it
+              feedback: She tries to keep it.
+              picture: is-g01-spill
+            - id: she-sleeps-on-it
+              text: She sleeps on it
+              feedback: Remembering is an awake job.
+              picture: is-g01-pillow
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Say: hear, remember, tell."
+        criteria:
+          - I said the three steps.
+          - I said them in order.
+recall:
+  - id: hd-g01.u1.l1.r1
+    q: What comes first?
+    a: Hearing.
+  - id: hd-g01.u1.l1.r2
+    q: What is a report?
+    a: Words that tell what someone said.
+paper:
+  title: On paper
+  text: Draw three boxes for the steps.
+band: 1-2
+adult_note: Read aloud. Point to each step with your child.

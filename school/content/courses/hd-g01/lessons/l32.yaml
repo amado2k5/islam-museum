@@ -1,0 +1,151 @@
+id: hd-g01.u8.l4
+unit: hd-g01.u8
+number: 32
+slug: say-a-teaching
+title: Say a teaching
+question: Can you say a teaching aloud?
+outcome:
+  id: hd-g01.u8.o4
+  can: retell one report to a grown-up
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: teaching
+    term: teaching
+    plain: something that someone shows or tells
+sources:
+  - h:bukhari-89
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A grown-up sits with Maya.
+      - type: figure
+        asset: is-g01-lamp
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Maya do first?
+        options:
+          - id: choose-one-teaching
+            text: Choose one teaching
+            correct: true
+            feedback: Yes. Pick one first.
+            picture: is-g01-book
+          - id: shout-them-all
+            text: Shout them all
+            feedback: One at a time.
+            picture: is-g01-drum
+          - id: hide-away
+            text: Hide away
+            feedback: She can try one.
+            picture: is-g01-closed-door
+        unsure: What comes first?
+        hint: Start small.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Maya picks one teaching. She says: a good word is a gift. Or: share food. Or: say good or hush. She tells it to her grown-up. Neighbours once told each other too. Now you can tell one."
+      - type: gloss
+        term: teaching
+      - type: source
+        ref: h:bukhari-89
+        teach: A report says two neighbours took turns learning. Then they told each other.
+      - type: example
+        title: Watch how Maya retells
+        setup: She chooses one.
+        moves:
+          - label: Pick
+            text: A cheerful face is good.
+          - label: Tell
+            text: She tells it in her words.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a teaching we learned?
+        options:
+          - id: a-cheerful-face-is-good
+            text: A cheerful face is good
+            correct: true
+            feedback: Yes. A report says so.
+            picture: is-g01-sun
+          - id: always-shout
+            text: Always shout
+            feedback: We learned gentle words.
+            picture: is-g01-drum
+          - id: keep-all-food
+            text: Keep all food
+            feedback: We learned sharing.
+            picture: is-g01-closed-door
+        unsure: What did the sun show?
+        hint: Think of kindness.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who can you tell it to?
+        options:
+          - id: a-grown-up-you-trust
+            text: A grown-up you trust
+            correct: true
+            feedback: Yes. Someone you trust.
+            picture: is-g01-heart-card
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe cannot listen.
+            picture: is-g01-shoes
+          - id: an-empty-room
+            text: An empty room
+            feedback: Tell a person.
+            picture: is-g01-closed-door
+        unsure: Who sits with you?
+        hint: Who can listen?
+        retry:
+          prompt: You forget a part. What helps?
+          options:
+            - id: ask-your-grown-up
+              text: Ask your grown-up
+              correct: true
+              feedback: Yes. Asking is careful.
+              picture: is-g01-speech-bubble
+            - id: invent-a-part
+              text: Invent a part
+              feedback: Asking is better.
+              picture: is-g01-paint
+            - id: give-up-sadly
+              text: Give up sadly
+              feedback: It is fine to ask.
+              picture: is-g01-rain-cloud
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell one teaching aloud.
+        criteria:
+          - I told one teaching.
+          - I used my own words.
+recall:
+  - id: hd-g01.u8.l4.r1
+    q: How do we tell it?
+    a: With care, in our words.
+  - id: hd-g01.u8.l4.r2
+    q: Who can help?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw your teaching.
+band: 1-2
+adult_note: Let your child choose any report to retell.

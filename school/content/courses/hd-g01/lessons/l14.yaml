@@ -1,0 +1,151 @@
+id: hd-g01.u4.l2
+unit: hd-g01.u4
+number: 14
+slug: what-can-we-say
+title: What can we say?
+question: What can we say?
+outcome:
+  id: hd-g01.u4.o2
+  can: say a greeting aloud
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: peace
+    term: peace
+    plain: being calm and free from harm
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Gran opens the door to a guest.
+      - type: figure
+        asset: hd-g01-two-houses
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might Gran say?
+        options:
+          - id: peace-be-with-you
+            text: Peace be with you
+            correct: true
+            feedback: Yes. A wish for peace.
+            picture: is-g01-speech-bubble
+          - id: goodnight-go
+            text: Goodnight, go
+            feedback: A guest is welcomed.
+            picture: is-g01-bed
+          - id: hurry-up
+            text: Hurry up
+            feedback: A welcome is gentle.
+            picture: is-g01-clock-face
+        unsure: What welcomes a guest?
+        hint: She is glad to see them.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Many Muslims greet by wishing peace. Gran says: peace be with you. Some say it in Arabic. Some say it in their own words. Both are a kind wish. Say it gently with Gran."
+      - type: gloss
+        term: peace
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Offer others the greeting of peace.
+      - type: example
+        title: Say it with Gran
+        setup: A guest is at the door.
+        moves:
+          - label: Listen
+            text: Lina hears Gran greet.
+          - label: Say
+            text: "Lina says: peace be with you."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does the greeting wish?
+        options:
+          - id: peace
+            text: Peace
+            correct: true
+            feedback: Yes. A wish for calm.
+            picture: is-g01-heart-card
+          - id: rain
+            text: Rain
+            feedback: It wishes peace.
+            picture: is-g01-rain-cloud
+          - id: a-drum
+            text: A drum
+            feedback: It wishes peace.
+            picture: is-g01-drum
+        unsure: What did Gran say?
+        hint: Think of calm.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is a greeting?
+        options:
+          - id: peace-be-with-you
+            text: Peace be with you
+            correct: true
+            feedback: Yes. That is a greeting.
+            picture: is-g01-speech-bubble
+          - id: close-the-door
+            text: Close the door
+            feedback: That is not a greeting.
+            picture: is-g01-closed-door
+          - id: eat-your-soup
+            text: Eat your soup
+            feedback: That is not a greeting.
+            picture: is-g01-soup
+        unsure: What did Lina say?
+        hint: Which one says hello?
+        retry:
+          prompt: Rami visits a friend. What can he say?
+          options:
+            - id: peace-be-with-you
+              text: Peace be with you
+              correct: true
+              feedback: Yes. A kind start.
+              picture: is-g01-speech-bubble
+            - id: give-me-toys
+              text: Give me toys
+              feedback: Start with a greeting.
+              picture: is-g01-toys
+            - id: i-am-leaving
+              text: I am leaving
+              feedback: He has just arrived.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Say: peace be with you."
+        criteria:
+          - I said a greeting aloud.
+          - I said it gently.
+recall:
+  - id: hd-g01.u4.l2.r1
+    q: What can we say?
+    a: Peace be with you.
+  - id: hd-g01.u4.l2.r2
+    q: What is peace?
+    a: Calm and free from harm.
+paper:
+  title: On paper
+  text: Draw a speech bubble with a heart.
+band: 1-2
+adult_note: Say it in your family's own language too.

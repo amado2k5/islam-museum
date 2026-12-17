@@ -1,0 +1,151 @@
+id: hd-g01.u8.l1
+unit: hd-g01.u8
+number: 29
+slug: a-friend-falls
+title: A friend falls
+question: Your friend falls. What do you say?
+outcome:
+  id: hd-g01.u8.o1
+  can: pick a kind reply and say why
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: reason
+    term: reason
+    plain: why you choose something
+sources:
+  - h:bukhari-6018
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami trips on a cushion.
+      - type: figure
+        asset: is-g01-pillow
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you say?
+        options:
+          - id: are-you-all-right
+            text: Are you all right?
+            correct: true
+            feedback: Yes. A caring question.
+            picture: is-g01-speech-bubble
+          - id: ha-ha-silly
+            text: Ha ha, silly
+            feedback: Laughing may hurt.
+            picture: is-g01-drum
+          - id: watch-out-slow-one
+            text: Watch out, slow one
+            feedback: That may hurt.
+            picture: is-g01-clock-face
+        unsure: What would you want?
+        hint: Think of how he feels.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Sami trips on a cushion. He is not hurt. He feels a bit shy. Lina asks: are you all right? Her words are kind. They show she cares. That is her reason."
+      - type: gloss
+        term: reason
+      - type: source
+        ref: h:bukhari-6018
+        teach: A report says Prophet Muhammad taught this. Say good words or keep quiet.
+      - type: example
+        title: Watch how Lina chooses
+        setup: Sami is on the floor.
+        moves:
+          - label: Think
+            text: What would help him?
+          - label: Say
+            text: She asks if he is all right.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Why is it kind?
+        options:
+          - id: it-shows-care
+            text: It shows care
+            correct: true
+            feedback: Yes. That is a reason.
+            picture: is-g01-heart-card
+          - id: it-makes-noise
+            text: It makes noise
+            feedback: It is about care.
+            picture: is-g01-drum
+          - id: it-hides-sami
+            text: It hides Sami
+            feedback: It is about care.
+            picture: is-g01-closed-door
+        unsure: What did Lina show?
+        hint: How does Sami feel after?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana drops her crayons. What helps?
+        options:
+          - id: let-me-help-you
+            text: Let me help you
+            correct: true
+            feedback: Yes. Kind and useful.
+            picture: is-g01-basket
+          - id: so-messy
+            text: So messy!
+            feedback: That may hurt.
+            picture: is-g01-spill
+          - id: not-my-job
+            text: Not my job
+            feedback: Helping is kind.
+            picture: is-g01-closed-door
+        unsure: What would help you?
+        hint: She has lots to pick up.
+        retry:
+          prompt: Rami spills water. What can you say?
+          options:
+            - id: it-is-all-right
+              text: It is all right
+              correct: true
+              feedback: Yes. A calm reply.
+              picture: is-g01-cloth
+            - id: you-always-spill
+              text: You always spill
+              feedback: That may hurt.
+              picture: is-g01-spill
+            - id: go-away
+              text: Go away
+              feedback: A calm word helps.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say a kind reply to a toy.
+        criteria:
+          - I gave a kind reply.
+          - I said why.
+recall:
+  - id: hd-g01.u8.l1.r1
+    q: What can you ask?
+    a: Are you all right?
+  - id: hd-g01.u8.l1.r2
+    q: Why is it kind?
+    a: It shows care.
+paper:
+  title: On paper
+  text: Draw a friend getting help.
+band: 1-2
+adult_note: Praise any kind reply your child gives.

@@ -1,0 +1,151 @@
+id: hd-g01.u4.l3
+unit: hd-g01.u4
+number: 15
+slug: say-it-back
+title: Say it back
+question: What do we say back?
+outcome:
+  id: hd-g01.u4.o3
+  can: choose a kind reply
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: reply
+    term: reply
+    plain: what you say back
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: "A friend says: peace be with you."
+      - type: figure
+        asset: is-g01-speech-bubble
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Noor say back?
+        options:
+          - id: and-with-you-peace
+            text: And with you, peace
+            correct: true
+            feedback: Yes. Peace given back.
+            picture: is-g01-speech-bubble
+          - id: go-away
+            text: Go away
+            feedback: A friend wished peace.
+            picture: is-g01-closed-door
+          - id: silly-face
+            text: Silly face
+            feedback: A kind reply is better.
+            picture: is-g01-drum
+        unsure: What did the friend say?
+        hint: They wished her peace.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A greeting is like a ball. One person sends it. The other sends it back. Noor hears the wish for peace. She wishes peace back. Some say it in Arabic. Some use their own words.
+      - type: gloss
+        term: reply
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Greet others with peace.
+      - type: example
+        title: Watch the two turns
+        setup: Noor and Sami meet.
+        moves:
+          - label: Send
+            text: "Sami says: peace be with you."
+          - label: Return
+            text: "Noor says: and with you, peace."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What is a reply?
+        options:
+          - id: what-you-say-back
+            text: What you say back
+            correct: true
+            feedback: Yes. The answer back.
+            picture: is-g01-speech-bubble
+          - id: a-kind-of-soup
+            text: A kind of soup
+            feedback: A reply is words.
+            picture: is-g01-soup
+          - id: a-kind-of-shoe
+            text: A kind of shoe
+            feedback: A reply is words.
+            picture: is-g01-shoes
+        unsure: What did Noor do?
+        hint: Think of turns.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which reply is kind?
+        options:
+          - id: and-peace-with-you
+            text: And peace with you
+            correct: true
+            feedback: Yes. Warm and kind.
+            picture: is-g01-heart-card
+          - id: i-will-not-look
+            text: I will not look
+            feedback: A reply is kinder.
+            picture: is-g01-closed-door
+          - id: stop-talking
+            text: Stop talking
+            feedback: A reply is kinder.
+            picture: is-g01-drum
+        unsure: What did Noor say?
+        hint: Give the wish back.
+        retry:
+          prompt: Gran greets Hana. What can Hana do?
+          options:
+            - id: wish-gran-peace-too
+              text: Wish Gran peace too
+              correct: true
+              feedback: Yes. A kind reply.
+              picture: is-g01-speech-bubble
+            - id: look-at-her-shoes
+              text: Look at her shoes
+              feedback: Gran waits for a reply.
+              picture: is-g01-shoes
+            - id: bang-a-spoon
+              text: Bang a spoon
+              feedback: Words are kinder.
+              picture: is-g01-spoon
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Practise greeting and replying.
+        criteria:
+          - I greeted.
+          - I replied kindly.
+recall:
+  - id: hd-g01.u4.l3.r1
+    q: What is a reply?
+    a: What you say back.
+  - id: hd-g01.u4.l3.r2
+    q: How can we reply?
+    a: Wish peace back.
+paper:
+  title: On paper
+  text: Draw two bubbles facing each other.
+band: 1-2
+adult_note: Take turns greeting and replying.

@@ -1,0 +1,151 @@
+id: hd-g01.u8.l2
+unit: hd-g01.u8
+number: 30
+slug: a-new-child
+title: A new child
+question: A new child is here. What can you say?
+outcome:
+  id: hd-g01.u8.o2
+  can: pick a greeting and say why
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: welcome
+    term: welcome
+    plain: make someone feel wanted
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A new child stands by the door.
+      - type: figure
+        asset: hd-g01-two-houses
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you say?
+        options:
+          - id: peace-be-with-you
+            text: Peace be with you
+            correct: true
+            feedback: Yes. A warm welcome.
+            picture: is-g01-speech-bubble
+          - id: who-are-you-go
+            text: Who are you? Go
+            feedback: A welcome is kinder.
+            picture: is-g01-closed-door
+          - id: nothing-at-all
+            text: Nothing at all
+            feedback: A greeting helps them.
+            picture: is-g01-empty-plate
+        unsure: What greets a new friend?
+        hint: How would you feel there?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "A new child joins the class. Noor stands by her teacher. She says: peace be with you. Then she says: sit with us. The words welcome the child. That is her reason."
+      - type: gloss
+        term: welcome
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Greet those you know and others.
+      - type: example
+        title: Watch how Noor welcomes
+        setup: The new child looks shy.
+        moves:
+          - label: Greet
+            text: Noor wishes the child peace.
+          - label: Invite
+            text: "She says: sit with us."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Why is it a good reply?
+        options:
+          - id: the-child-feels-welcome
+            text: The child feels welcome
+            correct: true
+            feedback: Yes. That is why.
+            picture: is-g01-heart-card
+          - id: the-door-stays-shut
+            text: The door stays shut
+            feedback: It helps the child.
+            picture: is-g01-closed-door
+          - id: it-makes-a-mess
+            text: It makes a mess
+            feedback: It helps the child.
+            picture: is-g01-spill
+        unsure: How might they feel?
+        hint: Think of the new child.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What else is kind?
+        options:
+          - id: come-and-play
+            text: Come and play
+            correct: true
+            feedback: Yes. A kind invite.
+            picture: is-g01-ball
+          - id: stay-outside
+            text: Stay outside
+            feedback: An invite is kinder.
+            picture: is-g01-closed-door
+          - id: too-many-here
+            text: Too many here
+            feedback: An invite is kinder.
+            picture: is-g01-bus
+        unsure: What did Noor say?
+        hint: Make room for them.
+        retry:
+          prompt: The new child has no crayons?
+          options:
+            - id: share-some-of-yours
+              text: Share some of yours
+              correct: true
+              feedback: Yes. A welcome too.
+              picture: is-g01-paint
+            - id: keep-them-all
+              text: Keep them all
+              feedback: Sharing welcomes.
+              picture: is-g01-closed-door
+            - id: break-one
+              text: Break one
+              feedback: Sharing welcomes.
+              picture: is-g01-broken-cup
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Practise a welcome greeting.
+        criteria:
+          - I chose a greeting.
+          - I said why it helps.
+recall:
+  - id: hd-g01.u8.l2.r1
+    q: What can we say?
+    a: Peace be with you.
+  - id: hd-g01.u8.l2.r2
+    q: What is welcome?
+    a: Making someone feel wanted.
+paper:
+  title: On paper
+  text: Draw a welcome door.
+band: 1-2
+adult_note: Only greet new people with your child beside you.

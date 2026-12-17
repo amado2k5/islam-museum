@@ -1,0 +1,151 @@
+id: hd-g01.u6.l1
+unit: hd-g01.u6
+number: 21
+slug: a-kind-gift
+title: A kind gift
+question: Is a kind word a gift?
+outcome:
+  id: hd-g01.u6.o1
+  can: point to a kind word
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: gift
+    term: gift
+    plain: something good that is given
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina made a card for Gran.
+      - type: figure
+        asset: is-g01-gift
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which else can be a gift?
+        options:
+          - id: a-kind-word
+            text: A kind word
+            correct: true
+            feedback: Yes. Words can be gifts.
+            picture: is-g01-speech-bubble
+          - id: a-loud-bang
+            text: A loud bang
+            feedback: That is not a gift.
+            picture: is-g01-drum
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: That is not a gift.
+            picture: is-g01-broken-cup
+        unsure: What would Gran like to hear?
+        hint: Something that makes her glad.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Gran is carrying washing. Lina says: thank you, Gran. Gran looks glad. The words cost no money. A good word can be a gift. It can warm a heart. You can give one today."
+      - type: gloss
+        term: gift
+      - type: source
+        ref: h:bukhari-2989
+        teach: A report says Prophet Muhammad taught this. A good word is a gift.
+      - type: example
+        title: Watch how Lina gives
+        setup: She has no money.
+        moves:
+          - label: Look
+            text: She sees Gran working.
+          - label: Say
+            text: "She says: you help so much."
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a kind word?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. A warm gift.
+            picture: is-g01-heart-card
+          - id: no
+            text: No
+            feedback: A warm word is kinder.
+            picture: is-g01-closed-door
+          - id: go
+            text: Go
+            feedback: A warm word is kinder.
+            picture: is-g01-shoes
+        unsure: What did Lina say?
+        hint: What makes someone glad?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Does a kind word need money?
+        options:
+          - id: no-money-needed
+            text: No money needed
+            correct: true
+            feedback: Yes. It is free.
+            picture: is-g01-speech-bubble
+          - id: a-full-jar
+            text: A full jar
+            feedback: Words are free.
+            picture: is-g01-coin-jar
+          - id: a-new-car
+            text: A new car
+            feedback: Words are free.
+            picture: is-g01-bus
+        unsure: Did she buy anything?
+        hint: Think of Lina.
+        retry:
+          prompt: A friend feels shy. What can you give?
+          options:
+            - id: a-kind-word
+              text: A kind word
+              correct: true
+              feedback: Yes. That helps.
+              picture: is-g01-speech-bubble
+            - id: a-stone
+              text: A stone
+              feedback: A word helps more.
+              picture: is-g01-stone
+            - id: a-frown
+              text: A frown
+              feedback: A word helps more.
+              picture: is-g01-rain-cloud
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Give one kind word today.
+        criteria:
+          - I gave a kind word.
+          - I saw how it helped.
+recall:
+  - id: hd-g01.u6.l1.r1
+    q: Can a word be a gift?
+    a: Yes.
+  - id: hd-g01.u6.l1.r2
+    q: Does it cost money?
+    a: No.
+paper:
+  title: On paper
+  text: Draw a gift box of words.
+band: 1-2
+adult_note: Notice kind words your child uses.
