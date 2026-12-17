@@ -6,13 +6,21 @@ title: Ask first
 question: What do you do before going in?
 outcome:
   id: hd-g02.u5.o3
-  can: order knock, greet, wait
+  can: order knock, greet and ask, then wait
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -35,7 +43,7 @@ steps:
     - id: b
       text: Knock as you open it.
       feedback: Wait for yes before opening.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -56,7 +64,7 @@ steps:
       First she knocks softly.
 
 
-      Then she says, "Hello, it is me."
+      Then she says, "It is me. May I come in?"
 
 
       Then she waits.
@@ -71,7 +79,7 @@ steps:
       Another day he says, "Not now."
 
 
-      Lina waits and comes back later.
+      Lina goes away and plays.
 
 
       She may feel cross or sad.
@@ -80,15 +88,15 @@ steps:
       Those feelings are all right.
 
 
-      Asking shows respect for her brother.'
+      Later he may ask her in.'
   - type: example
     title: Watch how
     setup: Watch how Lina asks.
     moves:
     - label: Knock
       text: A soft knock.
-    - label: Greet
-      text: She says hello.
+    - label: Ask
+      text: '"May I come in?"'
     - label: Wait
       text: She waits to hear.
   - type: more
@@ -111,17 +119,17 @@ steps:
     - id: i1
       text: Knock
     - id: i2
-      text: Greet
+      text: Greet and ask
     - id: i3
       text: Wait
     - id: i4
-      text: Come in when told
+      text: Go in after a yes
     orders:
     - - i1
       - i2
       - i3
       - i4
-    why: Knock, greet, wait, then enter.
+    why: Knock, ask, wait, then a yes.
     hint: Act it out from outside the room.
   - type: choice
     id: own
@@ -129,47 +137,45 @@ steps:
     prompt: Your brother says "Not now." What helps?
     options:
     - id: a
-      text: Wait and try later.
+      text: Go away and try another time.
       correct: true
-      feedback: Yes.
+      feedback: Yes. He said not now.
     - id: b
       text: Go in very quietly.
       feedback: Quiet or not, he said not now.
     - id: c
       text: Keep asking until he says yes.
-      feedback: Give him time first.
-    unsure: That is fine. Look at the pictures again.
+      feedback: He said not now. Leave it for later.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
-      prompt: You visit a friend. A grown-up opens the door. What next?
+      prompt: You and Dad visit a friend. A grown-up opens the door. What next?
       options:
       - id: a
-        text: Say hello and wait to be asked in.
+        text: Say hello and wait with Dad.
         correct: true
-        feedback: Yes.
+        feedback: Yes. Go in when invited and Dad agrees.
       - id: b
         text: Walk in because the door is open.
         feedback: Wait until they invite you.
       - id: c
-        text: Ask for your friend and walk past.
+        text: Run past to find your friend.
         feedback: Greet and wait first.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: 'Practise: knock, greet, wait.'
+    text: 'Practise: knock, ask, wait.'
   - type: figure
-    asset: hd-g02-chat-bubbles
-  - type: figure
-    asset: is-g02-clock-face
+    asset: is-g02-door
 recall:
 - id: hd-g02.u5.l19.r1
-  q: What are the three steps?
-  a: Knock, greet, wait.
+  q: What are the steps?
+  a: Knock, greet and ask, wait.
 - id: hd-g02.u5.l19.r2
   q: What if they say not now?
-  a: Wait.
+  a: Go away and try later.
 paper:
   title: Three step strip
   text: Draw knock, hello and wait.

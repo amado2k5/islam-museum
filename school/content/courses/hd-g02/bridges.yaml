@@ -3,20 +3,20 @@ cards:
 - id: hd-g02.bridge.report
   title: A report
   minutes: 2
-  idea: A report is words that were heard and passed on.
+  idea: A hadith is a report about what Prophet Muhammad said or did.
   question:
     id: report
-    prompt: What is a report?
+    prompt: What is a hadith?
     options:
     - id: a
-      text: Words passed on
+      text: A report about Prophet Muhammad
       correct: true
       feedback: Yes.
     - id: b
-      text: A story you pretend
-      feedback: A report is words that were passed on.
-    unsure: Think of the picture.
-    hint: Think back to the lessons.
+      text: A story we make up
+      feedback: A hadith tells what really happened.
+    unsure: That is fine. Read the idea again.
+    hint: Think of words passed on with care.
   example: Anas told a report.
   used_in: Unit 2
 - id: hd-g02.bridge.messenger
@@ -25,36 +25,36 @@ cards:
   idea: Muslims follow Prophet Muhammad and learn from him.
   question:
     id: messenger
-    prompt: Whom do Muslims learn from in these stories?
+    prompt: These reports tell us about whom?
     options:
     - id: a
       text: Prophet Muhammad
       correct: true
       feedback: Yes.
     - id: b
-      text: Only from Lina and Sami
-      feedback: They are children in our stories.
-    unsure: Think of the picture.
-    hint: Think back to the reports.
+      text: Lina and Sami
+      feedback: They are made-up children in our stories.
+    unsure: That is fine. Read the idea again.
+    hint: Think of whom Muslims follow.
   example: People listened to him.
   used_in: All units
 - id: hd-g02.bridge.greet
   title: A greeting
   minutes: 2
-  idea: A greeting is kind words when you meet.
+  idea: Muslims greet with "As-salamu alaykum". It means "Peace be upon you."
   question:
     id: greet
     prompt: What can you say when you meet?
     options:
     - id: a
-      text: A kind hello
+      text: A kind greeting
       correct: true
       feedback: Yes.
     - id: b
       text: Can I have your toy?
       feedback: That asks for something. Greet first.
-    unsure: Think of the picture.
-    hint: Think back to Sami.
+    unsure: That is fine. Read the idea again.
+    hint: Think of meeting a friend.
   example: Sami says hello.
   used_in: Units 3 and 4
 - id: hd-g02.bridge.near
@@ -72,7 +72,7 @@ cards:
     - id: b
       text: Only someone in your family
       feedback: A neighbour can be from another family.
-    unsure: Think of the picture.
-    hint: Think back to the story.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the house next door.
   example: The house next door.
   used_in: Units 6 and 7

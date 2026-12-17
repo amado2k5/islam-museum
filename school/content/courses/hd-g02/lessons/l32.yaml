@@ -6,17 +6,26 @@ title: Two scenes, one teaching
 question: Can you match a teaching to two scenes?
 outcome:
   id: hd-g02.u8.o4
-  can: match one teaching to two scenes
+  can: match one teaching to two pictures and say why
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- h:bukhari-6020
+- h:muslim-2625
+- h:bukhari-6017
 - h:bukhari-95
 steps:
 - id: home
@@ -26,7 +35,7 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: One teaching can fit how many scenes?
+    prompt: One teaching can fit how many pictures?
     options:
     - id: a
       text: More than one.
@@ -35,14 +44,14 @@ steps:
     - id: b
       text: Just one, and no other.
       feedback: A teaching can show up in many places.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think back to the story.
+    unsure: That is fine. The story will help you.
+    hint: Think of the lessons so far.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: hd-g02-plate-door
+    asset: hd-g02-soup-pot
   - type: story
     text: 'Today we put it all together.
 
@@ -50,19 +59,22 @@ steps:
       A teaching is something to live by.
 
 
-      A scene is a moment you can picture.
+      A picture can remind us of it.
 
 
-      One teaching says to give to the nearer door.
+      One report says to add water to broth and share.
 
 
-      A plate at that door fits it.
+      A soup pot fits that teaching.
 
 
-      A soup pot at that door fits it too.
+      Another says a small gift counts.
 
 
-      Listening can fit a quiet room.
+      A small present fits it too.
+
+
+      Listening can fit a quiet corner.
 
 
       It can also fit three cups.
@@ -71,16 +83,10 @@ steps:
       Sami picks sharing with a neighbour.
 
 
-      He points at two scenes.
+      He points at two pictures and says why.
 
 
-      He says why each one fits.
-
-
-      If he gets stuck, he asks his grandma.
-
-
-      Asking for help is fine.'
+      If he gets stuck, he asks his grandma.'
   - type: example
     title: Watch how
     setup: Watch how Sami does it.
@@ -88,13 +94,17 @@ steps:
     - label: Pick
       text: Sharing with a neighbour.
     - label: One
-      text: A plate at a door.
+      text: A soup pot.
     - label: Two
-      text: A soup pot by a door.
+      text: A small present.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: h:bukhari-6020
+    source: h:muslim-2625
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6017
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -106,7 +116,7 @@ steps:
   - type: sort
     id: guided
     evidence: guided
-    prompt: Match the scenes.
+    prompt: Match the pictures.
     categories:
     - id: gift
       label: Sharing with a neighbour
@@ -114,10 +124,10 @@ steps:
       label: Listening
     items:
     - id: i1
-      text: A plate by a door
+      text: A small present
       category: gift
       feedback: Yes.
-      picture: hd-g02-plate-door
+      picture: is-g02-present
     - id: i2
       text: Three cups
       category: listen
@@ -128,49 +138,52 @@ steps:
       category: gift
       feedback: Yes.
       picture: hd-g02-soup-pot
-    hint: What could someone do with each?
+    hint: Which lesson does each one remind you of?
   - type: choice
     id: own
     evidence: independent
-    prompt: Which two scenes show sharing?
+    prompt: Which two pictures remind us of sharing?
     options:
     - id: a
-      text: A plate at a door and a soup pot.
-      picture: hd-g02-plate-door
+      text: A soup pot and a small present.
+      picture: hd-g02-soup-pot
       correct: true
-      feedback: Yes. Two scenes.
+      feedback: Yes. Two pictures.
     - id: b
-      text: A plate at a door and three cups.
+      text: A soup pot and three cups.
       picture: hd-g02-three-cups
-      feedback: Three cups fit listening here.
+      feedback: Three cups remind us of listening.
     - id: c
-      text: A soup pot and a quiet window.
+      text: A present and a quiet corner.
       picture: is-g02-window-light
-      feedback: The window fits listening.
-    unsure: That is fine. Look at the pictures again.
+      feedback: The quiet corner reminds us of listening.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to how the example went.
     retry:
-      prompt: Which two show good listening?
+      prompt: Which two remind us of listening?
       options:
       - id: a
-        text: A quiet window and three cups.
+        text: A quiet corner and three cups.
+        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
-        text: A quiet window and a soup pot.
-        feedback: The soup pot fits sharing.
+        text: A quiet corner and a soup pot.
+        picture: hd-g02-soup-pot
+        feedback: The soup pot reminds us of sharing.
       - id: c
-        text: Three cups and a bike.
-        feedback: The bike fits who greets first.
+        text: Three cups and a bicycle.
+        picture: hd-g02-bicycle
+        feedback: The bicycle reminds us who greets first.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Tell your grown-up one teaching and two scenes.
+    text: Tell your grown-up one teaching and two pictures.
 recall:
 - id: hd-g02.u8.l32.r1
-  q: Can one teaching fit two scenes?
+  q: Can one teaching fit two pictures?
   a: Yes.
 - id: hd-g02.u8.l32.r2
   q: Name a teaching you liked.
@@ -178,4 +191,4 @@ recall:
 paper:
   title: My two scenes
   text: Draw two scenes of one teaching.
-adult_note: Let your child choose the teaching and explain.
+adult_note: Let your child choose. Accept any reason that fits.

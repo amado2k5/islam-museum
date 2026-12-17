@@ -6,13 +6,21 @@ title: A tiny gift
 question: Is a tiny gift still a gift?
 outcome:
   id: hd-g02.u7.o2
-  can: retell not looking down on a small gift
+  can: retell that no gift between neighbours is too small
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -25,23 +33,23 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A friend gives you one date. What do you say?
+    prompt: A friend offers you one date. Your mum says yes. What can you say?
     options:
     - id: a
-      text: Thank you, so kind.
+      text: Thank you for the date.
       correct: true
       feedback: Yes. Thank them.
     - id: b
       text: Do you have more?
       feedback: Thank them for this one first.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-dates
+    asset: is-g02-present
   - type: story
     text: 'A report talks about gifts between neighbours.
 
@@ -49,19 +57,19 @@ steps:
       Prophet Muhammad spoke to Muslim women about them.
 
 
-      Do not look down on a small gift.
+      No gift should be thought too small.
 
 
-      Even a very tiny gift can be given.
+      The report names even a sheep''s foot, a little food.
 
 
       Lina shows one way to take a gift.
 
 
-      Her neighbour gives one small flower.
+      Her neighbour offers one small flower.
 
 
-      Her mum is beside her.
+      Her mum is beside her and nods.
 
 
       Lina says, "Thank you."
@@ -70,16 +78,16 @@ steps:
       She puts the flower in a cup of water.
 
 
-      Her neighbour is glad.
-
-
       Lina may wish it were bigger.
 
 
       A wish like that is all right.
 
 
-      She can still be thankful and kind.'
+      She can still be thankful and kind.
+
+
+      You can also say no kindly.'
   - type: example
     title: Watch how
     setup: Watch how Lina takes it.
@@ -106,20 +114,20 @@ steps:
     - id: good
       label: Glad reply
     - id: 'no'
-      label: Looks down on it
+      label: Makes fun of it
     items:
     - id: i1
       text: Thank you for the date
       category: good
       feedback: Yes.
     - id: i2
-      text: Only one? How small
+      text: That is too small to want
       category: 'no'
       feedback: That may make the giver sad.
     - id: i3
-      text: I will put it in water
+      text: Thank you for the flower
       category: good
-      feedback: Yes. You care for it.
+      feedback: Yes.
     hint: How would the giver feel?
   - type: choice
     id: own
@@ -134,23 +142,23 @@ steps:
       text: Say you have better bread at home.
       feedback: That may make them sad.
     - id: c
-      text: Take it and say nothing.
-      feedback: A thank you shows you noticed.
-    unsure: That is fine. Look at the pictures again.
+      text: Laugh at how small it is.
+      feedback: That may make them sad.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
       prompt: Your gift is small. Can you still give it?
       options:
       - id: a
-        text: Yes, gladly.
+        text: Yes, if you want to.
         correct: true
-        feedback: Yes. It counts.
+        feedback: Yes. Small gifts count.
       - id: b
         text: No, wait until it is big.
-        feedback: A small gift can be given now.
+        feedback: A small gift can still be given.
       - id: c
-        text: Only if nobody sees it.
-        feedback: There is no need to hide it.
+        text: Only if it cost a lot.
+        feedback: Cost does not matter here.
 - id: my-work
   title: My work
   minutes: 1
@@ -159,9 +167,7 @@ steps:
     text: Say "Thank you, that is kind."
   - type: safety
     title: Stay safe
-    text: Ask your grown-up before eating any gift of food.
-  - type: figure
-    asset: is-g02-bread
+    text: Ask your grown-up before you take any gift or eat food. You can say no.
   - type: figure
     asset: is-g02-present
 recall:
@@ -169,9 +175,9 @@ recall:
   q: Can a small gift count?
   a: Yes.
 - id: hd-g02.u7.l26.r2
-  q: What do you say for a gift?
+  q: What can you say for a gift?
   a: Thank you.
 paper:
   title: Small gift
   text: Draw one small flower.
-adult_note: Model saying thank you for small things.
+adult_note: Model thanks for small things. Your child may say no to any gift.

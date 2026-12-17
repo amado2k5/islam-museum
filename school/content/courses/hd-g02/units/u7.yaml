@@ -3,7 +3,7 @@ number: 7
 slug: unit-7
 title: Small gifts
 question: Can a small gift matter?
-intro: A tiny gift counts. Make more soup and share it.
+intro: A tiny gift counts. Families can share a little, if they choose.
 lessons:
 - hd-g02.u7.l25
 - hd-g02.u7.l26
@@ -12,14 +12,14 @@ lessons:
 likely_error: Thinking a gift must be big.
 repair: A small gift counts.
 summary_points:
-- Give first to the nearest door.
-- A small gift counts.
-- Add water to share soup.
-- A little can be shared.
-key_visual: hd-g02-plate-door
+- 'Aisha was told: the nearer door.'
+- No gift is too small.
+- 'The broth report: add water and share.'
+- Share only what is spare.
+key_visual: is-g02-present
 handout:
   title: A small note
-  task: Make a small note or drawing to give.
+  task: Make a small drawing you could give.
   needs: Paper and a pencil. A grown-up.
 investigation:
   id: hd-g02.u7.inv
@@ -44,15 +44,15 @@ investigation:
         feedback: Yes.
       - id: b
         text: Only if it is big
-        feedback: Even a small gift can be given.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Even a small gift counts.
+      unsure: That is fine. Read the step above again.
       hint: Think back to the report.
   - id: step2
     title: Try it
     minutes: 5
     blocks:
     - type: story
-      text: Lina takes it next door with Dad.
+      text: Lina shows Dad her card.
     - type: order
       id: act2
       evidence: guided
@@ -61,20 +61,20 @@ investigation:
       - id: i1
         text: Make it
       - id: i2
-        text: Walk with Dad
+        text: Show Dad
       - id: i3
-        text: Give it
+        text: Give it together, if you choose
       orders:
       - - i1
         - i2
         - i3
-      why: Make, walk, give.
+      why: Make, show, then give if you choose.
       hint: Think how Lina did it.
-  product: A small gift given.
+  product: A small gift made.
   self_check:
   - I made it myself.
-  - I went with a grown-up.
-  - I said a kind word.
+  - I showed my grown-up.
+  - We chose if and when to give.
   paper: Draw your gift.
 checks:
   a:
@@ -84,23 +84,23 @@ checks:
     - id: hd-g02.u7.ca.1
       goal: hd-g02.u7.o1
       kind: recall
-      rationale: Checks point to the nearest door.
+      rationale: Checks say that the report named the nearer door.
       type: choice
-      prompt: Whom do you give to first?
+      prompt: In the report, which neighbour gets the gift?
       options:
       - id: a
-        text: The nearest door
+        text: The nearer door
         correct: true
         feedback: Yes.
       - id: b
         text: The farthest
         feedback: The report looks at the nearer door.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u7.ca.2
       goal: hd-g02.u7.o2
       kind: meaning
-      rationale: Checks retell not looking down on a small gift.
+      rationale: Checks retell that no gift between neighbours is too small.
       type: choice
       prompt: Is one date a gift?
       options:
@@ -111,12 +111,12 @@ checks:
       - id: b
         text: No, it is too small
         feedback: A small gift still counts.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u7.ca.3
       goal: hd-g02.u7.o3
       kind: source
-      rationale: Checks retell the soup report.
+      rationale: Checks retell the broth report.
       show: h:muslim-2625
       type: choice
       prompt: This report says to add water to what?
@@ -128,39 +128,39 @@ checks:
       - id: b
         text: Tea
         feedback: The report speaks of cooking broth.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u7.ca.4
       goal: hd-g02.u7.o4
       kind: apply
-      rationale: Checks choose a little share.
+      rationale: Checks choose a small share, if it is spare.
       type: choice
-      prompt: You have one apple. What helps?
+      prompt: You have a spare apple. Your grown-up says yes. What?
       options:
       - id: a
         text: Share half
         correct: true
         feedback: Yes.
       - id: b
-        text: Wait until you have more
-        feedback: Half can be shared now.
-      unsure: That is fine. Look at the pictures again.
+        text: Hide it away
+        feedback: Your grown-up said you may share.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u7.ca.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A new neighbour has little. What?
+      prompt: Your family welcomes a new neighbour. What?
       options:
       - id: a
-        text: Offer a small share
+        text: Say a kind hello
         correct: true
         feedback: Yes.
       - id: b
-        text: Wait until you have lots
-        feedback: A little can help now.
-      unsure: That is fine. Look at the pictures again.
+        text: Laugh at their things
+        feedback: That may hurt them.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
   b:
     id: hd-g02.u7.cb
@@ -169,7 +169,7 @@ checks:
     - id: hd-g02.u7.cb.1
       goal: hd-g02.u7.o1
       kind: recall
-      rationale: Checks point to the nearest door.
+      rationale: Checks say that the report named the nearer door.
       type: choice
       prompt: Who asked about two neighbours?
       options:
@@ -180,31 +180,31 @@ checks:
       - id: b
         text: Lina
         feedback: Lina is in our stories. Aisha asked.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u7.cb.2
       goal: hd-g02.u7.o2
       kind: meaning
-      rationale: Checks retell not looking down on a small gift.
+      rationale: Checks retell that no gift between neighbours is too small.
       type: choice
       prompt: What should you not do to a small gift?
       options:
       - id: a
-        text: Look down on it
+        text: Make fun of it
         correct: true
         feedback: Yes.
       - id: b
         text: Thank them for it
         feedback: Thanking is a kind thing to do.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u7.cb.3
       goal: hd-g02.u7.o3
       kind: source
-      rationale: Checks retell the soup report.
+      rationale: Checks retell the broth report.
       show: h:bukhari-6017
       type: choice
-      prompt: Whose small gift should nobody look down on?
+      prompt: Whose small gift should nobody think too small?
       options:
       - id: a
         text: A neighbour's
@@ -213,12 +213,12 @@ checks:
       - id: b
         text: Only a rich person
         feedback: The report speaks of people living near.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u7.cb.4
       goal: hd-g02.u7.o4
       kind: apply
-      rationale: Checks choose a little share.
+      rationale: Checks choose a small share, if it is spare.
       type: choice
       prompt: A neighbour gives a little bread. What?
       options:
@@ -229,26 +229,34 @@ checks:
       - id: b
         text: Say you have more at home
         feedback: That may make them sad.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u7.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: You have two crayons. A friend has none?
+      prompt: You have many crayons. A friend has none?
       options:
       - id: a
-        text: Lend one
+        text: Lend one, or ask for spares
         correct: true
         feedback: Yes.
       - id: b
-        text: Let them watch you draw
-        feedback: Your friend would like to draw too.
-      unsure: That is fine. Look at the pictures again.
+        text: Hide all your crayons
+        feedback: Your friend still has none.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json

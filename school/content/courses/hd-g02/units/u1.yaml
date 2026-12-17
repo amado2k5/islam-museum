@@ -3,19 +3,19 @@ number: 1
 slug: unit-1
 title: A careful listener
 question: How does a careful listener listen?
-intro: Prophet Muhammad often said things three times. A good listener looks and waits.
+intro: Prophet Muhammad often said things three times so people understood. A good listener waits and follows the words.
 lessons:
 - hd-g02.u1.l1
 - hd-g02.u1.l2
 - hd-g02.u1.l3
 - hd-g02.u1.l4
-likely_error: Thinking listening means only staying still.
-repair: Listening means hearing and remembering.
+likely_error: Thinking listening means only looking or staying still.
+repair: Listening means following and remembering the words.
 summary_points:
-- He often said things three times.
-- A listener looks and waits.
+- He often said things three times, so people understood.
+- A listener waits and follows the words.
 - Rushing can cause mix-ups.
-- He liked to hear the Qur'an.
+- He liked to hear the Qur'an from others.
 key_visual: hd-g02-chat-bubbles
 handout:
   title: Message game
@@ -39,23 +39,23 @@ investigation:
       prompt: Put these in order.
       items:
       - id: i1
-        text: Say it
+        text: Lina asks Omar to listen
       - id: i2
-        text: Listen
+        text: Lina says the rule
       - id: i3
-        text: Say it back
+        text: Omar says it back or shows it
       orders:
       - - i1
         - i2
         - i3
-      why: Say, listen, say back.
-      hint: Think how a message travels.
+      why: Get ready, say it, then check it.
+      hint: Which step checks what Omar understood?
   - id: step2
     title: Try it
     minutes: 5
     blocks:
     - type: story
-      text: Omar says it back kindly.
+      text: Omar is not sure of one word.
     - type: choice
       id: act2
       evidence: guided
@@ -68,13 +68,13 @@ investigation:
       - id: b
         text: Guess the words
         feedback: A guess may be wrong. Asking helps.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Read the step above again.
       hint: Think of Lina and her rule.
   product: One message said back.
   self_check:
-  - I looked.
-  - I waited.
-  - I said it back.
+  - I listened in my own way.
+  - I asked if I was unsure.
+  - I said it back or showed it.
   paper: Draw two speech bubbles.
 checks:
   a:
@@ -84,9 +84,9 @@ checks:
     - id: hd-g02.u1.ca.1
       goal: hd-g02.u1.o1
       kind: recall
-      rationale: Checks retell that he said things three times.
+      rationale: Checks retell that he often said things three times so people understood.
       type: choice
-      prompt: How many times did he often say things?
+      prompt: In Anas's report, how many times?
       options:
       - id: a
         text: Three times
@@ -94,24 +94,24 @@ checks:
         feedback: Yes.
       - id: b
         text: Only once
-        feedback: He repeated words so people understood.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Anas told us he repeated words.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u1.ca.2
       goal: hd-g02.u1.o2
       kind: meaning
-      rationale: Checks choose looking, waiting and being quiet.
+      rationale: Checks choose ways to follow what someone says.
       type: choice
       prompt: What shows listening?
       options:
       - id: a
-        text: Looking and waiting
+        text: Waiting and hearing it all
         correct: true
         feedback: Yes.
       - id: b
         text: Talking at the same time
         feedback: Two voices at once are hard to hear.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u1.ca.3
       goal: hd-g02.u1.o3
@@ -128,12 +128,12 @@ checks:
       - id: b
         text: So they would hurry
         feedback: The report says it was for understanding.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u1.ca.4
       goal: hd-g02.u1.o4
       kind: apply
-      rationale: Checks retell that he liked hearing it from another.
+      rationale: Checks retell that he liked hearing the Qur'an from another person.
       type: choice
       prompt: A story starts. Your toy is loud. What helps?
       options:
@@ -144,7 +144,7 @@ checks:
       - id: b
         text: Play it behind your back
         feedback: The noise still reaches your ears.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u1.ca.5
       goal: transfer
@@ -160,7 +160,7 @@ checks:
       - id: b
         text: Say it very fast
         feedback: Fast words can get mixed up.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
   b:
     id: hd-g02.u1.cb
@@ -169,7 +169,7 @@ checks:
     - id: hd-g02.u1.cb.1
       goal: hd-g02.u1.o1
       kind: recall
-      rationale: Checks retell that he said things three times.
+      rationale: Checks retell that he often said things three times so people understood.
       type: choice
       prompt: Who told of the three times?
       options:
@@ -180,12 +180,12 @@ checks:
       - id: b
         text: Lina
         feedback: Lina is in our stories. She did not tell it.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u1.cb.2
       goal: hd-g02.u1.o2
       kind: meaning
-      rationale: Checks choose looking, waiting and being quiet.
+      rationale: Checks choose ways to follow what someone says.
       type: choice
       prompt: What can rushing cause?
       options:
@@ -196,7 +196,7 @@ checks:
       - id: b
         text: A clearer message
         feedback: Hurry makes words easier to miss.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u1.cb.3
       goal: hd-g02.u1.o3
@@ -213,23 +213,23 @@ checks:
       - id: b
         text: Only reciting it himself
         feedback: He also liked hearing it from others.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u1.cb.4
       goal: hd-g02.u1.o4
       kind: apply
-      rationale: Checks retell that he liked hearing it from another.
+      rationale: Checks retell that he liked hearing the Qur'an from another person.
       type: choice
       prompt: Grandpa talks. What helps?
       options:
       - id: a
-        text: Look at him
+        text: Pause the game and listen
         correct: true
         feedback: Yes.
       - id: b
-        text: Play while he talks
-        feedback: Play can pull your mind away.
-      unsure: That is fine. Look at the pictures again.
+        text: Keep the loud game going
+        feedback: Loud play can cover his words.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u1.cb.5
       goal: transfer
@@ -245,10 +245,18 @@ checks:
       - id: b
         text: Guess the missing words
         feedback: A guess may be wrong. Ask again.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json

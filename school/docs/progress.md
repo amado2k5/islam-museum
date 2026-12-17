@@ -245,3 +245,5 @@ Grade 1, 17 December 2026: **`hd-g01` released** on the AI review route (D20); l
 - `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.
 
 - Note for `is-g04`: the two whole-site browser crawls did not finish on this machine under load; see `evidence/2026-12-16/checks-is-g04.md`.
+
+- Grade 2, 17 December 2026: Hadith 2 (`hd-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 311 pages); `reviews/hd-g02/`. 95 findings: 84 fixed, 5 rejected with reasons, 6 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Islamic History (`ih-g02`).

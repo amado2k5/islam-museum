@@ -6,13 +6,21 @@ title: Greet all
 question: Whom did Prophet Muhammad say to greet?
 outcome:
   id: hd-g02.u3.o1
-  can: say we greet those we know and do not
+  can: say whom the report speaks of greeting
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms:
 - id: greeting
@@ -28,16 +36,16 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: You meet your grandma's friend. What can you do, with her?
+    prompt: You meet Grandma's friend, with Grandma. What can you do?
     options:
     - id: a
-      text: Say hello kindly.
+      text: Smile and say hello.
       correct: true
       feedback: Yes. A kind greeting.
     - id: b
-      text: Wait until she is your own friend.
-      feedback: You can greet with Grandma beside you.
-    unsure: That is fine. Look at the pictures again.
+      text: Ask for a sweet first.
+      feedback: That asks for something. A hello comes first.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -52,16 +60,16 @@ steps:
       The answer spoke of giving food.
 
 
-      It also spoke of greeting with peace.
+      It also spoke of the greeting of peace.
 
 
-      Greet those you know.
+      It is for people you know and do not know.
 
 
-      Greet those you do not know too.
+      Muslims say, "As-salamu alaykum."
 
 
-      Muslims greet with words of peace.
+      It means, "Peace be upon you."
 
 
       Sami and his mum meet a neighbour.
@@ -73,16 +81,16 @@ steps:
       He says a kind hello.
 
 
-      She smiles back.
+      The neighbour smiles and waves back.
 
 
       Some children feel shy at first.
 
 
-      Feeling shy is all right.
+      A wave or a smile is fine too.
 
 
-      A small wave can be a start.'
+      If you feel worried, you do not have to greet.'
   - type: gloss
     term: greeting
   - type: example
@@ -116,32 +124,32 @@ steps:
     - id: c
       text: Only grown-ups you know.
       feedback: The report is wider than that.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
-    prompt: A new neighbour waves. You are with Dad. What is good?
+    prompt: A new neighbour waves. You are with Dad. What is friendly?
     options:
     - id: a
-      text: Greet them back.
+      text: Wave or say hello back.
       correct: true
       feedback: Yes. Kind and safe.
     - id: b
-      text: Look down and say nothing.
-      feedback: Shy is fine. A small wave helps.
+      text: Run off away from Dad.
+      feedback: Stay beside Dad. A wave is enough.
     - id: c
-      text: Wait until you learn their name.
-      feedback: You can greet before knowing names.
-    unsure: That is fine. Look at the pictures again.
+      text: Tell them your home address.
+      feedback: Your address stays private.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
-      prompt: A stranger says hello at the park. What is safe?
+      prompt: Someone you do not know says hello at the park. What is safe?
       options:
       - id: a
-        text: Stay by your grown-up and ask them.
+        text: Stay by your grown-up.
         correct: true
-        feedback: Yes. Safe first.
+        feedback: Yes. Your grown-up can answer.
       - id: b
         text: Go over alone to say hello.
         feedback: Stay close to your grown-up.
@@ -153,22 +161,20 @@ steps:
   minutes: 1
   blocks:
   - type: text
-    text: Greet one person with your grown-up.
+    text: Greet one person with your grown-up, if you want to.
   - type: safety
     title: Stay safe
-    text: Greet strangers only beside a grown-up you trust.
+    text: Stay with your grown-up when you meet new people. If worried, you need not greet.
   - type: figure
-    asset: is-g02-door
-  - type: figure
-    asset: is-g02-window-light
+    asset: hd-g02-story-greet
 recall:
 - id: hd-g02.u3.l9.r1
-  q: Whom can we greet?
-  a: Those we know and do not.
+  q: Whom does the report speak of greeting?
+  a: Those we know and do not know.
 - id: hd-g02.u3.l9.r2
-  q: With whom do you greet?
-  a: A grown-up.
+  q: What does As-salamu alaykum mean?
+  a: Peace be upon you.
 paper:
   title: Waving
-  text: Draw two waving flags of colour.
-adult_note: Model a greeting yourself. Keep the safety rule clear.
+  text: Draw a hand waving hello.
+adult_note: Model a greeting yourself. Your child may wave, speak or stay quiet.

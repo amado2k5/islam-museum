@@ -6,13 +6,21 @@ title: Keep the words
 question: Can we change the words?
 outcome:
   id: hd-g02.u2.o3
-  can: choose the unchanged message
+  can: choose the message that was not changed
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -29,19 +37,21 @@ steps:
     options:
     - id: a
       text: Two apples.
+      picture: hd-g02-apple
       correct: true
       feedback: Yes. Keep it the same.
     - id: b
-      text: Some apples.
+      text: Some apples from the basket.
+      picture: is-g02-food-basket
       feedback: That drops the number.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-share-plate
+    asset: hd-g02-apple
   - type: story
     text: 'Omar hears, "Buy two apples."
 
@@ -55,42 +65,36 @@ steps:
       That would change the message.
 
 
-      He could say, "Buy two apples."
+      He could say, "Get two apples, please."
 
 
-      That keeps it the same.
+      The words are a little different.
 
 
-      A careful teller adds nothing.
+      The message is still the same.
+
+
+      A careful teller adds nothing new.
 
 
       A careful teller drops nothing.
 
 
-      Anas told what Prophet Muhammad used to do.
-
-
-      We try to keep such words with care.
-
-
-      Listening well makes this easier.
+      We tell reports about Prophet Muhammad with this care.
 
 
       If Omar forgets, he can ask again.
 
 
-      Forgetting happens to everyone.
-
-
-      Asking again can help him.'
+      Forgetting happens to everyone.'
   - type: example
     title: Watch how
     setup: Watch how Omar tells it.
     moves:
     - label: Hear
-      text: Two apples.
+      text: Buy two apples.
     - label: Tell
-      text: Two apples, the same.
+      text: Get two apples, please.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -113,63 +117,68 @@ steps:
       text: Mum says one. You say one.
       category: same
       feedback: Yes. The same.
+      picture: is-g02-one-stone
     - id: i2
       text: Mum says one. You say five.
       category: changed
       feedback: The number changed.
+      picture: is-g02-five-stones
     - id: i3
-      text: Mum says blue. You say blue.
+      text: Mum says a quiet game. You say a quiet game.
       category: same
       feedback: Yes. The same.
+      picture: is-g02-window-light
     hint: Check the words side by side.
   - type: choice
     id: own
     evidence: independent
-    prompt: Dad says, "Come at sunset." What do you tell Sami?
+    prompt: Dad says, "Bring two cups." What do you tell Sami?
     options:
     - id: a
-      text: Come at sunset.
+      text: Bring two cups.
+      picture: hd-g02-two-cups
       correct: true
       feedback: Yes. Kept the same.
     - id: b
-      text: Come soon.
-      feedback: That drops the time Dad said.
+      text: Bring some cups.
+      picture: hd-g02-many-cups
+      feedback: That drops the number.
     - id: c
-      text: Come after dinner.
-      feedback: That is a different time.
-    unsure: That is fine. Look at the pictures again.
+      text: Bring three cups.
+      picture: hd-g02-three-cups
+      feedback: That adds one more.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
-      prompt: Grandma says, "Feed the cat." What do you tell?
+      prompt: Grandma says, "Put the toy car in the box." What do you tell?
       options:
       - id: a
-        text: Feed the cat.
+        text: Put the toy car in the box.
+        picture: is-g02-toy-car
         correct: true
         feedback: Yes. The same.
       - id: b
-        text: Feed the cat two times.
-        feedback: That adds something new.
+        text: Put all the toys in the box.
+        picture: is-g02-toy-box
+        feedback: That adds more toys.
       - id: c
-        text: Give the cat water.
-        feedback: That changes what to give.
+        text: Put the blocks in the box.
+        picture: is-g02-blocks
+        feedback: That changes what to put away.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Repeat a short message exactly.
-  - type: figure
-    asset: is-g02-cat
-  - type: figure
-    asset: is-g02-sunset
+    text: Tell a short message without changing it.
 recall:
 - id: hd-g02.u2.l7.r1
   q: What does a careful teller add?
-  a: Nothing.
+  a: Nothing new.
 - id: hd-g02.u2.l7.r2
   q: What did Omar keep?
-  a: The words.
+  a: The message.
 paper:
   title: Two apples
   text: Draw two apples.
-adult_note: Play a short message game.
+adult_note: Play a message game. Check the meaning stayed the same.

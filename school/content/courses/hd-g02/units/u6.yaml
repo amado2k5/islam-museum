@@ -3,7 +3,7 @@ number: 6
 slug: unit-6
 title: Good words
 question: What should we say to neighbours?
-intro: A believer does not hurt neighbours. Good words are kind.
+intro: The report says not to hurt neighbours. Good words are kind.
 lessons:
 - hd-g02.u6.l21
 - hd-g02.u6.l22
@@ -13,9 +13,9 @@ likely_error: Thinking being kind is only for family.
 repair: Neighbours and guests too.
 summary_points:
 - Do not hurt neighbours.
-- Say good words or stay quiet.
-- Welcome guests.
-- Tell a grown-up if hurt.
+- Say good words, or pause instead of hurtful ones.
+- Welcome guests in small ways.
+- Tell a grown-up if you are hurt.
 key_visual: is-g02-window-light
 handout:
   title: Kind jar
@@ -32,20 +32,20 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: Omar hears a friend spill paint.
+      text: Omar sees his friend spill paint.
     - type: choice
       id: act1
       evidence: guided
       prompt: What is good to say?
       options:
       - id: a
-        text: Let me help
+        text: I can get a towel
         correct: true
         feedback: Yes.
       - id: b
         text: Look what you did!
         feedback: That may upset them. Offer help.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Read the step above again.
       hint: How would your friend feel?
   - id: step2
     title: Try it
@@ -70,11 +70,11 @@ investigation:
         - i3
       why: Feel, count, speak.
       hint: Think of Sami.
-  product: A kind-word jar.
+  product: A good word and a calm pause.
   self_check:
   - I chose a good word.
-  - I kept quiet when cross.
-  - I welcomed a guest.
+  - I paused when cross.
+  - I said a good word to my grown-up.
   paper: Draw a jar.
 checks:
   a:
@@ -84,23 +84,23 @@ checks:
     - id: hd-g02.u6.ca.1
       goal: hd-g02.u6.o1
       kind: recall
-      rationale: Checks choose not hurting neighbours.
+      rationale: Checks choose actions that are careful with neighbours.
       type: choice
-      prompt: What should a believer not do to a neighbour?
+      prompt: Which is careful with a neighbour?
       options:
       - id: a
-        text: Harm them
+        text: Playing ball far from their window
         correct: true
         feedback: Yes.
       - id: b
-        text: Visit them
-        feedback: A kind visit does no harm.
-      unsure: That is fine. Look at the pictures again.
+        text: Kicking balls at their window
+        feedback: The glass could break.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u6.ca.2
       goal: hd-g02.u6.o2
       kind: meaning
-      rationale: Checks sort kind and unkind words.
+      rationale: Checks sort kind and hurtful words.
       type: choice
       prompt: Which is a good word?
       options:
@@ -109,36 +109,36 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: Give me that
-        feedback: Try asking with please.
-      unsure: That is fine. Look at the pictures again.
+        text: You always get it wrong
+        feedback: That can hurt feelings.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u6.ca.3
       goal: hd-g02.u6.o3
       kind: source
-      rationale: Checks choose quiet instead of unkind words.
+      rationale: Checks choose a pause instead of hurtful words.
       show: h:bukhari-6018
       type: choice
       prompt: This report says to say good or what?
       options:
       - id: a
-        text: Stay quiet
+        text: Stay silent
         correct: true
         feedback: Yes.
       - id: b
         text: Say whatever you like
-        feedback: The report asks us to choose words.
-      unsure: That is fine. Look at the pictures again.
+        feedback: The report asks us to choose good words.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u6.ca.4
       goal: hd-g02.u6.o4
       kind: apply
-      rationale: Checks choose water, a seat and a welcome.
+      rationale: Checks choose small ways to welcome a guest.
       type: choice
       prompt: A guest is thirsty. What helps?
       options:
       - id: a
-        text: Offer water
+        text: Ask Dad for water
         picture: is-g02-cup-water
         correct: true
         feedback: Yes.
@@ -146,7 +146,7 @@ checks:
         text: Show them your toys
         picture: is-g02-toy-box
         feedback: Toys can wait. Water helps now.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u6.ca.5
       goal: transfer
@@ -156,13 +156,13 @@ checks:
       prompt: You feel cross. What helps?
       options:
       - id: a
-        text: Breathe first
+        text: Pause first
         correct: true
         feedback: Yes.
       - id: b
         text: Whisper a mean word
-        feedback: A whisper can still sting.
-      unsure: That is fine. Look at the pictures again.
+        feedback: A whisper can still hurt.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
   b:
     id: hd-g02.u6.cb
@@ -171,7 +171,7 @@ checks:
     - id: hd-g02.u6.cb.1
       goal: hd-g02.u6.o1
       kind: recall
-      rationale: Checks choose not hurting neighbours.
+      rationale: Checks choose actions that are careful with neighbours.
       type: choice
       prompt: What does generous mean?
       options:
@@ -182,12 +182,12 @@ checks:
       - id: b
         text: Keeping the best back
         feedback: Generous means glad to give.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u6.cb.2
       goal: hd-g02.u6.o2
       kind: meaning
-      rationale: Checks sort kind and unkind words.
+      rationale: Checks sort kind and hurtful words.
       type: choice
       prompt: What is a neighbour?
       options:
@@ -198,12 +198,12 @@ checks:
       - id: b
         text: Only someone in your family
         feedback: A neighbour is someone who lives near.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u6.cb.3
       goal: hd-g02.u6.o3
       kind: source
-      rationale: Checks choose quiet instead of unkind words.
+      rationale: Checks choose a pause instead of hurtful words.
       show: h:bukhari-6018
       type: choice
       prompt: Which visitor does this report also speak of?
@@ -215,12 +215,12 @@ checks:
       - id: b
         text: Teachers
         feedback: Think of someone who visits.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u6.cb.4
       goal: hd-g02.u6.o4
       kind: apply
-      rationale: Checks choose water, a seat and a welcome.
+      rationale: Checks choose small ways to welcome a guest.
       type: choice
       prompt: Your ball lands next door. What?
       options:
@@ -231,7 +231,7 @@ checks:
       - id: b
         text: Slip in and grab it
         feedback: It is their garden. Ask first.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u6.cb.5
       goal: transfer
@@ -247,10 +247,18 @@ checks:
       - id: b
         text: Keep it to yourself
         feedback: Hurt should not stay hidden.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json

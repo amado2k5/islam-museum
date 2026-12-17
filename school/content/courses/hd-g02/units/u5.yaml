@@ -3,23 +3,23 @@ number: 5
 slug: unit-5
 title: At the door
 question: What can we do at a door?
-intro: We knock, greet and wait. We go back after three tries.
+intro: We knock, greet and ask, then wait for a yes. If no yes comes, we go back.
 lessons:
 - hd-g02.u5.l17
 - hd-g02.u5.l18
 - hd-g02.u5.l19
 - hd-g02.u5.l20
 likely_error: Thinking knocking again and again is fine.
-repair: Three tries and then go back.
+repair: Ask up to three times. Go back if no yes comes.
 summary_points:
-- Greet when you ask to come in.
-- Ask up to three times.
-- Knock, greet, then wait.
-- A grown-up opens the door.
+- He greeted when he asked to come in.
+- Ask up to three times, then go back.
+- Go back at once if told no.
+- Your own grown-up opens the outside door.
 key_visual: is-g02-door
 handout:
   title: Door practice
-  task: Knock and greet at a room door.
+  task: Knock and ask at a room door at home.
   needs: Paper and a pencil. A grown-up.
 investigation:
   id: hd-g02.u5.inv
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: Sami stands at a shut door.
+      text: Sami and Dad stand at a shut door.
     - type: order
       id: act1
       evidence: guided
@@ -41,40 +41,40 @@ investigation:
       - id: i1
         text: Knock
       - id: i2
-        text: Greet
+        text: Greet and ask
       - id: i3
         text: Wait
       orders:
       - - i1
         - i2
         - i3
-      why: Knock, greet, wait.
+      why: Knock, ask, wait.
       hint: Act it out in your head.
   - id: step2
     title: Try it
     minutes: 5
     blocks:
     - type: story
-      text: Nobody answers three times.
+      text: Nobody says yes after three asks.
     - type: choice
       id: act2
       evidence: guided
       prompt: What next?
       options:
       - id: a
-        text: Go back kindly
+        text: Go back with Dad
         correct: true
         feedback: Yes.
       - id: b
         text: Knock a fourth time
-        feedback: Three tries are enough.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Three asks are the most.
+      unsure: That is fine. Read the step above again.
       hint: Think of Sami's visit.
   product: A door practice.
   self_check:
   - I knocked softly.
-  - I greeted.
-  - I waited.
+  - I asked to come in.
+  - I waited, and went back if no yes.
   paper: Draw a door.
 checks:
   a:
@@ -84,9 +84,9 @@ checks:
     - id: hd-g02.u5.ca.1
       goal: hd-g02.u5.o1
       kind: recall
-      rationale: Checks retell that he greeted three times at a door.
+      rationale: Checks retell that he greeted when he asked to come in.
       type: choice
-      prompt: How many tries at a door?
+      prompt: In the report, how many asks at most?
       options:
       - id: a
         text: Three
@@ -95,31 +95,31 @@ checks:
       - id: b
         text: Only one
         feedback: The report allows more than one.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u5.ca.2
       goal: hd-g02.u5.o2
       kind: meaning
-      rationale: Checks choose going back after three tries.
+      rationale: Checks choose going back when no yes comes.
       type: choice
-      prompt: What comes after knock and greet?
+      prompt: What comes after knock and ask?
       options:
       - id: a
-        text: Wait
+        text: Wait for a yes
         correct: true
         feedback: Yes.
       - id: b
         text: Open the door
         feedback: Wait until someone says yes.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u5.ca.3
       goal: hd-g02.u5.o3
       kind: source
-      rationale: Checks order knock, greet, wait.
+      rationale: Checks order knock, greet and ask, then wait.
       show: h:bukhari-95
       type: choice
-      prompt: How many times did he often greet?
+      prompt: How many times did he greet when asking to come in?
       options:
       - id: a
         text: Three times
@@ -128,23 +128,23 @@ checks:
       - id: b
         text: Only once
         feedback: Anas told of more than once.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u5.ca.4
       goal: hd-g02.u5.o4
       kind: apply
-      rationale: Checks choose that a grown-up opens the door.
+      rationale: Checks choose that your own grown-up opens the outside door.
       type: choice
       prompt: A knock comes at home. What is safe?
       options:
       - id: a
-        text: Call a grown-up
+        text: Call your grown-up
         correct: true
         feedback: Yes.
       - id: b
         text: Open if you know the voice
         feedback: Still call your grown-up first.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u5.ca.5
       goal: transfer
@@ -154,13 +154,13 @@ checks:
       prompt: Brother says "Not now." What helps?
       options:
       - id: a
-        text: Wait kindly
+        text: Go and try another time
         correct: true
         feedback: Yes.
       - id: b
         text: Keep asking him
-        feedback: Give him some time.
-      unsure: That is fine. Look at the pictures again.
+        feedback: He said not now. Leave it for later.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
   b:
     id: hd-g02.u5.cb
@@ -169,23 +169,23 @@ checks:
     - id: hd-g02.u5.cb.1
       goal: hd-g02.u5.o1
       kind: recall
-      rationale: Checks retell that he greeted three times at a door.
+      rationale: Checks retell that he greeted when he asked to come in.
       type: choice
-      prompt: Who opens the home door?
+      prompt: Who opens the outside door at home?
       options:
       - id: a
-        text: A grown-up
+        text: Your own grown-up
         correct: true
         feedback: Yes.
       - id: b
         text: Whoever is nearest
-        feedback: Call a grown-up, even if near.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Call your grown-up, even if you are near.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u5.cb.2
       goal: hd-g02.u5.o2
       kind: meaning
-      rationale: Checks choose going back after three tries.
+      rationale: Checks choose going back when no yes comes.
       type: choice
       prompt: Why ask before going in?
       options:
@@ -196,15 +196,15 @@ checks:
       - id: b
         text: So the door stays clean
         feedback: Asking is about the people inside.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u5.cb.3
       goal: hd-g02.u5.o3
       kind: source
-      rationale: Checks order knock, greet, wait.
+      rationale: Checks order knock, greet and ask, then wait.
       show: h:bukhari-6245
       type: choice
-      prompt: This report says after three with no answer, what?
+      prompt: 'This report says: after three asks and no yes, what?'
       options:
       - id: a
         text: Go back
@@ -212,31 +212,31 @@ checks:
         feedback: Yes.
       - id: b
         text: Knock once more
-        feedback: Three tries are the limit.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Three asks are the limit.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Think back to the lessons.
     - id: hd-g02.u5.cb.4
       goal: hd-g02.u5.o4
       kind: apply
-      rationale: Checks choose that a grown-up opens the door.
+      rationale: Checks choose that your own grown-up opens the outside door.
       type: choice
       prompt: Nobody opens your friend's door. What?
       options:
       - id: a
-        text: Try later
+        text: Try another day
         correct: true
         feedback: Yes.
       - id: b
         text: Wait on the step
-        feedback: Go home and try another time.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Go home with your grown-up and try later.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
     - id: hd-g02.u5.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A stranger says let me in. What?
+      prompt: Someone at the door says let me in. What?
       options:
       - id: a
         text: Get your grown-up
@@ -245,10 +245,18 @@ checks:
       - id: b
         text: Open if they sound kind
         feedback: A kind voice is not enough.
-      unsure: That is fine. Look at the pictures again.
+      unsure: That is fine. Ask your grown-up to read it with you.
       hint: Picture yourself there.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json

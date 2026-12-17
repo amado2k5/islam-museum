@@ -1,12 +1,12 @@
 id: hd-g02.exhibition
 title: One teaching, two scenes
 minutes: 20
-intro: Pick one teaching. Point to two scenes without people. Say why each one fits.
+intro: Pick one teaching from a source card. Find two pictures or cases for it. Say why each one fits.
 steps:
 - title: Pick a teaching
   text: Choose listening, greeting or neighbours.
-- title: Find two scenes
-  text: Draw or point to two scenes.
+- title: Find two
+  text: Draw, point to or act out two things.
 - title: Say why
   text: Say one short reason for each.
 - title: Keep it
@@ -20,74 +20,82 @@ cards:
   - id: s-greet
     label: Greet all
     ref: h:bukhari-12
-    prompt: Whom can you greet?
+    prompt: Whom does it speak of?
   - id: s-door
     label: At the door
     ref: h:bukhari-6245
-    prompt: How many tries?
+    prompt: When do we go back?
   - id: s-near
     label: The nearest door
     ref: h:bukhari-6020
-    prompt: Whom first?
+    prompt: Which door did he name?
   places:
   - id: p-door
     label: A door
     prompt: What can happen at a door?
-    caution: Never open to strangers.
+    caution: Only your grown-up opens the outside door.
   - id: p-room
-    label: A quiet room
+    label: A quiet corner
     prompt: Who listens here?
-    caution: Any home can be quiet.
+    caution: Quiet can be any corner or moment.
   - id: p-street
     label: A street
     prompt: Who lives near?
-    caution: Walk only with a grown-up.
+    caution: Go outside only with your grown-up.
   cases:
   - id: c-loud
     label: A loud toy
     prompt: Someone is talking. What helps?
   - id: c-hello
     label: A new neighbour
-    prompt: With Mum near, what do you say?
+    prompt: With Mum near, how could you greet?
   - id: c-soup
     label: A pot of soup
-    prompt: How can you share?
+    prompt: How can a family share?
   - id: c-small
     label: A small gift
-    prompt: What do you say?
+    prompt: What could you say?
 example:
   theme: Care for neighbours
   source: The nearest door
   place: A door
   case: A pot of soup
-  link: Lina and Dad take soup to the door next door.
+  link: Dad carries soup to the nearer door. Lina walks beside him.
 models:
 - level: clear
-  label: A plate by a door. That is care.
-  comment: This names one scene.
+  label: A soup pot. It shows sharing.
+  comment: This names one thing and a short reason.
 - level: strong
-  label: A plate and a soup pot. Both share with neighbours.
-  comment: This names two scenes and why.
+  label: A soup pot and a small present. Both share with neighbours.
+  comment: This names two things and why each fits.
 rubric:
 - criterion: Teaching
-  look: A teaching is named.
-  clear: Picks one.
+  look: Names a teaching with help.
+  clear: Names a teaching.
   strong: Says it in own words.
 - criterion: Scenes
-  look: Two scenes.
+  look: Points to one with help.
   clear: Finds one.
   strong: Finds two.
 - criterion: Reason
-  look: Why it fits.
-  clear: A few words.
+  look: No reason yet.
+  clear: A few words why.
   strong: A clear reason for each.
 - criterion: Safety
-  look: Stays safe.
+  look: Needs a reminder.
   clear: Knows a grown-up helps.
-  strong: Names when to ask.
-paper: Draw two scenes of one teaching. Write or say one word under each.
+  strong: Says when to ask.
+paper: Draw two pictures of one teaching. Say one word for each.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json

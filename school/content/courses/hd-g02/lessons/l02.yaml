@@ -6,13 +6,21 @@ title: A good listener
 question: What does a listener do?
 outcome:
   id: hd-g02.u1.o2
-  can: choose looking, waiting and being quiet
+  can: choose ways to follow what someone says
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -28,13 +36,15 @@ steps:
     prompt: Grandpa is talking. What helps you hear?
     options:
     - id: a
-      text: Look and wait.
+      text: Pause your game and listen quietly.
+      picture: is-g02-window-light
       correct: true
-      feedback: Yes. It helps you hear.
+      feedback: Yes. Then his words reach you.
     - id: b
-      text: Keep on playing and listen a bit.
-      feedback: Play can pull your mind away.
-    unsure: That is fine. Look at the pictures again.
+      text: Keep your loud toy car going.
+      picture: is-g02-toy-car
+      feedback: Loud play can cover his words.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -43,13 +53,10 @@ steps:
   - type: figure
     asset: hd-g02-story-listen
   - type: story
-    text: 'Omar''s grandmother tells a story.
+    text: 'Omar''s grandma tells a story.
 
 
       Omar turns off his noisy toy.
-
-
-      He looks at his grandmother.
 
 
       He waits until the story ends.
@@ -61,33 +68,38 @@ steps:
       Listening is more than sitting still.
 
 
-      It means hearing and keeping the words.
+      It means following and remembering the words.
 
 
       Prophet Muhammad repeated words so people understood.
 
 
-      A good listener helps the speaker.
+      A good listener helps the speaker too.
 
 
-      Some children listen better with busy hands.
+      Some children look at the speaker.
 
 
-      Looking away can be all right too.
+      Some listen better with busy hands.
 
 
-      Omar is still learning, and that is fine.
+      Some read lips or use signs.
 
 
-      A grown-up can learn this too.'
+      Each way is fine if you follow the words.
+
+
+      Omar is still learning, and that is fine.'
   - type: example
     title: Watch how
     setup: Watch how Omar listens.
     moves:
-    - label: Look
-      text: Omar looks at grandmother.
+    - label: Quiet
+      text: Omar turns his toy off.
     - label: Wait
-      text: He does not talk over him.
+      text: He does not talk over her.
+    - label: Show
+      text: He tells one thing she said.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -107,15 +119,15 @@ steps:
       label: Makes listening hard
     items:
     - id: i1
-      text: Looking at the speaker
+      text: Listening quietly to the end
       category: 'yes'
-      feedback: Yes. It helps.
+      feedback: Yes. You hear it all.
     - id: i2
       text: Talking over them
       category: 'no'
       feedback: Two voices at once are hard to hear.
     - id: i3
-      text: Waiting your turn
+      text: Waiting your turn to speak
       category: 'yes'
       feedback: Yes. It helps.
     hint: Try each one in your mind.
@@ -134,13 +146,13 @@ steps:
     - id: c
       text: Ask them to talk over it.
       feedback: A quiet toy helps more.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
       prompt: Your teacher is speaking. What helps?
       options:
       - id: a
-        text: Look, wait and hear it all.
+        text: Wait and hear it all.
         correct: true
         feedback: Yes. That is listening.
       - id: b
@@ -154,19 +166,15 @@ steps:
   minutes: 1
   blocks:
   - type: text
-    text: Listen for one minute. Say what you heard.
-  - type: figure
-    asset: is-g02-window-light
-  - type: figure
-    asset: is-g02-drum
+    text: Your grown-up says one sentence. Say or show one thing you heard.
 recall:
 - id: hd-g02.u1.l2.r1
   q: Name one thing a listener does.
-  a: Looks, waits or is quiet.
+  a: Waits, hears it all, or asks again.
 - id: hd-g02.u1.l2.r2
   q: What did Omar turn off?
   a: His noisy toy.
 paper:
-  title: Listening ears
-  text: Draw two ears of a cat or a rabbit.
-adult_note: Praise the hearing, not only sitting still.
+  title: My listening place
+  text: Draw a quiet place where you like to listen.
+adult_note: Praise understanding, not eye contact or a still body.

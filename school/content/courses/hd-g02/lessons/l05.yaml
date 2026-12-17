@@ -6,18 +6,26 @@ title: What is a report?
 question: What is a report?
 outcome:
   id: hd-g02.u2.o1
-  can: say a report is something heard and told
+  can: say a report tells what someone said or did
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms:
 - id: report
   term: report
-  plain: words someone heard and passed on
+  plain: words that tell what someone said or did
 sources:
 - h:bukhari-95
 steps:
@@ -28,16 +36,16 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: You hear news and tell a friend. What did you pass on?
+    prompt: Dad asks you to tell Mum, "Dinner is ready." What do you pass on?
     options:
     - id: a
       text: A message.
       correct: true
-      feedback: Yes. You passed words on.
+      feedback: Yes. You pass his words on.
     - id: b
       text: A story you made up.
-      feedback: You told news that you had heard.
-    unsure: That is fine. Look at the pictures again.
+      feedback: You pass on what Dad said.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -46,51 +54,48 @@ steps:
   - type: figure
     asset: hd-g02-chat-bubbles
   - type: story
-    text: 'A report is words that were passed on.
+    text: 'A report tells what someone said or did.
 
 
-      Someone heard or saw something.
+      A hadith is a report about Prophet Muhammad.
 
 
-      Then they told another person.
+      People heard or saw what he said and did.
 
 
-      Muslims have reports about Prophet Muhammad.
+      Then they told others with care.
 
 
-      Anas was one who told such reports.
+      Anas told such reports.
 
 
-      He said Prophet Muhammad repeated words three times.
+      He told that Prophet Muhammad often said things three times.
 
 
       People remembered this and passed it on.
 
 
-      A careful teller keeps the meaning.
+      We tell the meaning in our own words.
 
 
-      That is why listening matters.
+      We keep it true.
 
 
-      Sami hears news from his aunt.
+      Sami''s aunt asks him to tell Mum, "Dinner is ready."
 
 
-      He tells his mum the same news.
+      He tells Mum the same message.
 
 
-      That is one way words travel.
-
-
-      Listening helped him know it.'
+      Some things are private, so we do not pass them on.'
   - type: gloss
     term: report
   - type: example
     title: Watch how
     setup: Watch a report travel.
     moves:
-    - label: Saw
-      text: Anas saw and heard.
+    - label: Knew
+      text: Anas knew what Prophet Muhammad did.
     - label: Told
       text: He told others.
   - type: more
@@ -124,16 +129,16 @@ steps:
     prompt: Which is a report?
     options:
     - id: a
-      text: Words someone heard and passed on.
+      text: Words that tell what someone really said.
       correct: true
       feedback: Yes.
     - id: b
       text: A wish for next week.
-      feedback: A wish was not heard or seen.
+      feedback: A wish does not tell what happened.
     - id: c
-      text: A game you pretend to play.
-      feedback: Pretend is not something that happened.
-    unsure: That is fine. Look at the pictures again.
+      text: A game you made up.
+      feedback: A made-up game is not a report.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to the story.
     retry:
       prompt: Mum heard a rule and tells you. What is it?
@@ -147,7 +152,7 @@ steps:
         feedback: Mum heard it and passed it on.
       - id: c
         text: A secret nobody may hear.
-        feedback: She is sharing it with you.
+        feedback: A rule from Mum is for sharing, not a secret.
 - id: my-work
   title: My work
   minutes: 1
@@ -155,17 +160,15 @@ steps:
   - type: text
     text: Say "I heard it, and I tell it."
   - type: figure
-    asset: is-g02-window-light
-  - type: figure
-    asset: hd-g02-closed-book
+    asset: hd-g02-chat-bubbles
 recall:
 - id: hd-g02.u2.l5.r1
-  q: What is a report?
-  a: Words passed on.
+  q: What is a hadith?
+  a: A report about Prophet Muhammad.
 - id: hd-g02.u2.l5.r2
   q: Who told of the three times?
   a: Anas.
 paper:
   title: Message path
   text: Draw a path from one circle to another.
-adult_note: Say "I heard" and "I saw" with your child.
+adult_note: Use a harmless message. Some news is private and stays private.

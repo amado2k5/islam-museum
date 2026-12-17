@@ -3,18 +3,32 @@ unit: hd-g02.u1
 number: 4
 slug: liked-to-hear
 title: He liked to listen
-question: Why did Prophet Muhammad like to hear Qur'an?
+question: How did Prophet Muhammad like to hear the Qur'an?
 outcome:
   id: hd-g02.u1.o4
-  can: retell that he liked hearing it from another
+  can: retell that he liked hearing the Qur'an from another person
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
-terms: []
+terms:
+- id: recite
+  term: recite
+  plain: to say the Qur'an's words aloud
+- id: companion
+  term: Companion
+  plain: someone who knew and followed Prophet Muhammad
 sources:
 - h:bukhari-5049
 steps:
@@ -34,7 +48,7 @@ steps:
     - id: b
       text: Only if you read it yourself.
       feedback: Hearing someone else can be lovely too.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -43,40 +57,47 @@ steps:
   - type: figure
     asset: is-g02-closed-quran
   - type: story
-    text: 'Abdullah was a Companion of Prophet Muhammad.
+    text: 'Abdullah ibn Masud knew and followed Prophet Muhammad.
 
 
-      Prophet Muhammad asked Abdullah to recite Qur''an.
+      People like him are called Companions.
 
 
-      Abdullah was surprised by this.
+      Prophet Muhammad asked Abdullah to recite the Qur''an.
 
 
-      The Qur''an was sent to Prophet Muhammad himself.
+      Recite means to say its words aloud.
 
 
-      But he said he liked hearing it from others.
+      Abdullah asked about this.
+
+
+      Allah had sent the Qur''an to Prophet Muhammad himself.
+
+
+      Prophet Muhammad said he liked hearing it from others.
 
 
       So Abdullah recited for him.
 
 
-      Today you can listen to a grown-up read.
+      Today Lina sits beside her dad.
 
 
-      Lina sits beside her dad.
+      He reads a story and she listens.
 
 
-      He reads and she listens quietly.
+      A story is not the Qur''an.
 
 
-      It feels calm and warm to her.
+      But listening well helps with both.
 
 
-      You may wiggle a little, and that is fine.
-
-
-      Listening can be a gift.'
+      You may wiggle a little, and that is fine.'
+  - type: gloss
+    term: recite
+  - type: gloss
+    term: companion
   - type: example
     title: Watch how
     setup: Watch how Lina listens.
@@ -108,7 +129,7 @@ steps:
     - id: c
       text: Write the words down.
       feedback: The report is about reciting aloud.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to the story.
   - type: choice
     id: own
@@ -125,7 +146,7 @@ steps:
     - id: c
       text: Tell her the ending first.
       feedback: Let her tell it in her way.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
       prompt: A friend wants to tell a poem. What helps?
@@ -147,17 +168,15 @@ steps:
   - type: text
     text: Listen to a grown-up read one page.
   - type: figure
-    asset: hd-g02-closed-book
-  - type: figure
-    asset: is-g02-window-light
+    asset: is-g02-closed-quran
 recall:
 - id: hd-g02.u1.l4.r1
   q: Whom did he ask to recite?
   a: Abdullah.
 - id: hd-g02.u1.l4.r2
-  q: Did he like to hear it from others?
-  a: Yes.
+  q: Whom did he like to hear it from?
+  a: Others.
 paper:
   title: A quiet corner
   text: Draw a closed book and a cushion.
-adult_note: Read one short story and ask your child to listen.
+adult_note: Read one short story. Recite means saying the Qur'an's words aloud.

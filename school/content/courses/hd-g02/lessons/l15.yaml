@@ -6,13 +6,21 @@ title: Few and many
 question: 'Few people or many: who greets first?'
 outcome:
   id: hd-g02.u4.o3
-  can: choose the small group
+  can: say that in the report the smaller group greets first
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms:
 - id: group
@@ -37,7 +45,7 @@ steps:
     - id: b
       text: The six children.
       feedback: Six is more than two.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Count each group in your head.
 - id: story
   title: Story
@@ -49,40 +57,40 @@ steps:
     text: 'The report also speaks of groups.
 
 
-      A small group greets a big group.
+      The smaller group greets the bigger group.
 
 
-      Few means a little number.
+      Few means a small number.
+
+
+      Fewer means a smaller number than the other group.
 
 
       Many means a big number.
 
 
-      Two children come to a family meal.
+      Two children come to a family meal with their mum.
 
 
-      Their grown-up is with them.
+      That makes three people.
 
 
-      Many guests sit at the table.
+      Six people sit at the table.
 
 
-      The two children are the small group.
+      Three is fewer than six.
 
 
-      So they say hello first.
+      So the three say hello first.
 
 
-      The guests smile and greet them back.
+      The six smile and greet them back.
 
 
-      The children may feel shy with many faces.
+      The children can say hello together.
 
 
-      They can say hello together.
-
-
-      Their grown-up can help them start.'
+      Their mum can help them start.'
   - type: gloss
     term: group
   - type: example
@@ -90,11 +98,11 @@ steps:
     setup: Watch the groups.
     moves:
     - label: Few
-      text: Two children.
+      text: Two children and Mum.
     - label: Many
-      text: A table full of people.
+      text: Six at the table.
     - label: First
-      text: The two greet first.
+      text: The three greet first.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -106,7 +114,7 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Who greets first, a small group or a big group?
+    prompt: In the report, which group greets first?
     options:
     - id: a
       text: The small group.
@@ -114,31 +122,31 @@ steps:
       feedback: Yes.
     - id: b
       text: The big group.
-      feedback: The big group answers back.
+      feedback: The big group may answer. The report asks the small group.
     - id: c
       text: The group with the oldest person.
       feedback: This report speaks of group size.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
-    prompt: Three friends meet a big family. Who greets first?
+    prompt: Three friends meet a family of six. In the report, who greets first?
     options:
     - id: a
       text: The three friends.
       correct: true
-      feedback: Yes. They are fewer.
+      feedback: Yes. Three is fewer.
     - id: b
-      text: The big family.
-      feedback: The family is the larger group.
+      text: The family of six.
+      feedback: Six is more than three.
     - id: c
       text: The family, because it is at home.
       feedback: Count the people in each group.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Count each group.
     retry:
-      prompt: One child meets four friends. Who says hello first?
+      prompt: One child meets four friends. In the report, who starts?
       options:
       - id: a
         text: The one child.
@@ -157,17 +165,15 @@ steps:
   - type: text
     text: Say "The small group says hello first."
   - type: figure
-    asset: hd-g02-many-cups
-  - type: figure
-    asset: hd-g02-one-cup
+    asset: hd-g02-two-cups
 recall:
 - id: hd-g02.u4.l15.r1
   q: What does few mean?
-  a: A little number.
+  a: A small number.
 - id: hd-g02.u4.l15.r2
-  q: 'Who greets first: few or many?'
-  a: Few.
+  q: 'In the report, who greets first: few or many?'
+  a: The few.
 paper:
   title: Cups
-  text: Draw two cups and many cups.
-adult_note: Count cups together. Say which group is smaller.
+  text: Draw two cups and six cups.
+adult_note: Count cups together. A greeting is welcome from anyone.

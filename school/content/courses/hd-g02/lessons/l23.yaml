@@ -6,13 +6,21 @@ title: Quiet is kind too
 question: When is it good to stay quiet?
 outcome:
   id: hd-g02.u6.o3
-  can: choose quiet instead of unkind words
+  can: choose a pause instead of hurtful words
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,20 +41,20 @@ steps:
       feedback: Yes. Wait a moment.
     - id: b
       text: Whisper the mean word instead.
-      feedback: A whisper can still sting.
-    unsure: That is fine. Look at the pictures again.
+      feedback: A whisper can still hurt.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-window-light
+    asset: is-g02-five-stones
   - type: story
     text: 'A report says to speak good or stay silent.
 
 
-      Sometimes we feel cross.
+      Sometimes we feel cross, which means upset.
 
 
       Feeling cross is all right.
@@ -73,10 +81,13 @@ steps:
       Then he asks for the crayon kindly.
 
 
-      Quiet does not mean keeping hurt secret.
+      Counting does not help everyone.
 
 
-      If something hurts you, tell a grown-up.'
+      You can step away or ask a grown-up.
+
+
+      If someone hurts you, get help at once.'
   - type: example
     title: Watch how
     setup: Watch how Sami waits.
@@ -118,7 +129,7 @@ steps:
     prompt: Your brother takes your crayon. What helps?
     options:
     - id: a
-      text: Breathe, then ask kindly.
+      text: Pause, then ask kindly.
       correct: true
       feedback: Yes.
     - id: b
@@ -126,8 +137,8 @@ steps:
       feedback: That may start a bigger quarrel.
     - id: c
       text: Say you will never share again.
-      feedback: Breathe first. Then ask.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Pause first. Then ask.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
       prompt: A friend hurts you again. What can you do?
@@ -147,22 +158,20 @@ steps:
   minutes: 1
   blocks:
   - type: text
-    text: Breathe slowly three times.
+    text: Count slowly to five with your grown-up.
   - type: safety
     title: Stay safe
-    text: If someone hurts you, tell a trusted grown-up. Do not keep it quiet.
+    text: If someone hurts you, tell a trusted grown-up at once. Do not keep it quiet.
   - type: figure
     asset: is-g02-five-stones
-  - type: figure
-    asset: is-g02-home
 recall:
 - id: hd-g02.u6.l23.r1
   q: What can you do when cross?
-  a: Breathe and count.
+  a: Pause, count or step away.
 - id: hd-g02.u6.l23.r2
-  q: Who do you tell if hurt?
-  a: A grown-up.
+  q: Whom do you tell if hurt?
+  a: A trusted grown-up.
 paper:
-  title: Calm breath
-  text: Draw a circle for a slow breath.
-adult_note: Practise one slow breath together.
+  title: Five stones
+  text: Draw five stones. Touch one for each slow count.
+adult_note: Practise one calm pause together. Never make a child wait for help.

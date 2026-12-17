@@ -6,13 +6,21 @@ title: At the door
 question: How did Prophet Muhammad ask to come in?
 outcome:
   id: hd-g02.u5.o1
-  can: retell that he greeted three times at a door
+  can: retell that he greeted when he asked to come in
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -29,13 +37,13 @@ steps:
     prompt: You want to go into a shut room. What is good?
     options:
     - id: a
-      text: Knock and greet.
+      text: Knock and ask first.
       correct: true
       feedback: Yes. Ask first.
     - id: b
       text: Peek in first, then ask.
       feedback: Ask before you look inside.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -44,16 +52,16 @@ steps:
   - type: figure
     asset: hd-g02-story-door
   - type: story
-    text: 'Anas told that Prophet Muhammad often greeted three times.
+    text: 'Anas told how Prophet Muhammad asked to come in.
 
 
-      Another report is about asking to come in.
+      He greeted three times when he asked.
 
 
-      He taught asking up to three times.
+      Another report says to go back if no yes comes.
 
 
-      A greeting at a door can ask, "May I?"
+      Today we may knock, then greet and ask.
 
 
       Lina visits Grandma with her dad.
@@ -62,33 +70,33 @@ steps:
       Lina knocks softly on the door.
 
 
-      She says, "Hello, Grandma."
+      She says, "As-salamu alaykum, Grandma."
 
 
-      Then she waits quietly.
+      She asks, "May we come in?"
 
 
-      Grandma may need time to get up.
+      Then she waits quietly beside Dad.
 
 
-      He does not push the door.
+      She does not push the door.
 
 
-      Grandma says, "Come in."
+      Grandma says, "Yes, come in."
 
 
-      Omar smiles and steps inside with Dad.
+      Lina steps inside with Dad.
 
 
       Waiting can feel long, and that is fine.'
   - type: example
     title: Watch how
-    setup: Watch how Lina waits.
+    setup: Watch how Lina asks.
     moves:
     - label: Knock
       text: Lina knocks softly.
     - label: Greet
-      text: She says hello.
+      text: She greets and asks to come in.
     - label: Wait
       text: She waits for yes.
   - type: more
@@ -111,19 +119,19 @@ steps:
     - id: i1
       text: Knock on the door
     - id: i2
-      text: Say a greeting
+      text: Greet and ask to come in
     - id: i3
       text: Wait for yes
     orders:
     - - i1
       - i2
       - i3
-    why: Knock, greet, wait.
+    why: Knock, greet and ask, then wait.
     hint: Act it out with your hand.
   - type: choice
     id: own
     evidence: independent
-    prompt: How many times may you ask to come in?
+    prompt: In the reports, how many times may you ask?
     options:
     - id: a
       text: Up to three times.
@@ -135,7 +143,7 @@ steps:
     - id: c
       text: As many times as you like.
       feedback: The report gives a limit.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to the story.
     retry:
       prompt: You come to a friend's door with Dad. What first?
@@ -155,19 +163,17 @@ steps:
   minutes: 1
   blocks:
   - type: text
-    text: Knock on a door and say hello.
+    text: Knock, greet, then ask "May I come in?"
   - type: figure
-    asset: is-g02-door
-  - type: figure
-    asset: hd-g02-chat-bubbles
+    asset: hd-g02-story-door
 recall:
 - id: hd-g02.u5.l17.r1
   q: How many times may you ask?
   a: Up to three times.
 - id: hd-g02.u5.l17.r2
-  q: What do you do after greeting?
-  a: Wait.
+  q: What do you wait for?
+  a: A yes.
 paper:
   title: Door picture
   text: Draw a door with a small sun.
-adult_note: Practise knocking before entering a room.
+adult_note: Practise knocking before entering a room. Wait for a yes.

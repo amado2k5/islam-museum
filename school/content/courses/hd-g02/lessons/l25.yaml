@@ -3,16 +3,24 @@ unit: hd-g02.u7
 number: 25
 slug: nearest-door
 title: The nearest door
-question: Which neighbour do you give to first?
+question: In the report, which neighbour gets the gift?
 outcome:
   id: hd-g02.u7.o1
-  can: point to the nearest door
+  can: say that the report named the nearer door
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -25,16 +33,16 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Two doors are near your home. Which is closest?
+    prompt: Look at two pretend doors. Which is closer to you?
     options:
     - id: a
       text: The door right next to you.
       correct: true
       feedback: Yes. Closest.
     - id: b
-      text: The door across the road.
-      feedback: That one is a bit farther.
-    unsure: That is fine. Look at the pictures again.
+      text: The door far down the road.
+      feedback: That one is farther.
+    unsure: That is fine. The story will help you.
     hint: Imagine walking to each one.
 - id: story
   title: Story
@@ -52,25 +60,22 @@ steps:
       Which one should get her gift?
 
 
-      He said the one with the nearer door.
+      He said the one whose door was nearer.
 
 
-      Omar has a plate of cake.
+      Here is a made-up story.
 
 
-      Two neighbours live close by.
+      Omar''s family has some cake to give.
 
 
-      One door is next to his.
+      One door is next to theirs.
 
 
-      One door is across the road.
+      One door is far down the road.
 
 
-      He chooses the door next to his.
-
-
-      His dad walks with him there.
+      Dad and Omar take it next door.
 
 
       The other neighbour matters too.
@@ -79,7 +84,7 @@ steps:
       If there is more cake, they can share again.
 
 
-      If there is none, that is all right.'
+      Your family chooses if and when to give.'
   - type: example
     title: Watch how
     setup: Watch how Omar chooses.
@@ -89,7 +94,7 @@ steps:
     - label: Find
       text: Which is nearer?
     - label: Give
-      text: The near one first.
+      text: Dad and Omar go next door.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
@@ -101,39 +106,39 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Who comes first for a gift?
+    prompt: In the report, which neighbour was to get the gift?
     options:
     - id: a
-      text: The neighbour with the nearest door.
+      text: The one with the nearer door.
       correct: true
       feedback: Yes.
     - id: b
-      text: The neighbour you play with most.
+      text: The one she played with most.
       feedback: The report looks at the door.
     - id: c
-      text: The neighbour with the biggest house.
+      text: The one with the biggest house.
       feedback: House size does not count here.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
-    prompt: You have one gift today. Which door?
+    prompt: One door is two steps away. One is six steps away. Which is nearer?
     options:
     - id: a
-      text: The one next door.
+      text: The door two steps away.
       correct: true
-      feedback: Yes. Nearer first.
+      feedback: Yes. Two is fewer steps.
     - id: b
-      text: The one at the end of the road.
-      feedback: Another door is closer.
+      text: The door six steps away.
+      feedback: Six steps is farther.
     - id: c
-      text: The one with the nicest garden.
-      feedback: Choose by how near it is.
-    unsure: That is fine. Look at the pictures again.
+      text: The door with the nicest garden.
+      feedback: Count the steps instead.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
-      prompt: Two neighbours live near. One is just beside you. Whom first?
+      prompt: Two neighbours live near. One is just beside you. Which door is nearer?
       options:
       - id: a
         text: The one beside you.
@@ -144,28 +149,26 @@ steps:
         feedback: The other door is nearer.
       - id: c
         text: The one who gave you a gift.
-        feedback: This report looks at the nearer door.
+        feedback: Look at which door is nearer.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Point to the nearest door to your home.
+    text: Point to the nearer of two drawn doors.
   - type: safety
     title: Stay safe
     text: Visit a neighbour only with a grown-up you trust.
   - type: figure
-    asset: hd-g02-path
-  - type: figure
-    asset: is-g02-box
+    asset: is-g02-door
 recall:
 - id: hd-g02.u7.l25.r1
-  q: Whom do you give to first?
-  a: The nearer door.
+  q: In the report, which neighbour?
+  a: The one with the nearer door.
 - id: hd-g02.u7.l25.r2
   q: Who asked this?
   a: Aisha.
 paper:
   title: Two doors
   text: Draw two doors. Circle the closer one.
-adult_note: Walk with your child and count steps to two doors.
+adult_note: Draw two doors on paper. Your family decides whether to give.

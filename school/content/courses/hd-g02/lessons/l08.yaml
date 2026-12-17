@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -34,7 +42,7 @@ steps:
     - id: b
       text: Pick the one you like best.
       feedback: That may not be what was said.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -131,7 +139,7 @@ steps:
     - id: c
       text: Nod as if you heard.
       feedback: Then the missing part stays missing.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
       prompt: You did not hear the grown-up. What now?
@@ -151,11 +159,9 @@ steps:
   minutes: 1
   blocks:
   - type: text
-    text: Say "Please say it again."
+    text: Your grown-up leaves a word out. Ask for the missing word.
   - type: figure
-    asset: is-g02-box
-  - type: figure
-    asset: is-g02-window-light
+    asset: hd-g02-chat-bubbles
 recall:
 - id: hd-g02.u2.l8.r1
   q: What can you say?
@@ -165,5 +171,5 @@ recall:
   a: To keep words true.
 paper:
   title: Ask card
-  text: Draw a card with a big question mark shape.
+  text: 'Draw two speech bubbles: a question and an answer.'
 adult_note: Praise your child for asking again.

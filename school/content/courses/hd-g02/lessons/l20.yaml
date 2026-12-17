@@ -6,13 +6,21 @@ title: Who opens the door?
 question: Who decides who comes in?
 outcome:
   id: hd-g02.u5.o4
-  can: choose that a grown-up opens the door
+  can: choose that your own grown-up opens the outside door
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -28,13 +36,13 @@ steps:
     prompt: Someone knocks at your home. Who opens?
     options:
     - id: a
-      text: A grown-up.
+      text: Your grown-up.
       correct: true
       feedback: Yes. Stay safe.
     - id: b
       text: You, if you know the voice.
       feedback: Still call your grown-up first.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -49,7 +57,7 @@ steps:
       At home, we also have a safety rule.
 
 
-      A grown-up decides who comes in.
+      Your own grown-up opens the outside door.
 
 
       Omar hears a knock at home.
@@ -64,16 +72,16 @@ steps:
       Mum looks to see who it is.
 
 
-      Then Mum opens the door.
-
-
       It is their neighbour with a smile.
 
 
-      Mum greets her, and Omar greets too.
+      Mum opens the door and greets her.
 
 
       If Mum says no, the door stays shut.
+
+
+      If no grown-up is near, keep it shut.
 
 
       Omar is not in trouble for asking.'
@@ -112,9 +120,9 @@ steps:
     - id: i2
       text: Open the door alone
       category: 'no'
-      feedback: A grown-up should do this.
+      feedback: Your grown-up should do this.
     - id: i3
-      text: Wait beside your grown-up
+      text: Stay back beside your grown-up
       category: safe
       feedback: Yes. Safe.
     hint: Who is helping you in each one?
@@ -124,7 +132,7 @@ steps:
     prompt: A knock comes and you are near. What is safe?
     options:
     - id: a
-      text: Call a grown-up.
+      text: Call your grown-up.
       correct: true
       feedback: Yes.
     - id: b
@@ -133,13 +141,13 @@ steps:
     - id: c
       text: Stay quiet and tell nobody.
       feedback: Tell your grown-up someone knocked.
-    unsure: That is fine. Look at the pictures again.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
-      prompt: A stranger says, "Let me in." What do you do?
+      prompt: Someone at the door says, "Let me in." What do you do?
       options:
       - id: a
-        text: Get your grown-up at once.
+        text: Keep it shut and get your grown-up.
         correct: true
         feedback: Yes.
       - id: b
@@ -156,19 +164,17 @@ steps:
     text: Call "Someone is at the door!"
   - type: safety
     title: Stay safe
-    text: Never open the door to a stranger. Get your grown-up.
+    text: Only your own grown-up opens the outside door. Keep it shut and get them.
   - type: figure
-    asset: is-g02-door
-  - type: figure
-    asset: is-g02-window-light
+    asset: is-g02-home
 recall:
 - id: hd-g02.u5.l20.r1
-  q: Who opens the door?
-  a: A grown-up.
+  q: Who opens the outside door?
+  a: Your own grown-up.
 - id: hd-g02.u5.l20.r2
-  q: What do you do if a stranger asks?
-  a: Get your grown-up.
+  q: What if no grown-up is near?
+  a: Keep the door shut.
 paper:
   title: Safe door
   text: Draw a door with a grown-up shoe beside it.
-adult_note: Rehearse calling you when someone knocks.
+adult_note: Rehearse calmly, so your child feels ready, not scared. Agree a family plan.

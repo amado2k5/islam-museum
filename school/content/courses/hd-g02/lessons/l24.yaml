@@ -6,13 +6,21 @@ title: A welcome guest
 question: How can we be kind to a guest?
 outcome:
   id: hd-g02.u6.o4
-  can: choose water, a seat and a welcome
+  can: choose small ways to welcome a guest
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/hd-g02/review-log.json
 band: 1-2
 terms:
 - id: generous
@@ -28,18 +36,16 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A guest comes to your home. What is kind?
+    prompt: Auntie comes to visit. What is kind?
     options:
     - id: a
-      text: Offer a glass of water.
-      picture: is-g02-cup-water
+      text: Wave or say hello.
       correct: true
       feedback: Yes. A warm welcome.
     - id: b
-      text: Carry on and let them wait.
-      picture: is-g02-clock-face
-      feedback: A guest likes to feel noticed.
-    unsure: That is fine. Look at the pictures again.
+      text: Bang your toys loudly.
+      feedback: That is hard on a tired guest.
+    unsure: That is fine. The story will help you.
     hint: Picture yourself there. What would you try?
 - id: story
   title: Story
@@ -51,7 +57,7 @@ steps:
     text: 'The same report speaks of guests.
 
 
-      A believer is generous to a guest.
+      It asks believers to be generous to a guest.
 
 
       Generous means giving gladly.
@@ -66,7 +72,10 @@ steps:
       Lina says a kind hello.
 
 
-      She helps Dad set out cups.
+      Dad pours water into cups.
+
+
+      Lina carries one cup to Auntie.
 
 
       She puts a cushion on a chair.
@@ -75,10 +84,7 @@ steps:
       Auntie sits down and smiles.
 
 
-      Not every home has many things.
-
-
-      A seat and a smile still help.
+      The grown-ups look after the food.
 
 
       If Lina feels shy, she can just wave.
@@ -91,8 +97,8 @@ steps:
     title: Watch how
     setup: Watch how Lina welcomes.
     moves:
-    - label: Water
-      text: She helps with a cup.
+    - label: Hello
+      text: She says hello.
     - label: Seat
       text: She places a cushion.
   - type: more
@@ -114,48 +120,51 @@ steps:
       label: Does not welcome
     items:
     - id: i1
-      text: A cup of water
+      text: A cup of water from Dad
       category: 'yes'
       feedback: Yes.
+      picture: is-g02-cup-water
     - id: i2
-      text: A soft seat
+      text: A chair to sit on
       category: 'yes'
       feedback: Yes.
+      picture: is-g02-grandfather-chair
     - id: i3
-      text: Eating a snack without offering
+      text: Racing toy cars round her feet
       category: 'no'
-      feedback: The guest may feel left out.
+      feedback: She could trip. Play later.
+      picture: is-g02-toy-car
     hint: Imagine you are the guest.
   - type: choice
     id: own
     evidence: independent
-    prompt: A guest is hot and tired. What helps?
+    prompt: Auntie is hot and tired. What helps?
     options:
     - id: a
-      text: Bring water with a grown-up.
+      text: Ask Dad to bring her water.
       correct: true
       feedback: Yes.
     - id: b
-      text: Show them all your toys first.
-      feedback: Toys can wait. They need a rest.
+      text: Show her all your toys first.
+      feedback: Toys can wait. She needs a rest.
     - id: c
-      text: Ask them to play a running game.
-      feedback: They are tired. Offer a rest.
-    unsure: That is fine. Look at the pictures again.
+      text: Ask her to play a running game.
+      feedback: She is tired. Offer a rest.
+    unsure: That is fine. Listen to the story again.
     hint: Picture yourself there. What would you try?
     retry:
-      prompt: You have little to give. What can you still offer?
+      prompt: Auntie comes in. You feel shy. What is fine?
       options:
       - id: a
-        text: A smile and a seat.
+        text: A small wave or smile.
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is a warm welcome.
       - id: b
-        text: Nothing until you have a treat.
-        feedback: A welcome does not need treats.
+        text: Hide her shoes for a joke.
+        feedback: That could upset her.
       - id: c
-        text: Hide, because you have no cake.
-        feedback: Cake is not needed for a welcome.
+        text: Shout to make her laugh.
+        feedback: A soft hello is kinder.
 - id: my-work
   title: My work
   minutes: 1
@@ -168,8 +177,8 @@ recall:
   a: Giving gladly.
 - id: hd-g02.u6.l24.r2
   q: Name a way to welcome.
-  a: Water or a seat.
+  a: A hello, a smile or a seat.
 paper:
   title: Welcome picture
   text: Draw a cup and a cushion.
-adult_note: Let your child offer water to a guest.
+adult_note: You host the guest. Your child may help, wave or just watch.
