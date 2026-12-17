@@ -1,0 +1,269 @@
+id: ar-g06.u5
+number: 5
+slug: unit-5
+title: Patterns for places
+question: How does a pattern name a place?
+intro: |
+  Many Arabic words are made from a root and a mould. In this unit you fit root letters into a mould for a doer, and into moulds that often name places. You see that the rule has exceptions, and you write signs for a paper museum.
+lessons: [ar-g06.u5.l17, ar-g06.u5.l18, ar-g06.u5.l19, ar-g06.u5.l20]
+likely_error: "Treating patterns as rules with no exceptions."
+repair: "A mould helps you guess a word. Learn each word, and check it in a dictionary or with a teacher."
+summary_points:
+  - "A root is a set of letters, often three, that linked words share. A pattern is a mould with places for them. The doer mould gives words such as kātibun, a writer."
+  - "Many place words begin with ma, as in maktabun, an office, and majlisun, a meeting room. The vowel before the last root letter may be a or i."
+  - "Some place words also take an ending, as in maktabatun, a library, and madrasatun, a school. These are feminine nouns, and their round ta is a clue; they take hādhihi for \"this\"."
+  - "Moulds have exceptions, and a word that starts with ma may not name a place. Words such as qāʿatun, a hall, name places without ma."
+key_visual: ar-u5-mould
+handout:
+  title: Root, mould, sign
+  task: |
+    Fold a sheet into three columns headed "Root", "Word" and "What it names". Add rows for kātibun, maktabun, majlisun, maktabatun, matḥafun and qāʿatun. In the last column, write a meaning. Under the table, draw a small plan with a way in and a way out, and label both in Latin letters. Finish with one sentence: "A mould helps me guess, but I check because…"
+  needs: Paper and a pen.
+investigation:
+  id: ar-g06.u5.inv
+  title: Signs for a paper museum
+  minutes: 20
+  brief: "A paper museum needs signs. You will make word cards from roots and moulds, check them, and place signs on a floor plan."
+  steps:
+    - id: doer
+      title: Doer cards
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:mathaf}, or point to it.
+        - type: text
+          text: |
+            Start with the doer mould. Its places are: first root letter, long ā, second root letter, i, third root letter. The example words then add the ending -un.
+        - type: example
+          title: A worked card
+          setup: "The root k-t-b is about writing."
+          moves:
+            - { label: Root, text: "k, t, b." }
+            - { label: Mould, text: "long ā after k, i before b." }
+            - { label: Card, text: "kātibun, a writer." }
+        - type: teachback
+          id: two-cards
+          prompt: "Make two doer-word cards. On each write the word, its root, its pattern and its meaning."
+          model: |
+            Card 1: jālisun; root j-l-s; pattern fāʿil, plus the ending -un; one who is sitting. Card 2: kātibun; root k-t-b; pattern fāʿil, plus the ending -un; a writer.
+          criteria:
+            - "Each card has a word and its root."
+            - "Each card has its pattern."
+            - "Each card has a meaning."
+        - type: choice
+          id: card
+          evidence: guided
+          prompt: "Make a card for one who is sitting, from the root j-l-s. Which word goes on it?"
+          options:
+            - { id: right, text: "{w:u5-jalis}", correct: true, feedback: "Yes. j, long ā, l, i, s: one who is sitting." }
+            - { id: place, text: "{w:majlis}", feedback: "This starts with ma. It is a place for sitting, not a person." }
+            - { id: verb, text: "{w:sit-he}", feedback: "This is \"he sits\", a verb." }
+          unsure: "Put j, l and s into the model word one at a time."
+          hint: "Which choice has the doer vowels and the root in order?"
+    - id: places
+      title: Place cards
+      minutes: 6
+      blocks:
+        - type: sort
+          id: moulds
+          evidence: guided
+          prompt: Does each word name a place or someone doing something?
+          categories:
+            - { id: place, label: "Place" }
+            - { id: doer, label: "Doer" }
+          items:
+            - { id: s1, text: "{w:maktab}", category: place, feedback: "It begins with ma and names an office." }
+            - { id: s2, text: "{w:katib}", category: doer, feedback: "The doer mould: a writer." }
+            - { id: s3, text: "{w:majlis}", category: place, feedback: "A place for sitting." }
+            - { id: s4, text: "{w:u5-jalis}", category: doer, feedback: "One who is sitting." }
+          hint: "Look at how each word begins and where the long ā is."
+        - type: choice
+          id: vowel
+          evidence: guided
+          prompt: "Which vowel comes before the last root letter in majlisun?"
+          options:
+            - { id: i, text: "i", correct: true, feedback: "Yes. It is ma, j, l, i, s." }
+            - { id: a, text: "a", feedback: "That is the vowel in maktabun. Read majlisun again." }
+            - { id: u, text: "u", feedback: "The only u is in the ending, after the last root letter." }
+          unsure: "Find the last root letter, s, and look just before it."
+          hint: "Spell the word out letter by letter."
+    - id: plan
+      title: Label the plan
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Use the words below to label the plan. Choose a different word for each space. Write hādhā or hādhihi before each one.
+        - type: words
+          title: Sign words
+          entries: [hadha, hadhihi, mathaf, qaa, ghurfa, madkhal, makhraj, maktaba]
+        - type: figure
+          asset: ar-u5-floor-plan
+        - type: teachback
+          id: signs
+          prompt: "Write a sign for rooms 5 and 6 and for three other spaces."
+          model: |
+            Sign 1, room 5, the way in: hādhā madkhalun. Sign 2, room 6, the way out: hādhā makhrajun. Sign 3, room 1: hādhihi qāʿatun (a hall). Sign 4, room 2: hādhihi ghurfatun (a room). Sign 5, room 3: hādhihi maktabatun (a library).
+          criteria:
+            - "Room 5 says entrance and room 6 says exit."
+            - "Each sign has hādhā or hādhihi with its noun."
+            - "Each word matches its space."
+        - type: choice
+          id: check
+          evidence: independent
+          prompt: "Your friend writes a word on a card from a mould, but you have never seen it. What do you do first?"
+          options:
+            - { id: check, text: "Check it in a dictionary or with a teacher.", correct: true, feedback: "Yes. Moulds help you guess, and they have exceptions." }
+            - { id: trust, text: "Use it, because a mould always makes a real word.", feedback: "Not every root has a word in every mould." }
+            - { id: drop, text: "Drop it, because moulds never give real words.", feedback: "Many words fit a mould. Check before you choose." }
+          unsure: "Think of masjidun, which did not follow the usual guess."
+          hint: "What can a mould tell you, and what can it not?"
+          retry:
+            prompt: "Another one. You need a word for a place and you guess it from a root. A visitor will read it. What do you do?"
+            options:
+              - { id: check, text: "Look it up before you put it on the sign.", correct: true, feedback: "Yes. A sign should say a real word." }
+              - { id: print, text: "Put it up now and check later if someone asks.", feedback: "A wrong sign can confuse a visitor. Check first." }
+              - { id: english, text: "Write the English word in Arabic letters instead.", feedback: "That would not be the Arabic word for the place." }
+  product: "A labelled floor plan with five signs, and two doer word cards."
+  self_check:
+    - "Each card shows its root and its mould."
+    - "Every sign has hādhā or hādhihi."
+    - "I checked each word in the lesson or a dictionary."
+  paper: "Draw six boxes in two rows. Mark a way in and a way out. Write five signs in Latin letters and two doer cards beside the plan. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check them."
+checks:
+  a:
+    id: ar-g06.u5.ca
+    title: Check A
+    items:
+      - id: ar-g06.u5.ca.1
+        goal: ar-g06.u5.o17
+        kind: recall
+        rationale: "Recall of the doer mould from lesson 17."
+        type: choice
+        prompt: "Which word is made from the root k-t-b with the doer mould?"
+        options:
+          - { id: right, text: "{w:katib}", correct: true, feedback: "Yes. Long a after k and i before b." }
+          - { id: office, text: "{w:maktab}", feedback: "This starts with ma and names a place." }
+          - { id: past, text: "{w:kataba}", feedback: "This is the past verb, he wrote." }
+        unsure: "Recall the model for a doer word."
+        hint: "Think about the two vowels in the doer mould."
+      - id: ar-g06.u5.ca.2
+        goal: ar-g06.u5.o18
+        kind: meaning
+        rationale: "Meaning of a place word, from lesson 18."
+        type: choice
+        prompt: "What is a place word made with ma for?"
+        options:
+          - { id: where, text: "To name where an action happens.", correct: true, feedback: "Yes. The mould can name a place, and also a time." }
+          - { id: who, text: "To name the person who does an action.", feedback: "That is the doer mould." }
+          - { id: many, text: "To show that there is more than one thing.", feedback: "This mould does not count things." }
+        unsure: "Think of maktabun and majlisun."
+        hint: "What do the two meanings have in common?"
+      - id: ar-g06.u5.ca.3
+        goal: ar-g06.u5.o19
+        kind: source
+        show: "q:2:2"
+        rationale: "Connects the root of a word of the verse with the ma and ending mould of lesson 19. It studies a word, not the verse's meaning."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Find word 2 and name its root. Which of these place words has that root? In today's words: \"whereof\" = about which; \"unto\" = to; \"ward off\" = keep away."
+        options:
+          - { id: right, text: "{w:maktaba}", correct: true, feedback: "Yes. Ma, the root k-t-b of word 2, and the ending." }
+          - { id: school, text: "{w:madrasa}", feedback: "This has the same mould, but its root is d-r-s. Check word 2." }
+          - { id: sitting, text: "{w:majlis}", feedback: "This is a place word, but its root is j-l-s. Check word 2." }
+        unsure: "Find the three root letters of word 2 first."
+        hint: "The mould is not the root."
+      - id: ar-g06.u5.ca.4
+        goal: ar-g06.u5.o20
+        kind: apply
+        rationale: "Choosing a museum place word for a new need, from lesson 20."
+        type: choice
+        prompt: "A visitor is leaving the museum and wants the way out. Which sign should you point to?"
+        options:
+          - { id: out, text: "{w:makhraj}", correct: true, feedback: "Yes. It comes from the root about going out." }
+          - { id: in, text: "{w:madkhal}", feedback: "This is the entrance, from the root about entering." }
+          - { id: hall, text: "{w:qaa}", feedback: "This is a hall, not a way out." }
+        unsure: "Which root is about going out?"
+        hint: "Match the action to a root."
+      - id: ar-g06.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: a mould treated as a rule with no exceptions."
+        type: choice
+        prompt: "A pupil says, \"masjidun must be wrong, because its verb has u, so the place word needs a.\" What is the careful reply?"
+        options:
+          - { id: exc, text: "It is a real word and an exception, so learn it as it is.", correct: true, feedback: "Yes. The usual guess does not fit every word." }
+          - { id: fix, text: "Change it to a, because a rule about moulds is never broken.", feedback: "This would change a real word to fit a guess." }
+          - { id: not, text: "It is not a place word, so the mould does not matter.", feedback: "It names a mosque, which is a place." }
+        unsure: "Recall which word the lesson called an exception."
+        hint: "Is the guess about the vowel a promise?"
+  b:
+    id: ar-g06.u5.cb
+    title: Check B
+    items:
+      - id: ar-g06.u5.cb.1
+        goal: ar-g06.u5.o18
+        kind: recall
+        rationale: "Recall of the vowel before the last root letter in place words."
+        type: choice
+        prompt: "Which of these has i just before its last root letter?"
+        options:
+          - { id: right, text: "{w:majlis}", correct: true, feedback: "Yes. ma, j, l, i, s." }
+          - { id: a, text: "{w:maktab}", feedback: "Before the b comes a." }
+          - { id: k, text: "{w:matbakh}", feedback: "Here kh is one letter, and before it comes a." }
+        unsure: "Find the last root letter in each word."
+        hint: "Check the sound just before the last root letter."
+      - id: ar-g06.u5.cb.2
+        goal: ar-g06.u5.o17
+        kind: meaning
+        rationale: "Meaning of root, from lesson 17."
+        type: choice
+        prompt: "What is a root in an Arabic word?"
+        options:
+          - { id: root, text: "A set of letters, often three, that linked words share.", correct: true, feedback: "Yes. The mould changes around those letters." }
+          - { id: vowels, text: "The vowels that make up the mould of a word.", feedback: "Those belong to the pattern, not the root." }
+          - { id: front, text: "The letters ma that stand at the front of a word.", feedback: "Those are part of a mould. The root is inside." }
+        unsure: "Think about what kataba, kātibun and maktabun share."
+        hint: "Which part stays the same in all three words?"
+      - id: ar-g06.u5.cb.3
+        goal: transfer
+        kind: source
+        show: "q:67:5"
+        rationale: "Uses one word of a verse to check the likely error: ma in a word does not make a place word. It studies a word, not the verse's meaning."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Word 5, from the right, has ma after its joined start. Use the English: what does it name? In today's words: \"the world's heaven\" = the nearest sky; \"verily\" = truly."
+        options:
+          - { id: no, text: "A thing: lamps.", correct: true, feedback: "Yes. It has ma, but it names things, not a place." }
+          - { id: sky, text: "A place: the heaven.", feedback: "The heaven is named by another word of the verse. Count to word 5 again." }
+          - { id: doer, text: "Someone doing an action: devils.", feedback: "The devils are named later in the verse. Count to word 5 again." }
+        unsure: "Count five words from the right and match the English."
+        hint: "Not every word with ma names a place."
+      - id: ar-g06.u5.cb.4
+        goal: ar-g06.u5.o19
+        kind: apply
+        rationale: "Applying the ending and hādhihi to a new sign, from lesson 19."
+        type: choice
+        prompt: "A sign says \"This is a school.\" Which follows the pattern taught?"
+        options:
+          - { id: right, text: "hādhihi madrasatun", correct: true, feedback: "Yes. It is a feminine noun, and the round ta is a clue." }
+          - { id: hadha, text: "hādhā madrasatun", feedback: "madrasatun is a feminine noun." }
+          - { id: both, text: "hādhihi maktabun", feedback: "maktabun is a masculine noun, so it does not take hādhihi." }
+        unsure: "Which group is the noun? The round ta is a clue."
+        hint: "Which word for \"this\" goes with a feminine noun?"
+      - id: ar-g06.u5.cb.5
+        goal: ar-g06.u5.o20
+        kind: apply
+        rationale: "Sorting museum places by their shape, from lesson 20."
+        type: sort
+        prompt: "Which of these museum words begin with a ma mould?"
+        categories:
+          - { id: ma, label: "Begins with ma" }
+          - { id: other, label: "Does not" }
+        items:
+          - { id: t1, text: "{w:mathaf}", category: ma, feedback: "Ma, then the root t-ḥ-f." }
+          - { id: t2, text: "{w:ghurfa}", category: other, feedback: "It begins with gh." }
+          - { id: t3, text: "{w:maktaba}", category: ma, feedback: "Ma, then k-t-b and the ending." }
+          - { id: t4, text: "{w:qaa}", category: other, feedback: "It begins with q." }
+        hint: "Look only at the start of each word."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

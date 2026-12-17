@@ -1,0 +1,148 @@
+id: ar-g06.u1.l3
+unit: ar-g06.u1
+number: 3
+slug: the-lam-of-al
+title: Sun letters, moon letters
+question: When is the lām of "al-" heard before a sign word?
+outcome:
+  id: ar-g06.u1.o3
+  can: say whether the l of al- is heard before a sign word
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: article, term: "al-", plain: "the Arabic word for the; it joins the front of a word" }
+  - { id: sun, term: sun letter, plain: "a letter that hides the l of al- and is said twice" }
+  - { id: moon, term: moon letter, plain: "a letter before which the l of al- is heard" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two signs
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two cards hang in the paper museum, one with a sun and one with a moon. The sun card says {w:ash-shams} and the moon card says {w:al-qamar}. Both begin with al-, the word for the. But they do not sound alike at the start.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The moon card says al-qamaru. The sun card says ash-shamsu. What do you think happened to the l on the sun card?"
+        options:
+          - id: hidden
+            text: It is not heard, and the sh is said twice instead.
+            correct: true
+            feedback: "Yes. The l is still written, but the voice moves straight to a doubled sh."
+          - id: gone
+            text: The sun card was written without any l at all.
+            feedback: "The l is still in the Arabic. What changes is how the word is said."
+          - id: moved
+            text: The l moved to the end of the word.
+            feedback: "Letters do not move about. Look for something doubled near the start."
+        unsure: "Compare the first sounds of the two cards, one by one."
+        hint: "Which sound comes right after the first a on each card?"
+
+  - id: read
+    title: The rule
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: article
+      - type: gloss
+        term: sun
+      - type: gloss
+        term: moon
+      - type: text
+        text: |
+          There are 14 sun letters. Here each is shown with a fatḥa. Every other letter is a moon letter, such as b, k, q and m.
+      - type: words
+        title: The 14 sun letters
+        entries: [sun-ta, sun-tha, sun-da, sun-dha, sun-ra, sun-za, sun-sa, sun-sha, sun-s-dot-a, sun-d-dot-a, sun-t-dot-a, sun-z-dot-a, sun-la, sun-na]
+      - type: text
+        text: |
+          You hear the vowel of al- when you start with the word. When you say the words together without a pause, leave out the first helping vowel; if you begin after a pause, say it. This course reads word by word.
+
+          On the page, you can see the difference. Before a moon letter, the l has a sukūn. Before a sun letter, the l has no mark, and the next letter has a shadda.
+      - type: words
+        title: Moon and sun
+        entries: [al-bab, al-qamar, ash-shams, u1-ad-dars]
+      - type: example
+        title: A worked example
+        setup: "Put al- in front of {w:sullam}, which means stairs."
+        moves:
+          - { label: First sound, text: "The word begins with s." }
+          - { label: Which group, text: "s is in the sun list." }
+          - { label: Say it, text: "Do not say the l. Double the s: as-sullamu." }
+      - type: more
+        title: Where this comes from
+        text: "The sun and moon letters and the rule for al- are in Thatcher's Arabic grammar of 1911, pages 5 and 8."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the signs
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Cover the Latin letters and try the Arabic first. Use the same three moves each time. Find the first sound of the word. Look for it in the sun list. If it is there, leave the l silent and double the letter. If it is not there, say the l.
+      - type: sort
+        id: sunmoon
+        evidence: guided
+        prompt: "Each word gets al- in front. Is the l heard?"
+        categories:
+          - { id: heard, label: "The l is heard" }
+          - { id: hidden, label: "The l is not heard" }
+        items:
+          - { id: w1, text: "{w:kitab}", category: heard, feedback: "k is a moon letter: al-kitābu." }
+          - { id: w2, text: "{w:dars}", category: hidden, feedback: "d is a sun letter: ad-darsu." }
+          - { id: w3, text: "{w:bab}", category: heard, feedback: "b is a moon letter: al-bābu." }
+          - { id: w4, text: "{w:tawila}", category: hidden, feedback: "t is a sun letter: aṭ-ṭāwilatu." }
+          - { id: w5, text: "{w:qalam}", category: heard, feedback: "q is a moon letter: al-qalamu." }
+          - { id: w6, text: "{w:sura}", category: hidden, feedback: "s is a sun letter: aṣ-ṣūratu." }
+        hint: "What is the first sound of the word, and is it in the sun list?"
+      - type: text
+        text: |
+          A likely slip is to say the l every time, because you can see it. Check the letter after it first.
+
+  - id: transfer
+    title: A pupil's sign
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The same rule works for every new sign, even a word you have not met. You only need its first sound and the list.
+      - type: story
+        text: |
+          A new card will say the pupil. The word for a pupil is {w:tilmidh}.
+      - type: choice
+        id: pupil-card
+        evidence: independent
+        prompt: "How do you say the pupil?"
+        options:
+          - id: at
+            text: at-tilmīdhu
+            correct: true
+            feedback: "Yes. t is a sun letter, so the l is not heard and the t is doubled."
+          - id: al
+            text: al-tilmīdhu
+            feedback: "This says the l. Check which group the first letter belongs to."
+          - id: none
+            text: a-tilmīdhu
+            feedback: "The l is dropped, but something takes its place. What happens to the next letter?"
+        unsure: "Find the first sound of tilmīdhun, then look in the list of sun letters."
+        hint: "Which group is the first letter in, and what does that group do?"
+        retry:
+          prompt: "Another card will say the mosque. A mosque is {w:masjid}. How do you say the mosque?"
+          options:
+            - { id: al, text: "al-masjidu", correct: true, feedback: "Yes. m is a moon letter, so the l is heard." }
+            - { id: am, text: "am-masjidu", feedback: "This doubles the m, as for a sun letter. Is m in the sun list?" }
+            - { id: none, text: "a-masjidu", feedback: "For this letter the l stays. Look at the list again." }
+
+recall:
+  - { id: ar-g06.u1.l3.r1, q: "What happens to the l of al- before a sun letter?", a: "It is not heard. The sun letter is said twice and has a shadda." }
+  - { id: ar-g06.u1.l3.r2, q: "Is the l heard in al- before b and before sh?", a: "Before b it is heard, because b is a moon letter. Before sh it is not." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a sun and a moon on two halves of a sheet. Under each, write these words with al- added, as you say them: kitābun (a book), darsun (a lesson), shamsun (a sun), qamarun (a moon). The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

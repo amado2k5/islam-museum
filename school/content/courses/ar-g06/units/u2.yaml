@@ -1,0 +1,245 @@
+id: ar-g06.u2
+number: 2
+slug: unit-2
+title: I look, you look
+question: How do you say what is happening now?
+intro: |
+  A visitor moves through a paper museum, looking, writing and drawing. In this unit you say what people are doing now. You compare past and present, then look for clues to who is acting at the start and end of the verb: I, we, you, he or she. Sometimes only the sentence tells which.
+lessons: [ar-g06.u2.l5, ar-g06.u2.l6, ar-g06.u2.l7, ar-g06.u2.l8]
+likely_error: "Using the he form, with ya, when you mean I."
+repair: "Check the start of your verb. In the verbs taught here, I is a-, we is na- and he is ya-."
+summary_points:
+  - "The past of he wrote is kataba. The present is yaktubu, with ya at the front."
+  - "In the present of the verbs taught here, a- marks I and na- marks we. The beginning and ending give clues, but tanẓuru can mean you look (to a boy) or she looks; the surrounding words tell which."
+  - "To a boy, you is ta-. To a girl, you is ta- with the ending -īna."
+  - "He starts with ya- and she starts with ta-. The ta- form is also you to a boy."
+key_visual: ar-u2-prefixes
+handout:
+  title: Who is acting?
+  task: |
+    Draw a table with rows for I, we, you (boy), you (girl), he and she. In each row write the start of the present verb, and for one row the ending too. Then write the form of the verb look for each row. Its letters are n, ẓ and r. Circle the first letter in every row.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g06.u2.inv
+  title: A visitor's diary
+  minutes: 20
+  brief: "Keep a diary of six short lines for a visit to the paper museum: exactly five lines about what you do, then one line about a he or a she."
+  steps:
+    - id: past-present
+      title: Today, not yesterday
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:kataba}, or point to it.
+        - type: text
+          text: |
+            A diary line can say what happens now. The past verbs here, such as {w:kataba}, do not have the present-tense beginning. A present verb does.
+        - type: sort
+          id: when
+          evidence: guided
+          prompt: "Is each line about yesterday or about now?"
+          categories:
+            - { id: past, label: "About yesterday" }
+            - { id: now, label: "About now" }
+          items:
+            - { id: p1, text: "{w:u2-kataba-amsi}", category: past, feedback: "kataba does not have the present-tense beginning, and amsi means yesterday." }
+            - { id: p2, text: "{w:u2-yaktubu-al-yawm}", category: now, feedback: "ya- in front, and al-yawma means today." }
+            - { id: p3, text: "{w:u2-dakhala-amsi}", category: past, feedback: "amsi means yesterday, and the verb ends in a." }
+          hint: "Look at the front of the verb and at the time word."
+    - id: mine
+      title: Lines about me
+      minutes: 9
+      blocks:
+        - type: text
+          text: |
+            Now the lines are about you. In the present, I begins with a-. We begins with na-.
+        - type: example
+          title: A worked example
+          setup: "You want to write I enter the museum."
+          moves:
+            - { label: Who, text: "I, so the verb starts with a-." }
+            - { label: Line, text: "{w:u2-adkhulu-al-mathaf}" }
+        - type: words
+          title: Words for your diary
+          entries: [enter-a, look-a, write-a, draw-a, read-a, enter-n]
+        - type: teachback
+          id: diary-lines
+          prompt: "Write exactly five I-lines. In the Arabic, the verb in each I-line begins with a-. You may use: I enter the museum, I look at the book, I draw the door, I write, I read the book."
+          model: |
+            adkhulu al-matḥafa. anẓuru ilā al-kitābi. arsumu al-bāba. aktubu. aqraʾu al-kitāba.
+          criteria:
+            - "There are exactly five I-lines."
+            - "The verb in each I-line begins with a-."
+            - "No I-line starts with ya-."
+    - id: other
+      title: A line about someone else
+      minutes: 5
+      blocks:
+        - type: choice
+          id: friend
+          evidence: independent
+          prompt: "You add one line about a boy in the museum: he looks at the pen. Which line fits?"
+          options:
+            - { id: ya, text: "yanẓuru ilā al-qalami", correct: true, feedback: "Yes. ya- means he." }
+            - { id: a, text: "anẓuru ilā al-qalami", feedback: "a- means I, and this line is about another person." }
+            - { id: ta, text: "tanẓurīna ilā al-qalami", feedback: "This speaks to a girl. The line is about a boy." }
+          unsure: "Who is the line about, and which front goes with that person?"
+          hint: "Match the front of the verb to the person."
+          retry:
+            prompt: "Now a line about a girl: she reads. Which fits?"
+            options:
+              - { id: ta, text: "taqraʾu", correct: true, feedback: "Yes. ta- means she." }
+              - { id: ya, text: "yaqraʾu", feedback: "ya- goes with he." }
+              - { id: a, text: "aqraʾu", feedback: "a- means I." }
+        - type: teachback
+          id: sixth
+          prompt: "Now write your one sixth line, about a boy or a girl (a he or she line)."
+          model: |
+            yanẓuru ilā al-qalami.
+          criteria:
+            - "There is exactly one he or she line."
+            - "The verb begins with ya- for he or ta- for she."
+            - "The line is short."
+  product: "A diary of six lines in the present: exactly five I-lines and one line about a he or a she."
+  self_check:
+    - "I have exactly five I-lines, and the verb in each begins with a-."
+    - "I can point to the front letter of each verb."
+    - "My one line about a he or a she has ya- or ta-."
+  paper: "Draw six lines on a sheet. Write five I-lines in Latin letters, then one line about a boy or a girl."
+checks:
+  a:
+    id: ar-g06.u2.ca
+    title: Check A
+    items:
+      - id: ar-g06.u2.ca.1
+        goal: ar-g06.u2.o5
+        kind: recall
+        rationale: "Recall of the front of the present form for he, from lesson 5."
+        type: choice
+        prompt: "Which is added at the front to say he writes, not he wrote?"
+        options:
+          - { id: ya, text: "ya-", correct: true, feedback: "Yes. yaktubu: ya at the front, u at the end." }
+          - { id: na, text: "na-", feedback: "na- is for we." }
+          - { id: a, text: "a-", feedback: "a- is for I." }
+        unsure: "Think of the verb for he writes."
+        hint: "Say the present form for he out loud."
+      - id: ar-g06.u2.ca.2
+        goal: ar-g06.u2.o7
+        kind: meaning
+        rationale: "Meaning of the girl's ending from lesson 7."
+        type: choice
+        prompt: "What does the ending -īna tell you in a present verb that starts with ta-?"
+        options:
+          - { id: girl, text: "The speaker is talking to a girl or woman.", correct: true, feedback: "Yes. taktubīna is you write, said to a girl." }
+          - { id: many, text: "The speaker is talking to three or more boys.", feedback: "Group forms are not part of this unit. Think of one girl." }
+          - { id: past, text: "The action has already happened.", feedback: "The past forms do not use this front or this ending." }
+        unsure: "Think of taktubu and taktubīna."
+        hint: "Who is being spoken to when the longer form is used?"
+      - id: ar-g06.u2.ca.3
+        goal: ar-g06.u2.o6
+        kind: source
+        show: "q:96:4"
+        rationale: "The verse supplies the thing; the sentence about it is the course's own, not from the verse."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Word 3 of the verse, from the right, holds a thing. Which diary line says I look at it? (Not verse words.) In today's words: \"teacheth\" = teaches."
+        options:
+          - { id: a, text: "anẓuru ilā al-qalami", correct: true, feedback: "Yes. Word 3 holds the word for a pen, and a- marks I." }
+          - { id: na, text: "nanẓuru ilā al-qalami", feedback: "na- is for we. You are writing about yourself only." }
+          - { id: book, text: "anẓuru ilā al-kitābi", feedback: "a- marks I, but a book is not the thing in word 3." }
+        unsure: "Find word 3 first, then choose the front for yourself."
+        hint: "Two things must fit: the thing in word 3, and I."
+      - id: ar-g06.u2.ca.4
+        goal: ar-g06.u2.o8
+        kind: apply
+        rationale: "Applies he and she to a new scene."
+        type: choice
+        prompt: "You tell a friend about your cousin, a girl, who is entering. What do you say?"
+        options:
+          - { id: she, text: "hiya tadkhulu", correct: true, feedback: "Yes. hiya and ta- both mean she." }
+          - { id: you, text: "anti tadkhulīna", feedback: "That speaks to the girl herself. You are talking about her." }
+          - { id: he, text: "hiya yadkhulu", feedback: "ya- belongs to he." }
+        unsure: "Are you speaking to the girl or about her?"
+        hint: "Is she the listener or the topic?"
+      - id: ar-g06.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: the he form used for I."
+        type: choice
+        prompt: "A pupil writes yadkhulu to mean I enter. What would you tell him?"
+        options:
+          - { id: a, text: "\"ya- is for he. For yourself, start with a-: adkhulu.\"", correct: true, feedback: "Yes. The front letter tells who is acting." }
+          - { id: end, text: "\"The front is fine. Change the end of the verb to a.\"", feedback: "Changing only the last vowel does not make the past. To say I enter, change the beginning." }
+          - { id: ok, text: "\"That is right, since a pupil who is a boy takes ya-.\"", feedback: "ya- is for a boy who is spoken about, not for the speaker." }
+        unsure: "Which front means the speaker?"
+        hint: "Who is doing the action, and what front matches that person?"
+  b:
+    id: ar-g06.u2.cb
+    title: Check B
+    items:
+      - id: ar-g06.u2.cb.1
+        goal: ar-g06.u2.o8
+        kind: recall
+        rationale: "Recall of the she prefix from lesson 8."
+        type: choice
+        prompt: "Which front starts the present verb for she?"
+        options:
+          - { id: ta, text: "ta-", correct: true, feedback: "Yes. taktubu: she writes." }
+          - { id: ya, text: "ya-", feedback: "ya- is for he." }
+          - { id: na, text: "na-", feedback: "na- is for we." }
+        unsure: "Think of the form that goes with hiya."
+        hint: "Which verb went with the pronoun for she?"
+      - id: ar-g06.u2.cb.2
+        goal: ar-g06.u2.o5
+        kind: meaning
+        rationale: "Meaning of present, from lesson 5."
+        type: choice
+        prompt: "What does a present verb such as yaktubu tell you?"
+        options:
+          - { id: now, text: "He writes now, or usually writes.", correct: true, feedback: "Yes. The present is for what happens now or usually." }
+          - { id: done, text: "He has already finished writing.", feedback: "That is the past, kataba." }
+          - { id: plan, text: "He will start writing next week.", feedback: "In some contexts a present verb can point to the future, but nothing here does. Unit 3 shows sa-." }
+        unsure: "Compare it with kataba."
+        hint: "Is the action finished, going on, or not yet started?"
+      - id: ar-g06.u2.cb.3
+        goal: ar-g06.u2.o6
+        kind: source
+        show: "q:2:2"
+        rationale: "The verse supplies the thing; the sentence about it is the course's own, not from the verse."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Word 2 of the verse, from the right, names a thing. On a class visit, which says we read it? (Not verse words.) In today's words: \"whereof\" = about which; \"unto\" = to; \"ward off\" = keep away."
+        options:
+          - { id: na, text: "naqraʾu al-kitāba", correct: true, feedback: "Yes. Word 2 holds the word for a book, and na- marks we." }
+          - { id: a, text: "aqraʾu al-kitāba", feedback: "a- means I, one person." }
+          - { id: lesson, text: "naqraʾu ad-darsa", feedback: "This says we read the lesson. Find word 2 and check what it names." }
+        unsure: "Find word 2, then the front that means we."
+        hint: "Check the thing and the first sound."
+      - id: ar-g06.u2.cb.4
+        goal: ar-g06.u2.o7
+        kind: apply
+        rationale: "Applies you, to a boy and to a girl, to new verbs."
+        type: sort
+        prompt: "The guide speaks to one child at a time. Boy or girl?"
+        categories:
+          - { id: boy, label: "To a boy" }
+          - { id: girl, label: "To a girl" }
+        items:
+          - { id: s1, text: "{w:stop-f}", category: girl, feedback: "It ends in īna." }
+          - { id: s2, text: "{w:exit-m}", category: boy, feedback: "No īna at the end." }
+          - { id: s3, text: "{w:go-f}", category: girl, feedback: "It ends in īna." }
+          - { id: s4, text: "{w:sit-m}", category: boy, feedback: "No īna at the end." }
+        hint: "Read each word to its end."
+      - id: ar-g06.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error in a new setting, a phone message about yourself."
+        type: choice
+        prompt: "You send a friend a message about what you are doing: I write. Which word do you send?"
+        options:
+          - { id: a, text: "aktubu", correct: true, feedback: "Yes. a- means I." }
+          - { id: ya, text: "yaktubu", feedback: "ya- tells about another man or boy." }
+          - { id: ta, text: "taktubīna", feedback: "This speaks to a girl. The message is about you." }
+        unsure: "Which front means the sender?"
+        hint: "The message is about the person sending it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

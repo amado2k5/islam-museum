@@ -1,0 +1,252 @@
+id: ar-g06.u8
+number: 8
+slug: unit-8
+title: Guide a visitor
+question: How do you guide a visitor through a museum in Arabic?
+intro: |
+  Now you put the course together. You greet a visitor, take them from room to room, say what you both do, and give a whole short tour from the entrance to the exit. Short sentences you have learned are enough. The course cannot check how you sound; a parent, carer, teacher or another adult your parent or carer approves who knows Arabic can.
+lessons: [ar-g06.u8.l29, ar-g06.u8.l30, ar-g06.u8.l31, ar-g06.u8.l32]
+likely_error: "Making long sentences with forms that have not been learned."
+repair: "Use the short forms of the course, one idea in each sentence, and ask a parent, carer, teacher or another adult your parent or carer approves to check anything new."
+summary_points:
+  - "Greet with as-salāmu ʿalaykum, reply with wa-ʿalaykumu as-salāmu, and welcome with marḥaban or ahlan wa-sahlan."
+  - "Give a route one step at a time: idhhab or idhhabī, then yamīnan or shimālan, with thumma for the next step."
+  - "Now: nadkhulu, nanẓuru, naqraʾu. One way to say later: put sa- in front."
+  - "A full tour has a greeting and a welcome, names three places, gives two directions, says two actions, names two objects, gives the way out and closes."
+key_visual: ar-u8-tour-plan
+handout:
+  title: My tour card
+  task: |
+    Draw the plan of five places. Down the side write six headings: greeting and welcome, places, directions, actions, objects, way out and close. Under each, write short sentences in Latin letters from this course. Name three places, give two directions, say two things you do or will do and name two objects. Read it aloud to a parent, carer, teacher or another adult your parent or carer approves, and tick each heading.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g06.u8.inv
+  title: A paper tour of three rooms
+  minutes: 20
+  brief: "Plan a tour of three places on paper for one visitor: the hall, the room and the library. You will greet them, lead them and say what you do."
+  steps:
+    - id: greet
+      title: Greet your visitor
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:salam}, or point to it.
+        - type: words
+          title: Greeting words
+          entries: [salam, u8-wa-alaykum, u8-marhaban-bika, u8-marhaban-biki]
+        - type: teachback
+          id: hello
+          prompt: "Choose a boy or a girl visitor. Write a greeting, the reply and a welcome."
+          model: |
+            as-salāmu ʿalaykum. wa-ʿalaykumu as-salāmu. marḥaban biki.
+          criteria:
+            - "There is a greeting and its reply."
+            - "The welcome fits the visitor."
+            - "Each line is short."
+    - id: route
+      title: Draw and lead
+      minutes: 10
+      blocks:
+        - type: figure
+          asset: ar-u8-tour-plan
+        - type: words
+          title: Route words
+          entries: [idhhab, idhhabi, yamin, shimal, thumma]
+        - type: text
+          text: |
+            When you say the words together without a pause, leave out the first helping vowel; if you begin after a pause, say it. So thumma idhhab is heard as thumma-dhhab. This course writes it word by word.
+        - type: order
+          id: order-route
+          evidence: guided
+          prompt: A boy starts at the entrance and wants the room. Put these steps in order.
+          items:
+            - { id: hall, text: "{w:u8-go-hall-m}" }
+            - { id: right, text: "{w:u8-then-right}" }
+            - { id: name, text: "At the room: {w:u8-this-room}" }
+          orders:
+            - [hall, right, name]
+          why: "The hall comes first. Then shows that the turn follows. You name the room when you arrive."
+          hint: "Then cannot begin a route."
+        - type: teachback
+          id: draw
+          prompt: Copy the plan and write a route from the entrance to each of the three places, for your visitor.
+          model: |
+            For a girl. Hall: {w:u8-go-hall-f} (go to the hall). Room: {w:u8-go-hall-f} (go to the hall). {w:u8-then-right-f} (then go to the right). Library: {w:u8-go-hall-f} (go to the hall). {w:u8-then-left-f} (then go to the left). Way out: {w:u8-go-exit-f} (go to the exit).
+          criteria:
+            - "Each route starts at the entrance."
+            - "Each step is one short sentence."
+            - "The form of go fits the visitor."
+    - id: do
+      title: Say what you do
+      minutes: 5
+      blocks:
+        - type: words
+          title: What we do
+          entries: [u8-we-look-map, u8-we-read-book, u8-will-read-book, u8-will-enter-library]
+        - type: choice
+          id: later
+          evidence: independent
+          prompt: "You are still outside the room and want to say you will enter it soon. Which form uses sa- to say this?"
+          options:
+            - { id: ok, text: "sa-nadkhulu al-ghurfata", correct: true, feedback: "Yes. sa- shows that it is still to come." }
+            - { id: now, text: "nadkhulu al-ghurfata", feedback: "This has no sa-. Which choice uses sa-?" }
+            - { id: lib, text: "sa-nadkhulu al-maktabata", feedback: "This is about later, but it names the library." }
+          unsure: "Think about when, then about which place."
+          hint: "Look at the start of the verb."
+          retry:
+            prompt: "You will read a book in a moment. Which form uses sa- to say this?"
+            options:
+              - { id: ok, text: "{w:u8-will-read-book}", correct: true, feedback: "Yes. sa- shows later, and the object is a book." }
+              - { id: now, text: "{w:u8-we-read-book}", feedback: "This has no sa-." }
+              - { id: room, text: "{w:u8-will-enter-room}", feedback: "This is about later, but not about reading." }
+        - type: teachback
+          id: acts
+          prompt: "Add two sentences to your plan: one without sa- about now and one with sa- about later, and name one object."
+          model: |
+            nanẓuru ilā al-kharīṭati. sa-naqraʾu al-kitāba.
+          criteria:
+            - "One sentence is about now."
+            - "One sentence starts with sa-."
+            - "An object is named."
+  product: "A plan with a greeting, a route to each of three places, the way out and two sentences about what you do."
+  self_check:
+    - "My greeting and welcome fit the visitor."
+    - "Each direction is short and starts in the right place."
+    - "One sentence is about now and one about later."
+    - "My tour ends with the way out."
+    - "I used only forms I have learned."
+  paper: "Draw the plan on a sheet and write the sentences beside each place in Latin letters. Move a coin along the route as you read. The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online."
+checks:
+  a:
+    id: ar-g06.u8.ca
+    title: Check A
+    items:
+      - id: ar-g06.u8.ca.1
+        goal: ar-g06.u8.o29
+        kind: recall
+        rationale: "Recall of the greeting and its reply, lesson 29."
+        type: choice
+        prompt: "A visitor says as-salāmu ʿalaykum. What is the reply?"
+        options:
+          - { id: ok, text: "wa-ʿalaykumu as-salāmu", correct: true, feedback: "Yes. The reply turns the greeting round." }
+          - { id: go, text: "hayyā binā", feedback: "hayyā binā means let us go. It does not answer the greeting." }
+          - { id: you, text: "marḥaban bika", feedback: "This welcomes him, but it does not answer the greeting of peace." }
+        unsure: "One phrase gives the peace back to the person who offered it. Look at what each one means."
+        hint: "Think of what you say back to a greeting of peace."
+      - id: ar-g06.u8.ca.2
+        goal: ar-g06.u8.o30
+        kind: meaning
+        rationale: "Meaning of thumma, lesson 30."
+        type: choice
+        prompt: "In a route, what does thumma tell the visitor?"
+        options:
+          - { id: ok, text: "That this step comes after the one before.", correct: true, feedback: "Yes. thumma means then." }
+          - { id: left, text: "That the visitor should turn to the left.", feedback: "The word for left is a different one." }
+          - { id: stop, text: "That the visitor should stop where they are.", feedback: "thumma does not mean stop. It links two steps." }
+        unsure: "Think about how two steps are joined."
+        hint: "It is the word you put in front of the second step."
+      - id: ar-g06.u8.ca.3
+        goal: ar-g06.u8.o31
+        kind: source
+        show: "q:96:4"
+        rationale: "Says what guide and visitor do, about a thing found in the verse; lesson 31. The sentences are the course's own."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. On your tour you and a visitor now look at a real example of the thing in word 3. Which says so? (Not verse words.) In today's words: \"teacheth\" = teaches."
+        options:
+          - { id: ok, text: "nanẓuru ilā al-qalami", correct: true, feedback: "Yes. Word 3 holds the word for a pen." }
+          - { id: book, text: "nanẓuru ilā al-kitābi", feedback: "This says we look at the book. Check word 3." }
+          - { id: map, text: "nanẓuru ilā al-kharīṭati", feedback: "This says we look at the map. Check word 3." }
+        unsure: "Find word 3 and the thing inside it."
+        hint: "The verb is the same in all three: find the thing."
+      - id: ar-g06.u8.ca.4
+        goal: ar-g06.u8.o32
+        kind: apply
+        rationale: "Checking that a tour has all its parts, lesson 32."
+        type: choice
+        prompt: "A tour has a greeting and a welcome, three places, two directions, two actions and a close. Which part is missing?"
+        options:
+          - { id: obj, text: "Two objects.", correct: true, feedback: "Yes. The six parts include naming two objects." }
+          - { id: greet, text: "A greeting and a welcome.", feedback: "The tour already has both." }
+          - { id: dir, text: "Directions.", feedback: "Two directions are already listed." }
+        unsure: "Count the six parts: greeting and welcome, places, directions, actions, objects, close."
+        hint: "Tick each part off against the list."
+      - id: ar-g06.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error."
+        type: choice
+        prompt: "You want to tell a visitor something long that uses forms you have not learned. What is the best plan?"
+        options:
+          - { id: split, text: "Say it in short learned sentences, and ask an adult who knows Arabic about the rest.", correct: true, feedback: "Yes. Short learned forms are clear, and a teacher can help with what is new." }
+          - { id: guess, text: "Guess the new forms and put them all into one long sentence.", feedback: "Guessed forms may be wrong. What can you say with what you know?" }
+          - { id: quiet, text: "Say nothing in Arabic at all for the rest of the visit.", feedback: "You know many short sentences. You can still use them." }
+        unsure: "Think about which sentences you are fairly sure of."
+        hint: "Start from what you have learned."
+  b:
+    id: ar-g06.u8.cb
+    title: Check B
+    items:
+      - id: ar-g06.u8.cb.1
+        goal: ar-g06.u8.o29
+        kind: recall
+        rationale: "Recall of the welcome forms, lesson 29."
+        type: choice
+        prompt: "Which welcome is for three or more boys or men, or a mixed group of three or more people?"
+        options:
+          - { id: ok, text: "marḥaban bikum", correct: true, feedback: "Yes. bikum is for three or more boys or men, or a mixed group of three or more people." }
+          - { id: ka, text: "marḥaban bika", feedback: "bika is for one boy or man." }
+          - { id: ki, text: "marḥaban biki", feedback: "biki is for one girl or woman." }
+        unsure: "Think of the three small words after marḥaban."
+        hint: "Which ending goes with more than one person?"
+      - id: ar-g06.u8.cb.2
+        goal: ar-g06.u8.o30
+        kind: meaning
+        rationale: "Meaning of the two direction words, lesson 30."
+        type: choice
+        prompt: "A guide says idhhabī shimālan. What should the girl do?"
+        options:
+          - { id: ok, text: "Go to the left.", correct: true, feedback: "Yes. shimālan means to the left." }
+          - { id: right, text: "Go to the right.", feedback: "The word for right is different." }
+          - { id: wait, text: "Come back.", feedback: "idhhabī means go. The second word names a side." }
+        unsure: "Think of the two side words."
+        hint: "Which side does the second word name?"
+      - id: ar-g06.u8.cb.3
+        goal: ar-g06.u8.o31
+        kind: source
+        show: "q:67:5"
+        rationale: "Says what guide and visitor do, about the kind of thing named in the verse; lesson 31. The sentences are the course's own."
+        type: choice
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. On your tour you and a visitor now look at one of what word 5 names. Which fits? (Not verse words.) In today's words: \"the world's heaven\" = the nearest sky; \"verily\" = truly."
+        options:
+          - { id: ok, text: "{w:u8-we-look-lamp}", correct: true, feedback: "Yes. Word 5 names lamps, and you look at one now." }
+          - { id: book, text: "{w:u8-we-look-book}", feedback: "Word 5 does not name books. Count again from the right." }
+          - { id: later, text: "{w:u8-will-look-lamp}", feedback: "The thing is right, but sa- speaks of later and you are looking now." }
+        unsure: "Count five words from the right."
+        hint: "Two things must fit: now, and the thing."
+      - id: ar-g06.u8.cb.4
+        goal: ar-g06.u8.o32
+        kind: apply
+        rationale: "Checking that a tour has all its parts, lesson 32."
+        type: choice
+        prompt: "A tour has a greeting and a welcome, three places, two actions, two objects and a close. Which part is missing?"
+        options:
+          - { id: dir, text: "Two directions.", correct: true, feedback: "Yes. Directions are one of the six parts." }
+          - { id: act, text: "Actions.", feedback: "Two actions are already listed." }
+          - { id: close, text: "A close.", feedback: "The tour already has a close." }
+        unsure: "Count the six parts: greeting and welcome, places, directions, actions, objects, close."
+        hint: "Tick each part off against the list."
+      - id: ar-g06.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "At a school open day you want to give a long welcome in Arabic with words you have not studied. What is the best plan?"
+        options:
+          - { id: short, text: "Use a short welcome you know, and ask an adult who knows Arabic for help with more.", correct: true, feedback: "Yes. A short correct welcome does its job, and a teacher can help you add to it." }
+          - { id: long, text: "Join several words you half remember into one long welcome.", feedback: "Half-remembered words may come out wrong. What do you know well?" }
+          - { id: skip, text: "Skip the welcome and begin with the directions.", feedback: "You know short welcomes already, so there is no need to leave it out." }
+        unsure: "Think of the welcomes you can say with confidence."
+        hint: "Start from what you have learned."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
