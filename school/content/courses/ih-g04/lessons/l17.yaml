@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
   - type: story
     text: In a pretend class, Lina's group has a long poem. Each child knows a few lines by heart. Some lines are on small cards. Next week two children will move away. The teacher asks the class to think before they act.
   - type: choice
@@ -53,6 +54,7 @@ steps:
   title: Read and look
   minutes: 4
   blocks:
+  - { type: figure, asset: ih-g04-pic-writing-materials, caption: "Things like these could be written on." }
   - type: source
     ref: h:bukhari-4986-g04
     teach_heading: What the report says

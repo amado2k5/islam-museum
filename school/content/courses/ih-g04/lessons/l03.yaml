@@ -19,6 +19,7 @@ steps:
     title: A new captain
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-home-lamp, caption: "A picture to look at." }
       - type: story
         text: |
           Here is a pretend story. A new team captain makes a plan. One player sees a mistake in it. The player is not sure whether to say so.
@@ -36,6 +37,7 @@ steps:
     title: His first speech
     minutes: 3
     blocks:
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
       - type: source
         ref: "w:ih04-caliphs"
         teach: |

@@ -53,6 +53,7 @@ steps:
   title: Read the report
   minutes: 4
   blocks:
+  - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
   - type: source
     ref: h:bukhari-4987-g04
     teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells of a worry. Some thought Muslims might read differently. Uthman borrowed Hafsah's pages and had copies written by a team that included Zayd. He returned the pages and sent a copy to each province.
@@ -110,6 +111,7 @@ steps:
   title: A class rule
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
   - type: choice
     id: transfer
     evidence: independent

@@ -37,6 +37,7 @@ steps:
     title: Read the verse
     minutes: 3
     blocks:
+      - { type: figure, asset: is-g04-pic-lamp-path, caption: "A picture to look at." }
       - type: source
         ref: "q:3:159"
         teach: |
@@ -59,6 +60,7 @@ steps:
     title: Put the steps in order
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
       - type: example
         title: A worked example
         setup: "A pretend gardener plans where to plant seeds."

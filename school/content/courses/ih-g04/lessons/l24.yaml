@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: ih-g04-pic-two-paths, caption: "Different starts give different counts." }
   - type: story
     text: Two pretend friends count the years of their club. Hana starts from the first meeting. Omar starts from the first trip. Their numbers differ. They want to make one list of their club's events.
   - type: choice

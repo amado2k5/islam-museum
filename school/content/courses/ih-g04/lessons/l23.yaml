@@ -31,6 +31,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
   - type: story
     text: A museum card in a pretend hall shows "11 AH" and "about 632". Yusuf wonders why there are two numbers. He reads the small print under the case.
   - type: choice

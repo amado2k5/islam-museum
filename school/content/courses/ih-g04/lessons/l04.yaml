@@ -20,6 +20,7 @@ steps:
     title: An old key
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
       - type: story
         text: |
           Here is a pretend story. A child finds an old key in a box. Someone says it opened a palace. No one can show where that idea came from.
@@ -37,6 +38,7 @@ steps:
     title: Three ways of saying
     minutes: 3
     blocks:
+      - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
       - type: source
         ref: "w:ih04-caliphs"
         teach: |

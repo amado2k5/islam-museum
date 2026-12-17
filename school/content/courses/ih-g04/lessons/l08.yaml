@@ -19,6 +19,7 @@ steps:
     title: Two ideas
     minutes: 2
     blocks:
+      - { type: figure, asset: ih-g04-pic-box-den, caption: "A pretend den that two friends plan together." }
       - type: story
         text: |
           Here is a pretend story. Two friends plan a den from boxes. One wants a door at the front. The other wants it at the side.
@@ -36,6 +37,7 @@ steps:
     title: Gentle with people
     minutes: 3
     blocks:
+      - { type: figure, asset: is-g04-pic-two-ribbons, caption: "A picture to look at." }
       - type: source
         ref: "q:3:159"
         teach: |

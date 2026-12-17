@@ -19,6 +19,7 @@ steps:
     title: A class trip idea
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-paint-box, caption: "A picture to look at." }
       - type: story
         text: |
           Here is a pretend story. A class wants to make a wall display. One pupil has already planned it all. Nobody else has been asked.
@@ -36,6 +37,7 @@ steps:
     title: Read the verse
     minutes: 3
     blocks:
+      - { type: figure, asset: is-g04-pic-shared-table, caption: "A picture to look at." }
       - type: source
         ref: "q:42:38"
         teach: |

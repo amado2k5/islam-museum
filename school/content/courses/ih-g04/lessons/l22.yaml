@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-travel-bag, caption: "A picture to look at." }
   - type: story
     text: Three pupils guess where the Muslim count of years begins. Each pupil names a different moment. Their teacher says, "Let us look for a source."
   - type: choice
@@ -53,6 +54,7 @@ steps:
   title: Read and look
   minutes: 4
   blocks:
+  - { type: figure, asset: ih-g04-pic-oasis-palms, caption: "A pretend view, not a picture of Madinah." }
   - type: source
     ref: h:bukhari-3934
     teach_heading: What the report says

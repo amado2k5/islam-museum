@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-wall-calendar, caption: "A picture to look at." }
   - type: story
     text: A pretend reading club wants to number its years. Noor says, "Year 1 of what?" Nobody knows yet where to begin. The club wants to write a number on the front of its new book.
   - type: choice
@@ -53,6 +54,7 @@ steps:
   title: Read and look
   minutes: 4
   blocks:
+  - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
   - type: source
     ref: h:bukhari-3934
     teach_heading: What the report says

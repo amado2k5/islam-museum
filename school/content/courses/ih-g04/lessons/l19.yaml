@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-reed-pen, caption: "A picture to look at." }
   - type: story
     text: Two pretend schools sing the same song. Each learned it by ear, and some words sound different. A teacher has one written page. The teacher wants both schools to sing together next month.
   - type: choice
@@ -53,6 +54,7 @@ steps:
   title: Read and look
   minutes: 4
   blocks:
+  - { type: figure, asset: ih-g04-pic-matching-books, caption: "Copies match each other." }
   - type: source
     ref: h:bukhari-4987-g04
     teach_heading: What the report says

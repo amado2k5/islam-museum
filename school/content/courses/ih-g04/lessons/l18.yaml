@@ -53,6 +53,7 @@ steps:
   title: Read and look
   minutes: 4
   blocks:
+  - { type: figure, asset: ih-g04-pic-writing-materials, caption: "Things like these could be written on." }
   - type: source
     ref: h:bukhari-4986-g04
     teach_heading: What the report says
@@ -103,6 +104,7 @@ steps:
   title: On your own
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-red-notebook, caption: "A picture to look at." }
   - type: choice
     id: transfer
     evidence: independent

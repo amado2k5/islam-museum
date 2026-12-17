@@ -19,6 +19,7 @@ steps:
     title: The class plant
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-class-plant, caption: "A picture to look at." }
       - type: story
         text: |
           Here is a pretend story. A class must choose where to put its plant. One pupil speaks first and very loudly. Others have not spoken yet.
@@ -56,6 +57,7 @@ steps:
     title: Is it fair?
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "A picture to look at." }
       - type: example
         title: A worked example
         setup: "A pretend club picks a song."
