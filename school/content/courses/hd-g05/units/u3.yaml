@@ -1,0 +1,307 @@
+id: hd-g05.u3
+number: 3
+slug: unit-3
+title: Who told us?
+question: Who told the report to us?
+intro: A report reaches us through people. In this unit you meet the narrator. You learn plain facts about Abu Hurayrah and Aishah. Then you keep three roles apart.
+lessons:
+- hd-g05.u3.l9
+- hd-g05.u3.l10
+- hd-g05.u3.l11
+- hd-g05.u3.l12
+likely_error: Mixing the three roles.
+repair: Speaker, narrator, collector.
+summary_points:
+- The narrator is the person named as passing a report on.
+- Abu Hurayrah and Aishah each passed on many reports.
+- The speaker gives the teaching, and the collector puts reports in a book.
+key_visual: hd-g05-u3-three-roles
+handout:
+  title: My three-role card
+  task: 'Draw three boxes: speaker, narrator and collector. Fill them for report 5997 in Sahih al-Bukhari. Under each box, write its job in a few words.'
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g05.u3.inv
+  title: The three-role card
+  minutes: 20
+  brief: Three name slips have fallen off a report card. Put each back in its place, then make your own card.
+  steps:
+  - id: slips
+    title: Read the slips
+    minutes: 5
+    blocks:
+    - type: story
+      text: A report card for Sahih al-Bukhari, number 5997, has three loose slips. They say Abu Hurayrah, Prophet Muhammad and al-Bukhari.
+    - type: inspect
+      id: slips
+      prompt: Open each slip.
+      clues:
+      - id: a
+        label: Slip A
+        reveal: Abu Hurayrah is named as the one who narrated report 5997.
+      - id: b
+        label: Slip B
+        reveal: Prophet Muhammad gave the teaching about mercy.
+      - id: c
+        label: Slip C
+        reveal: Al-Bukhari gathered reports into the book called Sahih al-Bukhari.
+  - id: place
+    title: Place the slips
+    minutes: 5
+    blocks:
+    - type: sort
+      id: place
+      evidence: guided
+      prompt: Put each slip in its box.
+      categories:
+      - id: speaker
+        label: Speaker
+      - id: narrator
+        label: Narrator
+      - id: collector
+        label: Collector
+      items:
+      - id: i1
+        text: Abu Hurayrah
+        category: narrator
+        feedback: He passed the report on.
+      - id: i2
+        text: Prophet Muhammad
+        category: speaker
+        feedback: The teaching is his.
+      - id: i3
+        text: Al-Bukhari
+        category: collector
+        feedback: He put reports in a book.
+      hint: Teach, pass on, or gather?
+  - id: make
+    title: Make your card
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A card for report 6013.
+      moves:
+      - label: Speaker
+        text: Prophet Muhammad.
+      - label: Narrator
+        text: Jarir ibn Abdullah.
+      - label: Collector
+        text: Al-Bukhari.
+    - type: teachback
+      id: say
+      prompt: Say who did what in report 5997, using all three role words.
+      model: The speaker of the teaching is Prophet Muhammad. The narrator is Abu Hurayrah. The collector is al-Bukhari.
+      criteria:
+      - It names all three roles.
+      - Each name is with the right role.
+      - It adds no story that the report does not give.
+  product: A card with three boxes, three names and three jobs.
+  self_check:
+  - My card has three different roles.
+  - Each name is in its own box.
+  - I wrote the book and number, Sahih al-Bukhari 5997.
+  paper: Cut three slips with the three names. Draw three boxes and place each slip. Glue them down, then write each job underneath.
+checks:
+  a:
+    id: hd-g05.u3.ca
+    title: Check A
+    items:
+    - id: hd-g05.u3.ca.1
+      goal: hd-g05.u3.o9
+      kind: recall
+      rationale: Recall of the meaning of narrator, lesson 9.
+      type: choice
+      prompt: What is the narrator of a report?
+      options:
+      - id: pass
+        text: The person named as passing the report on.
+        correct: true
+        feedback: Yes. The narrator tells it to others.
+      - id: book
+        text: The name of the book it is written in.
+        feedback: A book is not a person who passes on a report.
+      - id: num
+        text: The number beside the report.
+        feedback: A number helps you find a report. It is not a person.
+      unsure: Think of the words "narrated by".
+      hint: A narrator is a person with a job.
+    - id: hd-g05.u3.ca.2
+      goal: hd-g05.u3.o10
+      kind: meaning
+      rationale: A plain fact about Abu Hurayrah, lesson 10.
+      type: choice
+      prompt: Abu Hurayrah was a Companion. What does Companion mean here?
+      options:
+      - id: met
+        text: A person who met Prophet Muhammad, believed in him and stayed a Muslim.
+        correct: true
+        feedback: Yes. That is what Companion means here.
+      - id: travel
+        text: Any person who travels with a friend.
+        feedback: In this course the word has a special meaning, tied to Prophet Muhammad.
+      - id: collect
+        text: A person who makes a book of reports.
+        feedback: That is a collector.
+      unsure: Think about whom a Companion knew.
+      hint: Think about the people you met in this unit.
+    - id: hd-g05.u3.ca.3
+      goal: hd-g05.u3.o11
+      kind: source
+      show: h:bukhari-5998
+      rationale: Reading the narrator from a report, lesson 11.
+      type: choice
+      prompt: Read the report shown. Who narrates it?
+      options:
+      - id: aishah
+        text: Aishah
+        correct: true
+        feedback: Yes. She is named as the narrator.
+      - id: arab
+        text: The desert Arab
+        feedback: He speaks in the report. He is not named as its narrator.
+      - id: bukhari
+        text: Al-Bukhari
+        feedback: He is the collector.
+      unsure: Find the narrator name on the report card.
+      hint: The narrator is named above the report.
+    - id: hd-g05.u3.ca.4
+      goal: hd-g05.u3.o12
+      kind: apply
+      rationale: Applying three roles to a report, lesson 12.
+      type: choice
+      prompt: In report 6013, which name is the collector?
+      options:
+      - id: bukhari
+        text: Al-Bukhari
+        correct: true
+        feedback: Yes. He gathered it into his book.
+      - id: jarir
+        text: Jarir ibn Abdullah
+        feedback: He is the narrator.
+      - id: muhammad
+        text: Prophet Muhammad
+        feedback: He is the speaker of the teaching.
+      unsure: Ask who made the book.
+      hint: Take each name and ask what job it had.
+    - id: hd-g05.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at mixing roles.
+      type: choice
+      prompt: A teacher gives a message. Omar passes it on. Sara writes messages in a class book. Who is like the collector?
+      options:
+      - id: sara
+        text: Sara
+        correct: true
+        feedback: Yes. She gathers messages into a book.
+      - id: omar
+        text: Omar
+        feedback: He passes it on, like a narrator.
+      - id: teacher
+        text: The teacher
+        feedback: The message began with the teacher, like a speaker.
+      unsure: Match each person to a job.
+      hint: Who puts messages in a book?
+  b:
+    id: hd-g05.u3.cb
+    title: Check B
+    items:
+    - id: hd-g05.u3.cb.1
+      goal: hd-g05.u3.o9
+      kind: recall
+      rationale: Recall of naming a narrator, lesson 9.
+      type: choice
+      prompt: Which words usually point you to the narrator on a report card?
+      options:
+      - id: narr
+        text: Narrated by
+        correct: true
+        feedback: Yes. The name after these words is the narrator.
+      - id: book
+        text: Book and number
+        feedback: These help you find the report.
+      - id: title
+        text: The title of the topic
+        feedback: A topic says what a report is about.
+      unsure: Look for words about telling.
+      hint: Think how the card told you who passed it on.
+    - id: hd-g05.u3.cb.2
+      goal: hd-g05.u3.o10
+      kind: meaning
+      rationale: Meaning of a plain fact, lesson 10.
+      type: choice
+      prompt: What does "Abu Hurayrah narrated many reports" mean?
+      options:
+      - id: passed
+        text: He passed many reports on to others.
+        correct: true
+        feedback: Yes. Narrating means passing a report on.
+      - id: invent
+        text: He made up many stories.
+        feedback: Passing a report on is not making one up.
+      - id: collect
+        text: He put them into Sahih al-Bukhari himself.
+        feedback: That is the work of a collector.
+      unsure: Think about what a narrator does.
+      hint: Think about the job this word names.
+    - id: hd-g05.u3.cb.3
+      goal: hd-g05.u3.o11
+      kind: source
+      show: h:bukhari-5998
+      rationale: Using a report to find facts, lesson 11.
+      type: choice
+      prompt: Which fact does the report shown support?
+      options:
+      - id: narrator
+        text: Aishah narrated a report about mercy.
+        correct: true
+        feedback: Yes. The report names her and speaks of mercy.
+      - id: born
+        text: Aishah spoke the answer about mercy.
+        feedback: The answer is from Prophet Muhammad. Aishah narrated it.
+      - id: ten
+        text: Aishah collected this report into Sahih al-Bukhari.
+        feedback: The collector of that book is al-Bukhari.
+      unsure: Keep to what the report gives.
+      hint: Check each choice against the report box.
+    - id: hd-g05.u3.cb.4
+      goal: hd-g05.u3.o12
+      kind: apply
+      rationale: Applying roles to report 5997.
+      type: choice
+      prompt: For report 5997, which list is right?
+      options:
+      - id: right
+        text: 'Speaker: Prophet Muhammad. Narrator: Abu Hurayrah. Collector: al-Bukhari.'
+        correct: true
+        feedback: Yes. Each name has its own job.
+      - id: swap1
+        text: 'Speaker: al-Bukhari. Narrator: Abu Hurayrah. Collector: Prophet Muhammad.'
+        feedback: The speaker and collector are swapped.
+      - id: swap2
+        text: 'Speaker: Abu Hurayrah. Narrator: Prophet Muhammad. Collector: al-Bukhari.'
+        feedback: The speaker and narrator are swapped.
+      unsure: Ask who taught, who passed it on and who made the book.
+      hint: Check each job one at a time.
+    - id: hd-g05.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at mixing roles.
+      type: choice
+      prompt: 'A poster says, "Ben said: bring a hat." Ben only read out the coach''s message. What should the poster say?'
+      options:
+      - id: coach
+        text: The coach said to bring a hat, and Ben passed it on.
+        correct: true
+        feedback: Yes. The speaker and the person passing it on are kept apart.
+      - id: ben
+        text: Ben thought of the hat rule himself.
+        feedback: Ben read out the coach's message.
+      - id: none
+        text: Nobody said it, so ignore the message.
+        feedback: The coach said it. The poster only needs the right names.
+      unsure: Whose words were they at the start?
+      hint: Keep the speaker and the passer apart.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

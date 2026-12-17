@@ -101,7 +101,7 @@ marks surround reported speech. A pupil never judges whether a report is authent
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 21 | What is a promise? | Tell a promise from a wish | 17:34; 5:1 |
+| 21 | What is a promise? | Tell a promise from a wish | 17:34; 16:91 |
 | 22 | How did Abu Bakr keep a promise for Prophet Muhammad? | Order what happened | B2296 |
 | 23 | Who was Jabir in this report? | Name the narrator and what was promised | B2683 |
 | 24 | What can you do when you cannot keep a promise in time? | Choose an honest message | 17:34 |

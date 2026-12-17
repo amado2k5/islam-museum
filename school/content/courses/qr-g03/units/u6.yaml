@@ -1,0 +1,286 @@
+id: qr-g03.u6
+number: 6
+slug: unit-6
+title: Care for those in need
+question: Who does al-Ma'un ask us to care for?
+intro: Al-Ma'un begins with a question. It speaks about an orphan and about feeding a person in need.
+lessons:
+- qr-g03.u6.l21
+- qr-g03.u6.l22
+- qr-g03.u6.l23
+- qr-g03.u6.l24
+likely_error: Thinking care is only for grown-ups.
+repair: Children can be kind in small ways. They can make room or ask a grown-up.
+summary_points:
+- Al-Ma'un begins with a question about denying the religion.
+- An orphan is a child whose parent has died.
+- The surah speaks of urging others to feed the needy.
+- Children can care in small ways.
+key_visual: qr-g03-u6-school
+handout:
+  title: A shared plate
+  task: Draw a plate with food on it. Do not draw people. Write how a grown-up could help share it safely.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g03.u6.inv
+  title: Draw a shared plate
+  minutes: 15
+  brief: Draw a plate shared with care, without drawing people. Add one sentence.
+  steps:
+  - id: choose
+    title: Choose caring acts
+    minutes: 5
+    blocks:
+    - type: text
+      text: Think of acts that fit the surah. Choose the caring ones.
+    - type: sort
+      id: acts
+      evidence: guided
+      prompt: Which acts show care?
+      categories:
+      - id: 'yes'
+        label: Care
+      - id: 'no'
+        label: Not care
+      items:
+      - id: a
+        text: Make room for a new child.
+        category: 'yes'
+        feedback: This welcomes someone.
+      - id: b
+        text: Ask a grown-up to help with food.
+        category: 'yes'
+        feedback: This helps a person in need.
+      - id: c
+        text: Push someone out of the line.
+        category: 'no'
+        feedback: Pushing is unkind.
+      - id: d
+        text: Share a snack after a teacher says yes.
+        category: 'yes'
+        feedback: Sharing is kind.
+      hint: Does the act help someone?
+  - id: draw
+    title: Draw your plate
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u6-feeding
+    - type: teachback
+      id: plate
+      prompt: Draw a plate. Then say how you could help someone who needs food.
+      model: I drew a plate of dates. I could ask a grown-up to take them to a neighbour.
+      criteria:
+      - The picture shows food and no people.
+      - The sentence names a caring act.
+      - A grown-up is part of the plan.
+  product: A drawing of a shared plate with one sentence.
+  self_check:
+  - My picture shows a plate.
+  - There are no people in my picture.
+  - I wrote one caring act.
+  - I included a grown-up.
+  paper: Draw a plate on a page. Write one sentence about how a grown-up can help share it.
+checks:
+  a:
+    id: qr-g03.u6.ca
+    title: Check A
+    items:
+    - id: qr-g03.u6.ca.1
+      goal: qr-g03.u6.o1
+      kind: recall
+      rationale: Recall of how the surah opens.
+      type: choice
+      prompt: How does al-Ma'un begin?
+      options:
+      - id: q
+        text: With a question.
+        correct: true
+        feedback: Yes. It asks if you have seen someone.
+      - id: story
+        text: With a call to pray.
+        feedback: That is in al-Kawthar, verse 2.
+      - id: list
+        text: By telling us to feed people.
+        feedback: Food comes later, in verse 3.
+      unsure: Think of the first words.
+      hint: It asks something.
+    - id: qr-g03.u6.ca.2
+      goal: qr-g03.u6.o2
+      kind: meaning
+      rationale: Meaning of orphan.
+      type: choice
+      prompt: What is an orphan?
+      options:
+      - id: par
+        text: A child whose parent has died.
+        correct: true
+        feedback: Yes. An orphan needs care.
+      - id: new
+        text: A child new to a school.
+        feedback: A new child may not be an orphan.
+      - id: shy
+        text: A child who is shy.
+        feedback: Being shy is not the same thing.
+      unsure: Think of lesson words.
+      hint: It is about a parent.
+    - id: qr-g03.u6.ca.3
+      goal: qr-g03.u6.o3
+      kind: source
+      rationale: Reading verse 3.
+      show: q:107:3
+      type: choice
+      prompt: Read the meaning. What is not urged?
+      options:
+      - id: feed
+        text: Feeding the needy.
+        correct: true
+        feedback: Yes. Care means reminding others too.
+      - id: rain
+        text: Welcoming the orphan.
+        feedback: The orphan is in verse 2.
+      - id: school
+        text: Praying on time.
+        feedback: This verse does not speak of prayer.
+      unsure: Read the words after urgeth not.
+      hint: Urgeth means urges.
+    - id: qr-g03.u6.ca.4
+      goal: qr-g03.u6.o4
+      kind: apply
+      rationale: Care at school.
+      type: choice
+      prompt: A classmate has no pencil. What is care?
+      options:
+      - id: lend
+        text: Lend a spare one, or ask a teacher.
+        correct: true
+        feedback: Yes. You noticed a need.
+      - id: laugh
+        text: Tell them to remember it next time.
+        feedback: That does not help them now.
+      - id: ignore
+        text: Wait for someone else to notice.
+        feedback: Care starts by noticing.
+      unsure: What does the child need?
+      hint: Think of a small help.
+    - id: qr-g03.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: care is for grown-ups only.'
+      type: choice
+      prompt: A child says, "I am too small to help anyone." What can you say?
+      options:
+      - id: 'yes'
+        text: You can still make room or ask a grown-up.
+        correct: true
+        feedback: Yes. Small acts count.
+      - id: 'no'
+        text: Care is only a grown-up's job.
+        feedback: Children can be kind too.
+      - id: wait
+        text: Wait until you are big.
+        feedback: You can care today in small ways.
+      unsure: Think of the ring of small acts.
+      hint: Care need not be big.
+  b:
+    id: qr-g03.u6.cb
+    title: Check B
+    items:
+    - id: qr-g03.u6.cb.1
+      goal: qr-g03.u6.o1
+      kind: recall
+      rationale: Recall of the opening question.
+      type: choice
+      prompt: What does the first question ask about?
+      options:
+      - id: deny
+        text: Someone who denies the religion.
+        correct: true
+        feedback: Yes. That is how it begins.
+      - id: cook
+        text: Someone who is an orphan.
+        feedback: The orphan comes in verse 2.
+      - id: run
+        text: Someone who is needy.
+        feedback: The needy come in verse 3.
+      unsure: Think of the first verse.
+      hint: It is about religion.
+    - id: qr-g03.u6.cb.2
+      goal: qr-g03.u6.o2
+      kind: meaning
+      rationale: Welcoming an orphan.
+      type: choice
+      prompt: What does push away mean?
+      options:
+      - id: un
+        text: To treat someone as not wanted.
+        correct: true
+        feedback: Yes. The surah speaks against this.
+      - id: help
+        text: To help someone stand up.
+        feedback: That is the opposite.
+      - id: call
+        text: To call someone by name.
+        feedback: That is not pushing away.
+      unsure: How would a child feel?
+      hint: Think of being left out.
+    - id: qr-g03.u6.cb.3
+      goal: qr-g03.u6.o3
+      kind: source
+      rationale: Reading verse 2.
+      show: q:107:2
+      type: choice
+      prompt: In the meaning, repelleth means pushes away. Who is pushed away?
+      options:
+      - id: orph
+        text: The orphan.
+        correct: true
+        feedback: Yes. The verse speaks of the orphan.
+      - id: neigh
+        text: The needy person.
+        feedback: The needy are in verse 3.
+      - id: teach
+        text: The one who denies.
+        feedback: That one does the pushing.
+      unsure: Read the words after repelleth.
+      hint: It is a child who needs care.
+    - id: qr-g03.u6.cb.4
+      goal: qr-g03.u6.o4
+      kind: apply
+      rationale: Acting at school.
+      type: choice
+      prompt: At break a child has no one to play with. What fits these verses?
+      options:
+      - id: inv
+        text: Ask if they want to join your game.
+        correct: true
+        feedback: Yes. You make room, and they can choose.
+      - id: shut
+        text: Tell them nobody wants to play.
+        feedback: That pushes them away.
+      - id: gig
+        text: Make them join, even if they say no.
+        feedback: Nobody has to join. Ask kindly.
+      unsure: Which act makes them feel wanted?
+      hint: Think of the bench.
+    - id: qr-g03.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error: only big acts count.'
+      type: choice
+      prompt: A child can give no money. Can they still care?
+      options:
+      - id: 'yes'
+        text: Yes. They can urge others or welcome someone.
+        correct: true
+        feedback: Yes. Care has many forms.
+      - id: 'no'
+        text: No. Care always needs money.
+        feedback: Kind words and help need no money.
+      - id: later
+        text: Only when they are grown.
+        feedback: Children can care now.
+      unsure: What did the surah mention about urging?
+      hint: Care is more than money.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }

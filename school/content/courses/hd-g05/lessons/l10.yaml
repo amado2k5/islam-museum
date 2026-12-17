@@ -1,0 +1,192 @@
+id: hd-g05.u3.l10
+unit: hd-g05.u3
+number: 10
+slug: abu-hurayrah
+title: The narrator with the kitten name
+question: Who was Abu Hurayrah?
+outcome:
+  id: hd-g05.u3.o10
+  can: say a plain fact about Abu Hurayrah from the museum records
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- id: companion
+  term: Companion
+  plain: a person who met Prophet Muhammad, believed in him and stayed a Muslim
+- id: narrator
+  term: narrator
+  plain: the person named as passing a report on to others
+sources:
+- h:bukhari-5997
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Adam sees the name Abu Hurayrah on a report card. His sister says, "That name has a story."
+
+      Adam wants to learn something true about him.
+  - type: figure
+    asset: hd-g05-pic-kitten-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the best way to learn a fact about him?
+    options:
+    - id: record
+      text: Read a record that says where its facts come from.
+      correct: true
+      feedback: Yes. A record with its sources lets you see where a fact comes from.
+    - id: guess
+      text: Guess from the sound of the name.
+      feedback: A sound can give you a question, but it cannot give you a fact.
+    - id: friend
+      text: Ask a friend to invent a story.
+      feedback: An invented story is not a fact, even if it is fun.
+    unsure: Think about which choice you could check.
+    hint: A fact needs somewhere it comes from.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Abu Hurayrah was a *Companion* from the Daws people of Yemen. The museum says he came to Madinah around the year 629.
+
+      He lived among poor people who stayed close to the mosque. He is remembered by a friendly name. One report says it comes from a kitten he carried in his sleeve.
+
+      He is known for passing on a very large number of reports. That is why you will often see his name as a *narrator*.
+  - type: source
+    ref: h:bukhari-5997
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari, number 5997, is narrated by Abu Hurayrah. It tells how Prophet Muhammad spoke about mercy.
+    applies: 'This is one report he passed on. It shows his job here: he is the narrator.'
+  - type: gloss
+    term: companion
+  - type: gloss
+    term: narrator
+  - type: more
+    title: Where these facts come from
+    source: w:museum-records
+    text: The facts about Abu Hurayrah come from the museum records. They name older books about his life. No historian has checked this lesson.
+  - type: example
+    title: A worked example
+    setup: 'A pupil writes: "One report says a kitten gave Abu Hurayrah his friendly name."'
+    moves:
+    - label: Is it what the record tells us?
+      text: Yes. The record tells of this report.
+    - label: Is it proved in every detail?
+      text: This lesson cannot say. Telling a tradition truly does not prove it happened.
+    - label: Keep it careful
+      text: Begin with "One report says". Add no colour and no talk.
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A careful sentence says what the record tells us, and nothing more. A fact also needs reliable evidence behind it. If the lesson does not say something, we cannot show it here.
+
+      We do not describe how Abu Hurayrah looked. We also do not invent what he said or felt. You can still learn who he was and what he did.
+  - type: figure
+    asset: hd-g05-u3-abu-hurayrah-card
+  - type: sort
+    id: facts
+    evidence: guided
+    prompt: Is each sentence in the lesson, or not?
+    categories:
+    - id: 'yes'
+      label: In the lesson
+    - id: 'no'
+      label: Not in the lesson
+    items:
+    - id: i1
+      text: He came from the Daws people.
+      category: 'yes'
+      feedback: The record says so.
+    - id: i2
+      text: One report links his friendly name to a kitten.
+      category: 'yes'
+      feedback: This is how the lesson explains his friendly name.
+    - id: i3
+      text: His kitten had white paws.
+      category: 'no'
+      feedback: Nothing here says what the kitten was like.
+    - id: i4
+      text: He passed on many reports.
+      category: 'yes'
+      feedback: This is why his name is often on report cards.
+    - id: i5
+      text: He wrote Sahih al-Bukhari.
+      category: 'no'
+      feedback: A collector wrote that book. Abu Hurayrah was a narrator.
+    hint: Look back at the three short paragraphs.
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sara is making a card about a narrator. She has room for one sentence.
+  - type: choice
+    id: sentence
+    evidence: independent
+    prompt: Which sentence should she write about Abu Hurayrah?
+    options:
+    - id: plain
+      text: He was a Companion who passed on many reports.
+      correct: true
+      feedback: Yes. This is plain and matches the record.
+    - id: wrote
+      text: He was the collector who made Sahih al-Bukhari.
+      feedback: That mixes two roles. He narrated reports. Al-Bukhari collected them.
+    - id: feel
+      text: He felt happier than anyone when he spoke.
+      feedback: No record in the lesson tells us that feeling.
+    unsure: Ask which sentence you could point to in the lesson.
+    hint: One choice mixes roles. One adds a feeling.
+    reason:
+      prompt: Why does that sentence work?
+      options:
+      - id: record
+        text: It says only what the record says.
+        correct: true
+        feedback: Right. A careful sentence adds nothing.
+      - id: long
+        text: It is the longest sentence on the card.
+        feedback: Length does not make a fact true.
+      - id: nice
+        text: It sounds kind, so it must be true.
+        feedback: A kind sound does not prove a fact.
+    retry:
+      prompt: Omar wants one more fact for the card. Which one can he add?
+      options:
+      - id: daws
+        text: He came from the Daws people.
+        correct: true
+        feedback: Yes. The record says this.
+      - id: tall
+        text: He was the tallest man in Madinah.
+        feedback: The record says nothing like that.
+      - id: collect
+        text: He numbered every report in Sahih al-Bukhari.
+        feedback: That is not a job the lesson gives him.
+  - type: selfcheck
+    id: card
+    prompt: Make a small card with his name, one fact and the word "narrator".
+    criteria:
+    - My fact is one the lesson gave.
+    - I added no looks, feelings or talk.
+recall:
+- id: hd-g05.u3.l10.r1
+  q: Where does the friendly name Abu Hurayrah come from?
+  a: One report says from a kitten he carried.
+- id: hd-g05.u3.l10.r2
+  q: What role does Abu Hurayrah have in report 5997?
+  a: He is the narrator.
+paper:
+  title: Without a screen
+  text: 'On a card, write "Abu Hurayrah: narrator". Under it, write two facts from the lesson. Turn the card over and write one thing the lesson does not tell you.'

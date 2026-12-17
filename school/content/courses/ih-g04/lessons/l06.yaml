@@ -1,0 +1,116 @@
+id: ih-g04.u2.l6
+unit: ih-g04.u2
+number: 6
+slug: consult-decide-trust
+title: Consult, decide, trust
+question: What was Prophet Muhammad told to do?
+outcome:
+  id: ih-g04.u2.o2
+  can: say the steps in verse 3:159, consult, decide and trust
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+  - { id: lenient, term: lenient, plain: "gentle and not harsh" }
+  - { id: consult, term: consult, plain: "to ask others for their ideas" }
+  - { id: trust, term: trust, plain: "to rely on someone" }
+sources: ["q:3:159"]
+steps:
+  - id: open
+    title: A kind leader
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Some leaders speak sharply. Others speak gently and ask for ideas. Think about which leader people would like to stay near.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which leader might people stay near?
+        options:
+          - { id: gentle, text: "A gentle leader who asks for ideas.", correct: true, feedback: "Yes. People feel able to stay and speak." }
+          - { id: stern, text: "A stern leader who never listens.", feedback: "A harsh leader can push people away." }
+          - { id: silent, text: "A leader who agrees with all and never decides.", feedback: "People also need a decision." }
+        unsure: "Think about where you would feel able to speak."
+        hint: "Which one makes room for others?"
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - { type: figure, asset: ih-g04-pic-gathering-mats, caption: "A pretend place where people could consult." }
+      - type: text
+        text: "In simple words: Prophet Muhammad was gentle. He was to forgive people and ask their ideas. Resolved means decided. Dispersed means went away. Pardon means forgive."
+      - type: source
+        ref: "q:3:159"
+        teach: |
+          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was lenient with those around him. If he had been stern and harsh, they would have scattered. It tells him to pardon them, ask forgiveness for them and consult them.
+      - type: gloss
+        term: lenient
+      - type: gloss
+        term: consult
+      - type: gloss
+        term: trust
+      - type: text
+        text: |
+          The verse continues. When he has decided, he is to put his trust in Allah. This part names three actions: consult, decide, trust. We can trust Allah all the time. After deciding, we keep trusting as we act.
+      - type: figure
+        asset: ih-g04-u2-three-steps
+      - type: text
+        text: |
+          Asking first can show what others know. Deciding comes after that. A decision is not a reason to stop caring about people. Gentle words help people share their ideas.
+  - id: order
+    title: Put the steps in order
+    minutes: 2
+    blocks:
+      
+      - type: example
+        title: A worked example
+        setup: "A pretend gardener plans where to plant seeds."
+        moves:
+          - { label: Consult, text: "She asks two neighbours who know the soil." }
+          - { label: Decide, text: "She picks the sunny corner." }
+          - { label: Trust, text: "She plants, and trusts Allah with what comes." }
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the verse's three steps in order.
+        items:
+          - { id: consult, text: "Consult others." }
+          - { id: decide, text: "Decide." }
+          - { id: trust, text: "Trust in Allah." }
+        orders:
+          - [consult, decide, trust]
+        why: "He is to consult them. When he has decided, he is to put his trust in Allah."
+        hint: "Find the words about when he has decided."
+  - id: try
+    title: Your turn
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: What comes after consulting, in the verse?
+        options:
+          - { id: dec, text: "Deciding, then trusting in Allah.", correct: true, feedback: "Yes. That is the order in the verse." }
+          - { id: stop, text: "Stopping, so no decision is made.", feedback: "The verse speaks of a time when he has decided." }
+          - { id: same, text: "Deciding first, then asking others.", feedback: "Consulting comes before deciding here." }
+        reason:
+          prompt: How do you know that?
+          options:
+            - { id: words, text: "The verse says that once he decides, he trusts Allah.", correct: true, feedback: "Yes. The words speak of deciding, then trusting." }
+            - { id: guess, text: "It is the order I would choose myself.", feedback: "Your own choice is not what the verse says." }
+        unsure: "Look at the three steps in the picture."
+        hint: "Which box is second?"
+        retry:
+          prompt: "Another one. A pretend captain has asked the team. What fits the order next?"
+          options:
+            - { id: pick, text: "Choose a plan, then trust in Allah.", correct: true, feedback: "Yes. Ask, decide, and keep trusting." }
+            - { id: hide, text: "Ask only those who agree, then choose.", feedback: "The others are not consulted." }
+            - { id: wait, text: "Never choose, just keep talking.", feedback: "The verse moves from asking to deciding." }
+recall:
+  - { id: ih-g04.u2.l6.r1, q: "Which three actions are named in this part of verse 3:159?", a: "Consult, decide, trust in Allah." }
+  - { id: ih-g04.u2.l6.r2, q: "What would have happened if Prophet Muhammad had been stern?", a: "The verse says people would have gone away from him." }
+paper:
+  title: Three stepping cards
+  text: |
+    Make three cards: consult, decide, trust. Lay them in a row like stepping stones. Under each, write one pretend example.

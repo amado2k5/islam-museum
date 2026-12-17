@@ -1,0 +1,142 @@
+id: hd-g05.u8.l32
+unit: hd-g05.u8
+number: 32
+slug: the-whole-task
+title: The exhibition table
+question: Can you find a reference and paraphrase it?
+outcome:
+  id: hd-g05.u8.o32
+  can: find a report by its reference, paraphrase it and use it in a new case
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+  - { id: collector, term: collector, plain: "the person who gathered reports into a book" }
+  - { id: exhibit, term: exhibit, plain: "something set out for others to look at" }
+sources: ["h:bukhari-2296", "h:bukhari-6010"]
+
+steps:
+  - id: open
+    title: Set the table
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Amal is preparing a table for an *exhibit*. She has a blank card, a pencil and a closed book. Visitors should be able to find her report again.
+      - type: gloss
+        term: exhibit
+      - type: text
+        text: |
+          Her table needs a card that any visitor can use. She will do three jobs: find, say and use.
+      - type: figure
+        asset: hd-g05-pic-exhibit-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What must Amal's card let a visitor do?
+        options:
+          - { id: find, text: "Find the report and read it for themselves.", correct: true, feedback: "Yes. A good card lets others check." }
+          - { id: trust, text: "Believe Amal without looking anything up.", feedback: "A good card lets people check for themselves." }
+          - { id: admire, text: "Admire her handwriting.", feedback: "Neat writing helps, but it does not lead to a report." }
+        unsure: Why would a visitor want the card?
+        hint: Think about what a visitor could do after reading it.
+
+  - id: read
+    title: Two reports
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-2296"
+        teach: |
+          Jabir ibn Abdullah narrated this in Sahih al-Bukhari, number 2296. Prophet Muhammad promised Jabir money if it came from Bahrain. Prophet Muhammad died before it came. Later, Abu Bakr asked anyone promised or owed by him to come. Jabir came, and Abu Bakr gave him the money.
+      - type: source
+        ref: "h:bukhari-6010"
+        teach: |
+          Abu Hurayrah narrated this in Sahih al-Bukhari, number 6010. A man from the desert asked in prayer for mercy for only himself and Prophet Muhammad. Afterwards, Prophet Muhammad told him he had made something very wide too narrow. He meant Allah's mercy.
+      - type: text
+        text: |
+          Al-Bukhari is the *collector* of both. Jabir and Abu Hurayrah are narrators.
+      - type: gloss
+        term: collector
+      - type: text
+        text: |
+          The report does not ask you to keep another person's promise. Our use is about your own.
+
+          One report is about a promise that was kept. The other is about mercy that should not be made narrow. Both can be found again by their numbers.
+      - type: figure
+        asset: hd-g05-u8-four-jobs
+      - type: example
+        title: A worked example
+        setup: "Amal does the whole task with report 2296."
+        moves:
+          - { label: Find, text: "Sahih al-Bukhari, number 2296, collected by al-Bukhari and narrated by Jabir." }
+          - { label: Say, text: "In short: Jabir was promised money if it came from Bahrain. Abu Bakr gave it later." }
+          - { label: Use, text: "I said I would lend a book, so I remember and do it." }
+
+  - id: try
+    title: Sort the jobs
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now sort some lines from Amal's card about the second report. Each line does one of the three jobs.
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: Which job does each line do for report 6010?
+        categories:
+          - { id: find, label: Finds it }
+          - { id: say, label: Says it }
+          - { id: use, label: Uses it }
+        items:
+          - { id: i1, text: "Sahih al-Bukhari, number 6010, collected by al-Bukhari.", category: find, feedback: "This is the reference." }
+          - { id: i2, text: "A man prayed for mercy for himself and Prophet Muhammad only, and nobody else. After the prayer, Prophet Muhammad told him he had narrowed something very wide: Allah's mercy.", category: say, feedback: "This is a paraphrase of the report." }
+          - { id: i3, text: "I hope good things for the whole class, not just my friend.", category: use, feedback: "This puts the idea into a new case." }
+          - { id: i4, text: "Narrated by Abu Hurayrah.", category: find, feedback: "The narrator helps you confirm you found it." }
+        hint: Ask whether the line points, retells or acts.
+      - type: choice
+        id: collector
+        evidence: guided
+        prompt: "Who is the collector of report 6010?"
+        options:
+          - { id: bukhari, text: "Al-Bukhari, who gathered it into his book.", correct: true, feedback: "Yes. He is the collector." }
+          - { id: abu, text: "Abu Hurayrah, who told it.", feedback: "Abu Hurayrah is the narrator." }
+          - { id: amal, text: "Amal, who writes it on her card.", feedback: "Amal is using the report. She did not gather the collection." }
+        unsure: Which person's name is in the book's title?
+        hint: Think about who gathered the reports.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: whole
+        evidence: independent
+        prompt: "A card says: Sahih al-Bukhari, number 6010, narrated by Abu Hurayrah. Which new case uses it well?"
+        options:
+          - { id: wide, text: "Hoping every team does well, not only your own.", correct: true, feedback: "Yes. The report is about mercy that should not be made narrow." }
+          - { id: mine, text: "Hoping your best friend does well and nobody else.", feedback: "Wishing a friend well is fine. Shutting others out is narrow." }
+          - { id: coin, text: "Counting coins before you give them out.", feedback: "That fits a promise case better than this one." }
+        reason:
+          prompt: Why does it fit?
+          options:
+            - { id: wide, text: "The report speaks of mercy as very wide.", correct: true, feedback: "Yes. The use follows the report's idea." }
+            - { id: team, text: "The report is about sports teams.", feedback: "Teams are your new case. The report does not name them." }
+            - { id: long, text: "It is the newest report you read.", feedback: "Order of reading is not a reason." }
+        unsure: What did the man in the report leave out?
+        hint: Look at who was left out in the report.
+        retry:
+          prompt: "A new one. You promised to bring a ruler and forgot. Which use of report 2296 fits?"
+          options:
+            - { id: keep, text: "Bring it next time, and tell them why it is late.", correct: true, feedback: "Yes. A promise can still be kept, and you tell the truth." }
+            - { id: drop, text: "Say nothing and hope they forget.", feedback: "The report shows a promise remembered and kept." }
+            - { id: more, text: "Promise five rulers to make up for it.", feedback: "Promise only what you can do." }
+
+recall:
+  - { id: hd-g05.u8.l32.r1, q: "Name the three jobs in the whole task.", a: "Find the report, say it in your own words, and use it in a new case." }
+  - { id: hd-g05.u8.l32.r2, q: "Who is the narrator of report 2296, and who is the collector?", a: "Jabir ibn Abdullah is the narrator. Al-Bukhari is the collector." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make one exhibit card. Write the collection, number, narrator and collector of report 6010. Add your own words for it. At the bottom, draw one new case where you use it.

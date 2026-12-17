@@ -1,0 +1,160 @@
+id: qr-g03.u4.l16
+unit: qr-g03.u4
+number: 16
+slug: the-name-of-the-surah
+title: A name from a word
+question: What is the name of the surah?
+outcome:
+  id: qr-g03.u4.o4
+  can: match the name al-Kawthar to the word in verse 1
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: surahname
+  term: surah name
+  plain: the title people use for a chapter
+sources:
+- q:108:1
+steps:
+- id: open
+  title: A name on a notebook
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Sara has a school bag with a pencil and a closed notebook. It has no title yet. A title would help her find it. She asks what the short surah is called.
+  - type: figure
+    asset: is-g03-school-bag
+    caption: A bag, a pencil and a notebook.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where might a surah name come from?
+    options:
+    - id: word
+      text: A word inside the surah.
+      correct: true
+      feedback: Yes. It can be a word in the verses.
+    - id: bag
+      text: From how many verses it has.
+      feedback: A count helps, but think about the words inside.
+    - id: number
+      text: From whoever reads it first.
+      feedback: A reader does not name the chapter.
+    unsure: Think about how you name your own things.
+    hint: A name can come from what is inside.
+- id: read
+  title: Find the name
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *surah name* is the title of a chapter. This surah is called al-Kawthar.
+
+      The word al-kawthar is in verse 1. It means abundance. So the name points to the gift.
+  - type: gloss
+    term: surahname
+  - type: verse
+    ref: q:108:1
+    marks:
+    - words:
+      - 3
+      label: The word al-kawthar, which names the surah.
+    teach: |
+      The opening line is not counted as a verse here. Look at the third word after it. It is al-kawthar. It gives the surah its name.
+  - type: text
+    text: |
+      The number 108 helps you find the surah too. The number and the name go together.
+  - type: text
+    text: |
+      Surah names help people talk about chapters. A person can say al-Kawthar instead of reading all the verses. It is a quick way to find the right place. A teacher may ask for a surah by name. Then you know where to look. The name helps you.
+  - type: example
+    title: Watch how
+    setup: A teacher asks Rafi why it is called al-Kawthar.
+    moves:
+    - label: What he finds
+      text: The word al-kawthar in verse 1.
+    - label: What he says
+      text: The name comes from that word.
+- id: picture
+  title: Word to name
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip joins the verse, the word and the name.
+  - type: figure
+    asset: qr-g03-u4-name-path
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which word gives the surah its name?
+    options:
+    - id: k
+      text: al-kawthar
+      correct: true
+      feedback: Yes. It is in the middle card.
+    - id: v
+      text: Verse
+      feedback: Verse 1 is where we look. It is not the name.
+    - id: s
+      text: Surah
+      feedback: Surah means chapter. Look for the special word.
+    unsure: Read the middle card.
+    hint: It is the word about plenty.
+- id: try
+  title: Match it
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Talal wants to find the surah by its name. Which helps most?
+    options:
+    - id: k
+      text: Look for the name al-Kawthar.
+      correct: true
+      feedback: Yes. That is its name.
+    - id: x
+      text: Look for the longest chapter.
+      feedback: Al-Kawthar is very short.
+    - id: y
+      text: Look for any chapter about prayer.
+      feedback: Many chapters speak of prayer. Look for the name.
+    reason:
+      prompt: Why that name?
+      options:
+      - id: word
+        text: The word al-kawthar is in verse 1.
+        correct: true
+        feedback: Yes. The name matches the word.
+      - id: page
+        text: It is written at the bottom.
+        feedback: The name comes from the word, not the place on a page.
+    unsure: What is the chapter called?
+    hint: Say the word about plenty.
+    retry:
+      prompt: Verse 1 has a word for abundance. Which surah is named after it?
+      options:
+      - id: k
+        text: Al-Kawthar
+        correct: true
+        feedback: Yes. The name matches the word.
+      - id: f
+        text: Al-Fatihah
+        feedback: Al-Fatihah means the Opening.
+      - id: m
+        text: Al-Ma'un
+        feedback: Al-Ma'un is named from a word in its last verse.
+recall:
+- id: qr-g03.u4.l16.r1
+  q: What is this surah called?
+  a: Al-Kawthar.
+- id: qr-g03.u4.l16.r2
+  q: Where does the name come from?
+  a: From a word in verse 1.
+paper:
+  title: Name card
+  text: |
+    Make a card. Write al-Kawthar on it. Under it write the meaning of the word.

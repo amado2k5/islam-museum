@@ -1,0 +1,293 @@
+id: ih-g04.u3
+number: 3
+slug: unit-3
+title: Umar and a plan
+question: How did Umar lead?
+intro: Umar was the second caliph. In this unit you read about him, his plan for after him, and fair leading. Other Muslims understand who should have led differently, and older grades explain it.
+lessons:
+- ih-g04.u3.l9
+- ih-g04.u3.l10
+- ih-g04.u3.l11
+- ih-g04.u3.l12
+likely_error: A leader decides everything alone.
+repair: Umar's plan gave the choice of the next leader to a group of six.
+summary_points:
+- Umar was the second caliph, after Abu Bakr.
+- A report says Umar named six men to choose among themselves.
+- A group can help, because people know different things and can catch mistakes.
+- A fair leader asks and listens before deciding.
+key_visual: ih-g04-u3-timeline
+handout:
+  title: Our choosing plan
+  task: Write a three-line plan for a pretend club. Say who talks, what they share and how one is chosen.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u3.inv
+  title: How we choose
+  minutes: 15
+  brief: A pretend chess club needs a new helper. Make a calm plan for how the group will choose.
+  steps:
+  - id: read
+    title: Look back at the idea
+    minutes: 5
+    blocks:
+    - type: text
+      text: In the report, Umar named six men to choose the next leader among themselves. Your plan is for a pretend club. It is our own idea, not their way.
+    - type: sort
+      id: who
+      evidence: guided
+      prompt: Which steps fit a group choice?
+      categories:
+      - id: fit
+        label: Fits a group choice
+      - id: nofit
+        label: Does not fit
+      items:
+      - id: a
+        text: Name a few members to talk.
+        category: fit
+        feedback: A named group can talk.
+      - id: b
+        text: One member decides alone at once.
+        category: nofit
+        feedback: No group takes part.
+      - id: c
+        text: The group listens to each other.
+        category: fit
+        feedback: Listening helps the group.
+      - id: d
+        text: The first to volunteer gets the job, with no talk.
+        category: nofit
+        feedback: Volunteering helps, but here nobody talks it over.
+      hint: Look for steps where more than one person thinks.
+  - id: make
+    title: Write the plan
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: The art club needs a new helper.
+      moves:
+      - label: Who
+        text: Five members are named to talk.
+      - label: Talk
+        text: Each says what the helper must do.
+      - label: Choose
+        text: Each listens, then they all agree on one of themselves.
+    - type: teachback
+      id: plan
+      prompt: 'Write three lines for the chess club: who talks, what they share, and how one is chosen.'
+      model: Six members volunteer to talk. Each says what a good helper does, while the others listen. Then each has one vote for one of the six.
+      criteria:
+      - It names a small group.
+      - It says the group listens to each other.
+      - It says how one person is chosen, such as agreeing or one vote each.
+  product: A three-line plan for how a pretend club chooses.
+  self_check:
+  - My plan has a small group.
+  - My plan says people listen.
+  - My plan says how one is chosen.
+  paper: Write the three lines on a sheet. Draw a circle for each person in the group. Draw no faces.
+checks:
+  a:
+    id: ih-g04.u3.ca
+    title: Check A
+    items:
+    - id: ih-g04.u3.ca.1
+      goal: ih-g04.u3.o1
+      kind: recall
+      rationale: 'Lesson 9: who Umar was.'
+      type: choice
+      prompt: Who was Umar?
+      options:
+      - id: second
+        text: The second caliph.
+        correct: true
+        feedback: Yes. He led after Abu Bakr.
+      - id: first
+        text: The first caliph.
+        feedback: The first caliph was Abu Bakr.
+      - id: third
+        text: The third caliph.
+        feedback: The third caliph was Uthman.
+      unsure: Think about the order on the timeline.
+      hint: Which caliph led right after Abu Bakr?
+    - id: ih-g04.u3.ca.2
+      goal: ih-g04.u3.o3
+      kind: meaning
+      rationale: 'Lesson 11: linked reasons.'
+      type: choice
+      prompt: What are linked reasons?
+      options:
+      - id: follow
+        text: Two different reasons that help with the same choice.
+        correct: true
+        feedback: Yes. Each adds something, and both help.
+      - id: same
+        text: The same reason said twice.
+        feedback: Saying it twice adds nothing.
+      - id: two
+        text: Any two facts at all.
+        feedback: The two must both be about the same choice.
+      unsure: Think about the two boxes in the picture.
+      hint: Does each reason add something new to the same choice?
+    - id: ih-g04.u3.ca.3
+      goal: ih-g04.u3.o2
+      kind: source
+      rationale: 'Lesson 10: the report on Umar''s plan.'
+      show: h:bukhari-3700-g04
+      type: choice
+      prompt: What does this report say Umar did?
+      options:
+      - id: six
+        text: He named six men to choose among themselves.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: one
+        text: He named one man to lead.
+        feedback: The report names six men to choose.
+      - id: none
+        text: He named six men to advise him while he chose.
+        feedback: The six were to choose among themselves.
+      unsure: Think about what the report says.
+      hint: Who was to make the choice?
+    - id: ih-g04.u3.ca.4
+      goal: ih-g04.u3.o4
+      kind: apply
+      rationale: 'Lesson 12: a fair step in a new place.'
+      type: choice
+      prompt: A pretend library leader must pick reading hours. What is fair?
+      options:
+      - id: ask
+        text: Ask the readers and listen.
+        correct: true
+        feedback: Yes. Listening before deciding is fair.
+      - id: own
+        text: Pick the leader's favourite hour.
+        feedback: That serves one person.
+      - id: friend
+        text: Ask only two friends.
+        feedback: Others are left out.
+      unsure: Who uses the hours?
+      hint: Ask who the choice changes.
+    - id: ih-g04.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'The likely error: a leader decides everything alone.'
+      type: choice
+      prompt: A pretend team captain says, a leader must decide everything alone. What helps repair this?
+      options:
+      - id: group
+        text: Umar's plan gave the choice to a group.
+        correct: true
+        feedback: Yes. A leader can leave a choice to a group.
+      - id: loud
+        text: A leader should ask one friend and then decide alone.
+        feedback: That still leaves most people out.
+      - id: never
+        text: A leader should never decide anything.
+        feedback: Leaders do decide, often after listening.
+      unsure: What did Umar do about the next leader?
+      hint: Think about Umar's plan.
+  b:
+    id: ih-g04.u3.cb
+    title: Check B
+    items:
+    - id: ih-g04.u3.cb.1
+      goal: ih-g04.u3.o2
+      kind: recall
+      rationale: 'Lesson 10: the number of men.'
+      type: choice
+      prompt: How many men did Umar name to choose?
+      options:
+      - id: six
+        text: Six.
+        correct: true
+        feedback: Yes. Six men.
+      - id: two
+        text: Two.
+        feedback: Two came near the end, not at the start.
+      - id: ten
+        text: Ten.
+        feedback: The report says six.
+      unsure: Think about the picture of the plan.
+      hint: What did the outer ring in the picture stand for?
+    - id: ih-g04.u3.cb.2
+      goal: ih-g04.u3.o4
+      kind: meaning
+      rationale: 'Lesson 12: meaning of counsel.'
+      type: choice
+      prompt: What does counsel mean here?
+      options:
+      - id: talk
+        text: Talking together and listening before deciding.
+        correct: true
+        feedback: Yes. That is counsel.
+      - id: order
+        text: One person giving orders.
+        feedback: Orders do not ask or listen.
+      - id: wait
+        text: Waiting and never deciding.
+        feedback: Counsel leads to a decision.
+      unsure: Look at the three fair steps.
+      hint: Ask if people speak and listen.
+    - id: ih-g04.u3.cb.3
+      goal: ih-g04.u3.o1
+      kind: source
+      rationale: Lesson 9 facts beside the report.
+      show: h:bukhari-3700-g04
+      type: choice
+      prompt: This report is about Umar's plan. What job did Umar have then?
+      options:
+      - id: caliph
+        text: He was the caliph.
+        correct: true
+        feedback: Yes. He was the second caliph.
+      - id: helper
+        text: He was one of the six to be chosen.
+        feedback: The report says he named the six.
+      - id: none
+        text: He had no job in the community.
+        feedback: He led the community, so he could plan.
+      unsure: Think about what you know about Umar.
+      hint: Who named the six?
+    - id: ih-g04.u3.cb.4
+      goal: ih-g04.u3.o3
+      kind: apply
+      rationale: 'Lesson 11: two linked reasons in a new case.'
+      type: choice
+      prompt: A pretend class chooses a story to read. Why ask several pupils?
+      options:
+      - id: know
+        text: Each knows different stories, and others can catch mistakes.
+        correct: true
+        feedback: Yes. These are two different reasons that help the same choice.
+      - id: loud
+        text: If most pupils like a story, everyone will like it.
+        feedback: Some pupils may still like a different story.
+      - id: one
+        text: One pupil knows everything.
+        feedback: Then others would add nothing.
+      unsure: What does each person know?
+      hint: Think what each can bring.
+    - id: ih-g04.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: The likely error in a new setting.
+      type: choice
+      prompt: A pretend cooking club needs a new rule. Which way fits what you learned?
+      options:
+      - id: group
+        text: A few members talk, listen and choose together.
+        correct: true
+        feedback: Yes. A group choice, like Umar's plan.
+      - id: boss
+        text: The leader makes the rule without hearing anyone.
+        feedback: The leader decides alone here.
+      - id: coin
+        text: Every member writes a rule, and the leader picks one unseen.
+        feedback: Writing helps, but here nobody talks or listens together.
+      unsure: Look for people talking and listening.
+      hint: Who takes part in the choice?
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }

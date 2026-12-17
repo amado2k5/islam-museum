@@ -1,0 +1,153 @@
+id: qr-g03.u5.l18
+unit: qr-g03.u5
+number: 18
+slug: why-pray-after-a-gift
+title: Gift, then thanks
+question: Why pray after a gift?
+outcome:
+  id: qr-g03.u5.o2
+  can: say that prayer after the gift is a way of giving thanks
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: thanks
+  term: thanks
+  plain: showing that you value something good
+sources:
+- q:108:1-2
+steps:
+- id: open
+  title: A basket at the door
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sara opens the door and finds a basket. It has bread, fruit and a jar inside. A kind neighbour left it there. Sara smiles and runs to tell her aunt. "What should we do first?" her aunt asks. Sara looks at the basket and thinks.
+  - type: figure
+    asset: is-g03-food-basket
+    caption: A basket with bread, fruit and a jar.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Sara gets a kind gift. What might she do first?
+    options:
+    - id: thank
+      text: Say thank you.
+      correct: true
+      feedback: Yes. Thanks is a warm first answer to a gift.
+    - id: hide
+      text: Hide the basket.
+      feedback: Hiding a gift does not show that she is glad. Think about the neighbour.
+    - id: more
+      text: Ask for a bigger one.
+      feedback: Think about how the neighbour would feel.
+    unsure: What do you often say when someone is kind?
+    hint: It is two short words.
+- id: read
+  title: Read the first two verses
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The first verse of al-Kawthar tells of a gift. It was a gift of much good. Muslims understand that Allah speaks to Prophet Muhammad here.
+
+      The next verse begins with *So*. That small word joins the two verses. A gift comes first, and then prayer. Prayer can be a way of saying *thanks* to Allah.
+
+      A lesson we can learn is to notice good. A drink of water is one. A person can thank Allah for it, even on a sad day.
+  - type: source
+    ref: q:108:1-2
+    teach_heading: What the two verses say
+    teach: Allah says He has given abundance, which means much good. So pray to your Lord, and sacrifice.
+  - type: gloss
+    term: thanks
+  - type: words
+    title: Words from the surah
+    entries:
+    - atayna
+    - kawthar
+  - type: example
+    title: Watch how
+    setup: Bilal wants to link the two verses.
+    moves:
+    - label: Gift
+      text: Much good was given.
+    - label: Link
+      text: The word So comes next.
+    - label: Answer
+      text: Pray and sacrifice.
+- id: picture
+  title: Gift, then prayer
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three cards in order. The gift comes first.
+  - type: figure
+    asset: qr-g03-u5-gift-then-thanks
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: In the surah, what comes right after the gift?
+    options:
+    - id: pray
+      text: A call to pray.
+      correct: true
+      feedback: Yes. So pray comes right after the gift.
+    - id: sleep
+      text: An answer to unkind words.
+      feedback: That comes in verse 3. Look at card 2.
+    - id: shop
+      text: The gift is told again.
+      feedback: Card 2 asks for something new.
+    unsure: Look at card 1. Then look at card 2.
+    hint: The second card has a short word for what to do.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Yusuf gets help with a hard puzzle. Which act is like verse 2 after verse 1?
+    options:
+    - id: thank
+      text: He thanks Allah and the helper.
+      correct: true
+      feedback: Yes. Something good came, and thanks follows.
+    - id: boast
+      text: He thinks only about the next puzzle.
+      feedback: That skips the thanks. Think about verse 2.
+    - id: quit
+      text: He waits to thank until a bigger help.
+      feedback: A small help is good too.
+    unsure: What came after the gift in the surah?
+    hint: Think about what a glad heart does.
+    reason:
+      prompt: Why is that like the surah?
+      options:
+      - id: link
+        text: A good thing leads to thanks and prayer.
+        correct: true
+        feedback: Yes. Gift first, then an answer of thanks.
+      - id: pay
+        text: Every gift must be paid back with coins.
+        feedback: The surah does not speak of paying back with coins.
+    retry:
+      prompt: Maha sees rain help her garden. What fits the surah best?
+      options:
+      - id: thank
+        text: She thanks Allah for it.
+        correct: true
+        feedback: Yes. Seeing good can lead to thanks.
+      - id: ignore
+        text: She forgets it at once.
+        feedback: The surah links a gift with prayer. Try again.
+recall:
+- id: qr-g03.u5.l18.r1
+  q: What word joins verse 1 and verse 2 in the old English?
+  a: The word So.
+- id: qr-g03.u5.l18.r2
+  q: Why pray after a gift?
+  a: Prayer can be a way of giving thanks.
+paper:
+  title: A thank you line
+  text: Draw one good thing. Under it, write a sentence that starts with Thank You Allah for.

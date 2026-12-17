@@ -1,0 +1,152 @@
+id: ih-g04.u5.l17
+unit: ih-g04.u5
+number: 17
+slug: why-one-book
+title: A worry about losing words
+question: Why did people want it in one book?
+outcome:
+  id: ih-g04.u5.o1
+  can: give one calm reason for gathering the Qur'an into one book
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: by-heart
+  term: by heart
+  plain: kept in your memory, so you can say it without looking
+- id: gather
+  term: gather
+  plain: to bring things from different places together
+- id: report
+  term: report
+  plain: an account that someone passed on about what happened or what was said
+sources:
+- h:bukhari-4986-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
+  - type: story
+    text: In a pretend class, Lina's group has a long poem. Each child knows a few lines by heart. Some lines are on small cards. Next week two children will move away. The teacher asks the class to think before they act.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help most to keep the whole poem safe?
+    options:
+    - id: write
+      text: Gather every line together in one place, in writing.
+      correct: true
+      feedback: Yes. Then the lines do not depend on who is in the room.
+    - id: wait
+      text: Wait, and hope the others remember all the lines.
+      feedback: Memory is a great help. Yet nobody holds every line here, and two children are leaving.
+    - id: one
+      text: Keep only the lines that are already on cards.
+      feedback: Then the lines kept only in memory could be lost. Look again at what each child holds.
+    unsure: Where are the lines now? Who holds them?
+    hint: Ask what happens to each line when two children move away.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - { type: figure, asset: ih-g04-pic-writing-materials, caption: "Things like these could be written on." }
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, tells of a worry. Umar was worried that parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+    applies: 'We use this to give one reason: keep every part safe. The report names Umar''s worry, so we name it too.'
+  - type: gloss
+    term: report
+  - type: gloss
+    term: by-heart
+  - type: gloss
+    term: gather
+  - type: text
+    text: Abu Bakr was the caliph then, the leader of the community. Parts were already written down. Zayd found writing on palm stalks and flat stones. People also knew the words by heart.
+  - type: text
+    text: 'This lesson asks one question: why gather it into one book? The answer is in the report. Umar worried about what might happen later. The report does not say any part was lost. Many people still knew it. Gathering helped keep safe what people had remembered and written.'
+  - type: figure
+    asset: ih-g04-u5-three-places
+  - type: example
+    title: A worked example
+    setup: A pretend club knows a game's rules. Only two members remember all of them.
+    moves:
+    - label: The worry
+      text: If those two move away, some rules may be lost.
+    - label: The careful step
+      text: Write the rules down together, while people who know them can help.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Why did Umar want the Qur'an gathered? Pick the reason in the report.
+    options:
+    - id: lost
+      text: He worried that parts might be lost, as many who knew it by heart had passed away.
+      correct: true
+      feedback: Yes. That is the worry the report gives.
+    - id: none
+      text: Nobody had written any of it down before that time.
+      feedback: Zayd found writing on palm stalks and flat stones. So some was written already.
+    - id: pretty
+      text: He wanted copies of it sent to far lands.
+      feedback: Copies come later, with Uthman. Umar worried about losing parts.
+    unsure: What did Umar fear might happen?
+    hint: Look for the word worried in the report.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend village keeps its old songs in people's memories. What is the best reason to write them down together?
+    options:
+    - id: safe
+      text: So the songs are not lost if the singers are gone.
+      correct: true
+      feedback: 'Yes. It is the same kind of reason: keeping every part safe.'
+    - id: forbid
+      text: So that people are not allowed to sing from memory any more.
+      feedback: Writing does not stop anyone remembering. The aim is to keep the songs safe.
+    - id: new
+      text: So that someone can swap them for new songs.
+      feedback: Writing them down keeps the old ones. It does not replace them.
+    unsure: What could happen to a song that only one person knows?
+    hint: Think about what the worry was in the report.
+    reason:
+      prompt: Why does writing help here?
+      options:
+      - id: stays
+        text: Writing stays, even when the people who remember are away.
+        correct: true
+        feedback: Yes. That is why it keeps words safe.
+      - id: short
+        text: Writing makes every song shorter.
+        feedback: Writing keeps the words as they are. It need not shorten them.
+    retry:
+      prompt: A pretend family knows one bread recipe by heart. Only one person knows it. What is wise?
+      options:
+      - id: note
+        text: Write it down with that person, so it is kept.
+        correct: true
+        feedback: Yes. Keep it safe while the one who knows can help.
+      - id: later
+        text: Do nothing, because memory never fails.
+        feedback: People can forget, or move away. A careful step helps.
+recall:
+- id: ih-g04.u5.l17.r1
+  q: Who was worried that parts of the Qur'an might be lost?
+  a: Umar. Many who knew it by heart had passed away.
+- id: ih-g04.u5.l17.r2
+  q: Who did Abu Bakr ask to gather it?
+  a: Zayd ibn Thabit.
+paper:
+  title: Draw and label
+  text: Draw three boxes. Label them memory, palm stalks and flat stones. Draw arrows to one box. Under it write one reason for gathering.

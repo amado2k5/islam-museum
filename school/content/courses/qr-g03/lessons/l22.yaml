@@ -1,0 +1,175 @@
+id: qr-g03.u6.l22
+unit: qr-g03.u6
+number: 22
+slug: who-is-an-orphan
+title: Making room
+question: Who is an orphan?
+outcome:
+  id: qr-g03.u6.o2
+  can: say that an orphan has lost a parent, and choose a welcoming act
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: orphan
+  term: orphan
+  plain: a child whose parent has died
+- id: repel
+  term: push away
+  plain: to treat someone as if they are not wanted
+sources:
+- q:107:2
+steps:
+- id: open
+  title: Under the tree
+  minutes: 2
+  blocks:
+  - type: story
+    text: A new boy stands near a bench under a leafy tree. The other children are playing. Nobody has asked him to join. Huda sees him. She makes room on the bench. "Come and sit with us," she says.
+  - type: figure
+    asset: is-g03-shade-tree
+    caption: A bench under a leafy tree.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the Qur'an say about pushing a child away?
+    options:
+    - id: wrong
+      text: That it is not good to do.
+      correct: true
+      feedback: Yes. The surah speaks against pushing an orphan away.
+    - id: fine
+      text: That it matters only for grown-ups.
+      feedback: Huda is a child, and she made room.
+    - id: rule
+      text: That it is fine if nobody sees.
+      feedback: A child feels it, seen or not.
+    unsure: How would the boy feel if pushed away?
+    hint: Think about Huda's choice.
+- id: read
+  title: Read the second verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      An *orphan* is a child whose parent has died. An orphan needs care, like every child.
+
+      You can skip this story or pause. You do not need to tell us about your family.
+
+      Verse 2 is about someone who is unkind to an orphan. To *push away* is to treat a person as not wanted.
+
+      Not every child who is alone is an orphan. Kindness is for them too.
+
+      Small things can welcome someone. You can smile, wave or make room. You can ask them to join your game. Nobody has to join.
+  - type: source
+    ref: q:107:2
+    teach_heading: What the verse says
+    teach: This verse says the one who denies pushes the orphan away. Repelleth means pushes away.
+  - type: gloss
+    term: orphan
+  - type: gloss
+    term: repel
+  - type: words
+    title: Words from the surah
+    entries:
+    - yatim
+  - type: example
+    title: Watch how
+    setup: Jad reads the verse and thinks of kindness.
+    moves:
+    - label: The verse
+      text: Someone pushes the orphan away.
+    - label: A lesson for us
+      text: We can make room for anyone.
+    - label: Act
+      text: Say, come and join us.
+- id: picture
+  title: Push or welcome
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three cards. Some acts welcome people, and one does not.
+  - type: figure
+    asset: qr-g03-u6-orphan
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which act welcomes, and which pushes away?
+    categories:
+    - id: in
+      label: Welcomes
+    - id: out
+      label: Pushes away
+    items:
+    - id: a
+      text: Say, you can sit here.
+      category: in
+      feedback: This makes room for someone.
+    - id: b
+      text: Turn your back and walk off.
+      category: out
+      feedback: This can make a child feel unwanted.
+    - id: c
+      text: Share a turn in the game.
+      category: in
+      feedback: Sharing a turn says you are welcome.
+    - id: d
+      text: Say, we do not want you.
+      category: out
+      feedback: These words push someone away.
+    hint: Ask whether the child feels wanted.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: At lunch, a child sits alone. What is a welcoming act?
+    options:
+    - id: ask
+      text: Ask them to sit with you.
+      correct: true
+      feedback: Yes. This makes room for them.
+    - id: stare
+      text: Stare and whisper about them.
+      feedback: Whispering can push someone away.
+    - id: away
+      text: Move to the far table.
+      feedback: Moving away leaves them more alone.
+    unsure: Which act helps the child feel wanted?
+    hint: Think of Huda on the bench.
+    reason:
+      prompt: Why is that good?
+      options:
+      - id: room
+        text: It makes the child feel wanted.
+        correct: true
+        feedback: Yes. The surah warns against pushing away.
+      - id: win
+        text: It helps you win a game.
+        feedback: Winning is not the reason here. Think about care.
+    retry:
+      prompt: A child in class has no partner. What welcomes them?
+      options:
+      - id: join
+        text: Invite them to join your group.
+        correct: true
+        feedback: Yes. You made room.
+      - id: 'no'
+        text: Tell them to go and sit far away.
+        feedback: That pushes them away.
+  - type: safety
+    title: Ask for help
+    text: If a group is full, help find another one or ask a teacher. If someone is hurt, tell a grown-up you trust.
+adult_note: In Islamic learning, yatim usually means a child who lost a father while young. Speak gently. Do not ask about family.
+recall:
+- id: qr-g03.u6.l22.r1
+  q: Who is an orphan?
+  a: A child whose parent has died.
+- id: qr-g03.u6.l22.r2
+  q: What does verse 2 speak against?
+  a: Pushing an orphan away.
+paper:
+  title: Make room
+  text: Draw a bench with room on it. Write one welcoming sentence beside it.

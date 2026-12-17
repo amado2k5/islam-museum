@@ -1,0 +1,308 @@
+id: hd-g05.u2
+number: 2
+slug: unit-2
+title: Numbers
+question: How does a number help you find a report?
+intro: |
+  A number is like a house number. You need the street too. In this unit you read references, find reports by number and write a reference for another reader.
+lessons:
+- hd-g05.u2.l5
+- hd-g05.u2.l6
+- hd-g05.u2.l7
+- hd-g05.u2.l8
+likely_error: Thinking a number alone is enough.
+repair: Give the collection and the number.
+summary_points:
+- A reference names the collection and gives the number.
+- To find a report, choose the collection and use an index. Then check number, narrator and subject.
+- Two numbers can hold a similar idea. Keep their words apart.
+- Write a reference so another reader can find the report.
+key_visual: hd-g05-u2-find-path
+handout:
+  title: My library ticket
+  task: |
+    Draw a ticket. Write the collection, the number, the narrator and one retelling line. Use Sahih al-Bukhari, number 5997, narrated by Abu Hurayrah.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g05.u2.inv
+  title: Build a library ticket
+  minutes: 20
+  brief: A library wants tickets that lead readers to a report. You will build one ticket for a reference.
+  steps:
+  - id: read
+    title: Read the slip
+    minutes: 7
+    blocks:
+    - type: story
+      text: A slip on the desk says, Sahih al-Bukhari, number 5997.
+    - type: sort
+      id: parts
+      evidence: guided
+      prompt: Which part of the slip is which?
+      categories:
+      - id: c
+        label: Collection
+      - id: n
+        label: Number
+      items:
+      - id: s1
+        text: Sahih al-Bukhari
+        category: c
+        feedback: It names the work.
+      - id: s2
+        text: '5997'
+        category: n
+        feedback: It is the place inside.
+      - id: s3
+        text: Sahih Muslim
+        category: c
+        feedback: Another work name.
+      - id: s4
+        text: '6013'
+        category: n
+        feedback: Another report place.
+      hint: Which names a work?
+  - id: find
+    title: Find the report
+    minutes: 8
+    blocks:
+    - type: text
+      text: Use a small index. Number 5997 and number 6013 are in Book 78. Number 7376 is in Book 97.
+    - type: choice
+      id: where
+      evidence: guided
+      prompt: Where is number 5997?
+      options:
+      - id: b78
+        text: In Book 78 of Sahih al-Bukhari.
+        correct: true
+        feedback: Yes.
+      - id: b97
+        text: In Book 97 of Sahih al-Bukhari.
+        feedback: That is where 7376 is.
+      - id: any
+        text: Any book of any collection.
+        feedback: A number lives in one collection.
+      unsure: Read the index line.
+      hint: Find 5997 first.
+  - id: write
+    title: Write the ticket
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: ticket
+      prompt: Write your ticket for report 5997.
+      model: 'Ticket: Sahih al-Bukhari, number 5997, Book 78. Narrated by Abu Hurayrah. Retold: whoever shows no mercy is shown none.'
+      criteria:
+      - My ticket names the collection and number.
+      - It names the narrator.
+      - The retelling has no quotation marks.
+  product: A library ticket for one reference.
+  self_check:
+  - My ticket names the collection.
+  - My ticket gives the number.
+  - Someone else could use it to find the report.
+  paper: Cut a ticket shape from card. Write the collection, number and narrator. Swap it with a partner to check.
+checks:
+  a:
+    id: hd-g05.u2.ca
+    title: Check A
+    items:
+    - id: hd-g05.u2.ca.1
+      goal: hd-g05.u2.o5
+      kind: recall
+      rationale: Recall of the two parts of a reference, from lesson 5.
+      type: choice
+      prompt: Which two parts does a reference need?
+      options:
+      - id: t
+        text: The collection and the number.
+        correct: true
+        feedback: Yes.
+      - id: n
+        text: The narrator and the colour of the book.
+        feedback: Colour does not help find it.
+      - id: d
+        text: The day and the reader.
+        feedback: These do not point to a report.
+      unsure: Think of a street and a house number.
+      hint: Picture a friend looking for the report.
+    - id: hd-g05.u2.ca.2
+      goal: hd-g05.u2.o6
+      kind: meaning
+      rationale: Meaning of index, from lesson 6.
+      type: choice
+      prompt: What is an index?
+      options:
+      - id: l
+        text: A list that shows where to look.
+        correct: true
+        feedback: Yes.
+      - id: n
+        text: The person who narrated a report.
+        feedback: That is the narrator.
+      - id: r
+        text: A report with the same idea.
+        feedback: That is a similar report.
+      unsure: Think of the little table of numbers.
+      hint: It helps you find things.
+    - id: hd-g05.u2.ca.3
+      goal: hd-g05.u2.o7
+      kind: source
+      show: h:bukhari-7376
+      rationale: Noticing a detail in a shown report, from lesson 7.
+      type: choice
+      prompt: Read the report box. Which detail does it name?
+      options:
+      - id: p
+        text: Mercy to people.
+        correct: true
+        feedback: Yes. The box says to people.
+      - id: a
+        text: Only mercy to animals.
+        feedback: The box does not say that.
+      - id: d
+        text: The day it was said.
+        feedback: No day is given.
+      unsure: Look for who the mercy is for.
+      hint: Read to the end of the box.
+    - id: hd-g05.u2.ca.4
+      goal: hd-g05.u2.o8
+      kind: apply
+      rationale: Writing a reference, from lesson 8.
+      type: choice
+      prompt: Zaid wants a friend to find report 5997. Which line should he write?
+      options:
+      - id: f
+        text: Sahih al-Bukhari, number 5997.
+        correct: true
+        feedback: Yes.
+      - id: k
+        text: The report about kissing.
+        feedback: A friend cannot tell where to open.
+      - id: a
+        text: Abu Hurayrah told it.
+        feedback: He narrated many reports.
+      unsure: Which line has the work and the number?
+      hint: Check for two parts.
+    - id: hd-g05.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at thinking a number alone is enough, in a new setting.
+      type: choice
+      prompt: A shop slip says "page 12". There are three catalogues on the table. What is fair?
+      options:
+      - id: name
+        text: Ask which catalogue the page is in.
+        correct: true
+        feedback: Yes. A number needs its work.
+      - id: first
+        text: Use any catalogue, since page 12 is page 12.
+        feedback: Each catalogue has its own page 12.
+      - id: drop
+        text: Throw the slip away.
+        feedback: The slip only needs one more detail.
+      unsure: Which catalogue?
+      hint: A number is a place inside something.
+  b:
+    id: hd-g05.u2.cb
+    title: Check B
+    items:
+    - id: hd-g05.u2.cb.1
+      goal: hd-g05.u2.o5
+      kind: recall
+      rationale: Recall of an extra clue, from lesson 5.
+      type: choice
+      prompt: Which is an extra clue beside the collection and number?
+      options:
+      - id: b
+        text: The book, a part of the collection.
+        correct: true
+        feedback: Yes.
+      - id: c
+        text: The colour of the cover.
+        feedback: Colour is not part of a reference.
+      - id: p
+        text: The price.
+        feedback: Price does not point to a report.
+      unsure: Think of Book 78.
+      hint: Think how a very long work is arranged.
+    - id: hd-g05.u2.cb.2
+      goal: hd-g05.u2.o6
+      kind: meaning
+      rationale: Meaning of checking a found report, from lesson 6.
+      type: choice
+      prompt: You find a number. Why check the narrator too?
+      options:
+      - id: ok
+        text: As one more check, along with the number and subject.
+        correct: true
+        feedback: Yes.
+      - id: age
+        text: To learn how old the paper is.
+        feedback: A narrator name does not tell that.
+      - id: skip
+        text: So you never need the collection.
+        feedback: You still need the collection.
+      unsure: What could go wrong with a wrong number?
+      hint: Think of checking.
+    - id: hd-g05.u2.cb.3
+      goal: hd-g05.u2.o7
+      kind: source
+      show: h:bukhari-6013
+      rationale: Keeping a shown report apart, from lesson 7.
+      type: choice
+      prompt: Read the report box. Which number is it, and what does it say?
+      options:
+      - id: s
+        text: 'Number 6013: whoever shows no mercy is not shown mercy.'
+        correct: true
+        feedback: Yes.
+      - id: o
+        text: 'Number 7376: whoever shows no mercy is not shown mercy.'
+        feedback: 7376 is a different box.
+      - id: p
+        text: 'Number 6013: it names people.'
+        feedback: Naming people belongs to 7376.
+      unsure: Read the number at the top of the box.
+      hint: Keep the two cards apart.
+    - id: hd-g05.u2.cb.4
+      goal: hd-g05.u2.o8
+      kind: apply
+      rationale: Judging a card, from lesson 8.
+      type: choice
+      prompt: A card says "Sahih al-Bukhari, number 6013" and then retells it. What should the retelling avoid?
+      options:
+      - id: q
+        text: Quotation marks, because these are your own words.
+        correct: true
+        feedback: Yes.
+      - id: r
+        text: The number.
+        feedback: The number helps readers.
+      - id: c
+        text: The collection name.
+        feedback: The reader needs it.
+      unsure: Are these the exact words?
+      hint: Think of retelling.
+    - id: hd-g05.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the likely error, in a library setting.
+      type: choice
+      prompt: A helper asks for "report 44". Which reply is best?
+      options:
+      - id: w
+        text: Which collection and which book do you mean?
+        correct: true
+        feedback: Yes. Report 44 sits inside a book, inside a collection.
+      - id: y
+        text: I know, there is only one report 44.
+        feedback: Many books have a report 44.
+      - id: n
+        text: Any book will do.
+        feedback: The wrong book gives the wrong report.
+      unsure: Is one number enough?
+      hint: A number lives inside a larger thing.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

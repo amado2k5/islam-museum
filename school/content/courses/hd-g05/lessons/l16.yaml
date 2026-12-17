@@ -1,0 +1,175 @@
+id: hd-g05.u4.l16
+unit: hd-g05.u4
+number: 16
+slug: mercy-at-home
+title: A kind home
+question: How can mercy show at home?
+outcome:
+  id: hd-g05.u4.o16
+  can: choose a kind act in a made-up home and give a reason from a report
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
+terms:
+- id: mercy
+  term: mercy
+  plain: kind care for someone, shown in what you do
+sources:
+- h:bukhari-5997
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a made-up home, Grandpa drops a bag of rice. Little Noor is crying. Big brother Zayd is busy with a game.
+  - type: figure
+    asset: hd-g05-pic-home-table
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might mercy look like for Zayd now?
+    options:
+    - id: help
+      text: Pause the game and help or comfort someone.
+      correct: true
+      feedback: Yes. Mercy can show in a small helpful act.
+    - id: wait
+      text: Keep playing until the game ends.
+      feedback: The others may need help now. Think of a small step.
+    - id: tell
+      text: Tell Noor to stop crying at once.
+      feedback: A sharp order rarely comforts. A gentle word can.
+    unsure: What could help Grandpa or Noor?
+    hint: Look for an act of care.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Mercy* is kind care, shown in what we do. A report gives us an idea to use at home.'
+  - type: source
+    ref: h:bukhari-5997
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari, number 5997, is narrated by Abu Hurayrah. Prophet Muhammad kissed al-Hasan ibn Ali. A man said he never kissed his children. Prophet Muhammad said whoever shows no mercy is shown none.
+    applies: Use the idea of showing mercy. Homes differ, so the act may be a kind word, help or patient listening.
+  - type: gloss
+    term: mercy
+  - type: example
+    title: A worked example
+    setup: Noor spills her juice.
+    moves:
+    - label: Notice
+      text: She looks upset.
+    - label: Choose an act
+      text: Say it is all right and help wipe the table.
+    - label: Give the reason
+      text: Mercy is shown in kind acts.
+  - type: safety
+    title: Kind does not mean unsafe
+    text: Mercy never means keeping a harmful secret. If someone is hurt or unsafe, tell a grown-up you trust straight away.
+  - type: text
+    text: Never climb. For glass, wet floors, heat or heavy things, call a grown-up. Stepping away to get help is fine.
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A report can help you think about a new case. First notice who needs help. Next choose an act that is safe for you. Then say why it shows care.
+
+      A reason makes your choice clearer. It also stops you from guessing what a report says. Start small.
+  - type: figure
+    asset: hd-g05-u4-home-map
+  - type: sort
+    id: acts
+    evidence: guided
+    prompt: Sort the acts in the made-up home.
+    categories:
+    - id: mercy
+      label: Shows care
+    - id: not
+      label: Does not show care yet
+    items:
+    - id: i1
+      text: Zayd helps pick up the rice.
+      category: mercy
+      feedback: He gives a hand where it is needed.
+    - id: i2
+      text: Noor laughs at the spilled bag.
+      category: not
+      feedback: Laughing can hurt. A helping hand would care.
+    - id: i3
+      text: Zayd sits by Noor and listens.
+      category: mercy
+      feedback: Listening is a kind act.
+    - id: i4
+      text: Zayd says, "Not my job," and walks off.
+      category: not
+      feedback: This leaves people alone with the trouble.
+    hint: Ask whether the act helps a person.
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: In another made-up home, Aunt Sana is tired and the baby is asleep. Older sister Hana wants to play a loud game.
+  - type: choice
+    id: noise
+    evidence: independent
+    prompt: What is a merciful choice for Hana?
+    options:
+    - id: quiet
+      text: Play quietly, or play later.
+      correct: true
+      feedback: Yes. It cares for the sleeping baby and the tired aunt.
+    - id: loud
+      text: Play it loudly, because she likes it that way.
+      feedback: This forgets the others in the home.
+    - id: wake
+      text: Wake the baby to ask if the game is all right.
+      feedback: A sleeping baby cannot choose. Let the baby rest.
+    unsure: Who might be disturbed?
+    hint: Think of the two people who are resting.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: care
+        text: Mercy cares about what others need.
+        correct: true
+        feedback: Right. Hana can notice the others and act kindly.
+      - id: fear
+        text: She should do it only to avoid being told off.
+        feedback: Mercy is care for others, not only avoiding trouble.
+      - id: never
+        text: Nobody may ever play at home.
+        feedback: No report here says that. The point is the sleeping baby.
+    retry:
+      prompt: A made-up cousin cannot find a shoe before going out. What is a merciful act?
+      options:
+      - id: look
+        text: Help look for it patiently.
+        correct: true
+        feedback: Yes. It is a simple, kind help.
+      - id: mock
+        text: Tease the cousin for being careless.
+        feedback: Teasing adds hurt to the trouble.
+      - id: hide
+        text: Hide the other shoe as a joke.
+        feedback: That makes the trouble bigger.
+  - type: selfcheck
+    id: plan
+    prompt: On paper, plan one kind act for a made-up home.
+    criteria:
+    - The act is safe for a child.
+    - I can say who it helps and why.
+recall:
+- id: hd-g05.u4.l16.r1
+  q: Name one way mercy can show at home.
+  a: Helping, listening or speaking gently.
+- id: hd-g05.u4.l16.r2
+  q: Which report used in this lesson speaks of mercy?
+  a: Sahih al-Bukhari, number 5997.
+paper:
+  title: Without a screen
+  text: Draw a simple plan of a made-up home with three rooms. In each room, write one kind act.

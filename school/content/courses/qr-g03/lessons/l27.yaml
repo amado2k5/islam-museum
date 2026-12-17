@@ -1,0 +1,157 @@
+id: qr-g03.u7.l27
+unit: qr-g03.u7
+number: 27
+slug: what-is-a-small-kindness
+title: Small things neighbours share
+question: What is a small kindness?
+outcome:
+  id: qr-g03.u7.o3
+  can: give an example of al-ma'un, such as a small thing neighbours share
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }
+terms:
+- id: neighbour
+  term: neighbour
+  plain: a person who lives or sits near you
+- id: refuse
+  term: refuse
+  plain: to say no and not give
+sources:
+- q:107:7
+steps:
+- id: open
+  title: A jug next door
+  minutes: 2
+  blocks:
+  - type: story
+    text: A knock comes at the door. The neighbour asks to borrow a water jug. Her own jug has a crack. Faris looks at his aunt. His aunt fills the jug and hands it over. "It is a small thing," she says. "Small things help."
+  - type: figure
+    asset: is-g03-water-jug
+    caption: A clay water jug and cup.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did Faris see?
+    options:
+    - id: lend
+      text: A small thing shared with a neighbour.
+      correct: true
+      feedback: Yes. A jug is small, but it helped.
+    - id: sell
+      text: A jug being sold.
+      feedback: No money is in the story.
+    - id: break
+      text: A jug breaking.
+      feedback: The neighbour's own jug had a crack. The other one was lent.
+    unsure: Where did the jug go?
+    hint: Think about the neighbour.
+- id: read
+  title: Read the last verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Al-Ma'un ends with verse 7. It speaks of people who *refuse* small kindnesses. That means they say no and do not give.
+
+      Many explain al-ma'un as small things that *neighbours* share. A cup or a broom is one example. It is not the only kind of help. A neighbour is someone near you.
+
+      A small thing can matter a lot to someone. A borrowed pencil lets a friend finish writing. A borrowed broom lets a neighbour clean the step. Small help adds up. Sometimes you need your own thing. You can say no kindly. A teacher can help find another way.
+  - type: source
+    ref: q:107:7
+    teach_heading: What the verse says
+    teach: This verse says those people refuse small kindnesses.
+  - type: gloss
+    term: neighbour
+  - type: gloss
+    term: refuse
+  - type: words
+    title: Words from the surah
+    entries:
+    - maun
+  - type: example
+    title: Watch how
+    setup: Dana thinks about what she can share.
+    moves:
+    - label: Small thing
+      text: A pencil.
+    - label: Who needs it
+      text: The child beside her.
+    - label: Kind act
+      text: Lend it with a smile.
+- id: picture
+  title: A ring of small things
+  minutes: 3
+  blocks:
+  - type: text
+    text: The ring shows small things. None of them costs much to lend.
+  - type: figure
+    asset: qr-g03-u7-small
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which act shares a small thing, like those in the ring?
+    options:
+    - id: cup
+      text: Lending a cup.
+      correct: true
+      feedback: Yes. A cup is small and easy to share.
+    - id: costly
+      text: Buying a costly present.
+      feedback: That is a big gift. The ring shows small things to lend.
+    - id: hide
+      text: Keeping the broom hidden.
+      feedback: Hiding it does not share it. Look at the ring again.
+    unsure: Look at the small ovals. What could a neighbour borrow?
+    hint: Think of something you can hold.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A classmate forgot a ruler. You have a spare one. What is a small kindness?
+    options:
+    - id: lend
+      text: Lend your spare ruler.
+      correct: true
+      feedback: Yes. A small thing can help a lot.
+    - id: keep
+      text: Lend a friend's ruler without asking.
+      feedback: That ruler is not yours to lend.
+    - id: tease
+      text: Tease them for forgetting.
+      feedback: That would hurt them.
+    unsure: What could help right now?
+    hint: Think about what al-ma'un means.
+    reason:
+      prompt: Why does it count?
+      options:
+      - id: need
+        text: It meets a small need.
+        correct: true
+        feedback: Yes. Small needs matter too.
+      - id: price
+        text: Only costly gifts count.
+        feedback: Small gifts count too.
+    retry:
+      prompt: A neighbour asks for a little salt. What fits the surah?
+      options:
+      - id: give
+        text: Ask a grown-up, then share some.
+        correct: true
+        feedback: Yes. A grown-up helps you share safely.
+      - id: hide
+        text: Take some and hand it over without asking.
+        feedback: Ask first. The salt is for the whole home.
+recall:
+- id: qr-g03.u7.l27.r1
+  q: What is one example of al-ma'un?
+  a: Lending a small thing, such as a cup to a neighbour.
+- id: qr-g03.u7.l27.r2
+  q: What does refuse mean?
+  a: To say no and not give.
+paper:
+  title: My small things
+  text: List three small things that people could share. Draw one of them.

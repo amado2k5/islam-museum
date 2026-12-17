@@ -1,0 +1,308 @@
+id: hd-g05.u1
+number: 1
+slug: unit-1
+title: What is a collection?
+question: Where are reports written down?
+intro: |
+  A hadith is a report about Prophet Muhammad. In this unit you find where reports are written. You tell a report from a verse, meet two collectors and keep the jobs apart.
+lessons:
+- hd-g05.u1.l1
+- hd-g05.u1.l2
+- hd-g05.u1.l3
+- hd-g05.u1.l4
+likely_error: Treating the collector as the speaker.
+repair: Ask whose words, and who wrote them in a book.
+summary_points:
+- A verse is part of the Qur'an. A hadith is a report found in a collection.
+- A collection is a written work that gathers many reports into parts.
+- Al-Bukhari and Muslim were collectors, not automatically the speakers.
+- Muslim is the scholar's name in Sahih Muslim. A Muslim is also a follower of Islam.
+key_visual: hd-g05-u1-shelf-cards
+handout:
+  title: Two shelf cards
+  task: |
+    Fold a card in half. On one side write Sahih al-Bukhari and its collector. On the other write Sahih Muslim and its collector. Under each, write: the collector gathered the reports.
+  needs: Card or paper and a pencil.
+investigation:
+  id: hd-g05.u1.inv
+  title: Make a shelf card for two collections
+  minutes: 20
+  brief: A library wants a shelf card for two collections. It must show what a collection is and who gathered each one.
+  steps:
+  - id: kind
+    title: Report or verse
+    minutes: 7
+    blocks:
+    - type: story
+      text: Noor is making shelf cards. A slip says Surah 33, verse 21. Another says Sahih al-Bukhari, number 6013.
+    - type: sort
+      id: slips
+      evidence: guided
+      prompt: Which slips belong on the shelf of report collections?
+      categories:
+      - id: shelf
+        label: Report shelf
+      - id: other
+        label: Qur'an
+      items:
+      - id: s1
+        text: Sahih al-Bukhari, number 6013
+        category: shelf
+        feedback: It names a report collection.
+      - id: s2
+        text: Surah 33, verse 21
+        category: other
+        feedback: It names a surah and verse.
+      - id: s3
+        text: Sahih al-Bukhari, number 7376
+        category: shelf
+        feedback: It names a report collection.
+      - id: s4
+        text: Surah 17, verse 34
+        category: other
+        feedback: This is a verse of the Qur'an.
+      hint: Look for surah and verse.
+  - id: inside
+    title: What is inside?
+    minutes: 8
+    blocks:
+    - type: text
+      text: A collection is a written work that gathers many reports. It can be divided into parts, each on one subject.
+    - type: choice
+      id: describe
+      evidence: guided
+      prompt: Which line belongs on the shelf card?
+      options:
+      - id: many
+        text: This collection holds many reports, sorted into parts.
+        correct: true
+        feedback: Yes.
+      - id: one
+        text: This collection holds one report.
+        feedback: A collection holds many.
+      - id: verses
+        text: This collection holds the surahs of the Qur'an.
+        feedback: The Qur'an is a different book.
+      unsure: Think about the two report numbers.
+      hint: A collection gathers many.
+  - id: write
+    title: Write the card
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: card
+      prompt: Write two shelf cards, one for each collection. Name the collector.
+      model: 'Card one: Sahih al-Bukhari, gathered by al-Bukhari. Card two: Sahih Muslim, gathered by Muslim ibn al-Hajjaj. Each holds many reports.'
+      criteria:
+      - Both collections are named.
+      - Each card names the collector.
+      - No card says the collector spoke every report.
+  product: Two shelf cards, one for each collection.
+  self_check:
+  - Each card names a collection.
+  - Each card names who gathered it.
+  - My cards do not make the collector the speaker.
+  paper: Cut two slips of card. Write one collection on each, with its collector. Keep verses on a separate pile.
+checks:
+  a:
+    id: hd-g05.u1.ca
+    title: Check A
+    items:
+    - id: hd-g05.u1.ca.1
+      goal: hd-g05.u1.o2
+      kind: recall
+      rationale: Recall of what a collection is, from lesson 2.
+      type: choice
+      prompt: What is a collection?
+      options:
+      - id: w
+        text: A written work in which a scholar gathered many reports.
+        correct: true
+        feedback: Yes. It gathers many reports.
+      - id: o
+        text: One report about one event.
+        feedback: One report is only one item.
+      - id: v
+        text: One surah of the Qur'an.
+        feedback: A surah is part of the Qur'an, not a report collection.
+      unsure: Think of the shell tray that holds many shells.
+      hint: Think about what the word gathers.
+    - id: hd-g05.u1.ca.2
+      goal: hd-g05.u1.o1
+      kind: meaning
+      rationale: Meaning of hadith, from lesson 1.
+      type: choice
+      prompt: What does hadith mean in this unit?
+      options:
+      - id: h
+        text: A report about something Prophet Muhammad said, did or accepted.
+        correct: true
+        feedback: Yes.
+      - id: v
+        text: A numbered part of a surah.
+        feedback: That is a verse.
+      - id: b
+        text: A scholar who gathered reports.
+        feedback: That is a collector.
+      unsure: Which word is about a report?
+      hint: Think back to the two kinds of card in this unit.
+    - id: hd-g05.u1.ca.3
+      goal: hd-g05.u1.o3
+      kind: source
+      show: h:bukhari-6013
+      rationale: Separating narrator from collector with a shown report, from lesson 3.
+      type: choice
+      prompt: Read the report box. Who narrated it?
+      options:
+      - id: j
+        text: Jarir ibn Abdullah
+        correct: true
+        feedback: Yes. The box names him as narrator.
+      - id: b
+        text: Al-Bukhari
+        feedback: He gathered it into a collection.
+      - id: m
+        text: Muslim
+        feedback: Muslim collected another collection.
+      unsure: Find the word narrated in the box.
+      hint: Look at each name and ask what job it has.
+    - id: hd-g05.u1.ca.4
+      goal: hd-g05.u1.o4
+      kind: apply
+      rationale: Name and word, from lesson 4, in a new sentence.
+      type: choice
+      prompt: A shelf label says "Sahih Muslim". What does Muslim tell you there?
+      options:
+      - id: s
+        text: It names the scholar who gathered the collection.
+        correct: true
+        feedback: Yes.
+      - id: a
+        text: That the shelf is only for Muslims.
+        feedback: The label names a collection, not who may use it.
+      - id: n
+        text: That no one else gathered reports.
+        feedback: Other scholars did too, such as al-Bukhari.
+      unsure: What was al-Bukhari's name doing on his collection?
+      hint: Think how the other collection got its name.
+    - id: hd-g05.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at treating the collector as the speaker, in a new setting.
+      type: choice
+      prompt: A class reads a book of sayings that Huda gathered from her town. What did Huda do?
+      options:
+      - id: g
+        text: She gathered sayings that other people said.
+        correct: true
+        feedback: Yes. The gatherer need not be the speaker.
+      - id: s
+        text: She said every saying herself.
+        feedback: Gathering is not the same as saying.
+      - id: n
+        text: She said nothing and gathered nothing.
+        feedback: The book shows she gathered them.
+      unsure: What does a collector do?
+      hint: Think about each job in a book of reports.
+  b:
+    id: hd-g05.u1.cb
+    title: Check B
+    items:
+    - id: hd-g05.u1.cb.1
+      goal: hd-g05.u1.o1
+      kind: recall
+      rationale: Recall of report and verse from lesson 1.
+      type: choice
+      prompt: Which card points to a report, not a verse?
+      options:
+      - id: r
+        text: Sahih al-Bukhari, number 7376
+        correct: true
+        feedback: Yes. It names a collection.
+      - id: v
+        text: Surah 33, verse 21
+        feedback: Surah and verse point to the Qur'an.
+      - id: w
+        text: Surah 17, verse 34
+        feedback: This also points to the Qur'an.
+      unsure: Look for a collection name.
+      hint: Read what each card names first.
+    - id: hd-g05.u1.cb.2
+      goal: hd-g05.u1.o2
+      kind: meaning
+      rationale: Meaning of a book inside a collection, from lesson 2.
+      type: choice
+      prompt: Inside Sahih al-Bukhari, what is a "book"?
+      options:
+      - id: p
+        text: A part with its own subject.
+        correct: true
+        feedback: Yes.
+      - id: c
+        text: A second collection by another scholar.
+        feedback: It is a part inside the same collection.
+      - id: a
+        text: A single word of a report.
+        feedback: A book holds many reports.
+      unsure: Think of the boxes inside the big box.
+      hint: Think how a very long work is arranged.
+    - id: hd-g05.u1.cb.3
+      goal: hd-g05.u1.o3
+      kind: source
+      show: h:bukhari-7376
+      rationale: Who is who with a shown report, from lesson 3.
+      type: choice
+      prompt: Read the report box. What did al-Bukhari do with this report?
+      options:
+      - id: g
+        text: Gathered it into his collection.
+        correct: true
+        feedback: Yes. He is the collector.
+      - id: s
+        text: Spoke it as his own teaching.
+        feedback: The teaching is not his own.
+      - id: n
+        text: Narrated it instead of Jarir ibn Abdullah.
+        feedback: The box names Jarir as narrator.
+      unsure: Which job is shown by the collection name?
+      hint: Read the box, then think about each job.
+    - id: hd-g05.u1.cb.4
+      goal: hd-g05.u1.o4
+      kind: apply
+      rationale: Name and word, from lesson 4.
+      type: choice
+      prompt: '"Muslim gathered reports." Who is meant?'
+      options:
+      - id: p
+        text: The scholar Muslim ibn al-Hajjaj.
+        correct: true
+        feedback: Yes.
+      - id: a
+        text: Every follower of Islam.
+        feedback: The sentence is about a single collector.
+      - id: b
+        text: Al-Bukhari.
+        feedback: Al-Bukhari is another collector.
+      unsure: Which collector shares a name with the word?
+      hint: Read the sentence and ask what the word does there.
+    - id: hd-g05.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the likely error, using a made-up gathered book.
+      type: choice
+      prompt: Omar's aunt collected recipes from neighbours into one notebook. Which is fair?
+      options:
+      - id: f
+        text: The notebook is hers, but each recipe came from a neighbour.
+        correct: true
+        feedback: Yes. Collector and source differ.
+      - id: a
+        text: She invented every recipe, because her name is on the cover.
+        feedback: A name on the cover can show who gathered.
+      - id: b
+        text: The recipes have no source at all.
+        feedback: The neighbours gave them.
+      unsure: Who gave each recipe?
+      hint: Think about collecting.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
