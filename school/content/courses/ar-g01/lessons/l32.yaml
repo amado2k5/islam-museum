@@ -1,0 +1,153 @@
+id: ar-g01.u8.l4
+unit: ar-g01.u8
+number: 32
+slug: find-and-greet
+title: Find and greet
+question: Can I find a letter and greet?
+outcome:
+  id: ar-g01.u8.o4
+  can: find three letters and greet a friend
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: friend
+    term: friend
+    plain: someone who is kind to you
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina has letter cards and a toy friend.
+      - type: figure
+        asset: ar-g01-row-u8
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina play?
+        options:
+          - id: find-and-greet
+            text: Find and greet
+            correct: true
+            feedback: Yes. Both are fun.
+            picture: ar-g01-speech-bubbles
+          - id: tear-the-cards
+            text: Tear the cards
+            feedback: We take care of cards.
+            picture: is-g01-broken-cup
+          - id: hide-the-friend
+            text: Hide the friend
+            feedback: We greet our friends.
+            picture: is-g01-closed-door
+        unsure: What have we learned?
+        hint: Look at the cards and toy.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina finds {w:letter-alif} first. It is tall and straight. She finds {w:letter-ba} next. It has one dot below. Then she finds {w:letter-mim}, a knot with tail. She turns to her toy friend. She says {w:salam}. You can play this too.
+      - type: gloss
+        term: friend
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: The same grammar book gives letters and greetings.
+      - type: example
+        title: Watch how Lina plays
+        setup: Three cards lie on the rug.
+        moves:
+          - label: Find
+            text: Lina finds each letter.
+          - label: Say
+            text: She says each name.
+          - label: Greet
+            text: She greets her toy friend.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card is alif?
+        options:
+          - id: a-tall-straight-line
+            text: A tall straight line
+            correct: true
+            feedback: Yes. That is {w:letter-alif}.
+            picture: ar-g01-letter-alif
+          - id: a-tall-hook-that-curls
+            text: A tall hook that curls
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-lam
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ra
+        unsure: Picture a thin stick.
+        hint: It stands tall.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Find ba for your friend.
+        options:
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            correct: true
+            feedback: Yes. That is {w:letter-ba}.
+            picture: ar-g01-letter-ba
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-tha
+          - id: a-curvy-shape-two-dots-below
+            text: A curvy shape, two dots below
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ya
+        unsure: Think of one dot.
+        hint: Count below the boat.
+        retry:
+          prompt: Now find mim. Which card?
+          options:
+            - id: a-round-knot-with-a-tail
+              text: A round knot with a tail
+              correct: true
+              feedback: Yes. That is {w:letter-mim}.
+              picture: ar-g01-letter-mim
+            - id: a-round-head-with-a-tail
+              text: A round head with a tail
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-waw
+            - id: a-round-head-with-one-dot
+              text: A round head with one dot
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-fa
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Find three letters. Then greet a friend or toy.
+        criteria:
+          - I found three letters.
+          - I tried a greeting.
+recall:
+  - id: ar-g01.u8.l4.r1
+    q: Name a greeting.
+    a: The greeting of peace, or good morning.
+  - id: ar-g01.u8.l4.r2
+    q: What helps tell letters apart?
+    a: Shape and dots.
+paper:
+  title: On paper
+  text: Draw three letters and a smiling sun.
+band: 1-2
+adult_note: Lay out three letter cards. A toy can be the friend.

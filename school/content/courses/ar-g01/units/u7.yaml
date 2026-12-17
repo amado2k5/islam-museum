@@ -1,0 +1,290 @@
+id: ar-g01.u7
+number: 7
+slug: unit-7
+title: "Letters 7: nun, light ha, waw, ya"
+question: Which letter is this?
+intro: "We meet four letters: nun, light ha, waw, ya. We look and trace."
+lessons:
+  - ar-g01.u7.l1
+  - ar-g01.u7.l2
+  - ar-g01.u7.l3
+  - ar-g01.u7.l4
+likely_error: All letters with the same shape are the same.
+repair: Count the dots. Where they sit matters.
+summary_points:
+  - I can find nun and light ha.
+  - I can find waw and ya.
+  - Dots help tell letters apart.
+key_visual: ar-g01-row-u7
+handout:
+  title: My letter row
+  task: Trace the four letters. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u7.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Copy four letters onto cards with a grown-up. Mix them and match shape and dots.
+        - type: figure
+          asset: ar-g01-row-u7
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u7.ca
+    title: Check A
+    items:
+      - id: ar-g01.u7.ca.1
+        goal: ar-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card is nun?"
+        type: choice
+        prompt: Which card is nun?
+        options:
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            correct: true
+            feedback: Yes. That is {w:letter-nun}.
+            picture: ar-g01-letter-nun
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ba
+          - id: a-round-head-with-two-dots
+            text: A round head with two dots
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-qaf
+        unsure: Picture its card.
+        hint: Think of its shape.
+      - id: ar-g01.u7.ca.2
+        goal: ar-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: How many dots does light ha have?"
+        type: choice
+        prompt: How many dots does light ha have?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Picture the letter and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Trace it and count again.
+            picture: ar-g01-dots-two
+        unsure: Think of its card.
+        hint: Trace it in the air first.
+      - id: ar-g01.u7.ca.3
+        goal: ar-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What is the first word here?"
+        show: q:96:1
+        type: choice
+        prompt: What is the first word here?
+        options:
+          - id: read
+            text: Read
+            correct: true
+            feedback: Yes. Read.
+            picture: is-g01-book
+          - id: jump
+            text: Jump
+            feedback: Listen to the start again.
+            picture: is-g01-ball
+          - id: hide
+            text: Hide
+            feedback: Listen to the start again.
+            picture: is-g01-closed-door
+        unsure: Hear the plain words again.
+        hint: Listen to the meaning once more.
+      - id: ar-g01.u7.ca.4
+        goal: ar-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A block shows ya. Which is it?"
+        type: choice
+        prompt: A block shows ya. Which is it?
+        options:
+          - id: a-curvy-shape-two-dots-below
+            text: A curvy shape, two dots below
+            correct: true
+            feedback: Yes. That is {w:letter-ya}.
+            picture: ar-g01-letter-ya
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ba
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta
+        unsure: Remember its card.
+        hint: Think of shape and dots.
+      - id: ar-g01.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Two shapes look alike. What helps?"
+        type: choice
+        prompt: Two shapes look alike. What helps?
+        options:
+          - id: count-the-dots
+            text: Count the dots
+            correct: true
+            feedback: Yes. Dots and their place matter.
+            picture: ar-g01-dots-two
+          - id: pick-either-card
+            text: Pick either card
+            feedback: Look closer. They may differ.
+            picture: is-g01-basket
+          - id: shut-the-box
+            text: Shut the box
+            feedback: Looking closely helps.
+            picture: is-g01-closed-door
+        unsure: What did you count on each card?
+        hint: Look for small marks.
+  b:
+    id: ar-g01.u7.cb
+    title: Check B
+    items:
+      - id: ar-g01.u7.cb.1
+        goal: ar-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to nun. Which card?"
+        type: choice
+        prompt: Point to nun. Which card?
+        options:
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            correct: true
+            feedback: Yes. That is {w:letter-nun}.
+            picture: ar-g01-letter-nun
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-zay
+        unsure: Picture its card.
+        hint: Think of its shape.
+      - id: ar-g01.u7.cb.2
+        goal: ar-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Count for light ha. How many dots?"
+        type: choice
+        prompt: Count for light ha. How many dots?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Picture the letter and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Trace it and count again.
+            picture: ar-g01-dots-two
+        unsure: Think of its card.
+        hint: Trace it in the air first.
+      - id: ar-g01.u7.cb.3
+        goal: ar-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which thing has words to read?"
+        show: q:96:1
+        type: choice
+        prompt: Which thing has words to read?
+        options:
+          - id: a-book
+            text: A book
+            correct: true
+            feedback: Yes. A book.
+            picture: is-g01-book
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-stone
+            text: A stone
+            feedback: A stone has nothing to read.
+            picture: is-g01-stone
+        unsure: Hear the plain words again.
+        hint: Listen to the meaning once more.
+      - id: ar-g01.u7.cb.4
+        goal: ar-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which thing starts like ya?"
+        type: choice
+        prompt: Which thing starts like ya?
+        options:
+          - id: yarn
+            text: Yarn
+            correct: true
+            feedback: Yes. Yarn starts with y.
+            picture: ar-g01-yarn
+          - id: ball
+            text: Ball
+            feedback: Ball starts with b.
+            picture: is-g01-ball
+          - id: towel
+            text: Towel
+            feedback: Towel starts with t.
+            picture: is-g01-towel
+        unsure: Say each word aloud.
+        hint: Say the letter's name slowly.
+      - id: ar-g01.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami mixes up two cards. What now?"
+        type: choice
+        prompt: Sami mixes up two cards. What now?
+        options:
+          - id: count-the-dots
+            text: Count the dots
+            correct: true
+            feedback: Yes. Dots and their place matter.
+            picture: ar-g01-dots-two
+          - id: pick-either-card
+            text: Pick either card
+            feedback: Look closer. They may differ.
+            picture: is-g01-basket
+          - id: shut-the-box
+            text: Shut the box
+            feedback: Looking closely helps.
+            picture: is-g01-closed-door
+        unsure: What did you count on each card?
+        hint: Look for small marks.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

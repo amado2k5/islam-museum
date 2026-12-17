@@ -1,0 +1,153 @@
+id: ar-g01.u2.l3
+unit: ar-g01.u2
+number: 7
+slug: meet-kha
+title: Meet kha
+question: What does kha look like?
+outcome:
+  id: ar-g01.u2.o3
+  can: find kha and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: kha
+    term: kha
+    plain: one of the Arabic letters
+sources:
+  - q:96:4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana sees a card on a shelf.
+      - type: figure
+        asset: ar-g01-letter-kha
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-kha}. The big hook wears a dot on top. One dot sits above it. A grown-up says its name aloud. English has no sound like this one. Draw its shape in the air with one finger. Letters help us read words. The verse here is about that.
+      - type: gloss
+        term: kha
+      - type: source
+        ref: q:96:4
+        teach: This verse speaks of teaching by the pen.
+      - type: example
+        title: Watch how Hana finds kha
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Hana looks at each shape.
+          - label: Count
+            text: Hana counts the dots. One dot sits above it.
+          - label: Say
+            text: Hana says kha with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows kha?
+        options:
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            correct: true
+            feedback: Yes. That is {w:letter-kha}.
+            picture: ar-g01-letter-kha
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ha
+          - id: an-open-curl-with-a-dot
+            text: An open curl with a dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ghayn
+        unsure: Say what kha looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Lina needs kha. Which card?
+        options:
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            correct: true
+            feedback: Yes. That is {w:letter-kha}.
+            picture: ar-g01-letter-kha
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-jim
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-dhal
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is kha?
+          options:
+            - id: a-hook-with-a-dot-above
+              text: A hook with a dot above
+              correct: true
+              feedback: Yes. That is {w:letter-kha}.
+              picture: ar-g01-letter-kha
+            - id: an-open-curl-with-a-dot
+              text: An open curl with a dot
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-ghayn
+            - id: a-hook-with-a-dot-inside
+              text: A hook with a dot inside
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-jim
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace kha with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u2.l3.r1
+    q: What does kha look like?
+    a: A hook with a dot above.
+  - id: ar-g01.u2.l3.r2
+    q: How does kha sound?
+    a: No English sound is like it.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-kha}. Colour the dot gold.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

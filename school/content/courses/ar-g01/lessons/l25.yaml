@@ -1,0 +1,153 @@
+id: ar-g01.u7.l1
+unit: ar-g01.u7
+number: 25
+slug: meet-nun
+title: Meet nun
+question: What does nun look like?
+outcome:
+  id: ar-g01.u7.o1
+  can: find nun and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: nun
+    term: nun
+    plain: one of the Arabic letters
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Omar picks up a card from the rug.
+      - type: figure
+        asset: ar-g01-letter-nun
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-nun}. It looks like a deep round cup. One dot sits above it. A grown-up says its name aloud. It sounds like the n in net. Draw its shape in the air with one finger.
+      - type: gloss
+        term: nun
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: A grammar book lists nun as a letter.
+      - type: example
+        title: Watch how Omar finds nun
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Omar looks at each shape.
+          - label: Count
+            text: Omar counts the dots. One dot sits above it.
+          - label: Say
+            text: Omar says nun with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows nun?
+        options:
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            correct: true
+            feedback: Yes. That is {w:letter-nun}.
+            picture: ar-g01-letter-nun
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ba
+          - id: a-round-head-with-two-dots
+            text: A round head with two dots
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-qaf
+        unsure: Say what nun looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya needs nun. Which card?
+        options:
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            correct: true
+            feedback: Yes. That is {w:letter-nun}.
+            picture: ar-g01-letter-nun
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-zay
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is nun?
+          options:
+            - id: a-deep-cup-one-dot-above
+              text: A deep cup, one dot above
+              correct: true
+              feedback: Yes. That is {w:letter-nun}.
+              picture: ar-g01-letter-nun
+            - id: a-round-head-with-two-dots
+              text: A round head with two dots
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-qaf
+            - id: a-flat-boat-two-dots-above
+              text: A flat boat, two dots above
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-ta
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace nun with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u7.l1.r1
+    q: What does nun look like?
+    a: A deep cup, one dot above.
+  - id: ar-g01.u7.l1.r2
+    q: How does nun sound?
+    a: Like n in net.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-nun}. Colour the dot gold.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

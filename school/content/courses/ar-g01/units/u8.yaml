@@ -1,0 +1,290 @@
+id: ar-g01.u8
+number: 8
+slug: unit-8
+title: Greetings
+question: How do we say hello?
+intro: We learn kind greetings. We say them aloud together.
+lessons:
+  - ar-g01.u8.l1
+  - ar-g01.u8.l2
+  - ar-g01.u8.l3
+  - ar-g01.u8.l4
+likely_error: I must say it perfectly.
+repair: Try it. A grown-up or teacher helps.
+summary_points:
+  - A greeting is a kind hello.
+  - We can answer a greeting kindly.
+  - Trying is good. Help is welcome.
+key_visual: ar-g01-row-u8
+handout:
+  title: My greeting picture
+  task: Draw a door and two speech bubbles. Say both greetings.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u8.inv
+  title: Toy greetings
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Sit with a grown-up and a toy. The toy knocks and you greet it.
+        - type: figure
+          asset: ar-g01-row-u8
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Then swap. You answer the toy.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u8.ca
+    title: Check A
+    items:
+      - id: ar-g01.u8.ca.1
+        goal: ar-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which words greet with peace?"
+        type: choice
+        prompt: Which words greet with peace?
+        options:
+          - id: w-salam
+            text: "{w:salam}"
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-speech-bubbles
+          - id: go-now
+            text: Go now
+            feedback: That sends people off.
+            picture: is-g01-closed-door
+          - id: my-toy
+            text: My toy
+            feedback: That is not a greeting.
+            picture: is-g01-toys
+        unsure: What did Noor say?
+        hint: Think of hello.
+      - id: ar-g01.u8.ca.2
+        goal: ar-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does the answer wish?"
+        type: choice
+        prompt: What does the answer wish?
+        options:
+          - id: peace-for-you-too
+            text: Peace for you too
+            correct: true
+            feedback: Yes. Peace goes back.
+            picture: ar-g01-speech-bubbles
+          - id: more-food
+            text: More food
+            feedback: It is about peace.
+            picture: is-g01-soup
+          - id: a-new-ball
+            text: A new ball
+            feedback: It is about peace.
+            picture: is-g01-ball
+        unsure: What did Omar send back?
+        hint: Think of the ball game.
+      - id: ar-g01.u8.ca.3
+        goal: ar-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What comes before going into another home?"
+        show: q:24:27
+        type: choice
+        prompt: What comes before going into another home?
+        options:
+          - id: ask-and-greet
+            text: Ask and greet
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-open-door
+          - id: run-in
+            text: Run in
+            feedback: The verse says ask first.
+            picture: is-g01-shoes
+          - id: take-a-toy
+            text: Take a toy
+            feedback: The verse says greet.
+            picture: is-g01-toys
+        unsure: What did Dad do?
+        hint: Think of the door.
+      - id: ar-g01.u8.ca.4
+        goal: ar-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Your toy friend arrives. What can you do?"
+        type: choice
+        prompt: Your toy friend arrives. What can you do?
+        options:
+          - id: greet-it
+            text: Greet it
+            correct: true
+            feedback: Yes. A kind hello.
+            picture: ar-g01-speech-bubbles
+          - id: hide-it
+            text: Hide it
+            feedback: Say hello instead.
+            picture: is-g01-closed-door
+          - id: drop-it
+            text: Drop it
+            feedback: We are gentle.
+            picture: is-g01-broken-cup
+        unsure: What did Lina say?
+        hint: A friend is here.
+      - id: ar-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A word comes out wrong. What can you do?"
+        type: choice
+        prompt: A word comes out wrong. What can you do?
+        options:
+          - id: try-again-with-help
+            text: Try again with help
+            correct: true
+            feedback: Yes. Trying is good.
+            picture: ar-g01-speech-bubbles
+          - id: never-speak
+            text: Never speak
+            feedback: You can keep trying.
+            picture: is-g01-closed-door
+          - id: throw-the-cards
+            text: Throw the cards
+            feedback: Just try once more.
+            picture: is-g01-spill
+        unsure: Who can help you?
+        hint: Is one mistake a big thing?
+  b:
+    id: ar-g01.u8.cb
+    title: Check B
+    items:
+      - id: ar-g01.u8.cb.1
+        goal: ar-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Aunt is here. What can you say?"
+        type: choice
+        prompt: Aunt is here. What can you say?
+        options:
+          - id: w-salam
+            text: "{w:salam}"
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-speech-bubbles
+          - id: no-ball
+            text: No ball
+            feedback: That is not a greeting.
+            picture: is-g01-ball
+          - id: dinner-time
+            text: Dinner time
+            feedback: Greet her first.
+            picture: is-g01-table-food
+        unsure: Which words wish peace?
+        hint: She has just arrived.
+      - id: ar-g01.u8.cb.2
+        goal: ar-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a reply?"
+        type: choice
+        prompt: What is a reply?
+        options:
+          - id: words-we-say-back
+            text: Words we say back
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-speech-bubbles
+          - id: a-door
+            text: A door
+            feedback: A door is not words.
+            picture: ar-g01-open-door
+          - id: a-dot
+            text: A dot
+            feedback: A dot is on letters.
+            picture: ar-g01-dots-one
+        unsure: What did Omar do?
+        hint: Someone speaks first.
+      - id: ar-g01.u8.cb.3
+        goal: ar-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What did the verse ask visitors to do?"
+        show: q:24:27
+        type: choice
+        prompt: What did the verse ask visitors to do?
+        options:
+          - id: greet-those-inside
+            text: Greet those inside
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-open-door
+          - id: stay-silent
+            text: Stay silent
+            feedback: Greeting is asked.
+            picture: is-g01-closed-door
+          - id: make-noise
+            text: Make noise
+            feedback: Greeting is asked.
+            picture: is-g01-drum
+        unsure: What did Hana say?
+        hint: Think of the neighbour.
+      - id: ar-g01.u8.cb.4
+        goal: ar-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card can Lina find for ba?"
+        type: choice
+        prompt: Which card can Lina find for ba?
+        options:
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            correct: true
+            feedback: Yes. That is {w:letter-ba}.
+            picture: ar-g01-letter-ba
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-nun
+        unsure: Think of the boat.
+        hint: One dot, below.
+      - id: ar-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami is shy to say it. What helps?"
+        type: choice
+        prompt: Sami is shy to say it. What helps?
+        options:
+          - id: say-it-with-a-grown-up
+            text: Say it with a grown-up
+            correct: true
+            feedback: Yes. Together is easier.
+            picture: ar-g01-speech-bubbles
+          - id: give-up
+            text: Give up
+            feedback: A little try counts.
+            picture: is-g01-closed-door
+          - id: cry-at-the-cards
+            text: Cry at the cards
+            feedback: A helper can say it too.
+            picture: is-g01-spill
+        unsure: Is it fine to go slowly?
+        hint: Who could help?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

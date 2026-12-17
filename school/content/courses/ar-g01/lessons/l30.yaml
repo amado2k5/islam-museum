@@ -1,0 +1,153 @@
+id: ar-g01.u8.l2
+unit: ar-g01.u8
+number: 30
+slug: say-it-back
+title: The answer
+question: What do we say back?
+outcome:
+  id: ar-g01.u8.o2
+  can: say the reply to the greeting of peace
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: reply
+    term: reply
+    plain: words we say back
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Omar hears a greeting from his mum.
+      - type: figure
+        asset: ar-g01-speech-bubbles
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Omar do?
+        options:
+          - id: answer-kindly
+            text: Answer kindly
+            correct: true
+            feedback: Yes. He can reply.
+            picture: ar-g01-speech-bubbles
+          - id: turn-away
+            text: Turn away
+            feedback: A reply is kind.
+            picture: is-g01-closed-door
+          - id: bang-a-drum
+            text: Bang a drum
+            feedback: Words make a better answer.
+            picture: is-g01-drum
+        unsure: What do you do after hello?
+        hint: Someone spoke to him.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Mum says {w:salam}. Omar says {w:wa-alaykum}. It means, and on you be peace. Now both have wished peace. It is like passing a ball. One sends it, one sends it back. Say the answer with your grown-up.
+      - type: gloss
+        term: reply
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: A grammar book gives this answer too.
+      - type: example
+        title: Watch how Omar replies
+        setup: Mum greets Omar in the kitchen.
+        moves:
+          - label: Hear
+            text: Omar hears the greeting.
+          - label: Say
+            text: He says the answer.
+          - label: Smile
+            text: They smile at each other.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is the answer?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. That answers the greeting.
+            picture: ar-g01-speech-bubbles
+          - id: w-sabah-al-khayr
+            text: "{w:sabah-al-khayr}"
+            feedback: That is about the morning.
+            picture: is-g01-window-morning
+          - id: good-night
+            text: Good night
+            feedback: We want the peace answer.
+            picture: ar-g01-moon
+        unsure: What did Omar say?
+        hint: It also wishes peace.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana hears {w:salam} at the door. What now?
+        options:
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            correct: true
+            feedback: Yes. She answers.
+            picture: ar-g01-speech-bubbles
+          - id: say-nothing
+            text: Say nothing
+            feedback: An answer is kind.
+            picture: is-g01-closed-door
+          - id: ask-for-dates
+            text: Ask for dates
+            feedback: Answer the greeting first.
+            picture: is-g01-dates
+        unsure: How did Omar answer?
+        hint: Someone wished her peace.
+        retry:
+          prompt: Rami is greeted by Gran. What can he say?
+          options:
+            - id: w-wa-alaykum
+              text: "{w:wa-alaykum}"
+              correct: true
+              feedback: Yes. Peace goes back to her.
+              picture: ar-g01-speech-bubbles
+            - id: that-is-my-cup
+              text: That is my cup
+              feedback: That does not answer her.
+              picture: is-g01-cup
+            - id: no-soup
+              text: No soup
+              feedback: That does not answer her.
+              picture: is-g01-soup
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: A grown-up greets you. You answer.
+        criteria:
+          - I tried the answer.
+          - I answered kindly.
+recall:
+  - id: ar-g01.u8.l2.r1
+    q: What does the reply wish?
+    a: Peace on you too.
+  - id: ar-g01.u8.l2.r2
+    q: What is a reply?
+    a: Words we say back.
+paper:
+  title: On paper
+  text: Draw two speech bubbles. Say what goes in each.
+band: 1-2
+adult_note: Greet your child. Help them answer you.

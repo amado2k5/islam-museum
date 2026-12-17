@@ -1,0 +1,153 @@
+id: ar-g01.u2.l1
+unit: ar-g01.u2
+number: 5
+slug: meet-jim
+title: Meet jim
+question: What does jim look like?
+outcome:
+  id: ar-g01.u2.o1
+  can: find jim and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: jim
+    term: jim
+    plain: one of the Arabic letters
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya has a card in a basket.
+      - type: figure
+        asset: ar-g01-letter-jim
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-jim}. It looks like a big open hook. One dot sits inside the hook. A grown-up says its name aloud. Many people say it like j in jam. Draw its shape in the air with one finger.
+      - type: gloss
+        term: jim
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: A grammar book lists jim as a letter.
+      - type: example
+        title: Watch how Maya finds jim
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Maya looks at each shape.
+          - label: Count
+            text: Maya counts the dots. One dot sits inside the hook.
+          - label: Say
+            text: Maya says jim with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows jim?
+        options:
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            correct: true
+            feedback: Yes. That is {w:letter-jim}.
+            picture: ar-g01-letter-jim
+          - id: a-hook-with-no-dot
+            text: A hook with no dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ha
+          - id: an-open-curl-no-dot
+            text: An open curl, no dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ayn
+        unsure: Say what jim looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami needs jim. Which card?
+        options:
+          - id: a-hook-with-a-dot-inside
+            text: A hook with a dot inside
+            correct: true
+            feedback: Yes. That is {w:letter-jim}.
+            picture: ar-g01-letter-jim
+          - id: a-hook-with-a-dot-above
+            text: A hook with a dot above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-kha
+          - id: a-flat-boat-one-dot-below
+            text: A flat boat, one dot below
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ba
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is jim?
+          options:
+            - id: a-hook-with-a-dot-inside
+              text: A hook with a dot inside
+              correct: true
+              feedback: Yes. That is {w:letter-jim}.
+              picture: ar-g01-letter-jim
+            - id: an-open-curl-no-dot
+              text: An open curl, no dot
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-ayn
+            - id: a-hook-with-a-dot-above
+              text: A hook with a dot above
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-kha
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace jim with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u2.l1.r1
+    q: What does jim look like?
+    a: A hook with a dot inside.
+  - id: ar-g01.u2.l1.r2
+    q: How does jim sound?
+    a: Often like j in jam.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-jim}. Colour the dot gold.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

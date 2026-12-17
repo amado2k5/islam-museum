@@ -1,0 +1,153 @@
+id: ar-g01.u8.l3
+unit: ar-g01.u8
+number: 31
+slug: good-morning
+title: Good morning
+question: How do we say good morning?
+outcome:
+  id: ar-g01.u8.o3
+  can: say good morning in Arabic with a grown-up
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: morning
+    term: morning
+    plain: the first part of the day
+sources:
+  - q:24:27
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The sun is up outside Hana's window.
+      - type: figure
+        asset: is-g01-window-morning
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What time is it?
+        options:
+          - id: morning
+            text: Morning
+            correct: true
+            feedback: Yes. The day has begun.
+            picture: is-g01-window-morning
+          - id: night
+            text: Night
+            feedback: The sun is up.
+            picture: ar-g01-moon
+          - id: bedtime
+            text: Bedtime
+            feedback: Hana is waking up.
+            picture: is-g01-bed
+        unsure: When do we wake?
+        hint: Look for the sun.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana wakes. She says {w:sabah-al-khayr}. Dad answers {w:sabah-an-nur}. That means a morning of light. The verse here is about visiting homes. It asks people to greet those inside. First they ask before going in. Say good morning with your grown-up.
+      - type: gloss
+        term: morning
+      - type: source
+        ref: q:24:27
+        teach: Before entering another home, ask first and greet.
+      - type: example
+        title: Watch how Hana visits
+        setup: Hana and Dad visit a neighbour.
+        moves:
+          - label: Knock
+            text: Dad knocks and they wait.
+          - label: Greet
+            text: Hana says good morning.
+          - label: Enter
+            text: They go in when asked.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which words mean good morning?
+        options:
+          - id: w-sabah-al-khayr
+            text: "{w:sabah-al-khayr}"
+            correct: true
+            feedback: Yes. A morning greeting.
+            picture: is-g01-window-morning
+          - id: w-wa-alaykum
+            text: "{w:wa-alaykum}"
+            feedback: That answers the peace greeting.
+            picture: ar-g01-speech-bubbles
+          - id: good-night
+            text: Good night
+            feedback: Night is for sleep.
+            picture: ar-g01-moon
+        unsure: What did Hana say?
+        hint: Think of the sun.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Dad hears {w:sabah-al-khayr}. What can he say?
+        options:
+          - id: w-sabah-an-nur
+            text: "{w:sabah-an-nur}"
+            correct: true
+            feedback: Yes. A morning of light.
+            picture: is-g01-window-morning
+          - id: go-to-bed
+            text: Go to bed
+            feedback: The day has just begun.
+            picture: is-g01-bed
+          - id: it-is-dark
+            text: It is dark
+            feedback: The sun is up.
+            picture: ar-g01-moon
+        unsure: How did Dad answer Hana?
+        hint: Think of light.
+        retry:
+          prompt: Sami is at a friend's door. What first?
+          options:
+            - id: knock-and-greet
+              text: Knock and greet
+              correct: true
+              feedback: Yes. Then wait to be asked.
+              picture: ar-g01-open-door
+            - id: run-inside
+              text: Run inside
+              feedback: Ask before going in.
+              picture: is-g01-shoes
+            - id: take-a-toy
+              text: Take a toy
+              feedback: Greet and ask first.
+              picture: is-g01-toys
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say good morning to a grown-up.
+        criteria:
+          - I tried good morning.
+          - I know to ask before entering.
+recall:
+  - id: ar-g01.u8.l3.r1
+    q: When do we say good morning?
+    a: In the morning.
+  - id: ar-g01.u8.l3.r2
+    q: What do we do at another home?
+    a: Ask first and greet.
+paper:
+  title: On paper
+  text: Draw a sun and a door. Say good morning.
+band: 1-2
+adult_note: Practise at breakfast. The old English verse is for you.

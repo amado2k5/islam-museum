@@ -1,0 +1,90 @@
+intro: Four short cards to read with a grown-up. Nothing is marked.
+cards:
+  - id: ar-g01.bridge.letter
+    title: What is a letter?
+    minutes: 2
+    idea: A letter is a shape that stands for a sound. Words are made with letters.
+    question:
+      id: letter
+      prompt: What do letters make?
+      options:
+        - id: words
+          text: Words
+          feedback: Yes. Letters make words.
+          correct: true
+        - id: shoes
+          text: Shoes
+          feedback: Shoes are things we wear.
+        - id: rain
+          text: Rain
+          feedback: Rain comes from clouds.
+      unsure: Listen to the card again.
+      hint: Think of reading.
+    example: A grown-up points to a letter on paper.
+    used_in: Units 1 to 7.
+  - id: ar-g01.bridge.dots
+    title: What is a dot?
+    minutes: 2
+    idea: A dot is a tiny round mark. Some letters have dots above or below.
+    question:
+      id: dots
+      prompt: Where can a dot sit?
+      options:
+        - id: both
+          text: Above or below
+          feedback: Yes. The place matters.
+          correct: true
+        - id: shoe
+          text: Only in a shoe
+          feedback: Dots here belong to letters.
+        - id: never
+          text: Nowhere
+          feedback: Many letters have dots.
+      unsure: Draw one dot and move it.
+      hint: Look up and down.
+    example: Draw a line. Put one dot under it.
+    used_in: Units 1 to 7.
+  - id: ar-g01.bridge.direction
+    title: Which way do we go?
+    minutes: 2
+    idea: Arabic is read from the right side to the left. Start on the right.
+    question:
+      id: direction
+      prompt: Where does Arabic reading start?
+      options:
+        - id: right
+          text: On the right
+          feedback: Yes. On the right.
+          correct: true
+        - id: middle
+          text: In the middle
+          feedback: It starts at one side.
+        - id: left
+          text: On the left
+          feedback: It starts at the other side.
+      unsure: Touch each side of your paper.
+      hint: Think of the card.
+    example: Slide your finger from right to left.
+    used_in: Every unit.
+  - id: ar-g01.bridge.greeting
+    title: What is a greeting?
+    minutes: 2
+    idea: A greeting is a kind word when we meet. It helps people feel welcome.
+    question:
+      id: greeting
+      prompt: When do we greet?
+      options:
+        - id: meet
+          text: When we meet
+          feedback: Yes. When we meet.
+          correct: true
+        - id: sleep
+          text: When asleep
+          feedback: Sleeping people do not talk.
+        - id: never
+          text: Never
+          feedback: Greetings are kind.
+      unsure: What do you say to a friend?
+      hint: Think of a door.
+    example: A toy knocks and you say hello.
+    used_in: Unit 8.

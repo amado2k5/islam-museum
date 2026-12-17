@@ -1,0 +1,91 @@
+id: ar-g01.exhibition
+title: My letter museum
+minutes: 20
+intro: Make three small things to show. A letter, a place and a greeting. Tell a grown-up about each.
+steps:
+  - title: Choose three cards.
+    text: Pick a letter card. Pick a place card. Pick a story card.
+  - title: Draw them.
+    text: Draw a big letter. Add its dots.
+  - title: Show and greet.
+    text: Show your picture. Greet your visitor and say the letter.
+cards:
+  sources:
+    - id: src-letters
+      label: The letters
+      ref: w:thatcher-arabic-grammar
+      prompt: Which letter will you show?
+    - id: src-greet
+      label: The greeting
+      ref: w:thatcher-arabic-grammar
+      prompt: Which greeting will you say?
+    - id: src-read
+      label: Read
+      ref: q:96:1
+      prompt: What does this verse ask us to do?
+    - id: src-door
+      label: At the door
+      ref: q:24:27
+      prompt: Who do we greet at a home?
+  places:
+    - id: place-table
+      label: A table
+      prompt: Lay your letter cards here.
+      caution: Any clean flat place will do.
+    - id: place-door
+      label: A door
+      prompt: Greet a visitor here.
+      caution: Only open a door with your grown-up.
+    - id: place-shelf
+      label: A shelf
+      prompt: Show your letter picture here.
+      caution: A grown-up helps if it is high.
+  cases:
+    - id: case-boat
+      label: Two boats
+      prompt: Two letters look alike.
+    - id: case-visit
+      label: A visitor
+      prompt: A family friend comes to see you.
+    - id: case-morning
+      label: Morning
+      prompt: You wake and see a grown-up.
+    - id: case-hard
+      label: A hard sound
+      prompt: One letter is hard to say.
+example:
+  theme: Hello letters
+  source: The grammar book lists the letter ba.
+  place: A table with letter cards.
+  case: A family friend comes to see you.
+  link: I show my letter and then greet.
+models:
+  - level: clear
+    label: This is ba. It has one dot below. Hello!
+    comment: It names the letter and its dot.
+  - level: strong
+    label: This is ba, not ta. Its one dot is below. Peace be on you.
+    comment: It tells two letters apart and greets.
+rubric:
+  - criterion: Letter
+    look: I named no letter.
+    clear: I named one letter.
+    strong: I said how it differs from another.
+  - criterion: Dots
+    look: I missed the dots.
+    clear: I counted the dots.
+    strong: I said where the dots sit.
+  - criterion: Greeting
+    look: I did not greet.
+    clear: I tried a greeting.
+    strong: I greeted and answered.
+  - criterion: Care
+    look: I rushed.
+    clear: I took care.
+    strong: I tried one hard sound again.
+paper: Fold a paper in three. Draw a letter, a door and a sun.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

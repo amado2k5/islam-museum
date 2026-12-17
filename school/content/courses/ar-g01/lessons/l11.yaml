@@ -1,0 +1,153 @@
+id: ar-g01.u3.l3
+unit: ar-g01.u3
+number: 11
+slug: meet-zay
+title: Meet zay
+question: What does zay look like?
+outcome:
+  id: ar-g01.u3.o3
+  can: find zay and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: zay
+    term: zay
+    plain: one of the Arabic letters
+sources:
+  - q:96:5
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Omar picks up a card from the rug.
+      - type: figure
+        asset: ar-g01-letter-zay
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: one-dot
+            text: One dot
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-one
+          - id: no-dots
+            text: No dots
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-none
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-zay}. The little tail has one dot above. One dot sits above it. A grown-up says its name aloud. It sounds like the z in zoo. Draw its shape in the air with one finger. Letters help us read words. The verse here is about that.
+      - type: gloss
+        term: zay
+      - type: source
+        ref: q:96:5
+        teach: The verse says Allah taught people new things.
+      - type: example
+        title: Watch how Omar finds zay
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Omar looks at each shape.
+          - label: Count
+            text: Omar counts the dots. One dot sits above it.
+          - label: Say
+            text: Omar says zay with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows zay?
+        options:
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            correct: true
+            feedback: Yes. That is {w:letter-zay}.
+            picture: ar-g01-letter-zay
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ra
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-dal
+        unsure: Say what zay looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya needs zay. Which card?
+        options:
+          - id: a-curved-tail-with-a-dot
+            text: A curved tail with a dot
+            correct: true
+            feedback: Yes. That is {w:letter-zay}.
+            picture: ar-g01-letter-zay
+          - id: a-bent-corner-with-a-dot
+            text: A bent corner with a dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-dhal
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-nun
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is zay?
+          options:
+            - id: a-curved-tail-with-a-dot
+              text: A curved tail with a dot
+              correct: true
+              feedback: Yes. That is {w:letter-zay}.
+              picture: ar-g01-letter-zay
+            - id: a-small-bent-corner
+              text: A small bent corner
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-dal
+            - id: a-bent-corner-with-a-dot
+              text: A bent corner with a dot
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-dhal
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace zay with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u3.l3.r1
+    q: What does zay look like?
+    a: A curved tail with a dot.
+  - id: ar-g01.u3.l3.r2
+    q: How does zay sound?
+    a: Like z in zoo.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-zay}. Colour the dot gold.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

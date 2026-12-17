@@ -1,0 +1,153 @@
+id: ar-g01.u4.l1
+unit: ar-g01.u4
+number: 13
+slug: meet-shin
+title: Meet shin
+question: What does shin look like?
+outcome:
+  id: ar-g01.u4.o1
+  can: find shin and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: shin
+    term: shin
+    plain: one of the Arabic letters
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami finds a card inside a book.
+      - type: figure
+        asset: ar-g01-letter-shin
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: three-dots
+            text: Three dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-three
+          - id: one-dot
+            text: One dot
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-shin}. The bumps now carry three dots. Three dots sit above it. A grown-up says its name aloud. It sounds like the sh in shoes. Draw its shape in the air with one finger.
+      - type: gloss
+        term: shin
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: A grammar book lists shin as a letter.
+      - type: example
+        title: Watch how Rami finds shin
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Rami looks at each shape.
+          - label: Count
+            text: Rami counts the dots. Three dots sit above it.
+          - label: Say
+            text: Rami says shin with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows shin?
+        options:
+          - id: three-bumps-three-dots-above
+            text: Three bumps, three dots above
+            correct: true
+            feedback: Yes. That is {w:letter-shin}.
+            picture: ar-g01-letter-shin
+          - id: three-small-bumps-no-dots
+            text: Three small bumps, no dots
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-sin
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-dad
+        unsure: Say what shin looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana needs shin. Which card?
+        options:
+          - id: three-bumps-three-dots-above
+            text: Three bumps, three dots above
+            correct: true
+            feedback: Yes. That is {w:letter-shin}.
+            picture: ar-g01-letter-shin
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-tha
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-sad
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is shin?
+          options:
+            - id: three-bumps-three-dots-above
+              text: Three bumps, three dots above
+              correct: true
+              feedback: Yes. That is {w:letter-shin}.
+              picture: ar-g01-letter-shin
+            - id: a-loop-and-bowl-one-dot
+              text: A loop and bowl, one dot
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-dad
+            - id: a-flat-boat-three-dots-above
+              text: A flat boat, three dots above
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-tha
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace shin with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u4.l1.r1
+    q: What does shin look like?
+    a: Three bumps, three dots above.
+  - id: ar-g01.u4.l1.r2
+    q: How does shin sound?
+    a: Like sh in shoes.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-shin}. Colour the dots gold.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

@@ -1,0 +1,290 @@
+id: ar-g01.u6
+number: 6
+slug: unit-6
+title: "Letters 6: qaf, kaf, lam, mim"
+question: Which letter is this?
+intro: "We meet four letters: qaf, kaf, lam, mim. We look and trace."
+lessons:
+  - ar-g01.u6.l1
+  - ar-g01.u6.l2
+  - ar-g01.u6.l3
+  - ar-g01.u6.l4
+likely_error: All letters with the same shape are the same.
+repair: Count the dots. Where they sit matters.
+summary_points:
+  - I can find qaf and kaf.
+  - I can find lam and mim.
+  - Dots help tell letters apart.
+key_visual: ar-g01-row-u6
+handout:
+  title: My letter row
+  task: Trace the four letters. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u6.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Copy four letters onto cards with a grown-up. Mix them and match shape and dots.
+        - type: figure
+          asset: ar-g01-row-u6
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u6.ca
+    title: Check A
+    items:
+      - id: ar-g01.u6.ca.1
+        goal: ar-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card is qaf?"
+        type: choice
+        prompt: Which card is qaf?
+        options:
+          - id: a-round-head-with-two-dots
+            text: A round head with two dots
+            correct: true
+            feedback: Yes. That is {w:letter-qaf}.
+            picture: ar-g01-letter-qaf
+          - id: a-round-head-with-one-dot
+            text: A round head with one dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-fa
+          - id: a-flat-boat-two-dots-above
+            text: A flat boat, two dots above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta
+        unsure: Picture its card.
+        hint: Think of its shape.
+      - id: ar-g01.u6.ca.2
+        goal: ar-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: How many dots does kaf have?"
+        type: choice
+        prompt: How many dots does kaf have?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Picture the letter and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Trace it and count again.
+            picture: ar-g01-dots-two
+        unsure: Think of its card.
+        hint: Trace it in the air first.
+      - id: ar-g01.u6.ca.3
+        goal: ar-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the verse call His signs?"
+        show: q:30:22
+        type: choice
+        prompt: What does the verse call His signs?
+        options:
+          - id: our-many-languages
+            text: Our many languages
+            correct: true
+            feedback: Yes. Languages are signs.
+            picture: ar-g01-speech-bubbles
+          - id: only-one-cup
+            text: Only one cup
+            feedback: The verse speaks of languages.
+            picture: is-g01-cup
+          - id: only-old-shoes
+            text: Only old shoes
+            feedback: The verse speaks of languages.
+            picture: is-g01-shoes
+        unsure: Hear the plain words again.
+        hint: Listen to the meaning once more.
+      - id: ar-g01.u6.ca.4
+        goal: ar-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A block shows mim. Which is it?"
+        type: choice
+        prompt: A block shows mim. Which is it?
+        options:
+          - id: a-round-knot-with-a-tail
+            text: A round knot with a tail
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-with-a-tail
+            text: A round head with a tail
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-waw
+          - id: a-round-head-with-one-dot
+            text: A round head with one dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-fa
+        unsure: Remember its card.
+        hint: Think of shape and dots.
+      - id: ar-g01.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Two shapes look alike. What helps?"
+        type: choice
+        prompt: Two shapes look alike. What helps?
+        options:
+          - id: count-the-dots
+            text: Count the dots
+            correct: true
+            feedback: Yes. Dots and their place matter.
+            picture: ar-g01-dots-two
+          - id: pick-either-card
+            text: Pick either card
+            feedback: Look closer. They may differ.
+            picture: is-g01-basket
+          - id: shut-the-box
+            text: Shut the box
+            feedback: Looking closely helps.
+            picture: is-g01-closed-door
+        unsure: What did you count on each card?
+        hint: Look for small marks.
+  b:
+    id: ar-g01.u6.cb
+    title: Check B
+    items:
+      - id: ar-g01.u6.cb.1
+        goal: ar-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to qaf. Which card?"
+        type: choice
+        prompt: Point to qaf. Which card?
+        options:
+          - id: a-round-head-with-two-dots
+            text: A round head with two dots
+            correct: true
+            feedback: Yes. That is {w:letter-qaf}.
+            picture: ar-g01-letter-qaf
+          - id: a-round-head-with-a-tail
+            text: A round head with a tail
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-waw
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-nun
+        unsure: Picture its card.
+        hint: Think of its shape.
+      - id: ar-g01.u6.cb.2
+        goal: ar-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Count for kaf. How many dots?"
+        type: choice
+        prompt: Count for kaf. How many dots?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Picture the letter and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Trace it and count again.
+            picture: ar-g01-dots-two
+        unsure: Think of its card.
+        hint: Trace it in the air first.
+      - id: ar-g01.u6.cb.3
+        goal: ar-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What can differ between people?"
+        show: q:30:22
+        type: choice
+        prompt: What can differ between people?
+        options:
+          - id: how-they-speak
+            text: How they speak
+            correct: true
+            feedback: Yes. Languages differ.
+            picture: ar-g01-speech-bubbles
+          - id: nothing-at-all
+            text: Nothing at all
+            feedback: The verse names differences.
+            picture: is-g01-empty-plate
+          - id: only-their-spoons
+            text: Only their spoons
+            feedback: Listen for what differs.
+            picture: is-g01-spoon
+        unsure: Hear the plain words again.
+        hint: Listen to the meaning once more.
+      - id: ar-g01.u6.cb.4
+        goal: ar-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which thing starts like mim?"
+        type: choice
+        prompt: Which thing starts like mim?
+        options:
+          - id: moon
+            text: Moon
+            correct: true
+            feedback: Yes. Moon starts with m.
+            picture: ar-g01-moon
+          - id: lamp
+            text: Lamp
+            feedback: Lamp starts with l.
+            picture: is-g01-lamp
+          - id: sun
+            text: Sun
+            feedback: Sun starts with s.
+            picture: is-g01-sun
+        unsure: Say each word aloud.
+        hint: Say the letter's name slowly.
+      - id: ar-g01.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami mixes up two cards. What now?"
+        type: choice
+        prompt: Sami mixes up two cards. What now?
+        options:
+          - id: count-the-dots
+            text: Count the dots
+            correct: true
+            feedback: Yes. Dots and their place matter.
+            picture: ar-g01-dots-two
+          - id: pick-either-card
+            text: Pick either card
+            feedback: Look closer. They may differ.
+            picture: is-g01-basket
+          - id: shut-the-box
+            text: Shut the box
+            feedback: Looking closely helps.
+            picture: is-g01-closed-door
+        unsure: What did you count on each card?
+        hint: Look for small marks.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

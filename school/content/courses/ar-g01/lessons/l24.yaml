@@ -1,0 +1,153 @@
+id: ar-g01.u6.l4
+unit: ar-g01.u6
+number: 24
+slug: meet-mim
+title: Meet mim
+question: What does mim look like?
+outcome:
+  id: ar-g01.u6.o4
+  can: find mim and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: mim
+    term: mim
+    plain: one of the Arabic letters
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor sees a card by the window.
+      - type: figure
+        asset: ar-g01-letter-mim
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-mim}. It is a small knot with a tail. It has no dots at all. A grown-up says its name aloud. It sounds like the m in moon. Draw its shape in the air with one finger.
+      - type: gloss
+        term: mim
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: A grammar book lists mim as a letter.
+      - type: example
+        title: Watch how Noor finds mim
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Noor looks at each shape.
+          - label: Count
+            text: Noor counts the dots. It has no dots at all.
+          - label: Say
+            text: Noor says mim with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows mim?
+        options:
+          - id: a-round-knot-with-a-tail
+            text: A round knot with a tail
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-with-a-tail
+            text: A round head with a tail
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-waw
+          - id: a-small-closed-round-shape
+            text: A small closed round shape
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ha-soft
+        unsure: Say what mim looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Omar needs mim. Which card?
+        options:
+          - id: a-round-knot-with-a-tail
+            text: A round knot with a tail
+            correct: true
+            feedback: Yes. That is {w:letter-mim}.
+            picture: ar-g01-letter-mim
+          - id: a-round-head-with-one-dot
+            text: A round head with one dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-fa
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ra
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is mim?
+          options:
+            - id: a-round-knot-with-a-tail
+              text: A round knot with a tail
+              correct: true
+              feedback: Yes. That is {w:letter-mim}.
+              picture: ar-g01-letter-mim
+            - id: a-small-closed-round-shape
+              text: A small closed round shape
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-ha-soft
+            - id: a-round-head-with-one-dot
+              text: A round head with one dot
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-fa
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace mim with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u6.l4.r1
+    q: What does mim look like?
+    a: A round knot with a tail.
+  - id: ar-g01.u6.l4.r2
+    q: How does mim sound?
+    a: Like m in moon.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-mim}. Colour it teal.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

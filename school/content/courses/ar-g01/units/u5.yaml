@@ -1,0 +1,290 @@
+id: ar-g01.u5
+number: 5
+slug: unit-5
+title: "Letters 5: heavy za, ayn, ghayn, fa"
+question: Which letter is this?
+intro: "We meet four letters: heavy za, ayn, ghayn, fa. We look and trace."
+lessons:
+  - ar-g01.u5.l1
+  - ar-g01.u5.l2
+  - ar-g01.u5.l3
+  - ar-g01.u5.l4
+likely_error: All letters with the same shape are the same.
+repair: Count the dots. Where they sit matters.
+summary_points:
+  - I can find heavy za and ayn.
+  - I can find ghayn and fa.
+  - Dots help tell letters apart.
+key_visual: ar-g01-row-u5
+handout:
+  title: My letter row
+  task: Trace the four letters. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u5.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Copy four letters onto cards with a grown-up. Mix them and match shape and dots.
+        - type: figure
+          asset: ar-g01-row-u5
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u5.ca
+    title: Check A
+    items:
+      - id: ar-g01.u5.ca.1
+        goal: ar-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card is heavy za?"
+        type: choice
+        prompt: Which card is heavy za?
+        options:
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            correct: true
+            feedback: Yes. That is {w:letter-za-heavy}.
+            picture: ar-g01-letter-za-heavy
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta-heavy
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-sad
+        unsure: Picture its card.
+        hint: Think of its shape.
+      - id: ar-g01.u5.ca.2
+        goal: ar-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: How many dots does ayn have?"
+        type: choice
+        prompt: How many dots does ayn have?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Picture the letter and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Trace it and count again.
+            picture: ar-g01-dots-two
+        unsure: Think of its card.
+        hint: Trace it in the air first.
+      - id: ar-g01.u5.ca.3
+        goal: ar-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What language does the verse name?"
+        show: q:12:2
+        type: choice
+        prompt: What language does the verse name?
+        options:
+          - id: arabic
+            text: Arabic
+            correct: true
+            feedback: Yes. Arabic.
+            picture: is-g01-book
+          - id: drum-beats
+            text: Drum beats
+            feedback: A drum is not a language.
+            picture: is-g01-drum
+          - id: bird-song
+            text: Bird song
+            feedback: Listen for the language again.
+            picture: is-g01-plant
+        unsure: Hear the plain words again.
+        hint: Listen to the meaning once more.
+      - id: ar-g01.u5.ca.4
+        goal: ar-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A block shows fa. Which is it?"
+        type: choice
+        prompt: A block shows fa. Which is it?
+        options:
+          - id: a-round-head-with-one-dot
+            text: A round head with one dot
+            correct: true
+            feedback: Yes. That is {w:letter-fa}.
+            picture: ar-g01-letter-fa
+          - id: a-round-head-with-two-dots
+            text: A round head with two dots
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-qaf
+          - id: an-open-curl-with-a-dot
+            text: An open curl with a dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ghayn
+        unsure: Remember its card.
+        hint: Think of shape and dots.
+      - id: ar-g01.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Two shapes look alike. What helps?"
+        type: choice
+        prompt: Two shapes look alike. What helps?
+        options:
+          - id: count-the-dots
+            text: Count the dots
+            correct: true
+            feedback: Yes. Dots and their place matter.
+            picture: ar-g01-dots-two
+          - id: pick-either-card
+            text: Pick either card
+            feedback: Look closer. They may differ.
+            picture: is-g01-basket
+          - id: shut-the-box
+            text: Shut the box
+            feedback: Looking closely helps.
+            picture: is-g01-closed-door
+        unsure: What did you count on each card?
+        hint: Look for small marks.
+  b:
+    id: ar-g01.u5.cb
+    title: Check B
+    items:
+      - id: ar-g01.u5.cb.1
+        goal: ar-g01.u5.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to heavy za. Which card?"
+        type: choice
+        prompt: Point to heavy za. Which card?
+        options:
+          - id: a-loop-a-stick-and-a-dot
+            text: A loop, a stick and a dot
+            correct: true
+            feedback: Yes. That is {w:letter-za-heavy}.
+            picture: ar-g01-letter-za-heavy
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-dad
+          - id: a-tall-corner-with-a-mark
+            text: A tall corner with a mark
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-kaf
+        unsure: Picture its card.
+        hint: Think of its shape.
+      - id: ar-g01.u5.cb.2
+        goal: ar-g01.u5.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Count for ayn. How many dots?"
+        type: choice
+        prompt: Count for ayn. How many dots?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Picture the letter and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Trace it and count again.
+            picture: ar-g01-dots-two
+        unsure: Think of its card.
+        hint: Trace it in the air first.
+      - id: ar-g01.u5.cb.3
+        goal: ar-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Why is it in Arabic, it says?"
+        show: q:12:2
+        type: choice
+        prompt: Why is it in Arabic, it says?
+        options:
+          - id: so-people-understand
+            text: So people understand
+            correct: true
+            feedback: Yes. To understand.
+            picture: is-g01-book
+          - id: so-people-sleep
+            text: So people sleep
+            feedback: Listen to the end again.
+            picture: is-g01-bed
+          - id: so-people-run
+            text: So people run
+            feedback: Listen to the end again.
+            picture: is-g01-shoes
+        unsure: Hear the plain words again.
+        hint: Listen to the meaning once more.
+      - id: ar-g01.u5.cb.4
+        goal: ar-g01.u5.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which animal starts like fa?"
+        type: choice
+        prompt: Which animal starts like fa?
+        options:
+          - id: fish
+            text: Fish
+            correct: true
+            feedback: Yes. Fish starts with f.
+            picture: ar-g01-fish
+          - id: sun
+            text: Sun
+            feedback: The sun is not an animal.
+            picture: is-g01-sun
+          - id: yarn
+            text: Yarn
+            feedback: Yarn is not an animal.
+            picture: ar-g01-yarn
+        unsure: Say each word aloud.
+        hint: Say the letter's name slowly.
+      - id: ar-g01.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami mixes up two cards. What now?"
+        type: choice
+        prompt: Sami mixes up two cards. What now?
+        options:
+          - id: count-the-dots
+            text: Count the dots
+            correct: true
+            feedback: Yes. Dots and their place matter.
+            picture: ar-g01-dots-two
+          - id: pick-either-card
+            text: Pick either card
+            feedback: Look closer. They may differ.
+            picture: is-g01-basket
+          - id: shut-the-box
+            text: Shut the box
+            feedback: Looking closely helps.
+            picture: is-g01-closed-door
+        unsure: What did you count on each card?
+        hint: Look for small marks.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

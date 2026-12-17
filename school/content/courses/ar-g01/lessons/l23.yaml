@@ -1,0 +1,153 @@
+id: ar-g01.u6.l3
+unit: ar-g01.u6
+number: 23
+slug: meet-lam
+title: Meet lam
+question: What does lam look like?
+outcome:
+  id: ar-g01.u6.o3
+  can: find lam and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: lam
+    term: lam
+    plain: one of the Arabic letters
+sources:
+  - q:30:22
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami opens a box of cards.
+      - type: figure
+        asset: ar-g01-letter-lam
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-lam}. It is tall and curls at the bottom. It has no dots at all. A grown-up says its name aloud. It sounds like the l in lamp. Draw its shape in the air with one finger. Letters help us read and share words.
+      - type: gloss
+        term: lam
+      - type: source
+        ref: q:30:22
+        teach: The verse calls our many languages His signs.
+      - type: example
+        title: Watch how Sami finds lam
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Sami looks at each shape.
+          - label: Count
+            text: Sami counts the dots. It has no dots at all.
+          - label: Say
+            text: Sami says lam with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows lam?
+        options:
+          - id: a-tall-hook-that-curls
+            text: A tall hook that curls
+            correct: true
+            feedback: Yes. That is {w:letter-lam}.
+            picture: ar-g01-letter-lam
+          - id: a-tall-straight-line
+            text: A tall straight line
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-alif
+          - id: a-deep-cup-one-dot-above
+            text: A deep cup, one dot above
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-nun
+        unsure: Say what lam looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Noor needs lam. Which card?
+        options:
+          - id: a-tall-hook-that-curls
+            text: A tall hook that curls
+            correct: true
+            feedback: Yes. That is {w:letter-lam}.
+            picture: ar-g01-letter-lam
+          - id: a-tall-corner-with-a-mark
+            text: A tall corner with a mark
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-kaf
+          - id: a-curved-tail-going-down
+            text: A curved tail going down
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ra
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is lam?
+          options:
+            - id: a-tall-hook-that-curls
+              text: A tall hook that curls
+              correct: true
+              feedback: Yes. That is {w:letter-lam}.
+              picture: ar-g01-letter-lam
+            - id: a-deep-cup-one-dot-above
+              text: A deep cup, one dot above
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-nun
+            - id: a-tall-corner-with-a-mark
+              text: A tall corner with a mark
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-kaf
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace lam with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u6.l3.r1
+    q: What does lam look like?
+    a: A tall hook that curls.
+  - id: ar-g01.u6.l3.r2
+    q: How does lam sound?
+    a: Like l in lamp.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-lam}. Colour it teal.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.

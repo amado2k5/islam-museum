@@ -1,0 +1,153 @@
+id: ar-g01.u6.l2
+unit: ar-g01.u6
+number: 22
+slug: meet-kaf
+title: Meet kaf
+question: What does kaf look like?
+outcome:
+  id: ar-g01.u6.o2
+  can: find kaf and say its name
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: kaf
+    term: kaf
+    plain: one of the Arabic letters
+sources:
+  - w:thatcher-arabic-grammar
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina finds a card on the table.
+      - type: figure
+        asset: ar-g01-letter-kaf
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many dots can you see?
+        options:
+          - id: no-dots
+            text: No dots
+            correct: true
+            feedback: Yes. You counted well.
+            picture: ar-g01-dots-none
+          - id: one-dot
+            text: One dot
+            feedback: Touch each dot and count again.
+            picture: ar-g01-dots-one
+          - id: two-dots
+            text: Two dots
+            feedback: Look once more, nice and slowly.
+            picture: ar-g01-dots-two
+        unsure: Look for small round marks.
+        hint: Point to each dot as you count.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Look at this new letter. It is {w:letter-kaf}. It is tall, with a small mark inside. It has no dots at all. A grown-up says its name aloud. It sounds like the k in kite. Draw its shape in the air with one finger.
+      - type: gloss
+        term: kaf
+      - type: source
+        ref: w:thatcher-arabic-grammar
+        teach: A grammar book lists kaf as a letter.
+      - type: example
+        title: Watch how Lina finds kaf
+        setup: Some cards lie in a row.
+        moves:
+          - label: Look
+            text: Lina looks at each shape.
+          - label: Count
+            text: Lina counts the dots. It has no dots at all.
+          - label: Say
+            text: Lina says kaf with a grown-up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows kaf?
+        options:
+          - id: a-tall-corner-with-a-mark
+            text: A tall corner with a mark
+            correct: true
+            feedback: Yes. That is {w:letter-kaf}.
+            picture: ar-g01-letter-kaf
+          - id: a-tall-hook-that-curls
+            text: A tall hook that curls
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-lam
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-ta-heavy
+        unsure: Say what kaf looks like.
+        hint: Think about the dots and the shape.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami needs kaf. Which card?
+        options:
+          - id: a-tall-corner-with-a-mark
+            text: A tall corner with a mark
+            correct: true
+            feedback: Yes. That is {w:letter-kaf}.
+            picture: ar-g01-letter-kaf
+          - id: a-small-bent-corner
+            text: A small bent corner
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-dal
+          - id: a-tall-straight-line
+            text: A tall straight line
+            feedback: That shape is a different letter.
+            picture: ar-g01-letter-alif
+        unsure: Count the dots on each card.
+        hint: Check the shape, then the dots.
+        retry:
+          prompt: A card fell down. Which one is kaf?
+          options:
+            - id: a-tall-corner-with-a-mark
+              text: A tall corner with a mark
+              correct: true
+              feedback: Yes. That is {w:letter-kaf}.
+              picture: ar-g01-letter-kaf
+            - id: a-loop-with-a-tall-stick
+              text: A loop with a tall stick
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-ta-heavy
+            - id: a-small-bent-corner
+              text: A small bent corner
+              feedback: That shape is a different letter.
+              picture: ar-g01-letter-dal
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Trace kaf with your finger. Say its name aloud.
+        criteria:
+          - I found the letter.
+          - I traced it.
+recall:
+  - id: ar-g01.u6.l2.r1
+    q: What does kaf look like?
+    a: A tall corner with a mark.
+  - id: ar-g01.u6.l2.r2
+    q: How does kaf sound?
+    a: Like k in kite.
+paper:
+  title: On paper
+  text: Draw a big {w:letter-kaf}. Colour it teal.
+band: 1-2
+adult_note: Say the letter's name aloud. No recording exists; ask a teacher if unsure.
