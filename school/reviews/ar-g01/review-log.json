@@ -1344,7 +1344,7 @@
    "by": "Gemini",
    "severity": "critical",
    "location": "Unit 8, Lessons 29–31 and Checks A & B (`ar-g01.u8.l1`, `l2`, `l3`, `check A`, `check B`; pages 263–294)",
-   "summary": "Corrupted right-to-left Arabic, reversed transliteration, and broken answer markup, e.g., `(ʿalaykum salāmu-as (الَّلسَماُ َعَل ْيُكْم [answer Correct[`, `(salām-s ʿalaykumu-wa (وََعَل ْيُمكُ الَّلسَم",
+   "summary": "Corrupted right-to-left Arabic, reversed transliteration, and broken answer markup, e.g., `(ʿalaykum salāmu-as ([Arabic text not kept] [answer Correct[`, `(salām-s ʿalaykumu-wa ([Arabic text not kept]",
    "decision": "rejected",
    "reason": "Data checked by code point: the salam, reply, ṣabāḥu l-khayr and ṣabāḥu n-nūr strings in vocab_ar_g01.json are correct Arabic in logical order with the expected harakat, and the lessons hold only {w:...} references to them. The reversed text and '[answer Correct[' are PDF text-layer extraction of right-to-left text, not course data."
   },
@@ -1353,7 +1353,7 @@
    "by": "Gemini",
    "severity": "critical",
    "location": "Multiple lessons — Step 3 \"Where is/are the dot(s) on [letter]?\" (`ar-g01.u1.l2` p. 18, `u1.l3` p. 23, `u1.l4` p. 29, `u2.l3` p. 59, `u3.l1` p. 85, `u3.l3` p. 95, etc.)",
-   "summary": "Using the wrong letter card as the illustration for the correct answer (e.g., showing **خ** *kha* as the `[Correct answer] Above the shape` for *ta*, *tha*, *dhal*, and *zay*; showing **ي** *ya* as th",
+   "summary": "Using the wrong letter card as the illustration for the correct answer (e.g., showing **[Arabic text not kept]** *kha* as the `[Correct answer] Above the shape` for *ta*, *tha*, *dhal*, and *zay*; showing **[Arabic text not kept]** *ya* as th",
    "decision": "fixed",
    "change": "Real. The 'Where is the dot' options now use three neutral drawings (an empty box with one dot above, below or inside: ar-g01-place-above/below/inside) instead of other letters' cards; 'Inside the hook' is now 'Inside the shape'. New SVGs must be copied into the school with their register entries in reg-ar-g01.json."
   },
@@ -1389,7 +1389,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "`ar-g01 adults' guide` (p. 8), `ar-g01.u2` (`l6` p. 52–55), `ar-g01.u4` (`l16` p. 135–138), `ar-g01.u5` (`l17` p. 154–158), `ar-g01.u7` (`l26` p. 231–235), and `vocabulary.yaml` (pp. 332–334)",
-   "summary": "Non-standard English invented letter names: **\"hook ha\"** (ح), **\"loop ta\"** (ط), **\"loop za\"** (ظ), and **\"round ha\"** (ه).",
+   "summary": "Non-standard English invented letter names: **\"hook ha\"** ([Arabic text not kept]), **\"loop ta\"** ([Arabic text not kept]), **\"loop za\"** ([Arabic text not kept]), and **\"round ha\"** ([Arabic text not kept]).",
    "decision": "fixed",
    "change": "Adult notes for hook ha, round ha, loop ta and loop za now give the Arabic name (ḥāʾ, hāʾ, ṭāʾ, ẓāʾ), and the grown-up guide says the four English names are picture names made for this course. Child-facing names are unchanged. Ta marbuta is not taught in this grade and is not added."
   },
@@ -1398,7 +1398,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "Multiple lessons — Step 1 \"How many dots can you see?\" (`u1.l1`–`u7.l4`) and Step 3 \"Which card shows [letter]?\"",
-   "summary": "Formulaic, near-identical option wording and text descriptions directly printed underneath every card image (e.g., `A flat boat, two dots above` printed right under **ت**).",
+   "summary": "Formulaic, near-identical option wording and text descriptions directly printed underneath every card image (e.g., `A flat boat, two dots above` printed right under **[Arabic text not kept]**).",
    "decision": "rejected",
    "reason": "The option text is the only text equivalent of each card (screen readers and the Listen button use it) and the engine has no picture-only option. Hiding it needs a build change; matching a spoken shape description to the card is still practice with the shape."
   },
@@ -1407,7 +1407,7 @@
    "by": "Gemini",
    "severity": "high",
    "location": "Unit 3–7 Qur'an text rendering (`u3 check A` p. 107, `u4.l3` p. 130, `u5.l3` p. 166, `u6.l3` p. 202, `u7.l3` p. 238, `u8.l3` p. 274)",
-   "summary": "Severely broken glyph shaping and reversed word order in the embedded Qur'an verses in the PDF (e.g., `سنَـَٰن مَا لَْم َيْعَلْم` on p. 107; `أْ وََر ُّكبَ ٱ َأْلْك رَمُ` on p. 130; `لُنوَ ... ِيبًّا ",
+   "summary": "Severely broken glyph shaping and reversed word order in the embedded Qur'an verses in the PDF (e.g., `[Arabic text not kept]` on p. 107; `[Arabic text not kept]` on p. 130; `[Arabic text not kept] ... [Arabic text not kept] ",
    "decision": "rejected",
    "reason": "The course stores no verse text, only references; the engine prints the frozen Tanzil text with the Qur'an font. Broken joining and word order in the reviewer's copy is PDF text-layer extraction."
   },
@@ -1425,7 +1425,7 @@
    "by": "Gemini",
    "severity": "medium",
    "location": "`ar-g01.u1`–`ar-g01.u7` Step 3 \"Try another example\" questions (e.g., `u1.l1` p. 14, `u1.l2` p. 18, `u2.l2` p. 54, `u5.l3` p. 167, `u6.l1` p. 193)",
-   "summary": "Distractors drawn from letters that have **not been taught yet** (e.g., **ن** *nun* and **ي** *ya* appearing in Unit 1 Lessons 2–3 and Check A/B; **ع** *ayn* appearing in Unit 2 Lesson 5 and Check B; ",
+   "summary": "Distractors drawn from letters that have **not been taught yet** (e.g., **[Arabic text not kept]** *nun* and **[Arabic text not kept]** *ya* appearing in Unit 1 Lessons 2–3 and Check A/B; **[Arabic text not kept]** *ayn* appearing in Unit 2 Lesson 5 and Check B; ",
    "decision": "fixed",
    "change": "Wrong-answer letters in units 1-7 (lessons, retries, both check forms) are now only letters of the same or an earlier unit; checked by script over every letter picture in out-ar/all.json."
   },
@@ -1485,7 +1485,7 @@
    "by": "Gemini",
    "severity": "critical",
    "location": "Arabic vocabulary table (`ar-g01.vocabulary`, `school/content/courses/ar-g01/vocabulary.yaml`; p. 334 / tail p. 17)",
-   "summary": "`letter-mim` displays the wrong Arabic characters **`ہے`** (Urdu *he* + *bari ye*) instead of **`م`** (Arabic *mīm*, U+0645).",
+   "summary": "`letter-mim` displays the wrong Arabic characters **`[Arabic text not kept]`** (Urdu *he* + *bari ye*) instead of **`[Arabic text not kept]`** (Arabic *mīm*, U+0645).",
    "decision": "rejected",
    "reason": "letter-mim is U+0645 ARABIC LETTER MEEM in vocab_ar_g01.json (checked by code point); no U+06C1 or U+06D2 occurs in the output, and the drawing ar-g01-letter-mim shows the isolated mim (U+FEE1). The reviewer's glyphs are text extraction."
   },

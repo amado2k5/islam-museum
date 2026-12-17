@@ -1012,3 +1012,11 @@ All 45 unique raster illustrations were viewed separately in a contact sheet. No
 ## Supplement: confirmation after the revision
 
 It confirmed the source changes (al-Bukhari 1240, 12, 2989, 6021) and raised HD-G01-149 to 152, all fixed (see the log).
+
+### Findings raised at confirmation
+
+Recorded by the signing AI from the reviewer's answer in the same chat; these lines are its summaries, not the reviewer's words.
+
+- **HD-G01-150** (medium): Say a trusted grown-up in safety lines
+- **HD-G01-151** (medium): Distinguish friendly greeting from salam; no disputed ruling as universal
+- **HD-G01-152** (high): Finding sharing hard does not mean a child lost faith

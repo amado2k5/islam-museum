@@ -1,0 +1,279 @@
+id: is-g04.u3
+number: 3
+slug: unit-3
+title: The calendar in the sky
+question: How does the year of worship turn on the moon?
+intro: The moon changes shape night after night. Those changes help people count months. In this unit you read the moon, meet the twelve months and compare two kinds of year.
+lessons:
+- is-g04.u3.l9
+- is-g04.u3.l10
+- is-g04.u3.l11
+- is-g04.u3.l12
+likely_error: A new month starts on the same day everywhere.
+repair: Communities may use different sightings or calculations. Ask a parent how yours decides.
+summary_points:
+- The moon's shapes change in a repeating order and help people count time.
+- The verse calls new moons fixed seasons, meaning set times, for people and the pilgrimage.
+- The twelve months go round in a ring, from Muharram to Dhul-Hijjah.
+- The moon year is about 11 days shorter. So its months move through the seasons.
+key_visual: is-g04-u3-moon-shapes
+handout:
+  title: A ring of months
+  task: Draw a ring with twelve places. Write the month names or numbers in order, and say the names. Draw a small crescent in the middle. Put a star by one month you know.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g04.u3.inv
+  title: My ring of months
+  minutes: 15
+  brief: Draw a ring of the twelve months. Then mark the months you already know something about.
+  steps:
+  - id: ring
+    title: Build the ring
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'The twelve months in order are: Muharram, Safar, Rabi al-Awwal, Rabi al-Thani, Jumada al-Ula and Jumada al-Akhirah. Then come Rajab, Shaban, Ramadan, Shawwal, Dhul-Qadah and Dhul-Hijjah.'
+    - type: figure
+      asset: is-g04-u3-month-ring
+    - type: order
+      id: start
+      evidence: guided
+      prompt: Put these first months of the year in order.
+      items:
+      - id: m
+        text: Muharram
+      - id: s
+        text: Safar
+      - id: a
+        text: Rabi al-Awwal
+      - id: t
+        text: Rabi al-Thani
+      orders:
+      - - m
+        - s
+        - a
+        - t
+      why: They are months 1, 2, 3 and 4 on the ring.
+      hint: Read the numbers on the ring.
+  - id: mark
+    title: Mark what you know
+    minutes: 7
+    blocks:
+    - type: text
+      text: Numbers may stand for names, and spelling does not matter. Draw your own ring on paper. Put a small star by any month you have heard of. There is no right number of stars.
+    - type: selfcheck
+      id: look
+      prompt: Look at your ring and check it.
+      criteria:
+      - My ring has twelve months, numbered 1 to 12.
+      - Ramadan is number 9.
+      - After number 12, the ring goes back to number 1.
+  product: A ring of twelve months with stars on the ones you know.
+  self_check:
+  - My ring has twelve places, named or numbered.
+  - The months are in the right order.
+  - Ramadan and Dhul-Hijjah are in the right places.
+  paper: Draw a big circle on any paper. Write month names or numbers round it and add your stars.
+checks:
+  a:
+    id: is-g04.u3.ca
+    title: Check A
+    items:
+    - id: is-g04.u3.ca.1
+      goal: is-g04.u3.o1
+      kind: recall
+      rationale: Recall of the moon-shape order from lesson 9.
+      type: choice
+      prompt: Which shape comes after a half moon that is growing?
+      options:
+      - id: more
+        text: A shape that is more than half lit.
+        correct: true
+        feedback: Yes. The lit part keeps growing toward full.
+      - id: thin
+        text: A thin crescent.
+        feedback: A thin crescent comes before the growing half.
+      - id: none
+        text: A moon that is not seen.
+        feedback: The unseen moon comes at the end of the round.
+      unsure: Is the lit part growing or shrinking?
+      hint: What happens to the lit part as it grows?
+    - id: is-g04.u3.ca.2
+      goal: is-g04.u3.o3
+      kind: meaning
+      rationale: Meaning of a month ring from lesson 11.
+      type: choice
+      prompt: What does the ring of months show?
+      options:
+      - id: again
+        text: The same twelve months come round in order.
+        correct: true
+        feedback: Yes. After the twelfth comes the first.
+      - id: random
+        text: 'Months come in any order each year.'
+        feedback: 'The order stays the same every year.'
+      - id: ten
+        text: 'Each year brings a new set of months.'
+        feedback: 'The same names come round each year.'
+      unsure: Count the places on a ring of months.
+      hint: What happens after the last one?
+    - id: is-g04.u3.ca.3
+      goal: is-g04.u3.o2
+      kind: source
+      rationale: Using verse 2:189 as taught in lesson 10.
+      show: q:2:189
+      type: choice
+      prompt: Read the verse. What does it say new moons are?
+      options:
+      - id: seasons
+        text: 'Fixed seasons for people and for the pilgrimage.'
+        correct: true
+        feedback: 'Yes. Both are named. Seasons here means set times.'
+      - id: food
+        text: 'Times for the pilgrimage only.'
+        feedback: 'The verse names people too.'
+      - id: rain
+        text: 'The start of summer and of winter.'
+        feedback: 'Here seasons means set times, not weather.'
+      unsure: Look near the start of the verse.
+      hint: Two groups of uses are named.
+    - id: is-g04.u3.ca.4
+      goal: is-g04.u3.o4
+      kind: apply
+      rationale: Applying the two year lengths from lesson 12.
+      type: choice
+      prompt: A lunar month begins in a cool time now. Many years later, what can happen?
+      options:
+      - id: other
+        text: It can begin in a warm time.
+        correct: true
+        feedback: Yes. It moves about 11 days earlier each sun year.
+      - id: same
+        text: It must still begin in the same weather.
+        feedback: The moon year is shorter, so the month moves.
+      - id: lost
+        text: 'It can only move later, never earlier.'
+        feedback: 'It moves earlier each sun year.'
+      unsure: Which year is shorter?
+      hint: What happens to the start day each sun year?
+    - id: is-g04.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: aimed at the idea that a month starts on the same day everywhere.'
+      type: choice
+      prompt: Two cousins in different places start a month on different days. What fits?
+      options:
+      - id: ways
+        text: Sighting and calculation can differ.
+        correct: true
+        feedback: Yes. Many Muslims follow their community.
+      - id: error
+        text: 'One place must have made a mistake.'
+        feedback: 'A different day does not show a mistake.'
+      - id: moons
+        text: There are two moons.
+        feedback: There is one moon. The ways of deciding can differ.
+      unsure: How is a new month found?
+      hint: How might each place decide?
+  b:
+    id: is-g04.u3.cb
+    title: Check B
+    items:
+    - id: is-g04.u3.cb.1
+      goal: is-g04.u3.o3
+      kind: recall
+      rationale: Recall of the month order from lesson 11.
+      type: choice
+      prompt: Which month comes straight after Shaban?
+      options:
+      - id: ram
+        text: Ramadan
+        correct: true
+        feedback: Yes. Ramadan is month 9.
+      - id: shaw
+        text: Shawwal
+        feedback: Shawwal is month 10, one place later.
+      - id: raj
+        text: Rajab
+        feedback: Rajab comes before Shaban.
+      unsure: Find Shaban on the ring.
+      hint: Which place on the ring comes next?
+    - id: is-g04.u3.cb.2
+      goal: is-g04.u3.o1
+      kind: meaning
+      rationale: Meaning of verse 10:5 as taught in lesson 9.
+      type: choice
+      prompt: What do the moon's changing stages help people do?
+      options:
+      - id: count
+        text: Count years and work out time.
+        correct: true
+        feedback: Yes. That is what the verse says.
+      - id: warm
+        text: 'Know what the weather will be.'
+        feedback: 'The verse speaks of counting, not weather.'
+      - id: rain
+        text: 'Know the hour of the day.'
+        feedback: 'The verse speaks of years and reckoning, not hours.'
+      unsure: Think of the word reckoning.
+      hint: What did reckoning mean in the lesson?
+    - id: is-g04.u3.cb.3
+      goal: is-g04.u3.o4
+      kind: source
+      rationale: Using verse 10:5, which names both sun and moon, from lesson 12.
+      show: q:10:5
+      type: choice
+      prompt: Read the verse. Which one does it say has measured stages?
+      options:
+      - id: moon
+        text: The moon.
+        correct: true
+        feedback: Yes. The verse speaks of the moon's stages.
+      - id: sun
+        text: The sun alone.
+        feedback: The verse calls the sun a splendour. The stages belong to the moon.
+      - id: clock
+        text: 'The sun and the moon, both in the same way.'
+        feedback: 'The verse gives the stages to the moon.'
+      unsure: Find the word stages.
+      hint: Which light in the sky does it follow?
+    - id: is-g04.u3.cb.4
+      goal: is-g04.u3.o2
+      kind: apply
+      rationale: Applying new moons as shared times from lesson 10.
+      type: choice
+      prompt: A class plans a day by the start of a month. Why is a new moon useful?
+      options:
+      - id: shared
+        text: Many people can share the same sign for the time.
+        correct: true
+        feedback: Yes. That is how a shared time helps planning.
+      - id: secret
+        text: 'Every town must then start on the same day.'
+        feedback: 'Communities may differ. It is still a sign many can watch.'
+      - id: fixed
+        text: 'It tells the class the weather for that day.'
+        feedback: 'A crescent does not tell the weather.'
+      unsure: Who can see the sky?
+      hint: Think about planning together.
+    - id: is-g04.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: aimed at the same-day error in a new setting.'
+      type: choice
+      prompt: A printed calendar starts the month on Monday. Your community says Tuesday. What fits?
+      options:
+      - id: kind
+        text: A community may decide by a sighting or another calculation.
+        correct: true
+        feedback: Yes. Ask a parent how your community decides.
+      - id: tease
+        text: A printed date must be right for every place.
+        feedback: Communities can differ. One printed page does not settle it for all.
+      - id: fight
+        text: Your community has skipped a whole day of the month.
+        feedback: No day is skipped. The month simply starts on another day.
+      unsure: Is there only one way to find a new month?
+      hint: How would you want a friend to answer you?
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
