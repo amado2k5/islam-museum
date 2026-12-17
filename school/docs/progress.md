@@ -169,3 +169,5 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 
 - Grade 11, 16 December 2026: Islamic History 11 (`ih-g11`) **released in the repository** on its AI review; `reviews/ih-g11/`,
   `docs/evidence/2026-12-16/checks-ih-g11.md`. 
+
+- `ih-g12` **released in the repository** on its AI review; `reviews/ih-g12/`, `docs/evidence/2026-12-16/checks-ih-g12.md`.

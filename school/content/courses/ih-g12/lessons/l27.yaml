@@ -1,0 +1,139 @@
+id: ih-g12.u7.l27
+unit: ih-g12.u7
+number: 27
+slug: three-entries-in-a-register
+title: Three entries in a register
+question: What does a register of documents keep?
+outcome:
+  id: ih-g12.u7.o3
+  can: compare register entries by what is held, where and when entered, and keep the register's claims marked as its own
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: register, term: register, plain: "an official list in which items are entered" }
+  - { id: manuscript, term: manuscript, plain: "a text written by hand" }
+  - { id: tradition, term: by tradition, plain: "as it has been passed down and said, which is not the same as proved" }
+sources: ["w:ih12-unesco-mushaf", "w:ih12-unesco-ibn-sina", "w:ih12-unesco-basagic"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Leila finds three entries in UNESCO's Memory of the World register. She plans to write: "UNESCO has proved everything these entries say."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does an entry's place in a register show for certain?
+        options:
+          - { id: entered, text: "That the item was entered in the register, with a description given there.", correct: true, feedback: "Yes. Claims inside the description still belong to the page that makes them." }
+          - { id: proved, text: "That every claim in the description has been settled among scholars.", feedback: "Entering an item is not the same as ending every debate about it." }
+          - { id: owner, text: "That the item has now passed into the ownership of the body that keeps the register.", feedback: "Each entry here is described as held in a named city or library. The register lists it." }
+        unsure: "What does it mean to be on a list?"
+        hint: "Ask what the act of listing does, and what it does not do."
+
+  - id: read
+    title: Read the three entries
+    minutes: 6
+    blocks:
+      - type: more
+        title: A Qur'an manuscript in Tashkent, entered 1997
+        source: w:ih12-unesco-mushaf
+        text: UNESCO's page calls this manuscript the earliest written version and traces it to Uthman by tradition. Scholars debate its date. This course reports only that UNESCO's page makes that claim.
+      - type: more
+        title: Works of Ibn Sina in Istanbul, entered 2003
+        source: w:ih12-unesco-ibn-sina
+        text: The register holds an entry for works of Ibn Sina kept in the Suleymaniye library in Istanbul.
+      - type: more
+        title: The Basagic collection in Bratislava, entered 1997
+        source: w:ih12-unesco-basagic
+        text: The entry gives 284 volumes, holding 589 works in Arabic, Turkish and Persian.
+      - type: gloss
+        term: register
+      - type: gloss
+        term: manuscript
+      - type: gloss
+        term: tradition
+      - type: text
+        text: |
+          The entries differ in what is named: one manuscript, the works of one author, and a whole collection. So a count of entries is not a count of texts.
+
+          A claim about one old copy is also not a claim about how the Qur'an's words were passed on. Keep two layers apart. First, the listing: what is named, where it is, and the year it was entered. Second, what the page claims about age or origin. For the first you can write "the register enters". For a claim, write "UNESCO's page says", and add that scholars debate the date where they do. The year of entry is not the year the text was written.
+      - type: example
+        title: A worked example
+        setup: "Leila wants one line about the Bratislava collection."
+        moves:
+          - { label: What, text: "The Basagic collection: 284 volumes, 589 works." }
+          - { label: Where and when entered, text: "Bratislava; entered 1997." }
+          - { label: Who says, text: "UNESCO's Memory of the World page." }
+
+  - id: try
+    title: Compare the entries
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-entries
+        evidence: guided
+        prompt: "Which entry does each statement describe?"
+        categories:
+          - { id: tash, label: Tashkent }
+          - { id: ist, label: Istanbul }
+          - { id: brat, label: Bratislava }
+        items:
+          - { id: author, text: It gathers works by one named author., category: ist, feedback: "The works of Ibn Sina." }
+          - { id: vols, text: Its entry counts 284 volumes., category: brat, feedback: "The Basagic collection." }
+          - { id: y2003, text: It was entered in 2003., category: ist, feedback: "The other two were entered in 1997." }
+          - { id: debate, text: Its date is debated by scholars., category: tash, feedback: "So the page's claim is reported as a claim." }
+        hint: "Go back to the three short entries and read the years and names."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The register keeps the whole memory of the world." Its name is large, but what you read here is three entries, each chosen and described. A text with no entry may still be copied, studied and loved. An entry tells you that something was listed, not that unlisted things do not matter.
+      - type: text
+        text: |
+          Years can mislead a quick reader. Two entries here date from 1997 and one from 2003. These are the years of entry. They tell you nothing about which collection is older, larger in value or more studied. To compare ages of texts you would need other evidence, and none is given here.
+
+          The counts differ too. Volumes are physical books; works are compositions. The Basagic entry gives both, so keep each number with its noun. Read each line twice before you copy it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up register enters a letter book in 2010. Its page says, \"By tradition written by a sea captain; experts disagree.\" Which line is fair?"
+        options:
+          - { id: fair, text: "Entered in 2010; the page reports a tradition about its writer, which experts dispute.", correct: true, feedback: "Yes. It keeps the listing and the claim apart and keeps the dispute." }
+          - { id: cap, text: "Written by a sea captain in the year 2010, as the register's own entry from that year confirms.", feedback: "2010 is the year of entry, and the writer is a disputed tradition." }
+          - { id: false, text: "Not written by any captain, since experts would not disagree about a true thing.", feedback: "A dispute does not show that the claim is false. It shows it is not settled." }
+        reason:
+          prompt: Why keep the words about experts?
+          options:
+            - { id: level, text: "Without them a reader would think the claim more certain than the page does.", correct: true, feedback: "Yes. Certainty is part of what you restate." }
+            - { id: long, text: "A longer line with more words in it always looks more scholarly to the person who reads it.", feedback: "Length is not the aim. Accuracy about certainty is." }
+            - { id: safe, text: "Adding doubt to any claim protects a writer from ever being wrong.", feedback: "Doubt added without grounds is also a mistake. Here the page gives it." }
+        unsure: "What would a reader believe if the dispute were cut?"
+        hint: "Check the year, the writer and the certainty, one at a time."
+        retry:
+          prompt: "Another one. A made-up entry of 2015 covers \"a family's 40 volumes of accounts\". What may you write?"
+          options:
+            - { id: ok, text: "A set of 40 volumes of accounts was entered in 2015.", correct: true, feedback: "Yes. It states the listing only." }
+            - { id: age, text: "Forty volumes of accounts were all written during 2015.", feedback: "2015 is the year of entry, not of writing." }
+            - { id: one, text: "The register holds forty separate entries from this family.", feedback: "One entry covers forty volumes." }
+
+recall:
+  - { id: ih-g12.u7.l27.r1, q: "What are the two layers to keep apart in a register entry?", a: "The listing itself (what, where, year entered) and what the page claims about age or origin." }
+  - { id: ih-g12.u7.l27.r2, q: "What does the Basagic entry count?", a: "284 volumes holding 589 works in Arabic, Turkish and Persian." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with rows for Tashkent, Istanbul and Bratislava and columns "What is named", "Year entered" and "A claim to mark as the page's". Fill it from memory, then check it against the lesson. Leave a cell empty where no claim was given.

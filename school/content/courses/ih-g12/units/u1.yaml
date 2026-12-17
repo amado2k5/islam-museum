@@ -1,0 +1,249 @@
+id: ih-g12.u1
+number: 1
+slug: unit-1
+title: The recent past
+question: How do we know what happened lately?
+intro: |
+  A box of unsorted papers, a bare number on a poster, two different years for one arrival and a slip with no source. In this unit you sort sources by kind, read figures with their labels, keep memory apart from record and write down where things come from.
+lessons: [ih-g12.u1.l1, ih-g12.u1.l2, ih-g12.u1.l3, ih-g12.u1.l4]
+likely_error: "Thinking that a figure speaks for itself."
+repair: "A figure needs a publisher, a year and a definition of what it counts. If one is missing, say so."
+summary_points:
+  - "Recent does not mean complete. Each kind of source shows some things and not others."
+  - "Give a figure with who published it, which year it describes and what it counts."
+  - "Keep what a person recalls apart from what a record shows, and do not treat either as proof of everything."
+  - "Record what a source is, who made it, its date and where you read it. Write not noted rather than guess."
+key_visual: ih-g12-u1-kinds-of-source
+handout:
+  title: A source sheet
+  task: |
+    Invent a question about a made-up town's recent past. List three sources of different kinds. For each, write what it can show, what it cannot, and a record with what it is, who made it, its date and where it was read. Mark every gap as not noted.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u1.inv
+  title: Four papers on a desk
+  minutes: 30
+  brief: "A made-up file about a made-up town, plus two real figures. Sort the papers, label the figures, separate memory from record and build a source sheet."
+  steps:
+    - id: kinds
+      title: Sort the file
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The file holds: a market association's booklet about how it began; a town office's table of stalls by year; a taped talk in which Mrs Haddad recalls her first week of selling; and a permit dated June 1988.
+        - type: sort
+          id: file-sort
+          evidence: guided
+          prompt: Which kind is each paper?
+          categories:
+            - { id: self, label: A group about itself }
+            - { id: count, label: A count }
+            - { id: memory, label: A memory }
+            - { id: record, label: A record made then }
+          items:
+            - { id: booklet, text: The association's booklet, category: self, feedback: "The association is telling its own story." }
+            - { id: table, text: The table of stalls by year, category: count, feedback: "It was made to count stalls." }
+            - { id: tape, text: "Mrs Haddad's talk", category: memory, feedback: "She recalls it later." }
+            - { id: permit, text: The permit dated June 1988, category: record, feedback: "It was made at the time to record a permission." }
+          hint: "Ask who made each paper and what for."
+    - id: figures
+      title: Label two figures
+      minutes: 7
+      blocks:
+        - type: text
+          text: "Destatis, citing UN DESA, gives about 304 million international migrants in 2024, all religions. Pew Research Center reports about 80 million Muslim migrants in 2020."
+        - type: choice
+          id: compare-figures
+          evidence: guided
+          prompt: "A draft says, \"So 80 out of 304 million migrants are Muslim.\" What is the trouble?"
+          options:
+            - { id: years, text: "The two figures come from different publishers and years.", correct: true, feedback: "Yes. One is for 2020 and one for 2024, so they do not make one sum. Pew gives its own share, 29% for 2020." }
+            - { id: small, text: "80 million is too small a number to set beside 304 million.", feedback: "A small part can be set beside a large whole, if they measure one thing." }
+            - { id: faith, text: "The 304 million leaves out every migrant who is Muslim.", feedback: "The total covers all religions, Muslims included." }
+          unsure: "Write the year and publisher next to each figure."
+          hint: "Compare the labels before the numbers."
+    - id: memory
+      title: Memory or record
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Mrs Haddad says, "I started selling in the spring, in 1987 I believe. The other sellers lent me a table." The permit, with her name, is dated June 1988.
+        - type: sort
+          id: claims
+          evidence: independent
+          prompt: Where does each claim rest?
+          categories:
+            - { id: talk, label: Her recollection }
+            - { id: permit, label: The permit }
+            - { id: none, label: Neither }
+          items:
+            - { id: table, text: "Sellers lent her a table.", category: talk, feedback: "Only her telling says this." }
+            - { id: june, text: "A permit in her name is dated June 1988.", category: permit, feedback: "This is on the paper." }
+            - { id: first, text: "She sold nothing before June 1988.", category: none, feedback: "A permit date does not show when selling began." }
+            - { id: all, text: "All new sellers were lent tables.", category: none, feedback: "Her account is about herself." }
+          hint: "Look for the words or line that would carry the claim."
+    - id: sheet
+      title: Write the source sheet
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A record for the made-up permit."
+          moves:
+            - { label: What, text: "A selling permit in Mrs Haddad's name, a record made then." }
+            - { label: Who, text: "The issuing office, not noted in the file." }
+            - { label: Date and where, text: "June 1988. Read in the made-up file, today." }
+        - type: teachback
+          id: sheet-write
+          prompt: "Write records for the booklet, the table and the talk. Add one line each on what it cannot show."
+          model: |
+            Booklet: the association's own account; maker: the association; date: not noted; cannot show what every seller thought. Table: a count of stalls; maker: the town office; dates: by year; cannot show why sellers came. Talk: Mrs Haddad's memory; date of recording: not noted; cannot show other people's first weeks. All read in the made-up file.
+          criteria:
+            - "Each record says what it is and who made it."
+            - "Gaps are written as not noted, not guessed."
+            - "Each paper has one limit."
+  product: "A source sheet with records for the papers, each with one thing it cannot show."
+  self_check:
+    - "I named the kind of each source."
+    - "Every figure has a publisher and a year."
+    - "I kept recollection apart from record."
+    - "I guessed no missing detail."
+  paper: "Copy the four papers onto four slips. Sort them by kind, then write a record on the back of each."
+checks:
+  a:
+    id: ih-g12.u1.ca
+    title: Check A
+    items:
+      - id: ih-g12.u1.ca.1
+        goal: ih-g12.u1.o2
+        kind: recall
+        rationale: "Recall of what a figure needs, from lesson 2."
+        type: choice
+        prompt: "Which set of details does a figure need before you use it?"
+        options:
+          - { id: full, text: "Who published it, its year and what it counts.", correct: true, feedback: "Yes. These let a reader check and compare." }
+          - { id: size, text: "Its size, its spelling and how surprising it is.", feedback: "None of these says where it came from." }
+          - { id: view, text: "Who likes it, who dislikes it and why they do.", feedback: "Opinions about a figure do not define it." }
+        unsure: "Think of the bare poster. What did Hana ask?"
+        hint: "Ask what a checker would need."
+      - id: ih-g12.u1.ca.2
+        goal: ih-g12.u1.o1
+        kind: meaning
+        rationale: "Meaning of kind of source, from lesson 1."
+        type: choice
+        prompt: "What does the kind of a source tell you?"
+        options:
+          - { id: able, text: "What sort of thing it is and so what it can show.", correct: true, feedback: "Yes. It guides what you may take from it." }
+          - { id: true, text: "Whether every sentence inside it is certainly true.", feedback: "No kind guarantees that." }
+          - { id: old, text: "How old it is, and therefore whether to discard it.", feedback: "Age is one detail, not the kind, and does not settle use." }
+        unsure: "Compare a club's leaflet with a table of counts."
+        hint: "Ask what differs between a leaflet and a table."
+      - id: ih-g12.u1.ca.3
+        goal: ih-g12.u1.o3
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading 49:13 closely, from lesson 3."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Nations and tribes are made so that people may know one another.", correct: true, feedback: "Yes. The verse gives that purpose." }
+          - { id: rank, text: "The noblest people are those of the noblest tribe.", feedback: "The verse says the noblest is the best in conduct." }
+          - { id: notes, text: "Everyone must carefully write down whatever other people tell them.", feedback: "The verse does not speak of notes." }
+        unsure: "Read what follows the words nations and tribes."
+        hint: "Match each statement to words in the verse."
+      - id: ih-g12.u1.ca.4
+        goal: ih-g12.u1.o4
+        kind: apply
+        rationale: "Writing a record, from lesson 4."
+        type: choice
+        prompt: "Sara reads a made-up web page with no date of its own. What belongs on the date line of her record?"
+        options:
+          - { id: split, text: "Page date not noted, and the day she read it.", correct: true, feedback: "Yes. Two dates, kept apart." }
+          - { id: today, text: "Today's date written as the page's own date.", feedback: "Her reading day is not the day the page was made." }
+          - { id: blank, text: "No line about dates, since the page gives none.", feedback: "Her reading date is still needed, and the gap should be shown." }
+        unsure: "Which date does she know?"
+        hint: "Ask whose date each one would be."
+      - id: ih-g12.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a figure that speaks for itself."
+        type: choice
+        prompt: "A made-up advert says \"9 in 10 choose us.\" What is the sensible response?"
+        options:
+          - { id: ask, text: "Ask ten of whom, counted when and by whom.", correct: true, feedback: "Yes. Without these the share means little." }
+          - { id: trust, text: "Accept it, since a share is more exact than a word.", feedback: "A share of an unknown group tells you little." }
+          - { id: reverse, text: "Conclude that 9 in 10 actually choose something else.", feedback: "Doubting a claim does not prove the opposite." }
+        unsure: "What is the whole that the nine are part of?"
+        hint: "Run the publisher, year and definition test."
+  b:
+    id: ih-g12.u1.cb
+    title: Check B
+    items:
+      - id: ih-g12.u1.cb.1
+        goal: ih-g12.u1.o4
+        kind: recall
+        rationale: "Recall of the book reference style, from lesson 4."
+        type: choice
+        prompt: "Which list matches the course's record for a book?"
+        options:
+          - { id: book, text: "Author, title, publisher or edition, year and page.", correct: true, feedback: "Yes. A reader can find the very sentence." }
+          - { id: web, text: "Who published it, title, address and date you read it.", feedback: "This is the list for a web page." }
+          - { id: cover, text: "Title, colour of cover, number of pages and price.", feedback: "Colour and price do not help a reader find the sentence." }
+        unsure: "What would you need to find a sentence in a printed book?"
+        hint: "Think of what a book has that a web page does not."
+      - id: ih-g12.u1.cb.2
+        goal: ih-g12.u1.o3
+        kind: meaning
+        rationale: "Meaning of memory account against record, from lesson 3."
+        type: choice
+        prompt: "Which of these is a memory account?"
+        options:
+          - { id: told, text: "A man tells, years later, how his first week felt to him.", correct: true, feedback: "Yes. He recalls and tells it." }
+          - { id: slip, text: "A wage slip dated in his first week of work.", feedback: "This is a record made at the time." }
+          - { id: count, text: "A table giving the number of people who started work in that week.", feedback: "This is a count." }
+        unsure: "Which one comes from a person recalling?"
+        hint: "Ask when and how each was made."
+      - id: ih-g12.u1.cb.3
+        goal: ih-g12.u1.o1
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says about knowledge."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: follow, text: "Do not follow that of which you have no knowledge.", correct: true, feedback: "Yes. The verse opens with this and names hearing, sight and heart as asked about." }
+          - { id: silent, text: "Never listen to what other people report to you.", feedback: "The verse speaks of following without knowledge, and of hearing being asked about." }
+          - { id: print, text: "Printed sources are the only ones that give knowledge.", feedback: "The verse says nothing about print." }
+        unsure: "Look at the first words after the opening address."
+        hint: "Check each statement against the first sentence."
+      - id: ih-g12.u1.cb.4
+        goal: ih-g12.u1.o2
+        kind: apply
+        rationale: "Reading a figure with publisher and year, from lesson 2."
+        type: sort
+        prompt: "A made-up note says: \"According to Reed Institute (2025), 500 boats were registered in 2022.\" Sort the parts."
+        categories:
+          - { id: pub, label: Publisher or publishing year }
+          - { id: meas, label: Counted year or thing }
+        items:
+          - { id: reed, text: "Reed Institute", category: pub, feedback: "It puts the figure out." }
+          - { id: y25, text: "2025", category: pub, feedback: "The year it was published." }
+          - { id: y22, text: "2022", category: meas, feedback: "The year that was counted." }
+          - { id: boats, text: "Registered boats", category: meas, feedback: "This is what was counted." }
+        hint: "Ask which parts say who spoke and which say what was measured."
+      - id: ih-g12.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error in a new setting."
+        type: choice
+        prompt: "Two made-up pages give 1,200 and 1,900 members of one club. What should you do first?"
+        options:
+          - { id: labels, text: "Compare who published each, its year and who counts as a member.", correct: true, feedback: "Yes. The figures may measure different things or times." }
+          - { id: mean, text: "Take the figure halfway between the two as the fair one.", feedback: "The average of unlike figures measures nothing." }
+          - { id: larger, text: "Choose the larger figure, since a bigger count is sure to include the smaller one.", feedback: "Nothing shows it includes the smaller." }
+        unsure: "Could both be right?"
+        hint: "Ask what each figure is about."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
