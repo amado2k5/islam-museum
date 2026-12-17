@@ -27,6 +27,8 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-class-plant, caption: "A picture to look at." }
+  - { type: figure, asset: hd-g04-pic-dog-water, caption: "Water helps a thirsty animal." }
   - type: story
     text: Noor has just had a drink on a hot day. Then she sees a plant drooping in dry soil.
   - type: choice

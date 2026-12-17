@@ -41,6 +41,7 @@ steps:
     title: Read the card
     minutes: 3
     blocks:
+      - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
       - type: source
         ref: "h:bukhari-6094"
         teach: |

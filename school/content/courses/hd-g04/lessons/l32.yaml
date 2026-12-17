@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "A picture to look at." }
   - type: story
     text: Maya has a card about two neighbours. She wants to explain it to her grandmother.
   - type: choice

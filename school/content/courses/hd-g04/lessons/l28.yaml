@@ -30,6 +30,7 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-class-plant, caption: "A picture to look at." }
   - type: story
     text: A class has a pot with a new seed. Everyone wants to water it at once. The soil is already wet.
   - type: choice
