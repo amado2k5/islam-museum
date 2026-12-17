@@ -1,0 +1,155 @@
+id: qr-g01.u5.l3
+unit: qr-g01.u5
+number: 19
+slug: what-is-it-about
+title: Praise and asking
+question: What is it about?
+outcome:
+  id: qr-g01.u5.o3
+  can: say al-Fatihah praises and asks
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:1-2
+  - q:1:6
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor lays two cards side by side.
+      - type: figure
+        asset: qr-g01-card-praise
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is al-Fatihah about?
+        options:
+          - id: only-food
+            text: Only food
+            feedback: It praises Allah and asks.
+            picture: is-g01-table-food
+          - id: praising-and-asking
+            text: Praising and asking
+            correct: true
+            feedback: Yes. Two parts.
+            picture: qr-g01-card-ask
+          - id: only-toys
+            text: Only toys
+            feedback: It praises Allah and asks.
+            picture: is-g01-toys
+        unsure: Can you name both?
+        hint: Think of two cards.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor puts the praise card here. She puts the ask card there. Al-Fatihah has both. It begins in the name of Allah. It praises Him. It asks Him for the good way. Noor says both parts. A theme is what something is mostly about.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:1-2
+        teach: In the name of Allah, the Kind, the Merciful.
+      - type: example
+        title: Watch how Noor tells it
+        setup: Two cards sit on a mat.
+        moves:
+          - label: First
+            text: "She says: it praises."
+          - label: Next
+            text: "She says: it asks."
+      - type: source
+        ref: q:1:6
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which two cards fit al-Fatihah?
+        options:
+          - id: only-one
+            text: Only One
+            feedback: That card goes with another surah.
+            picture: qr-g01-card-one
+          - id: many-dots
+            text: Many dots
+            feedback: That card does not match.
+            picture: qr-g01-card-many
+          - id: praise-and-ask
+            text: Praise and ask
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+        unsure: How many parts were there?
+        hint: Think of Noor.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which line starts al-Fatihah?
+        options:
+          - id: in-the-name-of-allah
+            text: In the name of Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+          - id: pass-the-bread
+            text: Pass the bread
+            feedback: That is about food.
+            picture: is-g01-bread
+          - id: close-the-door
+            text: Close the door
+            feedback: That is about a door.
+            picture: is-g01-closed-door
+        unsure: Think of the very start.
+        hint: Which names Allah?
+        retry:
+          prompt: Sami says it only praises. What can we add?
+          options:
+            - id: it-is-over
+              text: It is over
+              feedback: There is an asking part.
+              picture: is-g01-closed-door
+            - id: it-also-asks
+              text: It also asks
+              correct: true
+              feedback: Yes. It asks too.
+              picture: qr-g01-card-ask
+            - id: it-also-sings
+              text: It also sings
+              feedback: It asks for guidance.
+              picture: qr-g01-loud-radio
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up both parts.
+        criteria:
+          - I named praise.
+          - I named asking.
+recall:
+  - id: qr-g01.u5.l3.r1
+    q: What does al-Fatihah do?
+    a: It praises and asks.
+  - id: qr-g01.u5.l3.r2
+    q: How does it begin?
+    a: In the name of Allah.
+paper:
+  title: On paper
+  text: Draw two cards side by side.
+band: 1-2
+adult_note: Let the child tell you the two parts.

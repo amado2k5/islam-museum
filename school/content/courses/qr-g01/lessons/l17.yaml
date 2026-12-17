@@ -1,0 +1,151 @@
+id: qr-g01.u5.l1
+unit: qr-g01.u5
+number: 17
+slug: which-part-praises
+title: The praising part
+question: Which part praises?
+outcome:
+  id: qr-g01.u5.o1
+  can: match praise to the first part
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:2-4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: "Rami holds two cards: praise and ask."
+      - type: figure
+        asset: qr-g01-card-praise
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card fits the start?
+        options:
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-praise-card
+            text: The praise card
+            correct: true
+            feedback: Yes. That card shows praise.
+            picture: qr-g01-card-praise
+        unsure: Think of the sea and sky.
+        hint: What did the surah say first?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Al-Fatihah begins by praising Allah. It says He is Lord of all. It says He is full of mercy. It says He is Master. Rami puts the praise card down first. Then he waits for the next part. Praise words tell how great Allah is. They do not ask.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:2-4
+        teach: All praise is for Allah, Lord of all worlds.
+      - type: example
+        title: Watch how Rami matches
+        setup: Gran reads the start.
+        moves:
+          - label: Hear
+            text: Rami hears praise words.
+          - label: Match
+            text: He puts down the praise card.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: "Gran says: Lord of all worlds. Which card?"
+        options:
+          - id: the-praise-card
+            text: The praise card
+            correct: true
+            feedback: Yes. That card shows praise.
+            picture: qr-g01-card-praise
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            feedback: That card is for Allah is One.
+            picture: qr-g01-card-one
+        unsure: "Listen: is something requested?"
+        hint: Does it praise or ask?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: He is full of mercy. Which card?
+        options:
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-praise-card
+            text: The praise card
+            correct: true
+            feedback: Yes. That card shows praise.
+            picture: qr-g01-card-praise
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+        unsure: Is it asking for something?
+        hint: Does it tell about Allah?
+        retry:
+          prompt: Which words praise Allah?
+          options:
+            - id: show-us-the-path
+              text: Show us the path
+              feedback: Those words ask.
+              picture: qr-g01-card-ask
+            - id: pass-the-cup
+              text: Pass the cup
+              feedback: Those words ask for a cup.
+              picture: is-g01-cup
+            - id: all-praise-is-for-allah
+              text: All praise is for Allah
+              correct: true
+              feedback: Yes.
+              picture: qr-g01-card-praise
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tap the praise card as a grown-up reads.
+        criteria:
+          - I found the praising part.
+          - I used my card.
+recall:
+  - id: qr-g01.u5.l1.r1
+    q: What does the start do?
+    a: It praises Allah.
+  - id: qr-g01.u5.l1.r2
+    q: What is a theme?
+    a: What something is mostly about.
+paper:
+  title: On paper
+  text: Draw a sunrise card.
+band: 1-2
+adult_note: Point to the praise card while reading.

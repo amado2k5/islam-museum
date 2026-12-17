@@ -1,0 +1,151 @@
+id: qr-g01.u2.l4
+unit: qr-g01.u2
+number: 8
+slug: which-is-short
+title: The short surah
+question: Which surah is short?
+outcome:
+  id: qr-g01.u2.o4
+  can: choose al-Ikhlas as the short one
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: ayah
+    term: ayah
+    plain: one small part of a surah
+sources:
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya has two strings of beads.
+      - type: figure
+        asset: qr-g01-beads-7
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which string is shorter?
+        options:
+          - id: seven
+            text: Seven
+            feedback: That shows seven beads.
+            picture: qr-g01-beads-7
+          - id: both-are-the-same
+            text: Both are the same
+            feedback: One string has fewer beads.
+            picture: qr-g01-card-many
+          - id: four
+            text: Four
+            correct: true
+            feedback: Yes. That shows four.
+            picture: qr-g01-beads-4
+        unsure: Fewer beads make it short.
+        hint: Count each string.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: One string has seven beads. That is for al-Fatihah. One string has four beads. That is for al-Ikhlas. Maya lays them side by side. Four is fewer than seven. So al-Ikhlas is shorter. She counts each bead with one finger. Then she checks again.
+      - type: gloss
+        term: ayah
+      - type: source
+        ref: q:112:1
+        teach: "Say: He is Allah, the One."
+      - type: example
+        title: Watch how Maya compares
+        setup: Two strings lie on a table.
+        moves:
+          - label: Count
+            text: One has seven beads.
+          - label: Look
+            text: The four one is shorter.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which string is for al-Ikhlas?
+        options:
+          - id: four
+            text: Four
+            correct: true
+            feedback: Yes. That shows four.
+            picture: qr-g01-beads-4
+          - id: seven
+            text: Seven
+            feedback: That shows seven beads.
+            picture: qr-g01-beads-7
+          - id: one
+            text: One
+            feedback: That shows just one bead.
+            picture: qr-g01-beads-1
+        unsure: How many ayahs did it have?
+        hint: It is the shorter of two.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which surah is short?
+        options:
+          - id: neither-one
+            text: Neither one
+            feedback: One is shorter. Count again.
+            picture: is-g01-empty-plate
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes. It has four ayahs.
+            picture: qr-g01-beads-4
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: It has seven, so it is longer.
+            picture: qr-g01-beads-7
+        unsure: Which had four?
+        hint: Think of fewer beads.
+        retry:
+          prompt: Which string is for al-Fatihah?
+          options:
+            - id: four
+              text: Four
+              feedback: That shows four beads.
+              picture: qr-g01-beads-4
+            - id: two
+              text: Two
+              feedback: That shows two beads.
+              picture: qr-g01-beads-2
+            - id: seven
+              text: Seven
+              correct: true
+              feedback: Yes. That shows seven.
+              picture: qr-g01-beads-7
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Make two rows: seven buttons and four."
+        criteria:
+          - I made both rows.
+          - I said which is shorter.
+recall:
+  - id: qr-g01.u2.l4.r1
+    q: How many ayahs in al-Fatihah?
+    a: Seven.
+  - id: qr-g01.u2.l4.r2
+    q: Which is shorter?
+    a: Al-Ikhlas.
+paper:
+  title: On paper
+  text: Draw two strings of beads.
+band: 1-2
+adult_note: Lay out seven and four small things.

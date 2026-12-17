@@ -1,0 +1,151 @@
+id: qr-g01.u1.l3
+unit: qr-g01.u1
+number: 3
+slug: the-quran
+title: The Qur'an
+question: What is the Qur'an?
+outcome:
+  id: qr-g01.u1.o3
+  can: point to the Qur'an drawn as a closed book
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: quran
+    term: Qur'an
+    plain: the holy book of Muslims
+sources:
+  - q:7:204
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A book with a plain cover rests on a stand.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you see?
+        options:
+          - id: a-shoe
+            text: A shoe
+            feedback: Shoes do not fit this.
+            picture: is-g01-shoes
+          - id: a-cup
+            text: A cup
+            feedback: A cup does not fit this.
+            picture: is-g01-cup
+          - id: a-closed-book-on-a-stand
+            text: A closed book on a stand
+            correct: true
+            feedback: Yes. That is how we drew it.
+            picture: qr-g01-book-stand
+        unsure: Is it something we read?
+        hint: Look at the picture.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana sees a closed book on a stand. Gran says it is the Qur'an. Muslims believe it is Allah's word. People read it and listen to it. Hana sits near Gran. She keeps still and hears. The stand holds the book up. Hana does not need to read it yet.
+      - type: gloss
+        term: quran
+      - type: source
+        ref: q:7:204
+        teach: When the Qur'an is read, listen and pay attention.
+      - type: example
+        title: Watch how Hana looks
+        setup: Hana spots the book.
+        moves:
+          - label: Look
+            text: She sees it on a stand.
+          - label: Name
+            text: She says, that is the Qur'an.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Point to the Qur'an picture.
+        options:
+          - id: a-closed-book-on-a-stand
+            text: A closed book on a stand
+            correct: true
+            feedback: Yes. That is how we drew it.
+            picture: qr-g01-book-stand
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon does not fit this.
+            picture: is-g01-spoon
+          - id: a-stone
+            text: A stone
+            feedback: A stone does not fit this.
+            picture: is-g01-stone
+        unsure: Think of Gran's stand.
+        hint: Find the thing with pages.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Muslims believe the Qur'an is whose word?
+        options:
+          - id: a-radio-song
+            text: A radio song
+            feedback: It is not a radio song.
+            picture: qr-g01-loud-radio
+          - id: allah-s-word
+            text: Allah's word
+            correct: true
+            feedback: Yes. Muslims believe that.
+            picture: qr-g01-book-stand
+          - id: a-bird-s-song
+            text: A bird's song
+            feedback: Muslims say it is Allah's word.
+            picture: qr-g01-bird
+        unsure: Who do Muslims thank and pray to?
+        hint: Think of what Gran said.
+        retry:
+          prompt: Sami hears the Qur'an read. What can he do?
+          options:
+            - id: beat-a-drum
+              text: Beat a drum
+              feedback: A drum is too noisy here.
+              picture: is-g01-drum
+            - id: bounce-a-ball
+              text: Bounce a ball
+              feedback: Ball play can wait.
+              picture: is-g01-ball
+            - id: stay-quiet-and-listen
+              text: Stay quiet and listen
+              correct: true
+              feedback: Yes. Quiet ears catch the words.
+              picture: qr-g01-quiet-corner
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Point to the closed book. Say: Qur'an."
+        criteria:
+          - I pointed to the Qur'an picture.
+          - I said its name.
+recall:
+  - id: qr-g01.u1.l3.r1
+    q: What is the Qur'an?
+    a: The holy book of Muslims.
+  - id: qr-g01.u1.l3.r2
+    q: Whose word do Muslims say it is?
+    a: Allah's word.
+paper:
+  title: On paper
+  text: Draw a closed book on a stand.
+band: 1-2
+adult_note: Show your family's Qur'an, if you have one.

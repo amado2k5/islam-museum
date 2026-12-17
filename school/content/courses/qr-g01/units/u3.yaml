@@ -1,0 +1,290 @@
+id: qr-g01.u3
+number: 3
+slug: unit-3
+title: "Al-Fatihah: praise"
+question: Whom do we praise?
+intro: Al-Fatihah opens with praise. We hear about Allah's mercy. He is Lord of all worlds.
+lessons:
+  - qr-g01.u3.l1
+  - qr-g01.u3.l2
+  - qr-g01.u3.l3
+  - qr-g01.u3.l4
+likely_error: Praise is only for people.
+repair: The surah praises Allah.
+summary_points:
+  - Al-Fatihah praises Allah.
+  - It calls Allah Kind and Merciful.
+  - It calls Allah Lord of all worlds.
+key_visual: qr-g01-sky-sea
+handout:
+  title: My praise picture
+  task: Draw sky, sea and plants. Say a praise aloud.
+  needs: Paper and crayons.
+investigation:
+  id: qr-g01.u3.inv
+  title: A praise picture
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Look outside with a grown-up. Find sky, plants or water.
+        - type: figure
+          asset: qr-g01-sky-sea
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw them in one picture.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: qr-g01.u3.ca
+    title: Check A
+    items:
+      - id: qr-g01.u3.ca.1
+        goal: qr-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Whom does al-Fatihah praise?"
+        type: choice
+        prompt: Whom does al-Fatihah praise?
+        options:
+          - id: a-drum
+            text: A drum
+            feedback: It praises Allah.
+            picture: is-g01-drum
+          - id: a-bus
+            text: A bus
+            feedback: It praises Allah.
+            picture: is-g01-bus
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+        unsure: Who is Lord of all?
+        hint: Hear the meaning again.
+      - id: qr-g01.u3.ca.2
+        goal: qr-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does mercy mean?"
+        type: choice
+        prompt: What does mercy mean?
+        options:
+          - id: great-kindness
+            text: Great kindness
+            correct: true
+            feedback: Yes.
+            picture: is-g01-water-glass
+          - id: a-loud-noise
+            text: A loud noise
+            feedback: Mercy is kindness.
+            picture: is-g01-drum
+          - id: a-muddy-path
+            text: A muddy path
+            feedback: Mercy is kindness.
+            picture: qr-g01-puddle
+        unsure: Is it hard or gentle?
+        hint: Think of gentle care.
+      - id: qr-g01.u3.ca.3
+        goal: qr-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning gives all praise to whom?"
+        show: q:1:2
+        type: choice
+        prompt: This meaning gives all praise to whom?
+        options:
+          - id: the-garden
+            text: The garden
+            feedback: The surah praises Allah.
+            picture: qr-g01-garden
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+          - id: the-sea
+            text: The sea
+            feedback: The sea is not praised here.
+            picture: qr-g01-sky-sea
+        unsure: Listen for the name.
+        hint: Who is named first?
+      - id: qr-g01.u3.ca.4
+        goal: qr-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Sami sees a bright star. What can he say?"
+        type: choice
+        prompt: Sami sees a bright star. What can he say?
+        options:
+          - id: a-shut-door
+            text: A shut door
+            feedback: A shut door does not help.
+            picture: is-g01-closed-door
+          - id: a-cup
+            text: A cup
+            feedback: A cup does not fit this.
+            picture: is-g01-cup
+          - id: praise-be-to-allah
+            text: Praise be to Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-night-sky
+        unsure: Which words are glad?
+        hint: Pick praise words.
+      - id: qr-g01.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend sings praise for a cake. Who gives all food?"
+        type: choice
+        prompt: A friend sings praise for a cake. Who gives all food?
+        options:
+          - id: allah-muslims-believe
+            text: Allah, Muslims believe
+            correct: true
+            feedback: Yes. They thank Allah too.
+            picture: qr-g01-card-praise
+          - id: the-spoon
+            text: The spoon
+            feedback: A spoon only lifts food.
+            picture: is-g01-spoon
+          - id: the-plate
+            text: The plate
+            feedback: A plate only holds food.
+            picture: is-g01-empty-plate
+        unsure: Think beyond the table.
+        hint: Who is Lord of all?
+  b:
+    id: qr-g01.u3.cb
+    title: Check B
+    items:
+      - id: qr-g01.u3.cb.1
+        goal: qr-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Al-Fatihah calls Allah Lord of what?"
+        type: choice
+        prompt: Al-Fatihah calls Allah Lord of what?
+        options:
+          - id: only-cups
+            text: Only cups
+            feedback: It says all the worlds.
+            picture: is-g01-cup
+          - id: all-the-worlds
+            text: All the worlds
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-sky-sea
+          - id: only-shoes
+            text: Only shoes
+            feedback: It says all the worlds.
+            picture: is-g01-shoes
+        unsure: Think of the word all.
+        hint: It is very big.
+      - id: qr-g01.u3.cb.2
+        goal: qr-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which is a praise?"
+        type: choice
+        prompt: Which is a praise?
+        options:
+          - id: pass-the-salt
+            text: Pass the salt
+            feedback: That is asking for salt.
+            picture: is-g01-spoon
+          - id: close-the-door
+            text: Close the door
+            feedback: That is about a door.
+            picture: is-g01-closed-door
+          - id: allah-is-kind
+            text: Allah is Kind
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+        unsure: Which speaks of Allah?
+        hint: Which one says good things?
+      - id: qr-g01.u3.cb.3
+        goal: qr-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning says Allah is Lord of what?"
+        show: q:1:2
+        type: choice
+        prompt: This meaning says Allah is Lord of what?
+        options:
+          - id: all-the-worlds
+            text: All the worlds
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-sky-sea
+          - id: only-one-cup
+            text: Only one cup
+            feedback: It says all the worlds.
+            picture: is-g01-cup
+          - id: only-one-door
+            text: Only one door
+            feedback: It says all the worlds.
+            picture: is-g01-closed-door
+        unsure: Is it small or big?
+        hint: Listen for how much.
+      - id: qr-g01.u3.cb.4
+        goal: qr-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina sees new leaves. How can she praise?"
+        type: choice
+        prompt: Lina sees new leaves. How can she praise?
+        options:
+          - id: hide-the-plant
+            text: Hide the plant
+            feedback: Praise needs glad words.
+            picture: is-g01-closed-door
+          - id: say-glad-words-to-allah
+            text: Say glad words to Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-garden
+          - id: pull-the-leaves
+            text: Pull the leaves
+            feedback: Gentle care is better.
+            picture: is-g01-broken-cup
+        unsure: What did Rami do?
+        hint: Think of words.
+      - id: qr-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Hana thinks of people, birds and sea. Who is Lord of all?"
+        type: choice
+        prompt: Hana thinks of people, birds and sea. Who is Lord of all?
+        options:
+          - id: the-bird
+            text: The bird
+            feedback: A bird is one creature.
+            picture: qr-g01-bird
+          - id: the-sea
+            text: The sea
+            feedback: The sea is one part.
+            picture: qr-g01-sky-sea
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+        unsure: Think of al-Fatihah.
+        hint: Who made them, Muslims believe?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,290 @@
+id: qr-g01.u1
+number: 1
+slug: unit-1
+title: Ready to listen
+question: How do we listen well?
+intro: We find a calm spot. We use our ears. We care for the Qur'an.
+lessons:
+  - qr-g01.u1.l1
+  - qr-g01.u1.l2
+  - qr-g01.u1.l3
+  - qr-g01.u1.l4
+likely_error: Listening means talking along.
+repair: We stay quiet and listen.
+summary_points:
+  - A quiet spot helps us listen.
+  - We stay quiet while the Qur'an is read.
+  - Many Muslims keep the Qur'an clean and safe.
+key_visual: qr-g01-quiet-corner
+handout:
+  title: My quiet corner
+  task: Draw your calm spot for listening. Say what is there.
+  needs: Paper and crayons.
+investigation:
+  id: qr-g01.u1.inv
+  title: Make a quiet corner
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Choose a calm spot with a grown-up. Move noisy toys away for a while.
+        - type: figure
+          asset: qr-g01-quiet-corner
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Sit there and listen for one minute.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: qr-g01.u1.ca
+    title: Check A
+    items:
+      - id: qr-g01.u1.ca.1
+        goal: qr-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which spot helps us listen?"
+        type: choice
+        prompt: Which spot helps us listen?
+        options:
+          - id: a-heap-of-toys
+            text: A heap of toys
+            feedback: Toys can pull our eyes away.
+            picture: is-g01-toys
+          - id: a-quiet-corner
+            text: A quiet corner
+            correct: true
+            feedback: Yes. A calm spot helps us hear.
+            picture: qr-g01-quiet-corner
+          - id: by-loud-music
+            text: By loud music
+            feedback: Loud sounds make hearing hard.
+            picture: qr-g01-loud-radio
+        unsure: Which one is still?
+        hint: Think of calm.
+      - id: qr-g01.u1.ca.2
+        goal: qr-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does listening mean?"
+        type: choice
+        prompt: What does listening mean?
+        options:
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+          - id: beat-a-drum
+            text: Beat a drum
+            feedback: A drum is too noisy here.
+            picture: is-g01-drum
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+        unsure: Can you hear while you chat?
+        hint: Think of your ears.
+      - id: qr-g01.u1.ca.3
+        goal: qr-g01.u1.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The verse says the Qur'an is read. Then what?"
+        show: q:7:204
+        type: choice
+        prompt: The verse says the Qur'an is read. Then what?
+        options:
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+          - id: bounce-a-ball
+            text: Bounce a ball
+            feedback: Ball play can wait.
+            picture: is-g01-ball
+          - id: beat-a-drum
+            text: Beat a drum
+            feedback: A drum is too noisy here.
+            picture: is-g01-drum
+        unsure: What do ears do?
+        hint: Hear the meaning once more.
+      - id: qr-g01.u1.ca.4
+        goal: qr-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Sami puts the Qur'an away. Which place?"
+        type: choice
+        prompt: Sami puts the Qur'an away. Which place?
+        options:
+          - id: a-muddy-puddle
+            text: A muddy puddle
+            feedback: Mud would spoil a book.
+            picture: qr-g01-puddle
+          - id: a-clean-shelf
+            text: A clean shelf
+            correct: true
+            feedback: Yes. A clean shelf is a caring place.
+            picture: is-g01-shelf
+          - id: a-spilled-drink
+            text: A spilled drink
+            feedback: A wet spot can harm a book.
+            picture: is-g01-spill
+        unsure: Where did Dad put it?
+        hint: Clean and dry.
+      - id: qr-g01.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend reads a story aloud. What helps?"
+        type: choice
+        prompt: A friend reads a story aloud. What helps?
+        options:
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+          - id: by-loud-music
+            text: By loud music
+            feedback: Loud sounds make hearing hard.
+            picture: qr-g01-loud-radio
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+        unsure: What helps you hear a friend?
+        hint: Treat a friend's reading kindly.
+  b:
+    id: qr-g01.u1.cb
+    title: Check B
+    items:
+      - id: qr-g01.u1.cb.1
+        goal: qr-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Lina wants to hear. What can she turn off?"
+        type: choice
+        prompt: Lina wants to hear. What can she turn off?
+        options:
+          - id: the-loud-radio
+            text: The loud radio
+            correct: true
+            feedback: Yes. Now she can hear.
+            picture: qr-g01-loud-radio
+          - id: the-soft-pillow
+            text: The soft pillow
+            feedback: A pillow has no sound.
+            picture: is-g01-pillow
+          - id: the-clean-shelf
+            text: The clean shelf
+            feedback: A shelf has no sound.
+            picture: is-g01-shelf
+        unsure: Which one plays songs?
+        hint: What makes noise?
+      - id: qr-g01.u1.cb.2
+        goal: qr-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which one means listen?"
+        type: choice
+        prompt: Which one means listen?
+        options:
+          - id: bounce-a-ball
+            text: Bounce a ball
+            feedback: Ball play can wait.
+            picture: is-g01-ball
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+        unsure: What did Rami do?
+        hint: Think of being still.
+      - id: qr-g01.u1.cb.3
+        goal: qr-g01.u1.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The meaning asks us to give it what?"
+        show: q:7:204
+        type: choice
+        prompt: The meaning asks us to give it what?
+        options:
+          - id: our-toys
+            text: Our toys
+            feedback: The meaning is about listening.
+            picture: is-g01-toys
+          - id: our-shoes
+            text: Our shoes
+            feedback: The meaning is about listening.
+            picture: is-g01-shoes
+          - id: our-ears-and-care
+            text: Our ears and care
+            correct: true
+            feedback: Yes. We pay attention.
+            picture: qr-g01-quiet-corner
+        unsure: What helps us hear?
+        hint: Listen to the meaning again.
+      - id: qr-g01.u1.cb.4
+        goal: qr-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which picture shows the Qur'an?"
+        type: choice
+        prompt: Which picture shows the Qur'an?
+        options:
+          - id: a-closed-book-on-a-stand
+            text: A closed book on a stand
+            correct: true
+            feedback: Yes. That is how we drew it.
+            picture: qr-g01-book-stand
+          - id: a-cup
+            text: A cup
+            feedback: A cup does not fit this.
+            picture: is-g01-cup
+          - id: a-stone
+            text: A stone
+            feedback: A stone does not fit this.
+            picture: is-g01-stone
+        unsure: Look for a stand.
+        hint: It has pages.
+      - id: qr-g01.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran is praying quietly. What can Hana do?"
+        type: choice
+        prompt: Gran is praying quietly. What can Hana do?
+        options:
+          - id: by-loud-music
+            text: By loud music
+            feedback: Loud sounds make hearing hard.
+            picture: qr-g01-loud-radio
+          - id: play-softly-elsewhere
+            text: Play softly elsewhere
+            correct: true
+            feedback: Yes. That is kind to Gran.
+            picture: is-g01-pillow
+          - id: beat-a-drum
+            text: Beat a drum
+            feedback: A drum is too noisy here.
+            picture: is-g01-drum
+        unsure: Which one would not disturb her?
+        hint: Think of Gran's quiet.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

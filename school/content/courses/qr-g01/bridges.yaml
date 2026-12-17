@@ -1,0 +1,90 @@
+intro: Four short cards to read with a grown-up. Nothing is marked.
+cards:
+  - id: qr-g01.bridge.allah
+    title: Who is Allah?
+    minutes: 2
+    idea: Muslims believe in Allah, the One who made everything. Muslims do not draw Allah. We talk about Him with words.
+    question:
+      id: allah
+      prompt: Who do Muslims say is One?
+      options:
+        - id: allah
+          text: Allah
+          feedback: Yes. Muslims say Allah is One.
+          correct: true
+        - id: sun
+          text: The sun
+          feedback: The sun is a thing in the sky.
+        - id: ball
+          text: A ball
+          feedback: A ball is a toy.
+      unsure: Listen to the card again.
+      hint: Think of the words we said.
+    example: A grown-up says thank you to Allah for bread.
+    used_in: Every unit.
+  - id: qr-g01.bridge.quran
+    title: What is the Qur'an?
+    minutes: 2
+    idea: The Qur'an is the holy book of Muslims. Muslims believe it is Allah's word. Many Muslims keep it clean and safe.
+    question:
+      id: quran
+      prompt: How do many Muslims keep it?
+      options:
+        - id: clean
+          text: Clean and safe
+          feedback: Yes. With care.
+          correct: true
+        - id: mud
+          text: In the mud
+          feedback: Mud would spoil it.
+        - id: toys
+          text: Under toys
+          feedback: It could get torn there.
+      unsure: Where do special books go?
+      hint: Think of care.
+    example: A closed book rests on a clean shelf.
+    used_in: Units 1 and 2.
+  - id: qr-g01.bridge.surah
+    title: Surah and ayah
+    minutes: 2
+    idea: A surah is a part of the Qur'an. An ayah is a small part of a surah.
+    question:
+      id: surah
+      prompt: What is an ayah?
+      options:
+        - id: part
+          text: A small part of a surah
+          feedback: Yes.
+          correct: true
+        - id: cup
+          text: A cup
+          feedback: A cup is for drinking.
+        - id: shoe
+          text: A shoe
+          feedback: A shoe is for feet.
+      unsure: Think of one bead.
+      hint: It is small.
+    example: Four beads stand for the four ayahs of al-Ikhlas.
+    used_in: Units 2 to 8.
+  - id: qr-g01.bridge.listen
+    title: How to listen
+    minutes: 2
+    idea: We sit somewhere calm. We stay quiet. We let the reader finish.
+    question:
+      id: listen
+      prompt: What helps us listen?
+      options:
+        - id: quiet
+          text: Being quiet
+          feedback: Yes. Quiet helps.
+          correct: true
+        - id: talk
+          text: Talking over it
+          feedback: Talk hides the words.
+        - id: drum
+          text: A drum
+          feedback: A drum is noisy.
+      unsure: What makes it hard to hear?
+      hint: Use your ears.
+    example: Lina turns the radio off before Gran reads.
+    used_in: Every unit.

@@ -1,0 +1,151 @@
+id: qr-g01.u6.l4
+unit: qr-g01.u6
+number: 24
+slug: allah-is-one-surah
+title: The Allah is One surah
+question: Whose surah is this?
+outcome:
+  id: qr-g01.u6.o4
+  can: match al-Ikhlas to Allah is One
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:112:1-4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor has three theme cards.
+      - type: figure
+        asset: qr-g01-card-one
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card fits al-Ikhlas?
+        options:
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. That card is for One.
+            picture: qr-g01-card-one
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+        unsure: Think of one finger.
+        hint: What did the surah say?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Al-Ikhlas has four ayahs. It says Allah is One. All turn to Him. He is not a parent or a child. No one is like Him. Noor picks the One card. It fits this surah. A theme is what the surah is mostly about.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:112:1-4
+        teach: "Say: He is Allah, the One."
+      - type: example
+        title: Watch how Noor matches
+        setup: Gran reads the whole surah.
+        moves:
+          - label: Hear
+            text: Noor hears One.
+          - label: Pick
+            text: She takes the One card.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: The surah al-Ikhlas is about what?
+        options:
+          - id: a-long-trip
+            text: A long trip
+            feedback: It is about Allah.
+            picture: is-g01-suitcase
+          - id: a-cooking-pot
+            text: A cooking pot
+            feedback: It is about Allah.
+            picture: is-g01-soup
+          - id: allah-is-one
+            text: Allah is One
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-one
+        unsure: What did Sami hold up?
+        hint: Listen for the theme.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: How many ayahs does al-Ikhlas have?
+        options:
+          - id: four
+            text: Four
+            correct: true
+            feedback: Yes. That shows four.
+            picture: qr-g01-beads-4
+          - id: seven
+            text: Seven
+            feedback: That shows seven beads.
+            picture: qr-g01-beads-7
+          - id: two
+            text: Two
+            feedback: That shows two beads.
+            picture: qr-g01-beads-2
+        unsure: Count the lines.
+        hint: Think of Lina's beads.
+        retry:
+          prompt: Which theme is al-Ikhlas?
+          options:
+            - id: the-asking-card
+              text: The asking card
+              feedback: That card is for asking.
+              picture: qr-g01-card-ask
+            - id: the-one-card
+              text: The One card
+              correct: true
+              feedback: Yes. That card is for One.
+              picture: qr-g01-card-one
+            - id: a-card-of-many-dots
+              text: A card of many dots
+              feedback: Many dots do not match this.
+              picture: qr-g01-card-many
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up what al-Ikhlas says.
+        criteria:
+          - I picked the One card.
+          - I told what it says.
+recall:
+  - id: qr-g01.u6.l4.r1
+    q: What is al-Ikhlas about?
+    a: Allah is One.
+  - id: qr-g01.u6.l4.r2
+    q: How many ayahs?
+    a: Four.
+paper:
+  title: On paper
+  text: Draw a One card.
+band: 1-2
+adult_note: Read the four plain meanings slowly.

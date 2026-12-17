@@ -1,0 +1,151 @@
+id: qr-g01.u4.l2
+unit: qr-g01.u4
+number: 14
+slug: whom-we-ask
+title: Asking for help
+question: Who do we ask for help?
+outcome:
+  id: qr-g01.u4.o2
+  can: say Muslims ask Allah for help
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: worship
+    term: worship
+    plain: to pray to and obey Allah
+sources:
+  - q:1:5
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana cannot do up her shoe.
+      - type: figure
+        asset: is-g01-shoes
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Whom does al-Fatihah ask for help?
+        options:
+          - id: the-door
+            text: The door
+            feedback: A door cannot help.
+            picture: is-g01-closed-door
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. It asks Allah.
+            picture: qr-g01-card-ask
+          - id: the-shoe
+            text: The shoe
+            feedback: A shoe cannot help.
+            picture: is-g01-shoes
+        unsure: Who do we worship?
+        hint: Think of the meaning line.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana tries to tie her shoe. It is tricky. She can ask Allah for help. She can ask Gran too. Gran shows her slowly. Al-Fatihah asks Allah for help. Hana tries again with a smile. Asking is a good start. Trying again is good too.
+      - type: gloss
+        term: worship
+      - type: source
+        ref: q:1:5
+        teach: We worship only You. We ask You for help.
+      - type: example
+        title: Watch how Hana asks
+        setup: The lace is loose.
+        moves:
+          - label: Ask
+            text: Hana asks Allah to help.
+          - label: Try
+            text: Gran shows her. She tries.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card shows asking?
+        options:
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. That card shows asking.
+            picture: qr-g01-card-ask
+        unsure: Which card leads onward?
+        hint: Look for the question way.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami finds a puzzle hard. What can he do?
+        options:
+          - id: ask-allah-and-try-again
+            text: Ask Allah and try again
+            correct: true
+            feedback: Yes. Asking and trying help.
+            picture: qr-g01-card-ask
+          - id: throw-the-puzzle
+            text: Throw the puzzle
+            feedback: Throwing will not help.
+            picture: is-g01-broken-cup
+          - id: hide-in-bed
+            text: Hide in bed
+            feedback: He can ask for help.
+            picture: is-g01-bed
+        unsure: Is there someone near too?
+        hint: Who did Hana ask?
+        retry:
+          prompt: Lina needs help with a heavy bag.
+          options:
+            - id: a-shut-door
+              text: A shut door
+              feedback: A shut door does not help.
+              picture: is-g01-closed-door
+            - id: ask-allah-and-a-grown-up
+              text: Ask Allah and a grown-up
+              correct: true
+              feedback: Yes. Both are good.
+              picture: is-g01-suitcase
+            - id: kick-the-bag
+              text: Kick the bag
+              feedback: Kicking will not lift it.
+              picture: is-g01-ball
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Think of something hard. Ask for help.
+        criteria:
+          - I said whom we ask.
+          - I thought of a grown-up helper.
+recall:
+  - id: qr-g01.u4.l2.r1
+    q: Whom does al-Fatihah ask for help?
+    a: Allah.
+  - id: qr-g01.u4.l2.r2
+    q: Can we ask a grown-up too?
+    a: Yes. Helpers are good.
+paper:
+  title: On paper
+  text: Draw two helping hands of a cup.
+band: 1-2
+adult_note: Name one thing you might ask help with.

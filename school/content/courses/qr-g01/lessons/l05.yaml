@@ -1,0 +1,151 @@
+id: qr-g01.u2.l1
+unit: qr-g01.u2
+number: 5
+slug: what-is-a-surah
+title: What is a surah?
+question: What is a surah?
+outcome:
+  id: qr-g01.u2.o1
+  can: say a surah is a part of the Qur'an
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: surah
+    term: surah
+    plain: one part of the Qur'an with a name
+sources:
+  - q:1:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The Qur'an sits on its stand.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can be inside it?
+        options:
+          - id: only-one-toy
+            text: Only one toy
+            feedback: Toys do not live in books.
+            picture: is-g01-toys
+          - id: cups-of-water
+            text: Cups of water
+            feedback: Cups are not inside books.
+            picture: is-g01-cup
+          - id: parts-called-surahs
+            text: Parts called surahs
+            correct: true
+            feedback: Yes. It has many surahs.
+            picture: qr-g01-book-stand
+        unsure: What fills the pages?
+        hint: Think of parts in a book.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A big basket holds many apples. The Qur'an holds many parts too. Each part is called a surah. Each surah has a name. One surah is al-Fatihah. Another is al-Ikhlas. We will hear about both. Sami says each name slowly. A grown-up says them with him.
+      - type: gloss
+        term: surah
+      - type: source
+        ref: q:1:1
+        teach: In the name of Allah, the Kind, the Merciful.
+      - type: example
+        title: Watch how Sami sorts
+        setup: Sami thinks of a basket.
+        moves:
+          - label: Whole
+            text: The whole book is the Qur'an.
+          - label: Part
+            text: One part is a surah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a surah?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes. It is a surah.
+            picture: qr-g01-card-praise
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon does not fit this.
+            picture: is-g01-spoon
+          - id: a-shoe
+            text: A shoe
+            feedback: Shoes do not fit this.
+            picture: is-g01-shoes
+        unsure: Think of the Qur'an's parts.
+        hint: It is a name from the story.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A surah is a part of what?
+        options:
+          - id: a-school-bus
+            text: A school bus
+            feedback: A bus has no surahs.
+            picture: is-g01-bus
+          - id: the-qur-an
+            text: The Qur'an
+            correct: true
+            feedback: Yes. A surah is part of it.
+            picture: qr-g01-book-stand
+          - id: a-basket-of-apples
+            text: A basket of apples
+            feedback: The basket helped us picture it.
+            picture: is-g01-basket
+        unsure: Think of the stand.
+        hint: Which book did we name?
+        retry:
+          prompt: Which is the name of a surah too?
+          options:
+            - id: a-cup
+              text: A cup
+              feedback: A cup does not fit this.
+              picture: is-g01-cup
+            - id: a-stone
+              text: A stone
+              feedback: A stone does not fit this.
+              picture: is-g01-stone
+            - id: al-ikhlas
+              text: Al-Ikhlas
+              correct: true
+              feedback: Yes. It is a surah.
+              picture: qr-g01-card-one
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say the two surah names with a grown-up.
+        criteria:
+          - I said what a surah is.
+          - I named one surah.
+recall:
+  - id: qr-g01.u2.l1.r1
+    q: What is a surah?
+    a: A part of the Qur'an.
+  - id: qr-g01.u2.l1.r2
+    q: Name one surah.
+    a: Al-Fatihah or al-Ikhlas.
+paper:
+  title: On paper
+  text: Draw a book with coloured parts.
+band: 1-2
+adult_note: Say the word surah slowly together.

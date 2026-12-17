@@ -1,0 +1,151 @@
+id: qr-g01.u8.l3
+unit: qr-g01.u8
+number: 31
+slug: hear-one
+title: I hear One
+question: I hear Allah is One. Which card?
+outcome:
+  id: qr-g01.u8.o3
+  can: match Allah is One to the One card
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: ayah
+    term: ayah
+    plain: one small part of a surah
+sources:
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya listens for a number word.
+      - type: figure
+        asset: qr-g01-card-one
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Maya hears: Allah is One. Which card?"
+        options:
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. That card is for One.
+            picture: qr-g01-card-one
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+        unsure: How many did she hear?
+        hint: Think of one dot.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Gran reads: say, He is Allah, the One. Maya listens for the word One. She lifts one finger. Then she picks the One card. That line is from al-Ikhlas. Maya says its name. She holds the card up for Gran to see."
+      - type: gloss
+        term: ayah
+      - type: source
+        ref: q:112:1
+        teach: "Say: He is Allah, the One."
+      - type: example
+        title: Watch how Maya matches
+        setup: Three cards lie in a row.
+        moves:
+          - label: Hear
+            text: The word One.
+          - label: Tap
+            text: The One card.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: He is Allah, the One. Which card?
+        options:
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. That card is for One.
+            picture: qr-g01-card-one
+        unsure: How many?
+        hint: Listen for the number.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: That line is from which surah?
+        options:
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-beads-4
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: It is from the short surah.
+            picture: qr-g01-beads-7
+          - id: a-toy-song
+            text: A toy song
+            feedback: It is a surah.
+            picture: is-g01-toys
+        unsure: Think of the One card.
+        hint: It has four ayahs.
+        retry:
+          prompt: No one is like Him. Which card?
+          options:
+            - id: the-praise-card
+              text: The praise card
+              feedback: That card is for praise.
+              picture: qr-g01-card-praise
+            - id: the-one-card
+              text: The One card
+              correct: true
+              feedback: Yes. That card is for One.
+              picture: qr-g01-card-one
+            - id: the-asking-card
+              text: The asking card
+              feedback: That card is for asking.
+              picture: qr-g01-card-ask
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Lift one finger when you hear One.
+        criteria:
+          - I listened for One.
+          - I chose the One card.
+recall:
+  - id: qr-g01.u8.l3.r1
+    q: Which card for Allah is One?
+    a: The One card.
+  - id: qr-g01.u8.l3.r2
+    q: Which surah is it?
+    a: Al-Ikhlas.
+paper:
+  title: On paper
+  text: Draw one dot.
+band: 1-2
+adult_note: Pause after the word One.

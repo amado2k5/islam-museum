@@ -1,0 +1,151 @@
+id: qr-g01.u4.l4
+unit: qr-g01.u4
+number: 16
+slug: whose-path
+title: Blessed people
+question: Whose path do we ask for?
+outcome:
+  id: qr-g01.u4.o4
+  can: choose the path of those Allah blessed
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: blessing
+    term: blessing
+    plain: a good gift from Allah
+sources:
+  - q:1:7
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya follows Gran along the straight path.
+      - type: figure
+        asset: qr-g01-path-straight
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Whose path do we ask for?
+        options:
+          - id: those-allah-blessed
+            text: Those Allah blessed
+            correct: true
+            feedback: Yes. That is the meaning.
+            picture: qr-g01-path-straight
+          - id: a-toy-car-s-path
+            text: A toy car's path
+            feedback: The meaning is about blessed people.
+            picture: is-g01-toys
+          - id: a-blocked-path
+            text: A blocked path
+            feedback: A blocked path goes nowhere.
+            picture: qr-g01-path-blocked
+        unsure: Who got good gifts from Allah?
+        hint: Think of good people.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran walks ahead and Maya follows. Good guides help us on the way. Al-Fatihah asks for a special path. It is the path of blessed people. Allah gave them His good gifts. We ask to walk that way too. A blessing is a good gift. Maya thinks of her warm home.
+      - type: gloss
+        term: blessing
+      - type: source
+        ref: q:1:7
+        teach: The path of those You have blessed.
+      - type: example
+        title: Watch how Maya follows
+        setup: Gran knows the way.
+        moves:
+          - label: Look
+            text: Maya sees Gran's way.
+          - label: Follow
+            text: She walks beside her.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: A blessing is what?
+        options:
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: A blessing is a good gift.
+            picture: is-g01-broken-cup
+          - id: a-good-gift-from-allah
+            text: A good gift from Allah
+            correct: true
+            feedback: Yes.
+            picture: is-g01-gift
+          - id: a-muddy-puddle
+            text: A muddy puddle
+            feedback: A blessing is a good gift.
+            picture: qr-g01-puddle
+        unsure: Think of good things.
+        hint: It is our new word.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: We ask to walk which way?
+        options:
+          - id: the-twisty-way
+            text: The twisty way
+            feedback: We ask for the straight one.
+            picture: qr-g01-path-twisty
+          - id: the-stopped-way
+            text: The stopped way
+            feedback: We ask for a way that goes on.
+            picture: qr-g01-path-blocked
+          - id: the-good-blessed-way
+            text: The good, blessed way
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-path-straight
+        unsure: Which way goes on?
+        hint: Think of the straight path.
+        retry:
+          prompt: Which shows a blessing you might have?
+          options:
+            - id: clean-water
+              text: Clean water
+              correct: true
+              feedback: Yes. Water is a good gift.
+              picture: is-g01-water-glass
+            - id: a-torn-cup
+              text: A torn cup
+              feedback: A broken thing is not a gift.
+              picture: is-g01-broken-cup
+            - id: spilled-soup
+              text: Spilled soup
+              feedback: A spill is a mess.
+              picture: is-g01-spill
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one good gift in your day.
+        criteria:
+          - I said whose path we ask.
+          - I named a good gift.
+recall:
+  - id: qr-g01.u4.l4.r1
+    q: Whose path do we ask for?
+    a: Those Allah blessed.
+  - id: qr-g01.u4.l4.r2
+    q: What is a blessing?
+    a: A good gift from Allah.
+paper:
+  title: On paper
+  text: Draw a path with a gift.
+band: 1-2
+adult_note: Read only the first part with the child.

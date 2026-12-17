@@ -1,0 +1,155 @@
+id: qr-g01.u7.l2
+unit: qr-g01.u7
+number: 26
+slug: says-one
+title: Which says One?
+question: Which one says Allah is One?
+outcome:
+  id: qr-g01.u7.o2
+  can: choose al-Ikhlas for Allah is One
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:112:1
+  - q:112:4
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami hears a short surah.
+      - type: figure
+        asset: qr-g01-card-one
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which surah says Allah is One?
+        options:
+          - id: a-toy-song
+            text: A toy song
+            feedback: It is a surah.
+            picture: is-g01-toys
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-one
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: That one praises and asks.
+            picture: qr-g01-card-praise
+        unsure: Think of one finger.
+        hint: It is the short one.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran reads a short surah. Rami hears the word One. He hears that no one is like Allah. He picks al-Ikhlas. Al-Fatihah is a different surah. Both speak about Allah. He listens to the very end first. Then he points.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:112:1
+        teach: "Say: He is Allah, the One."
+      - type: example
+        title: Watch how Rami picks
+        setup: Gran reads a few lines.
+        moves:
+          - label: Hear
+            text: He hears the One.
+          - label: Pick
+            text: He takes the al-Ikhlas card.
+      - type: source
+        ref: q:112:4
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: No one is like Him. Which surah?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: Think of the short one.
+            picture: qr-g01-card-ask
+          - id: neither
+            text: Neither
+            feedback: One of them says it.
+            picture: is-g01-empty-plate
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-one
+        unsure: Think of the last ayah.
+        hint: Which one says One?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which card goes with al-Ikhlas?
+        options:
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. That card is for One.
+            picture: qr-g01-card-one
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+        unsure: Think of one dot.
+        hint: How many is Allah?
+        retry:
+          prompt: Which surah is short and says One?
+          options:
+            - id: both-the-same
+              text: Both the same
+              feedback: They are different.
+              picture: is-g01-two-cups
+            - id: al-ikhlas
+              text: Al-Ikhlas
+              correct: true
+              feedback: Yes.
+              picture: qr-g01-beads-4
+            - id: al-fatihah
+              text: Al-Fatihah
+              feedback: It is longer.
+              picture: qr-g01-beads-7
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to the One card and name its surah.
+        criteria:
+          - I chose al-Ikhlas.
+          - I said Allah is One.
+recall:
+  - id: qr-g01.u7.l2.r1
+    q: Which says Allah is One?
+    a: Al-Ikhlas.
+  - id: qr-g01.u7.l2.r2
+    q: Is it long?
+    a: No. It is short.
+paper:
+  title: On paper
+  text: Draw one dot with four beads.
+band: 1-2
+adult_note: Hold up one finger together while listening.

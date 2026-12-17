@@ -1,0 +1,151 @@
+id: qr-g01.u3.l3
+unit: qr-g01.u3
+number: 11
+slug: lord-of-all
+title: Lord of all worlds
+question: Who is Lord of all?
+outcome:
+  id: qr-g01.u3.o3
+  can: choose all the worlds
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: lord
+    term: Lord
+    plain: the One who made and looks after all
+sources:
+  - q:1:2
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina looks up at the night sky.
+      - type: figure
+        asset: qr-g01-night-sky
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who is Lord of all this?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. Muslims believe this.
+            picture: qr-g01-card-praise
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp only lights a room.
+            picture: is-g01-lamp
+          - id: a-bus
+            text: A bus
+            feedback: A bus is something we ride.
+            picture: is-g01-bus
+        unsure: Who is praised there?
+        hint: Think of al-Fatihah.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina sees stars far away. In the day she sees the sea. She sees plants and birds too. Muslims believe Allah made them all. The surah calls Him Lord of the worlds. Not just one place. All of them. Lord means the One who made and looks after all.
+      - type: gloss
+        term: lord
+      - type: source
+        ref: q:1:2
+        teach: All praise is for Allah, Lord of all worlds.
+      - type: example
+        title: Watch how Lina thinks
+        setup: She looks around her.
+        moves:
+          - label: Up
+            text: She points to the sky.
+          - label: Down
+            text: She points to the plants.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Allah is Lord of what?
+        options:
+          - id: only-one-door
+            text: Only one door
+            feedback: The surah says all the worlds.
+            picture: is-g01-closed-door
+          - id: all-the-worlds
+            text: All the worlds
+            correct: true
+            feedback: Yes. All of them.
+            picture: qr-g01-sky-sea
+          - id: only-one-cup
+            text: Only one cup
+            feedback: The surah says all the worlds.
+            picture: is-g01-cup
+        unsure: Listen for the word all.
+        hint: Is it small or big?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which shows many parts of the world?
+        options:
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon does not fit this.
+            picture: is-g01-spoon
+          - id: a-shoe
+            text: A shoe
+            feedback: Shoes do not fit this.
+            picture: is-g01-shoes
+          - id: sky-sea-and-land
+            text: Sky, sea and land
+            correct: true
+            feedback: Yes. Many parts together.
+            picture: qr-g01-sky-sea
+        unsure: Which one is very big?
+        hint: Look for the wide view.
+        retry:
+          prompt: Is the night sky part of the worlds?
+          options:
+            - id: yes-it-is
+              text: Yes, it is
+              correct: true
+              feedback: Yes. Muslims believe so.
+              picture: qr-g01-night-sky
+            - id: no-only-the-sea
+              text: No, only the sea
+              feedback: All the worlds means more than sea.
+              picture: qr-g01-sky-sea
+            - id: no-only-toys
+              text: No, only toys
+              feedback: Toys are not the only things.
+              picture: is-g01-toys
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Spread your arms wide. Say: all worlds."
+        criteria:
+          - I named a part of the world.
+          - I said Lord of all.
+recall:
+  - id: qr-g01.u3.l3.r1
+    q: Lord of what?
+    a: Of all the worlds.
+  - id: qr-g01.u3.l3.r2
+    q: Who is Lord of all?
+    a: Allah.
+paper:
+  title: On paper
+  text: Draw a sky, sea and land.
+band: 1-2
+adult_note: Name sky, sea and land together.

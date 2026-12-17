@@ -1,0 +1,290 @@
+id: qr-g01.u2
+number: 2
+slug: unit-2
+title: A surah and its parts
+question: What is a surah?
+intro: The Qur'an has parts called surahs. A surah has small parts. We call each one an ayah.
+lessons:
+  - qr-g01.u2.l1
+  - qr-g01.u2.l2
+  - qr-g01.u2.l3
+  - qr-g01.u2.l4
+likely_error: A surah is one word.
+repair: A surah has parts called ayahs.
+summary_points:
+  - A surah is a part of the Qur'an.
+  - An ayah is one small part of a surah.
+  - Al-Fatihah has seven ayahs and al-Ikhlas has four.
+key_visual: qr-g01-beads-7
+handout:
+  title: My bead strings
+  task: Draw seven beads. Then draw four beads. Count aloud.
+  needs: Paper and crayons.
+investigation:
+  id: qr-g01.u2.inv
+  title: Seven and four
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Get seven beads or seven buttons. Make a second group of four.
+        - type: figure
+          asset: qr-g01-beads-7
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Count both groups with a grown-up.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: qr-g01.u2.ca
+    title: Check A
+    items:
+      - id: qr-g01.u2.ca.1
+        goal: qr-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is a surah?"
+        type: choice
+        prompt: What is a surah?
+        options:
+          - id: a-part-of-the-qur-an
+            text: A part of the Qur'an
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-book-stand
+          - id: a-kind-of-bread
+            text: A kind of bread
+            feedback: A surah is not food.
+            picture: is-g01-bread
+          - id: a-pair-of-shoes
+            text: A pair of shoes
+            feedback: A surah is not shoes.
+            picture: is-g01-shoes
+        unsure: What did we open?
+        hint: Think of the book.
+      - id: qr-g01.u2.ca.2
+        goal: qr-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is an ayah?"
+        type: choice
+        prompt: What is an ayah?
+        options:
+          - id: a-water-tap
+            text: A water tap
+            feedback: An ayah is part of a surah.
+            picture: is-g01-tap
+          - id: a-small-part-of-a-surah
+            text: A small part of a surah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-beads-1
+          - id: a-big-school-bus
+            text: A big school bus
+            feedback: An ayah is part of a surah.
+            picture: is-g01-bus
+        unsure: What did Lina move?
+        hint: Think of one bead.
+      - id: qr-g01.u2.ca.3
+        goal: qr-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning comes from which surah's start?"
+        show: q:1:1
+        type: choice
+        prompt: This meaning comes from which surah's start?
+        options:
+          - id: a-toy-book
+            text: A toy book
+            feedback: It is from the Qur'an.
+            picture: is-g01-book
+          - id: a-song-on-a-radio
+            text: A song on a radio
+            feedback: It is from the Qur'an.
+            picture: qr-g01-loud-radio
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes. It opens the book.
+            picture: qr-g01-first-place
+        unsure: What opens the Qur'an?
+        hint: Which surah is first?
+      - id: qr-g01.u2.ca.4
+        goal: qr-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Sami wants the short surah. Which one?"
+        type: choice
+        prompt: Sami wants the short surah. Which one?
+        options:
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-beads-4
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: It is the longer one.
+            picture: qr-g01-beads-7
+          - id: neither-one
+            text: Neither one
+            feedback: One is shorter than the other.
+            picture: is-g01-empty-plate
+        unsure: Which had fewer?
+        hint: Count the parts.
+      - id: qr-g01.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Seven stars and four stars. Which is fewer?"
+        type: choice
+        prompt: Seven stars and four stars. Which is fewer?
+        options:
+          - id: they-match
+            text: They match
+            feedback: Seven is more than four.
+            picture: is-g01-two-cups
+          - id: four
+            text: Four
+            correct: true
+            feedback: Yes. That shows four.
+            picture: qr-g01-beads-4
+          - id: seven
+            text: Seven
+            feedback: That shows seven beads.
+            picture: qr-g01-beads-7
+        unsure: Fewer means less.
+        hint: Count them on fingers.
+  b:
+    id: qr-g01.u2.cb
+    title: Check B
+    items:
+      - id: qr-g01.u2.cb.1
+        goal: qr-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: The Qur'an has parts called what?"
+        type: choice
+        prompt: The Qur'an has parts called what?
+        options:
+          - id: spoons
+            text: Spoons
+            feedback: Spoons are for soup.
+            picture: is-g01-spoon
+          - id: socks
+            text: Socks
+            feedback: Socks are for feet.
+            picture: is-g01-socks
+          - id: surahs
+            text: Surahs
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-book-stand
+        unsure: What holds ayahs?
+        hint: A new word from this unit.
+      - id: qr-g01.u2.cb.2
+        goal: qr-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: How many ayahs does al-Fatihah have?"
+        type: choice
+        prompt: How many ayahs does al-Fatihah have?
+        options:
+          - id: seven
+            text: Seven
+            correct: true
+            feedback: Yes. That shows seven.
+            picture: qr-g01-beads-7
+          - id: four
+            text: Four
+            feedback: That shows four beads.
+            picture: qr-g01-beads-4
+          - id: three
+            text: Three
+            feedback: That shows three beads.
+            picture: qr-g01-beads-3
+        unsure: Think of Maya's two strings.
+        hint: It is the longer string.
+      - id: qr-g01.u2.cb.3
+        goal: qr-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This line opens a surah. Where is al-Fatihah?"
+        show: q:1:1
+        type: choice
+        prompt: This line opens a surah. Where is al-Fatihah?
+        options:
+          - id: the-middle
+            text: The middle
+            feedback: That mark is in the middle.
+            picture: qr-g01-middle-place
+          - id: the-first-place
+            text: The first place
+            correct: true
+            feedback: Yes. That is the first place.
+            picture: qr-g01-first-place
+          - id: near-the-end
+            text: Near the end
+            feedback: That mark is near the end.
+            picture: qr-g01-near-end
+        unsure: Which surah is first?
+        hint: Think of the start of the book.
+      - id: qr-g01.u2.cb.4
+        goal: qr-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which surah do you meet first?"
+        type: choice
+        prompt: Which surah do you meet first?
+        options:
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It comes near the end.
+            picture: qr-g01-near-end
+          - id: a-toy
+            text: A toy
+            feedback: A toy is not a surah.
+            picture: is-g01-toys
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+        unsure: Which starts it?
+        hint: Front of the book.
+      - id: qr-g01.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Rami has four pears. How is that like al-Ikhlas?"
+        type: choice
+        prompt: Rami has four pears. How is that like al-Ikhlas?
+        options:
+          - id: it-has-four-parts
+            text: It has four parts
+            correct: true
+            feedback: Yes. Both count to four.
+            picture: qr-g01-beads-4
+          - id: it-is-a-fruit
+            text: It is a fruit
+            feedback: A surah is not fruit.
+            picture: is-g01-apple
+          - id: it-has-seven-parts
+            text: It has seven parts
+            feedback: Al-Ikhlas has four.
+            picture: qr-g01-beads-7
+        unsure: What do they share?
+        hint: Count both.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

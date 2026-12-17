@@ -1,0 +1,151 @@
+id: qr-g01.u8.l2
+unit: qr-g01.u8
+number: 30
+slug: hear-a-request
+title: I hear a request
+question: I hear a request. Which card?
+outcome:
+  id: qr-g01.u8.o2
+  can: match a heard request to the asking card
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: meaning
+    term: meaning
+    plain: what the words tell us
+sources:
+  - q:1:6
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami hears someone ask for something.
+      - type: figure
+        asset: qr-g01-card-ask
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Rami hears asking. Which card?
+        options:
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. That card shows asking.
+            picture: qr-g01-card-ask
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+          - id: the-one-card
+            text: The One card
+            feedback: That card is for Allah is One.
+            picture: qr-g01-card-one
+        unsure: Listen for show us.
+        hint: Is something wanted?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Gran reads: show us the straight path. That line asks for something. It asks Allah for guidance. Rami hears the word show. He picks the asking card. It has a path on it. Guidance means being shown the good way. Rami likes the path card."
+      - type: gloss
+        term: meaning
+      - type: source
+        ref: q:1:6
+        teach: Show us the straight path.
+      - type: example
+        title: Watch how Rami matches
+        setup: Three cards wait.
+        moves:
+          - label: Hear
+            text: A request.
+          - label: Tap
+            text: The asking card.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Show us the straight path. Which card?
+        options:
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. That card shows asking.
+            picture: qr-g01-card-ask
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+        unsure: What is wanted?
+        hint: Think of walking.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which line is a request?
+        options:
+          - id: praise-be-to-allah
+            text: Praise be to Allah
+            feedback: That is praise.
+            picture: qr-g01-card-praise
+          - id: he-is-the-one
+            text: He is the One
+            feedback: That tells about Allah.
+            picture: qr-g01-card-one
+          - id: show-us-the-way
+            text: Show us the way
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-ask
+        unsure: Listen for show.
+        hint: Which one wants something?
+        retry:
+          prompt: We ask You for help. Which card?
+          options:
+            - id: the-asking-card
+              text: The asking card
+              correct: true
+              feedback: Yes. That card shows asking.
+              picture: qr-g01-card-ask
+            - id: the-one-card
+              text: The One card
+              feedback: That card is for Allah is One.
+              picture: qr-g01-card-one
+            - id: a-card-of-many-dots
+              text: A card of many dots
+              feedback: Many dots do not match this.
+              picture: qr-g01-card-many
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tap the asking card when you hear a request.
+        criteria:
+          - I heard a request.
+          - I chose the asking card.
+recall:
+  - id: qr-g01.u8.l2.r1
+    q: Which card for a request?
+    a: The asking card.
+  - id: qr-g01.u8.l2.r2
+    q: What do we ask to be shown?
+    a: The straight path.
+paper:
+  title: On paper
+  text: Draw a path.
+band: 1-2
+adult_note: Use a gentle asking voice for the line.

@@ -1,0 +1,155 @@
+id: qr-g01.u7.l3
+unit: qr-g01.u7
+number: 27
+slug: same-opening
+title: How they begin
+question: How do they begin?
+outcome:
+  id: qr-g01.u7.o3
+  can: say both surahs open with the same line
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: meaning
+    term: meaning
+    plain: what the words tell us
+sources:
+  - q:1:1
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya hears two readings begin.
+      - type: figure
+        asset: qr-g01-first-place
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do both begin with?
+        options:
+          - id: a-drum-beat
+            text: A drum beat
+            feedback: No drum opens them.
+            picture: is-g01-drum
+          - id: a-toy-list
+            text: A toy list
+            feedback: No toy list opens them.
+            picture: is-g01-toys
+          - id: the-name-of-allah
+            text: The name of Allah
+            correct: true
+            feedback: Yes. The same opening line.
+            picture: qr-g01-first-place
+        unsure: Think of the very start.
+        hint: Listen for a name.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Before al-Fatihah, Maya hears a line. Before al-Ikhlas, she hears it too. It says in the name of Allah. It says He is Kind and Merciful. The two surahs start alike. Then they go their own ways. Maya says the opening meaning with Gran. She hears it well.
+      - type: gloss
+        term: meaning
+      - type: source
+        ref: q:1:1
+        teach: In the name of Allah, the Kind, the Merciful.
+      - type: example
+        title: Watch how Maya notices
+        setup: Gran reads both openings.
+        moves:
+          - label: One
+            text: Al-Fatihah opens with it.
+          - label: Two
+            text: Al-Ikhlas opens with it.
+      - type: source
+        ref: q:112:1
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: The opening line names whom?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+          - id: a-bird
+            text: A bird
+            feedback: The line names Allah.
+            picture: qr-g01-bird
+          - id: a-bus
+            text: A bus
+            feedback: The line names Allah.
+            picture: is-g01-bus
+        unsure: Who is Merciful?
+        hint: Listen to the meaning.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What do the two surahs share?
+        options:
+          - id: a-toy
+            text: A toy
+            feedback: There is no toy.
+            picture: is-g01-toys
+          - id: an-opening-line
+            text: An opening line
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+          - id: the-same-number
+            text: The same number
+            feedback: One has seven, one has four.
+            picture: qr-g01-beads-4
+        unsure: What did Maya hear twice?
+        hint: Think of the start.
+        retry:
+          prompt: The line says Allah is Kind and what?
+          options:
+            - id: sleepy
+              text: Sleepy
+              feedback: It says Merciful.
+              picture: is-g01-bed
+            - id: loud
+              text: Loud
+              feedback: It says Merciful.
+              picture: is-g01-drum
+            - id: merciful
+              text: Merciful
+              correct: true
+              feedback: Yes.
+              picture: is-g01-water-glass
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Listen for the same line twice.
+        criteria:
+          - I heard the same opening.
+          - I said whose name.
+recall:
+  - id: qr-g01.u7.l3.r1
+    q: Do they start alike?
+    a: Yes. The same line.
+  - id: qr-g01.u7.l3.r2
+    q: Whose name opens them?
+    a: Allah's.
+paper:
+  title: On paper
+  text: Draw two books with one colour start.
+band: 1-2
+adult_note: Read the opening line meaning before each surah.

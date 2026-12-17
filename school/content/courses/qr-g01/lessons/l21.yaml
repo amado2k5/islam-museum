@@ -1,0 +1,151 @@
+id: qr-g01.u6.l1
+unit: qr-g01.u6
+number: 21
+slug: how-many
+title: Allah is One
+question: How many is Allah?
+outcome:
+  id: qr-g01.u6.o1
+  can: say Allah is One
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: ayah
+    term: ayah
+    plain: one small part of a surah
+sources:
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami holds up one finger.
+      - type: figure
+        asset: qr-g01-beads-1
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many is Allah?
+        options:
+          - id: five
+            text: Five
+            feedback: That shows five beads.
+            picture: qr-g01-beads-5
+          - id: one
+            text: One
+            correct: true
+            feedback: Yes. That shows one.
+            picture: qr-g01-beads-1
+          - id: two
+            text: Two
+            feedback: That shows two beads.
+            picture: qr-g01-beads-2
+        unsure: What did the meaning say?
+        hint: Think of Sami's finger.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Gran reads al-Ikhlas. It begins: say He is Allah. Then it says the One. Sami holds up one finger. Muslims believe there is only one Allah. We do not draw Him. We speak of Him with words. One finger stands for the word One. It is not a picture."
+      - type: gloss
+        term: ayah
+      - type: source
+        ref: q:112:1
+        teach: "Say: He is Allah, the One."
+      - type: example
+        title: Watch how Sami hears
+        setup: Gran reads the first ayah.
+        moves:
+          - label: Hear
+            text: Sami hears the word One.
+          - label: Show
+            text: He lifts one finger.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card matches Allah is One?
+        options:
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. That card is for One.
+            picture: qr-g01-card-one
+        unsure: How many does it show?
+        hint: Look for a single thing.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which word is in the meaning?
+        options:
+          - id: one
+            text: One
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-beads-1
+          - id: seven
+            text: Seven
+            feedback: It says One.
+            picture: qr-g01-beads-7
+          - id: many
+            text: Many
+            feedback: It says One.
+            picture: qr-g01-card-many
+        unsure: What did Sami hear?
+        hint: Listen to the line again.
+        retry:
+          prompt: Lina asks how many is Allah. What do Muslims say?
+          options:
+            - id: four
+              text: Four
+              feedback: Four is the number of ayahs.
+              picture: qr-g01-beads-4
+            - id: only-one
+              text: Only one
+              correct: true
+              feedback: Yes.
+              picture: qr-g01-beads-1
+            - id: two
+              text: Two
+              feedback: Muslims say one.
+              picture: qr-g01-beads-2
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Hold up one finger. Say: Allah is One."
+        criteria:
+          - I said Allah is One.
+          - I held up one finger.
+recall:
+  - id: qr-g01.u6.l1.r1
+    q: How many is Allah?
+    a: One.
+  - id: qr-g01.u6.l1.r2
+    q: Which surah says this?
+    a: Al-Ikhlas.
+paper:
+  title: On paper
+  text: Draw one dot on a card.
+band: 1-2
+adult_note: Do not draw Allah. Use words only.

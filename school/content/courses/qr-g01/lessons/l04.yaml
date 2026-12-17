@@ -1,0 +1,151 @@
+id: qr-g01.u1.l4
+unit: qr-g01.u1
+number: 4
+slug: care-for-the-book
+title: Care for the book
+question: How do we care for the book?
+outcome:
+  id: qr-g01.u1.o4
+  can: choose a clean, safe place for the Qur'an
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: quran
+    term: Qur'an
+    plain: the holy book of Muslims
+sources:
+  - q:7:204
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya has read with Dad. Now they tidy.
+      - type: figure
+        asset: qr-g01-book-stand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where can the Qur'an go?
+        options:
+          - id: a-clean-shelf
+            text: A clean shelf
+            correct: true
+            feedback: Yes. A clean shelf is a caring place.
+            picture: is-g01-shelf
+          - id: a-muddy-puddle
+            text: A muddy puddle
+            feedback: Mud would spoil a book.
+            picture: qr-g01-puddle
+          - id: a-heap-of-toys
+            text: A heap of toys
+            feedback: Toys can pull our eyes away.
+            picture: is-g01-toys
+        unsure: Where would a special book be safe?
+        hint: Pick a clean place.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Maya wipes the shelf with Dad. It is clean and dry. Dad puts the Qur'an up there. Many Muslims keep it in a clean place. Care like this shows respect. Later they can listen to it again. Maya washes her hands before she helps. That is her family's way.
+      - type: gloss
+        term: quran
+      - type: source
+        ref: q:7:204
+        teach: When the Qur'an is read, listen and pay attention.
+      - type: example
+        title: Watch how Dad takes care
+        setup: The shelf has dust.
+        moves:
+          - label: Wipe
+            text: Maya wipes the shelf.
+          - label: Place
+            text: Dad sets the book there.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which place is clean and safe?
+        options:
+          - id: a-pile-of-sand
+            text: A pile of sand
+            feedback: Sand gets into pages.
+            picture: is-g01-sand
+          - id: a-clean-shelf
+            text: A clean shelf
+            correct: true
+            feedback: Yes. A clean shelf is a caring place.
+            picture: is-g01-shelf
+          - id: a-spilled-drink
+            text: A spilled drink
+            feedback: A wet spot can harm a book.
+            picture: is-g01-spill
+        unsure: Which one would not spoil pages?
+        hint: Look for a dry place.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A drink spilled near the stand. What helps?
+        options:
+          - id: bounce-a-ball
+            text: Bounce a ball
+            feedback: A ball will not dry it.
+            picture: is-g01-ball
+          - id: add-more-sand
+            text: Add more sand
+            feedback: Sand makes more mess.
+            picture: is-g01-sand
+          - id: wipe-it-with-a-cloth
+            text: Wipe it with a cloth
+            correct: true
+            feedback: Yes. Then the book stays dry.
+            picture: is-g01-cloth
+        unsure: Think of cleaning a table.
+        hint: What soaks up water?
+        retry:
+          prompt: Noor finds a good spot for a special book.
+          options:
+            - id: a-clean-shelf
+              text: A clean shelf
+              correct: true
+              feedback: Yes. A clean shelf is a caring place.
+              picture: is-g01-shelf
+            - id: a-muddy-puddle
+              text: A muddy puddle
+              feedback: Mud would spoil a book.
+              picture: qr-g01-puddle
+            - id: a-spilled-drink
+              text: A spilled drink
+              feedback: A wet spot can harm a book.
+              picture: is-g01-spill
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Help a grown-up wipe a shelf.
+        criteria:
+          - I chose a clean place.
+          - I handled things gently.
+recall:
+  - id: qr-g01.u1.l4.r1
+    q: Where can the Qur'an rest?
+    a: In a clean, safe place.
+  - id: qr-g01.u1.l4.r2
+    q: Why keep it clean?
+    a: It shows respect.
+paper:
+  title: On paper
+  text: Draw a clean shelf.
+band: 1-2
+adult_note: Show where your family keeps special books.

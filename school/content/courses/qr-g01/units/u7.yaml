@@ -1,0 +1,290 @@
+id: qr-g01.u7
+number: 7
+slug: unit-7
+title: Two surahs
+question: Which surah is which?
+intro: We know two surahs now. One praises and asks. One says Allah is One.
+lessons:
+  - qr-g01.u7.l1
+  - qr-g01.u7.l2
+  - qr-g01.u7.l3
+  - qr-g01.u7.l4
+likely_error: Both surahs say the same.
+repair: They are different, and both are about Allah.
+summary_points:
+  - Al-Fatihah praises and asks.
+  - Al-Ikhlas says Allah is One.
+  - Both surahs open with the same line.
+key_visual: qr-g01-card-one
+handout:
+  title: Two theme cards
+  task: Draw a praise-and-ask card. Draw a One card.
+  needs: Paper and crayons.
+investigation:
+  id: qr-g01.u7.inv
+  title: Sort the cards
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Make two theme cards with a grown-up. The grown-up reads a meaning line.
+        - type: figure
+          asset: qr-g01-card-one
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Put it beside the right card.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: qr-g01.u7.ca
+    title: Check A
+    items:
+      - id: qr-g01.u7.ca.1
+        goal: qr-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which surah praises Allah and asks?"
+        type: choice
+        prompt: Which surah praises Allah and asks?
+        options:
+          - id: neither
+            text: Neither
+            feedback: One does both.
+            picture: is-g01-empty-plate
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-ask
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It says Allah is One.
+            picture: qr-g01-card-one
+        unsure: Which asked for a path?
+        hint: Think of the two moves.
+      - id: qr-g01.u7.ca.2
+        goal: qr-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does al-Ikhlas say?"
+        type: choice
+        prompt: What does al-Ikhlas say?
+        options:
+          - id: please-pass-bread
+            text: Please pass bread
+            feedback: It is about Allah.
+            picture: is-g01-bread
+          - id: play-with-a-ball
+            text: Play with a ball
+            feedback: It is about Allah.
+            picture: is-g01-ball
+          - id: allah-is-one
+            text: Allah is One
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-one
+        unsure: What is it about?
+        hint: Think of one finger.
+      - id: qr-g01.u7.ca.3
+        goal: qr-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This opening line names whom?"
+        show: q:1:1
+        type: choice
+        prompt: This opening line names whom?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+          - id: a-bird
+            text: A bird
+            feedback: It names Allah.
+            picture: qr-g01-bird
+          - id: a-drum
+            text: A drum
+            feedback: It names Allah.
+            picture: is-g01-drum
+        unsure: Listen again.
+        hint: Who is Merciful?
+      - id: qr-g01.u7.ca.4
+        goal: qr-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Sami hears: show us the path. Which card?"
+        type: choice
+        prompt: "Sami hears: show us the path. Which card?"
+        options:
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. That card shows asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            feedback: That card is for Allah is One.
+            picture: qr-g01-card-one
+        unsure: What did Noor do?
+        hint: A request.
+      - id: qr-g01.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Two books start alike but differ. Like what?"
+        type: choice
+        prompt: Two books start alike but differ. Like what?
+        options:
+          - id: two-cups
+            text: Two cups
+            feedback: The surahs share an opening.
+            picture: is-g01-two-cups
+          - id: a-shoe-and-a-sock
+            text: A shoe and a sock
+            feedback: Think of the opening line.
+            picture: is-g01-socks
+          - id: these-two-surahs
+            text: These two surahs
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+        unsure: What did both begin with?
+        hint: Think of the start.
+  b:
+    id: qr-g01.u7.cb
+    title: Check B
+    items:
+      - id: qr-g01.u7.cb.1
+        goal: qr-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which surah is short?"
+        type: choice
+        prompt: Which surah is short?
+        options:
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-beads-4
+          - id: al-fatihah
+            text: Al-Fatihah
+            feedback: It is longer.
+            picture: qr-g01-beads-7
+          - id: both-are-long
+            text: Both are long
+            feedback: One is short.
+            picture: is-g01-two-cups
+        unsure: Which had fewer?
+        hint: Count the ayahs.
+      - id: qr-g01.u7.cb.2
+        goal: qr-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does al-Fatihah ask for?"
+        type: choice
+        prompt: What does al-Fatihah ask for?
+        options:
+          - id: a-soft-bed
+            text: A soft bed
+            feedback: It asks for a path.
+            picture: is-g01-bed
+          - id: the-straight-path
+            text: The straight path
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-path-straight
+          - id: a-big-toy
+            text: A big toy
+            feedback: It asks for a path.
+            picture: is-g01-toys
+        unsure: What did we trace?
+        hint: Think of walking.
+      - id: qr-g01.u7.cb.3
+        goal: qr-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This line opens which surahs we learned?"
+        show: q:1:1
+        type: choice
+        prompt: This line opens which surahs we learned?
+        options:
+          - id: only-a-toy-song
+            text: Only a toy song
+            feedback: It opens surahs.
+            picture: is-g01-toys
+          - id: neither-one
+            text: Neither one
+            feedback: Both open with it.
+            picture: is-g01-closed-door
+          - id: both-of-them
+            text: Both of them
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+        unsure: What did Maya hear twice?
+        hint: Think of the two starts.
+      - id: qr-g01.u7.cb.4
+        goal: qr-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina hears praise words. Which surah?"
+        type: choice
+        prompt: Lina hears praise words. Which surah?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It says Allah is One.
+            picture: qr-g01-card-one
+          - id: neither
+            text: Neither
+            feedback: One starts with praise.
+            picture: is-g01-closed-door
+        unsure: Which began with it?
+        hint: Think of praise.
+      - id: qr-g01.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend says both say the same. What helps?"
+        type: choice
+        prompt: A friend says both say the same. What helps?
+        options:
+          - id: they-are-the-same
+            text: They are the same
+            feedback: Each has its own theme.
+            picture: is-g01-two-cups
+          - id: they-differ
+            text: They differ
+            correct: true
+            feedback: Yes. Each has its own theme.
+            picture: qr-g01-card-many
+          - id: they-are-one-song
+            text: They are one song
+            feedback: Each has its own theme.
+            picture: qr-g01-loud-radio
+        unsure: Were the cards alike?
+        hint: Think of two cards.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

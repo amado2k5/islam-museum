@@ -1,0 +1,151 @@
+id: qr-g01.u1.l2
+unit: qr-g01.u1
+number: 2
+slug: ears-listen
+title: Ears first
+question: What do our ears do?
+outcome:
+  id: qr-g01.u1.o2
+  can: choose listening over talking
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: listen
+    term: listen
+    plain: use your ears and stay quiet
+sources:
+  - q:7:204
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Grandpa begins to read. Rami wants to chat.
+      - type: figure
+        asset: qr-g01-talk-bubbles
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Rami do?
+        options:
+          - id: bounce-a-ball
+            text: Bounce a ball
+            feedback: Ball play can wait.
+            picture: is-g01-ball
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+        unsure: What helps us catch every word?
+        hint: Think about Grandpa's voice.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Rami has a lot to say. Grandpa opens his mouth to read. Rami waits. He does not talk over him. His ears are busy. He hears each word. After the reading, he can talk. Then Grandpa asks for his story. Now it is Rami's turn.
+      - type: gloss
+        term: listen
+      - type: source
+        ref: q:7:204
+        teach: When the Qur'an is read, listen and pay attention.
+      - type: example
+        title: Watch how Rami listens
+        setup: Rami has a funny story.
+        moves:
+          - label: Wait
+            text: He keeps it for later.
+          - label: Hear
+            text: His ears take in the reading.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: While the Qur'an is read, what helps?
+        options:
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+          - id: beat-a-drum
+            text: Beat a drum
+            feedback: A drum is too noisy here.
+            picture: is-g01-drum
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+        unsure: Think of Rami.
+        hint: Which one lets the reading be heard?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya has a question during the reading. What now?
+        options:
+          - id: wait-then-ask
+            text: Wait, then ask
+            correct: true
+            feedback: Yes. Her question can wait.
+            picture: qr-g01-quiet-corner
+          - id: shout-it-now
+            text: Shout it now
+            feedback: Shouting covers the reading.
+            picture: qr-g01-loud-radio
+          - id: leave-with-a-ball
+            text: Leave with a ball
+            feedback: She would miss the words.
+            picture: is-g01-ball
+        unsure: What did Rami do?
+        hint: Can a question wait?
+        retry:
+          prompt: Noor hears reading begin. What can she do?
+          options:
+            - id: talking-a-lot
+              text: Talking a lot
+              feedback: Talking covers the words.
+              picture: qr-g01-talk-bubbles
+            - id: stay-quiet-and-listen
+              text: Stay quiet and listen
+              correct: true
+              feedback: Yes. Quiet ears catch the words.
+              picture: qr-g01-quiet-corner
+            - id: bounce-a-ball
+              text: Bounce a ball
+              feedback: Ball play can wait.
+              picture: is-g01-ball
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Close your lips. Count three sounds you hear.
+        criteria:
+          - I stayed quiet.
+          - I named what I heard.
+recall:
+  - id: qr-g01.u1.l2.r1
+    q: What do we do while it is read?
+    a: We stay quiet and listen.
+  - id: qr-g01.u1.l2.r2
+    q: When can we talk?
+    a: After the reading.
+paper:
+  title: On paper
+  text: Draw three things you heard.
+band: 1-2
+adult_note: "Play a game: talk, then stop and listen."

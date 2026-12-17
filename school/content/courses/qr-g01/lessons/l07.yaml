@@ -1,0 +1,151 @@
+id: qr-g01.u2.l3
+unit: qr-g01.u2
+number: 7
+slug: which-comes-first
+title: The first surah
+question: Which surah comes first?
+outcome:
+  id: qr-g01.u2.o3
+  can: choose al-Fatihah as the first surah
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: surah
+    term: surah
+    plain: one part of the Qur'an with a name
+sources:
+  - q:1:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami opens a book at the front.
+      - type: figure
+        asset: qr-g01-first-place
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which surah is at the front?
+        options:
+          - id: no-surah
+            text: No surah
+            feedback: The Qur'an begins with a surah.
+            picture: is-g01-empty-plate
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes. It comes first.
+            picture: qr-g01-first-place
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: Al-Ikhlas comes near the end.
+            picture: qr-g01-near-end
+        unsure: Which did we hear of first?
+        hint: Think of the two names.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran shows Rami the order. Al-Fatihah is at the very start. Al-Ikhlas comes near the end. Rami lines up three blocks. He puts a flag of cloth on one. That one stands for al-Fatihah. Then he opens the book at the front. Gran shows where it begins.
+      - type: gloss
+        term: surah
+      - type: source
+        ref: q:1:1
+        teach: In the name of Allah, the Kind, the Merciful.
+      - type: example
+        title: Watch how Rami shows order
+        setup: Three blocks stand in a row.
+        moves:
+          - label: Start
+            text: He points to the first one.
+          - label: Name
+            text: He says al-Fatihah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which mark shows the first place?
+        options:
+          - id: the-middle
+            text: The middle
+            feedback: That mark is in the middle.
+            picture: qr-g01-middle-place
+          - id: near-the-end
+            text: Near the end
+            feedback: That mark is near the end.
+            picture: qr-g01-near-end
+          - id: the-first-place
+            text: The first place
+            correct: true
+            feedback: Yes. That is the first place.
+            picture: qr-g01-first-place
+        unsure: Where does a row begin?
+        hint: Look at the start of the row.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which surah comes first?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes. It is first.
+            picture: qr-g01-card-praise
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It comes near the end.
+            picture: qr-g01-card-one
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon is not a surah.
+            picture: is-g01-spoon
+        unsure: What did Gran say?
+        hint: Think of the start.
+        retry:
+          prompt: Where is al-Fatihah?
+          options:
+            - id: the-middle
+              text: The middle
+              feedback: That mark is in the middle.
+              picture: qr-g01-middle-place
+            - id: the-first-place
+              text: The first place
+              correct: true
+              feedback: Yes. That is the first place.
+              picture: qr-g01-first-place
+            - id: near-the-end
+              text: Near the end
+              feedback: That mark is near the end.
+              picture: qr-g01-near-end
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Line up three toys. Point to the first.
+        criteria:
+          - I pointed to the first.
+          - I said al-Fatihah.
+recall:
+  - id: qr-g01.u2.l3.r1
+    q: Which surah comes first?
+    a: Al-Fatihah.
+  - id: qr-g01.u2.l3.r2
+    q: Where is al-Ikhlas?
+    a: Near the end.
+paper:
+  title: On paper
+  text: Draw a row. Colour the first box.
+band: 1-2
+adult_note: Point to the front of any book together.

@@ -1,0 +1,91 @@
+id: qr-g01.exhibition
+title: My listening museum
+minutes: 20
+intro: Make three small things to show. A quiet corner, a praise card and a One card. Tell a grown-up about each.
+steps:
+  - title: Choose three cards.
+    text: Pick a source card. Pick a place card. Pick a story card.
+  - title: Draw one picture each.
+    text: Draw the thing. Say what it shows.
+  - title: Tell one theme.
+    text: Listen to a meaning line. Say what it is about.
+cards:
+  sources:
+    - id: src-listen
+      label: Listen
+      ref: q:7:204
+      prompt: What do we do when it is read?
+    - id: src-praise
+      label: Praise
+      ref: q:1:2
+      prompt: Whom do these words praise?
+    - id: src-path
+      label: A path
+      ref: q:1:6
+      prompt: What do these words ask for?
+    - id: src-one
+      label: One
+      ref: q:112:1
+      prompt: How many do these words say?
+  places:
+    - id: place-corner
+      label: A quiet corner
+      prompt: A calm place for listening.
+      caution: Any calm spot will do. Listening is what matters.
+    - id: place-shelf
+      label: A clean shelf
+      prompt: A safe place for a special book.
+      caution: Families keep it in different places.
+    - id: place-garden
+      label: A garden
+      prompt: A place to think of praise.
+      caution: The garden is not praised. Allah is.
+  cases:
+    - id: case-radio
+      label: A loud radio
+      prompt: Someone is about to read.
+    - id: case-question
+      label: A question
+      prompt: You think of one during the reading.
+    - id: case-spill
+      label: A spill
+      prompt: A drink spills near the book.
+    - id: case-friend
+      label: A friend
+      prompt: A friend asks what you learned.
+example:
+  theme: Listening
+  source: Qur'an 7:204 asks people to listen when it is read.
+  place: A quiet corner at home.
+  case: A radio is playing.
+  link: Turning it off helps everyone hear.
+models:
+  - level: clear
+    label: I sit in a quiet spot. I listen. It praises Allah.
+    comment: It says how to listen and one theme.
+  - level: strong
+    label: I turn off noise. I listen to the end. It praises, then asks.
+    comment: It adds both moves in order.
+rubric:
+  - criterion: Listening
+    look: I talked over it.
+    clear: I stayed quiet.
+    strong: I stayed quiet to the end.
+  - criterion: Theme
+    look: I named none.
+    clear: I named one theme.
+    strong: I named a theme and its surah.
+  - criterion: Telling
+    look: I did not tell.
+    clear: I told it.
+    strong: I told it in order.
+  - criterion: Care
+    look: I rushed.
+    clear: I took care.
+    strong: I fixed one thing I said.
+paper: Fold a paper in three. Draw a corner, praise and One. Say each.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

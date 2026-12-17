@@ -1,0 +1,155 @@
+id: qr-g01.u7.l4
+unit: qr-g01.u7
+number: 28
+slug: hear-and-point
+title: Hear and point
+question: Can I hear and point?
+outcome:
+  id: qr-g01.u7.o4
+  can: point to the right theme card
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:6
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor waits with two cards.
+      - type: figure
+        asset: qr-g01-card-ask
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Noor hears a request. Which card?
+        options:
+          - id: the-asking-card
+            text: The asking card
+            correct: true
+            feedback: Yes. That card shows asking.
+            picture: qr-g01-card-ask
+          - id: the-one-card
+            text: The One card
+            feedback: That card is for Allah is One.
+            picture: qr-g01-card-one
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+        unsure: Is something wanted?
+        hint: Listen for show us.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran reads a line. Show us the straight path. Noor points to the asking card. Then Gran reads another. He is Allah, the One. Noor points to the One card. Listening helps her choose. If she is not sure, Gran reads it again.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:6
+        teach: Show us the straight path.
+      - type: example
+        title: Watch how Noor points
+        setup: Gran reads two lines.
+        moves:
+          - label: Ask
+            text: "A request: the asking card."
+          - label: One
+            text: "Allah is One: the One card."
+      - type: source
+        ref: q:112:1
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: "Gran reads: He is Allah, the One. Which card?"
+        options:
+          - id: the-praise-card
+            text: The praise card
+            feedback: That card is for praise.
+            picture: qr-g01-card-praise
+          - id: the-one-card
+            text: The One card
+            correct: true
+            feedback: Yes. That card is for One.
+            picture: qr-g01-card-one
+          - id: the-asking-card
+            text: The asking card
+            feedback: That card is for asking.
+            picture: qr-g01-card-ask
+        unsure: How many does it say?
+        hint: Listen for the word One.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: "Gran reads: All praise is for Allah. Which card?"
+        options:
+          - id: the-one-card
+            text: The One card
+            feedback: That card is for Allah is One.
+            picture: qr-g01-card-one
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-praise-card
+            text: The praise card
+            correct: true
+            feedback: Yes. That card shows praise.
+            picture: qr-g01-card-praise
+        unsure: Does it ask for anything?
+        hint: Listen for praise.
+        retry:
+          prompt: "Gran reads: ask for the straight path. Which card?"
+          options:
+            - id: the-asking-card
+              text: The asking card
+              correct: true
+              feedback: Yes. That card shows asking.
+              picture: qr-g01-card-ask
+            - id: the-praise-card
+              text: The praise card
+              feedback: That card is for praise.
+              picture: qr-g01-card-praise
+            - id: the-one-card
+              text: The One card
+              feedback: That card is for Allah is One.
+              picture: qr-g01-card-one
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Play the pointing game with a grown-up.
+        criteria:
+          - I listened first.
+          - Then I pointed.
+recall:
+  - id: qr-g01.u7.l4.r1
+    q: What do you do first?
+    a: Listen.
+  - id: qr-g01.u7.l4.r2
+    q: What next?
+    a: Point to the card.
+paper:
+  title: On paper
+  text: Draw your two cards.
+band: 1-2
+adult_note: Read one meaning line, then wait.

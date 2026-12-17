@@ -1,0 +1,151 @@
+id: qr-g01.u4.l3
+unit: qr-g01.u4
+number: 15
+slug: a-good-path
+title: The straight path
+question: What is a good path?
+outcome:
+  id: qr-g01.u4.o3
+  can: choose the straight path picture
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: path
+    term: path
+    plain: a way you walk along
+sources:
+  - q:1:6
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor sees three paths on a card.
+      - type: figure
+        asset: qr-g01-path-straight
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which path goes straight ahead?
+        options:
+          - id: a-twisty-path
+            text: A twisty path
+            feedback: That path twists about.
+            picture: qr-g01-path-twisty
+          - id: a-blocked-path
+            text: A blocked path
+            feedback: That path cannot go on.
+            picture: qr-g01-path-blocked
+          - id: a-straight-path
+            text: A straight path
+            correct: true
+            feedback: Yes. It goes straight ahead.
+            picture: qr-g01-path-straight
+        unsure: Which one has no twists?
+        hint: Follow each with your eyes.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor traces a path with her eyes. One twists round and round. One stops at a rock. One goes straight ahead. Al-Fatihah asks Allah to show us the straight path. It means the good way to live. A good way is kind and true. Sharing is part of it.
+      - type: gloss
+        term: path
+      - type: source
+        ref: q:1:6
+        teach: Show us the straight path.
+      - type: example
+        title: Watch how Noor picks
+        setup: Three paths lie on the table.
+        moves:
+          - label: Look
+            text: She follows each path.
+          - label: Choose
+            text: She picks the straight one.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: We ask Allah to show us what?
+        options:
+          - id: the-straight-path
+            text: The straight path
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-path-straight
+          - id: a-new-drum
+            text: A new drum
+            feedback: The meaning is about a path.
+            picture: is-g01-drum
+          - id: a-muddy-puddle
+            text: A muddy puddle
+            feedback: The meaning is about a path.
+            picture: qr-g01-puddle
+        unsure: What did Noor trace?
+        hint: Listen to the meaning.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What can a good path mean?
+        options:
+          - id: a-wall-with-no-door
+            text: A wall with no door
+            feedback: A good path goes on.
+            picture: qr-g01-path-blocked
+          - id: a-good-way-to-live
+            text: A good way to live
+            correct: true
+            feedback: Yes. Kind and true.
+            picture: qr-g01-path-straight
+          - id: a-road-to-toys
+            text: A road to toys
+            feedback: It is about living well.
+            picture: is-g01-toys
+        unsure: How should we live?
+        hint: Think of kindness and truth.
+        retry:
+          prompt: Sami wants to share. Is that part of a good way?
+          options:
+            - id: no-it-is-noisy
+              text: No, it is noisy
+              feedback: Sharing is a good act.
+              picture: is-g01-drum
+            - id: no-it-stops
+              text: No, it stops
+              feedback: Sharing is a good act.
+              picture: qr-g01-path-blocked
+            - id: yes-it-is
+              text: Yes, it is
+              correct: true
+              feedback: Yes. Sharing is good.
+              picture: qr-g01-path-straight
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Walk a straight line with a grown-up.
+        criteria:
+          - I chose the straight path.
+          - I said what we ask.
+recall:
+  - id: qr-g01.u4.l3.r1
+    q: What path do we ask for?
+    a: The straight path.
+  - id: qr-g01.u4.l3.r2
+    q: What does it mean?
+    a: The good way to live.
+paper:
+  title: On paper
+  text: Draw a straight path.
+band: 1-2
+adult_note: Walk a straight line with tape if you can.

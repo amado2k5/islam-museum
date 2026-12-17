@@ -1,0 +1,151 @@
+id: qr-g01.u6.l2
+unit: qr-g01.u6
+number: 22
+slug: needs-nothing
+title: Allah needs nothing
+question: Does Allah need anything?
+outcome:
+  id: qr-g01.u6.o2
+  can: say Muslims believe Allah needs nothing
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: worship
+    term: worship
+    plain: to pray to and obey Allah
+sources:
+  - q:112:2
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana is thirsty and asks for water.
+      - type: figure
+        asset: is-g01-water-glass
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does Allah need water like Hana?
+        options:
+          - id: yes-every-day
+            text: Yes, every day
+            feedback: People need water. Allah does not.
+            picture: is-g01-water-glass
+          - id: yes-and-a-bed
+            text: Yes, and a bed
+            feedback: People need beds. Allah does not.
+            picture: is-g01-bed
+          - id: no-he-does-not
+            text: No, He does not
+            correct: true
+            feedback: Yes. Muslims believe that.
+            picture: qr-g01-card-one
+        unsure: Think of who helps whom.
+        hint: People need things. Does Allah?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana needs water and food. She needs sleep too. Muslims believe Allah needs none of these. Everyone turns to Him for help. Al-Ikhlas speaks of this. All creatures need Him. Hana drinks her water. She feels glad to have it.
+      - type: gloss
+        term: worship
+      - type: source
+        ref: q:112:2
+        teach: Allah is the One all always turn to.
+      - type: example
+        title: Watch how Hana thinks
+        setup: She holds a glass.
+        moves:
+          - label: Me
+            text: Hana needs water.
+          - label: Allah
+            text: Muslims believe He needs nothing.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who needs food?
+        options:
+          - id: people
+            text: People
+            correct: true
+            feedback: Yes. We need food.
+            picture: is-g01-table-food
+          - id: allah
+            text: Allah
+            feedback: Muslims believe Allah needs nothing.
+            picture: qr-g01-card-one
+          - id: a-stone
+            text: A stone
+            feedback: A stone does not eat.
+            picture: is-g01-stone
+        unsure: Think of hungry tummies.
+        hint: Who eats lunch?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who do all turn to for help?
+        options:
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe cannot help all.
+            picture: is-g01-shoes
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-one
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp cannot help all.
+            picture: is-g01-lamp
+        unsure: Who is One?
+        hint: Think of al-Ikhlas.
+        retry:
+          prompt: Does Allah need a bed?
+          options:
+            - id: yes-a-soft-one
+              text: Yes, a soft one
+              feedback: People need beds.
+              picture: is-g01-bed
+            - id: yes-a-blanket
+              text: Yes, a blanket
+              feedback: People need blankets.
+              picture: is-g01-blanket
+            - id: no
+              text: No
+              correct: true
+              feedback: Yes. He needs nothing.
+              picture: qr-g01-card-one
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name two things you need each day.
+        criteria:
+          - I named things I need.
+          - I said Allah needs nothing.
+recall:
+  - id: qr-g01.u6.l2.r1
+    q: Does Allah need anything?
+    a: Muslims believe He does not.
+  - id: qr-g01.u6.l2.r2
+    q: Who turns to Him?
+    a: Everyone.
+paper:
+  title: On paper
+  text: Draw two things people need.
+band: 1-2
+adult_note: "Keep it simple: we need things; Allah does not."

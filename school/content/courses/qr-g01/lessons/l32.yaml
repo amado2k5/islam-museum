@@ -1,0 +1,155 @@
+id: qr-g01.u8.l4
+unit: qr-g01.u8
+number: 32
+slug: share-what-i-learned
+title: Share one theme
+question: Can I share what I learned?
+outcome:
+  id: qr-g01.u8.o4
+  can: tell one theme to a grown-up
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:2
+  - q:112:1
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor wants to tell Gran what she learned.
+      - type: figure
+        asset: qr-g01-card-praise
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Noor share?
+        options:
+          - id: only-a-loud-noise
+            text: Only a loud noise
+            feedback: Share what you learned.
+            picture: is-g01-drum
+          - id: nothing-at-all
+            text: Nothing at all
+            feedback: Noor learned a lot. Try again.
+            picture: is-g01-closed-door
+          - id: one-surah-and-its-theme
+            text: One surah and its theme
+            correct: true
+            feedback: Yes. That is a good share.
+            picture: qr-g01-card-one
+        unsure: What did you learn?
+        hint: Think of your cards.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Noor holds up a card. She says: al-Ikhlas tells that Allah is One. Gran listens. Noor does not need perfect words. A teacher can help her with the sounds. Noor feels glad she shared. She can draw it too. Gran looks at the picture with her."
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:2
+        teach: "Say: He is Allah, the One."
+      - type: example
+        title: Watch how Noor shares
+        setup: She picks one card.
+        moves:
+          - label: Choose
+            text: She holds the One card.
+          - label: Tell
+            text: Allah is One, she says.
+      - type: source
+        ref: q:112:1
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a theme to tell?
+        options:
+          - id: al-fatihah-praises-and-asks
+            text: Al-Fatihah praises and asks
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+          - id: my-shoe-is-blue
+            text: My shoe is blue
+            feedback: That is about a shoe.
+            picture: is-g01-shoes
+          - id: the-soup-is-hot
+            text: The soup is hot
+            feedback: That is about soup.
+            picture: is-g01-soup
+        unsure: Think of your two cards.
+        hint: Which is about a surah?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who can help Noor with the sounds?
+        options:
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon cannot teach.
+            picture: is-g01-spoon
+          - id: a-teacher-or-reciter
+            text: A teacher or reciter
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-book-stand
+          - id: a-toy-truck
+            text: A toy truck
+            feedback: A toy cannot teach.
+            picture: is-g01-toys
+        unsure: Think of a person who reads.
+        hint: Who knows the sounds?
+        retry:
+          prompt: Noor's words are not perfect. What is true?
+          options:
+            - id: she-must-stop
+              text: She must stop
+              feedback: She can still share.
+              picture: is-g01-closed-door
+            - id: she-must-hide
+              text: She must hide
+              feedback: She can still share.
+              picture: is-g01-bed
+            - id: she-can-still-share
+              text: She can still share
+              correct: true
+              feedback: Yes. No one is tested.
+              picture: qr-g01-talk-bubbles
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell one theme to a grown-up.
+        criteria:
+          - I told one theme.
+          - I tried my best.
+recall:
+  - id: qr-g01.u8.l4.r1
+    q: What can you share?
+    a: One surah and its theme.
+  - id: qr-g01.u8.l4.r2
+    q: Who helps with sound?
+    a: A teacher or reciter.
+paper:
+  title: On paper
+  text: Draw your favourite card.
+band: 1-2
+adult_note: Praise the telling. Do not correct sounds.

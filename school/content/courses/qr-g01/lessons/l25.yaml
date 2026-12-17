@@ -1,0 +1,155 @@
+id: qr-g01.u7.l1
+unit: qr-g01.u7
+number: 25
+slug: praises-and-asks
+title: Which praises and asks?
+question: Which one praises and asks?
+outcome:
+  id: qr-g01.u7.o1
+  can: choose al-Fatihah for praise and asking
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: theme
+    term: theme
+    plain: what something is mostly about
+sources:
+  - q:1:2
+  - q:1:6
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina has two surah names to sort.
+      - type: figure
+        asset: qr-g01-card-praise
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which surah praises and asks?
+        options:
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-ask
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: It says Allah is One.
+            picture: qr-g01-card-one
+          - id: neither
+            text: Neither
+            feedback: One of them does both.
+            picture: is-g01-empty-plate
+        unsure: Which one asked for a path?
+        hint: Think of the two moves.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina hears two readings. The first one praises Allah. Then it asks for a path. That is al-Fatihah. The other one says Allah is One. That is al-Ikhlas. Lina sorts them with care. She takes her time with each card. A grown-up reads again.
+      - type: gloss
+        term: theme
+      - type: source
+        ref: q:1:2
+        teach: All praise is for Allah, Lord of all worlds.
+      - type: example
+        title: Watch how Lina sorts
+        setup: Two cards lie on the mat.
+        moves:
+          - label: Hear
+            text: She hears praise and a request.
+          - label: Sort
+            text: It goes with al-Fatihah.
+      - type: source
+        ref: q:1:6
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card goes with al-Fatihah?
+        options:
+          - id: a-card-of-many-dots
+            text: A card of many dots
+            feedback: Many dots do not match this.
+            picture: qr-g01-card-many
+          - id: the-praise-card
+            text: The praise card
+            correct: true
+            feedback: Yes. That card shows praise.
+            picture: qr-g01-card-praise
+          - id: the-one-card
+            text: The One card
+            feedback: That card is for Allah is One.
+            picture: qr-g01-card-one
+        unsure: Which card has a sunrise?
+        hint: It begins with praise.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Show us the straight path. Which surah?
+        options:
+          - id: al-ikhlas
+            text: Al-Ikhlas
+            feedback: Al-Ikhlas does not ask for a path.
+            picture: qr-g01-card-one
+          - id: a-toy-song
+            text: A toy song
+            feedback: It is from the Qur'an.
+            picture: is-g01-toys
+          - id: al-fatihah
+            text: Al-Fatihah
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-ask
+        unsure: Which surah asked?
+        hint: Think of the request.
+        retry:
+          prompt: Praise be to Allah. Which surah?
+          options:
+            - id: al-fatihah
+              text: Al-Fatihah
+              correct: true
+              feedback: Yes.
+              picture: qr-g01-card-praise
+            - id: al-ikhlas
+              text: Al-Ikhlas
+              feedback: That one says Allah is One.
+              picture: qr-g01-card-one
+            - id: a-story-about-cups
+              text: A story about cups
+              feedback: It is from the Qur'an.
+              picture: is-g01-cup
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put a finger on the al-Fatihah card.
+        criteria:
+          - I chose al-Fatihah.
+          - I named its two moves.
+recall:
+  - id: qr-g01.u7.l1.r1
+    q: Which praises and asks?
+    a: Al-Fatihah.
+  - id: qr-g01.u7.l1.r2
+    q: What does it ask for?
+    a: The straight path.
+paper:
+  title: On paper
+  text: Draw a praise and ask card.
+band: 1-2
+adult_note: Lay the two theme cards on the floor.

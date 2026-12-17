@@ -1,0 +1,151 @@
+id: qr-g01.u5.l4
+unit: qr-g01.u5
+number: 20
+slug: listen-all-the-way
+title: Listen to the end
+question: Can I listen all the way?
+outcome:
+  id: qr-g01.u5.o4
+  can: listen while the meaning of al-Fatihah is read
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: meaning
+    term: meaning
+    plain: what the words tell us
+sources:
+  - q:1:1-7
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina sits on her cushion, ready.
+      - type: figure
+        asset: qr-g01-quiet-corner
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How can Lina listen to all of it?
+        options:
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+          - id: bounce-a-ball
+            text: Bounce a ball
+            feedback: Ball play can wait.
+            picture: is-g01-ball
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+        unsure: What helps until the end?
+        hint: Think of the whole surah.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran reads the meaning of al-Fatihah. It begins with Allah's name. It praises Him. It speaks of mercy. It asks for help. It asks for the straight path. Lina stays quiet until the end. A small wiggle is fine. Her ears stay with Gran.
+      - type: gloss
+        term: meaning
+      - type: source
+        ref: q:1:1-7
+        teach: In the name of Allah, the Kind, the Merciful.
+      - type: example
+        title: Watch how Lina stays
+        setup: Gran begins to read.
+        moves:
+          - label: Start
+            text: Lina sits still.
+          - label: End
+            text: She is still listening.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: When the reading begins, what helps?
+        options:
+          - id: stay-quiet-and-listen
+            text: Stay quiet and listen
+            correct: true
+            feedback: Yes. Quiet ears catch the words.
+            picture: qr-g01-quiet-corner
+          - id: talking-a-lot
+            text: Talking a lot
+            feedback: Talking covers the words.
+            picture: qr-g01-talk-bubbles
+          - id: beat-a-drum
+            text: Beat a drum
+            feedback: A drum is too noisy here.
+            picture: is-g01-drum
+        unsure: What did Lina do?
+        hint: Use your ears.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What did Gran read first?
+        options:
+          - id: a-toy-list
+            text: A toy list
+            feedback: It begins with Allah's name.
+            picture: is-g01-toys
+          - id: allah-s-name
+            text: Allah's name
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-first-place
+          - id: the-end-part
+            text: The end part
+            feedback: The name comes first.
+            picture: qr-g01-near-end
+        unsure: Which words open it?
+        hint: Think of the start.
+        retry:
+          prompt: Which part came near the end?
+          options:
+            - id: allah-s-name
+              text: Allah's name
+              feedback: That came at the start.
+              picture: qr-g01-first-place
+            - id: a-drum-beat
+              text: A drum beat
+              feedback: There is no drum.
+              picture: is-g01-drum
+            - id: the-straight-path
+              text: The straight path
+              correct: true
+              feedback: Yes.
+              picture: qr-g01-path-straight
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Listen to the meaning all the way through.
+        criteria:
+          - I listened to the end.
+          - I named one part.
+recall:
+  - id: qr-g01.u5.l4.r1
+    q: What opens al-Fatihah?
+    a: Allah's name.
+  - id: qr-g01.u5.l4.r2
+    q: How do we listen?
+    a: Quietly, until the end.
+paper:
+  title: On paper
+  text: Draw one part you heard.
+band: 1-2
+adult_note: Read the plain meaning slowly, or ask a reciter.

@@ -1,0 +1,155 @@
+id: qr-g01.u3.l2
+unit: qr-g01.u3
+number: 10
+slug: is-allah-kind
+title: Allah is Merciful
+question: Is Allah kind?
+outcome:
+  id: qr-g01.u3.o2
+  can: choose mercy as a word for Allah
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: mercy
+    term: mercy
+    plain: great kindness and care
+sources:
+  - q:1:1
+  - q:1:3
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A little bird rests in a garden.
+      - type: figure
+        asset: qr-g01-bird
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How does al-Fatihah speak of Allah?
+        options:
+          - id: sleepy
+            text: Sleepy
+            feedback: The surah calls Him Merciful.
+            picture: is-g01-bed
+          - id: noisy
+            text: Noisy
+            feedback: The surah calls Him Merciful.
+            picture: is-g01-drum
+          - id: kind-and-merciful
+            text: Kind and Merciful
+            correct: true
+            feedback: Yes. It says He is Merciful.
+            picture: qr-g01-card-praise
+        unsure: Would mercy be gentle?
+        hint: Think of gentle words.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami finds a bird in the garden. He speaks softly to it. That is a gentle way. Muslims believe Allah's mercy is far greater. Al-Fatihah calls Him very Kind. It also calls Him Merciful. Sami can be gentle too. He can speak softly to a friend.
+      - type: gloss
+        term: mercy
+      - type: source
+        ref: q:1:1
+        teach: He is very Kind and full of mercy.
+      - type: example
+        title: Watch how Sami is gentle
+        setup: A bird sits on a branch.
+        moves:
+          - label: Slow
+            text: Sami walks softly.
+          - label: Care
+            text: He leaves it in peace.
+      - type: source
+        ref: q:1:3
+        teach: Listen to these words too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which word means great kindness?
+        options:
+          - id: mercy
+            text: Mercy
+            correct: true
+            feedback: Yes. Mercy is great kindness.
+            picture: is-g01-water-glass
+          - id: noise
+            text: Noise
+            feedback: Noise is just sound.
+            picture: is-g01-drum
+          - id: mud
+            text: Mud
+            feedback: Mud is wet earth.
+            picture: qr-g01-puddle
+        unsure: Think of care.
+        hint: It is our new word.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What does al-Fatihah call Allah?
+        options:
+          - id: a-stone
+            text: A stone
+            feedback: Allah is not a stone.
+            picture: is-g01-stone
+          - id: merciful
+            text: Merciful
+            correct: true
+            feedback: Yes.
+            picture: qr-g01-card-praise
+          - id: a-bird
+            text: A bird
+            feedback: Allah is not a bird.
+            picture: qr-g01-bird
+        unsure: Which word is about care?
+        hint: Listen to the meaning line.
+        retry:
+          prompt: Maya hears the word Merciful. What is it about?
+          options:
+            - id: loud-play
+              text: Loud play
+              feedback: It is about kindness.
+              picture: is-g01-drum
+            - id: a-muddy-day
+              text: A muddy day
+              feedback: It is about kindness.
+              picture: qr-g01-puddle
+            - id: great-kindness
+              text: Great kindness
+              correct: true
+              feedback: Yes. It is about kindness.
+              picture: is-g01-water-glass
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Do one gentle thing with a grown-up.
+        criteria:
+          - I said the word mercy.
+          - I did one gentle thing.
+recall:
+  - id: qr-g01.u3.l2.r1
+    q: What is mercy?
+    a: Great kindness and care.
+  - id: qr-g01.u3.l2.r2
+    q: What does al-Fatihah call Allah?
+    a: Kind and Merciful.
+paper:
+  title: On paper
+  text: Draw a gentle act.
+band: 1-2
+adult_note: Talk about a kind act you both like.
